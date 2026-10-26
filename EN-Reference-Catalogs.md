@@ -17,11 +17,11 @@ Choose what you want to do. The catalog contains real names and meanings; follow
 
 ## Often incomprehensible situations
 
-- **I want to hide myself:** [UseSkill("Hiding")](EN-UO-Topic-skills#uo-useskill). To do this, do not add self, distance or notoriety.
-- **I want to direct the skill to a character:** [UseSkill](EN-UO-Topic-skills#uo-useskill) takes one name; the target prepares WaitTargetObject separately.
-- **I want to use a movement spell:** [Cast](EN-UO-Topic-magic#uo-cast) takes the name from [spell catalog](EN-Spell-Catalog); For the rune, set [target](EN-UO-Topic-targeting#uo-waittargetobject) separately.
-- **I want to check the flight:** [Flying](EN-UO-Topic-character#uo-flying) reads the status; [ToggleFly](EN-UO-Topic-character-Part-4#uo-togglefly) requests switching.
-- **I want several notoriety at the same time:** [FindNotoriety](EN-UO-Topic-search-Part-2#uo-findnotoriety) explains the mask 5|6; Cast does not accept such filters.
+- **I want to hide myself:** [UseSkill("Hiding")](EN-UO-Topic-skills#uouseskill-1). To do this, do not add self, distance or notoriety.
+- **I want to direct the skill to a character:** [UseSkill](EN-UO-Topic-skills#uouseskill-1) takes one name; the target prepares WaitTargetObject separately.
+- **I want to use a movement spell:** [Cast](EN-UO-Topic-magic#uocast-1) takes the name from [spell catalog](EN-Spell-Catalog); For the rune, set [target](EN-UO-Topic-targeting#uowaittargetobject-1) separately.
+- **I want to check the flight:** [Flying](EN-UO-Topic-character#uoflying) reads the status; [ToggleFly](EN-UO-Topic-character-Part-4#uotogglefly) requests switching.
+- **I want several notoriety at the same time:** [FindNotoriety](EN-UO-Topic-search-Part-2#uofindnotoriety) explains the mask 5|6; Cast does not accept such filters.
 
 
 [Home](EN-Home) · [C#](EN-CSharp-Language-Manual) · [IDE](EN-CSharp-IDE) · [API](EN-Runtime-API-Alphabetical-Index) · [Examples](EN-Examples-and-Recipes)

@@ -7,7 +7,7 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-addtojournal"></a>
-### [UO.AddToJournal](KO-UO-Topic-journal#uo-addtojournal)
+### [UO.AddToJournal](KO-UO-Topic-journal#uoaddtojournal)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-addtosystemjournal"></a>
-### [UO.AddToSystemJournal](KO-UO-Topic-journal#uo-addtosystemjournal)
+### [UO.AddToSystemJournal](KO-UO-Topic-journal#uoaddtosystemjournal)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-addtosystemjournalex"></a>
-### [UO.AddToSystemJournalEx](KO-UO-Topic-journal#uo-addtosystemjournalex)
+### [UO.AddToSystemJournalEx](KO-UO-Topic-journal#uoaddtosystemjournalex)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-changejournallength"></a>
-### [UO.ChangeJournalLength](KO-UO-Topic-journal#uo-changejournallength)
+### [UO.ChangeJournalLength](KO-UO-Topic-journal#uochangejournallength)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-clearjournal"></a>
-### [UO.ClearJournal](KO-UO-Topic-journal#uo-clearjournal)
+### [UO.ClearJournal](KO-UO-Topic-journal#uoclearjournal)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-clearsystemjournal"></a>
-### [UO.ClearSystemJournal](KO-UO-Topic-journal#uo-clearsystemjournal)
+### [UO.ClearSystemJournal](KO-UO-Topic-journal#uoclearsystemjournal)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-clientprint"></a>
-### [UO.ClientPrint](KO-UO-Topic-client-ui#uo-clientprint)
+### [UO.ClientPrint](KO-UO-Topic-client-ui#uoclientprint)
 
 [Client UI](KO-UO-Topic-client-ui)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-colorprint"></a>
-### [UO.ColorPrint](KO-UO-Topic-client-ui#uo-colorprint)
+### [UO.ColorPrint](KO-UO-Topic-client-ui#uocolorprint)
 
 [Client UI](KO-UO-Topic-client-ui)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-consoleprint"></a>
-### [UO.ConsolePrint](KO-UO-Topic-client-ui#uo-consoleprint)
+### [UO.ConsolePrint](KO-UO-Topic-client-ui#uoconsoleprint)
 
 [Client UI](KO-UO-Topic-client-ui)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-deletejournal"></a>
-### [UO.DeleteJournal](KO-UO-Topic-journal#uo-deletejournal)
+### [UO.DeleteJournal](KO-UO-Topic-journal#uodeletejournal)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-getgumptextlines"></a>
-### [UO.GetGumpTextLines](KO-UO-Topic-gumps#uo-getgumptextlines)
+### [UO.GetGumpTextLines](KO-UO-Topic-gumps#uogetgumptextlines)
 
 [Gump 창](KO-UO-Topic-gumps)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-getjournal"></a>
-### [UO.GetJournal](KO-UO-Topic-journal#uo-getjournal)
+### [UO.GetJournal](KO-UO-Topic-journal#uogetjournal)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-getjournalcolor"></a>
-### [UO.GetJournalColor](KO-UO-Topic-journal#uo-getjournalcolor)
+### [UO.GetJournalColor](KO-UO-Topic-journal#uogetjournalcolor)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-getjournalserial"></a>
-### [UO.GetJournalSerial](KO-UO-Topic-journal#uo-getjournalserial)
+### [UO.GetJournalSerial](KO-UO-Topic-journal#uogetjournalserial)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-globalchatactivechannel"></a>
-### [UO.GlobalChatActiveChannel](KO-UO-Topic-speech-chat#uo-globalchatactivechannel)
+### [UO.GlobalChatActiveChannel](KO-UO-Topic-speech-chat#uoglobalchatactivechannel)
 
 [스피치&채팅](KO-UO-Topic-speech-chat)
 
@@ -127,7 +127,7 @@ ChatManager.CurrentChannelName을 읽습니다.
 
 
 <a id="api-uo-globalchatchannelslist"></a>
-### [UO.GlobalChatChannelsList](KO-UO-Topic-speech-chat#uo-globalchatchannelslist)
+### [UO.GlobalChatChannelsList](KO-UO-Topic-speech-chat#uoglobalchatchannelslist)
 
 [스피치&채팅](KO-UO-Topic-speech-chat)
 
@@ -135,7 +135,7 @@ Bridge는 ChatManager.Channels.Keys.OrderBy(이름 => 이름)을 반환합니다
 
 
 <a id="api-uo-globalchatjoinchannel"></a>
-### [UO.GlobalChatJoinChannel](KO-UO-Topic-speech-chat#uo-globalchatjoinchannel)
+### [UO.GlobalChatJoinChannel](KO-UO-Topic-speech-chat#uoglobalchatjoinchannel)
 
 [스피치&채팅](KO-UO-Topic-speech-chat)
 
@@ -143,7 +143,7 @@ Bridge는 ChatManager.Channels.Keys.OrderBy(이름 => 이름)을 반환합니다
 
 
 <a id="api-uo-globalchatleavechannel"></a>
-### [UO.GlobalChatLeaveChannel](KO-UO-Topic-speech-chat#uo-globalchatleavechannel)
+### [UO.GlobalChatLeaveChannel](KO-UO-Topic-speech-chat#uoglobalchatleavechannel)
 
 [스피치&채팅](KO-UO-Topic-speech-chat)
 
@@ -151,7 +151,7 @@ Bridge는 ChatManager.Channels.Keys.OrderBy(이름 => 이름)을 반환합니다
 
 
 <a id="api-uo-globalchatsendmsg"></a>
-### [UO.GlobalChatSendMsg](KO-UO-Topic-speech-chat#uo-globalchatsendmsg)
+### [UO.GlobalChatSendMsg](KO-UO-Topic-speech-chat#uoglobalchatsendmsg-1)
 
 [스피치&채팅](KO-UO-Topic-speech-chat)
 
@@ -159,7 +159,7 @@ Bridge는 ChatManager.Channels.Keys.OrderBy(이름 => 이름)을 반환합니다
 
 
 <a id="api-uo-highjournal"></a>
-### [UO.HighJournal](KO-UO-Topic-journal#uo-highjournal)
+### [UO.HighJournal](KO-UO-Topic-journal#uohighjournal)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -167,7 +167,7 @@ Bridge는 ChatManager.Channels.Keys.OrderBy(이름 => 이름)을 반환합니다
 
 
 <a id="api-uo-injournal"></a>
-### [UO.InJournal](KO-UO-Topic-journal#uo-injournal)
+### [UO.InJournal](KO-UO-Topic-journal#uoinjournal-1)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -175,7 +175,7 @@ Bridge는 ChatManager.Channels.Keys.OrderBy(이름 => 이름)을 반환합니다
 
 
 <a id="api-uo-injournalbetweentimes"></a>
-### [UO.InJournalBetweenTimes](KO-UO-Topic-journal#uo-injournalbetweentimes)
+### [UO.InJournalBetweenTimes](KO-UO-Topic-journal#uoinjournalbetweentimes)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -183,7 +183,7 @@ Bridge는 ChatManager.Channels.Keys.OrderBy(이름 => 이름)을 반환합니다
 
 
 <a id="api-uo-journal"></a>
-### [UO.Journal](KO-UO-Topic-journal#uo-journal)
+### [UO.Journal](KO-UO-Topic-journal#uojournal)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -191,7 +191,7 @@ Bridge는 ChatManager.Channels.Keys.OrderBy(이름 => 이름)을 반환합니다
 
 
 <a id="api-uo-journalcolor"></a>
-### [UO.JournalColor](KO-UO-Topic-journal#uo-journalcolor)
+### [UO.JournalColor](KO-UO-Topic-journal#uojournalcolor)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -199,7 +199,7 @@ Bridge는 ChatManager.Channels.Keys.OrderBy(이름 => 이름)을 반환합니다
 
 
 <a id="api-uo-journalserial"></a>
-### [UO.JournalSerial](KO-UO-Topic-journal#uo-journalserial)
+### [UO.JournalSerial](KO-UO-Topic-journal#uojournalserial)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -207,7 +207,7 @@ Bridge는 ChatManager.Channels.Keys.OrderBy(이름 => 이름)을 반환합니다
 
 
 <a id="api-uo-journaltimer"></a>
-### [UO.JournalTimer](KO-UO-Topic-journal#uo-journaltimer)
+### [UO.JournalTimer](KO-UO-Topic-journal#uojournaltimer)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -215,7 +215,7 @@ Bridge는 ChatManager.Channels.Keys.OrderBy(이름 => 이름)을 반환합니다
 
 
 <a id="api-uo-lastjournalmessage"></a>
-### [UO.LastJournalMessage](KO-UO-Topic-journal#uo-lastjournalmessage)
+### [UO.LastJournalMessage](KO-UO-Topic-journal#uolastjournalmessage)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -223,7 +223,7 @@ Bridge는 ChatManager.Channels.Keys.OrderBy(이름 => 이름)을 반환합니다
 
 
 <a id="api-uo-lastmessage"></a>
-### [UO.LastMessage](KO-UO-Topic-journal#uo-lastmessage)
+### [UO.LastMessage](KO-UO-Topic-journal#uolastmessage)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -231,7 +231,7 @@ Bridge는 ChatManager.Channels.Keys.OrderBy(이름 => 이름)을 반환합니다
 
 
 <a id="api-uo-linetextcolor"></a>
-### [UO.LineTextColor](KO-UO-Topic-journal#uo-linetextcolor)
+### [UO.LineTextColor](KO-UO-Topic-journal#uolinetextcolor)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -239,7 +239,7 @@ Bridge는 ChatManager.Channels.Keys.OrderBy(이름 => 이름)을 반환합니다
 
 
 <a id="api-uo-linetextfont"></a>
-### [UO.LineTextFont](KO-UO-Topic-journal#uo-linetextfont)
+### [UO.LineTextFont](KO-UO-Topic-journal#uolinetextfont)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -247,7 +247,7 @@ Bridge는 ChatManager.Channels.Keys.OrderBy(이름 => 이름)을 반환합니다
 
 
 <a id="api-uo-lowjournal"></a>
-### [UO.LowJournal](KO-UO-Topic-journal#uo-lowjournal)
+### [UO.LowJournal](KO-UO-Topic-journal#uolowjournal)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -255,7 +255,7 @@ Bridge는 ChatManager.Channels.Keys.OrderBy(이름 => 이름)을 반환합니다
 
 
 <a id="api-uo-partyprivatemessageto"></a>
-### [UO.PartyPrivateMessageTo](KO-UO-Topic-party#uo-partyprivatemessageto)
+### [UO.PartyPrivateMessageTo](KO-UO-Topic-party#uopartyprivatemessageto)
 
 [파티](KO-UO-Topic-party)
 
@@ -263,7 +263,7 @@ Bridge는 ChatManager.Channels.Keys.OrderBy(이름 => 이름)을 반환합니다
 
 
 <a id="api-uo-print"></a>
-### [UO.Print](KO-UO-Topic-client-ui#uo-print)
+### [UO.Print](KO-UO-Topic-client-ui#uoprint-1)
 
 [Client UI](KO-UO-Topic-client-ui)
 
@@ -271,7 +271,7 @@ Bridge는 ChatManager.Channels.Keys.OrderBy(이름 => 이름)을 반환합니다
 
 
 <a id="api-uo-sayu"></a>
-### [UO.SayU](KO-UO-Topic-speech-chat#uo-sayu)
+### [UO.SayU](KO-UO-Topic-speech-chat#uosayu)
 
 [스피치&채팅](KO-UO-Topic-speech-chat)
 
@@ -279,7 +279,7 @@ Bridge는 ChatManager.Channels.Keys.OrderBy(이름 => 이름)을 반환합니다
 
 
 <a id="api-uo-serverprint"></a>
-### [UO.ServerPrint](KO-UO-Topic-client-ui#uo-serverprint)
+### [UO.ServerPrint](KO-UO-Topic-client-ui#uoserverprint)
 
 [Client UI](KO-UO-Topic-client-ui)
 
@@ -287,7 +287,7 @@ Bridge는 ChatManager.Channels.Keys.OrderBy(이름 => 이름)을 반환합니다
 
 
 <a id="api-uo-setjournalline"></a>
-### [UO.SetJournalLine](KO-UO-Topic-journal#uo-setjournalline)
+### [UO.SetJournalLine](KO-UO-Topic-journal#uosetjournalline)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -295,7 +295,7 @@ Bridge는 ChatManager.Channels.Keys.OrderBy(이름 => 이름)을 반환합니다
 
 
 <a id="api-uo-showjournal"></a>
-### [UO.ShowJournal](KO-UO-Topic-client-ui#uo-showjournal)
+### [UO.ShowJournal](KO-UO-Topic-client-ui#uoshowjournal)
 
 [Client UI](KO-UO-Topic-client-ui)
 
@@ -303,7 +303,7 @@ Bridge는 ChatManager.Channels.Keys.OrderBy(이름 => 이름)을 반환합니다
 
 
 <a id="api-uo-textprint"></a>
-### [UO.TextPrint](KO-UO-Topic-client-ui#uo-textprint)
+### [UO.TextPrint](KO-UO-Topic-client-ui#uotextprint)
 
 [Client UI](KO-UO-Topic-client-ui)
 
@@ -311,7 +311,7 @@ Bridge는 ChatManager.Channels.Keys.OrderBy(이름 => 이름)을 반환합니다
 
 
 <a id="api-uo-uoamessage"></a>
-### [UO.UOAMessage](KO-UO-Topic-speech-chat#uo-uoamessage)
+### [UO.UOAMessage](KO-UO-Topic-speech-chat#uouoamessage)
 
 [스피치&채팅](KO-UO-Topic-speech-chat)
 
@@ -319,7 +319,7 @@ hue를 UO.FontColor로 설정하여 ClassicUO에 로컬 메시지를 인쇄합�
 
 
 <a id="api-uo-uosaycolor"></a>
-### [UO.UOSayColor](KO-UO-Topic-speech-chat#uo-uosaycolor)
+### [UO.UOSayColor](KO-UO-Topic-speech-chat#uouosaycolor)
 
 [스피치&채팅](KO-UO-Topic-speech-chat)
 
@@ -327,7 +327,7 @@ hue를 UO.FontColor로 설정하여 ClassicUO에 로컬 메시지를 인쇄합�
 
 
 <a id="api-uo-waitingforjournaltext"></a>
-### [UO.WaitingForJournalText](KO-UO-Topic-journal-Part-2#uo-waitingforjournaltext)
+### [UO.WaitingForJournalText](KO-UO-Topic-journal-Part-2#uowaitingforjournaltext)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -335,7 +335,7 @@ hue를 UO.FontColor로 설정하여 ClassicUO에 로컬 메시지를 인쇄합�
 
 
 <a id="api-uo-waitjournalline"></a>
-### [UO.WaitJournalLine](KO-UO-Topic-journal-Part-2#uo-waitjournalline)
+### [UO.WaitJournalLine](KO-UO-Topic-journal-Part-2#uowaitjournalline)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -343,7 +343,7 @@ hue를 UO.FontColor로 설정하여 ClassicUO에 로컬 메시지를 인쇄합�
 
 
 <a id="api-uo-waitjournallinesystem"></a>
-### [UO.WaitJournalLineSystem](KO-UO-Topic-journal-Part-2#uo-waitjournallinesystem)
+### [UO.WaitJournalLineSystem](KO-UO-Topic-journal-Part-2#uowaitjournallinesystem)
 
 [Journal](KO-UO-Topic-journal)
 

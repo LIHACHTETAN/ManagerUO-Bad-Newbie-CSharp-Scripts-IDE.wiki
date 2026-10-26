@@ -13,57 +13,57 @@
 
 | 주제 | 명령 및 설명 |
 | --- | --- |
-| Follow | [UO.Follow](KO-UO-Topic-movement#uo-follow) - 배경 추적, 거리 및 정지. |
-| Move | [UO.Move](KO-UO-Topic-movement#uo-move) |
-| MoveXY | [UO.MoveXY](KO-UO-Topic-movement#uo-movexy) |
-| MoveXYZ | [UO.MoveXYZ](KO-UO-Topic-movement#uo-movexyz) |
-| NewMoveXY | [UO.NewMoveXY](KO-UO-Topic-movement-Part-2#uo-newmovexy) |
-| Step | [UO.Step](KO-UO-Topic-movement-Part-2#uo-step) |
-| StepQ | [UO.StepQ](KO-UO-Topic-movement-Part-2#uo-stepq) |
-| PMove | [UO.PMove](KO-UO-Topic-movement-Part-2#uo-pmove) |
-| Direction | [UO.Direction](KO-UO-Topic-movement#uo-direction) |
-| CalcDir | [UO.CalcDir](KO-UO-Topic-movement#uo-calcdir) |
-| AlwaysRun | [UO.AlwaysRun](KO-UO-Topic-movement#uo-alwaysrun) |
-| 길 찾기 | [UO.GetPathArray](KO-UO-Topic-movement#uo-getpatharray) · [UO.GetPathArray3D](KO-UO-Topic-movement#uo-getpatharray3d) · [UO.NewMoveXY](KO-UO-Topic-movement-Part-2#uo-newmovexy) |
-| GetPathArray | [UO.GetPathArray](KO-UO-Topic-movement#uo-getpatharray) |
-| GetPathArray3D | [UO.GetPathArray3D](KO-UO-Topic-movement#uo-getpatharray3d) |
-| ClientPath | [UO.ClientPath](KO-UO-Topic-profiles-configuration#uo-clientpath) - 게임 경로가 아닌 클라이언트 폴더 경로입니다. 프로필 및 구성을 참조하세요. |
-| Doors | [UO.OpenDoor](KO-UO-Topic-movement-Part-2#uo-opendoor) · [UO.LastStepQUsedDoor](KO-UO-Topic-movement#uo-laststepquseddoor) · [UO.moveOpenDoor](KO-UO-Topic-movement-Part-2#uo-moveopendoor) |
-| Obstacles | [UO.IsWorldCellPassable](KO-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [UO.SetBadLocation](KO-UO-Topic-search-Part-2#uo-setbadlocation) · [UO.moveThroughNPC](KO-UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveThroughCorner](KO-UO-Topic-movement-Part-2#uo-movethroughcorner) |
-| 이동 설정 | [UO.moveCheckStamina](KO-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](KO-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](KO-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [UO.moveTurnCost](KO-UO-Topic-movement-Part-2#uo-moveturncost) · [UO.moveBetweenTwoCorners](KO-UO-Topic-movement-Part-2#uo-movebetweentwocorners) |
-| Predicted X / Y / Z | [UO.PredictedX](KO-UO-Topic-movement-Part-2#uo-predictedx) · [UO.PredictedY](KO-UO-Topic-movement-Part-2#uo-predictedy) · [UO.PredictedZ](KO-UO-Topic-movement-Part-2#uo-predictedz) |
-| 운동 타이머 | [UO.GetRunMountTimer](KO-UO-Topic-movement#uo-getrunmounttimer) · [UO.GetRunUnMountTimer](KO-UO-Topic-movement#uo-getrununmounttimer) · [UO.GetWalkMountTimer](KO-UO-Topic-movement#uo-getwalkmounttimer) · [UO.GetWalkUnmountTimer](KO-UO-Topic-movement#uo-getwalkunmounttimer) · [UO.SetRunMountTimer](KO-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [UO.SetRunUnmountTimer](KO-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [UO.SetWalkMountTimer](KO-UO-Topic-movement-Part-2#uo-setwalkmounttimer) · [UO.SetWalkUnmountTimer](KO-UO-Topic-movement-Part-2#uo-setwalkunmounttimer) |
+| Follow | [UO.Follow](KO-UO-Topic-movement#uofollow) - 배경 추적, 거리 및 정지. |
+| Move | [UO.Move](KO-UO-Topic-movement#uomove) |
+| MoveXY | [UO.MoveXY](KO-UO-Topic-movement#uomovexy) |
+| MoveXYZ | [UO.MoveXYZ](KO-UO-Topic-movement#uomovexyz) |
+| NewMoveXY | [UO.NewMoveXY](KO-UO-Topic-movement-Part-2#uonewmovexy) |
+| Step | [UO.Step](KO-UO-Topic-movement-Part-2#uostep) |
+| StepQ | [UO.StepQ](KO-UO-Topic-movement-Part-2#uostepq) |
+| PMove | [UO.PMove](KO-UO-Topic-movement-Part-2#uopmove) |
+| Direction | [UO.Direction](KO-UO-Topic-movement#uodirection) |
+| CalcDir | [UO.CalcDir](KO-UO-Topic-movement#uocalcdir) |
+| AlwaysRun | [UO.AlwaysRun](KO-UO-Topic-movement#uoalwaysrun) |
+| 길 찾기 | [UO.GetPathArray](KO-UO-Topic-movement#uogetpatharray) · [UO.GetPathArray3D](KO-UO-Topic-movement#uogetpatharray3d-1) · [UO.NewMoveXY](KO-UO-Topic-movement-Part-2#uonewmovexy) |
+| GetPathArray | [UO.GetPathArray](KO-UO-Topic-movement#uogetpatharray) |
+| GetPathArray3D | [UO.GetPathArray3D](KO-UO-Topic-movement#uogetpatharray3d-1) |
+| ClientPath | [UO.ClientPath](KO-UO-Topic-profiles-configuration#uoclientpath) - 게임 경로가 아닌 클라이언트 폴더 경로입니다. 프로필 및 구성을 참조하세요. |
+| Doors | [UO.OpenDoor](KO-UO-Topic-movement-Part-2#uoopendoor) · [UO.LastStepQUsedDoor](KO-UO-Topic-movement#uolaststepquseddoor) · [UO.moveOpenDoor](KO-UO-Topic-movement-Part-2#uomoveopendoor) |
+| Obstacles | [UO.IsWorldCellPassable](KO-UO-Topic-world-geometry-Part-2#uoisworldcellpassable) · [UO.SetBadLocation](KO-UO-Topic-search-Part-2#uosetbadlocation) · [UO.moveThroughNPC](KO-UO-Topic-movement-Part-2#uomovethroughnpc) · [UO.moveThroughCorner](KO-UO-Topic-movement-Part-2#uomovethroughcorner) |
+| 이동 설정 | [UO.moveCheckStamina](KO-UO-Topic-movement-Part-2#uomovecheckstamina) · [UO.moveExitOnDisconnect](KO-UO-Topic-movement-Part-2#uomoveexitondisconnect) · [UO.moveHeuristicMult](KO-UO-Topic-movement-Part-2#uomoveheuristicmult) · [UO.moveTurnCost](KO-UO-Topic-movement-Part-2#uomoveturncost) · [UO.moveBetweenTwoCorners](KO-UO-Topic-movement-Part-2#uomovebetweentwocorners) |
+| Predicted X / Y / Z | [UO.PredictedX](KO-UO-Topic-movement-Part-2#uopredictedx) · [UO.PredictedY](KO-UO-Topic-movement-Part-2#uopredictedy) · [UO.PredictedZ](KO-UO-Topic-movement-Part-2#uopredictedz) |
+| 운동 타이머 | [UO.GetRunMountTimer](KO-UO-Topic-movement#uogetrunmounttimer) · [UO.GetRunUnMountTimer](KO-UO-Topic-movement#uogetrununmounttimer) · [UO.GetWalkMountTimer](KO-UO-Topic-movement#uogetwalkmounttimer) · [UO.GetWalkUnmountTimer](KO-UO-Topic-movement#uogetwalkunmounttimer) · [UO.SetRunMountTimer](KO-UO-Topic-movement-Part-2#uosetrunmounttimer) · [UO.SetRunUnmountTimer](KO-UO-Topic-movement-Part-2#uosetrununmounttimer) · [UO.SetWalkMountTimer](KO-UO-Topic-movement-Part-2#uosetwalkmounttimer) · [UO.SetWalkUnmountTimer](KO-UO-Topic-movement-Part-2#uosetwalkunmounttimer) |
 
 <a id="все-команды-темы"></a>
 ## 모든 테마 명령
 
 ### 움직임
 
-[UO.Move](KO-UO-Topic-movement#uo-move) · [UO.MoveXY](KO-UO-Topic-movement#uo-movexy) · [UO.MoveXYZ](KO-UO-Topic-movement#uo-movexyz) · [UO.NewMoveXY](KO-UO-Topic-movement-Part-2#uo-newmovexy) · [UO.Step](KO-UO-Topic-movement-Part-2#uo-step) · [UO.StepQ](KO-UO-Topic-movement-Part-2#uo-stepq) · [UO.PMove](KO-UO-Topic-movement-Part-2#uo-pmove) · [UO.MoveOn](KO-UO-Topic-movement#uo-moveon) · [UO.MoveOff](KO-UO-Topic-movement#uo-moveoff) · [UO.MoverStop](KO-UO-Topic-movement#uo-moverstop) · [UO.CancelMove](KO-UO-Topic-movement#uo-cancelmove) · [UO.Moving](KO-UO-Topic-movement#uo-moving) · [UO.IsMoving](KO-UO-Topic-movement#uo-ismoving) · [UO.GetRun](KO-UO-Topic-movement#uo-getrun) · [UO.IsRunning](KO-UO-Topic-movement#uo-isrunning) · [UO.AlwaysRun](KO-UO-Topic-movement#uo-alwaysrun) · [UO.FixWalk](KO-UO-Topic-movement#uo-fixwalk)
+[UO.Move](KO-UO-Topic-movement#uomove) · [UO.MoveXY](KO-UO-Topic-movement#uomovexy) · [UO.MoveXYZ](KO-UO-Topic-movement#uomovexyz) · [UO.NewMoveXY](KO-UO-Topic-movement-Part-2#uonewmovexy) · [UO.Step](KO-UO-Topic-movement-Part-2#uostep) · [UO.StepQ](KO-UO-Topic-movement-Part-2#uostepq) · [UO.PMove](KO-UO-Topic-movement-Part-2#uopmove) · [UO.MoveOn](KO-UO-Topic-movement#uomoveon) · [UO.MoveOff](KO-UO-Topic-movement#uomoveoff) · [UO.MoverStop](KO-UO-Topic-movement#uomoverstop) · [UO.CancelMove](KO-UO-Topic-movement#uocancelmove) · [UO.Moving](KO-UO-Topic-movement#uomoving) · [UO.IsMoving](KO-UO-Topic-movement#uoismoving) · [UO.GetRun](KO-UO-Topic-movement#uogetrun) · [UO.IsRunning](KO-UO-Topic-movement#uoisrunning) · [UO.AlwaysRun](KO-UO-Topic-movement#uoalwaysrun) · [UO.FixWalk](KO-UO-Topic-movement#uofixwalk)
 
 ### Direction
 
-[UO.Dir](KO-UO-Topic-movement#uo-dir) · [UO.Direction](KO-UO-Topic-movement#uo-direction) · [UO.GetDir](KO-UO-Topic-movement#uo-getdir) · [UO.GetDirection](KO-UO-Topic-movement#uo-getdirection) · [UO.CalcDir](KO-UO-Topic-movement#uo-calcdir) · [UO.PredictedDirection](KO-UO-Topic-movement-Part-2#uo-predicteddirection)
+[UO.Dir](KO-UO-Topic-movement#uodir) · [UO.Direction](KO-UO-Topic-movement#uodirection) · [UO.GetDir](KO-UO-Topic-movement#uogetdir) · [UO.GetDirection](KO-UO-Topic-movement#uogetdirection) · [UO.CalcDir](KO-UO-Topic-movement#uocalcdir) · [UO.PredictedDirection](KO-UO-Topic-movement-Part-2#uopredicteddirection)
 
 ### 길찾기
 
-[UO.GetPathArray](KO-UO-Topic-movement#uo-getpatharray) · [UO.GetPathArray3D](KO-UO-Topic-movement#uo-getpatharray3d) · [UO.AddStep](KO-UO-Topic-movement#uo-addstep) · [UO.AddDir](KO-UO-Topic-movement#uo-adddir)
+[UO.GetPathArray](KO-UO-Topic-movement#uogetpatharray) · [UO.GetPathArray3D](KO-UO-Topic-movement#uogetpatharray3d-1) · [UO.AddStep](KO-UO-Topic-movement#uoaddstep) · [UO.AddDir](KO-UO-Topic-movement#uoadddir)
 
 ### 문
 
-[UO.OpenDoor](KO-UO-Topic-movement-Part-2#uo-opendoor) · [UO.LastStepQUsedDoor](KO-UO-Topic-movement#uo-laststepquseddoor)
+[UO.OpenDoor](KO-UO-Topic-movement-Part-2#uoopendoor) · [UO.LastStepQUsedDoor](KO-UO-Topic-movement#uolaststepquseddoor)
 
 ### 움직임 설정
 
-[UO.moveBetweenTwoCorners](KO-UO-Topic-movement-Part-2#uo-movebetweentwocorners) · [UO.moveCheckStamina](KO-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](KO-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](KO-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [UO.moveOpenDoor](KO-UO-Topic-movement-Part-2#uo-moveopendoor) · [UO.moveThroughCorner](KO-UO-Topic-movement-Part-2#uo-movethroughcorner) · [UO.moveThroughNPC](KO-UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveTurnCost](KO-UO-Topic-movement-Part-2#uo-moveturncost)
+[UO.moveBetweenTwoCorners](KO-UO-Topic-movement-Part-2#uomovebetweentwocorners) · [UO.moveCheckStamina](KO-UO-Topic-movement-Part-2#uomovecheckstamina) · [UO.moveExitOnDisconnect](KO-UO-Topic-movement-Part-2#uomoveexitondisconnect) · [UO.moveHeuristicMult](KO-UO-Topic-movement-Part-2#uomoveheuristicmult) · [UO.moveOpenDoor](KO-UO-Topic-movement-Part-2#uomoveopendoor) · [UO.moveThroughCorner](KO-UO-Topic-movement-Part-2#uomovethroughcorner) · [UO.moveThroughNPC](KO-UO-Topic-movement-Part-2#uomovethroughnpc) · [UO.moveTurnCost](KO-UO-Topic-movement-Part-2#uomoveturncost)
 
 ### 예측됨 X / Y / Z
 
-[UO.PredictedX](KO-UO-Topic-movement-Part-2#uo-predictedx) · [UO.PredictedY](KO-UO-Topic-movement-Part-2#uo-predictedy) · [UO.PredictedZ](KO-UO-Topic-movement-Part-2#uo-predictedz)
+[UO.PredictedX](KO-UO-Topic-movement-Part-2#uopredictedx) · [UO.PredictedY](KO-UO-Topic-movement-Part-2#uopredictedy) · [UO.PredictedZ](KO-UO-Topic-movement-Part-2#uopredictedz)
 
 ### 이동 타이머
 
-[UO.GetRunMountTimer](KO-UO-Topic-movement#uo-getrunmounttimer) · [UO.GetRunUnMountTimer](KO-UO-Topic-movement#uo-getrununmounttimer) · [UO.GetWalkMountTimer](KO-UO-Topic-movement#uo-getwalkmounttimer) · [UO.GetWalkUnmountTimer](KO-UO-Topic-movement#uo-getwalkunmounttimer) · [UO.SetRunMountTimer](KO-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [UO.SetRunUnmountTimer](KO-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [UO.SetWalkMountTimer](KO-UO-Topic-movement-Part-2#uo-setwalkmounttimer) · [UO.SetWalkUnmountTimer](KO-UO-Topic-movement-Part-2#uo-setwalkunmounttimer)
+[UO.GetRunMountTimer](KO-UO-Topic-movement#uogetrunmounttimer) · [UO.GetRunUnMountTimer](KO-UO-Topic-movement#uogetrununmounttimer) · [UO.GetWalkMountTimer](KO-UO-Topic-movement#uogetwalkmounttimer) · [UO.GetWalkUnmountTimer](KO-UO-Topic-movement#uogetwalkunmounttimer) · [UO.SetRunMountTimer](KO-UO-Topic-movement-Part-2#uosetrunmounttimer) · [UO.SetRunUnmountTimer](KO-UO-Topic-movement-Part-2#uosetrununmounttimer) · [UO.SetWalkMountTimer](KO-UO-Topic-movement-Part-2#uosetwalkmounttimer) · [UO.SetWalkUnmountTimer](KO-UO-Topic-movement-Part-2#uosetwalkunmounttimer)
 
 ## 주제에 대한 예
 
@@ -71,7 +71,7 @@
 
 ### UO.NewMoveXY
 
-[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-movement-Part-2#uo-newmovexy)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-movement-Part-2#uonewmovexy)
 
 ```csharp
 var x = UO.GetX() + 3;
@@ -91,7 +91,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 
 ### UO.GetPathArray3D
 
-[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-movement#uo-getpatharray3d)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-movement#uogetpatharray3d-1)
 
 ```csharp
 var x = UO.GetX();
@@ -118,7 +118,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 <a name="uo-adddir"></a>
 ## UO.AddDir
 
-[Українська](UO-Topic-movement#uo-adddir) · [Русский](RU-UO-Topic-movement#uo-adddir) · [English](EN-UO-Topic-movement#uo-adddir) · [Deutsch](DE-UO-Topic-movement#uo-adddir) · [Français](FR-UO-Topic-movement#uo-adddir) · [Italiano](IT-UO-Topic-movement#uo-adddir) · [Español](ES-UO-Topic-movement#uo-adddir) · [繁體中文](ZH-TW-UO-Topic-movement#uo-adddir) · [日本語](JA-UO-Topic-movement#uo-adddir) · [한국어](KO-UO-Topic-movement#uo-adddir)
+[Українська](UO-Topic-movement#uoadddir) · [Русский](RU-UO-Topic-movement#uoadddir) · [English](EN-UO-Topic-movement#uoadddir) · [Deutsch](DE-UO-Topic-movement#uoadddir) · [Français](FR-UO-Topic-movement#uoadddir) · [Italiano](IT-UO-Topic-movement#uoadddir) · [Español](ES-UO-Topic-movement#uoadddir) · [繁體中文](ZH-TW-UO-Topic-movement#uoadddir) · [日本語](JA-UO-Topic-movement#uoadddir) · [한국어](KO-UO-Topic-movement#uoadddir)
 
 <a name="uo-adddir-c-시그니처"></a>
 ### C# 시그니처
@@ -269,7 +269,7 @@ case "adddir":
 <a name="uo-addstep"></a>
 ## UO.AddStep
 
-[Українська](UO-Topic-movement#uo-addstep) · [Русский](RU-UO-Topic-movement#uo-addstep) · [English](EN-UO-Topic-movement#uo-addstep) · [Deutsch](DE-UO-Topic-movement#uo-addstep) · [Français](FR-UO-Topic-movement#uo-addstep) · [Italiano](IT-UO-Topic-movement#uo-addstep) · [Español](ES-UO-Topic-movement#uo-addstep) · [繁體中文](ZH-TW-UO-Topic-movement#uo-addstep) · [日本語](JA-UO-Topic-movement#uo-addstep) · [한국어](KO-UO-Topic-movement#uo-addstep)
+[Українська](UO-Topic-movement#uoaddstep) · [Русский](RU-UO-Topic-movement#uoaddstep) · [English](EN-UO-Topic-movement#uoaddstep) · [Deutsch](DE-UO-Topic-movement#uoaddstep) · [Français](FR-UO-Topic-movement#uoaddstep) · [Italiano](IT-UO-Topic-movement#uoaddstep) · [Español](ES-UO-Topic-movement#uoaddstep) · [繁體中文](ZH-TW-UO-Topic-movement#uoaddstep) · [日本語](JA-UO-Topic-movement#uoaddstep) · [한국어](KO-UO-Topic-movement#uoaddstep)
 
 <a name="uo-addstep-c-시그니처"></a>
 ### C# 시그니처
@@ -415,7 +415,7 @@ case "adddir":
 <a name="uo-alwaysrun"></a>
 ## UO.AlwaysRun
 
-[Українська](UO-Topic-movement#uo-alwaysrun) · [Русский](RU-UO-Topic-movement#uo-alwaysrun) · [English](EN-UO-Topic-movement#uo-alwaysrun) · [Deutsch](DE-UO-Topic-movement#uo-alwaysrun) · [Français](FR-UO-Topic-movement#uo-alwaysrun) · [Italiano](IT-UO-Topic-movement#uo-alwaysrun) · [Español](ES-UO-Topic-movement#uo-alwaysrun) · [繁體中文](ZH-TW-UO-Topic-movement#uo-alwaysrun) · [日本語](JA-UO-Topic-movement#uo-alwaysrun) · [한국어](KO-UO-Topic-movement#uo-alwaysrun)
+[Українська](UO-Topic-movement#uoalwaysrun) · [Русский](RU-UO-Topic-movement#uoalwaysrun) · [English](EN-UO-Topic-movement#uoalwaysrun) · [Deutsch](DE-UO-Topic-movement#uoalwaysrun) · [Français](FR-UO-Topic-movement#uoalwaysrun) · [Italiano](IT-UO-Topic-movement#uoalwaysrun) · [Español](ES-UO-Topic-movement#uoalwaysrun) · [繁體中文](ZH-TW-UO-Topic-movement#uoalwaysrun) · [日本語](JA-UO-Topic-movement#uoalwaysrun) · [한국어](KO-UO-Topic-movement#uoalwaysrun)
 
 <a name="uo-alwaysrun-c-시그니처"></a>
 ### C# 시그니처
@@ -573,7 +573,7 @@ public void AlwaysRun(int enabled) => bridge.AlwaysRun(enabled);
 <a name="uo-calcdir"></a>
 ## UO.CalcDir
 
-[Українська](UO-Topic-movement#uo-calcdir) · [Русский](RU-UO-Topic-movement#uo-calcdir) · [English](EN-UO-Topic-movement#uo-calcdir) · [Deutsch](DE-UO-Topic-movement#uo-calcdir) · [Français](FR-UO-Topic-movement#uo-calcdir) · [Italiano](IT-UO-Topic-movement#uo-calcdir) · [Español](ES-UO-Topic-movement#uo-calcdir) · [繁體中文](ZH-TW-UO-Topic-movement#uo-calcdir) · [日本語](JA-UO-Topic-movement#uo-calcdir) · [한국어](KO-UO-Topic-movement#uo-calcdir)
+[Українська](UO-Topic-movement#uocalcdir) · [Русский](RU-UO-Topic-movement#uocalcdir) · [English](EN-UO-Topic-movement#uocalcdir) · [Deutsch](DE-UO-Topic-movement#uocalcdir) · [Français](FR-UO-Topic-movement#uocalcdir) · [Italiano](IT-UO-Topic-movement#uocalcdir) · [Español](ES-UO-Topic-movement#uocalcdir) · [繁體中文](ZH-TW-UO-Topic-movement#uocalcdir) · [日本語](JA-UO-Topic-movement#uocalcdir) · [한국어](KO-UO-Topic-movement#uocalcdir)
 
 <a name="uo-calcdir-c-시그니처"></a>
 ### C# 시그니처
@@ -777,7 +777,7 @@ case "calcdir": return new InjectionValue(CalculateDirection(Arg(0), Arg(1), Arg
 <a name="uo-cancelmove"></a>
 ## UO.CancelMove
 
-[Українська](UO-Topic-movement#uo-cancelmove) · [Русский](RU-UO-Topic-movement#uo-cancelmove) · [English](EN-UO-Topic-movement#uo-cancelmove) · [Deutsch](DE-UO-Topic-movement#uo-cancelmove) · [Français](FR-UO-Topic-movement#uo-cancelmove) · [Italiano](IT-UO-Topic-movement#uo-cancelmove) · [Español](ES-UO-Topic-movement#uo-cancelmove) · [繁體中文](ZH-TW-UO-Topic-movement#uo-cancelmove) · [日本語](JA-UO-Topic-movement#uo-cancelmove) · [한국어](KO-UO-Topic-movement#uo-cancelmove)
+[Українська](UO-Topic-movement#uocancelmove) · [Русский](RU-UO-Topic-movement#uocancelmove) · [English](EN-UO-Topic-movement#uocancelmove) · [Deutsch](DE-UO-Topic-movement#uocancelmove) · [Français](FR-UO-Topic-movement#uocancelmove) · [Italiano](IT-UO-Topic-movement#uocancelmove) · [Español](ES-UO-Topic-movement#uocancelmove) · [繁體中文](ZH-TW-UO-Topic-movement#uocancelmove) · [日本語](JA-UO-Topic-movement#uocancelmove) · [한국어](KO-UO-Topic-movement#uocancelmove)
 
 <a name="uo-cancelmove-c-시그니처"></a>
 ### C# 시그니처
@@ -917,7 +917,7 @@ case "cancelmove": MoveOff(); break;
 <a name="uo-dir"></a>
 ## UO.Dir
 
-[Українська](UO-Topic-movement#uo-dir) · [Русский](RU-UO-Topic-movement#uo-dir) · [English](EN-UO-Topic-movement#uo-dir) · [Deutsch](DE-UO-Topic-movement#uo-dir) · [Français](FR-UO-Topic-movement#uo-dir) · [Italiano](IT-UO-Topic-movement#uo-dir) · [Español](ES-UO-Topic-movement#uo-dir) · [繁體中文](ZH-TW-UO-Topic-movement#uo-dir) · [日本語](JA-UO-Topic-movement#uo-dir) · [한국어](KO-UO-Topic-movement#uo-dir)
+[Українська](UO-Topic-movement#uodir) · [Русский](RU-UO-Topic-movement#uodir) · [English](EN-UO-Topic-movement#uodir) · [Deutsch](DE-UO-Topic-movement#uodir) · [Français](FR-UO-Topic-movement#uodir) · [Italiano](IT-UO-Topic-movement#uodir) · [Español](ES-UO-Topic-movement#uodir) · [繁體中文](ZH-TW-UO-Topic-movement#uodir) · [日本語](JA-UO-Topic-movement#uodir) · [한국어](KO-UO-Topic-movement#uodir)
 
 <a name="uo-dir-c-시그니처"></a>
 ### C# 시그니처
@@ -1078,7 +1078,7 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 <a name="uo-direction"></a>
 ## UO.Direction
 
-[Українська](UO-Topic-movement#uo-direction) · [Русский](RU-UO-Topic-movement#uo-direction) · [English](EN-UO-Topic-movement#uo-direction) · [Deutsch](DE-UO-Topic-movement#uo-direction) · [Français](FR-UO-Topic-movement#uo-direction) · [Italiano](IT-UO-Topic-movement#uo-direction) · [Español](ES-UO-Topic-movement#uo-direction) · [繁體中文](ZH-TW-UO-Topic-movement#uo-direction) · [日本語](JA-UO-Topic-movement#uo-direction) · [한국어](KO-UO-Topic-movement#uo-direction)
+[Українська](UO-Topic-movement#uodirection) · [Русский](RU-UO-Topic-movement#uodirection) · [English](EN-UO-Topic-movement#uodirection) · [Deutsch](DE-UO-Topic-movement#uodirection) · [Français](FR-UO-Topic-movement#uodirection) · [Italiano](IT-UO-Topic-movement#uodirection) · [Español](ES-UO-Topic-movement#uodirection) · [繁體中文](ZH-TW-UO-Topic-movement#uodirection) · [日本語](JA-UO-Topic-movement#uodirection) · [한국어](KO-UO-Topic-movement#uodirection)
 
 <a name="uo-direction-c-시그니처"></a>
 ### C# 시그니처
@@ -1239,7 +1239,7 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 <a name="uo-fixwalk"></a>
 ## UO.FixWalk
 
-[Українська](UO-Topic-movement#uo-fixwalk) · [Русский](RU-UO-Topic-movement#uo-fixwalk) · [English](EN-UO-Topic-movement#uo-fixwalk) · [Deutsch](DE-UO-Topic-movement#uo-fixwalk) · [Français](FR-UO-Topic-movement#uo-fixwalk) · [Italiano](IT-UO-Topic-movement#uo-fixwalk) · [Español](ES-UO-Topic-movement#uo-fixwalk) · [繁體中文](ZH-TW-UO-Topic-movement#uo-fixwalk) · [日本語](JA-UO-Topic-movement#uo-fixwalk) · [한국어](KO-UO-Topic-movement#uo-fixwalk)
+[Українська](UO-Topic-movement#uofixwalk) · [Русский](RU-UO-Topic-movement#uofixwalk) · [English](EN-UO-Topic-movement#uofixwalk) · [Deutsch](DE-UO-Topic-movement#uofixwalk) · [Français](FR-UO-Topic-movement#uofixwalk) · [Italiano](IT-UO-Topic-movement#uofixwalk) · [Español](ES-UO-Topic-movement#uofixwalk) · [繁體中文](ZH-TW-UO-Topic-movement#uofixwalk) · [日本語](JA-UO-Topic-movement#uofixwalk) · [한국어](KO-UO-Topic-movement#uofixwalk)
 
 <a name="uo-fixwalk-c-시그니처"></a>
 ### C# 시그니처
@@ -1388,7 +1388,7 @@ case "boxhack":
 
 Follow는 UO.LimitMove, moveCheckStamina, moveOpenDoor, moveThroughCorner, moveThroughNPC, moveHeuristicMult, moveTurnCost, moveExitOnDisconnect, moveBetweenTwoCorners와 SetBadLocation/SetBadObject 스냅샷을 적용합니다. 캐릭터 접근 거리에도 0을 지정할 수 있으며 UO.LimitMove 목적지 거리와 별개입니다.
 
-[Українська](UO-Topic-movement#uo-follow) · [Русский](RU-UO-Topic-movement#uo-follow) · [English](EN-UO-Topic-movement#uo-follow) · [Deutsch](DE-UO-Topic-movement#uo-follow) · [Français](FR-UO-Topic-movement#uo-follow) · [Italiano](IT-UO-Topic-movement#uo-follow) · [Español](ES-UO-Topic-movement#uo-follow) · [繁體中文](ZH-TW-UO-Topic-movement#uo-follow) · [日本語](JA-UO-Topic-movement#uo-follow) · [한국어](KO-UO-Topic-movement#uo-follow)
+[Українська](UO-Topic-movement#uofollow) · [Русский](RU-UO-Topic-movement#uofollow) · [English](EN-UO-Topic-movement#uofollow) · [Deutsch](DE-UO-Topic-movement#uofollow) · [Français](FR-UO-Topic-movement#uofollow) · [Italiano](IT-UO-Topic-movement#uofollow) · [Español](ES-UO-Topic-movement#uofollow) · [繁體中文](ZH-TW-UO-Topic-movement#uofollow) · [日本語](JA-UO-Topic-movement#uofollow) · [한국어](KO-UO-Topic-movement#uofollow)
 
 <a name="uo-follow-c-시그니처"></a>
 ### C# 시그니처
@@ -2088,7 +2088,7 @@ values =>
 <a name="uo-getdir"></a>
 ## UO.GetDir
 
-[Українська](UO-Topic-movement#uo-getdir) · [Русский](RU-UO-Topic-movement#uo-getdir) · [English](EN-UO-Topic-movement#uo-getdir) · [Deutsch](DE-UO-Topic-movement#uo-getdir) · [Français](FR-UO-Topic-movement#uo-getdir) · [Italiano](IT-UO-Topic-movement#uo-getdir) · [Español](ES-UO-Topic-movement#uo-getdir) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getdir) · [日本語](JA-UO-Topic-movement#uo-getdir) · [한국어](KO-UO-Topic-movement#uo-getdir)
+[Українська](UO-Topic-movement#uogetdir) · [Русский](RU-UO-Topic-movement#uogetdir) · [English](EN-UO-Topic-movement#uogetdir) · [Deutsch](DE-UO-Topic-movement#uogetdir) · [Français](FR-UO-Topic-movement#uogetdir) · [Italiano](IT-UO-Topic-movement#uogetdir) · [Español](ES-UO-Topic-movement#uogetdir) · [繁體中文](ZH-TW-UO-Topic-movement#uogetdir) · [日本語](JA-UO-Topic-movement#uogetdir) · [한국어](KO-UO-Topic-movement#uogetdir)
 
 <a name="uo-getdir-c-시그니처"></a>
 ### C# 시그니처
@@ -2280,7 +2280,7 @@ public int GetDir(string id) => GetDir(GetObject(id));
 <a name="uo-getdirection"></a>
 ## UO.GetDirection
 
-[Українська](UO-Topic-movement#uo-getdirection) · [Русский](RU-UO-Topic-movement#uo-getdirection) · [English](EN-UO-Topic-movement#uo-getdirection) · [Deutsch](DE-UO-Topic-movement#uo-getdirection) · [Français](FR-UO-Topic-movement#uo-getdirection) · [Italiano](IT-UO-Topic-movement#uo-getdirection) · [Español](ES-UO-Topic-movement#uo-getdirection) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getdirection) · [日本語](JA-UO-Topic-movement#uo-getdirection) · [한국어](KO-UO-Topic-movement#uo-getdirection)
+[Українська](UO-Topic-movement#uogetdirection) · [Русский](RU-UO-Topic-movement#uogetdirection) · [English](EN-UO-Topic-movement#uogetdirection) · [Deutsch](DE-UO-Topic-movement#uogetdirection) · [Français](FR-UO-Topic-movement#uogetdirection) · [Italiano](IT-UO-Topic-movement#uogetdirection) · [Español](ES-UO-Topic-movement#uogetdirection) · [繁體中文](ZH-TW-UO-Topic-movement#uogetdirection) · [日本語](JA-UO-Topic-movement#uogetdirection) · [한국어](KO-UO-Topic-movement#uogetdirection)
 
 <a name="uo-getdirection-c-시그니처"></a>
 ### C# 시그니처
@@ -2461,7 +2461,7 @@ case "getdirection": return new InjectionValue(bridge.GetDir(Arg(0)));
 <a name="uo-getpatharray"></a>
 ## UO.GetPathArray
 
-[Українська](UO-Topic-movement#uo-getpatharray) · [Русский](RU-UO-Topic-movement#uo-getpatharray) · [English](EN-UO-Topic-movement#uo-getpatharray) · [Deutsch](DE-UO-Topic-movement#uo-getpatharray) · [Français](FR-UO-Topic-movement#uo-getpatharray) · [Italiano](IT-UO-Topic-movement#uo-getpatharray) · [Español](ES-UO-Topic-movement#uo-getpatharray) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getpatharray) · [日本語](JA-UO-Topic-movement#uo-getpatharray) · [한국어](KO-UO-Topic-movement#uo-getpatharray)
+[Українська](UO-Topic-movement#uogetpatharray) · [Русский](RU-UO-Topic-movement#uogetpatharray) · [English](EN-UO-Topic-movement#uogetpatharray) · [Deutsch](DE-UO-Topic-movement#uogetpatharray) · [Français](FR-UO-Topic-movement#uogetpatharray) · [Italiano](IT-UO-Topic-movement#uogetpatharray) · [Español](ES-UO-Topic-movement#uogetpatharray) · [繁體中文](ZH-TW-UO-Topic-movement#uogetpatharray) · [日本語](JA-UO-Topic-movement#uogetpatharray) · [한국어](KO-UO-Topic-movement#uogetpatharray)
 
 <a name="uo-getpatharray-c-시그니처"></a>
 ### C# 시그니처
@@ -2650,7 +2650,7 @@ case "getpatharray":
 <a name="uo-getpatharray3d"></a>
 ## UO.GetPathArray3D
 
-[Українська](UO-Topic-movement#uo-getpatharray3d) · [Русский](RU-UO-Topic-movement#uo-getpatharray3d) · [English](EN-UO-Topic-movement#uo-getpatharray3d) · [Deutsch](DE-UO-Topic-movement#uo-getpatharray3d) · [Français](FR-UO-Topic-movement#uo-getpatharray3d) · [Italiano](IT-UO-Topic-movement#uo-getpatharray3d) · [Español](ES-UO-Topic-movement#uo-getpatharray3d) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getpatharray3d) · [日本語](JA-UO-Topic-movement#uo-getpatharray3d) · [한국어](KO-UO-Topic-movement#uo-getpatharray3d)
+[Українська](UO-Topic-movement#uogetpatharray3d-1) · [Русский](RU-UO-Topic-movement#uogetpatharray3d-1) · [English](EN-UO-Topic-movement#uogetpatharray3d-1) · [Deutsch](DE-UO-Topic-movement#uogetpatharray3d-1) · [Français](FR-UO-Topic-movement#uogetpatharray3d-1) · [Italiano](IT-UO-Topic-movement#uogetpatharray3d-1) · [Español](ES-UO-Topic-movement#uogetpatharray3d-1) · [繁體中文](ZH-TW-UO-Topic-movement#uogetpatharray3d-1) · [日本語](JA-UO-Topic-movement#uogetpatharray3d-1) · [한국어](KO-UO-Topic-movement#uogetpatharray3d-1)
 
 <a name="uo-getpatharray3d-c-시그니처"></a>
 ### C# 시그니처
@@ -2953,7 +2953,7 @@ values => CompactGetPathArray3D(values)
 <a name="uo-getrun"></a>
 ## UO.GetRun
 
-[Українська](UO-Topic-movement#uo-getrun) · [Русский](RU-UO-Topic-movement#uo-getrun) · [English](EN-UO-Topic-movement#uo-getrun) · [Deutsch](DE-UO-Topic-movement#uo-getrun) · [Français](FR-UO-Topic-movement#uo-getrun) · [Italiano](IT-UO-Topic-movement#uo-getrun) · [Español](ES-UO-Topic-movement#uo-getrun) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getrun) · [日本語](JA-UO-Topic-movement#uo-getrun) · [한국어](KO-UO-Topic-movement#uo-getrun)
+[Українська](UO-Topic-movement#uogetrun) · [Русский](RU-UO-Topic-movement#uogetrun) · [English](EN-UO-Topic-movement#uogetrun) · [Deutsch](DE-UO-Topic-movement#uogetrun) · [Français](FR-UO-Topic-movement#uogetrun) · [Italiano](IT-UO-Topic-movement#uogetrun) · [Español](ES-UO-Topic-movement#uogetrun) · [繁體中文](ZH-TW-UO-Topic-movement#uogetrun) · [日本語](JA-UO-Topic-movement#uogetrun) · [한국어](KO-UO-Topic-movement#uogetrun)
 
 <a name="uo-getrun-c-시그니처"></a>
 ### C# 시그니처
@@ -3149,7 +3149,7 @@ public int GetRun(InjectionValue id) => bridge.GetRun(GetObject(id));
 <a name="uo-getrunmounttimer"></a>
 ## UO.GetRunMountTimer
 
-[Українська](UO-Topic-movement#uo-getrunmounttimer) · [Русский](RU-UO-Topic-movement#uo-getrunmounttimer) · [English](EN-UO-Topic-movement#uo-getrunmounttimer) · [Deutsch](DE-UO-Topic-movement#uo-getrunmounttimer) · [Français](FR-UO-Topic-movement#uo-getrunmounttimer) · [Italiano](IT-UO-Topic-movement#uo-getrunmounttimer) · [Español](ES-UO-Topic-movement#uo-getrunmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getrunmounttimer) · [日本語](JA-UO-Topic-movement#uo-getrunmounttimer) · [한국어](KO-UO-Topic-movement#uo-getrunmounttimer)
+[Українська](UO-Topic-movement#uogetrunmounttimer) · [Русский](RU-UO-Topic-movement#uogetrunmounttimer) · [English](EN-UO-Topic-movement#uogetrunmounttimer) · [Deutsch](DE-UO-Topic-movement#uogetrunmounttimer) · [Français](FR-UO-Topic-movement#uogetrunmounttimer) · [Italiano](IT-UO-Topic-movement#uogetrunmounttimer) · [Español](ES-UO-Topic-movement#uogetrunmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uogetrunmounttimer) · [日本語](JA-UO-Topic-movement#uogetrunmounttimer) · [한국어](KO-UO-Topic-movement#uogetrunmounttimer)
 
 <a name="uo-getrunmounttimer-c-시그니처"></a>
 ### C# 시그니처
@@ -3296,7 +3296,7 @@ case "getrunmounttimer": return new InjectionValue(state.RunMountTimer);
 <a name="uo-getrununmounttimer"></a>
 ## UO.GetRunUnMountTimer
 
-[Українська](UO-Topic-movement#uo-getrununmounttimer) · [Русский](RU-UO-Topic-movement#uo-getrununmounttimer) · [English](EN-UO-Topic-movement#uo-getrununmounttimer) · [Deutsch](DE-UO-Topic-movement#uo-getrununmounttimer) · [Français](FR-UO-Topic-movement#uo-getrununmounttimer) · [Italiano](IT-UO-Topic-movement#uo-getrununmounttimer) · [Español](ES-UO-Topic-movement#uo-getrununmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getrununmounttimer) · [日本語](JA-UO-Topic-movement#uo-getrununmounttimer) · [한국어](KO-UO-Topic-movement#uo-getrununmounttimer)
+[Українська](UO-Topic-movement#uogetrununmounttimer) · [Русский](RU-UO-Topic-movement#uogetrununmounttimer) · [English](EN-UO-Topic-movement#uogetrununmounttimer) · [Deutsch](DE-UO-Topic-movement#uogetrununmounttimer) · [Français](FR-UO-Topic-movement#uogetrununmounttimer) · [Italiano](IT-UO-Topic-movement#uogetrununmounttimer) · [Español](ES-UO-Topic-movement#uogetrununmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uogetrununmounttimer) · [日本語](JA-UO-Topic-movement#uogetrununmounttimer) · [한국어](KO-UO-Topic-movement#uogetrununmounttimer)
 
 <a name="uo-getrununmounttimer-c-시그니처"></a>
 ### C# 시그니처
@@ -3443,7 +3443,7 @@ case "getrununmounttimer": return new InjectionValue(state.RunUnmountTimer);
 <a name="uo-getwalkmounttimer"></a>
 ## UO.GetWalkMountTimer
 
-[Українська](UO-Topic-movement#uo-getwalkmounttimer) · [Русский](RU-UO-Topic-movement#uo-getwalkmounttimer) · [English](EN-UO-Topic-movement#uo-getwalkmounttimer) · [Deutsch](DE-UO-Topic-movement#uo-getwalkmounttimer) · [Français](FR-UO-Topic-movement#uo-getwalkmounttimer) · [Italiano](IT-UO-Topic-movement#uo-getwalkmounttimer) · [Español](ES-UO-Topic-movement#uo-getwalkmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getwalkmounttimer) · [日本語](JA-UO-Topic-movement#uo-getwalkmounttimer) · [한국어](KO-UO-Topic-movement#uo-getwalkmounttimer)
+[Українська](UO-Topic-movement#uogetwalkmounttimer) · [Русский](RU-UO-Topic-movement#uogetwalkmounttimer) · [English](EN-UO-Topic-movement#uogetwalkmounttimer) · [Deutsch](DE-UO-Topic-movement#uogetwalkmounttimer) · [Français](FR-UO-Topic-movement#uogetwalkmounttimer) · [Italiano](IT-UO-Topic-movement#uogetwalkmounttimer) · [Español](ES-UO-Topic-movement#uogetwalkmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uogetwalkmounttimer) · [日本語](JA-UO-Topic-movement#uogetwalkmounttimer) · [한국어](KO-UO-Topic-movement#uogetwalkmounttimer)
 
 <a name="uo-getwalkmounttimer-c-시그니처"></a>
 ### C# 시그니처
@@ -3591,7 +3591,7 @@ case "getwalkmounttimer": return new InjectionValue(state.WalkMountTimer);
 <a name="uo-getwalkunmounttimer"></a>
 ## UO.GetWalkUnmountTimer
 
-[Українська](UO-Topic-movement#uo-getwalkunmounttimer) · [Русский](RU-UO-Topic-movement#uo-getwalkunmounttimer) · [English](EN-UO-Topic-movement#uo-getwalkunmounttimer) · [Deutsch](DE-UO-Topic-movement#uo-getwalkunmounttimer) · [Français](FR-UO-Topic-movement#uo-getwalkunmounttimer) · [Italiano](IT-UO-Topic-movement#uo-getwalkunmounttimer) · [Español](ES-UO-Topic-movement#uo-getwalkunmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getwalkunmounttimer) · [日本語](JA-UO-Topic-movement#uo-getwalkunmounttimer) · [한국어](KO-UO-Topic-movement#uo-getwalkunmounttimer)
+[Українська](UO-Topic-movement#uogetwalkunmounttimer) · [Русский](RU-UO-Topic-movement#uogetwalkunmounttimer) · [English](EN-UO-Topic-movement#uogetwalkunmounttimer) · [Deutsch](DE-UO-Topic-movement#uogetwalkunmounttimer) · [Français](FR-UO-Topic-movement#uogetwalkunmounttimer) · [Italiano](IT-UO-Topic-movement#uogetwalkunmounttimer) · [Español](ES-UO-Topic-movement#uogetwalkunmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uogetwalkunmounttimer) · [日本語](JA-UO-Topic-movement#uogetwalkunmounttimer) · [한국어](KO-UO-Topic-movement#uogetwalkunmounttimer)
 
 <a name="uo-getwalkunmounttimer-c-시그니처"></a>
 ### C# 시그니처
@@ -3739,7 +3739,7 @@ case "getwalkunmounttimer": return new InjectionValue(state.WalkUnmountTimer);
 <a name="uo-ismoving"></a>
 ## UO.IsMoving
 
-[Українська](UO-Topic-movement#uo-ismoving) · [Русский](RU-UO-Topic-movement#uo-ismoving) · [English](EN-UO-Topic-movement#uo-ismoving) · [Deutsch](DE-UO-Topic-movement#uo-ismoving) · [Français](FR-UO-Topic-movement#uo-ismoving) · [Italiano](IT-UO-Topic-movement#uo-ismoving) · [Español](ES-UO-Topic-movement#uo-ismoving) · [繁體中文](ZH-TW-UO-Topic-movement#uo-ismoving) · [日本語](JA-UO-Topic-movement#uo-ismoving) · [한국어](KO-UO-Topic-movement#uo-ismoving)
+[Українська](UO-Topic-movement#uoismoving) · [Русский](RU-UO-Topic-movement#uoismoving) · [English](EN-UO-Topic-movement#uoismoving) · [Deutsch](DE-UO-Topic-movement#uoismoving) · [Français](FR-UO-Topic-movement#uoismoving) · [Italiano](IT-UO-Topic-movement#uoismoving) · [Español](ES-UO-Topic-movement#uoismoving) · [繁體中文](ZH-TW-UO-Topic-movement#uoismoving) · [日本語](JA-UO-Topic-movement#uoismoving) · [한국어](KO-UO-Topic-movement#uoismoving)
 
 <a name="uo-ismoving-c-시그니처"></a>
 ### C# 시그니처
@@ -3905,7 +3905,7 @@ public int IsMoving() => bridge.IsMoving();
 <a name="uo-isrunning"></a>
 ## UO.IsRunning
 
-[Українська](UO-Topic-movement#uo-isrunning) · [Русский](RU-UO-Topic-movement#uo-isrunning) · [English](EN-UO-Topic-movement#uo-isrunning) · [Deutsch](DE-UO-Topic-movement#uo-isrunning) · [Français](FR-UO-Topic-movement#uo-isrunning) · [Italiano](IT-UO-Topic-movement#uo-isrunning) · [Español](ES-UO-Topic-movement#uo-isrunning) · [繁體中文](ZH-TW-UO-Topic-movement#uo-isrunning) · [日本語](JA-UO-Topic-movement#uo-isrunning) · [한국어](KO-UO-Topic-movement#uo-isrunning)
+[Українська](UO-Topic-movement#uoisrunning) · [Русский](RU-UO-Topic-movement#uoisrunning) · [English](EN-UO-Topic-movement#uoisrunning) · [Deutsch](DE-UO-Topic-movement#uoisrunning) · [Français](FR-UO-Topic-movement#uoisrunning) · [Italiano](IT-UO-Topic-movement#uoisrunning) · [Español](ES-UO-Topic-movement#uoisrunning) · [繁體中文](ZH-TW-UO-Topic-movement#uoisrunning) · [日本語](JA-UO-Topic-movement#uoisrunning) · [한국어](KO-UO-Topic-movement#uoisrunning)
 
 <a name="uo-isrunning-c-시그니처"></a>
 ### C# 시그니처
@@ -4083,7 +4083,7 @@ case "isrunning": return new InjectionValue(bridge.GetRun(Arg(0, bridge.Self)));
 <a name="uo-laststepquseddoor"></a>
 ## UO.LastStepQUsedDoor
 
-[Українська](UO-Topic-movement#uo-laststepquseddoor) · [Русский](RU-UO-Topic-movement#uo-laststepquseddoor) · [English](EN-UO-Topic-movement#uo-laststepquseddoor) · [Deutsch](DE-UO-Topic-movement#uo-laststepquseddoor) · [Français](FR-UO-Topic-movement#uo-laststepquseddoor) · [Italiano](IT-UO-Topic-movement#uo-laststepquseddoor) · [Español](ES-UO-Topic-movement#uo-laststepquseddoor) · [繁體中文](ZH-TW-UO-Topic-movement#uo-laststepquseddoor) · [日本語](JA-UO-Topic-movement#uo-laststepquseddoor) · [한국어](KO-UO-Topic-movement#uo-laststepquseddoor)
+[Українська](UO-Topic-movement#uolaststepquseddoor) · [Русский](RU-UO-Topic-movement#uolaststepquseddoor) · [English](EN-UO-Topic-movement#uolaststepquseddoor) · [Deutsch](DE-UO-Topic-movement#uolaststepquseddoor) · [Français](FR-UO-Topic-movement#uolaststepquseddoor) · [Italiano](IT-UO-Topic-movement#uolaststepquseddoor) · [Español](ES-UO-Topic-movement#uolaststepquseddoor) · [繁體中文](ZH-TW-UO-Topic-movement#uolaststepquseddoor) · [日本語](JA-UO-Topic-movement#uolaststepquseddoor) · [한국어](KO-UO-Topic-movement#uolaststepquseddoor)
 
 <a name="uo-laststepquseddoor-c-시그니처"></a>
 ### C# 시그니처
@@ -4252,7 +4252,7 @@ case "laststepquseddoor":
 <a name="uo-move"></a>
 ## UO.Move
 
-[Українська](UO-Topic-movement#uo-move) · [Русский](RU-UO-Topic-movement#uo-move) · [English](EN-UO-Topic-movement#uo-move) · [Deutsch](DE-UO-Topic-movement#uo-move) · [Français](FR-UO-Topic-movement#uo-move) · [Italiano](IT-UO-Topic-movement#uo-move) · [Español](ES-UO-Topic-movement#uo-move) · [繁體中文](ZH-TW-UO-Topic-movement#uo-move) · [日本語](JA-UO-Topic-movement#uo-move) · [한국어](KO-UO-Topic-movement#uo-move)
+[Українська](UO-Topic-movement#uomove) · [Русский](RU-UO-Topic-movement#uomove) · [English](EN-UO-Topic-movement#uomove) · [Deutsch](DE-UO-Topic-movement#uomove) · [Français](FR-UO-Topic-movement#uomove) · [Italiano](IT-UO-Topic-movement#uomove) · [Español](ES-UO-Topic-movement#uomove) · [繁體中文](ZH-TW-UO-Topic-movement#uomove) · [日本語](JA-UO-Topic-movement#uomove) · [한국어](KO-UO-Topic-movement#uomove)
 
 <a name="uo-move-c-시그니처"></a>
 ### C# 시그니처
@@ -4420,7 +4420,7 @@ public int Move()
 <a name="uo-moveoff"></a>
 ## UO.MoveOff
 
-[Українська](UO-Topic-movement#uo-moveoff) · [Русский](RU-UO-Topic-movement#uo-moveoff) · [English](EN-UO-Topic-movement#uo-moveoff) · [Deutsch](DE-UO-Topic-movement#uo-moveoff) · [Français](FR-UO-Topic-movement#uo-moveoff) · [Italiano](IT-UO-Topic-movement#uo-moveoff) · [Español](ES-UO-Topic-movement#uo-moveoff) · [繁體中文](ZH-TW-UO-Topic-movement#uo-moveoff) · [日本語](JA-UO-Topic-movement#uo-moveoff) · [한국어](KO-UO-Topic-movement#uo-moveoff)
+[Українська](UO-Topic-movement#uomoveoff) · [Русский](RU-UO-Topic-movement#uomoveoff) · [English](EN-UO-Topic-movement#uomoveoff) · [Deutsch](DE-UO-Topic-movement#uomoveoff) · [Français](FR-UO-Topic-movement#uomoveoff) · [Italiano](IT-UO-Topic-movement#uomoveoff) · [Español](ES-UO-Topic-movement#uomoveoff) · [繁體中文](ZH-TW-UO-Topic-movement#uomoveoff) · [日本語](JA-UO-Topic-movement#uomoveoff) · [한국어](KO-UO-Topic-movement#uomoveoff)
 
 <a name="uo-moveoff-c-시그니처"></a>
 ### C# 시그니처
@@ -4562,7 +4562,7 @@ public void MoveOff() => bridge.EnableMove(false);
 <a name="uo-moveon"></a>
 ## UO.MoveOn
 
-[Українська](UO-Topic-movement#uo-moveon) · [Русский](RU-UO-Topic-movement#uo-moveon) · [English](EN-UO-Topic-movement#uo-moveon) · [Deutsch](DE-UO-Topic-movement#uo-moveon) · [Français](FR-UO-Topic-movement#uo-moveon) · [Italiano](IT-UO-Topic-movement#uo-moveon) · [Español](ES-UO-Topic-movement#uo-moveon) · [繁體中文](ZH-TW-UO-Topic-movement#uo-moveon) · [日本語](JA-UO-Topic-movement#uo-moveon) · [한국어](KO-UO-Topic-movement#uo-moveon)
+[Українська](UO-Topic-movement#uomoveon) · [Русский](RU-UO-Topic-movement#uomoveon) · [English](EN-UO-Topic-movement#uomoveon) · [Deutsch](DE-UO-Topic-movement#uomoveon) · [Français](FR-UO-Topic-movement#uomoveon) · [Italiano](IT-UO-Topic-movement#uomoveon) · [Español](ES-UO-Topic-movement#uomoveon) · [繁體中文](ZH-TW-UO-Topic-movement#uomoveon) · [日本語](JA-UO-Topic-movement#uomoveon) · [한국어](KO-UO-Topic-movement#uomoveon)
 
 <a name="uo-moveon-c-시그니처"></a>
 ### C# 시그니처
@@ -4705,7 +4705,7 @@ public void MoveOn() => bridge.EnableMove(true);
 <a name="uo-movexy"></a>
 ## UO.MoveXY
 
-[Українська](UO-Topic-movement#uo-movexy) · [Русский](RU-UO-Topic-movement#uo-movexy) · [English](EN-UO-Topic-movement#uo-movexy) · [Deutsch](DE-UO-Topic-movement#uo-movexy) · [Français](FR-UO-Topic-movement#uo-movexy) · [Italiano](IT-UO-Topic-movement#uo-movexy) · [Español](ES-UO-Topic-movement#uo-movexy) · [繁體中文](ZH-TW-UO-Topic-movement#uo-movexy) · [日本語](JA-UO-Topic-movement#uo-movexy) · [한국어](KO-UO-Topic-movement#uo-movexy)
+[Українська](UO-Topic-movement#uomovexy) · [Русский](RU-UO-Topic-movement#uomovexy) · [English](EN-UO-Topic-movement#uomovexy) · [Deutsch](DE-UO-Topic-movement#uomovexy) · [Français](FR-UO-Topic-movement#uomovexy) · [Italiano](IT-UO-Topic-movement#uomovexy) · [Español](ES-UO-Topic-movement#uomovexy) · [繁體中文](ZH-TW-UO-Topic-movement#uomovexy) · [日本語](JA-UO-Topic-movement#uomovexy) · [한국어](KO-UO-Topic-movement#uomovexy)
 
 <a name="uo-movexy-c-시그니처"></a>
 ### C# 시그니처
@@ -4884,7 +4884,7 @@ case "movexy":
 <a name="uo-movexyz"></a>
 ## UO.MoveXYZ
 
-[Українська](UO-Topic-movement#uo-movexyz) · [Русский](RU-UO-Topic-movement#uo-movexyz) · [English](EN-UO-Topic-movement#uo-movexyz) · [Deutsch](DE-UO-Topic-movement#uo-movexyz) · [Français](FR-UO-Topic-movement#uo-movexyz) · [Italiano](IT-UO-Topic-movement#uo-movexyz) · [Español](ES-UO-Topic-movement#uo-movexyz) · [繁體中文](ZH-TW-UO-Topic-movement#uo-movexyz) · [日本語](JA-UO-Topic-movement#uo-movexyz) · [한국어](KO-UO-Topic-movement#uo-movexyz)
+[Українська](UO-Topic-movement#uomovexyz) · [Русский](RU-UO-Topic-movement#uomovexyz) · [English](EN-UO-Topic-movement#uomovexyz) · [Deutsch](DE-UO-Topic-movement#uomovexyz) · [Français](FR-UO-Topic-movement#uomovexyz) · [Italiano](IT-UO-Topic-movement#uomovexyz) · [Español](ES-UO-Topic-movement#uomovexyz) · [繁體中文](ZH-TW-UO-Topic-movement#uomovexyz) · [日本語](JA-UO-Topic-movement#uomovexyz) · [한국어](KO-UO-Topic-movement#uomovexyz)
 
 <a name="uo-movexyz-c-시그니처"></a>
 ### C# 시그니처
@@ -5206,7 +5206,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 <a name="uo-moverstop"></a>
 ## UO.MoverStop
 
-[Українська](UO-Topic-movement#uo-moverstop) · [Русский](RU-UO-Topic-movement#uo-moverstop) · [English](EN-UO-Topic-movement#uo-moverstop) · [Deutsch](DE-UO-Topic-movement#uo-moverstop) · [Français](FR-UO-Topic-movement#uo-moverstop) · [Italiano](IT-UO-Topic-movement#uo-moverstop) · [Español](ES-UO-Topic-movement#uo-moverstop) · [繁體中文](ZH-TW-UO-Topic-movement#uo-moverstop) · [日本語](JA-UO-Topic-movement#uo-moverstop) · [한국어](KO-UO-Topic-movement#uo-moverstop)
+[Українська](UO-Topic-movement#uomoverstop) · [Русский](RU-UO-Topic-movement#uomoverstop) · [English](EN-UO-Topic-movement#uomoverstop) · [Deutsch](DE-UO-Topic-movement#uomoverstop) · [Français](FR-UO-Topic-movement#uomoverstop) · [Italiano](IT-UO-Topic-movement#uomoverstop) · [Español](ES-UO-Topic-movement#uomoverstop) · [繁體中文](ZH-TW-UO-Topic-movement#uomoverstop) · [日本語](JA-UO-Topic-movement#uomoverstop) · [한국어](KO-UO-Topic-movement#uomoverstop)
 
 <a name="uo-moverstop-c-시그니처"></a>
 ### C# 시그니처
@@ -5354,7 +5354,7 @@ case "moverstop": bridge.StopMoving(); return InjectionValue.Unit;
 <a name="uo-moving"></a>
 ## UO.Moving
 
-[Українська](UO-Topic-movement#uo-moving) · [Русский](RU-UO-Topic-movement#uo-moving) · [English](EN-UO-Topic-movement#uo-moving) · [Deutsch](DE-UO-Topic-movement#uo-moving) · [Français](FR-UO-Topic-movement#uo-moving) · [Italiano](IT-UO-Topic-movement#uo-moving) · [Español](ES-UO-Topic-movement#uo-moving) · [繁體中文](ZH-TW-UO-Topic-movement#uo-moving) · [日本語](JA-UO-Topic-movement#uo-moving) · [한국어](KO-UO-Topic-movement#uo-moving)
+[Українська](UO-Topic-movement#uomoving) · [Русский](RU-UO-Topic-movement#uomoving) · [English](EN-UO-Topic-movement#uomoving) · [Deutsch](DE-UO-Topic-movement#uomoving) · [Français](FR-UO-Topic-movement#uomoving) · [Italiano](IT-UO-Topic-movement#uomoving) · [Español](ES-UO-Topic-movement#uomoving) · [繁體中文](ZH-TW-UO-Topic-movement#uomoving) · [日本語](JA-UO-Topic-movement#uomoving) · [한국어](KO-UO-Topic-movement#uomoving)
 
 <a name="uo-moving-c-시그니처"></a>
 ### C# 시그니처

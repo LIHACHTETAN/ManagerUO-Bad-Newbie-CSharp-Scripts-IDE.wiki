@@ -10,38 +10,38 @@
 
 | Тема | Команды и пояснения |
 | --- | --- |
-| StartScript | [UO.StartScript](RU-UO-Topic-scripts-runtime#uo-startscript) |
-| StopScript | [UO.StopScript](RU-UO-Topic-scripts-runtime#uo-stopscript) |
-| StopAllScripts | [UO.StopAllScripts](RU-UO-Topic-scripts-runtime#uo-stopallscripts) |
-| PauseResumeScript | [UO.PauseResumeScript](RU-UO-Topic-scripts-runtime#uo-pauseresumescript) |
-| Script State | [UO.GetScriptState](RU-UO-Topic-scripts-runtime#uo-getscriptstate) |
-| Script List | [UO.GetScriptsList](RU-UO-Topic-scripts-runtime#uo-getscriptslist) · [UO.GetScriptsCount](RU-UO-Topic-scripts-runtime#uo-getscriptscount) |
-| Script Name | [UO.GetScriptName](RU-UO-Topic-scripts-runtime#uo-getscriptname) · [UO.SetScriptName](RU-UO-Topic-scripts-runtime#uo-setscriptname) |
-| Script Path | [UO.GetScriptPath](RU-UO-Topic-scripts-runtime#uo-getscriptpath) |
-| CallSub | [UO.CallSub](RU-UO-Topic-scripts-runtime#uo-callsub) |
-| SubExists | [UO.SubExists](RU-UO-Topic-scripts-runtime#uo-subexists) |
-| Events | [UO.SetEvent](RU-UO-Topic-scripts-runtime#uo-setevent) · [UO.SetEventProc](RU-UO-Topic-scripts-runtime#uo-seteventproc) |
-| Timers | [UO.Timer](RU-UO-Topic-scripts-runtime#uo-timer) · UO.Wait |
-| Disconnect Behaviour | [UO.GetPauseScriptOnDisconnectStatus](RU-UO-Topic-scripts-runtime#uo-getpausescriptondisconnectstatus) · [UO.SetPauseScriptOnDisconnectStatus](RU-UO-Topic-scripts-runtime#uo-setpausescriptondisconnectstatus) |
+| StartScript | [UO.StartScript](RU-UO-Topic-scripts-runtime#uostartscript) |
+| StopScript | [UO.StopScript](RU-UO-Topic-scripts-runtime#uostopscript) |
+| StopAllScripts | [UO.StopAllScripts](RU-UO-Topic-scripts-runtime#uostopallscripts) |
+| PauseResumeScript | [UO.PauseResumeScript](RU-UO-Topic-scripts-runtime#uopauseresumescript) |
+| Script State | [UO.GetScriptState](RU-UO-Topic-scripts-runtime#uogetscriptstate) |
+| Script List | [UO.GetScriptsList](RU-UO-Topic-scripts-runtime#uogetscriptslist-1) · [UO.GetScriptsCount](RU-UO-Topic-scripts-runtime#uogetscriptscount) |
+| Script Name | [UO.GetScriptName](RU-UO-Topic-scripts-runtime#uogetscriptname) · [UO.SetScriptName](RU-UO-Topic-scripts-runtime#uosetscriptname) |
+| Script Path | [UO.GetScriptPath](RU-UO-Topic-scripts-runtime#uogetscriptpath) |
+| CallSub | [UO.CallSub](RU-UO-Topic-scripts-runtime#uocallsub) |
+| SubExists | [UO.SubExists](RU-UO-Topic-scripts-runtime#uosubexists) |
+| Events | [UO.SetEvent](RU-UO-Topic-scripts-runtime#uosetevent) · [UO.SetEventProc](RU-UO-Topic-scripts-runtime#uoseteventproc) |
+| Timers | [UO.Timer](RU-UO-Topic-scripts-runtime#uotimer) · UO.Wait |
+| Disconnect Behaviour | [UO.GetPauseScriptOnDisconnectStatus](RU-UO-Topic-scripts-runtime#uogetpausescriptondisconnectstatus) · [UO.SetPauseScriptOnDisconnectStatus](RU-UO-Topic-scripts-runtime#uosetpausescriptondisconnectstatus) |
 
 <a id="все-команды-темы"></a>
 ## Все команды темы
 
 ### Жизненный цикл скрипта
 
-[UO.StartScript](RU-UO-Topic-scripts-runtime#uo-startscript) · [UO.StopScript](RU-UO-Topic-scripts-runtime#uo-stopscript) · [UO.StopAllScripts](RU-UO-Topic-scripts-runtime#uo-stopallscripts) · [UO.PauseResumeScript](RU-UO-Topic-scripts-runtime#uo-pauseresumescript) · [UO.GetScriptName](RU-UO-Topic-scripts-runtime#uo-getscriptname) · [UO.SetScriptName](RU-UO-Topic-scripts-runtime#uo-setscriptname) · [UO.GetScriptPath](RU-UO-Topic-scripts-runtime#uo-getscriptpath) · [UO.GetScriptsCount](RU-UO-Topic-scripts-runtime#uo-getscriptscount) · [UO.GetScriptsList](RU-UO-Topic-scripts-runtime#uo-getscriptslist) · [UO.GetScriptState](RU-UO-Topic-scripts-runtime#uo-getscriptstate) · [UO.Exec](RU-UO-Topic-scripts-runtime#uo-exec) · [UO.Launch](RU-UO-Topic-scripts-runtime#uo-launch)
+[UO.StartScript](RU-UO-Topic-scripts-runtime#uostartscript) · [UO.StopScript](RU-UO-Topic-scripts-runtime#uostopscript) · [UO.StopAllScripts](RU-UO-Topic-scripts-runtime#uostopallscripts) · [UO.PauseResumeScript](RU-UO-Topic-scripts-runtime#uopauseresumescript) · [UO.GetScriptName](RU-UO-Topic-scripts-runtime#uogetscriptname) · [UO.SetScriptName](RU-UO-Topic-scripts-runtime#uosetscriptname) · [UO.GetScriptPath](RU-UO-Topic-scripts-runtime#uogetscriptpath) · [UO.GetScriptsCount](RU-UO-Topic-scripts-runtime#uogetscriptscount) · [UO.GetScriptsList](RU-UO-Topic-scripts-runtime#uogetscriptslist-1) · [UO.GetScriptState](RU-UO-Topic-scripts-runtime#uogetscriptstate) · [UO.Exec](RU-UO-Topic-scripts-runtime#uoexec) · [UO.Launch](RU-UO-Topic-scripts-runtime#uolaunch)
 
 ### Процедуры/Мероприятия
 
-[UO.CallSub](RU-UO-Topic-scripts-runtime#uo-callsub) · [UO.SubExists](RU-UO-Topic-scripts-runtime#uo-subexists) · [UO.FunRunning](RU-UO-Topic-scripts-runtime#uo-funrunning) · [UO.Terminate](RU-UO-Topic-scripts-runtime#uo-terminate) · [UO.TerminateAll](RU-UO-Topic-scripts-runtime#uo-terminateall) · [UO.SetEvent](RU-UO-Topic-scripts-runtime#uo-setevent) · [UO.SetEventProc](RU-UO-Topic-scripts-runtime#uo-seteventproc)
+[UO.CallSub](RU-UO-Topic-scripts-runtime#uocallsub) · [UO.SubExists](RU-UO-Topic-scripts-runtime#uosubexists) · [UO.FunRunning](RU-UO-Topic-scripts-runtime#uofunrunning) · [UO.Terminate](RU-UO-Topic-scripts-runtime#uoterminate) · [UO.TerminateAll](RU-UO-Topic-scripts-runtime#uoterminateall-1) · [UO.SetEvent](RU-UO-Topic-scripts-runtime#uosetevent) · [UO.SetEventProc](RU-UO-Topic-scripts-runtime#uoseteventproc)
 
 ### Таймеры / Waiting
 
-UO.Wait · [UO.Waiting](RU-UO-Topic-scripts-runtime#uo-waiting) · [UO.Timer](RU-UO-Topic-scripts-runtime#uo-timer) · [UO.Time](RU-UO-Topic-scripts-runtime#uo-time) · [UO.Date](RU-UO-Topic-scripts-runtime#uo-date)
+UO.Wait · [UO.Waiting](RU-UO-Topic-scripts-runtime#uowaiting) · [UO.Timer](RU-UO-Topic-scripts-runtime#uotimer) · [UO.Time](RU-UO-Topic-scripts-runtime#uotime) · [UO.Date](RU-UO-Topic-scripts-runtime#uodate)
 
 ### Disconnect Поведение
 
-[UO.GetPauseScriptOnDisconnectStatus](RU-UO-Topic-scripts-runtime#uo-getpausescriptondisconnectstatus) · [UO.SetPauseScriptOnDisconnectStatus](RU-UO-Topic-scripts-runtime#uo-setpausescriptondisconnectstatus)
+[UO.GetPauseScriptOnDisconnectStatus](RU-UO-Topic-scripts-runtime#uogetpausescriptondisconnectstatus) · [UO.SetPauseScriptOnDisconnectStatus](RU-UO-Topic-scripts-runtime#uosetpausescriptondisconnectstatus)
 
 ## Примеры по теме
 
@@ -49,7 +49,7 @@ UO.Wait · [UO.Waiting](RU-UO-Topic-scripts-runtime#uo-waiting) · [UO.Timer](RU
 
 ### UO.GetScriptsList
 
-[Параметры, результат и все сценарии](RU-UO-Topic-scripts-runtime#uo-getscriptslist)
+[Параметры, результат и все сценарии](RU-UO-Topic-scripts-runtime#uogetscriptslist-1)
 
 ```csharp
 var indices = UO.GetScriptsList();
@@ -61,7 +61,7 @@ foreach (var index in indices)
 
 ### UO.TerminateAll
 
-[Параметры, результат и все сценарии](RU-UO-Topic-scripts-runtime#uo-terminateall)
+[Параметры, результат и все сценарии](RU-UO-Topic-scripts-runtime#uoterminateall-1)
 
 ```csharp
 for (int cycle = (int)(1); cycle <= 10; cycle += (int)(1))
@@ -85,7 +85,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 <a name="uo-callsub"></a>
 ## UO.CallSub
 
-[Українська](UO-Topic-scripts-runtime#uo-callsub) · [Русский](RU-UO-Topic-scripts-runtime#uo-callsub) · [English](EN-UO-Topic-scripts-runtime#uo-callsub) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-callsub) · [Français](FR-UO-Topic-scripts-runtime#uo-callsub) · [Italiano](IT-UO-Topic-scripts-runtime#uo-callsub) · [Español](ES-UO-Topic-scripts-runtime#uo-callsub) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-callsub) · [日本語](JA-UO-Topic-scripts-runtime#uo-callsub) · [한국어](KO-UO-Topic-scripts-runtime#uo-callsub)
+[Українська](UO-Topic-scripts-runtime#uocallsub) · [Русский](RU-UO-Topic-scripts-runtime#uocallsub) · [English](EN-UO-Topic-scripts-runtime#uocallsub) · [Deutsch](DE-UO-Topic-scripts-runtime#uocallsub) · [Français](FR-UO-Topic-scripts-runtime#uocallsub) · [Italiano](IT-UO-Topic-scripts-runtime#uocallsub) · [Español](ES-UO-Topic-scripts-runtime#uocallsub) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uocallsub) · [日本語](JA-UO-Topic-scripts-runtime#uocallsub) · [한국어](KO-UO-Topic-scripts-runtime#uocallsub)
 
 <a name="uo-callsub-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -336,7 +336,7 @@ public void CallSub(string subrutineName) => bridge.Exec(subrutineName);
 <a name="uo-date"></a>
 ## UO.Date
 
-[Українська](UO-Topic-scripts-runtime#uo-date) · [Русский](RU-UO-Topic-scripts-runtime#uo-date) · [English](EN-UO-Topic-scripts-runtime#uo-date) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-date) · [Français](FR-UO-Topic-scripts-runtime#uo-date) · [Italiano](IT-UO-Topic-scripts-runtime#uo-date) · [Español](ES-UO-Topic-scripts-runtime#uo-date) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-date) · [日本語](JA-UO-Topic-scripts-runtime#uo-date) · [한국어](KO-UO-Topic-scripts-runtime#uo-date)
+[Українська](UO-Topic-scripts-runtime#uodate) · [Русский](RU-UO-Topic-scripts-runtime#uodate) · [English](EN-UO-Topic-scripts-runtime#uodate) · [Deutsch](DE-UO-Topic-scripts-runtime#uodate) · [Français](FR-UO-Topic-scripts-runtime#uodate) · [Italiano](IT-UO-Topic-scripts-runtime#uodate) · [Español](ES-UO-Topic-scripts-runtime#uodate) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uodate) · [日本語](JA-UO-Topic-scripts-runtime#uodate) · [한국어](KO-UO-Topic-scripts-runtime#uodate)
 
 <a name="uo-date-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -506,7 +506,7 @@ public int Date()
 <a name="uo-exec"></a>
 ## UO.Exec
 
-[Українська](UO-Topic-scripts-runtime#uo-exec) · [Русский](RU-UO-Topic-scripts-runtime#uo-exec) · [English](EN-UO-Topic-scripts-runtime#uo-exec) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-exec) · [Français](FR-UO-Topic-scripts-runtime#uo-exec) · [Italiano](IT-UO-Topic-scripts-runtime#uo-exec) · [Español](ES-UO-Topic-scripts-runtime#uo-exec) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-exec) · [日本語](JA-UO-Topic-scripts-runtime#uo-exec) · [한국어](KO-UO-Topic-scripts-runtime#uo-exec)
+[Українська](UO-Topic-scripts-runtime#uoexec) · [Русский](RU-UO-Topic-scripts-runtime#uoexec) · [English](EN-UO-Topic-scripts-runtime#uoexec) · [Deutsch](DE-UO-Topic-scripts-runtime#uoexec) · [Français](FR-UO-Topic-scripts-runtime#uoexec) · [Italiano](IT-UO-Topic-scripts-runtime#uoexec) · [Español](ES-UO-Topic-scripts-runtime#uoexec) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uoexec) · [日本語](JA-UO-Topic-scripts-runtime#uoexec) · [한국어](KO-UO-Topic-scripts-runtime#uoexec)
 
 <a name="uo-exec-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -753,7 +753,7 @@ public void Exec(string parameters)
 <a name="uo-funrunning"></a>
 ## UO.FunRunning
 
-[Українська](UO-Topic-scripts-runtime#uo-funrunning) · [Русский](RU-UO-Topic-scripts-runtime#uo-funrunning) · [English](EN-UO-Topic-scripts-runtime#uo-funrunning) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-funrunning) · [Français](FR-UO-Topic-scripts-runtime#uo-funrunning) · [Italiano](IT-UO-Topic-scripts-runtime#uo-funrunning) · [Español](ES-UO-Topic-scripts-runtime#uo-funrunning) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-funrunning) · [日本語](JA-UO-Topic-scripts-runtime#uo-funrunning) · [한국어](KO-UO-Topic-scripts-runtime#uo-funrunning)
+[Українська](UO-Topic-scripts-runtime#uofunrunning) · [Русский](RU-UO-Topic-scripts-runtime#uofunrunning) · [English](EN-UO-Topic-scripts-runtime#uofunrunning) · [Deutsch](DE-UO-Topic-scripts-runtime#uofunrunning) · [Français](FR-UO-Topic-scripts-runtime#uofunrunning) · [Italiano](IT-UO-Topic-scripts-runtime#uofunrunning) · [Español](ES-UO-Topic-scripts-runtime#uofunrunning) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uofunrunning) · [日本語](JA-UO-Topic-scripts-runtime#uofunrunning) · [한국어](KO-UO-Topic-scripts-runtime#uofunrunning)
 
 <a name="uo-funrunning-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -953,7 +953,7 @@ public int FunRunning(string subrutineName) => bridge.FunRunning(subrutineName) 
 <a name="uo-getpausescriptondisconnectstatus"></a>
 ## UO.GetPauseScriptOnDisconnectStatus
 
-[Українська](UO-Topic-scripts-runtime#uo-getpausescriptondisconnectstatus) · [Русский](RU-UO-Topic-scripts-runtime#uo-getpausescriptondisconnectstatus) · [English](EN-UO-Topic-scripts-runtime#uo-getpausescriptondisconnectstatus) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-getpausescriptondisconnectstatus) · [Français](FR-UO-Topic-scripts-runtime#uo-getpausescriptondisconnectstatus) · [Italiano](IT-UO-Topic-scripts-runtime#uo-getpausescriptondisconnectstatus) · [Español](ES-UO-Topic-scripts-runtime#uo-getpausescriptondisconnectstatus) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-getpausescriptondisconnectstatus) · [日本語](JA-UO-Topic-scripts-runtime#uo-getpausescriptondisconnectstatus) · [한국어](KO-UO-Topic-scripts-runtime#uo-getpausescriptondisconnectstatus)
+[Українська](UO-Topic-scripts-runtime#uogetpausescriptondisconnectstatus) · [Русский](RU-UO-Topic-scripts-runtime#uogetpausescriptondisconnectstatus) · [English](EN-UO-Topic-scripts-runtime#uogetpausescriptondisconnectstatus) · [Deutsch](DE-UO-Topic-scripts-runtime#uogetpausescriptondisconnectstatus) · [Français](FR-UO-Topic-scripts-runtime#uogetpausescriptondisconnectstatus) · [Italiano](IT-UO-Topic-scripts-runtime#uogetpausescriptondisconnectstatus) · [Español](ES-UO-Topic-scripts-runtime#uogetpausescriptondisconnectstatus) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uogetpausescriptondisconnectstatus) · [日本語](JA-UO-Topic-scripts-runtime#uogetpausescriptondisconnectstatus) · [한국어](KO-UO-Topic-scripts-runtime#uogetpausescriptondisconnectstatus)
 
 <a name="uo-getpausescriptondisconnectstatus-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -1093,7 +1093,7 @@ case "getpausescriptondisconnectstatus": return new InjectionValue(bridge.GetPau
 <a name="uo-getscriptname"></a>
 ## UO.GetScriptName
 
-[Українська](UO-Topic-scripts-runtime#uo-getscriptname) · [Русский](RU-UO-Topic-scripts-runtime#uo-getscriptname) · [English](EN-UO-Topic-scripts-runtime#uo-getscriptname) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-getscriptname) · [Français](FR-UO-Topic-scripts-runtime#uo-getscriptname) · [Italiano](IT-UO-Topic-scripts-runtime#uo-getscriptname) · [Español](ES-UO-Topic-scripts-runtime#uo-getscriptname) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-getscriptname) · [日本語](JA-UO-Topic-scripts-runtime#uo-getscriptname) · [한국어](KO-UO-Topic-scripts-runtime#uo-getscriptname)
+[Українська](UO-Topic-scripts-runtime#uogetscriptname) · [Русский](RU-UO-Topic-scripts-runtime#uogetscriptname) · [English](EN-UO-Topic-scripts-runtime#uogetscriptname) · [Deutsch](DE-UO-Topic-scripts-runtime#uogetscriptname) · [Français](FR-UO-Topic-scripts-runtime#uogetscriptname) · [Italiano](IT-UO-Topic-scripts-runtime#uogetscriptname) · [Español](ES-UO-Topic-scripts-runtime#uogetscriptname) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uogetscriptname) · [日本語](JA-UO-Topic-scripts-runtime#uogetscriptname) · [한국어](KO-UO-Topic-scripts-runtime#uogetscriptname)
 
 <a name="uo-getscriptname-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -1259,7 +1259,7 @@ case "getscriptname": return new InjectionValue(bridge.GetScriptName(Arg(0)));
 <a name="uo-getscriptpath"></a>
 ## UO.GetScriptPath
 
-[Українська](UO-Topic-scripts-runtime#uo-getscriptpath) · [Русский](RU-UO-Topic-scripts-runtime#uo-getscriptpath) · [English](EN-UO-Topic-scripts-runtime#uo-getscriptpath) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-getscriptpath) · [Français](FR-UO-Topic-scripts-runtime#uo-getscriptpath) · [Italiano](IT-UO-Topic-scripts-runtime#uo-getscriptpath) · [Español](ES-UO-Topic-scripts-runtime#uo-getscriptpath) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-getscriptpath) · [日本語](JA-UO-Topic-scripts-runtime#uo-getscriptpath) · [한국어](KO-UO-Topic-scripts-runtime#uo-getscriptpath)
+[Українська](UO-Topic-scripts-runtime#uogetscriptpath) · [Русский](RU-UO-Topic-scripts-runtime#uogetscriptpath) · [English](EN-UO-Topic-scripts-runtime#uogetscriptpath) · [Deutsch](DE-UO-Topic-scripts-runtime#uogetscriptpath) · [Français](FR-UO-Topic-scripts-runtime#uogetscriptpath) · [Italiano](IT-UO-Topic-scripts-runtime#uogetscriptpath) · [Español](ES-UO-Topic-scripts-runtime#uogetscriptpath) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uogetscriptpath) · [日本語](JA-UO-Topic-scripts-runtime#uogetscriptpath) · [한국어](KO-UO-Topic-scripts-runtime#uogetscriptpath)
 
 <a name="uo-getscriptpath-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -1430,7 +1430,7 @@ case "getscriptpath": return new InjectionValue(bridge.GetScriptPath(Arg(0)));
 <a name="uo-getscriptstate"></a>
 ## UO.GetScriptState
 
-[Українська](UO-Topic-scripts-runtime#uo-getscriptstate) · [Русский](RU-UO-Topic-scripts-runtime#uo-getscriptstate) · [English](EN-UO-Topic-scripts-runtime#uo-getscriptstate) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-getscriptstate) · [Français](FR-UO-Topic-scripts-runtime#uo-getscriptstate) · [Italiano](IT-UO-Topic-scripts-runtime#uo-getscriptstate) · [Español](ES-UO-Topic-scripts-runtime#uo-getscriptstate) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-getscriptstate) · [日本語](JA-UO-Topic-scripts-runtime#uo-getscriptstate) · [한국어](KO-UO-Topic-scripts-runtime#uo-getscriptstate)
+[Українська](UO-Topic-scripts-runtime#uogetscriptstate) · [Русский](RU-UO-Topic-scripts-runtime#uogetscriptstate) · [English](EN-UO-Topic-scripts-runtime#uogetscriptstate) · [Deutsch](DE-UO-Topic-scripts-runtime#uogetscriptstate) · [Français](FR-UO-Topic-scripts-runtime#uogetscriptstate) · [Italiano](IT-UO-Topic-scripts-runtime#uogetscriptstate) · [Español](ES-UO-Topic-scripts-runtime#uogetscriptstate) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uogetscriptstate) · [日本語](JA-UO-Topic-scripts-runtime#uogetscriptstate) · [한국어](KO-UO-Topic-scripts-runtime#uogetscriptstate)
 
 <a name="uo-getscriptstate-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -1611,7 +1611,7 @@ case "getscriptstate": return new InjectionValue(bridge.GetScriptState(Arg(0)));
 <a name="uo-getscriptscount"></a>
 ## UO.GetScriptsCount
 
-[Українська](UO-Topic-scripts-runtime#uo-getscriptscount) · [Русский](RU-UO-Topic-scripts-runtime#uo-getscriptscount) · [English](EN-UO-Topic-scripts-runtime#uo-getscriptscount) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-getscriptscount) · [Français](FR-UO-Topic-scripts-runtime#uo-getscriptscount) · [Italiano](IT-UO-Topic-scripts-runtime#uo-getscriptscount) · [Español](ES-UO-Topic-scripts-runtime#uo-getscriptscount) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-getscriptscount) · [日本語](JA-UO-Topic-scripts-runtime#uo-getscriptscount) · [한국어](KO-UO-Topic-scripts-runtime#uo-getscriptscount)
+[Українська](UO-Topic-scripts-runtime#uogetscriptscount) · [Русский](RU-UO-Topic-scripts-runtime#uogetscriptscount) · [English](EN-UO-Topic-scripts-runtime#uogetscriptscount) · [Deutsch](DE-UO-Topic-scripts-runtime#uogetscriptscount) · [Français](FR-UO-Topic-scripts-runtime#uogetscriptscount) · [Italiano](IT-UO-Topic-scripts-runtime#uogetscriptscount) · [Español](ES-UO-Topic-scripts-runtime#uogetscriptscount) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uogetscriptscount) · [日本語](JA-UO-Topic-scripts-runtime#uogetscriptscount) · [한국어](KO-UO-Topic-scripts-runtime#uogetscriptscount)
 
 <a name="uo-getscriptscount-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -1775,7 +1775,7 @@ case "getscriptscount": return new InjectionValue(bridge.GetScriptsCount());
 <a name="uo-getscriptslist"></a>
 ## UO.GetScriptsList
 
-[Українська](UO-Topic-scripts-runtime#uo-getscriptslist) · [Русский](RU-UO-Topic-scripts-runtime#uo-getscriptslist) · [English](EN-UO-Topic-scripts-runtime#uo-getscriptslist) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-getscriptslist) · [Français](FR-UO-Topic-scripts-runtime#uo-getscriptslist) · [Italiano](IT-UO-Topic-scripts-runtime#uo-getscriptslist) · [Español](ES-UO-Topic-scripts-runtime#uo-getscriptslist) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-getscriptslist) · [日本語](JA-UO-Topic-scripts-runtime#uo-getscriptslist) · [한국어](KO-UO-Topic-scripts-runtime#uo-getscriptslist)
+[Українська](UO-Topic-scripts-runtime#uogetscriptslist-1) · [Русский](RU-UO-Topic-scripts-runtime#uogetscriptslist-1) · [English](EN-UO-Topic-scripts-runtime#uogetscriptslist-1) · [Deutsch](DE-UO-Topic-scripts-runtime#uogetscriptslist-1) · [Français](FR-UO-Topic-scripts-runtime#uogetscriptslist-1) · [Italiano](IT-UO-Topic-scripts-runtime#uogetscriptslist-1) · [Español](ES-UO-Topic-scripts-runtime#uogetscriptslist-1) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uogetscriptslist-1) · [日本語](JA-UO-Topic-scripts-runtime#uogetscriptslist-1) · [한국어](KO-UO-Topic-scripts-runtime#uogetscriptslist-1)
 
 <a name="uo-getscriptslist-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -1955,7 +1955,7 @@ case "getscriptslist": return new InjectionValue(bridge.GetScriptsList().Select(
 <a name="uo-launch"></a>
 ## UO.Launch
 
-[Українська](UO-Topic-scripts-runtime#uo-launch) · [Русский](RU-UO-Topic-scripts-runtime#uo-launch) · [English](EN-UO-Topic-scripts-runtime#uo-launch) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-launch) · [Français](FR-UO-Topic-scripts-runtime#uo-launch) · [Italiano](IT-UO-Topic-scripts-runtime#uo-launch) · [Español](ES-UO-Topic-scripts-runtime#uo-launch) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-launch) · [日本語](JA-UO-Topic-scripts-runtime#uo-launch) · [한국어](KO-UO-Topic-scripts-runtime#uo-launch)
+[Українська](UO-Topic-scripts-runtime#uolaunch) · [Русский](RU-UO-Topic-scripts-runtime#uolaunch) · [English](EN-UO-Topic-scripts-runtime#uolaunch) · [Deutsch](DE-UO-Topic-scripts-runtime#uolaunch) · [Français](FR-UO-Topic-scripts-runtime#uolaunch) · [Italiano](IT-UO-Topic-scripts-runtime#uolaunch) · [Español](ES-UO-Topic-scripts-runtime#uolaunch) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uolaunch) · [日本語](JA-UO-Topic-scripts-runtime#uolaunch) · [한국어](KO-UO-Topic-scripts-runtime#uolaunch)
 
 <a name="uo-launch-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -2165,7 +2165,7 @@ values => new InjectionValue(CompactLaunch(values))
 <a name="uo-pauseresumescript"></a>
 ## UO.PauseResumeScript
 
-[Українська](UO-Topic-scripts-runtime#uo-pauseresumescript) · [Русский](RU-UO-Topic-scripts-runtime#uo-pauseresumescript) · [English](EN-UO-Topic-scripts-runtime#uo-pauseresumescript) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-pauseresumescript) · [Français](FR-UO-Topic-scripts-runtime#uo-pauseresumescript) · [Italiano](IT-UO-Topic-scripts-runtime#uo-pauseresumescript) · [Español](ES-UO-Topic-scripts-runtime#uo-pauseresumescript) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-pauseresumescript) · [日本語](JA-UO-Topic-scripts-runtime#uo-pauseresumescript) · [한국어](KO-UO-Topic-scripts-runtime#uo-pauseresumescript)
+[Українська](UO-Topic-scripts-runtime#uopauseresumescript) · [Русский](RU-UO-Topic-scripts-runtime#uopauseresumescript) · [English](EN-UO-Topic-scripts-runtime#uopauseresumescript) · [Deutsch](DE-UO-Topic-scripts-runtime#uopauseresumescript) · [Français](FR-UO-Topic-scripts-runtime#uopauseresumescript) · [Italiano](IT-UO-Topic-scripts-runtime#uopauseresumescript) · [Español](ES-UO-Topic-scripts-runtime#uopauseresumescript) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uopauseresumescript) · [日本語](JA-UO-Topic-scripts-runtime#uopauseresumescript) · [한국어](KO-UO-Topic-scripts-runtime#uopauseresumescript)
 
 <a name="uo-pauseresumescript-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -2370,7 +2370,7 @@ case "pauseresumescript": bridge.PauseResumeScript(Arg(0)); return InjectionValu
 <a name="uo-setevent"></a>
 ## UO.SetEvent
 
-[Українська](UO-Topic-scripts-runtime#uo-setevent) · [Русский](RU-UO-Topic-scripts-runtime#uo-setevent) · [English](EN-UO-Topic-scripts-runtime#uo-setevent) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-setevent) · [Français](FR-UO-Topic-scripts-runtime#uo-setevent) · [Italiano](IT-UO-Topic-scripts-runtime#uo-setevent) · [Español](ES-UO-Topic-scripts-runtime#uo-setevent) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-setevent) · [日本語](JA-UO-Topic-scripts-runtime#uo-setevent) · [한국어](KO-UO-Topic-scripts-runtime#uo-setevent)
+[Українська](UO-Topic-scripts-runtime#uosetevent) · [Русский](RU-UO-Topic-scripts-runtime#uosetevent) · [English](EN-UO-Topic-scripts-runtime#uosetevent) · [Deutsch](DE-UO-Topic-scripts-runtime#uosetevent) · [Français](FR-UO-Topic-scripts-runtime#uosetevent) · [Italiano](IT-UO-Topic-scripts-runtime#uosetevent) · [Español](ES-UO-Topic-scripts-runtime#uosetevent) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uosetevent) · [日本語](JA-UO-Topic-scripts-runtime#uosetevent) · [한국어](KO-UO-Topic-scripts-runtime#uosetevent)
 
 <a name="uo-setevent-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -2746,7 +2746,7 @@ public void SetEvent(InjectionValue nameValue, InjectionValue stateValue, Inject
 <a name="uo-seteventproc"></a>
 ## UO.SetEventProc
 
-[Українська](UO-Topic-scripts-runtime#uo-seteventproc) · [Русский](RU-UO-Topic-scripts-runtime#uo-seteventproc) · [English](EN-UO-Topic-scripts-runtime#uo-seteventproc) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-seteventproc) · [Français](FR-UO-Topic-scripts-runtime#uo-seteventproc) · [Italiano](IT-UO-Topic-scripts-runtime#uo-seteventproc) · [Español](ES-UO-Topic-scripts-runtime#uo-seteventproc) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-seteventproc) · [日本語](JA-UO-Topic-scripts-runtime#uo-seteventproc) · [한국어](KO-UO-Topic-scripts-runtime#uo-seteventproc)
+[Українська](UO-Topic-scripts-runtime#uoseteventproc) · [Русский](RU-UO-Topic-scripts-runtime#uoseteventproc) · [English](EN-UO-Topic-scripts-runtime#uoseteventproc) · [Deutsch](DE-UO-Topic-scripts-runtime#uoseteventproc) · [Français](FR-UO-Topic-scripts-runtime#uoseteventproc) · [Italiano](IT-UO-Topic-scripts-runtime#uoseteventproc) · [Español](ES-UO-Topic-scripts-runtime#uoseteventproc) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uoseteventproc) · [日本語](JA-UO-Topic-scripts-runtime#uoseteventproc) · [한국어](KO-UO-Topic-scripts-runtime#uoseteventproc)
 
 <a name="uo-seteventproc-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -3004,7 +3004,7 @@ case "seteventproc":
 <a name="uo-setpausescriptondisconnectstatus"></a>
 ## UO.SetPauseScriptOnDisconnectStatus
 
-[Українська](UO-Topic-scripts-runtime#uo-setpausescriptondisconnectstatus) · [Русский](RU-UO-Topic-scripts-runtime#uo-setpausescriptondisconnectstatus) · [English](EN-UO-Topic-scripts-runtime#uo-setpausescriptondisconnectstatus) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-setpausescriptondisconnectstatus) · [Français](FR-UO-Topic-scripts-runtime#uo-setpausescriptondisconnectstatus) · [Italiano](IT-UO-Topic-scripts-runtime#uo-setpausescriptondisconnectstatus) · [Español](ES-UO-Topic-scripts-runtime#uo-setpausescriptondisconnectstatus) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-setpausescriptondisconnectstatus) · [日本語](JA-UO-Topic-scripts-runtime#uo-setpausescriptondisconnectstatus) · [한국어](KO-UO-Topic-scripts-runtime#uo-setpausescriptondisconnectstatus)
+[Українська](UO-Topic-scripts-runtime#uosetpausescriptondisconnectstatus) · [Русский](RU-UO-Topic-scripts-runtime#uosetpausescriptondisconnectstatus) · [English](EN-UO-Topic-scripts-runtime#uosetpausescriptondisconnectstatus) · [Deutsch](DE-UO-Topic-scripts-runtime#uosetpausescriptondisconnectstatus) · [Français](FR-UO-Topic-scripts-runtime#uosetpausescriptondisconnectstatus) · [Italiano](IT-UO-Topic-scripts-runtime#uosetpausescriptondisconnectstatus) · [Español](ES-UO-Topic-scripts-runtime#uosetpausescriptondisconnectstatus) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uosetpausescriptondisconnectstatus) · [日本語](JA-UO-Topic-scripts-runtime#uosetpausescriptondisconnectstatus) · [한국어](KO-UO-Topic-scripts-runtime#uosetpausescriptondisconnectstatus)
 
 <a name="uo-setpausescriptondisconnectstatus-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -3144,7 +3144,7 @@ case "setpausescriptondisconnectstatus": bridge.SetPauseScriptOnDisconnectStatus
 <a name="uo-setscriptname"></a>
 ## UO.SetScriptName
 
-[Українська](UO-Topic-scripts-runtime#uo-setscriptname) · [Русский](RU-UO-Topic-scripts-runtime#uo-setscriptname) · [English](EN-UO-Topic-scripts-runtime#uo-setscriptname) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-setscriptname) · [Français](FR-UO-Topic-scripts-runtime#uo-setscriptname) · [Italiano](IT-UO-Topic-scripts-runtime#uo-setscriptname) · [Español](ES-UO-Topic-scripts-runtime#uo-setscriptname) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-setscriptname) · [日本語](JA-UO-Topic-scripts-runtime#uo-setscriptname) · [한국어](KO-UO-Topic-scripts-runtime#uo-setscriptname)
+[Українська](UO-Topic-scripts-runtime#uosetscriptname) · [Русский](RU-UO-Topic-scripts-runtime#uosetscriptname) · [English](EN-UO-Topic-scripts-runtime#uosetscriptname) · [Deutsch](DE-UO-Topic-scripts-runtime#uosetscriptname) · [Français](FR-UO-Topic-scripts-runtime#uosetscriptname) · [Italiano](IT-UO-Topic-scripts-runtime#uosetscriptname) · [Español](ES-UO-Topic-scripts-runtime#uosetscriptname) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uosetscriptname) · [日本語](JA-UO-Topic-scripts-runtime#uosetscriptname) · [한국어](KO-UO-Topic-scripts-runtime#uosetscriptname)
 
 <a name="uo-setscriptname-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -3353,7 +3353,7 @@ case "setscriptname": bridge.SetScriptName(Arg(0), Text(1)); return InjectionVal
 <a name="uo-startscript"></a>
 ## UO.StartScript
 
-[Українська](UO-Topic-scripts-runtime#uo-startscript) · [Русский](RU-UO-Topic-scripts-runtime#uo-startscript) · [English](EN-UO-Topic-scripts-runtime#uo-startscript) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-startscript) · [Français](FR-UO-Topic-scripts-runtime#uo-startscript) · [Italiano](IT-UO-Topic-scripts-runtime#uo-startscript) · [Español](ES-UO-Topic-scripts-runtime#uo-startscript) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-startscript) · [日本語](JA-UO-Topic-scripts-runtime#uo-startscript) · [한국어](KO-UO-Topic-scripts-runtime#uo-startscript)
+[Українська](UO-Topic-scripts-runtime#uostartscript) · [Русский](RU-UO-Topic-scripts-runtime#uostartscript) · [English](EN-UO-Topic-scripts-runtime#uostartscript) · [Deutsch](DE-UO-Topic-scripts-runtime#uostartscript) · [Français](FR-UO-Topic-scripts-runtime#uostartscript) · [Italiano](IT-UO-Topic-scripts-runtime#uostartscript) · [Español](ES-UO-Topic-scripts-runtime#uostartscript) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uostartscript) · [日本語](JA-UO-Topic-scripts-runtime#uostartscript) · [한국어](KO-UO-Topic-scripts-runtime#uostartscript)
 
 <a name="uo-startscript-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -3531,7 +3531,7 @@ case "startscript": return new InjectionValue(bridge.StartScript(Text(0)));
 <a name="uo-stopallscripts"></a>
 ## UO.StopAllScripts
 
-[Українська](UO-Topic-scripts-runtime#uo-stopallscripts) · [Русский](RU-UO-Topic-scripts-runtime#uo-stopallscripts) · [English](EN-UO-Topic-scripts-runtime#uo-stopallscripts) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-stopallscripts) · [Français](FR-UO-Topic-scripts-runtime#uo-stopallscripts) · [Italiano](IT-UO-Topic-scripts-runtime#uo-stopallscripts) · [Español](ES-UO-Topic-scripts-runtime#uo-stopallscripts) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-stopallscripts) · [日本語](JA-UO-Topic-scripts-runtime#uo-stopallscripts) · [한국어](KO-UO-Topic-scripts-runtime#uo-stopallscripts)
+[Українська](UO-Topic-scripts-runtime#uostopallscripts) · [Русский](RU-UO-Topic-scripts-runtime#uostopallscripts) · [English](EN-UO-Topic-scripts-runtime#uostopallscripts) · [Deutsch](DE-UO-Topic-scripts-runtime#uostopallscripts) · [Français](FR-UO-Topic-scripts-runtime#uostopallscripts) · [Italiano](IT-UO-Topic-scripts-runtime#uostopallscripts) · [Español](ES-UO-Topic-scripts-runtime#uostopallscripts) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uostopallscripts) · [日本語](JA-UO-Topic-scripts-runtime#uostopallscripts) · [한국어](KO-UO-Topic-scripts-runtime#uostopallscripts)
 
 <a name="uo-stopallscripts-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -3678,7 +3678,7 @@ case "stopallscripts": bridge.StopAllScripts(); return InjectionValue.Unit;
 <a name="uo-stopscript"></a>
 ## UO.StopScript
 
-[Українська](UO-Topic-scripts-runtime#uo-stopscript) · [Русский](RU-UO-Topic-scripts-runtime#uo-stopscript) · [English](EN-UO-Topic-scripts-runtime#uo-stopscript) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-stopscript) · [Français](FR-UO-Topic-scripts-runtime#uo-stopscript) · [Italiano](IT-UO-Topic-scripts-runtime#uo-stopscript) · [Español](ES-UO-Topic-scripts-runtime#uo-stopscript) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-stopscript) · [日本語](JA-UO-Topic-scripts-runtime#uo-stopscript) · [한국어](KO-UO-Topic-scripts-runtime#uo-stopscript)
+[Українська](UO-Topic-scripts-runtime#uostopscript) · [Русский](RU-UO-Topic-scripts-runtime#uostopscript) · [English](EN-UO-Topic-scripts-runtime#uostopscript) · [Deutsch](DE-UO-Topic-scripts-runtime#uostopscript) · [Français](FR-UO-Topic-scripts-runtime#uostopscript) · [Italiano](IT-UO-Topic-scripts-runtime#uostopscript) · [Español](ES-UO-Topic-scripts-runtime#uostopscript) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uostopscript) · [日本語](JA-UO-Topic-scripts-runtime#uostopscript) · [한국어](KO-UO-Topic-scripts-runtime#uostopscript)
 
 <a name="uo-stopscript-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -3883,7 +3883,7 @@ case "stopscript": bridge.StopScript(Arg(0)); return InjectionValue.Unit;
 <a name="uo-subexists"></a>
 ## UO.SubExists
 
-[Українська](UO-Topic-scripts-runtime#uo-subexists) · [Русский](RU-UO-Topic-scripts-runtime#uo-subexists) · [English](EN-UO-Topic-scripts-runtime#uo-subexists) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-subexists) · [Français](FR-UO-Topic-scripts-runtime#uo-subexists) · [Italiano](IT-UO-Topic-scripts-runtime#uo-subexists) · [Español](ES-UO-Topic-scripts-runtime#uo-subexists) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-subexists) · [日本語](JA-UO-Topic-scripts-runtime#uo-subexists) · [한국어](KO-UO-Topic-scripts-runtime#uo-subexists)
+[Українська](UO-Topic-scripts-runtime#uosubexists) · [Русский](RU-UO-Topic-scripts-runtime#uosubexists) · [English](EN-UO-Topic-scripts-runtime#uosubexists) · [Deutsch](DE-UO-Topic-scripts-runtime#uosubexists) · [Français](FR-UO-Topic-scripts-runtime#uosubexists) · [Italiano](IT-UO-Topic-scripts-runtime#uosubexists) · [Español](ES-UO-Topic-scripts-runtime#uosubexists) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uosubexists) · [日本語](JA-UO-Topic-scripts-runtime#uosubexists) · [한국어](KO-UO-Topic-scripts-runtime#uosubexists)
 
 <a name="uo-subexists-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -4132,7 +4132,7 @@ public int SubExists(string subrutineName) => bridge.SubExists(subrutineName) ? 
 <a name="uo-terminate"></a>
 ## UO.Terminate
 
-[Українська](UO-Topic-scripts-runtime#uo-terminate) · [Русский](RU-UO-Topic-scripts-runtime#uo-terminate) · [English](EN-UO-Topic-scripts-runtime#uo-terminate) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-terminate) · [Français](FR-UO-Topic-scripts-runtime#uo-terminate) · [Italiano](IT-UO-Topic-scripts-runtime#uo-terminate) · [Español](ES-UO-Topic-scripts-runtime#uo-terminate) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-terminate) · [日本語](JA-UO-Topic-scripts-runtime#uo-terminate) · [한국어](KO-UO-Topic-scripts-runtime#uo-terminate)
+[Українська](UO-Topic-scripts-runtime#uoterminate) · [Русский](RU-UO-Topic-scripts-runtime#uoterminate) · [English](EN-UO-Topic-scripts-runtime#uoterminate) · [Deutsch](DE-UO-Topic-scripts-runtime#uoterminate) · [Français](FR-UO-Topic-scripts-runtime#uoterminate) · [Italiano](IT-UO-Topic-scripts-runtime#uoterminate) · [Español](ES-UO-Topic-scripts-runtime#uoterminate) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uoterminate) · [日本語](JA-UO-Topic-scripts-runtime#uoterminate) · [한국어](KO-UO-Topic-scripts-runtime#uoterminate)
 
 <a name="uo-terminate-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -4312,7 +4312,7 @@ public void Terminate(string subrutineName) => bridge.Terminate(subrutineName);
 <a name="uo-terminateall"></a>
 ## UO.TerminateAll
 
-[Українська](UO-Topic-scripts-runtime#uo-terminateall) · [Русский](RU-UO-Topic-scripts-runtime#uo-terminateall) · [English](EN-UO-Topic-scripts-runtime#uo-terminateall) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-terminateall) · [Français](FR-UO-Topic-scripts-runtime#uo-terminateall) · [Italiano](IT-UO-Topic-scripts-runtime#uo-terminateall) · [Español](ES-UO-Topic-scripts-runtime#uo-terminateall) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-terminateall) · [日本語](JA-UO-Topic-scripts-runtime#uo-terminateall) · [한국어](KO-UO-Topic-scripts-runtime#uo-terminateall)
+[Українська](UO-Topic-scripts-runtime#uoterminateall-1) · [Русский](RU-UO-Topic-scripts-runtime#uoterminateall-1) · [English](EN-UO-Topic-scripts-runtime#uoterminateall-1) · [Deutsch](DE-UO-Topic-scripts-runtime#uoterminateall-1) · [Français](FR-UO-Topic-scripts-runtime#uoterminateall-1) · [Italiano](IT-UO-Topic-scripts-runtime#uoterminateall-1) · [Español](ES-UO-Topic-scripts-runtime#uoterminateall-1) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uoterminateall-1) · [日本語](JA-UO-Topic-scripts-runtime#uoterminateall-1) · [한국어](KO-UO-Topic-scripts-runtime#uoterminateall-1)
 
 <a name="uo-terminateall-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -4487,7 +4487,7 @@ public void TerminateAll() => bridge.Terminate("all");
 <a name="uo-time"></a>
 ## UO.Time
 
-[Українська](UO-Topic-scripts-runtime#uo-time) · [Русский](RU-UO-Topic-scripts-runtime#uo-time) · [English](EN-UO-Topic-scripts-runtime#uo-time) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-time) · [Français](FR-UO-Topic-scripts-runtime#uo-time) · [Italiano](IT-UO-Topic-scripts-runtime#uo-time) · [Español](ES-UO-Topic-scripts-runtime#uo-time) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-time) · [日本語](JA-UO-Topic-scripts-runtime#uo-time) · [한국어](KO-UO-Topic-scripts-runtime#uo-time)
+[Українська](UO-Topic-scripts-runtime#uotime) · [Русский](RU-UO-Topic-scripts-runtime#uotime) · [English](EN-UO-Topic-scripts-runtime#uotime) · [Deutsch](DE-UO-Topic-scripts-runtime#uotime) · [Français](FR-UO-Topic-scripts-runtime#uotime) · [Italiano](IT-UO-Topic-scripts-runtime#uotime) · [Español](ES-UO-Topic-scripts-runtime#uotime) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uotime) · [日本語](JA-UO-Topic-scripts-runtime#uotime) · [한국어](KO-UO-Topic-scripts-runtime#uotime)
 
 <a name="uo-time-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -4669,7 +4669,7 @@ public int Time()
 <a name="uo-timer"></a>
 ## UO.Timer
 
-[Українська](UO-Topic-scripts-runtime#uo-timer) · [Русский](RU-UO-Topic-scripts-runtime#uo-timer) · [English](EN-UO-Topic-scripts-runtime#uo-timer) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-timer) · [Français](FR-UO-Topic-scripts-runtime#uo-timer) · [Italiano](IT-UO-Topic-scripts-runtime#uo-timer) · [Español](ES-UO-Topic-scripts-runtime#uo-timer) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-timer) · [日本語](JA-UO-Topic-scripts-runtime#uo-timer) · [한국어](KO-UO-Topic-scripts-runtime#uo-timer)
+[Українська](UO-Topic-scripts-runtime#uotimer) · [Русский](RU-UO-Topic-scripts-runtime#uotimer) · [English](EN-UO-Topic-scripts-runtime#uotimer) · [Deutsch](DE-UO-Topic-scripts-runtime#uotimer) · [Français](FR-UO-Topic-scripts-runtime#uotimer) · [Italiano](IT-UO-Topic-scripts-runtime#uotimer) · [Español](ES-UO-Topic-scripts-runtime#uotimer) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uotimer) · [日本語](JA-UO-Topic-scripts-runtime#uotimer) · [한국어](KO-UO-Topic-scripts-runtime#uotimer)
 
 <a name="uo-timer-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -4859,7 +4859,7 @@ public int Timer() => (int)Math.Max(0d, Math.Min(int.MaxValue, timeSource.SinceS
 <a name="uo-wait"></a>
 ## UO.Wait
 
-[Українська](UO-Topic-scripts-runtime#uo-wait) · [Русский](RU-UO-Topic-scripts-runtime#uo-wait) · [English](EN-UO-Topic-scripts-runtime#uo-wait) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-wait) · [Français](FR-UO-Topic-scripts-runtime#uo-wait) · [Italiano](IT-UO-Topic-scripts-runtime#uo-wait) · [Español](ES-UO-Topic-scripts-runtime#uo-wait) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-wait) · [日本語](JA-UO-Topic-scripts-runtime#uo-wait) · [한국어](KO-UO-Topic-scripts-runtime#uo-wait)
+[Українська](UO-Topic-scripts-runtime#uowait) · [Русский](RU-UO-Topic-scripts-runtime#uowait) · [English](EN-UO-Topic-scripts-runtime#uowait) · [Deutsch](DE-UO-Topic-scripts-runtime#uowait) · [Français](FR-UO-Topic-scripts-runtime#uowait) · [Italiano](IT-UO-Topic-scripts-runtime#uowait) · [Español](ES-UO-Topic-scripts-runtime#uowait) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uowait) · [日本語](JA-UO-Topic-scripts-runtime#uowait) · [한국어](KO-UO-Topic-scripts-runtime#uowait)
 
 <a name="uo-wait-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -5059,7 +5059,7 @@ case "wait": WaitWithEvents(Arg(0)); return InjectionValue.Unit;
 <a name="uo-waiting"></a>
 ## UO.Waiting
 
-[Українська](UO-Topic-scripts-runtime#uo-waiting) · [Русский](RU-UO-Topic-scripts-runtime#uo-waiting) · [English](EN-UO-Topic-scripts-runtime#uo-waiting) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-waiting) · [Français](FR-UO-Topic-scripts-runtime#uo-waiting) · [Italiano](IT-UO-Topic-scripts-runtime#uo-waiting) · [Español](ES-UO-Topic-scripts-runtime#uo-waiting) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-waiting) · [日本語](JA-UO-Topic-scripts-runtime#uo-waiting) · [한국어](KO-UO-Topic-scripts-runtime#uo-waiting)
+[Українська](UO-Topic-scripts-runtime#uowaiting) · [Русский](RU-UO-Topic-scripts-runtime#uowaiting) · [English](EN-UO-Topic-scripts-runtime#uowaiting) · [Deutsch](DE-UO-Topic-scripts-runtime#uowaiting) · [Français](FR-UO-Topic-scripts-runtime#uowaiting) · [Italiano](IT-UO-Topic-scripts-runtime#uowaiting) · [Español](ES-UO-Topic-scripts-runtime#uowaiting) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uowaiting) · [日本語](JA-UO-Topic-scripts-runtime#uowaiting) · [한국어](KO-UO-Topic-scripts-runtime#uowaiting)
 
 <a name="uo-waiting-c-сигнатуры"></a>
 ### C#-сигнатуры

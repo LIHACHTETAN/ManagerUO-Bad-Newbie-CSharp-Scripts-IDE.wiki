@@ -10,19 +10,19 @@
 
 |主題 |命令與解釋 |
 | --- | --- |
-| Buff Bar | [UO.GetBuffBarInfo](ZH-TW-UO-Topic-buffs-effects#uo-getbuffbarinfo) |
-| Poison | [UO.Poisoned](ZH-TW-UO-Topic-character-Part-4#uo-poisoned) |
-| Paralyze | [UO.Paralyzed](ZH-TW-UO-Topic-character-Part-4#uo-paralyzed) |
-| Frozen | [UO.Frozen](ZH-TW-UO-Topic-character#uo-frozen) |
-| Flying | [UO.Flying](ZH-TW-UO-Topic-character#uo-flying) |
-| 阻力 | [UO.GetResist](ZH-TW-UO-Topic-character-Part-2#uo-getresist) · [UO.GetPhysicalResist](ZH-TW-UO-Topic-character-Part-2#uo-getphysicalresist) · [UO.GetFireResist](ZH-TW-UO-Topic-character-Part-2#uo-getfireresist) · [UO.GetColdResist](ZH-TW-UO-Topic-character#uo-getcoldresist) · [UO.GetPoisonResist](ZH-TW-UO-Topic-character-Part-2#uo-getpoisonresist) · [UO.GetEnergyResist](ZH-TW-UO-Topic-character#uo-getenergyresist) |
+| Buff Bar | [UO.GetBuffBarInfo](ZH-TW-UO-Topic-buffs-effects#uogetbuffbarinfo-1) |
+| Poison | [UO.Poisoned](ZH-TW-UO-Topic-character-Part-4#uopoisoned) |
+| Paralyze | [UO.Paralyzed](ZH-TW-UO-Topic-character-Part-4#uoparalyzed) |
+| Frozen | [UO.Frozen](ZH-TW-UO-Topic-character#uofrozen) |
+| Flying | [UO.Flying](ZH-TW-UO-Topic-character#uoflying) |
+| 阻力 | [UO.GetResist](ZH-TW-UO-Topic-character-Part-2#uogetresist) · [UO.GetPhysicalResist](ZH-TW-UO-Topic-character-Part-2#uogetphysicalresist) · [UO.GetFireResist](ZH-TW-UO-Topic-character-Part-2#uogetfireresist) · [UO.GetColdResist](ZH-TW-UO-Topic-character#uogetcoldresist) · [UO.GetPoisonResist](ZH-TW-UO-Topic-character-Part-2#uogetpoisonresist) · [UO.GetEnergyResist](ZH-TW-UO-Topic-character#uogetenergyresist) |
 
 <a id="все-команды-темы"></a>
 ## 所有主題命令
 
 ### 增益條
 
-[UO.GetBuffBarInfo](ZH-TW-UO-Topic-buffs-effects#uo-getbuffbarinfo)
+[UO.GetBuffBarInfo](ZH-TW-UO-Topic-buffs-effects#uogetbuffbarinfo-1)
 
 ## 關於該主題的範例
 
@@ -30,7 +30,7 @@
 
 ### UO.GetBuffBarInfo
 
-[參數、結果及所有場景](ZH-TW-UO-Topic-buffs-effects#uo-getbuffbarinfo)
+[參數、結果及所有場景](ZH-TW-UO-Topic-buffs-effects#uogetbuffbarinfo-1)
 
 ```csharp
 var buffs = UO.GetBuffBarInfo();
@@ -44,7 +44,7 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 
 ### UO.Paralyzed
 
-[參數、結果及所有場景](ZH-TW-UO-Topic-character-Part-4#uo-paralyzed)
+[參數、結果及所有場景](ZH-TW-UO-Topic-character-Part-4#uoparalyzed)
 
 ```csharp
 var state = UO.Paralyzed();
@@ -67,7 +67,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 <a name="uo-getbuffbarinfo"></a>
 ## UO.GetBuffBarInfo
 
-[Українська](UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Русский](RU-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [English](EN-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Deutsch](DE-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Français](FR-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Italiano](IT-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Español](ES-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [繁體中文](ZH-TW-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [日本語](JA-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [한국어](KO-UO-Topic-buffs-effects#uo-getbuffbarinfo)
+[Українська](UO-Topic-buffs-effects#uogetbuffbarinfo-1) · [Русский](RU-UO-Topic-buffs-effects#uogetbuffbarinfo-1) · [English](EN-UO-Topic-buffs-effects#uogetbuffbarinfo-1) · [Deutsch](DE-UO-Topic-buffs-effects#uogetbuffbarinfo-1) · [Français](FR-UO-Topic-buffs-effects#uogetbuffbarinfo-1) · [Italiano](IT-UO-Topic-buffs-effects#uogetbuffbarinfo-1) · [Español](ES-UO-Topic-buffs-effects#uogetbuffbarinfo-1) · [繁體中文](ZH-TW-UO-Topic-buffs-effects#uogetbuffbarinfo-1) · [日本語](JA-UO-Topic-buffs-effects#uogetbuffbarinfo-1) · [한국어](KO-UO-Topic-buffs-effects#uogetbuffbarinfo-1)
 
 <a name="uo-getbuffbarinfo-c-簽章"></a>
 ### C# 簽章

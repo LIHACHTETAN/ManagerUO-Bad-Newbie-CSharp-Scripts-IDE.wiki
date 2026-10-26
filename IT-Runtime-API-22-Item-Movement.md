@@ -7,7 +7,7 @@
 Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendenti.
 
 <a id="api-uo-drop"></a>
-### [UO.Drop](IT-UO-Topic-items#uo-drop)
+### [UO.Drop](IT-UO-Topic-items#uodrop)
 
 [Oggetti](IT-UO-Topic-items)
 
@@ -15,7 +15,7 @@ Esegue un trasferimento completo dell'oggetto specificato, per impostazione pred
 
 
 <a id="api-uo-dropcheckcoord"></a>
-### [UO.DropCheckCoord](IT-UO-Topic-items#uo-dropcheckcoord)
+### [UO.DropCheckCoord](IT-UO-Topic-items#uodropcheckcoord)
 
 [Oggetti](IT-UO-Topic-items)
 
@@ -23,7 +23,7 @@ Legge o modifica il controllo della portata delle coordinate quando si lasciano 
 
 
 <a id="api-uo-dropdelay"></a>
-### [UO.DropDelay](IT-UO-Topic-items#uo-dropdelay)
+### [UO.DropDelay](IT-UO-Topic-items#uodropdelay)
 
 [Oggetti](IT-UO-Topic-items)
 
@@ -31,7 +31,7 @@ Legge o modifica il ritardo di runtime GrabDelay utilizzato dai trasferimenti di
 
 
 <a id="api-uo-drophere"></a>
-### [UO.DropHere](IT-UO-Topic-items#uo-drophere)
+### [UO.DropHere](IT-UO-Topic-items#uodrophere)
 
 [Oggetti](IT-UO-Topic-items)
 
@@ -39,7 +39,7 @@ Trasferisce l'intero oggetto/pila specificato a terra nel punto attuale del pers
 
 
 <a id="api-uo-dropitem"></a>
-### [UO.DropItem](IT-UO-Topic-items#uo-dropitem)
+### [UO.DropItem](IT-UO-Topic-items#uodropitem)
 
 [Oggetti](IT-UO-Topic-items)
 
@@ -47,7 +47,7 @@ Reimposta un elemento precedentemente raccolto con successo tramite Drag/DragIte
 
 
 <a id="api-uo-grab"></a>
-### [UO.Grab](IT-UO-Topic-items#uo-grab)
+### [UO.Grab](IT-UO-Topic-items#uograb)
 
 [Oggetti](IT-UO-Topic-items)
 

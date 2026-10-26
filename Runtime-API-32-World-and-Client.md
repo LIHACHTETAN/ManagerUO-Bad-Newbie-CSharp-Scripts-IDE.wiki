@@ -7,14 +7,14 @@
 Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
 
 <a id="api-uo-activatehandle"></a>
-### [UO.ActivateHandle](UO-Topic-client-ui#uo-activatehandle)
+### [UO.ActivateHandle](UO-Topic-client-ui#uoactivatehandle)
 
 [Client UI](UO-Topic-client-ui)
 
 Надсилає Windows/SDL запит підняти вікно поточного клієнта на передній план. Аргументів та результату немає. Це команда керування вікном, а не застосування предмета, навички чи мети; фактичний фокус залежить від віконної системи.
 
 <a id="api-uo-getmultiallparts"></a>
-### [UO.GetMultiAllParts](UO-Topic-multis-houses#uo-getmultiallparts)
+### [UO.GetMultiAllParts](UO-Topic-multis-houses#uogetmultiallparts-1)
 
 [Мульти та будинки](UO-Topic-multis-houses)
 
@@ -22,7 +22,7 @@
 
 
 <a id="api-uo-getmultipartsatposition"></a>
-### [UO.GetMultiPartsAtPosition](UO-Topic-multis-houses#uo-getmultipartsatposition)
+### [UO.GetMultiPartsAtPosition](UO-Topic-multis-houses#uogetmultipartsatposition)
 
 [Мульти та будинки](UO-Topic-multis-houses)
 
@@ -30,7 +30,7 @@
 
 
 <a id="api-uo-getmultis"></a>
-### [UO.GetMultis](UO-Topic-multis-houses#uo-getmultis)
+### [UO.GetMultis](UO-Topic-multis-houses#uogetmultis-1)
 
 [Мульти та будинки](UO-Topic-multis-houses)
 
@@ -38,7 +38,7 @@
 
 
 <a id="api-uo-getworldcell"></a>
-### [UO.GetWorldCell](UO-Topic-world-geometry#uo-getworldcell)
+### [UO.GetWorldCell](UO-Topic-world-geometry#uogetworldcell)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -46,7 +46,7 @@
 
 
 <a id="api-uo-getworlditems"></a>
-### [UO.GetWorldItems](UO-Topic-search-Part-2#uo-getworlditems)
+### [UO.GetWorldItems](UO-Topic-search-Part-2#uogetworlditems)
 
 [Пошук](UO-Topic-search)
 
@@ -54,7 +54,7 @@
 
 
 <a id="api-uo-isworldcellpassable"></a>
-### [UO.IsWorldCellPassable](UO-Topic-world-geometry-Part-2#uo-isworldcellpassable)
+### [UO.IsWorldCellPassable](UO-Topic-world-geometry-Part-2#uoisworldcellpassable)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -62,7 +62,7 @@
 
 
 <a id="api-uo-useworldobject"></a>
-### [UO.UseWorldObject](UO-Topic-items-Part-2#uo-useworldobject)
+### [UO.UseWorldObject](UO-Topic-items-Part-2#uouseworldobject)
 
 [Предмети](UO-Topic-items)
 

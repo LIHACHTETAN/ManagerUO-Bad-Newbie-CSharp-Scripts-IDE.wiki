@@ -7,7 +7,7 @@
 Each team opens a card with C#-signatures, parameters and several independent examples.
 
 <a id="api-uo-getx"></a>
-### [UO.GetX](EN-UO-Topic-world-geometry#uo-getx)
+### [UO.GetX](EN-UO-Topic-world-geometry#uogetx)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
@@ -15,7 +15,7 @@ Reads the X field of the loaded object or current character.
 
 
 <a id="api-uo-gety"></a>
-### [UO.GetY](EN-UO-Topic-world-geometry#uo-gety)
+### [UO.GetY](EN-UO-Topic-world-geometry#uogety)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
@@ -23,7 +23,7 @@ Reads the Y field of the loaded object or current character.
 
 
 <a id="api-uo-getyellowbar"></a>
-### [UO.GetYellowBar](EN-UO-Topic-character-Part-3#uo-getyellowbar)
+### [UO.GetYellowBar](EN-UO-Topic-character-Part-3#uogetyellowbar)
 
 [Character](EN-UO-Topic-character)
 
@@ -31,7 +31,7 @@ Checks the yellow health bar flag mobile.
 
 
 <a id="api-uo-getz"></a>
-### [UO.GetZ](EN-UO-Topic-world-geometry-Part-2#uo-getz)
+### [UO.GetZ](EN-UO-Topic-world-geometry-Part-2#uogetz)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
@@ -39,7 +39,7 @@ Reads the Z field of the loaded object or current character.
 
 
 <a id="api-uo-lasttargetx"></a>
-### [UO.LastTargetX](EN-UO-Topic-targeting#uo-lasttargetx)
+### [UO.LastTargetX](EN-UO-Topic-targeting#uolasttargetx)
 
 [Targeting](EN-UO-Topic-targeting)
 
@@ -47,7 +47,7 @@ Reads the X coordinate saved when the last target was selected.
 
 
 <a id="api-uo-lasttargety"></a>
-### [UO.LastTargetY](EN-UO-Topic-targeting#uo-lasttargety)
+### [UO.LastTargetY](EN-UO-Topic-targeting#uolasttargety)
 
 [Targeting](EN-UO-Topic-targeting)
 
@@ -55,7 +55,7 @@ Reads the Y coordinate saved when the last target was selected.
 
 
 <a id="api-uo-waittargetxyz"></a>
-### [UO.WaitTargetXYZ](EN-UO-Topic-targeting#uo-waittargetxyz)
+### [UO.WaitTargetXYZ](EN-UO-Topic-targeting#uowaittargetxyz)
 
 [Targeting](EN-UO-Topic-targeting)
 

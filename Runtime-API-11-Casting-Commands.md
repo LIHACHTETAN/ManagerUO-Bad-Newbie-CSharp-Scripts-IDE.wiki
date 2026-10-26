@@ -7,7 +7,7 @@
 Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
 
 <a id="api-uo-cast"></a>
-### [UO.Cast](UO-Topic-magic#uo-cast)
+### [UO.Cast](UO-Topic-magic#uocast-1)
 
 [Магія](UO-Topic-magic)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-castability"></a>
-### [UO.CastAbility](UO-Topic-magic#uo-castability)
+### [UO.CastAbility](UO-Topic-magic#uocastability)
 
 [Магія](UO-Topic-magic)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-casttoobject"></a>
-### [UO.CastToObject](UO-Topic-magic#uo-casttoobject)
+### [UO.CastToObject](UO-Topic-magic#uocasttoobject-1)
 
 [Магія](UO-Topic-magic)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-isactivespellability"></a>
-### [UO.IsActiveSpellAbility](UO-Topic-magic#uo-isactivespellability)
+### [UO.IsActiveSpellAbility](UO-Topic-magic#uoisactivespellability)
 
 [Магія](UO-Topic-magic)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-ticksspell"></a>
-### [UO.TicksSpell](UO-Topic-magic#uo-ticksspell)
+### [UO.TicksSpell](UO-Topic-magic#uoticksspell)
 
 [Магія](UO-Topic-magic)
 

@@ -7,7 +7,7 @@
 Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
 
 <a id="api-uo-getx"></a>
-### [UO.GetX](FR-UO-Topic-world-geometry#uo-getx)
+### [UO.GetX](FR-UO-Topic-world-geometry#uogetx)
 
 [Monde et géométrie](FR-UO-Topic-world-geometry)
 
@@ -15,7 +15,7 @@ Lit le champ X de l'objet chargé ou du caractère actuel.
 
 
 <a id="api-uo-gety"></a>
-### [UO.GetY](FR-UO-Topic-world-geometry#uo-gety)
+### [UO.GetY](FR-UO-Topic-world-geometry#uogety)
 
 [Monde et géométrie](FR-UO-Topic-world-geometry)
 
@@ -23,7 +23,7 @@ Lit le champ Y de l'objet chargé ou du caractère actuel.
 
 
 <a id="api-uo-getyellowbar"></a>
-### [UO.GetYellowBar](FR-UO-Topic-character-Part-3#uo-getyellowbar)
+### [UO.GetYellowBar](FR-UO-Topic-character-Part-3#uogetyellowbar)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -31,7 +31,7 @@ Vérifie le mobile du drapeau de la barre de santé jaune.
 
 
 <a id="api-uo-getz"></a>
-### [UO.GetZ](FR-UO-Topic-world-geometry-Part-2#uo-getz)
+### [UO.GetZ](FR-UO-Topic-world-geometry-Part-2#uogetz)
 
 [Monde et géométrie](FR-UO-Topic-world-geometry)
 
@@ -39,7 +39,7 @@ Lit le champ Z de l'objet chargé ou du caractère actuel.
 
 
 <a id="api-uo-lasttargetx"></a>
-### [UO.LastTargetX](FR-UO-Topic-targeting#uo-lasttargetx)
+### [UO.LastTargetX](FR-UO-Topic-targeting#uolasttargetx)
 
 [Targeting](FR-UO-Topic-targeting)
 
@@ -47,7 +47,7 @@ Lit la coordonnée X enregistrée lorsque la dernière cible a été sélectionn
 
 
 <a id="api-uo-lasttargety"></a>
-### [UO.LastTargetY](FR-UO-Topic-targeting#uo-lasttargety)
+### [UO.LastTargetY](FR-UO-Topic-targeting#uolasttargety)
 
 [Targeting](FR-UO-Topic-targeting)
 
@@ -55,7 +55,7 @@ Lit la coordonnée Y enregistrée lorsque la dernière cible a été sélectionn
 
 
 <a id="api-uo-waittargetxyz"></a>
-### [UO.WaitTargetXYZ](FR-UO-Topic-targeting#uo-waittargetxyz)
+### [UO.WaitTargetXYZ](FR-UO-Topic-targeting#uowaittargetxyz)
 
 [Targeting](FR-UO-Topic-targeting)
 

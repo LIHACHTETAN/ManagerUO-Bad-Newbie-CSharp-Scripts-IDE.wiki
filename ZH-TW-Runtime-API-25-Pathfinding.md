@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-getscriptpath"></a>
-### [UO.GetScriptPath](ZH-TW-UO-Topic-scripts-runtime#uo-getscriptpath)
+### [UO.GetScriptPath](ZH-TW-UO-Topic-scripts-runtime#uogetscriptpath)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-newmovexy"></a>
-### [UO.NewMoveXY](ZH-TW-UO-Topic-movement-Part-2#uo-newmovexy)
+### [UO.NewMoveXY](ZH-TW-UO-Topic-movement-Part-2#uonewmovexy)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-setmulpath"></a>
-### [UO.SetMulPath](ZH-TW-UO-Topic-profiles-configuration#uo-setmulpath)
+### [UO.SetMulPath](ZH-TW-UO-Topic-profiles-configuration#uosetmulpath)
 
 [簡介&配置](ZH-TW-UO-Topic-profiles-configuration)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-shardpath"></a>
-### [UO.ShardPath](ZH-TW-UO-Topic-client-connection#uo-shardpath)
+### [UO.ShardPath](ZH-TW-UO-Topic-client-connection#uoshardpath)
 
 [客戶端與連線](ZH-TW-UO-Topic-client-connection)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-stealthpath"></a>
-### [UO.ClientPath](ZH-TW-UO-Topic-profiles-configuration#uo-clientpath)
+### [UO.ClientPath](ZH-TW-UO-Topic-profiles-configuration#uoclientpath)
 
 [簡介&配置](ZH-TW-UO-Topic-profiles-configuration)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-stealthprofilepath"></a>
-### [UO.ClientProfilePath](ZH-TW-UO-Topic-profiles-configuration#uo-clientprofilepath)
+### [UO.ClientProfilePath](ZH-TW-UO-Topic-profiles-configuration#uoclientprofilepath)
 
 [簡介&配置](ZH-TW-UO-Topic-profiles-configuration)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-track"></a>
-### [UO.Track](ZH-TW-UO-Topic-skills#uo-track)
+### [UO.Track](ZH-TW-UO-Topic-skills#uotrack)
 
 [技能](ZH-TW-UO-Topic-skills)
 

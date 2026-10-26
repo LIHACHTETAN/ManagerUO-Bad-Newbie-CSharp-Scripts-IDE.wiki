@@ -17,11 +17,11 @@
 
 ## 종종 이해하기 어려운 상황
 
-- **나를 숨기고 싶어요:** [UseSkill("숨기기")](KO-UO-Topic-skills#uo-useskill). 이렇게 하려면 self, 거리 또는 악명을 추가하지 마세요.
-- **캐릭터에게 스킬을 지시하고 싶습니다:** [UseSkill](KO-UO-Topic-skills#uo-useskill)는 하나의 이름을 사용합니다. 대상은 WaitTargetObject를 별도로 준비합니다.
-- **이동 주문을 사용하고 싶습니다:** [Cast](KO-UO-Topic-magic#uo-cast)는 [주문 목록](KO-Spell-Catalog)에서 이름을 따왔습니다. 룬은 [대상](KO-UO-Topic-targeting#uo-waittargetobject)을 별도로 설정하세요.
-- **항공편을 확인하고 싶습니다:** [Flying](KO-UO-Topic-character#uo-flying)은 상태를 읽습니다. [ToggleFly](KO-UO-Topic-character-Part-4#uo-togglefly)가 전환을 요청합니다.
-- **동시에 여러 가지 악명을 얻고 싶습니다.** [FindNotoriety](KO-UO-Topic-search-Part-2#uo-findnotoriety)가 마스크 5|6에 대해 설명합니다. Cast는 이러한 필터를 허용하지 않습니다.
+- **나를 숨기고 싶어요:** [UseSkill("숨기기")](KO-UO-Topic-skills#uouseskill-1). 이렇게 하려면 self, 거리 또는 악명을 추가하지 마세요.
+- **캐릭터에게 스킬을 지시하고 싶습니다:** [UseSkill](KO-UO-Topic-skills#uouseskill-1)는 하나의 이름을 사용합니다. 대상은 WaitTargetObject를 별도로 준비합니다.
+- **이동 주문을 사용하고 싶습니다:** [Cast](KO-UO-Topic-magic#uocast-1)는 [주문 목록](KO-Spell-Catalog)에서 이름을 따왔습니다. 룬은 [대상](KO-UO-Topic-targeting#uowaittargetobject-1)을 별도로 설정하세요.
+- **항공편을 확인하고 싶습니다:** [Flying](KO-UO-Topic-character#uoflying)은 상태를 읽습니다. [ToggleFly](KO-UO-Topic-character-Part-4#uotogglefly)가 전환을 요청합니다.
+- **동시에 여러 가지 악명을 얻고 싶습니다.** [FindNotoriety](KO-UO-Topic-search-Part-2#uofindnotoriety)가 마스크 5|6에 대해 설명합니다. Cast는 이러한 필터를 허용하지 않습니다.
 
 
 [홈](KO-Home) · [C#](KO-CSharp-Language-Manual) · [IDE](KO-CSharp-IDE) · [API](KO-Runtime-API-Alphabetical-Index) · [예](KO-Examples-and-Recipes)

@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-useitemonmobile"></a>
-### [UO.UseItemOnMobile](ZH-TW-UO-Topic-items-Part-2#uo-useitemonmobile)
+### [UO.UseItemOnMobile](ZH-TW-UO-Topic-items-Part-2#uouseitemonmobile)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-useobject"></a>
-### [UO.UseObject](ZH-TW-UO-Topic-items-Part-2#uo-useobject)
+### [UO.UseObject](ZH-TW-UO-Topic-items-Part-2#uouseobject)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-usetype"></a>
-### [UO.UseType](ZH-TW-UO-Topic-items-Part-2#uo-usetype)
+### [UO.UseType](ZH-TW-UO-Topic-items-Part-2#uousetype)
 
 [物品](ZH-TW-UO-Topic-items)
 

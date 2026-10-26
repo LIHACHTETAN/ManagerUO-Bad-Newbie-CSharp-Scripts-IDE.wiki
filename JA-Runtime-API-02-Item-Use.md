@@ -7,7 +7,7 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-useitemonmobile"></a>
-### [UO.UseItemOnMobile](JA-UO-Topic-items-Part-2#uo-useitemonmobile)
+### [UO.UseItemOnMobile](JA-UO-Topic-items-Part-2#uouseitemonmobile)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-useobject"></a>
-### [UO.UseObject](JA-UO-Topic-items-Part-2#uo-useobject)
+### [UO.UseObject](JA-UO-Topic-items-Part-2#uouseobject)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -23,7 +23,7 @@ serial によるオブジェクトの使用を要求します。ブリッジコ�
 
 
 <a id="api-uo-usetype"></a>
-### [UO.UseType](JA-UO-Topic-items-Part-2#uo-usetype)
+### [UO.UseType](JA-UO-Topic-items-Part-2#uousetype)
 
 [アイテム](JA-UO-Topic-items)
 

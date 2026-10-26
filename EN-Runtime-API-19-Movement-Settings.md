@@ -31,7 +31,7 @@ finally
 <!-- /PATHFINDING-INITIAL-SETTINGS -->
 
 <a id="api-uo-movecheckstamina"></a>
-### [UO.moveCheckStamina](EN-UO-Topic-movement-Part-2#uo-movecheckstamina)
+### [UO.moveCheckStamina](EN-UO-Topic-movement-Part-2#uomovecheckstamina)
 
 [Movement](EN-UO-Topic-movement)
 
@@ -39,7 +39,7 @@ Minimum stamina for movement commands.
 
 
 <a id="api-uo-moveopendoor"></a>
-### [UO.moveOpenDoor](EN-UO-Topic-movement-Part-2#uo-moveopendoor)
+### [UO.moveOpenDoor](EN-UO-Topic-movement-Part-2#uomoveopendoor)
 
 [Movement](EN-UO-Topic-movement)
 
@@ -47,7 +47,7 @@ Attempts to open doors in the direction of travel.
 
 
 <a id="api-uo-movethroughcorner"></a>
-### [UO.moveThroughCorner](EN-UO-Topic-movement-Part-2#uo-movethroughcorner)
+### [UO.moveThroughCorner](EN-UO-Topic-movement-Part-2#uomovethroughcorner)
 
 [Movement](EN-UO-Topic-movement)
 
@@ -55,7 +55,7 @@ Resolution of the diagonal between cells with one side cell blocked.
 
 
 <a id="api-uo-movethroughnpc"></a>
-### [UO.moveThroughNPC](EN-UO-Topic-movement-Part-2#uo-movethroughnpc)
+### [UO.moveThroughNPC](EN-UO-Topic-movement-Part-2#uomovethroughnpc)
 
 [Movement](EN-UO-Topic-movement)
 
@@ -63,7 +63,7 @@ Allowing attempts to pass through characters.
 
 
 <a id="api-uo-setwalkmounttimer"></a>
-### [UO.SetWalkMountTimer](EN-UO-Topic-movement-Part-2#uo-setwalkmounttimer)
+### [UO.SetWalkMountTimer](EN-UO-Topic-movement-Part-2#uosetwalkmounttimer)
 
 [Movement](EN-UO-Topic-movement)
 
@@ -71,7 +71,7 @@ Sets the step interval for walking on horseback. Use to intentionally slow down 
 
 
 <a id="api-uo-setwalkunmounttimer"></a>
-### [UO.SetWalkUnmountTimer](EN-UO-Topic-movement-Part-2#uo-setwalkunmounttimer)
+### [UO.SetWalkUnmountTimer](EN-UO-Topic-movement-Part-2#uosetwalkunmounttimer)
 
 [Movement](EN-UO-Topic-movement)
 

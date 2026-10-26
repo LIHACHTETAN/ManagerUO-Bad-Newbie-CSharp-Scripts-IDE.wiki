@@ -7,7 +7,7 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-getabilityid"></a>
-### [UO.GetAbilityID](KO-UO-Topic-combat#uo-getabilityid)
+### [UO.GetAbilityID](KO-UO-Topic-combat#uogetabilityid)
 
 [전투](KO-UO-Topic-combat)
 
@@ -15,7 +15,7 @@ ID 클라이언트 디렉터리에서 무기 능력 이름이나 숫자 문자�
 
 
 <a id="api-uo-getabilityname"></a>
-### [UO.GetAbilityName](KO-UO-Topic-combat#uo-getabilityname)
+### [UO.GetAbilityName](KO-UO-Topic-combat#uogetabilityname)
 
 [전투](KO-UO-Topic-combat)
 
@@ -23,7 +23,7 @@ ID 디렉토리에서 무기 능력의 이름을 반환합니다.
 
 
 <a id="api-uo-getactiveability"></a>
-### [UO.GetActiveAbility](KO-UO-Topic-combat#uo-getactiveability)
+### [UO.GetActiveAbility](KO-UO-Topic-combat#uogetactiveability)
 
 [전투](KO-UO-Topic-combat)
 
@@ -31,7 +31,7 @@ ID 디렉토리에서 무기 능력의 이름을 반환합니다.
 
 
 <a id="api-uo-getweaponabilities"></a>
-### [UO.GetWeaponAbilities](KO-UO-Topic-combat#uo-getweaponabilities)
+### [UO.GetWeaponAbilities](KO-UO-Topic-combat#uogetweaponabilities-1)
 
 [전투](KO-UO-Topic-combat)
 
@@ -39,7 +39,7 @@ Bridge는 Player.Abilities를 읽고 ((byte)값 & 0x7F)를 적용하고 양수 I
 
 
 <a id="api-uo-useability"></a>
-### [UO.UseAbility](KO-UO-Topic-combat#uo-useability)
+### [UO.UseAbility](KO-UO-Topic-combat#uouseability)
 
 [전투](KO-UO-Topic-combat)
 
@@ -47,7 +47,7 @@ Bridge는 Player.Abilities를 읽고 ((byte)값 & 0x7F)를 적용하고 양수 I
 
 
 <a id="api-uo-useprimaryability"></a>
-### [UO.UsePrimaryAbility](KO-UO-Topic-combat#uo-useprimaryability)
+### [UO.UsePrimaryAbility](KO-UO-Topic-combat#uouseprimaryability)
 
 [전투](KO-UO-Topic-combat)
 
@@ -55,7 +55,7 @@ Bridge는 Player.Abilities를 읽고 ((byte)값 & 0x7F)를 적용하고 양수 I
 
 
 <a id="api-uo-usesecondaryability"></a>
-### [UO.UseSecondaryAbility](KO-UO-Topic-combat#uo-usesecondaryability)
+### [UO.UseSecondaryAbility](KO-UO-Topic-combat#uousesecondaryability)
 
 [전투](KO-UO-Topic-combat)
 

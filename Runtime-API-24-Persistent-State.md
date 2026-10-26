@@ -7,7 +7,7 @@
 Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
 
 <a id="api-uo-adddir"></a>
-### [UO.AddDir](UO-Topic-movement#uo-adddir)
+### [UO.AddDir](UO-Topic-movement#uoadddir)
 
 [Рух](UO-Topic-movement)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-addfigure"></a>
-### [UO.AddFigure](UO-Topic-client-ui#uo-addfigure)
+### [UO.AddFigure](UO-Topic-client-ui#uoaddfigure)
 
 [Client UI](UO-Topic-client-ui)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-addgate"></a>
-### [UO.AddGate](UO-Topic-magic#uo-addgate)
+### [UO.AddGate](UO-Topic-magic#uoaddgate)
 
 [Магія](UO-Topic-magic)
 
@@ -31,14 +31,14 @@
 
 
 <a id="api-uo-alarm"></a>
-### [UO.Alarm](UO-Topic-sound-visual-environment#uo-alarm)
+### [UO.Alarm](UO-Topic-sound-visual-environment#uoalarm)
 
 [Sound & Visual Environment](UO-Topic-sound-visual-environment)
 
 Друкує слово Alarm у локальний системний журнал ClassicUO. Використовуйте як замітку про умову в скрипті.
 
 <a id="api-uo-alwaysrun"></a>
-### [UO.AlwaysRun](UO-Topic-movement#uo-alwaysrun)
+### [UO.AlwaysRun](UO-Topic-movement#uoalwaysrun)
 
 [Рух](UO-Topic-movement)
 
@@ -46,7 +46,7 @@
 
 
 <a id="api-uo-apinameexists"></a>
-### [UO.ApiNameExists](UO-Topic-diagnostics-introspection#uo-apinameexists)
+### [UO.ApiNameExists](UO-Topic-diagnostics-introspection#uoapinameexists-1)
 
 [Діагностика та самоаналіз](UO-Topic-diagnostics-introspection)
 
@@ -54,7 +54,7 @@
 
 
 <a id="api-uo-apiparameterexists"></a>
-### [UO.ApiParameterExists](UO-Topic-diagnostics-introspection#uo-apiparameterexists)
+### [UO.ApiParameterExists](UO-Topic-diagnostics-introspection#uoapiparameterexists)
 
 [Діагностика та самоаналіз](UO-Topic-diagnostics-introspection)
 
@@ -62,7 +62,7 @@
 
 
 <a id="api-uo-apisignatureexists"></a>
-### [UO.ApiSignatureExists](UO-Topic-diagnostics-introspection#uo-apisignatureexists)
+### [UO.ApiSignatureExists](UO-Topic-diagnostics-introspection#uoapisignatureexists)
 
 [Діагностика та самоаналіз](UO-Topic-diagnostics-introspection)
 
@@ -70,7 +70,7 @@
 
 
 <a id="api-uo-arm"></a>
-### [UO.Arm](UO-Topic-character#uo-arm)
+### [UO.Arm](UO-Topic-character#uoarm)
 
 [Персонаж](UO-Topic-character)
 
@@ -78,7 +78,7 @@
 
 
 <a id="api-uo-autobuy"></a>
-### [UO.AutoBuy](UO-Topic-shops-vendors#uo-autobuy)
+### [UO.AutoBuy](UO-Topic-shops-vendors#uoautobuy)
 
 [Магазини та продавці](UO-Topic-shops-vendors)
 
@@ -86,7 +86,7 @@
 
 
 <a id="api-uo-autobuyex"></a>
-### [UO.AutoBuyEx](UO-Topic-shops-vendors#uo-autobuyex)
+### [UO.AutoBuyEx](UO-Topic-shops-vendors#uoautobuyex)
 
 [Магазини та продавці](UO-Topic-shops-vendors)
 
@@ -94,7 +94,7 @@
 
 
 <a id="api-uo-autosell"></a>
-### [UO.AutoSell](UO-Topic-shops-vendors#uo-autosell)
+### [UO.AutoSell](UO-Topic-shops-vendors#uoautosell)
 
 [Магазини та продавці](UO-Topic-shops-vendors)
 
@@ -102,7 +102,7 @@
 
 
 <a id="api-uo-bandageself"></a>
-### [UO.BandageSelf](UO-Topic-combat#uo-bandageself)
+### [UO.BandageSelf](UO-Topic-combat#uobandageself)
 
 [Бій](UO-Topic-combat)
 
@@ -110,7 +110,7 @@
 
 
 <a id="api-uo-booksetheader"></a>
-### [UO.BookSetHeader](UO-Topic-books#uo-booksetheader)
+### [UO.BookSetHeader](UO-Topic-books#uobooksetheader)
 
 [Книги](UO-Topic-books)
 
@@ -118,7 +118,7 @@
 
 
 <a id="api-uo-bow"></a>
-### [UO.Bow](UO-Topic-speech-chat#uo-bow)
+### [UO.Bow](UO-Topic-speech-chat#uobow)
 
 [Мова та чат](UO-Topic-speech-chat)
 
@@ -126,7 +126,7 @@
 
 
 <a id="api-uo-boxhack"></a>
-### [UO.BoxHack](UO-Topic-conversion-compatibility#uo-boxhack)
+### [UO.BoxHack](UO-Topic-conversion-compatibility#uoboxhack)
 
 [Перетворення та сумісність](UO-Topic-conversion-compatibility)
 
@@ -134,7 +134,7 @@
 
 
 <a id="api-uo-buy"></a>
-### [UO.Buy](UO-Topic-shops-vendors#uo-buy)
+### [UO.Buy](UO-Topic-shops-vendors#uobuy)
 
 [Магазини та продавці](UO-Topic-shops-vendors)
 
@@ -142,7 +142,7 @@
 
 
 <a id="api-uo-canchangename"></a>
-### [UO.CanChangeName](UO-Topic-mobiles#uo-canchangename)
+### [UO.CanChangeName](UO-Topic-mobiles#uocanchangename)
 
 [Персонажі та істоти](UO-Topic-mobiles)
 
@@ -150,7 +150,7 @@
 
 
 <a id="api-uo-checklag"></a>
-### [UO.CheckLag](UO-Topic-client-connection#uo-checklag)
+### [UO.CheckLag](UO-Topic-client-connection#uochecklag)
 
 [Клієнт і підключення](UO-Topic-client-connection)
 
@@ -158,7 +158,7 @@
 
 
 <a id="api-uo-checklos"></a>
-### [UO.CheckLOS](UO-Topic-world-geometry#uo-checklos)
+### [UO.CheckLOS](UO-Topic-world-geometry#uochecklos)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -166,7 +166,7 @@
 
 
 <a id="api-uo-circletrans"></a>
-### [UO.CircleTrans](UO-Topic-client-ui#uo-circletrans)
+### [UO.CircleTrans](UO-Topic-client-ui#uocircletrans)
 
 [Client UI](UO-Topic-client-ui)
 
@@ -174,7 +174,7 @@
 
 
 <a id="api-uo-clearfigures"></a>
-### [UO.ClearFigures](UO-Topic-client-ui#uo-clearfigures)
+### [UO.ClearFigures](UO-Topic-client-ui#uoclearfigures)
 
 [Client UI](UO-Topic-client-ui)
 
@@ -182,7 +182,7 @@
 
 
 <a id="api-uo-clearinfowindow"></a>
-### [UO.ClearInfoWindow](UO-Topic-client-ui#uo-clearinfowindow)
+### [UO.ClearInfoWindow](UO-Topic-client-ui#uoclearinfowindow)
 
 [Client UI](UO-Topic-client-ui)
 
@@ -190,7 +190,7 @@
 
 
 <a id="api-uo-closeuo"></a>
-### [UO.CloseUO](UO-Topic-client-connection#uo-closeuo)
+### [UO.CloseUO](UO-Topic-client-connection#uocloseuo)
 
 [Клієнт і підключення](UO-Topic-client-connection)
 
@@ -198,7 +198,7 @@
 
 
 <a id="api-uo-concolor"></a>
-### [UO.ConColor](UO-Topic-client-ui#uo-concolor)
+### [UO.ConColor](UO-Topic-client-ui#uoconcolor)
 
 [Client UI](UO-Topic-client-ui)
 
@@ -206,7 +206,7 @@
 
 
 <a id="api-uo-connect"></a>
-### [UO.Connect](UO-Topic-client-connection#uo-connect)
+### [UO.Connect](UO-Topic-client-connection#uoconnect)
 
 [Клієнт і підключення](UO-Topic-client-connection)
 
@@ -214,7 +214,7 @@
 
 
 <a id="api-uo-consoleentryreply"></a>
-### [UO.ConsoleEntryReply](UO-Topic-menus-context-menus#uo-consoleentryreply)
+### [UO.ConsoleEntryReply](UO-Topic-menus-context-menus#uoconsoleentryreply)
 
 [Меню та контекстні меню](UO-Topic-menus-context-menus)
 
@@ -222,7 +222,7 @@
 
 
 <a id="api-uo-consoleentryunicodereply"></a>
-### [UO.ConsoleEntryUnicodeReply](UO-Topic-menus-context-menus#uo-consoleentryunicodereply)
+### [UO.ConsoleEntryUnicodeReply](UO-Topic-menus-context-menus#uoconsoleentryunicodereply)
 
 [Меню та контекстні меню](UO-Topic-menus-context-menus)
 
@@ -230,7 +230,7 @@
 
 
 <a id="api-uo-convertintegertoflags"></a>
-### [UO.ConvertIntegerToFlags](UO-Topic-world-geometry#uo-convertintegertoflags)
+### [UO.ConvertIntegerToFlags](UO-Topic-world-geometry#uoconvertintegertoflags)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -238,7 +238,7 @@
 
 
 <a id="api-uo-disarm"></a>
-### [UO.Disarm](UO-Topic-character#uo-disarm)
+### [UO.Disarm](UO-Topic-character#uodisarm)
 
 [Персонаж](UO-Topic-character)
 
@@ -246,7 +246,7 @@
 
 
 <a id="api-uo-disconnect"></a>
-### [UO.Disconnect](UO-Topic-client-connection#uo-disconnect)
+### [UO.Disconnect](UO-Topic-client-connection#uodisconnect)
 
 [Клієнт і підключення](UO-Topic-client-connection)
 
@@ -254,14 +254,14 @@
 
 
 <a id="api-uo-dismount"></a>
-### [UO.Dismount](UO-Topic-character#uo-dismount)
+### [UO.Dismount](UO-Topic-character#uodismount)
 
 [Персонаж](UO-Topic-character)
 
 Злізти з коня, причому в бекпак покласти "сідло" - об'єкт пов'язаний з конем, див.
 
 <a id="api-uo-dist"></a>
-### [UO.Dist](UO-Topic-world-geometry#uo-dist)
+### [UO.Dist](UO-Topic-world-geometry#uodist)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -269,7 +269,7 @@
 
 
 <a id="api-uo-drag"></a>
-### [UO.Drag](UO-Topic-items#uo-drag)
+### [UO.Drag](UO-Topic-items#uodrag)
 
 [Предмети](UO-Topic-items)
 
@@ -277,7 +277,7 @@
 
 
 <a id="api-uo-dump"></a>
-### [UO.Dump](UO-Topic-diagnostics-introspection#uo-dump)
+### [UO.Dump](UO-Topic-diagnostics-introspection#uodump)
 
 [Діагностика та самоаналіз](UO-Topic-diagnostics-introspection)
 
@@ -285,7 +285,7 @@
 
 
 <a id="api-uo-dye"></a>
-### [UO.Dye](UO-Topic-items#uo-dye)
+### [UO.Dye](UO-Topic-items#uodye)
 
 [Предмети](UO-Topic-items)
 
@@ -293,7 +293,7 @@
 
 
 <a id="api-uo-emoteaction"></a>
-### [UO.EmoteAction](UO-Topic-speech-chat#uo-emoteaction)
+### [UO.EmoteAction](UO-Topic-speech-chat#uoemoteaction)
 
 [Мова та чат](UO-Topic-speech-chat)
 
@@ -301,7 +301,7 @@
 
 
 <a id="api-uo-euo2id"></a>
-### [UO.EUO2ID](UO-Topic-conversion-compatibility#uo-euo2id)
+### [UO.EUO2ID](UO-Topic-conversion-compatibility#uoeuo2id-1)
 
 [Перетворення та сумісність](UO-Topic-conversion-compatibility)
 
@@ -309,7 +309,7 @@
 
 
 <a id="api-uo-euo2inj"></a>
-### [UO.EUO2Inj](UO-Topic-conversion-compatibility#uo-euo2inj)
+### [UO.EUO2Inj](UO-Topic-conversion-compatibility#uoeuo2inj)
 
 [Перетворення та сумісність](UO-Topic-conversion-compatibility)
 
@@ -317,7 +317,7 @@
 
 
 <a id="api-uo-exists"></a>
-### [UO.Exists](UO-Topic-items#uo-exists)
+### [UO.Exists](UO-Topic-items#uoexists)
 
 [Предмети](UO-Topic-items)
 
@@ -325,7 +325,7 @@
 
 
 <a id="api-uo-extendedinfo"></a>
-### [UO.ExtendedInfo](UO-Topic-diagnostics-introspection#uo-extendedinfo)
+### [UO.ExtendedInfo](UO-Topic-diagnostics-introspection#uoextendedinfo)
 
 [Діагностика та самоаналіз](UO-Topic-diagnostics-introspection)
 
@@ -333,7 +333,7 @@
 
 
 <a id="api-uo-fillinfowindow"></a>
-### [UO.FillInfoWindow](UO-Topic-client-ui#uo-fillinfowindow)
+### [UO.FillInfoWindow](UO-Topic-client-ui#uofillinfowindow-1)
 
 [Client UI](UO-Topic-client-ui)
 
@@ -341,7 +341,7 @@
 
 
 <a id="api-uo-fillnewwindow"></a>
-### [UO.FillNewWindow](UO-Topic-client-ui#uo-fillnewwindow)
+### [UO.FillNewWindow](UO-Topic-client-ui#uofillnewwindow)
 
 [Client UI](UO-Topic-client-ui)
 
@@ -349,7 +349,7 @@
 
 
 <a id="api-uo-filterspeech"></a>
-### [UO.FilterSpeech](UO-Topic-speech-chat#uo-filterspeech)
+### [UO.FilterSpeech](UO-Topic-speech-chat#uofilterspeech)
 
 [Мова та чат](UO-Topic-speech-chat)
 
@@ -357,7 +357,7 @@
 
 
 <a id="api-uo-filterweather"></a>
-### [UO.FilterWeather](UO-Topic-sound-visual-environment#uo-filterweather)
+### [UO.FilterWeather](UO-Topic-sound-visual-environment#uofilterweather)
 
 [Sound & Visual Environment](UO-Topic-sound-visual-environment)
 
@@ -365,7 +365,7 @@
 
 
 <a id="api-uo-fixtalk"></a>
-### [UO.FixTalk](UO-Topic-speech-chat#uo-fixtalk)
+### [UO.FixTalk](UO-Topic-speech-chat#uofixtalk)
 
 [Мова та чат](UO-Topic-speech-chat)
 
@@ -373,7 +373,7 @@
 
 
 <a id="api-uo-flying"></a>
-### [UO.Flying](UO-Topic-character#uo-flying)
+### [UO.Flying](UO-Topic-character#uoflying)
 
 [Персонаж](UO-Topic-character)
 
@@ -381,7 +381,7 @@
 
 
 <a id="api-uo-fontcolor"></a>
-### [UO.FontColor](UO-Topic-client-ui#uo-fontcolor)
+### [UO.FontColor](UO-Topic-client-ui#uofontcolor)
 
 [Client UI](UO-Topic-client-ui)
 
@@ -389,7 +389,7 @@
 
 
 <a id="api-uo-forget"></a>
-### [UO.Forget](UO-Topic-items#uo-forget)
+### [UO.Forget](UO-Topic-items#uoforget)
 
 [Предмети](UO-Topic-items)
 
@@ -397,7 +397,7 @@
 
 
 <a id="api-uo-foundedparamid"></a>
-### [UO.FoundedParamId](UO-Topic-journal#uo-foundedparamid)
+### [UO.FoundedParamId](UO-Topic-journal#uofoundedparamid)
 
 [Journal](UO-Topic-journal)
 
@@ -405,7 +405,7 @@
 
 
 <a id="api-uo-frozen"></a>
-### [UO.Frozen](UO-Topic-character#uo-frozen)
+### [UO.Frozen](UO-Topic-character#uofrozen)
 
 [Персонаж](UO-Topic-character)
 
@@ -413,7 +413,7 @@
 
 
 <a id="api-uo-funrunning"></a>
-### [UO.FunRunning](UO-Topic-scripts-runtime#uo-funrunning)
+### [UO.FunRunning](UO-Topic-scripts-runtime#uofunrunning)
 
 [Сценарії та середовище виконання](UO-Topic-scripts-runtime)
 
@@ -421,7 +421,7 @@
 
 
 <a id="api-uo-gameserveripstring"></a>
-### [UO.GameServerIPString](UO-Topic-client-connection#uo-gameserveripstring)
+### [UO.GameServerIPString](UO-Topic-client-connection#uogameserveripstring-1)
 
 [Клієнт і підключення](UO-Topic-client-connection)
 
@@ -429,7 +429,7 @@
 
 
 <a id="api-uo-getaltname"></a>
-### [UO.GetAltName](UO-Topic-items#uo-getaltname)
+### [UO.GetAltName](UO-Topic-items#uogetaltname)
 
 [Предмети](UO-Topic-items)
 
@@ -437,7 +437,7 @@
 
 
 <a id="api-uo-getautobuydelay"></a>
-### [UO.GetAutoBuyDelay](UO-Topic-shops-vendors#uo-getautobuydelay)
+### [UO.GetAutoBuyDelay](UO-Topic-shops-vendors#uogetautobuydelay)
 
 [Магазини та продавці](UO-Topic-shops-vendors)
 
@@ -445,7 +445,7 @@
 
 
 <a id="api-uo-getautoselldelay"></a>
-### [UO.GetAutoSellDelay](UO-Topic-shops-vendors#uo-getautoselldelay)
+### [UO.GetAutoSellDelay](UO-Topic-shops-vendors#uogetautoselldelay)
 
 [Магазини та продавці](UO-Topic-shops-vendors)
 
@@ -453,7 +453,7 @@
 
 
 <a id="api-uo-getbuffbarinfo"></a>
-### [UO.GetBuffBarInfo](UO-Topic-buffs-effects#uo-getbuffbarinfo)
+### [UO.GetBuffBarInfo](UO-Topic-buffs-effects#uogetbuffbarinfo-1)
 
 [Посилення та ефекти](UO-Topic-buffs-effects)
 
@@ -461,7 +461,7 @@
 
 
 <a id="api-uo-getcliloc"></a>
-### [UO.GetCliloc](UO-Topic-localization#uo-getcliloc)
+### [UO.GetCliloc](UO-Topic-localization#uogetcliloc-1)
 
 [Локалізація](UO-Topic-localization)
 
@@ -469,7 +469,7 @@
 
 
 <a id="api-uo-getclilocbyid"></a>
-### [UO.GetClilocByID](UO-Topic-localization#uo-getclilocbyid)
+### [UO.GetClilocByID](UO-Topic-localization#uogetclilocbyid-1)
 
 [Локалізація](UO-Topic-localization)
 
@@ -477,7 +477,7 @@
 
 
 <a id="api-uo-getcolor"></a>
-### [UO.GetColor](UO-Topic-items#uo-getcolor)
+### [UO.GetColor](UO-Topic-items#uogetcolor)
 
 [Предмети](UO-Topic-items)
 
@@ -485,7 +485,7 @@
 
 
 <a id="api-uo-getcontent"></a>
-### [UO.GetContent](UO-Topic-containers#uo-getcontent)
+### [UO.GetContent](UO-Topic-containers#uogetcontent)
 
 [Контейнери](UO-Topic-containers)
 
@@ -493,7 +493,7 @@
 
 
 <a id="api-uo-getdex"></a>
-### [UO.GetDex](UO-Topic-character#uo-getdex)
+### [UO.GetDex](UO-Topic-character#uogetdex)
 
 [Персонаж](UO-Topic-character)
 
@@ -501,7 +501,7 @@
 
 
 <a id="api-uo-getdir"></a>
-### [UO.GetDir](UO-Topic-movement#uo-getdir)
+### [UO.GetDir](UO-Topic-movement#uogetdir)
 
 [Рух](UO-Topic-movement)
 
@@ -509,7 +509,7 @@
 
 
 <a id="api-uo-geteasyuo"></a>
-### [UO.GetEasyUO](UO-Topic-profiles-configuration#uo-geteasyuo)
+### [UO.GetEasyUO](UO-Topic-profiles-configuration#uogeteasyuo)
 
 [Профілі та конфігурація](UO-Topic-profiles-configuration)
 
@@ -517,7 +517,7 @@
 
 
 <a id="api-uo-getflags"></a>
-### [UO.GetFlags](UO-Topic-items#uo-getflags)
+### [UO.GetFlags](UO-Topic-items#uogetflags)
 
 [Предмети](UO-Topic-items)
 
@@ -525,7 +525,7 @@
 
 
 <a id="api-uo-getflying"></a>
-### [UO.GetFlying](UO-Topic-character-Part-2#uo-getflying)
+### [UO.GetFlying](UO-Topic-character-Part-2#uogetflying)
 
 [Персонаж](UO-Topic-character)
 
@@ -533,7 +533,7 @@
 
 
 <a id="api-uo-getfrozen"></a>
-### [UO.GetFrozen](UO-Topic-character-Part-2#uo-getfrozen)
+### [UO.GetFrozen](UO-Topic-character-Part-2#uogetfrozen)
 
 [Персонаж](UO-Topic-character)
 
@@ -541,7 +541,7 @@
 
 
 <a id="api-uo-getgraphic"></a>
-### [UO.GetGraphic](UO-Topic-items#uo-getgraphic)
+### [UO.GetGraphic](UO-Topic-items#uogetgraphic)
 
 [Предмети](UO-Topic-items)
 
@@ -549,7 +549,7 @@
 
 
 <a id="api-uo-getinfo"></a>
-### [UO.GetInfo](UO-Topic-diagnostics-introspection#uo-getinfo)
+### [UO.GetInfo](UO-Topic-diagnostics-introspection#uogetinfo)
 
 [Діагностика та самоаналіз](UO-Topic-diagnostics-introspection)
 
@@ -557,7 +557,7 @@
 
 
 <a id="api-uo-getint"></a>
-### [UO.GetInt](UO-Topic-character-Part-2#uo-getint)
+### [UO.GetInt](UO-Topic-character-Part-2#uogetint)
 
 [Персонаж](UO-Topic-character)
 
@@ -565,7 +565,7 @@
 
 
 <a id="api-uo-getlocked"></a>
-### [UO.GetLocked](UO-Topic-items#uo-getlocked)
+### [UO.GetLocked](UO-Topic-items#uogetlocked)
 
 [Предмети](UO-Topic-items)
 
@@ -573,7 +573,7 @@
 
 
 <a id="api-uo-getmapcell"></a>
-### [UO.GetMapCell](UO-Topic-world-geometry#uo-getmapcell)
+### [UO.GetMapCell](UO-Topic-world-geometry#uogetmapcell)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -581,7 +581,7 @@
 
 
 <a id="api-uo-getmobile"></a>
-### [UO.GetMobile](UO-Topic-mobiles#uo-getmobile)
+### [UO.GetMobile](UO-Topic-mobiles#uogetmobile)
 
 [Персонажі та істоти](UO-Topic-mobiles)
 
@@ -589,7 +589,7 @@
 
 
 <a id="api-uo-getmobiles"></a>
-### [UO.GetMobiles](UO-Topic-mobiles#uo-getmobiles)
+### [UO.GetMobiles](UO-Topic-mobiles#uogetmobiles-1)
 
 [Персонажі та істоти](UO-Topic-mobiles)
 
@@ -597,7 +597,7 @@
 
 
 <a id="api-uo-getname"></a>
-### [UO.GetName](UO-Topic-items#uo-getname)
+### [UO.GetName](UO-Topic-items#uogetname)
 
 [Предмети](UO-Topic-items)
 
@@ -605,7 +605,7 @@
 
 
 <a id="api-uo-getparalisa"></a>
-### [UO.GetParalisa](UO-Topic-character-Part-2#uo-getparalisa)
+### [UO.GetParalisa](UO-Topic-character-Part-2#uogetparalisa)
 
 [Персонаж](UO-Topic-character)
 
@@ -613,7 +613,7 @@
 
 
 <a id="api-uo-getparalysed"></a>
-### [UO.GetParalysed](UO-Topic-character-Part-2#uo-getparalysed)
+### [UO.GetParalysed](UO-Topic-character-Part-2#uogetparalysed)
 
 [Персонаж](UO-Topic-character)
 
@@ -621,7 +621,7 @@
 
 
 <a id="api-uo-getparalyzed"></a>
-### [UO.GetParalyzed](UO-Topic-character-Part-2#uo-getparalyzed)
+### [UO.GetParalyzed](UO-Topic-character-Part-2#uogetparalyzed)
 
 [Персонаж](UO-Topic-character)
 
@@ -629,7 +629,7 @@
 
 
 <a id="api-uo-getparent"></a>
-### [UO.GetParent](UO-Topic-containers#uo-getparent)
+### [UO.GetParent](UO-Topic-containers#uogetparent)
 
 [Контейнери](UO-Topic-containers)
 
@@ -637,7 +637,7 @@
 
 
 <a id="api-uo-getprice"></a>
-### [UO.GetPrice](UO-Topic-shops-vendors#uo-getprice)
+### [UO.GetPrice](UO-Topic-shops-vendors#uogetprice)
 
 [Магазини та продавці](UO-Topic-shops-vendors)
 
@@ -645,7 +645,7 @@
 
 
 <a id="api-uo-getquantity"></a>
-### [UO.GetQuantity](UO-Topic-items#uo-getquantity)
+### [UO.GetQuantity](UO-Topic-items#uogetquantity)
 
 [Предмети](UO-Topic-items)
 
@@ -653,7 +653,7 @@
 
 
 <a id="api-uo-getquestarrow"></a>
-### [UO.GetQuestArrow](UO-Topic-quests-virtues#uo-getquestarrow)
+### [UO.GetQuestArrow](UO-Topic-quests-virtues#uogetquestarrow-1)
 
 [Завдання та чесноти](UO-Topic-quests-virtues)
 
@@ -661,7 +661,7 @@
 
 
 <a id="api-uo-getresist"></a>
-### [UO.GetResist](UO-Topic-character-Part-2#uo-getresist)
+### [UO.GetResist](UO-Topic-character-Part-2#uogetresist)
 
 [Персонаж](UO-Topic-character)
 
@@ -669,7 +669,7 @@
 
 
 <a id="api-uo-getrun"></a>
-### [UO.GetRun](UO-Topic-movement#uo-getrun)
+### [UO.GetRun](UO-Topic-movement#uogetrun)
 
 [Рух](UO-Topic-movement)
 
@@ -677,7 +677,7 @@
 
 
 <a id="api-uo-getstatlockstate"></a>
-### [UO.GetStatLockState](UO-Topic-character-Part-3#uo-getstatlockstate)
+### [UO.GetStatLockState](UO-Topic-character-Part-3#uogetstatlockstate)
 
 [Персонаж](UO-Topic-character)
 
@@ -685,7 +685,7 @@
 
 
 <a id="api-uo-getstr"></a>
-### [UO.GetStr](UO-Topic-character-Part-3#uo-getstr)
+### [UO.GetStr](UO-Topic-character-Part-3#uogetstr)
 
 [Персонаж](UO-Topic-character)
 
@@ -693,7 +693,7 @@
 
 
 <a id="api-uo-getsurfacez"></a>
-### [UO.GetSurfaceZ](UO-Topic-world-geometry#uo-getsurfacez)
+### [UO.GetSurfaceZ](UO-Topic-world-geometry#uogetsurfacez)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -701,7 +701,7 @@
 
 
 <a id="api-uo-gettitle"></a>
-### [UO.GetTitle](UO-Topic-character-Part-3#uo-gettitle)
+### [UO.GetTitle](UO-Topic-character-Part-3#uogettitle)
 
 [Персонаж](UO-Topic-character)
 
@@ -709,7 +709,7 @@
 
 
 <a id="api-uo-gettooltip"></a>
-### [UO.GetTooltip](UO-Topic-items#uo-gettooltip)
+### [UO.GetTooltip](UO-Topic-items#uogettooltip)
 
 [Предмети](UO-Topic-items)
 
@@ -717,7 +717,7 @@
 
 
 <a id="api-uo-gettooltiprec"></a>
-### [UO.GetTooltipRec](UO-Topic-items#uo-gettooltiprec)
+### [UO.GetTooltipRec](UO-Topic-items#uogettooltiprec)
 
 [Предмети](UO-Topic-items)
 
@@ -725,7 +725,7 @@
 
 
 <a id="api-uo-getusercodepage"></a>
-### [UO.GetUserCodepage](UO-Topic-localization#uo-getusercodepage)
+### [UO.GetUserCodepage](UO-Topic-localization#uogetusercodepage)
 
 [Локалізація](UO-Topic-localization)
 
@@ -733,7 +733,7 @@
 
 
 <a id="api-uo-getword"></a>
-### [UO.GetWord](UO-Topic-files-json-data#uo-getword)
+### [UO.GetWord](UO-Topic-files-json-data#uogetword-1)
 
 [Файли / JSON / Дані](UO-Topic-files-json-data)
 
@@ -741,7 +741,7 @@
 
 
 <a id="api-uo-ground"></a>
-### [UO.Ground](UO-Topic-containers#uo-ground)
+### [UO.Ground](UO-Topic-containers#uoground)
 
 [Контейнери](UO-Topic-containers)
 
@@ -749,7 +749,7 @@
 
 
 <a id="api-uo-help"></a>
-### [UO.Help](UO-Topic-diagnostics-introspection#uo-help)
+### [UO.Help](UO-Topic-diagnostics-introspection#uohelp)
 
 [Діагностика та самоаналіз](UO-Topic-diagnostics-introspection)
 
@@ -757,7 +757,7 @@
 
 
 <a id="api-uo-helprequest"></a>
-### [UO.HelpRequest](UO-Topic-client-ui#uo-helprequest)
+### [UO.HelpRequest](UO-Topic-client-ui#uohelprequest)
 
 [Client UI](UO-Topic-client-ui)
 
@@ -765,7 +765,7 @@
 
 
 <a id="api-uo-hex2int"></a>
-### [UO.Hex2Int](UO-Topic-conversion-compatibility#uo-hex2int)
+### [UO.Hex2Int](UO-Topic-conversion-compatibility#uohex2int)
 
 [Перетворення та сумісність](UO-Topic-conversion-compatibility)
 
@@ -773,7 +773,7 @@
 
 
 <a id="api-uo-http-body"></a>
-### [UO.HTTP_Body](UO-Topic-http#uo-http_body)
+### [UO.HTTP_Body](UO-Topic-http#uohttp_body-1)
 
 [HTTP](UO-Topic-http)
 
@@ -781,7 +781,7 @@
 
 
 <a id="api-uo-http-get"></a>
-### [UO.HTTP_Get](UO-Topic-http#uo-http_get)
+### [UO.HTTP_Get](UO-Topic-http#uohttp_get-1)
 
 [HTTP](UO-Topic-http)
 
@@ -789,7 +789,7 @@
 
 
 <a id="api-uo-http-header"></a>
-### [UO.HTTP_Header](UO-Topic-http#uo-http_header)
+### [UO.HTTP_Header](UO-Topic-http#uohttp_header)
 
 [HTTP](UO-Topic-http)
 
@@ -797,7 +797,7 @@
 
 
 <a id="api-uo-http-post"></a>
-### [UO.HTTP_Post](UO-Topic-http#uo-http_post)
+### [UO.HTTP_Post](UO-Topic-http#uohttp_post)
 
 [HTTP](UO-Topic-http)
 
@@ -805,21 +805,21 @@
 
 
 <a id="api-uo-info"></a>
-### [UO.Info](UO-Topic-diagnostics-introspection#uo-info)
+### [UO.Info](UO-Topic-diagnostics-introspection#uoinfo)
 
 [Діагностика та самоаналіз](UO-Topic-diagnostics-introspection)
 
 Без аргументу включає локальний приціл для вибору завантаженого предмета чи персонажа. Після вибору відкриває вікно C# Object Information та виводить інформацію до журналу. Форма Info(serial) відразу виводить текст про вказаний об'єкт у журнал і не відкриває інспектор. Якщо інтерактивний вибір недоступний, форма без аргументу використовує lasttarget. Для землі та статичних тайлів служить InfoTile.
 
 <a id="api-uo-infocolor"></a>
-### [UO.InfoColor](UO-Topic-diagnostics-introspection#uo-infocolor)
+### [UO.InfoColor](UO-Topic-diagnostics-introspection#uoinfocolor)
 
 [Діагностика та самоаналіз](UO-Topic-diagnostics-introspection)
 
 Виводить колір об'єкта в журнал у шістнадцятковому вигляді 0xHHHH. Без аргументу використовується lasttarget; возвращаемого значения нет.
 
 <a id="api-uo-inj2euo"></a>
-### [UO.Inj2EUO](UO-Topic-conversion-compatibility#uo-inj2euo)
+### [UO.Inj2EUO](UO-Topic-conversion-compatibility#uoinj2euo)
 
 [Перетворення та сумісність](UO-Topic-conversion-compatibility)
 
@@ -827,7 +827,7 @@
 
 
 <a id="api-uo-inparty"></a>
-### [UO.InParty](UO-Topic-party#uo-inparty)
+### [UO.InParty](UO-Topic-party#uoinparty)
 
 [Група](UO-Topic-party)
 
@@ -835,7 +835,7 @@
 
 
 <a id="api-uo-int"></a>
-### [UO.Int](UO-Topic-character-Part-3#uo-int)
+### [UO.Int](UO-Topic-character-Part-3#uoint)
 
 [Персонаж](UO-Topic-character)
 
@@ -843,7 +843,7 @@
 
 
 <a id="api-uo-int2hex"></a>
-### [UO.Int2Hex](UO-Topic-conversion-compatibility#uo-int2hex)
+### [UO.Int2Hex](UO-Topic-conversion-compatibility#uoint2hex-1)
 
 [Перетворення та сумісність](UO-Topic-conversion-compatibility)
 
@@ -851,7 +851,7 @@
 
 
 <a id="api-uo-invitetoparty"></a>
-### [UO.InviteToParty](UO-Topic-party#uo-invitetoparty)
+### [UO.InviteToParty](UO-Topic-party#uoinvitetoparty)
 
 [Група](UO-Topic-party)
 
@@ -859,7 +859,7 @@
 
 
 <a id="api-uo-isfemale"></a>
-### [UO.IsFemale](UO-Topic-character-Part-3#uo-isfemale)
+### [UO.IsFemale](UO-Topic-character-Part-3#uoisfemale)
 
 [Персонаж](UO-Topic-character)
 
@@ -867,7 +867,7 @@
 
 
 <a id="api-uo-isflying"></a>
-### [UO.IsFlying](UO-Topic-character-Part-3#uo-isflying)
+### [UO.IsFlying](UO-Topic-character-Part-3#uoisflying)
 
 [Персонаж](UO-Topic-character)
 
@@ -875,7 +875,7 @@
 
 
 <a id="api-uo-isfrozen"></a>
-### [UO.IsFrozen](UO-Topic-character-Part-3#uo-isfrozen)
+### [UO.IsFrozen](UO-Topic-character-Part-3#uoisfrozen)
 
 [Персонаж](UO-Topic-character)
 
@@ -883,7 +883,7 @@
 
 
 <a id="api-uo-ishouse"></a>
-### [UO.IsHouse](UO-Topic-multis-houses#uo-ishouse)
+### [UO.IsHouse](UO-Topic-multis-houses#uoishouse)
 
 [Мульти та будинки](UO-Topic-multis-houses)
 
@@ -891,7 +891,7 @@
 
 
 <a id="api-uo-ismovable"></a>
-### [UO.IsMovable](UO-Topic-items#uo-ismovable)
+### [UO.IsMovable](UO-Topic-items#uoismovable)
 
 [Предмети](UO-Topic-items)
 
@@ -899,7 +899,7 @@
 
 
 <a id="api-uo-isparalysed"></a>
-### [UO.IsParalysed](UO-Topic-character-Part-3#uo-isparalysed)
+### [UO.IsParalysed](UO-Topic-character-Part-3#uoisparalysed)
 
 [Персонаж](UO-Topic-character)
 
@@ -907,7 +907,7 @@
 
 
 <a id="api-uo-isparalyzed"></a>
-### [UO.IsParalyzed](UO-Topic-character-Part-3#uo-isparalyzed)
+### [UO.IsParalyzed](UO-Topic-character-Part-3#uoisparalyzed)
 
 [Персонаж](UO-Topic-character)
 
@@ -915,7 +915,7 @@
 
 
 <a id="api-uo-isrunning"></a>
-### [UO.IsRunning](UO-Topic-movement#uo-isrunning)
+### [UO.IsRunning](UO-Topic-movement#uoisrunning)
 
 [Рух](UO-Topic-movement)
 
@@ -923,7 +923,7 @@
 
 
 <a id="api-uo-isyellowhits"></a>
-### [UO.IsYellowHits](UO-Topic-character-Part-3#uo-isyellowhits)
+### [UO.IsYellowHits](UO-Topic-character-Part-3#uoisyellowhits)
 
 [Персонаж](UO-Topic-character)
 
@@ -931,7 +931,7 @@
 
 
 <a id="api-uo-keypress"></a>
-### [UO.KeyPress](UO-Topic-mouse-keyboard#uo-keypress)
+### [UO.KeyPress](UO-Topic-mouse-keyboard#uokeypress-1)
 
 [Миша та клавіатура](UO-Topic-mouse-keyboard)
 
@@ -939,7 +939,7 @@
 
 
 <a id="api-uo-launch"></a>
-### [UO.Launch](UO-Topic-scripts-runtime#uo-launch)
+### [UO.Launch](UO-Topic-scripts-runtime#uolaunch)
 
 [Сценарії та середовище виконання](UO-Topic-scripts-runtime)
 
@@ -947,7 +947,7 @@
 
 
 <a id="api-uo-light"></a>
-### [UO.Light](UO-Topic-sound-visual-environment#uo-light)
+### [UO.Light](UO-Topic-sound-visual-environment#uolight-1)
 
 [Sound & Visual Environment](UO-Topic-sound-visual-environment)
 
@@ -955,7 +955,7 @@
 
 
 <a id="api-uo-lineid"></a>
-### [UO.LineID](UO-Topic-journal#uo-lineid)
+### [UO.LineID](UO-Topic-journal#uolineid)
 
 [Journal](UO-Topic-journal)
 
@@ -963,7 +963,7 @@
 
 
 <a id="api-uo-lineindex"></a>
-### [UO.LineIndex](UO-Topic-journal#uo-lineindex)
+### [UO.LineIndex](UO-Topic-journal#uolineindex)
 
 [Journal](UO-Topic-journal)
 
@@ -971,7 +971,7 @@
 
 
 <a id="api-uo-linename"></a>
-### [UO.LineName](UO-Topic-journal#uo-linename)
+### [UO.LineName](UO-Topic-journal#uolinename)
 
 [Journal](UO-Topic-journal)
 
@@ -979,7 +979,7 @@
 
 
 <a id="api-uo-losoptions"></a>
-### [UO.LOSOptions](UO-Topic-world-geometry-Part-2#uo-losoptions)
+### [UO.LOSOptions](UO-Topic-world-geometry-Part-2#uolosoptions)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -987,7 +987,7 @@
 
 
 <a id="api-uo-mfgi"></a>
-### [UO.MFGI](UO-Topic-search-Part-2#uo-mfgi)
+### [UO.MFGI](UO-Topic-search-Part-2#uomfgi)
 
 [Пошук](UO-Topic-search)
 
@@ -995,7 +995,7 @@
 
 
 <a id="api-uo-mobilecanberenamed"></a>
-### [UO.MobileCanBeRenamed](UO-Topic-mobiles#uo-mobilecanberenamed)
+### [UO.MobileCanBeRenamed](UO-Topic-mobiles#uomobilecanberenamed)
 
 [Персонажі та істоти](UO-Topic-mobiles)
 
@@ -1003,7 +1003,7 @@
 
 
 <a id="api-uo-morph"></a>
-### [UO.Morph](UO-Topic-client-ui#uo-morph)
+### [UO.Morph](UO-Topic-client-ui#uomorph)
 
 [Client UI](UO-Topic-client-ui)
 
@@ -1011,7 +1011,7 @@
 
 
 <a id="api-uo-msg"></a>
-### [UO.Msg](UO-Topic-speech-chat#uo-msg)
+### [UO.Msg](UO-Topic-speech-chat#uomsg)
 
 [Мова та чат](UO-Topic-speech-chat)
 
@@ -1019,7 +1019,7 @@
 
 
 <a id="api-uo-opendoor"></a>
-### [UO.OpenDoor](UO-Topic-movement-Part-2#uo-opendoor)
+### [UO.OpenDoor](UO-Topic-movement-Part-2#uoopendoor)
 
 [Рух](UO-Topic-movement)
 
@@ -1027,7 +1027,7 @@
 
 
 <a id="api-uo-paralyzed"></a>
-### [UO.Paralyzed](UO-Topic-character-Part-4#uo-paralyzed)
+### [UO.Paralyzed](UO-Topic-character-Part-4#uoparalyzed)
 
 [Персонаж](UO-Topic-character)
 
@@ -1035,7 +1035,7 @@
 
 
 <a id="api-uo-partyacceptinvite"></a>
-### [UO.PartyAcceptInvite](UO-Topic-party#uo-partyacceptinvite)
+### [UO.PartyAcceptInvite](UO-Topic-party#uopartyacceptinvite)
 
 [Група](UO-Topic-party)
 
@@ -1043,7 +1043,7 @@
 
 
 <a id="api-uo-partycanlootme"></a>
-### [UO.PartyCanLootMe](UO-Topic-party#uo-partycanlootme)
+### [UO.PartyCanLootMe](UO-Topic-party#uopartycanlootme)
 
 [Група](UO-Topic-party)
 
@@ -1051,7 +1051,7 @@
 
 
 <a id="api-uo-partydeclineinvite"></a>
-### [UO.PartyDeclineInvite](UO-Topic-party#uo-partydeclineinvite)
+### [UO.PartyDeclineInvite](UO-Topic-party#uopartydeclineinvite)
 
 [Група](UO-Topic-party)
 
@@ -1059,7 +1059,7 @@
 
 
 <a id="api-uo-partyleave"></a>
-### [UO.PartyLeave](UO-Topic-party#uo-partyleave)
+### [UO.PartyLeave](UO-Topic-party#uopartyleave)
 
 [Група](UO-Topic-party)
 
@@ -1067,7 +1067,7 @@
 
 
 <a id="api-uo-picking"></a>
-### [UO.Picking](UO-Topic-items-Part-2#uo-picking)
+### [UO.Picking](UO-Topic-items-Part-2#uopicking)
 
 [Предмети](UO-Topic-items)
 
@@ -1075,7 +1075,7 @@
 
 
 <a id="api-uo-playwav"></a>
-### [UO.PlayWav](UO-Topic-sound-visual-environment#uo-playwav)
+### [UO.PlayWav](UO-Topic-sound-visual-environment#uoplaywav-1)
 
 [Sound & Visual Environment](UO-Topic-sound-visual-environment)
 
@@ -1083,7 +1083,7 @@
 
 
 <a id="api-uo-predictedx"></a>
-### [UO.PredictedX](UO-Topic-movement-Part-2#uo-predictedx)
+### [UO.PredictedX](UO-Topic-movement-Part-2#uopredictedx)
 
 [Рух](UO-Topic-movement)
 
@@ -1091,7 +1091,7 @@
 
 
 <a id="api-uo-predictedy"></a>
-### [UO.PredictedY](UO-Topic-movement-Part-2#uo-predictedy)
+### [UO.PredictedY](UO-Topic-movement-Part-2#uopredictedy)
 
 [Рух](UO-Topic-movement)
 
@@ -1099,7 +1099,7 @@
 
 
 <a id="api-uo-predictedz"></a>
-### [UO.PredictedZ](UO-Topic-movement-Part-2#uo-predictedz)
+### [UO.PredictedZ](UO-Topic-movement-Part-2#uopredictedz)
 
 [Рух](UO-Topic-movement)
 
@@ -1107,7 +1107,7 @@
 
 
 <a id="api-uo-press"></a>
-### [UO.Press](UO-Topic-mouse-keyboard#uo-press)
+### [UO.Press](UO-Topic-mouse-keyboard#uopress)
 
 [Миша та клавіатура](UO-Topic-mouse-keyboard)
 
@@ -1115,7 +1115,7 @@
 
 
 <a id="api-uo-proxyip"></a>
-### [UO.ProxyIP](UO-Topic-proxy#uo-proxyip)
+### [UO.ProxyIP](UO-Topic-proxy#uoproxyip-1)
 
 [Проксі](UO-Topic-proxy)
 
@@ -1123,7 +1123,7 @@
 
 
 <a id="api-uo-proxyport"></a>
-### [UO.ProxyPort](UO-Topic-proxy#uo-proxyport)
+### [UO.ProxyPort](UO-Topic-proxy#uoproxyport-1)
 
 [Проксі](UO-Topic-proxy)
 
@@ -1131,7 +1131,7 @@
 
 
 <a id="api-uo-questrequest"></a>
-### [UO.QuestRequest](UO-Topic-quests-virtues#uo-questrequest)
+### [UO.QuestRequest](UO-Topic-quests-virtues#uoquestrequest)
 
 [Завдання та чесноти](UO-Topic-quests-virtues)
 
@@ -1139,7 +1139,7 @@
 
 
 <a id="api-uo-random"></a>
-### [UO.Random](UO-Topic-files-json-data#uo-random)
+### [UO.Random](UO-Topic-files-json-data#uorandom)
 
 [Файли / JSON / Дані](UO-Topic-files-json-data)
 
@@ -1147,7 +1147,7 @@
 
 
 <a id="api-uo-rename"></a>
-### [UO.Rename](UO-Topic-mobiles#uo-rename)
+### [UO.Rename](UO-Topic-mobiles#uorename)
 
 [Персонажі та істоти](UO-Topic-mobiles)
 
@@ -1155,7 +1155,7 @@
 
 
 <a id="api-uo-renamemobile"></a>
-### [UO.RenameMobile](UO-Topic-mobiles#uo-renamemobile)
+### [UO.RenameMobile](UO-Topic-mobiles#uorenamemobile)
 
 [Персонажі та істоти](UO-Topic-mobiles)
 
@@ -1163,7 +1163,7 @@
 
 
 <a id="api-uo-requeststats"></a>
-### [UO.RequestStats](UO-Topic-character-Part-4#uo-requeststats)
+### [UO.RequestStats](UO-Topic-character-Part-4#uorequeststats)
 
 [Персонаж](UO-Topic-character)
 
@@ -1171,7 +1171,7 @@
 
 
 <a id="api-uo-resend"></a>
-### [UO.Resend](UO-Topic-client-connection#uo-resend)
+### [UO.Resend](UO-Topic-client-connection#uoresend)
 
 [Клієнт і підключення](UO-Topic-client-connection)
 
@@ -1179,7 +1179,7 @@
 
 
 <a id="api-uo-salute"></a>
-### [UO.Salute](UO-Topic-speech-chat#uo-salute)
+### [UO.Salute](UO-Topic-speech-chat#uosalute)
 
 [Мова та чат](UO-Topic-speech-chat)
 
@@ -1187,7 +1187,7 @@
 
 
 <a id="api-uo-scanint"></a>
-### [UO.ScanInt](UO-Topic-conversion-compatibility#uo-scanint)
+### [UO.ScanInt](UO-Topic-conversion-compatibility#uoscanint)
 
 [Перетворення та сумісність](UO-Topic-conversion-compatibility)
 
@@ -1195,7 +1195,7 @@
 
 
 <a id="api-uo-set"></a>
-### [UO.Set](UO-Topic-profiles-configuration#uo-set)
+### [UO.Set](UO-Topic-profiles-configuration#uoset)
 
 [Профілі та конфігурація](UO-Topic-profiles-configuration)
 
@@ -1203,7 +1203,7 @@
 
 
 <a id="api-uo-setarextparams"></a>
-### [UO.SetARExtParams](UO-Topic-character-Part-4#uo-setarextparams)
+### [UO.SetARExtParams](UO-Topic-character-Part-4#uosetarextparams)
 
 [Персонаж](UO-Topic-character)
 
@@ -1211,7 +1211,7 @@
 
 
 <a id="api-uo-setarm"></a>
-### [UO.SetArm](UO-Topic-character-Part-4#uo-setarm)
+### [UO.SetArm](UO-Topic-character-Part-4#uosetarm)
 
 [Персонаж](UO-Topic-character)
 
@@ -1219,7 +1219,7 @@
 
 
 <a id="api-uo-setautobuydelay"></a>
-### [UO.SetAutoBuyDelay](UO-Topic-shops-vendors#uo-setautobuydelay)
+### [UO.SetAutoBuyDelay](UO-Topic-shops-vendors#uosetautobuydelay)
 
 [Магазини та продавці](UO-Topic-shops-vendors)
 
@@ -1227,7 +1227,7 @@
 
 
 <a id="api-uo-setautoselldelay"></a>
-### [UO.SetAutoSellDelay](UO-Topic-shops-vendors#uo-setautoselldelay)
+### [UO.SetAutoSellDelay](UO-Topic-shops-vendors#uosetautoselldelay)
 
 [Магазини та продавці](UO-Topic-shops-vendors)
 
@@ -1235,7 +1235,7 @@
 
 
 <a id="api-uo-setbadlocation"></a>
-### [UO.SetBadLocation](UO-Topic-search-Part-2#uo-setbadlocation)
+### [UO.SetBadLocation](UO-Topic-search-Part-2#uosetbadlocation)
 
 [Пошук](UO-Topic-search)
 
@@ -1243,7 +1243,7 @@
 
 
 <a id="api-uo-setcatchbag"></a>
-### [UO.SetCatchBag](UO-Topic-containers#uo-setcatchbag)
+### [UO.SetCatchBag](UO-Topic-containers#uosetcatchbag)
 
 [Контейнери](UO-Topic-containers)
 
@@ -1251,7 +1251,7 @@
 
 
 <a id="api-uo-setdefault"></a>
-### [UO.SetDefault](UO-Topic-profiles-configuration#uo-setdefault)
+### [UO.SetDefault](UO-Topic-profiles-configuration#uosetdefault)
 
 [Профілі та конфігурація](UO-Topic-profiles-configuration)
 
@@ -1259,7 +1259,7 @@
 
 
 <a id="api-uo-seteasyuo"></a>
-### [UO.SetEasyUO](UO-Topic-profiles-configuration#uo-seteasyuo)
+### [UO.SetEasyUO](UO-Topic-profiles-configuration#uoseteasyuo)
 
 [Профілі та конфігурація](UO-Topic-profiles-configuration)
 
@@ -1267,7 +1267,7 @@
 
 
 <a id="api-uo-setevent"></a>
-### [UO.SetEvent](UO-Topic-scripts-runtime#uo-setevent)
+### [UO.SetEvent](UO-Topic-scripts-runtime#uosetevent)
 
 [Сценарії та середовище виконання](UO-Topic-scripts-runtime)
 
@@ -1275,7 +1275,7 @@
 
 
 <a id="api-uo-seteventproc"></a>
-### [UO.SetEventProc](UO-Topic-scripts-runtime#uo-seteventproc)
+### [UO.SetEventProc](UO-Topic-scripts-runtime#uoseteventproc)
 
 [Сценарії та середовище виконання](UO-Topic-scripts-runtime)
 
@@ -1283,7 +1283,7 @@
 
 
 <a id="api-uo-setrec"></a>
-### [UO.SetRec](UO-Topic-record-playback#uo-setrec)
+### [UO.SetRec](UO-Topic-record-playback#uosetrec-1)
 
 [Запис / Відтворення](UO-Topic-record-playback)
 
@@ -1291,7 +1291,7 @@
 
 
 <a id="api-uo-setseason"></a>
-### [UO.SetSeason](UO-Topic-sound-visual-environment#uo-setseason)
+### [UO.SetSeason](UO-Topic-sound-visual-environment#uosetseason)
 
 [Sound & Visual Environment](UO-Topic-sound-visual-environment)
 
@@ -1299,7 +1299,7 @@
 
 
 <a id="api-uo-setshowz"></a>
-### [UO.SetShowZ](UO-Topic-client-ui#uo-setshowz)
+### [UO.SetShowZ](UO-Topic-client-ui#uosetshowz)
 
 [Client UI](UO-Topic-client-ui)
 
@@ -1307,7 +1307,7 @@
 
 
 <a id="api-uo-setsilentmode"></a>
-### [UO.SetSilentMode](UO-Topic-client-ui#uo-setsilentmode)
+### [UO.SetSilentMode](UO-Topic-client-ui#uosetsilentmode)
 
 [Client UI](UO-Topic-client-ui)
 
@@ -1315,7 +1315,7 @@
 
 
 <a id="api-uo-setstatlockstate"></a>
-### [UO.SetStatLockState](UO-Topic-character-Part-4#uo-setstatlockstate)
+### [UO.SetStatLockState](UO-Topic-character-Part-4#uosetstatlockstate)
 
 [Персонаж](UO-Topic-character)
 
@@ -1323,7 +1323,7 @@
 
 
 <a id="api-uo-setstatstate"></a>
-### [UO.SetStatState](UO-Topic-character-Part-4#uo-setstatstate)
+### [UO.SetStatState](UO-Topic-character-Part-4#uosetstatstate)
 
 [Персонаж](UO-Topic-character)
 
@@ -1331,7 +1331,7 @@
 
 
 <a id="api-uo-shardname"></a>
-### [UO.ShardName](UO-Topic-client-connection#uo-shardname)
+### [UO.ShardName](UO-Topic-client-connection#uoshardname)
 
 [Клієнт і підключення](UO-Topic-client-connection)
 
@@ -1339,7 +1339,7 @@
 
 
 <a id="api-uo-shutdownwindows"></a>
-### [UO.ShutdownWindows](UO-Topic-conversion-compatibility#uo-shutdownwindows)
+### [UO.ShutdownWindows](UO-Topic-conversion-compatibility#uoshutdownwindows)
 
 [Перетворення та сумісність](UO-Topic-conversion-compatibility)
 
@@ -1347,7 +1347,7 @@
 
 
 <a id="api-uo-snap"></a>
-### [UO.Snap](UO-Topic-client-ui#uo-snap)
+### [UO.Snap](UO-Topic-client-ui#uosnap)
 
 [Client UI](UO-Topic-client-ui)
 
@@ -1355,7 +1355,7 @@
 
 
 <a id="api-uo-snoop"></a>
-### [UO.Snoop](UO-Topic-skills#uo-snoop)
+### [UO.Snoop](UO-Topic-skills#uosnoop)
 
 [Навички](UO-Topic-skills)
 
@@ -1363,7 +1363,7 @@
 
 
 <a id="api-uo-sound"></a>
-### [UO.Sound](UO-Topic-sound-visual-environment#uo-sound)
+### [UO.Sound](UO-Topic-sound-visual-environment#uosound)
 
 [Sound & Visual Environment](UO-Topic-sound-visual-environment)
 
@@ -1371,7 +1371,7 @@
 
 
 <a id="api-uo-stealthcnt"></a>
-### [UO.StealthCnt](UO-Topic-skills#uo-stealthcnt)
+### [UO.StealthCnt](UO-Topic-skills#uostealthcnt)
 
 [Навички](UO-Topic-skills)
 
@@ -1379,7 +1379,7 @@
 
 
 <a id="api-uo-stealthinfo"></a>
-### [UO.ClientInfo](UO-Topic-diagnostics-introspection#uo-clientinfo)
+### [UO.ClientInfo](UO-Topic-diagnostics-introspection#uoclientinfo)
 
 [Діагностика та самоаналіз](UO-Topic-diagnostics-introspection)
 
@@ -1394,7 +1394,7 @@
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-ticksanim"></a>
-### [UO.TicksAnim](UO-Topic-sound-visual-environment#uo-ticksanim)
+### [UO.TicksAnim](UO-Topic-sound-visual-environment#uoticksanim)
 
 [Sound & Visual Environment](UO-Topic-sound-visual-environment)
 
@@ -1402,7 +1402,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 
 
 <a id="api-uo-ticksuse"></a>
-### [UO.TicksUse](UO-Topic-items-Part-2#uo-ticksuse)
+### [UO.TicksUse](UO-Topic-items-Part-2#uoticksuse)
 
 [Предмети](UO-Topic-items)
 
@@ -1410,7 +1410,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 
 
 <a id="api-uo-togglefly"></a>
-### [UO.ToggleFly](UO-Topic-character-Part-4#uo-togglefly)
+### [UO.ToggleFly](UO-Topic-character-Part-4#uotogglefly)
 
 [Персонаж](UO-Topic-character)
 
@@ -1418,7 +1418,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 
 
 <a id="api-uo-unsetarm"></a>
-### [UO.UnsetArm](UO-Topic-character-Part-5#uo-unsetarm)
+### [UO.UnsetArm](UO-Topic-character-Part-5#uounsetarm)
 
 [Персонаж](UO-Topic-character)
 
@@ -1426,7 +1426,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 
 
 <a id="api-uo-unsetcatchbag"></a>
-### [UO.UnsetCatchBag](UO-Topic-containers#uo-unsetcatchbag)
+### [UO.UnsetCatchBag](UO-Topic-containers#uounsetcatchbag)
 
 [Контейнери](UO-Topic-containers)
 
@@ -1434,7 +1434,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 
 
 <a id="api-uo-usefromground"></a>
-### [UO.UseFromGround](UO-Topic-items-Part-2#uo-usefromground)
+### [UO.UseFromGround](UO-Topic-items-Part-2#uousefromground)
 
 [Предмети](UO-Topic-items)
 
@@ -1442,7 +1442,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 
 
 <a id="api-uo-useotherpaperdollscroll"></a>
-### [UO.UseOtherPaperdollScroll](UO-Topic-character-Part-5#uo-useotherpaperdollscroll)
+### [UO.UseOtherPaperdollScroll](UO-Topic-character-Part-5#uouseotherpaperdollscroll)
 
 [Персонаж](UO-Topic-character)
 
@@ -1450,7 +1450,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 
 
 <a id="api-uo-useproxy"></a>
-### [UO.UseProxy](UO-Topic-proxy#uo-useproxy)
+### [UO.UseProxy](UO-Topic-proxy#uouseproxy)
 
 [Проксі](UO-Topic-proxy)
 
@@ -1458,7 +1458,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 
 
 <a id="api-uo-userec"></a>
-### [UO.UseRec](UO-Topic-record-playback#uo-userec)
+### [UO.UseRec](UO-Topic-record-playback#uouserec-1)
 
 [Запис / Відтворення](UO-Topic-record-playback)
 
@@ -1466,7 +1466,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 
 
 <a id="api-uo-useselfpaperdollscroll"></a>
-### [UO.UseSelfPaperdollScroll](UO-Topic-character-Part-5#uo-useselfpaperdollscroll)
+### [UO.UseSelfPaperdollScroll](UO-Topic-character-Part-5#uouseselfpaperdollscroll)
 
 [Персонаж](UO-Topic-character)
 
@@ -1474,7 +1474,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 
 
 <a id="api-uo-usevirtue"></a>
-### [UO.UseVirtue](UO-Topic-quests-virtues#uo-usevirtue)
+### [UO.UseVirtue](UO-Topic-quests-virtues#uousevirtue-1)
 
 [Завдання та чесноти](UO-Topic-quests-virtues)
 
@@ -1482,7 +1482,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 
 
 <a id="api-uo-version"></a>
-### [UO.Version](UO-Topic-diagnostics-introspection#uo-version)
+### [UO.Version](UO-Topic-diagnostics-introspection#uoversion)
 
 [Діагностика та самоаналіз](UO-Topic-diagnostics-introspection)
 

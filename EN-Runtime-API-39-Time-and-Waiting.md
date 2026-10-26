@@ -7,7 +7,7 @@
 Each team opens a card with C#-signatures, parameters and several independent examples.
 
 <a id="api-uo-addrecall"></a>
-### [UO.AddRecall](EN-UO-Topic-magic#uo-addrecall)
+### [UO.AddRecall](EN-UO-Topic-magic#uoaddrecall)
 
 [Magic](EN-UO-Topic-magic)
 
@@ -15,7 +15,7 @@ Each team opens a card with C#-signatures, parameters and several independent ex
 
 
 <a id="api-uo-callsub"></a>
-### [UO.CallSub](EN-UO-Topic-scripts-runtime#uo-callsub)
+### [UO.CallSub](EN-UO-Topic-scripts-runtime#uocallsub)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
@@ -23,7 +23,7 @@ Launches the C# delegate previously registered in the current execution via Regi
 
 
 <a id="api-uo-connectedtime"></a>
-### [UO.ConnectedTime](EN-UO-Topic-client-connection#uo-connectedtime)
+### [UO.ConnectedTime](EN-UO-Topic-client-connection#uoconnectedtime)
 
 [Client & Connection](EN-UO-Topic-client-connection)
 
@@ -31,7 +31,7 @@ Returns the calendar stamp of the character's last successful entry into the wor
 
 
 <a id="api-uo-date"></a>
-### [UO.Date](EN-UO-Topic-scripts-runtime#uo-date)
+### [UO.Date](EN-UO-Topic-scripts-runtime#uodate)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
@@ -39,7 +39,7 @@ Reads the local calendar date of the computer with the number YYMMDD. Useful for
 
 
 <a id="api-uo-disconnectedtime"></a>
-### [UO.DisconnectedTime](EN-UO-Topic-client-connection#uo-disconnectedtime)
+### [UO.DisconnectedTime](EN-UO-Topic-client-connection#uodisconnectedtime)
 
 [Client & Connection](EN-UO-Topic-client-connection)
 
@@ -47,7 +47,7 @@ Returns the calendar stamp of the last time the game connection was lost. It is 
 
 
 <a id="api-uo-exec"></a>
-### [UO.Exec](EN-UO-Topic-scripts-runtime#uo-exec)
+### [UO.Exec](EN-UO-Topic-scripts-runtime#uoexec)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
@@ -55,7 +55,7 @@ Executes a text game command or runs a registered C# delegate or a loaded C# fil
 
 
 <a id="api-uo-getping"></a>
-### [UO.GetPing](EN-UO-Topic-client-connection#uo-getping)
+### [UO.GetPing](EN-UO-Topic-client-connection#uogetping)
 
 [Client & Connection](EN-UO-Topic-client-connection)
 
@@ -63,7 +63,7 @@ Reads the game server response delay. Without argument, uses the last dimension;
 
 
 <a id="api-uo-getrunmounttimer"></a>
-### [UO.GetRunMountTimer](EN-UO-Topic-movement#uo-getrunmounttimer)
+### [UO.GetRunMountTimer](EN-UO-Topic-movement#uogetrunmounttimer)
 
 [Movement](EN-UO-Topic-movement)
 
@@ -71,7 +71,7 @@ Shows the configured interval of one horse running step in milliseconds. Useful 
 
 
 <a id="api-uo-getrununmounttimer"></a>
-### [UO.GetRunUnMountTimer](EN-UO-Topic-movement#uo-getrununmounttimer)
+### [UO.GetRunUnMountTimer](EN-UO-Topic-movement#uogetrununmounttimer)
 
 [Movement](EN-UO-Topic-movement)
 
@@ -79,7 +79,7 @@ Shows the configured interval of one walking step in milliseconds. Useful for ch
 
 
 <a id="api-uo-getscriptname"></a>
-### [UO.GetScriptName](EN-UO-Topic-scripts-runtime#uo-getscriptname)
+### [UO.GetScriptName](EN-UO-Topic-scripts-runtime#uogetscriptname)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
@@ -87,7 +87,7 @@ Reads the display name of the active run.
 
 
 <a id="api-uo-getscriptscount"></a>
-### [UO.GetScriptsCount](EN-UO-Topic-scripts-runtime#uo-getscriptscount)
+### [UO.GetScriptsCount](EN-UO-Topic-scripts-runtime#uogetscriptscount)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
@@ -95,7 +95,7 @@ Counts active runs in this client.
 
 
 <a id="api-uo-getscriptslist"></a>
-### [UO.GetScriptsList](EN-UO-Topic-scripts-runtime#uo-getscriptslist)
+### [UO.GetScriptsList](EN-UO-Topic-scripts-runtime#uogetscriptslist-1)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
@@ -103,7 +103,7 @@ Returns the current numeric script indexes.
 
 
 <a id="api-uo-getscriptstate"></a>
-### [UO.GetScriptState](EN-UO-Topic-scripts-runtime#uo-getscriptstate)
+### [UO.GetScriptState](EN-UO-Topic-scripts-runtime#uogetscriptstate)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
@@ -111,14 +111,14 @@ Reads the execution status by index.
 
 
 <a id="api-uo-hide"></a>
-### [UO.Hide](EN-UO-Topic-client-ui#uo-hide)
+### [UO.Hide](EN-UO-Topic-client-ui#uohide)
 
 [Client UI](EN-UO-Topic-client-ui)
 
 Without an argument, enables a crosshair to locally hide an item or character. Hide(serial) hides the specified loaded object on the client side. You can't hide yourself. The server object is not deleted, the Hiding skill is not applied; server updates may make the object visible again.
 
 <a id="api-uo-linetime"></a>
-### [UO.LineTime](EN-UO-Topic-journal#uo-linetime)
+### [UO.LineTime](EN-UO-Topic-journal#uolinetime)
 
 [Journal](EN-UO-Topic-journal)
 
@@ -126,7 +126,7 @@ Returns the calendar timestamp of the selected log entry.
 
 
 <a id="api-uo-openide"></a>
-### [UO.OpenIDE](EN-UO-Topic-client-ui#uo-openide)
+### [UO.OpenIDE](EN-UO-Topic-client-ui#uoopenide)
 
 [Client UI](EN-UO-Topic-client-ui)
 
@@ -134,7 +134,7 @@ Returns the calendar timestamp of the selected log entry.
 
 
 <a id="api-uo-pauseresumescript"></a>
-### [UO.PauseResumeScript](EN-UO-Topic-scripts-runtime#uo-pauseresumescript)
+### [UO.PauseResumeScript](EN-UO-Topic-scripts-runtime#uopauseresumescript)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
@@ -142,7 +142,7 @@ Toggles manual pause of one active run. Use to temporarily stop mining or anothe
 
 
 <a id="api-uo-setrunmounttimer"></a>
-### [UO.SetRunMountTimer](EN-UO-Topic-movement-Part-2#uo-setrunmounttimer)
+### [UO.SetRunMountTimer](EN-UO-Topic-movement-Part-2#uosetrunmounttimer)
 
 [Movement](EN-UO-Topic-movement)
 
@@ -150,7 +150,7 @@ Sets the step interval for running on horseback. Use to intentionally slow down 
 
 
 <a id="api-uo-setrununmounttimer"></a>
-### [UO.SetRunUnmountTimer](EN-UO-Topic-movement-Part-2#uo-setrununmounttimer)
+### [UO.SetRunUnmountTimer](EN-UO-Topic-movement-Part-2#uosetrununmounttimer)
 
 [Movement](EN-UO-Topic-movement)
 
@@ -158,7 +158,7 @@ Sets the walking stride interval. Use to intentionally slow down or return to st
 
 
 <a id="api-uo-setscriptname"></a>
-### [UO.SetScriptName](EN-UO-Topic-scripts-runtime#uo-setscriptname)
+### [UO.SetScriptName](EN-UO-Topic-scripts-runtime#uosetscriptname)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
@@ -166,7 +166,7 @@ Changes the display name of one active run. Helps distinguish between running ta
 
 
 <a id="api-uo-startscript"></a>
-### [UO.StartScript](EN-UO-Topic-scripts-runtime#uo-startscript)
+### [UO.StartScript](EN-UO-Topic-scripts-runtime#uostartscript)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
@@ -174,7 +174,7 @@ Changes the display name of one active run. Helps distinguish between running ta
 
 
 <a id="api-uo-stopallscripts"></a>
-### [UO.StopAllScripts](EN-UO-Topic-scripts-runtime#uo-stopallscripts)
+### [UO.StopAllScripts](EN-UO-Topic-scripts-runtime#uostopallscripts)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
@@ -182,7 +182,7 @@ Changes the display name of one active run. Helps distinguish between running ta
 
 
 <a id="api-uo-stopscript"></a>
-### [UO.StopScript](EN-UO-Topic-scripts-runtime#uo-stopscript)
+### [UO.StopScript](EN-UO-Topic-scripts-runtime#uostopscript)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
@@ -190,7 +190,7 @@ Requests the cancellation of one active launch, including one that is paused. Us
 
 
 <a id="api-uo-subexists"></a>
-### [UO.SubExists](EN-UO-Topic-scripts-runtime#uo-subexists)
+### [UO.SubExists](EN-UO-Topic-scripts-runtime#uosubexists)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
@@ -198,7 +198,7 @@ Checks whether the C# delegate with the specified name is registered with the cu
 
 
 <a id="api-uo-terminate"></a>
-### [UO.Terminate](EN-UO-Topic-scripts-runtime#uo-terminate)
+### [UO.Terminate](EN-UO-Topic-scripts-runtime#uoterminate)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
@@ -206,7 +206,7 @@ Checks whether the C# delegate with the specified name is registered with the cu
 
 
 <a id="api-uo-time"></a>
-### [UO.Time](EN-UO-Topic-scripts-runtime#uo-time)
+### [UO.Time](EN-UO-Topic-scripts-runtime#uotime)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
@@ -214,7 +214,7 @@ Reads the computer's local time of day using the number HHMMSS. Convenient for s
 
 
 <a id="api-uo-timer"></a>
-### [UO.Timer](EN-UO-Topic-scripts-runtime#uo-timer)
+### [UO.Timer](EN-UO-Topic-scripts-runtime#uotimer)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
@@ -222,7 +222,7 @@ Reads the running time of the current runtime in tenths of a second. Suitable fo
 
 
 <a id="api-uo-updatefigure"></a>
-### [UO.UpdateFigure](EN-UO-Topic-client-ui#uo-updatefigure)
+### [UO.UpdateFigure](EN-UO-Topic-client-ui#uoupdatefigure)
 
 [Client UI](EN-UO-Topic-client-ui)
 
@@ -237,7 +237,7 @@ Replaces the description of an existing local map figure.
 Pauses script execution for the specified time.
 
 <a id="api-uo-waiting"></a>
-### [UO.Waiting](EN-UO-Topic-scripts-runtime#uo-waiting)
+### [UO.Waiting](EN-UO-Topic-scripts-runtime#uowaiting)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 

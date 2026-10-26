@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-addtojournal"></a>
-### [UO.AddToJournal](ZH-TW-UO-Topic-journal#uo-addtojournal)
+### [UO.AddToJournal](ZH-TW-UO-Topic-journal#uoaddtojournal)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-addtosystemjournal"></a>
-### [UO.AddToSystemJournal](ZH-TW-UO-Topic-journal#uo-addtosystemjournal)
+### [UO.AddToSystemJournal](ZH-TW-UO-Topic-journal#uoaddtosystemjournal)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-addtosystemjournalex"></a>
-### [UO.AddToSystemJournalEx](ZH-TW-UO-Topic-journal#uo-addtosystemjournalex)
+### [UO.AddToSystemJournalEx](ZH-TW-UO-Topic-journal#uoaddtosystemjournalex)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-changejournallength"></a>
-### [UO.ChangeJournalLength](ZH-TW-UO-Topic-journal#uo-changejournallength)
+### [UO.ChangeJournalLength](ZH-TW-UO-Topic-journal#uochangejournallength)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-clearjournal"></a>
-### [UO.ClearJournal](ZH-TW-UO-Topic-journal#uo-clearjournal)
+### [UO.ClearJournal](ZH-TW-UO-Topic-journal#uoclearjournal)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-clearsystemjournal"></a>
-### [UO.ClearSystemJournal](ZH-TW-UO-Topic-journal#uo-clearsystemjournal)
+### [UO.ClearSystemJournal](ZH-TW-UO-Topic-journal#uoclearsystemjournal)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-clientprint"></a>
-### [UO.ClientPrint](ZH-TW-UO-Topic-client-ui#uo-clientprint)
+### [UO.ClientPrint](ZH-TW-UO-Topic-client-ui#uoclientprint)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-colorprint"></a>
-### [UO.ColorPrint](ZH-TW-UO-Topic-client-ui#uo-colorprint)
+### [UO.ColorPrint](ZH-TW-UO-Topic-client-ui#uocolorprint)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-consoleprint"></a>
-### [UO.ConsolePrint](ZH-TW-UO-Topic-client-ui#uo-consoleprint)
+### [UO.ConsolePrint](ZH-TW-UO-Topic-client-ui#uoconsoleprint)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-deletejournal"></a>
-### [UO.DeleteJournal](ZH-TW-UO-Topic-journal#uo-deletejournal)
+### [UO.DeleteJournal](ZH-TW-UO-Topic-journal#uodeletejournal)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-getgumptextlines"></a>
-### [UO.GetGumpTextLines](ZH-TW-UO-Topic-gumps#uo-getgumptextlines)
+### [UO.GetGumpTextLines](ZH-TW-UO-Topic-gumps#uogetgumptextlines)
 
 [Gump 視窗](ZH-TW-UO-Topic-gumps)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-getjournal"></a>
-### [UO.GetJournal](ZH-TW-UO-Topic-journal#uo-getjournal)
+### [UO.GetJournal](ZH-TW-UO-Topic-journal#uogetjournal)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-getjournalcolor"></a>
-### [UO.GetJournalColor](ZH-TW-UO-Topic-journal#uo-getjournalcolor)
+### [UO.GetJournalColor](ZH-TW-UO-Topic-journal#uogetjournalcolor)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-getjournalserial"></a>
-### [UO.GetJournalSerial](ZH-TW-UO-Topic-journal#uo-getjournalserial)
+### [UO.GetJournalSerial](ZH-TW-UO-Topic-journal#uogetjournalserial)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-globalchatactivechannel"></a>
-### [UO.GlobalChatActiveChannel](ZH-TW-UO-Topic-speech-chat#uo-globalchatactivechannel)
+### [UO.GlobalChatActiveChannel](ZH-TW-UO-Topic-speech-chat#uoglobalchatactivechannel)
 
 [語音聊天](ZH-TW-UO-Topic-speech-chat)
 
@@ -127,7 +127,7 @@
 
 
 <a id="api-uo-globalchatchannelslist"></a>
-### [UO.GlobalChatChannelsList](ZH-TW-UO-Topic-speech-chat#uo-globalchatchannelslist)
+### [UO.GlobalChatChannelsList](ZH-TW-UO-Topic-speech-chat#uoglobalchatchannelslist)
 
 [語音聊天](ZH-TW-UO-Topic-speech-chat)
 
@@ -135,7 +135,7 @@ Bridge 回傳ChatManager.Channels.Keys.OrderBy(name => name)。
 
 
 <a id="api-uo-globalchatjoinchannel"></a>
-### [UO.GlobalChatJoinChannel](ZH-TW-UO-Topic-speech-chat#uo-globalchatjoinchannel)
+### [UO.GlobalChatJoinChannel](ZH-TW-UO-Topic-speech-chat#uoglobalchatjoinchannel)
 
 [語音聊天](ZH-TW-UO-Topic-speech-chat)
 
@@ -143,7 +143,7 @@ Bridge 回傳ChatManager.Channels.Keys.OrderBy(name => name)。
 
 
 <a id="api-uo-globalchatleavechannel"></a>
-### [UO.GlobalChatLeaveChannel](ZH-TW-UO-Topic-speech-chat#uo-globalchatleavechannel)
+### [UO.GlobalChatLeaveChannel](ZH-TW-UO-Topic-speech-chat#uoglobalchatleavechannel)
 
 [語音聊天](ZH-TW-UO-Topic-speech-chat)
 
@@ -151,7 +151,7 @@ Bridge 回傳ChatManager.Channels.Keys.OrderBy(name => name)。
 
 
 <a id="api-uo-globalchatsendmsg"></a>
-### [UO.GlobalChatSendMsg](ZH-TW-UO-Topic-speech-chat#uo-globalchatsendmsg)
+### [UO.GlobalChatSendMsg](ZH-TW-UO-Topic-speech-chat#uoglobalchatsendmsg-1)
 
 [語音聊天](ZH-TW-UO-Topic-speech-chat)
 
@@ -159,7 +159,7 @@ Bridge 回傳ChatManager.Channels.Keys.OrderBy(name => name)。
 
 
 <a id="api-uo-highjournal"></a>
-### [UO.HighJournal](ZH-TW-UO-Topic-journal#uo-highjournal)
+### [UO.HighJournal](ZH-TW-UO-Topic-journal#uohighjournal)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -167,7 +167,7 @@ Bridge 回傳ChatManager.Channels.Keys.OrderBy(name => name)。
 
 
 <a id="api-uo-injournal"></a>
-### [UO.InJournal](ZH-TW-UO-Topic-journal#uo-injournal)
+### [UO.InJournal](ZH-TW-UO-Topic-journal#uoinjournal-1)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -175,7 +175,7 @@ Bridge 回傳ChatManager.Channels.Keys.OrderBy(name => name)。
 
 
 <a id="api-uo-injournalbetweentimes"></a>
-### [UO.InJournalBetweenTimes](ZH-TW-UO-Topic-journal#uo-injournalbetweentimes)
+### [UO.InJournalBetweenTimes](ZH-TW-UO-Topic-journal#uoinjournalbetweentimes)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -183,7 +183,7 @@ Bridge 回傳ChatManager.Channels.Keys.OrderBy(name => name)。
 
 
 <a id="api-uo-journal"></a>
-### [UO.Journal](ZH-TW-UO-Topic-journal#uo-journal)
+### [UO.Journal](ZH-TW-UO-Topic-journal#uojournal)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -191,7 +191,7 @@ Bridge 回傳ChatManager.Channels.Keys.OrderBy(name => name)。
 
 
 <a id="api-uo-journalcolor"></a>
-### [UO.JournalColor](ZH-TW-UO-Topic-journal#uo-journalcolor)
+### [UO.JournalColor](ZH-TW-UO-Topic-journal#uojournalcolor)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -199,7 +199,7 @@ Bridge 回傳ChatManager.Channels.Keys.OrderBy(name => name)。
 
 
 <a id="api-uo-journalserial"></a>
-### [UO.JournalSerial](ZH-TW-UO-Topic-journal#uo-journalserial)
+### [UO.JournalSerial](ZH-TW-UO-Topic-journal#uojournalserial)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -207,7 +207,7 @@ Bridge 回傳ChatManager.Channels.Keys.OrderBy(name => name)。
 
 
 <a id="api-uo-journaltimer"></a>
-### [UO.JournalTimer](ZH-TW-UO-Topic-journal#uo-journaltimer)
+### [UO.JournalTimer](ZH-TW-UO-Topic-journal#uojournaltimer)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -215,7 +215,7 @@ Bridge 回傳ChatManager.Channels.Keys.OrderBy(name => name)。
 
 
 <a id="api-uo-lastjournalmessage"></a>
-### [UO.LastJournalMessage](ZH-TW-UO-Topic-journal#uo-lastjournalmessage)
+### [UO.LastJournalMessage](ZH-TW-UO-Topic-journal#uolastjournalmessage)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -223,7 +223,7 @@ Bridge 回傳ChatManager.Channels.Keys.OrderBy(name => name)。
 
 
 <a id="api-uo-lastmessage"></a>
-### [UO.LastMessage](ZH-TW-UO-Topic-journal#uo-lastmessage)
+### [UO.LastMessage](ZH-TW-UO-Topic-journal#uolastmessage)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -231,7 +231,7 @@ Bridge 回傳ChatManager.Channels.Keys.OrderBy(name => name)。
 
 
 <a id="api-uo-linetextcolor"></a>
-### [UO.LineTextColor](ZH-TW-UO-Topic-journal#uo-linetextcolor)
+### [UO.LineTextColor](ZH-TW-UO-Topic-journal#uolinetextcolor)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -239,7 +239,7 @@ Bridge 回傳ChatManager.Channels.Keys.OrderBy(name => name)。
 
 
 <a id="api-uo-linetextfont"></a>
-### [UO.LineTextFont](ZH-TW-UO-Topic-journal#uo-linetextfont)
+### [UO.LineTextFont](ZH-TW-UO-Topic-journal#uolinetextfont)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -247,7 +247,7 @@ Bridge 回傳ChatManager.Channels.Keys.OrderBy(name => name)。
 
 
 <a id="api-uo-lowjournal"></a>
-### [UO.LowJournal](ZH-TW-UO-Topic-journal#uo-lowjournal)
+### [UO.LowJournal](ZH-TW-UO-Topic-journal#uolowjournal)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -255,7 +255,7 @@ Bridge 回傳ChatManager.Channels.Keys.OrderBy(name => name)。
 
 
 <a id="api-uo-partyprivatemessageto"></a>
-### [UO.PartyPrivateMessageTo](ZH-TW-UO-Topic-party#uo-partyprivatemessageto)
+### [UO.PartyPrivateMessageTo](ZH-TW-UO-Topic-party#uopartyprivatemessageto)
 
 [隊伍](ZH-TW-UO-Topic-party)
 
@@ -263,7 +263,7 @@ Bridge 回傳ChatManager.Channels.Keys.OrderBy(name => name)。
 
 
 <a id="api-uo-print"></a>
-### [UO.Print](ZH-TW-UO-Topic-client-ui#uo-print)
+### [UO.Print](ZH-TW-UO-Topic-client-ui#uoprint-1)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
@@ -271,7 +271,7 @@ Bridge 回傳ChatManager.Channels.Keys.OrderBy(name => name)。
 
 
 <a id="api-uo-sayu"></a>
-### [UO.SayU](ZH-TW-UO-Topic-speech-chat#uo-sayu)
+### [UO.SayU](ZH-TW-UO-Topic-speech-chat#uosayu)
 
 [語音聊天](ZH-TW-UO-Topic-speech-chat)
 
@@ -279,7 +279,7 @@ Bridge 回傳ChatManager.Channels.Keys.OrderBy(name => name)。
 
 
 <a id="api-uo-serverprint"></a>
-### [UO.ServerPrint](ZH-TW-UO-Topic-client-ui#uo-serverprint)
+### [UO.ServerPrint](ZH-TW-UO-Topic-client-ui#uoserverprint)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
@@ -287,7 +287,7 @@ Bridge 回傳ChatManager.Channels.Keys.OrderBy(name => name)。
 
 
 <a id="api-uo-setjournalline"></a>
-### [UO.SetJournalLine](ZH-TW-UO-Topic-journal#uo-setjournalline)
+### [UO.SetJournalLine](ZH-TW-UO-Topic-journal#uosetjournalline)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -295,7 +295,7 @@ Bridge 回傳ChatManager.Channels.Keys.OrderBy(name => name)。
 
 
 <a id="api-uo-showjournal"></a>
-### [UO.ShowJournal](ZH-TW-UO-Topic-client-ui#uo-showjournal)
+### [UO.ShowJournal](ZH-TW-UO-Topic-client-ui#uoshowjournal)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
@@ -303,7 +303,7 @@ Bridge 回傳ChatManager.Channels.Keys.OrderBy(name => name)。
 
 
 <a id="api-uo-textprint"></a>
-### [UO.TextPrint](ZH-TW-UO-Topic-client-ui#uo-textprint)
+### [UO.TextPrint](ZH-TW-UO-Topic-client-ui#uotextprint)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
@@ -311,7 +311,7 @@ Bridge 回傳ChatManager.Channels.Keys.OrderBy(name => name)。
 
 
 <a id="api-uo-uoamessage"></a>
-### [UO.UOAMessage](ZH-TW-UO-Topic-speech-chat#uo-uoamessage)
+### [UO.UOAMessage](ZH-TW-UO-Topic-speech-chat#uouoamessage)
 
 [語音聊天](ZH-TW-UO-Topic-speech-chat)
 
@@ -319,7 +319,7 @@ Bridge 回傳ChatManager.Channels.Keys.OrderBy(name => name)。
 
 
 <a id="api-uo-uosaycolor"></a>
-### [UO.UOSayColor](ZH-TW-UO-Topic-speech-chat#uo-uosaycolor)
+### [UO.UOSayColor](ZH-TW-UO-Topic-speech-chat#uouosaycolor)
 
 [語音聊天](ZH-TW-UO-Topic-speech-chat)
 
@@ -327,7 +327,7 @@ Bridge 回傳ChatManager.Channels.Keys.OrderBy(name => name)。
 
 
 <a id="api-uo-waitingforjournaltext"></a>
-### [UO.WaitingForJournalText](ZH-TW-UO-Topic-journal-Part-2#uo-waitingforjournaltext)
+### [UO.WaitingForJournalText](ZH-TW-UO-Topic-journal-Part-2#uowaitingforjournaltext)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -335,7 +335,7 @@ Bridge 回傳ChatManager.Channels.Keys.OrderBy(name => name)。
 
 
 <a id="api-uo-waitjournalline"></a>
-### [UO.WaitJournalLine](ZH-TW-UO-Topic-journal-Part-2#uo-waitjournalline)
+### [UO.WaitJournalLine](ZH-TW-UO-Topic-journal-Part-2#uowaitjournalline)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -343,7 +343,7 @@ Bridge 回傳ChatManager.Channels.Keys.OrderBy(name => name)。
 
 
 <a id="api-uo-waitjournallinesystem"></a>
-### [UO.WaitJournalLineSystem](ZH-TW-UO-Topic-journal-Part-2#uo-waitjournallinesystem)
+### [UO.WaitJournalLineSystem](ZH-TW-UO-Topic-journal-Part-2#uowaitjournallinesystem)
 
 [Journal](ZH-TW-UO-Topic-journal)
 

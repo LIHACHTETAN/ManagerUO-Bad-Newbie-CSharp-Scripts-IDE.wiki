@@ -7,7 +7,7 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-alive"></a>
-### [UO.Alive](KO-UO-Topic-character#uo-alive)
+### [UO.Alive](KO-UO-Topic-character#uoalive)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-dead"></a>
-### [UO.Dead](KO-UO-Topic-character#uo-dead)
+### [UO.Dead](KO-UO-Topic-character#uodead)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-getalive"></a>
-### [UO.GetAlive](KO-UO-Topic-character#uo-getalive)
+### [UO.GetAlive](KO-UO-Topic-character#uogetalive)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-getdead"></a>
-### [UO.GetDead](KO-UO-Topic-character#uo-getdead)
+### [UO.GetDead](KO-UO-Topic-character#uogetdead)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-gethidden"></a>
-### [UO.GetHidden](KO-UO-Topic-character-Part-2#uo-gethidden)
+### [UO.GetHidden](KO-UO-Topic-character-Part-2#uogethidden)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-getpoisoned"></a>
-### [UO.GetPoisoned](KO-UO-Topic-character-Part-2#uo-getpoisoned)
+### [UO.GetPoisoned](KO-UO-Topic-character-Part-2#uogetpoisoned)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-hidden"></a>
-### [UO.Hidden](KO-UO-Topic-character-Part-3#uo-hidden)
+### [UO.Hidden](KO-UO-Topic-character-Part-3#uohidden)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-isalive"></a>
-### [UO.IsAlive](KO-UO-Topic-character-Part-3#uo-isalive)
+### [UO.IsAlive](KO-UO-Topic-character-Part-3#uoisalive)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-isdead"></a>
-### [UO.IsDead](KO-UO-Topic-character-Part-3#uo-isdead)
+### [UO.IsDead](KO-UO-Topic-character-Part-3#uoisdead)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-ishidden"></a>
-### [UO.IsHidden](KO-UO-Topic-character-Part-3#uo-ishidden)
+### [UO.IsHidden](KO-UO-Topic-character-Part-3#uoishidden)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-ispoisoned"></a>
-### [UO.IsPoisoned](KO-UO-Topic-character-Part-3#uo-ispoisoned)
+### [UO.IsPoisoned](KO-UO-Topic-character-Part-3#uoispoisoned)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-poison"></a>
-### [UO.Poison](KO-UO-Topic-character-Part-4#uo-poison)
+### [UO.Poison](KO-UO-Topic-character-Part-4#uopoison)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-poisoned"></a>
-### [UO.Poisoned](KO-UO-Topic-character-Part-4#uo-poisoned)
+### [UO.Poisoned](KO-UO-Topic-character-Part-4#uopoisoned)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-ticksdead"></a>
-### [UO.TicksDead](KO-UO-Topic-character-Part-4#uo-ticksdead)
+### [UO.TicksDead](KO-UO-Topic-character-Part-4#uoticksdead)
 
 [캐릭터](KO-UO-Topic-character)
 

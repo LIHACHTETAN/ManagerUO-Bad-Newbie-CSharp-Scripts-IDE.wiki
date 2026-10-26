@@ -7,7 +7,7 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-alive"></a>
-### [UO.Alive](JA-UO-Topic-character#uo-alive)
+### [UO.Alive](JA-UO-Topic-character#uoalive)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-dead"></a>
-### [UO.Dead](JA-UO-Topic-character#uo-dead)
+### [UO.Dead](JA-UO-Topic-character#uodead)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-getalive"></a>
-### [UO.GetAlive](JA-UO-Topic-character#uo-getalive)
+### [UO.GetAlive](JA-UO-Topic-character#uogetalive)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-getdead"></a>
-### [UO.GetDead](JA-UO-Topic-character#uo-getdead)
+### [UO.GetDead](JA-UO-Topic-character#uogetdead)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-gethidden"></a>
-### [UO.GetHidden](JA-UO-Topic-character-Part-2#uo-gethidden)
+### [UO.GetHidden](JA-UO-Topic-character-Part-2#uogethidden)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-getpoisoned"></a>
-### [UO.GetPoisoned](JA-UO-Topic-character-Part-2#uo-getpoisoned)
+### [UO.GetPoisoned](JA-UO-Topic-character-Part-2#uogetpoisoned)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-hidden"></a>
-### [UO.Hidden](JA-UO-Topic-character-Part-3#uo-hidden)
+### [UO.Hidden](JA-UO-Topic-character-Part-3#uohidden)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-isalive"></a>
-### [UO.IsAlive](JA-UO-Topic-character-Part-3#uo-isalive)
+### [UO.IsAlive](JA-UO-Topic-character-Part-3#uoisalive)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-isdead"></a>
-### [UO.IsDead](JA-UO-Topic-character-Part-3#uo-isdead)
+### [UO.IsDead](JA-UO-Topic-character-Part-3#uoisdead)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-ishidden"></a>
-### [UO.IsHidden](JA-UO-Topic-character-Part-3#uo-ishidden)
+### [UO.IsHidden](JA-UO-Topic-character-Part-3#uoishidden)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-ispoisoned"></a>
-### [UO.IsPoisoned](JA-UO-Topic-character-Part-3#uo-ispoisoned)
+### [UO.IsPoisoned](JA-UO-Topic-character-Part-3#uoispoisoned)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-poison"></a>
-### [UO.Poison](JA-UO-Topic-character-Part-4#uo-poison)
+### [UO.Poison](JA-UO-Topic-character-Part-4#uopoison)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-poisoned"></a>
-### [UO.Poisoned](JA-UO-Topic-character-Part-4#uo-poisoned)
+### [UO.Poisoned](JA-UO-Topic-character-Part-4#uopoisoned)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-ticksdead"></a>
-### [UO.TicksDead](JA-UO-Topic-character-Part-4#uo-ticksdead)
+### [UO.TicksDead](JA-UO-Topic-character-Part-4#uoticksdead)
 
 [キャラクター](JA-UO-Topic-character)
 

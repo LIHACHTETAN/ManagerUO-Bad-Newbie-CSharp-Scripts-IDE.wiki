@@ -7,7 +7,7 @@
 Each team opens a card with C#-signatures, parameters and several independent examples.
 
 <a id="api-uo-getscriptpath"></a>
-### [UO.GetScriptPath](EN-UO-Topic-scripts-runtime#uo-getscriptpath)
+### [UO.GetScriptPath](EN-UO-Topic-scripts-runtime#uogetscriptpath)
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
@@ -15,7 +15,7 @@ Reads the path of the active startup source file.
 
 
 <a id="api-uo-newmovexy"></a>
-### [UO.NewMoveXY](EN-UO-Topic-movement-Part-2#uo-newmovexy)
+### [UO.NewMoveXY](EN-UO-Topic-movement-Part-2#uonewmovexy)
 
 [Movement](EN-UO-Topic-movement)
 
@@ -23,7 +23,7 @@ Moves the character to X/Y, waits for the end and checks the achievement of the 
 
 
 <a id="api-uo-setmulpath"></a>
-### [UO.SetMulPath](EN-UO-Topic-profiles-configuration#uo-setmulpath)
+### [UO.SetMulPath](EN-UO-Topic-profiles-configuration#uosetmulpath)
 
 [Profiles & Configuration](EN-UO-Topic-profiles-configuration)
 
@@ -31,7 +31,7 @@ Saves the path string mulPath at runtime.
 
 
 <a id="api-uo-shardpath"></a>
-### [UO.ShardPath](EN-UO-Topic-client-connection#uo-shardpath)
+### [UO.ShardPath](EN-UO-Topic-client-connection#uoshardpath)
 
 [Client & Connection](EN-UO-Topic-client-connection)
 
@@ -39,7 +39,7 @@ Reads the path of the current profile.
 
 
 <a id="api-uo-stealthpath"></a>
-### [UO.ClientPath](EN-UO-Topic-profiles-configuration#uo-clientpath)
+### [UO.ClientPath](EN-UO-Topic-profiles-configuration#uoclientpath)
 
 [Profiles & Configuration](EN-UO-Topic-profiles-configuration)
 
@@ -47,7 +47,7 @@ Returns the client installation/executable directory.
 
 
 <a id="api-uo-stealthprofilepath"></a>
-### [UO.ClientProfilePath](EN-UO-Topic-profiles-configuration#uo-clientprofilepath)
+### [UO.ClientProfilePath](EN-UO-Topic-profiles-configuration#uoclientprofilepath)
 
 [Profiles & Configuration](EN-UO-Topic-profiles-configuration)
 
@@ -55,7 +55,7 @@ Returns the current client profile directory.
 
 
 <a id="api-uo-track"></a>
-### [UO.Track](EN-UO-Topic-skills#uo-track)
+### [UO.Track](EN-UO-Topic-skills#uotrack)
 
 [Skills](EN-UO-Topic-skills)
 

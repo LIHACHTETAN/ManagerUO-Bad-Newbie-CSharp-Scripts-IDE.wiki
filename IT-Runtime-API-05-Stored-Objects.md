@@ -7,7 +7,7 @@
 Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendenti.
 
 <a id="api-uo-addobject"></a>
-### [UO.AddObject](IT-UO-Topic-items#uo-addobject)
+### [UO.AddObject](IT-UO-Topic-items#uoaddobject)
 
 [Oggetti](IT-UO-Topic-items)
 
@@ -15,7 +15,7 @@ Memorizza un oggetto denominato serial per un utilizzo successivo da parte degli
 
 
 <a id="api-uo-easyobject"></a>
-### [UO.EasyObject](IT-UO-Topic-items#uo-easyobject)
+### [UO.EasyObject](IT-UO-Topic-items#uoeasyobject)
 
 [Oggetti](IT-UO-Topic-items)
 
@@ -23,7 +23,7 @@ Memorizza il nome dell'oggetto senza una query di destinazione interattiva.
 
 
 <a id="api-uo-userobject"></a>
-### [UO.UserObject](IT-UO-Topic-items-Part-2#uo-userobject)
+### [UO.UserObject](IT-UO-Topic-items-Part-2#uouserobject)
 
 [Oggetti](IT-UO-Topic-items)
 

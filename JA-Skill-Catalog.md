@@ -4,7 +4,7 @@
 
 [ホーム](JA-Home) · [カタログ](JA-Reference-Catalogs) ​​· [タスク別API](JA-UO-API-by-Topic)
 
-[UO.UseSkill](JA-UO-Topic-skills#uo-useskill) · [UO.SkillVal](JA-UO-Topic-skills#uo-skillval) · [UO.GetSkillValue](JA-UO-Topic-skills#uo-getskillvalue) · [UO.GetSkillCurrentValue](JA-UO-Topic-skills#uo-getskillcurrentvalue) · [UO.SetSkillLockState](JA-UO-Topic-skills#uo-setskilllockstate)
+[UO.UseSkill](JA-UO-Topic-skills#uouseskill-1) · [UO.SkillVal](JA-UO-Topic-skills#uoskillval) · [UO.GetSkillValue](JA-UO-Topic-skills#uogetskillvalue-1) · [UO.GetSkillCurrentValue](JA-UO-Topic-skills#uogetskillcurrentvalue) · [UO.SetSkillLockState](JA-UO-Topic-skills#uosetskilllockstate)
 
 ALL 52 の下は、内蔵辞書 UseSkill/SkillVal の名前です。これは、任意のサーバーがクライアントに送信できるすべてのスキルのリストではありません。 GetSkillValue/GetSkillCurrentValue/GetSkillCap はロードされたスキル名によって検索されます。Name または最初からのインデックス: そこに追加のスキルがある可能性があります。特に、Cast カタログに武士道/神秘学派が存在しても、UseSkill 辞書には同じ名前の行が追加されません。
 

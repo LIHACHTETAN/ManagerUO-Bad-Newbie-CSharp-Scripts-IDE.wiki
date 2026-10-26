@@ -7,7 +7,7 @@
 Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendenti.
 
 <a id="api-uo-useitemonmobile"></a>
-### [UO.UseItemOnMobile](IT-UO-Topic-items-Part-2#uo-useitemonmobile)
+### [UO.UseItemOnMobile](IT-UO-Topic-items-Part-2#uouseitemonmobile)
 
 [Oggetti](IT-UO-Topic-items)
 
@@ -15,7 +15,7 @@ Prepara il bersaglio del personaggio e usa l'oggetto.
 
 
 <a id="api-uo-useobject"></a>
-### [UO.UseObject](IT-UO-Topic-items-Part-2#uo-useobject)
+### [UO.UseObject](IT-UO-Topic-items-Part-2#uouseobject)
 
 [Oggetti](IT-UO-Topic-items)
 
@@ -23,7 +23,7 @@ Richiede l'utilizzo di un oggetto da serial. Chiamate del bridge GameActions.Dou
 
 
 <a id="api-uo-usetype"></a>
-### [UO.UseType](IT-UO-Topic-items-Part-2#uo-usetype)
+### [UO.UseType](IT-UO-Topic-items-Part-2#uousetype)
 
 [Oggetti](IT-UO-Topic-items)
 

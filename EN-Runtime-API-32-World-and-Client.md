@@ -7,14 +7,14 @@
 Each team opens a card with C#-signatures, parameters and several independent examples.
 
 <a id="api-uo-activatehandle"></a>
-### [UO.ActivateHandle](EN-UO-Topic-client-ui#uo-activatehandle)
+### [UO.ActivateHandle](EN-UO-Topic-client-ui#uoactivatehandle)
 
 [Client UI](EN-UO-Topic-client-ui)
 
 Requests Windows/SDL to bring the current client window to the front. There are no arguments or results. This is a window command, not an item, skill, or target application; actual focus depends on the window system.
 
 <a id="api-uo-getmultiallparts"></a>
-### [UO.GetMultiAllParts](EN-UO-Topic-multis-houses#uo-getmultiallparts)
+### [UO.GetMultiAllParts](EN-UO-Topic-multis-houses#uogetmultiallparts-1)
 
 [Multis & Houses](EN-UO-Topic-multis-houses)
 
@@ -22,7 +22,7 @@ Reads records of a component of one house.
 
 
 <a id="api-uo-getmultipartsatposition"></a>
-### [UO.GetMultiPartsAtPosition](EN-UO-Topic-multis-houses#uo-getmultipartsatposition)
+### [UO.GetMultiPartsAtPosition](EN-UO-Topic-multis-houses#uogetmultipartsatposition)
 
 [Multis & Houses](EN-UO-Topic-multis-houses)
 
@@ -30,7 +30,7 @@ Reads the components of houses in the specified world cell.
 
 
 <a id="api-uo-getmultis"></a>
-### [UO.GetMultis](EN-UO-Topic-multis-houses#uo-getmultis)
+### [UO.GetMultis](EN-UO-Topic-multis-houses#uogetmultis-1)
 
 [Multis & Houses](EN-UO-Topic-multis-houses)
 
@@ -38,7 +38,7 @@ List of loaded objects recognized by the client as home/multi.
 
 
 <a id="api-uo-getworldcell"></a>
-### [UO.GetWorldCell](EN-UO-Topic-world-geometry#uo-getworldcell)
+### [UO.GetWorldCell](EN-UO-Topic-world-geometry#uogetworldcell)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
@@ -46,7 +46,7 @@ Reads extended ground records, above ground records, and loaded world items in t
 
 
 <a id="api-uo-getworlditems"></a>
-### [UO.GetWorldItems](EN-UO-Topic-search-Part-2#uo-getworlditems)
+### [UO.GetWorldItems](EN-UO-Topic-search-Part-2#uogetworlditems)
 
 [Search](EN-UO-Topic-search)
 
@@ -54,7 +54,7 @@ Returns an array ID of world items or the selected container.
 
 
 <a id="api-uo-isworldcellpassable"></a>
-### [UO.IsWorldCellPassable](EN-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable)
+### [UO.IsWorldCellPassable](EN-UO-Topic-world-geometry-Part-2#uoisworldcellpassable)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
@@ -62,7 +62,7 @@ Checks one transition to an adjacent world cell and returns the passable flag al
 
 
 <a id="api-uo-useworldobject"></a>
-### [UO.UseWorldObject](EN-UO-Topic-items-Part-2#uo-useworldobject)
+### [UO.UseWorldObject](EN-UO-Topic-items-Part-2#uouseworldobject)
 
 [Items](EN-UO-Topic-items)
 

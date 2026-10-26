@@ -7,7 +7,7 @@
 Each team opens a card with C#-signatures, parameters and several independent examples.
 
 <a id="api-uo-adduserstatic"></a>
-### [UO.AddUserStatic](EN-UO-Topic-world-geometry#uo-adduserstatic)
+### [UO.AddUserStatic](EN-UO-Topic-world-geometry#uoadduserstatic)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
@@ -15,7 +15,7 @@ Adds a custom static entry to the local script state. Numeric graphic is used fo
 
 
 <a id="api-uo-clearuserstatics"></a>
-### [UO.ClearUserStatics](EN-UO-Topic-world-geometry#uo-clearuserstatics)
+### [UO.ClearUserStatics](EN-UO-Topic-world-geometry#uoclearuserstatics)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
@@ -23,7 +23,7 @@ Removes all user static runtime entries and local static manager objects.
 
 
 <a id="api-uo-getlandscapetile"></a>
-### [UO.GetLandscapeTile](EN-UO-Topic-world-geometry#uo-getlandscapetile)
+### [UO.GetLandscapeTile](EN-UO-Topic-world-geometry#uogetlandscapetile)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
@@ -31,7 +31,7 @@ Reads the land of one cell of the current card.
 
 
 <a id="api-uo-getlandtileat"></a>
-### [UO.GetLandTileAt](EN-UO-Topic-world-geometry#uo-getlandtileat)
+### [UO.GetLandTileAt](EN-UO-Topic-world-geometry#uogetlandtileat)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
@@ -39,7 +39,7 @@ Returns the extended land record of the selected cell.
 
 
 <a id="api-uo-getlandtiledata"></a>
-### [UO.GetLandTileData](EN-UO-Topic-world-geometry#uo-getlandtiledata)
+### [UO.GetLandTileData](EN-UO-Topic-world-geometry#uogetlandtiledata)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
@@ -47,7 +47,7 @@ Reads the extended land reference record from tiledata.
 
 
 <a id="api-uo-getstaticart"></a>
-### [UO.GetStaticArt](EN-UO-Topic-world-geometry#uo-getstaticart)
+### [UO.GetStaticArt](EN-UO-Topic-world-geometry#uogetstaticart)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
@@ -55,7 +55,7 @@ Gets a single Graphic image from the installed Ultima Online graphics files and 
 
 
 <a id="api-uo-getstatictileat"></a>
-### [UO.GetStaticTileAt](EN-UO-Topic-world-geometry#uo-getstatictileat)
+### [UO.GetStaticTileAt](EN-UO-Topic-world-geometry#uogetstatictileat)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
@@ -63,7 +63,7 @@ Returns an extended record of one record above the ground of the selected cell.
 
 
 <a id="api-uo-getstatictiledata"></a>
-### [UO.GetStaticTileData](EN-UO-Topic-world-geometry#uo-getstatictiledata)
+### [UO.GetStaticTileData](EN-UO-Topic-world-geometry#uogetstatictiledata)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
@@ -71,7 +71,7 @@ Reads the static graphic extended help entry from tiledata.
 
 
 <a id="api-uo-getstatictiles"></a>
-### [UO.GetStaticTiles](EN-UO-Topic-world-geometry#uo-getstatictiles)
+### [UO.GetStaticTiles](EN-UO-Topic-world-geometry#uogetstatictiles)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
@@ -79,7 +79,7 @@ Reads entries above the ground in one cell of the current map.
 
 
 <a id="api-uo-gettileflags"></a>
-### [UO.GetTileFlags](EN-UO-Topic-world-geometry#uo-gettileflags)
+### [UO.GetTileFlags](EN-UO-Topic-world-geometry#uogettileflags)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
@@ -87,7 +87,7 @@ Reads the bitmask of the graphic properties from the tiledata entry.
 
 
 <a id="api-uo-gettileheight"></a>
-### [UO.GetTileHeight](EN-UO-Topic-world-geometry#uo-gettileheight)
+### [UO.GetTileHeight](EN-UO-Topic-world-geometry#uogettileheight)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
@@ -95,7 +95,7 @@ Reads the height of graphic from the tiledata entry.
 
 
 <a id="api-uo-gettilename"></a>
-### [UO.GetTileName](EN-UO-Topic-world-geometry#uo-gettilename)
+### [UO.GetTileName](EN-UO-Topic-world-geometry#uogettilename)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
@@ -103,7 +103,7 @@ Reads the title graphic from the tiledata entry.
 
 
 <a id="api-uo-gettilexym"></a>
-### [UO.GetTileXYM](EN-UO-Topic-world-geometry#uo-gettilexym)
+### [UO.GetTileXYM](EN-UO-Topic-world-geometry#uogettilexym)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
@@ -111,7 +111,7 @@ Reads the matching graphic ID from the object chain of the cell of the currently
 
 
 <a id="api-uo-getuserstatic"></a>
-### [UO.GetUserStatic](EN-UO-Topic-world-geometry#uo-getuserstatic)
+### [UO.GetUserStatic](EN-UO-Topic-world-geometry#uogetuserstatic)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
@@ -119,7 +119,7 @@ Reads a saved user static record.
 
 
 <a id="api-uo-getuserstatics"></a>
-### [UO.GetUserStatics](EN-UO-Topic-world-geometry#uo-getuserstatics)
+### [UO.GetUserStatics](EN-UO-Topic-world-geometry#uogetuserstatics)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
@@ -127,14 +127,14 @@ Reads state.UserStatics.
 
 
 <a id="api-uo-infotile"></a>
-### [UO.InfoTile](EN-UO-Topic-diagnostics-introspection#uo-infotile)
+### [UO.InfoTile](EN-UO-Topic-diagnostics-introspection#uoinfotile)
 
 [Diagnostics & Introspection](EN-UO-Topic-diagnostics-introspection)
 
 Without arguments, enables the selection of a land or static tile and reveals information about the selected tile. An item or character is not considered such a tile. The form with coordinates displays information about the cell of the current map in the log; without interactive selection, the character's coordinates are used.
 
 <a id="api-uo-isminetile"></a>
-### [UO.IsMineTile](EN-UO-Topic-world-geometry-Part-2#uo-isminetile)
+### [UO.IsMineTile](EN-UO-Topic-world-geometry-Part-2#uoisminetile)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
@@ -142,7 +142,7 @@ Checks the characteristics of a cell against local map data.
 
 
 <a id="api-uo-istreetile"></a>
-### [UO.IsTreeTile](EN-UO-Topic-world-geometry-Part-2#uo-istreetile)
+### [UO.IsTreeTile](EN-UO-Topic-world-geometry-Part-2#uoistreetile)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
@@ -150,7 +150,7 @@ Checks the characteristics of a cell against local map data.
 
 
 <a id="api-uo-iswatertile"></a>
-### [UO.IsWaterTile](EN-UO-Topic-world-geometry-Part-2#uo-iswatertile)
+### [UO.IsWaterTile](EN-UO-Topic-world-geometry-Part-2#uoiswatertile)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
@@ -158,7 +158,7 @@ Checks the characteristics of a cell against local map data.
 
 
 <a id="api-uo-lasttile"></a>
-### [UO.LastTile](EN-UO-Topic-targeting#uo-lasttile)
+### [UO.LastTile](EN-UO-Topic-targeting#uolasttile)
 
 [Targeting](EN-UO-Topic-targeting)
 
@@ -166,7 +166,7 @@ Reads the last saved tile target.
 
 
 <a id="api-uo-privategettile"></a>
-### [UO.PrivateGetTile](EN-UO-Topic-world-geometry-Part-2#uo-privategettile)
+### [UO.PrivateGetTile](EN-UO-Topic-world-geometry-Part-2#uoprivategettile)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
@@ -174,7 +174,7 @@ Searches for the first graphic in the given range in the local cell.
 
 
 <a id="api-uo-readstaticsxy"></a>
-### [UO.ReadStaticsXY](EN-UO-Topic-world-geometry-Part-2#uo-readstaticsxy)
+### [UO.ReadStaticsXY](EN-UO-Topic-world-geometry-Part-2#uoreadstaticsxy)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
@@ -182,7 +182,7 @@ Reads flat static records of the current card in the cell.
 
 
 <a id="api-uo-userstaticexists"></a>
-### [UO.UserStaticExists](EN-UO-Topic-world-geometry-Part-2#uo-userstaticexists)
+### [UO.UserStaticExists](EN-UO-Topic-world-geometry-Part-2#uouserstaticexists)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 

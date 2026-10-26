@@ -10,54 +10,54 @@
 
 | Тема | Команди та пояснення |
 | --- | --- |
-| Пошук предметів | [UO.FindType](UO-Topic-search-Part-2#uo-findtype) · [UO.FindTypeEx](UO-Topic-search-Part-2#uo-findtypeex) · [UO.FindTypesArrayEx](UO-Topic-search-Part-2#uo-findtypesarrayex) · [UO.FindAnyType](UO-Topic-search#uo-findanytype) |
-| Пошук істот | [UO.FindMobile](UO-Topic-search-Part-2#uo-findmobile) · [UO.FindType](UO-Topic-search-Part-2#uo-findtype) |
-| Пошук гравців | [UO.FindMobile](UO-Topic-search-Part-2#uo-findmobile) · [UO.FindType](UO-Topic-search-Part-2#uo-findtype) |
-| Пошук NPC | [UO.FindMobile](UO-Topic-search-Part-2#uo-findmobile) · [UO.FindType](UO-Topic-search-Part-2#uo-findtype) |
-| Пошук монстрів | [UO.FindMobile](UO-Topic-search-Part-2#uo-findmobile) · [UO.FindType](UO-Topic-search-Part-2#uo-findtype) |
-| Пошук за ідентифікатором | [UO.Exists](UO-Topic-items#uo-exists) · [UO.GetSerial](UO-Topic-items#uo-getserial) |
-| Пошук за типом | [UO.FindType](UO-Topic-search-Part-2#uo-findtype) · [UO.FindTypeEx](UO-Topic-search-Part-2#uo-findtypeex) · [UO.FindTypesArrayEx](UO-Topic-search-Part-2#uo-findtypesarrayex) |
-| Пошук за репутацією | [UO.FindByNotoriety](UO-Topic-search#uo-findbynotoriety) · [UO.FindNotoriety](UO-Topic-search-Part-2#uo-findnotoriety) |
-| Пошук за відстанню | [UO.FindDistance](UO-Topic-search#uo-finddistance) · [UO.FindType](UO-Topic-search-Part-2#uo-findtype) |
-| Пошук за координатами | [UO.FindAtCoord](UO-Topic-search#uo-findatcoord) |
-| Пошук за висотою | [UO.FindVertical](UO-Topic-search-Part-2#uo-findvertical) · [UO.FindType](UO-Topic-search-Part-2#uo-findtype) |
-| Пошук на землі | [UO.FindType](UO-Topic-search-Part-2#uo-findtype) · [UO.CountGround](UO-Topic-search#uo-countground) |
-| Пошук у контейнерах | [UO.FindTypeEx](UO-Topic-search-Part-2#uo-findtypeex) · [UO.OpenContainer](UO-Topic-containers#uo-opencontainer) |
-| Списки пошуку та результати | [UO.AddFindList](UO-Topic-search#uo-addfindlist) · [UO.FindList](UO-Topic-search#uo-findlist) · [UO.GetFindedList](UO-Topic-search-Part-2#uo-getfindedlist) · [UO.GetFoundItems](UO-Topic-search-Part-2#uo-getfounditems) · [UO.FindItem](UO-Topic-search#uo-finditem) · [UO.FindCount](UO-Topic-search#uo-findcount) · [UO.FindQuantity](UO-Topic-search-Part-2#uo-findquantity) · [UO.FindFullQuantity](UO-Topic-search#uo-findfullquantity) |
-| Списки ігнорування | [UO.Ignore](UO-Topic-search-Part-2#uo-ignore) · [UO.IgnoreOff](UO-Topic-search-Part-2#uo-ignoreoff) · [UO.IgnoreReset](UO-Topic-search-Part-2#uo-ignorereset) · [UO.AddIgnoreList](UO-Topic-search#uo-addignorelist) · [UO.SelectIgnoreList](UO-Topic-search-Part-2#uo-selectignorelist) |
-| Виключені об’єкти | [UO.SetBadObject](UO-Topic-search-Part-2#uo-setbadobject) · [UO.ClearBadObjectList](UO-Topic-search#uo-clearbadobjectlist) |
-| Виключені точки | [UO.SetBadLocation](UO-Topic-search-Part-2#uo-setbadlocation) · [UO.ClearBadLocationList](UO-Topic-search#uo-clearbadlocationlist) |
+| Пошук предметів | [UO.FindType](UO-Topic-search-Part-2#uofindtype) · [UO.FindTypeEx](UO-Topic-search-Part-2#uofindtypeex) · [UO.FindTypesArrayEx](UO-Topic-search-Part-2#uofindtypesarrayex) · [UO.FindAnyType](UO-Topic-search#uofindanytype) |
+| Пошук істот | [UO.FindMobile](UO-Topic-search-Part-2#uofindmobile) · [UO.FindType](UO-Topic-search-Part-2#uofindtype) |
+| Пошук гравців | [UO.FindMobile](UO-Topic-search-Part-2#uofindmobile) · [UO.FindType](UO-Topic-search-Part-2#uofindtype) |
+| Пошук NPC | [UO.FindMobile](UO-Topic-search-Part-2#uofindmobile) · [UO.FindType](UO-Topic-search-Part-2#uofindtype) |
+| Пошук монстрів | [UO.FindMobile](UO-Topic-search-Part-2#uofindmobile) · [UO.FindType](UO-Topic-search-Part-2#uofindtype) |
+| Пошук за ідентифікатором | [UO.Exists](UO-Topic-items#uoexists) · [UO.GetSerial](UO-Topic-items#uogetserial) |
+| Пошук за типом | [UO.FindType](UO-Topic-search-Part-2#uofindtype) · [UO.FindTypeEx](UO-Topic-search-Part-2#uofindtypeex) · [UO.FindTypesArrayEx](UO-Topic-search-Part-2#uofindtypesarrayex) |
+| Пошук за репутацією | [UO.FindByNotoriety](UO-Topic-search#uofindbynotoriety) · [UO.FindNotoriety](UO-Topic-search-Part-2#uofindnotoriety) |
+| Пошук за відстанню | [UO.FindDistance](UO-Topic-search#uofinddistance) · [UO.FindType](UO-Topic-search-Part-2#uofindtype) |
+| Пошук за координатами | [UO.FindAtCoord](UO-Topic-search#uofindatcoord) |
+| Пошук за висотою | [UO.FindVertical](UO-Topic-search-Part-2#uofindvertical) · [UO.FindType](UO-Topic-search-Part-2#uofindtype) |
+| Пошук на землі | [UO.FindType](UO-Topic-search-Part-2#uofindtype) · [UO.CountGround](UO-Topic-search#uocountground) |
+| Пошук у контейнерах | [UO.FindTypeEx](UO-Topic-search-Part-2#uofindtypeex) · [UO.OpenContainer](UO-Topic-containers#uoopencontainer-1) |
+| Списки пошуку та результати | [UO.AddFindList](UO-Topic-search#uoaddfindlist) · [UO.FindList](UO-Topic-search#uofindlist) · [UO.GetFindedList](UO-Topic-search-Part-2#uogetfindedlist) · [UO.GetFoundItems](UO-Topic-search-Part-2#uogetfounditems) · [UO.FindItem](UO-Topic-search#uofinditem) · [UO.FindCount](UO-Topic-search#uofindcount) · [UO.FindQuantity](UO-Topic-search-Part-2#uofindquantity) · [UO.FindFullQuantity](UO-Topic-search#uofindfullquantity-1) |
+| Списки ігнорування | [UO.Ignore](UO-Topic-search-Part-2#uoignore) · [UO.IgnoreOff](UO-Topic-search-Part-2#uoignoreoff) · [UO.IgnoreReset](UO-Topic-search-Part-2#uoignorereset) · [UO.AddIgnoreList](UO-Topic-search#uoaddignorelist) · [UO.SelectIgnoreList](UO-Topic-search-Part-2#uoselectignorelist) |
+| Виключені об’єкти | [UO.SetBadObject](UO-Topic-search-Part-2#uosetbadobject) · [UO.ClearBadObjectList](UO-Topic-search#uoclearbadobjectlist) |
+| Виключені точки | [UO.SetBadLocation](UO-Topic-search-Part-2#uosetbadlocation) · [UO.ClearBadLocationList](UO-Topic-search#uoclearbadlocationlist) |
 
 <a id="все-команды-темы"></a>
 ## Усі команди теми
 
 ### Пошук предметів
 
-[UO.FindType](UO-Topic-search-Part-2#uo-findtype) · [UO.FindTypeEx](UO-Topic-search-Part-2#uo-findtypeex) · [UO.FindTypesArrayEx](UO-Topic-search-Part-2#uo-findtypesarrayex) · [UO.FindAnyType](UO-Topic-search#uo-findanytype) · [UO.FindAtCoord](UO-Topic-search#uo-findatcoord) · [UO.FindItem](UO-Topic-search#uo-finditem) · [UO.FindCount](UO-Topic-search#uo-findcount) · [UO.FindQuantity](UO-Topic-search-Part-2#uo-findquantity) · [UO.FindFullQuantity](UO-Topic-search#uo-findfullquantity) · [UO.Count](UO-Topic-search#uo-count) · [UO.CountEx](UO-Topic-search#uo-countex) · [UO.CountGround](UO-Topic-search#uo-countground) · [UO.GetWorldItems](UO-Topic-search-Part-2#uo-getworlditems) · [UO.GetFoundItems](UO-Topic-search-Part-2#uo-getfounditems) · [UO.GetFindedList](UO-Topic-search-Part-2#uo-getfindedlist)
+[UO.FindType](UO-Topic-search-Part-2#uofindtype) · [UO.FindTypeEx](UO-Topic-search-Part-2#uofindtypeex) · [UO.FindTypesArrayEx](UO-Topic-search-Part-2#uofindtypesarrayex) · [UO.FindAnyType](UO-Topic-search#uofindanytype) · [UO.FindAtCoord](UO-Topic-search#uofindatcoord) · [UO.FindItem](UO-Topic-search#uofinditem) · [UO.FindCount](UO-Topic-search#uofindcount) · [UO.FindQuantity](UO-Topic-search-Part-2#uofindquantity) · [UO.FindFullQuantity](UO-Topic-search#uofindfullquantity-1) · [UO.Count](UO-Topic-search#uocount) · [UO.CountEx](UO-Topic-search#uocountex) · [UO.CountGround](UO-Topic-search#uocountground) · [UO.GetWorldItems](UO-Topic-search-Part-2#uogetworlditems) · [UO.GetFoundItems](UO-Topic-search-Part-2#uogetfounditems) · [UO.GetFindedList](UO-Topic-search-Part-2#uogetfindedlist)
 
 ### Пошук істот
 
-[UO.FindMobile](UO-Topic-search-Part-2#uo-findmobile) · [UO.FindMan](UO-Topic-search-Part-2#uo-findman) · [UO.FindByNotoriety](UO-Topic-search#uo-findbynotoriety) · [UO.FindNotoriety](UO-Topic-search-Part-2#uo-findnotoriety)
+[UO.FindMobile](UO-Topic-search-Part-2#uofindmobile) · [UO.FindMan](UO-Topic-search-Part-2#uofindman) · [UO.FindByNotoriety](UO-Topic-search#uofindbynotoriety) · [UO.FindNotoriety](UO-Topic-search-Part-2#uofindnotoriety)
 
 ### Пошук за відстанню та висотою
 
-[UO.FindDistance](UO-Topic-search#uo-finddistance) · [UO.FindVertical](UO-Topic-search-Part-2#uo-findvertical)
+[UO.FindDistance](UO-Topic-search#uofinddistance) · [UO.FindVertical](UO-Topic-search-Part-2#uofindvertical)
 
 ### Списки пошуку та результати
 
-[UO.AddFindList](UO-Topic-search#uo-addfindlist) · [UO.ClearFindList](UO-Topic-search#uo-clearfindlist) · [UO.DeleteFindList](UO-Topic-search#uo-deletefindlist) · [UO.FindList](UO-Topic-search#uo-findlist) · [UO.InfoFindList](UO-Topic-search-Part-2#uo-infofindlist) · [UO.MFGI](UO-Topic-search-Part-2#uo-mfgi)
+[UO.AddFindList](UO-Topic-search#uoaddfindlist) · [UO.ClearFindList](UO-Topic-search#uoclearfindlist) · [UO.DeleteFindList](UO-Topic-search#uodeletefindlist) · [UO.FindList](UO-Topic-search#uofindlist) · [UO.InfoFindList](UO-Topic-search-Part-2#uoinfofindlist) · [UO.MFGI](UO-Topic-search-Part-2#uomfgi)
 
 ### Списки ігнорування
 
-[UO.Ignore](UO-Topic-search-Part-2#uo-ignore) · [UO.IgnoreOff](UO-Topic-search-Part-2#uo-ignoreoff) · [UO.IgnoreReset](UO-Topic-search-Part-2#uo-ignorereset) · [UO.AddIgnoreList](UO-Topic-search#uo-addignorelist) · [UO.ClearIgnoreList](UO-Topic-search#uo-clearignorelist) · [UO.DeleteIgnoreList](UO-Topic-search#uo-deleteignorelist) · [UO.SelectIgnoreList](UO-Topic-search-Part-2#uo-selectignorelist) · [UO.GetIgnoreList](UO-Topic-search-Part-2#uo-getignorelist)
+[UO.Ignore](UO-Topic-search-Part-2#uoignore) · [UO.IgnoreOff](UO-Topic-search-Part-2#uoignoreoff) · [UO.IgnoreReset](UO-Topic-search-Part-2#uoignorereset) · [UO.AddIgnoreList](UO-Topic-search#uoaddignorelist) · [UO.ClearIgnoreList](UO-Topic-search#uoclearignorelist) · [UO.DeleteIgnoreList](UO-Topic-search#uodeleteignorelist) · [UO.SelectIgnoreList](UO-Topic-search-Part-2#uoselectignorelist) · [UO.GetIgnoreList](UO-Topic-search-Part-2#uogetignorelist)
 
 ### Виключені об’єкти
 
-[UO.SetBadObject](UO-Topic-search-Part-2#uo-setbadobject) · [UO.ClearBadObjectList](UO-Topic-search#uo-clearbadobjectlist)
+[UO.SetBadObject](UO-Topic-search-Part-2#uosetbadobject) · [UO.ClearBadObjectList](UO-Topic-search#uoclearbadobjectlist)
 
 ### Виключені точки
 
-[UO.SetBadLocation](UO-Topic-search-Part-2#uo-setbadlocation) · [UO.ClearBadLocationList](UO-Topic-search#uo-clearbadlocationlist)
+[UO.SetBadLocation](UO-Topic-search-Part-2#uosetbadlocation) · [UO.ClearBadLocationList](UO-Topic-search#uoclearbadlocationlist)
 
 ## Приклади на тему
 
@@ -65,7 +65,7 @@
 
 ### UO.FindType
 
-[Параметри, результат та всі сценарії](UO-Topic-search-Part-2#uo-findtype)
+[Параметри, результат та всі сценарії](UO-Topic-search-Part-2#uofindtype)
 
 ```csharp
 var gold = UO.FindType(0x0EED, -1, "backpack");
@@ -84,7 +84,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 
 ### UO.FindFullQuantity
 
-[Параметри, результат та всі сценарії](UO-Topic-search#uo-findfullquantity)
+[Параметри, результат та всі сценарії](UO-Topic-search#uofindfullquantity-1)
 
 ```csharp
 var found = UO.FindType(0x0EED, -1, "backpack");
@@ -103,7 +103,7 @@ UO.Print(Convert.ToString(value));
 <a name="uo-addfindlist"></a>
 ## UO.AddFindList
 
-[Українська](UO-Topic-search#uo-addfindlist) · [Русский](RU-UO-Topic-search#uo-addfindlist) · [English](EN-UO-Topic-search#uo-addfindlist) · [Deutsch](DE-UO-Topic-search#uo-addfindlist) · [Français](FR-UO-Topic-search#uo-addfindlist) · [Italiano](IT-UO-Topic-search#uo-addfindlist) · [Español](ES-UO-Topic-search#uo-addfindlist) · [繁體中文](ZH-TW-UO-Topic-search#uo-addfindlist) · [日本語](JA-UO-Topic-search#uo-addfindlist) · [한국어](KO-UO-Topic-search#uo-addfindlist)
+[Українська](UO-Topic-search#uoaddfindlist) · [Русский](RU-UO-Topic-search#uoaddfindlist) · [English](EN-UO-Topic-search#uoaddfindlist) · [Deutsch](DE-UO-Topic-search#uoaddfindlist) · [Français](FR-UO-Topic-search#uoaddfindlist) · [Italiano](IT-UO-Topic-search#uoaddfindlist) · [Español](ES-UO-Topic-search#uoaddfindlist) · [繁體中文](ZH-TW-UO-Topic-search#uoaddfindlist) · [日本語](JA-UO-Topic-search#uoaddfindlist) · [한국어](KO-UO-Topic-search#uoaddfindlist)
 
 <a name="uo-addfindlist-c-сигнатури"></a>
 ### C#-сигнатури
@@ -326,7 +326,7 @@ case "adddir":
 <a name="uo-addignorelist"></a>
 ## UO.AddIgnoreList
 
-[Українська](UO-Topic-search#uo-addignorelist) · [Русский](RU-UO-Topic-search#uo-addignorelist) · [English](EN-UO-Topic-search#uo-addignorelist) · [Deutsch](DE-UO-Topic-search#uo-addignorelist) · [Français](FR-UO-Topic-search#uo-addignorelist) · [Italiano](IT-UO-Topic-search#uo-addignorelist) · [Español](ES-UO-Topic-search#uo-addignorelist) · [繁體中文](ZH-TW-UO-Topic-search#uo-addignorelist) · [日本語](JA-UO-Topic-search#uo-addignorelist) · [한국어](KO-UO-Topic-search#uo-addignorelist)
+[Українська](UO-Topic-search#uoaddignorelist) · [Русский](RU-UO-Topic-search#uoaddignorelist) · [English](EN-UO-Topic-search#uoaddignorelist) · [Deutsch](DE-UO-Topic-search#uoaddignorelist) · [Français](FR-UO-Topic-search#uoaddignorelist) · [Italiano](IT-UO-Topic-search#uoaddignorelist) · [Español](ES-UO-Topic-search#uoaddignorelist) · [繁體中文](ZH-TW-UO-Topic-search#uoaddignorelist) · [日本語](JA-UO-Topic-search#uoaddignorelist) · [한국어](KO-UO-Topic-search#uoaddignorelist)
 
 <a name="uo-addignorelist-c-сигнатури"></a>
 ### C#-сигнатури
@@ -525,7 +525,7 @@ case "addignorelist":
 <a name="uo-clearbadlocationlist"></a>
 ## UO.ClearBadLocationList
 
-[Українська](UO-Topic-search#uo-clearbadlocationlist) · [Русский](RU-UO-Topic-search#uo-clearbadlocationlist) · [English](EN-UO-Topic-search#uo-clearbadlocationlist) · [Deutsch](DE-UO-Topic-search#uo-clearbadlocationlist) · [Français](FR-UO-Topic-search#uo-clearbadlocationlist) · [Italiano](IT-UO-Topic-search#uo-clearbadlocationlist) · [Español](ES-UO-Topic-search#uo-clearbadlocationlist) · [繁體中文](ZH-TW-UO-Topic-search#uo-clearbadlocationlist) · [日本語](JA-UO-Topic-search#uo-clearbadlocationlist) · [한국어](KO-UO-Topic-search#uo-clearbadlocationlist)
+[Українська](UO-Topic-search#uoclearbadlocationlist) · [Русский](RU-UO-Topic-search#uoclearbadlocationlist) · [English](EN-UO-Topic-search#uoclearbadlocationlist) · [Deutsch](DE-UO-Topic-search#uoclearbadlocationlist) · [Français](FR-UO-Topic-search#uoclearbadlocationlist) · [Italiano](IT-UO-Topic-search#uoclearbadlocationlist) · [Español](ES-UO-Topic-search#uoclearbadlocationlist) · [繁體中文](ZH-TW-UO-Topic-search#uoclearbadlocationlist) · [日本語](JA-UO-Topic-search#uoclearbadlocationlist) · [한국어](KO-UO-Topic-search#uoclearbadlocationlist)
 
 <a name="uo-clearbadlocationlist-c-сигнатури"></a>
 ### C#-сигнатури
@@ -671,7 +671,7 @@ case "clearbadlocationlist": state.BadLocations.Clear(); return InjectionValue.U
 <a name="uo-clearbadobjectlist"></a>
 ## UO.ClearBadObjectList
 
-[Українська](UO-Topic-search#uo-clearbadobjectlist) · [Русский](RU-UO-Topic-search#uo-clearbadobjectlist) · [English](EN-UO-Topic-search#uo-clearbadobjectlist) · [Deutsch](DE-UO-Topic-search#uo-clearbadobjectlist) · [Français](FR-UO-Topic-search#uo-clearbadobjectlist) · [Italiano](IT-UO-Topic-search#uo-clearbadobjectlist) · [Español](ES-UO-Topic-search#uo-clearbadobjectlist) · [繁體中文](ZH-TW-UO-Topic-search#uo-clearbadobjectlist) · [日本語](JA-UO-Topic-search#uo-clearbadobjectlist) · [한국어](KO-UO-Topic-search#uo-clearbadobjectlist)
+[Українська](UO-Topic-search#uoclearbadobjectlist) · [Русский](RU-UO-Topic-search#uoclearbadobjectlist) · [English](EN-UO-Topic-search#uoclearbadobjectlist) · [Deutsch](DE-UO-Topic-search#uoclearbadobjectlist) · [Français](FR-UO-Topic-search#uoclearbadobjectlist) · [Italiano](IT-UO-Topic-search#uoclearbadobjectlist) · [Español](ES-UO-Topic-search#uoclearbadobjectlist) · [繁體中文](ZH-TW-UO-Topic-search#uoclearbadobjectlist) · [日本語](JA-UO-Topic-search#uoclearbadobjectlist) · [한국어](KO-UO-Topic-search#uoclearbadobjectlist)
 
 <a name="uo-clearbadobjectlist-c-сигнатури"></a>
 ### C#-сигнатури
@@ -813,7 +813,7 @@ case "clearbadobjectlist": state.BadObjects.Clear(); return InjectionValue.Unit;
 <a name="uo-clearfindlist"></a>
 ## UO.ClearFindList
 
-[Українська](UO-Topic-search#uo-clearfindlist) · [Русский](RU-UO-Topic-search#uo-clearfindlist) · [English](EN-UO-Topic-search#uo-clearfindlist) · [Deutsch](DE-UO-Topic-search#uo-clearfindlist) · [Français](FR-UO-Topic-search#uo-clearfindlist) · [Italiano](IT-UO-Topic-search#uo-clearfindlist) · [Español](ES-UO-Topic-search#uo-clearfindlist) · [繁體中文](ZH-TW-UO-Topic-search#uo-clearfindlist) · [日本語](JA-UO-Topic-search#uo-clearfindlist) · [한국어](KO-UO-Topic-search#uo-clearfindlist)
+[Українська](UO-Topic-search#uoclearfindlist) · [Русский](RU-UO-Topic-search#uoclearfindlist) · [English](EN-UO-Topic-search#uoclearfindlist) · [Deutsch](DE-UO-Topic-search#uoclearfindlist) · [Français](FR-UO-Topic-search#uoclearfindlist) · [Italiano](IT-UO-Topic-search#uoclearfindlist) · [Español](ES-UO-Topic-search#uoclearfindlist) · [繁體中文](ZH-TW-UO-Topic-search#uoclearfindlist) · [日本語](JA-UO-Topic-search#uoclearfindlist) · [한국어](KO-UO-Topic-search#uoclearfindlist)
 
 <a name="uo-clearfindlist-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1011,7 +1011,7 @@ case "clearfindlist":
 <a name="uo-clearignorelist"></a>
 ## UO.ClearIgnoreList
 
-[Українська](UO-Topic-search#uo-clearignorelist) · [Русский](RU-UO-Topic-search#uo-clearignorelist) · [English](EN-UO-Topic-search#uo-clearignorelist) · [Deutsch](DE-UO-Topic-search#uo-clearignorelist) · [Français](FR-UO-Topic-search#uo-clearignorelist) · [Italiano](IT-UO-Topic-search#uo-clearignorelist) · [Español](ES-UO-Topic-search#uo-clearignorelist) · [繁體中文](ZH-TW-UO-Topic-search#uo-clearignorelist) · [日本語](JA-UO-Topic-search#uo-clearignorelist) · [한국어](KO-UO-Topic-search#uo-clearignorelist)
+[Українська](UO-Topic-search#uoclearignorelist) · [Русский](RU-UO-Topic-search#uoclearignorelist) · [English](EN-UO-Topic-search#uoclearignorelist) · [Deutsch](DE-UO-Topic-search#uoclearignorelist) · [Français](FR-UO-Topic-search#uoclearignorelist) · [Italiano](IT-UO-Topic-search#uoclearignorelist) · [Español](ES-UO-Topic-search#uoclearignorelist) · [繁體中文](ZH-TW-UO-Topic-search#uoclearignorelist) · [日本語](JA-UO-Topic-search#uoclearignorelist) · [한국어](KO-UO-Topic-search#uoclearignorelist)
 
 <a name="uo-clearignorelist-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1220,7 +1220,7 @@ case "clearignorelist":
 <a name="uo-count"></a>
 ## UO.Count
 
-[Українська](UO-Topic-search#uo-count) · [Русский](RU-UO-Topic-search#uo-count) · [English](EN-UO-Topic-search#uo-count) · [Deutsch](DE-UO-Topic-search#uo-count) · [Français](FR-UO-Topic-search#uo-count) · [Italiano](IT-UO-Topic-search#uo-count) · [Español](ES-UO-Topic-search#uo-count) · [繁體中文](ZH-TW-UO-Topic-search#uo-count) · [日本語](JA-UO-Topic-search#uo-count) · [한국어](KO-UO-Topic-search#uo-count)
+[Українська](UO-Topic-search#uocount) · [Русский](RU-UO-Topic-search#uocount) · [English](EN-UO-Topic-search#uocount) · [Deutsch](DE-UO-Topic-search#uocount) · [Français](FR-UO-Topic-search#uocount) · [Italiano](IT-UO-Topic-search#uocount) · [Español](ES-UO-Topic-search#uocount) · [繁體中文](ZH-TW-UO-Topic-search#uocount) · [日本語](JA-UO-Topic-search#uocount) · [한국어](KO-UO-Topic-search#uocount)
 
 <a name="uo-count-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1490,7 +1490,7 @@ class InventoryCounter(ClassicUO.CSharp.CSharpGameApi api)
 
 ## UO.CountGround
 
-[Українська](UO-Topic-search#uo-countground) · [Русский](RU-UO-Topic-search#uo-countground) · [English](EN-UO-Topic-search#uo-countground) · [Deutsch](DE-UO-Topic-search#uo-countground) · [Français](FR-UO-Topic-search#uo-countground) · [Italiano](IT-UO-Topic-search#uo-countground) · [Español](ES-UO-Topic-search#uo-countground) · [繁體中文](ZH-TW-UO-Topic-search#uo-countground) · [日本語](JA-UO-Topic-search#uo-countground) · [한국어](KO-UO-Topic-search#uo-countground)
+[Українська](UO-Topic-search#uocountground) · [Русский](RU-UO-Topic-search#uocountground) · [English](EN-UO-Topic-search#uocountground) · [Deutsch](DE-UO-Topic-search#uocountground) · [Français](FR-UO-Topic-search#uocountground) · [Italiano](IT-UO-Topic-search#uocountground) · [Español](ES-UO-Topic-search#uocountground) · [繁體中文](ZH-TW-UO-Topic-search#uocountground) · [日本語](JA-UO-Topic-search#uocountground) · [한국어](KO-UO-Topic-search#uocountground)
 
 <a name="uo-countground-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1667,7 +1667,7 @@ public int CountGround(InjectionValue type, InjectionValue color)
 <a name="uo-deletefindlist"></a>
 ## UO.DeleteFindList
 
-[Українська](UO-Topic-search#uo-deletefindlist) · [Русский](RU-UO-Topic-search#uo-deletefindlist) · [English](EN-UO-Topic-search#uo-deletefindlist) · [Deutsch](DE-UO-Topic-search#uo-deletefindlist) · [Français](FR-UO-Topic-search#uo-deletefindlist) · [Italiano](IT-UO-Topic-search#uo-deletefindlist) · [Español](ES-UO-Topic-search#uo-deletefindlist) · [繁體中文](ZH-TW-UO-Topic-search#uo-deletefindlist) · [日本語](JA-UO-Topic-search#uo-deletefindlist) · [한국어](KO-UO-Topic-search#uo-deletefindlist)
+[Українська](UO-Topic-search#uodeletefindlist) · [Русский](RU-UO-Topic-search#uodeletefindlist) · [English](EN-UO-Topic-search#uodeletefindlist) · [Deutsch](DE-UO-Topic-search#uodeletefindlist) · [Français](FR-UO-Topic-search#uodeletefindlist) · [Italiano](IT-UO-Topic-search#uodeletefindlist) · [Español](ES-UO-Topic-search#uodeletefindlist) · [繁體中文](ZH-TW-UO-Topic-search#uodeletefindlist) · [日本語](JA-UO-Topic-search#uodeletefindlist) · [한국어](KO-UO-Topic-search#uodeletefindlist)
 
 <a name="uo-deletefindlist-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1884,7 +1884,7 @@ case "deletefindlist":
 <a name="uo-deleteignorelist"></a>
 ## UO.DeleteIgnoreList
 
-[Українська](UO-Topic-search#uo-deleteignorelist) · [Русский](RU-UO-Topic-search#uo-deleteignorelist) · [English](EN-UO-Topic-search#uo-deleteignorelist) · [Deutsch](DE-UO-Topic-search#uo-deleteignorelist) · [Français](FR-UO-Topic-search#uo-deleteignorelist) · [Italiano](IT-UO-Topic-search#uo-deleteignorelist) · [Español](ES-UO-Topic-search#uo-deleteignorelist) · [繁體中文](ZH-TW-UO-Topic-search#uo-deleteignorelist) · [日本語](JA-UO-Topic-search#uo-deleteignorelist) · [한국어](KO-UO-Topic-search#uo-deleteignorelist)
+[Українська](UO-Topic-search#uodeleteignorelist) · [Русский](RU-UO-Topic-search#uodeleteignorelist) · [English](EN-UO-Topic-search#uodeleteignorelist) · [Deutsch](DE-UO-Topic-search#uodeleteignorelist) · [Français](FR-UO-Topic-search#uodeleteignorelist) · [Italiano](IT-UO-Topic-search#uodeleteignorelist) · [Español](ES-UO-Topic-search#uodeleteignorelist) · [繁體中文](ZH-TW-UO-Topic-search#uodeleteignorelist) · [日本語](JA-UO-Topic-search#uodeleteignorelist) · [한국어](KO-UO-Topic-search#uodeleteignorelist)
 
 <a name="uo-deleteignorelist-c-сигнатури"></a>
 ### C#-сигнатури
@@ -2100,7 +2100,7 @@ case "deleteignorelist":
 <a name="uo-findanytype"></a>
 ## UO.FindAnyType
 
-[Українська](UO-Topic-search#uo-findanytype) · [Русский](RU-UO-Topic-search#uo-findanytype) · [English](EN-UO-Topic-search#uo-findanytype) · [Deutsch](DE-UO-Topic-search#uo-findanytype) · [Français](FR-UO-Topic-search#uo-findanytype) · [Italiano](IT-UO-Topic-search#uo-findanytype) · [Español](ES-UO-Topic-search#uo-findanytype) · [繁體中文](ZH-TW-UO-Topic-search#uo-findanytype) · [日本語](JA-UO-Topic-search#uo-findanytype) · [한국어](KO-UO-Topic-search#uo-findanytype)
+[Українська](UO-Topic-search#uofindanytype) · [Русский](RU-UO-Topic-search#uofindanytype) · [English](EN-UO-Topic-search#uofindanytype) · [Deutsch](DE-UO-Topic-search#uofindanytype) · [Français](FR-UO-Topic-search#uofindanytype) · [Italiano](IT-UO-Topic-search#uofindanytype) · [Español](ES-UO-Topic-search#uofindanytype) · [繁體中文](ZH-TW-UO-Topic-search#uofindanytype) · [日本語](JA-UO-Topic-search#uofindanytype) · [한국어](KO-UO-Topic-search#uofindanytype)
 
 <a name="uo-findanytype-c-сигнатури"></a>
 ### C#-сигнатури
@@ -2945,7 +2945,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 <a name="uo-findatcoord"></a>
 ## UO.FindAtCoord
 
-[Українська](UO-Topic-search#uo-findatcoord) · [Русский](RU-UO-Topic-search#uo-findatcoord) · [English](EN-UO-Topic-search#uo-findatcoord) · [Deutsch](DE-UO-Topic-search#uo-findatcoord) · [Français](FR-UO-Topic-search#uo-findatcoord) · [Italiano](IT-UO-Topic-search#uo-findatcoord) · [Español](ES-UO-Topic-search#uo-findatcoord) · [繁體中文](ZH-TW-UO-Topic-search#uo-findatcoord) · [日本語](JA-UO-Topic-search#uo-findatcoord) · [한국어](KO-UO-Topic-search#uo-findatcoord)
+[Українська](UO-Topic-search#uofindatcoord) · [Русский](RU-UO-Topic-search#uofindatcoord) · [English](EN-UO-Topic-search#uofindatcoord) · [Deutsch](DE-UO-Topic-search#uofindatcoord) · [Français](FR-UO-Topic-search#uofindatcoord) · [Italiano](IT-UO-Topic-search#uofindatcoord) · [Español](ES-UO-Topic-search#uofindatcoord) · [繁體中文](ZH-TW-UO-Topic-search#uofindatcoord) · [日本語](JA-UO-Topic-search#uofindatcoord) · [한국어](KO-UO-Topic-search#uofindatcoord)
 
 <a name="uo-findatcoord-c-сигнатури"></a>
 ### C#-сигнатури
@@ -3123,7 +3123,7 @@ case "findatcoord": return new InjectionValue(bridge.FindAtCoord(Arg(0), Arg(1))
 <a name="uo-findbynotoriety"></a>
 ## UO.FindByNotoriety
 
-[Українська](UO-Topic-search#uo-findbynotoriety) · [Русский](RU-UO-Topic-search#uo-findbynotoriety) · [English](EN-UO-Topic-search#uo-findbynotoriety) · [Deutsch](DE-UO-Topic-search#uo-findbynotoriety) · [Français](FR-UO-Topic-search#uo-findbynotoriety) · [Italiano](IT-UO-Topic-search#uo-findbynotoriety) · [Español](ES-UO-Topic-search#uo-findbynotoriety) · [繁體中文](ZH-TW-UO-Topic-search#uo-findbynotoriety) · [日本語](JA-UO-Topic-search#uo-findbynotoriety) · [한국어](KO-UO-Topic-search#uo-findbynotoriety)
+[Українська](UO-Topic-search#uofindbynotoriety) · [Русский](RU-UO-Topic-search#uofindbynotoriety) · [English](EN-UO-Topic-search#uofindbynotoriety) · [Deutsch](DE-UO-Topic-search#uofindbynotoriety) · [Français](FR-UO-Topic-search#uofindbynotoriety) · [Italiano](IT-UO-Topic-search#uofindbynotoriety) · [Español](ES-UO-Topic-search#uofindbynotoriety) · [繁體中文](ZH-TW-UO-Topic-search#uofindbynotoriety) · [日本語](JA-UO-Topic-search#uofindbynotoriety) · [한국어](KO-UO-Topic-search#uofindbynotoriety)
 
 <a name="uo-findbynotoriety-c-сигнатури"></a>
 ### C#-сигнатури
@@ -4086,7 +4086,7 @@ values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1)
 <a name="uo-findcount"></a>
 ## UO.FindCount
 
-[Українська](UO-Topic-search#uo-findcount) · [Русский](RU-UO-Topic-search#uo-findcount) · [English](EN-UO-Topic-search#uo-findcount) · [Deutsch](DE-UO-Topic-search#uo-findcount) · [Français](FR-UO-Topic-search#uo-findcount) · [Italiano](IT-UO-Topic-search#uo-findcount) · [Español](ES-UO-Topic-search#uo-findcount) · [繁體中文](ZH-TW-UO-Topic-search#uo-findcount) · [日本語](JA-UO-Topic-search#uo-findcount) · [한국어](KO-UO-Topic-search#uo-findcount)
+[Українська](UO-Topic-search#uofindcount) · [Русский](RU-UO-Topic-search#uofindcount) · [English](EN-UO-Topic-search#uofindcount) · [Deutsch](DE-UO-Topic-search#uofindcount) · [Français](FR-UO-Topic-search#uofindcount) · [Italiano](IT-UO-Topic-search#uofindcount) · [Español](ES-UO-Topic-search#uofindcount) · [繁體中文](ZH-TW-UO-Topic-search#uofindcount) · [日本語](JA-UO-Topic-search#uofindcount) · [한국어](KO-UO-Topic-search#uofindcount)
 
 <a name="uo-findcount-c-сигнатури"></a>
 ### C#-сигнатури
@@ -4338,7 +4338,7 @@ public int FindCount(InjectionValue id) => bridge.GetQuantity(GetObject(id));
 <a name="uo-finddistance"></a>
 ## UO.FindDistance
 
-[Українська](UO-Topic-search#uo-finddistance) · [Русский](RU-UO-Topic-search#uo-finddistance) · [English](EN-UO-Topic-search#uo-finddistance) · [Deutsch](DE-UO-Topic-search#uo-finddistance) · [Français](FR-UO-Topic-search#uo-finddistance) · [Italiano](IT-UO-Topic-search#uo-finddistance) · [Español](ES-UO-Topic-search#uo-finddistance) · [繁體中文](ZH-TW-UO-Topic-search#uo-finddistance) · [日本語](JA-UO-Topic-search#uo-finddistance) · [한국어](KO-UO-Topic-search#uo-finddistance)
+[Українська](UO-Topic-search#uofinddistance) · [Русский](RU-UO-Topic-search#uofinddistance) · [English](EN-UO-Topic-search#uofinddistance) · [Deutsch](DE-UO-Topic-search#uofinddistance) · [Français](FR-UO-Topic-search#uofinddistance) · [Italiano](IT-UO-Topic-search#uofinddistance) · [Español](ES-UO-Topic-search#uofinddistance) · [繁體中文](ZH-TW-UO-Topic-search#uofinddistance) · [日本語](JA-UO-Topic-search#uofinddistance) · [한국어](KO-UO-Topic-search#uofinddistance)
 
 <a name="uo-finddistance-c-сигнатури"></a>
 ### C#-сигнатури
@@ -4555,7 +4555,7 @@ case "finddistance":
 <a name="uo-findfullquantity"></a>
 ## UO.FindFullQuantity
 
-[Українська](UO-Topic-search#uo-findfullquantity) · [Русский](RU-UO-Topic-search#uo-findfullquantity) · [English](EN-UO-Topic-search#uo-findfullquantity) · [Deutsch](DE-UO-Topic-search#uo-findfullquantity) · [Français](FR-UO-Topic-search#uo-findfullquantity) · [Italiano](IT-UO-Topic-search#uo-findfullquantity) · [Español](ES-UO-Topic-search#uo-findfullquantity) · [繁體中文](ZH-TW-UO-Topic-search#uo-findfullquantity) · [日本語](JA-UO-Topic-search#uo-findfullquantity) · [한국어](KO-UO-Topic-search#uo-findfullquantity)
+[Українська](UO-Topic-search#uofindfullquantity-1) · [Русский](RU-UO-Topic-search#uofindfullquantity-1) · [English](EN-UO-Topic-search#uofindfullquantity-1) · [Deutsch](DE-UO-Topic-search#uofindfullquantity-1) · [Français](FR-UO-Topic-search#uofindfullquantity-1) · [Italiano](IT-UO-Topic-search#uofindfullquantity-1) · [Español](ES-UO-Topic-search#uofindfullquantity-1) · [繁體中文](ZH-TW-UO-Topic-search#uofindfullquantity-1) · [日本語](JA-UO-Topic-search#uofindfullquantity-1) · [한국어](KO-UO-Topic-search#uofindfullquantity-1)
 
 <a name="uo-findfullquantity-c-сигнатури"></a>
 ### C#-сигнатури
@@ -4705,7 +4705,7 @@ case "findfullquantity": return new InjectionValue(bridge.FindFullQuantity());
 <a name="uo-finditem"></a>
 ## UO.FindItem
 
-[Українська](UO-Topic-search#uo-finditem) · [Русский](RU-UO-Topic-search#uo-finditem) · [English](EN-UO-Topic-search#uo-finditem) · [Deutsch](DE-UO-Topic-search#uo-finditem) · [Français](FR-UO-Topic-search#uo-finditem) · [Italiano](IT-UO-Topic-search#uo-finditem) · [Español](ES-UO-Topic-search#uo-finditem) · [繁體中文](ZH-TW-UO-Topic-search#uo-finditem) · [日本語](JA-UO-Topic-search#uo-finditem) · [한국어](KO-UO-Topic-search#uo-finditem)
+[Українська](UO-Topic-search#uofinditem) · [Русский](RU-UO-Topic-search#uofinditem) · [English](EN-UO-Topic-search#uofinditem) · [Deutsch](DE-UO-Topic-search#uofinditem) · [Français](FR-UO-Topic-search#uofinditem) · [Italiano](IT-UO-Topic-search#uofinditem) · [Español](ES-UO-Topic-search#uofinditem) · [繁體中文](ZH-TW-UO-Topic-search#uofinditem) · [日本語](JA-UO-Topic-search#uofinditem) · [한국어](KO-UO-Topic-search#uofinditem)
 
 <a name="uo-finditem-c-сигнатури"></a>
 ### C#-сигнатури
@@ -4855,7 +4855,7 @@ case "finditem": return new InjectionValue(bridge.FindItem);
 <a name="uo-findlist"></a>
 ## UO.FindList
 
-[Українська](UO-Topic-search#uo-findlist) · [Русский](RU-UO-Topic-search#uo-findlist) · [English](EN-UO-Topic-search#uo-findlist) · [Deutsch](DE-UO-Topic-search#uo-findlist) · [Français](FR-UO-Topic-search#uo-findlist) · [Italiano](IT-UO-Topic-search#uo-findlist) · [Español](ES-UO-Topic-search#uo-findlist) · [繁體中文](ZH-TW-UO-Topic-search#uo-findlist) · [日本語](JA-UO-Topic-search#uo-findlist) · [한국어](KO-UO-Topic-search#uo-findlist)
+[Українська](UO-Topic-search#uofindlist) · [Русский](RU-UO-Topic-search#uofindlist) · [English](EN-UO-Topic-search#uofindlist) · [Deutsch](DE-UO-Topic-search#uofindlist) · [Français](FR-UO-Topic-search#uofindlist) · [Italiano](IT-UO-Topic-search#uofindlist) · [Español](ES-UO-Topic-search#uofindlist) · [繁體中文](ZH-TW-UO-Topic-search#uofindlist) · [日本語](JA-UO-Topic-search#uofindlist) · [한국어](KO-UO-Topic-search#uofindlist)
 
 <a name="uo-findlist-c-сигнатури"></a>
 ### C#-сигнатури

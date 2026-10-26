@@ -7,7 +7,7 @@
 Каждая команда открывает карточку с C#-сигнатурами, параметрами и несколькими самостоятельными примерами.
 
 <a id="api-uo-charactertitle"></a>
-### [UO.CharacterTitle](RU-UO-Topic-character#uo-charactertitle)
+### [UO.CharacterTitle](RU-UO-Topic-character#uocharactertitle)
 
 [Персонаж](RU-UO-Topic-character)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-charname"></a>
-### [UO.CharName](RU-UO-Topic-character#uo-charname)
+### [UO.CharName](RU-UO-Topic-character#uocharname)
 
 [Персонаж](RU-UO-Topic-character)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-chartitle"></a>
-### [UO.CharTitle](RU-UO-Topic-character#uo-chartitle)
+### [UO.CharTitle](RU-UO-Topic-character#uochartitle)
 
 [Персонаж](RU-UO-Topic-character)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-getrace"></a>
-### [UO.GetRace](RU-UO-Topic-character-Part-2#uo-getrace)
+### [UO.GetRace](RU-UO-Topic-character-Part-2#uogetrace)
 
 [Персонаж](RU-UO-Topic-character)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-getsex"></a>
-### [UO.GetSex](RU-UO-Topic-character-Part-3#uo-getsex)
+### [UO.GetSex](RU-UO-Topic-character-Part-3#uogetsex)
 
 [Персонаж](RU-UO-Topic-character)
 
@@ -47,21 +47,21 @@
 
 
 <a id="api-uo-info"></a>
-### [UO.Info](RU-UO-Topic-diagnostics-introspection#uo-info)
+### [UO.Info](RU-UO-Topic-diagnostics-introspection#uoinfo)
 
 [Диагностика и самоанализ](RU-UO-Topic-diagnostics-introspection)
 
 Без аргумента включает локальный прицел для выбора загруженного предмета или персонажа. После выбора открывает окно C# Object Information и выводит информацию в журнал. Форма Info(serial) сразу выводит текст об указанном объекте в журнал и не открывает инспектор. Если интерактивный выбор недоступен, форма без аргумента использует lasttarget. Для земли и статических тайлов служит InfoTile.
 
 <a id="api-uo-infocolor"></a>
-### [UO.InfoColor](RU-UO-Topic-diagnostics-introspection#uo-infocolor)
+### [UO.InfoColor](RU-UO-Topic-diagnostics-introspection#uoinfocolor)
 
 [Диагностика и самоанализ](RU-UO-Topic-diagnostics-introspection)
 
 Выводит цвет объекта в журнал в шестнадцатеричном виде 0xHHHH. Без аргумента используется lasttarget; возвращаемого значения нет.
 
 <a id="api-uo-race"></a>
-### [UO.Race](RU-UO-Topic-character-Part-4#uo-race)
+### [UO.Race](RU-UO-Topic-character-Part-4#uorace)
 
 [Персонаж](RU-UO-Topic-character)
 
@@ -69,7 +69,7 @@
 
 
 <a id="api-uo-sex"></a>
-### [UO.Sex](RU-UO-Topic-character-Part-4#uo-sex)
+### [UO.Sex](RU-UO-Topic-character-Part-4#uosex)
 
 [Персонаж](RU-UO-Topic-character)
 

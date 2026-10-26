@@ -4,7 +4,7 @@
 
 [ホーム](JA-Home) · [カタログ](JA-Reference-Catalogs)
 
-[全呪文 / 全呪文](JA-Spell-Catalog)・[UO.Cast](JA-UO-Topic-magic#uo-cast)
+[全呪文 / 全呪文](JA-Spell-Catalog)・[UO.Cast](JA-UO-Topic-magic#uocast-1)
 
 名前、ID、ターゲットおよび列の意味を選択するための完全なルール: [呪文カタログ](JA-Spell-Catalog)。
 

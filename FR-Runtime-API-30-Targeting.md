@@ -7,7 +7,7 @@
 Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
 
 <a id="api-uo-canceltarget"></a>
-### [UO.CancelTarget](FR-UO-Topic-targeting#uo-canceltarget)
+### [UO.CancelTarget](FR-UO-Topic-targeting#uocanceltarget)
 
 [Targeting](FR-UO-Topic-targeting)
 
@@ -15,7 +15,7 @@ Annule le curseur actif et efface les réponses préparées en forme de croix.
 
 
 <a id="api-uo-cancelwaittarget"></a>
-### [UO.CancelWaitTarget](FR-UO-Topic-targeting#uo-cancelwaittarget)
+### [UO.CancelWaitTarget](FR-UO-Topic-targeting#uocancelwaittarget)
 
 [Targeting](FR-UO-Topic-targeting)
 
@@ -23,7 +23,7 @@ Efface les réponses préparées en forme de croix.
 
 
 <a id="api-uo-clientrequestobjecttarget"></a>
-### [UO.ClientRequestObjectTarget](FR-UO-Topic-targeting#uo-clientrequestobjecttarget)
+### [UO.ClientRequestObjectTarget](FR-UO-Topic-targeting#uoclientrequestobjecttarget)
 
 [Targeting](FR-UO-Topic-targeting)
 
@@ -31,7 +31,7 @@ Ouvre un réticule local pour sélectionner manuellement un élément ou un pers
 
 
 <a id="api-uo-clientrequesttiletarget"></a>
-### [UO.ClientRequestTileTarget](FR-UO-Topic-targeting#uo-clientrequesttiletarget)
+### [UO.ClientRequestTileTarget](FR-UO-Topic-targeting#uoclientrequesttiletarget)
 
 [Targeting](FR-UO-Topic-targeting)
 
@@ -39,7 +39,7 @@ Ouvre un réticule local pour sélectionner manuellement un point/une tuile ou u
 
 
 <a id="api-uo-clienttargetresponse"></a>
-### [UO.ClientTargetResponse](FR-UO-Topic-targeting#uo-clienttargetresponse)
+### [UO.ClientTargetResponse](FR-UO-Topic-targeting#uoclienttargetresponse)
 
 [Targeting](FR-UO-Topic-targeting)
 
@@ -47,7 +47,7 @@ Copie le résultat du dernier ClientRequest* local dans un tableau.
 
 
 <a id="api-uo-clienttargetresponsepresent"></a>
-### [UO.ClientTargetResponsePresent](FR-UO-Topic-targeting#uo-clienttargetresponsepresent)
+### [UO.ClientTargetResponsePresent](FR-UO-Topic-targeting#uoclienttargetresponsepresent)
 
 [Targeting](FR-UO-Topic-targeting)
 
@@ -55,7 +55,7 @@ Vérifie si une réponse a été reçue à la dernière demande de sélection lo
 
 
 <a id="api-uo-iswaittargetactive"></a>
-### [UO.IsWaitTargetActive](FR-UO-Topic-targeting#uo-iswaittargetactive)
+### [UO.IsWaitTargetActive](FR-UO-Topic-targeting#uoiswaittargetactive)
 
 [Targeting](FR-UO-Topic-targeting)
 
@@ -63,7 +63,7 @@ Vérifie si les réponses préparées restent dans la file d'attente cible.
 
 
 <a id="api-uo-target"></a>
-### [UO.Target](FR-UO-Topic-targeting#uo-target)
+### [UO.Target](FR-UO-Topic-targeting#uotarget)
 
 [Targeting](FR-UO-Topic-targeting)
 
@@ -71,7 +71,7 @@ Annule/définit la cible attendue ou envoie un paquet cible explicite.
 
 
 <a id="api-uo-targetbyresource"></a>
-### [UO.TargetByResource](FR-UO-Topic-targeting#uo-targetbyresource)
+### [UO.TargetByResource](FR-UO-Topic-targeting#uotargetbyresource)
 
 [Targeting](FR-UO-Topic-targeting)
 
@@ -79,7 +79,7 @@ Recherche un élément à graphic, prépare une cible donnée et utilise l'élé
 
 
 <a id="api-uo-targetid"></a>
-### [UO.TargetID](FR-UO-Topic-targeting#uo-targetid)
+### [UO.TargetID](FR-UO-Topic-targeting#uotargetid)
 
 [Targeting](FR-UO-Topic-targeting)
 
@@ -87,7 +87,7 @@ Lit l'ID du curseur cible actuel.
 
 
 <a id="api-uo-targeting"></a>
-### [UO.Targeting](FR-UO-Topic-targeting#uo-targeting)
+### [UO.Targeting](FR-UO-Topic-targeting#uotargeting)
 
 [Targeting](FR-UO-Topic-targeting)
 
@@ -95,7 +95,7 @@ Vérifie un curseur de sélection de cible actif dans le client.
 
 
 <a id="api-uo-targetpresent"></a>
-### [UO.TargetPresent](FR-UO-Topic-targeting#uo-targetpresent)
+### [UO.TargetPresent](FR-UO-Topic-targeting#uotargetpresent)
 
 [Targeting](FR-UO-Topic-targeting)
 
@@ -103,7 +103,7 @@ Vérifie un curseur de sélection de cible actif dans le client.
 
 
 <a id="api-uo-targettoobject"></a>
-### [UO.TargetToObject](FR-UO-Topic-targeting#uo-targettoobject)
+### [UO.TargetToObject](FR-UO-Topic-targeting#uotargettoobject)
 
 [Targeting](FR-UO-Topic-targeting)
 
@@ -111,7 +111,7 @@ Répond immédiatement à un objet serial cible de serveur déjà actif.
 
 
 <a id="api-uo-targettotile"></a>
-### [UO.TargetToTile](FR-UO-Topic-targeting#uo-targettotile)
+### [UO.TargetToTile](FR-UO-Topic-targeting#uotargettotile)
 
 [Targeting](FR-UO-Topic-targeting)
 
@@ -119,7 +119,7 @@ Répond immédiatement à une cible de serveur déjà active avec les coordonné
 
 
 <a id="api-uo-targettoxyz"></a>
-### [UO.TargetToXYZ](FR-UO-Topic-targeting#uo-targettoxyz)
+### [UO.TargetToXYZ](FR-UO-Topic-targeting#uotargettoxyz-1)
 
 [Targeting](FR-UO-Topic-targeting)
 
@@ -127,7 +127,7 @@ Répond immédiatement à une cible de serveur déjà active avec les coordonné
 
 
 <a id="api-uo-tickstarget"></a>
-### [UO.TicksTarget](FR-UO-Topic-targeting#uo-tickstarget)
+### [UO.TicksTarget](FR-UO-Topic-targeting#uotickstarget)
 
 [Targeting](FR-UO-Topic-targeting)
 
@@ -135,7 +135,7 @@ Lit le dernier horodatage de provisionnement de la cible via WaitTargetObject/Wa
 
 
 <a id="api-uo-waitforclienttargetresponse"></a>
-### [UO.WaitForClientTargetResponse](FR-UO-Topic-targeting#uo-waitforclienttargetresponse)
+### [UO.WaitForClientTargetResponse](FR-UO-Topic-targeting#uowaitforclienttargetresponse)
 
 [Targeting](FR-UO-Topic-targeting)
 
@@ -143,7 +143,7 @@ Attend la fin de la sélection locale ClientRequestObjectTarget/ClientRequestTil
 
 
 <a id="api-uo-waitfortarget"></a>
-### [UO.WaitForTarget](FR-UO-Topic-targeting#uo-waitfortarget)
+### [UO.WaitForTarget](FR-UO-Topic-targeting#uowaitfortarget)
 
 [Targeting](FR-UO-Topic-targeting)
 
@@ -151,7 +151,7 @@ Attend que le curseur cible actif apparaisse dans le délai imparti.
 
 
 <a id="api-uo-waittarget"></a>
-### [UO.WaitTarget](FR-UO-Topic-targeting#uo-waittarget)
+### [UO.WaitTarget](FR-UO-Topic-targeting#uowaittarget)
 
 [Targeting](FR-UO-Topic-targeting)
 
@@ -159,7 +159,7 @@ Place serial dans la file d'attente de la prochaine demande de cible, ou sélect
 
 
 <a id="api-uo-waittargetground"></a>
-### [UO.WaitTargetGround](FR-UO-Topic-targeting#uo-waittargetground)
+### [UO.WaitTargetGround](FR-UO-Topic-targeting#uowaittargetground)
 
 [Targeting](FR-UO-Topic-targeting)
 
@@ -167,7 +167,7 @@ Recherche un élément à graphic/hue et le place dans la file d'attente de la c
 
 
 <a id="api-uo-waittargetlast"></a>
-### [UO.WaitTargetLast](FR-UO-Topic-targeting#uo-waittargetlast)
+### [UO.WaitTargetLast](FR-UO-Topic-targeting#uowaittargetlast)
 
 [Targeting](FR-UO-Topic-targeting)
 
@@ -175,7 +175,7 @@ Prépare une réponse à la prochaine cible du serveur via l'alias lasttarget.
 
 
 <a id="api-uo-waittargetobject"></a>
-### [UO.WaitTargetObject](FR-UO-Topic-targeting#uo-waittargetobject)
+### [UO.WaitTargetObject](FR-UO-Topic-targeting#uowaittargetobject-1)
 
 [Targeting](FR-UO-Topic-targeting)
 
@@ -183,7 +183,7 @@ Prépare une ou deux réponses serial consécutives aux vues du serveur.
 
 
 <a id="api-uo-waittargetobjecttype"></a>
-### [UO.WaitTargetObjectType](FR-UO-Topic-targeting#uo-waittargetobjecttype)
+### [UO.WaitTargetObjectType](FR-UO-Topic-targeting#uowaittargetobjecttype)
 
 [Targeting](FR-UO-Topic-targeting)
 
@@ -191,7 +191,7 @@ Prépare deux cibles séquentielles : un objet donné et un objet trouvé au sol
 
 
 <a id="api-uo-waittargetself"></a>
-### [UO.WaitTargetSelf](FR-UO-Topic-targeting#uo-waittargetself)
+### [UO.WaitTargetSelf](FR-UO-Topic-targeting#uowaittargetself)
 
 [Targeting](FR-UO-Topic-targeting)
 
@@ -199,7 +199,7 @@ Prépare une réponse à la prochaine cible du serveur via l'alias self.
 
 
 <a id="api-uo-waittargettile"></a>
-### [UO.WaitTargetTile](FR-UO-Topic-targeting#uo-waittargettile)
+### [UO.WaitTargetTile](FR-UO-Topic-targeting#uowaittargettile)
 
 [Targeting](FR-UO-Topic-targeting)
 
@@ -207,7 +207,7 @@ Prépare une cible de coordonnées avec des graphiques de tuiles facultatifs.
 
 
 <a id="api-uo-waittargettype"></a>
-### [UO.WaitTargetType](FR-UO-Topic-targeting#uo-waittargettype)
+### [UO.WaitTargetType](FR-UO-Topic-targeting#uowaittargettype)
 
 [Targeting](FR-UO-Topic-targeting)
 

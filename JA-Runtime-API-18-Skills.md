@@ -7,7 +7,7 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-getskillcap"></a>
-### [UO.GetSkillCap](JA-UO-Topic-skills#uo-getskillcap)
+### [UO.GetSkillCap](JA-UO-Topic-skills#uogetskillcap)
 
 [スキル](JA-UO-Topic-skills)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-getskillcurrentvalue"></a>
-### [UO.GetSkillCurrentValue](JA-UO-Topic-skills#uo-getskillcurrentvalue)
+### [UO.GetSkillCurrentValue](JA-UO-Topic-skills#uogetskillcurrentvalue)
 
 [スキル](JA-UO-Topic-skills)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-getskilllockstate"></a>
-### [UO.GetSkillLockState](JA-UO-Topic-skills#uo-getskilllockstate)
+### [UO.GetSkillLockState](JA-UO-Topic-skills#uogetskilllockstate)
 
 [スキル](JA-UO-Topic-skills)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-getskillvalue"></a>
-### [UO.GetSkillValue](JA-UO-Topic-skills#uo-getskillvalue)
+### [UO.GetSkillValue](JA-UO-Topic-skills#uogetskillvalue-1)
 
 [スキル](JA-UO-Topic-skills)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-setskilllockstate"></a>
-### [UO.SetSkillLockState](JA-UO-Topic-skills#uo-setskilllockstate)
+### [UO.SetSkillLockState](JA-UO-Topic-skills#uosetskilllockstate)
 
 [スキル](JA-UO-Topic-skills)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-skilllockstate"></a>
-### [UO.SkillLockState](JA-UO-Topic-skills#uo-skilllockstate)
+### [UO.SkillLockState](JA-UO-Topic-skills#uoskilllockstate)
 
 [スキル](JA-UO-Topic-skills)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-skillval"></a>
-### [UO.SkillVal](JA-UO-Topic-skills#uo-skillval)
+### [UO.SkillVal](JA-UO-Topic-skills#uoskillval)
 
 [スキル](JA-UO-Topic-skills)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-ticksskill"></a>
-### [UO.TicksSkill](JA-UO-Topic-skills#uo-ticksskill)
+### [UO.TicksSkill](JA-UO-Topic-skills#uoticksskill)
 
 [スキル](JA-UO-Topic-skills)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-useskill"></a>
-### [UO.UseSkill](JA-UO-Topic-skills#uo-useskill)
+### [UO.UseSkill](JA-UO-Topic-skills#uouseskill-1)
 
 [スキル](JA-UO-Topic-skills)
 

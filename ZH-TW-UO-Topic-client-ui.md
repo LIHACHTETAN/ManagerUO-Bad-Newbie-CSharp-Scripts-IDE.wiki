@@ -10,34 +10,34 @@
 
 |主題 |命令與解釋 |
 | --- | --- |
-| Print | [UO.Print](ZH-TW-UO-Topic-client-ui#uo-print) |
-| ClientPrint | [UO.ClientPrint](ZH-TW-UO-Topic-client-ui#uo-clientprint) |
-| Info Window | [UO.FillInfoWindow](ZH-TW-UO-Topic-client-ui#uo-fillinfowindow) · [UO.ClearInfoWindow](ZH-TW-UO-Topic-client-ui#uo-clearinfowindow) · [UO.FillNewWindow](ZH-TW-UO-Topic-client-ui#uo-fillnewwindow) |
-| Text Window | [UO.TextOpen](ZH-TW-UO-Topic-client-ui#uo-textopen) · [UO.TextPrint](ZH-TW-UO-Topic-client-ui#uo-textprint) · [UO.TextClear](ZH-TW-UO-Topic-client-ui#uo-textclear) · [UO.TextClose](ZH-TW-UO-Topic-client-ui#uo-textclose) |
-|簡單的阿甘| [UO.CloseSimpleGump](ZH-TW-UO-Topic-client-ui#uo-closesimplegump) |
-| Close UI Window | [UO.CloseClientUIWindow](ZH-TW-UO-Topic-client-ui#uo-closeclientuiwindow) |
-| Circle Transparency | [UO.CircleTrans](ZH-TW-UO-Topic-client-ui#uo-circletrans) |
-| Show Z | [UO.SetShowZ](ZH-TW-UO-Topic-client-ui#uo-setshowz) |
-| Open IDE | [UO.OpenIDE](ZH-TW-UO-Topic-client-ui#uo-openide) |
+| Print | [UO.Print](ZH-TW-UO-Topic-client-ui#uoprint-1) |
+| ClientPrint | [UO.ClientPrint](ZH-TW-UO-Topic-client-ui#uoclientprint) |
+| Info Window | [UO.FillInfoWindow](ZH-TW-UO-Topic-client-ui#uofillinfowindow-1) · [UO.ClearInfoWindow](ZH-TW-UO-Topic-client-ui#uoclearinfowindow) · [UO.FillNewWindow](ZH-TW-UO-Topic-client-ui#uofillnewwindow) |
+| Text Window | [UO.TextOpen](ZH-TW-UO-Topic-client-ui#uotextopen) · [UO.TextPrint](ZH-TW-UO-Topic-client-ui#uotextprint) · [UO.TextClear](ZH-TW-UO-Topic-client-ui#uotextclear) · [UO.TextClose](ZH-TW-UO-Topic-client-ui#uotextclose) |
+|簡單的阿甘| [UO.CloseSimpleGump](ZH-TW-UO-Topic-client-ui#uoclosesimplegump) |
+| Close UI Window | [UO.CloseClientUIWindow](ZH-TW-UO-Topic-client-ui#uocloseclientuiwindow) |
+| Circle Transparency | [UO.CircleTrans](ZH-TW-UO-Topic-client-ui#uocircletrans) |
+| Show Z | [UO.SetShowZ](ZH-TW-UO-Topic-client-ui#uosetshowz) |
+| Open IDE | [UO.OpenIDE](ZH-TW-UO-Topic-client-ui#uoopenide) |
 
 <a id="все-команды-темы"></a>
 ## 所有主題命令
 
 ### 留言
 
-[UO.Print](ZH-TW-UO-Topic-client-ui#uo-print) · [UO.ClientPrint](ZH-TW-UO-Topic-client-ui#uo-clientprint) · [UO.ClientPrintEx](ZH-TW-UO-Topic-client-ui#uo-clientprintex) · [UO.CharPrint](ZH-TW-UO-Topic-client-ui#uo-charprint) · [UO.ColorPrint](ZH-TW-UO-Topic-client-ui#uo-colorprint) · [UO.ConsolePrint](ZH-TW-UO-Topic-client-ui#uo-consoleprint) · [UO.ServerPrint](ZH-TW-UO-Topic-client-ui#uo-serverprint) · [UO.SetSilentMode](ZH-TW-UO-Topic-client-ui#uo-setsilentmode) · [UO.ConColor](ZH-TW-UO-Topic-client-ui#uo-concolor) · [UO.FontColor](ZH-TW-UO-Topic-client-ui#uo-fontcolor)
+[UO.Print](ZH-TW-UO-Topic-client-ui#uoprint-1) · [UO.ClientPrint](ZH-TW-UO-Topic-client-ui#uoclientprint) · [UO.ClientPrintEx](ZH-TW-UO-Topic-client-ui#uoclientprintex) · [UO.CharPrint](ZH-TW-UO-Topic-client-ui#uocharprint) · [UO.ColorPrint](ZH-TW-UO-Topic-client-ui#uocolorprint) · [UO.ConsolePrint](ZH-TW-UO-Topic-client-ui#uoconsoleprint) · [UO.ServerPrint](ZH-TW-UO-Topic-client-ui#uoserverprint) · [UO.SetSilentMode](ZH-TW-UO-Topic-client-ui#uosetsilentmode) · [UO.ConColor](ZH-TW-UO-Topic-client-ui#uoconcolor) · [UO.FontColor](ZH-TW-UO-Topic-client-ui#uofontcolor)
 
 ### 視窗
 
-[UO.ClearInfoWindow](ZH-TW-UO-Topic-client-ui#uo-clearinfowindow) · [UO.FillInfoWindow](ZH-TW-UO-Topic-client-ui#uo-fillinfowindow) · [UO.FillNewWindow](ZH-TW-UO-Topic-client-ui#uo-fillnewwindow) · [UO.TextOpen](ZH-TW-UO-Topic-client-ui#uo-textopen) · [UO.TextClear](ZH-TW-UO-Topic-client-ui#uo-textclear) · [UO.TextClose](ZH-TW-UO-Topic-client-ui#uo-textclose) · [UO.TextPrint](ZH-TW-UO-Topic-client-ui#uo-textprint) · [UO.CloseSimpleGump](ZH-TW-UO-Topic-client-ui#uo-closesimplegump) · [UO.CloseClientUIWindow](ZH-TW-UO-Topic-client-ui#uo-closeclientuiwindow) · [UO.ShowJournal](ZH-TW-UO-Topic-client-ui#uo-showjournal) · [UO.OpenIDE](ZH-TW-UO-Topic-client-ui#uo-openide) · [UO.HelpRequest](ZH-TW-UO-Topic-client-ui#uo-helprequest) · [UO.ActivateHandle](ZH-TW-UO-Topic-client-ui#uo-activatehandle) · [UO.CloseHandle](ZH-TW-UO-Topic-client-ui#uo-closehandle) · [UO.Snap](ZH-TW-UO-Topic-client-ui#uo-snap)
+[UO.ClearInfoWindow](ZH-TW-UO-Topic-client-ui#uoclearinfowindow) · [UO.FillInfoWindow](ZH-TW-UO-Topic-client-ui#uofillinfowindow-1) · [UO.FillNewWindow](ZH-TW-UO-Topic-client-ui#uofillnewwindow) · [UO.TextOpen](ZH-TW-UO-Topic-client-ui#uotextopen) · [UO.TextClear](ZH-TW-UO-Topic-client-ui#uotextclear) · [UO.TextClose](ZH-TW-UO-Topic-client-ui#uotextclose) · [UO.TextPrint](ZH-TW-UO-Topic-client-ui#uotextprint) · [UO.CloseSimpleGump](ZH-TW-UO-Topic-client-ui#uoclosesimplegump) · [UO.CloseClientUIWindow](ZH-TW-UO-Topic-client-ui#uocloseclientuiwindow) · [UO.ShowJournal](ZH-TW-UO-Topic-client-ui#uoshowjournal) · [UO.OpenIDE](ZH-TW-UO-Topic-client-ui#uoopenide) · [UO.HelpRequest](ZH-TW-UO-Topic-client-ui#uohelprequest) · [UO.ActivateHandle](ZH-TW-UO-Topic-client-ui#uoactivatehandle) · [UO.CloseHandle](ZH-TW-UO-Topic-client-ui#uoclosehandle) · [UO.Snap](ZH-TW-UO-Topic-client-ui#uosnap)
 
 ### 物件顯示
 
-[UO.Hide](ZH-TW-UO-Topic-client-ui#uo-hide) · [UO.ClientHide](ZH-TW-UO-Topic-client-ui#uo-clienthide) · [UO.ClientMarkChar](ZH-TW-UO-Topic-client-ui#uo-clientmarkchar) · [UO.CircleTrans](ZH-TW-UO-Topic-client-ui#uo-circletrans) · [UO.SetShowZ](ZH-TW-UO-Topic-client-ui#uo-setshowz) · [UO.Morph](ZH-TW-UO-Topic-client-ui#uo-morph)
+[UO.Hide](ZH-TW-UO-Topic-client-ui#uohide) · [UO.ClientHide](ZH-TW-UO-Topic-client-ui#uoclienthide) · [UO.ClientMarkChar](ZH-TW-UO-Topic-client-ui#uoclientmarkchar) · [UO.CircleTrans](ZH-TW-UO-Topic-client-ui#uocircletrans) · [UO.SetShowZ](ZH-TW-UO-Topic-client-ui#uosetshowz) · [UO.Morph](ZH-TW-UO-Topic-client-ui#uomorph)
 
 ### 人物
 
-[UO.AddFigure](ZH-TW-UO-Topic-client-ui#uo-addfigure) · [UO.UpdateFigure](ZH-TW-UO-Topic-client-ui#uo-updatefigure) · [UO.RemoveFigure](ZH-TW-UO-Topic-client-ui#uo-removefigure) · [UO.ClearFigures](ZH-TW-UO-Topic-client-ui#uo-clearfigures)
+[UO.AddFigure](ZH-TW-UO-Topic-client-ui#uoaddfigure) · [UO.UpdateFigure](ZH-TW-UO-Topic-client-ui#uoupdatefigure) · [UO.RemoveFigure](ZH-TW-UO-Topic-client-ui#uoremovefigure) · [UO.ClearFigures](ZH-TW-UO-Topic-client-ui#uoclearfigures)
 
 ## 關於該主題的範例
 
@@ -45,7 +45,7 @@
 
 ### UO.Print
 
-[參數、結果及所有場景](ZH-TW-UO-Topic-client-ui#uo-print)
+[參數、結果及所有場景](ZH-TW-UO-Topic-client-ui#uoprint-1)
 
 ```csharp
 var processed = 12;
@@ -54,7 +54,7 @@ UO.Print("Processed item entries: " + Convert.ToString(processed), 0x0044);
 
 ### UO.FillInfoWindow
 
-[參數、結果及所有場景](ZH-TW-UO-Topic-client-ui#uo-fillinfowindow)
+[參數、結果及所有場景](ZH-TW-UO-Topic-client-ui#uofillinfowindow-1)
 
 ```csharp
 UO.FillInfoWindow("Status ready");
@@ -67,7 +67,7 @@ UO.FillInfoWindow("Status ready");
 <a name="uo-activatehandle"></a>
 ## UO.ActivateHandle
 
-[Українська](UO-Topic-client-ui#uo-activatehandle) · [Русский](RU-UO-Topic-client-ui#uo-activatehandle) · [English](EN-UO-Topic-client-ui#uo-activatehandle) · [Deutsch](DE-UO-Topic-client-ui#uo-activatehandle) · [Français](FR-UO-Topic-client-ui#uo-activatehandle) · [Italiano](IT-UO-Topic-client-ui#uo-activatehandle) · [Español](ES-UO-Topic-client-ui#uo-activatehandle) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-activatehandle) · [日本語](JA-UO-Topic-client-ui#uo-activatehandle) · [한국어](KO-UO-Topic-client-ui#uo-activatehandle)
+[Українська](UO-Topic-client-ui#uoactivatehandle) · [Русский](RU-UO-Topic-client-ui#uoactivatehandle) · [English](EN-UO-Topic-client-ui#uoactivatehandle) · [Deutsch](DE-UO-Topic-client-ui#uoactivatehandle) · [Français](FR-UO-Topic-client-ui#uoactivatehandle) · [Italiano](IT-UO-Topic-client-ui#uoactivatehandle) · [Español](ES-UO-Topic-client-ui#uoactivatehandle) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoactivatehandle) · [日本語](JA-UO-Topic-client-ui#uoactivatehandle) · [한국어](KO-UO-Topic-client-ui#uoactivatehandle)
 
 <a name="uo-activatehandle-c-簽章"></a>
 ### C# 簽章
@@ -213,7 +213,7 @@ public void ActivateHandle() => bridge.ActivateHandle();
 <a name="uo-addfigure"></a>
 ## UO.AddFigure
 
-[Українська](UO-Topic-client-ui#uo-addfigure) · [Русский](RU-UO-Topic-client-ui#uo-addfigure) · [English](EN-UO-Topic-client-ui#uo-addfigure) · [Deutsch](DE-UO-Topic-client-ui#uo-addfigure) · [Français](FR-UO-Topic-client-ui#uo-addfigure) · [Italiano](IT-UO-Topic-client-ui#uo-addfigure) · [Español](ES-UO-Topic-client-ui#uo-addfigure) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-addfigure) · [日本語](JA-UO-Topic-client-ui#uo-addfigure) · [한국어](KO-UO-Topic-client-ui#uo-addfigure)
+[Українська](UO-Topic-client-ui#uoaddfigure) · [Русский](RU-UO-Topic-client-ui#uoaddfigure) · [English](EN-UO-Topic-client-ui#uoaddfigure) · [Deutsch](DE-UO-Topic-client-ui#uoaddfigure) · [Français](FR-UO-Topic-client-ui#uoaddfigure) · [Italiano](IT-UO-Topic-client-ui#uoaddfigure) · [Español](ES-UO-Topic-client-ui#uoaddfigure) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoaddfigure) · [日本語](JA-UO-Topic-client-ui#uoaddfigure) · [한국어](KO-UO-Topic-client-ui#uoaddfigure)
 
 <a name="uo-addfigure-c-簽章"></a>
 ### C# 簽章
@@ -406,7 +406,7 @@ case "addfigure":
 <a name="uo-charprint"></a>
 ## UO.CharPrint
 
-[Українська](UO-Topic-client-ui#uo-charprint) · [Русский](RU-UO-Topic-client-ui#uo-charprint) · [English](EN-UO-Topic-client-ui#uo-charprint) · [Deutsch](DE-UO-Topic-client-ui#uo-charprint) · [Français](FR-UO-Topic-client-ui#uo-charprint) · [Italiano](IT-UO-Topic-client-ui#uo-charprint) · [Español](ES-UO-Topic-client-ui#uo-charprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-charprint) · [日本語](JA-UO-Topic-client-ui#uo-charprint) · [한국어](KO-UO-Topic-client-ui#uo-charprint)
+[Українська](UO-Topic-client-ui#uocharprint) · [Русский](RU-UO-Topic-client-ui#uocharprint) · [English](EN-UO-Topic-client-ui#uocharprint) · [Deutsch](DE-UO-Topic-client-ui#uocharprint) · [Français](FR-UO-Topic-client-ui#uocharprint) · [Italiano](IT-UO-Topic-client-ui#uocharprint) · [Español](ES-UO-Topic-client-ui#uocharprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uocharprint) · [日本語](JA-UO-Topic-client-ui#uocharprint) · [한국어](KO-UO-Topic-client-ui#uocharprint)
 
 <a name="uo-charprint-c-簽章"></a>
 ### C# 簽章
@@ -436,7 +436,7 @@ void UO.CharPrint(object? id, object? color, object? msg);
 - UO.CharPrint(color, msg) 選擇他的角色。 UO.CharPrint(id, color, msg) 選擇指定物件。兩種形式都使用字體3。 UO.ClientPrintEx 需要按 SenderID、Color、Font、Text 順序排列的所有四個參數。
 - 字體編號是 UO，而不是磅值或 Windows 字體名稱。數量限制在0..255範圍內；特定字體的可用性取決於遊戲檔案。在範例中，3 是普通字體編號。
 - GetSerial 傳回十六進位字串。 Hex2Int 將其轉換為 int，然後與數字0 進行比較；字串「0x00000000」不能被檢查為數字0。
-- [UO.Print](ZH-TW-UO-Topic-client-ui#uo-print) · [UO.CharPrint](ZH-TW-UO-Topic-client-ui#uo-charprint) · [UO.ClientPrintEx](ZH-TW-UO-Topic-client-ui#uo-clientprintex) · [UO.AddToSystemJournalEx](ZH-TW-UO-Topic-journal#uo-addtosystemjournalex)
+- [UO.Print](ZH-TW-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](ZH-TW-UO-Topic-client-ui#uocharprint) · [UO.ClientPrintEx](ZH-TW-UO-Topic-client-ui#uoclientprintex) · [UO.AddToSystemJournalEx](ZH-TW-UO-Topic-journal#uoaddtosystemjournalex)
 
 <a name="uo-charprint-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -623,7 +623,7 @@ public void CharPrint(int id, int color, string msg) => bridge.CharPrint(id, col
 <a name="uo-circletrans"></a>
 ## UO.CircleTrans
 
-[Українська](UO-Topic-client-ui#uo-circletrans) · [Русский](RU-UO-Topic-client-ui#uo-circletrans) · [English](EN-UO-Topic-client-ui#uo-circletrans) · [Deutsch](DE-UO-Topic-client-ui#uo-circletrans) · [Français](FR-UO-Topic-client-ui#uo-circletrans) · [Italiano](IT-UO-Topic-client-ui#uo-circletrans) · [Español](ES-UO-Topic-client-ui#uo-circletrans) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-circletrans) · [日本語](JA-UO-Topic-client-ui#uo-circletrans) · [한국어](KO-UO-Topic-client-ui#uo-circletrans)
+[Українська](UO-Topic-client-ui#uocircletrans) · [Русский](RU-UO-Topic-client-ui#uocircletrans) · [English](EN-UO-Topic-client-ui#uocircletrans) · [Deutsch](DE-UO-Topic-client-ui#uocircletrans) · [Français](FR-UO-Topic-client-ui#uocircletrans) · [Italiano](IT-UO-Topic-client-ui#uocircletrans) · [Español](ES-UO-Topic-client-ui#uocircletrans) · [繁體中文](ZH-TW-UO-Topic-client-ui#uocircletrans) · [日本語](JA-UO-Topic-client-ui#uocircletrans) · [한국어](KO-UO-Topic-client-ui#uocircletrans)
 
 <a name="uo-circletrans-c-簽章"></a>
 ### C# 簽章
@@ -777,7 +777,7 @@ public void CircleTrans(int enabled) => bridge.CircleTrans(enabled);
 <a name="uo-clearfigures"></a>
 ## UO.ClearFigures
 
-[Українська](UO-Topic-client-ui#uo-clearfigures) · [Русский](RU-UO-Topic-client-ui#uo-clearfigures) · [English](EN-UO-Topic-client-ui#uo-clearfigures) · [Deutsch](DE-UO-Topic-client-ui#uo-clearfigures) · [Français](FR-UO-Topic-client-ui#uo-clearfigures) · [Italiano](IT-UO-Topic-client-ui#uo-clearfigures) · [Español](ES-UO-Topic-client-ui#uo-clearfigures) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-clearfigures) · [日本語](JA-UO-Topic-client-ui#uo-clearfigures) · [한국어](KO-UO-Topic-client-ui#uo-clearfigures)
+[Українська](UO-Topic-client-ui#uoclearfigures) · [Русский](RU-UO-Topic-client-ui#uoclearfigures) · [English](EN-UO-Topic-client-ui#uoclearfigures) · [Deutsch](DE-UO-Topic-client-ui#uoclearfigures) · [Français](FR-UO-Topic-client-ui#uoclearfigures) · [Italiano](IT-UO-Topic-client-ui#uoclearfigures) · [Español](ES-UO-Topic-client-ui#uoclearfigures) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoclearfigures) · [日本語](JA-UO-Topic-client-ui#uoclearfigures) · [한국어](KO-UO-Topic-client-ui#uoclearfigures)
 
 <a name="uo-clearfigures-c-簽章"></a>
 ### C# 簽章
@@ -931,7 +931,7 @@ case "clearfigures":
 <a name="uo-clearinfowindow"></a>
 ## UO.ClearInfoWindow
 
-[Українська](UO-Topic-client-ui#uo-clearinfowindow) · [Русский](RU-UO-Topic-client-ui#uo-clearinfowindow) · [English](EN-UO-Topic-client-ui#uo-clearinfowindow) · [Deutsch](DE-UO-Topic-client-ui#uo-clearinfowindow) · [Français](FR-UO-Topic-client-ui#uo-clearinfowindow) · [Italiano](IT-UO-Topic-client-ui#uo-clearinfowindow) · [Español](ES-UO-Topic-client-ui#uo-clearinfowindow) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-clearinfowindow) · [日本語](JA-UO-Topic-client-ui#uo-clearinfowindow) · [한국어](KO-UO-Topic-client-ui#uo-clearinfowindow)
+[Українська](UO-Topic-client-ui#uoclearinfowindow) · [Русский](RU-UO-Topic-client-ui#uoclearinfowindow) · [English](EN-UO-Topic-client-ui#uoclearinfowindow) · [Deutsch](DE-UO-Topic-client-ui#uoclearinfowindow) · [Français](FR-UO-Topic-client-ui#uoclearinfowindow) · [Italiano](IT-UO-Topic-client-ui#uoclearinfowindow) · [Español](ES-UO-Topic-client-ui#uoclearinfowindow) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoclearinfowindow) · [日本語](JA-UO-Topic-client-ui#uoclearinfowindow) · [한국어](KO-UO-Topic-client-ui#uoclearinfowindow)
 
 <a name="uo-clearinfowindow-c-簽章"></a>
 ### C# 簽章
@@ -1066,7 +1066,7 @@ case "clearinfowindow": bridge.TextClear(); return InjectionValue.Unit;
 <a name="uo-clienthide"></a>
 ## UO.ClientHide
 
-[Українська](UO-Topic-client-ui#uo-clienthide) · [Русский](RU-UO-Topic-client-ui#uo-clienthide) · [English](EN-UO-Topic-client-ui#uo-clienthide) · [Deutsch](DE-UO-Topic-client-ui#uo-clienthide) · [Français](FR-UO-Topic-client-ui#uo-clienthide) · [Italiano](IT-UO-Topic-client-ui#uo-clienthide) · [Español](ES-UO-Topic-client-ui#uo-clienthide) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-clienthide) · [日本語](JA-UO-Topic-client-ui#uo-clienthide) · [한국어](KO-UO-Topic-client-ui#uo-clienthide)
+[Українська](UO-Topic-client-ui#uoclienthide) · [Русский](RU-UO-Topic-client-ui#uoclienthide) · [English](EN-UO-Topic-client-ui#uoclienthide) · [Deutsch](DE-UO-Topic-client-ui#uoclienthide) · [Français](FR-UO-Topic-client-ui#uoclienthide) · [Italiano](IT-UO-Topic-client-ui#uoclienthide) · [Español](ES-UO-Topic-client-ui#uoclienthide) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoclienthide) · [日本語](JA-UO-Topic-client-ui#uoclienthide) · [한국어](KO-UO-Topic-client-ui#uoclienthide)
 
 <a name="uo-clienthide-c-簽章"></a>
 ### C# 簽章
@@ -1227,7 +1227,7 @@ case "clienthide": bridge.ClientHide(Arg(0)); return InjectionValue.True;
 <a name="uo-clientmarkchar"></a>
 ## UO.ClientMarkChar
 
-[Українська](UO-Topic-client-ui#uo-clientmarkchar) · [Русский](RU-UO-Topic-client-ui#uo-clientmarkchar) · [English](EN-UO-Topic-client-ui#uo-clientmarkchar) · [Deutsch](DE-UO-Topic-client-ui#uo-clientmarkchar) · [Français](FR-UO-Topic-client-ui#uo-clientmarkchar) · [Italiano](IT-UO-Topic-client-ui#uo-clientmarkchar) · [Español](ES-UO-Topic-client-ui#uo-clientmarkchar) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-clientmarkchar) · [日本語](JA-UO-Topic-client-ui#uo-clientmarkchar) · [한국어](KO-UO-Topic-client-ui#uo-clientmarkchar)
+[Українська](UO-Topic-client-ui#uoclientmarkchar) · [Русский](RU-UO-Topic-client-ui#uoclientmarkchar) · [English](EN-UO-Topic-client-ui#uoclientmarkchar) · [Deutsch](DE-UO-Topic-client-ui#uoclientmarkchar) · [Français](FR-UO-Topic-client-ui#uoclientmarkchar) · [Italiano](IT-UO-Topic-client-ui#uoclientmarkchar) · [Español](ES-UO-Topic-client-ui#uoclientmarkchar) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoclientmarkchar) · [日本語](JA-UO-Topic-client-ui#uoclientmarkchar) · [한국어](KO-UO-Topic-client-ui#uoclientmarkchar)
 
 <a name="uo-clientmarkchar-c-簽章"></a>
 ### C# 簽章
@@ -1372,7 +1372,7 @@ public void ClientMarkChar(InjectionValue actionIndex, InjectionValue id)
 <a name="uo-clientprint"></a>
 ## UO.ClientPrint
 
-[Українська](UO-Topic-client-ui#uo-clientprint) · [Русский](RU-UO-Topic-client-ui#uo-clientprint) · [English](EN-UO-Topic-client-ui#uo-clientprint) · [Deutsch](DE-UO-Topic-client-ui#uo-clientprint) · [Français](FR-UO-Topic-client-ui#uo-clientprint) · [Italiano](IT-UO-Topic-client-ui#uo-clientprint) · [Español](ES-UO-Topic-client-ui#uo-clientprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-clientprint) · [日本語](JA-UO-Topic-client-ui#uo-clientprint) · [한국어](KO-UO-Topic-client-ui#uo-clientprint)
+[Українська](UO-Topic-client-ui#uoclientprint) · [Русский](RU-UO-Topic-client-ui#uoclientprint) · [English](EN-UO-Topic-client-ui#uoclientprint) · [Deutsch](DE-UO-Topic-client-ui#uoclientprint) · [Français](FR-UO-Topic-client-ui#uoclientprint) · [Italiano](IT-UO-Topic-client-ui#uoclientprint) · [Español](ES-UO-Topic-client-ui#uoclientprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoclientprint) · [日本語](JA-UO-Topic-client-ui#uoclientprint) · [한국어](KO-UO-Topic-client-ui#uoclientprint)
 
 <a name="uo-clientprint-c-簽章"></a>
 ### C# 簽章
@@ -1397,7 +1397,7 @@ void UO.ClientPrint(object? text);
 - 該訊息將發送到遊戲視窗的左下區域和本地日誌。輸出 IDE 中提供了副本。在管理員的常規日誌中，啟用腳本訊息過濾器：該條目在沒有遊戲視窗的情況下可用。伺服器系統訊息過濾器不會選擇此類記錄。網路語音包不傳送。頭部上方的銘文是UO.CharPrint。
 - `UO.Print` 在遊戲訊息日誌中新增一個條目：先讀取或儲存所需的搜尋字串/結果，然後記錄診斷訊息。在快速循環中，在發生變更時而不是每次迭代時記錄訊息。
 - 使用此腳本運行時的系統訊息的顏色：最初 0x0440, 變化 UO.ConColor。這是本地條目；命令名稱並不意味著發送到伺服器。
-- [UO.Print](ZH-TW-UO-Topic-client-ui#uo-print) · [UO.CharPrint](ZH-TW-UO-Topic-client-ui#uo-charprint) · [UO.Say](ZH-TW-UO-Topic-speech-chat#uo-say) · [UO.ConColor](ZH-TW-UO-Topic-client-ui#uo-concolor)
+- [UO.Print](ZH-TW-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](ZH-TW-UO-Topic-client-ui#uocharprint) · [UO.Say](ZH-TW-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](ZH-TW-UO-Topic-client-ui#uoconcolor)
 
 <a name="uo-clientprint-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -1536,7 +1536,7 @@ case "addtojournal":
 <a name="uo-clientprintex"></a>
 ## UO.ClientPrintEx
 
-[Українська](UO-Topic-client-ui#uo-clientprintex) · [Русский](RU-UO-Topic-client-ui#uo-clientprintex) · [English](EN-UO-Topic-client-ui#uo-clientprintex) · [Deutsch](DE-UO-Topic-client-ui#uo-clientprintex) · [Français](FR-UO-Topic-client-ui#uo-clientprintex) · [Italiano](IT-UO-Topic-client-ui#uo-clientprintex) · [Español](ES-UO-Topic-client-ui#uo-clientprintex) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-clientprintex) · [日本語](JA-UO-Topic-client-ui#uo-clientprintex) · [한국어](KO-UO-Topic-client-ui#uo-clientprintex)
+[Українська](UO-Topic-client-ui#uoclientprintex) · [Русский](RU-UO-Topic-client-ui#uoclientprintex) · [English](EN-UO-Topic-client-ui#uoclientprintex) · [Deutsch](DE-UO-Topic-client-ui#uoclientprintex) · [Français](FR-UO-Topic-client-ui#uoclientprintex) · [Italiano](IT-UO-Topic-client-ui#uoclientprintex) · [Español](ES-UO-Topic-client-ui#uoclientprintex) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoclientprintex) · [日本語](JA-UO-Topic-client-ui#uoclientprintex) · [한국어](KO-UO-Topic-client-ui#uoclientprintex)
 
 <a name="uo-clientprintex-c-簽章"></a>
 ### C# 簽章
@@ -1566,7 +1566,7 @@ void UO.ClientPrintEx(object? senderID, object? color, object? font, object? tex
 - UO.CharPrint(color, msg) 選擇他的角色。 UO.CharPrint(id, color, msg) 選擇指定物件。兩種形式都使用字體3。 UO.ClientPrintEx 需要按 SenderID、Color、Font、Text 順序排列的所有四個參數。
 - 字體編號是 UO，而不是磅值或 Windows 字體名稱。數量限制在0..255範圍內；特定字體的可用性取決於遊戲檔案。在範例中，3 是普通字體編號。
 - GetSerial 傳回十六進位字串。 Hex2Int 將其轉換為 int，然後與數字0 進行比較；字串「0x00000000」不能被檢查為數字0。
-- [UO.Print](ZH-TW-UO-Topic-client-ui#uo-print) · [UO.CharPrint](ZH-TW-UO-Topic-client-ui#uo-charprint) · [UO.ClientPrintEx](ZH-TW-UO-Topic-client-ui#uo-clientprintex) · [UO.AddToSystemJournalEx](ZH-TW-UO-Topic-journal#uo-addtosystemjournalex)
+- [UO.Print](ZH-TW-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](ZH-TW-UO-Topic-client-ui#uocharprint) · [UO.ClientPrintEx](ZH-TW-UO-Topic-client-ui#uoclientprintex) · [UO.AddToSystemJournalEx](ZH-TW-UO-Topic-journal#uoaddtosystemjournalex)
 
 <a name="uo-clientprintex-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -1699,7 +1699,7 @@ case "clientprintex":
 <a name="uo-closeclientuiwindow"></a>
 ## UO.CloseClientUIWindow
 
-[Українська](UO-Topic-client-ui#uo-closeclientuiwindow) · [Русский](RU-UO-Topic-client-ui#uo-closeclientuiwindow) · [English](EN-UO-Topic-client-ui#uo-closeclientuiwindow) · [Deutsch](DE-UO-Topic-client-ui#uo-closeclientuiwindow) · [Français](FR-UO-Topic-client-ui#uo-closeclientuiwindow) · [Italiano](IT-UO-Topic-client-ui#uo-closeclientuiwindow) · [Español](ES-UO-Topic-client-ui#uo-closeclientuiwindow) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-closeclientuiwindow) · [日本語](JA-UO-Topic-client-ui#uo-closeclientuiwindow) · [한국어](KO-UO-Topic-client-ui#uo-closeclientuiwindow)
+[Українська](UO-Topic-client-ui#uocloseclientuiwindow) · [Русский](RU-UO-Topic-client-ui#uocloseclientuiwindow) · [English](EN-UO-Topic-client-ui#uocloseclientuiwindow) · [Deutsch](DE-UO-Topic-client-ui#uocloseclientuiwindow) · [Français](FR-UO-Topic-client-ui#uocloseclientuiwindow) · [Italiano](IT-UO-Topic-client-ui#uocloseclientuiwindow) · [Español](ES-UO-Topic-client-ui#uocloseclientuiwindow) · [繁體中文](ZH-TW-UO-Topic-client-ui#uocloseclientuiwindow) · [日本語](JA-UO-Topic-client-ui#uocloseclientuiwindow) · [한국어](KO-UO-Topic-client-ui#uocloseclientuiwindow)
 
 <a name="uo-closeclientuiwindow-c-簽章"></a>
 ### C# 簽章
@@ -1727,7 +1727,7 @@ void - 沒有價值。该调用写在单独的一行上，没有 var result = �
 - 這兩個參數都是必要的。視窗類別和LocalSerial都會進行比較。用(3,self)呼叫並不代表背包：背包需要backpack。
 - 繞過會影響此類開啟的、尚未銷毀的視窗/serial；遊戲執行緒上所有符合的視窗都關閉。其餘視窗保持開啟狀態。
 - 介面關閉，物品不會從容器中移除，角色也不會從世界上消失。可以安全地重複一遍：如果視窗已經關閉，則沒有匹配項。
-- 對於伺服器端對話框，研究[UO.CloseSimpleGump](ZH-TW-UO-Topic-client-ui#uo-closesimplegump)和[UO.NumGumpButton](ZH-TW-UO-Topic-gumps#uo-numgumpbutton)；該指令的程式碼0..3 不適用於此處。
+- 對於伺服器端對話框，研究[UO.CloseSimpleGump](ZH-TW-UO-Topic-client-ui#uoclosesimplegump)和[UO.NumGumpButton](ZH-TW-UO-Topic-gumps#uonumgumpbutton)；該指令的程式碼0..3 不適用於此處。
 
 <a name="uo-closeclientuiwindow-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -1865,7 +1865,7 @@ case "closeclientuiwindow": bridge.CloseClientWindow(Arg(0), Arg(1)); return Inj
 <a name="uo-closehandle"></a>
 ## UO.CloseHandle
 
-[Українська](UO-Topic-client-ui#uo-closehandle) · [Русский](RU-UO-Topic-client-ui#uo-closehandle) · [English](EN-UO-Topic-client-ui#uo-closehandle) · [Deutsch](DE-UO-Topic-client-ui#uo-closehandle) · [Français](FR-UO-Topic-client-ui#uo-closehandle) · [Italiano](IT-UO-Topic-client-ui#uo-closehandle) · [Español](ES-UO-Topic-client-ui#uo-closehandle) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-closehandle) · [日本語](JA-UO-Topic-client-ui#uo-closehandle) · [한국어](KO-UO-Topic-client-ui#uo-closehandle)
+[Українська](UO-Topic-client-ui#uoclosehandle) · [Русский](RU-UO-Topic-client-ui#uoclosehandle) · [English](EN-UO-Topic-client-ui#uoclosehandle) · [Deutsch](DE-UO-Topic-client-ui#uoclosehandle) · [Français](FR-UO-Topic-client-ui#uoclosehandle) · [Italiano](IT-UO-Topic-client-ui#uoclosehandle) · [Español](ES-UO-Topic-client-ui#uoclosehandle) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoclosehandle) · [日本語](JA-UO-Topic-client-ui#uoclosehandle) · [한국어](KO-UO-Topic-client-ui#uoclosehandle)
 
 <a name="uo-closehandle-c-簽章"></a>
 ### C# 簽章
@@ -2015,7 +2015,7 @@ public void CloseHandle() => bridge.CloseHandle();
 <a name="uo-closesimplegump"></a>
 ## UO.CloseSimpleGump
 
-[Українська](UO-Topic-client-ui#uo-closesimplegump) · [Русский](RU-UO-Topic-client-ui#uo-closesimplegump) · [English](EN-UO-Topic-client-ui#uo-closesimplegump) · [Deutsch](DE-UO-Topic-client-ui#uo-closesimplegump) · [Français](FR-UO-Topic-client-ui#uo-closesimplegump) · [Italiano](IT-UO-Topic-client-ui#uo-closesimplegump) · [Español](ES-UO-Topic-client-ui#uo-closesimplegump) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-closesimplegump) · [日本語](JA-UO-Topic-client-ui#uo-closesimplegump) · [한국어](KO-UO-Topic-client-ui#uo-closesimplegump)
+[Українська](UO-Topic-client-ui#uoclosesimplegump) · [Русский](RU-UO-Topic-client-ui#uoclosesimplegump) · [English](EN-UO-Topic-client-ui#uoclosesimplegump) · [Deutsch](DE-UO-Topic-client-ui#uoclosesimplegump) · [Français](FR-UO-Topic-client-ui#uoclosesimplegump) · [Italiano](IT-UO-Topic-client-ui#uoclosesimplegump) · [Español](ES-UO-Topic-client-ui#uoclosesimplegump) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoclosesimplegump) · [日本語](JA-UO-Topic-client-ui#uoclosesimplegump) · [한국어](KO-UO-Topic-client-ui#uoclosesimplegump)
 
 <a name="uo-closesimplegump-c-簽章"></a>
 ### C# 簽章
@@ -2175,7 +2175,7 @@ case "closesimplegump":
 <a name="uo-colorprint"></a>
 ## UO.ColorPrint
 
-[Українська](UO-Topic-client-ui#uo-colorprint) · [Русский](RU-UO-Topic-client-ui#uo-colorprint) · [English](EN-UO-Topic-client-ui#uo-colorprint) · [Deutsch](DE-UO-Topic-client-ui#uo-colorprint) · [Français](FR-UO-Topic-client-ui#uo-colorprint) · [Italiano](IT-UO-Topic-client-ui#uo-colorprint) · [Español](ES-UO-Topic-client-ui#uo-colorprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-colorprint) · [日本語](JA-UO-Topic-client-ui#uo-colorprint) · [한국어](KO-UO-Topic-client-ui#uo-colorprint)
+[Українська](UO-Topic-client-ui#uocolorprint) · [Русский](RU-UO-Topic-client-ui#uocolorprint) · [English](EN-UO-Topic-client-ui#uocolorprint) · [Deutsch](DE-UO-Topic-client-ui#uocolorprint) · [Français](FR-UO-Topic-client-ui#uocolorprint) · [Italiano](IT-UO-Topic-client-ui#uocolorprint) · [Español](ES-UO-Topic-client-ui#uocolorprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uocolorprint) · [日本語](JA-UO-Topic-client-ui#uocolorprint) · [한국어](KO-UO-Topic-client-ui#uocolorprint)
 
 <a name="uo-colorprint-c-簽章"></a>
 ### C# 簽章
@@ -2202,7 +2202,7 @@ void UO.ColorPrint(object? color, object? msg);
 - 該訊息將發送到遊戲視窗的左下區域和本地日誌。輸出 IDE 中提供了副本。在管理員的常規日誌中，啟用腳本訊息過濾器：該條目在沒有遊戲視窗的情況下可用。伺服器系統訊息過濾器不會選擇此類記錄。網路語音包不傳送。頭部上方的銘文是UO.CharPrint。
 - `UO.Print` 在遊戲訊息日誌中新增一個條目：先讀取或儲存所需的搜尋字串/結果，然後記錄診斷訊息。在快速循環中，在發生變更時而不是每次迭代時記錄訊息。
 - 如果沒有顏色，則使用hue0x03B2。 UO.Print(text, color) 先接受文字； UO.ColorPrint(color, text) – 顏色第一。
-- [UO.Print](ZH-TW-UO-Topic-client-ui#uo-print) · [UO.CharPrint](ZH-TW-UO-Topic-client-ui#uo-charprint) · [UO.Say](ZH-TW-UO-Topic-speech-chat#uo-say) · [UO.ConColor](ZH-TW-UO-Topic-client-ui#uo-concolor)
+- [UO.Print](ZH-TW-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](ZH-TW-UO-Topic-client-ui#uocharprint) · [UO.Say](ZH-TW-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](ZH-TW-UO-Topic-client-ui#uoconcolor)
 
 <a name="uo-colorprint-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -2336,7 +2336,7 @@ public void ColorPrint(InjectionValue color, InjectionValue msg) => bridge.Print
 <a name="uo-concolor"></a>
 ## UO.ConColor
 
-[Українська](UO-Topic-client-ui#uo-concolor) · [Русский](RU-UO-Topic-client-ui#uo-concolor) · [English](EN-UO-Topic-client-ui#uo-concolor) · [Deutsch](DE-UO-Topic-client-ui#uo-concolor) · [Français](FR-UO-Topic-client-ui#uo-concolor) · [Italiano](IT-UO-Topic-client-ui#uo-concolor) · [Español](ES-UO-Topic-client-ui#uo-concolor) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-concolor) · [日本語](JA-UO-Topic-client-ui#uo-concolor) · [한국어](KO-UO-Topic-client-ui#uo-concolor)
+[Українська](UO-Topic-client-ui#uoconcolor) · [Русский](RU-UO-Topic-client-ui#uoconcolor) · [English](EN-UO-Topic-client-ui#uoconcolor) · [Deutsch](DE-UO-Topic-client-ui#uoconcolor) · [Français](FR-UO-Topic-client-ui#uoconcolor) · [Italiano](IT-UO-Topic-client-ui#uoconcolor) · [Español](ES-UO-Topic-client-ui#uoconcolor) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoconcolor) · [日本語](JA-UO-Topic-client-ui#uoconcolor) · [한국어](KO-UO-Topic-client-ui#uoconcolor)
 
 <a name="uo-concolor-c-簽章"></a>
 ### C# 簽章
@@ -2361,7 +2361,7 @@ void UO.ConColor(object? color);
 ### 行為
 
 - 影響後續的UO.ClientPrint、UO.AddToJournal和UO.AddToSystemJournal。不重新著色先前的行，不更改 SpeechHue 配置文件，並且在沒有顏色參數的情況下不更改 UO.Print 的顏色。舊的顏色獲取器不在這裡：將選定的常規hue儲存在其變數中。
-- [UO.Print](ZH-TW-UO-Topic-client-ui#uo-print) · [UO.CharPrint](ZH-TW-UO-Topic-client-ui#uo-charprint) · [UO.Say](ZH-TW-UO-Topic-speech-chat#uo-say) · [UO.ConColor](ZH-TW-UO-Topic-client-ui#uo-concolor)
+- [UO.Print](ZH-TW-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](ZH-TW-UO-Topic-client-ui#uocharprint) · [UO.Say](ZH-TW-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](ZH-TW-UO-Topic-client-ui#uoconcolor)
 
 <a name="uo-concolor-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -2491,7 +2491,7 @@ public void ConColor(InjectionValue color)
 <a name="uo-consoleprint"></a>
 ## UO.ConsolePrint
 
-[Українська](UO-Topic-client-ui#uo-consoleprint) · [Русский](RU-UO-Topic-client-ui#uo-consoleprint) · [English](EN-UO-Topic-client-ui#uo-consoleprint) · [Deutsch](DE-UO-Topic-client-ui#uo-consoleprint) · [Français](FR-UO-Topic-client-ui#uo-consoleprint) · [Italiano](IT-UO-Topic-client-ui#uo-consoleprint) · [Español](ES-UO-Topic-client-ui#uo-consoleprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-consoleprint) · [日本語](JA-UO-Topic-client-ui#uo-consoleprint) · [한국어](KO-UO-Topic-client-ui#uo-consoleprint)
+[Українська](UO-Topic-client-ui#uoconsoleprint) · [Русский](RU-UO-Topic-client-ui#uoconsoleprint) · [English](EN-UO-Topic-client-ui#uoconsoleprint) · [Deutsch](DE-UO-Topic-client-ui#uoconsoleprint) · [Français](FR-UO-Topic-client-ui#uoconsoleprint) · [Italiano](IT-UO-Topic-client-ui#uoconsoleprint) · [Español](ES-UO-Topic-client-ui#uoconsoleprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoconsoleprint) · [日本語](JA-UO-Topic-client-ui#uoconsoleprint) · [한국어](KO-UO-Topic-client-ui#uoconsoleprint)
 
 <a name="uo-consoleprint-c-簽章"></a>
 ### C# 簽章
@@ -2517,7 +2517,7 @@ void UO.ConsolePrint(object? msg);
 - `UO.Print` 在遊戲訊息日誌中新增一個條目：先讀取或儲存所需的搜尋字串/結果，然後記錄診斷訊息。在快速循環中，在發生變更時而不是每次迭代時記錄訊息。
 - 如果沒有顏色，則使用hue0x03B2。 UO.Print(text, color) 先接受文字； UO.ColorPrint(color, text) – 顏色第一。
 - 儘管名稱中有控制台，但這是相同的本機遊戲輸出，而不是單獨的 Windows 終端。
-- [UO.Print](ZH-TW-UO-Topic-client-ui#uo-print) · [UO.CharPrint](ZH-TW-UO-Topic-client-ui#uo-charprint) · [UO.Say](ZH-TW-UO-Topic-speech-chat#uo-say) · [UO.ConColor](ZH-TW-UO-Topic-client-ui#uo-concolor)
+- [UO.Print](ZH-TW-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](ZH-TW-UO-Topic-client-ui#uocharprint) · [UO.Say](ZH-TW-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](ZH-TW-UO-Topic-client-ui#uoconcolor)
 
 <a name="uo-consoleprint-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -2650,7 +2650,7 @@ public void ConsolePrint(InjectionValue msg) => bridge.Print(msg.ToString());
 <a name="uo-fillinfowindow"></a>
 ## UO.FillInfoWindow
 
-[Українська](UO-Topic-client-ui#uo-fillinfowindow) · [Русский](RU-UO-Topic-client-ui#uo-fillinfowindow) · [English](EN-UO-Topic-client-ui#uo-fillinfowindow) · [Deutsch](DE-UO-Topic-client-ui#uo-fillinfowindow) · [Français](FR-UO-Topic-client-ui#uo-fillinfowindow) · [Italiano](IT-UO-Topic-client-ui#uo-fillinfowindow) · [Español](ES-UO-Topic-client-ui#uo-fillinfowindow) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-fillinfowindow) · [日本語](JA-UO-Topic-client-ui#uo-fillinfowindow) · [한국어](KO-UO-Topic-client-ui#uo-fillinfowindow)
+[Українська](UO-Topic-client-ui#uofillinfowindow-1) · [Русский](RU-UO-Topic-client-ui#uofillinfowindow-1) · [English](EN-UO-Topic-client-ui#uofillinfowindow-1) · [Deutsch](DE-UO-Topic-client-ui#uofillinfowindow-1) · [Français](FR-UO-Topic-client-ui#uofillinfowindow-1) · [Italiano](IT-UO-Topic-client-ui#uofillinfowindow-1) · [Español](ES-UO-Topic-client-ui#uofillinfowindow-1) · [繁體中文](ZH-TW-UO-Topic-client-ui#uofillinfowindow-1) · [日本語](JA-UO-Topic-client-ui#uofillinfowindow-1) · [한국어](KO-UO-Topic-client-ui#uofillinfowindow-1)
 
 <a name="uo-fillinfowindow-c-簽章"></a>
 ### C# 簽章
@@ -2794,7 +2794,7 @@ case "fillinfowindow":
 <a name="uo-fillnewwindow"></a>
 ## UO.FillNewWindow
 
-[Українська](UO-Topic-client-ui#uo-fillnewwindow) · [Русский](RU-UO-Topic-client-ui#uo-fillnewwindow) · [English](EN-UO-Topic-client-ui#uo-fillnewwindow) · [Deutsch](DE-UO-Topic-client-ui#uo-fillnewwindow) · [Français](FR-UO-Topic-client-ui#uo-fillnewwindow) · [Italiano](IT-UO-Topic-client-ui#uo-fillnewwindow) · [Español](ES-UO-Topic-client-ui#uo-fillnewwindow) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-fillnewwindow) · [日本語](JA-UO-Topic-client-ui#uo-fillnewwindow) · [한국어](KO-UO-Topic-client-ui#uo-fillnewwindow)
+[Українська](UO-Topic-client-ui#uofillnewwindow) · [Русский](RU-UO-Topic-client-ui#uofillnewwindow) · [English](EN-UO-Topic-client-ui#uofillnewwindow) · [Deutsch](DE-UO-Topic-client-ui#uofillnewwindow) · [Français](FR-UO-Topic-client-ui#uofillnewwindow) · [Italiano](IT-UO-Topic-client-ui#uofillnewwindow) · [Español](ES-UO-Topic-client-ui#uofillnewwindow) · [繁體中文](ZH-TW-UO-Topic-client-ui#uofillnewwindow) · [日本語](JA-UO-Topic-client-ui#uofillnewwindow) · [한국어](KO-UO-Topic-client-ui#uofillnewwindow)
 
 <a name="uo-fillnewwindow-c-簽章"></a>
 ### C# 簽章
@@ -2933,7 +2933,7 @@ case "fillnewwindow": bridge.TextClear(); bridge.TextPrint(Text(0)); bridge.Text
 <a name="uo-fontcolor"></a>
 ## UO.FontColor
 
-[Українська](UO-Topic-client-ui#uo-fontcolor) · [Русский](RU-UO-Topic-client-ui#uo-fontcolor) · [English](EN-UO-Topic-client-ui#uo-fontcolor) · [Deutsch](DE-UO-Topic-client-ui#uo-fontcolor) · [Français](FR-UO-Topic-client-ui#uo-fontcolor) · [Italiano](IT-UO-Topic-client-ui#uo-fontcolor) · [Español](ES-UO-Topic-client-ui#uo-fontcolor) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-fontcolor) · [日本語](JA-UO-Topic-client-ui#uo-fontcolor) · [한국어](KO-UO-Topic-client-ui#uo-fontcolor)
+[Українська](UO-Topic-client-ui#uofontcolor) · [Русский](RU-UO-Topic-client-ui#uofontcolor) · [English](EN-UO-Topic-client-ui#uofontcolor) · [Deutsch](DE-UO-Topic-client-ui#uofontcolor) · [Français](FR-UO-Topic-client-ui#uofontcolor) · [Italiano](IT-UO-Topic-client-ui#uofontcolor) · [Español](ES-UO-Topic-client-ui#uofontcolor) · [繁體中文](ZH-TW-UO-Topic-client-ui#uofontcolor) · [日本語](JA-UO-Topic-client-ui#uofontcolor) · [한국어](KO-UO-Topic-client-ui#uofontcolor)
 
 <a name="uo-fontcolor-c-簽章"></a>
 ### C# 簽章
@@ -3097,7 +3097,7 @@ case "fontcolor": state.FontColor = Arg(0, state.FontColor); break;
 <a name="uo-helprequest"></a>
 ## UO.HelpRequest
 
-[Українська](UO-Topic-client-ui#uo-helprequest) · [Русский](RU-UO-Topic-client-ui#uo-helprequest) · [English](EN-UO-Topic-client-ui#uo-helprequest) · [Deutsch](DE-UO-Topic-client-ui#uo-helprequest) · [Français](FR-UO-Topic-client-ui#uo-helprequest) · [Italiano](IT-UO-Topic-client-ui#uo-helprequest) · [Español](ES-UO-Topic-client-ui#uo-helprequest) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-helprequest) · [日本語](JA-UO-Topic-client-ui#uo-helprequest) · [한국어](KO-UO-Topic-client-ui#uo-helprequest)
+[Українська](UO-Topic-client-ui#uohelprequest) · [Русский](RU-UO-Topic-client-ui#uohelprequest) · [English](EN-UO-Topic-client-ui#uohelprequest) · [Deutsch](DE-UO-Topic-client-ui#uohelprequest) · [Français](FR-UO-Topic-client-ui#uohelprequest) · [Italiano](IT-UO-Topic-client-ui#uohelprequest) · [Español](ES-UO-Topic-client-ui#uohelprequest) · [繁體中文](ZH-TW-UO-Topic-client-ui#uohelprequest) · [日本語](JA-UO-Topic-client-ui#uohelprequest) · [한국어](KO-UO-Topic-client-ui#uohelprequest)
 
 <a name="uo-helprequest-c-簽章"></a>
 ### C# 簽章
@@ -3346,7 +3346,7 @@ ClassicUOInjectionApiBridge -> target / serial / type-position selection
 <a name="uo-morph"></a>
 ## UO.Morph
 
-[Українська](UO-Topic-client-ui#uo-morph) · [Русский](RU-UO-Topic-client-ui#uo-morph) · [English](EN-UO-Topic-client-ui#uo-morph) · [Deutsch](DE-UO-Topic-client-ui#uo-morph) · [Français](FR-UO-Topic-client-ui#uo-morph) · [Italiano](IT-UO-Topic-client-ui#uo-morph) · [Español](ES-UO-Topic-client-ui#uo-morph) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-morph) · [日本語](JA-UO-Topic-client-ui#uo-morph) · [한국어](KO-UO-Topic-client-ui#uo-morph)
+[Українська](UO-Topic-client-ui#uomorph) · [Русский](RU-UO-Topic-client-ui#uomorph) · [English](EN-UO-Topic-client-ui#uomorph) · [Deutsch](DE-UO-Topic-client-ui#uomorph) · [Français](FR-UO-Topic-client-ui#uomorph) · [Italiano](IT-UO-Topic-client-ui#uomorph) · [Español](ES-UO-Topic-client-ui#uomorph) · [繁體中文](ZH-TW-UO-Topic-client-ui#uomorph) · [日本語](JA-UO-Topic-client-ui#uomorph) · [한국어](KO-UO-Topic-client-ui#uomorph)
 
 <a name="uo-morph-c-簽章"></a>
 ### C# 簽章
@@ -3509,7 +3509,7 @@ public void Morph(string type) => Morph(ResolveType(type));
 <a name="uo-openide"></a>
 ## UO.OpenIDE
 
-[Українська](UO-Topic-client-ui#uo-openide) · [Русский](RU-UO-Topic-client-ui#uo-openide) · [English](EN-UO-Topic-client-ui#uo-openide) · [Deutsch](DE-UO-Topic-client-ui#uo-openide) · [Français](FR-UO-Topic-client-ui#uo-openide) · [Italiano](IT-UO-Topic-client-ui#uo-openide) · [Español](ES-UO-Topic-client-ui#uo-openide) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-openide) · [日本語](JA-UO-Topic-client-ui#uo-openide) · [한국어](KO-UO-Topic-client-ui#uo-openide)
+[Українська](UO-Topic-client-ui#uoopenide) · [Русский](RU-UO-Topic-client-ui#uoopenide) · [English](EN-UO-Topic-client-ui#uoopenide) · [Deutsch](DE-UO-Topic-client-ui#uoopenide) · [Français](FR-UO-Topic-client-ui#uoopenide) · [Italiano](IT-UO-Topic-client-ui#uoopenide) · [Español](ES-UO-Topic-client-ui#uoopenide) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoopenide) · [日本語](JA-UO-Topic-client-ui#uoopenide) · [한국어](KO-UO-Topic-client-ui#uoopenide)
 
 <a name="uo-openide-c-簽章"></a>
 ### C# 簽章
@@ -3661,7 +3661,7 @@ public void OpenIDE(InjectionValue filePath) => bridge.OpenIDE(filePath.ToString
 <a name="uo-print"></a>
 ## UO.Print
 
-[Українська](UO-Topic-client-ui#uo-print) · [Русский](RU-UO-Topic-client-ui#uo-print) · [English](EN-UO-Topic-client-ui#uo-print) · [Deutsch](DE-UO-Topic-client-ui#uo-print) · [Français](FR-UO-Topic-client-ui#uo-print) · [Italiano](IT-UO-Topic-client-ui#uo-print) · [Español](ES-UO-Topic-client-ui#uo-print) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-print) · [日本語](JA-UO-Topic-client-ui#uo-print) · [한국어](KO-UO-Topic-client-ui#uo-print)
+[Українська](UO-Topic-client-ui#uoprint-1) · [Русский](RU-UO-Topic-client-ui#uoprint-1) · [English](EN-UO-Topic-client-ui#uoprint-1) · [Deutsch](DE-UO-Topic-client-ui#uoprint-1) · [Français](FR-UO-Topic-client-ui#uoprint-1) · [Italiano](IT-UO-Topic-client-ui#uoprint-1) · [Español](ES-UO-Topic-client-ui#uoprint-1) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoprint-1) · [日本語](JA-UO-Topic-client-ui#uoprint-1) · [한국어](KO-UO-Topic-client-ui#uoprint-1)
 
 <a name="uo-print-c-簽章"></a>
 ### C# 簽章
@@ -3689,7 +3689,7 @@ void UO.Print(object? msg, object? color);
 - 該訊息將發送到遊戲視窗的左下區域和本地日誌。輸出 IDE 中提供了副本。在管理員的常規日誌中，啟用腳本訊息過濾器：該條目在沒有遊戲視窗的情況下可用。伺服器系統訊息過濾器不會選擇此類記錄。網路語音包不傳送。頭部上方的銘文是UO.CharPrint。
 - `UO.Print` 在遊戲訊息日誌中新增一個條目：先讀取或儲存所需的搜尋字串/結果，然後記錄診斷訊息。在快速循環中，在發生變更時而不是每次迭代時記錄訊息。
 - 如果沒有顏色，則使用hue0x03B2。 UO.Print(text, color) 先接受文字； UO.ColorPrint(color, text) – 顏色第一。
-- [UO.Print](ZH-TW-UO-Topic-client-ui#uo-print) · [UO.CharPrint](ZH-TW-UO-Topic-client-ui#uo-charprint) · [UO.Say](ZH-TW-UO-Topic-speech-chat#uo-say) · [UO.ConColor](ZH-TW-UO-Topic-client-ui#uo-concolor)
+- [UO.Print](ZH-TW-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](ZH-TW-UO-Topic-client-ui#uocharprint) · [UO.Say](ZH-TW-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](ZH-TW-UO-Topic-client-ui#uoconcolor)
 
 <a name="uo-print-範例csx"></a>
 ### 範例.csx
@@ -3861,7 +3861,7 @@ public void Print(InjectionValue msg, InjectionValue color)
 <a name="uo-removefigure"></a>
 ## UO.RemoveFigure
 
-[Українська](UO-Topic-client-ui#uo-removefigure) · [Русский](RU-UO-Topic-client-ui#uo-removefigure) · [English](EN-UO-Topic-client-ui#uo-removefigure) · [Deutsch](DE-UO-Topic-client-ui#uo-removefigure) · [Français](FR-UO-Topic-client-ui#uo-removefigure) · [Italiano](IT-UO-Topic-client-ui#uo-removefigure) · [Español](ES-UO-Topic-client-ui#uo-removefigure) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-removefigure) · [日本語](JA-UO-Topic-client-ui#uo-removefigure) · [한국어](KO-UO-Topic-client-ui#uo-removefigure)
+[Українська](UO-Topic-client-ui#uoremovefigure) · [Русский](RU-UO-Topic-client-ui#uoremovefigure) · [English](EN-UO-Topic-client-ui#uoremovefigure) · [Deutsch](DE-UO-Topic-client-ui#uoremovefigure) · [Français](FR-UO-Topic-client-ui#uoremovefigure) · [Italiano](IT-UO-Topic-client-ui#uoremovefigure) · [Español](ES-UO-Topic-client-ui#uoremovefigure) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoremovefigure) · [日本語](JA-UO-Topic-client-ui#uoremovefigure) · [한국어](KO-UO-Topic-client-ui#uoremovefigure)
 
 <a name="uo-removefigure-c-簽章"></a>
 ### C# 簽章
@@ -4029,7 +4029,7 @@ case "removefigure":
 <a name="uo-serverprint"></a>
 ## UO.ServerPrint
 
-[Українська](UO-Topic-client-ui#uo-serverprint) · [Русский](RU-UO-Topic-client-ui#uo-serverprint) · [English](EN-UO-Topic-client-ui#uo-serverprint) · [Deutsch](DE-UO-Topic-client-ui#uo-serverprint) · [Français](FR-UO-Topic-client-ui#uo-serverprint) · [Italiano](IT-UO-Topic-client-ui#uo-serverprint) · [Español](ES-UO-Topic-client-ui#uo-serverprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-serverprint) · [日本語](JA-UO-Topic-client-ui#uo-serverprint) · [한국어](KO-UO-Topic-client-ui#uo-serverprint)
+[Українська](UO-Topic-client-ui#uoserverprint) · [Русский](RU-UO-Topic-client-ui#uoserverprint) · [English](EN-UO-Topic-client-ui#uoserverprint) · [Deutsch](DE-UO-Topic-client-ui#uoserverprint) · [Français](FR-UO-Topic-client-ui#uoserverprint) · [Italiano](IT-UO-Topic-client-ui#uoserverprint) · [Español](ES-UO-Topic-client-ui#uoserverprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoserverprint) · [日本語](JA-UO-Topic-client-ui#uoserverprint) · [한국어](KO-UO-Topic-client-ui#uoserverprint)
 
 <a name="uo-serverprint-c-簽章"></a>
 ### C# 簽章
@@ -4055,7 +4055,7 @@ void UO.ServerPrint(object? message);
 - `UO.Print` 在遊戲訊息日誌中新增一個條目：先讀取或儲存所需的搜尋字串/結果，然後記錄診斷訊息。在快速循環中，在發生變更時而不是每次迭代時記錄訊息。
 - 如果沒有顏色，則使用hue0x03B2。 UO.Print(text, color) 先接受文字； UO.ColorPrint(color, text) – 顏色第一。
 - 儘管伺服器的名稱或與網路訊息相似，但該命令僅列印本機文字。若要與世界對話，請使用UO.Say。
-- [UO.Print](ZH-TW-UO-Topic-client-ui#uo-print) · [UO.CharPrint](ZH-TW-UO-Topic-client-ui#uo-charprint) · [UO.Say](ZH-TW-UO-Topic-speech-chat#uo-say) · [UO.ConColor](ZH-TW-UO-Topic-client-ui#uo-concolor)
+- [UO.Print](ZH-TW-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](ZH-TW-UO-Topic-client-ui#uocharprint) · [UO.Say](ZH-TW-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](ZH-TW-UO-Topic-client-ui#uoconcolor)
 
 <a name="uo-serverprint-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -4187,7 +4187,7 @@ public void ServerPrint(string message) => bridge.ServerPrint(message);
 <a name="uo-setshowz"></a>
 ## UO.SetShowZ
 
-[Українська](UO-Topic-client-ui#uo-setshowz) · [Русский](RU-UO-Topic-client-ui#uo-setshowz) · [English](EN-UO-Topic-client-ui#uo-setshowz) · [Deutsch](DE-UO-Topic-client-ui#uo-setshowz) · [Français](FR-UO-Topic-client-ui#uo-setshowz) · [Italiano](IT-UO-Topic-client-ui#uo-setshowz) · [Español](ES-UO-Topic-client-ui#uo-setshowz) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-setshowz) · [日本語](JA-UO-Topic-client-ui#uo-setshowz) · [한국어](KO-UO-Topic-client-ui#uo-setshowz)
+[Українська](UO-Topic-client-ui#uosetshowz) · [Русский](RU-UO-Topic-client-ui#uosetshowz) · [English](EN-UO-Topic-client-ui#uosetshowz) · [Deutsch](DE-UO-Topic-client-ui#uosetshowz) · [Français](FR-UO-Topic-client-ui#uosetshowz) · [Italiano](IT-UO-Topic-client-ui#uosetshowz) · [Español](ES-UO-Topic-client-ui#uosetshowz) · [繁體中文](ZH-TW-UO-Topic-client-ui#uosetshowz) · [日本語](JA-UO-Topic-client-ui#uosetshowz) · [한국어](KO-UO-Topic-client-ui#uosetshowz)
 
 <a name="uo-setshowz-c-簽章"></a>
 ### C# 簽章
@@ -4326,7 +4326,7 @@ public void SetShowZ(InjectionValue stateValue) => showZ = NumberConversions.ToI
 <a name="uo-setsilentmode"></a>
 ## UO.SetSilentMode
 
-[Українська](UO-Topic-client-ui#uo-setsilentmode) · [Русский](RU-UO-Topic-client-ui#uo-setsilentmode) · [English](EN-UO-Topic-client-ui#uo-setsilentmode) · [Deutsch](DE-UO-Topic-client-ui#uo-setsilentmode) · [Français](FR-UO-Topic-client-ui#uo-setsilentmode) · [Italiano](IT-UO-Topic-client-ui#uo-setsilentmode) · [Español](ES-UO-Topic-client-ui#uo-setsilentmode) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-setsilentmode) · [日本語](JA-UO-Topic-client-ui#uo-setsilentmode) · [한국어](KO-UO-Topic-client-ui#uo-setsilentmode)
+[Українська](UO-Topic-client-ui#uosetsilentmode) · [Русский](RU-UO-Topic-client-ui#uosetsilentmode) · [English](EN-UO-Topic-client-ui#uosetsilentmode) · [Deutsch](DE-UO-Topic-client-ui#uosetsilentmode) · [Français](FR-UO-Topic-client-ui#uosetsilentmode) · [Italiano](IT-UO-Topic-client-ui#uosetsilentmode) · [Español](ES-UO-Topic-client-ui#uosetsilentmode) · [繁體中文](ZH-TW-UO-Topic-client-ui#uosetsilentmode) · [日本語](JA-UO-Topic-client-ui#uosetsilentmode) · [한국어](KO-UO-Topic-client-ui#uosetsilentmode)
 
 <a name="uo-setsilentmode-c-簽章"></a>
 ### C# 簽章
@@ -4465,7 +4465,7 @@ case "setsilentmode": state.SilentMode = Arg(0) != 0 ? 1 : 0; return InjectionVa
 <a name="uo-showjournal"></a>
 ## UO.ShowJournal
 
-[Українська](UO-Topic-client-ui#uo-showjournal) · [Русский](RU-UO-Topic-client-ui#uo-showjournal) · [English](EN-UO-Topic-client-ui#uo-showjournal) · [Deutsch](DE-UO-Topic-client-ui#uo-showjournal) · [Français](FR-UO-Topic-client-ui#uo-showjournal) · [Italiano](IT-UO-Topic-client-ui#uo-showjournal) · [Español](ES-UO-Topic-client-ui#uo-showjournal) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-showjournal) · [日本語](JA-UO-Topic-client-ui#uo-showjournal) · [한국어](KO-UO-Topic-client-ui#uo-showjournal)
+[Українська](UO-Topic-client-ui#uoshowjournal) · [Русский](RU-UO-Topic-client-ui#uoshowjournal) · [English](EN-UO-Topic-client-ui#uoshowjournal) · [Deutsch](DE-UO-Topic-client-ui#uoshowjournal) · [Français](FR-UO-Topic-client-ui#uoshowjournal) · [Italiano](IT-UO-Topic-client-ui#uoshowjournal) · [Español](ES-UO-Topic-client-ui#uoshowjournal) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoshowjournal) · [日本語](JA-UO-Topic-client-ui#uoshowjournal) · [한국어](KO-UO-Topic-client-ui#uoshowjournal)
 
 <a name="uo-showjournal-c-簽章"></a>
 ### C# 簽章
@@ -4601,7 +4601,7 @@ case "showjournal": bridge.ShowJournal(); break;
 <a name="uo-snap"></a>
 ## UO.Snap
 
-[Українська](UO-Topic-client-ui#uo-snap) · [Русский](RU-UO-Topic-client-ui#uo-snap) · [English](EN-UO-Topic-client-ui#uo-snap) · [Deutsch](DE-UO-Topic-client-ui#uo-snap) · [Français](FR-UO-Topic-client-ui#uo-snap) · [Italiano](IT-UO-Topic-client-ui#uo-snap) · [Español](ES-UO-Topic-client-ui#uo-snap) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-snap) · [日本語](JA-UO-Topic-client-ui#uo-snap) · [한국어](KO-UO-Topic-client-ui#uo-snap)
+[Українська](UO-Topic-client-ui#uosnap) · [Русский](RU-UO-Topic-client-ui#uosnap) · [English](EN-UO-Topic-client-ui#uosnap) · [Deutsch](DE-UO-Topic-client-ui#uosnap) · [Français](FR-UO-Topic-client-ui#uosnap) · [Italiano](IT-UO-Topic-client-ui#uosnap) · [Español](ES-UO-Topic-client-ui#uosnap) · [繁體中文](ZH-TW-UO-Topic-client-ui#uosnap) · [日本語](JA-UO-Topic-client-ui#uosnap) · [한국어](KO-UO-Topic-client-ui#uosnap)
 
 <a name="uo-snap-c-簽章"></a>
 ### C# 簽章
@@ -4797,7 +4797,7 @@ values => new InjectionValue(Snap(values[0].ToString(), NumberConversions.ToInt(
 <a name="uo-textclear"></a>
 ## UO.TextClear
 
-[Українська](UO-Topic-client-ui#uo-textclear) · [Русский](RU-UO-Topic-client-ui#uo-textclear) · [English](EN-UO-Topic-client-ui#uo-textclear) · [Deutsch](DE-UO-Topic-client-ui#uo-textclear) · [Français](FR-UO-Topic-client-ui#uo-textclear) · [Italiano](IT-UO-Topic-client-ui#uo-textclear) · [Español](ES-UO-Topic-client-ui#uo-textclear) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-textclear) · [日本語](JA-UO-Topic-client-ui#uo-textclear) · [한국어](KO-UO-Topic-client-ui#uo-textclear)
+[Українська](UO-Topic-client-ui#uotextclear) · [Русский](RU-UO-Topic-client-ui#uotextclear) · [English](EN-UO-Topic-client-ui#uotextclear) · [Deutsch](DE-UO-Topic-client-ui#uotextclear) · [Français](FR-UO-Topic-client-ui#uotextclear) · [Italiano](IT-UO-Topic-client-ui#uotextclear) · [Español](ES-UO-Topic-client-ui#uotextclear) · [繁體中文](ZH-TW-UO-Topic-client-ui#uotextclear) · [日本語](JA-UO-Topic-client-ui#uotextclear) · [한국어](KO-UO-Topic-client-ui#uotextclear)
 
 <a name="uo-textclear-c-簽章"></a>
 ### C# 簽章
@@ -4934,7 +4934,7 @@ public void TextClear() => bridge.TextClear();
 <a name="uo-textclose"></a>
 ## UO.TextClose
 
-[Українська](UO-Topic-client-ui#uo-textclose) · [Русский](RU-UO-Topic-client-ui#uo-textclose) · [English](EN-UO-Topic-client-ui#uo-textclose) · [Deutsch](DE-UO-Topic-client-ui#uo-textclose) · [Français](FR-UO-Topic-client-ui#uo-textclose) · [Italiano](IT-UO-Topic-client-ui#uo-textclose) · [Español](ES-UO-Topic-client-ui#uo-textclose) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-textclose) · [日本語](JA-UO-Topic-client-ui#uo-textclose) · [한국어](KO-UO-Topic-client-ui#uo-textclose)
+[Українська](UO-Topic-client-ui#uotextclose) · [Русский](RU-UO-Topic-client-ui#uotextclose) · [English](EN-UO-Topic-client-ui#uotextclose) · [Deutsch](DE-UO-Topic-client-ui#uotextclose) · [Français](FR-UO-Topic-client-ui#uotextclose) · [Italiano](IT-UO-Topic-client-ui#uotextclose) · [Español](ES-UO-Topic-client-ui#uotextclose) · [繁體中文](ZH-TW-UO-Topic-client-ui#uotextclose) · [日本語](JA-UO-Topic-client-ui#uotextclose) · [한국어](KO-UO-Topic-client-ui#uotextclose)
 
 <a name="uo-textclose-c-簽章"></a>
 ### C# 簽章
@@ -5072,7 +5072,7 @@ public void TextClose() => bridge.TextClose();
 <a name="uo-textopen"></a>
 ## UO.TextOpen
 
-[Українська](UO-Topic-client-ui#uo-textopen) · [Русский](RU-UO-Topic-client-ui#uo-textopen) · [English](EN-UO-Topic-client-ui#uo-textopen) · [Deutsch](DE-UO-Topic-client-ui#uo-textopen) · [Français](FR-UO-Topic-client-ui#uo-textopen) · [Italiano](IT-UO-Topic-client-ui#uo-textopen) · [Español](ES-UO-Topic-client-ui#uo-textopen) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-textopen) · [日本語](JA-UO-Topic-client-ui#uo-textopen) · [한국어](KO-UO-Topic-client-ui#uo-textopen)
+[Українська](UO-Topic-client-ui#uotextopen) · [Русский](RU-UO-Topic-client-ui#uotextopen) · [English](EN-UO-Topic-client-ui#uotextopen) · [Deutsch](DE-UO-Topic-client-ui#uotextopen) · [Français](FR-UO-Topic-client-ui#uotextopen) · [Italiano](IT-UO-Topic-client-ui#uotextopen) · [Español](ES-UO-Topic-client-ui#uotextopen) · [繁體中文](ZH-TW-UO-Topic-client-ui#uotextopen) · [日本語](JA-UO-Topic-client-ui#uotextopen) · [한국어](KO-UO-Topic-client-ui#uotextopen)
 
 <a name="uo-textopen-c-簽章"></a>
 ### C# 簽章
@@ -5209,7 +5209,7 @@ public void TextOpen() => bridge.TextOpen();
 <a name="uo-textprint"></a>
 ## UO.TextPrint
 
-[Українська](UO-Topic-client-ui#uo-textprint) · [Русский](RU-UO-Topic-client-ui#uo-textprint) · [English](EN-UO-Topic-client-ui#uo-textprint) · [Deutsch](DE-UO-Topic-client-ui#uo-textprint) · [Français](FR-UO-Topic-client-ui#uo-textprint) · [Italiano](IT-UO-Topic-client-ui#uo-textprint) · [Español](ES-UO-Topic-client-ui#uo-textprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-textprint) · [日本語](JA-UO-Topic-client-ui#uo-textprint) · [한국어](KO-UO-Topic-client-ui#uo-textprint)
+[Українська](UO-Topic-client-ui#uotextprint) · [Русский](RU-UO-Topic-client-ui#uotextprint) · [English](EN-UO-Topic-client-ui#uotextprint) · [Deutsch](DE-UO-Topic-client-ui#uotextprint) · [Français](FR-UO-Topic-client-ui#uotextprint) · [Italiano](IT-UO-Topic-client-ui#uotextprint) · [Español](ES-UO-Topic-client-ui#uotextprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uotextprint) · [日本語](JA-UO-Topic-client-ui#uotextprint) · [한국어](KO-UO-Topic-client-ui#uotextprint)
 
 <a name="uo-textprint-c-簽章"></a>
 ### C# 簽章
@@ -5347,7 +5347,7 @@ public void TextPrint(string text) => bridge.TextPrint(text);
 <a name="uo-updatefigure"></a>
 ## UO.UpdateFigure
 
-[Українська](UO-Topic-client-ui#uo-updatefigure) · [Русский](RU-UO-Topic-client-ui#uo-updatefigure) · [English](EN-UO-Topic-client-ui#uo-updatefigure) · [Deutsch](DE-UO-Topic-client-ui#uo-updatefigure) · [Français](FR-UO-Topic-client-ui#uo-updatefigure) · [Italiano](IT-UO-Topic-client-ui#uo-updatefigure) · [Español](ES-UO-Topic-client-ui#uo-updatefigure) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-updatefigure) · [日本語](JA-UO-Topic-client-ui#uo-updatefigure) · [한국어](KO-UO-Topic-client-ui#uo-updatefigure)
+[Українська](UO-Topic-client-ui#uoupdatefigure) · [Русский](RU-UO-Topic-client-ui#uoupdatefigure) · [English](EN-UO-Topic-client-ui#uoupdatefigure) · [Deutsch](DE-UO-Topic-client-ui#uoupdatefigure) · [Français](FR-UO-Topic-client-ui#uoupdatefigure) · [Italiano](IT-UO-Topic-client-ui#uoupdatefigure) · [Español](ES-UO-Topic-client-ui#uoupdatefigure) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoupdatefigure) · [日本語](JA-UO-Topic-client-ui#uoupdatefigure) · [한국어](KO-UO-Topic-client-ui#uoupdatefigure)
 
 <a name="uo-updatefigure-c-簽章"></a>
 ### C# 簽章

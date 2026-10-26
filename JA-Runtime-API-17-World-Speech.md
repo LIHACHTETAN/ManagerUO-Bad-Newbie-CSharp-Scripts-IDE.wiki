@@ -7,7 +7,7 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-partysay"></a>
-### [UO.PartySay](JA-UO-Topic-party#uo-partysay)
+### [UO.PartySay](JA-UO-Topic-party#uopartysay-1)
 
 [パーティー](JA-UO-Topic-party)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-say"></a>
-### [UO.Say](JA-UO-Topic-speech-chat#uo-say)
+### [UO.Say](JA-UO-Topic-speech-chat#uosay-1)
 
 [スピーチ＆チャット](JA-UO-Topic-speech-chat)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-uosay"></a>
-### [UO.UOSay](JA-UO-Topic-speech-chat#uo-uosay)
+### [UO.UOSay](JA-UO-Topic-speech-chat#uouosay)
 
 [スピーチ＆チャット](JA-UO-Topic-speech-chat)
 

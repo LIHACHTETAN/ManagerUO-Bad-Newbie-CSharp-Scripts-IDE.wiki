@@ -10,62 +10,62 @@
 
 | Тема | Команди та пояснення |
 | --- | --- |
-| Координати X, Y і Z | [UO.GetX](UO-Topic-world-geometry#uo-getx) · [UO.GetY](UO-Topic-world-geometry#uo-gety) · [UO.GetZ](UO-Topic-world-geometry-Part-2#uo-getz) |
-| Відстань | [UO.GetDistance](UO-Topic-world-geometry#uo-getdistance) · [UO.Dist](UO-Topic-world-geometry#uo-dist) |
-| Лінія видимості | [UO.CheckLOS](UO-Topic-world-geometry#uo-checklos) · [UO.LOSOptions](UO-Topic-world-geometry-Part-2#uo-losoptions) |
-| Номер світу | [UO.WorldNum](UO-Topic-world-geometry-Part-2#uo-worldnum) |
-| Клітини світу | [UO.GetWorldCell](UO-Topic-world-geometry#uo-getworldcell) · [UO.GetWorldTilesArray](UO-Topic-world-geometry#uo-getworldtilesarray) |
-| Прохідність | [UO.IsWorldCellPassable](UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [UO.GetNextStepZ](UO-Topic-world-geometry#uo-getnextstepz) |
-| Висота поверхні | [UO.GetSurfaceZ](UO-Topic-world-geometry#uo-getsurfacez) |
-| Клітини карти | [UO.GetMapCell](UO-Topic-world-geometry#uo-getmapcell) |
-| Клітини поверхні | [UO.GetLandTileAt](UO-Topic-world-geometry#uo-getlandtileat) · [UO.GetLandTileData](UO-Topic-world-geometry#uo-getlandtiledata) · [UO.GetLandTilesArray](UO-Topic-world-geometry#uo-getlandtilesarray) · [UO.GetLandTilesArrayEx](UO-Topic-world-geometry#uo-getlandtilesarrayex) |
-| Статичні об’єкти карти | [UO.GetStaticTileAt](UO-Topic-world-geometry#uo-getstatictileat) · [UO.GetStaticTileData](UO-Topic-world-geometry#uo-getstatictiledata) · [UO.GetStaticTiles](UO-Topic-world-geometry#uo-getstatictiles) · [UO.GetStaticTilesArray](UO-Topic-world-geometry#uo-getstatictilesarray) · [UO.GetStaticTilesArrayEx](UO-Topic-world-geometry#uo-getstatictilesarrayex) |
-| Прапори клітини | [UO.GetTileFlags](UO-Topic-world-geometry#uo-gettileflags) · [UO.ConvertIntegerToFlags](UO-Topic-world-geometry#uo-convertintegertoflags) |
-| Висота клітини | [UO.GetTileHeight](UO-Topic-world-geometry#uo-gettileheight) |
-| Шар об’єкта | [UO.GetTileLayer](UO-Topic-world-geometry#uo-gettilelayer) |
-| Назва клітини | [UO.GetTileName](UO-Topic-world-geometry#uo-gettilename) |
-| Водні клітини | [UO.IsWaterTile](UO-Topic-world-geometry-Part-2#uo-iswatertile) |
-| Дерева | [UO.IsTreeTile](UO-Topic-world-geometry-Part-2#uo-istreetile) |
-| Клітини для видобутку | [UO.IsMineTile](UO-Topic-world-geometry-Part-2#uo-isminetile) |
+| Координати X, Y і Z | [UO.GetX](UO-Topic-world-geometry#uogetx) · [UO.GetY](UO-Topic-world-geometry#uogety) · [UO.GetZ](UO-Topic-world-geometry-Part-2#uogetz) |
+| Відстань | [UO.GetDistance](UO-Topic-world-geometry#uogetdistance-1) · [UO.Dist](UO-Topic-world-geometry#uodist) |
+| Лінія видимості | [UO.CheckLOS](UO-Topic-world-geometry#uochecklos) · [UO.LOSOptions](UO-Topic-world-geometry-Part-2#uolosoptions) |
+| Номер світу | [UO.WorldNum](UO-Topic-world-geometry-Part-2#uoworldnum) |
+| Клітини світу | [UO.GetWorldCell](UO-Topic-world-geometry#uogetworldcell) · [UO.GetWorldTilesArray](UO-Topic-world-geometry#uogetworldtilesarray) |
+| Прохідність | [UO.IsWorldCellPassable](UO-Topic-world-geometry-Part-2#uoisworldcellpassable) · [UO.GetNextStepZ](UO-Topic-world-geometry#uogetnextstepz) |
+| Висота поверхні | [UO.GetSurfaceZ](UO-Topic-world-geometry#uogetsurfacez) |
+| Клітини карти | [UO.GetMapCell](UO-Topic-world-geometry#uogetmapcell) |
+| Клітини поверхні | [UO.GetLandTileAt](UO-Topic-world-geometry#uogetlandtileat) · [UO.GetLandTileData](UO-Topic-world-geometry#uogetlandtiledata) · [UO.GetLandTilesArray](UO-Topic-world-geometry#uogetlandtilesarray) · [UO.GetLandTilesArrayEx](UO-Topic-world-geometry#uogetlandtilesarrayex) |
+| Статичні об’єкти карти | [UO.GetStaticTileAt](UO-Topic-world-geometry#uogetstatictileat) · [UO.GetStaticTileData](UO-Topic-world-geometry#uogetstatictiledata) · [UO.GetStaticTiles](UO-Topic-world-geometry#uogetstatictiles) · [UO.GetStaticTilesArray](UO-Topic-world-geometry#uogetstatictilesarray) · [UO.GetStaticTilesArrayEx](UO-Topic-world-geometry#uogetstatictilesarrayex) |
+| Прапори клітини | [UO.GetTileFlags](UO-Topic-world-geometry#uogettileflags) · [UO.ConvertIntegerToFlags](UO-Topic-world-geometry#uoconvertintegertoflags) |
+| Висота клітини | [UO.GetTileHeight](UO-Topic-world-geometry#uogettileheight) |
+| Шар об’єкта | [UO.GetTileLayer](UO-Topic-world-geometry#uogettilelayer) |
+| Назва клітини | [UO.GetTileName](UO-Topic-world-geometry#uogettilename) |
+| Водні клітини | [UO.IsWaterTile](UO-Topic-world-geometry-Part-2#uoiswatertile) |
+| Дерева | [UO.IsTreeTile](UO-Topic-world-geometry-Part-2#uoistreetile) |
+| Клітини для видобутку | [UO.IsMineTile](UO-Topic-world-geometry-Part-2#uoisminetile) |
 
 <a id="все-команды-темы"></a>
 ## Усі команди теми
 
 ### Координати X, Y і Z
 
-[UO.X](UO-Topic-world-geometry-Part-2#uo-x) · [UO.Y](UO-Topic-world-geometry-Part-2#uo-y) · [UO.Z](UO-Topic-world-geometry-Part-2#uo-z) · [UO.GetX](UO-Topic-world-geometry#uo-getx) · [UO.GetY](UO-Topic-world-geometry#uo-gety) · [UO.GetZ](UO-Topic-world-geometry-Part-2#uo-getz)
+[UO.X](UO-Topic-world-geometry-Part-2#uox) · [UO.Y](UO-Topic-world-geometry-Part-2#uoy) · [UO.Z](UO-Topic-world-geometry-Part-2#uoz) · [UO.GetX](UO-Topic-world-geometry#uogetx) · [UO.GetY](UO-Topic-world-geometry#uogety) · [UO.GetZ](UO-Topic-world-geometry-Part-2#uogetz)
 
 ### Відстань
 
-[UO.Dist](UO-Topic-world-geometry#uo-dist) · [UO.GetDistance](UO-Topic-world-geometry#uo-getdistance)
+[UO.Dist](UO-Topic-world-geometry#uodist) · [UO.GetDistance](UO-Topic-world-geometry#uogetdistance-1)
 
 ### Лінія видимості
 
-[UO.CheckLOS](UO-Topic-world-geometry#uo-checklos) · [UO.LOSOptions](UO-Topic-world-geometry-Part-2#uo-losoptions)
+[UO.CheckLOS](UO-Topic-world-geometry#uochecklos) · [UO.LOSOptions](UO-Topic-world-geometry-Part-2#uolosoptions)
 
 ### Номер світу
 
-[UO.WorldNum](UO-Topic-world-geometry-Part-2#uo-worldnum) · [UO.GetWorldNum](UO-Topic-world-geometry#uo-getworldnum)
+[UO.WorldNum](UO-Topic-world-geometry-Part-2#uoworldnum) · [UO.GetWorldNum](UO-Topic-world-geometry#uogetworldnum)
 
 ### Клітини світу та прохідність
 
-[UO.GetWorldCell](UO-Topic-world-geometry#uo-getworldcell) · [UO.GetMapCell](UO-Topic-world-geometry#uo-getmapcell) · [UO.IsWorldCellPassable](UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [UO.GetSurfaceZ](UO-Topic-world-geometry#uo-getsurfacez) · [UO.GetNextStepZ](UO-Topic-world-geometry#uo-getnextstepz) · [UO.GetWorldTilesArray](UO-Topic-world-geometry#uo-getworldtilesarray)
+[UO.GetWorldCell](UO-Topic-world-geometry#uogetworldcell) · [UO.GetMapCell](UO-Topic-world-geometry#uogetmapcell) · [UO.IsWorldCellPassable](UO-Topic-world-geometry-Part-2#uoisworldcellpassable) · [UO.GetSurfaceZ](UO-Topic-world-geometry#uogetsurfacez) · [UO.GetNextStepZ](UO-Topic-world-geometry#uogetnextstepz) · [UO.GetWorldTilesArray](UO-Topic-world-geometry#uogetworldtilesarray)
 
 ### Клітини поверхні
 
-[UO.GetLandscapeTile](UO-Topic-world-geometry#uo-getlandscapetile) · [UO.GetLandTileAt](UO-Topic-world-geometry#uo-getlandtileat) · [UO.GetLandTileData](UO-Topic-world-geometry#uo-getlandtiledata) · [UO.GetLandTilesArray](UO-Topic-world-geometry#uo-getlandtilesarray) · [UO.GetLandTilesArrayEx](UO-Topic-world-geometry#uo-getlandtilesarrayex)
+[UO.GetLandscapeTile](UO-Topic-world-geometry#uogetlandscapetile) · [UO.GetLandTileAt](UO-Topic-world-geometry#uogetlandtileat) · [UO.GetLandTileData](UO-Topic-world-geometry#uogetlandtiledata) · [UO.GetLandTilesArray](UO-Topic-world-geometry#uogetlandtilesarray) · [UO.GetLandTilesArrayEx](UO-Topic-world-geometry#uogetlandtilesarrayex)
 
 ### Статичні об’єкти карти
 
-[UO.GetStaticArt](UO-Topic-world-geometry#uo-getstaticart) · [UO.GetStaticTileAt](UO-Topic-world-geometry#uo-getstatictileat) · [UO.GetStaticTileData](UO-Topic-world-geometry#uo-getstatictiledata) · [UO.GetStaticTiles](UO-Topic-world-geometry#uo-getstatictiles) · [UO.GetStaticTilesArray](UO-Topic-world-geometry#uo-getstatictilesarray) · [UO.GetStaticTilesArrayEx](UO-Topic-world-geometry#uo-getstatictilesarrayex) · [UO.ReadStaticsXY](UO-Topic-world-geometry-Part-2#uo-readstaticsxy) · [UO.PrivateGetTile](UO-Topic-world-geometry-Part-2#uo-privategettile) · [UO.GetTileXYM](UO-Topic-world-geometry#uo-gettilexym) · [UO.GetLayerCount](UO-Topic-world-geometry#uo-getlayercount)
+[UO.GetStaticArt](UO-Topic-world-geometry#uogetstaticart) · [UO.GetStaticTileAt](UO-Topic-world-geometry#uogetstatictileat) · [UO.GetStaticTileData](UO-Topic-world-geometry#uogetstatictiledata) · [UO.GetStaticTiles](UO-Topic-world-geometry#uogetstatictiles) · [UO.GetStaticTilesArray](UO-Topic-world-geometry#uogetstatictilesarray) · [UO.GetStaticTilesArrayEx](UO-Topic-world-geometry#uogetstatictilesarrayex) · [UO.ReadStaticsXY](UO-Topic-world-geometry-Part-2#uoreadstaticsxy) · [UO.PrivateGetTile](UO-Topic-world-geometry-Part-2#uoprivategettile) · [UO.GetTileXYM](UO-Topic-world-geometry#uogettilexym) · [UO.GetLayerCount](UO-Topic-world-geometry#uogetlayercount)
 
 ### Властивості клітини
 
-[UO.GetTileFlags](UO-Topic-world-geometry#uo-gettileflags) · [UO.GetTileHeight](UO-Topic-world-geometry#uo-gettileheight) · [UO.GetTileLayer](UO-Topic-world-geometry#uo-gettilelayer) · [UO.GetTileName](UO-Topic-world-geometry#uo-gettilename) · [UO.IsWaterTile](UO-Topic-world-geometry-Part-2#uo-iswatertile) · [UO.IsTreeTile](UO-Topic-world-geometry-Part-2#uo-istreetile) · [UO.IsMineTile](UO-Topic-world-geometry-Part-2#uo-isminetile) · [UO.ConvertIntegerToFlags](UO-Topic-world-geometry#uo-convertintegertoflags)
+[UO.GetTileFlags](UO-Topic-world-geometry#uogettileflags) · [UO.GetTileHeight](UO-Topic-world-geometry#uogettileheight) · [UO.GetTileLayer](UO-Topic-world-geometry#uogettilelayer) · [UO.GetTileName](UO-Topic-world-geometry#uogettilename) · [UO.IsWaterTile](UO-Topic-world-geometry-Part-2#uoiswatertile) · [UO.IsTreeTile](UO-Topic-world-geometry-Part-2#uoistreetile) · [UO.IsMineTile](UO-Topic-world-geometry-Part-2#uoisminetile) · [UO.ConvertIntegerToFlags](UO-Topic-world-geometry#uoconvertintegertoflags)
 
 ### Статичні об’єкти клієнта
 
-[UO.AddUserStatic](UO-Topic-world-geometry#uo-adduserstatic) · [UO.ClearUserStatics](UO-Topic-world-geometry#uo-clearuserstatics) · [UO.GetUserStatic](UO-Topic-world-geometry#uo-getuserstatic) · [UO.GetUserStatics](UO-Topic-world-geometry#uo-getuserstatics) · [UO.RemoveUserStatic](UO-Topic-world-geometry-Part-2#uo-removeuserstatic) · [UO.UserStaticExists](UO-Topic-world-geometry-Part-2#uo-userstaticexists)
+[UO.AddUserStatic](UO-Topic-world-geometry#uoadduserstatic) · [UO.ClearUserStatics](UO-Topic-world-geometry#uoclearuserstatics) · [UO.GetUserStatic](UO-Topic-world-geometry#uogetuserstatic) · [UO.GetUserStatics](UO-Topic-world-geometry#uogetuserstatics) · [UO.RemoveUserStatic](UO-Topic-world-geometry-Part-2#uoremoveuserstatic) · [UO.UserStaticExists](UO-Topic-world-geometry-Part-2#uouserstaticexists)
 
 ## Приклади на тему
 
@@ -73,7 +73,7 @@
 
 ### UO.GetDistance
 
-[Параметри, результат та всі сценарії](UO-Topic-world-geometry#uo-getdistance)
+[Параметри, результат та всі сценарії](UO-Topic-world-geometry#uogetdistance-1)
 
 ```csharp
 var target = UO.GetSerial("lasttarget");
@@ -91,7 +91,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 
 ### UO.IsWorldCellPassable
 
-[Параметри, результат та всі сценарії](UO-Topic-world-geometry-Part-2#uo-isworldcellpassable)
+[Параметри, результат та всі сценарії](UO-Topic-world-geometry-Part-2#uoisworldcellpassable)
 
 ```csharp
 var x = UO.GetX();
@@ -121,7 +121,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 <a name="uo-adduserstatic"></a>
 ## UO.AddUserStatic
 
-[Українська](UO-Topic-world-geometry#uo-adduserstatic) · [Русский](RU-UO-Topic-world-geometry#uo-adduserstatic) · [English](EN-UO-Topic-world-geometry#uo-adduserstatic) · [Deutsch](DE-UO-Topic-world-geometry#uo-adduserstatic) · [Français](FR-UO-Topic-world-geometry#uo-adduserstatic) · [Italiano](IT-UO-Topic-world-geometry#uo-adduserstatic) · [Español](ES-UO-Topic-world-geometry#uo-adduserstatic) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-adduserstatic) · [日本語](JA-UO-Topic-world-geometry#uo-adduserstatic) · [한국어](KO-UO-Topic-world-geometry#uo-adduserstatic)
+[Українська](UO-Topic-world-geometry#uoadduserstatic) · [Русский](RU-UO-Topic-world-geometry#uoadduserstatic) · [English](EN-UO-Topic-world-geometry#uoadduserstatic) · [Deutsch](DE-UO-Topic-world-geometry#uoadduserstatic) · [Français](FR-UO-Topic-world-geometry#uoadduserstatic) · [Italiano](IT-UO-Topic-world-geometry#uoadduserstatic) · [Español](ES-UO-Topic-world-geometry#uoadduserstatic) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uoadduserstatic) · [日本語](JA-UO-Topic-world-geometry#uoadduserstatic) · [한국어](KO-UO-Topic-world-geometry#uoadduserstatic)
 
 <a name="uo-adduserstatic-c-сигнатури"></a>
 ### C#-сигнатури
@@ -352,7 +352,7 @@ values => new InjectionValue(AddUserStatic(
 <a name="uo-checklos"></a>
 ## UO.CheckLOS
 
-[Українська](UO-Topic-world-geometry#uo-checklos) · [Русский](RU-UO-Topic-world-geometry#uo-checklos) · [English](EN-UO-Topic-world-geometry#uo-checklos) · [Deutsch](DE-UO-Topic-world-geometry#uo-checklos) · [Français](FR-UO-Topic-world-geometry#uo-checklos) · [Italiano](IT-UO-Topic-world-geometry#uo-checklos) · [Español](ES-UO-Topic-world-geometry#uo-checklos) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-checklos) · [日本語](JA-UO-Topic-world-geometry#uo-checklos) · [한국어](KO-UO-Topic-world-geometry#uo-checklos)
+[Українська](UO-Topic-world-geometry#uochecklos) · [Русский](RU-UO-Topic-world-geometry#uochecklos) · [English](EN-UO-Topic-world-geometry#uochecklos) · [Deutsch](DE-UO-Topic-world-geometry#uochecklos) · [Français](FR-UO-Topic-world-geometry#uochecklos) · [Italiano](IT-UO-Topic-world-geometry#uochecklos) · [Español](ES-UO-Topic-world-geometry#uochecklos) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uochecklos) · [日本語](JA-UO-Topic-world-geometry#uochecklos) · [한국어](KO-UO-Topic-world-geometry#uochecklos)
 
 <a name="uo-checklos-c-сигнатури"></a>
 ### C#-сигнатури
@@ -505,7 +505,7 @@ case "checklos": return new InjectionValue(CheckPortableLineOfSight(Arg(0), Arg(
 <a name="uo-clearuserstatics"></a>
 ## UO.ClearUserStatics
 
-[Українська](UO-Topic-world-geometry#uo-clearuserstatics) · [Русский](RU-UO-Topic-world-geometry#uo-clearuserstatics) · [English](EN-UO-Topic-world-geometry#uo-clearuserstatics) · [Deutsch](DE-UO-Topic-world-geometry#uo-clearuserstatics) · [Français](FR-UO-Topic-world-geometry#uo-clearuserstatics) · [Italiano](IT-UO-Topic-world-geometry#uo-clearuserstatics) · [Español](ES-UO-Topic-world-geometry#uo-clearuserstatics) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-clearuserstatics) · [日本語](JA-UO-Topic-world-geometry#uo-clearuserstatics) · [한국어](KO-UO-Topic-world-geometry#uo-clearuserstatics)
+[Українська](UO-Topic-world-geometry#uoclearuserstatics) · [Русский](RU-UO-Topic-world-geometry#uoclearuserstatics) · [English](EN-UO-Topic-world-geometry#uoclearuserstatics) · [Deutsch](DE-UO-Topic-world-geometry#uoclearuserstatics) · [Français](FR-UO-Topic-world-geometry#uoclearuserstatics) · [Italiano](IT-UO-Topic-world-geometry#uoclearuserstatics) · [Español](ES-UO-Topic-world-geometry#uoclearuserstatics) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uoclearuserstatics) · [日本語](JA-UO-Topic-world-geometry#uoclearuserstatics) · [한국어](KO-UO-Topic-world-geometry#uoclearuserstatics)
 
 <a name="uo-clearuserstatics-c-сигнатури"></a>
 ### C#-сигнатури
@@ -640,7 +640,7 @@ case "clearuserstatics": state.UserStatics.Clear(); bridge.ClearUserStatics(); r
 <a name="uo-convertintegertoflags"></a>
 ## UO.ConvertIntegerToFlags
 
-[Українська](UO-Topic-world-geometry#uo-convertintegertoflags) · [Русский](RU-UO-Topic-world-geometry#uo-convertintegertoflags) · [English](EN-UO-Topic-world-geometry#uo-convertintegertoflags) · [Deutsch](DE-UO-Topic-world-geometry#uo-convertintegertoflags) · [Français](FR-UO-Topic-world-geometry#uo-convertintegertoflags) · [Italiano](IT-UO-Topic-world-geometry#uo-convertintegertoflags) · [Español](ES-UO-Topic-world-geometry#uo-convertintegertoflags) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-convertintegertoflags) · [日本語](JA-UO-Topic-world-geometry#uo-convertintegertoflags) · [한국어](KO-UO-Topic-world-geometry#uo-convertintegertoflags)
+[Українська](UO-Topic-world-geometry#uoconvertintegertoflags) · [Русский](RU-UO-Topic-world-geometry#uoconvertintegertoflags) · [English](EN-UO-Topic-world-geometry#uoconvertintegertoflags) · [Deutsch](DE-UO-Topic-world-geometry#uoconvertintegertoflags) · [Français](FR-UO-Topic-world-geometry#uoconvertintegertoflags) · [Italiano](IT-UO-Topic-world-geometry#uoconvertintegertoflags) · [Español](ES-UO-Topic-world-geometry#uoconvertintegertoflags) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uoconvertintegertoflags) · [日本語](JA-UO-Topic-world-geometry#uoconvertintegertoflags) · [한국어](KO-UO-Topic-world-geometry#uoconvertintegertoflags)
 
 <a name="uo-convertintegertoflags-c-сигнатури"></a>
 ### C#-сигнатури
@@ -793,7 +793,7 @@ case "convertintegertoflags":
 <a name="uo-dist"></a>
 ## UO.Dist
 
-[Українська](UO-Topic-world-geometry#uo-dist) · [Русский](RU-UO-Topic-world-geometry#uo-dist) · [English](EN-UO-Topic-world-geometry#uo-dist) · [Deutsch](DE-UO-Topic-world-geometry#uo-dist) · [Français](FR-UO-Topic-world-geometry#uo-dist) · [Italiano](IT-UO-Topic-world-geometry#uo-dist) · [Español](ES-UO-Topic-world-geometry#uo-dist) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-dist) · [日本語](JA-UO-Topic-world-geometry#uo-dist) · [한국어](KO-UO-Topic-world-geometry#uo-dist)
+[Українська](UO-Topic-world-geometry#uodist) · [Русский](RU-UO-Topic-world-geometry#uodist) · [English](EN-UO-Topic-world-geometry#uodist) · [Deutsch](DE-UO-Topic-world-geometry#uodist) · [Français](FR-UO-Topic-world-geometry#uodist) · [Italiano](IT-UO-Topic-world-geometry#uodist) · [Español](ES-UO-Topic-world-geometry#uodist) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uodist) · [日本語](JA-UO-Topic-world-geometry#uodist) · [한국어](KO-UO-Topic-world-geometry#uodist)
 
 <a name="uo-dist-c-сигнатури"></a>
 ### C#-сигнатури
@@ -961,7 +961,7 @@ case "dist": return new InjectionValue(arguments.Length >= 4
 <a name="uo-getdistance"></a>
 ## UO.GetDistance
 
-[Українська](UO-Topic-world-geometry#uo-getdistance) · [Русский](RU-UO-Topic-world-geometry#uo-getdistance) · [English](EN-UO-Topic-world-geometry#uo-getdistance) · [Deutsch](DE-UO-Topic-world-geometry#uo-getdistance) · [Français](FR-UO-Topic-world-geometry#uo-getdistance) · [Italiano](IT-UO-Topic-world-geometry#uo-getdistance) · [Español](ES-UO-Topic-world-geometry#uo-getdistance) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getdistance) · [日本語](JA-UO-Topic-world-geometry#uo-getdistance) · [한국어](KO-UO-Topic-world-geometry#uo-getdistance)
+[Українська](UO-Topic-world-geometry#uogetdistance-1) · [Русский](RU-UO-Topic-world-geometry#uogetdistance-1) · [English](EN-UO-Topic-world-geometry#uogetdistance-1) · [Deutsch](DE-UO-Topic-world-geometry#uogetdistance-1) · [Français](FR-UO-Topic-world-geometry#uogetdistance-1) · [Italiano](IT-UO-Topic-world-geometry#uogetdistance-1) · [Español](ES-UO-Topic-world-geometry#uogetdistance-1) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uogetdistance-1) · [日本語](JA-UO-Topic-world-geometry#uogetdistance-1) · [한국어](KO-UO-Topic-world-geometry#uogetdistance-1)
 
 <a name="uo-getdistance-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1243,7 +1243,7 @@ public int GetDistance(int x1, int y1, int x2, int y2)
 <a name="uo-getlandtileat"></a>
 ## UO.GetLandTileAt
 
-[Українська](UO-Topic-world-geometry#uo-getlandtileat) · [Русский](RU-UO-Topic-world-geometry#uo-getlandtileat) · [English](EN-UO-Topic-world-geometry#uo-getlandtileat) · [Deutsch](DE-UO-Topic-world-geometry#uo-getlandtileat) · [Français](FR-UO-Topic-world-geometry#uo-getlandtileat) · [Italiano](IT-UO-Topic-world-geometry#uo-getlandtileat) · [Español](ES-UO-Topic-world-geometry#uo-getlandtileat) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getlandtileat) · [日本語](JA-UO-Topic-world-geometry#uo-getlandtileat) · [한국어](KO-UO-Topic-world-geometry#uo-getlandtileat)
+[Українська](UO-Topic-world-geometry#uogetlandtileat) · [Русский](RU-UO-Topic-world-geometry#uogetlandtileat) · [English](EN-UO-Topic-world-geometry#uogetlandtileat) · [Deutsch](DE-UO-Topic-world-geometry#uogetlandtileat) · [Français](FR-UO-Topic-world-geometry#uogetlandtileat) · [Italiano](IT-UO-Topic-world-geometry#uogetlandtileat) · [Español](ES-UO-Topic-world-geometry#uogetlandtileat) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uogetlandtileat) · [日本語](JA-UO-Topic-world-geometry#uogetlandtileat) · [한국어](KO-UO-Topic-world-geometry#uogetlandtileat)
 
 <a name="uo-getlandtileat-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1466,7 +1466,7 @@ public InjectionValue GetLandTileAt(InjectionValue x, InjectionValue y, Injectio
 <a name="uo-getlandtiledata"></a>
 ## UO.GetLandTileData
 
-[Українська](UO-Topic-world-geometry#uo-getlandtiledata) · [Русский](RU-UO-Topic-world-geometry#uo-getlandtiledata) · [English](EN-UO-Topic-world-geometry#uo-getlandtiledata) · [Deutsch](DE-UO-Topic-world-geometry#uo-getlandtiledata) · [Français](FR-UO-Topic-world-geometry#uo-getlandtiledata) · [Italiano](IT-UO-Topic-world-geometry#uo-getlandtiledata) · [Español](ES-UO-Topic-world-geometry#uo-getlandtiledata) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getlandtiledata) · [日本語](JA-UO-Topic-world-geometry#uo-getlandtiledata) · [한국어](KO-UO-Topic-world-geometry#uo-getlandtiledata)
+[Українська](UO-Topic-world-geometry#uogetlandtiledata) · [Русский](RU-UO-Topic-world-geometry#uogetlandtiledata) · [English](EN-UO-Topic-world-geometry#uogetlandtiledata) · [Deutsch](DE-UO-Topic-world-geometry#uogetlandtiledata) · [Français](FR-UO-Topic-world-geometry#uogetlandtiledata) · [Italiano](IT-UO-Topic-world-geometry#uogetlandtiledata) · [Español](ES-UO-Topic-world-geometry#uogetlandtiledata) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uogetlandtiledata) · [日本語](JA-UO-Topic-world-geometry#uogetlandtiledata) · [한국어](KO-UO-Topic-world-geometry#uogetlandtiledata)
 
 <a name="uo-getlandtiledata-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1650,7 +1650,7 @@ case "getlandtiledata":
 <a name="uo-getlandtilesarray"></a>
 ## UO.GetLandTilesArray
 
-[Українська](UO-Topic-world-geometry#uo-getlandtilesarray) · [Русский](RU-UO-Topic-world-geometry#uo-getlandtilesarray) · [English](EN-UO-Topic-world-geometry#uo-getlandtilesarray) · [Deutsch](DE-UO-Topic-world-geometry#uo-getlandtilesarray) · [Français](FR-UO-Topic-world-geometry#uo-getlandtilesarray) · [Italiano](IT-UO-Topic-world-geometry#uo-getlandtilesarray) · [Español](ES-UO-Topic-world-geometry#uo-getlandtilesarray) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getlandtilesarray) · [日本語](JA-UO-Topic-world-geometry#uo-getlandtilesarray) · [한국어](KO-UO-Topic-world-geometry#uo-getlandtilesarray)
+[Українська](UO-Topic-world-geometry#uogetlandtilesarray) · [Русский](RU-UO-Topic-world-geometry#uogetlandtilesarray) · [English](EN-UO-Topic-world-geometry#uogetlandtilesarray) · [Deutsch](DE-UO-Topic-world-geometry#uogetlandtilesarray) · [Français](FR-UO-Topic-world-geometry#uogetlandtilesarray) · [Italiano](IT-UO-Topic-world-geometry#uogetlandtilesarray) · [Español](ES-UO-Topic-world-geometry#uogetlandtilesarray) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uogetlandtilesarray) · [日本語](JA-UO-Topic-world-geometry#uogetlandtilesarray) · [한국어](KO-UO-Topic-world-geometry#uogetlandtilesarray)
 
 <a name="uo-getlandtilesarray-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1834,7 +1834,7 @@ case "getlandtilesarray":
 <a name="uo-getlandtilesarrayex"></a>
 ## UO.GetLandTilesArrayEx
 
-[Українська](UO-Topic-world-geometry#uo-getlandtilesarrayex) · [Русский](RU-UO-Topic-world-geometry#uo-getlandtilesarrayex) · [English](EN-UO-Topic-world-geometry#uo-getlandtilesarrayex) · [Deutsch](DE-UO-Topic-world-geometry#uo-getlandtilesarrayex) · [Français](FR-UO-Topic-world-geometry#uo-getlandtilesarrayex) · [Italiano](IT-UO-Topic-world-geometry#uo-getlandtilesarrayex) · [Español](ES-UO-Topic-world-geometry#uo-getlandtilesarrayex) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getlandtilesarrayex) · [日本語](JA-UO-Topic-world-geometry#uo-getlandtilesarrayex) · [한국어](KO-UO-Topic-world-geometry#uo-getlandtilesarrayex)
+[Українська](UO-Topic-world-geometry#uogetlandtilesarrayex) · [Русский](RU-UO-Topic-world-geometry#uogetlandtilesarrayex) · [English](EN-UO-Topic-world-geometry#uogetlandtilesarrayex) · [Deutsch](DE-UO-Topic-world-geometry#uogetlandtilesarrayex) · [Français](FR-UO-Topic-world-geometry#uogetlandtilesarrayex) · [Italiano](IT-UO-Topic-world-geometry#uogetlandtilesarrayex) · [Español](ES-UO-Topic-world-geometry#uogetlandtilesarrayex) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uogetlandtilesarrayex) · [日本語](JA-UO-Topic-world-geometry#uogetlandtilesarrayex) · [한국어](KO-UO-Topic-world-geometry#uogetlandtilesarrayex)
 
 <a name="uo-getlandtilesarrayex-c-сигнатури"></a>
 ### C#-сигнатури
@@ -2028,7 +2028,7 @@ case "getlandtilesarrayex":
 <a name="uo-getlandscapetile"></a>
 ## UO.GetLandscapeTile
 
-[Українська](UO-Topic-world-geometry#uo-getlandscapetile) · [Русский](RU-UO-Topic-world-geometry#uo-getlandscapetile) · [English](EN-UO-Topic-world-geometry#uo-getlandscapetile) · [Deutsch](DE-UO-Topic-world-geometry#uo-getlandscapetile) · [Français](FR-UO-Topic-world-geometry#uo-getlandscapetile) · [Italiano](IT-UO-Topic-world-geometry#uo-getlandscapetile) · [Español](ES-UO-Topic-world-geometry#uo-getlandscapetile) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getlandscapetile) · [日本語](JA-UO-Topic-world-geometry#uo-getlandscapetile) · [한국어](KO-UO-Topic-world-geometry#uo-getlandscapetile)
+[Українська](UO-Topic-world-geometry#uogetlandscapetile) · [Русский](RU-UO-Topic-world-geometry#uogetlandscapetile) · [English](EN-UO-Topic-world-geometry#uogetlandscapetile) · [Deutsch](DE-UO-Topic-world-geometry#uogetlandscapetile) · [Français](FR-UO-Topic-world-geometry#uogetlandscapetile) · [Italiano](IT-UO-Topic-world-geometry#uogetlandscapetile) · [Español](ES-UO-Topic-world-geometry#uogetlandscapetile) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uogetlandscapetile) · [日本語](JA-UO-Topic-world-geometry#uogetlandscapetile) · [한국어](KO-UO-Topic-world-geometry#uogetlandscapetile)
 
 <a name="uo-getlandscapetile-c-сигнатури"></a>
 ### C#-сигнатури
@@ -2201,7 +2201,7 @@ public InjectionValue GetLandscapeTile(InjectionValue x, InjectionValue y, Injec
 <a name="uo-getlayercount"></a>
 ## UO.GetLayerCount
 
-[Українська](UO-Topic-world-geometry#uo-getlayercount) · [Русский](RU-UO-Topic-world-geometry#uo-getlayercount) · [English](EN-UO-Topic-world-geometry#uo-getlayercount) · [Deutsch](DE-UO-Topic-world-geometry#uo-getlayercount) · [Français](FR-UO-Topic-world-geometry#uo-getlayercount) · [Italiano](IT-UO-Topic-world-geometry#uo-getlayercount) · [Español](ES-UO-Topic-world-geometry#uo-getlayercount) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getlayercount) · [日本語](JA-UO-Topic-world-geometry#uo-getlayercount) · [한국어](KO-UO-Topic-world-geometry#uo-getlayercount)
+[Українська](UO-Topic-world-geometry#uogetlayercount) · [Русский](RU-UO-Topic-world-geometry#uogetlayercount) · [English](EN-UO-Topic-world-geometry#uogetlayercount) · [Deutsch](DE-UO-Topic-world-geometry#uogetlayercount) · [Français](FR-UO-Topic-world-geometry#uogetlayercount) · [Italiano](IT-UO-Topic-world-geometry#uogetlayercount) · [Español](ES-UO-Topic-world-geometry#uogetlayercount) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uogetlayercount) · [日本語](JA-UO-Topic-world-geometry#uogetlayercount) · [한국어](KO-UO-Topic-world-geometry#uogetlayercount)
 
 <a name="uo-getlayercount-c-сигнатури"></a>
 ### C#-сигнатури
@@ -2366,7 +2366,7 @@ case "getlayercount":
 <a name="uo-getmapcell"></a>
 ## UO.GetMapCell
 
-[Українська](UO-Topic-world-geometry#uo-getmapcell) · [Русский](RU-UO-Topic-world-geometry#uo-getmapcell) · [English](EN-UO-Topic-world-geometry#uo-getmapcell) · [Deutsch](DE-UO-Topic-world-geometry#uo-getmapcell) · [Français](FR-UO-Topic-world-geometry#uo-getmapcell) · [Italiano](IT-UO-Topic-world-geometry#uo-getmapcell) · [Español](ES-UO-Topic-world-geometry#uo-getmapcell) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getmapcell) · [日本語](JA-UO-Topic-world-geometry#uo-getmapcell) · [한국어](KO-UO-Topic-world-geometry#uo-getmapcell)
+[Українська](UO-Topic-world-geometry#uogetmapcell) · [Русский](RU-UO-Topic-world-geometry#uogetmapcell) · [English](EN-UO-Topic-world-geometry#uogetmapcell) · [Deutsch](DE-UO-Topic-world-geometry#uogetmapcell) · [Français](FR-UO-Topic-world-geometry#uogetmapcell) · [Italiano](IT-UO-Topic-world-geometry#uogetmapcell) · [Español](ES-UO-Topic-world-geometry#uogetmapcell) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uogetmapcell) · [日本語](JA-UO-Topic-world-geometry#uogetmapcell) · [한국어](KO-UO-Topic-world-geometry#uogetmapcell)
 
 <a name="uo-getmapcell-c-сигнатури"></a>
 ### C#-сигнатури
@@ -2547,7 +2547,7 @@ case "getmapcell":
 <a name="uo-getnextstepz"></a>
 ## UO.GetNextStepZ
 
-[Українська](UO-Topic-world-geometry#uo-getnextstepz) · [Русский](RU-UO-Topic-world-geometry#uo-getnextstepz) · [English](EN-UO-Topic-world-geometry#uo-getnextstepz) · [Deutsch](DE-UO-Topic-world-geometry#uo-getnextstepz) · [Français](FR-UO-Topic-world-geometry#uo-getnextstepz) · [Italiano](IT-UO-Topic-world-geometry#uo-getnextstepz) · [Español](ES-UO-Topic-world-geometry#uo-getnextstepz) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getnextstepz) · [日本語](JA-UO-Topic-world-geometry#uo-getnextstepz) · [한국어](KO-UO-Topic-world-geometry#uo-getnextstepz)
+[Українська](UO-Topic-world-geometry#uogetnextstepz) · [Русский](RU-UO-Topic-world-geometry#uogetnextstepz) · [English](EN-UO-Topic-world-geometry#uogetnextstepz) · [Deutsch](DE-UO-Topic-world-geometry#uogetnextstepz) · [Français](FR-UO-Topic-world-geometry#uogetnextstepz) · [Italiano](IT-UO-Topic-world-geometry#uogetnextstepz) · [Español](ES-UO-Topic-world-geometry#uogetnextstepz) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uogetnextstepz) · [日本語](JA-UO-Topic-world-geometry#uogetnextstepz) · [한국어](KO-UO-Topic-world-geometry#uogetnextstepz)
 
 <a name="uo-getnextstepz-c-сигнатури"></a>
 ### C#-сигнатури
@@ -2723,7 +2723,7 @@ case "getnextstepz":
 <a name="uo-getstaticart"></a>
 ## UO.GetStaticArt
 
-[Українська](UO-Topic-world-geometry#uo-getstaticart) · [Русский](RU-UO-Topic-world-geometry#uo-getstaticart) · [English](EN-UO-Topic-world-geometry#uo-getstaticart) · [Deutsch](DE-UO-Topic-world-geometry#uo-getstaticart) · [Français](FR-UO-Topic-world-geometry#uo-getstaticart) · [Italiano](IT-UO-Topic-world-geometry#uo-getstaticart) · [Español](ES-UO-Topic-world-geometry#uo-getstaticart) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getstaticart) · [日本語](JA-UO-Topic-world-geometry#uo-getstaticart) · [한국어](KO-UO-Topic-world-geometry#uo-getstaticart)
+[Українська](UO-Topic-world-geometry#uogetstaticart) · [Русский](RU-UO-Topic-world-geometry#uogetstaticart) · [English](EN-UO-Topic-world-geometry#uogetstaticart) · [Deutsch](DE-UO-Topic-world-geometry#uogetstaticart) · [Français](FR-UO-Topic-world-geometry#uogetstaticart) · [Italiano](IT-UO-Topic-world-geometry#uogetstaticart) · [Español](ES-UO-Topic-world-geometry#uogetstaticart) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uogetstaticart) · [日本語](JA-UO-Topic-world-geometry#uogetstaticart) · [한국어](KO-UO-Topic-world-geometry#uogetstaticart)
 
 <a name="uo-getstaticart-c-сигнатури"></a>
 ### C#-сигнатури
@@ -2958,7 +2958,7 @@ case "getstaticart":
 <a name="uo-getstatictileat"></a>
 ## UO.GetStaticTileAt
 
-[Українська](UO-Topic-world-geometry#uo-getstatictileat) · [Русский](RU-UO-Topic-world-geometry#uo-getstatictileat) · [English](EN-UO-Topic-world-geometry#uo-getstatictileat) · [Deutsch](DE-UO-Topic-world-geometry#uo-getstatictileat) · [Français](FR-UO-Topic-world-geometry#uo-getstatictileat) · [Italiano](IT-UO-Topic-world-geometry#uo-getstatictileat) · [Español](ES-UO-Topic-world-geometry#uo-getstatictileat) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getstatictileat) · [日本語](JA-UO-Topic-world-geometry#uo-getstatictileat) · [한국어](KO-UO-Topic-world-geometry#uo-getstatictileat)
+[Українська](UO-Topic-world-geometry#uogetstatictileat) · [Русский](RU-UO-Topic-world-geometry#uogetstatictileat) · [English](EN-UO-Topic-world-geometry#uogetstatictileat) · [Deutsch](DE-UO-Topic-world-geometry#uogetstatictileat) · [Français](FR-UO-Topic-world-geometry#uogetstatictileat) · [Italiano](IT-UO-Topic-world-geometry#uogetstatictileat) · [Español](ES-UO-Topic-world-geometry#uogetstatictileat) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uogetstatictileat) · [日本語](JA-UO-Topic-world-geometry#uogetstatictileat) · [한국어](KO-UO-Topic-world-geometry#uogetstatictileat)
 
 <a name="uo-getstatictileat-c-сигнатури"></a>
 ### C#-сигнатури
@@ -3188,7 +3188,7 @@ public InjectionValue GetStaticTileAt(InjectionValue x, InjectionValue y, Inject
 <a name="uo-getstatictiledata"></a>
 ## UO.GetStaticTileData
 
-[Українська](UO-Topic-world-geometry#uo-getstatictiledata) · [Русский](RU-UO-Topic-world-geometry#uo-getstatictiledata) · [English](EN-UO-Topic-world-geometry#uo-getstatictiledata) · [Deutsch](DE-UO-Topic-world-geometry#uo-getstatictiledata) · [Français](FR-UO-Topic-world-geometry#uo-getstatictiledata) · [Italiano](IT-UO-Topic-world-geometry#uo-getstatictiledata) · [Español](ES-UO-Topic-world-geometry#uo-getstatictiledata) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getstatictiledata) · [日本語](JA-UO-Topic-world-geometry#uo-getstatictiledata) · [한국어](KO-UO-Topic-world-geometry#uo-getstatictiledata)
+[Українська](UO-Topic-world-geometry#uogetstatictiledata) · [Русский](RU-UO-Topic-world-geometry#uogetstatictiledata) · [English](EN-UO-Topic-world-geometry#uogetstatictiledata) · [Deutsch](DE-UO-Topic-world-geometry#uogetstatictiledata) · [Français](FR-UO-Topic-world-geometry#uogetstatictiledata) · [Italiano](IT-UO-Topic-world-geometry#uogetstatictiledata) · [Español](ES-UO-Topic-world-geometry#uogetstatictiledata) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uogetstatictiledata) · [日本語](JA-UO-Topic-world-geometry#uogetstatictiledata) · [한국어](KO-UO-Topic-world-geometry#uogetstatictiledata)
 
 <a name="uo-getstatictiledata-c-сигнатури"></a>
 ### C#-сигнатури
@@ -3382,7 +3382,7 @@ case "getstatictiledata":
 <a name="uo-getstatictiles"></a>
 ## UO.GetStaticTiles
 
-[Українська](UO-Topic-world-geometry#uo-getstatictiles) · [Русский](RU-UO-Topic-world-geometry#uo-getstatictiles) · [English](EN-UO-Topic-world-geometry#uo-getstatictiles) · [Deutsch](DE-UO-Topic-world-geometry#uo-getstatictiles) · [Français](FR-UO-Topic-world-geometry#uo-getstatictiles) · [Italiano](IT-UO-Topic-world-geometry#uo-getstatictiles) · [Español](ES-UO-Topic-world-geometry#uo-getstatictiles) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getstatictiles) · [日本語](JA-UO-Topic-world-geometry#uo-getstatictiles) · [한국어](KO-UO-Topic-world-geometry#uo-getstatictiles)
+[Українська](UO-Topic-world-geometry#uogetstatictiles) · [Русский](RU-UO-Topic-world-geometry#uogetstatictiles) · [English](EN-UO-Topic-world-geometry#uogetstatictiles) · [Deutsch](DE-UO-Topic-world-geometry#uogetstatictiles) · [Français](FR-UO-Topic-world-geometry#uogetstatictiles) · [Italiano](IT-UO-Topic-world-geometry#uogetstatictiles) · [Español](ES-UO-Topic-world-geometry#uogetstatictiles) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uogetstatictiles) · [日本語](JA-UO-Topic-world-geometry#uogetstatictiles) · [한국어](KO-UO-Topic-world-geometry#uogetstatictiles)
 
 <a name="uo-getstatictiles-c-сигнатури"></a>
 ### C#-сигнатури
@@ -3553,7 +3553,7 @@ public InjectionValue GetStaticTiles(InjectionValue x, InjectionValue y, Injecti
 <a name="uo-getstatictilesarray"></a>
 ## UO.GetStaticTilesArray
 
-[Українська](UO-Topic-world-geometry#uo-getstatictilesarray) · [Русский](RU-UO-Topic-world-geometry#uo-getstatictilesarray) · [English](EN-UO-Topic-world-geometry#uo-getstatictilesarray) · [Deutsch](DE-UO-Topic-world-geometry#uo-getstatictilesarray) · [Français](FR-UO-Topic-world-geometry#uo-getstatictilesarray) · [Italiano](IT-UO-Topic-world-geometry#uo-getstatictilesarray) · [Español](ES-UO-Topic-world-geometry#uo-getstatictilesarray) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getstatictilesarray) · [日本語](JA-UO-Topic-world-geometry#uo-getstatictilesarray) · [한국어](KO-UO-Topic-world-geometry#uo-getstatictilesarray)
+[Українська](UO-Topic-world-geometry#uogetstatictilesarray) · [Русский](RU-UO-Topic-world-geometry#uogetstatictilesarray) · [English](EN-UO-Topic-world-geometry#uogetstatictilesarray) · [Deutsch](DE-UO-Topic-world-geometry#uogetstatictilesarray) · [Français](FR-UO-Topic-world-geometry#uogetstatictilesarray) · [Italiano](IT-UO-Topic-world-geometry#uogetstatictilesarray) · [Español](ES-UO-Topic-world-geometry#uogetstatictilesarray) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uogetstatictilesarray) · [日本語](JA-UO-Topic-world-geometry#uogetstatictilesarray) · [한국어](KO-UO-Topic-world-geometry#uogetstatictilesarray)
 
 <a name="uo-getstatictilesarray-c-сигнатури"></a>
 ### C#-сигнатури
@@ -3738,7 +3738,7 @@ case "getstatictilesarray":
 <a name="uo-getstatictilesarrayex"></a>
 ## UO.GetStaticTilesArrayEx
 
-[Українська](UO-Topic-world-geometry#uo-getstatictilesarrayex) · [Русский](RU-UO-Topic-world-geometry#uo-getstatictilesarrayex) · [English](EN-UO-Topic-world-geometry#uo-getstatictilesarrayex) · [Deutsch](DE-UO-Topic-world-geometry#uo-getstatictilesarrayex) · [Français](FR-UO-Topic-world-geometry#uo-getstatictilesarrayex) · [Italiano](IT-UO-Topic-world-geometry#uo-getstatictilesarrayex) · [Español](ES-UO-Topic-world-geometry#uo-getstatictilesarrayex) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getstatictilesarrayex) · [日本語](JA-UO-Topic-world-geometry#uo-getstatictilesarrayex) · [한국어](KO-UO-Topic-world-geometry#uo-getstatictilesarrayex)
+[Українська](UO-Topic-world-geometry#uogetstatictilesarrayex) · [Русский](RU-UO-Topic-world-geometry#uogetstatictilesarrayex) · [English](EN-UO-Topic-world-geometry#uogetstatictilesarrayex) · [Deutsch](DE-UO-Topic-world-geometry#uogetstatictilesarrayex) · [Français](FR-UO-Topic-world-geometry#uogetstatictilesarrayex) · [Italiano](IT-UO-Topic-world-geometry#uogetstatictilesarrayex) · [Español](ES-UO-Topic-world-geometry#uogetstatictilesarrayex) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uogetstatictilesarrayex) · [日本語](JA-UO-Topic-world-geometry#uogetstatictilesarrayex) · [한국어](KO-UO-Topic-world-geometry#uogetstatictilesarrayex)
 
 <a name="uo-getstatictilesarrayex-c-сигнатури"></a>
 ### C#-сигнатури
@@ -3933,7 +3933,7 @@ case "getstatictilesarrayex":
 <a name="uo-getsurfacez"></a>
 ## UO.GetSurfaceZ
 
-[Українська](UO-Topic-world-geometry#uo-getsurfacez) · [Русский](RU-UO-Topic-world-geometry#uo-getsurfacez) · [English](EN-UO-Topic-world-geometry#uo-getsurfacez) · [Deutsch](DE-UO-Topic-world-geometry#uo-getsurfacez) · [Français](FR-UO-Topic-world-geometry#uo-getsurfacez) · [Italiano](IT-UO-Topic-world-geometry#uo-getsurfacez) · [Español](ES-UO-Topic-world-geometry#uo-getsurfacez) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getsurfacez) · [日本語](JA-UO-Topic-world-geometry#uo-getsurfacez) · [한국어](KO-UO-Topic-world-geometry#uo-getsurfacez)
+[Українська](UO-Topic-world-geometry#uogetsurfacez) · [Русский](RU-UO-Topic-world-geometry#uogetsurfacez) · [English](EN-UO-Topic-world-geometry#uogetsurfacez) · [Deutsch](DE-UO-Topic-world-geometry#uogetsurfacez) · [Français](FR-UO-Topic-world-geometry#uogetsurfacez) · [Italiano](IT-UO-Topic-world-geometry#uogetsurfacez) · [Español](ES-UO-Topic-world-geometry#uogetsurfacez) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uogetsurfacez) · [日本語](JA-UO-Topic-world-geometry#uogetsurfacez) · [한국어](KO-UO-Topic-world-geometry#uogetsurfacez)
 
 <a name="uo-getsurfacez-c-сигнатури"></a>
 ### C#-сигнатури
@@ -4104,7 +4104,7 @@ case "getsurfacez":
 <a name="uo-gettileflags"></a>
 ## UO.GetTileFlags
 
-[Українська](UO-Topic-world-geometry#uo-gettileflags) · [Русский](RU-UO-Topic-world-geometry#uo-gettileflags) · [English](EN-UO-Topic-world-geometry#uo-gettileflags) · [Deutsch](DE-UO-Topic-world-geometry#uo-gettileflags) · [Français](FR-UO-Topic-world-geometry#uo-gettileflags) · [Italiano](IT-UO-Topic-world-geometry#uo-gettileflags) · [Español](ES-UO-Topic-world-geometry#uo-gettileflags) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-gettileflags) · [日本語](JA-UO-Topic-world-geometry#uo-gettileflags) · [한국어](KO-UO-Topic-world-geometry#uo-gettileflags)
+[Українська](UO-Topic-world-geometry#uogettileflags) · [Русский](RU-UO-Topic-world-geometry#uogettileflags) · [English](EN-UO-Topic-world-geometry#uogettileflags) · [Deutsch](DE-UO-Topic-world-geometry#uogettileflags) · [Français](FR-UO-Topic-world-geometry#uogettileflags) · [Italiano](IT-UO-Topic-world-geometry#uogettileflags) · [Español](ES-UO-Topic-world-geometry#uogettileflags) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uogettileflags) · [日本語](JA-UO-Topic-world-geometry#uogettileflags) · [한국어](KO-UO-Topic-world-geometry#uogettileflags)
 
 <a name="uo-gettileflags-c-сигнатури"></a>
 ### C#-сигнатури
@@ -4270,7 +4270,7 @@ public InjectionValue GetTileFlags(InjectionValue group, InjectionValue tileId)
 <a name="uo-gettileheight"></a>
 ## UO.GetTileHeight
 
-[Українська](UO-Topic-world-geometry#uo-gettileheight) · [Русский](RU-UO-Topic-world-geometry#uo-gettileheight) · [English](EN-UO-Topic-world-geometry#uo-gettileheight) · [Deutsch](DE-UO-Topic-world-geometry#uo-gettileheight) · [Français](FR-UO-Topic-world-geometry#uo-gettileheight) · [Italiano](IT-UO-Topic-world-geometry#uo-gettileheight) · [Español](ES-UO-Topic-world-geometry#uo-gettileheight) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-gettileheight) · [日本語](JA-UO-Topic-world-geometry#uo-gettileheight) · [한국어](KO-UO-Topic-world-geometry#uo-gettileheight)
+[Українська](UO-Topic-world-geometry#uogettileheight) · [Русский](RU-UO-Topic-world-geometry#uogettileheight) · [English](EN-UO-Topic-world-geometry#uogettileheight) · [Deutsch](DE-UO-Topic-world-geometry#uogettileheight) · [Français](FR-UO-Topic-world-geometry#uogettileheight) · [Italiano](IT-UO-Topic-world-geometry#uogettileheight) · [Español](ES-UO-Topic-world-geometry#uogettileheight) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uogettileheight) · [日本語](JA-UO-Topic-world-geometry#uogettileheight) · [한국어](KO-UO-Topic-world-geometry#uogettileheight)
 
 <a name="uo-gettileheight-c-сигнатури"></a>
 ### C#-сигнатури
@@ -4439,7 +4439,7 @@ public int GetTileHeight(InjectionValue group, InjectionValue tileId)
 <a name="uo-gettilelayer"></a>
 ## UO.GetTileLayer
 
-[Українська](UO-Topic-world-geometry#uo-gettilelayer) · [Русский](RU-UO-Topic-world-geometry#uo-gettilelayer) · [English](EN-UO-Topic-world-geometry#uo-gettilelayer) · [Deutsch](DE-UO-Topic-world-geometry#uo-gettilelayer) · [Français](FR-UO-Topic-world-geometry#uo-gettilelayer) · [Italiano](IT-UO-Topic-world-geometry#uo-gettilelayer) · [Español](ES-UO-Topic-world-geometry#uo-gettilelayer) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-gettilelayer) · [日本語](JA-UO-Topic-world-geometry#uo-gettilelayer) · [한국어](KO-UO-Topic-world-geometry#uo-gettilelayer)
+[Українська](UO-Topic-world-geometry#uogettilelayer) · [Русский](RU-UO-Topic-world-geometry#uogettilelayer) · [English](EN-UO-Topic-world-geometry#uogettilelayer) · [Deutsch](DE-UO-Topic-world-geometry#uogettilelayer) · [Français](FR-UO-Topic-world-geometry#uogettilelayer) · [Italiano](IT-UO-Topic-world-geometry#uogettilelayer) · [Español](ES-UO-Topic-world-geometry#uogettilelayer) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uogettilelayer) · [日本語](JA-UO-Topic-world-geometry#uogettilelayer) · [한국어](KO-UO-Topic-world-geometry#uogettilelayer)
 
 <a name="uo-gettilelayer-c-сигнатури"></a>
 ### C#-сигнатури
@@ -4613,7 +4613,7 @@ public int GetTileLayer(InjectionValue group, InjectionValue tileId)
 <a name="uo-gettilename"></a>
 ## UO.GetTileName
 
-[Українська](UO-Topic-world-geometry#uo-gettilename) · [Русский](RU-UO-Topic-world-geometry#uo-gettilename) · [English](EN-UO-Topic-world-geometry#uo-gettilename) · [Deutsch](DE-UO-Topic-world-geometry#uo-gettilename) · [Français](FR-UO-Topic-world-geometry#uo-gettilename) · [Italiano](IT-UO-Topic-world-geometry#uo-gettilename) · [Español](ES-UO-Topic-world-geometry#uo-gettilename) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-gettilename) · [日本語](JA-UO-Topic-world-geometry#uo-gettilename) · [한국어](KO-UO-Topic-world-geometry#uo-gettilename)
+[Українська](UO-Topic-world-geometry#uogettilename) · [Русский](RU-UO-Topic-world-geometry#uogettilename) · [English](EN-UO-Topic-world-geometry#uogettilename) · [Deutsch](DE-UO-Topic-world-geometry#uogettilename) · [Français](FR-UO-Topic-world-geometry#uogettilename) · [Italiano](IT-UO-Topic-world-geometry#uogettilename) · [Español](ES-UO-Topic-world-geometry#uogettilename) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uogettilename) · [日本語](JA-UO-Topic-world-geometry#uogettilename) · [한국어](KO-UO-Topic-world-geometry#uogettilename)
 
 <a name="uo-gettilename-c-сигнатури"></a>
 ### C#-сигнатури
@@ -4783,7 +4783,7 @@ public string GetTileName(InjectionValue group, InjectionValue tileId)
 <a name="uo-gettilexym"></a>
 ## UO.GetTileXYM
 
-[Українська](UO-Topic-world-geometry#uo-gettilexym) · [Русский](RU-UO-Topic-world-geometry#uo-gettilexym) · [English](EN-UO-Topic-world-geometry#uo-gettilexym) · [Deutsch](DE-UO-Topic-world-geometry#uo-gettilexym) · [Français](FR-UO-Topic-world-geometry#uo-gettilexym) · [Italiano](IT-UO-Topic-world-geometry#uo-gettilexym) · [Español](ES-UO-Topic-world-geometry#uo-gettilexym) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-gettilexym) · [日本語](JA-UO-Topic-world-geometry#uo-gettilexym) · [한국어](KO-UO-Topic-world-geometry#uo-gettilexym)
+[Українська](UO-Topic-world-geometry#uogettilexym) · [Русский](RU-UO-Topic-world-geometry#uogettilexym) · [English](EN-UO-Topic-world-geometry#uogettilexym) · [Deutsch](DE-UO-Topic-world-geometry#uogettilexym) · [Français](FR-UO-Topic-world-geometry#uogettilexym) · [Italiano](IT-UO-Topic-world-geometry#uogettilexym) · [Español](ES-UO-Topic-world-geometry#uogettilexym) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uogettilexym) · [日本語](JA-UO-Topic-world-geometry#uogettilexym) · [한국어](KO-UO-Topic-world-geometry#uogettilexym)
 
 <a name="uo-gettilexym-c-сигнатури"></a>
 ### C#-сигнатури
@@ -4940,7 +4940,7 @@ public InjectionValue GetTileXYM(InjectionValue x, InjectionValue y, InjectionVa
 <a name="uo-getuserstatic"></a>
 ## UO.GetUserStatic
 
-[Українська](UO-Topic-world-geometry#uo-getuserstatic) · [Русский](RU-UO-Topic-world-geometry#uo-getuserstatic) · [English](EN-UO-Topic-world-geometry#uo-getuserstatic) · [Deutsch](DE-UO-Topic-world-geometry#uo-getuserstatic) · [Français](FR-UO-Topic-world-geometry#uo-getuserstatic) · [Italiano](IT-UO-Topic-world-geometry#uo-getuserstatic) · [Español](ES-UO-Topic-world-geometry#uo-getuserstatic) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getuserstatic) · [日本語](JA-UO-Topic-world-geometry#uo-getuserstatic) · [한국어](KO-UO-Topic-world-geometry#uo-getuserstatic)
+[Українська](UO-Topic-world-geometry#uogetuserstatic) · [Русский](RU-UO-Topic-world-geometry#uogetuserstatic) · [English](EN-UO-Topic-world-geometry#uogetuserstatic) · [Deutsch](DE-UO-Topic-world-geometry#uogetuserstatic) · [Français](FR-UO-Topic-world-geometry#uogetuserstatic) · [Italiano](IT-UO-Topic-world-geometry#uogetuserstatic) · [Español](ES-UO-Topic-world-geometry#uogetuserstatic) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uogetuserstatic) · [日本語](JA-UO-Topic-world-geometry#uogetuserstatic) · [한국어](KO-UO-Topic-world-geometry#uogetuserstatic)
 
 <a name="uo-getuserstatic-c-сигнатури"></a>
 ### C#-сигнатури
@@ -5090,7 +5090,7 @@ public string GetUserStatic(InjectionValue id)
 <a name="uo-getuserstatics"></a>
 ## UO.GetUserStatics
 
-[Українська](UO-Topic-world-geometry#uo-getuserstatics) · [Русский](RU-UO-Topic-world-geometry#uo-getuserstatics) · [English](EN-UO-Topic-world-geometry#uo-getuserstatics) · [Deutsch](DE-UO-Topic-world-geometry#uo-getuserstatics) · [Français](FR-UO-Topic-world-geometry#uo-getuserstatics) · [Italiano](IT-UO-Topic-world-geometry#uo-getuserstatics) · [Español](ES-UO-Topic-world-geometry#uo-getuserstatics) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getuserstatics) · [日本語](JA-UO-Topic-world-geometry#uo-getuserstatics) · [한국어](KO-UO-Topic-world-geometry#uo-getuserstatics)
+[Українська](UO-Topic-world-geometry#uogetuserstatics) · [Русский](RU-UO-Topic-world-geometry#uogetuserstatics) · [English](EN-UO-Topic-world-geometry#uogetuserstatics) · [Deutsch](DE-UO-Topic-world-geometry#uogetuserstatics) · [Français](FR-UO-Topic-world-geometry#uogetuserstatics) · [Italiano](IT-UO-Topic-world-geometry#uogetuserstatics) · [Español](ES-UO-Topic-world-geometry#uogetuserstatics) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uogetuserstatics) · [日本語](JA-UO-Topic-world-geometry#uogetuserstatics) · [한국어](KO-UO-Topic-world-geometry#uogetuserstatics)
 
 <a name="uo-getuserstatics-c-сигнатури"></a>
 ### C#-сигнатури
@@ -5243,7 +5243,7 @@ public InjectionValue GetUserStatics()
 <a name="uo-getworldcell"></a>
 ## UO.GetWorldCell
 
-[Українська](UO-Topic-world-geometry#uo-getworldcell) · [Русский](RU-UO-Topic-world-geometry#uo-getworldcell) · [English](EN-UO-Topic-world-geometry#uo-getworldcell) · [Deutsch](DE-UO-Topic-world-geometry#uo-getworldcell) · [Français](FR-UO-Topic-world-geometry#uo-getworldcell) · [Italiano](IT-UO-Topic-world-geometry#uo-getworldcell) · [Español](ES-UO-Topic-world-geometry#uo-getworldcell) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getworldcell) · [日本語](JA-UO-Topic-world-geometry#uo-getworldcell) · [한국어](KO-UO-Topic-world-geometry#uo-getworldcell)
+[Українська](UO-Topic-world-geometry#uogetworldcell) · [Русский](RU-UO-Topic-world-geometry#uogetworldcell) · [English](EN-UO-Topic-world-geometry#uogetworldcell) · [Deutsch](DE-UO-Topic-world-geometry#uogetworldcell) · [Français](FR-UO-Topic-world-geometry#uogetworldcell) · [Italiano](IT-UO-Topic-world-geometry#uogetworldcell) · [Español](ES-UO-Topic-world-geometry#uogetworldcell) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uogetworldcell) · [日本語](JA-UO-Topic-world-geometry#uogetworldcell) · [한국어](KO-UO-Topic-world-geometry#uogetworldcell)
 
 <a name="uo-getworldcell-c-сигнатури"></a>
 ### C#-сигнатури
@@ -5463,7 +5463,7 @@ public InjectionValue GetWorldCell(InjectionValue x, InjectionValue y, Injection
 <a name="uo-getworldnum"></a>
 ## UO.GetWorldNum
 
-[Українська](UO-Topic-world-geometry#uo-getworldnum) · [Русский](RU-UO-Topic-world-geometry#uo-getworldnum) · [English](EN-UO-Topic-world-geometry#uo-getworldnum) · [Deutsch](DE-UO-Topic-world-geometry#uo-getworldnum) · [Français](FR-UO-Topic-world-geometry#uo-getworldnum) · [Italiano](IT-UO-Topic-world-geometry#uo-getworldnum) · [Español](ES-UO-Topic-world-geometry#uo-getworldnum) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getworldnum) · [日本語](JA-UO-Topic-world-geometry#uo-getworldnum) · [한국어](KO-UO-Topic-world-geometry#uo-getworldnum)
+[Українська](UO-Topic-world-geometry#uogetworldnum) · [Русский](RU-UO-Topic-world-geometry#uogetworldnum) · [English](EN-UO-Topic-world-geometry#uogetworldnum) · [Deutsch](DE-UO-Topic-world-geometry#uogetworldnum) · [Français](FR-UO-Topic-world-geometry#uogetworldnum) · [Italiano](IT-UO-Topic-world-geometry#uogetworldnum) · [Español](ES-UO-Topic-world-geometry#uogetworldnum) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uogetworldnum) · [日本語](JA-UO-Topic-world-geometry#uogetworldnum) · [한국어](KO-UO-Topic-world-geometry#uogetworldnum)
 
 <a name="uo-getworldnum-c-сигнатури"></a>
 ### C#-сигнатури
@@ -5620,7 +5620,7 @@ C# враховує регістр. Використовуйте точне ім
 <a name="uo-getworldtilesarray"></a>
 ## UO.GetWorldTilesArray
 
-[Українська](UO-Topic-world-geometry#uo-getworldtilesarray) · [Русский](RU-UO-Topic-world-geometry#uo-getworldtilesarray) · [English](EN-UO-Topic-world-geometry#uo-getworldtilesarray) · [Deutsch](DE-UO-Topic-world-geometry#uo-getworldtilesarray) · [Français](FR-UO-Topic-world-geometry#uo-getworldtilesarray) · [Italiano](IT-UO-Topic-world-geometry#uo-getworldtilesarray) · [Español](ES-UO-Topic-world-geometry#uo-getworldtilesarray) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getworldtilesarray) · [日本語](JA-UO-Topic-world-geometry#uo-getworldtilesarray) · [한국어](KO-UO-Topic-world-geometry#uo-getworldtilesarray)
+[Українська](UO-Topic-world-geometry#uogetworldtilesarray) · [Русский](RU-UO-Topic-world-geometry#uogetworldtilesarray) · [English](EN-UO-Topic-world-geometry#uogetworldtilesarray) · [Deutsch](DE-UO-Topic-world-geometry#uogetworldtilesarray) · [Français](FR-UO-Topic-world-geometry#uogetworldtilesarray) · [Italiano](IT-UO-Topic-world-geometry#uogetworldtilesarray) · [Español](ES-UO-Topic-world-geometry#uogetworldtilesarray) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uogetworldtilesarray) · [日本語](JA-UO-Topic-world-geometry#uogetworldtilesarray) · [한국어](KO-UO-Topic-world-geometry#uogetworldtilesarray)
 
 <a name="uo-getworldtilesarray-c-сигнатури"></a>
 ### C#-сигнатури
@@ -5899,7 +5899,7 @@ public InjectionValue GetWorldTilesArray(InjectionValue minX, InjectionValue min
 <a name="uo-getx"></a>
 ## UO.GetX
 
-[Українська](UO-Topic-world-geometry#uo-getx) · [Русский](RU-UO-Topic-world-geometry#uo-getx) · [English](EN-UO-Topic-world-geometry#uo-getx) · [Deutsch](DE-UO-Topic-world-geometry#uo-getx) · [Français](FR-UO-Topic-world-geometry#uo-getx) · [Italiano](IT-UO-Topic-world-geometry#uo-getx) · [Español](ES-UO-Topic-world-geometry#uo-getx) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-getx) · [日本語](JA-UO-Topic-world-geometry#uo-getx) · [한국어](KO-UO-Topic-world-geometry#uo-getx)
+[Українська](UO-Topic-world-geometry#uogetx) · [Русский](RU-UO-Topic-world-geometry#uogetx) · [English](EN-UO-Topic-world-geometry#uogetx) · [Deutsch](DE-UO-Topic-world-geometry#uogetx) · [Français](FR-UO-Topic-world-geometry#uogetx) · [Italiano](IT-UO-Topic-world-geometry#uogetx) · [Español](ES-UO-Topic-world-geometry#uogetx) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uogetx) · [日本語](JA-UO-Topic-world-geometry#uogetx) · [한국어](KO-UO-Topic-world-geometry#uogetx)
 
 <a name="uo-getx-c-сигнатури"></a>
 ### C#-сигнатури
@@ -6120,7 +6120,7 @@ public int GetX(string id) => GetX(GetObject(id));
 <a name="uo-gety"></a>
 ## UO.GetY
 
-[Українська](UO-Topic-world-geometry#uo-gety) · [Русский](RU-UO-Topic-world-geometry#uo-gety) · [English](EN-UO-Topic-world-geometry#uo-gety) · [Deutsch](DE-UO-Topic-world-geometry#uo-gety) · [Français](FR-UO-Topic-world-geometry#uo-gety) · [Italiano](IT-UO-Topic-world-geometry#uo-gety) · [Español](ES-UO-Topic-world-geometry#uo-gety) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uo-gety) · [日本語](JA-UO-Topic-world-geometry#uo-gety) · [한국어](KO-UO-Topic-world-geometry#uo-gety)
+[Українська](UO-Topic-world-geometry#uogety) · [Русский](RU-UO-Topic-world-geometry#uogety) · [English](EN-UO-Topic-world-geometry#uogety) · [Deutsch](DE-UO-Topic-world-geometry#uogety) · [Français](FR-UO-Topic-world-geometry#uogety) · [Italiano](IT-UO-Topic-world-geometry#uogety) · [Español](ES-UO-Topic-world-geometry#uogety) · [繁體中文](ZH-TW-UO-Topic-world-geometry#uogety) · [日本語](JA-UO-Topic-world-geometry#uogety) · [한국어](KO-UO-Topic-world-geometry#uogety)
 
 <a name="uo-gety-c-сигнатури"></a>
 ### C#-сигнатури

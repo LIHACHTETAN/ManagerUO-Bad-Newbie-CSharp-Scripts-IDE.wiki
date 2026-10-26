@@ -7,7 +7,7 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-canceltarget"></a>
-### [UO.CancelTarget](KO-UO-Topic-targeting#uo-canceltarget)
+### [UO.CancelTarget](KO-UO-Topic-targeting#uocanceltarget)
 
 [Targeting](KO-UO-Topic-targeting)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-cancelwaittarget"></a>
-### [UO.CancelWaitTarget](KO-UO-Topic-targeting#uo-cancelwaittarget)
+### [UO.CancelWaitTarget](KO-UO-Topic-targeting#uocancelwaittarget)
 
 [Targeting](KO-UO-Topic-targeting)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-clientrequestobjecttarget"></a>
-### [UO.ClientRequestObjectTarget](KO-UO-Topic-targeting#uo-clientrequestobjecttarget)
+### [UO.ClientRequestObjectTarget](KO-UO-Topic-targeting#uoclientrequestobjecttarget)
 
 [Targeting](KO-UO-Topic-targeting)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-clientrequesttiletarget"></a>
-### [UO.ClientRequestTileTarget](KO-UO-Topic-targeting#uo-clientrequesttiletarget)
+### [UO.ClientRequestTileTarget](KO-UO-Topic-targeting#uoclientrequesttiletarget)
 
 [Targeting](KO-UO-Topic-targeting)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-clienttargetresponse"></a>
-### [UO.ClientTargetResponse](KO-UO-Topic-targeting#uo-clienttargetresponse)
+### [UO.ClientTargetResponse](KO-UO-Topic-targeting#uoclienttargetresponse)
 
 [Targeting](KO-UO-Topic-targeting)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-clienttargetresponsepresent"></a>
-### [UO.ClientTargetResponsePresent](KO-UO-Topic-targeting#uo-clienttargetresponsepresent)
+### [UO.ClientTargetResponsePresent](KO-UO-Topic-targeting#uoclienttargetresponsepresent)
 
 [Targeting](KO-UO-Topic-targeting)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-iswaittargetactive"></a>
-### [UO.IsWaitTargetActive](KO-UO-Topic-targeting#uo-iswaittargetactive)
+### [UO.IsWaitTargetActive](KO-UO-Topic-targeting#uoiswaittargetactive)
 
 [Targeting](KO-UO-Topic-targeting)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-target"></a>
-### [UO.Target](KO-UO-Topic-targeting#uo-target)
+### [UO.Target](KO-UO-Topic-targeting#uotarget)
 
 [Targeting](KO-UO-Topic-targeting)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-targetbyresource"></a>
-### [UO.TargetByResource](KO-UO-Topic-targeting#uo-targetbyresource)
+### [UO.TargetByResource](KO-UO-Topic-targeting#uotargetbyresource)
 
 [Targeting](KO-UO-Topic-targeting)
 
@@ -79,7 +79,7 @@ graphic에서 아이템을 검색하여, 주어진 대상을 준비하고, 찾�
 
 
 <a id="api-uo-targetid"></a>
-### [UO.TargetID](KO-UO-Topic-targeting#uo-targetid)
+### [UO.TargetID](KO-UO-Topic-targeting#uotargetid)
 
 [Targeting](KO-UO-Topic-targeting)
 
@@ -87,7 +87,7 @@ graphic에서 아이템을 검색하여, 주어진 대상을 준비하고, 찾�
 
 
 <a id="api-uo-targeting"></a>
-### [UO.Targeting](KO-UO-Topic-targeting#uo-targeting)
+### [UO.Targeting](KO-UO-Topic-targeting#uotargeting)
 
 [Targeting](KO-UO-Topic-targeting)
 
@@ -95,7 +95,7 @@ graphic에서 아이템을 검색하여, 주어진 대상을 준비하고, 찾�
 
 
 <a id="api-uo-targetpresent"></a>
-### [UO.TargetPresent](KO-UO-Topic-targeting#uo-targetpresent)
+### [UO.TargetPresent](KO-UO-Topic-targeting#uotargetpresent)
 
 [Targeting](KO-UO-Topic-targeting)
 
@@ -103,7 +103,7 @@ graphic에서 아이템을 검색하여, 주어진 대상을 준비하고, 찾�
 
 
 <a id="api-uo-targettoobject"></a>
-### [UO.TargetToObject](KO-UO-Topic-targeting#uo-targettoobject)
+### [UO.TargetToObject](KO-UO-Topic-targeting#uotargettoobject)
 
 [Targeting](KO-UO-Topic-targeting)
 
@@ -111,7 +111,7 @@ graphic에서 아이템을 검색하여, 주어진 대상을 준비하고, 찾�
 
 
 <a id="api-uo-targettotile"></a>
-### [UO.TargetToTile](KO-UO-Topic-targeting#uo-targettotile)
+### [UO.TargetToTile](KO-UO-Topic-targeting#uotargettotile)
 
 [Targeting](KO-UO-Topic-targeting)
 
@@ -119,7 +119,7 @@ graphic에서 아이템을 검색하여, 주어진 대상을 준비하고, 찾�
 
 
 <a id="api-uo-targettoxyz"></a>
-### [UO.TargetToXYZ](KO-UO-Topic-targeting#uo-targettoxyz)
+### [UO.TargetToXYZ](KO-UO-Topic-targeting#uotargettoxyz-1)
 
 [Targeting](KO-UO-Topic-targeting)
 
@@ -127,7 +127,7 @@ graphic에서 아이템을 검색하여, 주어진 대상을 준비하고, 찾�
 
 
 <a id="api-uo-tickstarget"></a>
-### [UO.TicksTarget](KO-UO-Topic-targeting#uo-tickstarget)
+### [UO.TicksTarget](KO-UO-Topic-targeting#uotickstarget)
 
 [Targeting](KO-UO-Topic-targeting)
 
@@ -135,7 +135,7 @@ WaitTargetObject/WaitTargetTile 및 해당 호출 셸을 통해 대상의 마지
 
 
 <a id="api-uo-waitforclienttargetresponse"></a>
-### [UO.WaitForClientTargetResponse](KO-UO-Topic-targeting#uo-waitforclienttargetresponse)
+### [UO.WaitForClientTargetResponse](KO-UO-Topic-targeting#uowaitforclienttargetresponse)
 
 [Targeting](KO-UO-Topic-targeting)
 
@@ -143,7 +143,7 @@ WaitTargetObject/WaitTargetTile 및 해당 호출 셸을 통해 대상의 마지
 
 
 <a id="api-uo-waitfortarget"></a>
-### [UO.WaitForTarget](KO-UO-Topic-targeting#uo-waitfortarget)
+### [UO.WaitForTarget](KO-UO-Topic-targeting#uowaitfortarget)
 
 [Targeting](KO-UO-Topic-targeting)
 
@@ -151,7 +151,7 @@ WaitTargetObject/WaitTargetTile 및 해당 호출 셸을 통해 대상의 마지
 
 
 <a id="api-uo-waittarget"></a>
-### [UO.WaitTarget](KO-UO-Topic-targeting#uo-waittarget)
+### [UO.WaitTarget](KO-UO-Topic-targeting#uowaittarget)
 
 [Targeting](KO-UO-Topic-targeting)
 
@@ -159,7 +159,7 @@ serial를 다음 대상 요청 대기열에 넣거나 필터를 사용하여 대
 
 
 <a id="api-uo-waittargetground"></a>
-### [UO.WaitTargetGround](KO-UO-Topic-targeting#uo-waittargetground)
+### [UO.WaitTargetGround](KO-UO-Topic-targeting#uowaittargetground)
 
 [Targeting](KO-UO-Topic-targeting)
 
@@ -167,7 +167,7 @@ graphic/hue에서 항목을 검색하여 다음 대상의 대기열에 배치합
 
 
 <a id="api-uo-waittargetlast"></a>
-### [UO.WaitTargetLast](KO-UO-Topic-targeting#uo-waittargetlast)
+### [UO.WaitTargetLast](KO-UO-Topic-targeting#uowaittargetlast)
 
 [Targeting](KO-UO-Topic-targeting)
 
@@ -175,7 +175,7 @@ graphic/hue에서 항목을 검색하여 다음 대상의 대기열에 배치합
 
 
 <a id="api-uo-waittargetobject"></a>
-### [UO.WaitTargetObject](KO-UO-Topic-targeting#uo-waittargetobject)
+### [UO.WaitTargetObject](KO-UO-Topic-targeting#uowaittargetobject-1)
 
 [Targeting](KO-UO-Topic-targeting)
 
@@ -183,7 +183,7 @@ graphic/hue에서 항목을 검색하여 다음 대상의 대기열에 배치합
 
 
 <a id="api-uo-waittargetobjecttype"></a>
-### [UO.WaitTargetObjectType](KO-UO-Topic-targeting#uo-waittargetobjecttype)
+### [UO.WaitTargetObjectType](KO-UO-Topic-targeting#uowaittargetobjecttype)
 
 [Targeting](KO-UO-Topic-targeting)
 
@@ -191,7 +191,7 @@ graphic/hue에서 항목을 검색하여 다음 대상의 대기열에 배치합
 
 
 <a id="api-uo-waittargetself"></a>
-### [UO.WaitTargetSelf](KO-UO-Topic-targeting#uo-waittargetself)
+### [UO.WaitTargetSelf](KO-UO-Topic-targeting#uowaittargetself)
 
 [Targeting](KO-UO-Topic-targeting)
 
@@ -199,7 +199,7 @@ graphic/hue에서 항목을 검색하여 다음 대상의 대기열에 배치합
 
 
 <a id="api-uo-waittargettile"></a>
-### [UO.WaitTargetTile](KO-UO-Topic-targeting#uo-waittargettile)
+### [UO.WaitTargetTile](KO-UO-Topic-targeting#uowaittargettile)
 
 [Targeting](KO-UO-Topic-targeting)
 
@@ -207,7 +207,7 @@ graphic/hue에서 항목을 검색하여 다음 대상의 대기열에 배치합
 
 
 <a id="api-uo-waittargettype"></a>
-### [UO.WaitTargetType](KO-UO-Topic-targeting#uo-waittargettype)
+### [UO.WaitTargetType](KO-UO-Topic-targeting#uowaittargettype)
 
 [Targeting](KO-UO-Topic-targeting)
 

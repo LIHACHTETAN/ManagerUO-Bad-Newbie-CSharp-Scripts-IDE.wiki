@@ -7,7 +7,7 @@
 Каждая команда открывает карточку с C#-сигнатурами, параметрами и несколькими самостоятельными примерами.
 
 <a id="api-uo-addtojournal"></a>
-### [UO.AddToJournal](RU-UO-Topic-journal#uo-addtojournal)
+### [UO.AddToJournal](RU-UO-Topic-journal#uoaddtojournal)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-addtosystemjournal"></a>
-### [UO.AddToSystemJournal](RU-UO-Topic-journal#uo-addtosystemjournal)
+### [UO.AddToSystemJournal](RU-UO-Topic-journal#uoaddtosystemjournal)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-addtosystemjournalex"></a>
-### [UO.AddToSystemJournalEx](RU-UO-Topic-journal#uo-addtosystemjournalex)
+### [UO.AddToSystemJournalEx](RU-UO-Topic-journal#uoaddtosystemjournalex)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-changejournallength"></a>
-### [UO.ChangeJournalLength](RU-UO-Topic-journal#uo-changejournallength)
+### [UO.ChangeJournalLength](RU-UO-Topic-journal#uochangejournallength)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-clearjournal"></a>
-### [UO.ClearJournal](RU-UO-Topic-journal#uo-clearjournal)
+### [UO.ClearJournal](RU-UO-Topic-journal#uoclearjournal)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-clearsystemjournal"></a>
-### [UO.ClearSystemJournal](RU-UO-Topic-journal#uo-clearsystemjournal)
+### [UO.ClearSystemJournal](RU-UO-Topic-journal#uoclearsystemjournal)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-clientprint"></a>
-### [UO.ClientPrint](RU-UO-Topic-client-ui#uo-clientprint)
+### [UO.ClientPrint](RU-UO-Topic-client-ui#uoclientprint)
 
 [Client UI](RU-UO-Topic-client-ui)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-colorprint"></a>
-### [UO.ColorPrint](RU-UO-Topic-client-ui#uo-colorprint)
+### [UO.ColorPrint](RU-UO-Topic-client-ui#uocolorprint)
 
 [Client UI](RU-UO-Topic-client-ui)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-consoleprint"></a>
-### [UO.ConsolePrint](RU-UO-Topic-client-ui#uo-consoleprint)
+### [UO.ConsolePrint](RU-UO-Topic-client-ui#uoconsoleprint)
 
 [Client UI](RU-UO-Topic-client-ui)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-deletejournal"></a>
-### [UO.DeleteJournal](RU-UO-Topic-journal#uo-deletejournal)
+### [UO.DeleteJournal](RU-UO-Topic-journal#uodeletejournal)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-getgumptextlines"></a>
-### [UO.GetGumpTextLines](RU-UO-Topic-gumps#uo-getgumptextlines)
+### [UO.GetGumpTextLines](RU-UO-Topic-gumps#uogetgumptextlines)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-getjournal"></a>
-### [UO.GetJournal](RU-UO-Topic-journal#uo-getjournal)
+### [UO.GetJournal](RU-UO-Topic-journal#uogetjournal)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-getjournalcolor"></a>
-### [UO.GetJournalColor](RU-UO-Topic-journal#uo-getjournalcolor)
+### [UO.GetJournalColor](RU-UO-Topic-journal#uogetjournalcolor)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-getjournalserial"></a>
-### [UO.GetJournalSerial](RU-UO-Topic-journal#uo-getjournalserial)
+### [UO.GetJournalSerial](RU-UO-Topic-journal#uogetjournalserial)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-globalchatactivechannel"></a>
-### [UO.GlobalChatActiveChannel](RU-UO-Topic-speech-chat#uo-globalchatactivechannel)
+### [UO.GlobalChatActiveChannel](RU-UO-Topic-speech-chat#uoglobalchatactivechannel)
 
 [Речь и чат](RU-UO-Topic-speech-chat)
 
@@ -127,7 +127,7 @@
 
 
 <a id="api-uo-globalchatchannelslist"></a>
-### [UO.GlobalChatChannelsList](RU-UO-Topic-speech-chat#uo-globalchatchannelslist)
+### [UO.GlobalChatChannelsList](RU-UO-Topic-speech-chat#uoglobalchatchannelslist)
 
 [Речь и чат](RU-UO-Topic-speech-chat)
 
@@ -135,7 +135,7 @@ Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
 
 
 <a id="api-uo-globalchatjoinchannel"></a>
-### [UO.GlobalChatJoinChannel](RU-UO-Topic-speech-chat#uo-globalchatjoinchannel)
+### [UO.GlobalChatJoinChannel](RU-UO-Topic-speech-chat#uoglobalchatjoinchannel)
 
 [Речь и чат](RU-UO-Topic-speech-chat)
 
@@ -143,7 +143,7 @@ Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
 
 
 <a id="api-uo-globalchatleavechannel"></a>
-### [UO.GlobalChatLeaveChannel](RU-UO-Topic-speech-chat#uo-globalchatleavechannel)
+### [UO.GlobalChatLeaveChannel](RU-UO-Topic-speech-chat#uoglobalchatleavechannel)
 
 [Речь и чат](RU-UO-Topic-speech-chat)
 
@@ -151,7 +151,7 @@ Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
 
 
 <a id="api-uo-globalchatsendmsg"></a>
-### [UO.GlobalChatSendMsg](RU-UO-Topic-speech-chat#uo-globalchatsendmsg)
+### [UO.GlobalChatSendMsg](RU-UO-Topic-speech-chat#uoglobalchatsendmsg-1)
 
 [Речь и чат](RU-UO-Topic-speech-chat)
 
@@ -159,7 +159,7 @@ Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
 
 
 <a id="api-uo-highjournal"></a>
-### [UO.HighJournal](RU-UO-Topic-journal#uo-highjournal)
+### [UO.HighJournal](RU-UO-Topic-journal#uohighjournal)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -167,7 +167,7 @@ Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
 
 
 <a id="api-uo-injournal"></a>
-### [UO.InJournal](RU-UO-Topic-journal#uo-injournal)
+### [UO.InJournal](RU-UO-Topic-journal#uoinjournal-1)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -175,7 +175,7 @@ Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
 
 
 <a id="api-uo-injournalbetweentimes"></a>
-### [UO.InJournalBetweenTimes](RU-UO-Topic-journal#uo-injournalbetweentimes)
+### [UO.InJournalBetweenTimes](RU-UO-Topic-journal#uoinjournalbetweentimes)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -183,7 +183,7 @@ Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
 
 
 <a id="api-uo-journal"></a>
-### [UO.Journal](RU-UO-Topic-journal#uo-journal)
+### [UO.Journal](RU-UO-Topic-journal#uojournal)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -191,7 +191,7 @@ Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
 
 
 <a id="api-uo-journalcolor"></a>
-### [UO.JournalColor](RU-UO-Topic-journal#uo-journalcolor)
+### [UO.JournalColor](RU-UO-Topic-journal#uojournalcolor)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -199,7 +199,7 @@ Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
 
 
 <a id="api-uo-journalserial"></a>
-### [UO.JournalSerial](RU-UO-Topic-journal#uo-journalserial)
+### [UO.JournalSerial](RU-UO-Topic-journal#uojournalserial)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -207,7 +207,7 @@ Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
 
 
 <a id="api-uo-journaltimer"></a>
-### [UO.JournalTimer](RU-UO-Topic-journal#uo-journaltimer)
+### [UO.JournalTimer](RU-UO-Topic-journal#uojournaltimer)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -215,7 +215,7 @@ Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
 
 
 <a id="api-uo-lastjournalmessage"></a>
-### [UO.LastJournalMessage](RU-UO-Topic-journal#uo-lastjournalmessage)
+### [UO.LastJournalMessage](RU-UO-Topic-journal#uolastjournalmessage)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -223,7 +223,7 @@ Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
 
 
 <a id="api-uo-lastmessage"></a>
-### [UO.LastMessage](RU-UO-Topic-journal#uo-lastmessage)
+### [UO.LastMessage](RU-UO-Topic-journal#uolastmessage)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -231,7 +231,7 @@ Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
 
 
 <a id="api-uo-linetextcolor"></a>
-### [UO.LineTextColor](RU-UO-Topic-journal#uo-linetextcolor)
+### [UO.LineTextColor](RU-UO-Topic-journal#uolinetextcolor)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -239,7 +239,7 @@ Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
 
 
 <a id="api-uo-linetextfont"></a>
-### [UO.LineTextFont](RU-UO-Topic-journal#uo-linetextfont)
+### [UO.LineTextFont](RU-UO-Topic-journal#uolinetextfont)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -247,7 +247,7 @@ Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
 
 
 <a id="api-uo-lowjournal"></a>
-### [UO.LowJournal](RU-UO-Topic-journal#uo-lowjournal)
+### [UO.LowJournal](RU-UO-Topic-journal#uolowjournal)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -255,7 +255,7 @@ Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
 
 
 <a id="api-uo-partyprivatemessageto"></a>
-### [UO.PartyPrivateMessageTo](RU-UO-Topic-party#uo-partyprivatemessageto)
+### [UO.PartyPrivateMessageTo](RU-UO-Topic-party#uopartyprivatemessageto)
 
 [Группа](RU-UO-Topic-party)
 
@@ -263,7 +263,7 @@ Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
 
 
 <a id="api-uo-print"></a>
-### [UO.Print](RU-UO-Topic-client-ui#uo-print)
+### [UO.Print](RU-UO-Topic-client-ui#uoprint-1)
 
 [Client UI](RU-UO-Topic-client-ui)
 
@@ -271,7 +271,7 @@ Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
 
 
 <a id="api-uo-sayu"></a>
-### [UO.SayU](RU-UO-Topic-speech-chat#uo-sayu)
+### [UO.SayU](RU-UO-Topic-speech-chat#uosayu)
 
 [Речь и чат](RU-UO-Topic-speech-chat)
 
@@ -279,7 +279,7 @@ Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
 
 
 <a id="api-uo-serverprint"></a>
-### [UO.ServerPrint](RU-UO-Topic-client-ui#uo-serverprint)
+### [UO.ServerPrint](RU-UO-Topic-client-ui#uoserverprint)
 
 [Client UI](RU-UO-Topic-client-ui)
 
@@ -287,7 +287,7 @@ Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
 
 
 <a id="api-uo-setjournalline"></a>
-### [UO.SetJournalLine](RU-UO-Topic-journal#uo-setjournalline)
+### [UO.SetJournalLine](RU-UO-Topic-journal#uosetjournalline)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -295,7 +295,7 @@ Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
 
 
 <a id="api-uo-showjournal"></a>
-### [UO.ShowJournal](RU-UO-Topic-client-ui#uo-showjournal)
+### [UO.ShowJournal](RU-UO-Topic-client-ui#uoshowjournal)
 
 [Client UI](RU-UO-Topic-client-ui)
 
@@ -303,7 +303,7 @@ Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
 
 
 <a id="api-uo-textprint"></a>
-### [UO.TextPrint](RU-UO-Topic-client-ui#uo-textprint)
+### [UO.TextPrint](RU-UO-Topic-client-ui#uotextprint)
 
 [Client UI](RU-UO-Topic-client-ui)
 
@@ -311,7 +311,7 @@ Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
 
 
 <a id="api-uo-uoamessage"></a>
-### [UO.UOAMessage](RU-UO-Topic-speech-chat#uo-uoamessage)
+### [UO.UOAMessage](RU-UO-Topic-speech-chat#uouoamessage)
 
 [Речь и чат](RU-UO-Topic-speech-chat)
 
@@ -319,7 +319,7 @@ Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
 
 
 <a id="api-uo-uosaycolor"></a>
-### [UO.UOSayColor](RU-UO-Topic-speech-chat#uo-uosaycolor)
+### [UO.UOSayColor](RU-UO-Topic-speech-chat#uouosaycolor)
 
 [Речь и чат](RU-UO-Topic-speech-chat)
 
@@ -327,7 +327,7 @@ Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
 
 
 <a id="api-uo-waitingforjournaltext"></a>
-### [UO.WaitingForJournalText](RU-UO-Topic-journal-Part-2#uo-waitingforjournaltext)
+### [UO.WaitingForJournalText](RU-UO-Topic-journal-Part-2#uowaitingforjournaltext)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -335,7 +335,7 @@ Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
 
 
 <a id="api-uo-waitjournalline"></a>
-### [UO.WaitJournalLine](RU-UO-Topic-journal-Part-2#uo-waitjournalline)
+### [UO.WaitJournalLine](RU-UO-Topic-journal-Part-2#uowaitjournalline)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -343,7 +343,7 @@ Bridge возвращает ChatManager.Channels.Keys.OrderBy(name => name).
 
 
 <a id="api-uo-waitjournallinesystem"></a>
-### [UO.WaitJournalLineSystem](RU-UO-Topic-journal-Part-2#uo-waitjournallinesystem)
+### [UO.WaitJournalLineSystem](RU-UO-Topic-journal-Part-2#uowaitjournallinesystem)
 
 [Journal](RU-UO-Topic-journal)
 

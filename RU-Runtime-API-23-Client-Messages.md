@@ -7,7 +7,7 @@
 Каждая команда открывает карточку с C#-сигнатурами, параметрами и несколькими самостоятельными примерами.
 
 <a id="api-uo-bookcleartext"></a>
-### [UO.BookClearText](RU-UO-Topic-books#uo-bookcleartext)
+### [UO.BookClearText](RU-UO-Topic-books#uobookcleartext)
 
 [Книги](RU-UO-Topic-books)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-bookgetpagetext"></a>
-### [UO.BookGetPageText](RU-UO-Topic-books#uo-bookgetpagetext)
+### [UO.BookGetPageText](RU-UO-Topic-books#uobookgetpagetext-1)
 
 [Книги](RU-UO-Topic-books)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-booksetpagetext"></a>
-### [UO.BookSetPageText](RU-UO-Topic-books#uo-booksetpagetext)
+### [UO.BookSetPageText](RU-UO-Topic-books#uobooksetpagetext-1)
 
 [Книги](RU-UO-Topic-books)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-booksettext"></a>
-### [UO.BookSetText](RU-UO-Topic-books#uo-booksettext)
+### [UO.BookSetText](RU-UO-Topic-books#uobooksettext)
 
 [Книги](RU-UO-Topic-books)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-clearcontextmenu"></a>
-### [UO.ClearContextMenu](RU-UO-Topic-menus-context-menus#uo-clearcontextmenu)
+### [UO.ClearContextMenu](RU-UO-Topic-menus-context-menus#uoclearcontextmenu)
 
 [Меню и контекстные меню](RU-UO-Topic-menus-context-menus)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-clientprintex"></a>
-### [UO.ClientPrintEx](RU-UO-Topic-client-ui#uo-clientprintex)
+### [UO.ClientPrintEx](RU-UO-Topic-client-ui#uoclientprintex)
 
 [Client UI](RU-UO-Topic-client-ui)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-getcontextmenu"></a>
-### [UO.GetContextMenu](RU-UO-Topic-menus-context-menus#uo-getcontextmenu)
+### [UO.GetContextMenu](RU-UO-Topic-menus-context-menus#uogetcontextmenu)
 
 [Меню и контекстные меню](RU-UO-Topic-menus-context-menus)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-getfoundedtext"></a>
-### [UO.GetFoundedText](RU-UO-Topic-journal#uo-getfoundedtext)
+### [UO.GetFoundedText](RU-UO-Topic-journal#uogetfoundedtext)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-getfoundedtextcolor"></a>
-### [UO.GetFoundedTextColor](RU-UO-Topic-journal#uo-getfoundedtextcolor)
+### [UO.GetFoundedTextColor](RU-UO-Topic-journal#uogetfoundedtextcolor)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-getfoundedtextid"></a>
-### [UO.GetFoundedTextID](RU-UO-Topic-journal#uo-getfoundedtextid)
+### [UO.GetFoundedTextID](RU-UO-Topic-journal#uogetfoundedtextid)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-getfoundedtextindex"></a>
-### [UO.GetFoundedTextIndex](RU-UO-Topic-journal#uo-getfoundedtextindex)
+### [UO.GetFoundedTextIndex](RU-UO-Topic-journal#uogetfoundedtextindex)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-getfoundedtextserial"></a>
-### [UO.GetFoundedTextSerial](RU-UO-Topic-journal#uo-getfoundedtextserial)
+### [UO.GetFoundedTextSerial](RU-UO-Topic-journal#uogetfoundedtextserial)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-getfoundedtexttimer"></a>
-### [UO.GetFoundedTextTimer](RU-UO-Topic-journal#uo-getfoundedtexttimer)
+### [UO.GetFoundedTextTimer](RU-UO-Topic-journal#uogetfoundedtexttimer)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-gumpautotextentry"></a>
-### [UO.GumpAutoTextEntry](RU-UO-Topic-gumps#uo-gumpautotextentry)
+### [UO.GumpAutoTextEntry](RU-UO-Topic-gumps#uogumpautotextentry)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-numgumptextentry"></a>
-### [UO.NumGumpTextEntry](RU-UO-Topic-gumps#uo-numgumptextentry)
+### [UO.NumGumpTextEntry](RU-UO-Topic-gumps#uonumgumptextentry)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
@@ -127,7 +127,7 @@
 
 
 <a id="api-uo-requestcontextmenu"></a>
-### [UO.RequestContextMenu](RU-UO-Topic-menus-context-menus#uo-requestcontextmenu)
+### [UO.RequestContextMenu](RU-UO-Topic-menus-context-menus#uorequestcontextmenu-1)
 
 [Меню и контекстные меню](RU-UO-Topic-menus-context-menus)
 
@@ -135,7 +135,7 @@
 
 
 <a id="api-uo-setcontextmenuhook"></a>
-### [UO.SetContextMenuHook](RU-UO-Topic-menus-context-menus#uo-setcontextmenuhook)
+### [UO.SetContextMenuHook](RU-UO-Topic-menus-context-menus#uosetcontextmenuhook)
 
 [Меню и контекстные меню](RU-UO-Topic-menus-context-menus)
 
@@ -143,7 +143,7 @@
 
 
 <a id="api-uo-textclear"></a>
-### [UO.TextClear](RU-UO-Topic-client-ui#uo-textclear)
+### [UO.TextClear](RU-UO-Topic-client-ui#uotextclear)
 
 [Client UI](RU-UO-Topic-client-ui)
 
@@ -151,7 +151,7 @@
 
 
 <a id="api-uo-textclose"></a>
-### [UO.TextClose](RU-UO-Topic-client-ui#uo-textclose)
+### [UO.TextClose](RU-UO-Topic-client-ui#uotextclose)
 
 [Client UI](RU-UO-Topic-client-ui)
 
@@ -159,7 +159,7 @@
 
 
 <a id="api-uo-textopen"></a>
-### [UO.TextOpen](RU-UO-Topic-client-ui#uo-textopen)
+### [UO.TextOpen](RU-UO-Topic-client-ui#uotextopen)
 
 [Client UI](RU-UO-Topic-client-ui)
 
@@ -167,7 +167,7 @@
 
 
 <a id="api-uo-waittextentry"></a>
-### [UO.WaitTextEntry](RU-UO-Topic-menus-context-menus#uo-waittextentry)
+### [UO.WaitTextEntry](RU-UO-Topic-menus-context-menus#uowaittextentry)
 
 [Меню и контекстные меню](RU-UO-Topic-menus-context-menus)
 

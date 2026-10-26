@@ -7,7 +7,7 @@
 Каждая команда открывает карточку с C#-сигнатурами, параметрами и несколькими самостоятельными примерами.
 
 <a id="api-uo-getskillcap"></a>
-### [UO.GetSkillCap](RU-UO-Topic-skills#uo-getskillcap)
+### [UO.GetSkillCap](RU-UO-Topic-skills#uogetskillcap)
 
 [Навыки](RU-UO-Topic-skills)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-getskillcurrentvalue"></a>
-### [UO.GetSkillCurrentValue](RU-UO-Topic-skills#uo-getskillcurrentvalue)
+### [UO.GetSkillCurrentValue](RU-UO-Topic-skills#uogetskillcurrentvalue)
 
 [Навыки](RU-UO-Topic-skills)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-getskilllockstate"></a>
-### [UO.GetSkillLockState](RU-UO-Topic-skills#uo-getskilllockstate)
+### [UO.GetSkillLockState](RU-UO-Topic-skills#uogetskilllockstate)
 
 [Навыки](RU-UO-Topic-skills)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-getskillvalue"></a>
-### [UO.GetSkillValue](RU-UO-Topic-skills#uo-getskillvalue)
+### [UO.GetSkillValue](RU-UO-Topic-skills#uogetskillvalue-1)
 
 [Навыки](RU-UO-Topic-skills)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-setskilllockstate"></a>
-### [UO.SetSkillLockState](RU-UO-Topic-skills#uo-setskilllockstate)
+### [UO.SetSkillLockState](RU-UO-Topic-skills#uosetskilllockstate)
 
 [Навыки](RU-UO-Topic-skills)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-skilllockstate"></a>
-### [UO.SkillLockState](RU-UO-Topic-skills#uo-skilllockstate)
+### [UO.SkillLockState](RU-UO-Topic-skills#uoskilllockstate)
 
 [Навыки](RU-UO-Topic-skills)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-skillval"></a>
-### [UO.SkillVal](RU-UO-Topic-skills#uo-skillval)
+### [UO.SkillVal](RU-UO-Topic-skills#uoskillval)
 
 [Навыки](RU-UO-Topic-skills)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-ticksskill"></a>
-### [UO.TicksSkill](RU-UO-Topic-skills#uo-ticksskill)
+### [UO.TicksSkill](RU-UO-Topic-skills#uoticksskill)
 
 [Навыки](RU-UO-Topic-skills)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-useskill"></a>
-### [UO.UseSkill](RU-UO-Topic-skills#uo-useskill)
+### [UO.UseSkill](RU-UO-Topic-skills#uouseskill-1)
 
 [Навыки](RU-UO-Topic-skills)
 

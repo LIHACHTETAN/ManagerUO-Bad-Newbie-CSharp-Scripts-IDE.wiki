@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-cast"></a>
-### [UO.Cast](ZH-TW-UO-Topic-magic#uo-cast)
+### [UO.Cast](ZH-TW-UO-Topic-magic#uocast-1)
 
 [魔法](ZH-TW-UO-Topic-magic)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-castability"></a>
-### [UO.CastAbility](ZH-TW-UO-Topic-magic#uo-castability)
+### [UO.CastAbility](ZH-TW-UO-Topic-magic#uocastability)
 
 [魔法](ZH-TW-UO-Topic-magic)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-casttoobject"></a>
-### [UO.CastToObject](ZH-TW-UO-Topic-magic#uo-casttoobject)
+### [UO.CastToObject](ZH-TW-UO-Topic-magic#uocasttoobject-1)
 
 [魔法](ZH-TW-UO-Topic-magic)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-isactivespellability"></a>
-### [UO.IsActiveSpellAbility](ZH-TW-UO-Topic-magic#uo-isactivespellability)
+### [UO.IsActiveSpellAbility](ZH-TW-UO-Topic-magic#uoisactivespellability)
 
 [魔法](ZH-TW-UO-Topic-magic)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-ticksspell"></a>
-### [UO.TicksSpell](ZH-TW-UO-Topic-magic#uo-ticksspell)
+### [UO.TicksSpell](ZH-TW-UO-Topic-magic#uoticksspell)
 
 [魔法](ZH-TW-UO-Topic-magic)
 

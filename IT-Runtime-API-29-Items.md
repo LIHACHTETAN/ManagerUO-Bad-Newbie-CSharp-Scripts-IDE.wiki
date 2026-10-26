@@ -7,7 +7,7 @@
 Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendenti.
 
 <a id="api-uo-addtype"></a>
-### [UO.AddType](IT-UO-Topic-items#uo-addtype)
+### [UO.AddType](IT-UO-Topic-items#uoaddtype)
 
 [Oggetti](IT-UO-Topic-items)
 
@@ -15,7 +15,7 @@ Memorizza un nome descrittivo per l'elemento o il tipo di grafica del corpo mobi
 
 
 <a id="api-uo-count"></a>
-### [UO.Count](IT-UO-Topic-search#uo-count)
+### [UO.Count](IT-UO-Topic-search#uocount)
 
 [Cerca](IT-UO-Topic-search)
 
@@ -23,7 +23,7 @@ Esegue una ricerca e riassume le unità degli elementi trovati.
 
 
 <a id="api-uo-countex"></a>
-### [UO.CountEx](IT-UO-Topic-search#uo-countex)
+### [UO.CountEx](IT-UO-Topic-search#uocountex)
 
 [Cerca](IT-UO-Topic-search)
 
@@ -31,7 +31,7 @@ Esegue una ricerca e riassume le unità degli elementi trovati.
 
 
 <a id="api-uo-countground"></a>
-### [UO.CountGround](IT-UO-Topic-search#uo-countground)
+### [UO.CountGround](IT-UO-Topic-search#uocountground)
 
 [Cerca](IT-UO-Topic-search)
 
@@ -39,7 +39,7 @@ Esegue una ricerca e riassume le unità degli elementi trovati.
 
 
 <a id="api-uo-deleteobject"></a>
-### [UO.DeleteObject](IT-UO-Topic-items#uo-deleteobject)
+### [UO.DeleteObject](IT-UO-Topic-items#uodeleteobject)
 
 [Oggetti](IT-UO-Topic-items)
 
@@ -47,7 +47,7 @@ Rimuove il nome dell'oggetto memorizzato dalla tabella di runtime.
 
 
 <a id="api-uo-dragitem"></a>
-### [UO.DragItem](IT-UO-Topic-items#uo-dragitem)
+### [UO.DragItem](IT-UO-Topic-items#uodragitem)
 
 [Oggetti](IT-UO-Topic-items)
 
@@ -55,7 +55,7 @@ Raccoglie un oggetto specifico e lo ricorda per DropItem questo runtime.
 
 
 <a id="api-uo-euo2type"></a>
-### [UO.EUO2Type](IT-UO-Topic-conversion-compatibility#uo-euo2type)
+### [UO.EUO2Type](IT-UO-Topic-conversion-compatibility#uoeuo2type)
 
 [Conversione e compatibilità](IT-UO-Topic-conversion-compatibility)
 
@@ -63,7 +63,7 @@ Decodifica la notazione letterale EasyUO in radice 26 con A=0.
 
 
 <a id="api-uo-getfounditems"></a>
-### [UO.GetFoundItems](IT-UO-Topic-search-Part-2#uo-getfounditems)
+### [UO.GetFoundItems](IT-UO-Topic-search-Part-2#uogetfounditems)
 
 [Cerca](IT-UO-Topic-search)
 
@@ -71,7 +71,7 @@ Crea una copia della lista ID dell'ultima ricerca normale.
 
 
 <a id="api-uo-getserial"></a>
-### [UO.GetSerial](IT-UO-Topic-items#uo-getserial)
+### [UO.GetSerial](IT-UO-Topic-items#uogetserial)
 
 [Oggetti](IT-UO-Topic-items)
 
@@ -79,7 +79,7 @@ Risolve il nome dell'oggetto nel suo serial e formatta serial come una stringa e
 
 
 <a id="api-uo-gettype"></a>
-### [UO.GetType](IT-UO-Topic-items#uo-gettype)
+### [UO.GetType](IT-UO-Topic-items#uogettype)
 
 [Oggetti](IT-UO-Topic-items)
 
@@ -87,7 +87,7 @@ Legge il numerico graphic di un elemento o body di un carattere.
 
 
 <a id="api-uo-getwordcount"></a>
-### [UO.GetWordCount](IT-UO-Topic-files-json-data#uo-getwordcount)
+### [UO.GetWordCount](IT-UO-Topic-files-json-data#uogetwordcount)
 
 [File / JSON / Dati](IT-UO-Topic-files-json-data)
 
@@ -95,7 +95,7 @@ Conta i campi di testo non vuoti. Consente di verificare il numero di coordinate
 
 
 <a id="api-uo-isobjectexists"></a>
-### [UO.IsObjectExists](IT-UO-Topic-items#uo-isobjectexists)
+### [UO.IsObjectExists](IT-UO-Topic-items#uoisobjectexists)
 
 [Oggetti](IT-UO-Topic-items)
 
@@ -103,7 +103,7 @@ Verifica la presenza di un oggetto non eliminato nel mondo locale del client.
 
 
 <a id="api-uo-lastobject"></a>
-### [UO.LastObject](IT-UO-Topic-items#uo-lastobject)
+### [UO.LastObject](IT-UO-Topic-items#uolastobject)
 
 [Oggetti](IT-UO-Topic-items)
 
@@ -111,7 +111,7 @@ Legge serial dell'ultimo oggetto utilizzato.
 
 
 <a id="api-uo-linecount"></a>
-### [UO.LineCount](IT-UO-Topic-journal#uo-linecount)
+### [UO.LineCount](IT-UO-Topic-journal#uolinecount)
 
 [Journal](IT-UO-Topic-journal)
 
@@ -119,7 +119,7 @@ Legge il numero di righe corrispondenti dall'ultima ricerca.
 
 
 <a id="api-uo-linemsgtype"></a>
-### [UO.LineMsgType](IT-UO-Topic-journal#uo-linemsgtype)
+### [UO.LineMsgType](IT-UO-Topic-journal#uolinemsgtype)
 
 [Journal](IT-UO-Topic-journal)
 
@@ -127,7 +127,7 @@ Restituisce il tipo di messaggio di rete della voce di registro selezionata.
 
 
 <a id="api-uo-linetype"></a>
-### [UO.LineType](IT-UO-Topic-journal#uo-linetype)
+### [UO.LineType](IT-UO-Topic-journal#uolinetype)
 
 [Journal](IT-UO-Topic-journal)
 
@@ -135,7 +135,7 @@ Restituisce la categoria di testo della voce di registro selezionata.
 
 
 <a id="api-uo-makefakeitem"></a>
-### [UO.MakeFakeItem](IT-UO-Topic-items#uo-makefakeitem)
+### [UO.MakeFakeItem](IT-UO-Topic-items#uomakefakeitem)
 
 [Oggetti](IT-UO-Topic-items)
 
@@ -143,7 +143,7 @@ Crea o modifica solo un elemento client locale.
 
 
 <a id="api-uo-receiveobjectname"></a>
-### [UO.ReceiveObjectName](IT-UO-Topic-items-Part-2#uo-receiveobjectname)
+### [UO.ReceiveObjectName](IT-UO-Topic-items-Part-2#uoreceiveobjectname)
 
 [Oggetti](IT-UO-Topic-items)
 
@@ -151,7 +151,7 @@ Richiede il nome di un oggetto con una richiesta con un solo clic.
 
 
 <a id="api-uo-setbadobject"></a>
-### [UO.SetBadObject](IT-UO-Topic-search-Part-2#uo-setbadobject)
+### [UO.SetBadObject](IT-UO-Topic-search-Part-2#uosetbadobject)
 
 [Cerca](IT-UO-Topic-search)
 

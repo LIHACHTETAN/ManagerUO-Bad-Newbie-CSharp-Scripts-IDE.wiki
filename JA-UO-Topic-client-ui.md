@@ -10,34 +10,34 @@
 
 |トピック |コマンドと説明 |
 | --- | --- |
-| Print | [UO.Print](JA-UO-Topic-client-ui#uo-print) |
-| ClientPrint | [UO.ClientPrint](JA-UO-Topic-client-ui#uo-clientprint) |
-| Info Window | [UO.FillInfoWindow](JA-UO-Topic-client-ui#uo-fillinfowindow) · [UO.ClearInfoWindow](JA-UO-Topic-client-ui#uo-clearinfowindow) · [UO.FillNewWindow](JA-UO-Topic-client-ui#uo-fillnewwindow) |
-| Text Window | [UO.TextOpen](JA-UO-Topic-client-ui#uo-textopen) · [UO.TextPrint](JA-UO-Topic-client-ui#uo-textprint) · [UO.TextClear](JA-UO-Topic-client-ui#uo-textclear) · [UO.TextClose](JA-UO-Topic-client-ui#uo-textclose) |
-|シンプルなガンプ | [UO.CloseSimpleGump](JA-UO-Topic-client-ui#uo-closesimplegump) |
-| Close UI Window | [UO.CloseClientUIWindow](JA-UO-Topic-client-ui#uo-closeclientuiwindow) |
-| Circle Transparency | [UO.CircleTrans](JA-UO-Topic-client-ui#uo-circletrans) |
-| Show Z | [UO.SetShowZ](JA-UO-Topic-client-ui#uo-setshowz) |
-| Open IDE | [UO.OpenIDE](JA-UO-Topic-client-ui#uo-openide) |
+| Print | [UO.Print](JA-UO-Topic-client-ui#uoprint-1) |
+| ClientPrint | [UO.ClientPrint](JA-UO-Topic-client-ui#uoclientprint) |
+| Info Window | [UO.FillInfoWindow](JA-UO-Topic-client-ui#uofillinfowindow-1) · [UO.ClearInfoWindow](JA-UO-Topic-client-ui#uoclearinfowindow) · [UO.FillNewWindow](JA-UO-Topic-client-ui#uofillnewwindow) |
+| Text Window | [UO.TextOpen](JA-UO-Topic-client-ui#uotextopen) · [UO.TextPrint](JA-UO-Topic-client-ui#uotextprint) · [UO.TextClear](JA-UO-Topic-client-ui#uotextclear) · [UO.TextClose](JA-UO-Topic-client-ui#uotextclose) |
+|シンプルなガンプ | [UO.CloseSimpleGump](JA-UO-Topic-client-ui#uoclosesimplegump) |
+| Close UI Window | [UO.CloseClientUIWindow](JA-UO-Topic-client-ui#uocloseclientuiwindow) |
+| Circle Transparency | [UO.CircleTrans](JA-UO-Topic-client-ui#uocircletrans) |
+| Show Z | [UO.SetShowZ](JA-UO-Topic-client-ui#uosetshowz) |
+| Open IDE | [UO.OpenIDE](JA-UO-Topic-client-ui#uoopenide) |
 
 <a id="все-команды-темы"></a>
 ## すべてのテーマコマンド
 
 ### メッセージ
 
-[UO.Print](JA-UO-Topic-client-ui#uo-print) · [UO.ClientPrint](JA-UO-Topic-client-ui#uo-clientprint) · [UO.ClientPrintEx](JA-UO-Topic-client-ui#uo-clientprintex) · [UO.CharPrint](JA-UO-Topic-client-ui#uo-charprint) · [UO.ColorPrint](JA-UO-Topic-client-ui#uo-colorprint) · [UO.ConsolePrint](JA-UO-Topic-client-ui#uo-consoleprint) · [UO.ServerPrint](JA-UO-Topic-client-ui#uo-serverprint) · [UO.SetSilentMode](JA-UO-Topic-client-ui#uo-setsilentmode) · [UO.ConColor](JA-UO-Topic-client-ui#uo-concolor) · [UO.FontColor](JA-UO-Topic-client-ui#uo-fontcolor)
+[UO.Print](JA-UO-Topic-client-ui#uoprint-1) · [UO.ClientPrint](JA-UO-Topic-client-ui#uoclientprint) · [UO.ClientPrintEx](JA-UO-Topic-client-ui#uoclientprintex) · [UO.CharPrint](JA-UO-Topic-client-ui#uocharprint) · [UO.ColorPrint](JA-UO-Topic-client-ui#uocolorprint) · [UO.ConsolePrint](JA-UO-Topic-client-ui#uoconsoleprint) · [UO.ServerPrint](JA-UO-Topic-client-ui#uoserverprint) · [UO.SetSilentMode](JA-UO-Topic-client-ui#uosetsilentmode) · [UO.ConColor](JA-UO-Topic-client-ui#uoconcolor) · [UO.FontColor](JA-UO-Topic-client-ui#uofontcolor)
 
 ### 窓
 
-[UO.ClearInfoWindow](JA-UO-Topic-client-ui#uo-clearinfowindow) · [UO.FillInfoWindow](JA-UO-Topic-client-ui#uo-fillinfowindow) · [UO.FillNewWindow](JA-UO-Topic-client-ui#uo-fillnewwindow) · [UO.TextOpen](JA-UO-Topic-client-ui#uo-textopen) · [UO.TextClear](JA-UO-Topic-client-ui#uo-textclear) · [UO.TextClose](JA-UO-Topic-client-ui#uo-textclose) · [UO.TextPrint](JA-UO-Topic-client-ui#uo-textprint) · [UO.CloseSimpleGump](JA-UO-Topic-client-ui#uo-closesimplegump) · [UO.CloseClientUIWindow](JA-UO-Topic-client-ui#uo-closeclientuiwindow) · [UO.ShowJournal](JA-UO-Topic-client-ui#uo-showjournal) · [UO.OpenIDE](JA-UO-Topic-client-ui#uo-openide) · [UO.HelpRequest](JA-UO-Topic-client-ui#uo-helprequest) · [UO.ActivateHandle](JA-UO-Topic-client-ui#uo-activatehandle) · [UO.CloseHandle](JA-UO-Topic-client-ui#uo-closehandle) · [UO.Snap](JA-UO-Topic-client-ui#uo-snap)
+[UO.ClearInfoWindow](JA-UO-Topic-client-ui#uoclearinfowindow) · [UO.FillInfoWindow](JA-UO-Topic-client-ui#uofillinfowindow-1) · [UO.FillNewWindow](JA-UO-Topic-client-ui#uofillnewwindow) · [UO.TextOpen](JA-UO-Topic-client-ui#uotextopen) · [UO.TextClear](JA-UO-Topic-client-ui#uotextclear) · [UO.TextClose](JA-UO-Topic-client-ui#uotextclose) · [UO.TextPrint](JA-UO-Topic-client-ui#uotextprint) · [UO.CloseSimpleGump](JA-UO-Topic-client-ui#uoclosesimplegump) · [UO.CloseClientUIWindow](JA-UO-Topic-client-ui#uocloseclientuiwindow) · [UO.ShowJournal](JA-UO-Topic-client-ui#uoshowjournal) · [UO.OpenIDE](JA-UO-Topic-client-ui#uoopenide) · [UO.HelpRequest](JA-UO-Topic-client-ui#uohelprequest) · [UO.ActivateHandle](JA-UO-Topic-client-ui#uoactivatehandle) · [UO.CloseHandle](JA-UO-Topic-client-ui#uoclosehandle) · [UO.Snap](JA-UO-Topic-client-ui#uosnap)
 
 ### オブジェクトの表示
 
-[UO.Hide](JA-UO-Topic-client-ui#uo-hide) · [UO.ClientHide](JA-UO-Topic-client-ui#uo-clienthide) · [UO.ClientMarkChar](JA-UO-Topic-client-ui#uo-clientmarkchar) · [UO.CircleTrans](JA-UO-Topic-client-ui#uo-circletrans) · [UO.SetShowZ](JA-UO-Topic-client-ui#uo-setshowz) · [UO.Morph](JA-UO-Topic-client-ui#uo-morph)
+[UO.Hide](JA-UO-Topic-client-ui#uohide) · [UO.ClientHide](JA-UO-Topic-client-ui#uoclienthide) · [UO.ClientMarkChar](JA-UO-Topic-client-ui#uoclientmarkchar) · [UO.CircleTrans](JA-UO-Topic-client-ui#uocircletrans) · [UO.SetShowZ](JA-UO-Topic-client-ui#uosetshowz) · [UO.Morph](JA-UO-Topic-client-ui#uomorph)
 
 ### 数字
 
-[UO.AddFigure](JA-UO-Topic-client-ui#uo-addfigure) · [UO.UpdateFigure](JA-UO-Topic-client-ui#uo-updatefigure) · [UO.RemoveFigure](JA-UO-Topic-client-ui#uo-removefigure) · [UO.ClearFigures](JA-UO-Topic-client-ui#uo-clearfigures)
+[UO.AddFigure](JA-UO-Topic-client-ui#uoaddfigure) · [UO.UpdateFigure](JA-UO-Topic-client-ui#uoupdatefigure) · [UO.RemoveFigure](JA-UO-Topic-client-ui#uoremovefigure) · [UO.ClearFigures](JA-UO-Topic-client-ui#uoclearfigures)
 
 ## このトピックに関する例
 
@@ -45,7 +45,7 @@
 
 ### UO.Print
 
-[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-client-ui#uo-print)
+[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-client-ui#uoprint-1)
 
 ```csharp
 var processed = 12;
@@ -54,7 +54,7 @@ UO.Print("Processed item entries: " + Convert.ToString(processed), 0x0044);
 
 ### UO.FillInfoWindow
 
-[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-client-ui#uo-fillinfowindow)
+[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-client-ui#uofillinfowindow-1)
 
 ```csharp
 UO.FillInfoWindow("Status ready");
@@ -67,7 +67,7 @@ UO.FillInfoWindow("Status ready");
 <a name="uo-activatehandle"></a>
 ## UO.ActivateHandle
 
-[Українська](UO-Topic-client-ui#uo-activatehandle) · [Русский](RU-UO-Topic-client-ui#uo-activatehandle) · [English](EN-UO-Topic-client-ui#uo-activatehandle) · [Deutsch](DE-UO-Topic-client-ui#uo-activatehandle) · [Français](FR-UO-Topic-client-ui#uo-activatehandle) · [Italiano](IT-UO-Topic-client-ui#uo-activatehandle) · [Español](ES-UO-Topic-client-ui#uo-activatehandle) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-activatehandle) · [日本語](JA-UO-Topic-client-ui#uo-activatehandle) · [한국어](KO-UO-Topic-client-ui#uo-activatehandle)
+[Українська](UO-Topic-client-ui#uoactivatehandle) · [Русский](RU-UO-Topic-client-ui#uoactivatehandle) · [English](EN-UO-Topic-client-ui#uoactivatehandle) · [Deutsch](DE-UO-Topic-client-ui#uoactivatehandle) · [Français](FR-UO-Topic-client-ui#uoactivatehandle) · [Italiano](IT-UO-Topic-client-ui#uoactivatehandle) · [Español](ES-UO-Topic-client-ui#uoactivatehandle) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoactivatehandle) · [日本語](JA-UO-Topic-client-ui#uoactivatehandle) · [한국어](KO-UO-Topic-client-ui#uoactivatehandle)
 
 <a name="uo-activatehandle-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -213,7 +213,7 @@ public void ActivateHandle() => bridge.ActivateHandle();
 <a name="uo-addfigure"></a>
 ## UO.AddFigure
 
-[Українська](UO-Topic-client-ui#uo-addfigure) · [Русский](RU-UO-Topic-client-ui#uo-addfigure) · [English](EN-UO-Topic-client-ui#uo-addfigure) · [Deutsch](DE-UO-Topic-client-ui#uo-addfigure) · [Français](FR-UO-Topic-client-ui#uo-addfigure) · [Italiano](IT-UO-Topic-client-ui#uo-addfigure) · [Español](ES-UO-Topic-client-ui#uo-addfigure) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-addfigure) · [日本語](JA-UO-Topic-client-ui#uo-addfigure) · [한국어](KO-UO-Topic-client-ui#uo-addfigure)
+[Українська](UO-Topic-client-ui#uoaddfigure) · [Русский](RU-UO-Topic-client-ui#uoaddfigure) · [English](EN-UO-Topic-client-ui#uoaddfigure) · [Deutsch](DE-UO-Topic-client-ui#uoaddfigure) · [Français](FR-UO-Topic-client-ui#uoaddfigure) · [Italiano](IT-UO-Topic-client-ui#uoaddfigure) · [Español](ES-UO-Topic-client-ui#uoaddfigure) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoaddfigure) · [日本語](JA-UO-Topic-client-ui#uoaddfigure) · [한국어](KO-UO-Topic-client-ui#uoaddfigure)
 
 <a name="uo-addfigure-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -406,7 +406,7 @@ case "addfigure":
 <a name="uo-charprint"></a>
 ## UO.CharPrint
 
-[Українська](UO-Topic-client-ui#uo-charprint) · [Русский](RU-UO-Topic-client-ui#uo-charprint) · [English](EN-UO-Topic-client-ui#uo-charprint) · [Deutsch](DE-UO-Topic-client-ui#uo-charprint) · [Français](FR-UO-Topic-client-ui#uo-charprint) · [Italiano](IT-UO-Topic-client-ui#uo-charprint) · [Español](ES-UO-Topic-client-ui#uo-charprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-charprint) · [日本語](JA-UO-Topic-client-ui#uo-charprint) · [한국어](KO-UO-Topic-client-ui#uo-charprint)
+[Українська](UO-Topic-client-ui#uocharprint) · [Русский](RU-UO-Topic-client-ui#uocharprint) · [English](EN-UO-Topic-client-ui#uocharprint) · [Deutsch](DE-UO-Topic-client-ui#uocharprint) · [Français](FR-UO-Topic-client-ui#uocharprint) · [Italiano](IT-UO-Topic-client-ui#uocharprint) · [Español](ES-UO-Topic-client-ui#uocharprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uocharprint) · [日本語](JA-UO-Topic-client-ui#uocharprint) · [한국어](KO-UO-Topic-client-ui#uocharprint)
 
 <a name="uo-charprint-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -436,7 +436,7 @@ void UO.CharPrint(object? id, object? color, object? msg);
 - UO.CharPrint(color, msg) は自分のキャラクターを選択します。 UO.CharPrint(id, color, msg) は指定されたオブジェクトを選択します。どちらの形式でもフォント 3 が使用されます。 UO.ClientPrintEx には、SenderID、Color、Font、Text の順で 4 つの引数すべてが必要です。
 - フォント番号は UO であり、ポイント サイズや Windows フォント名ではありません。番号は 0..255 の範囲に制限されます。特定のフォントが利用できるかどうかは、ゲーム ファイルによって異なります。例では、3 が通常のフォント番号です。
 - GetSerial は 16 進文字列を返します。 Hex2Int は、数値 0 と比較する前に、それを int に変換します。文字列「0x00000000」を数値0としてチェックすることはできません。
-- [UO.Print](JA-UO-Topic-client-ui#uo-print) · [UO.CharPrint](JA-UO-Topic-client-ui#uo-charprint) · [UO.ClientPrintEx](JA-UO-Topic-client-ui#uo-clientprintex) · [UO.AddToSystemJournalEx](JA-UO-Topic-journal#uo-addtosystemjournalex)
+- [UO.Print](JA-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](JA-UO-Topic-client-ui#uocharprint) · [UO.ClientPrintEx](JA-UO-Topic-client-ui#uoclientprintex) · [UO.AddToSystemJournalEx](JA-UO-Topic-journal#uoaddtosystemjournalex)
 
 <a name="uo-charprint-単独で実行できる-c-スクリプト"></a>
 ### 単独で実行できる C# スクリプト
@@ -623,7 +623,7 @@ public void CharPrint(int id, int color, string msg) => bridge.CharPrint(id, col
 <a name="uo-circletrans"></a>
 ## UO.CircleTrans
 
-[Українська](UO-Topic-client-ui#uo-circletrans) · [Русский](RU-UO-Topic-client-ui#uo-circletrans) · [English](EN-UO-Topic-client-ui#uo-circletrans) · [Deutsch](DE-UO-Topic-client-ui#uo-circletrans) · [Français](FR-UO-Topic-client-ui#uo-circletrans) · [Italiano](IT-UO-Topic-client-ui#uo-circletrans) · [Español](ES-UO-Topic-client-ui#uo-circletrans) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-circletrans) · [日本語](JA-UO-Topic-client-ui#uo-circletrans) · [한국어](KO-UO-Topic-client-ui#uo-circletrans)
+[Українська](UO-Topic-client-ui#uocircletrans) · [Русский](RU-UO-Topic-client-ui#uocircletrans) · [English](EN-UO-Topic-client-ui#uocircletrans) · [Deutsch](DE-UO-Topic-client-ui#uocircletrans) · [Français](FR-UO-Topic-client-ui#uocircletrans) · [Italiano](IT-UO-Topic-client-ui#uocircletrans) · [Español](ES-UO-Topic-client-ui#uocircletrans) · [繁體中文](ZH-TW-UO-Topic-client-ui#uocircletrans) · [日本語](JA-UO-Topic-client-ui#uocircletrans) · [한국어](KO-UO-Topic-client-ui#uocircletrans)
 
 <a name="uo-circletrans-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -777,7 +777,7 @@ public void CircleTrans(int enabled) => bridge.CircleTrans(enabled);
 <a name="uo-clearfigures"></a>
 ## UO.ClearFigures
 
-[Українська](UO-Topic-client-ui#uo-clearfigures) · [Русский](RU-UO-Topic-client-ui#uo-clearfigures) · [English](EN-UO-Topic-client-ui#uo-clearfigures) · [Deutsch](DE-UO-Topic-client-ui#uo-clearfigures) · [Français](FR-UO-Topic-client-ui#uo-clearfigures) · [Italiano](IT-UO-Topic-client-ui#uo-clearfigures) · [Español](ES-UO-Topic-client-ui#uo-clearfigures) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-clearfigures) · [日本語](JA-UO-Topic-client-ui#uo-clearfigures) · [한국어](KO-UO-Topic-client-ui#uo-clearfigures)
+[Українська](UO-Topic-client-ui#uoclearfigures) · [Русский](RU-UO-Topic-client-ui#uoclearfigures) · [English](EN-UO-Topic-client-ui#uoclearfigures) · [Deutsch](DE-UO-Topic-client-ui#uoclearfigures) · [Français](FR-UO-Topic-client-ui#uoclearfigures) · [Italiano](IT-UO-Topic-client-ui#uoclearfigures) · [Español](ES-UO-Topic-client-ui#uoclearfigures) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoclearfigures) · [日本語](JA-UO-Topic-client-ui#uoclearfigures) · [한국어](KO-UO-Topic-client-ui#uoclearfigures)
 
 <a name="uo-clearfigures-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -931,7 +931,7 @@ case "clearfigures":
 <a name="uo-clearinfowindow"></a>
 ## UO.ClearInfoWindow
 
-[Українська](UO-Topic-client-ui#uo-clearinfowindow) · [Русский](RU-UO-Topic-client-ui#uo-clearinfowindow) · [English](EN-UO-Topic-client-ui#uo-clearinfowindow) · [Deutsch](DE-UO-Topic-client-ui#uo-clearinfowindow) · [Français](FR-UO-Topic-client-ui#uo-clearinfowindow) · [Italiano](IT-UO-Topic-client-ui#uo-clearinfowindow) · [Español](ES-UO-Topic-client-ui#uo-clearinfowindow) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-clearinfowindow) · [日本語](JA-UO-Topic-client-ui#uo-clearinfowindow) · [한국어](KO-UO-Topic-client-ui#uo-clearinfowindow)
+[Українська](UO-Topic-client-ui#uoclearinfowindow) · [Русский](RU-UO-Topic-client-ui#uoclearinfowindow) · [English](EN-UO-Topic-client-ui#uoclearinfowindow) · [Deutsch](DE-UO-Topic-client-ui#uoclearinfowindow) · [Français](FR-UO-Topic-client-ui#uoclearinfowindow) · [Italiano](IT-UO-Topic-client-ui#uoclearinfowindow) · [Español](ES-UO-Topic-client-ui#uoclearinfowindow) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoclearinfowindow) · [日本語](JA-UO-Topic-client-ui#uoclearinfowindow) · [한국어](KO-UO-Topic-client-ui#uoclearinfowindow)
 
 <a name="uo-clearinfowindow-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1066,7 +1066,7 @@ case "clearinfowindow": bridge.TextClear(); return InjectionValue.Unit;
 <a name="uo-clienthide"></a>
 ## UO.ClientHide
 
-[Українська](UO-Topic-client-ui#uo-clienthide) · [Русский](RU-UO-Topic-client-ui#uo-clienthide) · [English](EN-UO-Topic-client-ui#uo-clienthide) · [Deutsch](DE-UO-Topic-client-ui#uo-clienthide) · [Français](FR-UO-Topic-client-ui#uo-clienthide) · [Italiano](IT-UO-Topic-client-ui#uo-clienthide) · [Español](ES-UO-Topic-client-ui#uo-clienthide) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-clienthide) · [日本語](JA-UO-Topic-client-ui#uo-clienthide) · [한국어](KO-UO-Topic-client-ui#uo-clienthide)
+[Українська](UO-Topic-client-ui#uoclienthide) · [Русский](RU-UO-Topic-client-ui#uoclienthide) · [English](EN-UO-Topic-client-ui#uoclienthide) · [Deutsch](DE-UO-Topic-client-ui#uoclienthide) · [Français](FR-UO-Topic-client-ui#uoclienthide) · [Italiano](IT-UO-Topic-client-ui#uoclienthide) · [Español](ES-UO-Topic-client-ui#uoclienthide) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoclienthide) · [日本語](JA-UO-Topic-client-ui#uoclienthide) · [한국어](KO-UO-Topic-client-ui#uoclienthide)
 
 <a name="uo-clienthide-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1227,7 +1227,7 @@ case "clienthide": bridge.ClientHide(Arg(0)); return InjectionValue.True;
 <a name="uo-clientmarkchar"></a>
 ## UO.ClientMarkChar
 
-[Українська](UO-Topic-client-ui#uo-clientmarkchar) · [Русский](RU-UO-Topic-client-ui#uo-clientmarkchar) · [English](EN-UO-Topic-client-ui#uo-clientmarkchar) · [Deutsch](DE-UO-Topic-client-ui#uo-clientmarkchar) · [Français](FR-UO-Topic-client-ui#uo-clientmarkchar) · [Italiano](IT-UO-Topic-client-ui#uo-clientmarkchar) · [Español](ES-UO-Topic-client-ui#uo-clientmarkchar) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-clientmarkchar) · [日本語](JA-UO-Topic-client-ui#uo-clientmarkchar) · [한국어](KO-UO-Topic-client-ui#uo-clientmarkchar)
+[Українська](UO-Topic-client-ui#uoclientmarkchar) · [Русский](RU-UO-Topic-client-ui#uoclientmarkchar) · [English](EN-UO-Topic-client-ui#uoclientmarkchar) · [Deutsch](DE-UO-Topic-client-ui#uoclientmarkchar) · [Français](FR-UO-Topic-client-ui#uoclientmarkchar) · [Italiano](IT-UO-Topic-client-ui#uoclientmarkchar) · [Español](ES-UO-Topic-client-ui#uoclientmarkchar) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoclientmarkchar) · [日本語](JA-UO-Topic-client-ui#uoclientmarkchar) · [한국어](KO-UO-Topic-client-ui#uoclientmarkchar)
 
 <a name="uo-clientmarkchar-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1372,7 +1372,7 @@ public void ClientMarkChar(InjectionValue actionIndex, InjectionValue id)
 <a name="uo-clientprint"></a>
 ## UO.ClientPrint
 
-[Українська](UO-Topic-client-ui#uo-clientprint) · [Русский](RU-UO-Topic-client-ui#uo-clientprint) · [English](EN-UO-Topic-client-ui#uo-clientprint) · [Deutsch](DE-UO-Topic-client-ui#uo-clientprint) · [Français](FR-UO-Topic-client-ui#uo-clientprint) · [Italiano](IT-UO-Topic-client-ui#uo-clientprint) · [Español](ES-UO-Topic-client-ui#uo-clientprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-clientprint) · [日本語](JA-UO-Topic-client-ui#uo-clientprint) · [한국어](KO-UO-Topic-client-ui#uo-clientprint)
+[Українська](UO-Topic-client-ui#uoclientprint) · [Русский](RU-UO-Topic-client-ui#uoclientprint) · [English](EN-UO-Topic-client-ui#uoclientprint) · [Deutsch](DE-UO-Topic-client-ui#uoclientprint) · [Français](FR-UO-Topic-client-ui#uoclientprint) · [Italiano](IT-UO-Topic-client-ui#uoclientprint) · [Español](ES-UO-Topic-client-ui#uoclientprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoclientprint) · [日本語](JA-UO-Topic-client-ui#uoclientprint) · [한국어](KO-UO-Topic-client-ui#uoclientprint)
 
 <a name="uo-clientprint-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1397,7 +1397,7 @@ void UO.ClientPrint(object? text);
 - メッセージはゲーム ウィンドウの左下の領域とローカル ログに保存されます。コピーは出力 IDE で利用できます。マネージャーの一般ログで、スクリプト メッセージ フィルターを有効にします。エントリはゲーム ウィンドウなしで利用できます。サーバー システムのメッセージ フィルターは、そのようなレコードを選択しません。ネットワーク音声パケットは送信されません。頭上の碑文にはUO.CharPrintがあります。
 - `UO.Print` は、ゲーム メッセージ ログに新しいエントリを追加します。まず、目的の検索文字列/結果を読み取るか保存し、次に診断メッセージを記録します。高速ループでは、反復ごとではなく、変更が発生したときにメッセージを記録します。
 - このスクリプト ランタイムのシステム メッセージの色が使用されます。最初は 0x0440、変更された場合は UO.ConColor です。これはローカル エントリです。コマンド名はサーバーへの送信を意味するものではありません。
-- [UO.Print](JA-UO-Topic-client-ui#uo-print) · [UO.CharPrint](JA-UO-Topic-client-ui#uo-charprint) · [UO.Say](JA-UO-Topic-speech-chat#uo-say) · [UO.ConColor](JA-UO-Topic-client-ui#uo-concolor)
+- [UO.Print](JA-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](JA-UO-Topic-client-ui#uocharprint) · [UO.Say](JA-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](JA-UO-Topic-client-ui#uoconcolor)
 
 <a name="uo-clientprint-単独で実行できる-c-スクリプト"></a>
 ### 単独で実行できる C# スクリプト
@@ -1536,7 +1536,7 @@ case "addtojournal":
 <a name="uo-clientprintex"></a>
 ## UO.ClientPrintEx
 
-[Українська](UO-Topic-client-ui#uo-clientprintex) · [Русский](RU-UO-Topic-client-ui#uo-clientprintex) · [English](EN-UO-Topic-client-ui#uo-clientprintex) · [Deutsch](DE-UO-Topic-client-ui#uo-clientprintex) · [Français](FR-UO-Topic-client-ui#uo-clientprintex) · [Italiano](IT-UO-Topic-client-ui#uo-clientprintex) · [Español](ES-UO-Topic-client-ui#uo-clientprintex) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-clientprintex) · [日本語](JA-UO-Topic-client-ui#uo-clientprintex) · [한국어](KO-UO-Topic-client-ui#uo-clientprintex)
+[Українська](UO-Topic-client-ui#uoclientprintex) · [Русский](RU-UO-Topic-client-ui#uoclientprintex) · [English](EN-UO-Topic-client-ui#uoclientprintex) · [Deutsch](DE-UO-Topic-client-ui#uoclientprintex) · [Français](FR-UO-Topic-client-ui#uoclientprintex) · [Italiano](IT-UO-Topic-client-ui#uoclientprintex) · [Español](ES-UO-Topic-client-ui#uoclientprintex) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoclientprintex) · [日本語](JA-UO-Topic-client-ui#uoclientprintex) · [한국어](KO-UO-Topic-client-ui#uoclientprintex)
 
 <a name="uo-clientprintex-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1566,7 +1566,7 @@ void UO.ClientPrintEx(object? senderID, object? color, object? font, object? tex
 - UO.CharPrint(color, msg) は自分のキャラクターを選択します。 UO.CharPrint(id, color, msg) は指定されたオブジェクトを選択します。どちらの形式でもフォント 3 が使用されます。 UO.ClientPrintEx には、SenderID、Color、Font、Text の順で 4 つの引数すべてが必要です。
 - フォント番号は UO であり、ポイント サイズや Windows フォント名ではありません。番号は 0..255 の範囲に制限されます。特定のフォントが利用できるかどうかは、ゲーム ファイルによって異なります。例では、3 が通常のフォント番号です。
 - GetSerial は 16 進文字列を返します。 Hex2Int は、数値 0 と比較する前に、それを int に変換します。文字列「0x00000000」を数値0としてチェックすることはできません。
-- [UO.Print](JA-UO-Topic-client-ui#uo-print) · [UO.CharPrint](JA-UO-Topic-client-ui#uo-charprint) · [UO.ClientPrintEx](JA-UO-Topic-client-ui#uo-clientprintex) · [UO.AddToSystemJournalEx](JA-UO-Topic-journal#uo-addtosystemjournalex)
+- [UO.Print](JA-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](JA-UO-Topic-client-ui#uocharprint) · [UO.ClientPrintEx](JA-UO-Topic-client-ui#uoclientprintex) · [UO.AddToSystemJournalEx](JA-UO-Topic-journal#uoaddtosystemjournalex)
 
 <a name="uo-clientprintex-単独で実行できる-c-スクリプト"></a>
 ### 単独で実行できる C# スクリプト
@@ -1699,7 +1699,7 @@ case "clientprintex":
 <a name="uo-closeclientuiwindow"></a>
 ## UO.CloseClientUIWindow
 
-[Українська](UO-Topic-client-ui#uo-closeclientuiwindow) · [Русский](RU-UO-Topic-client-ui#uo-closeclientuiwindow) · [English](EN-UO-Topic-client-ui#uo-closeclientuiwindow) · [Deutsch](DE-UO-Topic-client-ui#uo-closeclientuiwindow) · [Français](FR-UO-Topic-client-ui#uo-closeclientuiwindow) · [Italiano](IT-UO-Topic-client-ui#uo-closeclientuiwindow) · [Español](ES-UO-Topic-client-ui#uo-closeclientuiwindow) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-closeclientuiwindow) · [日本語](JA-UO-Topic-client-ui#uo-closeclientuiwindow) · [한국어](KO-UO-Topic-client-ui#uo-closeclientuiwindow)
+[Українська](UO-Topic-client-ui#uocloseclientuiwindow) · [Русский](RU-UO-Topic-client-ui#uocloseclientuiwindow) · [English](EN-UO-Topic-client-ui#uocloseclientuiwindow) · [Deutsch](DE-UO-Topic-client-ui#uocloseclientuiwindow) · [Français](FR-UO-Topic-client-ui#uocloseclientuiwindow) · [Italiano](IT-UO-Topic-client-ui#uocloseclientuiwindow) · [Español](ES-UO-Topic-client-ui#uocloseclientuiwindow) · [繁體中文](ZH-TW-UO-Topic-client-ui#uocloseclientuiwindow) · [日本語](JA-UO-Topic-client-ui#uocloseclientuiwindow) · [한국어](KO-UO-Topic-client-ui#uocloseclientuiwindow)
 
 <a name="uo-closeclientuiwindow-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1727,7 +1727,7 @@ void - 値なし。呼び出しは、var result = および if UO.CloseClientUIW
 - 両方のパラメータが必要です。ウィンドウクラスとLocalSerialの両方が比較されます。 (3、self) ​​で呼び出すことはバックパックを意味しません。バックパックには backpack が必要です。
 - バイパスは、このタイプの開いている、まだ破棄されていないウィンドウに影響します/serial;ゲーム スレッド上で一致するすべてのウィンドウが閉じられます。残りのウィンドウは開いたままになります。
 - インターフェイスが閉じても、アイテムはコンテナから削除されず、キャラクターも世界から消えません。繰り返しても問題ありません。ウィンドウがすでに閉じている場合、一致するものはありません。
-- サーバー側のダイアログについては、[UO.CloseSimpleGump](JA-UO-Topic-client-ui#uo-closesimplegump) と [UO.NumGumpButton](JA-UO-Topic-gumps#uo-numgumpbutton) ​​を学習してください。このコマンドのコード 0..3 はそこには適用されません。
+- サーバー側のダイアログについては、[UO.CloseSimpleGump](JA-UO-Topic-client-ui#uoclosesimplegump) と [UO.NumGumpButton](JA-UO-Topic-gumps#uonumgumpbutton) ​​を学習してください。このコマンドのコード 0..3 はそこには適用されません。
 
 <a name="uo-closeclientuiwindow-単独で実行できる-c-スクリプト"></a>
 ### 単独で実行できる C# スクリプト
@@ -1865,7 +1865,7 @@ case "closeclientuiwindow": bridge.CloseClientWindow(Arg(0), Arg(1)); return Inj
 <a name="uo-closehandle"></a>
 ## UO.CloseHandle
 
-[Українська](UO-Topic-client-ui#uo-closehandle) · [Русский](RU-UO-Topic-client-ui#uo-closehandle) · [English](EN-UO-Topic-client-ui#uo-closehandle) · [Deutsch](DE-UO-Topic-client-ui#uo-closehandle) · [Français](FR-UO-Topic-client-ui#uo-closehandle) · [Italiano](IT-UO-Topic-client-ui#uo-closehandle) · [Español](ES-UO-Topic-client-ui#uo-closehandle) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-closehandle) · [日本語](JA-UO-Topic-client-ui#uo-closehandle) · [한국어](KO-UO-Topic-client-ui#uo-closehandle)
+[Українська](UO-Topic-client-ui#uoclosehandle) · [Русский](RU-UO-Topic-client-ui#uoclosehandle) · [English](EN-UO-Topic-client-ui#uoclosehandle) · [Deutsch](DE-UO-Topic-client-ui#uoclosehandle) · [Français](FR-UO-Topic-client-ui#uoclosehandle) · [Italiano](IT-UO-Topic-client-ui#uoclosehandle) · [Español](ES-UO-Topic-client-ui#uoclosehandle) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoclosehandle) · [日本語](JA-UO-Topic-client-ui#uoclosehandle) · [한국어](KO-UO-Topic-client-ui#uoclosehandle)
 
 <a name="uo-closehandle-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2015,7 +2015,7 @@ public void CloseHandle() => bridge.CloseHandle();
 <a name="uo-closesimplegump"></a>
 ## UO.CloseSimpleGump
 
-[Українська](UO-Topic-client-ui#uo-closesimplegump) · [Русский](RU-UO-Topic-client-ui#uo-closesimplegump) · [English](EN-UO-Topic-client-ui#uo-closesimplegump) · [Deutsch](DE-UO-Topic-client-ui#uo-closesimplegump) · [Français](FR-UO-Topic-client-ui#uo-closesimplegump) · [Italiano](IT-UO-Topic-client-ui#uo-closesimplegump) · [Español](ES-UO-Topic-client-ui#uo-closesimplegump) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-closesimplegump) · [日本語](JA-UO-Topic-client-ui#uo-closesimplegump) · [한국어](KO-UO-Topic-client-ui#uo-closesimplegump)
+[Українська](UO-Topic-client-ui#uoclosesimplegump) · [Русский](RU-UO-Topic-client-ui#uoclosesimplegump) · [English](EN-UO-Topic-client-ui#uoclosesimplegump) · [Deutsch](DE-UO-Topic-client-ui#uoclosesimplegump) · [Français](FR-UO-Topic-client-ui#uoclosesimplegump) · [Italiano](IT-UO-Topic-client-ui#uoclosesimplegump) · [Español](ES-UO-Topic-client-ui#uoclosesimplegump) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoclosesimplegump) · [日本語](JA-UO-Topic-client-ui#uoclosesimplegump) · [한국어](KO-UO-Topic-client-ui#uoclosesimplegump)
 
 <a name="uo-closesimplegump-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2175,7 +2175,7 @@ case "closesimplegump":
 <a name="uo-colorprint"></a>
 ## UO.ColorPrint
 
-[Українська](UO-Topic-client-ui#uo-colorprint) · [Русский](RU-UO-Topic-client-ui#uo-colorprint) · [English](EN-UO-Topic-client-ui#uo-colorprint) · [Deutsch](DE-UO-Topic-client-ui#uo-colorprint) · [Français](FR-UO-Topic-client-ui#uo-colorprint) · [Italiano](IT-UO-Topic-client-ui#uo-colorprint) · [Español](ES-UO-Topic-client-ui#uo-colorprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-colorprint) · [日本語](JA-UO-Topic-client-ui#uo-colorprint) · [한국어](KO-UO-Topic-client-ui#uo-colorprint)
+[Українська](UO-Topic-client-ui#uocolorprint) · [Русский](RU-UO-Topic-client-ui#uocolorprint) · [English](EN-UO-Topic-client-ui#uocolorprint) · [Deutsch](DE-UO-Topic-client-ui#uocolorprint) · [Français](FR-UO-Topic-client-ui#uocolorprint) · [Italiano](IT-UO-Topic-client-ui#uocolorprint) · [Español](ES-UO-Topic-client-ui#uocolorprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uocolorprint) · [日本語](JA-UO-Topic-client-ui#uocolorprint) · [한국어](KO-UO-Topic-client-ui#uocolorprint)
 
 <a name="uo-colorprint-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2202,7 +2202,7 @@ void UO.ColorPrint(object? color, object? msg);
 - メッセージはゲーム ウィンドウの左下の領域とローカル ログに保存されます。コピーは出力 IDE で利用できます。マネージャーの一般ログで、スクリプト メッセージ フィルターを有効にします。エントリはゲーム ウィンドウなしで利用できます。サーバー システムのメッセージ フィルターは、そのようなレコードを選択しません。ネットワーク音声パケットは送信されません。頭上の碑文にはUO.CharPrintがあります。
 - `UO.Print` は、ゲーム メッセージ ログに新しいエントリを追加します。まず、目的の検索文字列/結果を読み取るか保存し、次に診断メッセージを記録します。高速ループでは、反復ごとではなく、変更が発生したときにメッセージを記録します。
 - 色なしの場合は、hue 0x03B2 が使用されます。 UO.Print(text, color) は最初にテキストを受け入れます。 UO.ColorPrint(color, text) – 最初に色を付けます。
-- [UO.Print](JA-UO-Topic-client-ui#uo-print) · [UO.CharPrint](JA-UO-Topic-client-ui#uo-charprint) · [UO.Say](JA-UO-Topic-speech-chat#uo-say) · [UO.ConColor](JA-UO-Topic-client-ui#uo-concolor)
+- [UO.Print](JA-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](JA-UO-Topic-client-ui#uocharprint) · [UO.Say](JA-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](JA-UO-Topic-client-ui#uoconcolor)
 
 <a name="uo-colorprint-単独で実行できる-c-スクリプト"></a>
 ### 単独で実行できる C# スクリプト
@@ -2336,7 +2336,7 @@ public void ColorPrint(InjectionValue color, InjectionValue msg) => bridge.Print
 <a name="uo-concolor"></a>
 ## UO.ConColor
 
-[Українська](UO-Topic-client-ui#uo-concolor) · [Русский](RU-UO-Topic-client-ui#uo-concolor) · [English](EN-UO-Topic-client-ui#uo-concolor) · [Deutsch](DE-UO-Topic-client-ui#uo-concolor) · [Français](FR-UO-Topic-client-ui#uo-concolor) · [Italiano](IT-UO-Topic-client-ui#uo-concolor) · [Español](ES-UO-Topic-client-ui#uo-concolor) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-concolor) · [日本語](JA-UO-Topic-client-ui#uo-concolor) · [한국어](KO-UO-Topic-client-ui#uo-concolor)
+[Українська](UO-Topic-client-ui#uoconcolor) · [Русский](RU-UO-Topic-client-ui#uoconcolor) · [English](EN-UO-Topic-client-ui#uoconcolor) · [Deutsch](DE-UO-Topic-client-ui#uoconcolor) · [Français](FR-UO-Topic-client-ui#uoconcolor) · [Italiano](IT-UO-Topic-client-ui#uoconcolor) · [Español](ES-UO-Topic-client-ui#uoconcolor) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoconcolor) · [日本語](JA-UO-Topic-client-ui#uoconcolor) · [한국어](KO-UO-Topic-client-ui#uoconcolor)
 
 <a name="uo-concolor-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2361,7 +2361,7 @@ void UO.ConColor(object? color);
 ### 動作
 
 - 後続の UO.ClientPrint、UO.AddToJournal、UO.AddToSystemJournal に影響します。前の行の色を変更せず、SpeechHue プロファイルを変更せず、色の引数なしで UO.Print の色を変更しません。古いカラーゲッターはここにはありません。選択した通常の hue を変数に保存します。
-- [UO.Print](JA-UO-Topic-client-ui#uo-print) · [UO.CharPrint](JA-UO-Topic-client-ui#uo-charprint) · [UO.Say](JA-UO-Topic-speech-chat#uo-say) · [UO.ConColor](JA-UO-Topic-client-ui#uo-concolor)
+- [UO.Print](JA-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](JA-UO-Topic-client-ui#uocharprint) · [UO.Say](JA-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](JA-UO-Topic-client-ui#uoconcolor)
 
 <a name="uo-concolor-単独で実行できる-c-スクリプト"></a>
 ### 単独で実行できる C# スクリプト
@@ -2491,7 +2491,7 @@ public void ConColor(InjectionValue color)
 <a name="uo-consoleprint"></a>
 ## UO.ConsolePrint
 
-[Українська](UO-Topic-client-ui#uo-consoleprint) · [Русский](RU-UO-Topic-client-ui#uo-consoleprint) · [English](EN-UO-Topic-client-ui#uo-consoleprint) · [Deutsch](DE-UO-Topic-client-ui#uo-consoleprint) · [Français](FR-UO-Topic-client-ui#uo-consoleprint) · [Italiano](IT-UO-Topic-client-ui#uo-consoleprint) · [Español](ES-UO-Topic-client-ui#uo-consoleprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-consoleprint) · [日本語](JA-UO-Topic-client-ui#uo-consoleprint) · [한국어](KO-UO-Topic-client-ui#uo-consoleprint)
+[Українська](UO-Topic-client-ui#uoconsoleprint) · [Русский](RU-UO-Topic-client-ui#uoconsoleprint) · [English](EN-UO-Topic-client-ui#uoconsoleprint) · [Deutsch](DE-UO-Topic-client-ui#uoconsoleprint) · [Français](FR-UO-Topic-client-ui#uoconsoleprint) · [Italiano](IT-UO-Topic-client-ui#uoconsoleprint) · [Español](ES-UO-Topic-client-ui#uoconsoleprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoconsoleprint) · [日本語](JA-UO-Topic-client-ui#uoconsoleprint) · [한국어](KO-UO-Topic-client-ui#uoconsoleprint)
 
 <a name="uo-consoleprint-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2517,7 +2517,7 @@ void UO.ConsolePrint(object? msg);
 - `UO.Print` は、ゲーム メッセージ ログに新しいエントリを追加します。まず、目的の検索文字列/結果を読み取るか保存し、次に診断メッセージを記録します。高速ループでは、反復ごとではなく、変更が発生したときにメッセージを記録します。
 - 色なしの場合は、hue 0x03B2 が使用されます。 UO.Print(text, color) は最初にテキストを受け入れます。 UO.ColorPrint(color, text) – 最初に色を付けます。
 - 名前にコンソールという名前が付いていますが、これは同じローカル ゲーム出力であり、別個の Windows ターミナルではありません。
-- [UO.Print](JA-UO-Topic-client-ui#uo-print) · [UO.CharPrint](JA-UO-Topic-client-ui#uo-charprint) · [UO.Say](JA-UO-Topic-speech-chat#uo-say) · [UO.ConColor](JA-UO-Topic-client-ui#uo-concolor)
+- [UO.Print](JA-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](JA-UO-Topic-client-ui#uocharprint) · [UO.Say](JA-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](JA-UO-Topic-client-ui#uoconcolor)
 
 <a name="uo-consoleprint-単独で実行できる-c-スクリプト"></a>
 ### 単独で実行できる C# スクリプト
@@ -2650,7 +2650,7 @@ public void ConsolePrint(InjectionValue msg) => bridge.Print(msg.ToString());
 <a name="uo-fillinfowindow"></a>
 ## UO.FillInfoWindow
 
-[Українська](UO-Topic-client-ui#uo-fillinfowindow) · [Русский](RU-UO-Topic-client-ui#uo-fillinfowindow) · [English](EN-UO-Topic-client-ui#uo-fillinfowindow) · [Deutsch](DE-UO-Topic-client-ui#uo-fillinfowindow) · [Français](FR-UO-Topic-client-ui#uo-fillinfowindow) · [Italiano](IT-UO-Topic-client-ui#uo-fillinfowindow) · [Español](ES-UO-Topic-client-ui#uo-fillinfowindow) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-fillinfowindow) · [日本語](JA-UO-Topic-client-ui#uo-fillinfowindow) · [한국어](KO-UO-Topic-client-ui#uo-fillinfowindow)
+[Українська](UO-Topic-client-ui#uofillinfowindow-1) · [Русский](RU-UO-Topic-client-ui#uofillinfowindow-1) · [English](EN-UO-Topic-client-ui#uofillinfowindow-1) · [Deutsch](DE-UO-Topic-client-ui#uofillinfowindow-1) · [Français](FR-UO-Topic-client-ui#uofillinfowindow-1) · [Italiano](IT-UO-Topic-client-ui#uofillinfowindow-1) · [Español](ES-UO-Topic-client-ui#uofillinfowindow-1) · [繁體中文](ZH-TW-UO-Topic-client-ui#uofillinfowindow-1) · [日本語](JA-UO-Topic-client-ui#uofillinfowindow-1) · [한국어](KO-UO-Topic-client-ui#uofillinfowindow-1)
 
 <a name="uo-fillinfowindow-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2794,7 +2794,7 @@ case "fillinfowindow":
 <a name="uo-fillnewwindow"></a>
 ## UO.FillNewWindow
 
-[Українська](UO-Topic-client-ui#uo-fillnewwindow) · [Русский](RU-UO-Topic-client-ui#uo-fillnewwindow) · [English](EN-UO-Topic-client-ui#uo-fillnewwindow) · [Deutsch](DE-UO-Topic-client-ui#uo-fillnewwindow) · [Français](FR-UO-Topic-client-ui#uo-fillnewwindow) · [Italiano](IT-UO-Topic-client-ui#uo-fillnewwindow) · [Español](ES-UO-Topic-client-ui#uo-fillnewwindow) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-fillnewwindow) · [日本語](JA-UO-Topic-client-ui#uo-fillnewwindow) · [한국어](KO-UO-Topic-client-ui#uo-fillnewwindow)
+[Українська](UO-Topic-client-ui#uofillnewwindow) · [Русский](RU-UO-Topic-client-ui#uofillnewwindow) · [English](EN-UO-Topic-client-ui#uofillnewwindow) · [Deutsch](DE-UO-Topic-client-ui#uofillnewwindow) · [Français](FR-UO-Topic-client-ui#uofillnewwindow) · [Italiano](IT-UO-Topic-client-ui#uofillnewwindow) · [Español](ES-UO-Topic-client-ui#uofillnewwindow) · [繁體中文](ZH-TW-UO-Topic-client-ui#uofillnewwindow) · [日本語](JA-UO-Topic-client-ui#uofillnewwindow) · [한국어](KO-UO-Topic-client-ui#uofillnewwindow)
 
 <a name="uo-fillnewwindow-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2933,7 +2933,7 @@ case "fillnewwindow": bridge.TextClear(); bridge.TextPrint(Text(0)); bridge.Text
 <a name="uo-fontcolor"></a>
 ## UO.FontColor
 
-[Українська](UO-Topic-client-ui#uo-fontcolor) · [Русский](RU-UO-Topic-client-ui#uo-fontcolor) · [English](EN-UO-Topic-client-ui#uo-fontcolor) · [Deutsch](DE-UO-Topic-client-ui#uo-fontcolor) · [Français](FR-UO-Topic-client-ui#uo-fontcolor) · [Italiano](IT-UO-Topic-client-ui#uo-fontcolor) · [Español](ES-UO-Topic-client-ui#uo-fontcolor) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-fontcolor) · [日本語](JA-UO-Topic-client-ui#uo-fontcolor) · [한국어](KO-UO-Topic-client-ui#uo-fontcolor)
+[Українська](UO-Topic-client-ui#uofontcolor) · [Русский](RU-UO-Topic-client-ui#uofontcolor) · [English](EN-UO-Topic-client-ui#uofontcolor) · [Deutsch](DE-UO-Topic-client-ui#uofontcolor) · [Français](FR-UO-Topic-client-ui#uofontcolor) · [Italiano](IT-UO-Topic-client-ui#uofontcolor) · [Español](ES-UO-Topic-client-ui#uofontcolor) · [繁體中文](ZH-TW-UO-Topic-client-ui#uofontcolor) · [日本語](JA-UO-Topic-client-ui#uofontcolor) · [한국어](KO-UO-Topic-client-ui#uofontcolor)
 
 <a name="uo-fontcolor-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -3097,7 +3097,7 @@ case "fontcolor": state.FontColor = Arg(0, state.FontColor); break;
 <a name="uo-helprequest"></a>
 ## UO.HelpRequest
 
-[Українська](UO-Topic-client-ui#uo-helprequest) · [Русский](RU-UO-Topic-client-ui#uo-helprequest) · [English](EN-UO-Topic-client-ui#uo-helprequest) · [Deutsch](DE-UO-Topic-client-ui#uo-helprequest) · [Français](FR-UO-Topic-client-ui#uo-helprequest) · [Italiano](IT-UO-Topic-client-ui#uo-helprequest) · [Español](ES-UO-Topic-client-ui#uo-helprequest) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-helprequest) · [日本語](JA-UO-Topic-client-ui#uo-helprequest) · [한국어](KO-UO-Topic-client-ui#uo-helprequest)
+[Українська](UO-Topic-client-ui#uohelprequest) · [Русский](RU-UO-Topic-client-ui#uohelprequest) · [English](EN-UO-Topic-client-ui#uohelprequest) · [Deutsch](DE-UO-Topic-client-ui#uohelprequest) · [Français](FR-UO-Topic-client-ui#uohelprequest) · [Italiano](IT-UO-Topic-client-ui#uohelprequest) · [Español](ES-UO-Topic-client-ui#uohelprequest) · [繁體中文](ZH-TW-UO-Topic-client-ui#uohelprequest) · [日本語](JA-UO-Topic-client-ui#uohelprequest) · [한국어](KO-UO-Topic-client-ui#uohelprequest)
 
 <a name="uo-helprequest-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -3346,7 +3346,7 @@ ClassicUOInjectionApiBridge -> target / serial / type-position selection
 <a name="uo-morph"></a>
 ## UO.Morph
 
-[Українська](UO-Topic-client-ui#uo-morph) · [Русский](RU-UO-Topic-client-ui#uo-morph) · [English](EN-UO-Topic-client-ui#uo-morph) · [Deutsch](DE-UO-Topic-client-ui#uo-morph) · [Français](FR-UO-Topic-client-ui#uo-morph) · [Italiano](IT-UO-Topic-client-ui#uo-morph) · [Español](ES-UO-Topic-client-ui#uo-morph) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-morph) · [日本語](JA-UO-Topic-client-ui#uo-morph) · [한국어](KO-UO-Topic-client-ui#uo-morph)
+[Українська](UO-Topic-client-ui#uomorph) · [Русский](RU-UO-Topic-client-ui#uomorph) · [English](EN-UO-Topic-client-ui#uomorph) · [Deutsch](DE-UO-Topic-client-ui#uomorph) · [Français](FR-UO-Topic-client-ui#uomorph) · [Italiano](IT-UO-Topic-client-ui#uomorph) · [Español](ES-UO-Topic-client-ui#uomorph) · [繁體中文](ZH-TW-UO-Topic-client-ui#uomorph) · [日本語](JA-UO-Topic-client-ui#uomorph) · [한국어](KO-UO-Topic-client-ui#uomorph)
 
 <a name="uo-morph-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -3509,7 +3509,7 @@ public void Morph(string type) => Morph(ResolveType(type));
 <a name="uo-openide"></a>
 ## UO.OpenIDE
 
-[Українська](UO-Topic-client-ui#uo-openide) · [Русский](RU-UO-Topic-client-ui#uo-openide) · [English](EN-UO-Topic-client-ui#uo-openide) · [Deutsch](DE-UO-Topic-client-ui#uo-openide) · [Français](FR-UO-Topic-client-ui#uo-openide) · [Italiano](IT-UO-Topic-client-ui#uo-openide) · [Español](ES-UO-Topic-client-ui#uo-openide) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-openide) · [日本語](JA-UO-Topic-client-ui#uo-openide) · [한국어](KO-UO-Topic-client-ui#uo-openide)
+[Українська](UO-Topic-client-ui#uoopenide) · [Русский](RU-UO-Topic-client-ui#uoopenide) · [English](EN-UO-Topic-client-ui#uoopenide) · [Deutsch](DE-UO-Topic-client-ui#uoopenide) · [Français](FR-UO-Topic-client-ui#uoopenide) · [Italiano](IT-UO-Topic-client-ui#uoopenide) · [Español](ES-UO-Topic-client-ui#uoopenide) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoopenide) · [日本語](JA-UO-Topic-client-ui#uoopenide) · [한국어](KO-UO-Topic-client-ui#uoopenide)
 
 <a name="uo-openide-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -3661,7 +3661,7 @@ public void OpenIDE(InjectionValue filePath) => bridge.OpenIDE(filePath.ToString
 <a name="uo-print"></a>
 ## UO.Print
 
-[Українська](UO-Topic-client-ui#uo-print) · [Русский](RU-UO-Topic-client-ui#uo-print) · [English](EN-UO-Topic-client-ui#uo-print) · [Deutsch](DE-UO-Topic-client-ui#uo-print) · [Français](FR-UO-Topic-client-ui#uo-print) · [Italiano](IT-UO-Topic-client-ui#uo-print) · [Español](ES-UO-Topic-client-ui#uo-print) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-print) · [日本語](JA-UO-Topic-client-ui#uo-print) · [한국어](KO-UO-Topic-client-ui#uo-print)
+[Українська](UO-Topic-client-ui#uoprint-1) · [Русский](RU-UO-Topic-client-ui#uoprint-1) · [English](EN-UO-Topic-client-ui#uoprint-1) · [Deutsch](DE-UO-Topic-client-ui#uoprint-1) · [Français](FR-UO-Topic-client-ui#uoprint-1) · [Italiano](IT-UO-Topic-client-ui#uoprint-1) · [Español](ES-UO-Topic-client-ui#uoprint-1) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoprint-1) · [日本語](JA-UO-Topic-client-ui#uoprint-1) · [한국어](KO-UO-Topic-client-ui#uoprint-1)
 
 <a name="uo-print-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -3689,7 +3689,7 @@ void UO.Print(object? msg, object? color);
 - メッセージはゲーム ウィンドウの左下の領域とローカル ログに保存されます。コピーは出力 IDE で利用できます。マネージャーの一般ログで、スクリプト メッセージ フィルターを有効にします。エントリはゲーム ウィンドウなしで利用できます。サーバー システムのメッセージ フィルターは、そのようなレコードを選択しません。ネットワーク音声パケットは送信されません。頭上の碑文にはUO.CharPrintがあります。
 - `UO.Print` は、ゲーム メッセージ ログに新しいエントリを追加します。まず、目的の検索文字列/結果を読み取るか保存し、次に診断メッセージを記録します。高速ループでは、反復ごとではなく、変更が発生したときにメッセージを記録します。
 - 色なしの場合は、hue 0x03B2 が使用されます。 UO.Print(text, color) は最初にテキストを受け入れます。 UO.ColorPrint(color, text) – 最初に色を付けます。
-- [UO.Print](JA-UO-Topic-client-ui#uo-print) · [UO.CharPrint](JA-UO-Topic-client-ui#uo-charprint) · [UO.Say](JA-UO-Topic-speech-chat#uo-say) · [UO.ConColor](JA-UO-Topic-client-ui#uo-concolor)
+- [UO.Print](JA-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](JA-UO-Topic-client-ui#uocharprint) · [UO.Say](JA-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](JA-UO-Topic-client-ui#uoconcolor)
 
 <a name="uo-print-例-csx"></a>
 ### 例 .csx
@@ -3861,7 +3861,7 @@ public void Print(InjectionValue msg, InjectionValue color)
 <a name="uo-removefigure"></a>
 ## UO.RemoveFigure
 
-[Українська](UO-Topic-client-ui#uo-removefigure) · [Русский](RU-UO-Topic-client-ui#uo-removefigure) · [English](EN-UO-Topic-client-ui#uo-removefigure) · [Deutsch](DE-UO-Topic-client-ui#uo-removefigure) · [Français](FR-UO-Topic-client-ui#uo-removefigure) · [Italiano](IT-UO-Topic-client-ui#uo-removefigure) · [Español](ES-UO-Topic-client-ui#uo-removefigure) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-removefigure) · [日本語](JA-UO-Topic-client-ui#uo-removefigure) · [한국어](KO-UO-Topic-client-ui#uo-removefigure)
+[Українська](UO-Topic-client-ui#uoremovefigure) · [Русский](RU-UO-Topic-client-ui#uoremovefigure) · [English](EN-UO-Topic-client-ui#uoremovefigure) · [Deutsch](DE-UO-Topic-client-ui#uoremovefigure) · [Français](FR-UO-Topic-client-ui#uoremovefigure) · [Italiano](IT-UO-Topic-client-ui#uoremovefigure) · [Español](ES-UO-Topic-client-ui#uoremovefigure) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoremovefigure) · [日本語](JA-UO-Topic-client-ui#uoremovefigure) · [한국어](KO-UO-Topic-client-ui#uoremovefigure)
 
 <a name="uo-removefigure-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -4029,7 +4029,7 @@ case "removefigure":
 <a name="uo-serverprint"></a>
 ## UO.ServerPrint
 
-[Українська](UO-Topic-client-ui#uo-serverprint) · [Русский](RU-UO-Topic-client-ui#uo-serverprint) · [English](EN-UO-Topic-client-ui#uo-serverprint) · [Deutsch](DE-UO-Topic-client-ui#uo-serverprint) · [Français](FR-UO-Topic-client-ui#uo-serverprint) · [Italiano](IT-UO-Topic-client-ui#uo-serverprint) · [Español](ES-UO-Topic-client-ui#uo-serverprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-serverprint) · [日本語](JA-UO-Topic-client-ui#uo-serverprint) · [한국어](KO-UO-Topic-client-ui#uo-serverprint)
+[Українська](UO-Topic-client-ui#uoserverprint) · [Русский](RU-UO-Topic-client-ui#uoserverprint) · [English](EN-UO-Topic-client-ui#uoserverprint) · [Deutsch](DE-UO-Topic-client-ui#uoserverprint) · [Français](FR-UO-Topic-client-ui#uoserverprint) · [Italiano](IT-UO-Topic-client-ui#uoserverprint) · [Español](ES-UO-Topic-client-ui#uoserverprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoserverprint) · [日本語](JA-UO-Topic-client-ui#uoserverprint) · [한국어](KO-UO-Topic-client-ui#uoserverprint)
 
 <a name="uo-serverprint-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -4055,7 +4055,7 @@ void UO.ServerPrint(object? message);
 - `UO.Print` は、ゲーム メッセージ ログに新しいエントリを追加します。まず、目的の検索文字列/結果を読み取るか保存し、次に診断メッセージを記録します。高速ループでは、反復ごとではなく、変更が発生したときにメッセージを記録します。
 - 色なしの場合は、hue 0x03B2 が使用されます。 UO.Print(text, color) は最初にテキストを受け入れます。 UO.ColorPrint(color, text) – 最初に色を付けます。
 - 名前にサーバーが含まれていたり、ネットワーク メッセージに類似していたり​​しても、このコマンドはローカル テキストのみを出力します。世界に向けて話すには、UO.Say を使用してください。
-- [UO.Print](JA-UO-Topic-client-ui#uo-print) · [UO.CharPrint](JA-UO-Topic-client-ui#uo-charprint) · [UO.Say](JA-UO-Topic-speech-chat#uo-say) · [UO.ConColor](JA-UO-Topic-client-ui#uo-concolor)
+- [UO.Print](JA-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](JA-UO-Topic-client-ui#uocharprint) · [UO.Say](JA-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](JA-UO-Topic-client-ui#uoconcolor)
 
 <a name="uo-serverprint-単独で実行できる-c-スクリプト"></a>
 ### 単独で実行できる C# スクリプト
@@ -4187,7 +4187,7 @@ public void ServerPrint(string message) => bridge.ServerPrint(message);
 <a name="uo-setshowz"></a>
 ## UO.SetShowZ
 
-[Українська](UO-Topic-client-ui#uo-setshowz) · [Русский](RU-UO-Topic-client-ui#uo-setshowz) · [English](EN-UO-Topic-client-ui#uo-setshowz) · [Deutsch](DE-UO-Topic-client-ui#uo-setshowz) · [Français](FR-UO-Topic-client-ui#uo-setshowz) · [Italiano](IT-UO-Topic-client-ui#uo-setshowz) · [Español](ES-UO-Topic-client-ui#uo-setshowz) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-setshowz) · [日本語](JA-UO-Topic-client-ui#uo-setshowz) · [한국어](KO-UO-Topic-client-ui#uo-setshowz)
+[Українська](UO-Topic-client-ui#uosetshowz) · [Русский](RU-UO-Topic-client-ui#uosetshowz) · [English](EN-UO-Topic-client-ui#uosetshowz) · [Deutsch](DE-UO-Topic-client-ui#uosetshowz) · [Français](FR-UO-Topic-client-ui#uosetshowz) · [Italiano](IT-UO-Topic-client-ui#uosetshowz) · [Español](ES-UO-Topic-client-ui#uosetshowz) · [繁體中文](ZH-TW-UO-Topic-client-ui#uosetshowz) · [日本語](JA-UO-Topic-client-ui#uosetshowz) · [한국어](KO-UO-Topic-client-ui#uosetshowz)
 
 <a name="uo-setshowz-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -4326,7 +4326,7 @@ public void SetShowZ(InjectionValue stateValue) => showZ = NumberConversions.ToI
 <a name="uo-setsilentmode"></a>
 ## UO.SetSilentMode
 
-[Українська](UO-Topic-client-ui#uo-setsilentmode) · [Русский](RU-UO-Topic-client-ui#uo-setsilentmode) · [English](EN-UO-Topic-client-ui#uo-setsilentmode) · [Deutsch](DE-UO-Topic-client-ui#uo-setsilentmode) · [Français](FR-UO-Topic-client-ui#uo-setsilentmode) · [Italiano](IT-UO-Topic-client-ui#uo-setsilentmode) · [Español](ES-UO-Topic-client-ui#uo-setsilentmode) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-setsilentmode) · [日本語](JA-UO-Topic-client-ui#uo-setsilentmode) · [한국어](KO-UO-Topic-client-ui#uo-setsilentmode)
+[Українська](UO-Topic-client-ui#uosetsilentmode) · [Русский](RU-UO-Topic-client-ui#uosetsilentmode) · [English](EN-UO-Topic-client-ui#uosetsilentmode) · [Deutsch](DE-UO-Topic-client-ui#uosetsilentmode) · [Français](FR-UO-Topic-client-ui#uosetsilentmode) · [Italiano](IT-UO-Topic-client-ui#uosetsilentmode) · [Español](ES-UO-Topic-client-ui#uosetsilentmode) · [繁體中文](ZH-TW-UO-Topic-client-ui#uosetsilentmode) · [日本語](JA-UO-Topic-client-ui#uosetsilentmode) · [한국어](KO-UO-Topic-client-ui#uosetsilentmode)
 
 <a name="uo-setsilentmode-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -4465,7 +4465,7 @@ case "setsilentmode": state.SilentMode = Arg(0) != 0 ? 1 : 0; return InjectionVa
 <a name="uo-showjournal"></a>
 ## UO.ShowJournal
 
-[Українська](UO-Topic-client-ui#uo-showjournal) · [Русский](RU-UO-Topic-client-ui#uo-showjournal) · [English](EN-UO-Topic-client-ui#uo-showjournal) · [Deutsch](DE-UO-Topic-client-ui#uo-showjournal) · [Français](FR-UO-Topic-client-ui#uo-showjournal) · [Italiano](IT-UO-Topic-client-ui#uo-showjournal) · [Español](ES-UO-Topic-client-ui#uo-showjournal) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-showjournal) · [日本語](JA-UO-Topic-client-ui#uo-showjournal) · [한국어](KO-UO-Topic-client-ui#uo-showjournal)
+[Українська](UO-Topic-client-ui#uoshowjournal) · [Русский](RU-UO-Topic-client-ui#uoshowjournal) · [English](EN-UO-Topic-client-ui#uoshowjournal) · [Deutsch](DE-UO-Topic-client-ui#uoshowjournal) · [Français](FR-UO-Topic-client-ui#uoshowjournal) · [Italiano](IT-UO-Topic-client-ui#uoshowjournal) · [Español](ES-UO-Topic-client-ui#uoshowjournal) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoshowjournal) · [日本語](JA-UO-Topic-client-ui#uoshowjournal) · [한국어](KO-UO-Topic-client-ui#uoshowjournal)
 
 <a name="uo-showjournal-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -4601,7 +4601,7 @@ case "showjournal": bridge.ShowJournal(); break;
 <a name="uo-snap"></a>
 ## UO.Snap
 
-[Українська](UO-Topic-client-ui#uo-snap) · [Русский](RU-UO-Topic-client-ui#uo-snap) · [English](EN-UO-Topic-client-ui#uo-snap) · [Deutsch](DE-UO-Topic-client-ui#uo-snap) · [Français](FR-UO-Topic-client-ui#uo-snap) · [Italiano](IT-UO-Topic-client-ui#uo-snap) · [Español](ES-UO-Topic-client-ui#uo-snap) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-snap) · [日本語](JA-UO-Topic-client-ui#uo-snap) · [한국어](KO-UO-Topic-client-ui#uo-snap)
+[Українська](UO-Topic-client-ui#uosnap) · [Русский](RU-UO-Topic-client-ui#uosnap) · [English](EN-UO-Topic-client-ui#uosnap) · [Deutsch](DE-UO-Topic-client-ui#uosnap) · [Français](FR-UO-Topic-client-ui#uosnap) · [Italiano](IT-UO-Topic-client-ui#uosnap) · [Español](ES-UO-Topic-client-ui#uosnap) · [繁體中文](ZH-TW-UO-Topic-client-ui#uosnap) · [日本語](JA-UO-Topic-client-ui#uosnap) · [한국어](KO-UO-Topic-client-ui#uosnap)
 
 <a name="uo-snap-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -4797,7 +4797,7 @@ values => new InjectionValue(Snap(values[0].ToString(), NumberConversions.ToInt(
 <a name="uo-textclear"></a>
 ## UO.TextClear
 
-[Українська](UO-Topic-client-ui#uo-textclear) · [Русский](RU-UO-Topic-client-ui#uo-textclear) · [English](EN-UO-Topic-client-ui#uo-textclear) · [Deutsch](DE-UO-Topic-client-ui#uo-textclear) · [Français](FR-UO-Topic-client-ui#uo-textclear) · [Italiano](IT-UO-Topic-client-ui#uo-textclear) · [Español](ES-UO-Topic-client-ui#uo-textclear) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-textclear) · [日本語](JA-UO-Topic-client-ui#uo-textclear) · [한국어](KO-UO-Topic-client-ui#uo-textclear)
+[Українська](UO-Topic-client-ui#uotextclear) · [Русский](RU-UO-Topic-client-ui#uotextclear) · [English](EN-UO-Topic-client-ui#uotextclear) · [Deutsch](DE-UO-Topic-client-ui#uotextclear) · [Français](FR-UO-Topic-client-ui#uotextclear) · [Italiano](IT-UO-Topic-client-ui#uotextclear) · [Español](ES-UO-Topic-client-ui#uotextclear) · [繁體中文](ZH-TW-UO-Topic-client-ui#uotextclear) · [日本語](JA-UO-Topic-client-ui#uotextclear) · [한국어](KO-UO-Topic-client-ui#uotextclear)
 
 <a name="uo-textclear-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -4934,7 +4934,7 @@ public void TextClear() => bridge.TextClear();
 <a name="uo-textclose"></a>
 ## UO.TextClose
 
-[Українська](UO-Topic-client-ui#uo-textclose) · [Русский](RU-UO-Topic-client-ui#uo-textclose) · [English](EN-UO-Topic-client-ui#uo-textclose) · [Deutsch](DE-UO-Topic-client-ui#uo-textclose) · [Français](FR-UO-Topic-client-ui#uo-textclose) · [Italiano](IT-UO-Topic-client-ui#uo-textclose) · [Español](ES-UO-Topic-client-ui#uo-textclose) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-textclose) · [日本語](JA-UO-Topic-client-ui#uo-textclose) · [한국어](KO-UO-Topic-client-ui#uo-textclose)
+[Українська](UO-Topic-client-ui#uotextclose) · [Русский](RU-UO-Topic-client-ui#uotextclose) · [English](EN-UO-Topic-client-ui#uotextclose) · [Deutsch](DE-UO-Topic-client-ui#uotextclose) · [Français](FR-UO-Topic-client-ui#uotextclose) · [Italiano](IT-UO-Topic-client-ui#uotextclose) · [Español](ES-UO-Topic-client-ui#uotextclose) · [繁體中文](ZH-TW-UO-Topic-client-ui#uotextclose) · [日本語](JA-UO-Topic-client-ui#uotextclose) · [한국어](KO-UO-Topic-client-ui#uotextclose)
 
 <a name="uo-textclose-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -5072,7 +5072,7 @@ public void TextClose() => bridge.TextClose();
 <a name="uo-textopen"></a>
 ## UO.TextOpen
 
-[Українська](UO-Topic-client-ui#uo-textopen) · [Русский](RU-UO-Topic-client-ui#uo-textopen) · [English](EN-UO-Topic-client-ui#uo-textopen) · [Deutsch](DE-UO-Topic-client-ui#uo-textopen) · [Français](FR-UO-Topic-client-ui#uo-textopen) · [Italiano](IT-UO-Topic-client-ui#uo-textopen) · [Español](ES-UO-Topic-client-ui#uo-textopen) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-textopen) · [日本語](JA-UO-Topic-client-ui#uo-textopen) · [한국어](KO-UO-Topic-client-ui#uo-textopen)
+[Українська](UO-Topic-client-ui#uotextopen) · [Русский](RU-UO-Topic-client-ui#uotextopen) · [English](EN-UO-Topic-client-ui#uotextopen) · [Deutsch](DE-UO-Topic-client-ui#uotextopen) · [Français](FR-UO-Topic-client-ui#uotextopen) · [Italiano](IT-UO-Topic-client-ui#uotextopen) · [Español](ES-UO-Topic-client-ui#uotextopen) · [繁體中文](ZH-TW-UO-Topic-client-ui#uotextopen) · [日本語](JA-UO-Topic-client-ui#uotextopen) · [한국어](KO-UO-Topic-client-ui#uotextopen)
 
 <a name="uo-textopen-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -5209,7 +5209,7 @@ public void TextOpen() => bridge.TextOpen();
 <a name="uo-textprint"></a>
 ## UO.TextPrint
 
-[Українська](UO-Topic-client-ui#uo-textprint) · [Русский](RU-UO-Topic-client-ui#uo-textprint) · [English](EN-UO-Topic-client-ui#uo-textprint) · [Deutsch](DE-UO-Topic-client-ui#uo-textprint) · [Français](FR-UO-Topic-client-ui#uo-textprint) · [Italiano](IT-UO-Topic-client-ui#uo-textprint) · [Español](ES-UO-Topic-client-ui#uo-textprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-textprint) · [日本語](JA-UO-Topic-client-ui#uo-textprint) · [한국어](KO-UO-Topic-client-ui#uo-textprint)
+[Українська](UO-Topic-client-ui#uotextprint) · [Русский](RU-UO-Topic-client-ui#uotextprint) · [English](EN-UO-Topic-client-ui#uotextprint) · [Deutsch](DE-UO-Topic-client-ui#uotextprint) · [Français](FR-UO-Topic-client-ui#uotextprint) · [Italiano](IT-UO-Topic-client-ui#uotextprint) · [Español](ES-UO-Topic-client-ui#uotextprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uotextprint) · [日本語](JA-UO-Topic-client-ui#uotextprint) · [한국어](KO-UO-Topic-client-ui#uotextprint)
 
 <a name="uo-textprint-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -5347,7 +5347,7 @@ public void TextPrint(string text) => bridge.TextPrint(text);
 <a name="uo-updatefigure"></a>
 ## UO.UpdateFigure
 
-[Українська](UO-Topic-client-ui#uo-updatefigure) · [Русский](RU-UO-Topic-client-ui#uo-updatefigure) · [English](EN-UO-Topic-client-ui#uo-updatefigure) · [Deutsch](DE-UO-Topic-client-ui#uo-updatefigure) · [Français](FR-UO-Topic-client-ui#uo-updatefigure) · [Italiano](IT-UO-Topic-client-ui#uo-updatefigure) · [Español](ES-UO-Topic-client-ui#uo-updatefigure) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-updatefigure) · [日本語](JA-UO-Topic-client-ui#uo-updatefigure) · [한국어](KO-UO-Topic-client-ui#uo-updatefigure)
+[Українська](UO-Topic-client-ui#uoupdatefigure) · [Русский](RU-UO-Topic-client-ui#uoupdatefigure) · [English](EN-UO-Topic-client-ui#uoupdatefigure) · [Deutsch](DE-UO-Topic-client-ui#uoupdatefigure) · [Français](FR-UO-Topic-client-ui#uoupdatefigure) · [Italiano](IT-UO-Topic-client-ui#uoupdatefigure) · [Español](ES-UO-Topic-client-ui#uoupdatefigure) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoupdatefigure) · [日本語](JA-UO-Topic-client-ui#uoupdatefigure) · [한국어](KO-UO-Topic-client-ui#uoupdatefigure)
 
 <a name="uo-updatefigure-c-のシグネチャ"></a>
 ### C# のシグネチャ

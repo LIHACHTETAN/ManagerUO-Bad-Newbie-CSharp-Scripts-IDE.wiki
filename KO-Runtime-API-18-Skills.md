@@ -7,7 +7,7 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-getskillcap"></a>
-### [UO.GetSkillCap](KO-UO-Topic-skills#uo-getskillcap)
+### [UO.GetSkillCap](KO-UO-Topic-skills#uogetskillcap)
 
 [스킬](KO-UO-Topic-skills)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-getskillcurrentvalue"></a>
-### [UO.GetSkillCurrentValue](KO-UO-Topic-skills#uo-getskillcurrentvalue)
+### [UO.GetSkillCurrentValue](KO-UO-Topic-skills#uogetskillcurrentvalue)
 
 [스킬](KO-UO-Topic-skills)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-getskilllockstate"></a>
-### [UO.GetSkillLockState](KO-UO-Topic-skills#uo-getskilllockstate)
+### [UO.GetSkillLockState](KO-UO-Topic-skills#uogetskilllockstate)
 
 [스킬](KO-UO-Topic-skills)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-getskillvalue"></a>
-### [UO.GetSkillValue](KO-UO-Topic-skills#uo-getskillvalue)
+### [UO.GetSkillValue](KO-UO-Topic-skills#uogetskillvalue-1)
 
 [스킬](KO-UO-Topic-skills)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-setskilllockstate"></a>
-### [UO.SetSkillLockState](KO-UO-Topic-skills#uo-setskilllockstate)
+### [UO.SetSkillLockState](KO-UO-Topic-skills#uosetskilllockstate)
 
 [스킬](KO-UO-Topic-skills)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-skilllockstate"></a>
-### [UO.SkillLockState](KO-UO-Topic-skills#uo-skilllockstate)
+### [UO.SkillLockState](KO-UO-Topic-skills#uoskilllockstate)
 
 [스킬](KO-UO-Topic-skills)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-skillval"></a>
-### [UO.SkillVal](KO-UO-Topic-skills#uo-skillval)
+### [UO.SkillVal](KO-UO-Topic-skills#uoskillval)
 
 [스킬](KO-UO-Topic-skills)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-ticksskill"></a>
-### [UO.TicksSkill](KO-UO-Topic-skills#uo-ticksskill)
+### [UO.TicksSkill](KO-UO-Topic-skills#uoticksskill)
 
 [스킬](KO-UO-Topic-skills)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-useskill"></a>
-### [UO.UseSkill](KO-UO-Topic-skills#uo-useskill)
+### [UO.UseSkill](KO-UO-Topic-skills#uouseskill-1)
 
 [스킬](KO-UO-Topic-skills)
 

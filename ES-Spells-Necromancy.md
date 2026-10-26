@@ -4,7 +4,7 @@
 
 [Inicio](ES-Home) · [Catálogos](ES-Reference-Catalogs)
 
-[Todos los hechizos / Todos los hechizos](ES-Spell-Catalog) · [UO.Cast](ES-UO-Topic-magic#uo-cast)
+[Todos los hechizos / Todos los hechizos](ES-Spell-Catalog) · [UO.Cast](ES-UO-Topic-magic#uocast-1)
 
 Reglas completas para elegir el nombre, ID, el objetivo y el significado de la columna: [catálogo de hechizos](ES-Spell-Catalog).
 

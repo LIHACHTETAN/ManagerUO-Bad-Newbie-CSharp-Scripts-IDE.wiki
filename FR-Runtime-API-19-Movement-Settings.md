@@ -31,7 +31,7 @@ finally
 <!-- /PATHFINDING-INITIAL-SETTINGS -->
 
 <a id="api-uo-movecheckstamina"></a>
-### [UO.moveCheckStamina](FR-UO-Topic-movement-Part-2#uo-movecheckstamina)
+### [UO.moveCheckStamina](FR-UO-Topic-movement-Part-2#uomovecheckstamina)
 
 [Mouvement](FR-UO-Topic-movement)
 
@@ -39,7 +39,7 @@ Endurance minimale pour les commandes de mouvement.
 
 
 <a id="api-uo-moveopendoor"></a>
-### [UO.moveOpenDoor](FR-UO-Topic-movement-Part-2#uo-moveopendoor)
+### [UO.moveOpenDoor](FR-UO-Topic-movement-Part-2#uomoveopendoor)
 
 [Mouvement](FR-UO-Topic-movement)
 
@@ -47,7 +47,7 @@ Tentatives d'ouvrir les portes dans le sens de la marche.
 
 
 <a id="api-uo-movethroughcorner"></a>
-### [UO.moveThroughCorner](FR-UO-Topic-movement-Part-2#uo-movethroughcorner)
+### [UO.moveThroughCorner](FR-UO-Topic-movement-Part-2#uomovethroughcorner)
 
 [Mouvement](FR-UO-Topic-movement)
 
@@ -55,7 +55,7 @@ Résolution de la diagonale entre les cellules avec une cellule latérale bloqu�
 
 
 <a id="api-uo-movethroughnpc"></a>
-### [UO.moveThroughNPC](FR-UO-Topic-movement-Part-2#uo-movethroughnpc)
+### [UO.moveThroughNPC](FR-UO-Topic-movement-Part-2#uomovethroughnpc)
 
 [Mouvement](FR-UO-Topic-movement)
 
@@ -63,7 +63,7 @@ Autoriser les tentatives de passage à travers les personnages.
 
 
 <a id="api-uo-setwalkmounttimer"></a>
-### [UO.SetWalkMountTimer](FR-UO-Topic-movement-Part-2#uo-setwalkmounttimer)
+### [UO.SetWalkMountTimer](FR-UO-Topic-movement-Part-2#uosetwalkmounttimer)
 
 [Mouvement](FR-UO-Topic-movement)
 
@@ -71,7 +71,7 @@ Définit l'intervalle de pas pour la marche à cheval. Utilisez-le pour ralentir
 
 
 <a id="api-uo-setwalkunmounttimer"></a>
-### [UO.SetWalkUnmountTimer](FR-UO-Topic-movement-Part-2#uo-setwalkunmounttimer)
+### [UO.SetWalkUnmountTimer](FR-UO-Topic-movement-Part-2#uosetwalkunmounttimer)
 
 [Mouvement](FR-UO-Topic-movement)
 

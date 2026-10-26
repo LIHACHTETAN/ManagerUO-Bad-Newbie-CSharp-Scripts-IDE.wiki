@@ -10,41 +10,41 @@ Propriétés, utilisation et transfert des objets. Serial sélectionne un élém
 
 | Sujet | Commandes et explications |
 | --- | --- |
-| Item Properties | [UO.GetSerial](FR-UO-Topic-items#uo-getserial) · [UO.GetType](FR-UO-Topic-items#uo-gettype) · [UO.GetGraphic](FR-UO-Topic-items#uo-getgraphic) · [UO.GetColor](FR-UO-Topic-items#uo-getcolor) · [UO.GetQuantity](FR-UO-Topic-items#uo-getquantity) · [UO.GetName](FR-UO-Topic-items#uo-getname) · [UO.GetTooltip](FR-UO-Topic-items#uo-gettooltip) · [UO.ContainerOf](FR-UO-Topic-containers#uo-containerof) · [UO.GetParent](FR-UO-Topic-containers#uo-getparent) · [UO.GetLayer](FR-UO-Topic-items#uo-getlayer) · [UO.IsMovable](FR-UO-Topic-items#uo-ismovable) · [UO.GetX](FR-UO-Topic-world-geometry#uo-getx) · [UO.GetY](FR-UO-Topic-world-geometry#uo-gety) · [UO.GetZ](FR-UO-Topic-world-geometry-Part-2#uo-getz) |
-| Trouver des objets | [UO.FindType](FR-UO-Topic-search-Part-2#uo-findtype) · [UO.FindTypeEx](FR-UO-Topic-search-Part-2#uo-findtypeex) · [UO.FindTypesArrayEx](FR-UO-Topic-search-Part-2#uo-findtypesarrayex) · [UO.FindItem](FR-UO-Topic-search#uo-finditem) · [UO.FindAnyType](FR-UO-Topic-search#uo-findanytype) · [UO.FindAtCoord](FR-UO-Topic-search#uo-findatcoord) · [UO.FindList](FR-UO-Topic-search#uo-findlist) · [UO.FindDistance](FR-UO-Topic-search#uo-finddistance) · [UO.FindVertical](FR-UO-Topic-search-Part-2#uo-findvertical) |
-| Utiliser des éléments | [UO.UseObject](FR-UO-Topic-items-Part-2#uo-useobject) · [UO.UseType](FR-UO-Topic-items-Part-2#uo-usetype) · [UO.UseFromGround](FR-UO-Topic-items-Part-2#uo-usefromground) · [UO.UseWorldObject](FR-UO-Topic-items-Part-2#uo-useworldobject) · [UO.UseItemOnMobile](FR-UO-Topic-items-Part-2#uo-useitemonmobile) |
-| Moving Articles | [UO.Grab](FR-UO-Topic-items#uo-grab) · [UO.Drag](FR-UO-Topic-items#uo-drag) · [UO.Drop](FR-UO-Topic-items#uo-drop) · [UO.MoveItem](FR-UO-Topic-items-Part-2#uo-moveitem) · [UO.MoveItems](FR-UO-Topic-items-Part-2#uo-moveitems) · [UO.MassMove](FR-UO-Topic-items#uo-massmove) · [UO.EmptyContainer](FR-UO-Topic-items#uo-emptycontainer) |
-| Ground Articles | [UO.GetWorldItems](FR-UO-Topic-search-Part-2#uo-getworlditems) · [UO.FindType](FR-UO-Topic-search-Part-2#uo-findtype) · [UO.CountGround](FR-UO-Topic-search#uo-countground) · [UO.MoveItem](FR-UO-Topic-items-Part-2#uo-moveitem) |
-| Articles de conteneur | [UO.GetContent](FR-UO-Topic-containers#uo-getcontent) · [UO.FindTypeEx](FR-UO-Topic-search-Part-2#uo-findtypeex) · [UO.OpenContainer](FR-UO-Topic-containers#uo-opencontainer) |
-| Articles contrefaits/clients | [UO.MakeFakeItem](FR-UO-Topic-items#uo-makefakeitem) · [UO.DeleteObject](FR-UO-Topic-items#uo-deleteobject) |
-| Dye | [UO.Dye](FR-UO-Topic-items#uo-dye) |
+| Item Properties | [UO.GetSerial](FR-UO-Topic-items#uogetserial) · [UO.GetType](FR-UO-Topic-items#uogettype) · [UO.GetGraphic](FR-UO-Topic-items#uogetgraphic) · [UO.GetColor](FR-UO-Topic-items#uogetcolor) · [UO.GetQuantity](FR-UO-Topic-items#uogetquantity) · [UO.GetName](FR-UO-Topic-items#uogetname) · [UO.GetTooltip](FR-UO-Topic-items#uogettooltip) · [UO.ContainerOf](FR-UO-Topic-containers#uocontainerof) · [UO.GetParent](FR-UO-Topic-containers#uogetparent) · [UO.GetLayer](FR-UO-Topic-items#uogetlayer) · [UO.IsMovable](FR-UO-Topic-items#uoismovable) · [UO.GetX](FR-UO-Topic-world-geometry#uogetx) · [UO.GetY](FR-UO-Topic-world-geometry#uogety) · [UO.GetZ](FR-UO-Topic-world-geometry-Part-2#uogetz) |
+| Trouver des objets | [UO.FindType](FR-UO-Topic-search-Part-2#uofindtype) · [UO.FindTypeEx](FR-UO-Topic-search-Part-2#uofindtypeex) · [UO.FindTypesArrayEx](FR-UO-Topic-search-Part-2#uofindtypesarrayex) · [UO.FindItem](FR-UO-Topic-search#uofinditem) · [UO.FindAnyType](FR-UO-Topic-search#uofindanytype) · [UO.FindAtCoord](FR-UO-Topic-search#uofindatcoord) · [UO.FindList](FR-UO-Topic-search#uofindlist) · [UO.FindDistance](FR-UO-Topic-search#uofinddistance) · [UO.FindVertical](FR-UO-Topic-search-Part-2#uofindvertical) |
+| Utiliser des éléments | [UO.UseObject](FR-UO-Topic-items-Part-2#uouseobject) · [UO.UseType](FR-UO-Topic-items-Part-2#uousetype) · [UO.UseFromGround](FR-UO-Topic-items-Part-2#uousefromground) · [UO.UseWorldObject](FR-UO-Topic-items-Part-2#uouseworldobject) · [UO.UseItemOnMobile](FR-UO-Topic-items-Part-2#uouseitemonmobile) |
+| Moving Articles | [UO.Grab](FR-UO-Topic-items#uograb) · [UO.Drag](FR-UO-Topic-items#uodrag) · [UO.Drop](FR-UO-Topic-items#uodrop) · [UO.MoveItem](FR-UO-Topic-items-Part-2#uomoveitem) · [UO.MoveItems](FR-UO-Topic-items-Part-2#uomoveitems) · [UO.MassMove](FR-UO-Topic-items#uomassmove-1) · [UO.EmptyContainer](FR-UO-Topic-items#uoemptycontainer) |
+| Ground Articles | [UO.GetWorldItems](FR-UO-Topic-search-Part-2#uogetworlditems) · [UO.FindType](FR-UO-Topic-search-Part-2#uofindtype) · [UO.CountGround](FR-UO-Topic-search#uocountground) · [UO.MoveItem](FR-UO-Topic-items-Part-2#uomoveitem) |
+| Articles de conteneur | [UO.GetContent](FR-UO-Topic-containers#uogetcontent) · [UO.FindTypeEx](FR-UO-Topic-search-Part-2#uofindtypeex) · [UO.OpenContainer](FR-UO-Topic-containers#uoopencontainer-1) |
+| Articles contrefaits/clients | [UO.MakeFakeItem](FR-UO-Topic-items#uomakefakeitem) · [UO.DeleteObject](FR-UO-Topic-items#uodeleteobject) |
+| Dye | [UO.Dye](FR-UO-Topic-items#uodye) |
 
 <a id="все-команды-темы"></a>
 ## Toutes les commandes du thème
 
 ### Propriétés de l'élément
 
-[UO.Exists](FR-UO-Topic-items#uo-exists) · [UO.IsObjectExists](FR-UO-Topic-items#uo-isobjectexists) · [UO.GetSerial](FR-UO-Topic-items#uo-getserial) · [UO.GetType](FR-UO-Topic-items#uo-gettype) · [UO.GetGraphic](FR-UO-Topic-items#uo-getgraphic) · [UO.GetColor](FR-UO-Topic-items#uo-getcolor) · [UO.GetQuantity](FR-UO-Topic-items#uo-getquantity) · [UO.Name](FR-UO-Topic-items-Part-2#uo-name) · [UO.GetName](FR-UO-Topic-items#uo-getname) · [UO.GetAltName](FR-UO-Topic-items#uo-getaltname) · [UO.GetTooltip](FR-UO-Topic-items#uo-gettooltip) · [UO.GetTooltipRec](FR-UO-Topic-items#uo-gettooltiprec) · [UO.GetLayer](FR-UO-Topic-items#uo-getlayer) · [UO.GetLocked](FR-UO-Topic-items#uo-getlocked) · [UO.IsMovable](FR-UO-Topic-items#uo-ismovable) · [UO.GetFlags](FR-UO-Topic-items#uo-getflags) · [UO.ReceiveObjectName](FR-UO-Topic-items-Part-2#uo-receiveobjectname) · [UO.UpdateObject](FR-UO-Topic-items-Part-2#uo-updateobject)
+[UO.Exists](FR-UO-Topic-items#uoexists) · [UO.IsObjectExists](FR-UO-Topic-items#uoisobjectexists) · [UO.GetSerial](FR-UO-Topic-items#uogetserial) · [UO.GetType](FR-UO-Topic-items#uogettype) · [UO.GetGraphic](FR-UO-Topic-items#uogetgraphic) · [UO.GetColor](FR-UO-Topic-items#uogetcolor) · [UO.GetQuantity](FR-UO-Topic-items#uogetquantity) · [UO.Name](FR-UO-Topic-items-Part-2#uoname) · [UO.GetName](FR-UO-Topic-items#uogetname) · [UO.GetAltName](FR-UO-Topic-items#uogetaltname) · [UO.GetTooltip](FR-UO-Topic-items#uogettooltip) · [UO.GetTooltipRec](FR-UO-Topic-items#uogettooltiprec) · [UO.GetLayer](FR-UO-Topic-items#uogetlayer) · [UO.GetLocked](FR-UO-Topic-items#uogetlocked) · [UO.IsMovable](FR-UO-Topic-items#uoismovable) · [UO.GetFlags](FR-UO-Topic-items#uogetflags) · [UO.ReceiveObjectName](FR-UO-Topic-items-Part-2#uoreceiveobjectname) · [UO.UpdateObject](FR-UO-Topic-items-Part-2#uoupdateobject)
 
 ### Utiliser des objets
 
-[UO.UseObject](FR-UO-Topic-items-Part-2#uo-useobject) · [UO.UseType](FR-UO-Topic-items-Part-2#uo-usetype) · [UO.UseFromGround](FR-UO-Topic-items-Part-2#uo-usefromground) · [UO.UseWorldObject](FR-UO-Topic-items-Part-2#uo-useworldobject) · [UO.UseItemOnMobile](FR-UO-Topic-items-Part-2#uo-useitemonmobile) · [UO.ClickOnObject](FR-UO-Topic-items#uo-clickonobject) · [UO.TicksUse](FR-UO-Topic-items-Part-2#uo-ticksuse)
+[UO.UseObject](FR-UO-Topic-items-Part-2#uouseobject) · [UO.UseType](FR-UO-Topic-items-Part-2#uousetype) · [UO.UseFromGround](FR-UO-Topic-items-Part-2#uousefromground) · [UO.UseWorldObject](FR-UO-Topic-items-Part-2#uouseworldobject) · [UO.UseItemOnMobile](FR-UO-Topic-items-Part-2#uouseitemonmobile) · [UO.ClickOnObject](FR-UO-Topic-items#uoclickonobject) · [UO.TicksUse](FR-UO-Topic-items-Part-2#uoticksuse)
 
 ### Moving Articles
 
-[UO.Grab](FR-UO-Topic-items#uo-grab) · [UO.Drag](FR-UO-Topic-items#uo-drag) · [UO.DragItem](FR-UO-Topic-items#uo-dragitem) · [UO.Drop](FR-UO-Topic-items#uo-drop) · [UO.DropHere](FR-UO-Topic-items#uo-drophere) · [UO.DropItem](FR-UO-Topic-items#uo-dropitem) · [UO.MoveItem](FR-UO-Topic-items-Part-2#uo-moveitem) · [UO.MoveItems](FR-UO-Topic-items-Part-2#uo-moveitems) · [UO.MassMove](FR-UO-Topic-items#uo-massmove) · [UO.EmptyContainer](FR-UO-Topic-items#uo-emptycontainer) · [UO.DropDelay](FR-UO-Topic-items#uo-dropdelay) · [UO.DropCheckCoord](FR-UO-Topic-items#uo-dropcheckcoord) · [UO.Picking](FR-UO-Topic-items-Part-2#uo-picking)
+[UO.Grab](FR-UO-Topic-items#uograb) · [UO.Drag](FR-UO-Topic-items#uodrag) · [UO.DragItem](FR-UO-Topic-items#uodragitem) · [UO.Drop](FR-UO-Topic-items#uodrop) · [UO.DropHere](FR-UO-Topic-items#uodrophere) · [UO.DropItem](FR-UO-Topic-items#uodropitem) · [UO.MoveItem](FR-UO-Topic-items-Part-2#uomoveitem) · [UO.MoveItems](FR-UO-Topic-items-Part-2#uomoveitems) · [UO.MassMove](FR-UO-Topic-items#uomassmove-1) · [UO.EmptyContainer](FR-UO-Topic-items#uoemptycontainer) · [UO.DropDelay](FR-UO-Topic-items#uodropdelay) · [UO.DropCheckCoord](FR-UO-Topic-items#uodropcheckcoord) · [UO.Picking](FR-UO-Topic-items-Part-2#uopicking)
 
 ### Articles contrefaits/clients
 
-[UO.MakeFakeItem](FR-UO-Topic-items#uo-makefakeitem) · [UO.DeleteObject](FR-UO-Topic-items#uo-deleteobject)
+[UO.MakeFakeItem](FR-UO-Topic-items#uomakefakeitem) · [UO.DeleteObject](FR-UO-Topic-items#uodeleteobject)
 
 ### Dye
 
-[UO.Dye](FR-UO-Topic-items#uo-dye)
+[UO.Dye](FR-UO-Topic-items#uodye)
 
 ### Objets stockés
 
-[UO.AddObject](FR-UO-Topic-items#uo-addobject) · [UO.AddType](FR-UO-Topic-items#uo-addtype) · [UO.EasyObject](FR-UO-Topic-items#uo-easyobject) · [UO.UserObject](FR-UO-Topic-items-Part-2#uo-userobject) · [UO.LastObject](FR-UO-Topic-items#uo-lastobject) · [UO.Forget](FR-UO-Topic-items#uo-forget)
+[UO.AddObject](FR-UO-Topic-items#uoaddobject) · [UO.AddType](FR-UO-Topic-items#uoaddtype) · [UO.EasyObject](FR-UO-Topic-items#uoeasyobject) · [UO.UserObject](FR-UO-Topic-items-Part-2#uouserobject) · [UO.LastObject](FR-UO-Topic-items#uolastobject) · [UO.Forget](FR-UO-Topic-items#uoforget)
 
 ## Exemples sur le sujet
 
@@ -52,7 +52,7 @@ Chaque carte de commande possède plusieurs scénarios indépendants : code dire
 
 ### UO.MoveItem
 
-[Paramètres, résultat et tous les scénarios](FR-UO-Topic-items-Part-2#uo-moveitem)
+[Paramètres, résultat et tous les scénarios](FR-UO-Topic-items-Part-2#uomoveitem)
 
 ```csharp
 var ok = UO.MoveItem("loot");
@@ -61,7 +61,7 @@ UO.Print("Move request: " + Convert.ToString(ok));
 
 ### UO.MassMove
 
-[Paramètres, résultat et tous les scénarios](FR-UO-Topic-items#uo-massmove)
+[Paramètres, résultat et tous les scénarios](FR-UO-Topic-items#uomassmove-1)
 
 ```csharp
 UO.MassMove(350, 0);
@@ -79,7 +79,7 @@ UO.Print("Drag one sample item to the destination container");
 <a name="uo-addobject"></a>
 ## UO.AddObject
 
-[Українська](UO-Topic-items#uo-addobject) · [Русский](RU-UO-Topic-items#uo-addobject) · [English](EN-UO-Topic-items#uo-addobject) · [Deutsch](DE-UO-Topic-items#uo-addobject) · [Français](FR-UO-Topic-items#uo-addobject) · [Italiano](IT-UO-Topic-items#uo-addobject) · [Español](ES-UO-Topic-items#uo-addobject) · [繁體中文](ZH-TW-UO-Topic-items#uo-addobject) · [日本語](JA-UO-Topic-items#uo-addobject) · [한국어](KO-UO-Topic-items#uo-addobject)
+[Українська](UO-Topic-items#uoaddobject) · [Русский](RU-UO-Topic-items#uoaddobject) · [English](EN-UO-Topic-items#uoaddobject) · [Deutsch](DE-UO-Topic-items#uoaddobject) · [Français](FR-UO-Topic-items#uoaddobject) · [Italiano](IT-UO-Topic-items#uoaddobject) · [Español](ES-UO-Topic-items#uoaddobject) · [繁體中文](ZH-TW-UO-Topic-items#uoaddobject) · [日本語](JA-UO-Topic-items#uoaddobject) · [한국어](KO-UO-Topic-items#uoaddobject)
 
 <a name="uo-addobject-signatures-c"></a>
 ### Signatures C#
@@ -244,7 +244,7 @@ public void AddObject(InjectionValue name, InjectionValue objectRawId)
 <a name="uo-addtype"></a>
 ## UO.AddType
 
-[Українська](UO-Topic-items#uo-addtype) · [Русский](RU-UO-Topic-items#uo-addtype) · [English](EN-UO-Topic-items#uo-addtype) · [Deutsch](DE-UO-Topic-items#uo-addtype) · [Français](FR-UO-Topic-items#uo-addtype) · [Italiano](IT-UO-Topic-items#uo-addtype) · [Español](ES-UO-Topic-items#uo-addtype) · [繁體中文](ZH-TW-UO-Topic-items#uo-addtype) · [日本語](JA-UO-Topic-items#uo-addtype) · [한국어](KO-UO-Topic-items#uo-addtype)
+[Українська](UO-Topic-items#uoaddtype) · [Русский](RU-UO-Topic-items#uoaddtype) · [English](EN-UO-Topic-items#uoaddtype) · [Deutsch](DE-UO-Topic-items#uoaddtype) · [Français](FR-UO-Topic-items#uoaddtype) · [Italiano](IT-UO-Topic-items#uoaddtype) · [Español](ES-UO-Topic-items#uoaddtype) · [繁體中文](ZH-TW-UO-Topic-items#uoaddtype) · [日本語](JA-UO-Topic-items#uoaddtype) · [한국어](KO-UO-Topic-items#uoaddtype)
 
 <a name="uo-addtype-signatures-c"></a>
 ### Signatures C#
@@ -450,7 +450,7 @@ case "addtype":
 <a name="uo-clickonobject"></a>
 ## UO.ClickOnObject
 
-[Українська](UO-Topic-items#uo-clickonobject) · [Русский](RU-UO-Topic-items#uo-clickonobject) · [English](EN-UO-Topic-items#uo-clickonobject) · [Deutsch](DE-UO-Topic-items#uo-clickonobject) · [Français](FR-UO-Topic-items#uo-clickonobject) · [Italiano](IT-UO-Topic-items#uo-clickonobject) · [Español](ES-UO-Topic-items#uo-clickonobject) · [繁體中文](ZH-TW-UO-Topic-items#uo-clickonobject) · [日本語](JA-UO-Topic-items#uo-clickonobject) · [한국어](KO-UO-Topic-items#uo-clickonobject)
+[Українська](UO-Topic-items#uoclickonobject) · [Русский](RU-UO-Topic-items#uoclickonobject) · [English](EN-UO-Topic-items#uoclickonobject) · [Deutsch](DE-UO-Topic-items#uoclickonobject) · [Français](FR-UO-Topic-items#uoclickonobject) · [Italiano](IT-UO-Topic-items#uoclickonobject) · [Español](ES-UO-Topic-items#uoclickonobject) · [繁體中文](ZH-TW-UO-Topic-items#uoclickonobject) · [日本語](JA-UO-Topic-items#uoclickonobject) · [한국어](KO-UO-Topic-items#uoclickonobject)
 
 <a name="uo-clickonobject-signatures-c"></a>
 ### Signatures C#
@@ -598,7 +598,7 @@ case "clickonobject": Click(Arg(0)); return InjectionValue.Unit;
 <a name="uo-deleteobject"></a>
 ## UO.DeleteObject
 
-[Українська](UO-Topic-items#uo-deleteobject) · [Русский](RU-UO-Topic-items#uo-deleteobject) · [English](EN-UO-Topic-items#uo-deleteobject) · [Deutsch](DE-UO-Topic-items#uo-deleteobject) · [Français](FR-UO-Topic-items#uo-deleteobject) · [Italiano](IT-UO-Topic-items#uo-deleteobject) · [Español](ES-UO-Topic-items#uo-deleteobject) · [繁體中文](ZH-TW-UO-Topic-items#uo-deleteobject) · [日本語](JA-UO-Topic-items#uo-deleteobject) · [한국어](KO-UO-Topic-items#uo-deleteobject)
+[Українська](UO-Topic-items#uodeleteobject) · [Русский](RU-UO-Topic-items#uodeleteobject) · [English](EN-UO-Topic-items#uodeleteobject) · [Deutsch](DE-UO-Topic-items#uodeleteobject) · [Français](FR-UO-Topic-items#uodeleteobject) · [Italiano](IT-UO-Topic-items#uodeleteobject) · [Español](ES-UO-Topic-items#uodeleteobject) · [繁體中文](ZH-TW-UO-Topic-items#uodeleteobject) · [日本語](JA-UO-Topic-items#uodeleteobject) · [한국어](KO-UO-Topic-items#uodeleteobject)
 
 <a name="uo-deleteobject-signatures-c"></a>
 ### Signatures C#
@@ -754,7 +754,7 @@ public void DeleteObject(string name)
 <a name="uo-drag"></a>
 ## UO.Drag
 
-[Українська](UO-Topic-items#uo-drag) · [Русский](RU-UO-Topic-items#uo-drag) · [English](EN-UO-Topic-items#uo-drag) · [Deutsch](DE-UO-Topic-items#uo-drag) · [Français](FR-UO-Topic-items#uo-drag) · [Italiano](IT-UO-Topic-items#uo-drag) · [Español](ES-UO-Topic-items#uo-drag) · [繁體中文](ZH-TW-UO-Topic-items#uo-drag) · [日本語](JA-UO-Topic-items#uo-drag) · [한국어](KO-UO-Topic-items#uo-drag)
+[Українська](UO-Topic-items#uodrag) · [Русский](RU-UO-Topic-items#uodrag) · [English](EN-UO-Topic-items#uodrag) · [Deutsch](DE-UO-Topic-items#uodrag) · [Français](FR-UO-Topic-items#uodrag) · [Italiano](IT-UO-Topic-items#uodrag) · [Español](ES-UO-Topic-items#uodrag) · [繁體中文](ZH-TW-UO-Topic-items#uodrag) · [日本語](JA-UO-Topic-items#uodrag) · [한국어](KO-UO-Topic-items#uodrag)
 
 <a name="uo-drag-signatures-c"></a>
 ### Signatures C#
@@ -1038,7 +1038,7 @@ public void Drag(int fromX, int fromY, int toX, int toY) => bridge.Drag(fromX, f
 <a name="uo-dragitem"></a>
 ## UO.DragItem
 
-[Українська](UO-Topic-items#uo-dragitem) · [Русский](RU-UO-Topic-items#uo-dragitem) · [English](EN-UO-Topic-items#uo-dragitem) · [Deutsch](DE-UO-Topic-items#uo-dragitem) · [Français](FR-UO-Topic-items#uo-dragitem) · [Italiano](IT-UO-Topic-items#uo-dragitem) · [Español](ES-UO-Topic-items#uo-dragitem) · [繁體中文](ZH-TW-UO-Topic-items#uo-dragitem) · [日本語](JA-UO-Topic-items#uo-dragitem) · [한국어](KO-UO-Topic-items#uo-dragitem)
+[Українська](UO-Topic-items#uodragitem) · [Русский](RU-UO-Topic-items#uodragitem) · [English](EN-UO-Topic-items#uodragitem) · [Deutsch](DE-UO-Topic-items#uodragitem) · [Français](FR-UO-Topic-items#uodragitem) · [Italiano](IT-UO-Topic-items#uodragitem) · [Español](ES-UO-Topic-items#uodragitem) · [繁體中文](ZH-TW-UO-Topic-items#uodragitem) · [日本語](JA-UO-Topic-items#uodragitem) · [한국어](KO-UO-Topic-items#uodragitem)
 
 <a name="uo-dragitem-signatures-c"></a>
 ### Signatures C#
@@ -1201,7 +1201,7 @@ case "dragitem": return new InjectionValue(bridge.DragItem(Arg(0), Arg(1)));
 <a name="uo-drop"></a>
 ## UO.Drop
 
-[Українська](UO-Topic-items#uo-drop) · [Русский](RU-UO-Topic-items#uo-drop) · [English](EN-UO-Topic-items#uo-drop) · [Deutsch](DE-UO-Topic-items#uo-drop) · [Français](FR-UO-Topic-items#uo-drop) · [Italiano](IT-UO-Topic-items#uo-drop) · [Español](ES-UO-Topic-items#uo-drop) · [繁體中文](ZH-TW-UO-Topic-items#uo-drop) · [日本語](JA-UO-Topic-items#uo-drop) · [한국어](KO-UO-Topic-items#uo-drop)
+[Українська](UO-Topic-items#uodrop) · [Русский](RU-UO-Topic-items#uodrop) · [English](EN-UO-Topic-items#uodrop) · [Deutsch](DE-UO-Topic-items#uodrop) · [Français](FR-UO-Topic-items#uodrop) · [Italiano](IT-UO-Topic-items#uodrop) · [Español](ES-UO-Topic-items#uodrop) · [繁體中文](ZH-TW-UO-Topic-items#uodrop) · [日本語](JA-UO-Topic-items#uodrop) · [한국어](KO-UO-Topic-items#uodrop)
 
 <a name="uo-drop-signatures-c"></a>
 ### Signatures C#
@@ -1421,7 +1421,7 @@ case "drop": return new InjectionValue(MoveItemChecked(Arg(0), Arg(1), 0, Arg(2)
 <a name="uo-dropcheckcoord"></a>
 ## UO.DropCheckCoord
 
-[Українська](UO-Topic-items#uo-dropcheckcoord) · [Русский](RU-UO-Topic-items#uo-dropcheckcoord) · [English](EN-UO-Topic-items#uo-dropcheckcoord) · [Deutsch](DE-UO-Topic-items#uo-dropcheckcoord) · [Français](FR-UO-Topic-items#uo-dropcheckcoord) · [Italiano](IT-UO-Topic-items#uo-dropcheckcoord) · [Español](ES-UO-Topic-items#uo-dropcheckcoord) · [繁體中文](ZH-TW-UO-Topic-items#uo-dropcheckcoord) · [日本語](JA-UO-Topic-items#uo-dropcheckcoord) · [한국어](KO-UO-Topic-items#uo-dropcheckcoord)
+[Українська](UO-Topic-items#uodropcheckcoord) · [Русский](RU-UO-Topic-items#uodropcheckcoord) · [English](EN-UO-Topic-items#uodropcheckcoord) · [Deutsch](DE-UO-Topic-items#uodropcheckcoord) · [Français](FR-UO-Topic-items#uodropcheckcoord) · [Italiano](IT-UO-Topic-items#uodropcheckcoord) · [Español](ES-UO-Topic-items#uodropcheckcoord) · [繁體中文](ZH-TW-UO-Topic-items#uodropcheckcoord) · [日本語](JA-UO-Topic-items#uodropcheckcoord) · [한국어](KO-UO-Topic-items#uodropcheckcoord)
 
 <a name="uo-dropcheckcoord-signatures-c"></a>
 ### Signatures C#
@@ -1584,7 +1584,7 @@ case "dropcheckcoord":
 <a name="uo-dropdelay"></a>
 ## UO.DropDelay
 
-[Українська](UO-Topic-items#uo-dropdelay) · [Русский](RU-UO-Topic-items#uo-dropdelay) · [English](EN-UO-Topic-items#uo-dropdelay) · [Deutsch](DE-UO-Topic-items#uo-dropdelay) · [Français](FR-UO-Topic-items#uo-dropdelay) · [Italiano](IT-UO-Topic-items#uo-dropdelay) · [Español](ES-UO-Topic-items#uo-dropdelay) · [繁體中文](ZH-TW-UO-Topic-items#uo-dropdelay) · [日本語](JA-UO-Topic-items#uo-dropdelay) · [한국어](KO-UO-Topic-items#uo-dropdelay)
+[Українська](UO-Topic-items#uodropdelay) · [Русский](RU-UO-Topic-items#uodropdelay) · [English](EN-UO-Topic-items#uodropdelay) · [Deutsch](DE-UO-Topic-items#uodropdelay) · [Français](FR-UO-Topic-items#uodropdelay) · [Italiano](IT-UO-Topic-items#uodropdelay) · [Español](ES-UO-Topic-items#uodropdelay) · [繁體中文](ZH-TW-UO-Topic-items#uodropdelay) · [日本語](JA-UO-Topic-items#uodropdelay) · [한국어](KO-UO-Topic-items#uodropdelay)
 
 <a name="uo-dropdelay-signatures-c"></a>
 ### Signatures C#
@@ -1751,7 +1751,7 @@ case "dropdelay":
 <a name="uo-drophere"></a>
 ## UO.DropHere
 
-[Українська](UO-Topic-items#uo-drophere) · [Русский](RU-UO-Topic-items#uo-drophere) · [English](EN-UO-Topic-items#uo-drophere) · [Deutsch](DE-UO-Topic-items#uo-drophere) · [Français](FR-UO-Topic-items#uo-drophere) · [Italiano](IT-UO-Topic-items#uo-drophere) · [Español](ES-UO-Topic-items#uo-drophere) · [繁體中文](ZH-TW-UO-Topic-items#uo-drophere) · [日本語](JA-UO-Topic-items#uo-drophere) · [한국어](KO-UO-Topic-items#uo-drophere)
+[Українська](UO-Topic-items#uodrophere) · [Русский](RU-UO-Topic-items#uodrophere) · [English](EN-UO-Topic-items#uodrophere) · [Deutsch](DE-UO-Topic-items#uodrophere) · [Français](FR-UO-Topic-items#uodrophere) · [Italiano](IT-UO-Topic-items#uodrophere) · [Español](ES-UO-Topic-items#uodrophere) · [繁體中文](ZH-TW-UO-Topic-items#uodrophere) · [日本語](JA-UO-Topic-items#uodrophere) · [한국어](KO-UO-Topic-items#uodrophere)
 
 <a name="uo-drophere-signatures-c"></a>
 ### Signatures C#
@@ -1912,7 +1912,7 @@ case "drophere":
 <a name="uo-dropitem"></a>
 ## UO.DropItem
 
-[Українська](UO-Topic-items#uo-dropitem) · [Русский](RU-UO-Topic-items#uo-dropitem) · [English](EN-UO-Topic-items#uo-dropitem) · [Deutsch](DE-UO-Topic-items#uo-dropitem) · [Français](FR-UO-Topic-items#uo-dropitem) · [Italiano](IT-UO-Topic-items#uo-dropitem) · [Español](ES-UO-Topic-items#uo-dropitem) · [繁體中文](ZH-TW-UO-Topic-items#uo-dropitem) · [日本語](JA-UO-Topic-items#uo-dropitem) · [한국어](KO-UO-Topic-items#uo-dropitem)
+[Українська](UO-Topic-items#uodropitem) · [Русский](RU-UO-Topic-items#uodropitem) · [English](EN-UO-Topic-items#uodropitem) · [Deutsch](DE-UO-Topic-items#uodropitem) · [Français](FR-UO-Topic-items#uodropitem) · [Italiano](IT-UO-Topic-items#uodropitem) · [Español](ES-UO-Topic-items#uodropitem) · [繁體中文](ZH-TW-UO-Topic-items#uodropitem) · [日本語](JA-UO-Topic-items#uodropitem) · [한국어](KO-UO-Topic-items#uodropitem)
 
 <a name="uo-dropitem-signatures-c"></a>
 ### Signatures C#
@@ -2076,7 +2076,7 @@ case "dropitem": return new InjectionValue(bridge.DropDraggedItem(Arg(0), Arg(1)
 <a name="uo-dye"></a>
 ## UO.Dye
 
-[Українська](UO-Topic-items#uo-dye) · [Русский](RU-UO-Topic-items#uo-dye) · [English](EN-UO-Topic-items#uo-dye) · [Deutsch](DE-UO-Topic-items#uo-dye) · [Français](FR-UO-Topic-items#uo-dye) · [Italiano](IT-UO-Topic-items#uo-dye) · [Español](ES-UO-Topic-items#uo-dye) · [繁體中文](ZH-TW-UO-Topic-items#uo-dye) · [日本語](JA-UO-Topic-items#uo-dye) · [한국어](KO-UO-Topic-items#uo-dye)
+[Українська](UO-Topic-items#uodye) · [Русский](RU-UO-Topic-items#uodye) · [English](EN-UO-Topic-items#uodye) · [Deutsch](DE-UO-Topic-items#uodye) · [Français](FR-UO-Topic-items#uodye) · [Italiano](IT-UO-Topic-items#uodye) · [Español](ES-UO-Topic-items#uodye) · [繁體中文](ZH-TW-UO-Topic-items#uodye) · [日本語](JA-UO-Topic-items#uodye) · [한국어](KO-UO-Topic-items#uodye)
 
 <a name="uo-dye-signatures-c"></a>
 ### Signatures C#
@@ -2266,7 +2266,7 @@ case "dye":
 <a name="uo-easyobject"></a>
 ## UO.EasyObject
 
-[Українська](UO-Topic-items#uo-easyobject) · [Русский](RU-UO-Topic-items#uo-easyobject) · [English](EN-UO-Topic-items#uo-easyobject) · [Deutsch](DE-UO-Topic-items#uo-easyobject) · [Français](FR-UO-Topic-items#uo-easyobject) · [Italiano](IT-UO-Topic-items#uo-easyobject) · [Español](ES-UO-Topic-items#uo-easyobject) · [繁體中文](ZH-TW-UO-Topic-items#uo-easyobject) · [日本語](JA-UO-Topic-items#uo-easyobject) · [한국어](KO-UO-Topic-items#uo-easyobject)
+[Українська](UO-Topic-items#uoeasyobject) · [Русский](RU-UO-Topic-items#uoeasyobject) · [English](EN-UO-Topic-items#uoeasyobject) · [Deutsch](DE-UO-Topic-items#uoeasyobject) · [Français](FR-UO-Topic-items#uoeasyobject) · [Italiano](IT-UO-Topic-items#uoeasyobject) · [Español](ES-UO-Topic-items#uoeasyobject) · [繁體中文](ZH-TW-UO-Topic-items#uoeasyobject) · [日本語](JA-UO-Topic-items#uoeasyobject) · [한국어](KO-UO-Topic-items#uoeasyobject)
 
 <a name="uo-easyobject-signatures-c"></a>
 ### Signatures C#
@@ -2437,7 +2437,7 @@ case "easyobject":
 <a name="uo-emptycontainer"></a>
 ## UO.EmptyContainer
 
-[Українська](UO-Topic-items#uo-emptycontainer) · [Русский](RU-UO-Topic-items#uo-emptycontainer) · [English](EN-UO-Topic-items#uo-emptycontainer) · [Deutsch](DE-UO-Topic-items#uo-emptycontainer) · [Français](FR-UO-Topic-items#uo-emptycontainer) · [Italiano](IT-UO-Topic-items#uo-emptycontainer) · [Español](ES-UO-Topic-items#uo-emptycontainer) · [繁體中文](ZH-TW-UO-Topic-items#uo-emptycontainer) · [日本語](JA-UO-Topic-items#uo-emptycontainer) · [한국어](KO-UO-Topic-items#uo-emptycontainer)
+[Українська](UO-Topic-items#uoemptycontainer) · [Русский](RU-UO-Topic-items#uoemptycontainer) · [English](EN-UO-Topic-items#uoemptycontainer) · [Deutsch](DE-UO-Topic-items#uoemptycontainer) · [Français](FR-UO-Topic-items#uoemptycontainer) · [Italiano](IT-UO-Topic-items#uoemptycontainer) · [Español](ES-UO-Topic-items#uoemptycontainer) · [繁體中文](ZH-TW-UO-Topic-items#uoemptycontainer) · [日本語](JA-UO-Topic-items#uoemptycontainer) · [한국어](KO-UO-Topic-items#uoemptycontainer)
 
 <a name="uo-emptycontainer-signatures-c"></a>
 ### Signatures C#
@@ -2667,7 +2667,7 @@ case "emptycontainer": return ExecuteEmptyContainer(arguments);
 <a name="uo-exists"></a>
 ## UO.Exists
 
-[Українська](UO-Topic-items#uo-exists) · [Русский](RU-UO-Topic-items#uo-exists) · [English](EN-UO-Topic-items#uo-exists) · [Deutsch](DE-UO-Topic-items#uo-exists) · [Français](FR-UO-Topic-items#uo-exists) · [Italiano](IT-UO-Topic-items#uo-exists) · [Español](ES-UO-Topic-items#uo-exists) · [繁體中文](ZH-TW-UO-Topic-items#uo-exists) · [日本語](JA-UO-Topic-items#uo-exists) · [한국어](KO-UO-Topic-items#uo-exists)
+[Українська](UO-Topic-items#uoexists) · [Русский](RU-UO-Topic-items#uoexists) · [English](EN-UO-Topic-items#uoexists) · [Deutsch](DE-UO-Topic-items#uoexists) · [Français](FR-UO-Topic-items#uoexists) · [Italiano](IT-UO-Topic-items#uoexists) · [Español](ES-UO-Topic-items#uoexists) · [繁體中文](ZH-TW-UO-Topic-items#uoexists) · [日本語](JA-UO-Topic-items#uoexists) · [한국어](KO-UO-Topic-items#uoexists)
 
 <a name="uo-exists-signatures-c"></a>
 ### Signatures C#
@@ -2850,7 +2850,7 @@ public int Exists(string id) => Exists(GetObject(id));
 <a name="uo-forget"></a>
 ## UO.Forget
 
-[Українська](UO-Topic-items#uo-forget) · [Русский](RU-UO-Topic-items#uo-forget) · [English](EN-UO-Topic-items#uo-forget) · [Deutsch](DE-UO-Topic-items#uo-forget) · [Français](FR-UO-Topic-items#uo-forget) · [Italiano](IT-UO-Topic-items#uo-forget) · [Español](ES-UO-Topic-items#uo-forget) · [繁體中文](ZH-TW-UO-Topic-items#uo-forget) · [日本語](JA-UO-Topic-items#uo-forget) · [한국어](KO-UO-Topic-items#uo-forget)
+[Українська](UO-Topic-items#uoforget) · [Русский](RU-UO-Topic-items#uoforget) · [English](EN-UO-Topic-items#uoforget) · [Deutsch](DE-UO-Topic-items#uoforget) · [Français](FR-UO-Topic-items#uoforget) · [Italiano](IT-UO-Topic-items#uoforget) · [Español](ES-UO-Topic-items#uoforget) · [繁體中文](ZH-TW-UO-Topic-items#uoforget) · [日本語](JA-UO-Topic-items#uoforget) · [한국어](KO-UO-Topic-items#uoforget)
 
 <a name="uo-forget-signatures-c"></a>
 ### Signatures C#
@@ -2987,7 +2987,7 @@ case "forget": if (arguments.Length > 0) state.Objects.Remove(Text(0)); break;
 <a name="uo-getaltname"></a>
 ## UO.GetAltName
 
-[Українська](UO-Topic-items#uo-getaltname) · [Русский](RU-UO-Topic-items#uo-getaltname) · [English](EN-UO-Topic-items#uo-getaltname) · [Deutsch](DE-UO-Topic-items#uo-getaltname) · [Français](FR-UO-Topic-items#uo-getaltname) · [Italiano](IT-UO-Topic-items#uo-getaltname) · [Español](ES-UO-Topic-items#uo-getaltname) · [繁體中文](ZH-TW-UO-Topic-items#uo-getaltname) · [日本語](JA-UO-Topic-items#uo-getaltname) · [한국어](KO-UO-Topic-items#uo-getaltname)
+[Українська](UO-Topic-items#uogetaltname) · [Русский](RU-UO-Topic-items#uogetaltname) · [English](EN-UO-Topic-items#uogetaltname) · [Deutsch](DE-UO-Topic-items#uogetaltname) · [Français](FR-UO-Topic-items#uogetaltname) · [Italiano](IT-UO-Topic-items#uogetaltname) · [Español](ES-UO-Topic-items#uogetaltname) · [繁體中文](ZH-TW-UO-Topic-items#uogetaltname) · [日本語](JA-UO-Topic-items#uogetaltname) · [한국어](KO-UO-Topic-items#uogetaltname)
 
 <a name="uo-getaltname-signatures-c"></a>
 ### Signatures C#
@@ -3147,7 +3147,7 @@ case "getaltname": return new InjectionValue(bridge.GetAltName(Arg(0)));
 <a name="uo-getcolor"></a>
 ## UO.GetColor
 
-[Українська](UO-Topic-items#uo-getcolor) · [Русский](RU-UO-Topic-items#uo-getcolor) · [English](EN-UO-Topic-items#uo-getcolor) · [Deutsch](DE-UO-Topic-items#uo-getcolor) · [Français](FR-UO-Topic-items#uo-getcolor) · [Italiano](IT-UO-Topic-items#uo-getcolor) · [Español](ES-UO-Topic-items#uo-getcolor) · [繁體中文](ZH-TW-UO-Topic-items#uo-getcolor) · [日本語](JA-UO-Topic-items#uo-getcolor) · [한국어](KO-UO-Topic-items#uo-getcolor)
+[Українська](UO-Topic-items#uogetcolor) · [Русский](RU-UO-Topic-items#uogetcolor) · [English](EN-UO-Topic-items#uogetcolor) · [Deutsch](DE-UO-Topic-items#uogetcolor) · [Français](FR-UO-Topic-items#uogetcolor) · [Italiano](IT-UO-Topic-items#uogetcolor) · [Español](ES-UO-Topic-items#uogetcolor) · [繁體中文](ZH-TW-UO-Topic-items#uogetcolor) · [日本語](JA-UO-Topic-items#uogetcolor) · [한국어](KO-UO-Topic-items#uogetcolor)
 
 <a name="uo-getcolor-signatures-c"></a>
 ### Signatures C#
@@ -3323,7 +3323,7 @@ public string GetColor(InjectionValue id) => NumberConversions.ToHex((short)brid
 <a name="uo-getflags"></a>
 ## UO.GetFlags
 
-[Українська](UO-Topic-items#uo-getflags) · [Русский](RU-UO-Topic-items#uo-getflags) · [English](EN-UO-Topic-items#uo-getflags) · [Deutsch](DE-UO-Topic-items#uo-getflags) · [Français](FR-UO-Topic-items#uo-getflags) · [Italiano](IT-UO-Topic-items#uo-getflags) · [Español](ES-UO-Topic-items#uo-getflags) · [繁體中文](ZH-TW-UO-Topic-items#uo-getflags) · [日本語](JA-UO-Topic-items#uo-getflags) · [한국어](KO-UO-Topic-items#uo-getflags)
+[Українська](UO-Topic-items#uogetflags) · [Русский](RU-UO-Topic-items#uogetflags) · [English](EN-UO-Topic-items#uogetflags) · [Deutsch](DE-UO-Topic-items#uogetflags) · [Français](FR-UO-Topic-items#uogetflags) · [Italiano](IT-UO-Topic-items#uogetflags) · [Español](ES-UO-Topic-items#uogetflags) · [繁體中文](ZH-TW-UO-Topic-items#uogetflags) · [日本語](JA-UO-Topic-items#uogetflags) · [한국어](KO-UO-Topic-items#uogetflags)
 
 <a name="uo-getflags-signatures-c"></a>
 ### Signatures C#
@@ -3467,7 +3467,7 @@ public int GetFlags(InjectionValue id) => bridge.GetFlags(GetObject(id));
 <a name="uo-getgraphic"></a>
 ## UO.GetGraphic
 
-[Українська](UO-Topic-items#uo-getgraphic) · [Русский](RU-UO-Topic-items#uo-getgraphic) · [English](EN-UO-Topic-items#uo-getgraphic) · [Deutsch](DE-UO-Topic-items#uo-getgraphic) · [Français](FR-UO-Topic-items#uo-getgraphic) · [Italiano](IT-UO-Topic-items#uo-getgraphic) · [Español](ES-UO-Topic-items#uo-getgraphic) · [繁體中文](ZH-TW-UO-Topic-items#uo-getgraphic) · [日本語](JA-UO-Topic-items#uo-getgraphic) · [한국어](KO-UO-Topic-items#uo-getgraphic)
+[Українська](UO-Topic-items#uogetgraphic) · [Русский](RU-UO-Topic-items#uogetgraphic) · [English](EN-UO-Topic-items#uogetgraphic) · [Deutsch](DE-UO-Topic-items#uogetgraphic) · [Français](FR-UO-Topic-items#uogetgraphic) · [Italiano](IT-UO-Topic-items#uogetgraphic) · [Español](ES-UO-Topic-items#uogetgraphic) · [繁體中文](ZH-TW-UO-Topic-items#uogetgraphic) · [日本語](JA-UO-Topic-items#uogetgraphic) · [한국어](KO-UO-Topic-items#uogetgraphic)
 
 <a name="uo-getgraphic-signatures-c"></a>
 ### Signatures C#
@@ -3657,7 +3657,7 @@ public string GetGraphics(string id) => GetGraphics(GetObject(id));
 <a name="uo-getlayer"></a>
 ## UO.GetLayer
 
-[Українська](UO-Topic-items#uo-getlayer) · [Русский](RU-UO-Topic-items#uo-getlayer) · [English](EN-UO-Topic-items#uo-getlayer) · [Deutsch](DE-UO-Topic-items#uo-getlayer) · [Français](FR-UO-Topic-items#uo-getlayer) · [Italiano](IT-UO-Topic-items#uo-getlayer) · [Español](ES-UO-Topic-items#uo-getlayer) · [繁體中文](ZH-TW-UO-Topic-items#uo-getlayer) · [日本語](JA-UO-Topic-items#uo-getlayer) · [한국어](KO-UO-Topic-items#uo-getlayer)
+[Українська](UO-Topic-items#uogetlayer) · [Русский](RU-UO-Topic-items#uogetlayer) · [English](EN-UO-Topic-items#uogetlayer) · [Deutsch](DE-UO-Topic-items#uogetlayer) · [Français](FR-UO-Topic-items#uogetlayer) · [Italiano](IT-UO-Topic-items#uogetlayer) · [Español](ES-UO-Topic-items#uogetlayer) · [繁體中文](ZH-TW-UO-Topic-items#uogetlayer) · [日本語](JA-UO-Topic-items#uogetlayer) · [한국어](KO-UO-Topic-items#uogetlayer)
 
 <a name="uo-getlayer-signatures-c"></a>
 ### Signatures C#
@@ -3842,7 +3842,7 @@ public string GetLayer(InjectionValue id) => ConvertLayer(bridge.GetLayer(GetObj
 <a name="uo-getlocked"></a>
 ## UO.GetLocked
 
-[Українська](UO-Topic-items#uo-getlocked) · [Русский](RU-UO-Topic-items#uo-getlocked) · [English](EN-UO-Topic-items#uo-getlocked) · [Deutsch](DE-UO-Topic-items#uo-getlocked) · [Français](FR-UO-Topic-items#uo-getlocked) · [Italiano](IT-UO-Topic-items#uo-getlocked) · [Español](ES-UO-Topic-items#uo-getlocked) · [繁體中文](ZH-TW-UO-Topic-items#uo-getlocked) · [日本語](JA-UO-Topic-items#uo-getlocked) · [한국어](KO-UO-Topic-items#uo-getlocked)
+[Українська](UO-Topic-items#uogetlocked) · [Русский](RU-UO-Topic-items#uogetlocked) · [English](EN-UO-Topic-items#uogetlocked) · [Deutsch](DE-UO-Topic-items#uogetlocked) · [Français](FR-UO-Topic-items#uogetlocked) · [Italiano](IT-UO-Topic-items#uogetlocked) · [Español](ES-UO-Topic-items#uogetlocked) · [繁體中文](ZH-TW-UO-Topic-items#uogetlocked) · [日本語](JA-UO-Topic-items#uogetlocked) · [한국어](KO-UO-Topic-items#uogetlocked)
 
 <a name="uo-getlocked-signatures-c"></a>
 ### Signatures C#
@@ -4019,7 +4019,7 @@ public int GetLocked(InjectionValue id) => bridge.GetLocked(GetObject(id));
 <a name="uo-getname"></a>
 ## UO.GetName
 
-[Українська](UO-Topic-items#uo-getname) · [Русский](RU-UO-Topic-items#uo-getname) · [English](EN-UO-Topic-items#uo-getname) · [Deutsch](DE-UO-Topic-items#uo-getname) · [Français](FR-UO-Topic-items#uo-getname) · [Italiano](IT-UO-Topic-items#uo-getname) · [Español](ES-UO-Topic-items#uo-getname) · [繁體中文](ZH-TW-UO-Topic-items#uo-getname) · [日本語](JA-UO-Topic-items#uo-getname) · [한국어](KO-UO-Topic-items#uo-getname)
+[Українська](UO-Topic-items#uogetname) · [Русский](RU-UO-Topic-items#uogetname) · [English](EN-UO-Topic-items#uogetname) · [Deutsch](DE-UO-Topic-items#uogetname) · [Français](FR-UO-Topic-items#uogetname) · [Italiano](IT-UO-Topic-items#uogetname) · [Español](ES-UO-Topic-items#uogetname) · [繁體中文](ZH-TW-UO-Topic-items#uogetname) · [日本語](JA-UO-Topic-items#uogetname) · [한국어](KO-UO-Topic-items#uogetname)
 
 <a name="uo-getname-signatures-c"></a>
 ### Signatures C#
@@ -4232,7 +4232,7 @@ public string GetName(string id) => GetName(GetObject(id));
 <a name="uo-getquantity"></a>
 ## UO.GetQuantity
 
-[Українська](UO-Topic-items#uo-getquantity) · [Русский](RU-UO-Topic-items#uo-getquantity) · [English](EN-UO-Topic-items#uo-getquantity) · [Deutsch](DE-UO-Topic-items#uo-getquantity) · [Français](FR-UO-Topic-items#uo-getquantity) · [Italiano](IT-UO-Topic-items#uo-getquantity) · [Español](ES-UO-Topic-items#uo-getquantity) · [繁體中文](ZH-TW-UO-Topic-items#uo-getquantity) · [日本語](JA-UO-Topic-items#uo-getquantity) · [한국어](KO-UO-Topic-items#uo-getquantity)
+[Українська](UO-Topic-items#uogetquantity) · [Русский](RU-UO-Topic-items#uogetquantity) · [English](EN-UO-Topic-items#uogetquantity) · [Deutsch](DE-UO-Topic-items#uogetquantity) · [Français](FR-UO-Topic-items#uogetquantity) · [Italiano](IT-UO-Topic-items#uogetquantity) · [Español](ES-UO-Topic-items#uogetquantity) · [繁體中文](ZH-TW-UO-Topic-items#uogetquantity) · [日本語](JA-UO-Topic-items#uogetquantity) · [한국어](KO-UO-Topic-items#uogetquantity)
 
 <a name="uo-getquantity-signatures-c"></a>
 ### Signatures C#
@@ -4432,7 +4432,7 @@ public int GetQuantity(string id) => GetQuantity(GetObject(id));
 <a name="uo-getserial"></a>
 ## UO.GetSerial
 
-[Українська](UO-Topic-items#uo-getserial) · [Русский](RU-UO-Topic-items#uo-getserial) · [English](EN-UO-Topic-items#uo-getserial) · [Deutsch](DE-UO-Topic-items#uo-getserial) · [Français](FR-UO-Topic-items#uo-getserial) · [Italiano](IT-UO-Topic-items#uo-getserial) · [Español](ES-UO-Topic-items#uo-getserial) · [繁體中文](ZH-TW-UO-Topic-items#uo-getserial) · [日本語](JA-UO-Topic-items#uo-getserial) · [한국어](KO-UO-Topic-items#uo-getserial)
+[Українська](UO-Topic-items#uogetserial) · [Русский](RU-UO-Topic-items#uogetserial) · [English](EN-UO-Topic-items#uogetserial) · [Deutsch](DE-UO-Topic-items#uogetserial) · [Français](FR-UO-Topic-items#uogetserial) · [Italiano](IT-UO-Topic-items#uogetserial) · [Español](ES-UO-Topic-items#uogetserial) · [繁體中文](ZH-TW-UO-Topic-items#uogetserial) · [日本語](JA-UO-Topic-items#uogetserial) · [한국어](KO-UO-Topic-items#uogetserial)
 
 <a name="uo-getserial-signatures-c"></a>
 ### Signatures C#
@@ -4601,7 +4601,7 @@ public string GetSerial(string id) => NumberConversions.ToHex(GetObject(id));
 <a name="uo-gettooltip"></a>
 ## UO.GetTooltip
 
-[Українська](UO-Topic-items#uo-gettooltip) · [Русский](RU-UO-Topic-items#uo-gettooltip) · [English](EN-UO-Topic-items#uo-gettooltip) · [Deutsch](DE-UO-Topic-items#uo-gettooltip) · [Français](FR-UO-Topic-items#uo-gettooltip) · [Italiano](IT-UO-Topic-items#uo-gettooltip) · [Español](ES-UO-Topic-items#uo-gettooltip) · [繁體中文](ZH-TW-UO-Topic-items#uo-gettooltip) · [日本語](JA-UO-Topic-items#uo-gettooltip) · [한국어](KO-UO-Topic-items#uo-gettooltip)
+[Українська](UO-Topic-items#uogettooltip) · [Русский](RU-UO-Topic-items#uogettooltip) · [English](EN-UO-Topic-items#uogettooltip) · [Deutsch](DE-UO-Topic-items#uogettooltip) · [Français](FR-UO-Topic-items#uogettooltip) · [Italiano](IT-UO-Topic-items#uogettooltip) · [Español](ES-UO-Topic-items#uogettooltip) · [繁體中文](ZH-TW-UO-Topic-items#uogettooltip) · [日本語](JA-UO-Topic-items#uogettooltip) · [한국어](KO-UO-Topic-items#uogettooltip)
 
 <a name="uo-gettooltip-signatures-c"></a>
 ### Signatures C#
@@ -4766,7 +4766,7 @@ case "getcliloc":
 <a name="uo-gettooltiprec"></a>
 ## UO.GetTooltipRec
 
-[Українська](UO-Topic-items#uo-gettooltiprec) · [Русский](RU-UO-Topic-items#uo-gettooltiprec) · [English](EN-UO-Topic-items#uo-gettooltiprec) · [Deutsch](DE-UO-Topic-items#uo-gettooltiprec) · [Français](FR-UO-Topic-items#uo-gettooltiprec) · [Italiano](IT-UO-Topic-items#uo-gettooltiprec) · [Español](ES-UO-Topic-items#uo-gettooltiprec) · [繁體中文](ZH-TW-UO-Topic-items#uo-gettooltiprec) · [日本語](JA-UO-Topic-items#uo-gettooltiprec) · [한국어](KO-UO-Topic-items#uo-gettooltiprec)
+[Українська](UO-Topic-items#uogettooltiprec) · [Русский](RU-UO-Topic-items#uogettooltiprec) · [English](EN-UO-Topic-items#uogettooltiprec) · [Deutsch](DE-UO-Topic-items#uogettooltiprec) · [Français](FR-UO-Topic-items#uogettooltiprec) · [Italiano](IT-UO-Topic-items#uogettooltiprec) · [Español](ES-UO-Topic-items#uogettooltiprec) · [繁體中文](ZH-TW-UO-Topic-items#uogettooltiprec) · [日本語](JA-UO-Topic-items#uogettooltiprec) · [한국어](KO-UO-Topic-items#uogettooltiprec)
 
 <a name="uo-gettooltiprec-signatures-c"></a>
 ### Signatures C#
@@ -4961,7 +4961,7 @@ case "gettooltiprec":
 <a name="uo-gettype"></a>
 ## UO.GetType
 
-[Українська](UO-Topic-items#uo-gettype) · [Русский](RU-UO-Topic-items#uo-gettype) · [English](EN-UO-Topic-items#uo-gettype) · [Deutsch](DE-UO-Topic-items#uo-gettype) · [Français](FR-UO-Topic-items#uo-gettype) · [Italiano](IT-UO-Topic-items#uo-gettype) · [Español](ES-UO-Topic-items#uo-gettype) · [繁體中文](ZH-TW-UO-Topic-items#uo-gettype) · [日本語](JA-UO-Topic-items#uo-gettype) · [한국어](KO-UO-Topic-items#uo-gettype)
+[Українська](UO-Topic-items#uogettype) · [Русский](RU-UO-Topic-items#uogettype) · [English](EN-UO-Topic-items#uogettype) · [Deutsch](DE-UO-Topic-items#uogettype) · [Français](FR-UO-Topic-items#uogettype) · [Italiano](IT-UO-Topic-items#uogettype) · [Español](ES-UO-Topic-items#uogettype) · [繁體中文](ZH-TW-UO-Topic-items#uogettype) · [日本語](JA-UO-Topic-items#uogettype) · [한국어](KO-UO-Topic-items#uogettype)
 
 <a name="uo-gettype-signatures-c"></a>
 ### Signatures C#
@@ -5114,7 +5114,7 @@ case "gettype": return new InjectionValue(bridge.GetGraphics(Arg(0)));
 <a name="uo-grab"></a>
 ## UO.Grab
 
-[Українська](UO-Topic-items#uo-grab) · [Русский](RU-UO-Topic-items#uo-grab) · [English](EN-UO-Topic-items#uo-grab) · [Deutsch](DE-UO-Topic-items#uo-grab) · [Français](FR-UO-Topic-items#uo-grab) · [Italiano](IT-UO-Topic-items#uo-grab) · [Español](ES-UO-Topic-items#uo-grab) · [繁體中文](ZH-TW-UO-Topic-items#uo-grab) · [日本語](JA-UO-Topic-items#uo-grab) · [한국어](KO-UO-Topic-items#uo-grab)
+[Українська](UO-Topic-items#uograb) · [Русский](RU-UO-Topic-items#uograb) · [English](EN-UO-Topic-items#uograb) · [Deutsch](DE-UO-Topic-items#uograb) · [Français](FR-UO-Topic-items#uograb) · [Italiano](IT-UO-Topic-items#uograb) · [Español](ES-UO-Topic-items#uograb) · [繁體中文](ZH-TW-UO-Topic-items#uograb) · [日本語](JA-UO-Topic-items#uograb) · [한국어](KO-UO-Topic-items#uograb)
 
 <a name="uo-grab-signatures-c"></a>
 ### Signatures C#
@@ -5394,7 +5394,7 @@ values => new InjectionValue(CompactGrab(values))
 <a name="uo-ismovable"></a>
 ## UO.IsMovable
 
-[Українська](UO-Topic-items#uo-ismovable) · [Русский](RU-UO-Topic-items#uo-ismovable) · [English](EN-UO-Topic-items#uo-ismovable) · [Deutsch](DE-UO-Topic-items#uo-ismovable) · [Français](FR-UO-Topic-items#uo-ismovable) · [Italiano](IT-UO-Topic-items#uo-ismovable) · [Español](ES-UO-Topic-items#uo-ismovable) · [繁體中文](ZH-TW-UO-Topic-items#uo-ismovable) · [日本語](JA-UO-Topic-items#uo-ismovable) · [한국어](KO-UO-Topic-items#uo-ismovable)
+[Українська](UO-Topic-items#uoismovable) · [Русский](RU-UO-Topic-items#uoismovable) · [English](EN-UO-Topic-items#uoismovable) · [Deutsch](DE-UO-Topic-items#uoismovable) · [Français](FR-UO-Topic-items#uoismovable) · [Italiano](IT-UO-Topic-items#uoismovable) · [Español](ES-UO-Topic-items#uoismovable) · [繁體中文](ZH-TW-UO-Topic-items#uoismovable) · [日本語](JA-UO-Topic-items#uoismovable) · [한국어](KO-UO-Topic-items#uoismovable)
 
 <a name="uo-ismovable-signatures-c"></a>
 ### Signatures C#
@@ -5560,7 +5560,7 @@ case "ismovable": return new InjectionValue(bridge.IsMovable(Arg(0)));
 <a name="uo-isobjectexists"></a>
 ## UO.IsObjectExists
 
-[Українська](UO-Topic-items#uo-isobjectexists) · [Русский](RU-UO-Topic-items#uo-isobjectexists) · [English](EN-UO-Topic-items#uo-isobjectexists) · [Deutsch](DE-UO-Topic-items#uo-isobjectexists) · [Français](FR-UO-Topic-items#uo-isobjectexists) · [Italiano](IT-UO-Topic-items#uo-isobjectexists) · [Español](ES-UO-Topic-items#uo-isobjectexists) · [繁體中文](ZH-TW-UO-Topic-items#uo-isobjectexists) · [日本語](JA-UO-Topic-items#uo-isobjectexists) · [한국어](KO-UO-Topic-items#uo-isobjectexists)
+[Українська](UO-Topic-items#uoisobjectexists) · [Русский](RU-UO-Topic-items#uoisobjectexists) · [English](EN-UO-Topic-items#uoisobjectexists) · [Deutsch](DE-UO-Topic-items#uoisobjectexists) · [Français](FR-UO-Topic-items#uoisobjectexists) · [Italiano](IT-UO-Topic-items#uoisobjectexists) · [Español](ES-UO-Topic-items#uoisobjectexists) · [繁體中文](ZH-TW-UO-Topic-items#uoisobjectexists) · [日本語](JA-UO-Topic-items#uoisobjectexists) · [한국어](KO-UO-Topic-items#uoisobjectexists)
 
 <a name="uo-isobjectexists-signatures-c"></a>
 ### Signatures C#
@@ -5726,7 +5726,7 @@ case "isobjectexists": return new InjectionValue(bridge.Exists(Arg(0)));
 <a name="uo-lastobject"></a>
 ## UO.LastObject
 
-[Українська](UO-Topic-items#uo-lastobject) · [Русский](RU-UO-Topic-items#uo-lastobject) · [English](EN-UO-Topic-items#uo-lastobject) · [Deutsch](DE-UO-Topic-items#uo-lastobject) · [Français](FR-UO-Topic-items#uo-lastobject) · [Italiano](IT-UO-Topic-items#uo-lastobject) · [Español](ES-UO-Topic-items#uo-lastobject) · [繁體中文](ZH-TW-UO-Topic-items#uo-lastobject) · [日本語](JA-UO-Topic-items#uo-lastobject) · [한국어](KO-UO-Topic-items#uo-lastobject)
+[Українська](UO-Topic-items#uolastobject) · [Русский](RU-UO-Topic-items#uolastobject) · [English](EN-UO-Topic-items#uolastobject) · [Deutsch](DE-UO-Topic-items#uolastobject) · [Français](FR-UO-Topic-items#uolastobject) · [Italiano](IT-UO-Topic-items#uolastobject) · [Español](ES-UO-Topic-items#uolastobject) · [繁體中文](ZH-TW-UO-Topic-items#uolastobject) · [日本語](JA-UO-Topic-items#uolastobject) · [한국어](KO-UO-Topic-items#uolastobject)
 
 <a name="uo-lastobject-signatures-c"></a>
 ### Signatures C#
@@ -5873,7 +5873,7 @@ case "lastobject": return new InjectionValue(bridge.GetLastObject());
 <a name="uo-makefakeitem"></a>
 ## UO.MakeFakeItem
 
-[Українська](UO-Topic-items#uo-makefakeitem) · [Русский](RU-UO-Topic-items#uo-makefakeitem) · [English](EN-UO-Topic-items#uo-makefakeitem) · [Deutsch](DE-UO-Topic-items#uo-makefakeitem) · [Français](FR-UO-Topic-items#uo-makefakeitem) · [Italiano](IT-UO-Topic-items#uo-makefakeitem) · [Español](ES-UO-Topic-items#uo-makefakeitem) · [繁體中文](ZH-TW-UO-Topic-items#uo-makefakeitem) · [日本語](JA-UO-Topic-items#uo-makefakeitem) · [한국어](KO-UO-Topic-items#uo-makefakeitem)
+[Українська](UO-Topic-items#uomakefakeitem) · [Русский](RU-UO-Topic-items#uomakefakeitem) · [English](EN-UO-Topic-items#uomakefakeitem) · [Deutsch](DE-UO-Topic-items#uomakefakeitem) · [Français](FR-UO-Topic-items#uomakefakeitem) · [Italiano](IT-UO-Topic-items#uomakefakeitem) · [Español](ES-UO-Topic-items#uomakefakeitem) · [繁體中文](ZH-TW-UO-Topic-items#uomakefakeitem) · [日本語](JA-UO-Topic-items#uomakefakeitem) · [한국어](KO-UO-Topic-items#uomakefakeitem)
 
 <a name="uo-makefakeitem-signatures-c"></a>
 ### Signatures C#
@@ -6276,7 +6276,7 @@ case "makefakeitem":
 <a name="uo-massmove"></a>
 ## UO.MassMove
 
-[Українська](UO-Topic-items#uo-massmove) · [Русский](RU-UO-Topic-items#uo-massmove) · [English](EN-UO-Topic-items#uo-massmove) · [Deutsch](DE-UO-Topic-items#uo-massmove) · [Français](FR-UO-Topic-items#uo-massmove) · [Italiano](IT-UO-Topic-items#uo-massmove) · [Español](ES-UO-Topic-items#uo-massmove) · [繁體中文](ZH-TW-UO-Topic-items#uo-massmove) · [日本語](JA-UO-Topic-items#uo-massmove) · [한국어](KO-UO-Topic-items#uo-massmove)
+[Українська](UO-Topic-items#uomassmove-1) · [Русский](RU-UO-Topic-items#uomassmove-1) · [English](EN-UO-Topic-items#uomassmove-1) · [Deutsch](DE-UO-Topic-items#uomassmove-1) · [Français](FR-UO-Topic-items#uomassmove-1) · [Italiano](IT-UO-Topic-items#uomassmove-1) · [Español](ES-UO-Topic-items#uomassmove-1) · [繁體中文](ZH-TW-UO-Topic-items#uomassmove-1) · [日本語](JA-UO-Topic-items#uomassmove-1) · [한국어](KO-UO-Topic-items#uomassmove-1)
 
 <a name="uo-massmove-signatures-c"></a>
 ### Signatures C#

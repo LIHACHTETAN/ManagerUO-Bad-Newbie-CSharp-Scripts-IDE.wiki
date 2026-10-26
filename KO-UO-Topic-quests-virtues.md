@@ -10,17 +10,17 @@
 
 | 주제 | 명령 및 설명 |
 | --- | --- |
-| QuestRequest | [UO.QuestRequest](KO-UO-Topic-quests-virtues#uo-questrequest) |
-| Quest Arrow | [UO.GetQuestArrow](KO-UO-Topic-quests-virtues#uo-getquestarrow) |
-| Virtues Gump | [UO.ReqVirtuesGump](KO-UO-Topic-quests-virtues#uo-reqvirtuesgump) |
-| UseVirtue | [UO.UseVirtue](KO-UO-Topic-quests-virtues#uo-usevirtue) |
+| QuestRequest | [UO.QuestRequest](KO-UO-Topic-quests-virtues#uoquestrequest) |
+| Quest Arrow | [UO.GetQuestArrow](KO-UO-Topic-quests-virtues#uogetquestarrow-1) |
+| Virtues Gump | [UO.ReqVirtuesGump](KO-UO-Topic-quests-virtues#uoreqvirtuesgump) |
+| UseVirtue | [UO.UseVirtue](KO-UO-Topic-quests-virtues#uousevirtue-1) |
 
 <a id="все-команды-темы"></a>
 ## 모든 테마 명령
 
 ### 퀘스트/미덕
 
-[UO.QuestRequest](KO-UO-Topic-quests-virtues#uo-questrequest) · [UO.GetQuestArrow](KO-UO-Topic-quests-virtues#uo-getquestarrow) · [UO.ReqVirtuesGump](KO-UO-Topic-quests-virtues#uo-reqvirtuesgump) · [UO.UseVirtue](KO-UO-Topic-quests-virtues#uo-usevirtue)
+[UO.QuestRequest](KO-UO-Topic-quests-virtues#uoquestrequest) · [UO.GetQuestArrow](KO-UO-Topic-quests-virtues#uogetquestarrow-1) · [UO.ReqVirtuesGump](KO-UO-Topic-quests-virtues#uoreqvirtuesgump) · [UO.UseVirtue](KO-UO-Topic-quests-virtues#uousevirtue-1)
 
 ## 주제에 대한 예
 
@@ -28,7 +28,7 @@
 
 ### UO.GetQuestArrow
 
-[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-quests-virtues#uo-getquestarrow)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-quests-virtues#uogetquestarrow-1)
 
 ```csharp
 var arrow = UO.GetQuestArrow();
@@ -42,7 +42,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 
 ### UO.UseVirtue
 
-[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-quests-virtues#uo-usevirtue)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-quests-virtues#uousevirtue-1)
 
 ```csharp
 UO.Print(UO.UseVirtue("Honor"));
@@ -55,7 +55,7 @@ UO.Print(UO.UseVirtue("Honor"));
 <a name="uo-getquestarrow"></a>
 ## UO.GetQuestArrow
 
-[Українська](UO-Topic-quests-virtues#uo-getquestarrow) · [Русский](RU-UO-Topic-quests-virtues#uo-getquestarrow) · [English](EN-UO-Topic-quests-virtues#uo-getquestarrow) · [Deutsch](DE-UO-Topic-quests-virtues#uo-getquestarrow) · [Français](FR-UO-Topic-quests-virtues#uo-getquestarrow) · [Italiano](IT-UO-Topic-quests-virtues#uo-getquestarrow) · [Español](ES-UO-Topic-quests-virtues#uo-getquestarrow) · [繁體中文](ZH-TW-UO-Topic-quests-virtues#uo-getquestarrow) · [日本語](JA-UO-Topic-quests-virtues#uo-getquestarrow) · [한국어](KO-UO-Topic-quests-virtues#uo-getquestarrow)
+[Українська](UO-Topic-quests-virtues#uogetquestarrow-1) · [Русский](RU-UO-Topic-quests-virtues#uogetquestarrow-1) · [English](EN-UO-Topic-quests-virtues#uogetquestarrow-1) · [Deutsch](DE-UO-Topic-quests-virtues#uogetquestarrow-1) · [Français](FR-UO-Topic-quests-virtues#uogetquestarrow-1) · [Italiano](IT-UO-Topic-quests-virtues#uogetquestarrow-1) · [Español](ES-UO-Topic-quests-virtues#uogetquestarrow-1) · [繁體中文](ZH-TW-UO-Topic-quests-virtues#uogetquestarrow-1) · [日本語](JA-UO-Topic-quests-virtues#uogetquestarrow-1) · [한국어](KO-UO-Topic-quests-virtues#uogetquestarrow-1)
 
 <a name="uo-getquestarrow-c-시그니처"></a>
 ### C# 시그니처
@@ -243,7 +243,7 @@ case "getquestarrow":
 <a name="uo-questrequest"></a>
 ## UO.QuestRequest
 
-[Українська](UO-Topic-quests-virtues#uo-questrequest) · [Русский](RU-UO-Topic-quests-virtues#uo-questrequest) · [English](EN-UO-Topic-quests-virtues#uo-questrequest) · [Deutsch](DE-UO-Topic-quests-virtues#uo-questrequest) · [Français](FR-UO-Topic-quests-virtues#uo-questrequest) · [Italiano](IT-UO-Topic-quests-virtues#uo-questrequest) · [Español](ES-UO-Topic-quests-virtues#uo-questrequest) · [繁體中文](ZH-TW-UO-Topic-quests-virtues#uo-questrequest) · [日本語](JA-UO-Topic-quests-virtues#uo-questrequest) · [한국어](KO-UO-Topic-quests-virtues#uo-questrequest)
+[Українська](UO-Topic-quests-virtues#uoquestrequest) · [Русский](RU-UO-Topic-quests-virtues#uoquestrequest) · [English](EN-UO-Topic-quests-virtues#uoquestrequest) · [Deutsch](DE-UO-Topic-quests-virtues#uoquestrequest) · [Français](FR-UO-Topic-quests-virtues#uoquestrequest) · [Italiano](IT-UO-Topic-quests-virtues#uoquestrequest) · [Español](ES-UO-Topic-quests-virtues#uoquestrequest) · [繁體中文](ZH-TW-UO-Topic-quests-virtues#uoquestrequest) · [日本語](JA-UO-Topic-quests-virtues#uoquestrequest) · [한국어](KO-UO-Topic-quests-virtues#uoquestrequest)
 
 <a name="uo-questrequest-c-시그니처"></a>
 ### C# 시그니처
@@ -385,7 +385,7 @@ case "questrequest": bridge.QuestRequest(); return InjectionValue.Unit;
 <a name="uo-reqvirtuesgump"></a>
 ## UO.ReqVirtuesGump
 
-[Українська](UO-Topic-quests-virtues#uo-reqvirtuesgump) · [Русский](RU-UO-Topic-quests-virtues#uo-reqvirtuesgump) · [English](EN-UO-Topic-quests-virtues#uo-reqvirtuesgump) · [Deutsch](DE-UO-Topic-quests-virtues#uo-reqvirtuesgump) · [Français](FR-UO-Topic-quests-virtues#uo-reqvirtuesgump) · [Italiano](IT-UO-Topic-quests-virtues#uo-reqvirtuesgump) · [Español](ES-UO-Topic-quests-virtues#uo-reqvirtuesgump) · [繁體中文](ZH-TW-UO-Topic-quests-virtues#uo-reqvirtuesgump) · [日本語](JA-UO-Topic-quests-virtues#uo-reqvirtuesgump) · [한국어](KO-UO-Topic-quests-virtues#uo-reqvirtuesgump)
+[Українська](UO-Topic-quests-virtues#uoreqvirtuesgump) · [Русский](RU-UO-Topic-quests-virtues#uoreqvirtuesgump) · [English](EN-UO-Topic-quests-virtues#uoreqvirtuesgump) · [Deutsch](DE-UO-Topic-quests-virtues#uoreqvirtuesgump) · [Français](FR-UO-Topic-quests-virtues#uoreqvirtuesgump) · [Italiano](IT-UO-Topic-quests-virtues#uoreqvirtuesgump) · [Español](ES-UO-Topic-quests-virtues#uoreqvirtuesgump) · [繁體中文](ZH-TW-UO-Topic-quests-virtues#uoreqvirtuesgump) · [日本語](JA-UO-Topic-quests-virtues#uoreqvirtuesgump) · [한국어](KO-UO-Topic-quests-virtues#uoreqvirtuesgump)
 
 <a name="uo-reqvirtuesgump-c-시그니처"></a>
 ### C# 시그니처
@@ -527,7 +527,7 @@ case "reqvirtuesgump": bridge.RequestVirtuesGump(); return InjectionValue.Unit;
 <a name="uo-usevirtue"></a>
 ## UO.UseVirtue
 
-[Українська](UO-Topic-quests-virtues#uo-usevirtue) · [Русский](RU-UO-Topic-quests-virtues#uo-usevirtue) · [English](EN-UO-Topic-quests-virtues#uo-usevirtue) · [Deutsch](DE-UO-Topic-quests-virtues#uo-usevirtue) · [Français](FR-UO-Topic-quests-virtues#uo-usevirtue) · [Italiano](IT-UO-Topic-quests-virtues#uo-usevirtue) · [Español](ES-UO-Topic-quests-virtues#uo-usevirtue) · [繁體中文](ZH-TW-UO-Topic-quests-virtues#uo-usevirtue) · [日本語](JA-UO-Topic-quests-virtues#uo-usevirtue) · [한국어](KO-UO-Topic-quests-virtues#uo-usevirtue)
+[Українська](UO-Topic-quests-virtues#uousevirtue-1) · [Русский](RU-UO-Topic-quests-virtues#uousevirtue-1) · [English](EN-UO-Topic-quests-virtues#uousevirtue-1) · [Deutsch](DE-UO-Topic-quests-virtues#uousevirtue-1) · [Français](FR-UO-Topic-quests-virtues#uousevirtue-1) · [Italiano](IT-UO-Topic-quests-virtues#uousevirtue-1) · [Español](ES-UO-Topic-quests-virtues#uousevirtue-1) · [繁體中文](ZH-TW-UO-Topic-quests-virtues#uousevirtue-1) · [日本語](JA-UO-Topic-quests-virtues#uousevirtue-1) · [한국어](KO-UO-Topic-quests-virtues#uousevirtue-1)
 
 <a name="uo-usevirtue-c-시그니처"></a>
 ### C# 시그니처

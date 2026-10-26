@@ -15,7 +15,7 @@
 <a name="uo-undress"></a>
 ## UO.Undress
 
-[Українська](UO-Topic-character-Part-5#uo-undress) · [Русский](RU-UO-Topic-character-Part-5#uo-undress) · [English](EN-UO-Topic-character-Part-5#uo-undress) · [Deutsch](DE-UO-Topic-character-Part-5#uo-undress) · [Français](FR-UO-Topic-character-Part-5#uo-undress) · [Italiano](IT-UO-Topic-character-Part-5#uo-undress) · [Español](ES-UO-Topic-character-Part-5#uo-undress) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uo-undress) · [日本語](JA-UO-Topic-character-Part-5#uo-undress) · [한국어](KO-UO-Topic-character-Part-5#uo-undress)
+[Українська](UO-Topic-character-Part-5#uoundress) · [Русский](RU-UO-Topic-character-Part-5#uoundress) · [English](EN-UO-Topic-character-Part-5#uoundress) · [Deutsch](DE-UO-Topic-character-Part-5#uoundress) · [Français](FR-UO-Topic-character-Part-5#uoundress) · [Italiano](IT-UO-Topic-character-Part-5#uoundress) · [Español](ES-UO-Topic-character-Part-5#uoundress) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uoundress) · [日本語](JA-UO-Topic-character-Part-5#uoundress) · [한국어](KO-UO-Topic-character-Part-5#uoundress)
 
 <a name="uo-undress-signatures-c"></a>
 ### Signatures C#
@@ -45,7 +45,7 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 - EquipItems/UnequipItems applique DressSpeed après l'opération acceptée avant l'élément suivant ; Disarm/Undress - après chaque couche occupée. Le retrait respecte en outre DropDelay lorsque le carry est accepté. Les mêmes paramètres des autres environnements d'exécution ne changent pas ; l'accélération ne remplace pas les limitations du serveur.
 - Un formulaire d'appel incorrect, un nom de couche inconnu ou une valeur qui n'est pas convertible en nombre peuvent provoquer une erreur de script au lieu de 0. L'instantané de l'équipement contient uniquement des données déjà chargées. Dans l'assistant, ChangeAndConfirm layer=1 est la main droite : autre chose, passer son vrai layer.
 - Pour un tableau, 1 signifie que toutes les opérations répertoriées sont acceptées ; en cas de refus 0 est renvoyé. Les éléments restants sont toujours traités, il n'y a pas de restauration. Un tableau vide produit 1 sans action. Disarm/Undress donne 1 également lorsque les couches requises sont déjà vides ; un échec partiel donne 0.
-- [UO.EquipItems](FR-UO-Topic-character#uo-equipitems) · [UO.UnequipItems](FR-UO-Topic-character-Part-5#uo-unequipitems) · [UO.DressSpeed](FR-UO-Topic-character#uo-dressspeed) · [UO.DropDelay](FR-UO-Topic-items#uo-dropdelay) · [UO.ObjAtLayerEx](FR-UO-Topic-character-Part-4#uo-objatlayerex)
+- [UO.EquipItems](FR-UO-Topic-character#uoequipitems) · [UO.UnequipItems](FR-UO-Topic-character-Part-5#uounequipitems) · [UO.DressSpeed](FR-UO-Topic-character#uodressspeed) · [UO.DropDelay](FR-UO-Topic-items#uodropdelay) · [UO.ObjAtLayerEx](FR-UO-Topic-character-Part-4#uoobjatlayerex)
 
 <a name="uo-undress-scripts-c-autonomes"></a>
 ### Scripts C# autonomes
@@ -217,7 +217,7 @@ public int Undress()
 <a name="uo-unequip"></a>
 ## UO.Unequip
 
-[Українська](UO-Topic-character-Part-5#uo-unequip) · [Русский](RU-UO-Topic-character-Part-5#uo-unequip) · [English](EN-UO-Topic-character-Part-5#uo-unequip) · [Deutsch](DE-UO-Topic-character-Part-5#uo-unequip) · [Français](FR-UO-Topic-character-Part-5#uo-unequip) · [Italiano](IT-UO-Topic-character-Part-5#uo-unequip) · [Español](ES-UO-Topic-character-Part-5#uo-unequip) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uo-unequip) · [日本語](JA-UO-Topic-character-Part-5#uo-unequip) · [한국어](KO-UO-Topic-character-Part-5#uo-unequip)
+[Українська](UO-Topic-character-Part-5#uounequip) · [Русский](RU-UO-Topic-character-Part-5#uounequip) · [English](EN-UO-Topic-character-Part-5#uounequip) · [Deutsch](DE-UO-Topic-character-Part-5#uounequip) · [Français](FR-UO-Topic-character-Part-5#uounequip) · [Italiano](IT-UO-Topic-character-Part-5#uounequip) · [Español](ES-UO-Topic-character-Part-5#uounequip) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uounequip) · [日本語](JA-UO-Topic-character-Part-5#uounequip) · [한국어](KO-UO-Topic-character-Part-5#uounequip)
 
 <a name="uo-unequip-signatures-c"></a>
 ### Signatures C#
@@ -246,7 +246,7 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 - Besoin d'éléments chargés et de glisser à main levée. Une fois retiré, le sac à dos lui-même self est requis : le sac à dos de rechange GrabBag n'est pas utilisé. Les articles inconnus, détruits et inadaptés sont rejetés. Les éléments d'autres personnes ne peuvent pas être supprimés via UnequipItems. Un ensemble n'est pas une transaction atomique.
 - EquipItems/UnequipItems applique DressSpeed après l'opération acceptée avant l'élément suivant ; Disarm/Undress - après chaque couche occupée. Le retrait respecte en outre DropDelay lorsque le carry est accepté. Les mêmes paramètres des autres environnements d'exécution ne changent pas ; l'accélération ne remplace pas les limitations du serveur.
 - Un formulaire d'appel incorrect, un nom de couche inconnu ou une valeur qui n'est pas convertible en nombre peuvent provoquer une erreur de script au lieu de 0. L'instantané de l'équipement contient uniquement des données déjà chargées. Dans l'assistant, ChangeAndConfirm layer=1 est la main droite : autre chose, passer son vrai layer.
-- [UO.EquipItems](FR-UO-Topic-character#uo-equipitems) · [UO.UnequipItems](FR-UO-Topic-character-Part-5#uo-unequipitems) · [UO.DressSpeed](FR-UO-Topic-character#uo-dressspeed) · [UO.DropDelay](FR-UO-Topic-items#uo-dropdelay) · [UO.ObjAtLayerEx](FR-UO-Topic-character-Part-4#uo-objatlayerex)
+- [UO.EquipItems](FR-UO-Topic-character#uoequipitems) · [UO.UnequipItems](FR-UO-Topic-character-Part-5#uounequipitems) · [UO.DressSpeed](FR-UO-Topic-character#uodressspeed) · [UO.DropDelay](FR-UO-Topic-items#uodropdelay) · [UO.ObjAtLayerEx](FR-UO-Topic-character-Part-4#uoobjatlayerex)
 
 <a name="uo-unequip-scripts-c-autonomes"></a>
 ### Scripts C# autonomes
@@ -424,7 +424,7 @@ public int Unequip(string layer) => bridge.Unequip(ConvertLayer(layer));
 <a name="uo-unequipitems"></a>
 ## UO.UnequipItems
 
-[Українська](UO-Topic-character-Part-5#uo-unequipitems) · [Русский](RU-UO-Topic-character-Part-5#uo-unequipitems) · [English](EN-UO-Topic-character-Part-5#uo-unequipitems) · [Deutsch](DE-UO-Topic-character-Part-5#uo-unequipitems) · [Français](FR-UO-Topic-character-Part-5#uo-unequipitems) · [Italiano](IT-UO-Topic-character-Part-5#uo-unequipitems) · [Español](ES-UO-Topic-character-Part-5#uo-unequipitems) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uo-unequipitems) · [日本語](JA-UO-Topic-character-Part-5#uo-unequipitems) · [한국어](KO-UO-Topic-character-Part-5#uo-unequipitems)
+[Українська](UO-Topic-character-Part-5#uounequipitems) · [Русский](RU-UO-Topic-character-Part-5#uounequipitems) · [English](EN-UO-Topic-character-Part-5#uounequipitems) · [Deutsch](DE-UO-Topic-character-Part-5#uounequipitems) · [Français](FR-UO-Topic-character-Part-5#uounequipitems) · [Italiano](IT-UO-Topic-character-Part-5#uounequipitems) · [Español](ES-UO-Topic-character-Part-5#uounequipitems) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uounequipitems) · [日本語](JA-UO-Topic-character-Part-5#uounequipitems) · [한국어](KO-UO-Topic-character-Part-5#uounequipitems)
 
 <a name="uo-unequipitems-signatures-c"></a>
 ### Signatures C#
@@ -454,7 +454,7 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 - EquipItems/UnequipItems applique DressSpeed après l'opération acceptée avant l'élément suivant ; Disarm/Undress - après chaque couche occupée. Le retrait respecte en outre DropDelay lorsque le carry est accepté. Les mêmes paramètres des autres environnements d'exécution ne changent pas ; l'accélération ne remplace pas les limitations du serveur.
 - Un formulaire d'appel incorrect, un nom de couche inconnu ou une valeur qui n'est pas convertible en nombre peuvent provoquer une erreur de script au lieu de 0. L'instantané de l'équipement contient uniquement des données déjà chargées. Dans l'assistant, ChangeAndConfirm layer=1 est la main droite : autre chose, passer son vrai layer.
 - Pour un tableau, 1 signifie que toutes les opérations répertoriées sont acceptées ; en cas de refus 0 est renvoyé. Les éléments restants sont toujours traités, il n'y a pas de restauration. Un tableau vide produit 1 sans action. Disarm/Undress donne 1 également lorsque les couches requises sont déjà vides ; un échec partiel donne 0.
-- [UO.EquipItems](FR-UO-Topic-character#uo-equipitems) · [UO.UnequipItems](FR-UO-Topic-character-Part-5#uo-unequipitems) · [UO.DressSpeed](FR-UO-Topic-character#uo-dressspeed) · [UO.DropDelay](FR-UO-Topic-items#uo-dropdelay) · [UO.ObjAtLayerEx](FR-UO-Topic-character-Part-4#uo-objatlayerex)
+- [UO.EquipItems](FR-UO-Topic-character#uoequipitems) · [UO.UnequipItems](FR-UO-Topic-character-Part-5#uounequipitems) · [UO.DressSpeed](FR-UO-Topic-character#uodressspeed) · [UO.DropDelay](FR-UO-Topic-items#uodropdelay) · [UO.ObjAtLayerEx](FR-UO-Topic-character-Part-4#uoobjatlayerex)
 
 <a name="uo-unequipitems-scripts-c-autonomes"></a>
 ### Scripts C# autonomes
@@ -634,7 +634,7 @@ case "unequipitems":
 <a name="uo-unsetarm"></a>
 ## UO.UnsetArm
 
-[Українська](UO-Topic-character-Part-5#uo-unsetarm) · [Русский](RU-UO-Topic-character-Part-5#uo-unsetarm) · [English](EN-UO-Topic-character-Part-5#uo-unsetarm) · [Deutsch](DE-UO-Topic-character-Part-5#uo-unsetarm) · [Français](FR-UO-Topic-character-Part-5#uo-unsetarm) · [Italiano](IT-UO-Topic-character-Part-5#uo-unsetarm) · [Español](ES-UO-Topic-character-Part-5#uo-unsetarm) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uo-unsetarm) · [日本語](JA-UO-Topic-character-Part-5#uo-unsetarm) · [한국어](KO-UO-Topic-character-Part-5#uo-unsetarm)
+[Українська](UO-Topic-character-Part-5#uounsetarm) · [Русский](RU-UO-Topic-character-Part-5#uounsetarm) · [English](EN-UO-Topic-character-Part-5#uounsetarm) · [Deutsch](DE-UO-Topic-character-Part-5#uounsetarm) · [Français](FR-UO-Topic-character-Part-5#uounsetarm) · [Italiano](IT-UO-Topic-character-Part-5#uounsetarm) · [Español](ES-UO-Topic-character-Part-5#uounsetarm) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uounsetarm) · [日本語](JA-UO-Topic-character-Part-5#uounsetarm) · [한국어](KO-UO-Topic-character-Part-5#uounsetarm)
 
 <a name="uo-unsetarm-signatures-c"></a>
 ### Signatures C#
@@ -662,7 +662,7 @@ void - aucune valeur. Appelez sur une ligne séparée ; n'attribuez pas le rés
 - Les éléments spécifiques serial déjà chargés sont enregistrés dans leurs propres couches. Enregistrer à nouveau le même nom remplace l'entrée. Les calques vides ont également du sens : une fois restaurés, les calques occupés correspondants seront libérés dans leur propre sac à dos. Par conséquent, un ensemble complètement vide enregistré supprime les éléments de ses calques.
 - L'ensemble est stocké dans l'état d'exécution. L'appel lui-même ne crée pas de fichier et ne garantit pas que l'ensemble sera transféré vers un autre profil ou un nouveau runtime. Tout d’abord, enregistrez l’ensemble souhaité dans son état utilisé. Le chargement/sauvegarde de l'état général du client est un mécanisme distinct.
 - La suppression n'affecte que la saisie du nom sélectionné. Les éléments restent sur le personnage, les autres noms et autres types d'ensembles ne sont pas affectés. La suppression d’une entrée manquante est acceptable. UnsetDress et UnsetArm ont un nom requis.
-- [UO.SetDress](FR-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](FR-UO-Topic-character#uo-dress) · [UO.DressSavedSet](FR-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](FR-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](FR-UO-Topic-character#uo-arm) · [UO.DressSpeed](FR-UO-Topic-character#uo-dressspeed)
+- [UO.SetDress](FR-UO-Topic-character-Part-4#uosetdress) · [UO.Dress](FR-UO-Topic-character#uodress) · [UO.DressSavedSet](FR-UO-Topic-character#uodresssavedset) · [UO.SetArm](FR-UO-Topic-character-Part-4#uosetarm) · [UO.Arm](FR-UO-Topic-character#uoarm) · [UO.DressSpeed](FR-UO-Topic-character#uodressspeed)
 - Dans un hôte client standard, ces données d'état sont extraites du gestionnaire GetPersistentState et sont communes aux scripts/chat/macros du même monde/profil, et n'appartiennent pas à un seul script. Un autre processus ou un InjectionRuntimeState apparemment séparé a un état différent. Charger/effacer un profil peut le remplacer ; Les serial enregistrés sont toujours comparés au monde chargé.
 
 <a name="uo-unsetarm-scripts-c-autonomes"></a>
@@ -788,7 +788,7 @@ public void UnsetArm(string name)
 <a name="uo-unsetdress"></a>
 ## UO.UnsetDress
 
-[Українська](UO-Topic-character-Part-5#uo-unsetdress) · [Русский](RU-UO-Topic-character-Part-5#uo-unsetdress) · [English](EN-UO-Topic-character-Part-5#uo-unsetdress) · [Deutsch](DE-UO-Topic-character-Part-5#uo-unsetdress) · [Français](FR-UO-Topic-character-Part-5#uo-unsetdress) · [Italiano](IT-UO-Topic-character-Part-5#uo-unsetdress) · [Español](ES-UO-Topic-character-Part-5#uo-unsetdress) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uo-unsetdress) · [日本語](JA-UO-Topic-character-Part-5#uo-unsetdress) · [한국어](KO-UO-Topic-character-Part-5#uo-unsetdress)
+[Українська](UO-Topic-character-Part-5#uounsetdress) · [Русский](RU-UO-Topic-character-Part-5#uounsetdress) · [English](EN-UO-Topic-character-Part-5#uounsetdress) · [Deutsch](DE-UO-Topic-character-Part-5#uounsetdress) · [Français](FR-UO-Topic-character-Part-5#uounsetdress) · [Italiano](IT-UO-Topic-character-Part-5#uounsetdress) · [Español](ES-UO-Topic-character-Part-5#uounsetdress) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uounsetdress) · [日本語](JA-UO-Topic-character-Part-5#uounsetdress) · [한국어](KO-UO-Topic-character-Part-5#uounsetdress)
 
 <a name="uo-unsetdress-signatures-c"></a>
 ### Signatures C#
@@ -816,7 +816,7 @@ void - aucune valeur. Appelez sur une ligne séparée ; n'attribuez pas le rés
 - Les éléments spécifiques serial déjà chargés sont enregistrés dans leurs propres couches. Enregistrer à nouveau le même nom remplace l'entrée. Les calques vides ont également du sens : une fois restaurés, les calques occupés correspondants seront libérés dans leur propre sac à dos. Par conséquent, un ensemble complètement vide enregistré supprime les éléments de ses calques.
 - L'ensemble est stocké dans l'état d'exécution. L'appel lui-même ne crée pas de fichier et ne garantit pas que l'ensemble sera transféré vers un autre profil ou un nouveau runtime. Tout d’abord, enregistrez l’ensemble souhaité dans son état utilisé. Le chargement/sauvegarde de l'état général du client est un mécanisme distinct.
 - La suppression n'affecte que la saisie du nom sélectionné. Les éléments restent sur le personnage, les autres noms et autres types d'ensembles ne sont pas affectés. La suppression d’une entrée manquante est acceptable. UnsetDress et UnsetArm ont un nom requis.
-- [UO.SetDress](FR-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](FR-UO-Topic-character#uo-dress) · [UO.DressSavedSet](FR-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](FR-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](FR-UO-Topic-character#uo-arm) · [UO.DressSpeed](FR-UO-Topic-character#uo-dressspeed)
+- [UO.SetDress](FR-UO-Topic-character-Part-4#uosetdress) · [UO.Dress](FR-UO-Topic-character#uodress) · [UO.DressSavedSet](FR-UO-Topic-character#uodresssavedset) · [UO.SetArm](FR-UO-Topic-character-Part-4#uosetarm) · [UO.Arm](FR-UO-Topic-character#uoarm) · [UO.DressSpeed](FR-UO-Topic-character#uodressspeed)
 - Dans un hôte client standard, ces données d'état sont extraites du gestionnaire GetPersistentState et sont communes aux scripts/chat/macros du même monde/profil, et n'appartiennent pas à un seul script. Un autre processus ou un InjectionRuntimeState apparemment séparé a un état différent. Charger/effacer un profil peut le remplacer ; Les serial enregistrés sont toujours comparés au monde chargé.
 
 <a name="uo-unsetdress-scripts-c-autonomes"></a>
@@ -942,7 +942,7 @@ public void UnsetDress(string name)
 <a name="uo-useotherpaperdollscroll"></a>
 ## UO.UseOtherPaperdollScroll
 
-[Українська](UO-Topic-character-Part-5#uo-useotherpaperdollscroll) · [Русский](RU-UO-Topic-character-Part-5#uo-useotherpaperdollscroll) · [English](EN-UO-Topic-character-Part-5#uo-useotherpaperdollscroll) · [Deutsch](DE-UO-Topic-character-Part-5#uo-useotherpaperdollscroll) · [Français](FR-UO-Topic-character-Part-5#uo-useotherpaperdollscroll) · [Italiano](IT-UO-Topic-character-Part-5#uo-useotherpaperdollscroll) · [Español](ES-UO-Topic-character-Part-5#uo-useotherpaperdollscroll) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uo-useotherpaperdollscroll) · [日本語](JA-UO-Topic-character-Part-5#uo-useotherpaperdollscroll) · [한국어](KO-UO-Topic-character-Part-5#uo-useotherpaperdollscroll)
+[Українська](UO-Topic-character-Part-5#uouseotherpaperdollscroll) · [Русский](RU-UO-Topic-character-Part-5#uouseotherpaperdollscroll) · [English](EN-UO-Topic-character-Part-5#uouseotherpaperdollscroll) · [Deutsch](DE-UO-Topic-character-Part-5#uouseotherpaperdollscroll) · [Français](FR-UO-Topic-character-Part-5#uouseotherpaperdollscroll) · [Italiano](IT-UO-Topic-character-Part-5#uouseotherpaperdollscroll) · [Español](ES-UO-Topic-character-Part-5#uouseotherpaperdollscroll) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uouseotherpaperdollscroll) · [日本語](JA-UO-Topic-character-Part-5#uouseotherpaperdollscroll) · [한국어](KO-UO-Topic-character-Part-5#uouseotherpaperdollscroll)
 
 <a name="uo-useotherpaperdollscroll-signatures-c"></a>
 ### Signatures C#
@@ -1100,7 +1100,7 @@ case "useotherpaperdollscroll": bridge.UseObject(Arg(0)); return InjectionValue.
 <a name="uo-useselfpaperdollscroll"></a>
 ## UO.UseSelfPaperdollScroll
 
-[Українська](UO-Topic-character-Part-5#uo-useselfpaperdollscroll) · [Русский](RU-UO-Topic-character-Part-5#uo-useselfpaperdollscroll) · [English](EN-UO-Topic-character-Part-5#uo-useselfpaperdollscroll) · [Deutsch](DE-UO-Topic-character-Part-5#uo-useselfpaperdollscroll) · [Français](FR-UO-Topic-character-Part-5#uo-useselfpaperdollscroll) · [Italiano](IT-UO-Topic-character-Part-5#uo-useselfpaperdollscroll) · [Español](ES-UO-Topic-character-Part-5#uo-useselfpaperdollscroll) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uo-useselfpaperdollscroll) · [日本語](JA-UO-Topic-character-Part-5#uo-useselfpaperdollscroll) · [한국어](KO-UO-Topic-character-Part-5#uo-useselfpaperdollscroll)
+[Українська](UO-Topic-character-Part-5#uouseselfpaperdollscroll) · [Русский](RU-UO-Topic-character-Part-5#uouseselfpaperdollscroll) · [English](EN-UO-Topic-character-Part-5#uouseselfpaperdollscroll) · [Deutsch](DE-UO-Topic-character-Part-5#uouseselfpaperdollscroll) · [Français](FR-UO-Topic-character-Part-5#uouseselfpaperdollscroll) · [Italiano](IT-UO-Topic-character-Part-5#uouseselfpaperdollscroll) · [Español](ES-UO-Topic-character-Part-5#uouseselfpaperdollscroll) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uouseselfpaperdollscroll) · [日本語](JA-UO-Topic-character-Part-5#uouseselfpaperdollscroll) · [한국어](KO-UO-Topic-character-Part-5#uouseselfpaperdollscroll)
 
 <a name="uo-useselfpaperdollscroll-signatures-c"></a>
 ### Signatures C#
@@ -1243,7 +1243,7 @@ case "useselfpaperdollscroll": bridge.UseObject(bridge.Self); return InjectionVa
 <a name="uo-wearitem"></a>
 ## UO.WearItem
 
-[Українська](UO-Topic-character-Part-5#uo-wearitem) · [Русский](RU-UO-Topic-character-Part-5#uo-wearitem) · [English](EN-UO-Topic-character-Part-5#uo-wearitem) · [Deutsch](DE-UO-Topic-character-Part-5#uo-wearitem) · [Français](FR-UO-Topic-character-Part-5#uo-wearitem) · [Italiano](IT-UO-Topic-character-Part-5#uo-wearitem) · [Español](ES-UO-Topic-character-Part-5#uo-wearitem) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uo-wearitem) · [日本語](JA-UO-Topic-character-Part-5#uo-wearitem) · [한국어](KO-UO-Topic-character-Part-5#uo-wearitem)
+[Українська](UO-Topic-character-Part-5#uowearitem) · [Русский](RU-UO-Topic-character-Part-5#uowearitem) · [English](EN-UO-Topic-character-Part-5#uowearitem) · [Deutsch](DE-UO-Topic-character-Part-5#uowearitem) · [Français](FR-UO-Topic-character-Part-5#uowearitem) · [Italiano](IT-UO-Topic-character-Part-5#uowearitem) · [Español](ES-UO-Topic-character-Part-5#uowearitem) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uowearitem) · [日本語](JA-UO-Topic-character-Part-5#uowearitem) · [한국어](KO-UO-Topic-character-Part-5#uowearitem)
 
 <a name="uo-wearitem-signatures-c"></a>
 ### Signatures C#
@@ -1273,7 +1273,7 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 - Besoin d'éléments chargés et de glisser à main levée. Une fois retiré, le sac à dos lui-même self est requis : le sac à dos de rechange GrabBag n'est pas utilisé. Les articles inconnus, détruits et inadaptés sont rejetés. Les éléments d'autres personnes ne peuvent pas être supprimés via UnequipItems. Un ensemble n'est pas une transaction atomique.
 - EquipItems/UnequipItems applique DressSpeed après l'opération acceptée avant l'élément suivant ; Disarm/Undress - après chaque couche occupée. Le retrait respecte en outre DropDelay lorsque le carry est accepté. Les mêmes paramètres des autres environnements d'exécution ne changent pas ; l'accélération ne remplace pas les limitations du serveur.
 - Un formulaire d'appel incorrect, un nom de couche inconnu ou une valeur qui n'est pas convertible en nombre peuvent provoquer une erreur de script au lieu de 0. L'instantané de l'équipement contient uniquement des données déjà chargées. Dans l'assistant, ChangeAndConfirm layer=1 est la main droite : autre chose, passer son vrai layer.
-- [UO.EquipItems](FR-UO-Topic-character#uo-equipitems) · [UO.UnequipItems](FR-UO-Topic-character-Part-5#uo-unequipitems) · [UO.DressSpeed](FR-UO-Topic-character#uo-dressspeed) · [UO.DropDelay](FR-UO-Topic-items#uo-dropdelay) · [UO.ObjAtLayerEx](FR-UO-Topic-character-Part-4#uo-objatlayerex)
+- [UO.EquipItems](FR-UO-Topic-character#uoequipitems) · [UO.UnequipItems](FR-UO-Topic-character-Part-5#uounequipitems) · [UO.DressSpeed](FR-UO-Topic-character#uodressspeed) · [UO.DropDelay](FR-UO-Topic-items#uodropdelay) · [UO.ObjAtLayerEx](FR-UO-Topic-character-Part-4#uoobjatlayerex)
 
 <a name="uo-wearitem-scripts-c-autonomes"></a>
 ### Scripts C# autonomes
@@ -1452,7 +1452,7 @@ case "wearitem": return new InjectionValue(bridge.Equip(Arg(0), Arg(1)));
 <a name="uo-weight"></a>
 ## UO.Weight
 
-[Українська](UO-Topic-character-Part-5#uo-weight) · [Русский](RU-UO-Topic-character-Part-5#uo-weight) · [English](EN-UO-Topic-character-Part-5#uo-weight) · [Deutsch](DE-UO-Topic-character-Part-5#uo-weight) · [Français](FR-UO-Topic-character-Part-5#uo-weight) · [Italiano](IT-UO-Topic-character-Part-5#uo-weight) · [Español](ES-UO-Topic-character-Part-5#uo-weight) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uo-weight) · [日本語](JA-UO-Topic-character-Part-5#uo-weight) · [한국어](KO-UO-Topic-character-Part-5#uo-weight)
+[Українська](UO-Topic-character-Part-5#uoweight) · [Русский](RU-UO-Topic-character-Part-5#uoweight) · [English](EN-UO-Topic-character-Part-5#uoweight) · [Deutsch](DE-UO-Topic-character-Part-5#uoweight) · [Français](FR-UO-Topic-character-Part-5#uoweight) · [Italiano](IT-UO-Topic-character-Part-5#uoweight) · [Español](ES-UO-Topic-character-Part-5#uoweight) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uoweight) · [日本語](JA-UO-Topic-character-Part-5#uoweight) · [한국어](KO-UO-Topic-character-Part-5#uoweight)
 
 <a name="uo-weight-signatures-c"></a>
 ### Signatures C#

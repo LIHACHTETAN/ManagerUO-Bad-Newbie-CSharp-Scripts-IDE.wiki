@@ -7,7 +7,7 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-addrecall"></a>
-### [UO.AddRecall](KO-UO-Topic-magic#uo-addrecall)
+### [UO.AddRecall](KO-UO-Topic-magic#uoaddrecall)
 
 [마법](KO-UO-Topic-magic)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-callsub"></a>
-### [UO.CallSub](KO-UO-Topic-scripts-runtime#uo-callsub)
+### [UO.CallSub](KO-UO-Topic-scripts-runtime#uocallsub)
 
 [스크립트 및 런타임](KO-UO-Topic-scripts-runtime)
 
@@ -23,7 +23,7 @@ RegisterRoutine(이름, 핸들러)를 통해 현재 실행에 이전에 등록�
 
 
 <a id="api-uo-connectedtime"></a>
-### [UO.ConnectedTime](KO-UO-Topic-client-connection#uo-connectedtime)
+### [UO.ConnectedTime](KO-UO-Topic-client-connection#uoconnectedtime)
 
 [클라이언트 및 연결](KO-UO-Topic-client-connection)
 
@@ -31,7 +31,7 @@ RegisterRoutine(이름, 핸들러)를 통해 현재 실행에 이전에 등록�
 
 
 <a id="api-uo-date"></a>
-### [UO.Date](KO-UO-Topic-scripts-runtime#uo-date)
+### [UO.Date](KO-UO-Topic-scripts-runtime#uodate)
 
 [스크립트 및 런타임](KO-UO-Topic-scripts-runtime)
 
@@ -39,7 +39,7 @@ RegisterRoutine(이름, 핸들러)를 통해 현재 실행에 이전에 등록�
 
 
 <a id="api-uo-disconnectedtime"></a>
-### [UO.DisconnectedTime](KO-UO-Topic-client-connection#uo-disconnectedtime)
+### [UO.DisconnectedTime](KO-UO-Topic-client-connection#uodisconnectedtime)
 
 [클라이언트 및 연결](KO-UO-Topic-client-connection)
 
@@ -47,7 +47,7 @@ RegisterRoutine(이름, 핸들러)를 통해 현재 실행에 이전에 등록�
 
 
 <a id="api-uo-exec"></a>
-### [UO.Exec](KO-UO-Topic-scripts-runtime#uo-exec)
+### [UO.Exec](KO-UO-Topic-scripts-runtime#uoexec)
 
 [스크립트 및 런타임](KO-UO-Topic-scripts-runtime)
 
@@ -55,7 +55,7 @@ RegisterRoutine(이름, 핸들러)를 통해 현재 실행에 이전에 등록�
 
 
 <a id="api-uo-getping"></a>
-### [UO.GetPing](KO-UO-Topic-client-connection#uo-getping)
+### [UO.GetPing](KO-UO-Topic-client-connection#uogetping)
 
 [클라이언트 및 연결](KO-UO-Topic-client-connection)
 
@@ -63,7 +63,7 @@ RegisterRoutine(이름, 핸들러)를 통해 현재 실행에 이전에 등록�
 
 
 <a id="api-uo-getrunmounttimer"></a>
-### [UO.GetRunMountTimer](KO-UO-Topic-movement#uo-getrunmounttimer)
+### [UO.GetRunMountTimer](KO-UO-Topic-movement#uogetrunmounttimer)
 
 [이동](KO-UO-Topic-movement)
 
@@ -71,7 +71,7 @@ RegisterRoutine(이름, 핸들러)를 통해 현재 실행에 이전에 등록�
 
 
 <a id="api-uo-getrununmounttimer"></a>
-### [UO.GetRunUnMountTimer](KO-UO-Topic-movement#uo-getrununmounttimer)
+### [UO.GetRunUnMountTimer](KO-UO-Topic-movement#uogetrununmounttimer)
 
 [이동](KO-UO-Topic-movement)
 
@@ -79,7 +79,7 @@ RegisterRoutine(이름, 핸들러)를 통해 현재 실행에 이전에 등록�
 
 
 <a id="api-uo-getscriptname"></a>
-### [UO.GetScriptName](KO-UO-Topic-scripts-runtime#uo-getscriptname)
+### [UO.GetScriptName](KO-UO-Topic-scripts-runtime#uogetscriptname)
 
 [스크립트 및 런타임](KO-UO-Topic-scripts-runtime)
 
@@ -87,7 +87,7 @@ RegisterRoutine(이름, 핸들러)를 통해 현재 실행에 이전에 등록�
 
 
 <a id="api-uo-getscriptscount"></a>
-### [UO.GetScriptsCount](KO-UO-Topic-scripts-runtime#uo-getscriptscount)
+### [UO.GetScriptsCount](KO-UO-Topic-scripts-runtime#uogetscriptscount)
 
 [스크립트 및 런타임](KO-UO-Topic-scripts-runtime)
 
@@ -95,7 +95,7 @@ RegisterRoutine(이름, 핸들러)를 통해 현재 실행에 이전에 등록�
 
 
 <a id="api-uo-getscriptslist"></a>
-### [UO.GetScriptsList](KO-UO-Topic-scripts-runtime#uo-getscriptslist)
+### [UO.GetScriptsList](KO-UO-Topic-scripts-runtime#uogetscriptslist-1)
 
 [스크립트 및 런타임](KO-UO-Topic-scripts-runtime)
 
@@ -103,7 +103,7 @@ RegisterRoutine(이름, 핸들러)를 통해 현재 실행에 이전에 등록�
 
 
 <a id="api-uo-getscriptstate"></a>
-### [UO.GetScriptState](KO-UO-Topic-scripts-runtime#uo-getscriptstate)
+### [UO.GetScriptState](KO-UO-Topic-scripts-runtime#uogetscriptstate)
 
 [스크립트 및 런타임](KO-UO-Topic-scripts-runtime)
 
@@ -111,14 +111,14 @@ RegisterRoutine(이름, 핸들러)를 통해 현재 실행에 이전에 등록�
 
 
 <a id="api-uo-hide"></a>
-### [UO.Hide](KO-UO-Topic-client-ui#uo-hide)
+### [UO.Hide](KO-UO-Topic-client-ui#uohide)
 
 [Client UI](KO-UO-Topic-client-ui)
 
 인수 없이 십자선을 사용하여 항목이나 문자를 로컬로 숨길 수 있습니다. Hide(serial)는 클라이언트 측에 로드된 지정된 개체를 숨깁니다. 당신은 자신을 숨길 수 없습니다. 서버 오브젝트가 삭제되지 않으며, 은신 스킬이 적용되지 않습니다. 서버 업데이트로 인해 개체가 다시 표시될 수 있습니다.
 
 <a id="api-uo-linetime"></a>
-### [UO.LineTime](KO-UO-Topic-journal#uo-linetime)
+### [UO.LineTime](KO-UO-Topic-journal#uolinetime)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -126,7 +126,7 @@ RegisterRoutine(이름, 핸들러)를 통해 현재 실행에 이전에 등록�
 
 
 <a id="api-uo-openide"></a>
-### [UO.OpenIDE](KO-UO-Topic-client-ui#uo-openide)
+### [UO.OpenIDE](KO-UO-Topic-client-ui#uoopenide)
 
 [Client UI](KO-UO-Topic-client-ui)
 
@@ -134,7 +134,7 @@ RegisterRoutine(이름, 핸들러)를 통해 현재 실행에 이전에 등록�
 
 
 <a id="api-uo-pauseresumescript"></a>
-### [UO.PauseResumeScript](KO-UO-Topic-scripts-runtime#uo-pauseresumescript)
+### [UO.PauseResumeScript](KO-UO-Topic-scripts-runtime#uopauseresumescript)
 
 [스크립트 및 런타임](KO-UO-Topic-scripts-runtime)
 
@@ -142,7 +142,7 @@ RegisterRoutine(이름, 핸들러)를 통해 현재 실행에 이전에 등록�
 
 
 <a id="api-uo-setrunmounttimer"></a>
-### [UO.SetRunMountTimer](KO-UO-Topic-movement-Part-2#uo-setrunmounttimer)
+### [UO.SetRunMountTimer](KO-UO-Topic-movement-Part-2#uosetrunmounttimer)
 
 [이동](KO-UO-Topic-movement)
 
@@ -150,7 +150,7 @@ RegisterRoutine(이름, 핸들러)를 통해 현재 실행에 이전에 등록�
 
 
 <a id="api-uo-setrununmounttimer"></a>
-### [UO.SetRunUnmountTimer](KO-UO-Topic-movement-Part-2#uo-setrununmounttimer)
+### [UO.SetRunUnmountTimer](KO-UO-Topic-movement-Part-2#uosetrununmounttimer)
 
 [이동](KO-UO-Topic-movement)
 
@@ -158,7 +158,7 @@ RegisterRoutine(이름, 핸들러)를 통해 현재 실행에 이전에 등록�
 
 
 <a id="api-uo-setscriptname"></a>
-### [UO.SetScriptName](KO-UO-Topic-scripts-runtime#uo-setscriptname)
+### [UO.SetScriptName](KO-UO-Topic-scripts-runtime#uosetscriptname)
 
 [스크립트 및 런타임](KO-UO-Topic-scripts-runtime)
 
@@ -166,7 +166,7 @@ RegisterRoutine(이름, 핸들러)를 통해 현재 실행에 이전에 등록�
 
 
 <a id="api-uo-startscript"></a>
-### [UO.StartScript](KO-UO-Topic-scripts-runtime#uo-startscript)
+### [UO.StartScript](KO-UO-Topic-scripts-runtime#uostartscript)
 
 [스크립트 및 런타임](KO-UO-Topic-scripts-runtime)
 
@@ -174,7 +174,7 @@ RegisterRoutine(이름, 핸들러)를 통해 현재 실행에 이전에 등록�
 
 
 <a id="api-uo-stopallscripts"></a>
-### [UO.StopAllScripts](KO-UO-Topic-scripts-runtime#uo-stopallscripts)
+### [UO.StopAllScripts](KO-UO-Topic-scripts-runtime#uostopallscripts)
 
 [스크립트 및 런타임](KO-UO-Topic-scripts-runtime)
 
@@ -182,7 +182,7 @@ RegisterRoutine(이름, 핸들러)를 통해 현재 실행에 이전에 등록�
 
 
 <a id="api-uo-stopscript"></a>
-### [UO.StopScript](KO-UO-Topic-scripts-runtime#uo-stopscript)
+### [UO.StopScript](KO-UO-Topic-scripts-runtime#uostopscript)
 
 [스크립트 및 런타임](KO-UO-Topic-scripts-runtime)
 
@@ -190,7 +190,7 @@ RegisterRoutine(이름, 핸들러)를 통해 현재 실행에 이전에 등록�
 
 
 <a id="api-uo-subexists"></a>
-### [UO.SubExists](KO-UO-Topic-scripts-runtime#uo-subexists)
+### [UO.SubExists](KO-UO-Topic-scripts-runtime#uosubexists)
 
 [스크립트 및 런타임](KO-UO-Topic-scripts-runtime)
 
@@ -198,7 +198,7 @@ RegisterRoutine(이름, 핸들러)를 통해 현재 실행에 이전에 등록�
 
 
 <a id="api-uo-terminate"></a>
-### [UO.Terminate](KO-UO-Topic-scripts-runtime#uo-terminate)
+### [UO.Terminate](KO-UO-Topic-scripts-runtime#uoterminate)
 
 [스크립트 및 런타임](KO-UO-Topic-scripts-runtime)
 
@@ -206,7 +206,7 @@ RegisterRoutine(이름, 핸들러)를 통해 현재 실행에 이전에 등록�
 
 
 <a id="api-uo-time"></a>
-### [UO.Time](KO-UO-Topic-scripts-runtime#uo-time)
+### [UO.Time](KO-UO-Topic-scripts-runtime#uotime)
 
 [스크립트 및 런타임](KO-UO-Topic-scripts-runtime)
 
@@ -214,7 +214,7 @@ RegisterRoutine(이름, 핸들러)를 통해 현재 실행에 이전에 등록�
 
 
 <a id="api-uo-timer"></a>
-### [UO.Timer](KO-UO-Topic-scripts-runtime#uo-timer)
+### [UO.Timer](KO-UO-Topic-scripts-runtime#uotimer)
 
 [스크립트 및 런타임](KO-UO-Topic-scripts-runtime)
 
@@ -222,7 +222,7 @@ RegisterRoutine(이름, 핸들러)를 통해 현재 실행에 이전에 등록�
 
 
 <a id="api-uo-updatefigure"></a>
-### [UO.UpdateFigure](KO-UO-Topic-client-ui#uo-updatefigure)
+### [UO.UpdateFigure](KO-UO-Topic-client-ui#uoupdatefigure)
 
 [Client UI](KO-UO-Topic-client-ui)
 
@@ -237,7 +237,7 @@ RegisterRoutine(이름, 핸들러)를 통해 현재 실행에 이전에 등록�
 지정된 시간 동안 스크립트 실행을 일시 중지합니다.
 
 <a id="api-uo-waiting"></a>
-### [UO.Waiting](KO-UO-Topic-scripts-runtime#uo-waiting)
+### [UO.Waiting](KO-UO-Topic-scripts-runtime#uowaiting)
 
 [스크립트 및 런타임](KO-UO-Topic-scripts-runtime)
 

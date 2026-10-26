@@ -7,14 +7,14 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-mount"></a>
-### [UO.Mount](JA-UO-Topic-character-Part-4#uo-mount)
+### [UO.Mount](JA-UO-Topic-character-Part-4#uomount)
 
 [キャラクター](JA-UO-Topic-character)
 
 Dismount コマンドによって作成された「鞍」を示して、馬に乗るように申し出ます。
 
 <a id="api-uo-sell"></a>
-### [UO.Sell](JA-UO-Topic-shops-vendors#uo-sell)
+### [UO.Sell](JA-UO-Topic-shops-vendors#uosell)
 
 [ショップ＆ベンダー](JA-UO-Topic-shops-vendors)
 

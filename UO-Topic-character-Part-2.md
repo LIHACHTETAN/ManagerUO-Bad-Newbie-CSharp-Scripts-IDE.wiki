@@ -15,7 +15,7 @@
 <a name="uo-getequipment"></a>
 ## UO.GetEquipment
 
-[Українська](UO-Topic-character-Part-2#uo-getequipment) · [Русский](RU-UO-Topic-character-Part-2#uo-getequipment) · [English](EN-UO-Topic-character-Part-2#uo-getequipment) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getequipment) · [Français](FR-UO-Topic-character-Part-2#uo-getequipment) · [Italiano](IT-UO-Topic-character-Part-2#uo-getequipment) · [Español](ES-UO-Topic-character-Part-2#uo-getequipment) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getequipment) · [日本語](JA-UO-Topic-character-Part-2#uo-getequipment) · [한국어](KO-UO-Topic-character-Part-2#uo-getequipment)
+[Українська](UO-Topic-character-Part-2#uogetequipment) · [Русский](RU-UO-Topic-character-Part-2#uogetequipment) · [English](EN-UO-Topic-character-Part-2#uogetequipment) · [Deutsch](DE-UO-Topic-character-Part-2#uogetequipment) · [Français](FR-UO-Topic-character-Part-2#uogetequipment) · [Italiano](IT-UO-Topic-character-Part-2#uogetequipment) · [Español](ES-UO-Topic-character-Part-2#uogetequipment) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetequipment) · [日本語](JA-UO-Topic-character-Part-2#uogetequipment) · [한국어](KO-UO-Topic-character-Part-2#uogetequipment)
 
 <a name="uo-getequipment-c-сигнатури"></a>
 ### C#-сигнатури
@@ -248,7 +248,7 @@ case "getcontent":
 <a name="uo-getfireresist"></a>
 ## UO.GetFireResist
 
-[Українська](UO-Topic-character-Part-2#uo-getfireresist) · [Русский](RU-UO-Topic-character-Part-2#uo-getfireresist) · [English](EN-UO-Topic-character-Part-2#uo-getfireresist) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getfireresist) · [Français](FR-UO-Topic-character-Part-2#uo-getfireresist) · [Italiano](IT-UO-Topic-character-Part-2#uo-getfireresist) · [Español](ES-UO-Topic-character-Part-2#uo-getfireresist) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getfireresist) · [日本語](JA-UO-Topic-character-Part-2#uo-getfireresist) · [한국어](KO-UO-Topic-character-Part-2#uo-getfireresist)
+[Українська](UO-Topic-character-Part-2#uogetfireresist) · [Русский](RU-UO-Topic-character-Part-2#uogetfireresist) · [English](EN-UO-Topic-character-Part-2#uogetfireresist) · [Deutsch](DE-UO-Topic-character-Part-2#uogetfireresist) · [Français](FR-UO-Topic-character-Part-2#uogetfireresist) · [Italiano](IT-UO-Topic-character-Part-2#uogetfireresist) · [Español](ES-UO-Topic-character-Part-2#uogetfireresist) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetfireresist) · [日本語](JA-UO-Topic-character-Part-2#uogetfireresist) · [한국어](KO-UO-Topic-character-Part-2#uogetfireresist)
 
 <a name="uo-getfireresist-c-сигнатури"></a>
 ### C#-сигнатури
@@ -419,7 +419,7 @@ C# враховує регістр. Використовуйте точне ім
 <a name="uo-getflying"></a>
 ## UO.GetFlying
 
-[Українська](UO-Topic-character-Part-2#uo-getflying) · [Русский](RU-UO-Topic-character-Part-2#uo-getflying) · [English](EN-UO-Topic-character-Part-2#uo-getflying) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getflying) · [Français](FR-UO-Topic-character-Part-2#uo-getflying) · [Italiano](IT-UO-Topic-character-Part-2#uo-getflying) · [Español](ES-UO-Topic-character-Part-2#uo-getflying) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getflying) · [日本語](JA-UO-Topic-character-Part-2#uo-getflying) · [한국어](KO-UO-Topic-character-Part-2#uo-getflying)
+[Українська](UO-Topic-character-Part-2#uogetflying) · [Русский](RU-UO-Topic-character-Part-2#uogetflying) · [English](EN-UO-Topic-character-Part-2#uogetflying) · [Deutsch](DE-UO-Topic-character-Part-2#uogetflying) · [Français](FR-UO-Topic-character-Part-2#uogetflying) · [Italiano](IT-UO-Topic-character-Part-2#uogetflying) · [Español](ES-UO-Topic-character-Part-2#uogetflying) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetflying) · [日本語](JA-UO-Topic-character-Part-2#uogetflying) · [한국어](KO-UO-Topic-character-Part-2#uogetflying)
 
 <a name="uo-getflying-c-сигнатури"></a>
 ### C#-сигнатури
@@ -683,7 +683,7 @@ value => getter(GetObject(value))
 <a name="uo-getfrozen"></a>
 ## UO.GetFrozen
 
-[Українська](UO-Topic-character-Part-2#uo-getfrozen) · [Русский](RU-UO-Topic-character-Part-2#uo-getfrozen) · [English](EN-UO-Topic-character-Part-2#uo-getfrozen) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getfrozen) · [Français](FR-UO-Topic-character-Part-2#uo-getfrozen) · [Italiano](IT-UO-Topic-character-Part-2#uo-getfrozen) · [Español](ES-UO-Topic-character-Part-2#uo-getfrozen) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getfrozen) · [日本語](JA-UO-Topic-character-Part-2#uo-getfrozen) · [한국어](KO-UO-Topic-character-Part-2#uo-getfrozen)
+[Українська](UO-Topic-character-Part-2#uogetfrozen) · [Русский](RU-UO-Topic-character-Part-2#uogetfrozen) · [English](EN-UO-Topic-character-Part-2#uogetfrozen) · [Deutsch](DE-UO-Topic-character-Part-2#uogetfrozen) · [Français](FR-UO-Topic-character-Part-2#uogetfrozen) · [Italiano](IT-UO-Topic-character-Part-2#uogetfrozen) · [Español](ES-UO-Topic-character-Part-2#uogetfrozen) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetfrozen) · [日本語](JA-UO-Topic-character-Part-2#uogetfrozen) · [한국어](KO-UO-Topic-character-Part-2#uogetfrozen)
 
 <a name="uo-getfrozen-c-сигнатури"></a>
 ### C#-сигнатури
@@ -912,7 +912,7 @@ value => getter(GetObject(value))
 <a name="uo-getgold"></a>
 ## UO.GetGold
 
-[Українська](UO-Topic-character-Part-2#uo-getgold) · [Русский](RU-UO-Topic-character-Part-2#uo-getgold) · [English](EN-UO-Topic-character-Part-2#uo-getgold) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getgold) · [Français](FR-UO-Topic-character-Part-2#uo-getgold) · [Italiano](IT-UO-Topic-character-Part-2#uo-getgold) · [Español](ES-UO-Topic-character-Part-2#uo-getgold) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getgold) · [日本語](JA-UO-Topic-character-Part-2#uo-getgold) · [한국어](KO-UO-Topic-character-Part-2#uo-getgold)
+[Українська](UO-Topic-character-Part-2#uogetgold) · [Русский](RU-UO-Topic-character-Part-2#uogetgold) · [English](EN-UO-Topic-character-Part-2#uogetgold) · [Deutsch](DE-UO-Topic-character-Part-2#uogetgold) · [Français](FR-UO-Topic-character-Part-2#uogetgold) · [Italiano](IT-UO-Topic-character-Part-2#uogetgold) · [Español](ES-UO-Topic-character-Part-2#uogetgold) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetgold) · [日本語](JA-UO-Topic-character-Part-2#uogetgold) · [한국어](KO-UO-Topic-character-Part-2#uogetgold)
 
 <a name="uo-getgold-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1092,7 +1092,7 @@ private InjectionValue ReadGoldValue()
 <a name="uo-gethp"></a>
 ## UO.GetHP
 
-[Українська](UO-Topic-character-Part-2#uo-gethp) · [Русский](RU-UO-Topic-character-Part-2#uo-gethp) · [English](EN-UO-Topic-character-Part-2#uo-gethp) · [Deutsch](DE-UO-Topic-character-Part-2#uo-gethp) · [Français](FR-UO-Topic-character-Part-2#uo-gethp) · [Italiano](IT-UO-Topic-character-Part-2#uo-gethp) · [Español](ES-UO-Topic-character-Part-2#uo-gethp) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-gethp) · [日本語](JA-UO-Topic-character-Part-2#uo-gethp) · [한국어](KO-UO-Topic-character-Part-2#uo-gethp)
+[Українська](UO-Topic-character-Part-2#uogethp) · [Русский](RU-UO-Topic-character-Part-2#uogethp) · [English](EN-UO-Topic-character-Part-2#uogethp) · [Deutsch](DE-UO-Topic-character-Part-2#uogethp) · [Français](FR-UO-Topic-character-Part-2#uogethp) · [Italiano](IT-UO-Topic-character-Part-2#uogethp) · [Español](ES-UO-Topic-character-Part-2#uogethp) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogethp) · [日本語](JA-UO-Topic-character-Part-2#uogethp) · [한국어](KO-UO-Topic-character-Part-2#uogethp)
 
 <a name="uo-gethp-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1312,7 +1312,7 @@ public int GetHP(string id) => GetHP(GetObject(id));
 <a name="uo-gethidden"></a>
 ## UO.GetHidden
 
-[Українська](UO-Topic-character-Part-2#uo-gethidden) · [Русский](RU-UO-Topic-character-Part-2#uo-gethidden) · [English](EN-UO-Topic-character-Part-2#uo-gethidden) · [Deutsch](DE-UO-Topic-character-Part-2#uo-gethidden) · [Français](FR-UO-Topic-character-Part-2#uo-gethidden) · [Italiano](IT-UO-Topic-character-Part-2#uo-gethidden) · [Español](ES-UO-Topic-character-Part-2#uo-gethidden) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-gethidden) · [日本語](JA-UO-Topic-character-Part-2#uo-gethidden) · [한국어](KO-UO-Topic-character-Part-2#uo-gethidden)
+[Українська](UO-Topic-character-Part-2#uogethidden) · [Русский](RU-UO-Topic-character-Part-2#uogethidden) · [English](EN-UO-Topic-character-Part-2#uogethidden) · [Deutsch](DE-UO-Topic-character-Part-2#uogethidden) · [Français](FR-UO-Topic-character-Part-2#uogethidden) · [Italiano](IT-UO-Topic-character-Part-2#uogethidden) · [Español](ES-UO-Topic-character-Part-2#uogethidden) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogethidden) · [日本語](JA-UO-Topic-character-Part-2#uogethidden) · [한국어](KO-UO-Topic-character-Part-2#uogethidden)
 
 <a name="uo-gethidden-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1524,7 +1524,7 @@ value => getter(GetObject(value))
 <a name="uo-getint"></a>
 ## UO.GetInt
 
-[Українська](UO-Topic-character-Part-2#uo-getint) · [Русский](RU-UO-Topic-character-Part-2#uo-getint) · [English](EN-UO-Topic-character-Part-2#uo-getint) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getint) · [Français](FR-UO-Topic-character-Part-2#uo-getint) · [Italiano](IT-UO-Topic-character-Part-2#uo-getint) · [Español](ES-UO-Topic-character-Part-2#uo-getint) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getint) · [日本語](JA-UO-Topic-character-Part-2#uo-getint) · [한국어](KO-UO-Topic-character-Part-2#uo-getint)
+[Українська](UO-Topic-character-Part-2#uogetint) · [Русский](RU-UO-Topic-character-Part-2#uogetint) · [English](EN-UO-Topic-character-Part-2#uogetint) · [Deutsch](DE-UO-Topic-character-Part-2#uogetint) · [Français](FR-UO-Topic-character-Part-2#uogetint) · [Italiano](IT-UO-Topic-character-Part-2#uogetint) · [Español](ES-UO-Topic-character-Part-2#uogetint) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetint) · [日本語](JA-UO-Topic-character-Part-2#uogetint) · [한국어](KO-UO-Topic-character-Part-2#uogetint)
 
 <a name="uo-getint-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1736,7 +1736,7 @@ case "getint": return new InjectionValue(arguments.Length > 0 ? bridge.GetIntell
 <a name="uo-getintelligence"></a>
 ## UO.GetIntelligence
 
-[Українська](UO-Topic-character-Part-2#uo-getintelligence) · [Русский](RU-UO-Topic-character-Part-2#uo-getintelligence) · [English](EN-UO-Topic-character-Part-2#uo-getintelligence) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getintelligence) · [Français](FR-UO-Topic-character-Part-2#uo-getintelligence) · [Italiano](IT-UO-Topic-character-Part-2#uo-getintelligence) · [Español](ES-UO-Topic-character-Part-2#uo-getintelligence) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getintelligence) · [日本語](JA-UO-Topic-character-Part-2#uo-getintelligence) · [한국어](KO-UO-Topic-character-Part-2#uo-getintelligence)
+[Українська](UO-Topic-character-Part-2#uogetintelligence) · [Русский](RU-UO-Topic-character-Part-2#uogetintelligence) · [English](EN-UO-Topic-character-Part-2#uogetintelligence) · [Deutsch](DE-UO-Topic-character-Part-2#uogetintelligence) · [Français](FR-UO-Topic-character-Part-2#uogetintelligence) · [Italiano](IT-UO-Topic-character-Part-2#uogetintelligence) · [Español](ES-UO-Topic-character-Part-2#uogetintelligence) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetintelligence) · [日本語](JA-UO-Topic-character-Part-2#uogetintelligence) · [한국어](KO-UO-Topic-character-Part-2#uogetintelligence)
 
 <a name="uo-getintelligence-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1907,7 +1907,7 @@ C# враховує регістр. Використовуйте точне ім
 <a name="uo-getlife"></a>
 ## UO.GetLife
 
-[Українська](UO-Topic-character-Part-2#uo-getlife) · [Русский](RU-UO-Topic-character-Part-2#uo-getlife) · [English](EN-UO-Topic-character-Part-2#uo-getlife) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getlife) · [Français](FR-UO-Topic-character-Part-2#uo-getlife) · [Italiano](IT-UO-Topic-character-Part-2#uo-getlife) · [Español](ES-UO-Topic-character-Part-2#uo-getlife) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getlife) · [日本語](JA-UO-Topic-character-Part-2#uo-getlife) · [한국어](KO-UO-Topic-character-Part-2#uo-getlife)
+[Українська](UO-Topic-character-Part-2#uogetlife) · [Русский](RU-UO-Topic-character-Part-2#uogetlife) · [English](EN-UO-Topic-character-Part-2#uogetlife) · [Deutsch](DE-UO-Topic-character-Part-2#uogetlife) · [Français](FR-UO-Topic-character-Part-2#uogetlife) · [Italiano](IT-UO-Topic-character-Part-2#uogetlife) · [Español](ES-UO-Topic-character-Part-2#uogetlife) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetlife) · [日本語](JA-UO-Topic-character-Part-2#uogetlife) · [한국어](KO-UO-Topic-character-Part-2#uogetlife)
 
 <a name="uo-getlife-c-сигнатури"></a>
 ### C#-сигнатури
@@ -2068,7 +2068,7 @@ C# враховує регістр. Використовуйте точне ім
 <a name="uo-getluck"></a>
 ## UO.GetLuck
 
-[Українська](UO-Topic-character-Part-2#uo-getluck) · [Русский](RU-UO-Topic-character-Part-2#uo-getluck) · [English](EN-UO-Topic-character-Part-2#uo-getluck) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getluck) · [Français](FR-UO-Topic-character-Part-2#uo-getluck) · [Italiano](IT-UO-Topic-character-Part-2#uo-getluck) · [Español](ES-UO-Topic-character-Part-2#uo-getluck) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getluck) · [日本語](JA-UO-Topic-character-Part-2#uo-getluck) · [한국어](KO-UO-Topic-character-Part-2#uo-getluck)
+[Українська](UO-Topic-character-Part-2#uogetluck) · [Русский](RU-UO-Topic-character-Part-2#uogetluck) · [English](EN-UO-Topic-character-Part-2#uogetluck) · [Deutsch](DE-UO-Topic-character-Part-2#uogetluck) · [Français](FR-UO-Topic-character-Part-2#uogetluck) · [Italiano](IT-UO-Topic-character-Part-2#uogetluck) · [Español](ES-UO-Topic-character-Part-2#uogetluck) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetluck) · [日本語](JA-UO-Topic-character-Part-2#uogetluck) · [한국어](KO-UO-Topic-character-Part-2#uogetluck)
 
 <a name="uo-getluck-c-сигнатури"></a>
 ### C#-сигнатури
@@ -2239,7 +2239,7 @@ C# враховує регістр. Використовуйте точне ім
 <a name="uo-getmana"></a>
 ## UO.GetMana
 
-[Українська](UO-Topic-character-Part-2#uo-getmana) · [Русский](RU-UO-Topic-character-Part-2#uo-getmana) · [English](EN-UO-Topic-character-Part-2#uo-getmana) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getmana) · [Français](FR-UO-Topic-character-Part-2#uo-getmana) · [Italiano](IT-UO-Topic-character-Part-2#uo-getmana) · [Español](ES-UO-Topic-character-Part-2#uo-getmana) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getmana) · [日本語](JA-UO-Topic-character-Part-2#uo-getmana) · [한국어](KO-UO-Topic-character-Part-2#uo-getmana)
+[Українська](UO-Topic-character-Part-2#uogetmana) · [Русский](RU-UO-Topic-character-Part-2#uogetmana) · [English](EN-UO-Topic-character-Part-2#uogetmana) · [Deutsch](DE-UO-Topic-character-Part-2#uogetmana) · [Français](FR-UO-Topic-character-Part-2#uogetmana) · [Italiano](IT-UO-Topic-character-Part-2#uogetmana) · [Español](ES-UO-Topic-character-Part-2#uogetmana) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetmana) · [日本語](JA-UO-Topic-character-Part-2#uogetmana) · [한국어](KO-UO-Topic-character-Part-2#uogetmana)
 
 <a name="uo-getmana-c-сигнатури"></a>
 ### C#-сигнатури
@@ -2420,7 +2420,7 @@ case "getmana": return new InjectionValue(arguments.Length > 0 ? bridge.GetMana(
 <a name="uo-getmaxhp"></a>
 ## UO.GetMaxHP
 
-[Українська](UO-Topic-character-Part-2#uo-getmaxhp) · [Русский](RU-UO-Topic-character-Part-2#uo-getmaxhp) · [English](EN-UO-Topic-character-Part-2#uo-getmaxhp) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getmaxhp) · [Français](FR-UO-Topic-character-Part-2#uo-getmaxhp) · [Italiano](IT-UO-Topic-character-Part-2#uo-getmaxhp) · [Español](ES-UO-Topic-character-Part-2#uo-getmaxhp) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getmaxhp) · [日本語](JA-UO-Topic-character-Part-2#uo-getmaxhp) · [한국어](KO-UO-Topic-character-Part-2#uo-getmaxhp)
+[Українська](UO-Topic-character-Part-2#uogetmaxhp) · [Русский](RU-UO-Topic-character-Part-2#uogetmaxhp) · [English](EN-UO-Topic-character-Part-2#uogetmaxhp) · [Deutsch](DE-UO-Topic-character-Part-2#uogetmaxhp) · [Français](FR-UO-Topic-character-Part-2#uogetmaxhp) · [Italiano](IT-UO-Topic-character-Part-2#uogetmaxhp) · [Español](ES-UO-Topic-character-Part-2#uogetmaxhp) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetmaxhp) · [日本語](JA-UO-Topic-character-Part-2#uogetmaxhp) · [한국어](KO-UO-Topic-character-Part-2#uogetmaxhp)
 
 <a name="uo-getmaxhp-c-сигнатури"></a>
 ### C#-сигнатури
@@ -2635,7 +2635,7 @@ public int GetMaxHP(string id) => GetMaxHP(GetObject(id));
 <a name="uo-getmaxlife"></a>
 ## UO.GetMaxLife
 
-[Українська](UO-Topic-character-Part-2#uo-getmaxlife) · [Русский](RU-UO-Topic-character-Part-2#uo-getmaxlife) · [English](EN-UO-Topic-character-Part-2#uo-getmaxlife) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getmaxlife) · [Français](FR-UO-Topic-character-Part-2#uo-getmaxlife) · [Italiano](IT-UO-Topic-character-Part-2#uo-getmaxlife) · [Español](ES-UO-Topic-character-Part-2#uo-getmaxlife) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getmaxlife) · [日本語](JA-UO-Topic-character-Part-2#uo-getmaxlife) · [한국어](KO-UO-Topic-character-Part-2#uo-getmaxlife)
+[Українська](UO-Topic-character-Part-2#uogetmaxlife) · [Русский](RU-UO-Topic-character-Part-2#uogetmaxlife) · [English](EN-UO-Topic-character-Part-2#uogetmaxlife) · [Deutsch](DE-UO-Topic-character-Part-2#uogetmaxlife) · [Français](FR-UO-Topic-character-Part-2#uogetmaxlife) · [Italiano](IT-UO-Topic-character-Part-2#uogetmaxlife) · [Español](ES-UO-Topic-character-Part-2#uogetmaxlife) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetmaxlife) · [日本語](JA-UO-Topic-character-Part-2#uogetmaxlife) · [한국어](KO-UO-Topic-character-Part-2#uogetmaxlife)
 
 <a name="uo-getmaxlife-c-сигнатури"></a>
 ### C#-сигнатури
@@ -2799,7 +2799,7 @@ C# враховує регістр. Використовуйте точне ім
 <a name="uo-getmaxmana"></a>
 ## UO.GetMaxMana
 
-[Українська](UO-Topic-character-Part-2#uo-getmaxmana) · [Русский](RU-UO-Topic-character-Part-2#uo-getmaxmana) · [English](EN-UO-Topic-character-Part-2#uo-getmaxmana) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getmaxmana) · [Français](FR-UO-Topic-character-Part-2#uo-getmaxmana) · [Italiano](IT-UO-Topic-character-Part-2#uo-getmaxmana) · [Español](ES-UO-Topic-character-Part-2#uo-getmaxmana) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getmaxmana) · [日本語](JA-UO-Topic-character-Part-2#uo-getmaxmana) · [한국어](KO-UO-Topic-character-Part-2#uo-getmaxmana)
+[Українська](UO-Topic-character-Part-2#uogetmaxmana) · [Русский](RU-UO-Topic-character-Part-2#uogetmaxmana) · [English](EN-UO-Topic-character-Part-2#uogetmaxmana) · [Deutsch](DE-UO-Topic-character-Part-2#uogetmaxmana) · [Français](FR-UO-Topic-character-Part-2#uogetmaxmana) · [Italiano](IT-UO-Topic-character-Part-2#uogetmaxmana) · [Español](ES-UO-Topic-character-Part-2#uogetmaxmana) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetmaxmana) · [日本語](JA-UO-Topic-character-Part-2#uogetmaxmana) · [한국어](KO-UO-Topic-character-Part-2#uogetmaxmana)
 
 <a name="uo-getmaxmana-c-сигнатури"></a>
 ### C#-сигнатури
@@ -2980,7 +2980,7 @@ case "getmaxmana": return new InjectionValue(bridge.GetMaxMana(Arg(0, bridge.Sel
 <a name="uo-getmaxstam"></a>
 ## UO.GetMaxStam
 
-[Українська](UO-Topic-character-Part-2#uo-getmaxstam) · [Русский](RU-UO-Topic-character-Part-2#uo-getmaxstam) · [English](EN-UO-Topic-character-Part-2#uo-getmaxstam) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getmaxstam) · [Français](FR-UO-Topic-character-Part-2#uo-getmaxstam) · [Italiano](IT-UO-Topic-character-Part-2#uo-getmaxstam) · [Español](ES-UO-Topic-character-Part-2#uo-getmaxstam) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getmaxstam) · [日本語](JA-UO-Topic-character-Part-2#uo-getmaxstam) · [한국어](KO-UO-Topic-character-Part-2#uo-getmaxstam)
+[Українська](UO-Topic-character-Part-2#uogetmaxstam) · [Русский](RU-UO-Topic-character-Part-2#uogetmaxstam) · [English](EN-UO-Topic-character-Part-2#uogetmaxstam) · [Deutsch](DE-UO-Topic-character-Part-2#uogetmaxstam) · [Français](FR-UO-Topic-character-Part-2#uogetmaxstam) · [Italiano](IT-UO-Topic-character-Part-2#uogetmaxstam) · [Español](ES-UO-Topic-character-Part-2#uogetmaxstam) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetmaxstam) · [日本語](JA-UO-Topic-character-Part-2#uogetmaxstam) · [한국어](KO-UO-Topic-character-Part-2#uogetmaxstam)
 
 <a name="uo-getmaxstam-c-сигнатури"></a>
 ### C#-сигнатури
@@ -3161,7 +3161,7 @@ case "getmaxstam": return new InjectionValue(bridge.GetMaxStamina(Arg(0, bridge.
 <a name="uo-getmaxstamina"></a>
 ## UO.GetMaxStamina
 
-[Українська](UO-Topic-character-Part-2#uo-getmaxstamina) · [Русский](RU-UO-Topic-character-Part-2#uo-getmaxstamina) · [English](EN-UO-Topic-character-Part-2#uo-getmaxstamina) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getmaxstamina) · [Français](FR-UO-Topic-character-Part-2#uo-getmaxstamina) · [Italiano](IT-UO-Topic-character-Part-2#uo-getmaxstamina) · [Español](ES-UO-Topic-character-Part-2#uo-getmaxstamina) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getmaxstamina) · [日本語](JA-UO-Topic-character-Part-2#uo-getmaxstamina) · [한국어](KO-UO-Topic-character-Part-2#uo-getmaxstamina)
+[Українська](UO-Topic-character-Part-2#uogetmaxstamina) · [Русский](RU-UO-Topic-character-Part-2#uogetmaxstamina) · [English](EN-UO-Topic-character-Part-2#uogetmaxstamina) · [Deutsch](DE-UO-Topic-character-Part-2#uogetmaxstamina) · [Français](FR-UO-Topic-character-Part-2#uogetmaxstamina) · [Italiano](IT-UO-Topic-character-Part-2#uogetmaxstamina) · [Español](ES-UO-Topic-character-Part-2#uogetmaxstamina) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetmaxstamina) · [日本語](JA-UO-Topic-character-Part-2#uogetmaxstamina) · [한국어](KO-UO-Topic-character-Part-2#uogetmaxstamina)
 
 <a name="uo-getmaxstamina-c-сигнатури"></a>
 ### C#-сигнатури
@@ -3320,7 +3320,7 @@ C# враховує регістр. Використовуйте точне ім
 <a name="uo-getmaxweight"></a>
 ## UO.GetMaxWeight
 
-[Українська](UO-Topic-character-Part-2#uo-getmaxweight) · [Русский](RU-UO-Topic-character-Part-2#uo-getmaxweight) · [English](EN-UO-Topic-character-Part-2#uo-getmaxweight) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getmaxweight) · [Français](FR-UO-Topic-character-Part-2#uo-getmaxweight) · [Italiano](IT-UO-Topic-character-Part-2#uo-getmaxweight) · [Español](ES-UO-Topic-character-Part-2#uo-getmaxweight) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getmaxweight) · [日本語](JA-UO-Topic-character-Part-2#uo-getmaxweight) · [한국어](KO-UO-Topic-character-Part-2#uo-getmaxweight)
+[Українська](UO-Topic-character-Part-2#uogetmaxweight) · [Русский](RU-UO-Topic-character-Part-2#uogetmaxweight) · [English](EN-UO-Topic-character-Part-2#uogetmaxweight) · [Deutsch](DE-UO-Topic-character-Part-2#uogetmaxweight) · [Français](FR-UO-Topic-character-Part-2#uogetmaxweight) · [Italiano](IT-UO-Topic-character-Part-2#uogetmaxweight) · [Español](ES-UO-Topic-character-Part-2#uogetmaxweight) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetmaxweight) · [日本語](JA-UO-Topic-character-Part-2#uogetmaxweight) · [한국어](KO-UO-Topic-character-Part-2#uogetmaxweight)
 
 <a name="uo-getmaxweight-c-сигнатури"></a>
 ### C#-сигнатури
@@ -3497,7 +3497,7 @@ C# враховує регістр. Використовуйте точне ім
 <a name="uo-getparalisa"></a>
 ## UO.GetParalisa
 
-[Українська](UO-Topic-character-Part-2#uo-getparalisa) · [Русский](RU-UO-Topic-character-Part-2#uo-getparalisa) · [English](EN-UO-Topic-character-Part-2#uo-getparalisa) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getparalisa) · [Français](FR-UO-Topic-character-Part-2#uo-getparalisa) · [Italiano](IT-UO-Topic-character-Part-2#uo-getparalisa) · [Español](ES-UO-Topic-character-Part-2#uo-getparalisa) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getparalisa) · [日本語](JA-UO-Topic-character-Part-2#uo-getparalisa) · [한국어](KO-UO-Topic-character-Part-2#uo-getparalisa)
+[Українська](UO-Topic-character-Part-2#uogetparalisa) · [Русский](RU-UO-Topic-character-Part-2#uogetparalisa) · [English](EN-UO-Topic-character-Part-2#uogetparalisa) · [Deutsch](DE-UO-Topic-character-Part-2#uogetparalisa) · [Français](FR-UO-Topic-character-Part-2#uogetparalisa) · [Italiano](IT-UO-Topic-character-Part-2#uogetparalisa) · [Español](ES-UO-Topic-character-Part-2#uogetparalisa) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetparalisa) · [日本語](JA-UO-Topic-character-Part-2#uogetparalisa) · [한국어](KO-UO-Topic-character-Part-2#uogetparalisa)
 
 <a name="uo-getparalisa-c-сигнатури"></a>
 ### C#-сигнатури
@@ -3726,7 +3726,7 @@ value => getter(GetObject(value))
 <a name="uo-getparalysed"></a>
 ## UO.GetParalysed
 
-[Українська](UO-Topic-character-Part-2#uo-getparalysed) · [Русский](RU-UO-Topic-character-Part-2#uo-getparalysed) · [English](EN-UO-Topic-character-Part-2#uo-getparalysed) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getparalysed) · [Français](FR-UO-Topic-character-Part-2#uo-getparalysed) · [Italiano](IT-UO-Topic-character-Part-2#uo-getparalysed) · [Español](ES-UO-Topic-character-Part-2#uo-getparalysed) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getparalysed) · [日本語](JA-UO-Topic-character-Part-2#uo-getparalysed) · [한국어](KO-UO-Topic-character-Part-2#uo-getparalysed)
+[Українська](UO-Topic-character-Part-2#uogetparalysed) · [Русский](RU-UO-Topic-character-Part-2#uogetparalysed) · [English](EN-UO-Topic-character-Part-2#uogetparalysed) · [Deutsch](DE-UO-Topic-character-Part-2#uogetparalysed) · [Français](FR-UO-Topic-character-Part-2#uogetparalysed) · [Italiano](IT-UO-Topic-character-Part-2#uogetparalysed) · [Español](ES-UO-Topic-character-Part-2#uogetparalysed) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetparalysed) · [日本語](JA-UO-Topic-character-Part-2#uogetparalysed) · [한국어](KO-UO-Topic-character-Part-2#uogetparalysed)
 
 <a name="uo-getparalysed-c-сигнатури"></a>
 ### C#-сигнатури
@@ -3955,7 +3955,7 @@ value => getter(GetObject(value))
 <a name="uo-getparalyzed"></a>
 ## UO.GetParalyzed
 
-[Українська](UO-Topic-character-Part-2#uo-getparalyzed) · [Русский](RU-UO-Topic-character-Part-2#uo-getparalyzed) · [English](EN-UO-Topic-character-Part-2#uo-getparalyzed) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getparalyzed) · [Français](FR-UO-Topic-character-Part-2#uo-getparalyzed) · [Italiano](IT-UO-Topic-character-Part-2#uo-getparalyzed) · [Español](ES-UO-Topic-character-Part-2#uo-getparalyzed) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getparalyzed) · [日本語](JA-UO-Topic-character-Part-2#uo-getparalyzed) · [한국어](KO-UO-Topic-character-Part-2#uo-getparalyzed)
+[Українська](UO-Topic-character-Part-2#uogetparalyzed) · [Русский](RU-UO-Topic-character-Part-2#uogetparalyzed) · [English](EN-UO-Topic-character-Part-2#uogetparalyzed) · [Deutsch](DE-UO-Topic-character-Part-2#uogetparalyzed) · [Français](FR-UO-Topic-character-Part-2#uogetparalyzed) · [Italiano](IT-UO-Topic-character-Part-2#uogetparalyzed) · [Español](ES-UO-Topic-character-Part-2#uogetparalyzed) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetparalyzed) · [日本語](JA-UO-Topic-character-Part-2#uogetparalyzed) · [한국어](KO-UO-Topic-character-Part-2#uogetparalyzed)
 
 <a name="uo-getparalyzed-c-сигнатури"></a>
 ### C#-сигнатури
@@ -4184,7 +4184,7 @@ value => getter(GetObject(value))
 <a name="uo-getphysicalresist"></a>
 ## UO.GetPhysicalResist
 
-[Українська](UO-Topic-character-Part-2#uo-getphysicalresist) · [Русский](RU-UO-Topic-character-Part-2#uo-getphysicalresist) · [English](EN-UO-Topic-character-Part-2#uo-getphysicalresist) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getphysicalresist) · [Français](FR-UO-Topic-character-Part-2#uo-getphysicalresist) · [Italiano](IT-UO-Topic-character-Part-2#uo-getphysicalresist) · [Español](ES-UO-Topic-character-Part-2#uo-getphysicalresist) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getphysicalresist) · [日本語](JA-UO-Topic-character-Part-2#uo-getphysicalresist) · [한국어](KO-UO-Topic-character-Part-2#uo-getphysicalresist)
+[Українська](UO-Topic-character-Part-2#uogetphysicalresist) · [Русский](RU-UO-Topic-character-Part-2#uogetphysicalresist) · [English](EN-UO-Topic-character-Part-2#uogetphysicalresist) · [Deutsch](DE-UO-Topic-character-Part-2#uogetphysicalresist) · [Français](FR-UO-Topic-character-Part-2#uogetphysicalresist) · [Italiano](IT-UO-Topic-character-Part-2#uogetphysicalresist) · [Español](ES-UO-Topic-character-Part-2#uogetphysicalresist) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetphysicalresist) · [日本語](JA-UO-Topic-character-Part-2#uogetphysicalresist) · [한국어](KO-UO-Topic-character-Part-2#uogetphysicalresist)
 
 <a name="uo-getphysicalresist-c-сигнатури"></a>
 ### C#-сигнатури
@@ -4355,7 +4355,7 @@ C# враховує регістр. Використовуйте точне ім
 <a name="uo-getplayerstatustext"></a>
 ## UO.GetPlayerStatusText
 
-[Українська](UO-Topic-character-Part-2#uo-getplayerstatustext) · [Русский](RU-UO-Topic-character-Part-2#uo-getplayerstatustext) · [English](EN-UO-Topic-character-Part-2#uo-getplayerstatustext) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getplayerstatustext) · [Français](FR-UO-Topic-character-Part-2#uo-getplayerstatustext) · [Italiano](IT-UO-Topic-character-Part-2#uo-getplayerstatustext) · [Español](ES-UO-Topic-character-Part-2#uo-getplayerstatustext) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getplayerstatustext) · [日本語](JA-UO-Topic-character-Part-2#uo-getplayerstatustext) · [한국어](KO-UO-Topic-character-Part-2#uo-getplayerstatustext)
+[Українська](UO-Topic-character-Part-2#uogetplayerstatustext) · [Русский](RU-UO-Topic-character-Part-2#uogetplayerstatustext) · [English](EN-UO-Topic-character-Part-2#uogetplayerstatustext) · [Deutsch](DE-UO-Topic-character-Part-2#uogetplayerstatustext) · [Français](FR-UO-Topic-character-Part-2#uogetplayerstatustext) · [Italiano](IT-UO-Topic-character-Part-2#uogetplayerstatustext) · [Español](ES-UO-Topic-character-Part-2#uogetplayerstatustext) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetplayerstatustext) · [日本語](JA-UO-Topic-character-Part-2#uogetplayerstatustext) · [한국어](KO-UO-Topic-character-Part-2#uogetplayerstatustext)
 
 <a name="uo-getplayerstatustext-c-сигнатури"></a>
 ### C#-сигнатури
@@ -4511,7 +4511,7 @@ case "getplayerstatustext": return new InjectionValue(bridge.GetName(Arg(0)) + "
 <a name="uo-getpoisonresist"></a>
 ## UO.GetPoisonResist
 
-[Українська](UO-Topic-character-Part-2#uo-getpoisonresist) · [Русский](RU-UO-Topic-character-Part-2#uo-getpoisonresist) · [English](EN-UO-Topic-character-Part-2#uo-getpoisonresist) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getpoisonresist) · [Français](FR-UO-Topic-character-Part-2#uo-getpoisonresist) · [Italiano](IT-UO-Topic-character-Part-2#uo-getpoisonresist) · [Español](ES-UO-Topic-character-Part-2#uo-getpoisonresist) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getpoisonresist) · [日本語](JA-UO-Topic-character-Part-2#uo-getpoisonresist) · [한국어](KO-UO-Topic-character-Part-2#uo-getpoisonresist)
+[Українська](UO-Topic-character-Part-2#uogetpoisonresist) · [Русский](RU-UO-Topic-character-Part-2#uogetpoisonresist) · [English](EN-UO-Topic-character-Part-2#uogetpoisonresist) · [Deutsch](DE-UO-Topic-character-Part-2#uogetpoisonresist) · [Français](FR-UO-Topic-character-Part-2#uogetpoisonresist) · [Italiano](IT-UO-Topic-character-Part-2#uogetpoisonresist) · [Español](ES-UO-Topic-character-Part-2#uogetpoisonresist) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetpoisonresist) · [日本語](JA-UO-Topic-character-Part-2#uogetpoisonresist) · [한국어](KO-UO-Topic-character-Part-2#uogetpoisonresist)
 
 <a name="uo-getpoisonresist-c-сигнатури"></a>
 ### C#-сигнатури
@@ -4682,7 +4682,7 @@ C# враховує регістр. Використовуйте точне ім
 <a name="uo-getpoisoned"></a>
 ## UO.GetPoisoned
 
-[Українська](UO-Topic-character-Part-2#uo-getpoisoned) · [Русский](RU-UO-Topic-character-Part-2#uo-getpoisoned) · [English](EN-UO-Topic-character-Part-2#uo-getpoisoned) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getpoisoned) · [Français](FR-UO-Topic-character-Part-2#uo-getpoisoned) · [Italiano](IT-UO-Topic-character-Part-2#uo-getpoisoned) · [Español](ES-UO-Topic-character-Part-2#uo-getpoisoned) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getpoisoned) · [日本語](JA-UO-Topic-character-Part-2#uo-getpoisoned) · [한국어](KO-UO-Topic-character-Part-2#uo-getpoisoned)
+[Українська](UO-Topic-character-Part-2#uogetpoisoned) · [Русский](RU-UO-Topic-character-Part-2#uogetpoisoned) · [English](EN-UO-Topic-character-Part-2#uogetpoisoned) · [Deutsch](DE-UO-Topic-character-Part-2#uogetpoisoned) · [Français](FR-UO-Topic-character-Part-2#uogetpoisoned) · [Italiano](IT-UO-Topic-character-Part-2#uogetpoisoned) · [Español](ES-UO-Topic-character-Part-2#uogetpoisoned) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetpoisoned) · [日本語](JA-UO-Topic-character-Part-2#uogetpoisoned) · [한국어](KO-UO-Topic-character-Part-2#uogetpoisoned)
 
 <a name="uo-getpoisoned-c-сигнатури"></a>
 ### C#-сигнатури
@@ -4895,7 +4895,7 @@ value => getter(GetObject(value))
 <a name="uo-getrace"></a>
 ## UO.GetRace
 
-[Українська](UO-Topic-character-Part-2#uo-getrace) · [Русский](RU-UO-Topic-character-Part-2#uo-getrace) · [English](EN-UO-Topic-character-Part-2#uo-getrace) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getrace) · [Français](FR-UO-Topic-character-Part-2#uo-getrace) · [Italiano](IT-UO-Topic-character-Part-2#uo-getrace) · [Español](ES-UO-Topic-character-Part-2#uo-getrace) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getrace) · [日本語](JA-UO-Topic-character-Part-2#uo-getrace) · [한국어](KO-UO-Topic-character-Part-2#uo-getrace)
+[Українська](UO-Topic-character-Part-2#uogetrace) · [Русский](RU-UO-Topic-character-Part-2#uogetrace) · [English](EN-UO-Topic-character-Part-2#uogetrace) · [Deutsch](DE-UO-Topic-character-Part-2#uogetrace) · [Français](FR-UO-Topic-character-Part-2#uogetrace) · [Italiano](IT-UO-Topic-character-Part-2#uogetrace) · [Español](ES-UO-Topic-character-Part-2#uogetrace) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetrace) · [日本語](JA-UO-Topic-character-Part-2#uogetrace) · [한국어](KO-UO-Topic-character-Part-2#uogetrace)
 
 <a name="uo-getrace-c-сигнатури"></a>
 ### C#-сигнатури
@@ -5055,7 +5055,7 @@ C# враховує регістр. Використовуйте точне ім
 <a name="uo-getresist"></a>
 ## UO.GetResist
 
-[Українська](UO-Topic-character-Part-2#uo-getresist) · [Русский](RU-UO-Topic-character-Part-2#uo-getresist) · [English](EN-UO-Topic-character-Part-2#uo-getresist) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getresist) · [Français](FR-UO-Topic-character-Part-2#uo-getresist) · [Italiano](IT-UO-Topic-character-Part-2#uo-getresist) · [Español](ES-UO-Topic-character-Part-2#uo-getresist) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getresist) · [日本語](JA-UO-Topic-character-Part-2#uo-getresist) · [한국어](KO-UO-Topic-character-Part-2#uo-getresist)
+[Українська](UO-Topic-character-Part-2#uogetresist) · [Русский](RU-UO-Topic-character-Part-2#uogetresist) · [English](EN-UO-Topic-character-Part-2#uogetresist) · [Deutsch](DE-UO-Topic-character-Part-2#uogetresist) · [Français](FR-UO-Topic-character-Part-2#uogetresist) · [Italiano](IT-UO-Topic-character-Part-2#uogetresist) · [Español](ES-UO-Topic-character-Part-2#uogetresist) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetresist) · [日本語](JA-UO-Topic-character-Part-2#uogetresist) · [한국어](KO-UO-Topic-character-Part-2#uogetresist)
 
 <a name="uo-getresist-c-сигнатури"></a>
 ### C#-сигнатури
@@ -5286,7 +5286,7 @@ private int GetResistance(InjectionValue resistance)
 <a name="uo-getresistcold"></a>
 ## UO.GetResistCold
 
-[Українська](UO-Topic-character-Part-2#uo-getresistcold) · [Русский](RU-UO-Topic-character-Part-2#uo-getresistcold) · [English](EN-UO-Topic-character-Part-2#uo-getresistcold) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getresistcold) · [Français](FR-UO-Topic-character-Part-2#uo-getresistcold) · [Italiano](IT-UO-Topic-character-Part-2#uo-getresistcold) · [Español](ES-UO-Topic-character-Part-2#uo-getresistcold) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getresistcold) · [日本語](JA-UO-Topic-character-Part-2#uo-getresistcold) · [한국어](KO-UO-Topic-character-Part-2#uo-getresistcold)
+[Українська](UO-Topic-character-Part-2#uogetresistcold) · [Русский](RU-UO-Topic-character-Part-2#uogetresistcold) · [English](EN-UO-Topic-character-Part-2#uogetresistcold) · [Deutsch](DE-UO-Topic-character-Part-2#uogetresistcold) · [Français](FR-UO-Topic-character-Part-2#uogetresistcold) · [Italiano](IT-UO-Topic-character-Part-2#uogetresistcold) · [Español](ES-UO-Topic-character-Part-2#uogetresistcold) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetresistcold) · [日本語](JA-UO-Topic-character-Part-2#uogetresistcold) · [한국어](KO-UO-Topic-character-Part-2#uogetresistcold)
 
 <a name="uo-getresistcold-c-сигнатури"></a>
 ### C#-сигнатури
@@ -5457,7 +5457,7 @@ C# враховує регістр. Використовуйте точне ім
 <a name="uo-getresistenergy"></a>
 ## UO.GetResistEnergy
 
-[Українська](UO-Topic-character-Part-2#uo-getresistenergy) · [Русский](RU-UO-Topic-character-Part-2#uo-getresistenergy) · [English](EN-UO-Topic-character-Part-2#uo-getresistenergy) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getresistenergy) · [Français](FR-UO-Topic-character-Part-2#uo-getresistenergy) · [Italiano](IT-UO-Topic-character-Part-2#uo-getresistenergy) · [Español](ES-UO-Topic-character-Part-2#uo-getresistenergy) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getresistenergy) · [日本語](JA-UO-Topic-character-Part-2#uo-getresistenergy) · [한국어](KO-UO-Topic-character-Part-2#uo-getresistenergy)
+[Українська](UO-Topic-character-Part-2#uogetresistenergy) · [Русский](RU-UO-Topic-character-Part-2#uogetresistenergy) · [English](EN-UO-Topic-character-Part-2#uogetresistenergy) · [Deutsch](DE-UO-Topic-character-Part-2#uogetresistenergy) · [Français](FR-UO-Topic-character-Part-2#uogetresistenergy) · [Italiano](IT-UO-Topic-character-Part-2#uogetresistenergy) · [Español](ES-UO-Topic-character-Part-2#uogetresistenergy) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetresistenergy) · [日本語](JA-UO-Topic-character-Part-2#uogetresistenergy) · [한국어](KO-UO-Topic-character-Part-2#uogetresistenergy)
 
 <a name="uo-getresistenergy-c-сигнатури"></a>
 ### C#-сигнатури
@@ -5628,7 +5628,7 @@ C# враховує регістр. Використовуйте точне ім
 <a name="uo-getresistfire"></a>
 ## UO.GetResistFire
 
-[Українська](UO-Topic-character-Part-2#uo-getresistfire) · [Русский](RU-UO-Topic-character-Part-2#uo-getresistfire) · [English](EN-UO-Topic-character-Part-2#uo-getresistfire) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getresistfire) · [Français](FR-UO-Topic-character-Part-2#uo-getresistfire) · [Italiano](IT-UO-Topic-character-Part-2#uo-getresistfire) · [Español](ES-UO-Topic-character-Part-2#uo-getresistfire) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getresistfire) · [日本語](JA-UO-Topic-character-Part-2#uo-getresistfire) · [한국어](KO-UO-Topic-character-Part-2#uo-getresistfire)
+[Українська](UO-Topic-character-Part-2#uogetresistfire) · [Русский](RU-UO-Topic-character-Part-2#uogetresistfire) · [English](EN-UO-Topic-character-Part-2#uogetresistfire) · [Deutsch](DE-UO-Topic-character-Part-2#uogetresistfire) · [Français](FR-UO-Topic-character-Part-2#uogetresistfire) · [Italiano](IT-UO-Topic-character-Part-2#uogetresistfire) · [Español](ES-UO-Topic-character-Part-2#uogetresistfire) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetresistfire) · [日本語](JA-UO-Topic-character-Part-2#uogetresistfire) · [한국어](KO-UO-Topic-character-Part-2#uogetresistfire)
 
 <a name="uo-getresistfire-c-сигнатури"></a>
 ### C#-сигнатури
@@ -5799,7 +5799,7 @@ C# враховує регістр. Використовуйте точне ім
 <a name="uo-getresistphysical"></a>
 ## UO.GetResistPhysical
 
-[Українська](UO-Topic-character-Part-2#uo-getresistphysical) · [Русский](RU-UO-Topic-character-Part-2#uo-getresistphysical) · [English](EN-UO-Topic-character-Part-2#uo-getresistphysical) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getresistphysical) · [Français](FR-UO-Topic-character-Part-2#uo-getresistphysical) · [Italiano](IT-UO-Topic-character-Part-2#uo-getresistphysical) · [Español](ES-UO-Topic-character-Part-2#uo-getresistphysical) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getresistphysical) · [日本語](JA-UO-Topic-character-Part-2#uo-getresistphysical) · [한국어](KO-UO-Topic-character-Part-2#uo-getresistphysical)
+[Українська](UO-Topic-character-Part-2#uogetresistphysical) · [Русский](RU-UO-Topic-character-Part-2#uogetresistphysical) · [English](EN-UO-Topic-character-Part-2#uogetresistphysical) · [Deutsch](DE-UO-Topic-character-Part-2#uogetresistphysical) · [Français](FR-UO-Topic-character-Part-2#uogetresistphysical) · [Italiano](IT-UO-Topic-character-Part-2#uogetresistphysical) · [Español](ES-UO-Topic-character-Part-2#uogetresistphysical) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetresistphysical) · [日本語](JA-UO-Topic-character-Part-2#uogetresistphysical) · [한국어](KO-UO-Topic-character-Part-2#uogetresistphysical)
 
 <a name="uo-getresistphysical-c-сигнатури"></a>
 ### C#-сигнатури
@@ -5970,7 +5970,7 @@ C# враховує регістр. Використовуйте точне ім
 <a name="uo-getresistpoison"></a>
 ## UO.GetResistPoison
 
-[Українська](UO-Topic-character-Part-2#uo-getresistpoison) · [Русский](RU-UO-Topic-character-Part-2#uo-getresistpoison) · [English](EN-UO-Topic-character-Part-2#uo-getresistpoison) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getresistpoison) · [Français](FR-UO-Topic-character-Part-2#uo-getresistpoison) · [Italiano](IT-UO-Topic-character-Part-2#uo-getresistpoison) · [Español](ES-UO-Topic-character-Part-2#uo-getresistpoison) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getresistpoison) · [日本語](JA-UO-Topic-character-Part-2#uo-getresistpoison) · [한국어](KO-UO-Topic-character-Part-2#uo-getresistpoison)
+[Українська](UO-Topic-character-Part-2#uogetresistpoison) · [Русский](RU-UO-Topic-character-Part-2#uogetresistpoison) · [English](EN-UO-Topic-character-Part-2#uogetresistpoison) · [Deutsch](DE-UO-Topic-character-Part-2#uogetresistpoison) · [Français](FR-UO-Topic-character-Part-2#uogetresistpoison) · [Italiano](IT-UO-Topic-character-Part-2#uogetresistpoison) · [Español](ES-UO-Topic-character-Part-2#uogetresistpoison) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetresistpoison) · [日本語](JA-UO-Topic-character-Part-2#uogetresistpoison) · [한국어](KO-UO-Topic-character-Part-2#uogetresistpoison)
 
 <a name="uo-getresistpoison-c-сигнатури"></a>
 ### C#-сигнатури

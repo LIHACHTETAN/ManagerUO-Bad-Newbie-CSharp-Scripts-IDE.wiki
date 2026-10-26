@@ -7,7 +7,7 @@
 Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhängigen Beispielen.
 
 <a id="api-uo-canceltrade"></a>
-### [UO.CancelTrade](DE-UO-Topic-trade#uo-canceltrade)
+### [UO.CancelTrade](DE-UO-Topic-trade#uocanceltrade)
 
 [Handel](DE-UO-Topic-trade)
 
@@ -15,7 +15,7 @@ Bricht den ausgewählten Austausch ab und schließt sein Fenster.
 
 
 <a id="api-uo-clearshoplist"></a>
-### [UO.ClearShopList](DE-UO-Topic-shops-vendors#uo-clearshoplist)
+### [UO.ClearShopList](DE-UO-Topic-shops-vendors#uoclearshoplist)
 
 [Geschäfte und Händler](DE-UO-Topic-shops-vendors)
 
@@ -23,7 +23,7 @@ Entfernt die Regeln für den automatischen Kauf und Verkauf des aktiven Profils.
 
 
 <a id="api-uo-confirmtrade"></a>
-### [UO.ConfirmTrade](DE-UO-Topic-trade#uo-confirmtrade)
+### [UO.ConfirmTrade](DE-UO-Topic-trade#uoconfirmtrade-1)
 
 [Handel](DE-UO-Topic-trade)
 
@@ -31,7 +31,7 @@ Setzt das benutzerdefinierte Zustimmungsflag für die ausgewählte Börse.
 
 
 <a id="api-uo-getshoplist"></a>
-### [UO.GetShopList](DE-UO-Topic-shops-vendors#uo-getshoplist)
+### [UO.GetShopList](DE-UO-Topic-shops-vendors#uogetshoplist)
 
 [Geschäfte und Händler](DE-UO-Topic-shops-vendors)
 
@@ -39,7 +39,7 @@ Liest die Produkte des letzten aktiven Angebots des NPC-Verkäufers. Ermöglicht
 
 
 <a id="api-uo-gettradecontainer"></a>
-### [UO.GetTradeContainer](DE-UO-Topic-trade#uo-gettradecontainer)
+### [UO.GetTradeContainer](DE-UO-Topic-trade#uogettradecontainer-1)
 
 [Handel](DE-UO-Topic-trade)
 
@@ -47,7 +47,7 @@ Gibt den numerischen serial eines von zwei Austauschcontainern zurück.
 
 
 <a id="api-uo-gettradeopponent"></a>
-### [UO.GetTradeOpponent](DE-UO-Topic-trade#uo-gettradeopponent)
+### [UO.GetTradeOpponent](DE-UO-Topic-trade#uogettradeopponent)
 
 [Handel](DE-UO-Topic-trade)
 
@@ -55,7 +55,7 @@ Gibt den numerischen serial des Partnerzeichens zurück.
 
 
 <a id="api-uo-gettradeopponentname"></a>
-### [UO.GetTradeOpponentName](DE-UO-Topic-trade#uo-gettradeopponentname)
+### [UO.GetTradeOpponentName](DE-UO-Topic-trade#uogettradeopponentname)
 
 [Handel](DE-UO-Topic-trade)
 
@@ -63,7 +63,7 @@ Gibt den zusammen mit dem Austauschfenster erhaltenen Partnernamen zurück.
 
 
 <a id="api-uo-istrade"></a>
-### [UO.IsTrade](DE-UO-Topic-trade#uo-istrade)
+### [UO.IsTrade](DE-UO-Topic-trade#uoistrade)
 
 [Handel](DE-UO-Topic-trade)
 
@@ -71,7 +71,7 @@ Prüft, ob ein sicheres Austauschfenster geöffnet ist.
 
 
 <a id="api-uo-sendshopreply"></a>
-### [UO.SendShopReply](DE-UO-Topic-shops-vendors#uo-sendshopreply)
+### [UO.SendShopReply](DE-UO-Topic-shops-vendors#uosendshopreply)
 
 [Geschäfte und Händler](DE-UO-Topic-shops-vendors)
 
@@ -79,7 +79,7 @@ Sendet die Produktauswahl an das letzte aktive Angebot des NPC-Verkäufers. Die 
 
 
 <a id="api-uo-shop"></a>
-### [UO.Shop](DE-UO-Topic-shops-vendors#uo-shop)
+### [UO.Shop](DE-UO-Topic-shops-vendors#uoshop)
 
 [Geschäfte und Händler](DE-UO-Topic-shops-vendors)
 
@@ -87,7 +87,7 @@ Druckt eine lokale Liste der Handelslinien.
 
 
 <a id="api-uo-tradecheck"></a>
-### [UO.TradeCheck](DE-UO-Topic-trade#uo-tradecheck)
+### [UO.TradeCheck](DE-UO-Topic-trade#uotradecheck)
 
 [Handel](DE-UO-Topic-trade)
 
@@ -95,7 +95,7 @@ Liest Zustimmungsflags; Das Drei-Parameter-Formular ändert auch sein eigenes Ko
 
 
 <a id="api-uo-tradecontainer"></a>
-### [UO.TradeContainer](DE-UO-Topic-trade#uo-tradecontainer)
+### [UO.TradeContainer](DE-UO-Topic-trade#uotradecontainer)
 
 [Handel](DE-UO-Topic-trade)
 
@@ -103,7 +103,7 @@ Gibt serial seines Austauschcontainers als Hex-String zurück.
 
 
 <a id="api-uo-tradecount"></a>
-### [UO.TradeCount](DE-UO-Topic-trade#uo-tradecount)
+### [UO.TradeCount](DE-UO-Topic-trade#uotradecount)
 
 [Handel](DE-UO-Topic-trade)
 
@@ -111,7 +111,7 @@ Gibt die Anzahl der offenen Austauschfenster zurück.
 
 
 <a id="api-uo-tradename"></a>
-### [UO.TradeName](DE-UO-Topic-trade#uo-tradename)
+### [UO.TradeName](DE-UO-Topic-trade#uotradename)
 
 [Handel](DE-UO-Topic-trade)
 
@@ -119,7 +119,7 @@ Gibt den Namen des Partners aus dem Austauschfenster nach Index von Null zurück
 
 
 <a id="api-uo-tradeopponent"></a>
-### [UO.TradeOpponent](DE-UO-Topic-trade#uo-tradeopponent)
+### [UO.TradeOpponent](DE-UO-Topic-trade#uotradeopponent)
 
 [Handel](DE-UO-Topic-trade)
 
@@ -127,7 +127,7 @@ Gibt serial des Partnercontainers als Hex-String zurück; Dies ist kein ID-Zeich
 
 
 <a id="api-uo-vendormenu"></a>
-### [UO.VendorMenu](DE-UO-Topic-shops-vendors#uo-vendormenu)
+### [UO.VendorMenu](DE-UO-Topic-shops-vendors#uovendormenu)
 
 [Geschäfte und Händler](DE-UO-Topic-shops-vendors)
 

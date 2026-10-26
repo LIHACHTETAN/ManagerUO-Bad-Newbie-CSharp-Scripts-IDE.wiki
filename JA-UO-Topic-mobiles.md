@@ -10,36 +10,36 @@
 
 |トピック |コマンドと説明 |
 | --- | --- |
-| Players | [UO.GetMobiles](JA-UO-Topic-mobiles#uo-getmobiles) · [UO.FindMobile](JA-UO-Topic-search-Part-2#uo-findmobile) |
-| NPC | [UO.IsNpc](JA-UO-Topic-mobiles#uo-isnpc) · [UO.FindMobile](JA-UO-Topic-search-Part-2#uo-findmobile) |
-| Monsters | [UO.FindType](JA-UO-Topic-search-Part-2#uo-findtype) · [UO.FindMobile](JA-UO-Topic-search-Part-2#uo-findmobile) |
-| Pets | [UO.GetPetsCurrent](JA-UO-Topic-mobiles#uo-getpetscurrent) · [UO.GetPetsMax](JA-UO-Topic-mobiles#uo-getpetsmax) |
-| Followers | [UO.GetFollowers](JA-UO-Topic-mobiles#uo-getfollowers) · [UO.GetFollowersMax](JA-UO-Topic-mobiles#uo-getfollowersmax) |
-| Name / Serial / Body | [UO.GetName](JA-UO-Topic-items#uo-getname) · [UO.GetSerial](JA-UO-Topic-items#uo-getserial) · [UO.GetType](JA-UO-Topic-items#uo-gettype) |
-|座標 | [UO.GetX](JA-UO-Topic-world-geometry#uo-getx) · [UO.GetY](JA-UO-Topic-world-geometry#uo-gety) ​​· [UO.GetZ](JA-UO-Topic-world-geometry-Part-2#uo-getz) |
-| Distance | [UO.GetDistance](JA-UO-Topic-world-geometry#uo-getdistance) |
-| Notoriety | [UO.Notoriety](JA-UO-Topic-mobiles#uo-notoriety) |
-| Status | [UO.GetStatus](JA-UO-Topic-character-Part-3#uo-getstatus) · [UO.Alive](JA-UO-Topic-character#uo-alive) · [UO.Dead](JA-UO-Topic-character#uo-dead) · [UO.Hidden](JA-UO-Topic-character-Part-3#uo-hidden) · [UO.Poisoned](JA-UO-Topic-character-Part-4#uo-poisoned) · [UO.Paralyzed](JA-UO-Topic-character-Part-4#uo-paralyzed) |
-| Rename | [UO.Rename](JA-UO-Topic-mobiles#uo-rename) |
+| Players | [UO.GetMobiles](JA-UO-Topic-mobiles#uogetmobiles-1) · [UO.FindMobile](JA-UO-Topic-search-Part-2#uofindmobile) |
+| NPC | [UO.IsNpc](JA-UO-Topic-mobiles#uoisnpc-1) · [UO.FindMobile](JA-UO-Topic-search-Part-2#uofindmobile) |
+| Monsters | [UO.FindType](JA-UO-Topic-search-Part-2#uofindtype) · [UO.FindMobile](JA-UO-Topic-search-Part-2#uofindmobile) |
+| Pets | [UO.GetPetsCurrent](JA-UO-Topic-mobiles#uogetpetscurrent) · [UO.GetPetsMax](JA-UO-Topic-mobiles#uogetpetsmax) |
+| Followers | [UO.GetFollowers](JA-UO-Topic-mobiles#uogetfollowers) · [UO.GetFollowersMax](JA-UO-Topic-mobiles#uogetfollowersmax) |
+| Name / Serial / Body | [UO.GetName](JA-UO-Topic-items#uogetname) · [UO.GetSerial](JA-UO-Topic-items#uogetserial) · [UO.GetType](JA-UO-Topic-items#uogettype) |
+|座標 | [UO.GetX](JA-UO-Topic-world-geometry#uogetx) · [UO.GetY](JA-UO-Topic-world-geometry#uogety) ​​· [UO.GetZ](JA-UO-Topic-world-geometry-Part-2#uogetz) |
+| Distance | [UO.GetDistance](JA-UO-Topic-world-geometry#uogetdistance-1) |
+| Notoriety | [UO.Notoriety](JA-UO-Topic-mobiles#uonotoriety) |
+| Status | [UO.GetStatus](JA-UO-Topic-character-Part-3#uogetstatus) · [UO.Alive](JA-UO-Topic-character#uoalive) · [UO.Dead](JA-UO-Topic-character#uodead) · [UO.Hidden](JA-UO-Topic-character-Part-3#uohidden) · [UO.Poisoned](JA-UO-Topic-character-Part-4#uopoisoned) · [UO.Paralyzed](JA-UO-Topic-character-Part-4#uoparalyzed) |
+| Rename | [UO.Rename](JA-UO-Topic-mobiles#uorename) |
 
 <a id="все-команды-темы"></a>
 ## すべてのテーマコマンド
 
 ### プレイヤー / NPC / モンスター
 
-[UO.GetMobile](JA-UO-Topic-mobiles#uo-getmobile) · [UO.GetMobiles](JA-UO-Topic-mobiles#uo-getmobiles) · [UO.IsNpc](JA-UO-Topic-mobiles#uo-isnpc)
+[UO.GetMobile](JA-UO-Topic-mobiles#uogetmobile) · [UO.GetMobiles](JA-UO-Topic-mobiles#uogetmobiles-1) · [UO.IsNpc](JA-UO-Topic-mobiles#uoisnpc-1)
 
 ### ペット / Followers
 
-[UO.Followers](JA-UO-Topic-mobiles#uo-followers) · [UO.GetFollowers](JA-UO-Topic-mobiles#uo-getfollowers) · [UO.FollowersMax](JA-UO-Topic-mobiles#uo-followersmax) · [UO.GetFollowersMax](JA-UO-Topic-mobiles#uo-getfollowersmax) · [UO.PetsCurrent](JA-UO-Topic-mobiles#uo-petscurrent) · [UO.GetPetsCurrent](JA-UO-Topic-mobiles#uo-getpetscurrent) · [UO.PetsMax](JA-UO-Topic-mobiles#uo-petsmax) · [UO.GetPetsMax](JA-UO-Topic-mobiles#uo-getpetsmax)
+[UO.Followers](JA-UO-Topic-mobiles#uofollowers) · [UO.GetFollowers](JA-UO-Topic-mobiles#uogetfollowers) · [UO.FollowersMax](JA-UO-Topic-mobiles#uofollowersmax) · [UO.GetFollowersMax](JA-UO-Topic-mobiles#uogetfollowersmax) · [UO.PetsCurrent](JA-UO-Topic-mobiles#uopetscurrent) · [UO.GetPetsCurrent](JA-UO-Topic-mobiles#uogetpetscurrent) · [UO.PetsMax](JA-UO-Topic-mobiles#uopetsmax) · [UO.GetPetsMax](JA-UO-Topic-mobiles#uogetpetsmax)
 
 ### Notoriety
 
-[UO.Notoriety](JA-UO-Topic-mobiles#uo-notoriety) · [UO.GetNotoriety](JA-UO-Topic-mobiles#uo-getnotoriety)
+[UO.Notoriety](JA-UO-Topic-mobiles#uonotoriety) · [UO.GetNotoriety](JA-UO-Topic-mobiles#uogetnotoriety-1)
 
 ### Rename
 
-[UO.CanChangeName](JA-UO-Topic-mobiles#uo-canchangename) · [UO.MobileCanBeRenamed](JA-UO-Topic-mobiles#uo-mobilecanberenamed) · [UO.Rename](JA-UO-Topic-mobiles#uo-rename) · [UO.RenameMobile](JA-UO-Topic-mobiles#uo-renamemobile)
+[UO.CanChangeName](JA-UO-Topic-mobiles#uocanchangename) · [UO.MobileCanBeRenamed](JA-UO-Topic-mobiles#uomobilecanberenamed) · [UO.Rename](JA-UO-Topic-mobiles#uorename) · [UO.RenameMobile](JA-UO-Topic-mobiles#uorenamemobile)
 
 ## このトピックに関する例
 
@@ -47,7 +47,7 @@
 
 ### UO.GetMobiles
 
-[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-mobiles#uo-getmobiles)
+[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-mobiles#uogetmobiles-1)
 
 ```csharp
 var radius = 12;
@@ -72,7 +72,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 
 ### UO.GetNotoriety
 
-[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-mobiles#uo-getnotoriety)
+[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-mobiles#uogetnotoriety-1)
 
 ```csharp
 var value = UO.GetNotoriety();
@@ -86,7 +86,7 @@ UO.Print("GetNotoriety: " + Convert.ToString(value));
 <a name="uo-canchangename"></a>
 ## UO.CanChangeName
 
-[Українська](UO-Topic-mobiles#uo-canchangename) · [Русский](RU-UO-Topic-mobiles#uo-canchangename) · [English](EN-UO-Topic-mobiles#uo-canchangename) · [Deutsch](DE-UO-Topic-mobiles#uo-canchangename) · [Français](FR-UO-Topic-mobiles#uo-canchangename) · [Italiano](IT-UO-Topic-mobiles#uo-canchangename) · [Español](ES-UO-Topic-mobiles#uo-canchangename) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-canchangename) · [日本語](JA-UO-Topic-mobiles#uo-canchangename) · [한국어](KO-UO-Topic-mobiles#uo-canchangename)
+[Українська](UO-Topic-mobiles#uocanchangename) · [Русский](RU-UO-Topic-mobiles#uocanchangename) · [English](EN-UO-Topic-mobiles#uocanchangename) · [Deutsch](DE-UO-Topic-mobiles#uocanchangename) · [Français](FR-UO-Topic-mobiles#uocanchangename) · [Italiano](IT-UO-Topic-mobiles#uocanchangename) · [Español](ES-UO-Topic-mobiles#uocanchangename) · [繁體中文](ZH-TW-UO-Topic-mobiles#uocanchangename) · [日本語](JA-UO-Topic-mobiles#uocanchangename) · [한국어](KO-UO-Topic-mobiles#uocanchangename)
 
 <a name="uo-canchangename-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -270,7 +270,7 @@ public int CanChangeName(InjectionValue id) => bridge.CanChangeName(GetObject(id
 <a name="uo-followers"></a>
 ## UO.Followers
 
-[Українська](UO-Topic-mobiles#uo-followers) · [Русский](RU-UO-Topic-mobiles#uo-followers) · [English](EN-UO-Topic-mobiles#uo-followers) · [Deutsch](DE-UO-Topic-mobiles#uo-followers) · [Français](FR-UO-Topic-mobiles#uo-followers) · [Italiano](IT-UO-Topic-mobiles#uo-followers) · [Español](ES-UO-Topic-mobiles#uo-followers) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-followers) · [日本語](JA-UO-Topic-mobiles#uo-followers) · [한국어](KO-UO-Topic-mobiles#uo-followers)
+[Українська](UO-Topic-mobiles#uofollowers) · [Русский](RU-UO-Topic-mobiles#uofollowers) · [English](EN-UO-Topic-mobiles#uofollowers) · [Deutsch](DE-UO-Topic-mobiles#uofollowers) · [Français](FR-UO-Topic-mobiles#uofollowers) · [Italiano](IT-UO-Topic-mobiles#uofollowers) · [Español](ES-UO-Topic-mobiles#uofollowers) · [繁體中文](ZH-TW-UO-Topic-mobiles#uofollowers) · [日本語](JA-UO-Topic-mobiles#uofollowers) · [한국어](KO-UO-Topic-mobiles#uofollowers)
 
 <a name="uo-followers-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -473,7 +473,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 <a name="uo-followersmax"></a>
 ## UO.FollowersMax
 
-[Українська](UO-Topic-mobiles#uo-followersmax) · [Русский](RU-UO-Topic-mobiles#uo-followersmax) · [English](EN-UO-Topic-mobiles#uo-followersmax) · [Deutsch](DE-UO-Topic-mobiles#uo-followersmax) · [Français](FR-UO-Topic-mobiles#uo-followersmax) · [Italiano](IT-UO-Topic-mobiles#uo-followersmax) · [Español](ES-UO-Topic-mobiles#uo-followersmax) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-followersmax) · [日本語](JA-UO-Topic-mobiles#uo-followersmax) · [한국어](KO-UO-Topic-mobiles#uo-followersmax)
+[Українська](UO-Topic-mobiles#uofollowersmax) · [Русский](RU-UO-Topic-mobiles#uofollowersmax) · [English](EN-UO-Topic-mobiles#uofollowersmax) · [Deutsch](DE-UO-Topic-mobiles#uofollowersmax) · [Français](FR-UO-Topic-mobiles#uofollowersmax) · [Italiano](IT-UO-Topic-mobiles#uofollowersmax) · [Español](ES-UO-Topic-mobiles#uofollowersmax) · [繁體中文](ZH-TW-UO-Topic-mobiles#uofollowersmax) · [日本語](JA-UO-Topic-mobiles#uofollowersmax) · [한국어](KO-UO-Topic-mobiles#uofollowersmax)
 
 <a name="uo-followersmax-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -676,7 +676,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 <a name="uo-getfollowers"></a>
 ## UO.GetFollowers
 
-[Українська](UO-Topic-mobiles#uo-getfollowers) · [Русский](RU-UO-Topic-mobiles#uo-getfollowers) · [English](EN-UO-Topic-mobiles#uo-getfollowers) · [Deutsch](DE-UO-Topic-mobiles#uo-getfollowers) · [Français](FR-UO-Topic-mobiles#uo-getfollowers) · [Italiano](IT-UO-Topic-mobiles#uo-getfollowers) · [Español](ES-UO-Topic-mobiles#uo-getfollowers) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-getfollowers) · [日本語](JA-UO-Topic-mobiles#uo-getfollowers) · [한국어](KO-UO-Topic-mobiles#uo-getfollowers)
+[Українська](UO-Topic-mobiles#uogetfollowers) · [Русский](RU-UO-Topic-mobiles#uogetfollowers) · [English](EN-UO-Topic-mobiles#uogetfollowers) · [Deutsch](DE-UO-Topic-mobiles#uogetfollowers) · [Français](FR-UO-Topic-mobiles#uogetfollowers) · [Italiano](IT-UO-Topic-mobiles#uogetfollowers) · [Español](ES-UO-Topic-mobiles#uogetfollowers) · [繁體中文](ZH-TW-UO-Topic-mobiles#uogetfollowers) · [日本語](JA-UO-Topic-mobiles#uogetfollowers) · [한국어](KO-UO-Topic-mobiles#uogetfollowers)
 
 <a name="uo-getfollowers-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -879,7 +879,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 <a name="uo-getfollowersmax"></a>
 ## UO.GetFollowersMax
 
-[Українська](UO-Topic-mobiles#uo-getfollowersmax) · [Русский](RU-UO-Topic-mobiles#uo-getfollowersmax) · [English](EN-UO-Topic-mobiles#uo-getfollowersmax) · [Deutsch](DE-UO-Topic-mobiles#uo-getfollowersmax) · [Français](FR-UO-Topic-mobiles#uo-getfollowersmax) · [Italiano](IT-UO-Topic-mobiles#uo-getfollowersmax) · [Español](ES-UO-Topic-mobiles#uo-getfollowersmax) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-getfollowersmax) · [日本語](JA-UO-Topic-mobiles#uo-getfollowersmax) · [한국어](KO-UO-Topic-mobiles#uo-getfollowersmax)
+[Українська](UO-Topic-mobiles#uogetfollowersmax) · [Русский](RU-UO-Topic-mobiles#uogetfollowersmax) · [English](EN-UO-Topic-mobiles#uogetfollowersmax) · [Deutsch](DE-UO-Topic-mobiles#uogetfollowersmax) · [Français](FR-UO-Topic-mobiles#uogetfollowersmax) · [Italiano](IT-UO-Topic-mobiles#uogetfollowersmax) · [Español](ES-UO-Topic-mobiles#uogetfollowersmax) · [繁體中文](ZH-TW-UO-Topic-mobiles#uogetfollowersmax) · [日本語](JA-UO-Topic-mobiles#uogetfollowersmax) · [한국어](KO-UO-Topic-mobiles#uogetfollowersmax)
 
 <a name="uo-getfollowersmax-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1082,7 +1082,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 <a name="uo-getmobile"></a>
 ## UO.GetMobile
 
-[Українська](UO-Topic-mobiles#uo-getmobile) · [Русский](RU-UO-Topic-mobiles#uo-getmobile) · [English](EN-UO-Topic-mobiles#uo-getmobile) · [Deutsch](DE-UO-Topic-mobiles#uo-getmobile) · [Français](FR-UO-Topic-mobiles#uo-getmobile) · [Italiano](IT-UO-Topic-mobiles#uo-getmobile) · [Español](ES-UO-Topic-mobiles#uo-getmobile) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-getmobile) · [日本語](JA-UO-Topic-mobiles#uo-getmobile) · [한국어](KO-UO-Topic-mobiles#uo-getmobile)
+[Українська](UO-Topic-mobiles#uogetmobile) · [Русский](RU-UO-Topic-mobiles#uogetmobile) · [English](EN-UO-Topic-mobiles#uogetmobile) · [Deutsch](DE-UO-Topic-mobiles#uogetmobile) · [Français](FR-UO-Topic-mobiles#uogetmobile) · [Italiano](IT-UO-Topic-mobiles#uogetmobile) · [Español](ES-UO-Topic-mobiles#uogetmobile) · [繁體中文](ZH-TW-UO-Topic-mobiles#uogetmobile) · [日本語](JA-UO-Topic-mobiles#uogetmobile) · [한국어](KO-UO-Topic-mobiles#uogetmobile)
 
 <a name="uo-getmobile-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1265,7 +1265,7 @@ case "getmobile":
 <a name="uo-getmobiles"></a>
 ## UO.GetMobiles
 
-[Українська](UO-Topic-mobiles#uo-getmobiles) · [Русский](RU-UO-Topic-mobiles#uo-getmobiles) · [English](EN-UO-Topic-mobiles#uo-getmobiles) · [Deutsch](DE-UO-Topic-mobiles#uo-getmobiles) · [Français](FR-UO-Topic-mobiles#uo-getmobiles) · [Italiano](IT-UO-Topic-mobiles#uo-getmobiles) · [Español](ES-UO-Topic-mobiles#uo-getmobiles) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-getmobiles) · [日本語](JA-UO-Topic-mobiles#uo-getmobiles) · [한국어](KO-UO-Topic-mobiles#uo-getmobiles)
+[Українська](UO-Topic-mobiles#uogetmobiles-1) · [Русский](RU-UO-Topic-mobiles#uogetmobiles-1) · [English](EN-UO-Topic-mobiles#uogetmobiles-1) · [Deutsch](DE-UO-Topic-mobiles#uogetmobiles-1) · [Français](FR-UO-Topic-mobiles#uogetmobiles-1) · [Italiano](IT-UO-Topic-mobiles#uogetmobiles-1) · [Español](ES-UO-Topic-mobiles#uogetmobiles-1) · [繁體中文](ZH-TW-UO-Topic-mobiles#uogetmobiles-1) · [日本語](JA-UO-Topic-mobiles#uogetmobiles-1) · [한국어](KO-UO-Topic-mobiles#uogetmobiles-1)
 
 <a name="uo-getmobiles-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1623,7 +1623,7 @@ values => CompactGetMobiles(values)
 <a name="uo-getnotoriety"></a>
 ## UO.GetNotoriety
 
-[Українська](UO-Topic-mobiles#uo-getnotoriety) · [Русский](RU-UO-Topic-mobiles#uo-getnotoriety) · [English](EN-UO-Topic-mobiles#uo-getnotoriety) · [Deutsch](DE-UO-Topic-mobiles#uo-getnotoriety) · [Français](FR-UO-Topic-mobiles#uo-getnotoriety) · [Italiano](IT-UO-Topic-mobiles#uo-getnotoriety) · [Español](ES-UO-Topic-mobiles#uo-getnotoriety) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-getnotoriety) · [日本語](JA-UO-Topic-mobiles#uo-getnotoriety) · [한국어](KO-UO-Topic-mobiles#uo-getnotoriety)
+[Українська](UO-Topic-mobiles#uogetnotoriety-1) · [Русский](RU-UO-Topic-mobiles#uogetnotoriety-1) · [English](EN-UO-Topic-mobiles#uogetnotoriety-1) · [Deutsch](DE-UO-Topic-mobiles#uogetnotoriety-1) · [Français](FR-UO-Topic-mobiles#uogetnotoriety-1) · [Italiano](IT-UO-Topic-mobiles#uogetnotoriety-1) · [Español](ES-UO-Topic-mobiles#uogetnotoriety-1) · [繁體中文](ZH-TW-UO-Topic-mobiles#uogetnotoriety-1) · [日本語](JA-UO-Topic-mobiles#uogetnotoriety-1) · [한국어](KO-UO-Topic-mobiles#uogetnotoriety-1)
 
 <a name="uo-getnotoriety-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1839,7 +1839,7 @@ public int GetNotoriety(string id) => GetNotoriety(GetObject(id));
 <a name="uo-getpetscurrent"></a>
 ## UO.GetPetsCurrent
 
-[Українська](UO-Topic-mobiles#uo-getpetscurrent) · [Русский](RU-UO-Topic-mobiles#uo-getpetscurrent) · [English](EN-UO-Topic-mobiles#uo-getpetscurrent) · [Deutsch](DE-UO-Topic-mobiles#uo-getpetscurrent) · [Français](FR-UO-Topic-mobiles#uo-getpetscurrent) · [Italiano](IT-UO-Topic-mobiles#uo-getpetscurrent) · [Español](ES-UO-Topic-mobiles#uo-getpetscurrent) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-getpetscurrent) · [日本語](JA-UO-Topic-mobiles#uo-getpetscurrent) · [한국어](KO-UO-Topic-mobiles#uo-getpetscurrent)
+[Українська](UO-Topic-mobiles#uogetpetscurrent) · [Русский](RU-UO-Topic-mobiles#uogetpetscurrent) · [English](EN-UO-Topic-mobiles#uogetpetscurrent) · [Deutsch](DE-UO-Topic-mobiles#uogetpetscurrent) · [Français](FR-UO-Topic-mobiles#uogetpetscurrent) · [Italiano](IT-UO-Topic-mobiles#uogetpetscurrent) · [Español](ES-UO-Topic-mobiles#uogetpetscurrent) · [繁體中文](ZH-TW-UO-Topic-mobiles#uogetpetscurrent) · [日本語](JA-UO-Topic-mobiles#uogetpetscurrent) · [한국어](KO-UO-Topic-mobiles#uogetpetscurrent)
 
 <a name="uo-getpetscurrent-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2042,7 +2042,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 <a name="uo-getpetsmax"></a>
 ## UO.GetPetsMax
 
-[Українська](UO-Topic-mobiles#uo-getpetsmax) · [Русский](RU-UO-Topic-mobiles#uo-getpetsmax) · [English](EN-UO-Topic-mobiles#uo-getpetsmax) · [Deutsch](DE-UO-Topic-mobiles#uo-getpetsmax) · [Français](FR-UO-Topic-mobiles#uo-getpetsmax) · [Italiano](IT-UO-Topic-mobiles#uo-getpetsmax) · [Español](ES-UO-Topic-mobiles#uo-getpetsmax) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-getpetsmax) · [日本語](JA-UO-Topic-mobiles#uo-getpetsmax) · [한국어](KO-UO-Topic-mobiles#uo-getpetsmax)
+[Українська](UO-Topic-mobiles#uogetpetsmax) · [Русский](RU-UO-Topic-mobiles#uogetpetsmax) · [English](EN-UO-Topic-mobiles#uogetpetsmax) · [Deutsch](DE-UO-Topic-mobiles#uogetpetsmax) · [Français](FR-UO-Topic-mobiles#uogetpetsmax) · [Italiano](IT-UO-Topic-mobiles#uogetpetsmax) · [Español](ES-UO-Topic-mobiles#uogetpetsmax) · [繁體中文](ZH-TW-UO-Topic-mobiles#uogetpetsmax) · [日本語](JA-UO-Topic-mobiles#uogetpetsmax) · [한국어](KO-UO-Topic-mobiles#uogetpetsmax)
 
 <a name="uo-getpetsmax-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2245,7 +2245,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 <a name="uo-isnpc-explicit"></a>
 ## UO.IsNPC
 
-[Українська](UO-Topic-mobiles#uo-isnpc-explicit) · [Русский](RU-UO-Topic-mobiles#uo-isnpc-explicit) · [English](EN-UO-Topic-mobiles#uo-isnpc-explicit) · [Deutsch](DE-UO-Topic-mobiles#uo-isnpc-explicit) · [Français](FR-UO-Topic-mobiles#uo-isnpc-explicit) · [Italiano](IT-UO-Topic-mobiles#uo-isnpc-explicit) · [Español](ES-UO-Topic-mobiles#uo-isnpc-explicit) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-isnpc-explicit) · [日本語](JA-UO-Topic-mobiles#uo-isnpc-explicit) · [한국어](KO-UO-Topic-mobiles#uo-isnpc-explicit)
+[Українська](UO-Topic-mobiles#uoisnpc) · [Русский](RU-UO-Topic-mobiles#uoisnpc) · [English](EN-UO-Topic-mobiles#uoisnpc) · [Deutsch](DE-UO-Topic-mobiles#uoisnpc) · [Français](FR-UO-Topic-mobiles#uoisnpc) · [Italiano](IT-UO-Topic-mobiles#uoisnpc) · [Español](ES-UO-Topic-mobiles#uoisnpc) · [繁體中文](ZH-TW-UO-Topic-mobiles#uoisnpc) · [日本語](JA-UO-Topic-mobiles#uoisnpc) · [한국어](KO-UO-Topic-mobiles#uoisnpc)
 
 <a name="uo-isnpc-explicit-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2392,7 +2392,7 @@ case "isnpc": return new InjectionValue(bridge.IsNpc(Arg(0)));
 <a name="uo-isnpc"></a>
 ## UO.IsNpc
 
-[Українська](UO-Topic-mobiles#uo-isnpc) · [Русский](RU-UO-Topic-mobiles#uo-isnpc) · [English](EN-UO-Topic-mobiles#uo-isnpc) · [Deutsch](DE-UO-Topic-mobiles#uo-isnpc) · [Français](FR-UO-Topic-mobiles#uo-isnpc) · [Italiano](IT-UO-Topic-mobiles#uo-isnpc) · [Español](ES-UO-Topic-mobiles#uo-isnpc) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-isnpc) · [日本語](JA-UO-Topic-mobiles#uo-isnpc) · [한국어](KO-UO-Topic-mobiles#uo-isnpc)
+[Українська](UO-Topic-mobiles#uoisnpc-1) · [Русский](RU-UO-Topic-mobiles#uoisnpc-1) · [English](EN-UO-Topic-mobiles#uoisnpc-1) · [Deutsch](DE-UO-Topic-mobiles#uoisnpc-1) · [Français](FR-UO-Topic-mobiles#uoisnpc-1) · [Italiano](IT-UO-Topic-mobiles#uoisnpc-1) · [Español](ES-UO-Topic-mobiles#uoisnpc-1) · [繁體中文](ZH-TW-UO-Topic-mobiles#uoisnpc-1) · [日本語](JA-UO-Topic-mobiles#uoisnpc-1) · [한국어](KO-UO-Topic-mobiles#uoisnpc-1)
 
 <a name="uo-isnpc-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2571,7 +2571,7 @@ public int IsNpc(string id) => IsNpc(GetObject(id));
 <a name="uo-mobilecanberenamed"></a>
 ## UO.MobileCanBeRenamed
 
-[Українська](UO-Topic-mobiles#uo-mobilecanberenamed) · [Русский](RU-UO-Topic-mobiles#uo-mobilecanberenamed) · [English](EN-UO-Topic-mobiles#uo-mobilecanberenamed) · [Deutsch](DE-UO-Topic-mobiles#uo-mobilecanberenamed) · [Français](FR-UO-Topic-mobiles#uo-mobilecanberenamed) · [Italiano](IT-UO-Topic-mobiles#uo-mobilecanberenamed) · [Español](ES-UO-Topic-mobiles#uo-mobilecanberenamed) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-mobilecanberenamed) · [日本語](JA-UO-Topic-mobiles#uo-mobilecanberenamed) · [한국어](KO-UO-Topic-mobiles#uo-mobilecanberenamed)
+[Українська](UO-Topic-mobiles#uomobilecanberenamed) · [Русский](RU-UO-Topic-mobiles#uomobilecanberenamed) · [English](EN-UO-Topic-mobiles#uomobilecanberenamed) · [Deutsch](DE-UO-Topic-mobiles#uomobilecanberenamed) · [Français](FR-UO-Topic-mobiles#uomobilecanberenamed) · [Italiano](IT-UO-Topic-mobiles#uomobilecanberenamed) · [Español](ES-UO-Topic-mobiles#uomobilecanberenamed) · [繁體中文](ZH-TW-UO-Topic-mobiles#uomobilecanberenamed) · [日本語](JA-UO-Topic-mobiles#uomobilecanberenamed) · [한국어](KO-UO-Topic-mobiles#uomobilecanberenamed)
 
 <a name="uo-mobilecanberenamed-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2755,7 +2755,7 @@ case "mobilecanberenamed": return new InjectionValue(bridge.CanChangeName(Arg(0)
 <a name="uo-notoriety"></a>
 ## UO.Notoriety
 
-[Українська](UO-Topic-mobiles#uo-notoriety) · [Русский](RU-UO-Topic-mobiles#uo-notoriety) · [English](EN-UO-Topic-mobiles#uo-notoriety) · [Deutsch](DE-UO-Topic-mobiles#uo-notoriety) · [Français](FR-UO-Topic-mobiles#uo-notoriety) · [Italiano](IT-UO-Topic-mobiles#uo-notoriety) · [Español](ES-UO-Topic-mobiles#uo-notoriety) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-notoriety) · [日本語](JA-UO-Topic-mobiles#uo-notoriety) · [한국어](KO-UO-Topic-mobiles#uo-notoriety)
+[Українська](UO-Topic-mobiles#uonotoriety) · [Русский](RU-UO-Topic-mobiles#uonotoriety) · [English](EN-UO-Topic-mobiles#uonotoriety) · [Deutsch](DE-UO-Topic-mobiles#uonotoriety) · [Français](FR-UO-Topic-mobiles#uonotoriety) · [Italiano](IT-UO-Topic-mobiles#uonotoriety) · [Español](ES-UO-Topic-mobiles#uonotoriety) · [繁體中文](ZH-TW-UO-Topic-mobiles#uonotoriety) · [日本語](JA-UO-Topic-mobiles#uonotoriety) · [한국어](KO-UO-Topic-mobiles#uonotoriety)
 
 <a name="uo-notoriety-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2916,7 +2916,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 <a name="uo-petscurrent"></a>
 ## UO.PetsCurrent
 
-[Українська](UO-Topic-mobiles#uo-petscurrent) · [Русский](RU-UO-Topic-mobiles#uo-petscurrent) · [English](EN-UO-Topic-mobiles#uo-petscurrent) · [Deutsch](DE-UO-Topic-mobiles#uo-petscurrent) · [Français](FR-UO-Topic-mobiles#uo-petscurrent) · [Italiano](IT-UO-Topic-mobiles#uo-petscurrent) · [Español](ES-UO-Topic-mobiles#uo-petscurrent) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-petscurrent) · [日本語](JA-UO-Topic-mobiles#uo-petscurrent) · [한국어](KO-UO-Topic-mobiles#uo-petscurrent)
+[Українська](UO-Topic-mobiles#uopetscurrent) · [Русский](RU-UO-Topic-mobiles#uopetscurrent) · [English](EN-UO-Topic-mobiles#uopetscurrent) · [Deutsch](DE-UO-Topic-mobiles#uopetscurrent) · [Français](FR-UO-Topic-mobiles#uopetscurrent) · [Italiano](IT-UO-Topic-mobiles#uopetscurrent) · [Español](ES-UO-Topic-mobiles#uopetscurrent) · [繁體中文](ZH-TW-UO-Topic-mobiles#uopetscurrent) · [日本語](JA-UO-Topic-mobiles#uopetscurrent) · [한국어](KO-UO-Topic-mobiles#uopetscurrent)
 
 <a name="uo-petscurrent-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -3114,7 +3114,7 @@ case "petscurrent": return new InjectionValue(bridge.Followers);
 <a name="uo-petsmax"></a>
 ## UO.PetsMax
 
-[Українська](UO-Topic-mobiles#uo-petsmax) · [Русский](RU-UO-Topic-mobiles#uo-petsmax) · [English](EN-UO-Topic-mobiles#uo-petsmax) · [Deutsch](DE-UO-Topic-mobiles#uo-petsmax) · [Français](FR-UO-Topic-mobiles#uo-petsmax) · [Italiano](IT-UO-Topic-mobiles#uo-petsmax) · [Español](ES-UO-Topic-mobiles#uo-petsmax) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-petsmax) · [日本語](JA-UO-Topic-mobiles#uo-petsmax) · [한국어](KO-UO-Topic-mobiles#uo-petsmax)
+[Українська](UO-Topic-mobiles#uopetsmax) · [Русский](RU-UO-Topic-mobiles#uopetsmax) · [English](EN-UO-Topic-mobiles#uopetsmax) · [Deutsch](DE-UO-Topic-mobiles#uopetsmax) · [Français](FR-UO-Topic-mobiles#uopetsmax) · [Italiano](IT-UO-Topic-mobiles#uopetsmax) · [Español](ES-UO-Topic-mobiles#uopetsmax) · [繁體中文](ZH-TW-UO-Topic-mobiles#uopetsmax) · [日本語](JA-UO-Topic-mobiles#uopetsmax) · [한국어](KO-UO-Topic-mobiles#uopetsmax)
 
 <a name="uo-petsmax-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -3312,7 +3312,7 @@ case "petsmax": return new InjectionValue(bridge.FollowersMax);
 <a name="uo-rename"></a>
 ## UO.Rename
 
-[Українська](UO-Topic-mobiles#uo-rename) · [Русский](RU-UO-Topic-mobiles#uo-rename) · [English](EN-UO-Topic-mobiles#uo-rename) · [Deutsch](DE-UO-Topic-mobiles#uo-rename) · [Français](FR-UO-Topic-mobiles#uo-rename) · [Italiano](IT-UO-Topic-mobiles#uo-rename) · [Español](ES-UO-Topic-mobiles#uo-rename) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-rename) · [日本語](JA-UO-Topic-mobiles#uo-rename) · [한국어](KO-UO-Topic-mobiles#uo-rename)
+[Українська](UO-Topic-mobiles#uorename) · [Русский](RU-UO-Topic-mobiles#uorename) · [English](EN-UO-Topic-mobiles#uorename) · [Deutsch](DE-UO-Topic-mobiles#uorename) · [Français](FR-UO-Topic-mobiles#uorename) · [Italiano](IT-UO-Topic-mobiles#uorename) · [Español](ES-UO-Topic-mobiles#uorename) · [繁體中文](ZH-TW-UO-Topic-mobiles#uorename) · [日本語](JA-UO-Topic-mobiles#uorename) · [한국어](KO-UO-Topic-mobiles#uorename)
 
 <a name="uo-rename-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -3474,7 +3474,7 @@ case "rename": bridge.RenameMobile(Arg(0, bridge.LastTarget), Text(1)); break;
 <a name="uo-renamemobile"></a>
 ## UO.RenameMobile
 
-[Українська](UO-Topic-mobiles#uo-renamemobile) · [Русский](RU-UO-Topic-mobiles#uo-renamemobile) · [English](EN-UO-Topic-mobiles#uo-renamemobile) · [Deutsch](DE-UO-Topic-mobiles#uo-renamemobile) · [Français](FR-UO-Topic-mobiles#uo-renamemobile) · [Italiano](IT-UO-Topic-mobiles#uo-renamemobile) · [Español](ES-UO-Topic-mobiles#uo-renamemobile) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-renamemobile) · [日本語](JA-UO-Topic-mobiles#uo-renamemobile) · [한국어](KO-UO-Topic-mobiles#uo-renamemobile)
+[Українська](UO-Topic-mobiles#uorenamemobile) · [Русский](RU-UO-Topic-mobiles#uorenamemobile) · [English](EN-UO-Topic-mobiles#uorenamemobile) · [Deutsch](DE-UO-Topic-mobiles#uorenamemobile) · [Français](FR-UO-Topic-mobiles#uorenamemobile) · [Italiano](IT-UO-Topic-mobiles#uorenamemobile) · [Español](ES-UO-Topic-mobiles#uorenamemobile) · [繁體中文](ZH-TW-UO-Topic-mobiles#uorenamemobile) · [日本語](JA-UO-Topic-mobiles#uorenamemobile) · [한국어](KO-UO-Topic-mobiles#uorenamemobile)
 
 <a name="uo-renamemobile-c-のシグネチャ"></a>
 ### C# のシグネチャ

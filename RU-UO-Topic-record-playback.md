@@ -10,15 +10,15 @@
 
 | Тема | Команды и пояснения |
 | --- | --- |
-| SetRec | [UO.SetRec](RU-UO-Topic-record-playback#uo-setrec) |
-| UseRec | [UO.UseRec](RU-UO-Topic-record-playback#uo-userec) |
+| SetRec | [UO.SetRec](RU-UO-Topic-record-playback#uosetrec-1) |
+| UseRec | [UO.UseRec](RU-UO-Topic-record-playback#uouserec-1) |
 
 <a id="все-команды-темы"></a>
 ## Все команды темы
 
 ### Запись
 
-[UO.SetRec](RU-UO-Topic-record-playback#uo-setrec) · [UO.UseRec](RU-UO-Topic-record-playback#uo-userec)
+[UO.SetRec](RU-UO-Topic-record-playback#uosetrec-1) · [UO.UseRec](RU-UO-Topic-record-playback#uouserec-1)
 
 ## Примеры по теме
 
@@ -26,7 +26,7 @@
 
 ### UO.SetRec
 
-[Параметры, результат и все сценарии](RU-UO-Topic-record-playback#uo-setrec)
+[Параметры, результат и все сценарии](RU-UO-Topic-record-playback#uosetrec-1)
 
 ```csharp
 UO.SetRec();
@@ -35,7 +35,7 @@ UO.Light(15);
 
 ### UO.UseRec
 
-[Параметры, результат и все сценарии](RU-UO-Topic-record-playback#uo-userec)
+[Параметры, результат и все сценарии](RU-UO-Topic-record-playback#uouserec-1)
 
 ```csharp
 UO.SetRec();
@@ -50,7 +50,7 @@ UO.UseRec();
 <a name="uo-setrec"></a>
 ## UO.SetRec
 
-[Українська](UO-Topic-record-playback#uo-setrec) · [Русский](RU-UO-Topic-record-playback#uo-setrec) · [English](EN-UO-Topic-record-playback#uo-setrec) · [Deutsch](DE-UO-Topic-record-playback#uo-setrec) · [Français](FR-UO-Topic-record-playback#uo-setrec) · [Italiano](IT-UO-Topic-record-playback#uo-setrec) · [Español](ES-UO-Topic-record-playback#uo-setrec) · [繁體中文](ZH-TW-UO-Topic-record-playback#uo-setrec) · [日本語](JA-UO-Topic-record-playback#uo-setrec) · [한국어](KO-UO-Topic-record-playback#uo-setrec)
+[Українська](UO-Topic-record-playback#uosetrec-1) · [Русский](RU-UO-Topic-record-playback#uosetrec-1) · [English](EN-UO-Topic-record-playback#uosetrec-1) · [Deutsch](DE-UO-Topic-record-playback#uosetrec-1) · [Français](FR-UO-Topic-record-playback#uosetrec-1) · [Italiano](IT-UO-Topic-record-playback#uosetrec-1) · [Español](ES-UO-Topic-record-playback#uosetrec-1) · [繁體中文](ZH-TW-UO-Topic-record-playback#uosetrec-1) · [日本語](JA-UO-Topic-record-playback#uosetrec-1) · [한국어](KO-UO-Topic-record-playback#uosetrec-1)
 
 <a name="uo-setrec-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -199,7 +199,7 @@ case "setrec":
 <a name="uo-userec"></a>
 ## UO.UseRec
 
-[Українська](UO-Topic-record-playback#uo-userec) · [Русский](RU-UO-Topic-record-playback#uo-userec) · [English](EN-UO-Topic-record-playback#uo-userec) · [Deutsch](DE-UO-Topic-record-playback#uo-userec) · [Français](FR-UO-Topic-record-playback#uo-userec) · [Italiano](IT-UO-Topic-record-playback#uo-userec) · [Español](ES-UO-Topic-record-playback#uo-userec) · [繁體中文](ZH-TW-UO-Topic-record-playback#uo-userec) · [日本語](JA-UO-Topic-record-playback#uo-userec) · [한국어](KO-UO-Topic-record-playback#uo-userec)
+[Українська](UO-Topic-record-playback#uouserec-1) · [Русский](RU-UO-Topic-record-playback#uouserec-1) · [English](EN-UO-Topic-record-playback#uouserec-1) · [Deutsch](DE-UO-Topic-record-playback#uouserec-1) · [Français](FR-UO-Topic-record-playback#uouserec-1) · [Italiano](IT-UO-Topic-record-playback#uouserec-1) · [Español](ES-UO-Topic-record-playback#uouserec-1) · [繁體中文](ZH-TW-UO-Topic-record-playback#uouserec-1) · [日本語](JA-UO-Topic-record-playback#uouserec-1) · [한국어](KO-UO-Topic-record-playback#uouserec-1)
 
 <a name="uo-userec-c-сигнатуры"></a>
 ### C#-сигнатуры

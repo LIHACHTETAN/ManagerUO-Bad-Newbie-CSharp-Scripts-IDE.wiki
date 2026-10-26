@@ -7,14 +7,14 @@
 Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhängigen Beispielen.
 
 <a id="api-uo-mount"></a>
-### [UO.Mount](DE-UO-Topic-character-Part-4#uo-mount)
+### [UO.Mount](DE-UO-Topic-character-Part-4#uomount)
 
 [Charakter](DE-UO-Topic-character)
 
 Bietet an, auf das Pferd zu steigen und zeigt dabei den „Sattel“ an, der durch den Befehl Dismount erstellt wurde.
 
 <a id="api-uo-sell"></a>
-### [UO.Sell](DE-UO-Topic-shops-vendors#uo-sell)
+### [UO.Sell](DE-UO-Topic-shops-vendors#uosell)
 
 [Geschäfte und Händler](DE-UO-Topic-shops-vendors)
 

@@ -4,7 +4,7 @@
 
 [Home](IT-Home) · [Cataloghi](IT-Reference-Catalogs)
 
-[Tutti gli incantesimi / Tutti gli incantesimi](IT-Spell-Catalog) · [UO.Cast](IT-UO-Topic-magic#uo-cast)
+[Tutti gli incantesimi / Tutti gli incantesimi](IT-Spell-Catalog) · [UO.Cast](IT-UO-Topic-magic#uocast-1)
 
 Regole complete per la scelta del nome, ID, significato del bersaglio e della colonna: [catalogo degli incantesimi](IT-Spell-Catalog).
 

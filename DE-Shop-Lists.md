@@ -4,14 +4,14 @@
 
 [Home](DE-Home) · [Kataloge](DE-Reference-Catalogs) · [API nach Aufgabe](DE-UO-API-by-Topic)
 
-[UO.Buy](DE-UO-Topic-shops-vendors#uo-buy) · [UO.Sell](DE-UO-Topic-shops-vendors#uo-sell) · [UO.AutoBuy](DE-UO-Topic-shops-vendors#uo-autobuy) · [UO.AutoBuyEx](DE-UO-Topic-shops-vendors#uo-autobuyex) · [UO.AutoSell](DE-UO-Topic-shops-vendors#uo-autosell) · [UO.ClearShopList](DE-UO-Topic-shops-vendors#uo-clearshoplist) · [UO.GetShopList](DE-UO-Topic-shops-vendors#uo-getshoplist) · [UO.SendShopReply](DE-UO-Topic-shops-vendors#uo-sendshopreply)
+[UO.Buy](DE-UO-Topic-shops-vendors#uobuy) · [UO.Sell](DE-UO-Topic-shops-vendors#uosell) · [UO.AutoBuy](DE-UO-Topic-shops-vendors#uoautobuy) · [UO.AutoBuyEx](DE-UO-Topic-shops-vendors#uoautobuyex) · [UO.AutoSell](DE-UO-Topic-shops-vendors#uoautosell) · [UO.ClearShopList](DE-UO-Topic-shops-vendors#uoclearshoplist) · [UO.GetShopList](DE-UO-Topic-shops-vendors#uogetshoplist) · [UO.SendShopReply](DE-UO-Topic-shops-vendors#uosendshopreply)
 
 ## Was genau ist eine Liste?
 
 - **Named Bad Newbie Lists** sind Ihre Kauf-/Verkaufsregeln in Ihren Profileinstellungen. Erstellen Sie im Abschnitt „Kaufen“ oder „Verkaufen“ eine Liste, legen Sie einen Namen fest, fügen Sie Artikel hinzu und aktivieren Sie die gewünschten Listen. Der Name des Sets wird vom Benutzer gewählt; Es gibt keinen allgemeinen Titelkatalog für alle.
 - **Regeln Buy/AutoBuy und Sell/AutoSell** – Änderungen an der Hauptliste (Standard). Das Namensargument von Buy/AutoBuyEx ist ein Filter für den Produktnamen, NICHT für den Listennamen. Diese Argumente können keine beliebige benannte Menge auswählen. Neue Regeln werden aktiviert und im Profil gespeichert.
 - **GetShopList** – Zeilen des bereits geöffneten NPC-Verkäuferfensters und keine Liste Ihrer gespeicherten Regeln. Wenn kein Fenster vorhanden ist, ist das Array leer. ShopBuyRestock/Rstk ist die 26-Ebene des Verkäufers, KEINE Kaufregel und keine Funktion zur Ladeneröffnung.
-- **AllPrice/MassPriceMove** – Festlegen des Preises für die Waren eines persönlichen Verkäufers. Dies ist ein anderes Szenario; siehe [UO.AllPrice](DE-UO-Topic-shops-vendors#uo-allprice) und [UO.MassPriceMove](DE-UO-Topic-shops-vendors#uo-masspricemove).
+- **AllPrice/MassPriceMove** – Festlegen des Preises für die Waren eines persönlichen Verkäufers. Dies ist ein anderes Szenario; siehe [UO.AllPrice](DE-UO-Topic-shops-vendors#uoallprice-1) und [UO.MassPriceMove](DE-UO-Topic-shops-vendors#uomasspricemove-1).
 
 ## Verfahren
 

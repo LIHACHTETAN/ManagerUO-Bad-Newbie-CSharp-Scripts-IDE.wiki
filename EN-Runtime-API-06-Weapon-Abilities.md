@@ -7,7 +7,7 @@
 Each team opens a card with C#-signatures, parameters and several independent examples.
 
 <a id="api-uo-getabilityid"></a>
-### [UO.GetAbilityID](EN-UO-Topic-combat#uo-getabilityid)
+### [UO.GetAbilityID](EN-UO-Topic-combat#uogetabilityid)
 
 [Combat](EN-UO-Topic-combat)
 
@@ -15,7 +15,7 @@ Resolves a weapon ability name or number string in the ID client directory.
 
 
 <a id="api-uo-getabilityname"></a>
-### [UO.GetAbilityName](EN-UO-Topic-combat#uo-getabilityname)
+### [UO.GetAbilityName](EN-UO-Topic-combat#uogetabilityname)
 
 [Combat](EN-UO-Topic-combat)
 
@@ -23,7 +23,7 @@ Returns the name of a weapon's ability from its ID directory.
 
 
 <a id="api-uo-getactiveability"></a>
-### [UO.GetActiveAbility](EN-UO-Topic-combat#uo-getactiveability)
+### [UO.GetActiveAbility](EN-UO-Topic-combat#uogetactiveability)
 
 [Combat](EN-UO-Topic-combat)
 
@@ -31,7 +31,7 @@ Reads the name of your character's activated combat ability.
 
 
 <a id="api-uo-getweaponabilities"></a>
-### [UO.GetWeaponAbilities](EN-UO-Topic-combat#uo-getweaponabilities)
+### [UO.GetWeaponAbilities](EN-UO-Topic-combat#uogetweaponabilities-1)
 
 [Combat](EN-UO-Topic-combat)
 
@@ -39,7 +39,7 @@ Bridge reads Player.Abilities, applies ((byte)value & 0x7F), stores positive ID 
 
 
 <a id="api-uo-useability"></a>
-### [UO.UseAbility](EN-UO-Topic-combat#uo-useability)
+### [UO.UseAbility](EN-UO-Topic-combat#uouseability)
 
 [Combat](EN-UO-Topic-combat)
 
@@ -47,7 +47,7 @@ Requests the ability available to the current weapon.
 
 
 <a id="api-uo-useprimaryability"></a>
-### [UO.UsePrimaryAbility](EN-UO-Topic-combat#uo-useprimaryability)
+### [UO.UsePrimaryAbility](EN-UO-Topic-combat#uouseprimaryability)
 
 [Combat](EN-UO-Topic-combat)
 
@@ -55,7 +55,7 @@ Summons the weapon's primary ability.
 
 
 <a id="api-uo-usesecondaryability"></a>
-### [UO.UseSecondaryAbility](EN-UO-Topic-combat#uo-usesecondaryability)
+### [UO.UseSecondaryAbility](EN-UO-Topic-combat#uousesecondaryability)
 
 [Combat](EN-UO-Topic-combat)
 

@@ -7,7 +7,7 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-adddir"></a>
-### [UO.AddDir](KO-UO-Topic-movement#uo-adddir)
+### [UO.AddDir](KO-UO-Topic-movement#uoadddir)
 
 [이동](KO-UO-Topic-movement)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-addfigure"></a>
-### [UO.AddFigure](KO-UO-Topic-client-ui#uo-addfigure)
+### [UO.AddFigure](KO-UO-Topic-client-ui#uoaddfigure)
 
 [Client UI](KO-UO-Topic-client-ui)
 
@@ -23,7 +23,7 @@ ClassicUO 세계 지도에 지역 그림을 추가하고 해당 ID를 반환합�
 
 
 <a id="api-uo-addgate"></a>
-### [UO.AddGate](KO-UO-Topic-magic#uo-addgate)
+### [UO.AddGate](KO-UO-Topic-magic#uoaddgate)
 
 [마법](KO-UO-Topic-magic)
 
@@ -31,14 +31,14 @@ ClassicUO 세계 지도에 지역 그림을 추가하고 해당 ID를 반환합�
 
 
 <a id="api-uo-alarm"></a>
-### [UO.Alarm](KO-UO-Topic-sound-visual-environment#uo-alarm)
+### [UO.Alarm](KO-UO-Topic-sound-visual-environment#uoalarm)
 
 [Sound & Visual Environment](KO-UO-Topic-sound-visual-environment)
 
 Alarm라는 단어를 로컬 syslog ClassicUO에 인쇄합니다. 스크립트에서 조건 발생에 대한 참고 사항으로 사용합니다.
 
 <a id="api-uo-alwaysrun"></a>
-### [UO.AlwaysRun](KO-UO-Topic-movement#uo-alwaysrun)
+### [UO.AlwaysRun](KO-UO-Topic-movement#uoalwaysrun)
 
 [이동](KO-UO-Topic-movement)
 
@@ -46,7 +46,7 @@ Alarm라는 단어를 로컬 syslog ClassicUO에 인쇄합니다. 스크립트�
 
 
 <a id="api-uo-apinameexists"></a>
-### [UO.ApiNameExists](KO-UO-Topic-diagnostics-introspection#uo-apinameexists)
+### [UO.ApiNameExists](KO-UO-Topic-diagnostics-introspection#uoapinameexists-1)
 
 [진단 및 성찰](KO-UO-Topic-diagnostics-introspection)
 
@@ -54,7 +54,7 @@ Alarm라는 단어를 로컬 syslog ClassicUO에 인쇄합니다. 스크립트�
 
 
 <a id="api-uo-apiparameterexists"></a>
-### [UO.ApiParameterExists](KO-UO-Topic-diagnostics-introspection#uo-apiparameterexists)
+### [UO.ApiParameterExists](KO-UO-Topic-diagnostics-introspection#uoapiparameterexists)
 
 [진단 및 성찰](KO-UO-Topic-diagnostics-introspection)
 
@@ -62,7 +62,7 @@ Alarm라는 단어를 로컬 syslog ClassicUO에 인쇄합니다. 스크립트�
 
 
 <a id="api-uo-apisignatureexists"></a>
-### [UO.ApiSignatureExists](KO-UO-Topic-diagnostics-introspection#uo-apisignatureexists)
+### [UO.ApiSignatureExists](KO-UO-Topic-diagnostics-introspection#uoapisignatureexists)
 
 [진단 및 성찰](KO-UO-Topic-diagnostics-introspection)
 
@@ -70,7 +70,7 @@ Alarm라는 단어를 로컬 syslog ClassicUO에 인쇄합니다. 스크립트�
 
 
 <a id="api-uo-arm"></a>
-### [UO.Arm](KO-UO-Topic-character#uo-arm)
+### [UO.Arm](KO-UO-Topic-character#uoarm)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -78,7 +78,7 @@ Alarm라는 단어를 로컬 syslog ClassicUO에 인쇄합니다. 스크립트�
 
 
 <a id="api-uo-autobuy"></a>
-### [UO.AutoBuy](KO-UO-Topic-shops-vendors#uo-autobuy)
+### [UO.AutoBuy](KO-UO-Topic-shops-vendors#uoautobuy)
 
 [상점 및 상인](KO-UO-Topic-shops-vendors)
 
@@ -86,7 +86,7 @@ Alarm라는 단어를 로컬 syslog ClassicUO에 인쇄합니다. 스크립트�
 
 
 <a id="api-uo-autobuyex"></a>
-### [UO.AutoBuyEx](KO-UO-Topic-shops-vendors#uo-autobuyex)
+### [UO.AutoBuyEx](KO-UO-Topic-shops-vendors#uoautobuyex)
 
 [상점 및 상인](KO-UO-Topic-shops-vendors)
 
@@ -94,7 +94,7 @@ Alarm라는 단어를 로컬 syslog ClassicUO에 인쇄합니다. 스크립트�
 
 
 <a id="api-uo-autosell"></a>
-### [UO.AutoSell](KO-UO-Topic-shops-vendors#uo-autosell)
+### [UO.AutoSell](KO-UO-Topic-shops-vendors#uoautosell)
 
 [상점 및 상인](KO-UO-Topic-shops-vendors)
 
@@ -102,7 +102,7 @@ Alarm라는 단어를 로컬 syslog ClassicUO에 인쇄합니다. 스크립트�
 
 
 <a id="api-uo-bandageself"></a>
-### [UO.BandageSelf](KO-UO-Topic-combat#uo-bandageself)
+### [UO.BandageSelf](KO-UO-Topic-combat#uobandageself)
 
 [전투](KO-UO-Topic-combat)
 
@@ -110,7 +110,7 @@ Alarm라는 단어를 로컬 syslog ClassicUO에 인쇄합니다. 스크립트�
 
 
 <a id="api-uo-booksetheader"></a>
-### [UO.BookSetHeader](KO-UO-Topic-books#uo-booksetheader)
+### [UO.BookSetHeader](KO-UO-Topic-books#uobooksetheader)
 
 [도서](KO-UO-Topic-books)
 
@@ -118,7 +118,7 @@ Alarm라는 단어를 로컬 syslog ClassicUO에 인쇄합니다. 스크립트�
 
 
 <a id="api-uo-bow"></a>
-### [UO.Bow](KO-UO-Topic-speech-chat#uo-bow)
+### [UO.Bow](KO-UO-Topic-speech-chat#uobow)
 
 [스피치&채팅](KO-UO-Topic-speech-chat)
 
@@ -126,7 +126,7 @@ GameActions.EmoteAction을 통해 활 캐릭터의 동작을 보냅니다.
 
 
 <a id="api-uo-boxhack"></a>
-### [UO.BoxHack](KO-UO-Topic-conversion-compatibility#uo-boxhack)
+### [UO.BoxHack](KO-UO-Topic-conversion-compatibility#uoboxhack)
 
 [변환 및 호환성](KO-UO-Topic-conversion-compatibility)
 
@@ -134,7 +134,7 @@ GameActions.EmoteAction을 통해 활 캐릭터의 동작을 보냅니다.
 
 
 <a id="api-uo-buy"></a>
-### [UO.Buy](KO-UO-Topic-shops-vendors#uo-buy)
+### [UO.Buy](KO-UO-Topic-shops-vendors#uobuy)
 
 [상점 및 상인](KO-UO-Topic-shops-vendors)
 
@@ -142,7 +142,7 @@ GameActions.EmoteAction을 통해 활 캐릭터의 동작을 보냅니다.
 
 
 <a id="api-uo-canchangename"></a>
-### [UO.CanChangeName](KO-UO-Topic-mobiles#uo-canchangename)
+### [UO.CanChangeName](KO-UO-Topic-mobiles#uocanchangename)
 
 [캐릭터와 생물](KO-UO-Topic-mobiles)
 
@@ -150,7 +150,7 @@ mobile 이름을 바꿀 수 있는 클라이언트의 알려진 표시를 확인
 
 
 <a id="api-uo-checklag"></a>
-### [UO.CheckLag](KO-UO-Topic-client-connection#uo-checklag)
+### [UO.CheckLag](KO-UO-Topic-client-connection#uochecklag)
 
 [클라이언트 및 연결](KO-UO-Topic-client-connection)
 
@@ -158,7 +158,7 @@ mobile 이름을 바꿀 수 있는 클라이언트의 알려진 표시를 확인
 
 
 <a id="api-uo-checklos"></a>
-### [UO.CheckLOS](KO-UO-Topic-world-geometry#uo-checklos)
+### [UO.CheckLOS](KO-UO-Topic-world-geometry#uochecklos)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -166,7 +166,7 @@ CheckPortableLineOfSight를 통해 두 지도 지점 사이의 선의 로컬 통
 
 
 <a id="api-uo-circletrans"></a>
-### [UO.CircleTrans](KO-UO-Topic-client-ui#uo-circletrans)
+### [UO.CircleTrans](KO-UO-Topic-client-ui#uocircletrans)
 
 [Client UI](KO-UO-Topic-client-ui)
 
@@ -174,7 +174,7 @@ CheckPortableLineOfSight를 통해 두 지도 지점 사이의 선의 로컬 통
 
 
 <a id="api-uo-clearfigures"></a>
-### [UO.ClearFigures](KO-UO-Topic-client-ui#uo-clearfigures)
+### [UO.ClearFigures](KO-UO-Topic-client-ui#uoclearfigures)
 
 [Client UI](KO-UO-Topic-client-ui)
 
@@ -182,7 +182,7 @@ CheckPortableLineOfSight를 통해 두 지도 지점 사이의 선의 로컬 통
 
 
 <a id="api-uo-clearinfowindow"></a>
-### [UO.ClearInfoWindow](KO-UO-Topic-client-ui#uo-clearinfowindow)
+### [UO.ClearInfoWindow](KO-UO-Topic-client-ui#uoclearinfowindow)
 
 [Client UI](KO-UO-Topic-client-ui)
 
@@ -190,7 +190,7 @@ CheckPortableLineOfSight를 통해 두 지도 지점 사이의 선의 로컬 통
 
 
 <a id="api-uo-closeuo"></a>
-### [UO.CloseUO](KO-UO-Topic-client-connection#uo-closeuo)
+### [UO.CloseUO](KO-UO-Topic-client-connection#uocloseuo)
 
 [클라이언트 및 연결](KO-UO-Topic-client-connection)
 
@@ -198,7 +198,7 @@ Client.Game.Exit를 통해 현재 클라이언트 애플리케이션을 종료�
 
 
 <a id="api-uo-concolor"></a>
-### [UO.ConColor](KO-UO-Topic-client-ui#uo-concolor)
+### [UO.ConColor](KO-UO-Topic-client-ui#uoconcolor)
 
 [Client UI](KO-UO-Topic-client-ui)
 
@@ -206,7 +206,7 @@ Client.Game.Exit를 통해 현재 클라이언트 애플리케이션을 종료�
 
 
 <a id="api-uo-connect"></a>
-### [UO.Connect](KO-UO-Topic-client-connection#uo-connect)
+### [UO.Connect](KO-UO-Topic-client-connection#uoconnect)
 
 [클라이언트 및 연결](KO-UO-Topic-client-connection)
 
@@ -214,7 +214,7 @@ Client.Game.Exit를 통해 현재 클라이언트 애플리케이션을 종료�
 
 
 <a id="api-uo-consoleentryreply"></a>
-### [UO.ConsoleEntryReply](KO-UO-Topic-menus-context-menus#uo-consoleentryreply)
+### [UO.ConsoleEntryReply](KO-UO-Topic-menus-context-menus#uoconsoleentryreply)
 
 [메뉴 및 컨텍스트 메뉴](KO-UO-Topic-menus-context-menus)
 
@@ -222,7 +222,7 @@ MessageManager.SendServerPromptResponse를 통해 활성 서버 프롬프트에 
 
 
 <a id="api-uo-consoleentryunicodereply"></a>
-### [UO.ConsoleEntryUnicodeReply](KO-UO-Topic-menus-context-menus#uo-consoleentryunicodereply)
+### [UO.ConsoleEntryUnicodeReply](KO-UO-Topic-menus-context-menus#uoconsoleentryunicodereply)
 
 [메뉴 및 컨텍스트 메뉴](KO-UO-Topic-menus-context-menus)
 
@@ -230,7 +230,7 @@ MessageManager.SendServerPromptResponse를 통해 활성 서버 프롬프트에 
 
 
 <a id="api-uo-convertintegertoflags"></a>
-### [UO.ConvertIntegerToFlags](KO-UO-Topic-world-geometry#uo-convertintegertoflags)
+### [UO.ConvertIntegerToFlags](KO-UO-Topic-world-geometry#uoconvertintegertoflags)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -238,7 +238,7 @@ MessageManager.SendServerPromptResponse를 통해 활성 서버 프롬프트에 
 
 
 <a id="api-uo-disarm"></a>
-### [UO.Disarm](KO-UO-Topic-character#uo-disarm)
+### [UO.Disarm](KO-UO-Topic-character#uodisarm)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -246,7 +246,7 @@ MessageManager.SendServerPromptResponse를 통해 활성 서버 프롬프트에 
 
 
 <a id="api-uo-disconnect"></a>
-### [UO.Disconnect](KO-UO-Topic-client-connection#uo-disconnect)
+### [UO.Disconnect](KO-UO-Topic-client-connection#uodisconnect)
 
 [클라이언트 및 연결](KO-UO-Topic-client-connection)
 
@@ -254,14 +254,14 @@ MessageManager.SendServerPromptResponse를 통해 활성 서버 프롬프트에 
 
 
 <a id="api-uo-dismount"></a>
-### [UO.Dismount](KO-UO-Topic-character#uo-dismount)
+### [UO.Dismount](KO-UO-Topic-character#uodismount)
 
 [캐릭터](KO-UO-Topic-character)
 
 말에서 내려 배낭에 "안장"을 넣으십시오. 말과 관련된 물건입니다.
 
 <a id="api-uo-dist"></a>
-### [UO.Dist](KO-UO-Topic-world-geometry#uo-dist)
+### [UO.Dist](KO-UO-Topic-world-geometry#uodist)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -269,7 +269,7 @@ MessageManager.SendServerPromptResponse를 통해 활성 서버 프롬프트에 
 
 
 <a id="api-uo-drag"></a>
-### [UO.Drag](KO-UO-Topic-items#uo-drag)
+### [UO.Drag](KO-UO-Topic-items#uodrag)
 
 [아이템](KO-UO-Topic-items)
 
@@ -277,7 +277,7 @@ MessageManager.SendServerPromptResponse를 통해 활성 서버 프롬프트에 
 
 
 <a id="api-uo-dump"></a>
-### [UO.Dump](KO-UO-Topic-diagnostics-introspection#uo-dump)
+### [UO.Dump](KO-UO-Topic-diagnostics-introspection#uodump)
 
 [진단 및 성찰](KO-UO-Topic-diagnostics-introspection)
 
@@ -285,7 +285,7 @@ MessageManager.SendServerPromptResponse를 통해 활성 서버 프롬프트에 
 
 
 <a id="api-uo-dye"></a>
-### [UO.Dye](KO-UO-Topic-items#uo-dye)
+### [UO.Dye](KO-UO-Topic-items#uodye)
 
 [아이템](KO-UO-Topic-items)
 
@@ -293,7 +293,7 @@ MessageManager.SendServerPromptResponse를 통해 활성 서버 프롬프트에 
 
 
 <a id="api-uo-emoteaction"></a>
-### [UO.EmoteAction](KO-UO-Topic-speech-chat#uo-emoteaction)
+### [UO.EmoteAction](KO-UO-Topic-speech-chat#uoemoteaction)
 
 [스피치&채팅](KO-UO-Topic-speech-chat)
 
@@ -301,7 +301,7 @@ MessageManager.SendServerPromptResponse를 통해 활성 서버 프롬프트에 
 
 
 <a id="api-uo-euo2id"></a>
-### [UO.EUO2ID](KO-UO-Topic-conversion-compatibility#uo-euo2id)
+### [UO.EUO2ID](KO-UO-Topic-conversion-compatibility#uoeuo2id-1)
 
 [변환 및 호환성](KO-UO-Topic-conversion-compatibility)
 
@@ -309,7 +309,7 @@ A=0를 사용하여 기수 26의 EasyUO 리터럴 표기법을 디코딩합니�
 
 
 <a id="api-uo-euo2inj"></a>
-### [UO.EUO2Inj](KO-UO-Topic-conversion-compatibility#uo-euo2inj)
+### [UO.EUO2Inj](KO-UO-Topic-conversion-compatibility#uoeuo2inj)
 
 [변환 및 호환성](KO-UO-Topic-conversion-compatibility)
 
@@ -317,7 +317,7 @@ A=0를 사용하여 기수 26의 EasyUO 리터럴 표기법을 디코딩합니�
 
 
 <a id="api-uo-exists"></a>
-### [UO.Exists](KO-UO-Topic-items#uo-exists)
+### [UO.Exists](KO-UO-Topic-items#uoexists)
 
 [아이템](KO-UO-Topic-items)
 
@@ -325,7 +325,7 @@ A=0를 사용하여 기수 26의 EasyUO 리터럴 표기법을 디코딩합니�
 
 
 <a id="api-uo-extendedinfo"></a>
-### [UO.ExtendedInfo](KO-UO-Topic-diagnostics-introspection#uo-extendedinfo)
+### [UO.ExtendedInfo](KO-UO-Topic-diagnostics-introspection#uoextendedinfo)
 
 [진단 및 성찰](KO-UO-Topic-diagnostics-introspection)
 
@@ -333,7 +333,7 @@ A=0를 사용하여 기수 26의 EasyUO 리터럴 표기법을 디코딩합니�
 
 
 <a id="api-uo-fillinfowindow"></a>
-### [UO.FillInfoWindow](KO-UO-Topic-client-ui#uo-fillinfowindow)
+### [UO.FillInfoWindow](KO-UO-Topic-client-ui#uofillinfowindow-1)
 
 [Client UI](KO-UO-Topic-client-ui)
 
@@ -341,7 +341,7 @@ A=0를 사용하여 기수 26의 EasyUO 리터럴 표기법을 디코딩합니�
 
 
 <a id="api-uo-fillnewwindow"></a>
-### [UO.FillNewWindow](KO-UO-Topic-client-ui#uo-fillnewwindow)
+### [UO.FillNewWindow](KO-UO-Topic-client-ui#uofillnewwindow)
 
 [Client UI](KO-UO-Topic-client-ui)
 
@@ -349,7 +349,7 @@ A=0를 사용하여 기수 26의 EasyUO 리터럴 표기법을 디코딩합니�
 
 
 <a id="api-uo-filterspeech"></a>
-### [UO.FilterSpeech](KO-UO-Topic-speech-chat#uo-filterspeech)
+### [UO.FilterSpeech](KO-UO-Topic-speech-chat#uofilterspeech)
 
 [스피치&채팅](KO-UO-Topic-speech-chat)
 
@@ -357,7 +357,7 @@ A=0를 사용하여 기수 26의 EasyUO 리터럴 표기법을 디코딩합니�
 
 
 <a id="api-uo-filterweather"></a>
-### [UO.FilterWeather](KO-UO-Topic-sound-visual-environment#uo-filterweather)
+### [UO.FilterWeather](KO-UO-Topic-sound-visual-environment#uofilterweather)
 
 [Sound & Visual Environment](KO-UO-Topic-sound-visual-environment)
 
@@ -365,7 +365,7 @@ A=0를 사용하여 기수 26의 EasyUO 리터럴 표기법을 디코딩합니�
 
 
 <a id="api-uo-fixtalk"></a>
-### [UO.FixTalk](KO-UO-Topic-speech-chat#uo-fixtalk)
+### [UO.FixTalk](KO-UO-Topic-speech-chat#uofixtalk)
 
 [스피치&채팅](KO-UO-Topic-speech-chat)
 
@@ -373,7 +373,7 @@ A=0를 사용하여 기수 26의 EasyUO 리터럴 표기법을 디코딩합니�
 
 
 <a id="api-uo-flying"></a>
-### [UO.Flying](KO-UO-Topic-character#uo-flying)
+### [UO.Flying](KO-UO-Topic-character#uoflying)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -381,7 +381,7 @@ A=0를 사용하여 기수 26의 EasyUO 리터럴 표기법을 디코딩합니�
 
 
 <a id="api-uo-fontcolor"></a>
-### [UO.FontColor](KO-UO-Topic-client-ui#uo-fontcolor)
+### [UO.FontColor](KO-UO-Topic-client-ui#uofontcolor)
 
 [Client UI](KO-UO-Topic-client-ui)
 
@@ -389,7 +389,7 @@ hue를 이 스크립트의 후속 로컬 UO.UOAMessage로 설정합니다. 캐�
 
 
 <a id="api-uo-forget"></a>
-### [UO.Forget](KO-UO-Topic-items#uo-forget)
+### [UO.Forget](KO-UO-Topic-items#uoforget)
 
 [아이템](KO-UO-Topic-items)
 
@@ -397,7 +397,7 @@ hue를 이 스크립트의 후속 로컬 UO.UOAMessage로 설정합니다. 캐�
 
 
 <a id="api-uo-foundedparamid"></a>
-### [UO.FoundedParamId](KO-UO-Topic-journal#uo-foundedparamid)
+### [UO.FoundedParamId](KO-UO-Topic-journal#uofoundedparamid)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -405,7 +405,7 @@ hue를 이 스크립트의 후속 로컬 UO.UOAMessage로 설정합니다. 캐�
 
 
 <a id="api-uo-frozen"></a>
-### [UO.Frozen](KO-UO-Topic-character#uo-frozen)
+### [UO.Frozen](KO-UO-Topic-character#uofrozen)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -413,7 +413,7 @@ hue를 이 스크립트의 후속 로컬 UO.UOAMessage로 설정합니다. 캐�
 
 
 <a id="api-uo-funrunning"></a>
-### [UO.FunRunning](KO-UO-Topic-scripts-runtime#uo-funrunning)
+### [UO.FunRunning](KO-UO-Topic-scripts-runtime#uofunrunning)
 
 [스크립트 및 런타임](KO-UO-Topic-scripts-runtime)
 
@@ -421,7 +421,7 @@ hue를 이 스크립트의 후속 로컬 UO.UOAMessage로 설정합니다. 캐�
 
 
 <a id="api-uo-gameserveripstring"></a>
-### [UO.GameServerIPString](KO-UO-Topic-client-connection#uo-gameserveripstring)
+### [UO.GameServerIPString](KO-UO-Topic-client-connection#uogameserveripstring-1)
 
 [클라이언트 및 연결](KO-UO-Topic-client-connection)
 
@@ -429,7 +429,7 @@ hue를 이 스크립트의 후속 로컬 UO.UOAMessage로 설정합니다. 캐�
 
 
 <a id="api-uo-getaltname"></a>
-### [UO.GetAltName](KO-UO-Topic-items#uo-getaltname)
+### [UO.GetAltName](KO-UO-Topic-items#uogetaltname)
 
 [아이템](KO-UO-Topic-items)
 
@@ -437,7 +437,7 @@ hue를 이 스크립트의 후속 로컬 UO.UOAMessage로 설정합니다. 캐�
 
 
 <a id="api-uo-getautobuydelay"></a>
-### [UO.GetAutoBuyDelay](KO-UO-Topic-shops-vendors#uo-getautobuydelay)
+### [UO.GetAutoBuyDelay](KO-UO-Topic-shops-vendors#uogetautobuydelay)
 
 [상점 및 상인](KO-UO-Topic-shops-vendors)
 
@@ -445,7 +445,7 @@ hue를 이 스크립트의 후속 로컬 UO.UOAMessage로 설정합니다. 캐�
 
 
 <a id="api-uo-getautoselldelay"></a>
-### [UO.GetAutoSellDelay](KO-UO-Topic-shops-vendors#uo-getautoselldelay)
+### [UO.GetAutoSellDelay](KO-UO-Topic-shops-vendors#uogetautoselldelay)
 
 [상점 및 상인](KO-UO-Topic-shops-vendors)
 
@@ -453,7 +453,7 @@ hue를 이 스크립트의 후속 로컬 UO.UOAMessage로 설정합니다. 캐�
 
 
 <a id="api-uo-getbuffbarinfo"></a>
-### [UO.GetBuffBarInfo](KO-UO-Topic-buffs-effects#uo-getbuffbarinfo)
+### [UO.GetBuffBarInfo](KO-UO-Topic-buffs-effects#uogetbuffbarinfo-1)
 
 [버프 및 효과](KO-UO-Topic-buffs-effects)
 
@@ -461,7 +461,7 @@ hue를 이 스크립트의 후속 로컬 UO.UOAMessage로 설정합니다. 캐�
 
 
 <a id="api-uo-getcliloc"></a>
-### [UO.GetCliloc](KO-UO-Topic-localization#uo-getcliloc)
+### [UO.GetCliloc](KO-UO-Topic-localization#uogetcliloc-1)
 
 [현지화](KO-UO-Topic-localization)
 
@@ -469,7 +469,7 @@ OPL에서 완성된 개체 속성 텍스트를 읽습니다. GetTooltip 및 GetC
 
 
 <a id="api-uo-getclilocbyid"></a>
-### [UO.GetClilocByID](KO-UO-Topic-localization#uo-getclilocbyid)
+### [UO.GetClilocByID](KO-UO-Topic-localization#uogetclilocbyid-1)
 
 [현지화](KO-UO-Topic-localization)
 
@@ -477,7 +477,7 @@ OPL에서 완성된 개체 속성 텍스트를 읽습니다. GetTooltip 및 GetC
 
 
 <a id="api-uo-getcolor"></a>
-### [UO.GetColor](KO-UO-Topic-items#uo-getcolor)
+### [UO.GetColor](KO-UO-Topic-items#uogetcolor)
 
 [아이템](KO-UO-Topic-items)
 
@@ -485,7 +485,7 @@ hue 개체를 읽고 16진수 문자열로 형식을 지정합니다.
 
 
 <a id="api-uo-getcontent"></a>
-### [UO.GetContent](KO-UO-Topic-containers#uo-getcontent)
+### [UO.GetContent](KO-UO-Topic-containers#uogetcontent)
 
 [컨테이너](KO-UO-Topic-containers)
 
@@ -493,7 +493,7 @@ hue 개체를 읽고 16진수 문자열로 형식을 지정합니다.
 
 
 <a id="api-uo-getdex"></a>
-### [UO.GetDex](KO-UO-Topic-character#uo-getdex)
+### [UO.GetDex](KO-UO-Topic-character#uogetdex)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -501,7 +501,7 @@ hue 개체를 읽고 16진수 문자열로 형식을 지정합니다.
 
 
 <a id="api-uo-getdir"></a>
-### [UO.GetDir](KO-UO-Topic-movement#uo-getdir)
+### [UO.GetDir](KO-UO-Topic-movement#uogetdir)
 
 [이동](KO-UO-Topic-movement)
 
@@ -509,7 +509,7 @@ hue 개체를 읽고 16진수 문자열로 형식을 지정합니다.
 
 
 <a id="api-uo-geteasyuo"></a>
-### [UO.GetEasyUO](KO-UO-Topic-profiles-configuration#uo-geteasyuo)
+### [UO.GetEasyUO](KO-UO-Topic-profiles-configuration#uogeteasyuo)
 
 [프로필 및 구성](KO-UO-Topic-profiles-configuration)
 
@@ -517,7 +517,7 @@ hue 개체를 읽고 16진수 문자열로 형식을 지정합니다.
 
 
 <a id="api-uo-getflags"></a>
-### [UO.GetFlags](KO-UO-Topic-items#uo-getflags)
+### [UO.GetFlags](KO-UO-Topic-items#uogetflags)
 
 [아이템](KO-UO-Topic-items)
 
@@ -525,7 +525,7 @@ hue 개체를 읽고 16진수 문자열로 형식을 지정합니다.
 
 
 <a id="api-uo-getflying"></a>
-### [UO.GetFlying](KO-UO-Topic-character-Part-2#uo-getflying)
+### [UO.GetFlying](KO-UO-Topic-character-Part-2#uogetflying)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -533,7 +533,7 @@ hue 개체를 읽고 16진수 문자열로 형식을 지정합니다.
 
 
 <a id="api-uo-getfrozen"></a>
-### [UO.GetFrozen](KO-UO-Topic-character-Part-2#uo-getfrozen)
+### [UO.GetFrozen](KO-UO-Topic-character-Part-2#uogetfrozen)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -541,7 +541,7 @@ hue 개체를 읽고 16진수 문자열로 형식을 지정합니다.
 
 
 <a id="api-uo-getgraphic"></a>
-### [UO.GetGraphic](KO-UO-Topic-items#uo-getgraphic)
+### [UO.GetGraphic](KO-UO-Topic-items#uogetgraphic)
 
 [아이템](KO-UO-Topic-items)
 
@@ -549,7 +549,7 @@ hue 개체를 읽고 16진수 문자열로 형식을 지정합니다.
 
 
 <a id="api-uo-getinfo"></a>
-### [UO.GetInfo](KO-UO-Topic-diagnostics-introspection#uo-getinfo)
+### [UO.GetInfo](KO-UO-Topic-diagnostics-introspection#uogetinfo)
 
 [진단 및 성찰](KO-UO-Topic-diagnostics-introspection)
 
@@ -557,7 +557,7 @@ hue 개체를 읽고 16진수 문자열로 형식을 지정합니다.
 
 
 <a id="api-uo-getint"></a>
-### [UO.GetInt](KO-UO-Topic-character-Part-2#uo-getint)
+### [UO.GetInt](KO-UO-Topic-character-Part-2#uogetint)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -565,7 +565,7 @@ hue 개체를 읽고 16진수 문자열로 형식을 지정합니다.
 
 
 <a id="api-uo-getlocked"></a>
-### [UO.GetLocked](KO-UO-Topic-items#uo-getlocked)
+### [UO.GetLocked](KO-UO-Topic-items#uogetlocked)
 
 [아이템](KO-UO-Topic-items)
 
@@ -573,7 +573,7 @@ mobile 마비를 확인합니다.
 
 
 <a id="api-uo-getmapcell"></a>
-### [UO.GetMapCell](KO-UO-Topic-world-geometry#uo-getmapcell)
+### [UO.GetMapCell](KO-UO-Topic-world-geometry#uogetmapcell)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -581,7 +581,7 @@ mobile 마비를 확인합니다.
 
 
 <a id="api-uo-getmobile"></a>
-### [UO.GetMobile](KO-UO-Topic-mobiles#uo-getmobile)
+### [UO.GetMobile](KO-UO-Topic-mobiles#uogetmobile)
 
 [캐릭터와 생물](KO-UO-Topic-mobiles)
 
@@ -589,7 +589,7 @@ mobile 마비를 확인합니다.
 
 
 <a id="api-uo-getmobiles"></a>
-### [UO.GetMobiles](KO-UO-Topic-mobiles#uo-getmobiles)
+### [UO.GetMobiles](KO-UO-Topic-mobiles#uogetmobiles-1)
 
 [캐릭터와 생물](KO-UO-Topic-mobiles)
 
@@ -597,7 +597,7 @@ mobile 마비를 확인합니다.
 
 
 <a id="api-uo-getname"></a>
-### [UO.GetName](KO-UO-Topic-items#uo-getname)
+### [UO.GetName](KO-UO-Topic-items#uogetname)
 
 [아이템](KO-UO-Topic-items)
 
@@ -605,7 +605,7 @@ mobile 마비를 확인합니다.
 
 
 <a id="api-uo-getparalisa"></a>
-### [UO.GetParalisa](KO-UO-Topic-character-Part-2#uo-getparalisa)
+### [UO.GetParalisa](KO-UO-Topic-character-Part-2#uogetparalisa)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -613,7 +613,7 @@ mobile 마비를 확인합니다.
 
 
 <a id="api-uo-getparalysed"></a>
-### [UO.GetParalysed](KO-UO-Topic-character-Part-2#uo-getparalysed)
+### [UO.GetParalysed](KO-UO-Topic-character-Part-2#uogetparalysed)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -621,7 +621,7 @@ mobile 마비를 확인합니다.
 
 
 <a id="api-uo-getparalyzed"></a>
-### [UO.GetParalyzed](KO-UO-Topic-character-Part-2#uo-getparalyzed)
+### [UO.GetParalyzed](KO-UO-Topic-character-Part-2#uogetparalyzed)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -629,7 +629,7 @@ mobile 마비를 확인합니다.
 
 
 <a id="api-uo-getparent"></a>
-### [UO.GetParent](KO-UO-Topic-containers#uo-getparent)
+### [UO.GetParent](KO-UO-Topic-containers#uogetparent)
 
 [컨테이너](KO-UO-Topic-containers)
 
@@ -637,7 +637,7 @@ mobile 마비를 확인합니다.
 
 
 <a id="api-uo-getprice"></a>
-### [UO.GetPrice](KO-UO-Topic-shops-vendors#uo-getprice)
+### [UO.GetPrice](KO-UO-Topic-shops-vendors#uogetprice)
 
 [상점 및 상인](KO-UO-Topic-shops-vendors)
 
@@ -645,7 +645,7 @@ serial 항목에 대해 클라이언트에게 알려진 Item.Price를 읽습니�
 
 
 <a id="api-uo-getquantity"></a>
-### [UO.GetQuantity](KO-UO-Topic-items#uo-getquantity)
+### [UO.GetQuantity](KO-UO-Topic-items#uogetquantity)
 
 [아이템](KO-UO-Topic-items)
 
@@ -653,7 +653,7 @@ serial 항목에 대해 클라이언트에게 알려진 Item.Price를 읽습니�
 
 
 <a id="api-uo-getquestarrow"></a>
-### [UO.GetQuestArrow](KO-UO-Topic-quests-virtues#uo-getquestarrow)
+### [UO.GetQuestArrow](KO-UO-Topic-quests-virtues#uogetquestarrow-1)
 
 [퀘스트와 미덕](KO-UO-Topic-quests-virtues)
 
@@ -661,7 +661,7 @@ serial 항목에 대해 클라이언트에게 알려진 Item.Price를 읽습니�
 
 
 <a id="api-uo-getresist"></a>
-### [UO.GetResist](KO-UO-Topic-character-Part-2#uo-getresist)
+### [UO.GetResist](KO-UO-Topic-character-Part-2#uogetresist)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -669,7 +669,7 @@ serial 항목에 대해 클라이언트에게 알려진 Item.Price를 읽습니�
 
 
 <a id="api-uo-getrun"></a>
-### [UO.GetRun](KO-UO-Topic-movement#uo-getrun)
+### [UO.GetRun](KO-UO-Topic-movement#uogetrun)
 
 [이동](KO-UO-Topic-movement)
 
@@ -677,7 +677,7 @@ serial 항목에 대해 클라이언트에게 알려진 Item.Price를 읽습니�
 
 
 <a id="api-uo-getstatlockstate"></a>
-### [UO.GetStatLockState](KO-UO-Topic-character-Part-3#uo-getstatlockstate)
+### [UO.GetStatLockState](KO-UO-Topic-character-Part-3#uogetstatlockstate)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -685,7 +685,7 @@ serial 항목에 대해 클라이언트에게 알려진 Item.Price를 읽습니�
 
 
 <a id="api-uo-getstr"></a>
-### [UO.GetStr](KO-UO-Topic-character-Part-3#uo-getstr)
+### [UO.GetStr](KO-UO-Topic-character-Part-3#uogetstr)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -693,7 +693,7 @@ serial 항목에 대해 클라이언트에게 알려진 Item.Price를 읽습니�
 
 
 <a id="api-uo-getsurfacez"></a>
-### [UO.GetSurfaceZ](KO-UO-Topic-world-geometry#uo-getsurfacez)
+### [UO.GetSurfaceZ](KO-UO-Topic-world-geometry#uogetsurfacez)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -701,7 +701,7 @@ serial 항목에 대해 클라이언트에게 알려진 Item.Price를 읽습니�
 
 
 <a id="api-uo-gettitle"></a>
-### [UO.GetTitle](KO-UO-Topic-character-Part-3#uo-gettitle)
+### [UO.GetTitle](KO-UO-Topic-character-Part-3#uogettitle)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -709,7 +709,7 @@ serial 항목에 대해 클라이언트에게 알려진 Item.Price를 읽습니�
 
 
 <a id="api-uo-gettooltip"></a>
-### [UO.GetTooltip](KO-UO-Topic-items#uo-gettooltip)
+### [UO.GetTooltip](KO-UO-Topic-items#uogettooltip)
 
 [아이템](KO-UO-Topic-items)
 
@@ -717,7 +717,7 @@ OPL에서 완성된 개체 속성 텍스트를 읽습니다. GetTooltip 및 GetC
 
 
 <a id="api-uo-gettooltiprec"></a>
-### [UO.GetTooltipRec](KO-UO-Topic-items#uo-gettooltiprec)
+### [UO.GetTooltipRec](KO-UO-Topic-items#uogettooltiprec)
 
 [아이템](KO-UO-Topic-items)
 
@@ -725,7 +725,7 @@ OPL에서 완성된 개체 속성 텍스트를 읽습니다. GetTooltip 및 GetC
 
 
 <a id="api-uo-getusercodepage"></a>
-### [UO.GetUserCodepage](KO-UO-Topic-localization#uo-getusercodepage)
+### [UO.GetUserCodepage](KO-UO-Topic-localization#uogetusercodepage)
 
 [현지화](KO-UO-Topic-localization)
 
@@ -733,7 +733,7 @@ OPL에서 완성된 개체 속성 텍스트를 읽습니다. GetTooltip 및 GetC
 
 
 <a id="api-uo-getword"></a>
-### [UO.GetWord](KO-UO-Topic-files-json-data#uo-getword)
+### [UO.GetWord](KO-UO-Topic-files-json-data#uogetword-1)
 
 [파일 / JSON / 데이터](KO-UO-Topic-files-json-data)
 
@@ -741,7 +741,7 @@ OPL에서 완성된 개체 속성 텍스트를 읽습니다. GetTooltip 및 GetC
 
 
 <a id="api-uo-ground"></a>
-### [UO.Ground](KO-UO-Topic-containers#uo-ground)
+### [UO.Ground](KO-UO-Topic-containers#uoground)
 
 [컨테이너](KO-UO-Topic-containers)
 
@@ -749,7 +749,7 @@ OPL에서 완성된 개체 속성 텍스트를 읽습니다. GetTooltip 및 GetC
 
 
 <a id="api-uo-help"></a>
-### [UO.Help](KO-UO-Topic-diagnostics-introspection#uo-help)
+### [UO.Help](KO-UO-Topic-diagnostics-introspection#uohelp)
 
 [진단 및 성찰](KO-UO-Topic-diagnostics-introspection)
 
@@ -757,7 +757,7 @@ OPL에서 완성된 개체 속성 텍스트를 읽습니다. GetTooltip 및 GetC
 
 
 <a id="api-uo-helprequest"></a>
-### [UO.HelpRequest](KO-UO-Topic-client-ui#uo-helprequest)
+### [UO.HelpRequest](KO-UO-Topic-client-ui#uohelprequest)
 
 [Client UI](KO-UO-Topic-client-ui)
 
@@ -765,7 +765,7 @@ OPL에서 완성된 개체 속성 텍스트를 읽습니다. GetTooltip 및 GetC
 
 
 <a id="api-uo-hex2int"></a>
-### [UO.Hex2Int](KO-UO-Topic-conversion-compatibility#uo-hex2int)
+### [UO.Hex2Int](KO-UO-Topic-conversion-compatibility#uohex2int)
 
 [변환 및 호환성](KO-UO-Topic-conversion-compatibility)
 
@@ -773,7 +773,7 @@ OPL에서 완성된 개체 속성 텍스트를 읽습니다. GetTooltip 및 GetC
 
 
 <a id="api-uo-http-body"></a>
-### [UO.HTTP_Body](KO-UO-Topic-http#uo-http_body)
+### [UO.HTTP_Body](KO-UO-Topic-http#uohttp_body-1)
 
 [HTTP](KO-UO-Topic-http)
 
@@ -781,7 +781,7 @@ OPL에서 완성된 개체 속성 텍스트를 읽습니다. GetTooltip 및 GetC
 
 
 <a id="api-uo-http-get"></a>
-### [UO.HTTP_Get](KO-UO-Topic-http#uo-http_get)
+### [UO.HTTP_Get](KO-UO-Topic-http#uohttp_get-1)
 
 [HTTP](KO-UO-Topic-http)
 
@@ -789,7 +789,7 @@ HTTP/HTTPS에 데이터를 로드합니다. 서비스에서 설정을 읽거나 
 
 
 <a id="api-uo-http-header"></a>
-### [UO.HTTP_Header](KO-UO-Topic-http#uo-http_header)
+### [UO.HTTP_Header](KO-UO-Topic-http#uohttp_header)
 
 [HTTP](KO-UO-Topic-http)
 
@@ -797,7 +797,7 @@ HTTP/HTTPS에 데이터를 로드합니다. 서비스에서 설정을 읽거나 
 
 
 <a id="api-uo-http-post"></a>
-### [UO.HTTP_Post](KO-UO-Topic-http#uo-http_post)
+### [UO.HTTP_Post](KO-UO-Topic-http#uohttp_post)
 
 [HTTP](KO-UO-Topic-http)
 
@@ -805,21 +805,21 @@ POST 메서드를 사용하여 HTTP 서비스에 텍스트를 보내고 응답 �
 
 
 <a id="api-uo-info"></a>
-### [UO.Info](KO-UO-Topic-diagnostics-introspection#uo-info)
+### [UO.Info](KO-UO-Topic-diagnostics-introspection#uoinfo)
 
 [진단 및 성찰](KO-UO-Topic-diagnostics-introspection)
 
 인수 없이 로컬 타겟팅을 활성화하여 로드된 항목이나 캐릭터를 선택할 수 있습니다. 선택하면 C# 개체 정보 창이 열리고 해당 정보가 로그에 표시됩니다. Info(serial) 양식은 로그의 지정된 개체에 대한 텍스트를 즉시 표시하고 검사기를 열지 않습니다. 대화형 선택을 사용할 수 없는 경우 인수가 없는 양식에서는 lasttarget를 사용합니다. 토지 및 정적 타일의 경우 InfoTile를 사용하세요.
 
 <a id="api-uo-infocolor"></a>
-### [UO.InfoColor](KO-UO-Topic-diagnostics-introspection#uo-infocolor)
+### [UO.InfoColor](KO-UO-Topic-diagnostics-introspection#uoinfocolor)
 
 [진단 및 성찰](KO-UO-Topic-diagnostics-introspection)
 
 개체의 색상을 16진수 0xHHHH로 기록합니다. 인수가 없으면 lasttarget가 사용됩니다. 반환 값이 없습니다.
 
 <a id="api-uo-inj2euo"></a>
-### [UO.Inj2EUO](KO-UO-Topic-conversion-compatibility#uo-inj2euo)
+### [UO.Inj2EUO](KO-UO-Topic-conversion-compatibility#uoinj2euo)
 
 [변환 및 호환성](KO-UO-Topic-conversion-compatibility)
 
@@ -827,7 +827,7 @@ EasyUO의 경우 32비트 숫자 serial를 문자 A..Z로 인코딩합니다.
 
 
 <a id="api-uo-inparty"></a>
-### [UO.InParty](KO-UO-Topic-party#uo-inparty)
+### [UO.InParty](KO-UO-Topic-party#uoinparty)
 
 [파티](KO-UO-Topic-party)
 
@@ -835,7 +835,7 @@ EasyUO의 경우 32비트 숫자 serial를 문자 A..Z로 인코딩합니다.
 
 
 <a id="api-uo-int"></a>
-### [UO.Int](KO-UO-Topic-character-Part-3#uo-int)
+### [UO.Int](KO-UO-Topic-character-Part-3#uoint)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -843,7 +843,7 @@ EasyUO의 경우 32비트 숫자 serial를 문자 A..Z로 인코딩합니다.
 
 
 <a id="api-uo-int2hex"></a>
-### [UO.Int2Hex](KO-UO-Topic-conversion-compatibility#uo-int2hex)
+### [UO.Int2Hex](KO-UO-Topic-conversion-compatibility#uoint2hex-1)
 
 [변환 및 호환성](KO-UO-Topic-conversion-compatibility)
 
@@ -851,7 +851,7 @@ int 형식을 16진수 serial 문자열로 지정합니다.
 
 
 <a id="api-uo-invitetoparty"></a>
-### [UO.InviteToParty](KO-UO-Topic-party#uo-invitetoparty)
+### [UO.InviteToParty](KO-UO-Topic-party#uoinvitetoparty)
 
 [파티](KO-UO-Topic-party)
 
@@ -859,7 +859,7 @@ int 형식을 16진수 serial 문자열로 지정합니다.
 
 
 <a id="api-uo-isfemale"></a>
-### [UO.IsFemale](KO-UO-Topic-character-Part-3#uo-isfemale)
+### [UO.IsFemale](KO-UO-Topic-character-Part-3#uoisfemale)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -867,7 +867,7 @@ int 형식을 16진수 serial 문자열로 지정합니다.
 
 
 <a id="api-uo-isflying"></a>
-### [UO.IsFlying](KO-UO-Topic-character-Part-3#uo-isflying)
+### [UO.IsFlying](KO-UO-Topic-character-Part-3#uoisflying)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -875,7 +875,7 @@ int 형식을 16진수 serial 문자열로 지정합니다.
 
 
 <a id="api-uo-isfrozen"></a>
-### [UO.IsFrozen](KO-UO-Topic-character-Part-3#uo-isfrozen)
+### [UO.IsFrozen](KO-UO-Topic-character-Part-3#uoisfrozen)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -883,7 +883,7 @@ int 형식을 16진수 serial 문자열로 지정합니다.
 
 
 <a id="api-uo-ishouse"></a>
-### [UO.IsHouse](KO-UO-Topic-multis-houses#uo-ishouse)
+### [UO.IsHouse](KO-UO-Topic-multis-houses#uoishouse)
 
 [다세대 및 주택](KO-UO-Topic-multis-houses)
 
@@ -891,7 +891,7 @@ int 형식을 16진수 serial 문자열로 지정합니다.
 
 
 <a id="api-uo-ismovable"></a>
-### [UO.IsMovable](KO-UO-Topic-items#uo-ismovable)
+### [UO.IsMovable](KO-UO-Topic-items#uoismovable)
 
 [아이템](KO-UO-Topic-items)
 
@@ -899,7 +899,7 @@ int 형식을 16진수 serial 문자열로 지정합니다.
 
 
 <a id="api-uo-isparalysed"></a>
-### [UO.IsParalysed](KO-UO-Topic-character-Part-3#uo-isparalysed)
+### [UO.IsParalysed](KO-UO-Topic-character-Part-3#uoisparalysed)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -907,7 +907,7 @@ int 형식을 16진수 serial 문자열로 지정합니다.
 
 
 <a id="api-uo-isparalyzed"></a>
-### [UO.IsParalyzed](KO-UO-Topic-character-Part-3#uo-isparalyzed)
+### [UO.IsParalyzed](KO-UO-Topic-character-Part-3#uoisparalyzed)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -915,7 +915,7 @@ int 형식을 16진수 serial 문자열로 지정합니다.
 
 
 <a id="api-uo-isrunning"></a>
-### [UO.IsRunning](KO-UO-Topic-movement#uo-isrunning)
+### [UO.IsRunning](KO-UO-Topic-movement#uoisrunning)
 
 [이동](KO-UO-Topic-movement)
 
@@ -923,7 +923,7 @@ int 형식을 16진수 serial 문자열로 지정합니다.
 
 
 <a id="api-uo-isyellowhits"></a>
-### [UO.IsYellowHits](KO-UO-Topic-character-Part-3#uo-isyellowhits)
+### [UO.IsYellowHits](KO-UO-Topic-character-Part-3#uoisyellowhits)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -931,7 +931,7 @@ int 형식을 16진수 serial 문자열로 지정합니다.
 
 
 <a id="api-uo-keypress"></a>
-### [UO.KeyPress](KO-UO-Topic-mouse-keyboard#uo-keypress)
+### [UO.KeyPress](KO-UO-Topic-mouse-keyboard#uokeypress-1)
 
 [마우스 및 키보드](KO-UO-Topic-mouse-keyboard)
 
@@ -939,7 +939,7 @@ int 형식을 16진수 serial 문자열로 지정합니다.
 
 
 <a id="api-uo-launch"></a>
-### [UO.Launch](KO-UO-Topic-scripts-runtime#uo-launch)
+### [UO.Launch](KO-UO-Topic-scripts-runtime#uolaunch)
 
 [스크립트 및 런타임](KO-UO-Topic-scripts-runtime)
 
@@ -947,7 +947,7 @@ int 형식을 16진수 serial 문자열로 지정합니다.
 
 
 <a id="api-uo-light"></a>
-### [UO.Light](KO-UO-Topic-sound-visual-environment#uo-light)
+### [UO.Light](KO-UO-Topic-sound-visual-environment#uolight-1)
 
 [Sound & Visual Environment](KO-UO-Topic-sound-visual-environment)
 
@@ -955,7 +955,7 @@ int 형식을 16진수 serial 문자열로 지정합니다.
 
 
 <a id="api-uo-lineid"></a>
-### [UO.LineID](KO-UO-Topic-journal#uo-lineid)
+### [UO.LineID](KO-UO-Topic-journal#uolineid)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -963,7 +963,7 @@ int 형식을 16진수 serial 문자열로 지정합니다.
 
 
 <a id="api-uo-lineindex"></a>
-### [UO.LineIndex](KO-UO-Topic-journal#uo-lineindex)
+### [UO.LineIndex](KO-UO-Topic-journal#uolineindex)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -971,7 +971,7 @@ int 형식을 16진수 serial 문자열로 지정합니다.
 
 
 <a id="api-uo-linename"></a>
-### [UO.LineName](KO-UO-Topic-journal#uo-linename)
+### [UO.LineName](KO-UO-Topic-journal#uolinename)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -979,7 +979,7 @@ int 형식을 16진수 serial 문자열로 지정합니다.
 
 
 <a id="api-uo-losoptions"></a>
-### [UO.LOSOptions](KO-UO-Topic-world-geometry-Part-2#uo-losoptions)
+### [UO.LOSOptions](KO-UO-Topic-world-geometry-Part-2#uolosoptions)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -987,7 +987,7 @@ int 형식을 16진수 serial 문자열로 지정합니다.
 
 
 <a id="api-uo-mfgi"></a>
-### [UO.MFGI](KO-UO-Topic-search-Part-2#uo-mfgi)
+### [UO.MFGI](KO-UO-Topic-search-Part-2#uomfgi)
 
 [검색](KO-UO-Topic-search)
 
@@ -995,7 +995,7 @@ int 형식을 16진수 serial 문자열로 지정합니다.
 
 
 <a id="api-uo-mobilecanberenamed"></a>
-### [UO.MobileCanBeRenamed](KO-UO-Topic-mobiles#uo-mobilecanberenamed)
+### [UO.MobileCanBeRenamed](KO-UO-Topic-mobiles#uomobilecanberenamed)
 
 [캐릭터와 생물](KO-UO-Topic-mobiles)
 
@@ -1003,7 +1003,7 @@ mobile 이름을 바꿀 수 있는 클라이언트의 알려진 표시를 확인
 
 
 <a id="api-uo-morph"></a>
-### [UO.Morph](KO-UO-Topic-client-ui#uo-morph)
+### [UO.Morph](KO-UO-Topic-client-ui#uomorph)
 
 [Client UI](KO-UO-Topic-client-ui)
 
@@ -1011,7 +1011,7 @@ mobile 이름을 바꿀 수 있는 클라이언트의 알려진 표시를 확인
 
 
 <a id="api-uo-msg"></a>
-### [UO.Msg](KO-UO-Topic-speech-chat#uo-msg)
+### [UO.Msg](KO-UO-Topic-speech-chat#uomsg)
 
 [스피치&채팅](KO-UO-Topic-speech-chat)
 
@@ -1019,7 +1019,7 @@ mobile 이름을 바꿀 수 있는 클라이언트의 알려진 표시를 확인
 
 
 <a id="api-uo-opendoor"></a>
-### [UO.OpenDoor](KO-UO-Topic-movement-Part-2#uo-opendoor)
+### [UO.OpenDoor](KO-UO-Topic-movement-Part-2#uoopendoor)
 
 [이동](KO-UO-Topic-movement)
 
@@ -1027,7 +1027,7 @@ mobile 이름을 바꿀 수 있는 클라이언트의 알려진 표시를 확인
 
 
 <a id="api-uo-paralyzed"></a>
-### [UO.Paralyzed](KO-UO-Topic-character-Part-4#uo-paralyzed)
+### [UO.Paralyzed](KO-UO-Topic-character-Part-4#uoparalyzed)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -1035,7 +1035,7 @@ mobile 이름을 바꿀 수 있는 클라이언트의 알려진 표시를 확인
 
 
 <a id="api-uo-partyacceptinvite"></a>
-### [UO.PartyAcceptInvite](KO-UO-Topic-party#uo-partyacceptinvite)
+### [UO.PartyAcceptInvite](KO-UO-Topic-party#uopartyacceptinvite)
 
 [파티](KO-UO-Topic-party)
 
@@ -1043,7 +1043,7 @@ mobile 이름을 바꿀 수 있는 클라이언트의 알려진 표시를 확인
 
 
 <a id="api-uo-partycanlootme"></a>
-### [UO.PartyCanLootMe](KO-UO-Topic-party#uo-partycanlootme)
+### [UO.PartyCanLootMe](KO-UO-Topic-party#uopartycanlootme)
 
 [파티](KO-UO-Topic-party)
 
@@ -1051,7 +1051,7 @@ mobile 이름을 바꿀 수 있는 클라이언트의 알려진 표시를 확인
 
 
 <a id="api-uo-partydeclineinvite"></a>
-### [UO.PartyDeclineInvite](KO-UO-Topic-party#uo-partydeclineinvite)
+### [UO.PartyDeclineInvite](KO-UO-Topic-party#uopartydeclineinvite)
 
 [파티](KO-UO-Topic-party)
 
@@ -1059,7 +1059,7 @@ mobile 이름을 바꿀 수 있는 클라이언트의 알려진 표시를 확인
 
 
 <a id="api-uo-partyleave"></a>
-### [UO.PartyLeave](KO-UO-Topic-party#uo-partyleave)
+### [UO.PartyLeave](KO-UO-Topic-party#uopartyleave)
 
 [파티](KO-UO-Topic-party)
 
@@ -1067,7 +1067,7 @@ mobile 이름을 바꿀 수 있는 클라이언트의 알려진 표시를 확인
 
 
 <a id="api-uo-picking"></a>
-### [UO.Picking](KO-UO-Topic-items-Part-2#uo-picking)
+### [UO.Picking](KO-UO-Topic-items-Part-2#uopicking)
 
 [아이템](KO-UO-Topic-items)
 
@@ -1075,7 +1075,7 @@ mobile 이름을 바꿀 수 있는 클라이언트의 알려진 표시를 확인
 
 
 <a id="api-uo-playwav"></a>
-### [UO.PlayWav](KO-UO-Topic-sound-visual-environment#uo-playwav)
+### [UO.PlayWav](KO-UO-Topic-sound-visual-environment#uoplaywav-1)
 
 [Sound & Visual Environment](KO-UO-Topic-sound-visual-environment)
 
@@ -1083,7 +1083,7 @@ mobile 이름을 바꿀 수 있는 클라이언트의 알려진 표시를 확인
 
 
 <a id="api-uo-predictedx"></a>
-### [UO.PredictedX](KO-UO-Topic-movement-Part-2#uo-predictedx)
+### [UO.PredictedX](KO-UO-Topic-movement-Part-2#uopredictedx)
 
 [이동](KO-UO-Topic-movement)
 
@@ -1091,7 +1091,7 @@ mobile 이름을 바꿀 수 있는 클라이언트의 알려진 표시를 확인
 
 
 <a id="api-uo-predictedy"></a>
-### [UO.PredictedY](KO-UO-Topic-movement-Part-2#uo-predictedy)
+### [UO.PredictedY](KO-UO-Topic-movement-Part-2#uopredictedy)
 
 [이동](KO-UO-Topic-movement)
 
@@ -1099,7 +1099,7 @@ mobile 이름을 바꿀 수 있는 클라이언트의 알려진 표시를 확인
 
 
 <a id="api-uo-predictedz"></a>
-### [UO.PredictedZ](KO-UO-Topic-movement-Part-2#uo-predictedz)
+### [UO.PredictedZ](KO-UO-Topic-movement-Part-2#uopredictedz)
 
 [이동](KO-UO-Topic-movement)
 
@@ -1107,7 +1107,7 @@ mobile 이름을 바꿀 수 있는 클라이언트의 알려진 표시를 확인
 
 
 <a id="api-uo-press"></a>
-### [UO.Press](KO-UO-Topic-mouse-keyboard#uo-press)
+### [UO.Press](KO-UO-Topic-mouse-keyboard#uopress)
 
 [마우스 및 키보드](KO-UO-Topic-mouse-keyboard)
 
@@ -1115,7 +1115,7 @@ mobile 이름을 바꿀 수 있는 클라이언트의 알려진 표시를 확인
 
 
 <a id="api-uo-proxyip"></a>
-### [UO.ProxyIP](KO-UO-Topic-proxy#uo-proxyip)
+### [UO.ProxyIP](KO-UO-Topic-proxy#uoproxyip-1)
 
 [프록시](KO-UO-Topic-proxy)
 
@@ -1123,7 +1123,7 @@ mobile 이름을 바꿀 수 있는 클라이언트의 알려진 표시를 확인
 
 
 <a id="api-uo-proxyport"></a>
-### [UO.ProxyPort](KO-UO-Topic-proxy#uo-proxyport)
+### [UO.ProxyPort](KO-UO-Topic-proxy#uoproxyport-1)
 
 [프록시](KO-UO-Topic-proxy)
 
@@ -1131,7 +1131,7 @@ mobile 이름을 바꿀 수 있는 클라이언트의 알려진 표시를 확인
 
 
 <a id="api-uo-questrequest"></a>
-### [UO.QuestRequest](KO-UO-Topic-quests-virtues#uo-questrequest)
+### [UO.QuestRequest](KO-UO-Topic-quests-virtues#uoquestrequest)
 
 [퀘스트와 미덕](KO-UO-Topic-quests-virtues)
 
@@ -1139,7 +1139,7 @@ mobile 이름을 바꿀 수 있는 클라이언트의 알려진 표시를 확인
 
 
 <a id="api-uo-random"></a>
-### [UO.Random](KO-UO-Topic-files-json-data#uo-random)
+### [UO.Random](KO-UO-Topic-files-json-data#uorandom)
 
 [파일 / JSON / 데이터](KO-UO-Topic-files-json-data)
 
@@ -1147,7 +1147,7 @@ mobile 이름을 바꿀 수 있는 클라이언트의 알려진 표시를 확인
 
 
 <a id="api-uo-rename"></a>
-### [UO.Rename](KO-UO-Topic-mobiles#uo-rename)
+### [UO.Rename](KO-UO-Topic-mobiles#uorename)
 
 [캐릭터와 생물](KO-UO-Topic-mobiles)
 
@@ -1155,7 +1155,7 @@ mobile 이름을 바꿀 수 있는 클라이언트의 알려진 표시를 확인
 
 
 <a id="api-uo-renamemobile"></a>
-### [UO.RenameMobile](KO-UO-Topic-mobiles#uo-renamemobile)
+### [UO.RenameMobile](KO-UO-Topic-mobiles#uorenamemobile)
 
 [캐릭터와 생물](KO-UO-Topic-mobiles)
 
@@ -1163,7 +1163,7 @@ mobile 이름을 바꿀 수 있는 클라이언트의 알려진 표시를 확인
 
 
 <a id="api-uo-requeststats"></a>
-### [UO.RequestStats](KO-UO-Topic-character-Part-4#uo-requeststats)
+### [UO.RequestStats](KO-UO-Topic-character-Part-4#uorequeststats)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -1171,7 +1171,7 @@ serial로 캐릭터의 상태를 요청합니다.
 
 
 <a id="api-uo-resend"></a>
-### [UO.Resend](KO-UO-Topic-client-connection#uo-resend)
+### [UO.Resend](KO-UO-Topic-client-connection#uoresend)
 
 [클라이언트 및 연결](KO-UO-Topic-client-connection)
 
@@ -1179,7 +1179,7 @@ serial로 캐릭터의 상태를 요청합니다.
 
 
 <a id="api-uo-salute"></a>
-### [UO.Salute](KO-UO-Topic-speech-chat#uo-salute)
+### [UO.Salute](KO-UO-Topic-speech-chat#uosalute)
 
 [스피치&채팅](KO-UO-Topic-speech-chat)
 
@@ -1187,7 +1187,7 @@ serial로 캐릭터의 상태를 요청합니다.
 
 
 <a id="api-uo-scanint"></a>
-### [UO.ScanInt](KO-UO-Topic-conversion-compatibility#uo-scanint)
+### [UO.ScanInt](KO-UO-Topic-conversion-compatibility#uoscanint)
 
 [변환 및 호환성](KO-UO-Topic-conversion-compatibility)
 
@@ -1195,7 +1195,7 @@ serial로 캐릭터의 상태를 요청합니다.
 
 
 <a id="api-uo-set"></a>
-### [UO.Set](KO-UO-Topic-profiles-configuration#uo-set)
+### [UO.Set](KO-UO-Topic-profiles-configuration#uoset)
 
 [프로필 및 구성](KO-UO-Topic-profiles-configuration)
 
@@ -1203,7 +1203,7 @@ serial로 캐릭터의 상태를 요청합니다.
 
 
 <a id="api-uo-setarextparams"></a>
-### [UO.SetARExtParams](KO-UO-Topic-character-Part-4#uo-setarextparams)
+### [UO.SetARExtParams](KO-UO-Topic-character-Part-4#uosetarextparams)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -1211,7 +1211,7 @@ serial로 캐릭터의 상태를 요청합니다.
 
 
 <a id="api-uo-setarm"></a>
-### [UO.SetArm](KO-UO-Topic-character-Part-4#uo-setarm)
+### [UO.SetArm](KO-UO-Topic-character-Part-4#uosetarm)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -1219,7 +1219,7 @@ serial로 캐릭터의 상태를 요청합니다.
 
 
 <a id="api-uo-setautobuydelay"></a>
-### [UO.SetAutoBuyDelay](KO-UO-Topic-shops-vendors#uo-setautobuydelay)
+### [UO.SetAutoBuyDelay](KO-UO-Topic-shops-vendors#uosetautobuydelay)
 
 [상점 및 상인](KO-UO-Topic-shops-vendors)
 
@@ -1227,7 +1227,7 @@ serial로 캐릭터의 상태를 요청합니다.
 
 
 <a id="api-uo-setautoselldelay"></a>
-### [UO.SetAutoSellDelay](KO-UO-Topic-shops-vendors#uo-setautoselldelay)
+### [UO.SetAutoSellDelay](KO-UO-Topic-shops-vendors#uosetautoselldelay)
 
 [상점 및 상인](KO-UO-Topic-shops-vendors)
 
@@ -1235,7 +1235,7 @@ serial로 캐릭터의 상태를 요청합니다.
 
 
 <a id="api-uo-setbadlocation"></a>
-### [UO.SetBadLocation](KO-UO-Topic-search-Part-2#uo-setbadlocation)
+### [UO.SetBadLocation](KO-UO-Topic-search-Part-2#uosetbadlocation)
 
 [검색](KO-UO-Topic-search)
 
@@ -1243,7 +1243,7 @@ serial로 캐릭터의 상태를 요청합니다.
 
 
 <a id="api-uo-setcatchbag"></a>
-### [UO.SetCatchBag](KO-UO-Topic-containers#uo-setcatchbag)
+### [UO.SetCatchBag](KO-UO-Topic-containers#uosetcatchbag)
 
 [컨테이너](KO-UO-Topic-containers)
 
@@ -1251,7 +1251,7 @@ serial로 캐릭터의 상태를 요청합니다.
 
 
 <a id="api-uo-setdefault"></a>
-### [UO.SetDefault](KO-UO-Topic-profiles-configuration#uo-setdefault)
+### [UO.SetDefault](KO-UO-Topic-profiles-configuration#uosetdefault)
 
 [프로필 및 구성](KO-UO-Topic-profiles-configuration)
 
@@ -1259,7 +1259,7 @@ serial로 캐릭터의 상태를 요청합니다.
 
 
 <a id="api-uo-seteasyuo"></a>
-### [UO.SetEasyUO](KO-UO-Topic-profiles-configuration#uo-seteasyuo)
+### [UO.SetEasyUO](KO-UO-Topic-profiles-configuration#uoseteasyuo)
 
 [프로필 및 구성](KO-UO-Topic-profiles-configuration)
 
@@ -1267,7 +1267,7 @@ Windows 레지스트리 EasyUO에 문자열 값을 씁니다.
 
 
 <a id="api-uo-setevent"></a>
-### [UO.SetEvent](KO-UO-Topic-scripts-runtime#uo-setevent)
+### [UO.SetEvent](KO-UO-Topic-scripts-runtime#uosetevent)
 
 [스크립트 및 런타임](KO-UO-Topic-scripts-runtime)
 
@@ -1275,7 +1275,7 @@ Windows 레지스트리 EasyUO에 문자열 값을 씁니다.
 
 
 <a id="api-uo-seteventproc"></a>
-### [UO.SetEventProc](KO-UO-Topic-scripts-runtime#uo-seteventproc)
+### [UO.SetEventProc](KO-UO-Topic-scripts-runtime#uoseteventproc)
 
 [스크립트 및 런타임](KO-UO-Topic-scripts-runtime)
 
@@ -1283,7 +1283,7 @@ Windows 레지스트리 EasyUO에 문자열 값을 씁니다.
 
 
 <a id="api-uo-setrec"></a>
-### [UO.SetRec](KO-UO-Topic-record-playback#uo-setrec)
+### [UO.SetRec](KO-UO-Topic-record-playback#uosetrec-1)
 
 [녹화/재생](KO-UO-Topic-record-playback)
 
@@ -1291,7 +1291,7 @@ Windows 레지스트리 EasyUO에 문자열 값을 씁니다.
 
 
 <a id="api-uo-setseason"></a>
-### [UO.SetSeason](KO-UO-Topic-sound-visual-environment#uo-setseason)
+### [UO.SetSeason](KO-UO-Topic-sound-visual-environment#uosetseason)
 
 [Sound & Visual Environment](KO-UO-Topic-sound-visual-environment)
 
@@ -1299,7 +1299,7 @@ Windows 레지스트리 EasyUO에 문자열 값을 씁니다.
 
 
 <a id="api-uo-setshowz"></a>
-### [UO.SetShowZ](KO-UO-Topic-client-ui#uo-setshowz)
+### [UO.SetShowZ](KO-UO-Topic-client-ui#uosetshowz)
 
 [Client UI](KO-UO-Topic-client-ui)
 
@@ -1307,7 +1307,7 @@ Windows 레지스트리 EasyUO에 문자열 값을 씁니다.
 
 
 <a id="api-uo-setsilentmode"></a>
-### [UO.SetSilentMode](KO-UO-Topic-client-ui#uo-setsilentmode)
+### [UO.SetSilentMode](KO-UO-Topic-client-ui#uosetsilentmode)
 
 [Client UI](KO-UO-Topic-client-ui)
 
@@ -1315,7 +1315,7 @@ Windows 레지스트리 EasyUO에 문자열 값을 씁니다.
 
 
 <a id="api-uo-setstatlockstate"></a>
-### [UO.SetStatLockState](KO-UO-Topic-character-Part-4#uo-setstatlockstate)
+### [UO.SetStatLockState](KO-UO-Topic-character-Part-4#uosetstatlockstate)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -1323,7 +1323,7 @@ Windows 레지스트리 EasyUO에 문자열 값을 씁니다.
 
 
 <a id="api-uo-setstatstate"></a>
-### [UO.SetStatState](KO-UO-Topic-character-Part-4#uo-setstatstate)
+### [UO.SetStatState](KO-UO-Topic-character-Part-4#uosetstatstate)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -1331,7 +1331,7 @@ Windows 레지스트리 EasyUO에 문자열 값을 씁니다.
 
 
 <a id="api-uo-shardname"></a>
-### [UO.ShardName](KO-UO-Topic-client-connection#uo-shardname)
+### [UO.ShardName](KO-UO-Topic-client-connection#uoshardname)
 
 [클라이언트 및 연결](KO-UO-Topic-client-connection)
 
@@ -1339,7 +1339,7 @@ Windows 레지스트리 EasyUO에 문자열 값을 씁니다.
 
 
 <a id="api-uo-shutdownwindows"></a>
-### [UO.ShutdownWindows](KO-UO-Topic-conversion-compatibility#uo-shutdownwindows)
+### [UO.ShutdownWindows](KO-UO-Topic-conversion-compatibility#uoshutdownwindows)
 
 [변환 및 호환성](KO-UO-Topic-conversion-compatibility)
 
@@ -1347,7 +1347,7 @@ Windows 레지스트리 EasyUO에 문자열 값을 씁니다.
 
 
 <a id="api-uo-snap"></a>
-### [UO.Snap](KO-UO-Topic-client-ui#uo-snap)
+### [UO.Snap](KO-UO-Topic-client-ui#uosnap)
 
 [Client UI](KO-UO-Topic-client-ui)
 
@@ -1355,7 +1355,7 @@ Windows 레지스트리 EasyUO에 문자열 값을 씁니다.
 
 
 <a id="api-uo-snoop"></a>
-### [UO.Snoop](KO-UO-Topic-skills#uo-snoop)
+### [UO.Snoop](KO-UO-Topic-skills#uosnoop)
 
 [스킬](KO-UO-Topic-skills)
 
@@ -1363,7 +1363,7 @@ Windows 레지스트리 EasyUO에 문자열 값을 씁니다.
 
 
 <a id="api-uo-sound"></a>
-### [UO.Sound](KO-UO-Topic-sound-visual-environment#uo-sound)
+### [UO.Sound](KO-UO-Topic-sound-visual-environment#uosound)
 
 [Sound & Visual Environment](KO-UO-Topic-sound-visual-environment)
 
@@ -1371,7 +1371,7 @@ Windows 레지스트리 EasyUO에 문자열 값을 씁니다.
 
 
 <a id="api-uo-stealthcnt"></a>
-### [UO.StealthCnt](KO-UO-Topic-skills#uo-stealthcnt)
+### [UO.StealthCnt](KO-UO-Topic-skills#uostealthcnt)
 
 [스킬](KO-UO-Topic-skills)
 
@@ -1379,7 +1379,7 @@ Windows 레지스트리 EasyUO에 문자열 값을 씁니다.
 
 
 <a id="api-uo-stealthinfo"></a>
-### [UO.ClientInfo](KO-UO-Topic-diagnostics-introspection#uo-clientinfo)
+### [UO.ClientInfo](KO-UO-Topic-diagnostics-introspection#uoclientinfo)
 
 [진단 및 성찰](KO-UO-Topic-diagnostics-introspection)
 
@@ -1394,7 +1394,7 @@ Windows 레지스트리 EasyUO에 문자열 값을 씁니다.
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-ticksanim"></a>
-### [UO.TicksAnim](KO-UO-Topic-sound-visual-environment#uo-ticksanim)
+### [UO.TicksAnim](KO-UO-Topic-sound-visual-environment#uoticksanim)
 
 [Sound & Visual Environment](KO-UO-Topic-sound-visual-environment)
 
@@ -1402,7 +1402,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 
 
 <a id="api-uo-ticksuse"></a>
-### [UO.TicksUse](KO-UO-Topic-items-Part-2#uo-ticksuse)
+### [UO.TicksUse](KO-UO-Topic-items-Part-2#uoticksuse)
 
 [아이템](KO-UO-Topic-items)
 
@@ -1410,7 +1410,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 
 
 <a id="api-uo-togglefly"></a>
-### [UO.ToggleFly](KO-UO-Topic-character-Part-4#uo-togglefly)
+### [UO.ToggleFly](KO-UO-Topic-character-Part-4#uotogglefly)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -1418,7 +1418,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 
 
 <a id="api-uo-unsetarm"></a>
-### [UO.UnsetArm](KO-UO-Topic-character-Part-5#uo-unsetarm)
+### [UO.UnsetArm](KO-UO-Topic-character-Part-5#uounsetarm)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -1426,7 +1426,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 
 
 <a id="api-uo-unsetcatchbag"></a>
-### [UO.UnsetCatchBag](KO-UO-Topic-containers#uo-unsetcatchbag)
+### [UO.UnsetCatchBag](KO-UO-Topic-containers#uounsetcatchbag)
 
 [컨테이너](KO-UO-Topic-containers)
 
@@ -1434,7 +1434,7 @@ Grab에 대한 수신 컨테이너를 지웁니다.
 
 
 <a id="api-uo-usefromground"></a>
-### [UO.UseFromGround](KO-UO-Topic-items-Part-2#uo-usefromground)
+### [UO.UseFromGround](KO-UO-Topic-items-Part-2#uousefromground)
 
 [아이템](KO-UO-Topic-items)
 
@@ -1442,7 +1442,7 @@ Grab에 대한 수신 컨테이너를 지웁니다.
 
 
 <a id="api-uo-useotherpaperdollscroll"></a>
-### [UO.UseOtherPaperdollScroll](KO-UO-Topic-character-Part-5#uo-useotherpaperdollscroll)
+### [UO.UseOtherPaperdollScroll](KO-UO-Topic-character-Part-5#uouseotherpaperdollscroll)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -1450,7 +1450,7 @@ Grab에 대한 수신 컨테이너를 지웁니다.
 
 
 <a id="api-uo-useproxy"></a>
-### [UO.UseProxy](KO-UO-Topic-proxy#uo-useproxy)
+### [UO.UseProxy](KO-UO-Topic-proxy#uouseproxy)
 
 [프록시](KO-UO-Topic-proxy)
 
@@ -1458,7 +1458,7 @@ Grab에 대한 수신 컨테이너를 지웁니다.
 
 
 <a id="api-uo-userec"></a>
-### [UO.UseRec](KO-UO-Topic-record-playback#uo-userec)
+### [UO.UseRec](KO-UO-Topic-record-playback#uouserec-1)
 
 [녹화/재생](KO-UO-Topic-record-playback)
 
@@ -1466,7 +1466,7 @@ Grab에 대한 수신 컨테이너를 지웁니다.
 
 
 <a id="api-uo-useselfpaperdollscroll"></a>
-### [UO.UseSelfPaperdollScroll](KO-UO-Topic-character-Part-5#uo-useselfpaperdollscroll)
+### [UO.UseSelfPaperdollScroll](KO-UO-Topic-character-Part-5#uouseselfpaperdollscroll)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -1474,7 +1474,7 @@ Grab에 대한 수신 컨테이너를 지웁니다.
 
 
 <a id="api-uo-usevirtue"></a>
-### [UO.UseVirtue](KO-UO-Topic-quests-virtues#uo-usevirtue)
+### [UO.UseVirtue](KO-UO-Topic-quests-virtues#uousevirtue-1)
 
 [퀘스트와 미덕](KO-UO-Topic-quests-virtues)
 
@@ -1482,7 +1482,7 @@ Grab에 대한 수신 컨테이너를 지웁니다.
 
 
 <a id="api-uo-version"></a>
-### [UO.Version](KO-UO-Topic-diagnostics-introspection#uo-version)
+### [UO.Version](KO-UO-Topic-diagnostics-introspection#uoversion)
 
 [진단 및 성찰](KO-UO-Topic-diagnostics-introspection)
 

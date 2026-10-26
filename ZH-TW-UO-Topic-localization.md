@@ -10,16 +10,16 @@
 
 |主題 |命令與解釋 |
 | --- | --- |
-| Cliloc | [UO.GetCliloc](ZH-TW-UO-Topic-localization#uo-getcliloc) |
-| Cliloc by ID | [UO.GetClilocByID](ZH-TW-UO-Topic-localization#uo-getclilocbyid) |
-| Codepage | [UO.GetUserCodepage](ZH-TW-UO-Topic-localization#uo-getusercodepage) |
+| Cliloc | [UO.GetCliloc](ZH-TW-UO-Topic-localization#uogetcliloc-1) |
+| Cliloc by ID | [UO.GetClilocByID](ZH-TW-UO-Topic-localization#uogetclilocbyid-1) |
+| Codepage | [UO.GetUserCodepage](ZH-TW-UO-Topic-localization#uogetusercodepage) |
 
 <a id="все-команды-темы"></a>
 ## 所有主題命令
 
 ### 本土化
 
-[UO.GetCliloc](ZH-TW-UO-Topic-localization#uo-getcliloc) · [UO.GetClilocByID](ZH-TW-UO-Topic-localization#uo-getclilocbyid) · [UO.GetUserCodepage](ZH-TW-UO-Topic-localization#uo-getusercodepage)
+[UO.GetCliloc](ZH-TW-UO-Topic-localization#uogetcliloc-1) · [UO.GetClilocByID](ZH-TW-UO-Topic-localization#uogetclilocbyid-1) · [UO.GetUserCodepage](ZH-TW-UO-Topic-localization#uogetusercodepage)
 
 ## 關於該主題的範例
 
@@ -27,7 +27,7 @@
 
 ### UO.GetCliloc
 
-[參數、結果及所有場景](ZH-TW-UO-Topic-localization#uo-getcliloc)
+[參數、結果及所有場景](ZH-TW-UO-Topic-localization#uogetcliloc-1)
 
 ```csharp
 var item = UO.FindType(0x0EED, -1, "backpack");
@@ -41,7 +41,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 
 ### UO.GetClilocByID
 
-[參數、結果及所有場景](ZH-TW-UO-Topic-localization#uo-getclilocbyid)
+[參數、結果及所有場景](ZH-TW-UO-Topic-localization#uogetclilocbyid-1)
 
 ```csharp
 var text = UO.GetClilocByID(1042971, "");
@@ -55,7 +55,7 @@ UO.Print(text);
 <a name="uo-getcliloc"></a>
 ## UO.GetCliloc
 
-[Українська](UO-Topic-localization#uo-getcliloc) · [Русский](RU-UO-Topic-localization#uo-getcliloc) · [English](EN-UO-Topic-localization#uo-getcliloc) · [Deutsch](DE-UO-Topic-localization#uo-getcliloc) · [Français](FR-UO-Topic-localization#uo-getcliloc) · [Italiano](IT-UO-Topic-localization#uo-getcliloc) · [Español](ES-UO-Topic-localization#uo-getcliloc) · [繁體中文](ZH-TW-UO-Topic-localization#uo-getcliloc) · [日本語](JA-UO-Topic-localization#uo-getcliloc) · [한국어](KO-UO-Topic-localization#uo-getcliloc)
+[Українська](UO-Topic-localization#uogetcliloc-1) · [Русский](RU-UO-Topic-localization#uogetcliloc-1) · [English](EN-UO-Topic-localization#uogetcliloc-1) · [Deutsch](DE-UO-Topic-localization#uogetcliloc-1) · [Français](FR-UO-Topic-localization#uogetcliloc-1) · [Italiano](IT-UO-Topic-localization#uogetcliloc-1) · [Español](ES-UO-Topic-localization#uogetcliloc-1) · [繁體中文](ZH-TW-UO-Topic-localization#uogetcliloc-1) · [日本語](JA-UO-Topic-localization#uogetcliloc-1) · [한국어](KO-UO-Topic-localization#uogetcliloc-1)
 
 <a name="uo-getcliloc-c-簽章"></a>
 ### C# 簽章
@@ -220,7 +220,7 @@ case "getcliloc":
 <a name="uo-getclilocbyid"></a>
 ## UO.GetClilocByID
 
-[Українська](UO-Topic-localization#uo-getclilocbyid) · [Русский](RU-UO-Topic-localization#uo-getclilocbyid) · [English](EN-UO-Topic-localization#uo-getclilocbyid) · [Deutsch](DE-UO-Topic-localization#uo-getclilocbyid) · [Français](FR-UO-Topic-localization#uo-getclilocbyid) · [Italiano](IT-UO-Topic-localization#uo-getclilocbyid) · [Español](ES-UO-Topic-localization#uo-getclilocbyid) · [繁體中文](ZH-TW-UO-Topic-localization#uo-getclilocbyid) · [日本語](JA-UO-Topic-localization#uo-getclilocbyid) · [한국어](KO-UO-Topic-localization#uo-getclilocbyid)
+[Українська](UO-Topic-localization#uogetclilocbyid-1) · [Русский](RU-UO-Topic-localization#uogetclilocbyid-1) · [English](EN-UO-Topic-localization#uogetclilocbyid-1) · [Deutsch](DE-UO-Topic-localization#uogetclilocbyid-1) · [Français](FR-UO-Topic-localization#uogetclilocbyid-1) · [Italiano](IT-UO-Topic-localization#uogetclilocbyid-1) · [Español](ES-UO-Topic-localization#uogetclilocbyid-1) · [繁體中文](ZH-TW-UO-Topic-localization#uogetclilocbyid-1) · [日本語](JA-UO-Topic-localization#uogetclilocbyid-1) · [한국어](KO-UO-Topic-localization#uogetclilocbyid-1)
 
 <a name="uo-getclilocbyid-c-簽章"></a>
 ### C# 簽章
@@ -374,7 +374,7 @@ case "getclilocbyid":
 <a name="uo-getusercodepage"></a>
 ## UO.GetUserCodepage
 
-[Українська](UO-Topic-localization#uo-getusercodepage) · [Русский](RU-UO-Topic-localization#uo-getusercodepage) · [English](EN-UO-Topic-localization#uo-getusercodepage) · [Deutsch](DE-UO-Topic-localization#uo-getusercodepage) · [Français](FR-UO-Topic-localization#uo-getusercodepage) · [Italiano](IT-UO-Topic-localization#uo-getusercodepage) · [Español](ES-UO-Topic-localization#uo-getusercodepage) · [繁體中文](ZH-TW-UO-Topic-localization#uo-getusercodepage) · [日本語](JA-UO-Topic-localization#uo-getusercodepage) · [한국어](KO-UO-Topic-localization#uo-getusercodepage)
+[Українська](UO-Topic-localization#uogetusercodepage) · [Русский](RU-UO-Topic-localization#uogetusercodepage) · [English](EN-UO-Topic-localization#uogetusercodepage) · [Deutsch](DE-UO-Topic-localization#uogetusercodepage) · [Français](FR-UO-Topic-localization#uogetusercodepage) · [Italiano](IT-UO-Topic-localization#uogetusercodepage) · [Español](ES-UO-Topic-localization#uogetusercodepage) · [繁體中文](ZH-TW-UO-Topic-localization#uogetusercodepage) · [日本語](JA-UO-Topic-localization#uogetusercodepage) · [한국어](KO-UO-Topic-localization#uogetusercodepage)
 
 <a name="uo-getusercodepage-c-簽章"></a>
 ### C# 簽章

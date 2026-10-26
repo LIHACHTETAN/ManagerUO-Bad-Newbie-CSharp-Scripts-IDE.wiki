@@ -17,7 +17,7 @@ Manager は `Manager/Game Manager/CSharp/globals.json` に保存します。単�
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-clearbadlocationlist"></a>
-### [UO.ClearBadLocationList](JA-UO-Topic-search#uo-clearbadlocationlist)
+### [UO.ClearBadLocationList](JA-UO-Topic-search#uoclearbadlocationlist)
 
 [検索](JA-UO-Topic-search)
 
@@ -25,7 +25,7 @@ SetBadLocation によって保存されたすべてのペアを削除します�
 
 
 <a id="api-uo-clearbadobjectlist"></a>
-### [UO.ClearBadObjectList](JA-UO-Topic-search#uo-clearbadobjectlist)
+### [UO.ClearBadObjectList](JA-UO-Topic-search#uoclearbadobjectlist)
 
 [検索](JA-UO-Topic-search)
 
@@ -33,14 +33,14 @@ SetBadLocation によって保存されたすべてのペアを削除します�
 
 
 <a id="api-uo-getglobal"></a>
-### [UO.GetGlobal](JA-UO-Topic-profiles-configuration#uo-getglobal)
+### [UO.GetGlobal](JA-UO-Topic-profiles-configuration#uogetglobal-1)
 
 [プロファイルと構成](JA-UO-Topic-profiles-configuration)
 
 指定された GlobalRegion からグローバル変数 VarName の値を返します。
 
 <a id="api-uo-glistclear"></a>
-### [UO.GListClear](JA-UO-Topic-profiles-configuration#uo-glistclear)
+### [UO.GListClear](JA-UO-Topic-profiles-configuration#uoglistclear)
 
 [プロファイルと構成](JA-UO-Topic-profiles-configuration)
 
@@ -48,7 +48,7 @@ SetBadLocation によって保存されたすべてのペアを削除します�
 
 
 <a id="api-uo-glistget"></a>
-### [UO.GListGet](JA-UO-Topic-profiles-configuration#uo-glistget)
+### [UO.GListGet](JA-UO-Topic-profiles-configuration#uoglistget)
 
 [プロファイルと構成](JA-UO-Topic-profiles-configuration)
 
@@ -56,7 +56,7 @@ SetBadLocation によって保存されたすべてのペアを削除します�
 
 
 <a id="api-uo-glistposname"></a>
-### [UO.GListPosName](JA-UO-Topic-profiles-configuration#uo-glistposname)
+### [UO.GListPosName](JA-UO-Topic-profiles-configuration#uoglistposname)
 
 [プロファイルと構成](JA-UO-Topic-profiles-configuration)
 
@@ -64,7 +64,7 @@ SetBadLocation によって保存されたすべてのペアを削除します�
 
 
 <a id="api-uo-glistposvalue"></a>
-### [UO.GListPosValue](JA-UO-Topic-profiles-configuration#uo-glistposvalue)
+### [UO.GListPosValue](JA-UO-Topic-profiles-configuration#uoglistposvalue)
 
 [プロファイルと構成](JA-UO-Topic-profiles-configuration)
 
@@ -72,7 +72,7 @@ SetBadLocation によって保存されたすべてのペアを削除します�
 
 
 <a id="api-uo-glistset"></a>
-### [UO.GListSet](JA-UO-Topic-profiles-configuration#uo-glistset)
+### [UO.GListSet](JA-UO-Topic-profiles-configuration#uoglistset)
 
 [プロファイルと構成](JA-UO-Topic-profiles-configuration)
 
@@ -80,7 +80,7 @@ SetBadLocation によって保存されたすべてのペアを削除します�
 
 
 <a id="api-uo-glistsize"></a>
-### [UO.GListSize](JA-UO-Topic-profiles-configuration#uo-glistsize)
+### [UO.GListSize](JA-UO-Topic-profiles-configuration#uoglistsize)
 
 [プロファイルと構成](JA-UO-Topic-profiles-configuration)
 
@@ -88,7 +88,7 @@ SetBadLocation によって保存されたすべてのペアを削除します�
 
 
 <a id="api-uo-partymemberslist"></a>
-### [UO.PartyMembersList](JA-UO-Topic-party#uo-partymemberslist)
+### [UO.PartyMembersList](JA-UO-Topic-party#uopartymemberslist-1)
 
 [パーティー](JA-UO-Topic-party)
 
@@ -96,7 +96,7 @@ Bridge は空ではない Party.Members エントリをフィルタリングし�
 
 
 <a id="api-uo-setglobal"></a>
-### [UO.SetGlobal](JA-UO-Topic-profiles-configuration#uo-setglobal)
+### [UO.SetGlobal](JA-UO-Topic-profiles-configuration#uosetglobal-1)
 
 [プロファイルと構成](JA-UO-Topic-profiles-configuration)
 

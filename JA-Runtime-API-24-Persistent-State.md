@@ -7,7 +7,7 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-adddir"></a>
-### [UO.AddDir](JA-UO-Topic-movement#uo-adddir)
+### [UO.AddDir](JA-UO-Topic-movement#uoadddir)
 
 [移動](JA-UO-Topic-movement)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-addfigure"></a>
-### [UO.AddFigure](JA-UO-Topic-client-ui#uo-addfigure)
+### [UO.AddFigure](JA-UO-Topic-client-ui#uoaddfigure)
 
 [Client UI](JA-UO-Topic-client-ui)
 
@@ -23,7 +23,7 @@ ClassicUO ワールドマップにローカル図を追加し、その ID を返
 
 
 <a id="api-uo-addgate"></a>
-### [UO.AddGate](JA-UO-Topic-magic#uo-addgate)
+### [UO.AddGate](JA-UO-Topic-magic#uoaddgate)
 
 [魔法](JA-UO-Topic-magic)
 
@@ -31,14 +31,14 @@ ClassicUO ワールドマップにローカル図を追加し、その ID を返
 
 
 <a id="api-uo-alarm"></a>
-### [UO.Alarm](JA-UO-Topic-sound-visual-environment#uo-alarm)
+### [UO.Alarm](JA-UO-Topic-sound-visual-environment#uoalarm)
 
 [Sound & Visual Environment](JA-UO-Topic-sound-visual-environment)
 
 「Alarm」という単語をローカルの ClassicUO syslog に出力します。スクリプト内の条件の発生に関するメモとして使用します。
 
 <a id="api-uo-alwaysrun"></a>
-### [UO.AlwaysRun](JA-UO-Topic-movement#uo-alwaysrun)
+### [UO.AlwaysRun](JA-UO-Topic-movement#uoalwaysrun)
 
 [移動](JA-UO-Topic-movement)
 
@@ -46,7 +46,7 @@ ClassicUO ワールドマップにローカル図を追加し、その ID を返
 
 
 <a id="api-uo-apinameexists"></a>
-### [UO.ApiNameExists](JA-UO-Topic-diagnostics-introspection#uo-apinameexists)
+### [UO.ApiNameExists](JA-UO-Topic-diagnostics-introspection#uoapinameexists-1)
 
 [診断と内観](JA-UO-Topic-diagnostics-introspection)
 
@@ -54,7 +54,7 @@ ClassicUO ワールドマップにローカル図を追加し、その ID を返
 
 
 <a id="api-uo-apiparameterexists"></a>
-### [UO.ApiParameterExists](JA-UO-Topic-diagnostics-introspection#uo-apiparameterexists)
+### [UO.ApiParameterExists](JA-UO-Topic-diagnostics-introspection#uoapiparameterexists)
 
 [診断と内観](JA-UO-Topic-diagnostics-introspection)
 
@@ -62,7 +62,7 @@ ClassicUO ワールドマップにローカル図を追加し、その ID を返
 
 
 <a id="api-uo-apisignatureexists"></a>
-### [UO.ApiSignatureExists](JA-UO-Topic-diagnostics-introspection#uo-apisignatureexists)
+### [UO.ApiSignatureExists](JA-UO-Topic-diagnostics-introspection#uoapisignatureexists)
 
 [診断と内観](JA-UO-Topic-diagnostics-introspection)
 
@@ -70,7 +70,7 @@ ClassicUO ワールドマップにローカル図を追加し、その ID を返
 
 
 <a id="api-uo-arm"></a>
-### [UO.Arm](JA-UO-Topic-character#uo-arm)
+### [UO.Arm](JA-UO-Topic-character#uoarm)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -78,7 +78,7 @@ ClassicUO ワールドマップにローカル図を追加し、その ID を返
 
 
 <a id="api-uo-autobuy"></a>
-### [UO.AutoBuy](JA-UO-Topic-shops-vendors#uo-autobuy)
+### [UO.AutoBuy](JA-UO-Topic-shops-vendors#uoautobuy)
 
 [ショップ＆ベンダー](JA-UO-Topic-shops-vendors)
 
@@ -86,7 +86,7 @@ ClassicUO ワールドマップにローカル図を追加し、その ID を返
 
 
 <a id="api-uo-autobuyex"></a>
-### [UO.AutoBuyEx](JA-UO-Topic-shops-vendors#uo-autobuyex)
+### [UO.AutoBuyEx](JA-UO-Topic-shops-vendors#uoautobuyex)
 
 [ショップ＆ベンダー](JA-UO-Topic-shops-vendors)
 
@@ -94,7 +94,7 @@ ClassicUO ワールドマップにローカル図を追加し、その ID を返
 
 
 <a id="api-uo-autosell"></a>
-### [UO.AutoSell](JA-UO-Topic-shops-vendors#uo-autosell)
+### [UO.AutoSell](JA-UO-Topic-shops-vendors#uoautosell)
 
 [ショップ＆ベンダー](JA-UO-Topic-shops-vendors)
 
@@ -102,7 +102,7 @@ ClassicUO ワールドマップにローカル図を追加し、その ID を返
 
 
 <a id="api-uo-bandageself"></a>
-### [UO.BandageSelf](JA-UO-Topic-combat#uo-bandageself)
+### [UO.BandageSelf](JA-UO-Topic-combat#uobandageself)
 
 [戦闘](JA-UO-Topic-combat)
 
@@ -110,7 +110,7 @@ ClassicUO ワールドマップにローカル図を追加し、その ID を返
 
 
 <a id="api-uo-booksetheader"></a>
-### [UO.BookSetHeader](JA-UO-Topic-books#uo-booksetheader)
+### [UO.BookSetHeader](JA-UO-Topic-books#uobooksetheader)
 
 [書籍](JA-UO-Topic-books)
 
@@ -118,7 +118,7 @@ ClassicUO ワールドマップにローカル図を追加し、その ID を返
 
 
 <a id="api-uo-bow"></a>
-### [UO.Bow](JA-UO-Topic-speech-chat#uo-bow)
+### [UO.Bow](JA-UO-Topic-speech-chat#uobow)
 
 [スピーチ＆チャット](JA-UO-Topic-speech-chat)
 
@@ -126,7 +126,7 @@ GameActions.EmoteAction 経由で弓キャラクターのアクションを送�
 
 
 <a id="api-uo-boxhack"></a>
-### [UO.BoxHack](JA-UO-Topic-conversion-compatibility#uo-boxhack)
+### [UO.BoxHack](JA-UO-Topic-conversion-compatibility#uoboxhack)
 
 [変換と互換性](JA-UO-Topic-conversion-compatibility)
 
@@ -134,7 +134,7 @@ GameActions.EmoteAction 経由で弓キャラクターのアクションを送�
 
 
 <a id="api-uo-buy"></a>
-### [UO.Buy](JA-UO-Topic-shops-vendors#uo-buy)
+### [UO.Buy](JA-UO-Topic-shops-vendors#uobuy)
 
 [ショップ＆ベンダー](JA-UO-Topic-shops-vendors)
 
@@ -142,7 +142,7 @@ GameActions.EmoteAction 経由で弓キャラクターのアクションを送�
 
 
 <a id="api-uo-canchangename"></a>
-### [UO.CanChangeName](JA-UO-Topic-mobiles#uo-canchangename)
+### [UO.CanChangeName](JA-UO-Topic-mobiles#uocanchangename)
 
 [キャラクターと生物](JA-UO-Topic-mobiles)
 
@@ -150,7 +150,7 @@ GameActions.EmoteAction 経由で弓キャラクターのアクションを送�
 
 
 <a id="api-uo-checklag"></a>
-### [UO.CheckLag](JA-UO-Topic-client-connection#uo-checklag)
+### [UO.CheckLag](JA-UO-Topic-client-connection#uochecklag)
 
 [クライアントと接続](JA-UO-Topic-client-connection)
 
@@ -158,7 +158,7 @@ GameActions.EmoteAction 経由で弓キャラクターのアクションを送�
 
 
 <a id="api-uo-checklos"></a>
-### [UO.CheckLOS](JA-UO-Topic-world-geometry#uo-checklos)
+### [UO.CheckLOS](JA-UO-Topic-world-geometry#uochecklos)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -166,7 +166,7 @@ CheckPortableLineOfSight を介して 2 つのマップポイント間のライ�
 
 
 <a id="api-uo-circletrans"></a>
-### [UO.CircleTrans](JA-UO-Topic-client-ui#uo-circletrans)
+### [UO.CircleTrans](JA-UO-Topic-client-ui#uocircletrans)
 
 [Client UI](JA-UO-Topic-client-ui)
 
@@ -174,7 +174,7 @@ CheckPortableLineOfSight を介して 2 つのマップポイント間のライ�
 
 
 <a id="api-uo-clearfigures"></a>
-### [UO.ClearFigures](JA-UO-Topic-client-ui#uo-clearfigures)
+### [UO.ClearFigures](JA-UO-Topic-client-ui#uoclearfigures)
 
 [Client UI](JA-UO-Topic-client-ui)
 
@@ -182,7 +182,7 @@ CheckPortableLineOfSight を介して 2 つのマップポイント間のライ�
 
 
 <a id="api-uo-clearinfowindow"></a>
-### [UO.ClearInfoWindow](JA-UO-Topic-client-ui#uo-clearinfowindow)
+### [UO.ClearInfoWindow](JA-UO-Topic-client-ui#uoclearinfowindow)
 
 [Client UI](JA-UO-Topic-client-ui)
 
@@ -190,7 +190,7 @@ CheckPortableLineOfSight を介して 2 つのマップポイント間のライ�
 
 
 <a id="api-uo-closeuo"></a>
-### [UO.CloseUO](JA-UO-Topic-client-connection#uo-closeuo)
+### [UO.CloseUO](JA-UO-Topic-client-connection#uocloseuo)
 
 [クライアントと接続](JA-UO-Topic-client-connection)
 
@@ -198,7 +198,7 @@ Client.Game.Exit を介して現在のクライアント アプリケーショ�
 
 
 <a id="api-uo-concolor"></a>
-### [UO.ConColor](JA-UO-Topic-client-ui#uo-concolor)
+### [UO.ConColor](JA-UO-Topic-client-ui#uoconcolor)
 
 [Client UI](JA-UO-Topic-client-ui)
 
@@ -206,7 +206,7 @@ Client.Game.Exit を介して現在のクライアント アプリケーショ�
 
 
 <a id="api-uo-connect"></a>
-### [UO.Connect](JA-UO-Topic-client-connection#uo-connect)
+### [UO.Connect](JA-UO-Topic-client-connection#uoconnect)
 
 [クライアントと接続](JA-UO-Topic-client-connection)
 
@@ -214,7 +214,7 @@ Client.Game.Exit を介して現在のクライアント アプリケーショ�
 
 
 <a id="api-uo-consoleentryreply"></a>
-### [UO.ConsoleEntryReply](JA-UO-Topic-menus-context-menus#uo-consoleentryreply)
+### [UO.ConsoleEntryReply](JA-UO-Topic-menus-context-menus#uoconsoleentryreply)
 
 [メニューとコンテキストメニュー](JA-UO-Topic-menus-context-menus)
 
@@ -222,7 +222,7 @@ MessageManager.SendServerPromptResponse を介してアクティブなサーバ�
 
 
 <a id="api-uo-consoleentryunicodereply"></a>
-### [UO.ConsoleEntryUnicodeReply](JA-UO-Topic-menus-context-menus#uo-consoleentryunicodereply)
+### [UO.ConsoleEntryUnicodeReply](JA-UO-Topic-menus-context-menus#uoconsoleentryunicodereply)
 
 [メニューとコンテキストメニュー](JA-UO-Topic-menus-context-menus)
 
@@ -230,7 +230,7 @@ MessageManager.SendServerPromptResponse を介してアクティブなサーバ�
 
 
 <a id="api-uo-convertintegertoflags"></a>
-### [UO.ConvertIntegerToFlags](JA-UO-Topic-world-geometry#uo-convertintegertoflags)
+### [UO.ConvertIntegerToFlags](JA-UO-Topic-world-geometry#uoconvertintegertoflags)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -238,7 +238,7 @@ MessageManager.SendServerPromptResponse を介してアクティブなサーバ�
 
 
 <a id="api-uo-disarm"></a>
-### [UO.Disarm](JA-UO-Topic-character#uo-disarm)
+### [UO.Disarm](JA-UO-Topic-character#uodisarm)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -246,7 +246,7 @@ MessageManager.SendServerPromptResponse を介してアクティブなサーバ�
 
 
 <a id="api-uo-disconnect"></a>
-### [UO.Disconnect](JA-UO-Topic-client-connection#uo-disconnect)
+### [UO.Disconnect](JA-UO-Topic-client-connection#uodisconnect)
 
 [クライアントと接続](JA-UO-Topic-client-connection)
 
@@ -254,14 +254,14 @@ MessageManager.SendServerPromptResponse を介してアクティブなサーバ�
 
 
 <a id="api-uo-dismount"></a>
-### [UO.Dismount](JA-UO-Topic-character#uo-dismount)
+### [UO.Dismount](JA-UO-Topic-character#uodismount)
 
 [キャラクター](JA-UO-Topic-character)
 
 馬から降りて、バックパックに「鞍」を入れます。これは馬に関連した物です。
 
 <a id="api-uo-dist"></a>
-### [UO.Dist](JA-UO-Topic-world-geometry#uo-dist)
+### [UO.Dist](JA-UO-Topic-world-geometry#uodist)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -269,7 +269,7 @@ MessageManager.SendServerPromptResponse を介してアクティブなサーバ�
 
 
 <a id="api-uo-drag"></a>
-### [UO.Drag](JA-UO-Topic-items#uo-drag)
+### [UO.Drag](JA-UO-Topic-items#uodrag)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -277,7 +277,7 @@ MessageManager.SendServerPromptResponse を介してアクティブなサーバ�
 
 
 <a id="api-uo-dump"></a>
-### [UO.Dump](JA-UO-Topic-diagnostics-introspection#uo-dump)
+### [UO.Dump](JA-UO-Topic-diagnostics-introspection#uodump)
 
 [診断と内観](JA-UO-Topic-diagnostics-introspection)
 
@@ -285,7 +285,7 @@ MessageManager.SendServerPromptResponse を介してアクティブなサーバ�
 
 
 <a id="api-uo-dye"></a>
-### [UO.Dye](JA-UO-Topic-items#uo-dye)
+### [UO.Dye](JA-UO-Topic-items#uodye)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -293,7 +293,7 @@ MessageManager.SendServerPromptResponse を介してアクティブなサーバ�
 
 
 <a id="api-uo-emoteaction"></a>
-### [UO.EmoteAction](JA-UO-Topic-speech-chat#uo-emoteaction)
+### [UO.EmoteAction](JA-UO-Topic-speech-chat#uoemoteaction)
 
 [スピーチ＆チャット](JA-UO-Topic-speech-chat)
 
@@ -301,7 +301,7 @@ MessageManager.SendServerPromptResponse を介してアクティブなサーバ�
 
 
 <a id="api-uo-euo2id"></a>
-### [UO.EUO2ID](JA-UO-Topic-conversion-compatibility#uo-euo2id)
+### [UO.EUO2ID](JA-UO-Topic-conversion-compatibility#uoeuo2id-1)
 
 [変換と互換性](JA-UO-Topic-conversion-compatibility)
 
@@ -309,7 +309,7 @@ EasyUO リテラル表記を基数 26 で A=0 でデコードします。
 
 
 <a id="api-uo-euo2inj"></a>
-### [UO.EUO2Inj](JA-UO-Topic-conversion-compatibility#uo-euo2inj)
+### [UO.EUO2Inj](JA-UO-Topic-conversion-compatibility#uoeuo2inj)
 
 [変換と互換性](JA-UO-Topic-conversion-compatibility)
 
@@ -317,7 +317,7 @@ EasyUO リテラル表記を基数 26 で A=0 でデコードします。
 
 
 <a id="api-uo-exists"></a>
-### [UO.Exists](JA-UO-Topic-items#uo-exists)
+### [UO.Exists](JA-UO-Topic-items#uoexists)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -325,7 +325,7 @@ EasyUO リテラル表記を基数 26 で A=0 でデコードします。
 
 
 <a id="api-uo-extendedinfo"></a>
-### [UO.ExtendedInfo](JA-UO-Topic-diagnostics-introspection#uo-extendedinfo)
+### [UO.ExtendedInfo](JA-UO-Topic-diagnostics-introspection#uoextendedinfo)
 
 [診断と内観](JA-UO-Topic-diagnostics-introspection)
 
@@ -333,7 +333,7 @@ EasyUO リテラル表記を基数 26 で A=0 でデコードします。
 
 
 <a id="api-uo-fillinfowindow"></a>
-### [UO.FillInfoWindow](JA-UO-Topic-client-ui#uo-fillinfowindow)
+### [UO.FillInfoWindow](JA-UO-Topic-client-ui#uofillinfowindow-1)
 
 [Client UI](JA-UO-Topic-client-ui)
 
@@ -341,7 +341,7 @@ EasyUO リテラル表記を基数 26 で A=0 でデコードします。
 
 
 <a id="api-uo-fillnewwindow"></a>
-### [UO.FillNewWindow](JA-UO-Topic-client-ui#uo-fillnewwindow)
+### [UO.FillNewWindow](JA-UO-Topic-client-ui#uofillnewwindow)
 
 [Client UI](JA-UO-Topic-client-ui)
 
@@ -349,7 +349,7 @@ EasyUO リテラル表記を基数 26 で A=0 でデコードします。
 
 
 <a id="api-uo-filterspeech"></a>
-### [UO.FilterSpeech](JA-UO-Topic-speech-chat#uo-filterspeech)
+### [UO.FilterSpeech](JA-UO-Topic-speech-chat#uofilterspeech)
 
 [スピーチ＆チャット](JA-UO-Topic-speech-chat)
 
@@ -357,7 +357,7 @@ EasyUO リテラル表記を基数 26 で A=0 でデコードします。
 
 
 <a id="api-uo-filterweather"></a>
-### [UO.FilterWeather](JA-UO-Topic-sound-visual-environment#uo-filterweather)
+### [UO.FilterWeather](JA-UO-Topic-sound-visual-environment#uofilterweather)
 
 [Sound & Visual Environment](JA-UO-Topic-sound-visual-environment)
 
@@ -365,7 +365,7 @@ EasyUO リテラル表記を基数 26 で A=0 でデコードします。
 
 
 <a id="api-uo-fixtalk"></a>
-### [UO.FixTalk](JA-UO-Topic-speech-chat#uo-fixtalk)
+### [UO.FixTalk](JA-UO-Topic-speech-chat#uofixtalk)
 
 [スピーチ＆チャット](JA-UO-Topic-speech-chat)
 
@@ -373,7 +373,7 @@ EasyUO リテラル表記を基数 26 で A=0 でデコードします。
 
 
 <a id="api-uo-flying"></a>
-### [UO.Flying](JA-UO-Topic-character#uo-flying)
+### [UO.Flying](JA-UO-Topic-character#uoflying)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -381,7 +381,7 @@ EasyUO リテラル表記を基数 26 で A=0 でデコードします。
 
 
 <a id="api-uo-fontcolor"></a>
-### [UO.FontColor](JA-UO-Topic-client-ui#uo-fontcolor)
+### [UO.FontColor](JA-UO-Topic-client-ui#uofontcolor)
 
 [Client UI](JA-UO-Topic-client-ui)
 
@@ -389,7 +389,7 @@ hue をこのスクリプトの後続のローカル UO.UOAMessage に設定し�
 
 
 <a id="api-uo-forget"></a>
-### [UO.Forget](JA-UO-Topic-items#uo-forget)
+### [UO.Forget](JA-UO-Topic-items#uoforget)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -397,7 +397,7 @@ hue をこのスクリプトの後続のローカル UO.UOAMessage に設定し�
 
 
 <a id="api-uo-foundedparamid"></a>
-### [UO.FoundedParamId](JA-UO-Topic-journal#uo-foundedparamid)
+### [UO.FoundedParamId](JA-UO-Topic-journal#uofoundedparamid)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -405,7 +405,7 @@ hue をこのスクリプトの後続のローカル UO.UOAMessage に設定し�
 
 
 <a id="api-uo-frozen"></a>
-### [UO.Frozen](JA-UO-Topic-character#uo-frozen)
+### [UO.Frozen](JA-UO-Topic-character#uofrozen)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -413,7 +413,7 @@ hue をこのスクリプトの後続のローカル UO.UOAMessage に設定し�
 
 
 <a id="api-uo-funrunning"></a>
-### [UO.FunRunning](JA-UO-Topic-scripts-runtime#uo-funrunning)
+### [UO.FunRunning](JA-UO-Topic-scripts-runtime#uofunrunning)
 
 [スクリプトとランタイム](JA-UO-Topic-scripts-runtime)
 
@@ -421,7 +421,7 @@ hue をこのスクリプトの後続のローカル UO.UOAMessage に設定し�
 
 
 <a id="api-uo-gameserveripstring"></a>
-### [UO.GameServerIPString](JA-UO-Topic-client-connection#uo-gameserveripstring)
+### [UO.GameServerIPString](JA-UO-Topic-client-connection#uogameserveripstring-1)
 
 [クライアントと接続](JA-UO-Topic-client-connection)
 
@@ -429,7 +429,7 @@ hue をこのスクリプトの後続のローカル UO.UOAMessage に設定し�
 
 
 <a id="api-uo-getaltname"></a>
-### [UO.GetAltName](JA-UO-Topic-items#uo-getaltname)
+### [UO.GetAltName](JA-UO-Topic-items#uogetaltname)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -437,7 +437,7 @@ hue をこのスクリプトの後続のローカル UO.UOAMessage に設定し�
 
 
 <a id="api-uo-getautobuydelay"></a>
-### [UO.GetAutoBuyDelay](JA-UO-Topic-shops-vendors#uo-getautobuydelay)
+### [UO.GetAutoBuyDelay](JA-UO-Topic-shops-vendors#uogetautobuydelay)
 
 [ショップ＆ベンダー](JA-UO-Topic-shops-vendors)
 
@@ -445,7 +445,7 @@ hue をこのスクリプトの後続のローカル UO.UOAMessage に設定し�
 
 
 <a id="api-uo-getautoselldelay"></a>
-### [UO.GetAutoSellDelay](JA-UO-Topic-shops-vendors#uo-getautoselldelay)
+### [UO.GetAutoSellDelay](JA-UO-Topic-shops-vendors#uogetautoselldelay)
 
 [ショップ＆ベンダー](JA-UO-Topic-shops-vendors)
 
@@ -453,7 +453,7 @@ hue をこのスクリプトの後続のローカル UO.UOAMessage に設定し�
 
 
 <a id="api-uo-getbuffbarinfo"></a>
-### [UO.GetBuffBarInfo](JA-UO-Topic-buffs-effects#uo-getbuffbarinfo)
+### [UO.GetBuffBarInfo](JA-UO-Topic-buffs-effects#uogetbuffbarinfo-1)
 
 [バフと効果](JA-UO-Topic-buffs-effects)
 
@@ -461,7 +461,7 @@ hue をこのスクリプトの後続のローカル UO.UOAMessage に設定し�
 
 
 <a id="api-uo-getcliloc"></a>
-### [UO.GetCliloc](JA-UO-Topic-localization#uo-getcliloc)
+### [UO.GetCliloc](JA-UO-Topic-localization#uogetcliloc-1)
 
 [ローカリゼーション](JA-UO-Topic-localization)
 
@@ -469,7 +469,7 @@ hue をこのスクリプトの後続のローカル UO.UOAMessage に設定し�
 
 
 <a id="api-uo-getclilocbyid"></a>
-### [UO.GetClilocByID](JA-UO-Topic-localization#uo-getclilocbyid)
+### [UO.GetClilocByID](JA-UO-Topic-localization#uogetclilocbyid-1)
 
 [ローカリゼーション](JA-UO-Topic-localization)
 
@@ -477,7 +477,7 @@ hue をこのスクリプトの後続のローカル UO.UOAMessage に設定し�
 
 
 <a id="api-uo-getcolor"></a>
-### [UO.GetColor](JA-UO-Topic-items#uo-getcolor)
+### [UO.GetColor](JA-UO-Topic-items#uogetcolor)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -485,7 +485,7 @@ hue オブジェクトを読み取り、16 進文字列としてフォーマッ�
 
 
 <a id="api-uo-getcontent"></a>
-### [UO.GetContent](JA-UO-Topic-containers#uo-getcontent)
+### [UO.GetContent](JA-UO-Topic-containers#uogetcontent)
 
 [コンテナ](JA-UO-Topic-containers)
 
@@ -493,7 +493,7 @@ hue オブジェクトを読み取り、16 進文字列としてフォーマッ�
 
 
 <a id="api-uo-getdex"></a>
-### [UO.GetDex](JA-UO-Topic-character#uo-getdex)
+### [UO.GetDex](JA-UO-Topic-character#uogetdex)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -501,7 +501,7 @@ hue オブジェクトを読み取り、16 進文字列としてフォーマッ�
 
 
 <a id="api-uo-getdir"></a>
-### [UO.GetDir](JA-UO-Topic-movement#uo-getdir)
+### [UO.GetDir](JA-UO-Topic-movement#uogetdir)
 
 [移動](JA-UO-Topic-movement)
 
@@ -509,7 +509,7 @@ hue オブジェクトを読み取り、16 進文字列としてフォーマッ�
 
 
 <a id="api-uo-geteasyuo"></a>
-### [UO.GetEasyUO](JA-UO-Topic-profiles-configuration#uo-geteasyuo)
+### [UO.GetEasyUO](JA-UO-Topic-profiles-configuration#uogeteasyuo)
 
 [プロファイルと構成](JA-UO-Topic-profiles-configuration)
 
@@ -517,7 +517,7 @@ hue オブジェクトを読み取り、16 進文字列としてフォーマッ�
 
 
 <a id="api-uo-getflags"></a>
-### [UO.GetFlags](JA-UO-Topic-items#uo-getflags)
+### [UO.GetFlags](JA-UO-Topic-items#uogetflags)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -525,7 +525,7 @@ hue オブジェクトを読み取り、16 進文字列としてフォーマッ�
 
 
 <a id="api-uo-getflying"></a>
-### [UO.GetFlying](JA-UO-Topic-character-Part-2#uo-getflying)
+### [UO.GetFlying](JA-UO-Topic-character-Part-2#uogetflying)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -533,7 +533,7 @@ hue オブジェクトを読み取り、16 進文字列としてフォーマッ�
 
 
 <a id="api-uo-getfrozen"></a>
-### [UO.GetFrozen](JA-UO-Topic-character-Part-2#uo-getfrozen)
+### [UO.GetFrozen](JA-UO-Topic-character-Part-2#uogetfrozen)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -541,7 +541,7 @@ hue オブジェクトを読み取り、16 進文字列としてフォーマッ�
 
 
 <a id="api-uo-getgraphic"></a>
-### [UO.GetGraphic](JA-UO-Topic-items#uo-getgraphic)
+### [UO.GetGraphic](JA-UO-Topic-items#uogetgraphic)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -549,7 +549,7 @@ hue オブジェクトを読み取り、16 進文字列としてフォーマッ�
 
 
 <a id="api-uo-getinfo"></a>
-### [UO.GetInfo](JA-UO-Topic-diagnostics-introspection#uo-getinfo)
+### [UO.GetInfo](JA-UO-Topic-diagnostics-introspection#uogetinfo)
 
 [診断と内観](JA-UO-Topic-diagnostics-introspection)
 
@@ -557,7 +557,7 @@ hue オブジェクトを読み取り、16 進文字列としてフォーマッ�
 
 
 <a id="api-uo-getint"></a>
-### [UO.GetInt](JA-UO-Topic-character-Part-2#uo-getint)
+### [UO.GetInt](JA-UO-Topic-character-Part-2#uogetint)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -565,7 +565,7 @@ hue オブジェクトを読み取り、16 進文字列としてフォーマッ�
 
 
 <a id="api-uo-getlocked"></a>
-### [UO.GetLocked](JA-UO-Topic-items#uo-getlocked)
+### [UO.GetLocked](JA-UO-Topic-items#uogetlocked)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -573,7 +573,7 @@ mobile 麻痺をチェックします。
 
 
 <a id="api-uo-getmapcell"></a>
-### [UO.GetMapCell](JA-UO-Topic-world-geometry#uo-getmapcell)
+### [UO.GetMapCell](JA-UO-Topic-world-geometry#uogetmapcell)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -581,7 +581,7 @@ mobile 麻痺をチェックします。
 
 
 <a id="api-uo-getmobile"></a>
-### [UO.GetMobile](JA-UO-Topic-mobiles#uo-getmobile)
+### [UO.GetMobile](JA-UO-Topic-mobiles#uogetmobile)
 
 [キャラクターと生物](JA-UO-Topic-mobiles)
 
@@ -589,7 +589,7 @@ mobile 麻痺をチェックします。
 
 
 <a id="api-uo-getmobiles"></a>
-### [UO.GetMobiles](JA-UO-Topic-mobiles#uo-getmobiles)
+### [UO.GetMobiles](JA-UO-Topic-mobiles#uogetmobiles-1)
 
 [キャラクターと生物](JA-UO-Topic-mobiles)
 
@@ -597,7 +597,7 @@ mobile 麻痺をチェックします。
 
 
 <a id="api-uo-getname"></a>
-### [UO.GetName](JA-UO-Topic-items#uo-getname)
+### [UO.GetName](JA-UO-Topic-items#uogetname)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -605,7 +605,7 @@ mobile 麻痺をチェックします。
 
 
 <a id="api-uo-getparalisa"></a>
-### [UO.GetParalisa](JA-UO-Topic-character-Part-2#uo-getparalisa)
+### [UO.GetParalisa](JA-UO-Topic-character-Part-2#uogetparalisa)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -613,7 +613,7 @@ mobile 麻痺をチェックします。
 
 
 <a id="api-uo-getparalysed"></a>
-### [UO.GetParalysed](JA-UO-Topic-character-Part-2#uo-getparalysed)
+### [UO.GetParalysed](JA-UO-Topic-character-Part-2#uogetparalysed)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -621,7 +621,7 @@ mobile 麻痺をチェックします。
 
 
 <a id="api-uo-getparalyzed"></a>
-### [UO.GetParalyzed](JA-UO-Topic-character-Part-2#uo-getparalyzed)
+### [UO.GetParalyzed](JA-UO-Topic-character-Part-2#uogetparalyzed)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -629,7 +629,7 @@ mobile 麻痺をチェックします。
 
 
 <a id="api-uo-getparent"></a>
-### [UO.GetParent](JA-UO-Topic-containers#uo-getparent)
+### [UO.GetParent](JA-UO-Topic-containers#uogetparent)
 
 [コンテナ](JA-UO-Topic-containers)
 
@@ -637,7 +637,7 @@ mobile 麻痺をチェックします。
 
 
 <a id="api-uo-getprice"></a>
-### [UO.GetPrice](JA-UO-Topic-shops-vendors#uo-getprice)
+### [UO.GetPrice](JA-UO-Topic-shops-vendors#uogetprice)
 
 [ショップ＆ベンダー](JA-UO-Topic-shops-vendors)
 
@@ -645,7 +645,7 @@ mobile 麻痺をチェックします。
 
 
 <a id="api-uo-getquantity"></a>
-### [UO.GetQuantity](JA-UO-Topic-items#uo-getquantity)
+### [UO.GetQuantity](JA-UO-Topic-items#uogetquantity)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -653,7 +653,7 @@ mobile 麻痺をチェックします。
 
 
 <a id="api-uo-getquestarrow"></a>
-### [UO.GetQuestArrow](JA-UO-Topic-quests-virtues#uo-getquestarrow)
+### [UO.GetQuestArrow](JA-UO-Topic-quests-virtues#uogetquestarrow-1)
 
 [クエストと美徳](JA-UO-Topic-quests-virtues)
 
@@ -661,7 +661,7 @@ mobile 麻痺をチェックします。
 
 
 <a id="api-uo-getresist"></a>
-### [UO.GetResist](JA-UO-Topic-character-Part-2#uo-getresist)
+### [UO.GetResist](JA-UO-Topic-character-Part-2#uogetresist)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -669,7 +669,7 @@ mobile 麻痺をチェックします。
 
 
 <a id="api-uo-getrun"></a>
-### [UO.GetRun](JA-UO-Topic-movement#uo-getrun)
+### [UO.GetRun](JA-UO-Topic-movement#uogetrun)
 
 [移動](JA-UO-Topic-movement)
 
@@ -677,7 +677,7 @@ mobile 麻痺をチェックします。
 
 
 <a id="api-uo-getstatlockstate"></a>
-### [UO.GetStatLockState](JA-UO-Topic-character-Part-3#uo-getstatlockstate)
+### [UO.GetStatLockState](JA-UO-Topic-character-Part-3#uogetstatlockstate)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -685,7 +685,7 @@ mobile 麻痺をチェックします。
 
 
 <a id="api-uo-getstr"></a>
-### [UO.GetStr](JA-UO-Topic-character-Part-3#uo-getstr)
+### [UO.GetStr](JA-UO-Topic-character-Part-3#uogetstr)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -693,7 +693,7 @@ mobile 麻痺をチェックします。
 
 
 <a id="api-uo-getsurfacez"></a>
-### [UO.GetSurfaceZ](JA-UO-Topic-world-geometry#uo-getsurfacez)
+### [UO.GetSurfaceZ](JA-UO-Topic-world-geometry#uogetsurfacez)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -701,7 +701,7 @@ mobile 麻痺をチェックします。
 
 
 <a id="api-uo-gettitle"></a>
-### [UO.GetTitle](JA-UO-Topic-character-Part-3#uo-gettitle)
+### [UO.GetTitle](JA-UO-Topic-character-Part-3#uogettitle)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -709,7 +709,7 @@ mobile 麻痺をチェックします。
 
 
 <a id="api-uo-gettooltip"></a>
-### [UO.GetTooltip](JA-UO-Topic-items#uo-gettooltip)
+### [UO.GetTooltip](JA-UO-Topic-items#uogettooltip)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -717,7 +717,7 @@ mobile 麻痺をチェックします。
 
 
 <a id="api-uo-gettooltiprec"></a>
-### [UO.GetTooltipRec](JA-UO-Topic-items#uo-gettooltiprec)
+### [UO.GetTooltipRec](JA-UO-Topic-items#uogettooltiprec)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -725,7 +725,7 @@ mobile 麻痺をチェックします。
 
 
 <a id="api-uo-getusercodepage"></a>
-### [UO.GetUserCodepage](JA-UO-Topic-localization#uo-getusercodepage)
+### [UO.GetUserCodepage](JA-UO-Topic-localization#uogetusercodepage)
 
 [ローカリゼーション](JA-UO-Topic-localization)
 
@@ -733,7 +733,7 @@ mobile 麻痺をチェックします。
 
 
 <a id="api-uo-getword"></a>
-### [UO.GetWord](JA-UO-Topic-files-json-data#uo-getword)
+### [UO.GetWord](JA-UO-Topic-files-json-data#uogetword-1)
 
 [ファイル / JSON / データ](JA-UO-Topic-files-json-data)
 
@@ -741,7 +741,7 @@ mobile 麻痺をチェックします。
 
 
 <a id="api-uo-ground"></a>
-### [UO.Ground](JA-UO-Topic-containers#uo-ground)
+### [UO.Ground](JA-UO-Topic-containers#uoground)
 
 [コンテナ](JA-UO-Topic-containers)
 
@@ -749,7 +749,7 @@ mobile 麻痺をチェックします。
 
 
 <a id="api-uo-help"></a>
-### [UO.Help](JA-UO-Topic-diagnostics-introspection#uo-help)
+### [UO.Help](JA-UO-Topic-diagnostics-introspection#uohelp)
 
 [診断と内観](JA-UO-Topic-diagnostics-introspection)
 
@@ -757,7 +757,7 @@ mobile 麻痺をチェックします。
 
 
 <a id="api-uo-helprequest"></a>
-### [UO.HelpRequest](JA-UO-Topic-client-ui#uo-helprequest)
+### [UO.HelpRequest](JA-UO-Topic-client-ui#uohelprequest)
 
 [Client UI](JA-UO-Topic-client-ui)
 
@@ -765,7 +765,7 @@ mobile 麻痺をチェックします。
 
 
 <a id="api-uo-hex2int"></a>
-### [UO.Hex2Int](JA-UO-Topic-conversion-compatibility#uo-hex2int)
+### [UO.Hex2Int](JA-UO-Topic-conversion-compatibility#uohex2int)
 
 [変換と互換性](JA-UO-Topic-conversion-compatibility)
 
@@ -773,7 +773,7 @@ mobile 麻痺をチェックします。
 
 
 <a id="api-uo-http-body"></a>
-### [UO.HTTP_Body](JA-UO-Topic-http#uo-http_body)
+### [UO.HTTP_Body](JA-UO-Topic-http#uohttp_body-1)
 
 [HTTP](JA-UO-Topic-http)
 
@@ -781,7 +781,7 @@ mobile 麻痺をチェックします。
 
 
 <a id="api-uo-http-get"></a>
-### [UO.HTTP_Get](JA-UO-Topic-http#uo-http_get)
+### [UO.HTTP_Get](JA-UO-Topic-http#uohttp_get-1)
 
 [HTTP](JA-UO-Topic-http)
 
@@ -789,7 +789,7 @@ HTTP/HTTPS にデータをロードします。サービスからの設定の読
 
 
 <a id="api-uo-http-header"></a>
-### [UO.HTTP_Header](JA-UO-Topic-http#uo-http_header)
+### [UO.HTTP_Header](JA-UO-Topic-http#uohttp_header)
 
 [HTTP](JA-UO-Topic-http)
 
@@ -797,7 +797,7 @@ HTTP/HTTPS にデータをロードします。サービスからの設定の読
 
 
 <a id="api-uo-http-post"></a>
-### [UO.HTTP_Post](JA-UO-Topic-http#uo-http_post)
+### [UO.HTTP_Post](JA-UO-Topic-http#uohttp_post)
 
 [HTTP](JA-UO-Topic-http)
 
@@ -805,21 +805,21 @@ POST メソッドを使用してテキストを HTTP サービスに送信し、
 
 
 <a id="api-uo-info"></a>
-### [UO.Info](JA-UO-Topic-diagnostics-introspection#uo-info)
+### [UO.Info](JA-UO-Topic-diagnostics-introspection#uoinfo)
 
 [診断と内観](JA-UO-Topic-diagnostics-introspection)
 
 引数を指定しないと、ロードされたアイテムまたはキャラクターを選択するためのローカル ターゲティングが有効になります。選択後、「C# オブジェクト情報」ウィンドウが開き、ログ内の情報が表示されます。 Info(serial) フォームは、ログ内の指定されたオブジェクトに関するテキストをすぐに表示し、インスペクターを開きません。インタラクティブな選択が利用できない場合、引数のないフォームでは lasttarget が使用されます。土地タイルと固定タイルには InfoTile を使用します。
 
 <a id="api-uo-infocolor"></a>
-### [UO.InfoColor](JA-UO-Topic-diagnostics-introspection#uo-infocolor)
+### [UO.InfoColor](JA-UO-Topic-diagnostics-introspection#uoinfocolor)
 
 [診断と内観](JA-UO-Topic-diagnostics-introspection)
 
 オブジェクトの色を 16 進数 0xHHHH で記録します。引数を指定しないと、lasttarget が使用されます。戻り値はありません。
 
 <a id="api-uo-inj2euo"></a>
-### [UO.Inj2EUO](JA-UO-Topic-conversion-compatibility#uo-inj2euo)
+### [UO.Inj2EUO](JA-UO-Topic-conversion-compatibility#uoinj2euo)
 
 [変換と互換性](JA-UO-Topic-conversion-compatibility)
 
@@ -827,7 +827,7 @@ EasyUO の 32 ビット数値 serial を文字 A..Z でエンコードします�
 
 
 <a id="api-uo-inparty"></a>
-### [UO.InParty](JA-UO-Topic-party#uo-inparty)
+### [UO.InParty](JA-UO-Topic-party#uoinparty)
 
 [パーティー](JA-UO-Topic-party)
 
@@ -835,7 +835,7 @@ EasyUO の 32 ビット数値 serial を文字 A..Z でエンコードします�
 
 
 <a id="api-uo-int"></a>
-### [UO.Int](JA-UO-Topic-character-Part-3#uo-int)
+### [UO.Int](JA-UO-Topic-character-Part-3#uoint)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -843,7 +843,7 @@ EasyUO の 32 ビット数値 serial を文字 A..Z でエンコードします�
 
 
 <a id="api-uo-int2hex"></a>
-### [UO.Int2Hex](JA-UO-Topic-conversion-compatibility#uo-int2hex)
+### [UO.Int2Hex](JA-UO-Topic-conversion-compatibility#uoint2hex-1)
 
 [変換と互換性](JA-UO-Topic-conversion-compatibility)
 
@@ -851,7 +851,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-invitetoparty"></a>
-### [UO.InviteToParty](JA-UO-Topic-party#uo-invitetoparty)
+### [UO.InviteToParty](JA-UO-Topic-party#uoinvitetoparty)
 
 [パーティー](JA-UO-Topic-party)
 
@@ -859,7 +859,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-isfemale"></a>
-### [UO.IsFemale](JA-UO-Topic-character-Part-3#uo-isfemale)
+### [UO.IsFemale](JA-UO-Topic-character-Part-3#uoisfemale)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -867,7 +867,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-isflying"></a>
-### [UO.IsFlying](JA-UO-Topic-character-Part-3#uo-isflying)
+### [UO.IsFlying](JA-UO-Topic-character-Part-3#uoisflying)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -875,7 +875,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-isfrozen"></a>
-### [UO.IsFrozen](JA-UO-Topic-character-Part-3#uo-isfrozen)
+### [UO.IsFrozen](JA-UO-Topic-character-Part-3#uoisfrozen)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -883,7 +883,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-ishouse"></a>
-### [UO.IsHouse](JA-UO-Topic-multis-houses#uo-ishouse)
+### [UO.IsHouse](JA-UO-Topic-multis-houses#uoishouse)
 
 [マルチ＆ハウス](JA-UO-Topic-multis-houses)
 
@@ -891,7 +891,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-ismovable"></a>
-### [UO.IsMovable](JA-UO-Topic-items#uo-ismovable)
+### [UO.IsMovable](JA-UO-Topic-items#uoismovable)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -899,7 +899,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-isparalysed"></a>
-### [UO.IsParalysed](JA-UO-Topic-character-Part-3#uo-isparalysed)
+### [UO.IsParalysed](JA-UO-Topic-character-Part-3#uoisparalysed)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -907,7 +907,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-isparalyzed"></a>
-### [UO.IsParalyzed](JA-UO-Topic-character-Part-3#uo-isparalyzed)
+### [UO.IsParalyzed](JA-UO-Topic-character-Part-3#uoisparalyzed)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -915,7 +915,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-isrunning"></a>
-### [UO.IsRunning](JA-UO-Topic-movement#uo-isrunning)
+### [UO.IsRunning](JA-UO-Topic-movement#uoisrunning)
 
 [移動](JA-UO-Topic-movement)
 
@@ -923,7 +923,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-isyellowhits"></a>
-### [UO.IsYellowHits](JA-UO-Topic-character-Part-3#uo-isyellowhits)
+### [UO.IsYellowHits](JA-UO-Topic-character-Part-3#uoisyellowhits)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -931,7 +931,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-keypress"></a>
-### [UO.KeyPress](JA-UO-Topic-mouse-keyboard#uo-keypress)
+### [UO.KeyPress](JA-UO-Topic-mouse-keyboard#uokeypress-1)
 
 [マウスとキーボード](JA-UO-Topic-mouse-keyboard)
 
@@ -939,7 +939,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-launch"></a>
-### [UO.Launch](JA-UO-Topic-scripts-runtime#uo-launch)
+### [UO.Launch](JA-UO-Topic-scripts-runtime#uolaunch)
 
 [スクリプトとランタイム](JA-UO-Topic-scripts-runtime)
 
@@ -947,7 +947,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-light"></a>
-### [UO.Light](JA-UO-Topic-sound-visual-environment#uo-light)
+### [UO.Light](JA-UO-Topic-sound-visual-environment#uolight-1)
 
 [Sound & Visual Environment](JA-UO-Topic-sound-visual-environment)
 
@@ -955,7 +955,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-lineid"></a>
-### [UO.LineID](JA-UO-Topic-journal#uo-lineid)
+### [UO.LineID](JA-UO-Topic-journal#uolineid)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -963,7 +963,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-lineindex"></a>
-### [UO.LineIndex](JA-UO-Topic-journal#uo-lineindex)
+### [UO.LineIndex](JA-UO-Topic-journal#uolineindex)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -971,7 +971,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-linename"></a>
-### [UO.LineName](JA-UO-Topic-journal#uo-linename)
+### [UO.LineName](JA-UO-Topic-journal#uolinename)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -979,7 +979,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-losoptions"></a>
-### [UO.LOSOptions](JA-UO-Topic-world-geometry-Part-2#uo-losoptions)
+### [UO.LOSOptions](JA-UO-Topic-world-geometry-Part-2#uolosoptions)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -987,7 +987,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-mfgi"></a>
-### [UO.MFGI](JA-UO-Topic-search-Part-2#uo-mfgi)
+### [UO.MFGI](JA-UO-Topic-search-Part-2#uomfgi)
 
 [検索](JA-UO-Topic-search)
 
@@ -995,7 +995,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-mobilecanberenamed"></a>
-### [UO.MobileCanBeRenamed](JA-UO-Topic-mobiles#uo-mobilecanberenamed)
+### [UO.MobileCanBeRenamed](JA-UO-Topic-mobiles#uomobilecanberenamed)
 
 [キャラクターと生物](JA-UO-Topic-mobiles)
 
@@ -1003,7 +1003,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-morph"></a>
-### [UO.Morph](JA-UO-Topic-client-ui#uo-morph)
+### [UO.Morph](JA-UO-Topic-client-ui#uomorph)
 
 [Client UI](JA-UO-Topic-client-ui)
 
@@ -1011,7 +1011,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-msg"></a>
-### [UO.Msg](JA-UO-Topic-speech-chat#uo-msg)
+### [UO.Msg](JA-UO-Topic-speech-chat#uomsg)
 
 [スピーチ＆チャット](JA-UO-Topic-speech-chat)
 
@@ -1019,7 +1019,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-opendoor"></a>
-### [UO.OpenDoor](JA-UO-Topic-movement-Part-2#uo-opendoor)
+### [UO.OpenDoor](JA-UO-Topic-movement-Part-2#uoopendoor)
 
 [移動](JA-UO-Topic-movement)
 
@@ -1027,7 +1027,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-paralyzed"></a>
-### [UO.Paralyzed](JA-UO-Topic-character-Part-4#uo-paralyzed)
+### [UO.Paralyzed](JA-UO-Topic-character-Part-4#uoparalyzed)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -1035,7 +1035,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-partyacceptinvite"></a>
-### [UO.PartyAcceptInvite](JA-UO-Topic-party#uo-partyacceptinvite)
+### [UO.PartyAcceptInvite](JA-UO-Topic-party#uopartyacceptinvite)
 
 [パーティー](JA-UO-Topic-party)
 
@@ -1043,7 +1043,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-partycanlootme"></a>
-### [UO.PartyCanLootMe](JA-UO-Topic-party#uo-partycanlootme)
+### [UO.PartyCanLootMe](JA-UO-Topic-party#uopartycanlootme)
 
 [パーティー](JA-UO-Topic-party)
 
@@ -1051,7 +1051,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-partydeclineinvite"></a>
-### [UO.PartyDeclineInvite](JA-UO-Topic-party#uo-partydeclineinvite)
+### [UO.PartyDeclineInvite](JA-UO-Topic-party#uopartydeclineinvite)
 
 [パーティー](JA-UO-Topic-party)
 
@@ -1059,7 +1059,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-partyleave"></a>
-### [UO.PartyLeave](JA-UO-Topic-party#uo-partyleave)
+### [UO.PartyLeave](JA-UO-Topic-party#uopartyleave)
 
 [パーティー](JA-UO-Topic-party)
 
@@ -1067,7 +1067,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-picking"></a>
-### [UO.Picking](JA-UO-Topic-items-Part-2#uo-picking)
+### [UO.Picking](JA-UO-Topic-items-Part-2#uopicking)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -1075,7 +1075,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-playwav"></a>
-### [UO.PlayWav](JA-UO-Topic-sound-visual-environment#uo-playwav)
+### [UO.PlayWav](JA-UO-Topic-sound-visual-environment#uoplaywav-1)
 
 [Sound & Visual Environment](JA-UO-Topic-sound-visual-environment)
 
@@ -1083,7 +1083,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-predictedx"></a>
-### [UO.PredictedX](JA-UO-Topic-movement-Part-2#uo-predictedx)
+### [UO.PredictedX](JA-UO-Topic-movement-Part-2#uopredictedx)
 
 [移動](JA-UO-Topic-movement)
 
@@ -1091,7 +1091,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-predictedy"></a>
-### [UO.PredictedY](JA-UO-Topic-movement-Part-2#uo-predictedy)
+### [UO.PredictedY](JA-UO-Topic-movement-Part-2#uopredictedy)
 
 [移動](JA-UO-Topic-movement)
 
@@ -1099,7 +1099,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-predictedz"></a>
-### [UO.PredictedZ](JA-UO-Topic-movement-Part-2#uo-predictedz)
+### [UO.PredictedZ](JA-UO-Topic-movement-Part-2#uopredictedz)
 
 [移動](JA-UO-Topic-movement)
 
@@ -1107,7 +1107,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-press"></a>
-### [UO.Press](JA-UO-Topic-mouse-keyboard#uo-press)
+### [UO.Press](JA-UO-Topic-mouse-keyboard#uopress)
 
 [マウスとキーボード](JA-UO-Topic-mouse-keyboard)
 
@@ -1115,7 +1115,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-proxyip"></a>
-### [UO.ProxyIP](JA-UO-Topic-proxy#uo-proxyip)
+### [UO.ProxyIP](JA-UO-Topic-proxy#uoproxyip-1)
 
 [プロキシ](JA-UO-Topic-proxy)
 
@@ -1123,7 +1123,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-proxyport"></a>
-### [UO.ProxyPort](JA-UO-Topic-proxy#uo-proxyport)
+### [UO.ProxyPort](JA-UO-Topic-proxy#uoproxyport-1)
 
 [プロキシ](JA-UO-Topic-proxy)
 
@@ -1131,7 +1131,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-questrequest"></a>
-### [UO.QuestRequest](JA-UO-Topic-quests-virtues#uo-questrequest)
+### [UO.QuestRequest](JA-UO-Topic-quests-virtues#uoquestrequest)
 
 [クエストと美徳](JA-UO-Topic-quests-virtues)
 
@@ -1139,7 +1139,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-random"></a>
-### [UO.Random](JA-UO-Topic-files-json-data#uo-random)
+### [UO.Random](JA-UO-Topic-files-json-data#uorandom)
 
 [ファイル / JSON / データ](JA-UO-Topic-files-json-data)
 
@@ -1147,7 +1147,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-rename"></a>
-### [UO.Rename](JA-UO-Topic-mobiles#uo-rename)
+### [UO.Rename](JA-UO-Topic-mobiles#uorename)
 
 [キャラクターと生物](JA-UO-Topic-mobiles)
 
@@ -1155,7 +1155,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-renamemobile"></a>
-### [UO.RenameMobile](JA-UO-Topic-mobiles#uo-renamemobile)
+### [UO.RenameMobile](JA-UO-Topic-mobiles#uorenamemobile)
 
 [キャラクターと生物](JA-UO-Topic-mobiles)
 
@@ -1163,7 +1163,7 @@ int を 16 進数の serial 文字列としてフォーマットします。
 
 
 <a id="api-uo-requeststats"></a>
-### [UO.RequestStats](JA-UO-Topic-character-Part-4#uo-requeststats)
+### [UO.RequestStats](JA-UO-Topic-character-Part-4#uorequeststats)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -1171,7 +1171,7 @@ serialでキャラクターのステータスをリクエストします。
 
 
 <a id="api-uo-resend"></a>
-### [UO.Resend](JA-UO-Topic-client-connection#uo-resend)
+### [UO.Resend](JA-UO-Topic-client-connection#uoresend)
 
 [クライアントと接続](JA-UO-Topic-client-connection)
 
@@ -1179,7 +1179,7 @@ serialでキャラクターのステータスをリクエストします。
 
 
 <a id="api-uo-salute"></a>
-### [UO.Salute](JA-UO-Topic-speech-chat#uo-salute)
+### [UO.Salute](JA-UO-Topic-speech-chat#uosalute)
 
 [スピーチ＆チャット](JA-UO-Topic-speech-chat)
 
@@ -1187,7 +1187,7 @@ serialでキャラクターのステータスをリクエストします。
 
 
 <a id="api-uo-scanint"></a>
-### [UO.ScanInt](JA-UO-Topic-conversion-compatibility#uo-scanint)
+### [UO.ScanInt](JA-UO-Topic-conversion-compatibility#uoscanint)
 
 [変換と互換性](JA-UO-Topic-conversion-compatibility)
 
@@ -1195,7 +1195,7 @@ serialでキャラクターのステータスをリクエストします。
 
 
 <a id="api-uo-set"></a>
-### [UO.Set](JA-UO-Topic-profiles-configuration#uo-set)
+### [UO.Set](JA-UO-Topic-profiles-configuration#uoset)
 
 [プロファイルと構成](JA-UO-Topic-profiles-configuration)
 
@@ -1203,7 +1203,7 @@ serialでキャラクターのステータスをリクエストします。
 
 
 <a id="api-uo-setarextparams"></a>
-### [UO.SetARExtParams](JA-UO-Topic-character-Part-4#uo-setarextparams)
+### [UO.SetARExtParams](JA-UO-Topic-character-Part-4#uosetarextparams)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -1211,7 +1211,7 @@ serialでキャラクターのステータスをリクエストします。
 
 
 <a id="api-uo-setarm"></a>
-### [UO.SetArm](JA-UO-Topic-character-Part-4#uo-setarm)
+### [UO.SetArm](JA-UO-Topic-character-Part-4#uosetarm)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -1219,7 +1219,7 @@ serialでキャラクターのステータスをリクエストします。
 
 
 <a id="api-uo-setautobuydelay"></a>
-### [UO.SetAutoBuyDelay](JA-UO-Topic-shops-vendors#uo-setautobuydelay)
+### [UO.SetAutoBuyDelay](JA-UO-Topic-shops-vendors#uosetautobuydelay)
 
 [ショップ＆ベンダー](JA-UO-Topic-shops-vendors)
 
@@ -1227,7 +1227,7 @@ serialでキャラクターのステータスをリクエストします。
 
 
 <a id="api-uo-setautoselldelay"></a>
-### [UO.SetAutoSellDelay](JA-UO-Topic-shops-vendors#uo-setautoselldelay)
+### [UO.SetAutoSellDelay](JA-UO-Topic-shops-vendors#uosetautoselldelay)
 
 [ショップ＆ベンダー](JA-UO-Topic-shops-vendors)
 
@@ -1235,7 +1235,7 @@ serialでキャラクターのステータスをリクエストします。
 
 
 <a id="api-uo-setbadlocation"></a>
-### [UO.SetBadLocation](JA-UO-Topic-search-Part-2#uo-setbadlocation)
+### [UO.SetBadLocation](JA-UO-Topic-search-Part-2#uosetbadlocation)
 
 [検索](JA-UO-Topic-search)
 
@@ -1243,7 +1243,7 @@ serialでキャラクターのステータスをリクエストします。
 
 
 <a id="api-uo-setcatchbag"></a>
-### [UO.SetCatchBag](JA-UO-Topic-containers#uo-setcatchbag)
+### [UO.SetCatchBag](JA-UO-Topic-containers#uosetcatchbag)
 
 [コンテナ](JA-UO-Topic-containers)
 
@@ -1251,7 +1251,7 @@ serialでキャラクターのステータスをリクエストします。
 
 
 <a id="api-uo-setdefault"></a>
-### [UO.SetDefault](JA-UO-Topic-profiles-configuration#uo-setdefault)
+### [UO.SetDefault](JA-UO-Topic-profiles-configuration#uosetdefault)
 
 [プロファイルと構成](JA-UO-Topic-profiles-configuration)
 
@@ -1259,7 +1259,7 @@ serialでキャラクターのステータスをリクエストします。
 
 
 <a id="api-uo-seteasyuo"></a>
-### [UO.SetEasyUO](JA-UO-Topic-profiles-configuration#uo-seteasyuo)
+### [UO.SetEasyUO](JA-UO-Topic-profiles-configuration#uoseteasyuo)
 
 [プロファイルと構成](JA-UO-Topic-profiles-configuration)
 
@@ -1267,7 +1267,7 @@ serialでキャラクターのステータスをリクエストします。
 
 
 <a id="api-uo-setevent"></a>
-### [UO.SetEvent](JA-UO-Topic-scripts-runtime#uo-setevent)
+### [UO.SetEvent](JA-UO-Topic-scripts-runtime#uosetevent)
 
 [スクリプトとランタイム](JA-UO-Topic-scripts-runtime)
 
@@ -1275,7 +1275,7 @@ serialでキャラクターのステータスをリクエストします。
 
 
 <a id="api-uo-seteventproc"></a>
-### [UO.SetEventProc](JA-UO-Topic-scripts-runtime#uo-seteventproc)
+### [UO.SetEventProc](JA-UO-Topic-scripts-runtime#uoseteventproc)
 
 [スクリプトとランタイム](JA-UO-Topic-scripts-runtime)
 
@@ -1283,7 +1283,7 @@ serialでキャラクターのステータスをリクエストします。
 
 
 <a id="api-uo-setrec"></a>
-### [UO.SetRec](JA-UO-Topic-record-playback#uo-setrec)
+### [UO.SetRec](JA-UO-Topic-record-playback#uosetrec-1)
 
 [録音/再生](JA-UO-Topic-record-playback)
 
@@ -1291,7 +1291,7 @@ serialでキャラクターのステータスをリクエストします。
 
 
 <a id="api-uo-setseason"></a>
-### [UO.SetSeason](JA-UO-Topic-sound-visual-environment#uo-setseason)
+### [UO.SetSeason](JA-UO-Topic-sound-visual-environment#uosetseason)
 
 [Sound & Visual Environment](JA-UO-Topic-sound-visual-environment)
 
@@ -1299,7 +1299,7 @@ serialでキャラクターのステータスをリクエストします。
 
 
 <a id="api-uo-setshowz"></a>
-### [UO.SetShowZ](JA-UO-Topic-client-ui#uo-setshowz)
+### [UO.SetShowZ](JA-UO-Topic-client-ui#uosetshowz)
 
 [Client UI](JA-UO-Topic-client-ui)
 
@@ -1307,7 +1307,7 @@ serialでキャラクターのステータスをリクエストします。
 
 
 <a id="api-uo-setsilentmode"></a>
-### [UO.SetSilentMode](JA-UO-Topic-client-ui#uo-setsilentmode)
+### [UO.SetSilentMode](JA-UO-Topic-client-ui#uosetsilentmode)
 
 [Client UI](JA-UO-Topic-client-ui)
 
@@ -1315,7 +1315,7 @@ serialでキャラクターのステータスをリクエストします。
 
 
 <a id="api-uo-setstatlockstate"></a>
-### [UO.SetStatLockState](JA-UO-Topic-character-Part-4#uo-setstatlockstate)
+### [UO.SetStatLockState](JA-UO-Topic-character-Part-4#uosetstatlockstate)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -1323,7 +1323,7 @@ serialでキャラクターのステータスをリクエストします。
 
 
 <a id="api-uo-setstatstate"></a>
-### [UO.SetStatState](JA-UO-Topic-character-Part-4#uo-setstatstate)
+### [UO.SetStatState](JA-UO-Topic-character-Part-4#uosetstatstate)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -1331,7 +1331,7 @@ serialでキャラクターのステータスをリクエストします。
 
 
 <a id="api-uo-shardname"></a>
-### [UO.ShardName](JA-UO-Topic-client-connection#uo-shardname)
+### [UO.ShardName](JA-UO-Topic-client-connection#uoshardname)
 
 [クライアントと接続](JA-UO-Topic-client-connection)
 
@@ -1339,7 +1339,7 @@ serialでキャラクターのステータスをリクエストします。
 
 
 <a id="api-uo-shutdownwindows"></a>
-### [UO.ShutdownWindows](JA-UO-Topic-conversion-compatibility#uo-shutdownwindows)
+### [UO.ShutdownWindows](JA-UO-Topic-conversion-compatibility#uoshutdownwindows)
 
 [変換と互換性](JA-UO-Topic-conversion-compatibility)
 
@@ -1347,7 +1347,7 @@ serialでキャラクターのステータスをリクエストします。
 
 
 <a id="api-uo-snap"></a>
-### [UO.Snap](JA-UO-Topic-client-ui#uo-snap)
+### [UO.Snap](JA-UO-Topic-client-ui#uosnap)
 
 [Client UI](JA-UO-Topic-client-ui)
 
@@ -1355,7 +1355,7 @@ serialでキャラクターのステータスをリクエストします。
 
 
 <a id="api-uo-snoop"></a>
-### [UO.Snoop](JA-UO-Topic-skills#uo-snoop)
+### [UO.Snoop](JA-UO-Topic-skills#uosnoop)
 
 [スキル](JA-UO-Topic-skills)
 
@@ -1363,7 +1363,7 @@ serialでキャラクターのステータスをリクエストします。
 
 
 <a id="api-uo-sound"></a>
-### [UO.Sound](JA-UO-Topic-sound-visual-environment#uo-sound)
+### [UO.Sound](JA-UO-Topic-sound-visual-environment#uosound)
 
 [Sound & Visual Environment](JA-UO-Topic-sound-visual-environment)
 
@@ -1371,7 +1371,7 @@ serialでキャラクターのステータスをリクエストします。
 
 
 <a id="api-uo-stealthcnt"></a>
-### [UO.StealthCnt](JA-UO-Topic-skills#uo-stealthcnt)
+### [UO.StealthCnt](JA-UO-Topic-skills#uostealthcnt)
 
 [スキル](JA-UO-Topic-skills)
 
@@ -1379,7 +1379,7 @@ serialでキャラクターのステータスをリクエストします。
 
 
 <a id="api-uo-stealthinfo"></a>
-### [UO.ClientInfo](JA-UO-Topic-diagnostics-introspection#uo-clientinfo)
+### [UO.ClientInfo](JA-UO-Topic-diagnostics-introspection#uoclientinfo)
 
 [診断と内観](JA-UO-Topic-diagnostics-introspection)
 
@@ -1394,7 +1394,7 @@ serialでキャラクターのステータスをリクエストします。
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-ticksanim"></a>
-### [UO.TicksAnim](JA-UO-Topic-sound-visual-environment#uo-ticksanim)
+### [UO.TicksAnim](JA-UO-Topic-sound-visual-environment#uoticksanim)
 
 [Sound & Visual Environment](JA-UO-Topic-sound-visual-environment)
 
@@ -1402,7 +1402,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 
 
 <a id="api-uo-ticksuse"></a>
-### [UO.TicksUse](JA-UO-Topic-items-Part-2#uo-ticksuse)
+### [UO.TicksUse](JA-UO-Topic-items-Part-2#uoticksuse)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -1410,7 +1410,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 
 
 <a id="api-uo-togglefly"></a>
-### [UO.ToggleFly](JA-UO-Topic-character-Part-4#uo-togglefly)
+### [UO.ToggleFly](JA-UO-Topic-character-Part-4#uotogglefly)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -1418,7 +1418,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 
 
 <a id="api-uo-unsetarm"></a>
-### [UO.UnsetArm](JA-UO-Topic-character-Part-5#uo-unsetarm)
+### [UO.UnsetArm](JA-UO-Topic-character-Part-5#uounsetarm)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -1426,7 +1426,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 
 
 <a id="api-uo-unsetcatchbag"></a>
-### [UO.UnsetCatchBag](JA-UO-Topic-containers#uo-unsetcatchbag)
+### [UO.UnsetCatchBag](JA-UO-Topic-containers#uounsetcatchbag)
 
 [コンテナ](JA-UO-Topic-containers)
 
@@ -1434,7 +1434,7 @@ Grab の受信コンテナをクリアします。
 
 
 <a id="api-uo-usefromground"></a>
-### [UO.UseFromGround](JA-UO-Topic-items-Part-2#uo-usefromground)
+### [UO.UseFromGround](JA-UO-Topic-items-Part-2#uousefromground)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -1442,7 +1442,7 @@ Grab の受信コンテナをクリアします。
 
 
 <a id="api-uo-useotherpaperdollscroll"></a>
-### [UO.UseOtherPaperdollScroll](JA-UO-Topic-character-Part-5#uo-useotherpaperdollscroll)
+### [UO.UseOtherPaperdollScroll](JA-UO-Topic-character-Part-5#uouseotherpaperdollscroll)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -1450,7 +1450,7 @@ Grab の受信コンテナをクリアします。
 
 
 <a id="api-uo-useproxy"></a>
-### [UO.UseProxy](JA-UO-Topic-proxy#uo-useproxy)
+### [UO.UseProxy](JA-UO-Topic-proxy#uouseproxy)
 
 [プロキシ](JA-UO-Topic-proxy)
 
@@ -1458,7 +1458,7 @@ Grab の受信コンテナをクリアします。
 
 
 <a id="api-uo-userec"></a>
-### [UO.UseRec](JA-UO-Topic-record-playback#uo-userec)
+### [UO.UseRec](JA-UO-Topic-record-playback#uouserec-1)
 
 [録音/再生](JA-UO-Topic-record-playback)
 
@@ -1466,7 +1466,7 @@ Grab の受信コンテナをクリアします。
 
 
 <a id="api-uo-useselfpaperdollscroll"></a>
-### [UO.UseSelfPaperdollScroll](JA-UO-Topic-character-Part-5#uo-useselfpaperdollscroll)
+### [UO.UseSelfPaperdollScroll](JA-UO-Topic-character-Part-5#uouseselfpaperdollscroll)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -1474,7 +1474,7 @@ Grab の受信コンテナをクリアします。
 
 
 <a id="api-uo-usevirtue"></a>
-### [UO.UseVirtue](JA-UO-Topic-quests-virtues#uo-usevirtue)
+### [UO.UseVirtue](JA-UO-Topic-quests-virtues#uousevirtue-1)
 
 [クエストと美徳](JA-UO-Topic-quests-virtues)
 
@@ -1482,7 +1482,7 @@ Grab の受信コンテナをクリアします。
 
 
 <a id="api-uo-version"></a>
-### [UO.Version](JA-UO-Topic-diagnostics-introspection#uo-version)
+### [UO.Version](JA-UO-Topic-diagnostics-introspection#uoversion)
 
 [診断と内観](JA-UO-Topic-diagnostics-introspection)
 

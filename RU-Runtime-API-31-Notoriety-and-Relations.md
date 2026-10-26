@@ -7,7 +7,7 @@
 Каждая команда открывает карточку с C#-сигнатурами, параметрами и несколькими самостоятельными примерами.
 
 <a id="api-uo-getnotoriety"></a>
-### [UO.GetNotoriety](RU-UO-Topic-mobiles#uo-getnotoriety)
+### [UO.GetNotoriety](RU-UO-Topic-mobiles#uogetnotoriety-1)
 
 [Персонажи и существа](RU-UO-Topic-mobiles)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-notoriety"></a>
-### [UO.Notoriety](RU-UO-Topic-mobiles#uo-notoriety)
+### [UO.Notoriety](RU-UO-Topic-mobiles#uonotoriety)
 
 [Персонажи и существа](RU-UO-Topic-mobiles)
 

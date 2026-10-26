@@ -7,7 +7,7 @@
 Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
 
 <a id="api-uo-containerof"></a>
-### [UO.ContainerOf](UO-Topic-containers#uo-containerof)
+### [UO.ContainerOf](UO-Topic-containers#uocontainerof)
 
 [Контейнери](UO-Topic-containers)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-containeroff"></a>
-### [UO.ContainerOff](UO-Topic-containers#uo-containeroff)
+### [UO.ContainerOff](UO-Topic-containers#uocontaineroff)
 
 [Контейнери](UO-Topic-containers)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-emptycontainer"></a>
-### [UO.EmptyContainer](UO-Topic-items#uo-emptycontainer)
+### [UO.EmptyContainer](UO-Topic-items#uoemptycontainer)
 
 [Предмети](UO-Topic-items)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-iscontainer"></a>
-### [UO.IsContainer](UO-Topic-containers#uo-iscontainer)
+### [UO.IsContainer](UO-Topic-containers#uoiscontainer)
 
 [Контейнери](UO-Topic-containers)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-lastcontainer"></a>
-### [UO.LastContainer](UO-Topic-containers#uo-lastcontainer)
+### [UO.LastContainer](UO-Topic-containers#uolastcontainer)
 
 [Контейнери](UO-Topic-containers)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-opencontainer"></a>
-### [UO.OpenContainer](UO-Topic-containers#uo-opencontainer)
+### [UO.OpenContainer](UO-Topic-containers#uoopencontainer-1)
 
 [Контейнери](UO-Topic-containers)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-setreceivingcontainer"></a>
-### [UO.SetReceivingContainer](UO-Topic-containers#uo-setreceivingcontainer)
+### [UO.SetReceivingContainer](UO-Topic-containers#uosetreceivingcontainer)
 
 [Контейнери](UO-Topic-containers)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-unsetreceivingcontainer"></a>
-### [UO.UnsetReceivingContainer](UO-Topic-containers#uo-unsetreceivingcontainer)
+### [UO.UnsetReceivingContainer](UO-Topic-containers#uounsetreceivingcontainer)
 
 [Контейнери](UO-Topic-containers)
 

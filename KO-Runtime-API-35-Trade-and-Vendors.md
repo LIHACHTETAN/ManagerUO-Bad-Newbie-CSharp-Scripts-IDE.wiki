@@ -7,7 +7,7 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-canceltrade"></a>
-### [UO.CancelTrade](KO-UO-Topic-trade#uo-canceltrade)
+### [UO.CancelTrade](KO-UO-Topic-trade#uocanceltrade)
 
 [거래](KO-UO-Topic-trade)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-clearshoplist"></a>
-### [UO.ClearShopList](KO-UO-Topic-shops-vendors#uo-clearshoplist)
+### [UO.ClearShopList](KO-UO-Topic-shops-vendors#uoclearshoplist)
 
 [상점 및 상인](KO-UO-Topic-shops-vendors)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-confirmtrade"></a>
-### [UO.ConfirmTrade](KO-UO-Topic-trade#uo-confirmtrade)
+### [UO.ConfirmTrade](KO-UO-Topic-trade#uoconfirmtrade-1)
 
 [거래](KO-UO-Topic-trade)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-getshoplist"></a>
-### [UO.GetShopList](KO-UO-Topic-shops-vendors#uo-getshoplist)
+### [UO.GetShopList](KO-UO-Topic-shops-vendors#uogetshoplist)
 
 [상점 및 상인](KO-UO-Topic-shops-vendors)
 
@@ -39,7 +39,7 @@ NPC 판매자의 마지막 활성 제안 제품을 읽습니다. 매수, 매도 
 
 
 <a id="api-uo-gettradecontainer"></a>
-### [UO.GetTradeContainer](KO-UO-Topic-trade#uo-gettradecontainer)
+### [UO.GetTradeContainer](KO-UO-Topic-trade#uogettradecontainer-1)
 
 [거래](KO-UO-Topic-trade)
 
@@ -47,7 +47,7 @@ NPC 판매자의 마지막 활성 제안 제품을 읽습니다. 매수, 매도 
 
 
 <a id="api-uo-gettradeopponent"></a>
-### [UO.GetTradeOpponent](KO-UO-Topic-trade#uo-gettradeopponent)
+### [UO.GetTradeOpponent](KO-UO-Topic-trade#uogettradeopponent)
 
 [거래](KO-UO-Topic-trade)
 
@@ -55,7 +55,7 @@ NPC 판매자의 마지막 활성 제안 제품을 읽습니다. 매수, 매도 
 
 
 <a id="api-uo-gettradeopponentname"></a>
-### [UO.GetTradeOpponentName](KO-UO-Topic-trade#uo-gettradeopponentname)
+### [UO.GetTradeOpponentName](KO-UO-Topic-trade#uogettradeopponentname)
 
 [거래](KO-UO-Topic-trade)
 
@@ -63,7 +63,7 @@ NPC 판매자의 마지막 활성 제안 제품을 읽습니다. 매수, 매도 
 
 
 <a id="api-uo-istrade"></a>
-### [UO.IsTrade](KO-UO-Topic-trade#uo-istrade)
+### [UO.IsTrade](KO-UO-Topic-trade#uoistrade)
 
 [거래](KO-UO-Topic-trade)
 
@@ -71,7 +71,7 @@ NPC 판매자의 마지막 활성 제안 제품을 읽습니다. 매수, 매도 
 
 
 <a id="api-uo-sendshopreply"></a>
-### [UO.SendShopReply](KO-UO-Topic-shops-vendors#uo-sendshopreply)
+### [UO.SendShopReply](KO-UO-Topic-shops-vendors#uosendshopreply)
 
 [상점 및 상인](KO-UO-Topic-shops-vendors)
 
@@ -79,7 +79,7 @@ NPC 판매자의 마지막 활성 제안으로 제품 선택을 보냅니다. �
 
 
 <a id="api-uo-shop"></a>
-### [UO.Shop](KO-UO-Topic-shops-vendors#uo-shop)
+### [UO.Shop](KO-UO-Topic-shops-vendors#uoshop)
 
 [상점 및 상인](KO-UO-Topic-shops-vendors)
 
@@ -87,7 +87,7 @@ NPC 판매자의 마지막 활성 제안으로 제품 선택을 보냅니다. �
 
 
 <a id="api-uo-tradecheck"></a>
-### [UO.TradeCheck](KO-UO-Topic-trade#uo-tradecheck)
+### [UO.TradeCheck](KO-UO-Topic-trade#uotradecheck)
 
 [거래](KO-UO-Topic-trade)
 
@@ -95,7 +95,7 @@ NPC 판매자의 마지막 활성 제안으로 제품 선택을 보냅니다. �
 
 
 <a id="api-uo-tradecontainer"></a>
-### [UO.TradeContainer](KO-UO-Topic-trade#uo-tradecontainer)
+### [UO.TradeContainer](KO-UO-Topic-trade#uotradecontainer)
 
 [거래](KO-UO-Topic-trade)
 
@@ -103,7 +103,7 @@ NPC 판매자의 마지막 활성 제안으로 제품 선택을 보냅니다. �
 
 
 <a id="api-uo-tradecount"></a>
-### [UO.TradeCount](KO-UO-Topic-trade#uo-tradecount)
+### [UO.TradeCount](KO-UO-Topic-trade#uotradecount)
 
 [거래](KO-UO-Topic-trade)
 
@@ -111,7 +111,7 @@ NPC 판매자의 마지막 활성 제안으로 제품 선택을 보냅니다. �
 
 
 <a id="api-uo-tradename"></a>
-### [UO.TradeName](KO-UO-Topic-trade#uo-tradename)
+### [UO.TradeName](KO-UO-Topic-trade#uotradename)
 
 [거래](KO-UO-Topic-trade)
 
@@ -119,7 +119,7 @@ NPC 판매자의 마지막 활성 제안으로 제품 선택을 보냅니다. �
 
 
 <a id="api-uo-tradeopponent"></a>
-### [UO.TradeOpponent](KO-UO-Topic-trade#uo-tradeopponent)
+### [UO.TradeOpponent](KO-UO-Topic-trade#uotradeopponent)
 
 [거래](KO-UO-Topic-trade)
 
@@ -127,7 +127,7 @@ NPC 판매자의 마지막 활성 제안으로 제품 선택을 보냅니다. �
 
 
 <a id="api-uo-vendormenu"></a>
-### [UO.VendorMenu](KO-UO-Topic-shops-vendors#uo-vendormenu)
+### [UO.VendorMenu](KO-UO-Topic-shops-vendors#uovendormenu)
 
 [상점 및 상인](KO-UO-Topic-shops-vendors)
 

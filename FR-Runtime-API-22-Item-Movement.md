@@ -7,7 +7,7 @@
 Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
 
 <a id="api-uo-drop"></a>
-### [UO.Drop](FR-UO-Topic-items#uo-drop)
+### [UO.Drop](FR-UO-Topic-items#uodrop)
 
 [Objets](FR-UO-Topic-items)
 
@@ -15,7 +15,7 @@ Effectue un transfert complet de l'élément spécifié, par défaut au sol sous
 
 
 <a id="api-uo-dropcheckcoord"></a>
-### [UO.DropCheckCoord](FR-UO-Topic-items#uo-dropcheckcoord)
+### [UO.DropCheckCoord](FR-UO-Topic-items#uodropcheckcoord)
 
 [Objets](FR-UO-Topic-items)
 
@@ -23,7 +23,7 @@ Lit ou modifie la vérification de la plage de coordonnées lors du dépôt d'ob
 
 
 <a id="api-uo-dropdelay"></a>
-### [UO.DropDelay](FR-UO-Topic-items#uo-dropdelay)
+### [UO.DropDelay](FR-UO-Topic-items#uodropdelay)
 
 [Objets](FR-UO-Topic-items)
 
@@ -31,7 +31,7 @@ Lit ou modifie le délai d'exécution GrabDelay utilisé par les transferts d'é
 
 
 <a id="api-uo-drophere"></a>
-### [UO.DropHere](FR-UO-Topic-items#uo-drophere)
+### [UO.DropHere](FR-UO-Topic-items#uodrophere)
 
 [Objets](FR-UO-Topic-items)
 
@@ -39,7 +39,7 @@ Transfère l'intégralité de l'élément/de la pile spécifié au sol au point 
 
 
 <a id="api-uo-dropitem"></a>
-### [UO.DropItem](FR-UO-Topic-items#uo-dropitem)
+### [UO.DropItem](FR-UO-Topic-items#uodropitem)
 
 [Objets](FR-UO-Topic-items)
 
@@ -47,7 +47,7 @@ Réinitialise un élément précédemment récupéré avec succès par Drag/Drag
 
 
 <a id="api-uo-grab"></a>
-### [UO.Grab](FR-UO-Topic-items#uo-grab)
+### [UO.Grab](FR-UO-Topic-items#uograb)
 
 [Objets](FR-UO-Topic-items)
 

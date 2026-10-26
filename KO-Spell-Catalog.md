@@ -6,7 +6,7 @@
 
 전체 내장 목록: **182 기록, 8 학교**. 이는 새 명령이 아닌 철자 매개변수 값에 대한 참조입니다.
 
-[UO.Cast](KO-UO-Topic-magic#uo-cast) · [UO.WaitForTarget](KO-UO-Topic-targeting#uo-waitfortarget) · [UO.CancelWaitTarget](KO-UO-Topic-targeting#uo-cancelwaittarget)
+[UO.Cast](KO-UO-Topic-magic#uocast-1) · [UO.WaitForTarget](KO-UO-Topic-targeting#uowaitfortarget) · [UO.CancelWaitTarget](KO-UO-Topic-targeting#uocancelwaittarget)
 
 ## 선택 및 호출 방법
 
@@ -14,7 +14,7 @@
 
 클라이언트는 또한 테이블에서 주문 단어를 인식합니다. 책을 검색할 때 대소문자, 공백 및 구두점은 고려되지 않습니다. 단어가 일치하면 표 순서대로 첫 번째 학교가 선택됩니다. 명확성을 위해 정확한 이름을 사용하십시오. 추가 이름은 아래에 나열되어 있습니다.
 
-Cast에는 두 번째 인수가 없습니다. 대상을 별도로 선택하십시오: 마우스로 또는 [UO.WaitTargetObject](KO-UO-Topic-targeting#uo-waittargetobject)를 통해 미리 선택하십시오. 토지는 [UO.WaitTargetTile](KO-UO-Topic-targeting#uo-waittargettile), Cast를 이름 하나로 준비하세요. 시야가 없는 주문의 경우 목표가 필요하지 않습니다.
+Cast에는 두 번째 인수가 없습니다. 대상을 별도로 선택하십시오: 마우스로 또는 [UO.WaitTargetObject](KO-UO-Topic-targeting#uowaittargetobject-1)를 통해 미리 선택하십시오. 토지는 [UO.WaitTargetTile](KO-UO-Topic-targeting#uowaittargettile), Cast를 이름 하나로 준비하세요. 시야가 없는 주문의 경우 목표가 필요하지 않습니다.
 
 1/TRUE는 성공적인 효과가 아니라 요청 수락을 나타냅니다. 서버는 가용성, 리소스 및 제한 사항을 결정합니다. 숙달에는 수동적 능력도 포함됩니다. 이름이 있다고 해서 그러한 능력을 별도로 시전할 수 있는 것은 아닙니다. Cast는 시야 또는 버스트 버스트를 기다리지 않습니다.
 
@@ -287,6 +287,6 @@ Cast에는 두 번째 인수가 없습니다. 대상을 별도로 선택하십�
 
 
 
-여기에는 표의 Bushido라는 이름이 사용됩니다. 이 기능을 사용하려면 서버 지원과 적절한 조건이 필요합니다. 1는 획득한 효과를 확인하지 않습니다. 이동 주문은 [UO.Cast](KO-UO-Topic-magic#uo-cast)를 통해 이름으로도 호출됩니다. 대상은 [UO.WaitTargetObject](KO-UO-Topic-targeting#uo-waittargetobject)를 통해 별도로 지정됩니다.
+여기에는 표의 Bushido라는 이름이 사용됩니다. 이 기능을 사용하려면 서버 지원과 적절한 조건이 필요합니다. 1는 획득한 효과를 확인하지 않습니다. 이동 주문은 [UO.Cast](KO-UO-Topic-magic#uocast-1)를 통해 이름으로도 호출됩니다. 대상은 [UO.WaitTargetObject](KO-UO-Topic-targeting#uowaittargetobject-1)를 통해 별도로 지정됩니다.
 
 [홈](KO-Home) · [C#](KO-CSharp-Language-Manual) · [IDE](KO-CSharp-IDE) · [API](KO-Runtime-API-Alphabetical-Index) · [예](KO-Examples-and-Recipes)

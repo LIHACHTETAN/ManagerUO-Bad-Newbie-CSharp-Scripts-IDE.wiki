@@ -7,14 +7,14 @@
 Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos independientes.
 
 <a id="api-uo-mount"></a>
-### [UO.Mount](ES-UO-Topic-character-Part-4#uo-mount)
+### [UO.Mount](ES-UO-Topic-character-Part-4#uomount)
 
 [Personaje](ES-UO-Topic-character)
 
 Ofertas para montar el caballo, especificando la "silla de montar" realizada por el equipo de Dismount.
 
 <a id="api-uo-sell"></a>
-### [UO.Sell](ES-UO-Topic-shops-vendors#uo-sell)
+### [UO.Sell](ES-UO-Topic-shops-vendors#uosell)
 
 [Tiendas y vendedores](ES-UO-Topic-shops-vendors)
 

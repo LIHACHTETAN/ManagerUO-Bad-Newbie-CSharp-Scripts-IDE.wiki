@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-getskillcap"></a>
-### [UO.GetSkillCap](ZH-TW-UO-Topic-skills#uo-getskillcap)
+### [UO.GetSkillCap](ZH-TW-UO-Topic-skills#uogetskillcap)
 
 [技能](ZH-TW-UO-Topic-skills)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-getskillcurrentvalue"></a>
-### [UO.GetSkillCurrentValue](ZH-TW-UO-Topic-skills#uo-getskillcurrentvalue)
+### [UO.GetSkillCurrentValue](ZH-TW-UO-Topic-skills#uogetskillcurrentvalue)
 
 [技能](ZH-TW-UO-Topic-skills)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-getskilllockstate"></a>
-### [UO.GetSkillLockState](ZH-TW-UO-Topic-skills#uo-getskilllockstate)
+### [UO.GetSkillLockState](ZH-TW-UO-Topic-skills#uogetskilllockstate)
 
 [技能](ZH-TW-UO-Topic-skills)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-getskillvalue"></a>
-### [UO.GetSkillValue](ZH-TW-UO-Topic-skills#uo-getskillvalue)
+### [UO.GetSkillValue](ZH-TW-UO-Topic-skills#uogetskillvalue-1)
 
 [技能](ZH-TW-UO-Topic-skills)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-setskilllockstate"></a>
-### [UO.SetSkillLockState](ZH-TW-UO-Topic-skills#uo-setskilllockstate)
+### [UO.SetSkillLockState](ZH-TW-UO-Topic-skills#uosetskilllockstate)
 
 [技能](ZH-TW-UO-Topic-skills)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-skilllockstate"></a>
-### [UO.SkillLockState](ZH-TW-UO-Topic-skills#uo-skilllockstate)
+### [UO.SkillLockState](ZH-TW-UO-Topic-skills#uoskilllockstate)
 
 [技能](ZH-TW-UO-Topic-skills)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-skillval"></a>
-### [UO.SkillVal](ZH-TW-UO-Topic-skills#uo-skillval)
+### [UO.SkillVal](ZH-TW-UO-Topic-skills#uoskillval)
 
 [技能](ZH-TW-UO-Topic-skills)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-ticksskill"></a>
-### [UO.TicksSkill](ZH-TW-UO-Topic-skills#uo-ticksskill)
+### [UO.TicksSkill](ZH-TW-UO-Topic-skills#uoticksskill)
 
 [技能](ZH-TW-UO-Topic-skills)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-useskill"></a>
-### [UO.UseSkill](ZH-TW-UO-Topic-skills#uo-useskill)
+### [UO.UseSkill](ZH-TW-UO-Topic-skills#uouseskill-1)
 
 [技能](ZH-TW-UO-Topic-skills)
 

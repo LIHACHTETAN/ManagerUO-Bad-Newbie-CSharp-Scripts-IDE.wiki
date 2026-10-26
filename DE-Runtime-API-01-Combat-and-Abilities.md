@@ -7,7 +7,7 @@
 Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhängigen Beispielen.
 
 <a id="api-uo-attack"></a>
-### [UO.Attack](DE-UO-Topic-combat#uo-attack)
+### [UO.Attack](DE-UO-Topic-combat#uoattack-1)
 
 [Kampf](DE-UO-Topic-combat)
 
@@ -15,7 +15,7 @@ Leitet eine Angriffsanforderung an einen bestimmten serial. Geeignet, wenn das Z
 
 
 <a id="api-uo-attacknearest"></a>
-### [UO.AttackNearest](DE-UO-Topic-combat#uo-attacknearest)
+### [UO.AttackNearest](DE-UO-Topic-combat#uoattacknearest)
 
 [Kampf](DE-UO-Topic-combat)
 
@@ -23,7 +23,7 @@ Wählt ein geeignetes Kampfziel aus und übergibt es an den Angriffsführer. Fil
 
 
 <a id="api-uo-iswarmode"></a>
-### [UO.IsWarMode](DE-UO-Topic-combat#uo-iswarmode)
+### [UO.IsWarMode](DE-UO-Topic-combat#uoiswarmode)
 
 [Kampf](DE-UO-Topic-combat)
 
@@ -31,7 +31,7 @@ Wählt ein geeignetes Kampfziel aus und übergibt es an den Angriffsführer. Fil
 
 
 <a id="api-uo-lastattack"></a>
-### [UO.LastAttack](DE-UO-Topic-combat#uo-lastattack)
+### [UO.LastAttack](DE-UO-Topic-combat#uolastattack)
 
 [Kampf](DE-UO-Topic-combat)
 
@@ -39,7 +39,7 @@ Liest serial des letzten Angriffsziels.
 
 
 <a id="api-uo-setwarmode"></a>
-### [UO.SetWarMode](DE-UO-Topic-combat#uo-setwarmode)
+### [UO.SetWarMode](DE-UO-Topic-combat#uosetwarmode)
 
 [Kampf](DE-UO-Topic-combat)
 
@@ -47,7 +47,7 @@ Fordert den Kampf- oder Friedensmodus des Charakters an.
 
 
 <a id="api-uo-warmode"></a>
-### [UO.WarMode](DE-UO-Topic-combat#uo-warmode)
+### [UO.WarMode](DE-UO-Topic-combat#uowarmode)
 
 [Kampf](DE-UO-Topic-combat)
 
@@ -55,7 +55,7 @@ Liest oder fragt den Kampfmodus des Charakters ab.
 
 
 <a id="api-uo-wartargetid"></a>
-### [UO.WarTargetID](DE-UO-Topic-combat#uo-wartargetid)
+### [UO.WarTargetID](DE-UO-Topic-combat#uowartargetid)
 
 [Kampf](DE-UO-Topic-combat)
 

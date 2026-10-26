@@ -7,7 +7,7 @@
 Каждая команда открывает карточку с C#-сигнатурами, параметрами и несколькими самостоятельными примерами.
 
 <a id="api-uo-addfindlist"></a>
-### [UO.AddFindList](RU-UO-Topic-search#uo-addfindlist)
+### [UO.AddFindList](RU-UO-Topic-search#uoaddfindlist)
 
 [Поиск](RU-UO-Topic-search)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-clearfindlist"></a>
-### [UO.ClearFindList](RU-UO-Topic-search#uo-clearfindlist)
+### [UO.ClearFindList](RU-UO-Topic-search#uoclearfindlist)
 
 [Поиск](RU-UO-Topic-search)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-deletefindlist"></a>
-### [UO.DeleteFindList](RU-UO-Topic-search#uo-deletefindlist)
+### [UO.DeleteFindList](RU-UO-Topic-search#uodeletefindlist)
 
 [Поиск](RU-UO-Topic-search)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-findanytype"></a>
-### [UO.FindAnyType](RU-UO-Topic-search#uo-findanytype)
+### [UO.FindAnyType](RU-UO-Topic-search#uofindanytype)
 
 [Поиск](RU-UO-Topic-search)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-findatcoord"></a>
-### [UO.FindAtCoord](RU-UO-Topic-search#uo-findatcoord)
+### [UO.FindAtCoord](RU-UO-Topic-search#uofindatcoord)
 
 [Поиск](RU-UO-Topic-search)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-findcount"></a>
-### [UO.FindCount](RU-UO-Topic-search#uo-findcount)
+### [UO.FindCount](RU-UO-Topic-search#uofindcount)
 
 [Поиск](RU-UO-Topic-search)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-findfullquantity"></a>
-### [UO.FindFullQuantity](RU-UO-Topic-search#uo-findfullquantity)
+### [UO.FindFullQuantity](RU-UO-Topic-search#uofindfullquantity-1)
 
 [Поиск](RU-UO-Topic-search)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-findlist"></a>
-### [UO.FindList](RU-UO-Topic-search#uo-findlist)
+### [UO.FindList](RU-UO-Topic-search#uofindlist)
 
 [Поиск](RU-UO-Topic-search)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-findman"></a>
-### [UO.FindMan](RU-UO-Topic-search-Part-2#uo-findman)
+### [UO.FindMan](RU-UO-Topic-search-Part-2#uofindman)
 
 [Поиск](RU-UO-Topic-search)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-findnotoriety"></a>
-### [UO.FindNotoriety](RU-UO-Topic-search-Part-2#uo-findnotoriety)
+### [UO.FindNotoriety](RU-UO-Topic-search-Part-2#uofindnotoriety)
 
 [Поиск](RU-UO-Topic-search)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-findquantity"></a>
-### [UO.FindQuantity](RU-UO-Topic-search-Part-2#uo-findquantity)
+### [UO.FindQuantity](RU-UO-Topic-search-Part-2#uofindquantity)
 
 [Поиск](RU-UO-Topic-search)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-findtype"></a>
-### [UO.FindType](RU-UO-Topic-search-Part-2#uo-findtype)
+### [UO.FindType](RU-UO-Topic-search-Part-2#uofindtype)
 
 [Поиск](RU-UO-Topic-search)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-findtypeex"></a>
-### [UO.FindTypeEx](RU-UO-Topic-search-Part-2#uo-findtypeex)
+### [UO.FindTypeEx](RU-UO-Topic-search-Part-2#uofindtypeex)
 
 [Поиск](RU-UO-Topic-search)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-findvertical"></a>
-### [UO.FindVertical](RU-UO-Topic-search-Part-2#uo-findvertical)
+### [UO.FindVertical](RU-UO-Topic-search-Part-2#uofindvertical)
 
 [Поиск](RU-UO-Topic-search)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-getfindedlist"></a>
-### [UO.GetFindedList](RU-UO-Topic-search-Part-2#uo-getfindedlist)
+### [UO.GetFindedList](RU-UO-Topic-search-Part-2#uogetfindedlist)
 
 [Поиск](RU-UO-Topic-search)
 
@@ -127,7 +127,7 @@
 
 
 <a id="api-uo-infofindlist"></a>
-### [UO.InfoFindList](RU-UO-Topic-search-Part-2#uo-infofindlist)
+### [UO.InfoFindList](RU-UO-Topic-search-Part-2#uoinfofindlist)
 
 [Поиск](RU-UO-Topic-search)
 

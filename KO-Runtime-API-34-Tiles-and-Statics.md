@@ -7,7 +7,7 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-adduserstatic"></a>
-### [UO.AddUserStatic](KO-UO-Topic-world-geometry#uo-adduserstatic)
+### [UO.AddUserStatic](KO-UO-Topic-world-geometry#uoadduserstatic)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-clearuserstatics"></a>
-### [UO.ClearUserStatics](KO-UO-Topic-world-geometry#uo-clearuserstatics)
+### [UO.ClearUserStatics](KO-UO-Topic-world-geometry#uoclearuserstatics)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-getlandscapetile"></a>
-### [UO.GetLandscapeTile](KO-UO-Topic-world-geometry#uo-getlandscapetile)
+### [UO.GetLandscapeTile](KO-UO-Topic-world-geometry#uogetlandscapetile)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-getlandtileat"></a>
-### [UO.GetLandTileAt](KO-UO-Topic-world-geometry#uo-getlandtileat)
+### [UO.GetLandTileAt](KO-UO-Topic-world-geometry#uogetlandtileat)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-getlandtiledata"></a>
-### [UO.GetLandTileData](KO-UO-Topic-world-geometry#uo-getlandtiledata)
+### [UO.GetLandTileData](KO-UO-Topic-world-geometry#uogetlandtiledata)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-getstaticart"></a>
-### [UO.GetStaticArt](KO-UO-Topic-world-geometry#uo-getstaticart)
+### [UO.GetStaticArt](KO-UO-Topic-world-geometry#uogetstaticart)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-getstatictileat"></a>
-### [UO.GetStaticTileAt](KO-UO-Topic-world-geometry#uo-getstatictileat)
+### [UO.GetStaticTileAt](KO-UO-Topic-world-geometry#uogetstatictileat)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-getstatictiledata"></a>
-### [UO.GetStaticTileData](KO-UO-Topic-world-geometry#uo-getstatictiledata)
+### [UO.GetStaticTileData](KO-UO-Topic-world-geometry#uogetstatictiledata)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-getstatictiles"></a>
-### [UO.GetStaticTiles](KO-UO-Topic-world-geometry#uo-getstatictiles)
+### [UO.GetStaticTiles](KO-UO-Topic-world-geometry#uogetstatictiles)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-gettileflags"></a>
-### [UO.GetTileFlags](KO-UO-Topic-world-geometry#uo-gettileflags)
+### [UO.GetTileFlags](KO-UO-Topic-world-geometry#uogettileflags)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-gettileheight"></a>
-### [UO.GetTileHeight](KO-UO-Topic-world-geometry#uo-gettileheight)
+### [UO.GetTileHeight](KO-UO-Topic-world-geometry#uogettileheight)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-gettilename"></a>
-### [UO.GetTileName](KO-UO-Topic-world-geometry#uo-gettilename)
+### [UO.GetTileName](KO-UO-Topic-world-geometry#uogettilename)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-gettilexym"></a>
-### [UO.GetTileXYM](KO-UO-Topic-world-geometry#uo-gettilexym)
+### [UO.GetTileXYM](KO-UO-Topic-world-geometry#uogettilexym)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-getuserstatic"></a>
-### [UO.GetUserStatic](KO-UO-Topic-world-geometry#uo-getuserstatic)
+### [UO.GetUserStatic](KO-UO-Topic-world-geometry#uogetuserstatic)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-getuserstatics"></a>
-### [UO.GetUserStatics](KO-UO-Topic-world-geometry#uo-getuserstatics)
+### [UO.GetUserStatics](KO-UO-Topic-world-geometry#uogetuserstatics)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -127,14 +127,14 @@
 
 
 <a id="api-uo-infotile"></a>
-### [UO.InfoTile](KO-UO-Topic-diagnostics-introspection#uo-infotile)
+### [UO.InfoTile](KO-UO-Topic-diagnostics-introspection#uoinfotile)
 
 [진단 및 성찰](KO-UO-Topic-diagnostics-introspection)
 
 인수 없이 토지 또는 정적 타일을 선택할 수 있으며 선택한 타일에 대한 정보를 표시합니다. 아이템이나 캐릭터는 그러한 타일로 간주되지 않습니다. 좌표가 있는 양식에는 로그에 있는 현재 지도의 셀에 대한 정보가 표시됩니다. 대화형 선택이 없으면 캐릭터의 좌표가 사용됩니다.
 
 <a id="api-uo-isminetile"></a>
-### [UO.IsMineTile](KO-UO-Topic-world-geometry-Part-2#uo-isminetile)
+### [UO.IsMineTile](KO-UO-Topic-world-geometry-Part-2#uoisminetile)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -142,7 +142,7 @@
 
 
 <a id="api-uo-istreetile"></a>
-### [UO.IsTreeTile](KO-UO-Topic-world-geometry-Part-2#uo-istreetile)
+### [UO.IsTreeTile](KO-UO-Topic-world-geometry-Part-2#uoistreetile)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -150,7 +150,7 @@
 
 
 <a id="api-uo-iswatertile"></a>
-### [UO.IsWaterTile](KO-UO-Topic-world-geometry-Part-2#uo-iswatertile)
+### [UO.IsWaterTile](KO-UO-Topic-world-geometry-Part-2#uoiswatertile)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -158,7 +158,7 @@
 
 
 <a id="api-uo-lasttile"></a>
-### [UO.LastTile](KO-UO-Topic-targeting#uo-lasttile)
+### [UO.LastTile](KO-UO-Topic-targeting#uolasttile)
 
 [Targeting](KO-UO-Topic-targeting)
 
@@ -166,7 +166,7 @@
 
 
 <a id="api-uo-privategettile"></a>
-### [UO.PrivateGetTile](KO-UO-Topic-world-geometry-Part-2#uo-privategettile)
+### [UO.PrivateGetTile](KO-UO-Topic-world-geometry-Part-2#uoprivategettile)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -174,7 +174,7 @@
 
 
 <a id="api-uo-readstaticsxy"></a>
-### [UO.ReadStaticsXY](KO-UO-Topic-world-geometry-Part-2#uo-readstaticsxy)
+### [UO.ReadStaticsXY](KO-UO-Topic-world-geometry-Part-2#uoreadstaticsxy)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -182,7 +182,7 @@
 
 
 <a id="api-uo-userstaticexists"></a>
-### [UO.UserStaticExists](KO-UO-Topic-world-geometry-Part-2#uo-userstaticexists)
+### [UO.UserStaticExists](KO-UO-Topic-world-geometry-Part-2#uouserstaticexists)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 

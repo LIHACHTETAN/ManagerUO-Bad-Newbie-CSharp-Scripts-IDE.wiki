@@ -17,11 +17,11 @@
 
 ## Часто непонятные ситуации
 
-- **Хочу скрыться сам:** [UseSkill("Hiding")](RU-UO-Topic-skills#uo-useskill). Для этого не добавляют self, расстояние или notoriety.
-- **Хочу направить навык на персонажа:** [UseSkill](RU-UO-Topic-skills#uo-useskill) принимает одно название; цель отдельно готовит WaitTargetObject.
-- **Хочу применить заклинание перемещения:** [Cast](RU-UO-Topic-magic#uo-cast) принимает название из [каталога заклинаний](RU-Spell-Catalog); для руны отдельно задайте [цель](RU-UO-Topic-targeting#uo-waittargetobject).
-- **Хочу проверить полёт:** [Flying](RU-UO-Topic-character#uo-flying) читает состояние; [ToggleFly](RU-UO-Topic-character-Part-4#uo-togglefly) запрашивает переключение.
-- **Хочу несколько notoriety одновременно:** [FindNotoriety](RU-UO-Topic-search-Part-2#uo-findnotoriety) объясняет маску 5|6; Cast такие фильтры не принимает.
+- **Хочу скрыться сам:** [UseSkill("Hiding")](RU-UO-Topic-skills#uouseskill-1). Для этого не добавляют self, расстояние или notoriety.
+- **Хочу направить навык на персонажа:** [UseSkill](RU-UO-Topic-skills#uouseskill-1) принимает одно название; цель отдельно готовит WaitTargetObject.
+- **Хочу применить заклинание перемещения:** [Cast](RU-UO-Topic-magic#uocast-1) принимает название из [каталога заклинаний](RU-Spell-Catalog); для руны отдельно задайте [цель](RU-UO-Topic-targeting#uowaittargetobject-1).
+- **Хочу проверить полёт:** [Flying](RU-UO-Topic-character#uoflying) читает состояние; [ToggleFly](RU-UO-Topic-character-Part-4#uotogglefly) запрашивает переключение.
+- **Хочу несколько notoriety одновременно:** [FindNotoriety](RU-UO-Topic-search-Part-2#uofindnotoriety) объясняет маску 5|6; Cast такие фильтры не принимает.
 
 
 [Главная](RU-Home) · [C#](RU-CSharp-Language-Manual) · [IDE](RU-CSharp-IDE) · [API](RU-Runtime-API-Alphabetical-Index) · [Примеры](RU-Examples-and-Recipes)

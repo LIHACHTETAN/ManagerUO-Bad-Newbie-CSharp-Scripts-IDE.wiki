@@ -10,15 +10,15 @@
 
 |トピック |コマンドと説明 |
 | --- | --- |
-| MoveBoat | [UO.MoveBoat](JA-UO-Topic-boats#uo-moveboat) |
-| StopBoat | [UO.StopBoat](JA-UO-Topic-boats#uo-stopboat) |
+| MoveBoat | [UO.MoveBoat](JA-UO-Topic-boats#uomoveboat-1) |
+| StopBoat | [UO.StopBoat](JA-UO-Topic-boats#uostopboat-1) |
 
 <a id="все-команды-темы"></a>
 ## すべてのテーマコマンド
 
 ### ボートコントロール
 
-[UO.MoveBoat](JA-UO-Topic-boats#uo-moveboat) · [UO.StopBoat](JA-UO-Topic-boats#uo-stopboat)
+[UO.MoveBoat](JA-UO-Topic-boats#uomoveboat-1) · [UO.StopBoat](JA-UO-Topic-boats#uostopboat-1)
 
 ## このトピックに関する例
 
@@ -26,7 +26,7 @@
 
 ### UO.MoveBoat
 
-[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-boats#uo-moveboat)
+[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-boats#uomoveboat-1)
 
 ```csharp
 UO.MoveBoat(0, 1);
@@ -34,7 +34,7 @@ UO.MoveBoat(0, 1);
 
 ### UO.StopBoat
 
-[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-boats#uo-stopboat)
+[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-boats#uostopboat-1)
 
 ```csharp
 UO.StopBoat();
@@ -47,7 +47,7 @@ UO.StopBoat();
 <a name="uo-moveboat"></a>
 ## UO.MoveBoat
 
-[Українська](UO-Topic-boats#uo-moveboat) · [Русский](RU-UO-Topic-boats#uo-moveboat) · [English](EN-UO-Topic-boats#uo-moveboat) · [Deutsch](DE-UO-Topic-boats#uo-moveboat) · [Français](FR-UO-Topic-boats#uo-moveboat) · [Italiano](IT-UO-Topic-boats#uo-moveboat) · [Español](ES-UO-Topic-boats#uo-moveboat) · [繁體中文](ZH-TW-UO-Topic-boats#uo-moveboat) · [日本語](JA-UO-Topic-boats#uo-moveboat) · [한국어](KO-UO-Topic-boats#uo-moveboat)
+[Українська](UO-Topic-boats#uomoveboat-1) · [Русский](RU-UO-Topic-boats#uomoveboat-1) · [English](EN-UO-Topic-boats#uomoveboat-1) · [Deutsch](DE-UO-Topic-boats#uomoveboat-1) · [Français](FR-UO-Topic-boats#uomoveboat-1) · [Italiano](IT-UO-Topic-boats#uomoveboat-1) · [Español](ES-UO-Topic-boats#uomoveboat-1) · [繁體中文](ZH-TW-UO-Topic-boats#uomoveboat-1) · [日本語](JA-UO-Topic-boats#uomoveboat-1) · [한국어](KO-UO-Topic-boats#uomoveboat-1)
 
 <a name="uo-moveboat-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -185,7 +185,7 @@ case "moveboat": bridge.MoveBoat(Arg(0), Arg(1)); return InjectionValue.Unit;
 <a name="uo-stopboat"></a>
 ## UO.StopBoat
 
-[Українська](UO-Topic-boats#uo-stopboat) · [Русский](RU-UO-Topic-boats#uo-stopboat) · [English](EN-UO-Topic-boats#uo-stopboat) · [Deutsch](DE-UO-Topic-boats#uo-stopboat) · [Français](FR-UO-Topic-boats#uo-stopboat) · [Italiano](IT-UO-Topic-boats#uo-stopboat) · [Español](ES-UO-Topic-boats#uo-stopboat) · [繁體中文](ZH-TW-UO-Topic-boats#uo-stopboat) · [日本語](JA-UO-Topic-boats#uo-stopboat) · [한국어](KO-UO-Topic-boats#uo-stopboat)
+[Українська](UO-Topic-boats#uostopboat-1) · [Русский](RU-UO-Topic-boats#uostopboat-1) · [English](EN-UO-Topic-boats#uostopboat-1) · [Deutsch](DE-UO-Topic-boats#uostopboat-1) · [Français](FR-UO-Topic-boats#uostopboat-1) · [Italiano](IT-UO-Topic-boats#uostopboat-1) · [Español](ES-UO-Topic-boats#uostopboat-1) · [繁體中文](ZH-TW-UO-Topic-boats#uostopboat-1) · [日本語](JA-UO-Topic-boats#uostopboat-1) · [한국어](KO-UO-Topic-boats#uostopboat-1)
 
 <a name="uo-stopboat-c-のシグネチャ"></a>
 ### C# のシグネチャ

@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-adduserstatic"></a>
-### [UO.AddUserStatic](ZH-TW-UO-Topic-world-geometry#uo-adduserstatic)
+### [UO.AddUserStatic](ZH-TW-UO-Topic-world-geometry#uoadduserstatic)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-clearuserstatics"></a>
-### [UO.ClearUserStatics](ZH-TW-UO-Topic-world-geometry#uo-clearuserstatics)
+### [UO.ClearUserStatics](ZH-TW-UO-Topic-world-geometry#uoclearuserstatics)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-getlandscapetile"></a>
-### [UO.GetLandscapeTile](ZH-TW-UO-Topic-world-geometry#uo-getlandscapetile)
+### [UO.GetLandscapeTile](ZH-TW-UO-Topic-world-geometry#uogetlandscapetile)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-getlandtileat"></a>
-### [UO.GetLandTileAt](ZH-TW-UO-Topic-world-geometry#uo-getlandtileat)
+### [UO.GetLandTileAt](ZH-TW-UO-Topic-world-geometry#uogetlandtileat)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-getlandtiledata"></a>
-### [UO.GetLandTileData](ZH-TW-UO-Topic-world-geometry#uo-getlandtiledata)
+### [UO.GetLandTileData](ZH-TW-UO-Topic-world-geometry#uogetlandtiledata)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-getstaticart"></a>
-### [UO.GetStaticArt](ZH-TW-UO-Topic-world-geometry#uo-getstaticart)
+### [UO.GetStaticArt](ZH-TW-UO-Topic-world-geometry#uogetstaticart)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-getstatictileat"></a>
-### [UO.GetStaticTileAt](ZH-TW-UO-Topic-world-geometry#uo-getstatictileat)
+### [UO.GetStaticTileAt](ZH-TW-UO-Topic-world-geometry#uogetstatictileat)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-getstatictiledata"></a>
-### [UO.GetStaticTileData](ZH-TW-UO-Topic-world-geometry#uo-getstatictiledata)
+### [UO.GetStaticTileData](ZH-TW-UO-Topic-world-geometry#uogetstatictiledata)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-getstatictiles"></a>
-### [UO.GetStaticTiles](ZH-TW-UO-Topic-world-geometry#uo-getstatictiles)
+### [UO.GetStaticTiles](ZH-TW-UO-Topic-world-geometry#uogetstatictiles)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-gettileflags"></a>
-### [UO.GetTileFlags](ZH-TW-UO-Topic-world-geometry#uo-gettileflags)
+### [UO.GetTileFlags](ZH-TW-UO-Topic-world-geometry#uogettileflags)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-gettileheight"></a>
-### [UO.GetTileHeight](ZH-TW-UO-Topic-world-geometry#uo-gettileheight)
+### [UO.GetTileHeight](ZH-TW-UO-Topic-world-geometry#uogettileheight)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-gettilename"></a>
-### [UO.GetTileName](ZH-TW-UO-Topic-world-geometry#uo-gettilename)
+### [UO.GetTileName](ZH-TW-UO-Topic-world-geometry#uogettilename)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-gettilexym"></a>
-### [UO.GetTileXYM](ZH-TW-UO-Topic-world-geometry#uo-gettilexym)
+### [UO.GetTileXYM](ZH-TW-UO-Topic-world-geometry#uogettilexym)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-getuserstatic"></a>
-### [UO.GetUserStatic](ZH-TW-UO-Topic-world-geometry#uo-getuserstatic)
+### [UO.GetUserStatic](ZH-TW-UO-Topic-world-geometry#uogetuserstatic)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-getuserstatics"></a>
-### [UO.GetUserStatics](ZH-TW-UO-Topic-world-geometry#uo-getuserstatics)
+### [UO.GetUserStatics](ZH-TW-UO-Topic-world-geometry#uogetuserstatics)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -127,14 +127,14 @@
 
 
 <a id="api-uo-infotile"></a>
-### [UO.InfoTile](ZH-TW-UO-Topic-diagnostics-introspection#uo-infotile)
+### [UO.InfoTile](ZH-TW-UO-Topic-diagnostics-introspection#uoinfotile)
 
 [診斷與自省](ZH-TW-UO-Topic-diagnostics-introspection)
 
 如果沒有參數，則可以選擇土地或靜態圖塊並顯示有關所選圖塊的資訊。物品或角色不被視為此類圖塊。帶有座標的表單在日誌中顯示目前地圖的儲存格資訊；如果沒有互動式選擇，則使用角色的座標。
 
 <a id="api-uo-isminetile"></a>
-### [UO.IsMineTile](ZH-TW-UO-Topic-world-geometry-Part-2#uo-isminetile)
+### [UO.IsMineTile](ZH-TW-UO-Topic-world-geometry-Part-2#uoisminetile)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -142,7 +142,7 @@
 
 
 <a id="api-uo-istreetile"></a>
-### [UO.IsTreeTile](ZH-TW-UO-Topic-world-geometry-Part-2#uo-istreetile)
+### [UO.IsTreeTile](ZH-TW-UO-Topic-world-geometry-Part-2#uoistreetile)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -150,7 +150,7 @@
 
 
 <a id="api-uo-iswatertile"></a>
-### [UO.IsWaterTile](ZH-TW-UO-Topic-world-geometry-Part-2#uo-iswatertile)
+### [UO.IsWaterTile](ZH-TW-UO-Topic-world-geometry-Part-2#uoiswatertile)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -158,7 +158,7 @@
 
 
 <a id="api-uo-lasttile"></a>
-### [UO.LastTile](ZH-TW-UO-Topic-targeting#uo-lasttile)
+### [UO.LastTile](ZH-TW-UO-Topic-targeting#uolasttile)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
@@ -166,7 +166,7 @@
 
 
 <a id="api-uo-privategettile"></a>
-### [UO.PrivateGetTile](ZH-TW-UO-Topic-world-geometry-Part-2#uo-privategettile)
+### [UO.PrivateGetTile](ZH-TW-UO-Topic-world-geometry-Part-2#uoprivategettile)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -174,7 +174,7 @@
 
 
 <a id="api-uo-readstaticsxy"></a>
-### [UO.ReadStaticsXY](ZH-TW-UO-Topic-world-geometry-Part-2#uo-readstaticsxy)
+### [UO.ReadStaticsXY](ZH-TW-UO-Topic-world-geometry-Part-2#uoreadstaticsxy)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -182,7 +182,7 @@
 
 
 <a id="api-uo-userstaticexists"></a>
-### [UO.UserStaticExists](ZH-TW-UO-Topic-world-geometry-Part-2#uo-userstaticexists)
+### [UO.UserStaticExists](ZH-TW-UO-Topic-world-geometry-Part-2#uouserstaticexists)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 

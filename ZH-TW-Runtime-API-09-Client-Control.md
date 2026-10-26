@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-click"></a>
-### [UO.Click](ZH-TW-UO-Topic-mouse-keyboard#uo-click)
+### [UO.Click](ZH-TW-UO-Topic-mouse-keyboard#uoclick)
 
 [滑鼠與鍵盤](ZH-TW-UO-Topic-mouse-keyboard)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-clickonobject"></a>
-### [UO.ClickOnObject](ZH-TW-UO-Topic-items#uo-clickonobject)
+### [UO.ClickOnObject](ZH-TW-UO-Topic-items#uoclickonobject)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-clienthide"></a>
-### [UO.ClientHide](ZH-TW-UO-Topic-client-ui#uo-clienthide)
+### [UO.ClientHide](ZH-TW-UO-Topic-client-ui#uoclienthide)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
@@ -31,14 +31,14 @@
 
 
 <a id="api-uo-hide"></a>
-### [UO.Hide](ZH-TW-UO-Topic-client-ui#uo-hide)
+### [UO.Hide](ZH-TW-UO-Topic-client-ui#uohide)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
 如果沒有參數，則使十字準線能夠在本機隱藏項目或字元。 Hide(serial) 在客戶端隱藏指定的載入物件。你無法隱藏自己。伺服器物件未刪除，隱藏技能未套用；伺服器更新可能會使該物件再次可見。
 
 <a id="api-uo-lclick"></a>
-### [UO.LClick](ZH-TW-UO-Topic-mouse-keyboard#uo-lclick)
+### [UO.LClick](ZH-TW-UO-Topic-mouse-keyboard#uolclick-1)
 
 [滑鼠與鍵盤](ZH-TW-UO-Topic-mouse-keyboard)
 
@@ -46,7 +46,7 @@
 
 
 <a id="api-uo-ldblclick"></a>
-### [UO.LDblClick](ZH-TW-UO-Topic-mouse-keyboard#uo-ldblclick)
+### [UO.LDblClick](ZH-TW-UO-Topic-mouse-keyboard#uoldblclick)
 
 [滑鼠與鍵盤](ZH-TW-UO-Topic-mouse-keyboard)
 
@@ -54,7 +54,7 @@
 
 
 <a id="api-uo-rclick"></a>
-### [UO.RClick](ZH-TW-UO-Topic-mouse-keyboard#uo-rclick)
+### [UO.RClick](ZH-TW-UO-Topic-mouse-keyboard#uorclick)
 
 [滑鼠與鍵盤](ZH-TW-UO-Topic-mouse-keyboard)
 
@@ -62,7 +62,7 @@
 
 
 <a id="api-uo-rdblclick"></a>
-### [UO.RDblClick](ZH-TW-UO-Topic-mouse-keyboard#uo-rdblclick)
+### [UO.RDblClick](ZH-TW-UO-Topic-mouse-keyboard#uordblclick)
 
 [滑鼠與鍵盤](ZH-TW-UO-Topic-mouse-keyboard)
 

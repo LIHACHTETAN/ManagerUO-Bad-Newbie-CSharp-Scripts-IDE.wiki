@@ -7,7 +7,7 @@
 Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
 
 <a id="api-uo-adduserstatic"></a>
-### [UO.AddUserStatic](UO-Topic-world-geometry#uo-adduserstatic)
+### [UO.AddUserStatic](UO-Topic-world-geometry#uoadduserstatic)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-clearuserstatics"></a>
-### [UO.ClearUserStatics](UO-Topic-world-geometry#uo-clearuserstatics)
+### [UO.ClearUserStatics](UO-Topic-world-geometry#uoclearuserstatics)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-getlandscapetile"></a>
-### [UO.GetLandscapeTile](UO-Topic-world-geometry#uo-getlandscapetile)
+### [UO.GetLandscapeTile](UO-Topic-world-geometry#uogetlandscapetile)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-getlandtileat"></a>
-### [UO.GetLandTileAt](UO-Topic-world-geometry#uo-getlandtileat)
+### [UO.GetLandTileAt](UO-Topic-world-geometry#uogetlandtileat)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-getlandtiledata"></a>
-### [UO.GetLandTileData](UO-Topic-world-geometry#uo-getlandtiledata)
+### [UO.GetLandTileData](UO-Topic-world-geometry#uogetlandtiledata)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-getstaticart"></a>
-### [UO.GetStaticArt](UO-Topic-world-geometry#uo-getstaticart)
+### [UO.GetStaticArt](UO-Topic-world-geometry#uogetstaticart)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-getstatictileat"></a>
-### [UO.GetStaticTileAt](UO-Topic-world-geometry#uo-getstatictileat)
+### [UO.GetStaticTileAt](UO-Topic-world-geometry#uogetstatictileat)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-getstatictiledata"></a>
-### [UO.GetStaticTileData](UO-Topic-world-geometry#uo-getstatictiledata)
+### [UO.GetStaticTileData](UO-Topic-world-geometry#uogetstatictiledata)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-getstatictiles"></a>
-### [UO.GetStaticTiles](UO-Topic-world-geometry#uo-getstatictiles)
+### [UO.GetStaticTiles](UO-Topic-world-geometry#uogetstatictiles)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-gettileflags"></a>
-### [UO.GetTileFlags](UO-Topic-world-geometry#uo-gettileflags)
+### [UO.GetTileFlags](UO-Topic-world-geometry#uogettileflags)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-gettileheight"></a>
-### [UO.GetTileHeight](UO-Topic-world-geometry#uo-gettileheight)
+### [UO.GetTileHeight](UO-Topic-world-geometry#uogettileheight)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-gettilename"></a>
-### [UO.GetTileName](UO-Topic-world-geometry#uo-gettilename)
+### [UO.GetTileName](UO-Topic-world-geometry#uogettilename)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-gettilexym"></a>
-### [UO.GetTileXYM](UO-Topic-world-geometry#uo-gettilexym)
+### [UO.GetTileXYM](UO-Topic-world-geometry#uogettilexym)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-getuserstatic"></a>
-### [UO.GetUserStatic](UO-Topic-world-geometry#uo-getuserstatic)
+### [UO.GetUserStatic](UO-Topic-world-geometry#uogetuserstatic)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-getuserstatics"></a>
-### [UO.GetUserStatics](UO-Topic-world-geometry#uo-getuserstatics)
+### [UO.GetUserStatics](UO-Topic-world-geometry#uogetuserstatics)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -127,14 +127,14 @@
 
 
 <a id="api-uo-infotile"></a>
-### [UO.InfoTile](UO-Topic-diagnostics-introspection#uo-infotile)
+### [UO.InfoTile](UO-Topic-diagnostics-introspection#uoinfotile)
 
 [Діагностика та самоаналіз](UO-Topic-diagnostics-introspection)
 
 Без аргументів включає вибір землі або статичного тайлу та відкриває інформацію про обрану клітину. Предмет чи персонаж таким тайлом не вважається. Форма з координатами виводить інформацію про клітину поточної картки до журналу; без інтерактивного вибору використовують координати персонажа.
 
 <a id="api-uo-isminetile"></a>
-### [UO.IsMineTile](UO-Topic-world-geometry-Part-2#uo-isminetile)
+### [UO.IsMineTile](UO-Topic-world-geometry-Part-2#uoisminetile)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -142,7 +142,7 @@
 
 
 <a id="api-uo-istreetile"></a>
-### [UO.IsTreeTile](UO-Topic-world-geometry-Part-2#uo-istreetile)
+### [UO.IsTreeTile](UO-Topic-world-geometry-Part-2#uoistreetile)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -150,7 +150,7 @@
 
 
 <a id="api-uo-iswatertile"></a>
-### [UO.IsWaterTile](UO-Topic-world-geometry-Part-2#uo-iswatertile)
+### [UO.IsWaterTile](UO-Topic-world-geometry-Part-2#uoiswatertile)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -158,7 +158,7 @@
 
 
 <a id="api-uo-lasttile"></a>
-### [UO.LastTile](UO-Topic-targeting#uo-lasttile)
+### [UO.LastTile](UO-Topic-targeting#uolasttile)
 
 [Targeting](UO-Topic-targeting)
 
@@ -166,7 +166,7 @@
 
 
 <a id="api-uo-privategettile"></a>
-### [UO.PrivateGetTile](UO-Topic-world-geometry-Part-2#uo-privategettile)
+### [UO.PrivateGetTile](UO-Topic-world-geometry-Part-2#uoprivategettile)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -174,7 +174,7 @@
 
 
 <a id="api-uo-readstaticsxy"></a>
-### [UO.ReadStaticsXY](UO-Topic-world-geometry-Part-2#uo-readstaticsxy)
+### [UO.ReadStaticsXY](UO-Topic-world-geometry-Part-2#uoreadstaticsxy)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -182,7 +182,7 @@
 
 
 <a id="api-uo-userstaticexists"></a>
-### [UO.UserStaticExists](UO-Topic-world-geometry-Part-2#uo-userstaticexists)
+### [UO.UserStaticExists](UO-Topic-world-geometry-Part-2#uouserstaticexists)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 

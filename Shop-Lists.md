@@ -4,14 +4,14 @@
 
 [Home](Home) · [Каталоги](Reference-Catalogs) · [API за завданням](UO-API-by-Topic)
 
-[UO.Buy](UO-Topic-shops-vendors#uo-buy) · [UO.Sell](UO-Topic-shops-vendors#uo-sell) · [UO.AutoBuy](UO-Topic-shops-vendors#uo-autobuy) · [UO.AutoBuyEx](UO-Topic-shops-vendors#uo-autobuyex) · [UO.AutoSell](UO-Topic-shops-vendors#uo-autosell) · [UO.ClearShopList](UO-Topic-shops-vendors#uo-clearshoplist) · [UO.GetShopList](UO-Topic-shops-vendors#uo-getshoplist) · [UO.SendShopReply](UO-Topic-shops-vendors#uo-sendshopreply)
+[UO.Buy](UO-Topic-shops-vendors#uobuy) · [UO.Sell](UO-Topic-shops-vendors#uosell) · [UO.AutoBuy](UO-Topic-shops-vendors#uoautobuy) · [UO.AutoBuyEx](UO-Topic-shops-vendors#uoautobuyex) · [UO.AutoSell](UO-Topic-shops-vendors#uoautosell) · [UO.ClearShopList](UO-Topic-shops-vendors#uoclearshoplist) · [UO.GetShopList](UO-Topic-shops-vendors#uogetshoplist) · [UO.SendShopReply](UO-Topic-shops-vendors#uosendshopreply)
 
 ## Що саме називають списком
 
 - **Іменовані списки Bad Newbie** — ваші набори правил купівлі/продажу в налаштуваннях профілю. У розділі купівлі чи продажу створіть список, задайте ім'я, додайте предмети та увімкніть потрібні списки. Назву набору вибирає користувач; загального каталогу назв для всіх немає.
 - **Правила Buy/AutoBuy та Sell/AutoSell** — зміни основного списку (Default). Аргумент name у Buy/AutoBuyEx — фільтр імені товару, НЕ ім'я списку. Через ці аргументи не можна вибрати довільний іменований набір. Нові правила включаються та зберігаються у профілі.
 - **GetShopList** — рядки вже відкритого вікна NPC-продавця, а не список ваших правил. Якщо вікна немає, масив порожній. ShopBuyRestock/Rstk - шар 26 продавця, НЕ правило покупки і не функція відкриття магазину.
-- **AllPrice/MassPriceMove** — встановлення ціни товарам особистого продавця. Це інший сценарій; див. [UO.AllPrice](UO-Topic-shops-vendors#uo-allprice) та [UO.MassPriceMove](UO-Topic-shops-vendors#uo-masspricemove).
+- **AllPrice/MassPriceMove** — встановлення ціни товарам особистого продавця. Це інший сценарій; див. [UO.AllPrice](UO-Topic-shops-vendors#uoallprice-1) та [UO.MassPriceMove](UO-Topic-shops-vendors#uomasspricemove-1).
 
 ## Порядок дій
 

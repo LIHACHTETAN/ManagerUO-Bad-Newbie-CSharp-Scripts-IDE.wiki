@@ -7,7 +7,7 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-dress"></a>
-### [UO.Dress](KO-UO-Topic-character#uo-dress)
+### [UO.Dress](KO-UO-Topic-character#uodress)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-dresssavedset"></a>
-### [UO.DressSavedSet](KO-UO-Topic-character#uo-dresssavedset)
+### [UO.DressSavedSet](KO-UO-Topic-character#uodresssavedset)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-dressspeed"></a>
-### [UO.DressSpeed](KO-UO-Topic-character#uo-dressspeed)
+### [UO.DressSpeed](KO-UO-Topic-character#uodressspeed)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-equip"></a>
-### [UO.Equip](KO-UO-Topic-character#uo-equip)
+### [UO.Equip](KO-UO-Topic-character#uoequip)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-equipdressset"></a>
-### [UO.EquipDressSet](KO-UO-Topic-character#uo-equipdressset)
+### [UO.EquipDressSet](KO-UO-Topic-character#uoequipdressset)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-equipitems"></a>
-### [UO.EquipItems](KO-UO-Topic-character#uo-equipitems)
+### [UO.EquipItems](KO-UO-Topic-character#uoequipitems)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-equiplastweapon"></a>
-### [UO.EquipLastWeapon](KO-UO-Topic-character#uo-equiplastweapon)
+### [UO.EquipLastWeapon](KO-UO-Topic-character#uoequiplastweapon)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-equipt"></a>
-### [UO.EquipT](KO-UO-Topic-character#uo-equipt)
+### [UO.EquipT](KO-UO-Topic-character#uoequipt)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-getequipment"></a>
-### [UO.GetEquipment](KO-UO-Topic-character-Part-2#uo-getequipment)
+### [UO.GetEquipment](KO-UO-Topic-character-Part-2#uogetequipment)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-getlayer"></a>
-### [UO.GetLayer](KO-UO-Topic-items#uo-getlayer)
+### [UO.GetLayer](KO-UO-Topic-items#uogetlayer)
 
 [아이템](KO-UO-Topic-items)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-getlayercount"></a>
-### [UO.GetLayerCount](KO-UO-Topic-world-geometry#uo-getlayercount)
+### [UO.GetLayerCount](KO-UO-Topic-world-geometry#uogetlayercount)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-getplayerstatustext"></a>
-### [UO.GetPlayerStatusText](KO-UO-Topic-character-Part-2#uo-getplayerstatustext)
+### [UO.GetPlayerStatusText](KO-UO-Topic-character-Part-2#uogetplayerstatustext)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-gettilelayer"></a>
-### [UO.GetTileLayer](KO-UO-Topic-world-geometry#uo-gettilelayer)
+### [UO.GetTileLayer](KO-UO-Topic-world-geometry#uogettilelayer)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-objatlayer"></a>
-### [UO.ObjAtLayer](KO-UO-Topic-character-Part-4#uo-objatlayer)
+### [UO.ObjAtLayer](KO-UO-Topic-character-Part-4#uoobjatlayer)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -119,14 +119,14 @@
 
 
 <a id="api-uo-objatlayerex"></a>
-### [UO.ObjAtLayerEx](KO-UO-Topic-character-Part-4#uo-objatlayerex)
+### [UO.ObjAtLayerEx](KO-UO-Topic-character-Part-4#uoobjatlayerex)
 
 지정된 로드된 캐릭터에 대해 지정된 레이어의 항목/컨테이너를 읽습니다.
 
 해당 모바일의 특정 레이어에 장착된 아이템의 일련번호(ID)를 반환합니다.
 
 <a id="api-uo-setdress"></a>
-### [UO.SetDress](KO-UO-Topic-character-Part-4#uo-setdress)
+### [UO.SetDress](KO-UO-Topic-character-Part-4#uosetdress)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -134,7 +134,7 @@
 
 
 <a id="api-uo-setdressspeed"></a>
-### [UO.SetDressSpeed](KO-UO-Topic-character-Part-4#uo-setdressspeed)
+### [UO.SetDressSpeed](KO-UO-Topic-character-Part-4#uosetdressspeed)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -142,7 +142,7 @@
 
 
 <a id="api-uo-undress"></a>
-### [UO.Undress](KO-UO-Topic-character-Part-5#uo-undress)
+### [UO.Undress](KO-UO-Topic-character-Part-5#uoundress)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -150,7 +150,7 @@
 
 
 <a id="api-uo-unequip"></a>
-### [UO.Unequip](KO-UO-Topic-character-Part-5#uo-unequip)
+### [UO.Unequip](KO-UO-Topic-character-Part-5#uounequip)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -158,7 +158,7 @@
 
 
 <a id="api-uo-unequipitems"></a>
-### [UO.UnequipItems](KO-UO-Topic-character-Part-5#uo-unequipitems)
+### [UO.UnequipItems](KO-UO-Topic-character-Part-5#uounequipitems)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -166,7 +166,7 @@
 
 
 <a id="api-uo-unsetdress"></a>
-### [UO.UnsetDress](KO-UO-Topic-character-Part-5#uo-unsetdress)
+### [UO.UnsetDress](KO-UO-Topic-character-Part-5#uounsetdress)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -174,7 +174,7 @@
 
 
 <a id="api-uo-wearitem"></a>
-### [UO.WearItem](KO-UO-Topic-character-Part-5#uo-wearitem)
+### [UO.WearItem](KO-UO-Topic-character-Part-5#uowearitem)
 
 [캐릭터](KO-UO-Topic-character)
 

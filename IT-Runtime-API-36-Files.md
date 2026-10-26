@@ -7,7 +7,7 @@
 Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendenti.
 
 <a id="api-uo-changeprofile"></a>
-### [UO.ChangeProfile](IT-UO-Topic-profiles-configuration#uo-changeprofile)
+### [UO.ChangeProfile](IT-UO-Topic-profiles-configuration#uochangeprofile)
 
 [Profili e configurazione](IT-UO-Topic-profiles-configuration)
 
@@ -15,7 +15,7 @@ Modifica il profilo selezionato per la successiva connessione self-client quando
 
 
 <a id="api-uo-extchangeprofile"></a>
-### [UO.ExtChangeProfile](IT-UO-Topic-profiles-configuration#uo-extchangeprofile)
+### [UO.ExtChangeProfile](IT-UO-Topic-profiles-configuration#uoextchangeprofile)
 
 [Profili e configurazione](IT-UO-Topic-profiles-configuration)
 
@@ -23,7 +23,7 @@ Modifica il profilo selezionato per la successiva connessione self-client quando
 
 
 <a id="api-uo-getprofile"></a>
-### [UO.GetProfile](IT-UO-Topic-profiles-configuration#uo-getprofile)
+### [UO.GetProfile](IT-UO-Topic-profiles-configuration#uogetprofile)
 
 [Profili e configurazione](IT-UO-Topic-profiles-configuration)
 
@@ -31,7 +31,7 @@ Legge la descrizione del carattere pubblico che il server invia per la finestra 
 
 
 <a id="api-uo-loadhotkeys"></a>
-### [UO.LoadHotkeys](IT-UO-Topic-profiles-configuration#uo-loadhotkeys)
+### [UO.LoadHotkeys](IT-UO-Topic-profiles-configuration#uoloadhotkeys)
 
 [Profili e configurazione](IT-UO-Topic-profiles-configuration)
 
@@ -39,7 +39,7 @@ Carica macro e tasti di scelta rapida salvati.
 
 
 <a id="api-uo-profilename"></a>
-### [UO.ProfileName](IT-UO-Topic-profiles-configuration#uo-profilename)
+### [UO.ProfileName](IT-UO-Topic-profiles-configuration#uoprofilename)
 
 [Profili e configurazione](IT-UO-Topic-profiles-configuration)
 
@@ -47,7 +47,7 @@ Legge il nome del profilo corrente.
 
 
 <a id="api-uo-profileshardname"></a>
-### [UO.ProfileShardName](IT-UO-Topic-profiles-configuration#uo-profileshardname)
+### [UO.ProfileShardName](IT-UO-Topic-profiles-configuration#uoprofileshardname)
 
 [Profili e configurazione](IT-UO-Topic-profiles-configuration)
 
@@ -55,7 +55,7 @@ Legge il nome del frammento.
 
 
 <a id="api-uo-reqprofile"></a>
-### [UO.ReqProfile](IT-UO-Topic-profiles-configuration#uo-reqprofile)
+### [UO.ReqProfile](IT-UO-Topic-profiles-configuration#uoreqprofile)
 
 [Profili e configurazione](IT-UO-Topic-profiles-configuration)
 
@@ -63,7 +63,7 @@ Stampa il testo del profilo conosciuto del personaggio.
 
 
 <a id="api-uo-resetprofile"></a>
-### [UO.ResetProfile](IT-UO-Topic-profiles-configuration#uo-resetprofile)
+### [UO.ResetProfile](IT-UO-Topic-profiles-configuration#uoresetprofile)
 
 [Profili e configurazione](IT-UO-Topic-profiles-configuration)
 
@@ -71,7 +71,7 @@ Ripristina il profilo attivo ai valori predefiniti.
 
 
 <a id="api-uo-saveconfig"></a>
-### [UO.SaveConfig](IT-UO-Topic-profiles-configuration#uo-saveconfig)
+### [UO.SaveConfig](IT-UO-Topic-profiles-configuration#uosaveconfig)
 
 [Profili e configurazione](IT-UO-Topic-profiles-configuration)
 
@@ -79,7 +79,7 @@ Salva il profilo ClassicUO corrente.
 
 
 <a id="api-uo-savehotkeys"></a>
-### [UO.SaveHotkeys](IT-UO-Topic-profiles-configuration#uo-savehotkeys)
+### [UO.SaveHotkeys](IT-UO-Topic-profiles-configuration#uosavehotkeys)
 
 [Profili e configurazione](IT-UO-Topic-profiles-configuration)
 

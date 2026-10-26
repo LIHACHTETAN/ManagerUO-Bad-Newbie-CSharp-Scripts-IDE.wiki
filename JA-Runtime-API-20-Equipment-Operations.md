@@ -7,7 +7,7 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-dress"></a>
-### [UO.Dress](JA-UO-Topic-character#uo-dress)
+### [UO.Dress](JA-UO-Topic-character#uodress)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-dresssavedset"></a>
-### [UO.DressSavedSet](JA-UO-Topic-character#uo-dresssavedset)
+### [UO.DressSavedSet](JA-UO-Topic-character#uodresssavedset)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-dressspeed"></a>
-### [UO.DressSpeed](JA-UO-Topic-character#uo-dressspeed)
+### [UO.DressSpeed](JA-UO-Topic-character#uodressspeed)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-equip"></a>
-### [UO.Equip](JA-UO-Topic-character#uo-equip)
+### [UO.Equip](JA-UO-Topic-character#uoequip)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-equipdressset"></a>
-### [UO.EquipDressSet](JA-UO-Topic-character#uo-equipdressset)
+### [UO.EquipDressSet](JA-UO-Topic-character#uoequipdressset)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-equipitems"></a>
-### [UO.EquipItems](JA-UO-Topic-character#uo-equipitems)
+### [UO.EquipItems](JA-UO-Topic-character#uoequipitems)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-equiplastweapon"></a>
-### [UO.EquipLastWeapon](JA-UO-Topic-character#uo-equiplastweapon)
+### [UO.EquipLastWeapon](JA-UO-Topic-character#uoequiplastweapon)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-equipt"></a>
-### [UO.EquipT](JA-UO-Topic-character#uo-equipt)
+### [UO.EquipT](JA-UO-Topic-character#uoequipt)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-getequipment"></a>
-### [UO.GetEquipment](JA-UO-Topic-character-Part-2#uo-getequipment)
+### [UO.GetEquipment](JA-UO-Topic-character-Part-2#uogetequipment)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-getlayer"></a>
-### [UO.GetLayer](JA-UO-Topic-items#uo-getlayer)
+### [UO.GetLayer](JA-UO-Topic-items#uogetlayer)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-getlayercount"></a>
-### [UO.GetLayerCount](JA-UO-Topic-world-geometry#uo-getlayercount)
+### [UO.GetLayerCount](JA-UO-Topic-world-geometry#uogetlayercount)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-getplayerstatustext"></a>
-### [UO.GetPlayerStatusText](JA-UO-Topic-character-Part-2#uo-getplayerstatustext)
+### [UO.GetPlayerStatusText](JA-UO-Topic-character-Part-2#uogetplayerstatustext)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-gettilelayer"></a>
-### [UO.GetTileLayer](JA-UO-Topic-world-geometry#uo-gettilelayer)
+### [UO.GetTileLayer](JA-UO-Topic-world-geometry#uogettilelayer)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-objatlayer"></a>
-### [UO.ObjAtLayer](JA-UO-Topic-character-Part-4#uo-objatlayer)
+### [UO.ObjAtLayer](JA-UO-Topic-character-Part-4#uoobjatlayer)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -119,14 +119,14 @@
 
 
 <a id="api-uo-objatlayerex"></a>
-### [UO.ObjAtLayerEx](JA-UO-Topic-character-Part-4#uo-objatlayerex)
+### [UO.ObjAtLayerEx](JA-UO-Topic-character-Part-4#uoobjatlayerex)
 
 指定されたロードされたキャラクターの指定されたレイヤー内のアイテム/コンテナを読み取ります。
 
 指定されたモバイルの指定されたレイヤーに装備されているアイテムのシリアル番号 (ID) を返します。
 
 <a id="api-uo-setdress"></a>
-### [UO.SetDress](JA-UO-Topic-character-Part-4#uo-setdress)
+### [UO.SetDress](JA-UO-Topic-character-Part-4#uosetdress)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -134,7 +134,7 @@
 
 
 <a id="api-uo-setdressspeed"></a>
-### [UO.SetDressSpeed](JA-UO-Topic-character-Part-4#uo-setdressspeed)
+### [UO.SetDressSpeed](JA-UO-Topic-character-Part-4#uosetdressspeed)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -142,7 +142,7 @@
 
 
 <a id="api-uo-undress"></a>
-### [UO.Undress](JA-UO-Topic-character-Part-5#uo-undress)
+### [UO.Undress](JA-UO-Topic-character-Part-5#uoundress)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -150,7 +150,7 @@
 
 
 <a id="api-uo-unequip"></a>
-### [UO.Unequip](JA-UO-Topic-character-Part-5#uo-unequip)
+### [UO.Unequip](JA-UO-Topic-character-Part-5#uounequip)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -158,7 +158,7 @@
 
 
 <a id="api-uo-unequipitems"></a>
-### [UO.UnequipItems](JA-UO-Topic-character-Part-5#uo-unequipitems)
+### [UO.UnequipItems](JA-UO-Topic-character-Part-5#uounequipitems)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -166,7 +166,7 @@
 
 
 <a id="api-uo-unsetdress"></a>
-### [UO.UnsetDress](JA-UO-Topic-character-Part-5#uo-unsetdress)
+### [UO.UnsetDress](JA-UO-Topic-character-Part-5#uounsetdress)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -174,7 +174,7 @@
 
 
 <a id="api-uo-wearitem"></a>
-### [UO.WearItem](JA-UO-Topic-character-Part-5#uo-wearitem)
+### [UO.WearItem](JA-UO-Topic-character-Part-5#uowearitem)
 
 [キャラクター](JA-UO-Topic-character)
 

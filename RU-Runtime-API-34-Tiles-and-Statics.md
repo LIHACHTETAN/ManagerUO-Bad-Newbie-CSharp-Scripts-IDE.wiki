@@ -7,7 +7,7 @@
 Каждая команда открывает карточку с C#-сигнатурами, параметрами и несколькими самостоятельными примерами.
 
 <a id="api-uo-adduserstatic"></a>
-### [UO.AddUserStatic](RU-UO-Topic-world-geometry#uo-adduserstatic)
+### [UO.AddUserStatic](RU-UO-Topic-world-geometry#uoadduserstatic)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-clearuserstatics"></a>
-### [UO.ClearUserStatics](RU-UO-Topic-world-geometry#uo-clearuserstatics)
+### [UO.ClearUserStatics](RU-UO-Topic-world-geometry#uoclearuserstatics)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-getlandscapetile"></a>
-### [UO.GetLandscapeTile](RU-UO-Topic-world-geometry#uo-getlandscapetile)
+### [UO.GetLandscapeTile](RU-UO-Topic-world-geometry#uogetlandscapetile)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-getlandtileat"></a>
-### [UO.GetLandTileAt](RU-UO-Topic-world-geometry#uo-getlandtileat)
+### [UO.GetLandTileAt](RU-UO-Topic-world-geometry#uogetlandtileat)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-getlandtiledata"></a>
-### [UO.GetLandTileData](RU-UO-Topic-world-geometry#uo-getlandtiledata)
+### [UO.GetLandTileData](RU-UO-Topic-world-geometry#uogetlandtiledata)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-getstaticart"></a>
-### [UO.GetStaticArt](RU-UO-Topic-world-geometry#uo-getstaticart)
+### [UO.GetStaticArt](RU-UO-Topic-world-geometry#uogetstaticart)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-getstatictileat"></a>
-### [UO.GetStaticTileAt](RU-UO-Topic-world-geometry#uo-getstatictileat)
+### [UO.GetStaticTileAt](RU-UO-Topic-world-geometry#uogetstatictileat)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-getstatictiledata"></a>
-### [UO.GetStaticTileData](RU-UO-Topic-world-geometry#uo-getstatictiledata)
+### [UO.GetStaticTileData](RU-UO-Topic-world-geometry#uogetstatictiledata)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-getstatictiles"></a>
-### [UO.GetStaticTiles](RU-UO-Topic-world-geometry#uo-getstatictiles)
+### [UO.GetStaticTiles](RU-UO-Topic-world-geometry#uogetstatictiles)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-gettileflags"></a>
-### [UO.GetTileFlags](RU-UO-Topic-world-geometry#uo-gettileflags)
+### [UO.GetTileFlags](RU-UO-Topic-world-geometry#uogettileflags)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-gettileheight"></a>
-### [UO.GetTileHeight](RU-UO-Topic-world-geometry#uo-gettileheight)
+### [UO.GetTileHeight](RU-UO-Topic-world-geometry#uogettileheight)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-gettilename"></a>
-### [UO.GetTileName](RU-UO-Topic-world-geometry#uo-gettilename)
+### [UO.GetTileName](RU-UO-Topic-world-geometry#uogettilename)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-gettilexym"></a>
-### [UO.GetTileXYM](RU-UO-Topic-world-geometry#uo-gettilexym)
+### [UO.GetTileXYM](RU-UO-Topic-world-geometry#uogettilexym)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-getuserstatic"></a>
-### [UO.GetUserStatic](RU-UO-Topic-world-geometry#uo-getuserstatic)
+### [UO.GetUserStatic](RU-UO-Topic-world-geometry#uogetuserstatic)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-getuserstatics"></a>
-### [UO.GetUserStatics](RU-UO-Topic-world-geometry#uo-getuserstatics)
+### [UO.GetUserStatics](RU-UO-Topic-world-geometry#uogetuserstatics)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
@@ -127,14 +127,14 @@
 
 
 <a id="api-uo-infotile"></a>
-### [UO.InfoTile](RU-UO-Topic-diagnostics-introspection#uo-infotile)
+### [UO.InfoTile](RU-UO-Topic-diagnostics-introspection#uoinfotile)
 
 [Диагностика и самоанализ](RU-UO-Topic-diagnostics-introspection)
 
 Без аргументов включает выбор земли или статического тайла и открывает информацию о выбранной клетке. Предмет или персонаж таким тайлом не считается. Форма с координатами выводит информацию о клетке текущей карты в журнал; без интерактивного выбора используются координаты персонажа.
 
 <a id="api-uo-isminetile"></a>
-### [UO.IsMineTile](RU-UO-Topic-world-geometry-Part-2#uo-isminetile)
+### [UO.IsMineTile](RU-UO-Topic-world-geometry-Part-2#uoisminetile)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
@@ -142,7 +142,7 @@
 
 
 <a id="api-uo-istreetile"></a>
-### [UO.IsTreeTile](RU-UO-Topic-world-geometry-Part-2#uo-istreetile)
+### [UO.IsTreeTile](RU-UO-Topic-world-geometry-Part-2#uoistreetile)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
@@ -150,7 +150,7 @@
 
 
 <a id="api-uo-iswatertile"></a>
-### [UO.IsWaterTile](RU-UO-Topic-world-geometry-Part-2#uo-iswatertile)
+### [UO.IsWaterTile](RU-UO-Topic-world-geometry-Part-2#uoiswatertile)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
@@ -158,7 +158,7 @@
 
 
 <a id="api-uo-lasttile"></a>
-### [UO.LastTile](RU-UO-Topic-targeting#uo-lasttile)
+### [UO.LastTile](RU-UO-Topic-targeting#uolasttile)
 
 [Targeting](RU-UO-Topic-targeting)
 
@@ -166,7 +166,7 @@
 
 
 <a id="api-uo-privategettile"></a>
-### [UO.PrivateGetTile](RU-UO-Topic-world-geometry-Part-2#uo-privategettile)
+### [UO.PrivateGetTile](RU-UO-Topic-world-geometry-Part-2#uoprivategettile)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
@@ -174,7 +174,7 @@
 
 
 <a id="api-uo-readstaticsxy"></a>
-### [UO.ReadStaticsXY](RU-UO-Topic-world-geometry-Part-2#uo-readstaticsxy)
+### [UO.ReadStaticsXY](RU-UO-Topic-world-geometry-Part-2#uoreadstaticsxy)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
@@ -182,7 +182,7 @@
 
 
 <a id="api-uo-userstaticexists"></a>
-### [UO.UserStaticExists](RU-UO-Topic-world-geometry-Part-2#uo-userstaticexists)
+### [UO.UserStaticExists](RU-UO-Topic-world-geometry-Part-2#uouserstaticexists)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 

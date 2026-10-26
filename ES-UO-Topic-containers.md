@@ -10,51 +10,51 @@ Lea el contenido, abra y seleccione el contenedor de destino. Un contenedor cerr
 
 | Tema | Comandos y explicaciones |
 | --- | --- |
-| Backpack | [UO.Backpack](ES-UO-Topic-containers#uo-backpack) |
-| Bank | [UO.ObjAtLayerEx](ES-UO-Topic-character-Part-4#uo-objatlayerex) · [UO.OpenContainer](ES-UO-Topic-containers#uo-opencontainer) |
-| OpenContainer | [UO.OpenContainer](ES-UO-Topic-containers#uo-opencontainer) |
-| LastContainer | [UO.LastContainer](ES-UO-Topic-containers#uo-lastcontainer) |
-| ContainerOf | [UO.ContainerOf](ES-UO-Topic-containers#uo-containerof) · [UO.GetParent](ES-UO-Topic-containers#uo-getparent) |
-| IsContainer | [UO.IsContainer](ES-UO-Topic-containers#uo-iscontainer) |
-| Contenedores anidados | [UO.GetContent](ES-UO-Topic-containers#uo-getcontent) · [UO.FindTypeEx](ES-UO-Topic-search-Part-2#uo-findtypeex) · [UO.FindTypesArrayEx](ES-UO-Topic-search-Part-2#uo-findtypesarrayex) |
-| Receiving Container | [UO.SetReceivingContainer](ES-UO-Topic-containers#uo-setreceivingcontainer) · [UO.UnsetReceivingContainer](ES-UO-Topic-containers#uo-unsetreceivingcontainer) |
-| Catch Bag | [UO.SetCatchBag](ES-UO-Topic-containers#uo-setcatchbag) · [UO.UnsetCatchBag](ES-UO-Topic-containers#uo-unsetcatchbag) |
-| Container Transfers | [UO.MoveItem](ES-UO-Topic-items-Part-2#uo-moveitem) · [UO.MoveItems](ES-UO-Topic-items-Part-2#uo-moveitems) · [UO.MassMove](ES-UO-Topic-items#uo-massmove) · [UO.EmptyContainer](ES-UO-Topic-items#uo-emptycontainer) |
+| Backpack | [UO.Backpack](ES-UO-Topic-containers#uobackpack) |
+| Bank | [UO.ObjAtLayerEx](ES-UO-Topic-character-Part-4#uoobjatlayerex) · [UO.OpenContainer](ES-UO-Topic-containers#uoopencontainer-1) |
+| OpenContainer | [UO.OpenContainer](ES-UO-Topic-containers#uoopencontainer-1) |
+| LastContainer | [UO.LastContainer](ES-UO-Topic-containers#uolastcontainer) |
+| ContainerOf | [UO.ContainerOf](ES-UO-Topic-containers#uocontainerof) · [UO.GetParent](ES-UO-Topic-containers#uogetparent) |
+| IsContainer | [UO.IsContainer](ES-UO-Topic-containers#uoiscontainer) |
+| Contenedores anidados | [UO.GetContent](ES-UO-Topic-containers#uogetcontent) · [UO.FindTypeEx](ES-UO-Topic-search-Part-2#uofindtypeex) · [UO.FindTypesArrayEx](ES-UO-Topic-search-Part-2#uofindtypesarrayex) |
+| Receiving Container | [UO.SetReceivingContainer](ES-UO-Topic-containers#uosetreceivingcontainer) · [UO.UnsetReceivingContainer](ES-UO-Topic-containers#uounsetreceivingcontainer) |
+| Catch Bag | [UO.SetCatchBag](ES-UO-Topic-containers#uosetcatchbag) · [UO.UnsetCatchBag](ES-UO-Topic-containers#uounsetcatchbag) |
+| Container Transfers | [UO.MoveItem](ES-UO-Topic-items-Part-2#uomoveitem) · [UO.MoveItems](ES-UO-Topic-items-Part-2#uomoveitems) · [UO.MassMove](ES-UO-Topic-items#uomassmove-1) · [UO.EmptyContainer](ES-UO-Topic-items#uoemptycontainer) |
 
 <a id="все-команды-темы"></a>
 ## Todos los comandos del tema
 
 ### Backpack / Ground
 
-[UO.Backpack](ES-UO-Topic-containers#uo-backpack) · [UO.Ground](ES-UO-Topic-containers#uo-ground)
+[UO.Backpack](ES-UO-Topic-containers#uobackpack) · [UO.Ground](ES-UO-Topic-containers#uoground)
 
 ### OpenContainer
 
-[UO.OpenContainer](ES-UO-Topic-containers#uo-opencontainer)
+[UO.OpenContainer](ES-UO-Topic-containers#uoopencontainer-1)
 
 ### LastContainer
 
-[UO.LastContainer](ES-UO-Topic-containers#uo-lastcontainer)
+[UO.LastContainer](ES-UO-Topic-containers#uolastcontainer)
 
 ### ContainerOf
 
-[UO.ContainerOf](ES-UO-Topic-containers#uo-containerof) · [UO.GetParent](ES-UO-Topic-containers#uo-getparent) · [UO.ContainerOff](ES-UO-Topic-containers#uo-containeroff)
+[UO.ContainerOf](ES-UO-Topic-containers#uocontainerof) · [UO.GetParent](ES-UO-Topic-containers#uogetparent) · [UO.ContainerOff](ES-UO-Topic-containers#uocontaineroff)
 
 ### IsContainer
 
-[UO.IsContainer](ES-UO-Topic-containers#uo-iscontainer)
+[UO.IsContainer](ES-UO-Topic-containers#uoiscontainer)
 
 ### Contenedores anidados
 
-[UO.GetContent](ES-UO-Topic-containers#uo-getcontent)
+[UO.GetContent](ES-UO-Topic-containers#uogetcontent)
 
 ### Contenedor receptor
 
-[UO.SetReceivingContainer](ES-UO-Topic-containers#uo-setreceivingcontainer) · [UO.UnsetReceivingContainer](ES-UO-Topic-containers#uo-unsetreceivingcontainer)
+[UO.SetReceivingContainer](ES-UO-Topic-containers#uosetreceivingcontainer) · [UO.UnsetReceivingContainer](ES-UO-Topic-containers#uounsetreceivingcontainer)
 
 ### Bolsa de captura
 
-[UO.SetCatchBag](ES-UO-Topic-containers#uo-setcatchbag) · [UO.UnsetCatchBag](ES-UO-Topic-containers#uo-unsetcatchbag)
+[UO.SetCatchBag](ES-UO-Topic-containers#uosetcatchbag) · [UO.UnsetCatchBag](ES-UO-Topic-containers#uounsetcatchbag)
 
 ## Ejemplos sobre el tema.
 
@@ -62,7 +62,7 @@ Cada tarjeta de comando tiene varios escenarios independientes: código directo,
 
 ### UO.OpenContainer
 
-[Parámetros, resultado y todos los escenarios](ES-UO-Topic-containers#uo-opencontainer)
+[Parámetros, resultado y todos los escenarios](ES-UO-Topic-containers#uoopencontainer-1)
 
 ```csharp
 UO.OpenContainer("lasttarget");
@@ -70,7 +70,7 @@ UO.OpenContainer("lasttarget");
 
 ### UO.EmptyContainer
 
-[Parámetros, resultado y todos los escenarios](ES-UO-Topic-items#uo-emptycontainer)
+[Parámetros, resultado y todos los escenarios](ES-UO-Topic-items#uoemptycontainer)
 
 ```csharp
 UO.Print("Select a chest or corpse");
@@ -90,7 +90,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 <a name="uo-backpack"></a>
 ## UO.Backpack
 
-[Українська](UO-Topic-containers#uo-backpack) · [Русский](RU-UO-Topic-containers#uo-backpack) · [English](EN-UO-Topic-containers#uo-backpack) · [Deutsch](DE-UO-Topic-containers#uo-backpack) · [Français](FR-UO-Topic-containers#uo-backpack) · [Italiano](IT-UO-Topic-containers#uo-backpack) · [Español](ES-UO-Topic-containers#uo-backpack) · [繁體中文](ZH-TW-UO-Topic-containers#uo-backpack) · [日本語](JA-UO-Topic-containers#uo-backpack) · [한국어](KO-UO-Topic-containers#uo-backpack)
+[Українська](UO-Topic-containers#uobackpack) · [Русский](RU-UO-Topic-containers#uobackpack) · [English](EN-UO-Topic-containers#uobackpack) · [Deutsch](DE-UO-Topic-containers#uobackpack) · [Français](FR-UO-Topic-containers#uobackpack) · [Italiano](IT-UO-Topic-containers#uobackpack) · [Español](ES-UO-Topic-containers#uobackpack) · [繁體中文](ZH-TW-UO-Topic-containers#uobackpack) · [日本語](JA-UO-Topic-containers#uobackpack) · [한국어](KO-UO-Topic-containers#uobackpack)
 
 <a name="uo-backpack-firmas-de-c"></a>
 ### Firmas de C#
@@ -256,7 +256,7 @@ case "backpack": return new InjectionValue(bridge.Backpack);
 <a name="uo-containerof"></a>
 ## UO.ContainerOf
 
-[Українська](UO-Topic-containers#uo-containerof) · [Русский](RU-UO-Topic-containers#uo-containerof) · [English](EN-UO-Topic-containers#uo-containerof) · [Deutsch](DE-UO-Topic-containers#uo-containerof) · [Français](FR-UO-Topic-containers#uo-containerof) · [Italiano](IT-UO-Topic-containers#uo-containerof) · [Español](ES-UO-Topic-containers#uo-containerof) · [繁體中文](ZH-TW-UO-Topic-containers#uo-containerof) · [日本語](JA-UO-Topic-containers#uo-containerof) · [한국어](KO-UO-Topic-containers#uo-containerof)
+[Українська](UO-Topic-containers#uocontainerof) · [Русский](RU-UO-Topic-containers#uocontainerof) · [English](EN-UO-Topic-containers#uocontainerof) · [Deutsch](DE-UO-Topic-containers#uocontainerof) · [Français](FR-UO-Topic-containers#uocontainerof) · [Italiano](IT-UO-Topic-containers#uocontainerof) · [Español](ES-UO-Topic-containers#uocontainerof) · [繁體中文](ZH-TW-UO-Topic-containers#uocontainerof) · [日本語](JA-UO-Topic-containers#uocontainerof) · [한국어](KO-UO-Topic-containers#uocontainerof)
 
 <a name="uo-containerof-firmas-de-c"></a>
 ### Firmas de C#
@@ -443,7 +443,7 @@ public string ContainerOf(InjectionValue name)
 <a name="uo-containeroff"></a>
 ## UO.ContainerOff
 
-[Українська](UO-Topic-containers#uo-containeroff) · [Русский](RU-UO-Topic-containers#uo-containeroff) · [English](EN-UO-Topic-containers#uo-containeroff) · [Deutsch](DE-UO-Topic-containers#uo-containeroff) · [Français](FR-UO-Topic-containers#uo-containeroff) · [Italiano](IT-UO-Topic-containers#uo-containeroff) · [Español](ES-UO-Topic-containers#uo-containeroff) · [繁體中文](ZH-TW-UO-Topic-containers#uo-containeroff) · [日本語](JA-UO-Topic-containers#uo-containeroff) · [한국어](KO-UO-Topic-containers#uo-containeroff)
+[Українська](UO-Topic-containers#uocontaineroff) · [Русский](RU-UO-Topic-containers#uocontaineroff) · [English](EN-UO-Topic-containers#uocontaineroff) · [Deutsch](DE-UO-Topic-containers#uocontaineroff) · [Français](FR-UO-Topic-containers#uocontaineroff) · [Italiano](IT-UO-Topic-containers#uocontaineroff) · [Español](ES-UO-Topic-containers#uocontaineroff) · [繁體中文](ZH-TW-UO-Topic-containers#uocontaineroff) · [日本語](JA-UO-Topic-containers#uocontaineroff) · [한국어](KO-UO-Topic-containers#uocontaineroff)
 
 <a name="uo-containeroff-firmas-de-c"></a>
 ### Firmas de C#
@@ -578,7 +578,7 @@ public void UnsetReceivingContainer() => bridge.UnsetReceivingContainer();
 <a name="uo-getcontent"></a>
 ## UO.GetContent
 
-[Українська](UO-Topic-containers#uo-getcontent) · [Русский](RU-UO-Topic-containers#uo-getcontent) · [English](EN-UO-Topic-containers#uo-getcontent) · [Deutsch](DE-UO-Topic-containers#uo-getcontent) · [Français](FR-UO-Topic-containers#uo-getcontent) · [Italiano](IT-UO-Topic-containers#uo-getcontent) · [Español](ES-UO-Topic-containers#uo-getcontent) · [繁體中文](ZH-TW-UO-Topic-containers#uo-getcontent) · [日本語](JA-UO-Topic-containers#uo-getcontent) · [한국어](KO-UO-Topic-containers#uo-getcontent)
+[Українська](UO-Topic-containers#uogetcontent) · [Русский](RU-UO-Topic-containers#uogetcontent) · [English](EN-UO-Topic-containers#uogetcontent) · [Deutsch](DE-UO-Topic-containers#uogetcontent) · [Français](FR-UO-Topic-containers#uogetcontent) · [Italiano](IT-UO-Topic-containers#uogetcontent) · [Español](ES-UO-Topic-containers#uogetcontent) · [繁體中文](ZH-TW-UO-Topic-containers#uogetcontent) · [日本語](JA-UO-Topic-containers#uogetcontent) · [한국어](KO-UO-Topic-containers#uogetcontent)
 
 <a name="uo-getcontent-firmas-de-c"></a>
 ### Firmas de C#
@@ -826,7 +826,7 @@ case "getcontent":
 <a name="uo-getparent"></a>
 ## UO.GetParent
 
-[Українська](UO-Topic-containers#uo-getparent) · [Русский](RU-UO-Topic-containers#uo-getparent) · [English](EN-UO-Topic-containers#uo-getparent) · [Deutsch](DE-UO-Topic-containers#uo-getparent) · [Français](FR-UO-Topic-containers#uo-getparent) · [Italiano](IT-UO-Topic-containers#uo-getparent) · [Español](ES-UO-Topic-containers#uo-getparent) · [繁體中文](ZH-TW-UO-Topic-containers#uo-getparent) · [日本語](JA-UO-Topic-containers#uo-getparent) · [한국어](KO-UO-Topic-containers#uo-getparent)
+[Українська](UO-Topic-containers#uogetparent) · [Русский](RU-UO-Topic-containers#uogetparent) · [English](EN-UO-Topic-containers#uogetparent) · [Deutsch](DE-UO-Topic-containers#uogetparent) · [Français](FR-UO-Topic-containers#uogetparent) · [Italiano](IT-UO-Topic-containers#uogetparent) · [Español](ES-UO-Topic-containers#uogetparent) · [繁體中文](ZH-TW-UO-Topic-containers#uogetparent) · [日本語](JA-UO-Topic-containers#uogetparent) · [한국어](KO-UO-Topic-containers#uogetparent)
 
 <a name="uo-getparent-firmas-de-c"></a>
 ### Firmas de C#
@@ -989,7 +989,7 @@ case "getparent": return new InjectionValue(bridge.ContainerOf(Arg(0)));
 <a name="uo-ground"></a>
 ## UO.Ground
 
-[Українська](UO-Topic-containers#uo-ground) · [Русский](RU-UO-Topic-containers#uo-ground) · [English](EN-UO-Topic-containers#uo-ground) · [Deutsch](DE-UO-Topic-containers#uo-ground) · [Français](FR-UO-Topic-containers#uo-ground) · [Italiano](IT-UO-Topic-containers#uo-ground) · [Español](ES-UO-Topic-containers#uo-ground) · [繁體中文](ZH-TW-UO-Topic-containers#uo-ground) · [日本語](JA-UO-Topic-containers#uo-ground) · [한국어](KO-UO-Topic-containers#uo-ground)
+[Українська](UO-Topic-containers#uoground) · [Русский](RU-UO-Topic-containers#uoground) · [English](EN-UO-Topic-containers#uoground) · [Deutsch](DE-UO-Topic-containers#uoground) · [Français](FR-UO-Topic-containers#uoground) · [Italiano](IT-UO-Topic-containers#uoground) · [Español](ES-UO-Topic-containers#uoground) · [繁體中文](ZH-TW-UO-Topic-containers#uoground) · [日本語](JA-UO-Topic-containers#uoground) · [한국어](KO-UO-Topic-containers#uoground)
 
 <a name="uo-ground-firmas-de-c"></a>
 ### Firmas de C#
@@ -1186,7 +1186,7 @@ case "ground": return new InjectionValue(0);
 <a name="uo-iscontainer"></a>
 ## UO.IsContainer
 
-[Українська](UO-Topic-containers#uo-iscontainer) · [Русский](RU-UO-Topic-containers#uo-iscontainer) · [English](EN-UO-Topic-containers#uo-iscontainer) · [Deutsch](DE-UO-Topic-containers#uo-iscontainer) · [Français](FR-UO-Topic-containers#uo-iscontainer) · [Italiano](IT-UO-Topic-containers#uo-iscontainer) · [Español](ES-UO-Topic-containers#uo-iscontainer) · [繁體中文](ZH-TW-UO-Topic-containers#uo-iscontainer) · [日本語](JA-UO-Topic-containers#uo-iscontainer) · [한국어](KO-UO-Topic-containers#uo-iscontainer)
+[Українська](UO-Topic-containers#uoiscontainer) · [Русский](RU-UO-Topic-containers#uoiscontainer) · [English](EN-UO-Topic-containers#uoiscontainer) · [Deutsch](DE-UO-Topic-containers#uoiscontainer) · [Français](FR-UO-Topic-containers#uoiscontainer) · [Italiano](IT-UO-Topic-containers#uoiscontainer) · [Español](ES-UO-Topic-containers#uoiscontainer) · [繁體中文](ZH-TW-UO-Topic-containers#uoiscontainer) · [日本語](JA-UO-Topic-containers#uoiscontainer) · [한국어](KO-UO-Topic-containers#uoiscontainer)
 
 <a name="uo-iscontainer-firmas-de-c"></a>
 ### Firmas de C#
@@ -1348,7 +1348,7 @@ case "iscontainer": return new InjectionValue(bridge.IsContainer(Arg(0)));
 <a name="uo-lastcontainer"></a>
 ## UO.LastContainer
 
-[Українська](UO-Topic-containers#uo-lastcontainer) · [Русский](RU-UO-Topic-containers#uo-lastcontainer) · [English](EN-UO-Topic-containers#uo-lastcontainer) · [Deutsch](DE-UO-Topic-containers#uo-lastcontainer) · [Français](FR-UO-Topic-containers#uo-lastcontainer) · [Italiano](IT-UO-Topic-containers#uo-lastcontainer) · [Español](ES-UO-Topic-containers#uo-lastcontainer) · [繁體中文](ZH-TW-UO-Topic-containers#uo-lastcontainer) · [日本語](JA-UO-Topic-containers#uo-lastcontainer) · [한국어](KO-UO-Topic-containers#uo-lastcontainer)
+[Українська](UO-Topic-containers#uolastcontainer) · [Русский](RU-UO-Topic-containers#uolastcontainer) · [English](EN-UO-Topic-containers#uolastcontainer) · [Deutsch](DE-UO-Topic-containers#uolastcontainer) · [Français](FR-UO-Topic-containers#uolastcontainer) · [Italiano](IT-UO-Topic-containers#uolastcontainer) · [Español](ES-UO-Topic-containers#uolastcontainer) · [繁體中文](ZH-TW-UO-Topic-containers#uolastcontainer) · [日本語](JA-UO-Topic-containers#uolastcontainer) · [한국어](KO-UO-Topic-containers#uolastcontainer)
 
 <a name="uo-lastcontainer-firmas-de-c"></a>
 ### Firmas de C#
@@ -1495,7 +1495,7 @@ case "lastcontainer": return new InjectionValue(bridge.GetLastContainer());
 <a name="uo-opencontainer"></a>
 ## UO.OpenContainer
 
-[Українська](UO-Topic-containers#uo-opencontainer) · [Русский](RU-UO-Topic-containers#uo-opencontainer) · [English](EN-UO-Topic-containers#uo-opencontainer) · [Deutsch](DE-UO-Topic-containers#uo-opencontainer) · [Français](FR-UO-Topic-containers#uo-opencontainer) · [Italiano](IT-UO-Topic-containers#uo-opencontainer) · [Español](ES-UO-Topic-containers#uo-opencontainer) · [繁體中文](ZH-TW-UO-Topic-containers#uo-opencontainer) · [日本語](JA-UO-Topic-containers#uo-opencontainer) · [한국어](KO-UO-Topic-containers#uo-opencontainer)
+[Українська](UO-Topic-containers#uoopencontainer-1) · [Русский](RU-UO-Topic-containers#uoopencontainer-1) · [English](EN-UO-Topic-containers#uoopencontainer-1) · [Deutsch](DE-UO-Topic-containers#uoopencontainer-1) · [Français](FR-UO-Topic-containers#uoopencontainer-1) · [Italiano](IT-UO-Topic-containers#uoopencontainer-1) · [Español](ES-UO-Topic-containers#uoopencontainer-1) · [繁體中文](ZH-TW-UO-Topic-containers#uoopencontainer-1) · [日本語](JA-UO-Topic-containers#uoopencontainer-1) · [한국어](KO-UO-Topic-containers#uoopencontainer-1)
 
 <a name="uo-opencontainer-firmas-de-c"></a>
 ### Firmas de C#
@@ -1665,7 +1665,7 @@ public void OpenContainer(InjectionValue id, InjectionValue timeout) => bridge.O
 <a name="uo-setcatchbag"></a>
 ## UO.SetCatchBag
 
-[Українська](UO-Topic-containers#uo-setcatchbag) · [Русский](RU-UO-Topic-containers#uo-setcatchbag) · [English](EN-UO-Topic-containers#uo-setcatchbag) · [Deutsch](DE-UO-Topic-containers#uo-setcatchbag) · [Français](FR-UO-Topic-containers#uo-setcatchbag) · [Italiano](IT-UO-Topic-containers#uo-setcatchbag) · [Español](ES-UO-Topic-containers#uo-setcatchbag) · [繁體中文](ZH-TW-UO-Topic-containers#uo-setcatchbag) · [日本語](JA-UO-Topic-containers#uo-setcatchbag) · [한국어](KO-UO-Topic-containers#uo-setcatchbag)
+[Українська](UO-Topic-containers#uosetcatchbag) · [Русский](RU-UO-Topic-containers#uosetcatchbag) · [English](EN-UO-Topic-containers#uosetcatchbag) · [Deutsch](DE-UO-Topic-containers#uosetcatchbag) · [Français](FR-UO-Topic-containers#uosetcatchbag) · [Italiano](IT-UO-Topic-containers#uosetcatchbag) · [Español](ES-UO-Topic-containers#uosetcatchbag) · [繁體中文](ZH-TW-UO-Topic-containers#uosetcatchbag) · [日本語](JA-UO-Topic-containers#uosetcatchbag) · [한국어](KO-UO-Topic-containers#uosetcatchbag)
 
 <a name="uo-setcatchbag-firmas-de-c"></a>
 ### Firmas de C#
@@ -1838,7 +1838,7 @@ case "setcatchbag":
 <a name="uo-setreceivingcontainer"></a>
 ## UO.SetReceivingContainer
 
-[Українська](UO-Topic-containers#uo-setreceivingcontainer) · [Русский](RU-UO-Topic-containers#uo-setreceivingcontainer) · [English](EN-UO-Topic-containers#uo-setreceivingcontainer) · [Deutsch](DE-UO-Topic-containers#uo-setreceivingcontainer) · [Français](FR-UO-Topic-containers#uo-setreceivingcontainer) · [Italiano](IT-UO-Topic-containers#uo-setreceivingcontainer) · [Español](ES-UO-Topic-containers#uo-setreceivingcontainer) · [繁體中文](ZH-TW-UO-Topic-containers#uo-setreceivingcontainer) · [日本語](JA-UO-Topic-containers#uo-setreceivingcontainer) · [한국어](KO-UO-Topic-containers#uo-setreceivingcontainer)
+[Українська](UO-Topic-containers#uosetreceivingcontainer) · [Русский](RU-UO-Topic-containers#uosetreceivingcontainer) · [English](EN-UO-Topic-containers#uosetreceivingcontainer) · [Deutsch](DE-UO-Topic-containers#uosetreceivingcontainer) · [Français](FR-UO-Topic-containers#uosetreceivingcontainer) · [Italiano](IT-UO-Topic-containers#uosetreceivingcontainer) · [Español](ES-UO-Topic-containers#uosetreceivingcontainer) · [繁體中文](ZH-TW-UO-Topic-containers#uosetreceivingcontainer) · [日本語](JA-UO-Topic-containers#uosetreceivingcontainer) · [한국어](KO-UO-Topic-containers#uosetreceivingcontainer)
 
 <a name="uo-setreceivingcontainer-firmas-de-c"></a>
 ### Firmas de C#
@@ -2050,7 +2050,7 @@ public void SetReceivingContainer(string id)
 <a name="uo-unsetcatchbag"></a>
 ## UO.UnsetCatchBag
 
-[Українська](UO-Topic-containers#uo-unsetcatchbag) · [Русский](RU-UO-Topic-containers#uo-unsetcatchbag) · [English](EN-UO-Topic-containers#uo-unsetcatchbag) · [Deutsch](DE-UO-Topic-containers#uo-unsetcatchbag) · [Français](FR-UO-Topic-containers#uo-unsetcatchbag) · [Italiano](IT-UO-Topic-containers#uo-unsetcatchbag) · [Español](ES-UO-Topic-containers#uo-unsetcatchbag) · [繁體中文](ZH-TW-UO-Topic-containers#uo-unsetcatchbag) · [日本語](JA-UO-Topic-containers#uo-unsetcatchbag) · [한국어](KO-UO-Topic-containers#uo-unsetcatchbag)
+[Українська](UO-Topic-containers#uounsetcatchbag) · [Русский](RU-UO-Topic-containers#uounsetcatchbag) · [English](EN-UO-Topic-containers#uounsetcatchbag) · [Deutsch](DE-UO-Topic-containers#uounsetcatchbag) · [Français](FR-UO-Topic-containers#uounsetcatchbag) · [Italiano](IT-UO-Topic-containers#uounsetcatchbag) · [Español](ES-UO-Topic-containers#uounsetcatchbag) · [繁體中文](ZH-TW-UO-Topic-containers#uounsetcatchbag) · [日本語](JA-UO-Topic-containers#uounsetcatchbag) · [한국어](KO-UO-Topic-containers#uounsetcatchbag)
 
 <a name="uo-unsetcatchbag-firmas-de-c"></a>
 ### Firmas de C#
@@ -2187,7 +2187,7 @@ case "unsetcatchbag": UnsetReceivingContainer(); break;
 <a name="uo-unsetreceivingcontainer"></a>
 ## UO.UnsetReceivingContainer
 
-[Українська](UO-Topic-containers#uo-unsetreceivingcontainer) · [Русский](RU-UO-Topic-containers#uo-unsetreceivingcontainer) · [English](EN-UO-Topic-containers#uo-unsetreceivingcontainer) · [Deutsch](DE-UO-Topic-containers#uo-unsetreceivingcontainer) · [Français](FR-UO-Topic-containers#uo-unsetreceivingcontainer) · [Italiano](IT-UO-Topic-containers#uo-unsetreceivingcontainer) · [Español](ES-UO-Topic-containers#uo-unsetreceivingcontainer) · [繁體中文](ZH-TW-UO-Topic-containers#uo-unsetreceivingcontainer) · [日本語](JA-UO-Topic-containers#uo-unsetreceivingcontainer) · [한국어](KO-UO-Topic-containers#uo-unsetreceivingcontainer)
+[Українська](UO-Topic-containers#uounsetreceivingcontainer) · [Русский](RU-UO-Topic-containers#uounsetreceivingcontainer) · [English](EN-UO-Topic-containers#uounsetreceivingcontainer) · [Deutsch](DE-UO-Topic-containers#uounsetreceivingcontainer) · [Français](FR-UO-Topic-containers#uounsetreceivingcontainer) · [Italiano](IT-UO-Topic-containers#uounsetreceivingcontainer) · [Español](ES-UO-Topic-containers#uounsetreceivingcontainer) · [繁體中文](ZH-TW-UO-Topic-containers#uounsetreceivingcontainer) · [日本語](JA-UO-Topic-containers#uounsetreceivingcontainer) · [한국어](KO-UO-Topic-containers#uounsetreceivingcontainer)
 
 <a name="uo-unsetreceivingcontainer-firmas-de-c"></a>
 ### Firmas de C#

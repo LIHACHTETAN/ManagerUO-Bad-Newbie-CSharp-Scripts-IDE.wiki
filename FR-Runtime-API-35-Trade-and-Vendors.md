@@ -7,7 +7,7 @@
 Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
 
 <a id="api-uo-canceltrade"></a>
-### [UO.CancelTrade](FR-UO-Topic-trade#uo-canceltrade)
+### [UO.CancelTrade](FR-UO-Topic-trade#uocanceltrade)
 
 [Commerce](FR-UO-Topic-trade)
 
@@ -15,7 +15,7 @@ Annule l'échange sélectionné et ferme sa fenêtre.
 
 
 <a id="api-uo-clearshoplist"></a>
-### [UO.ClearShopList](FR-UO-Topic-shops-vendors#uo-clearshoplist)
+### [UO.ClearShopList](FR-UO-Topic-shops-vendors#uoclearshoplist)
 
 [Magasins et vendeurs](FR-UO-Topic-shops-vendors)
 
@@ -23,7 +23,7 @@ Supprime les règles d'achat et de vente automatiques du profil actif.
 
 
 <a id="api-uo-confirmtrade"></a>
-### [UO.ConfirmTrade](FR-UO-Topic-trade#uo-confirmtrade)
+### [UO.ConfirmTrade](FR-UO-Topic-trade#uoconfirmtrade-1)
 
 [Commerce](FR-UO-Topic-trade)
 
@@ -31,7 +31,7 @@ Définit l’indicateur de consentement personnalisé sur l’échange sélectio
 
 
 <a id="api-uo-getshoplist"></a>
-### [UO.GetShopList](FR-UO-Topic-shops-vendors#uo-getshoplist)
+### [UO.GetShopList](FR-UO-Topic-shops-vendors#uogetshoplist)
 
 [Magasins et vendeurs](FR-UO-Topic-shops-vendors)
 
@@ -39,7 +39,7 @@ Lit les produits de la dernière offre active du vendeur NPC. Vous permet de vé
 
 
 <a id="api-uo-gettradecontainer"></a>
-### [UO.GetTradeContainer](FR-UO-Topic-trade#uo-gettradecontainer)
+### [UO.GetTradeContainer](FR-UO-Topic-trade#uogettradecontainer-1)
 
 [Commerce](FR-UO-Topic-trade)
 
@@ -47,7 +47,7 @@ Renvoie le numérique serial de l'un des deux conteneurs d'échange.
 
 
 <a id="api-uo-gettradeopponent"></a>
-### [UO.GetTradeOpponent](FR-UO-Topic-trade#uo-gettradeopponent)
+### [UO.GetTradeOpponent](FR-UO-Topic-trade#uogettradeopponent)
 
 [Commerce](FR-UO-Topic-trade)
 
@@ -55,7 +55,7 @@ Renvoie le numérique serial du caractère partenaire.
 
 
 <a id="api-uo-gettradeopponentname"></a>
-### [UO.GetTradeOpponentName](FR-UO-Topic-trade#uo-gettradeopponentname)
+### [UO.GetTradeOpponentName](FR-UO-Topic-trade#uogettradeopponentname)
 
 [Commerce](FR-UO-Topic-trade)
 
@@ -63,7 +63,7 @@ Renvoie le nom du partenaire reçu ainsi que la fenêtre d'échange.
 
 
 <a id="api-uo-istrade"></a>
-### [UO.IsTrade](FR-UO-Topic-trade#uo-istrade)
+### [UO.IsTrade](FR-UO-Topic-trade#uoistrade)
 
 [Commerce](FR-UO-Topic-trade)
 
@@ -71,7 +71,7 @@ Vérifie une fenêtre d’échange sécurisée ouverte.
 
 
 <a id="api-uo-sendshopreply"></a>
-### [UO.SendShopReply](FR-UO-Topic-shops-vendors#uo-sendshopreply)
+### [UO.SendShopReply](FR-UO-Topic-shops-vendors#uosendshopreply)
 
 [Magasins et vendeurs](FR-UO-Topic-shops-vendors)
 
@@ -79,7 +79,7 @@ Envoie la sélection de produits à la dernière offre active du vendeur NPC. Le
 
 
 <a id="api-uo-shop"></a>
-### [UO.Shop](FR-UO-Topic-shops-vendors#uo-shop)
+### [UO.Shop](FR-UO-Topic-shops-vendors#uoshop)
 
 [Magasins et vendeurs](FR-UO-Topic-shops-vendors)
 
@@ -87,7 +87,7 @@ Imprime une liste locale des lignes commerciales.
 
 
 <a id="api-uo-tradecheck"></a>
-### [UO.TradeCheck](FR-UO-Topic-trade#uo-tradecheck)
+### [UO.TradeCheck](FR-UO-Topic-trade#uotradecheck)
 
 [Commerce](FR-UO-Topic-trade)
 
@@ -95,7 +95,7 @@ Lit les indicateurs de consentement ; le formulaire à trois paramètres modifi
 
 
 <a id="api-uo-tradecontainer"></a>
-### [UO.TradeContainer](FR-UO-Topic-trade#uo-tradecontainer)
+### [UO.TradeContainer](FR-UO-Topic-trade#uotradecontainer)
 
 [Commerce](FR-UO-Topic-trade)
 
@@ -103,7 +103,7 @@ Renvoie serial de son conteneur d'échange sous forme de chaîne hexadécimale.
 
 
 <a id="api-uo-tradecount"></a>
-### [UO.TradeCount](FR-UO-Topic-trade#uo-tradecount)
+### [UO.TradeCount](FR-UO-Topic-trade#uotradecount)
 
 [Commerce](FR-UO-Topic-trade)
 
@@ -111,7 +111,7 @@ Renvoie le nombre de fenêtres d'échange ouvertes.
 
 
 <a id="api-uo-tradename"></a>
-### [UO.TradeName](FR-UO-Topic-trade#uo-tradename)
+### [UO.TradeName](FR-UO-Topic-trade#uotradename)
 
 [Commerce](FR-UO-Topic-trade)
 
@@ -119,7 +119,7 @@ Renvoie le nom du partenaire de la fenêtre d'échange par index à partir de z�
 
 
 <a id="api-uo-tradeopponent"></a>
-### [UO.TradeOpponent](FR-UO-Topic-trade#uo-tradeopponent)
+### [UO.TradeOpponent](FR-UO-Topic-trade#uotradeopponent)
 
 [Commerce](FR-UO-Topic-trade)
 
@@ -127,7 +127,7 @@ Renvoie serial du conteneur partenaire sous forme de chaîne hexadécimale ; ce
 
 
 <a id="api-uo-vendormenu"></a>
-### [UO.VendorMenu](FR-UO-Topic-shops-vendors#uo-vendormenu)
+### [UO.VendorMenu](FR-UO-Topic-shops-vendors#uovendormenu)
 
 [Magasins et vendeurs](FR-UO-Topic-shops-vendors)
 

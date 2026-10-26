@@ -7,14 +7,14 @@
 Каждая команда открывает карточку с C#-сигнатурами, параметрами и несколькими самостоятельными примерами.
 
 <a id="api-uo-activatehandle"></a>
-### [UO.ActivateHandle](RU-UO-Topic-client-ui#uo-activatehandle)
+### [UO.ActivateHandle](RU-UO-Topic-client-ui#uoactivatehandle)
 
 [Client UI](RU-UO-Topic-client-ui)
 
 Передаёт Windows/SDL запрос поднять окно текущего клиента на передний план. Аргументов и результата нет. Это команда управления окном, а не применение предмета, навыка или цели; фактический фокус зависит от оконной системы.
 
 <a id="api-uo-getmultiallparts"></a>
-### [UO.GetMultiAllParts](RU-UO-Topic-multis-houses#uo-getmultiallparts)
+### [UO.GetMultiAllParts](RU-UO-Topic-multis-houses#uogetmultiallparts-1)
 
 [Мульти и дома](RU-UO-Topic-multis-houses)
 
@@ -22,7 +22,7 @@
 
 
 <a id="api-uo-getmultipartsatposition"></a>
-### [UO.GetMultiPartsAtPosition](RU-UO-Topic-multis-houses#uo-getmultipartsatposition)
+### [UO.GetMultiPartsAtPosition](RU-UO-Topic-multis-houses#uogetmultipartsatposition)
 
 [Мульти и дома](RU-UO-Topic-multis-houses)
 
@@ -30,7 +30,7 @@
 
 
 <a id="api-uo-getmultis"></a>
-### [UO.GetMultis](RU-UO-Topic-multis-houses#uo-getmultis)
+### [UO.GetMultis](RU-UO-Topic-multis-houses#uogetmultis-1)
 
 [Мульти и дома](RU-UO-Topic-multis-houses)
 
@@ -38,7 +38,7 @@
 
 
 <a id="api-uo-getworldcell"></a>
-### [UO.GetWorldCell](RU-UO-Topic-world-geometry#uo-getworldcell)
+### [UO.GetWorldCell](RU-UO-Topic-world-geometry#uogetworldcell)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
@@ -46,7 +46,7 @@
 
 
 <a id="api-uo-getworlditems"></a>
-### [UO.GetWorldItems](RU-UO-Topic-search-Part-2#uo-getworlditems)
+### [UO.GetWorldItems](RU-UO-Topic-search-Part-2#uogetworlditems)
 
 [Поиск](RU-UO-Topic-search)
 
@@ -54,7 +54,7 @@
 
 
 <a id="api-uo-isworldcellpassable"></a>
-### [UO.IsWorldCellPassable](RU-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable)
+### [UO.IsWorldCellPassable](RU-UO-Topic-world-geometry-Part-2#uoisworldcellpassable)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
@@ -62,7 +62,7 @@
 
 
 <a id="api-uo-useworldobject"></a>
-### [UO.UseWorldObject](RU-UO-Topic-items-Part-2#uo-useworldobject)
+### [UO.UseWorldObject](RU-UO-Topic-items-Part-2#uouseworldobject)
 
 [Предметы](RU-UO-Topic-items)
 

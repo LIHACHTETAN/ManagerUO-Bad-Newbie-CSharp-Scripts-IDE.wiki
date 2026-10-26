@@ -7,14 +7,14 @@
 Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendenti.
 
 <a id="api-uo-mount"></a>
-### [UO.Mount](IT-UO-Topic-character-Part-4#uo-mount)
+### [UO.Mount](IT-UO-Topic-character-Part-4#uomount)
 
 [Carattere](IT-UO-Topic-character)
 
 Si offre di montare a cavallo, indicando la “sella” fatta con il comando Dismount.
 
 <a id="api-uo-sell"></a>
-### [UO.Sell](IT-UO-Topic-shops-vendors#uo-sell)
+### [UO.Sell](IT-UO-Topic-shops-vendors#uosell)
 
 [Negozi e venditori](IT-UO-Topic-shops-vendors)
 

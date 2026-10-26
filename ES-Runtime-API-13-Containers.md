@@ -7,7 +7,7 @@
 Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos independientes.
 
 <a id="api-uo-containerof"></a>
-### [UO.ContainerOf](ES-UO-Topic-containers#uo-containerof)
+### [UO.ContainerOf](ES-UO-Topic-containers#uocontainerof)
 
 [Contenedores](ES-UO-Topic-containers)
 
@@ -15,7 +15,7 @@ Lee el padre inmediato del elemento.
 
 
 <a id="api-uo-containeroff"></a>
-### [UO.ContainerOff](ES-UO-Topic-containers#uo-containeroff)
+### [UO.ContainerOff](ES-UO-Topic-containers#uocontaineroff)
 
 [Contenedores](ES-UO-Topic-containers)
 
@@ -23,7 +23,7 @@ Restablece el contenedor de tiempo de ejecución de recepción designado.
 
 
 <a id="api-uo-emptycontainer"></a>
-### [UO.EmptyContainer](ES-UO-Topic-items#uo-emptycontainer)
+### [UO.EmptyContainer](ES-UO-Topic-items#uoemptycontainer)
 
 [Objetos](ES-UO-Topic-items)
 
@@ -31,7 +31,7 @@ Transfiere todo el contenido directo de un cofre, bolsa o cadáver al contenedor
 
 
 <a id="api-uo-iscontainer"></a>
-### [UO.IsContainer](ES-UO-Topic-containers#uo-iscontainer)
+### [UO.IsContainer](ES-UO-Topic-containers#uoiscontainer)
 
 [Contenedores](ES-UO-Topic-containers)
 
@@ -39,7 +39,7 @@ Comprueba la bandera del contenedor en los datos del mosaico del tipo gráfico d
 
 
 <a id="api-uo-lastcontainer"></a>
-### [UO.LastContainer](ES-UO-Topic-containers#uo-lastcontainer)
+### [UO.LastContainer](ES-UO-Topic-containers#uolastcontainer)
 
 [Contenedores](ES-UO-Topic-containers)
 
@@ -47,7 +47,7 @@ Lee el serial del último contenedor.
 
 
 <a id="api-uo-opencontainer"></a>
-### [UO.OpenContainer](ES-UO-Topic-containers#uo-opencontainer)
+### [UO.OpenContainer](ES-UO-Topic-containers#uoopencontainer-1)
 
 [Contenedores](ES-UO-Topic-containers)
 
@@ -55,7 +55,7 @@ Solicitudes para abrir un contenedor.
 
 
 <a id="api-uo-setreceivingcontainer"></a>
-### [UO.SetReceivingContainer](ES-UO-Topic-containers#uo-setreceivingcontainer)
+### [UO.SetReceivingContainer](ES-UO-Topic-containers#uosetreceivingcontainer)
 
 [Contenedores](ES-UO-Topic-containers)
 
@@ -63,7 +63,7 @@ Establece el contenedor receptor para el futuro Grab.
 
 
 <a id="api-uo-unsetreceivingcontainer"></a>
-### [UO.UnsetReceivingContainer](ES-UO-Topic-containers#uo-unsetreceivingcontainer)
+### [UO.UnsetReceivingContainer](ES-UO-Topic-containers#uounsetreceivingcontainer)
 
 [Contenedores](ES-UO-Topic-containers)
 

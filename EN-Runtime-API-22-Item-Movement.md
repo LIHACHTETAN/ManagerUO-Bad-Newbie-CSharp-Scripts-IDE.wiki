@@ -7,7 +7,7 @@
 Each team opens a card with C#-signatures, parameters and several independent examples.
 
 <a id="api-uo-drop"></a>
-### [UO.Drop](EN-UO-Topic-items#uo-drop)
+### [UO.Drop](EN-UO-Topic-items#uodrop)
 
 [Items](EN-UO-Topic-items)
 
@@ -15,7 +15,7 @@ Performs a complete transfer of the specified item, by default to the ground und
 
 
 <a id="api-uo-dropcheckcoord"></a>
-### [UO.DropCheckCoord](EN-UO-Topic-items#uo-dropcheckcoord)
+### [UO.DropCheckCoord](EN-UO-Topic-items#uodropcheckcoord)
 
 [Items](EN-UO-Topic-items)
 
@@ -23,7 +23,7 @@ Reads or changes the coordinate range check when dropping items on the ground.
 
 
 <a id="api-uo-dropdelay"></a>
-### [UO.DropDelay](EN-UO-Topic-items#uo-dropdelay)
+### [UO.DropDelay](EN-UO-Topic-items#uodropdelay)
 
 [Items](EN-UO-Topic-items)
 
@@ -31,7 +31,7 @@ Reads or changes the GrabDelay runtime delay used by item transfers.
 
 
 <a id="api-uo-drophere"></a>
-### [UO.DropHere](EN-UO-Topic-items#uo-drophere)
+### [UO.DropHere](EN-UO-Topic-items#uodrophere)
 
 [Items](EN-UO-Topic-items)
 
@@ -39,7 +39,7 @@ Transfers the entire specified item/stack to the ground at the character's curre
 
 
 <a id="api-uo-dropitem"></a>
-### [UO.DropItem](EN-UO-Topic-items#uo-dropitem)
+### [UO.DropItem](EN-UO-Topic-items#uodropitem)
 
 [Items](EN-UO-Topic-items)
 
@@ -47,7 +47,7 @@ Resets an item previously successfully picked up by Drag/DragItem in the same ru
 
 
 <a id="api-uo-grab"></a>
-### [UO.Grab](EN-UO-Topic-items#uo-grab)
+### [UO.Grab](EN-UO-Topic-items#uograb)
 
 [Items](EN-UO-Topic-items)
 

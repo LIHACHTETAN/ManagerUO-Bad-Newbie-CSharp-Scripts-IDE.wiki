@@ -15,7 +15,7 @@
 <a name="uo-maxstamina"></a>
 ## UO.MaxStamina
 
-[Українська](UO-Topic-character-Part-4#uo-maxstamina) · [Русский](RU-UO-Topic-character-Part-4#uo-maxstamina) · [English](EN-UO-Topic-character-Part-4#uo-maxstamina) · [Deutsch](DE-UO-Topic-character-Part-4#uo-maxstamina) · [Français](FR-UO-Topic-character-Part-4#uo-maxstamina) · [Italiano](IT-UO-Topic-character-Part-4#uo-maxstamina) · [Español](ES-UO-Topic-character-Part-4#uo-maxstamina) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-maxstamina) · [日本語](JA-UO-Topic-character-Part-4#uo-maxstamina) · [한국어](KO-UO-Topic-character-Part-4#uo-maxstamina)
+[Українська](UO-Topic-character-Part-4#uomaxstamina) · [Русский](RU-UO-Topic-character-Part-4#uomaxstamina) · [English](EN-UO-Topic-character-Part-4#uomaxstamina) · [Deutsch](DE-UO-Topic-character-Part-4#uomaxstamina) · [Français](FR-UO-Topic-character-Part-4#uomaxstamina) · [Italiano](IT-UO-Topic-character-Part-4#uomaxstamina) · [Español](ES-UO-Topic-character-Part-4#uomaxstamina) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uomaxstamina) · [日本語](JA-UO-Topic-character-Part-4#uomaxstamina) · [한국어](KO-UO-Topic-character-Part-4#uomaxstamina)
 
 <a name="uo-maxstamina-c-簽章"></a>
 ### C# 簽章
@@ -174,7 +174,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 <a name="uo-maxweight"></a>
 ## UO.MaxWeight
 
-[Українська](UO-Topic-character-Part-4#uo-maxweight) · [Русский](RU-UO-Topic-character-Part-4#uo-maxweight) · [English](EN-UO-Topic-character-Part-4#uo-maxweight) · [Deutsch](DE-UO-Topic-character-Part-4#uo-maxweight) · [Français](FR-UO-Topic-character-Part-4#uo-maxweight) · [Italiano](IT-UO-Topic-character-Part-4#uo-maxweight) · [Español](ES-UO-Topic-character-Part-4#uo-maxweight) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-maxweight) · [日本語](JA-UO-Topic-character-Part-4#uo-maxweight) · [한국어](KO-UO-Topic-character-Part-4#uo-maxweight)
+[Українська](UO-Topic-character-Part-4#uomaxweight) · [Русский](RU-UO-Topic-character-Part-4#uomaxweight) · [English](EN-UO-Topic-character-Part-4#uomaxweight) · [Deutsch](DE-UO-Topic-character-Part-4#uomaxweight) · [Français](FR-UO-Topic-character-Part-4#uomaxweight) · [Italiano](IT-UO-Topic-character-Part-4#uomaxweight) · [Español](ES-UO-Topic-character-Part-4#uomaxweight) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uomaxweight) · [日本語](JA-UO-Topic-character-Part-4#uomaxweight) · [한국어](KO-UO-Topic-character-Part-4#uomaxweight)
 
 <a name="uo-maxweight-c-簽章"></a>
 ### C# 簽章
@@ -455,7 +455,7 @@ ClassicUOInjectionApiBridge -> NativeMountController.Request
 <a name="uo-objatlayer"></a>
 ## UO.ObjAtLayer
 
-[Українська](UO-Topic-character-Part-4#uo-objatlayer) · [Русский](RU-UO-Topic-character-Part-4#uo-objatlayer) · [English](EN-UO-Topic-character-Part-4#uo-objatlayer) · [Deutsch](DE-UO-Topic-character-Part-4#uo-objatlayer) · [Français](FR-UO-Topic-character-Part-4#uo-objatlayer) · [Italiano](IT-UO-Topic-character-Part-4#uo-objatlayer) · [Español](ES-UO-Topic-character-Part-4#uo-objatlayer) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-objatlayer) · [日本語](JA-UO-Topic-character-Part-4#uo-objatlayer) · [한국어](KO-UO-Topic-character-Part-4#uo-objatlayer)
+[Українська](UO-Topic-character-Part-4#uoobjatlayer) · [Русский](RU-UO-Topic-character-Part-4#uoobjatlayer) · [English](EN-UO-Topic-character-Part-4#uoobjatlayer) · [Deutsch](DE-UO-Topic-character-Part-4#uoobjatlayer) · [Français](FR-UO-Topic-character-Part-4#uoobjatlayer) · [Italiano](IT-UO-Topic-character-Part-4#uoobjatlayer) · [Español](ES-UO-Topic-character-Part-4#uoobjatlayer) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uoobjatlayer) · [日本語](JA-UO-Topic-character-Part-4#uoobjatlayer) · [한국어](KO-UO-Topic-character-Part-4#uoobjatlayer)
 
 <a name="uo-objatlayer-c-簽章"></a>
 ### C# 簽章
@@ -658,7 +658,7 @@ public InjectionValue ObjAtLayer(string layer)
 <a name="uo-objatlayerex"></a>
 ## UO.ObjAtLayerEx
 
-[Українська](UO-Topic-character-Part-4#uo-objatlayerex) · [Русский](RU-UO-Topic-character-Part-4#uo-objatlayerex) · [English](EN-UO-Topic-character-Part-4#uo-objatlayerex) · [Deutsch](DE-UO-Topic-character-Part-4#uo-objatlayerex) · [Français](FR-UO-Topic-character-Part-4#uo-objatlayerex) · [Italiano](IT-UO-Topic-character-Part-4#uo-objatlayerex) · [Español](ES-UO-Topic-character-Part-4#uo-objatlayerex) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-objatlayerex) · [日本語](JA-UO-Topic-character-Part-4#uo-objatlayerex) · [한국어](KO-UO-Topic-character-Part-4#uo-objatlayerex)
+[Українська](UO-Topic-character-Part-4#uoobjatlayerex) · [Русский](RU-UO-Topic-character-Part-4#uoobjatlayerex) · [English](EN-UO-Topic-character-Part-4#uoobjatlayerex) · [Deutsch](DE-UO-Topic-character-Part-4#uoobjatlayerex) · [Français](FR-UO-Topic-character-Part-4#uoobjatlayerex) · [Italiano](IT-UO-Topic-character-Part-4#uoobjatlayerex) · [Español](ES-UO-Topic-character-Part-4#uoobjatlayerex) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uoobjatlayerex) · [日本語](JA-UO-Topic-character-Part-4#uoobjatlayerex) · [한국어](KO-UO-Topic-character-Part-4#uoobjatlayerex)
 
 <a name="uo-objatlayerex-c-簽章"></a>
 ### C# 簽章
@@ -883,7 +883,7 @@ case "objatlayerex": return new InjectionValue(bridge.ObjAtLayerEx(Arg(0), Arg(1
 <a name="uo-paralyzed"></a>
 ## UO.Paralyzed
 
-[Українська](UO-Topic-character-Part-4#uo-paralyzed) · [Русский](RU-UO-Topic-character-Part-4#uo-paralyzed) · [English](EN-UO-Topic-character-Part-4#uo-paralyzed) · [Deutsch](DE-UO-Topic-character-Part-4#uo-paralyzed) · [Français](FR-UO-Topic-character-Part-4#uo-paralyzed) · [Italiano](IT-UO-Topic-character-Part-4#uo-paralyzed) · [Español](ES-UO-Topic-character-Part-4#uo-paralyzed) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-paralyzed) · [日本語](JA-UO-Topic-character-Part-4#uo-paralyzed) · [한국어](KO-UO-Topic-character-Part-4#uo-paralyzed)
+[Українська](UO-Topic-character-Part-4#uoparalyzed) · [Русский](RU-UO-Topic-character-Part-4#uoparalyzed) · [English](EN-UO-Topic-character-Part-4#uoparalyzed) · [Deutsch](DE-UO-Topic-character-Part-4#uoparalyzed) · [Français](FR-UO-Topic-character-Part-4#uoparalyzed) · [Italiano](IT-UO-Topic-character-Part-4#uoparalyzed) · [Español](ES-UO-Topic-character-Part-4#uoparalyzed) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uoparalyzed) · [日本語](JA-UO-Topic-character-Part-4#uoparalyzed) · [한국어](KO-UO-Topic-character-Part-4#uoparalyzed)
 
 <a name="uo-paralyzed-c-簽章"></a>
 ### C# 簽章
@@ -1100,7 +1100,7 @@ value => getter(GetObject(value))
 <a name="uo-physicalresist"></a>
 ## UO.PhysicalResist
 
-[Українська](UO-Topic-character-Part-4#uo-physicalresist) · [Русский](RU-UO-Topic-character-Part-4#uo-physicalresist) · [English](EN-UO-Topic-character-Part-4#uo-physicalresist) · [Deutsch](DE-UO-Topic-character-Part-4#uo-physicalresist) · [Français](FR-UO-Topic-character-Part-4#uo-physicalresist) · [Italiano](IT-UO-Topic-character-Part-4#uo-physicalresist) · [Español](ES-UO-Topic-character-Part-4#uo-physicalresist) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-physicalresist) · [日本語](JA-UO-Topic-character-Part-4#uo-physicalresist) · [한국어](KO-UO-Topic-character-Part-4#uo-physicalresist)
+[Українська](UO-Topic-character-Part-4#uophysicalresist) · [Русский](RU-UO-Topic-character-Part-4#uophysicalresist) · [English](EN-UO-Topic-character-Part-4#uophysicalresist) · [Deutsch](DE-UO-Topic-character-Part-4#uophysicalresist) · [Français](FR-UO-Topic-character-Part-4#uophysicalresist) · [Italiano](IT-UO-Topic-character-Part-4#uophysicalresist) · [Español](ES-UO-Topic-character-Part-4#uophysicalresist) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uophysicalresist) · [日本語](JA-UO-Topic-character-Part-4#uophysicalresist) · [한국어](KO-UO-Topic-character-Part-4#uophysicalresist)
 
 <a name="uo-physicalresist-c-簽章"></a>
 ### C# 簽章
@@ -1271,7 +1271,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 <a name="uo-poison"></a>
 ## UO.Poison
 
-[Українська](UO-Topic-character-Part-4#uo-poison) · [Русский](RU-UO-Topic-character-Part-4#uo-poison) · [English](EN-UO-Topic-character-Part-4#uo-poison) · [Deutsch](DE-UO-Topic-character-Part-4#uo-poison) · [Français](FR-UO-Topic-character-Part-4#uo-poison) · [Italiano](IT-UO-Topic-character-Part-4#uo-poison) · [Español](ES-UO-Topic-character-Part-4#uo-poison) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-poison) · [日本語](JA-UO-Topic-character-Part-4#uo-poison) · [한국어](KO-UO-Topic-character-Part-4#uo-poison)
+[Українська](UO-Topic-character-Part-4#uopoison) · [Русский](RU-UO-Topic-character-Part-4#uopoison) · [English](EN-UO-Topic-character-Part-4#uopoison) · [Deutsch](DE-UO-Topic-character-Part-4#uopoison) · [Français](FR-UO-Topic-character-Part-4#uopoison) · [Italiano](IT-UO-Topic-character-Part-4#uopoison) · [Español](ES-UO-Topic-character-Part-4#uopoison) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uopoison) · [日本語](JA-UO-Topic-character-Part-4#uopoison) · [한국어](KO-UO-Topic-character-Part-4#uopoison)
 
 <a name="uo-poison-c-簽章"></a>
 ### C# 簽章
@@ -1451,7 +1451,7 @@ case "poison":
 <a name="uo-poisonresist"></a>
 ## UO.PoisonResist
 
-[Українська](UO-Topic-character-Part-4#uo-poisonresist) · [Русский](RU-UO-Topic-character-Part-4#uo-poisonresist) · [English](EN-UO-Topic-character-Part-4#uo-poisonresist) · [Deutsch](DE-UO-Topic-character-Part-4#uo-poisonresist) · [Français](FR-UO-Topic-character-Part-4#uo-poisonresist) · [Italiano](IT-UO-Topic-character-Part-4#uo-poisonresist) · [Español](ES-UO-Topic-character-Part-4#uo-poisonresist) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-poisonresist) · [日本語](JA-UO-Topic-character-Part-4#uo-poisonresist) · [한국어](KO-UO-Topic-character-Part-4#uo-poisonresist)
+[Українська](UO-Topic-character-Part-4#uopoisonresist) · [Русский](RU-UO-Topic-character-Part-4#uopoisonresist) · [English](EN-UO-Topic-character-Part-4#uopoisonresist) · [Deutsch](DE-UO-Topic-character-Part-4#uopoisonresist) · [Français](FR-UO-Topic-character-Part-4#uopoisonresist) · [Italiano](IT-UO-Topic-character-Part-4#uopoisonresist) · [Español](ES-UO-Topic-character-Part-4#uopoisonresist) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uopoisonresist) · [日本語](JA-UO-Topic-character-Part-4#uopoisonresist) · [한국어](KO-UO-Topic-character-Part-4#uopoisonresist)
 
 <a name="uo-poisonresist-c-簽章"></a>
 ### C# 簽章
@@ -1617,7 +1617,7 @@ case "poisonresist": return new InjectionValue(bridge.PoisonResistance);
 <a name="uo-poisoned"></a>
 ## UO.Poisoned
 
-[Українська](UO-Topic-character-Part-4#uo-poisoned) · [Русский](RU-UO-Topic-character-Part-4#uo-poisoned) · [English](EN-UO-Topic-character-Part-4#uo-poisoned) · [Deutsch](DE-UO-Topic-character-Part-4#uo-poisoned) · [Français](FR-UO-Topic-character-Part-4#uo-poisoned) · [Italiano](IT-UO-Topic-character-Part-4#uo-poisoned) · [Español](ES-UO-Topic-character-Part-4#uo-poisoned) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-poisoned) · [日本語](JA-UO-Topic-character-Part-4#uo-poisoned) · [한국어](KO-UO-Topic-character-Part-4#uo-poisoned)
+[Українська](UO-Topic-character-Part-4#uopoisoned) · [Русский](RU-UO-Topic-character-Part-4#uopoisoned) · [English](EN-UO-Topic-character-Part-4#uopoisoned) · [Deutsch](DE-UO-Topic-character-Part-4#uopoisoned) · [Français](FR-UO-Topic-character-Part-4#uopoisoned) · [Italiano](IT-UO-Topic-character-Part-4#uopoisoned) · [Español](ES-UO-Topic-character-Part-4#uopoisoned) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uopoisoned) · [日本語](JA-UO-Topic-character-Part-4#uopoisoned) · [한국어](KO-UO-Topic-character-Part-4#uopoisoned)
 
 <a name="uo-poisoned-c-簽章"></a>
 ### C# 簽章
@@ -1806,7 +1806,7 @@ public int Poisoned(InjectionValue id) => bridge.Poisoned(GetObject(id));
 <a name="uo-race"></a>
 ## UO.Race
 
-[Українська](UO-Topic-character-Part-4#uo-race) · [Русский](RU-UO-Topic-character-Part-4#uo-race) · [English](EN-UO-Topic-character-Part-4#uo-race) · [Deutsch](DE-UO-Topic-character-Part-4#uo-race) · [Français](FR-UO-Topic-character-Part-4#uo-race) · [Italiano](IT-UO-Topic-character-Part-4#uo-race) · [Español](ES-UO-Topic-character-Part-4#uo-race) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-race) · [日本語](JA-UO-Topic-character-Part-4#uo-race) · [한국어](KO-UO-Topic-character-Part-4#uo-race)
+[Українська](UO-Topic-character-Part-4#uorace) · [Русский](RU-UO-Topic-character-Part-4#uorace) · [English](EN-UO-Topic-character-Part-4#uorace) · [Deutsch](DE-UO-Topic-character-Part-4#uorace) · [Français](FR-UO-Topic-character-Part-4#uorace) · [Italiano](IT-UO-Topic-character-Part-4#uorace) · [Español](ES-UO-Topic-character-Part-4#uorace) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uorace) · [日本語](JA-UO-Topic-character-Part-4#uorace) · [한국어](KO-UO-Topic-character-Part-4#uorace)
 
 <a name="uo-race-c-簽章"></a>
 ### C# 簽章
@@ -1961,7 +1961,7 @@ case "race": return new InjectionValue(bridge.Race);
 <a name="uo-removeearrings"></a>
 ## UO.RemoveEarrings
 
-[Українська](UO-Topic-character-Part-4#uo-removeearrings) · [Русский](RU-UO-Topic-character-Part-4#uo-removeearrings) · [English](EN-UO-Topic-character-Part-4#uo-removeearrings) · [Deutsch](DE-UO-Topic-character-Part-4#uo-removeearrings) · [Français](FR-UO-Topic-character-Part-4#uo-removeearrings) · [Italiano](IT-UO-Topic-character-Part-4#uo-removeearrings) · [Español](ES-UO-Topic-character-Part-4#uo-removeearrings) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-removeearrings) · [日本語](JA-UO-Topic-character-Part-4#uo-removeearrings) · [한국어](KO-UO-Topic-character-Part-4#uo-removeearrings)
+[Українська](UO-Topic-character-Part-4#uoremoveearrings) · [Русский](RU-UO-Topic-character-Part-4#uoremoveearrings) · [English](EN-UO-Topic-character-Part-4#uoremoveearrings) · [Deutsch](DE-UO-Topic-character-Part-4#uoremoveearrings) · [Français](FR-UO-Topic-character-Part-4#uoremoveearrings) · [Italiano](IT-UO-Topic-character-Part-4#uoremoveearrings) · [Español](ES-UO-Topic-character-Part-4#uoremoveearrings) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uoremoveearrings) · [日本語](JA-UO-Topic-character-Part-4#uoremoveearrings) · [한국어](KO-UO-Topic-character-Part-4#uoremoveearrings)
 
 <a name="uo-removeearrings-c-簽章"></a>
 ### C# 簽章
@@ -2098,7 +2098,7 @@ case "removeearrings": Unequip("Ear"); break;
 <a name="uo-removehat"></a>
 ## UO.RemoveHat
 
-[Українська](UO-Topic-character-Part-4#uo-removehat) · [Русский](RU-UO-Topic-character-Part-4#uo-removehat) · [English](EN-UO-Topic-character-Part-4#uo-removehat) · [Deutsch](DE-UO-Topic-character-Part-4#uo-removehat) · [Français](FR-UO-Topic-character-Part-4#uo-removehat) · [Italiano](IT-UO-Topic-character-Part-4#uo-removehat) · [Español](ES-UO-Topic-character-Part-4#uo-removehat) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-removehat) · [日本語](JA-UO-Topic-character-Part-4#uo-removehat) · [한국어](KO-UO-Topic-character-Part-4#uo-removehat)
+[Українська](UO-Topic-character-Part-4#uoremovehat) · [Русский](RU-UO-Topic-character-Part-4#uoremovehat) · [English](EN-UO-Topic-character-Part-4#uoremovehat) · [Deutsch](DE-UO-Topic-character-Part-4#uoremovehat) · [Français](FR-UO-Topic-character-Part-4#uoremovehat) · [Italiano](IT-UO-Topic-character-Part-4#uoremovehat) · [Español](ES-UO-Topic-character-Part-4#uoremovehat) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uoremovehat) · [日本語](JA-UO-Topic-character-Part-4#uoremovehat) · [한국어](KO-UO-Topic-character-Part-4#uoremovehat)
 
 <a name="uo-removehat-c-簽章"></a>
 ### C# 簽章
@@ -2235,7 +2235,7 @@ case "removehat": Unequip("Hat"); break;
 <a name="uo-removeneckless"></a>
 ## UO.RemoveNeckless
 
-[Українська](UO-Topic-character-Part-4#uo-removeneckless) · [Русский](RU-UO-Topic-character-Part-4#uo-removeneckless) · [English](EN-UO-Topic-character-Part-4#uo-removeneckless) · [Deutsch](DE-UO-Topic-character-Part-4#uo-removeneckless) · [Français](FR-UO-Topic-character-Part-4#uo-removeneckless) · [Italiano](IT-UO-Topic-character-Part-4#uo-removeneckless) · [Español](ES-UO-Topic-character-Part-4#uo-removeneckless) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-removeneckless) · [日本語](JA-UO-Topic-character-Part-4#uo-removeneckless) · [한국어](KO-UO-Topic-character-Part-4#uo-removeneckless)
+[Українська](UO-Topic-character-Part-4#uoremoveneckless) · [Русский](RU-UO-Topic-character-Part-4#uoremoveneckless) · [English](EN-UO-Topic-character-Part-4#uoremoveneckless) · [Deutsch](DE-UO-Topic-character-Part-4#uoremoveneckless) · [Français](FR-UO-Topic-character-Part-4#uoremoveneckless) · [Italiano](IT-UO-Topic-character-Part-4#uoremoveneckless) · [Español](ES-UO-Topic-character-Part-4#uoremoveneckless) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uoremoveneckless) · [日本語](JA-UO-Topic-character-Part-4#uoremoveneckless) · [한국어](KO-UO-Topic-character-Part-4#uoremoveneckless)
 
 <a name="uo-removeneckless-c-簽章"></a>
 ### C# 簽章
@@ -2372,7 +2372,7 @@ case "removeneckless": Unequip("Neck"); break;
 <a name="uo-removering"></a>
 ## UO.RemoveRing
 
-[Українська](UO-Topic-character-Part-4#uo-removering) · [Русский](RU-UO-Topic-character-Part-4#uo-removering) · [English](EN-UO-Topic-character-Part-4#uo-removering) · [Deutsch](DE-UO-Topic-character-Part-4#uo-removering) · [Français](FR-UO-Topic-character-Part-4#uo-removering) · [Italiano](IT-UO-Topic-character-Part-4#uo-removering) · [Español](ES-UO-Topic-character-Part-4#uo-removering) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-removering) · [日本語](JA-UO-Topic-character-Part-4#uo-removering) · [한국어](KO-UO-Topic-character-Part-4#uo-removering)
+[Українська](UO-Topic-character-Part-4#uoremovering) · [Русский](RU-UO-Topic-character-Part-4#uoremovering) · [English](EN-UO-Topic-character-Part-4#uoremovering) · [Deutsch](DE-UO-Topic-character-Part-4#uoremovering) · [Français](FR-UO-Topic-character-Part-4#uoremovering) · [Italiano](IT-UO-Topic-character-Part-4#uoremovering) · [Español](ES-UO-Topic-character-Part-4#uoremovering) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uoremovering) · [日本語](JA-UO-Topic-character-Part-4#uoremovering) · [한국어](KO-UO-Topic-character-Part-4#uoremovering)
 
 <a name="uo-removering-c-簽章"></a>
 ### C# 簽章
@@ -2509,7 +2509,7 @@ case "removering": Unequip("Ring"); break;
 <a name="uo-requeststats"></a>
 ## UO.RequestStats
 
-[Українська](UO-Topic-character-Part-4#uo-requeststats) · [Русский](RU-UO-Topic-character-Part-4#uo-requeststats) · [English](EN-UO-Topic-character-Part-4#uo-requeststats) · [Deutsch](DE-UO-Topic-character-Part-4#uo-requeststats) · [Français](FR-UO-Topic-character-Part-4#uo-requeststats) · [Italiano](IT-UO-Topic-character-Part-4#uo-requeststats) · [Español](ES-UO-Topic-character-Part-4#uo-requeststats) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-requeststats) · [日本語](JA-UO-Topic-character-Part-4#uo-requeststats) · [한국어](KO-UO-Topic-character-Part-4#uo-requeststats)
+[Українська](UO-Topic-character-Part-4#uorequeststats) · [Русский](RU-UO-Topic-character-Part-4#uorequeststats) · [English](EN-UO-Topic-character-Part-4#uorequeststats) · [Deutsch](DE-UO-Topic-character-Part-4#uorequeststats) · [Français](FR-UO-Topic-character-Part-4#uorequeststats) · [Italiano](IT-UO-Topic-character-Part-4#uorequeststats) · [Español](ES-UO-Topic-character-Part-4#uorequeststats) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uorequeststats) · [日本語](JA-UO-Topic-character-Part-4#uorequeststats) · [한국어](KO-UO-Topic-character-Part-4#uorequeststats)
 
 <a name="uo-requeststats-c-簽章"></a>
 ### C# 簽章
@@ -2667,7 +2667,7 @@ case "requeststats": bridge.RequestStats(Arg(0)); return InjectionValue.Unit;
 <a name="uo-resistcold"></a>
 ## UO.ResistCold
 
-[Українська](UO-Topic-character-Part-4#uo-resistcold) · [Русский](RU-UO-Topic-character-Part-4#uo-resistcold) · [English](EN-UO-Topic-character-Part-4#uo-resistcold) · [Deutsch](DE-UO-Topic-character-Part-4#uo-resistcold) · [Français](FR-UO-Topic-character-Part-4#uo-resistcold) · [Italiano](IT-UO-Topic-character-Part-4#uo-resistcold) · [Español](ES-UO-Topic-character-Part-4#uo-resistcold) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-resistcold) · [日本語](JA-UO-Topic-character-Part-4#uo-resistcold) · [한국어](KO-UO-Topic-character-Part-4#uo-resistcold)
+[Українська](UO-Topic-character-Part-4#uoresistcold) · [Русский](RU-UO-Topic-character-Part-4#uoresistcold) · [English](EN-UO-Topic-character-Part-4#uoresistcold) · [Deutsch](DE-UO-Topic-character-Part-4#uoresistcold) · [Français](FR-UO-Topic-character-Part-4#uoresistcold) · [Italiano](IT-UO-Topic-character-Part-4#uoresistcold) · [Español](ES-UO-Topic-character-Part-4#uoresistcold) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uoresistcold) · [日本語](JA-UO-Topic-character-Part-4#uoresistcold) · [한국어](KO-UO-Topic-character-Part-4#uoresistcold)
 
 <a name="uo-resistcold-c-簽章"></a>
 ### C# 簽章
@@ -2838,7 +2838,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 <a name="uo-resistenergy"></a>
 ## UO.ResistEnergy
 
-[Українська](UO-Topic-character-Part-4#uo-resistenergy) · [Русский](RU-UO-Topic-character-Part-4#uo-resistenergy) · [English](EN-UO-Topic-character-Part-4#uo-resistenergy) · [Deutsch](DE-UO-Topic-character-Part-4#uo-resistenergy) · [Français](FR-UO-Topic-character-Part-4#uo-resistenergy) · [Italiano](IT-UO-Topic-character-Part-4#uo-resistenergy) · [Español](ES-UO-Topic-character-Part-4#uo-resistenergy) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-resistenergy) · [日本語](JA-UO-Topic-character-Part-4#uo-resistenergy) · [한국어](KO-UO-Topic-character-Part-4#uo-resistenergy)
+[Українська](UO-Topic-character-Part-4#uoresistenergy) · [Русский](RU-UO-Topic-character-Part-4#uoresistenergy) · [English](EN-UO-Topic-character-Part-4#uoresistenergy) · [Deutsch](DE-UO-Topic-character-Part-4#uoresistenergy) · [Français](FR-UO-Topic-character-Part-4#uoresistenergy) · [Italiano](IT-UO-Topic-character-Part-4#uoresistenergy) · [Español](ES-UO-Topic-character-Part-4#uoresistenergy) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uoresistenergy) · [日本語](JA-UO-Topic-character-Part-4#uoresistenergy) · [한국어](KO-UO-Topic-character-Part-4#uoresistenergy)
 
 <a name="uo-resistenergy-c-簽章"></a>
 ### C# 簽章
@@ -3009,7 +3009,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 <a name="uo-resistfire"></a>
 ## UO.ResistFire
 
-[Українська](UO-Topic-character-Part-4#uo-resistfire) · [Русский](RU-UO-Topic-character-Part-4#uo-resistfire) · [English](EN-UO-Topic-character-Part-4#uo-resistfire) · [Deutsch](DE-UO-Topic-character-Part-4#uo-resistfire) · [Français](FR-UO-Topic-character-Part-4#uo-resistfire) · [Italiano](IT-UO-Topic-character-Part-4#uo-resistfire) · [Español](ES-UO-Topic-character-Part-4#uo-resistfire) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-resistfire) · [日本語](JA-UO-Topic-character-Part-4#uo-resistfire) · [한국어](KO-UO-Topic-character-Part-4#uo-resistfire)
+[Українська](UO-Topic-character-Part-4#uoresistfire) · [Русский](RU-UO-Topic-character-Part-4#uoresistfire) · [English](EN-UO-Topic-character-Part-4#uoresistfire) · [Deutsch](DE-UO-Topic-character-Part-4#uoresistfire) · [Français](FR-UO-Topic-character-Part-4#uoresistfire) · [Italiano](IT-UO-Topic-character-Part-4#uoresistfire) · [Español](ES-UO-Topic-character-Part-4#uoresistfire) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uoresistfire) · [日本語](JA-UO-Topic-character-Part-4#uoresistfire) · [한국어](KO-UO-Topic-character-Part-4#uoresistfire)
 
 <a name="uo-resistfire-c-簽章"></a>
 ### C# 簽章
@@ -3180,7 +3180,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 <a name="uo-resistphysical"></a>
 ## UO.ResistPhysical
 
-[Українська](UO-Topic-character-Part-4#uo-resistphysical) · [Русский](RU-UO-Topic-character-Part-4#uo-resistphysical) · [English](EN-UO-Topic-character-Part-4#uo-resistphysical) · [Deutsch](DE-UO-Topic-character-Part-4#uo-resistphysical) · [Français](FR-UO-Topic-character-Part-4#uo-resistphysical) · [Italiano](IT-UO-Topic-character-Part-4#uo-resistphysical) · [Español](ES-UO-Topic-character-Part-4#uo-resistphysical) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-resistphysical) · [日本語](JA-UO-Topic-character-Part-4#uo-resistphysical) · [한국어](KO-UO-Topic-character-Part-4#uo-resistphysical)
+[Українська](UO-Topic-character-Part-4#uoresistphysical) · [Русский](RU-UO-Topic-character-Part-4#uoresistphysical) · [English](EN-UO-Topic-character-Part-4#uoresistphysical) · [Deutsch](DE-UO-Topic-character-Part-4#uoresistphysical) · [Français](FR-UO-Topic-character-Part-4#uoresistphysical) · [Italiano](IT-UO-Topic-character-Part-4#uoresistphysical) · [Español](ES-UO-Topic-character-Part-4#uoresistphysical) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uoresistphysical) · [日本語](JA-UO-Topic-character-Part-4#uoresistphysical) · [한국어](KO-UO-Topic-character-Part-4#uoresistphysical)
 
 <a name="uo-resistphysical-c-簽章"></a>
 ### C# 簽章
@@ -3351,7 +3351,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 <a name="uo-resistpoison"></a>
 ## UO.ResistPoison
 
-[Українська](UO-Topic-character-Part-4#uo-resistpoison) · [Русский](RU-UO-Topic-character-Part-4#uo-resistpoison) · [English](EN-UO-Topic-character-Part-4#uo-resistpoison) · [Deutsch](DE-UO-Topic-character-Part-4#uo-resistpoison) · [Français](FR-UO-Topic-character-Part-4#uo-resistpoison) · [Italiano](IT-UO-Topic-character-Part-4#uo-resistpoison) · [Español](ES-UO-Topic-character-Part-4#uo-resistpoison) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-resistpoison) · [日本語](JA-UO-Topic-character-Part-4#uo-resistpoison) · [한국어](KO-UO-Topic-character-Part-4#uo-resistpoison)
+[Українська](UO-Topic-character-Part-4#uoresistpoison) · [Русский](RU-UO-Topic-character-Part-4#uoresistpoison) · [English](EN-UO-Topic-character-Part-4#uoresistpoison) · [Deutsch](DE-UO-Topic-character-Part-4#uoresistpoison) · [Français](FR-UO-Topic-character-Part-4#uoresistpoison) · [Italiano](IT-UO-Topic-character-Part-4#uoresistpoison) · [Español](ES-UO-Topic-character-Part-4#uoresistpoison) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uoresistpoison) · [日本語](JA-UO-Topic-character-Part-4#uoresistpoison) · [한국어](KO-UO-Topic-character-Part-4#uoresistpoison)
 
 <a name="uo-resistpoison-c-簽章"></a>
 ### C# 簽章
@@ -3522,7 +3522,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 <a name="uo-self"></a>
 ## UO.Self
 
-[Українська](UO-Topic-character-Part-4#uo-self) · [Русский](RU-UO-Topic-character-Part-4#uo-self) · [English](EN-UO-Topic-character-Part-4#uo-self) · [Deutsch](DE-UO-Topic-character-Part-4#uo-self) · [Français](FR-UO-Topic-character-Part-4#uo-self) · [Italiano](IT-UO-Topic-character-Part-4#uo-self) · [Español](ES-UO-Topic-character-Part-4#uo-self) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-self) · [日本語](JA-UO-Topic-character-Part-4#uo-self) · [한국어](KO-UO-Topic-character-Part-4#uo-self)
+[Українська](UO-Topic-character-Part-4#uoself) · [Русский](RU-UO-Topic-character-Part-4#uoself) · [English](EN-UO-Topic-character-Part-4#uoself) · [Deutsch](DE-UO-Topic-character-Part-4#uoself) · [Français](FR-UO-Topic-character-Part-4#uoself) · [Italiano](IT-UO-Topic-character-Part-4#uoself) · [Español](ES-UO-Topic-character-Part-4#uoself) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uoself) · [日本語](JA-UO-Topic-character-Part-4#uoself) · [한국어](KO-UO-Topic-character-Part-4#uoself)
 
 <a name="uo-self-c-簽章"></a>
 ### C# 簽章
@@ -3688,7 +3688,7 @@ case "self": return new InjectionValue(bridge.Self);
 <a name="uo-setarextparams"></a>
 ## UO.SetARExtParams
 
-[Українська](UO-Topic-character-Part-4#uo-setarextparams) · [Русский](RU-UO-Topic-character-Part-4#uo-setarextparams) · [English](EN-UO-Topic-character-Part-4#uo-setarextparams) · [Deutsch](DE-UO-Topic-character-Part-4#uo-setarextparams) · [Français](FR-UO-Topic-character-Part-4#uo-setarextparams) · [Italiano](IT-UO-Topic-character-Part-4#uo-setarextparams) · [Español](ES-UO-Topic-character-Part-4#uo-setarextparams) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-setarextparams) · [日本語](JA-UO-Topic-character-Part-4#uo-setarextparams) · [한국어](KO-UO-Topic-character-Part-4#uo-setarextparams)
+[Українська](UO-Topic-character-Part-4#uosetarextparams) · [Русский](RU-UO-Topic-character-Part-4#uosetarextparams) · [English](EN-UO-Topic-character-Part-4#uosetarextparams) · [Deutsch](DE-UO-Topic-character-Part-4#uosetarextparams) · [Français](FR-UO-Topic-character-Part-4#uosetarextparams) · [Italiano](IT-UO-Topic-character-Part-4#uosetarextparams) · [Español](ES-UO-Topic-character-Part-4#uosetarextparams) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uosetarextparams) · [日本語](JA-UO-Topic-character-Part-4#uosetarextparams) · [한국어](KO-UO-Topic-character-Part-4#uosetarextparams)
 
 <a name="uo-setarextparams-c-簽章"></a>
 ### C# 簽章
@@ -4042,7 +4042,7 @@ case "setarextparams":
 <a name="uo-setarstatus"></a>
 ## UO.SetARStatus
 
-[Українська](UO-Topic-character-Part-4#uo-setarstatus) · [Русский](RU-UO-Topic-character-Part-4#uo-setarstatus) · [English](EN-UO-Topic-character-Part-4#uo-setarstatus) · [Deutsch](DE-UO-Topic-character-Part-4#uo-setarstatus) · [Français](FR-UO-Topic-character-Part-4#uo-setarstatus) · [Italiano](IT-UO-Topic-character-Part-4#uo-setarstatus) · [Español](ES-UO-Topic-character-Part-4#uo-setarstatus) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-setarstatus) · [日本語](JA-UO-Topic-character-Part-4#uo-setarstatus) · [한국어](KO-UO-Topic-character-Part-4#uo-setarstatus)
+[Українська](UO-Topic-character-Part-4#uosetarstatus) · [Русский](RU-UO-Topic-character-Part-4#uosetarstatus) · [English](EN-UO-Topic-character-Part-4#uosetarstatus) · [Deutsch](DE-UO-Topic-character-Part-4#uosetarstatus) · [Français](FR-UO-Topic-character-Part-4#uosetarstatus) · [Italiano](IT-UO-Topic-character-Part-4#uosetarstatus) · [Español](ES-UO-Topic-character-Part-4#uosetarstatus) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uosetarstatus) · [日本語](JA-UO-Topic-character-Part-4#uosetarstatus) · [한국어](KO-UO-Topic-character-Part-4#uosetarstatus)
 
 <a name="uo-setarstatus-c-簽章"></a>
 ### C# 簽章
@@ -4182,7 +4182,7 @@ case "setarstatus": bridge.SetAutoReconnect(Arg(0)); return InjectionValue.Unit;
 <a name="uo-setarm"></a>
 ## UO.SetArm
 
-[Українська](UO-Topic-character-Part-4#uo-setarm) · [Русский](RU-UO-Topic-character-Part-4#uo-setarm) · [English](EN-UO-Topic-character-Part-4#uo-setarm) · [Deutsch](DE-UO-Topic-character-Part-4#uo-setarm) · [Français](FR-UO-Topic-character-Part-4#uo-setarm) · [Italiano](IT-UO-Topic-character-Part-4#uo-setarm) · [Español](ES-UO-Topic-character-Part-4#uo-setarm) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-setarm) · [日本語](JA-UO-Topic-character-Part-4#uo-setarm) · [한국어](KO-UO-Topic-character-Part-4#uo-setarm)
+[Українська](UO-Topic-character-Part-4#uosetarm) · [Русский](RU-UO-Topic-character-Part-4#uosetarm) · [English](EN-UO-Topic-character-Part-4#uosetarm) · [Deutsch](DE-UO-Topic-character-Part-4#uosetarm) · [Français](FR-UO-Topic-character-Part-4#uosetarm) · [Italiano](IT-UO-Topic-character-Part-4#uosetarm) · [Español](ES-UO-Topic-character-Part-4#uosetarm) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uosetarm) · [日本語](JA-UO-Topic-character-Part-4#uosetarm) · [한국어](KO-UO-Topic-character-Part-4#uosetarm)
 
 <a name="uo-setarm-c-簽章"></a>
 ### C# 簽章
@@ -4209,7 +4209,7 @@ void - 无值。使用單獨的線路撥打電話；不要分配結果或將其�
 - 服裝：層數3,4,5,6,7,8,10,12,13,14,17,18,19,20,22,23,24。武器：僅限1和2。頭髮、鬍鬚、背包、動物和銀行不包含在這些套裝中。
 - 具體的serial已經加載的東西都記錄在自己的層中。再次儲存相同的名稱會取代該條目。空層也有意義：當恢復時，相應的佔用層將被釋放到自己的背包中。因此，已儲存的完全空集會從其圖層中刪除內容。
 - 此集合儲存在運行時狀態中。呼叫本身不會建立文件，也不保證該集將被傳輸到另一個設定檔或新的運行時。首先，將所需的集合儲存為其使用狀態。載入/保存客戶端的一般狀態是一個單獨的機制。
-- [UO.SetDress](ZH-TW-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](ZH-TW-UO-Topic-character#uo-dress) · [UO.DressSavedSet](ZH-TW-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](ZH-TW-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](ZH-TW-UO-Topic-character#uo-arm) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uo-dressspeed)
+- [UO.SetDress](ZH-TW-UO-Topic-character-Part-4#uosetdress) · [UO.Dress](ZH-TW-UO-Topic-character#uodress) · [UO.DressSavedSet](ZH-TW-UO-Topic-character#uodresssavedset) · [UO.SetArm](ZH-TW-UO-Topic-character-Part-4#uosetarm) · [UO.Arm](ZH-TW-UO-Topic-character#uoarm) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uodressspeed)
 - 在常規用戶端主機中，此狀態資料取自GetPersistentState管理器，並且對於同一世界/設定檔的腳本/聊天/巨集是通用的，且不屬於一個腳本。另一個進程或明顯獨立的InjectionRuntimeState具有不同的狀態。載入/清除設定檔可以取代它；已儲存的serial仍然會根據載入的世界進行檢查。
 
 <a name="uo-setarm-獨立的-c-腳本"></a>
@@ -4335,7 +4335,7 @@ public void SetArm(string name)
 <a name="uo-setdress"></a>
 ## UO.SetDress
 
-[Українська](UO-Topic-character-Part-4#uo-setdress) · [Русский](RU-UO-Topic-character-Part-4#uo-setdress) · [English](EN-UO-Topic-character-Part-4#uo-setdress) · [Deutsch](DE-UO-Topic-character-Part-4#uo-setdress) · [Français](FR-UO-Topic-character-Part-4#uo-setdress) · [Italiano](IT-UO-Topic-character-Part-4#uo-setdress) · [Español](ES-UO-Topic-character-Part-4#uo-setdress) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-setdress) · [日本語](JA-UO-Topic-character-Part-4#uo-setdress) · [한국어](KO-UO-Topic-character-Part-4#uo-setdress)
+[Українська](UO-Topic-character-Part-4#uosetdress) · [Русский](RU-UO-Topic-character-Part-4#uosetdress) · [English](EN-UO-Topic-character-Part-4#uosetdress) · [Deutsch](DE-UO-Topic-character-Part-4#uosetdress) · [Français](FR-UO-Topic-character-Part-4#uosetdress) · [Italiano](IT-UO-Topic-character-Part-4#uosetdress) · [Español](ES-UO-Topic-character-Part-4#uosetdress) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uosetdress) · [日本語](JA-UO-Topic-character-Part-4#uosetdress) · [한국어](KO-UO-Topic-character-Part-4#uosetdress)
 
 <a name="uo-setdress-c-簽章"></a>
 ### C# 簽章
@@ -4363,7 +4363,7 @@ void - 无值。使用單獨的線路撥打電話；不要分配結果或將其�
 - 服裝：層數3,4,5,6,7,8,10,12,13,14,17,18,19,20,22,23,24。武器：僅限1和2。頭髮、鬍鬚、背包、動物和銀行不包含在這些套裝中。
 - 具體的serial已經加載的東西都記錄在自己的層中。再次儲存相同的名稱會取代該條目。空層也有意義：當恢復時，相應的佔用層將被釋放到自己的背包中。因此，已儲存的完全空集會從其圖層中刪除內容。
 - 此集合儲存在運行時狀態中。呼叫本身不會建立文件，也不保證該集將被傳輸到另一個設定檔或新的運行時。首先，將所需的集合儲存為其使用狀態。載入/保存客戶端的一般狀態是一個單獨的機制。
-- [UO.SetDress](ZH-TW-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](ZH-TW-UO-Topic-character#uo-dress) · [UO.DressSavedSet](ZH-TW-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](ZH-TW-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](ZH-TW-UO-Topic-character#uo-arm) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uo-dressspeed)
+- [UO.SetDress](ZH-TW-UO-Topic-character-Part-4#uosetdress) · [UO.Dress](ZH-TW-UO-Topic-character#uodress) · [UO.DressSavedSet](ZH-TW-UO-Topic-character#uodresssavedset) · [UO.SetArm](ZH-TW-UO-Topic-character-Part-4#uosetarm) · [UO.Arm](ZH-TW-UO-Topic-character#uoarm) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uodressspeed)
 - 在常規用戶端主機中，此狀態資料取自GetPersistentState管理器，並且對於同一世界/設定檔的腳本/聊天/巨集是通用的，且不屬於一個腳本。另一個進程或明顯獨立的InjectionRuntimeState具有不同的狀態。載入/清除設定檔可以取代它；已儲存的serial仍然會根據載入的世界進行檢查。
 
 <a name="uo-setdress-獨立的-c-腳本"></a>
@@ -4507,7 +4507,7 @@ public void SetDress(string name)
 <a name="uo-setdressspeed"></a>
 ## UO.SetDressSpeed
 
-[Українська](UO-Topic-character-Part-4#uo-setdressspeed) · [Русский](RU-UO-Topic-character-Part-4#uo-setdressspeed) · [English](EN-UO-Topic-character-Part-4#uo-setdressspeed) · [Deutsch](DE-UO-Topic-character-Part-4#uo-setdressspeed) · [Français](FR-UO-Topic-character-Part-4#uo-setdressspeed) · [Italiano](IT-UO-Topic-character-Part-4#uo-setdressspeed) · [Español](ES-UO-Topic-character-Part-4#uo-setdressspeed) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-setdressspeed) · [日本語](JA-UO-Topic-character-Part-4#uo-setdressspeed) · [한국어](KO-UO-Topic-character-Part-4#uo-setdressspeed)
+[Українська](UO-Topic-character-Part-4#uosetdressspeed) · [Русский](RU-UO-Topic-character-Part-4#uosetdressspeed) · [English](EN-UO-Topic-character-Part-4#uosetdressspeed) · [Deutsch](DE-UO-Topic-character-Part-4#uosetdressspeed) · [Français](FR-UO-Topic-character-Part-4#uosetdressspeed) · [Italiano](IT-UO-Topic-character-Part-4#uosetdressspeed) · [Español](ES-UO-Topic-character-Part-4#uosetdressspeed) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uosetdressspeed) · [日本語](JA-UO-Topic-character-Part-4#uosetdressspeed) · [한국어](KO-UO-Topic-character-Part-4#uosetdressspeed)
 
 <a name="uo-setdressspeed-c-簽章"></a>
 ### C# 簽章
@@ -4643,7 +4643,7 @@ public void SetDressSpeed(int delayms) => state.DressSpeed = Math.Max(10, Math.M
 <a name="uo-setstatlockstate"></a>
 ## UO.SetStatLockState
 
-[Українська](UO-Topic-character-Part-4#uo-setstatlockstate) · [Русский](RU-UO-Topic-character-Part-4#uo-setstatlockstate) · [English](EN-UO-Topic-character-Part-4#uo-setstatlockstate) · [Deutsch](DE-UO-Topic-character-Part-4#uo-setstatlockstate) · [Français](FR-UO-Topic-character-Part-4#uo-setstatlockstate) · [Italiano](IT-UO-Topic-character-Part-4#uo-setstatlockstate) · [Español](ES-UO-Topic-character-Part-4#uo-setstatlockstate) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-setstatlockstate) · [日本語](JA-UO-Topic-character-Part-4#uo-setstatlockstate) · [한국어](KO-UO-Topic-character-Part-4#uo-setstatlockstate)
+[Українська](UO-Topic-character-Part-4#uosetstatlockstate) · [Русский](RU-UO-Topic-character-Part-4#uosetstatlockstate) · [English](EN-UO-Topic-character-Part-4#uosetstatlockstate) · [Deutsch](DE-UO-Topic-character-Part-4#uosetstatlockstate) · [Français](FR-UO-Topic-character-Part-4#uosetstatlockstate) · [Italiano](IT-UO-Topic-character-Part-4#uosetstatlockstate) · [Español](ES-UO-Topic-character-Part-4#uosetstatlockstate) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uosetstatlockstate) · [日本語](JA-UO-Topic-character-Part-4#uosetstatlockstate) · [한국어](KO-UO-Topic-character-Part-4#uosetstatlockstate)
 
 <a name="uo-setstatlockstate-c-簽章"></a>
 ### C# 簽章
@@ -4811,7 +4811,7 @@ case "setstatlockstate":
 <a name="uo-setstatstate"></a>
 ## UO.SetStatState
 
-[Українська](UO-Topic-character-Part-4#uo-setstatstate) · [Русский](RU-UO-Topic-character-Part-4#uo-setstatstate) · [English](EN-UO-Topic-character-Part-4#uo-setstatstate) · [Deutsch](DE-UO-Topic-character-Part-4#uo-setstatstate) · [Français](FR-UO-Topic-character-Part-4#uo-setstatstate) · [Italiano](IT-UO-Topic-character-Part-4#uo-setstatstate) · [Español](ES-UO-Topic-character-Part-4#uo-setstatstate) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-setstatstate) · [日本語](JA-UO-Topic-character-Part-4#uo-setstatstate) · [한국어](KO-UO-Topic-character-Part-4#uo-setstatstate)
+[Українська](UO-Topic-character-Part-4#uosetstatstate) · [Русский](RU-UO-Topic-character-Part-4#uosetstatstate) · [English](EN-UO-Topic-character-Part-4#uosetstatstate) · [Deutsch](DE-UO-Topic-character-Part-4#uosetstatstate) · [Français](FR-UO-Topic-character-Part-4#uosetstatstate) · [Italiano](IT-UO-Topic-character-Part-4#uosetstatstate) · [Español](ES-UO-Topic-character-Part-4#uosetstatstate) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uosetstatstate) · [日本語](JA-UO-Topic-character-Part-4#uosetstatstate) · [한국어](KO-UO-Topic-character-Part-4#uosetstatstate)
 
 <a name="uo-setstatstate-c-簽章"></a>
 ### C# 簽章
@@ -4979,7 +4979,7 @@ case "setstatlockstate":
 <a name="uo-sex"></a>
 ## UO.Sex
 
-[Українська](UO-Topic-character-Part-4#uo-sex) · [Русский](RU-UO-Topic-character-Part-4#uo-sex) · [English](EN-UO-Topic-character-Part-4#uo-sex) · [Deutsch](DE-UO-Topic-character-Part-4#uo-sex) · [Français](FR-UO-Topic-character-Part-4#uo-sex) · [Italiano](IT-UO-Topic-character-Part-4#uo-sex) · [Español](ES-UO-Topic-character-Part-4#uo-sex) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-sex) · [日本語](JA-UO-Topic-character-Part-4#uo-sex) · [한국어](KO-UO-Topic-character-Part-4#uo-sex)
+[Українська](UO-Topic-character-Part-4#uosex) · [Русский](RU-UO-Topic-character-Part-4#uosex) · [English](EN-UO-Topic-character-Part-4#uosex) · [Deutsch](DE-UO-Topic-character-Part-4#uosex) · [Français](FR-UO-Topic-character-Part-4#uosex) · [Italiano](IT-UO-Topic-character-Part-4#uosex) · [Español](ES-UO-Topic-character-Part-4#uosex) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uosex) · [日本語](JA-UO-Topic-character-Part-4#uosex) · [한국어](KO-UO-Topic-character-Part-4#uosex)
 
 <a name="uo-sex-c-簽章"></a>
 ### C# 簽章
@@ -5134,7 +5134,7 @@ case "sex": return new InjectionValue(bridge.Sex);
 <a name="uo-stam"></a>
 ## UO.Stam
 
-[Українська](UO-Topic-character-Part-4#uo-stam) · [Русский](RU-UO-Topic-character-Part-4#uo-stam) · [English](EN-UO-Topic-character-Part-4#uo-stam) · [Deutsch](DE-UO-Topic-character-Part-4#uo-stam) · [Français](FR-UO-Topic-character-Part-4#uo-stam) · [Italiano](IT-UO-Topic-character-Part-4#uo-stam) · [Español](ES-UO-Topic-character-Part-4#uo-stam) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-stam) · [日本語](JA-UO-Topic-character-Part-4#uo-stam) · [한국어](KO-UO-Topic-character-Part-4#uo-stam)
+[Українська](UO-Topic-character-Part-4#uostam) · [Русский](RU-UO-Topic-character-Part-4#uostam) · [English](EN-UO-Topic-character-Part-4#uostam) · [Deutsch](DE-UO-Topic-character-Part-4#uostam) · [Français](FR-UO-Topic-character-Part-4#uostam) · [Italiano](IT-UO-Topic-character-Part-4#uostam) · [Español](ES-UO-Topic-character-Part-4#uostam) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uostam) · [日本語](JA-UO-Topic-character-Part-4#uostam) · [한국어](KO-UO-Topic-character-Part-4#uostam)
 
 <a name="uo-stam-c-簽章"></a>
 ### C# 簽章
@@ -5288,7 +5288,7 @@ case "stam": return new InjectionValue(bridge.Stamina);
 <a name="uo-stamina"></a>
 ## UO.Stamina
 
-[Українська](UO-Topic-character-Part-4#uo-stamina) · [Русский](RU-UO-Topic-character-Part-4#uo-stamina) · [English](EN-UO-Topic-character-Part-4#uo-stamina) · [Deutsch](DE-UO-Topic-character-Part-4#uo-stamina) · [Français](FR-UO-Topic-character-Part-4#uo-stamina) · [Italiano](IT-UO-Topic-character-Part-4#uo-stamina) · [Español](ES-UO-Topic-character-Part-4#uo-stamina) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-stamina) · [日本語](JA-UO-Topic-character-Part-4#uo-stamina) · [한국어](KO-UO-Topic-character-Part-4#uo-stamina)
+[Українська](UO-Topic-character-Part-4#uostamina) · [Русский](RU-UO-Topic-character-Part-4#uostamina) · [English](EN-UO-Topic-character-Part-4#uostamina) · [Deutsch](DE-UO-Topic-character-Part-4#uostamina) · [Français](FR-UO-Topic-character-Part-4#uostamina) · [Italiano](IT-UO-Topic-character-Part-4#uostamina) · [Español](ES-UO-Topic-character-Part-4#uostamina) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uostamina) · [日本語](JA-UO-Topic-character-Part-4#uostamina) · [한국어](KO-UO-Topic-character-Part-4#uostamina)
 
 <a name="uo-stamina-c-簽章"></a>
 ### C# 簽章
@@ -5447,7 +5447,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 <a name="uo-str"></a>
 ## UO.Str
 
-[Українська](UO-Topic-character-Part-4#uo-str) · [Русский](RU-UO-Topic-character-Part-4#uo-str) · [English](EN-UO-Topic-character-Part-4#uo-str) · [Deutsch](DE-UO-Topic-character-Part-4#uo-str) · [Français](FR-UO-Topic-character-Part-4#uo-str) · [Italiano](IT-UO-Topic-character-Part-4#uo-str) · [Español](ES-UO-Topic-character-Part-4#uo-str) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-str) · [日本語](JA-UO-Topic-character-Part-4#uo-str) · [한국어](KO-UO-Topic-character-Part-4#uo-str)
+[Українська](UO-Topic-character-Part-4#uostr) · [Русский](RU-UO-Topic-character-Part-4#uostr) · [English](EN-UO-Topic-character-Part-4#uostr) · [Deutsch](DE-UO-Topic-character-Part-4#uostr) · [Français](FR-UO-Topic-character-Part-4#uostr) · [Italiano](IT-UO-Topic-character-Part-4#uostr) · [Español](ES-UO-Topic-character-Part-4#uostr) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uostr) · [日本語](JA-UO-Topic-character-Part-4#uostr) · [한국어](KO-UO-Topic-character-Part-4#uostr)
 
 <a name="uo-str-c-簽章"></a>
 ### C# 簽章
@@ -5613,7 +5613,7 @@ case "str": return new InjectionValue(bridge.Strength);
 <a name="uo-strength"></a>
 ## UO.Strength
 
-[Українська](UO-Topic-character-Part-4#uo-strength) · [Русский](RU-UO-Topic-character-Part-4#uo-strength) · [English](EN-UO-Topic-character-Part-4#uo-strength) · [Deutsch](DE-UO-Topic-character-Part-4#uo-strength) · [Français](FR-UO-Topic-character-Part-4#uo-strength) · [Italiano](IT-UO-Topic-character-Part-4#uo-strength) · [Español](ES-UO-Topic-character-Part-4#uo-strength) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-strength) · [日本語](JA-UO-Topic-character-Part-4#uo-strength) · [한국어](KO-UO-Topic-character-Part-4#uo-strength)
+[Українська](UO-Topic-character-Part-4#uostrength) · [Русский](RU-UO-Topic-character-Part-4#uostrength) · [English](EN-UO-Topic-character-Part-4#uostrength) · [Deutsch](DE-UO-Topic-character-Part-4#uostrength) · [Français](FR-UO-Topic-character-Part-4#uostrength) · [Italiano](IT-UO-Topic-character-Part-4#uostrength) · [Español](ES-UO-Topic-character-Part-4#uostrength) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uostrength) · [日本語](JA-UO-Topic-character-Part-4#uostrength) · [한국어](KO-UO-Topic-character-Part-4#uostrength)
 
 <a name="uo-strength-c-簽章"></a>
 ### C# 簽章
@@ -5784,7 +5784,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 <a name="uo-ticksdead"></a>
 ## UO.TicksDead
 
-[Українська](UO-Topic-character-Part-4#uo-ticksdead) · [Русский](RU-UO-Topic-character-Part-4#uo-ticksdead) · [English](EN-UO-Topic-character-Part-4#uo-ticksdead) · [Deutsch](DE-UO-Topic-character-Part-4#uo-ticksdead) · [Français](FR-UO-Topic-character-Part-4#uo-ticksdead) · [Italiano](IT-UO-Topic-character-Part-4#uo-ticksdead) · [Español](ES-UO-Topic-character-Part-4#uo-ticksdead) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-ticksdead) · [日本語](JA-UO-Topic-character-Part-4#uo-ticksdead) · [한국어](KO-UO-Topic-character-Part-4#uo-ticksdead)
+[Українська](UO-Topic-character-Part-4#uoticksdead) · [Русский](RU-UO-Topic-character-Part-4#uoticksdead) · [English](EN-UO-Topic-character-Part-4#uoticksdead) · [Deutsch](DE-UO-Topic-character-Part-4#uoticksdead) · [Français](FR-UO-Topic-character-Part-4#uoticksdead) · [Italiano](IT-UO-Topic-character-Part-4#uoticksdead) · [Español](ES-UO-Topic-character-Part-4#uoticksdead) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uoticksdead) · [日本語](JA-UO-Topic-character-Part-4#uoticksdead) · [한국어](KO-UO-Topic-character-Part-4#uoticksdead)
 
 <a name="uo-ticksdead-c-簽章"></a>
 ### C# 簽章
@@ -5938,7 +5938,7 @@ public int TicksDead()
 <a name="uo-togglefly"></a>
 ## UO.ToggleFly
 
-[Українська](UO-Topic-character-Part-4#uo-togglefly) · [Русский](RU-UO-Topic-character-Part-4#uo-togglefly) · [English](EN-UO-Topic-character-Part-4#uo-togglefly) · [Deutsch](DE-UO-Topic-character-Part-4#uo-togglefly) · [Français](FR-UO-Topic-character-Part-4#uo-togglefly) · [Italiano](IT-UO-Topic-character-Part-4#uo-togglefly) · [Español](ES-UO-Topic-character-Part-4#uo-togglefly) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-togglefly) · [日本語](JA-UO-Topic-character-Part-4#uo-togglefly) · [한국어](KO-UO-Topic-character-Part-4#uo-togglefly)
+[Українська](UO-Topic-character-Part-4#uotogglefly) · [Русский](RU-UO-Topic-character-Part-4#uotogglefly) · [English](EN-UO-Topic-character-Part-4#uotogglefly) · [Deutsch](DE-UO-Topic-character-Part-4#uotogglefly) · [Français](FR-UO-Topic-character-Part-4#uotogglefly) · [Italiano](IT-UO-Topic-character-Part-4#uotogglefly) · [Español](ES-UO-Topic-character-Part-4#uotogglefly) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uotogglefly) · [日本語](JA-UO-Topic-character-Part-4#uotogglefly) · [한국어](KO-UO-Topic-character-Part-4#uotogglefly)
 
 <a name="uo-togglefly-c-簽章"></a>
 ### C# 簽章

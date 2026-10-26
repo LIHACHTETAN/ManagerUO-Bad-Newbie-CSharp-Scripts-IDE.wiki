@@ -15,7 +15,7 @@
 <a name="uo-findman"></a>
 ## UO.FindMan
 
-[Українська](UO-Topic-search-Part-2#uo-findman) · [Русский](RU-UO-Topic-search-Part-2#uo-findman) · [English](EN-UO-Topic-search-Part-2#uo-findman) · [Deutsch](DE-UO-Topic-search-Part-2#uo-findman) · [Français](FR-UO-Topic-search-Part-2#uo-findman) · [Italiano](IT-UO-Topic-search-Part-2#uo-findman) · [Español](ES-UO-Topic-search-Part-2#uo-findman) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-findman) · [日本語](JA-UO-Topic-search-Part-2#uo-findman) · [한국어](KO-UO-Topic-search-Part-2#uo-findman)
+[Українська](UO-Topic-search-Part-2#uofindman) · [Русский](RU-UO-Topic-search-Part-2#uofindman) · [English](EN-UO-Topic-search-Part-2#uofindman) · [Deutsch](DE-UO-Topic-search-Part-2#uofindman) · [Français](FR-UO-Topic-search-Part-2#uofindman) · [Italiano](IT-UO-Topic-search-Part-2#uofindman) · [Español](ES-UO-Topic-search-Part-2#uofindman) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uofindman) · [日本語](JA-UO-Topic-search-Part-2#uofindman) · [한국어](KO-UO-Topic-search-Part-2#uofindman)
 
 <a name="uo-findman-c-signaturen"></a>
 ### C#-Signaturen
@@ -345,7 +345,7 @@ values => new InjectionValue(CompactFindMan(values))
 <a name="uo-findmobile"></a>
 ## UO.FindMobile
 
-[Українська](UO-Topic-search-Part-2#uo-findmobile) · [Русский](RU-UO-Topic-search-Part-2#uo-findmobile) · [English](EN-UO-Topic-search-Part-2#uo-findmobile) · [Deutsch](DE-UO-Topic-search-Part-2#uo-findmobile) · [Français](FR-UO-Topic-search-Part-2#uo-findmobile) · [Italiano](IT-UO-Topic-search-Part-2#uo-findmobile) · [Español](ES-UO-Topic-search-Part-2#uo-findmobile) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-findmobile) · [日本語](JA-UO-Topic-search-Part-2#uo-findmobile) · [한국어](KO-UO-Topic-search-Part-2#uo-findmobile)
+[Українська](UO-Topic-search-Part-2#uofindmobile) · [Русский](RU-UO-Topic-search-Part-2#uofindmobile) · [English](EN-UO-Topic-search-Part-2#uofindmobile) · [Deutsch](DE-UO-Topic-search-Part-2#uofindmobile) · [Français](FR-UO-Topic-search-Part-2#uofindmobile) · [Italiano](IT-UO-Topic-search-Part-2#uofindmobile) · [Español](ES-UO-Topic-search-Part-2#uofindmobile) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uofindmobile) · [日本語](JA-UO-Topic-search-Part-2#uofindmobile) · [한국어](KO-UO-Topic-search-Part-2#uofindmobile)
 
 <a name="uo-findmobile-c-signaturen"></a>
 ### C#-Signaturen
@@ -669,7 +669,7 @@ values => new InjectionValue(
 <a name="uo-findnotoriety"></a>
 ## UO.FindNotoriety
 
-[Українська](UO-Topic-search-Part-2#uo-findnotoriety) · [Русский](RU-UO-Topic-search-Part-2#uo-findnotoriety) · [English](EN-UO-Topic-search-Part-2#uo-findnotoriety) · [Deutsch](DE-UO-Topic-search-Part-2#uo-findnotoriety) · [Français](FR-UO-Topic-search-Part-2#uo-findnotoriety) · [Italiano](IT-UO-Topic-search-Part-2#uo-findnotoriety) · [Español](ES-UO-Topic-search-Part-2#uo-findnotoriety) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-findnotoriety) · [日本語](JA-UO-Topic-search-Part-2#uo-findnotoriety) · [한국어](KO-UO-Topic-search-Part-2#uo-findnotoriety)
+[Українська](UO-Topic-search-Part-2#uofindnotoriety) · [Русский](RU-UO-Topic-search-Part-2#uofindnotoriety) · [English](EN-UO-Topic-search-Part-2#uofindnotoriety) · [Deutsch](DE-UO-Topic-search-Part-2#uofindnotoriety) · [Français](FR-UO-Topic-search-Part-2#uofindnotoriety) · [Italiano](IT-UO-Topic-search-Part-2#uofindnotoriety) · [Español](ES-UO-Topic-search-Part-2#uofindnotoriety) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uofindnotoriety) · [日本語](JA-UO-Topic-search-Part-2#uofindnotoriety) · [한국어](KO-UO-Topic-search-Part-2#uofindnotoriety)
 
 <a name="uo-findnotoriety-c-signaturen"></a>
 ### C#-Signaturen
@@ -940,7 +940,7 @@ values => new InjectionValue(CompactFindNotoriety(values))
 <a name="uo-findquantity"></a>
 ## UO.FindQuantity
 
-[Українська](UO-Topic-search-Part-2#uo-findquantity) · [Русский](RU-UO-Topic-search-Part-2#uo-findquantity) · [English](EN-UO-Topic-search-Part-2#uo-findquantity) · [Deutsch](DE-UO-Topic-search-Part-2#uo-findquantity) · [Français](FR-UO-Topic-search-Part-2#uo-findquantity) · [Italiano](IT-UO-Topic-search-Part-2#uo-findquantity) · [Español](ES-UO-Topic-search-Part-2#uo-findquantity) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-findquantity) · [日本語](JA-UO-Topic-search-Part-2#uo-findquantity) · [한국어](KO-UO-Topic-search-Part-2#uo-findquantity)
+[Українська](UO-Topic-search-Part-2#uofindquantity) · [Русский](RU-UO-Topic-search-Part-2#uofindquantity) · [English](EN-UO-Topic-search-Part-2#uofindquantity) · [Deutsch](DE-UO-Topic-search-Part-2#uofindquantity) · [Français](FR-UO-Topic-search-Part-2#uofindquantity) · [Italiano](IT-UO-Topic-search-Part-2#uofindquantity) · [Español](ES-UO-Topic-search-Part-2#uofindquantity) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uofindquantity) · [日本語](JA-UO-Topic-search-Part-2#uofindquantity) · [한국어](KO-UO-Topic-search-Part-2#uofindquantity)
 
 <a name="uo-findquantity-c-signaturen"></a>
 ### C#-Signaturen
@@ -1090,7 +1090,7 @@ case "findquantity": return new InjectionValue(bridge.FindQuantity());
 <a name="uo-findtype"></a>
 ## UO.FindType
 
-[Українська](UO-Topic-search-Part-2#uo-findtype) · [Русский](RU-UO-Topic-search-Part-2#uo-findtype) · [English](EN-UO-Topic-search-Part-2#uo-findtype) · [Deutsch](DE-UO-Topic-search-Part-2#uo-findtype) · [Français](FR-UO-Topic-search-Part-2#uo-findtype) · [Italiano](IT-UO-Topic-search-Part-2#uo-findtype) · [Español](ES-UO-Topic-search-Part-2#uo-findtype) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-findtype) · [日本語](JA-UO-Topic-search-Part-2#uo-findtype) · [한국어](KO-UO-Topic-search-Part-2#uo-findtype)
+[Українська](UO-Topic-search-Part-2#uofindtype) · [Русский](RU-UO-Topic-search-Part-2#uofindtype) · [English](EN-UO-Topic-search-Part-2#uofindtype) · [Deutsch](DE-UO-Topic-search-Part-2#uofindtype) · [Français](FR-UO-Topic-search-Part-2#uofindtype) · [Italiano](IT-UO-Topic-search-Part-2#uofindtype) · [Español](ES-UO-Topic-search-Part-2#uofindtype) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uofindtype) · [日本語](JA-UO-Topic-search-Part-2#uofindtype) · [한국어](KO-UO-Topic-search-Part-2#uofindtype)
 
 <a name="uo-findtype-c-signaturen"></a>
 ### C#-Signaturen
@@ -1672,7 +1672,7 @@ values => CompactFindTypeExtended(values)
 <a name="uo-findtypeex"></a>
 ## UO.FindTypeEx
 
-[Українська](UO-Topic-search-Part-2#uo-findtypeex) · [Русский](RU-UO-Topic-search-Part-2#uo-findtypeex) · [English](EN-UO-Topic-search-Part-2#uo-findtypeex) · [Deutsch](DE-UO-Topic-search-Part-2#uo-findtypeex) · [Français](FR-UO-Topic-search-Part-2#uo-findtypeex) · [Italiano](IT-UO-Topic-search-Part-2#uo-findtypeex) · [Español](ES-UO-Topic-search-Part-2#uo-findtypeex) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-findtypeex) · [日本語](JA-UO-Topic-search-Part-2#uo-findtypeex) · [한국어](KO-UO-Topic-search-Part-2#uo-findtypeex)
+[Українська](UO-Topic-search-Part-2#uofindtypeex) · [Русский](RU-UO-Topic-search-Part-2#uofindtypeex) · [English](EN-UO-Topic-search-Part-2#uofindtypeex) · [Deutsch](DE-UO-Topic-search-Part-2#uofindtypeex) · [Français](FR-UO-Topic-search-Part-2#uofindtypeex) · [Italiano](IT-UO-Topic-search-Part-2#uofindtypeex) · [Español](ES-UO-Topic-search-Part-2#uofindtypeex) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uofindtypeex) · [日本語](JA-UO-Topic-search-Part-2#uofindtypeex) · [한국어](KO-UO-Topic-search-Part-2#uofindtypeex)
 
 <a name="uo-findtypeex-c-signaturen"></a>
 ### C#-Signaturen
@@ -1867,7 +1867,7 @@ case "findtypeex": return new InjectionValue(bridge.FindType(ResolveType(argumen
 <a name="uo-findtypesarrayex"></a>
 ## UO.FindTypesArrayEx
 
-[Українська](UO-Topic-search-Part-2#uo-findtypesarrayex) · [Русский](RU-UO-Topic-search-Part-2#uo-findtypesarrayex) · [English](EN-UO-Topic-search-Part-2#uo-findtypesarrayex) · [Deutsch](DE-UO-Topic-search-Part-2#uo-findtypesarrayex) · [Français](FR-UO-Topic-search-Part-2#uo-findtypesarrayex) · [Italiano](IT-UO-Topic-search-Part-2#uo-findtypesarrayex) · [Español](ES-UO-Topic-search-Part-2#uo-findtypesarrayex) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-findtypesarrayex) · [日本語](JA-UO-Topic-search-Part-2#uo-findtypesarrayex) · [한국어](KO-UO-Topic-search-Part-2#uo-findtypesarrayex)
+[Українська](UO-Topic-search-Part-2#uofindtypesarrayex) · [Русский](RU-UO-Topic-search-Part-2#uofindtypesarrayex) · [English](EN-UO-Topic-search-Part-2#uofindtypesarrayex) · [Deutsch](DE-UO-Topic-search-Part-2#uofindtypesarrayex) · [Français](FR-UO-Topic-search-Part-2#uofindtypesarrayex) · [Italiano](IT-UO-Topic-search-Part-2#uofindtypesarrayex) · [Español](ES-UO-Topic-search-Part-2#uofindtypesarrayex) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uofindtypesarrayex) · [日本語](JA-UO-Topic-search-Part-2#uofindtypesarrayex) · [한국어](KO-UO-Topic-search-Part-2#uofindtypesarrayex)
 
 <a name="uo-findtypesarrayex-c-signaturen"></a>
 ### C#-Signaturen
@@ -2067,7 +2067,7 @@ case "findtypesarrayex":
 <a name="uo-findvertical"></a>
 ## UO.FindVertical
 
-[Українська](UO-Topic-search-Part-2#uo-findvertical) · [Русский](RU-UO-Topic-search-Part-2#uo-findvertical) · [English](EN-UO-Topic-search-Part-2#uo-findvertical) · [Deutsch](DE-UO-Topic-search-Part-2#uo-findvertical) · [Français](FR-UO-Topic-search-Part-2#uo-findvertical) · [Italiano](IT-UO-Topic-search-Part-2#uo-findvertical) · [Español](ES-UO-Topic-search-Part-2#uo-findvertical) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-findvertical) · [日本語](JA-UO-Topic-search-Part-2#uo-findvertical) · [한국어](KO-UO-Topic-search-Part-2#uo-findvertical)
+[Українська](UO-Topic-search-Part-2#uofindvertical) · [Русский](RU-UO-Topic-search-Part-2#uofindvertical) · [English](EN-UO-Topic-search-Part-2#uofindvertical) · [Deutsch](DE-UO-Topic-search-Part-2#uofindvertical) · [Français](FR-UO-Topic-search-Part-2#uofindvertical) · [Italiano](IT-UO-Topic-search-Part-2#uofindvertical) · [Español](ES-UO-Topic-search-Part-2#uofindvertical) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uofindvertical) · [日本語](JA-UO-Topic-search-Part-2#uofindvertical) · [한국어](KO-UO-Topic-search-Part-2#uofindvertical)
 
 <a name="uo-findvertical-c-signaturen"></a>
 ### C#-Signaturen
@@ -2284,7 +2284,7 @@ case "findvertical":
 <a name="uo-getfindedlist"></a>
 ## UO.GetFindedList
 
-[Українська](UO-Topic-search-Part-2#uo-getfindedlist) · [Русский](RU-UO-Topic-search-Part-2#uo-getfindedlist) · [English](EN-UO-Topic-search-Part-2#uo-getfindedlist) · [Deutsch](DE-UO-Topic-search-Part-2#uo-getfindedlist) · [Français](FR-UO-Topic-search-Part-2#uo-getfindedlist) · [Italiano](IT-UO-Topic-search-Part-2#uo-getfindedlist) · [Español](ES-UO-Topic-search-Part-2#uo-getfindedlist) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-getfindedlist) · [日本語](JA-UO-Topic-search-Part-2#uo-getfindedlist) · [한국어](KO-UO-Topic-search-Part-2#uo-getfindedlist)
+[Українська](UO-Topic-search-Part-2#uogetfindedlist) · [Русский](RU-UO-Topic-search-Part-2#uogetfindedlist) · [English](EN-UO-Topic-search-Part-2#uogetfindedlist) · [Deutsch](DE-UO-Topic-search-Part-2#uogetfindedlist) · [Français](FR-UO-Topic-search-Part-2#uogetfindedlist) · [Italiano](IT-UO-Topic-search-Part-2#uogetfindedlist) · [Español](ES-UO-Topic-search-Part-2#uogetfindedlist) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uogetfindedlist) · [日本語](JA-UO-Topic-search-Part-2#uogetfindedlist) · [한국어](KO-UO-Topic-search-Part-2#uogetfindedlist)
 
 <a name="uo-getfindedlist-c-signaturen"></a>
 ### C#-Signaturen
@@ -2459,7 +2459,7 @@ case "getfindedlist":
 <a name="uo-getfounditems"></a>
 ## UO.GetFoundItems
 
-[Українська](UO-Topic-search-Part-2#uo-getfounditems) · [Русский](RU-UO-Topic-search-Part-2#uo-getfounditems) · [English](EN-UO-Topic-search-Part-2#uo-getfounditems) · [Deutsch](DE-UO-Topic-search-Part-2#uo-getfounditems) · [Français](FR-UO-Topic-search-Part-2#uo-getfounditems) · [Italiano](IT-UO-Topic-search-Part-2#uo-getfounditems) · [Español](ES-UO-Topic-search-Part-2#uo-getfounditems) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-getfounditems) · [日本語](JA-UO-Topic-search-Part-2#uo-getfounditems) · [한국어](KO-UO-Topic-search-Part-2#uo-getfounditems)
+[Українська](UO-Topic-search-Part-2#uogetfounditems) · [Русский](RU-UO-Topic-search-Part-2#uogetfounditems) · [English](EN-UO-Topic-search-Part-2#uogetfounditems) · [Deutsch](DE-UO-Topic-search-Part-2#uogetfounditems) · [Français](FR-UO-Topic-search-Part-2#uogetfounditems) · [Italiano](IT-UO-Topic-search-Part-2#uogetfounditems) · [Español](ES-UO-Topic-search-Part-2#uogetfounditems) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uogetfounditems) · [日本語](JA-UO-Topic-search-Part-2#uogetfounditems) · [한국어](KO-UO-Topic-search-Part-2#uogetfounditems)
 
 <a name="uo-getfounditems-c-signaturen"></a>
 ### C#-Signaturen
@@ -2634,7 +2634,7 @@ case "getfounditems":
 <a name="uo-getignorelist"></a>
 ## UO.GetIgnoreList
 
-[Українська](UO-Topic-search-Part-2#uo-getignorelist) · [Русский](RU-UO-Topic-search-Part-2#uo-getignorelist) · [English](EN-UO-Topic-search-Part-2#uo-getignorelist) · [Deutsch](DE-UO-Topic-search-Part-2#uo-getignorelist) · [Français](FR-UO-Topic-search-Part-2#uo-getignorelist) · [Italiano](IT-UO-Topic-search-Part-2#uo-getignorelist) · [Español](ES-UO-Topic-search-Part-2#uo-getignorelist) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-getignorelist) · [日本語](JA-UO-Topic-search-Part-2#uo-getignorelist) · [한국어](KO-UO-Topic-search-Part-2#uo-getignorelist)
+[Українська](UO-Topic-search-Part-2#uogetignorelist) · [Русский](RU-UO-Topic-search-Part-2#uogetignorelist) · [English](EN-UO-Topic-search-Part-2#uogetignorelist) · [Deutsch](DE-UO-Topic-search-Part-2#uogetignorelist) · [Français](FR-UO-Topic-search-Part-2#uogetignorelist) · [Italiano](IT-UO-Topic-search-Part-2#uogetignorelist) · [Español](ES-UO-Topic-search-Part-2#uogetignorelist) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uogetignorelist) · [日本語](JA-UO-Topic-search-Part-2#uogetignorelist) · [한국어](KO-UO-Topic-search-Part-2#uogetignorelist)
 
 <a name="uo-getignorelist-c-signaturen"></a>
 ### C#-Signaturen
@@ -2804,7 +2804,7 @@ case "getignorelist":
 <a name="uo-getworlditems"></a>
 ## UO.GetWorldItems
 
-[Українська](UO-Topic-search-Part-2#uo-getworlditems) · [Русский](RU-UO-Topic-search-Part-2#uo-getworlditems) · [English](EN-UO-Topic-search-Part-2#uo-getworlditems) · [Deutsch](DE-UO-Topic-search-Part-2#uo-getworlditems) · [Français](FR-UO-Topic-search-Part-2#uo-getworlditems) · [Italiano](IT-UO-Topic-search-Part-2#uo-getworlditems) · [Español](ES-UO-Topic-search-Part-2#uo-getworlditems) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-getworlditems) · [日本語](JA-UO-Topic-search-Part-2#uo-getworlditems) · [한국어](KO-UO-Topic-search-Part-2#uo-getworlditems)
+[Українська](UO-Topic-search-Part-2#uogetworlditems) · [Русский](RU-UO-Topic-search-Part-2#uogetworlditems) · [English](EN-UO-Topic-search-Part-2#uogetworlditems) · [Deutsch](DE-UO-Topic-search-Part-2#uogetworlditems) · [Français](FR-UO-Topic-search-Part-2#uogetworlditems) · [Italiano](IT-UO-Topic-search-Part-2#uogetworlditems) · [Español](ES-UO-Topic-search-Part-2#uogetworlditems) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uogetworlditems) · [日本語](JA-UO-Topic-search-Part-2#uogetworlditems) · [한국어](KO-UO-Topic-search-Part-2#uogetworlditems)
 
 <a name="uo-getworlditems-c-signaturen"></a>
 ### C#-Signaturen
@@ -3089,7 +3089,7 @@ values => CompactGetWorldItems(values)
 <a name="uo-ignore"></a>
 ## UO.Ignore
 
-[Українська](UO-Topic-search-Part-2#uo-ignore) · [Русский](RU-UO-Topic-search-Part-2#uo-ignore) · [English](EN-UO-Topic-search-Part-2#uo-ignore) · [Deutsch](DE-UO-Topic-search-Part-2#uo-ignore) · [Français](FR-UO-Topic-search-Part-2#uo-ignore) · [Italiano](IT-UO-Topic-search-Part-2#uo-ignore) · [Español](ES-UO-Topic-search-Part-2#uo-ignore) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-ignore) · [日本語](JA-UO-Topic-search-Part-2#uo-ignore) · [한국어](KO-UO-Topic-search-Part-2#uo-ignore)
+[Українська](UO-Topic-search-Part-2#uoignore) · [Русский](RU-UO-Topic-search-Part-2#uoignore) · [English](EN-UO-Topic-search-Part-2#uoignore) · [Deutsch](DE-UO-Topic-search-Part-2#uoignore) · [Français](FR-UO-Topic-search-Part-2#uoignore) · [Italiano](IT-UO-Topic-search-Part-2#uoignore) · [Español](ES-UO-Topic-search-Part-2#uoignore) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uoignore) · [日本語](JA-UO-Topic-search-Part-2#uoignore) · [한국어](KO-UO-Topic-search-Part-2#uoignore)
 
 <a name="uo-ignore-c-signaturen"></a>
 ### C#-Signaturen
@@ -3318,7 +3318,7 @@ public void Ignore(InjectionValue id, InjectionValue stateValue)
 <a name="uo-ignoreoff"></a>
 ## UO.IgnoreOff
 
-[Українська](UO-Topic-search-Part-2#uo-ignoreoff) · [Русский](RU-UO-Topic-search-Part-2#uo-ignoreoff) · [English](EN-UO-Topic-search-Part-2#uo-ignoreoff) · [Deutsch](DE-UO-Topic-search-Part-2#uo-ignoreoff) · [Français](FR-UO-Topic-search-Part-2#uo-ignoreoff) · [Italiano](IT-UO-Topic-search-Part-2#uo-ignoreoff) · [Español](ES-UO-Topic-search-Part-2#uo-ignoreoff) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-ignoreoff) · [日本語](JA-UO-Topic-search-Part-2#uo-ignoreoff) · [한국어](KO-UO-Topic-search-Part-2#uo-ignoreoff)
+[Українська](UO-Topic-search-Part-2#uoignoreoff) · [Русский](RU-UO-Topic-search-Part-2#uoignoreoff) · [English](EN-UO-Topic-search-Part-2#uoignoreoff) · [Deutsch](DE-UO-Topic-search-Part-2#uoignoreoff) · [Français](FR-UO-Topic-search-Part-2#uoignoreoff) · [Italiano](IT-UO-Topic-search-Part-2#uoignoreoff) · [Español](ES-UO-Topic-search-Part-2#uoignoreoff) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uoignoreoff) · [日本語](JA-UO-Topic-search-Part-2#uoignoreoff) · [한국어](KO-UO-Topic-search-Part-2#uoignoreoff)
 
 <a name="uo-ignoreoff-c-signaturen"></a>
 ### C#-Signaturen
@@ -3477,7 +3477,7 @@ case "ignoreoff": bridge.Unignore(Arg(0)); return InjectionValue.Unit;
 <a name="uo-ignorereset"></a>
 ## UO.IgnoreReset
 
-[Українська](UO-Topic-search-Part-2#uo-ignorereset) · [Русский](RU-UO-Topic-search-Part-2#uo-ignorereset) · [English](EN-UO-Topic-search-Part-2#uo-ignorereset) · [Deutsch](DE-UO-Topic-search-Part-2#uo-ignorereset) · [Français](FR-UO-Topic-search-Part-2#uo-ignorereset) · [Italiano](IT-UO-Topic-search-Part-2#uo-ignorereset) · [Español](ES-UO-Topic-search-Part-2#uo-ignorereset) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-ignorereset) · [日本語](JA-UO-Topic-search-Part-2#uo-ignorereset) · [한국어](KO-UO-Topic-search-Part-2#uo-ignorereset)
+[Українська](UO-Topic-search-Part-2#uoignorereset) · [Русский](RU-UO-Topic-search-Part-2#uoignorereset) · [English](EN-UO-Topic-search-Part-2#uoignorereset) · [Deutsch](DE-UO-Topic-search-Part-2#uoignorereset) · [Français](FR-UO-Topic-search-Part-2#uoignorereset) · [Italiano](IT-UO-Topic-search-Part-2#uoignorereset) · [Español](ES-UO-Topic-search-Part-2#uoignorereset) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uoignorereset) · [日本語](JA-UO-Topic-search-Part-2#uoignorereset) · [한국어](KO-UO-Topic-search-Part-2#uoignorereset)
 
 <a name="uo-ignorereset-c-signaturen"></a>
 ### C#-Signaturen
@@ -3707,7 +3707,7 @@ ClassicUOInjectionApiBridge -> YokoInfoReport -> YokoInfoGump
 <a name="uo-mfgi"></a>
 ## UO.MFGI
 
-[Українська](UO-Topic-search-Part-2#uo-mfgi) · [Русский](RU-UO-Topic-search-Part-2#uo-mfgi) · [English](EN-UO-Topic-search-Part-2#uo-mfgi) · [Deutsch](DE-UO-Topic-search-Part-2#uo-mfgi) · [Français](FR-UO-Topic-search-Part-2#uo-mfgi) · [Italiano](IT-UO-Topic-search-Part-2#uo-mfgi) · [Español](ES-UO-Topic-search-Part-2#uo-mfgi) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-mfgi) · [日本語](JA-UO-Topic-search-Part-2#uo-mfgi) · [한국어](KO-UO-Topic-search-Part-2#uo-mfgi)
+[Українська](UO-Topic-search-Part-2#uomfgi) · [Русский](RU-UO-Topic-search-Part-2#uomfgi) · [English](EN-UO-Topic-search-Part-2#uomfgi) · [Deutsch](DE-UO-Topic-search-Part-2#uomfgi) · [Français](FR-UO-Topic-search-Part-2#uomfgi) · [Italiano](IT-UO-Topic-search-Part-2#uomfgi) · [Español](ES-UO-Topic-search-Part-2#uomfgi) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uomfgi) · [日本語](JA-UO-Topic-search-Part-2#uomfgi) · [한국어](KO-UO-Topic-search-Part-2#uomfgi)
 
 <a name="uo-mfgi-c-signaturen"></a>
 ### C#-Signaturen
@@ -3848,7 +3848,7 @@ case "mfgi":
 <a name="uo-selectignorelist"></a>
 ## UO.SelectIgnoreList
 
-[Українська](UO-Topic-search-Part-2#uo-selectignorelist) · [Русский](RU-UO-Topic-search-Part-2#uo-selectignorelist) · [English](EN-UO-Topic-search-Part-2#uo-selectignorelist) · [Deutsch](DE-UO-Topic-search-Part-2#uo-selectignorelist) · [Français](FR-UO-Topic-search-Part-2#uo-selectignorelist) · [Italiano](IT-UO-Topic-search-Part-2#uo-selectignorelist) · [Español](ES-UO-Topic-search-Part-2#uo-selectignorelist) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-selectignorelist) · [日本語](JA-UO-Topic-search-Part-2#uo-selectignorelist) · [한국어](KO-UO-Topic-search-Part-2#uo-selectignorelist)
+[Українська](UO-Topic-search-Part-2#uoselectignorelist) · [Русский](RU-UO-Topic-search-Part-2#uoselectignorelist) · [English](EN-UO-Topic-search-Part-2#uoselectignorelist) · [Deutsch](DE-UO-Topic-search-Part-2#uoselectignorelist) · [Français](FR-UO-Topic-search-Part-2#uoselectignorelist) · [Italiano](IT-UO-Topic-search-Part-2#uoselectignorelist) · [Español](ES-UO-Topic-search-Part-2#uoselectignorelist) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uoselectignorelist) · [日本語](JA-UO-Topic-search-Part-2#uoselectignorelist) · [한국어](KO-UO-Topic-search-Part-2#uoselectignorelist)
 
 <a name="uo-selectignorelist-c-signaturen"></a>
 ### C#-Signaturen
@@ -4013,7 +4013,7 @@ case "selectignorelist": state.SelectedIgnoreList = Text(0).Trim(); break;
 <a name="uo-setbadlocation"></a>
 ## UO.SetBadLocation
 
-[Українська](UO-Topic-search-Part-2#uo-setbadlocation) · [Русский](RU-UO-Topic-search-Part-2#uo-setbadlocation) · [English](EN-UO-Topic-search-Part-2#uo-setbadlocation) · [Deutsch](DE-UO-Topic-search-Part-2#uo-setbadlocation) · [Français](FR-UO-Topic-search-Part-2#uo-setbadlocation) · [Italiano](IT-UO-Topic-search-Part-2#uo-setbadlocation) · [Español](ES-UO-Topic-search-Part-2#uo-setbadlocation) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-setbadlocation) · [日本語](JA-UO-Topic-search-Part-2#uo-setbadlocation) · [한국어](KO-UO-Topic-search-Part-2#uo-setbadlocation)
+[Українська](UO-Topic-search-Part-2#uosetbadlocation) · [Русский](RU-UO-Topic-search-Part-2#uosetbadlocation) · [English](EN-UO-Topic-search-Part-2#uosetbadlocation) · [Deutsch](DE-UO-Topic-search-Part-2#uosetbadlocation) · [Français](FR-UO-Topic-search-Part-2#uosetbadlocation) · [Italiano](IT-UO-Topic-search-Part-2#uosetbadlocation) · [Español](ES-UO-Topic-search-Part-2#uosetbadlocation) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uosetbadlocation) · [日本語](JA-UO-Topic-search-Part-2#uosetbadlocation) · [한국어](KO-UO-Topic-search-Part-2#uosetbadlocation)
 
 <a name="uo-setbadlocation-c-signaturen"></a>
 ### C#-Signaturen
@@ -4174,7 +4174,7 @@ case "setbadlocation":
 <a name="uo-setbadobject"></a>
 ## UO.SetBadObject
 
-[Українська](UO-Topic-search-Part-2#uo-setbadobject) · [Русский](RU-UO-Topic-search-Part-2#uo-setbadobject) · [English](EN-UO-Topic-search-Part-2#uo-setbadobject) · [Deutsch](DE-UO-Topic-search-Part-2#uo-setbadobject) · [Français](FR-UO-Topic-search-Part-2#uo-setbadobject) · [Italiano](IT-UO-Topic-search-Part-2#uo-setbadobject) · [Español](ES-UO-Topic-search-Part-2#uo-setbadobject) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-setbadobject) · [日本語](JA-UO-Topic-search-Part-2#uo-setbadobject) · [한국어](KO-UO-Topic-search-Part-2#uo-setbadobject)
+[Українська](UO-Topic-search-Part-2#uosetbadobject) · [Русский](RU-UO-Topic-search-Part-2#uosetbadobject) · [English](EN-UO-Topic-search-Part-2#uosetbadobject) · [Deutsch](DE-UO-Topic-search-Part-2#uosetbadobject) · [Français](FR-UO-Topic-search-Part-2#uosetbadobject) · [Italiano](IT-UO-Topic-search-Part-2#uosetbadobject) · [Español](ES-UO-Topic-search-Part-2#uosetbadobject) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uosetbadobject) · [日本語](JA-UO-Topic-search-Part-2#uosetbadobject) · [한국어](KO-UO-Topic-search-Part-2#uosetbadobject)
 
 <a name="uo-setbadobject-c-signaturen"></a>
 ### C#-Signaturen

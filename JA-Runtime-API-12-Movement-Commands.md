@@ -7,7 +7,7 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-addstep"></a>
-### [UO.AddStep](JA-UO-Topic-movement#uo-addstep)
+### [UO.AddStep](JA-UO-Topic-movement#uoaddstep)
 
 [移動](JA-UO-Topic-movement)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-cancelmove"></a>
-### [UO.CancelMove](JA-UO-Topic-movement#uo-cancelmove)
+### [UO.CancelMove](JA-UO-Topic-movement#uocancelmove)
 
 [移動](JA-UO-Topic-movement)
 
@@ -23,7 +23,7 @@ MoveOff を介したスクリプトによるさらなる移動の許可を無効
 
 
 <a id="api-uo-fixwalk"></a>
-### [UO.FixWalk](JA-UO-Topic-movement#uo-fixwalk)
+### [UO.FixWalk](JA-UO-Topic-movement#uofixwalk)
 
 [移動](JA-UO-Topic-movement)
 
@@ -31,7 +31,7 @@ MoveOff を介したスクリプトによるさらなる移動の許可を無効
 
 
 <a id="api-uo-getdirection"></a>
-### [UO.GetDirection](JA-UO-Topic-movement#uo-getdirection)
+### [UO.GetDirection](JA-UO-Topic-movement#uogetdirection)
 
 [移動](JA-UO-Topic-movement)
 
@@ -39,7 +39,7 @@ MoveOff を介したスクリプトによるさらなる移動の許可を無効
 
 
 <a id="api-uo-getnextstepz"></a>
-### [UO.GetNextStepZ](JA-UO-Topic-world-geometry#uo-getnextstepz)
+### [UO.GetNextStepZ](JA-UO-Topic-world-geometry#uogetnextstepz)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -47,7 +47,7 @@ MoveOff を介したスクリプトによるさらなる移動の許可を無効
 
 
 <a id="api-uo-getwalkmounttimer"></a>
-### [UO.GetWalkMountTimer](JA-UO-Topic-movement#uo-getwalkmounttimer)
+### [UO.GetWalkMountTimer](JA-UO-Topic-movement#uogetwalkmounttimer)
 
 [移動](JA-UO-Topic-movement)
 
@@ -55,7 +55,7 @@ MoveOff を介したスクリプトによるさらなる移動の許可を無効
 
 
 <a id="api-uo-getwalkunmounttimer"></a>
-### [UO.GetWalkUnmountTimer](JA-UO-Topic-movement#uo-getwalkunmounttimer)
+### [UO.GetWalkUnmountTimer](JA-UO-Topic-movement#uogetwalkunmounttimer)
 
 [移動](JA-UO-Topic-movement)
 
@@ -63,7 +63,7 @@ MoveOff を介したスクリプトによるさらなる移動の許可を無効
 
 
 <a id="api-uo-laststepquseddoor"></a>
-### [UO.LastStepQUsedDoor](JA-UO-Topic-movement#uo-laststepquseddoor)
+### [UO.LastStepQUsedDoor](JA-UO-Topic-movement#uolaststepquseddoor)
 
 [移動](JA-UO-Topic-movement)
 
@@ -71,7 +71,7 @@ MoveOff を介したスクリプトによるさらなる移動の許可を無効
 
 
 <a id="api-uo-massmove"></a>
-### [UO.MassMove](JA-UO-Topic-items#uo-massmove)
+### [UO.MassMove](JA-UO-Topic-items#uomassmove-1)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -79,7 +79,7 @@ MoveOff を介したスクリプトによるさらなる移動の許可を無効
 
 
 <a id="api-uo-masspricemove"></a>
-### [UO.MassPriceMove](JA-UO-Topic-shops-vendors#uo-masspricemove)
+### [UO.MassPriceMove](JA-UO-Topic-shops-vendors#uomasspricemove-1)
 
 [ショップ＆ベンダー](JA-UO-Topic-shops-vendors)
 
@@ -87,7 +87,7 @@ MoveOff を介したスクリプトによるさらなる移動の許可を無効
 
 
 <a id="api-uo-move"></a>
-### [UO.Move](JA-UO-Topic-movement#uo-move)
+### [UO.Move](JA-UO-Topic-movement#uomove)
 
 [移動](JA-UO-Topic-movement)
 
@@ -95,7 +95,7 @@ MoveOff を介したスクリプトによるさらなる移動の許可を無効
 
 
 <a id="api-uo-movebetweentwocorners"></a>
-### [UO.moveBetweenTwoCorners](JA-UO-Topic-movement-Part-2#uo-movebetweentwocorners)
+### [UO.moveBetweenTwoCorners](JA-UO-Topic-movement-Part-2#uomovebetweentwocorners)
 
 [移動](JA-UO-Topic-movement)
 
@@ -103,7 +103,7 @@ MoveOff を介したスクリプトによるさらなる移動の許可を無効
 
 
 <a id="api-uo-moveboat"></a>
-### [UO.MoveBoat](JA-UO-Topic-boats#uo-moveboat)
+### [UO.MoveBoat](JA-UO-Topic-boats#uomoveboat-1)
 
 [ボート](JA-UO-Topic-boats)
 
@@ -111,7 +111,7 @@ MoveOff を介したスクリプトによるさらなる移動の許可を無効
 
 
 <a id="api-uo-moveexitondisconnect"></a>
-### [UO.moveExitOnDisconnect](JA-UO-Topic-movement-Part-2#uo-moveexitondisconnect)
+### [UO.moveExitOnDisconnect](JA-UO-Topic-movement-Part-2#uomoveexitondisconnect)
 
 [移動](JA-UO-Topic-movement)
 
@@ -119,7 +119,7 @@ MoveOff を介したスクリプトによるさらなる移動の許可を無効
 
 
 <a id="api-uo-moveheuristicmult"></a>
-### [UO.moveHeuristicMult](JA-UO-Topic-movement-Part-2#uo-moveheuristicmult)
+### [UO.moveHeuristicMult](JA-UO-Topic-movement-Part-2#uomoveheuristicmult)
 
 [移動](JA-UO-Topic-movement)
 
@@ -127,7 +127,7 @@ MoveOff を介したスクリプトによるさらなる移動の許可を無効
 
 
 <a id="api-uo-moveitem"></a>
-### [UO.MoveItem](JA-UO-Topic-items-Part-2#uo-moveitem)
+### [UO.MoveItem](JA-UO-Topic-items-Part-2#uomoveitem)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -135,7 +135,7 @@ serial によって特定のアイテム/スタックを 1 つ輸送します。
 
 
 <a id="api-uo-moveitems"></a>
-### [UO.MoveItems](JA-UO-Topic-items-Part-2#uo-moveitems)
+### [UO.MoveItems](JA-UO-Topic-items-Part-2#uomoveitems)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -143,7 +143,7 @@ serial によって特定のアイテム/スタックを 1 つ輸送します。
 
 
 <a id="api-uo-moveoff"></a>
-### [UO.MoveOff](JA-UO-Topic-movement#uo-moveoff)
+### [UO.MoveOff](JA-UO-Topic-movement#uomoveoff)
 
 [移動](JA-UO-Topic-movement)
 
@@ -151,7 +151,7 @@ serial によって特定のアイテム/スタックを 1 つ輸送します。
 
 
 <a id="api-uo-moveon"></a>
-### [UO.MoveOn](JA-UO-Topic-movement#uo-moveon)
+### [UO.MoveOn](JA-UO-Topic-movement#uomoveon)
 
 [移動](JA-UO-Topic-movement)
 
@@ -159,7 +159,7 @@ serial によって特定のアイテム/スタックを 1 つ輸送します。
 
 
 <a id="api-uo-moverstop"></a>
-### [UO.MoverStop](JA-UO-Topic-movement#uo-moverstop)
+### [UO.MoverStop](JA-UO-Topic-movement#uomoverstop)
 
 [移動](JA-UO-Topic-movement)
 
@@ -167,7 +167,7 @@ serial によって特定のアイテム/スタックを 1 つ輸送します。
 
 
 <a id="api-uo-moveturncost"></a>
-### [UO.moveTurnCost](JA-UO-Topic-movement-Part-2#uo-moveturncost)
+### [UO.moveTurnCost](JA-UO-Topic-movement-Part-2#uomoveturncost)
 
 [移動](JA-UO-Topic-movement)
 
@@ -175,7 +175,7 @@ serial によって特定のアイテム/スタックを 1 つ輸送します。
 
 
 <a id="api-uo-movexy"></a>
-### [UO.MoveXY](JA-UO-Topic-movement#uo-movexy)
+### [UO.MoveXY](JA-UO-Topic-movement#uomovexy)
 
 [移動](JA-UO-Topic-movement)
 
@@ -183,7 +183,7 @@ serial によって特定のアイテム/スタックを 1 つ輸送します。
 
 
 <a id="api-uo-movexyz"></a>
-### [UO.MoveXYZ](JA-UO-Topic-movement#uo-movexyz)
+### [UO.MoveXYZ](JA-UO-Topic-movement#uomovexyz)
 
 [移動](JA-UO-Topic-movement)
 
@@ -191,7 +191,7 @@ serial によって特定のアイテム/スタックを 1 つ輸送します。
 
 
 <a id="api-uo-pmove"></a>
-### [UO.PMove](JA-UO-Topic-movement-Part-2#uo-pmove)
+### [UO.PMove](JA-UO-Topic-movement-Part-2#uopmove)
 
 [移動](JA-UO-Topic-movement)
 
@@ -199,7 +199,7 @@ serial によって特定のアイテム/スタックを 1 つ輸送します。
 
 
 <a id="api-uo-predicteddirection"></a>
-### [UO.PredictedDirection](JA-UO-Topic-movement-Part-2#uo-predicteddirection)
+### [UO.PredictedDirection](JA-UO-Topic-movement-Part-2#uopredicteddirection)
 
 [移動](JA-UO-Topic-movement)
 
@@ -207,7 +207,7 @@ serial によって特定のアイテム/スタックを 1 つ輸送します。
 
 
 <a id="api-uo-removeearrings"></a>
-### [UO.RemoveEarrings](JA-UO-Topic-character-Part-4#uo-removeearrings)
+### [UO.RemoveEarrings](JA-UO-Topic-character-Part-4#uoremoveearrings)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -215,7 +215,7 @@ Ear レイヤーからのアイテムの削除を要求します。
 
 
 <a id="api-uo-removefigure"></a>
-### [UO.RemoveFigure](JA-UO-Topic-client-ui#uo-removefigure)
+### [UO.RemoveFigure](JA-UO-Topic-client-ui#uoremovefigure)
 
 [Client UI](JA-UO-Topic-client-ui)
 
@@ -223,7 +223,7 @@ Ear レイヤーからのアイテムの削除を要求します。
 
 
 <a id="api-uo-removefromparty"></a>
-### [UO.RemoveFromParty](JA-UO-Topic-party#uo-removefromparty)
+### [UO.RemoveFromParty](JA-UO-Topic-party#uoremovefromparty)
 
 [パーティー](JA-UO-Topic-party)
 
@@ -231,7 +231,7 @@ serial までにグループメンバーの削除をリクエストします。
 
 
 <a id="api-uo-removehat"></a>
-### [UO.RemoveHat](JA-UO-Topic-character-Part-4#uo-removehat)
+### [UO.RemoveHat](JA-UO-Topic-character-Part-4#uoremovehat)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -239,7 +239,7 @@ Hat レイヤーからの項目の削除を要求します。
 
 
 <a id="api-uo-removeneckless"></a>
-### [UO.RemoveNeckless](JA-UO-Topic-character-Part-4#uo-removeneckless)
+### [UO.RemoveNeckless](JA-UO-Topic-character-Part-4#uoremoveneckless)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -247,7 +247,7 @@ Hat レイヤーからの項目の削除を要求します。
 
 
 <a id="api-uo-removering"></a>
-### [UO.RemoveRing](JA-UO-Topic-character-Part-4#uo-removering)
+### [UO.RemoveRing](JA-UO-Topic-character-Part-4#uoremovering)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -255,7 +255,7 @@ Hat レイヤーからの項目の削除を要求します。
 
 
 <a id="api-uo-removeuserstatic"></a>
-### [UO.RemoveUserStatic](JA-UO-Topic-world-geometry-Part-2#uo-removeuserstatic)
+### [UO.RemoveUserStatic](JA-UO-Topic-world-geometry-Part-2#uoremoveuserstatic)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -263,7 +263,7 @@ Hat レイヤーからの項目の削除を要求します。
 
 
 <a id="api-uo-specmove"></a>
-### [UO.Specmove](JA-UO-Topic-combat#uo-specmove)
+### [UO.Specmove](JA-UO-Topic-combat#uospecmove)
 
 [戦闘](JA-UO-Topic-combat)
 
@@ -271,7 +271,7 @@ Hat レイヤーからの項目の削除を要求します。
 
 
 <a id="api-uo-step"></a>
-### [UO.Step](JA-UO-Topic-movement-Part-2#uo-step)
+### [UO.Step](JA-UO-Topic-movement-Part-2#uostep)
 
 [移動](JA-UO-Topic-movement)
 
@@ -279,7 +279,7 @@ Hat レイヤーからの項目の削除を要求します。
 
 
 <a id="api-uo-stepq"></a>
-### [UO.StepQ](JA-UO-Topic-movement-Part-2#uo-stepq)
+### [UO.StepQ](JA-UO-Topic-movement-Part-2#uostepq)
 
 [移動](JA-UO-Topic-movement)
 
@@ -287,7 +287,7 @@ Hat レイヤーからの項目の削除を要求します。
 
 
 <a id="api-uo-stopboat"></a>
-### [UO.StopBoat](JA-UO-Topic-boats#uo-stopboat)
+### [UO.StopBoat](JA-UO-Topic-boats#uostopboat-1)
 
 [ボート](JA-UO-Topic-boats)
 

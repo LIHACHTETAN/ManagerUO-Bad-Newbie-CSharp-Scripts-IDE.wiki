@@ -7,7 +7,7 @@
 Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
 
 <a id="api-uo-charactertitle"></a>
-### [UO.CharacterTitle](FR-UO-Topic-character#uo-charactertitle)
+### [UO.CharacterTitle](FR-UO-Topic-character#uocharactertitle)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -15,7 +15,7 @@ Lit le titre du personnage.
 
 
 <a id="api-uo-charname"></a>
-### [UO.CharName](FR-UO-Topic-character#uo-charname)
+### [UO.CharName](FR-UO-Topic-character#uocharname)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -23,7 +23,7 @@ Lit le nom du personnage.
 
 
 <a id="api-uo-chartitle"></a>
-### [UO.CharTitle](FR-UO-Topic-character#uo-chartitle)
+### [UO.CharTitle](FR-UO-Topic-character#uochartitle)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -31,7 +31,7 @@ Lit le titre du personnage.
 
 
 <a id="api-uo-getrace"></a>
-### [UO.GetRace](FR-UO-Topic-character-Part-2#uo-getrace)
+### [UO.GetRace](FR-UO-Topic-character-Part-2#uogetrace)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -39,7 +39,7 @@ Lit la race du personnage à partir du modèle client.
 
 
 <a id="api-uo-getsex"></a>
-### [UO.GetSex](FR-UO-Topic-character-Part-3#uo-getsex)
+### [UO.GetSex](FR-UO-Topic-character-Part-3#uogetsex)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -47,21 +47,21 @@ Lit le code de sexe et de race à partir du modèle client.
 
 
 <a id="api-uo-info"></a>
-### [UO.Info](FR-UO-Topic-diagnostics-introspection#uo-info)
+### [UO.Info](FR-UO-Topic-diagnostics-introspection#uoinfo)
 
 [Diagnostic & Introspection](FR-UO-Topic-diagnostics-introspection)
 
 Sans argument, permet au ciblage local de sélectionner un élément ou un personnage chargé. Après la sélection, la fenêtre C# Object Information s'ouvre et affiche les informations dans le journal. Le formulaire Info(serial) affiche immédiatement le texte sur l'objet spécifié dans le journal et n'ouvre pas l'inspecteur. Si la sélection interactive n'est pas disponible, le formulaire sans argument utilise lasttarget. Pour les tuiles terrestres et statiques, utilisez InfoTile.
 
 <a id="api-uo-infocolor"></a>
-### [UO.InfoColor](FR-UO-Topic-diagnostics-introspection#uo-infocolor)
+### [UO.InfoColor](FR-UO-Topic-diagnostics-introspection#uoinfocolor)
 
 [Diagnostic & Introspection](FR-UO-Topic-diagnostics-introspection)
 
 Enregistre la couleur de l'objet au format hexadécimal 0xHHHH. Sans argument, lasttarget est utilisé ; il n'y a pas de valeur de retour.
 
 <a id="api-uo-race"></a>
-### [UO.Race](FR-UO-Topic-character-Part-4#uo-race)
+### [UO.Race](FR-UO-Topic-character-Part-4#uorace)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -69,7 +69,7 @@ Lit la race du personnage à partir du modèle client.
 
 
 <a id="api-uo-sex"></a>
-### [UO.Sex](FR-UO-Topic-character-Part-4#uo-sex)
+### [UO.Sex](FR-UO-Topic-character-Part-4#uosex)
 
 [Personnage](FR-UO-Topic-character)
 

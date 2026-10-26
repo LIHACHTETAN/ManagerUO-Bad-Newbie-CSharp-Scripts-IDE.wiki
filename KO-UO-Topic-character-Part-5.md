@@ -15,7 +15,7 @@
 <a name="uo-undress"></a>
 ## UO.Undress
 
-[Українська](UO-Topic-character-Part-5#uo-undress) · [Русский](RU-UO-Topic-character-Part-5#uo-undress) · [English](EN-UO-Topic-character-Part-5#uo-undress) · [Deutsch](DE-UO-Topic-character-Part-5#uo-undress) · [Français](FR-UO-Topic-character-Part-5#uo-undress) · [Italiano](IT-UO-Topic-character-Part-5#uo-undress) · [Español](ES-UO-Topic-character-Part-5#uo-undress) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uo-undress) · [日本語](JA-UO-Topic-character-Part-5#uo-undress) · [한국어](KO-UO-Topic-character-Part-5#uo-undress)
+[Українська](UO-Topic-character-Part-5#uoundress) · [Русский](RU-UO-Topic-character-Part-5#uoundress) · [English](EN-UO-Topic-character-Part-5#uoundress) · [Deutsch](DE-UO-Topic-character-Part-5#uoundress) · [Français](FR-UO-Topic-character-Part-5#uoundress) · [Italiano](IT-UO-Topic-character-Part-5#uoundress) · [Español](ES-UO-Topic-character-Part-5#uoundress) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uoundress) · [日本語](JA-UO-Topic-character-Part-5#uoundress) · [한국어](KO-UO-Topic-character-Part-5#uoundress)
 
 <a name="uo-undress-c-시그니처"></a>
 ### C# 시그니처
@@ -45,7 +45,7 @@ int UO.Undress();
 - EquipItems/UnequipItems는 승인된 작업 이후 다음 요소 이전에 DressSpeed를 적용합니다. Disarm/Undress - 각 점유 레이어 다음. 출금은 캐리가 허용되는 경우 DropDelay를 추가로 존중합니다. 다른 런타임의 동일한 설정은 변경되지 않습니다. 가속은 서버 제한을 ​​무시하지 않습니다.
 - 잘못된 호출 형식, 알 수 없는 레이어 이름 또는 숫자로 변환할 수 없는 값으로 인해 0 대신 스크립트 오류가 발생할 수 있습니다. 장비 스냅샷에는 이미 로드된 데이터만 포함됩니다. 어시스턴트에서는 ChangeAndConfirm 레이어=1가 오른손입니다. 또 다른 점은 실제 레이어를 전달하는 것입니다.
 - 배열의 경우 1는 나열된 모든 작업이 허용됨을 의미합니다. 거부하는 경우 0가 반환됩니다. 나머지 요소는 계속 처리되며 롤백은 없습니다. 빈 배열은 아무런 작업 없이 1를 생성합니다. Disarm/Undress 필요한 레이어가 이미 비어 있는 경우에도 1를 제공합니다. 부분적인 실패는 0를 제공합니다.
-- [UO.EquipItems](KO-UO-Topic-character#uo-equipitems) · [UO.UnequipItems](KO-UO-Topic-character-Part-5#uo-unequipitems) · [UO.DressSpeed](KO-UO-Topic-character#uo-dressspeed) · [UO.DropDelay](KO-UO-Topic-items#uo-dropdelay) · [UO.ObjAtLayerEx](KO-UO-Topic-character-Part-4#uo-objatlayerex)
+- [UO.EquipItems](KO-UO-Topic-character#uoequipitems) · [UO.UnequipItems](KO-UO-Topic-character-Part-5#uounequipitems) · [UO.DressSpeed](KO-UO-Topic-character#uodressspeed) · [UO.DropDelay](KO-UO-Topic-items#uodropdelay) · [UO.ObjAtLayerEx](KO-UO-Topic-character-Part-4#uoobjatlayerex)
 
 <a name="uo-undress-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트
@@ -217,7 +217,7 @@ public int Undress()
 <a name="uo-unequip"></a>
 ## UO.Unequip
 
-[Українська](UO-Topic-character-Part-5#uo-unequip) · [Русский](RU-UO-Topic-character-Part-5#uo-unequip) · [English](EN-UO-Topic-character-Part-5#uo-unequip) · [Deutsch](DE-UO-Topic-character-Part-5#uo-unequip) · [Français](FR-UO-Topic-character-Part-5#uo-unequip) · [Italiano](IT-UO-Topic-character-Part-5#uo-unequip) · [Español](ES-UO-Topic-character-Part-5#uo-unequip) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uo-unequip) · [日本語](JA-UO-Topic-character-Part-5#uo-unequip) · [한국어](KO-UO-Topic-character-Part-5#uo-unequip)
+[Українська](UO-Topic-character-Part-5#uounequip) · [Русский](RU-UO-Topic-character-Part-5#uounequip) · [English](EN-UO-Topic-character-Part-5#uounequip) · [Deutsch](DE-UO-Topic-character-Part-5#uounequip) · [Français](FR-UO-Topic-character-Part-5#uounequip) · [Italiano](IT-UO-Topic-character-Part-5#uounequip) · [Español](ES-UO-Topic-character-Part-5#uounequip) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uounequip) · [日本語](JA-UO-Topic-character-Part-5#uounequip) · [한국어](KO-UO-Topic-character-Part-5#uounequip)
 
 <a name="uo-unequip-c-시그니처"></a>
 ### C# 시그니처
@@ -246,7 +246,7 @@ int UO.Unequip(object? layer);
 - 로드된 항목과 자유로운 손 드래그가 필요합니다. 제거할 때는 실제 배낭 self가 필요하며 예비 배낭 GrabBag은 사용되지 않습니다. 알 수 없거나 파손되었거나 부적합한 품목은 거부됩니다. 다른 사람의 항목은 UnequipItems를 통해 제거할 수 없습니다. 세트는 원자성 트랜잭션이 아닙니다.
 - EquipItems/UnequipItems는 승인된 작업 이후 다음 요소 이전에 DressSpeed를 적용합니다. Disarm/Undress - 각 점유 레이어 다음. 출금은 캐리가 허용되는 경우 DropDelay를 추가로 존중합니다. 다른 런타임의 동일한 설정은 변경되지 않습니다. 가속은 서버 제한을 ​​무시하지 않습니다.
 - 잘못된 호출 형식, 알 수 없는 레이어 이름 또는 숫자로 변환할 수 없는 값으로 인해 0 대신 스크립트 오류가 발생할 수 있습니다. 장비 스냅샷에는 이미 로드된 데이터만 포함됩니다. 어시스턴트에서는 ChangeAndConfirm 레이어=1가 오른손입니다. 또 다른 점은 실제 레이어를 전달하는 것입니다.
-- [UO.EquipItems](KO-UO-Topic-character#uo-equipitems) · [UO.UnequipItems](KO-UO-Topic-character-Part-5#uo-unequipitems) · [UO.DressSpeed](KO-UO-Topic-character#uo-dressspeed) · [UO.DropDelay](KO-UO-Topic-items#uo-dropdelay) · [UO.ObjAtLayerEx](KO-UO-Topic-character-Part-4#uo-objatlayerex)
+- [UO.EquipItems](KO-UO-Topic-character#uoequipitems) · [UO.UnequipItems](KO-UO-Topic-character-Part-5#uounequipitems) · [UO.DressSpeed](KO-UO-Topic-character#uodressspeed) · [UO.DropDelay](KO-UO-Topic-items#uodropdelay) · [UO.ObjAtLayerEx](KO-UO-Topic-character-Part-4#uoobjatlayerex)
 
 <a name="uo-unequip-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트
@@ -424,7 +424,7 @@ public int Unequip(string layer) => bridge.Unequip(ConvertLayer(layer));
 <a name="uo-unequipitems"></a>
 ## UO.UnequipItems
 
-[Українська](UO-Topic-character-Part-5#uo-unequipitems) · [Русский](RU-UO-Topic-character-Part-5#uo-unequipitems) · [English](EN-UO-Topic-character-Part-5#uo-unequipitems) · [Deutsch](DE-UO-Topic-character-Part-5#uo-unequipitems) · [Français](FR-UO-Topic-character-Part-5#uo-unequipitems) · [Italiano](IT-UO-Topic-character-Part-5#uo-unequipitems) · [Español](ES-UO-Topic-character-Part-5#uo-unequipitems) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uo-unequipitems) · [日本語](JA-UO-Topic-character-Part-5#uo-unequipitems) · [한국어](KO-UO-Topic-character-Part-5#uo-unequipitems)
+[Українська](UO-Topic-character-Part-5#uounequipitems) · [Русский](RU-UO-Topic-character-Part-5#uounequipitems) · [English](EN-UO-Topic-character-Part-5#uounequipitems) · [Deutsch](DE-UO-Topic-character-Part-5#uounequipitems) · [Français](FR-UO-Topic-character-Part-5#uounequipitems) · [Italiano](IT-UO-Topic-character-Part-5#uounequipitems) · [Español](ES-UO-Topic-character-Part-5#uounequipitems) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uounequipitems) · [日本語](JA-UO-Topic-character-Part-5#uounequipitems) · [한국어](KO-UO-Topic-character-Part-5#uounequipitems)
 
 <a name="uo-unequipitems-c-시그니처"></a>
 ### C# 시그니처
@@ -454,7 +454,7 @@ dynamic UO.UnequipItems(object? items);
 - EquipItems/UnequipItems는 승인된 작업 이후 다음 요소 이전에 DressSpeed를 적용합니다. Disarm/Undress - 각 점유 레이어 다음. 출금은 캐리가 허용되는 경우 DropDelay를 추가로 존중합니다. 다른 런타임의 동일한 설정은 변경되지 않습니다. 가속은 서버 제한을 ​​무시하지 않습니다.
 - 잘못된 호출 형식, 알 수 없는 레이어 이름 또는 숫자로 변환할 수 없는 값으로 인해 0 대신 스크립트 오류가 발생할 수 있습니다. 장비 스냅샷에는 이미 로드된 데이터만 포함됩니다. 어시스턴트에서는 ChangeAndConfirm 레이어=1가 오른손입니다. 또 다른 점은 실제 레이어를 전달하는 것입니다.
 - 배열의 경우 1는 나열된 모든 작업이 허용됨을 의미합니다. 거부하는 경우 0가 반환됩니다. 나머지 요소는 계속 처리되며 롤백은 없습니다. 빈 배열은 아무런 작업 없이 1를 생성합니다. Disarm/Undress 필요한 레이어가 이미 비어 있는 경우에도 1를 제공합니다. 부분적인 실패는 0를 제공합니다.
-- [UO.EquipItems](KO-UO-Topic-character#uo-equipitems) · [UO.UnequipItems](KO-UO-Topic-character-Part-5#uo-unequipitems) · [UO.DressSpeed](KO-UO-Topic-character#uo-dressspeed) · [UO.DropDelay](KO-UO-Topic-items#uo-dropdelay) · [UO.ObjAtLayerEx](KO-UO-Topic-character-Part-4#uo-objatlayerex)
+- [UO.EquipItems](KO-UO-Topic-character#uoequipitems) · [UO.UnequipItems](KO-UO-Topic-character-Part-5#uounequipitems) · [UO.DressSpeed](KO-UO-Topic-character#uodressspeed) · [UO.DropDelay](KO-UO-Topic-items#uodropdelay) · [UO.ObjAtLayerEx](KO-UO-Topic-character-Part-4#uoobjatlayerex)
 
 <a name="uo-unequipitems-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트
@@ -634,7 +634,7 @@ case "unequipitems":
 <a name="uo-unsetarm"></a>
 ## UO.UnsetArm
 
-[Українська](UO-Topic-character-Part-5#uo-unsetarm) · [Русский](RU-UO-Topic-character-Part-5#uo-unsetarm) · [English](EN-UO-Topic-character-Part-5#uo-unsetarm) · [Deutsch](DE-UO-Topic-character-Part-5#uo-unsetarm) · [Français](FR-UO-Topic-character-Part-5#uo-unsetarm) · [Italiano](IT-UO-Topic-character-Part-5#uo-unsetarm) · [Español](ES-UO-Topic-character-Part-5#uo-unsetarm) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uo-unsetarm) · [日本語](JA-UO-Topic-character-Part-5#uo-unsetarm) · [한국어](KO-UO-Topic-character-Part-5#uo-unsetarm)
+[Українська](UO-Topic-character-Part-5#uounsetarm) · [Русский](RU-UO-Topic-character-Part-5#uounsetarm) · [English](EN-UO-Topic-character-Part-5#uounsetarm) · [Deutsch](DE-UO-Topic-character-Part-5#uounsetarm) · [Français](FR-UO-Topic-character-Part-5#uounsetarm) · [Italiano](IT-UO-Topic-character-Part-5#uounsetarm) · [Español](ES-UO-Topic-character-Part-5#uounsetarm) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uounsetarm) · [日本語](JA-UO-Topic-character-Part-5#uounsetarm) · [한국어](KO-UO-Topic-character-Part-5#uounsetarm)
 
 <a name="uo-unsetarm-c-시그니처"></a>
 ### C# 시그니처
@@ -662,7 +662,7 @@ void - 값이 없습니다. 별도의 회선으로 전화하세요. 결과를 �
 - 이미 로드된 특정 serial 항목은 자체 레이어에 기록됩니다. 동일한 이름을 다시 저장하면 항목이 대체됩니다. 빈 레이어도 의미가 있습니다. 복원되면 해당 점유 레이어가 자체 백팩으로 해제됩니다. 따라서 저장된 완전히 비어 있는 세트는 해당 레이어에서 항목을 제거합니다.
 - 세트는 런타임 상태로 저장됩니다. 호출 자체는 파일을 생성하지 않으며 세트가 다른 프로필이나 새 런타임으로 전송된다는 것을 보장하지 않습니다. 먼저 원하는 세트를 사용된 상태로 저장합니다. 클라이언트의 일반 상태를 로드/저장하는 것은 별도의 메커니즘입니다.
 - 삭제는 선택한 이름의 입력에만 영향을 미칩니다. 아이템은 캐릭터에 남아 있으며, 다른 이름과 다른 세트 유형은 영향을 받지 않습니다. 누락된 항목을 다시 삭제하는 것은 허용됩니다. UnsetDress 및 UnsetArm에는 이름이 필요합니다.
-- [UO.SetDress](KO-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](KO-UO-Topic-character#uo-dress) · [UO.DressSavedSet](KO-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](KO-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](KO-UO-Topic-character#uo-arm) · [UO.DressSpeed](KO-UO-Topic-character#uo-dressspeed)
+- [UO.SetDress](KO-UO-Topic-character-Part-4#uosetdress) · [UO.Dress](KO-UO-Topic-character#uodress) · [UO.DressSavedSet](KO-UO-Topic-character#uodresssavedset) · [UO.SetArm](KO-UO-Topic-character-Part-4#uosetarm) · [UO.Arm](KO-UO-Topic-character#uoarm) · [UO.DressSpeed](KO-UO-Topic-character#uodressspeed)
 - 일반 클라이언트 호스트에서 이 상태 데이터는 GetPersistentState 관리자에서 가져오며 동일한 월드/프로필의 스크립트/채팅/매크로에 공통되며 하나의 스크립트에 속하지 않습니다. 다른 프로세스 또는 명백히 별도의 InjectionRuntimeState가 다른 상태를 갖습니다. 프로필을 로드/삭제하면 프로필을 대체할 수 있습니다. 저장된 serial는 여전히 로드된 세계와 비교하여 확인됩니다.
 
 <a name="uo-unsetarm-독립-실행-c-스크립트"></a>
@@ -788,7 +788,7 @@ public void UnsetArm(string name)
 <a name="uo-unsetdress"></a>
 ## UO.UnsetDress
 
-[Українська](UO-Topic-character-Part-5#uo-unsetdress) · [Русский](RU-UO-Topic-character-Part-5#uo-unsetdress) · [English](EN-UO-Topic-character-Part-5#uo-unsetdress) · [Deutsch](DE-UO-Topic-character-Part-5#uo-unsetdress) · [Français](FR-UO-Topic-character-Part-5#uo-unsetdress) · [Italiano](IT-UO-Topic-character-Part-5#uo-unsetdress) · [Español](ES-UO-Topic-character-Part-5#uo-unsetdress) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uo-unsetdress) · [日本語](JA-UO-Topic-character-Part-5#uo-unsetdress) · [한국어](KO-UO-Topic-character-Part-5#uo-unsetdress)
+[Українська](UO-Topic-character-Part-5#uounsetdress) · [Русский](RU-UO-Topic-character-Part-5#uounsetdress) · [English](EN-UO-Topic-character-Part-5#uounsetdress) · [Deutsch](DE-UO-Topic-character-Part-5#uounsetdress) · [Français](FR-UO-Topic-character-Part-5#uounsetdress) · [Italiano](IT-UO-Topic-character-Part-5#uounsetdress) · [Español](ES-UO-Topic-character-Part-5#uounsetdress) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uounsetdress) · [日本語](JA-UO-Topic-character-Part-5#uounsetdress) · [한국어](KO-UO-Topic-character-Part-5#uounsetdress)
 
 <a name="uo-unsetdress-c-시그니처"></a>
 ### C# 시그니처
@@ -816,7 +816,7 @@ void - 값이 없습니다. 별도의 회선으로 전화하세요. 결과를 �
 - 이미 로드된 특정 serial 항목은 자체 레이어에 기록됩니다. 동일한 이름을 다시 저장하면 항목이 대체됩니다. 빈 레이어도 의미가 있습니다. 복원되면 해당 점유 레이어가 자체 백팩으로 해제됩니다. 따라서 저장된 완전히 비어 있는 세트는 해당 레이어에서 항목을 제거합니다.
 - 세트는 런타임 상태로 저장됩니다. 호출 자체는 파일을 생성하지 않으며 세트가 다른 프로필이나 새 런타임으로 전송된다는 것을 보장하지 않습니다. 먼저 원하는 세트를 사용된 상태로 저장합니다. 클라이언트의 일반 상태를 로드/저장하는 것은 별도의 메커니즘입니다.
 - 삭제는 선택한 이름의 입력에만 영향을 미칩니다. 아이템은 캐릭터에 남아 있으며, 다른 이름과 다른 세트 유형은 영향을 받지 않습니다. 누락된 항목을 다시 삭제하는 것은 허용됩니다. UnsetDress 및 UnsetArm에는 이름이 필요합니다.
-- [UO.SetDress](KO-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](KO-UO-Topic-character#uo-dress) · [UO.DressSavedSet](KO-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](KO-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](KO-UO-Topic-character#uo-arm) · [UO.DressSpeed](KO-UO-Topic-character#uo-dressspeed)
+- [UO.SetDress](KO-UO-Topic-character-Part-4#uosetdress) · [UO.Dress](KO-UO-Topic-character#uodress) · [UO.DressSavedSet](KO-UO-Topic-character#uodresssavedset) · [UO.SetArm](KO-UO-Topic-character-Part-4#uosetarm) · [UO.Arm](KO-UO-Topic-character#uoarm) · [UO.DressSpeed](KO-UO-Topic-character#uodressspeed)
 - 일반 클라이언트 호스트에서 이 상태 데이터는 GetPersistentState 관리자에서 가져오며 동일한 월드/프로필의 스크립트/채팅/매크로에 공통되며 하나의 스크립트에 속하지 않습니다. 다른 프로세스 또는 명백히 별도의 InjectionRuntimeState가 다른 상태를 갖습니다. 프로필을 로드/삭제하면 프로필을 대체할 수 있습니다. 저장된 serial는 여전히 로드된 세계와 비교하여 확인됩니다.
 
 <a name="uo-unsetdress-독립-실행-c-스크립트"></a>
@@ -942,7 +942,7 @@ public void UnsetDress(string name)
 <a name="uo-useotherpaperdollscroll"></a>
 ## UO.UseOtherPaperdollScroll
 
-[Українська](UO-Topic-character-Part-5#uo-useotherpaperdollscroll) · [Русский](RU-UO-Topic-character-Part-5#uo-useotherpaperdollscroll) · [English](EN-UO-Topic-character-Part-5#uo-useotherpaperdollscroll) · [Deutsch](DE-UO-Topic-character-Part-5#uo-useotherpaperdollscroll) · [Français](FR-UO-Topic-character-Part-5#uo-useotherpaperdollscroll) · [Italiano](IT-UO-Topic-character-Part-5#uo-useotherpaperdollscroll) · [Español](ES-UO-Topic-character-Part-5#uo-useotherpaperdollscroll) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uo-useotherpaperdollscroll) · [日本語](JA-UO-Topic-character-Part-5#uo-useotherpaperdollscroll) · [한국어](KO-UO-Topic-character-Part-5#uo-useotherpaperdollscroll)
+[Українська](UO-Topic-character-Part-5#uouseotherpaperdollscroll) · [Русский](RU-UO-Topic-character-Part-5#uouseotherpaperdollscroll) · [English](EN-UO-Topic-character-Part-5#uouseotherpaperdollscroll) · [Deutsch](DE-UO-Topic-character-Part-5#uouseotherpaperdollscroll) · [Français](FR-UO-Topic-character-Part-5#uouseotherpaperdollscroll) · [Italiano](IT-UO-Topic-character-Part-5#uouseotherpaperdollscroll) · [Español](ES-UO-Topic-character-Part-5#uouseotherpaperdollscroll) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uouseotherpaperdollscroll) · [日本語](JA-UO-Topic-character-Part-5#uouseotherpaperdollscroll) · [한국어](KO-UO-Topic-character-Part-5#uouseotherpaperdollscroll)
 
 <a name="uo-useotherpaperdollscroll-c-시그니처"></a>
 ### C# 시그니처
@@ -1100,7 +1100,7 @@ case "useotherpaperdollscroll": bridge.UseObject(Arg(0)); return InjectionValue.
 <a name="uo-useselfpaperdollscroll"></a>
 ## UO.UseSelfPaperdollScroll
 
-[Українська](UO-Topic-character-Part-5#uo-useselfpaperdollscroll) · [Русский](RU-UO-Topic-character-Part-5#uo-useselfpaperdollscroll) · [English](EN-UO-Topic-character-Part-5#uo-useselfpaperdollscroll) · [Deutsch](DE-UO-Topic-character-Part-5#uo-useselfpaperdollscroll) · [Français](FR-UO-Topic-character-Part-5#uo-useselfpaperdollscroll) · [Italiano](IT-UO-Topic-character-Part-5#uo-useselfpaperdollscroll) · [Español](ES-UO-Topic-character-Part-5#uo-useselfpaperdollscroll) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uo-useselfpaperdollscroll) · [日本語](JA-UO-Topic-character-Part-5#uo-useselfpaperdollscroll) · [한국어](KO-UO-Topic-character-Part-5#uo-useselfpaperdollscroll)
+[Українська](UO-Topic-character-Part-5#uouseselfpaperdollscroll) · [Русский](RU-UO-Topic-character-Part-5#uouseselfpaperdollscroll) · [English](EN-UO-Topic-character-Part-5#uouseselfpaperdollscroll) · [Deutsch](DE-UO-Topic-character-Part-5#uouseselfpaperdollscroll) · [Français](FR-UO-Topic-character-Part-5#uouseselfpaperdollscroll) · [Italiano](IT-UO-Topic-character-Part-5#uouseselfpaperdollscroll) · [Español](ES-UO-Topic-character-Part-5#uouseselfpaperdollscroll) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uouseselfpaperdollscroll) · [日本語](JA-UO-Topic-character-Part-5#uouseselfpaperdollscroll) · [한국어](KO-UO-Topic-character-Part-5#uouseselfpaperdollscroll)
 
 <a name="uo-useselfpaperdollscroll-c-시그니처"></a>
 ### C# 시그니처
@@ -1243,7 +1243,7 @@ case "useselfpaperdollscroll": bridge.UseObject(bridge.Self); return InjectionVa
 <a name="uo-wearitem"></a>
 ## UO.WearItem
 
-[Українська](UO-Topic-character-Part-5#uo-wearitem) · [Русский](RU-UO-Topic-character-Part-5#uo-wearitem) · [English](EN-UO-Topic-character-Part-5#uo-wearitem) · [Deutsch](DE-UO-Topic-character-Part-5#uo-wearitem) · [Français](FR-UO-Topic-character-Part-5#uo-wearitem) · [Italiano](IT-UO-Topic-character-Part-5#uo-wearitem) · [Español](ES-UO-Topic-character-Part-5#uo-wearitem) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uo-wearitem) · [日本語](JA-UO-Topic-character-Part-5#uo-wearitem) · [한국어](KO-UO-Topic-character-Part-5#uo-wearitem)
+[Українська](UO-Topic-character-Part-5#uowearitem) · [Русский](RU-UO-Topic-character-Part-5#uowearitem) · [English](EN-UO-Topic-character-Part-5#uowearitem) · [Deutsch](DE-UO-Topic-character-Part-5#uowearitem) · [Français](FR-UO-Topic-character-Part-5#uowearitem) · [Italiano](IT-UO-Topic-character-Part-5#uowearitem) · [Español](ES-UO-Topic-character-Part-5#uowearitem) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uowearitem) · [日本語](JA-UO-Topic-character-Part-5#uowearitem) · [한국어](KO-UO-Topic-character-Part-5#uowearitem)
 
 <a name="uo-wearitem-c-시그니처"></a>
 ### C# 시그니처
@@ -1273,7 +1273,7 @@ dynamic UO.WearItem(object? layer, object? objID);
 - 로드된 항목과 자유로운 손 드래그가 필요합니다. 제거할 때는 실제 배낭 self가 필요하며 예비 배낭 GrabBag은 사용되지 않습니다. 알 수 없거나 파손되었거나 부적합한 품목은 거부됩니다. 다른 사람의 항목은 UnequipItems를 통해 제거할 수 없습니다. 세트는 원자성 트랜잭션이 아닙니다.
 - EquipItems/UnequipItems는 승인된 작업 이후 다음 요소 이전에 DressSpeed를 적용합니다. Disarm/Undress - 각 점유 레이어 다음. 출금은 캐리가 허용되는 경우 DropDelay를 추가로 존중합니다. 다른 런타임의 동일한 설정은 변경되지 않습니다. 가속은 서버 제한을 ​​무시하지 않습니다.
 - 잘못된 호출 형식, 알 수 없는 레이어 이름 또는 숫자로 변환할 수 없는 값으로 인해 0 대신 스크립트 오류가 발생할 수 있습니다. 장비 스냅샷에는 이미 로드된 데이터만 포함됩니다. 어시스턴트에서는 ChangeAndConfirm 레이어=1가 오른손입니다. 또 다른 점은 실제 레이어를 전달하는 것입니다.
-- [UO.EquipItems](KO-UO-Topic-character#uo-equipitems) · [UO.UnequipItems](KO-UO-Topic-character-Part-5#uo-unequipitems) · [UO.DressSpeed](KO-UO-Topic-character#uo-dressspeed) · [UO.DropDelay](KO-UO-Topic-items#uo-dropdelay) · [UO.ObjAtLayerEx](KO-UO-Topic-character-Part-4#uo-objatlayerex)
+- [UO.EquipItems](KO-UO-Topic-character#uoequipitems) · [UO.UnequipItems](KO-UO-Topic-character-Part-5#uounequipitems) · [UO.DressSpeed](KO-UO-Topic-character#uodressspeed) · [UO.DropDelay](KO-UO-Topic-items#uodropdelay) · [UO.ObjAtLayerEx](KO-UO-Topic-character-Part-4#uoobjatlayerex)
 
 <a name="uo-wearitem-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트
@@ -1452,7 +1452,7 @@ case "wearitem": return new InjectionValue(bridge.Equip(Arg(0), Arg(1)));
 <a name="uo-weight"></a>
 ## UO.Weight
 
-[Українська](UO-Topic-character-Part-5#uo-weight) · [Русский](RU-UO-Topic-character-Part-5#uo-weight) · [English](EN-UO-Topic-character-Part-5#uo-weight) · [Deutsch](DE-UO-Topic-character-Part-5#uo-weight) · [Français](FR-UO-Topic-character-Part-5#uo-weight) · [Italiano](IT-UO-Topic-character-Part-5#uo-weight) · [Español](ES-UO-Topic-character-Part-5#uo-weight) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uo-weight) · [日本語](JA-UO-Topic-character-Part-5#uo-weight) · [한국어](KO-UO-Topic-character-Part-5#uo-weight)
+[Українська](UO-Topic-character-Part-5#uoweight) · [Русский](RU-UO-Topic-character-Part-5#uoweight) · [English](EN-UO-Topic-character-Part-5#uoweight) · [Deutsch](DE-UO-Topic-character-Part-5#uoweight) · [Français](FR-UO-Topic-character-Part-5#uoweight) · [Italiano](IT-UO-Topic-character-Part-5#uoweight) · [Español](ES-UO-Topic-character-Part-5#uoweight) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uoweight) · [日本語](JA-UO-Topic-character-Part-5#uoweight) · [한국어](KO-UO-Topic-character-Part-5#uoweight)
 
 <a name="uo-weight-c-시그니처"></a>
 ### C# 시그니처

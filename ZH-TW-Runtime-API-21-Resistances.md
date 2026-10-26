@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-coldresist"></a>
-### [UO.ColdResist](ZH-TW-UO-Topic-character#uo-coldresist)
+### [UO.ColdResist](ZH-TW-UO-Topic-character#uocoldresist)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-energyresist"></a>
-### [UO.EnergyResist](ZH-TW-UO-Topic-character#uo-energyresist)
+### [UO.EnergyResist](ZH-TW-UO-Topic-character#uoenergyresist)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-fireresist"></a>
-### [UO.FireResist](ZH-TW-UO-Topic-character#uo-fireresist)
+### [UO.FireResist](ZH-TW-UO-Topic-character#uofireresist)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-getcoldresist"></a>
-### [UO.GetColdResist](ZH-TW-UO-Topic-character#uo-getcoldresist)
+### [UO.GetColdResist](ZH-TW-UO-Topic-character#uogetcoldresist)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-getenergyresist"></a>
-### [UO.GetEnergyResist](ZH-TW-UO-Topic-character#uo-getenergyresist)
+### [UO.GetEnergyResist](ZH-TW-UO-Topic-character#uogetenergyresist)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-getfireresist"></a>
-### [UO.GetFireResist](ZH-TW-UO-Topic-character-Part-2#uo-getfireresist)
+### [UO.GetFireResist](ZH-TW-UO-Topic-character-Part-2#uogetfireresist)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-getphysicalresist"></a>
-### [UO.GetPhysicalResist](ZH-TW-UO-Topic-character-Part-2#uo-getphysicalresist)
+### [UO.GetPhysicalResist](ZH-TW-UO-Topic-character-Part-2#uogetphysicalresist)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-getpoisonresist"></a>
-### [UO.GetPoisonResist](ZH-TW-UO-Topic-character-Part-2#uo-getpoisonresist)
+### [UO.GetPoisonResist](ZH-TW-UO-Topic-character-Part-2#uogetpoisonresist)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-getresistcold"></a>
-### [UO.GetResistCold](ZH-TW-UO-Topic-character-Part-2#uo-getresistcold)
+### [UO.GetResistCold](ZH-TW-UO-Topic-character-Part-2#uogetresistcold)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-getresistenergy"></a>
-### [UO.GetResistEnergy](ZH-TW-UO-Topic-character-Part-2#uo-getresistenergy)
+### [UO.GetResistEnergy](ZH-TW-UO-Topic-character-Part-2#uogetresistenergy)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-getresistfire"></a>
-### [UO.GetResistFire](ZH-TW-UO-Topic-character-Part-2#uo-getresistfire)
+### [UO.GetResistFire](ZH-TW-UO-Topic-character-Part-2#uogetresistfire)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-getresistphysical"></a>
-### [UO.GetResistPhysical](ZH-TW-UO-Topic-character-Part-2#uo-getresistphysical)
+### [UO.GetResistPhysical](ZH-TW-UO-Topic-character-Part-2#uogetresistphysical)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-getresistpoison"></a>
-### [UO.GetResistPoison](ZH-TW-UO-Topic-character-Part-2#uo-getresistpoison)
+### [UO.GetResistPoison](ZH-TW-UO-Topic-character-Part-2#uogetresistpoison)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-physicalresist"></a>
-### [UO.PhysicalResist](ZH-TW-UO-Topic-character-Part-4#uo-physicalresist)
+### [UO.PhysicalResist](ZH-TW-UO-Topic-character-Part-4#uophysicalresist)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-poisonresist"></a>
-### [UO.PoisonResist](ZH-TW-UO-Topic-character-Part-4#uo-poisonresist)
+### [UO.PoisonResist](ZH-TW-UO-Topic-character-Part-4#uopoisonresist)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -127,7 +127,7 @@
 
 
 <a id="api-uo-resistcold"></a>
-### [UO.ResistCold](ZH-TW-UO-Topic-character-Part-4#uo-resistcold)
+### [UO.ResistCold](ZH-TW-UO-Topic-character-Part-4#uoresistcold)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -135,7 +135,7 @@
 
 
 <a id="api-uo-resistenergy"></a>
-### [UO.ResistEnergy](ZH-TW-UO-Topic-character-Part-4#uo-resistenergy)
+### [UO.ResistEnergy](ZH-TW-UO-Topic-character-Part-4#uoresistenergy)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -143,7 +143,7 @@
 
 
 <a id="api-uo-resistfire"></a>
-### [UO.ResistFire](ZH-TW-UO-Topic-character-Part-4#uo-resistfire)
+### [UO.ResistFire](ZH-TW-UO-Topic-character-Part-4#uoresistfire)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -151,7 +151,7 @@
 
 
 <a id="api-uo-resistphysical"></a>
-### [UO.ResistPhysical](ZH-TW-UO-Topic-character-Part-4#uo-resistphysical)
+### [UO.ResistPhysical](ZH-TW-UO-Topic-character-Part-4#uoresistphysical)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -159,7 +159,7 @@
 
 
 <a id="api-uo-resistpoison"></a>
-### [UO.ResistPoison](ZH-TW-UO-Topic-character-Part-4#uo-resistpoison)
+### [UO.ResistPoison](ZH-TW-UO-Topic-character-Part-4#uoresistpoison)
 
 [人物](ZH-TW-UO-Topic-character)
 

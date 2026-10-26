@@ -7,7 +7,7 @@
 Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
 
 <a id="api-uo-useitemonmobile"></a>
-### [UO.UseItemOnMobile](UO-Topic-items-Part-2#uo-useitemonmobile)
+### [UO.UseItemOnMobile](UO-Topic-items-Part-2#uouseitemonmobile)
 
 [Предмети](UO-Topic-items)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-useobject"></a>
-### [UO.UseObject](UO-Topic-items-Part-2#uo-useobject)
+### [UO.UseObject](UO-Topic-items-Part-2#uouseobject)
 
 [Предмети](UO-Topic-items)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-usetype"></a>
-### [UO.UseType](UO-Topic-items-Part-2#uo-usetype)
+### [UO.UseType](UO-Topic-items-Part-2#uousetype)
 
 [Предмети](UO-Topic-items)
 

@@ -7,7 +7,7 @@
 Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos independientes.
 
 <a id="api-uo-addchatuserignore"></a>
-### [UO.AddChatUserIgnore](ES-UO-Topic-speech-chat#uo-addchatuserignore)
+### [UO.AddChatUserIgnore](ES-UO-Topic-speech-chat#uoaddchatuserignore)
 
 [Voz y chat](ES-UO-Topic-speech-chat)
 
@@ -15,7 +15,7 @@ Agrega el nombre del remitente a la lista de filtrado de mensajes del registro l
 
 
 <a id="api-uo-addgumpignorebyid"></a>
-### [UO.AddGumpIgnoreByID](ES-UO-Topic-gumps#uo-addgumpignorebyid)
+### [UO.AddGumpIgnoreByID](ES-UO-Topic-gumps#uoaddgumpignorebyid)
 
 [Ventanas Gump](ES-UO-Topic-gumps)
 
@@ -23,7 +23,7 @@ Agrega el gump numérico ID a la lista de excepciones locales utilizada por `UO.
 
 
 <a id="api-uo-addgumpignorebyserial"></a>
-### [UO.AddGumpIgnoreBySerial](ES-UO-Topic-gumps#uo-addgumpignorebyserial)
+### [UO.AddGumpIgnoreBySerial](ES-UO-Topic-gumps#uoaddgumpignorebyserial)
 
 [Ventanas Gump](ES-UO-Topic-gumps)
 
@@ -31,7 +31,7 @@ Agrega gump serial a la lista de excepciones locales utilizada por `UO.GetGumpIn
 
 
 <a id="api-uo-addignorelist"></a>
-### [UO.AddIgnoreList](ES-UO-Topic-search#uo-addignorelist)
+### [UO.AddIgnoreList](ES-UO-Topic-search#uoaddignorelist)
 
 [Buscar](ES-UO-Topic-search)
 
@@ -39,7 +39,7 @@ Prepara un conjunto con nombre de cosas que deben omitirse al buscar: por ejempl
 
 
 <a id="api-uo-addjournalignore"></a>
-### [UO.AddJournalIgnore](ES-UO-Topic-journal#uo-addjournalignore)
+### [UO.AddJournalIgnore](ES-UO-Topic-journal#uoaddjournalignore)
 
 [Journal](ES-UO-Topic-journal)
 
@@ -47,7 +47,7 @@ Agrega un filtro de texto local para las entradas del registro de juegos de Clas
 
 
 <a id="api-uo-clearchatuserignore"></a>
-### [UO.ClearChatUserIgnore](ES-UO-Topic-speech-chat#uo-clearchatuserignore)
+### [UO.ClearChatUserIgnore](ES-UO-Topic-speech-chat#uoclearchatuserignore)
 
 [Voz y chat](ES-UO-Topic-speech-chat)
 
@@ -55,7 +55,7 @@ Elimina todos los filtros de nombre del remitente que no distinguen entre mayús
 
 
 <a id="api-uo-cleargumpsignore"></a>
-### [UO.ClearGumpsIgnore](ES-UO-Topic-gumps#uo-cleargumpsignore)
+### [UO.ClearGumpsIgnore](ES-UO-Topic-gumps#uocleargumpsignore)
 
 [Ventanas Gump](ES-UO-Topic-gumps)
 
@@ -63,7 +63,7 @@ Borra ambos conjuntos de tiempo de ejecución ignorados de gump ID y gump serial
 
 
 <a id="api-uo-clearignorelist"></a>
-### [UO.ClearIgnoreList](ES-UO-Topic-search#uo-clearignorelist)
+### [UO.ClearIgnoreList](ES-UO-Topic-search#uoclearignorelist)
 
 [Buscar](ES-UO-Topic-search)
 
@@ -71,7 +71,7 @@ Restablece las excepciones de búsqueda. Con un nombre, solo un conjunto type/hu
 
 
 <a id="api-uo-clearjournalignore"></a>
-### [UO.ClearJournalIgnore](ES-UO-Topic-journal#uo-clearjournalignore)
+### [UO.ClearJournalIgnore](ES-UO-Topic-journal#uoclearjournalignore)
 
 [Journal](ES-UO-Topic-journal)
 
@@ -79,7 +79,7 @@ Elimina todos los filtros de texto JournalManager.
 
 
 <a id="api-uo-deleteignorelist"></a>
-### [UO.DeleteIgnoreList](ES-UO-Topic-search#uo-deleteignorelist)
+### [UO.DeleteIgnoreList](ES-UO-Topic-search#uodeleteignorelist)
 
 [Buscar](ES-UO-Topic-search)
 
@@ -87,7 +87,7 @@ Elimina todo el filtro con nombre o las reglas seleccionadas dentro de él. Util
 
 
 <a id="api-uo-getignorelist"></a>
-### [UO.GetIgnoreList](ES-UO-Topic-search-Part-2#uo-getignorelist)
+### [UO.GetIgnoreList](ES-UO-Topic-search-Part-2#uogetignorelist)
 
 [Buscar](ES-UO-Topic-search)
 
@@ -95,7 +95,7 @@ Muestra ID específico agregado al filtro serial a través de Ignore. Ayuda a co
 
 
 <a id="api-uo-ignore"></a>
-### [UO.Ignore](ES-UO-Topic-search-Part-2#uo-ignore)
+### [UO.Ignore](ES-UO-Topic-search-Part-2#uoignore)
 
 [Buscar](ES-UO-Topic-search)
 
@@ -103,7 +103,7 @@ Agrega o elimina serial de la lista de ignorados de búsqueda normal.
 
 
 <a id="api-uo-ignoreoff"></a>
-### [UO.IgnoreOff](ES-UO-Topic-search-Part-2#uo-ignoreoff)
+### [UO.IgnoreOff](ES-UO-Topic-search-Part-2#uoignoreoff)
 
 [Buscar](ES-UO-Topic-search)
 
@@ -111,7 +111,7 @@ Elimina un serial de la lista de ignorados normal.
 
 
 <a id="api-uo-ignorereset"></a>
-### [UO.IgnoreReset](ES-UO-Topic-search-Part-2#uo-ignorereset)
+### [UO.IgnoreReset](ES-UO-Topic-search-Part-2#uoignorereset)
 
 [Buscar](ES-UO-Topic-search)
 
@@ -119,7 +119,7 @@ Borra la lista normal de serial ignorados.
 
 
 <a id="api-uo-selectignorelist"></a>
-### [UO.SelectIgnoreList](ES-UO-Topic-search-Part-2#uo-selectignorelist)
+### [UO.SelectIgnoreList](ES-UO-Topic-search-Part-2#uoselectignorelist)
 
 [Buscar](ES-UO-Topic-search)
 

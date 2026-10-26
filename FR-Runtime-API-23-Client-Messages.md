@@ -7,7 +7,7 @@
 Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
 
 <a id="api-uo-bookcleartext"></a>
-### [UO.BookClearText](FR-UO-Topic-books#uo-bookcleartext)
+### [UO.BookClearText](FR-UO-Topic-books#uobookcleartext)
 
 [Livres](FR-UO-Topic-books)
 
@@ -15,7 +15,7 @@ Supprime le texte de toutes les pages d'un livre modifiable ouvert, en préserva
 
 
 <a id="api-uo-bookgetpagetext"></a>
-### [UO.BookGetPageText](FR-UO-Topic-books#uo-bookgetpagetext)
+### [UO.BookGetPageText](FR-UO-Topic-books#uobookgetpagetext-1)
 
 [Livres](FR-UO-Topic-books)
 
@@ -23,7 +23,7 @@ Lit le texte d'une page du dernier livre ouvert.
 
 
 <a id="api-uo-booksetpagetext"></a>
-### [UO.BookSetPageText](FR-UO-Topic-books#uo-booksetpagetext)
+### [UO.BookSetPageText](FR-UO-Topic-books#uobooksetpagetext-1)
 
 [Livres](FR-UO-Topic-books)
 
@@ -31,7 +31,7 @@ Remplace le texte d'une page d'un livre modifiable ouvert.
 
 
 <a id="api-uo-booksettext"></a>
-### [UO.BookSetText](FR-UO-Topic-books#uo-booksettext)
+### [UO.BookSetText](FR-UO-Topic-books#uobooksettext)
 
 [Livres](FR-UO-Topic-books)
 
@@ -39,7 +39,7 @@ Remplace le texte d'une page d'un livre modifiable ouvert.
 
 
 <a id="api-uo-clearcontextmenu"></a>
-### [UO.ClearContextMenu](FR-UO-Topic-menus-context-menus#uo-clearcontextmenu)
+### [UO.ClearContextMenu](FR-UO-Topic-menus-context-menus#uoclearcontextmenu)
 
 [Menus et menus contextuels](FR-UO-Topic-menus-context-menus)
 
@@ -47,7 +47,7 @@ Supprime le modèle de menu contextuel local actuel.
 
 
 <a id="api-uo-clientprintex"></a>
-### [UO.ClientPrintEx](FR-UO-Topic-client-ui#uo-clientprintex)
+### [UO.ClientPrintEx](FR-UO-Topic-client-ui#uoclientprintex)
 
 [Client UI](FR-UO-Topic-client-ui)
 
@@ -55,7 +55,7 @@ Crée une inscription visible uniquement par vous au-dessus de l'objet chargé :
 
 
 <a id="api-uo-getcontextmenu"></a>
-### [UO.GetContextMenu](FR-UO-Topic-menus-context-menus#uo-getcontextmenu)
+### [UO.GetContextMenu](FR-UO-Topic-menus-context-menus#uogetcontextmenu)
 
 [Menus et menus contextuels](FR-UO-Topic-menus-context-menus)
 
@@ -63,7 +63,7 @@ Lit les chaînes d'éléments du modèle de menu contextuel actuel.
 
 
 <a id="api-uo-getfoundedtext"></a>
-### [UO.GetFoundedText](FR-UO-Topic-journal#uo-getfoundedtext)
+### [UO.GetFoundedText](FR-UO-Topic-journal#uogetfoundedtext)
 
 [Journal](FR-UO-Topic-journal)
 
@@ -71,7 +71,7 @@ Renvoie le texte de l'entrée de journal sélectionnée.
 
 
 <a id="api-uo-getfoundedtextcolor"></a>
-### [UO.GetFoundedTextColor](FR-UO-Topic-journal#uo-getfoundedtextcolor)
+### [UO.GetFoundedTextColor](FR-UO-Topic-journal#uogetfoundedtextcolor)
 
 [Journal](FR-UO-Topic-journal)
 
@@ -79,7 +79,7 @@ Renvoie la couleur de l'entrée de journal sélectionnée.
 
 
 <a id="api-uo-getfoundedtextid"></a>
-### [UO.GetFoundedTextID](FR-UO-Topic-journal#uo-getfoundedtextid)
+### [UO.GetFoundedTextID](FR-UO-Topic-journal#uogetfoundedtextid)
 
 [Journal](FR-UO-Topic-journal)
 
@@ -87,7 +87,7 @@ Renvoie le numéro de l’alternative au modèle de recherche correspondant.
 
 
 <a id="api-uo-getfoundedtextindex"></a>
-### [UO.GetFoundedTextIndex](FR-UO-Topic-journal#uo-getfoundedtextindex)
+### [UO.GetFoundedTextIndex](FR-UO-Topic-journal#uogetfoundedtextindex)
 
 [Journal](FR-UO-Topic-journal)
 
@@ -95,7 +95,7 @@ Renvoie l'index actuel de l'entrée sélectionnée, si elle est toujours stocké
 
 
 <a id="api-uo-getfoundedtextserial"></a>
-### [UO.GetFoundedTextSerial](FR-UO-Topic-journal#uo-getfoundedtextserial)
+### [UO.GetFoundedTextSerial](FR-UO-Topic-journal#uogetfoundedtextserial)
 
 [Journal](FR-UO-Topic-journal)
 
@@ -103,7 +103,7 @@ Renvoie serial l'auteur de l'entrée de journal sélectionnée.
 
 
 <a id="api-uo-getfoundedtexttimer"></a>
-### [UO.GetFoundedTextTimer](FR-UO-Topic-journal#uo-getfoundedtexttimer)
+### [UO.GetFoundedTextTimer](FR-UO-Topic-journal#uogetfoundedtexttimer)
 
 [Journal](FR-UO-Topic-journal)
 
@@ -111,7 +111,7 @@ Renvoie l'horodatage en millisecondes de l'entrée de journal sélectionnée.
 
 
 <a id="api-uo-gumpautotextentry"></a>
-### [UO.GumpAutoTextEntry](FR-UO-Topic-gumps#uo-gumpautotextentry)
+### [UO.GumpAutoTextEntry](FR-UO-Topic-gumps#uogumpautotextentry)
 
 [Fenêtres Gump](FR-UO-Topic-gumps)
 
@@ -119,7 +119,7 @@ Définit la valeur de l'élément une fois dans le premier Gump de serveur appro
 
 
 <a id="api-uo-numgumptextentry"></a>
-### [UO.NumGumpTextEntry](FR-UO-Topic-gumps#uo-numgumptextentry)
+### [UO.NumGumpTextEntry](FR-UO-Topic-gumps#uonumgumptextentry)
 
 [Fenêtres Gump](FR-UO-Topic-gumps)
 
@@ -127,7 +127,7 @@ Définit le texte du champ de saisie dans le serveur Gump par index.
 
 
 <a id="api-uo-requestcontextmenu"></a>
-### [UO.RequestContextMenu](FR-UO-Topic-menus-context-menus#uo-requestcontextmenu)
+### [UO.RequestContextMenu](FR-UO-Topic-menus-context-menus#uorequestcontextmenu-1)
 
 [Menus et menus contextuels](FR-UO-Topic-menus-context-menus)
 
@@ -135,7 +135,7 @@ Demande le menu contextuel de l'objet.
 
 
 <a id="api-uo-setcontextmenuhook"></a>
-### [UO.SetContextMenuHook](FR-UO-Topic-menus-context-menus#uo-setcontextmenuhook)
+### [UO.SetContextMenuHook](FR-UO-Topic-menus-context-menus#uosetcontextmenuhook)
 
 [Menus et menus contextuels](FR-UO-Topic-menus-context-menus)
 
@@ -143,7 +143,7 @@ Enregistre une sélection unique d’un élément de menu contextuel.
 
 
 <a id="api-uo-textclear"></a>
-### [UO.TextClear](FR-UO-Topic-client-ui#uo-textclear)
+### [UO.TextClear](FR-UO-Topic-client-ui#uotextclear)
 
 [Client UI](FR-UO-Topic-client-ui)
 
@@ -151,7 +151,7 @@ Efface le tampon de la fenêtre de texte locale.
 
 
 <a id="api-uo-textclose"></a>
-### [UO.TextClose](FR-UO-Topic-client-ui#uo-textclose)
+### [UO.TextClose](FR-UO-Topic-client-ui#uotextclose)
 
 [Client UI](FR-UO-Topic-client-ui)
 
@@ -159,7 +159,7 @@ Ferme la fenêtre de texte locale, en enregistrant le tampon.
 
 
 <a id="api-uo-textopen"></a>
-### [UO.TextOpen](FR-UO-Topic-client-ui#uo-textopen)
+### [UO.TextOpen](FR-UO-Topic-client-ui#uotextopen)
 
 [Client UI](FR-UO-Topic-client-ui)
 
@@ -167,7 +167,7 @@ Ouvre une fenêtre de texte locale.
 
 
 <a id="api-uo-waittextentry"></a>
-### [UO.WaitTextEntry](FR-UO-Topic-menus-context-menus#uo-waittextentry)
+### [UO.WaitTextEntry](FR-UO-Topic-menus-context-menus#uowaittextentry)
 
 [Menus et menus contextuels](FR-UO-Topic-menus-context-menus)
 

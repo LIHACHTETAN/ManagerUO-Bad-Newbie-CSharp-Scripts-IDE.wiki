@@ -15,7 +15,7 @@
 <a name="uo-moveitem"></a>
 ## UO.MoveItem
 
-[Українська](UO-Topic-items-Part-2#uo-moveitem) · [Русский](RU-UO-Topic-items-Part-2#uo-moveitem) · [English](EN-UO-Topic-items-Part-2#uo-moveitem) · [Deutsch](DE-UO-Topic-items-Part-2#uo-moveitem) · [Français](FR-UO-Topic-items-Part-2#uo-moveitem) · [Italiano](IT-UO-Topic-items-Part-2#uo-moveitem) · [Español](ES-UO-Topic-items-Part-2#uo-moveitem) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uo-moveitem) · [日本語](JA-UO-Topic-items-Part-2#uo-moveitem) · [한국어](KO-UO-Topic-items-Part-2#uo-moveitem)
+[Українська](UO-Topic-items-Part-2#uomoveitem) · [Русский](RU-UO-Topic-items-Part-2#uomoveitem) · [English](EN-UO-Topic-items-Part-2#uomoveitem) · [Deutsch](DE-UO-Topic-items-Part-2#uomoveitem) · [Français](FR-UO-Topic-items-Part-2#uomoveitem) · [Italiano](IT-UO-Topic-items-Part-2#uomoveitem) · [Español](ES-UO-Topic-items-Part-2#uomoveitem) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uomoveitem) · [日本語](JA-UO-Topic-items-Part-2#uomoveitem) · [한국어](KO-UO-Topic-items-Part-2#uomoveitem)
 
 <a name="uo-moveitem-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -362,7 +362,7 @@ values => new InjectionValue(CompactMoveItem(values))
 <a name="uo-moveitems"></a>
 ## UO.MoveItems
 
-[Українська](UO-Topic-items-Part-2#uo-moveitems) · [Русский](RU-UO-Topic-items-Part-2#uo-moveitems) · [English](EN-UO-Topic-items-Part-2#uo-moveitems) · [Deutsch](DE-UO-Topic-items-Part-2#uo-moveitems) · [Français](FR-UO-Topic-items-Part-2#uo-moveitems) · [Italiano](IT-UO-Topic-items-Part-2#uo-moveitems) · [Español](ES-UO-Topic-items-Part-2#uo-moveitems) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uo-moveitems) · [日本語](JA-UO-Topic-items-Part-2#uo-moveitems) · [한국어](KO-UO-Topic-items-Part-2#uo-moveitems)
+[Українська](UO-Topic-items-Part-2#uomoveitems) · [Русский](RU-UO-Topic-items-Part-2#uomoveitems) · [English](EN-UO-Topic-items-Part-2#uomoveitems) · [Deutsch](DE-UO-Topic-items-Part-2#uomoveitems) · [Français](FR-UO-Topic-items-Part-2#uomoveitems) · [Italiano](IT-UO-Topic-items-Part-2#uomoveitems) · [Español](ES-UO-Topic-items-Part-2#uomoveitems) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uomoveitems) · [日本語](JA-UO-Topic-items-Part-2#uomoveitems) · [한국어](KO-UO-Topic-items-Part-2#uomoveitems)
 
 <a name="uo-moveitems-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -394,7 +394,7 @@ dynamic UO.MoveItems(object? container, object? itemsType, object? itemsColor, o
 ### 動作
 
 - 8 つの引数はすべて必須です。元のコンテナの直接の子のリストが一度作成されます。再帰的な走査はありません。バッグがリストに追加されると、開梱されるのではなく、その内容とともに 1 つのアイテムとして移動されます。
-- 各一致の現在のスタック全体を取得します。アイテムまたはユニットの数の制限は、このコマンドでは設定されません。このようなシナリオについては、[UO.MassMove](JA-UO-Topic-items#uo-massmove) を参照してください。このサンプルの追加フィルターとして Ignore は使用されません。
+- 各一致の現在のスタック全体を取得します。アイテムまたはユニットの数の制限は、このコマンドでは設定されません。このようなシナリオについては、[UO.MassMove](JA-UO-Topic-items#uomassmove-1) を参照してください。このサンプルの追加フィルターとして Ignore は使用されません。
 - 各アクションの前に、アイテムがまだ元のコンテナ内にあるかどうかが再チェックされます。コンテナ自体/子孫内でコンテナをネストすることが禁止されており、アイテムが利用できない場合はスキップされる可能性があります。キューはトランザクションではありません。すでに送信されたアクションはロールバックされません。
 - ソース=0、同一のソース/デスティネーション、または負の X/Y を持つグランドの場合、0 を返し、エラーを報告します。サーバーは解像度、範囲、容量、および最終結果を決定します。物を持ち上げた状態で他の作業を同時に行わないでください。
 
@@ -559,7 +559,7 @@ case "moveitems": return new InjectionValue(bridge.MoveItems(Arg(0), ResolveType
 <a name="uo-name"></a>
 ## UO.Name
 
-[Українська](UO-Topic-items-Part-2#uo-name) · [Русский](RU-UO-Topic-items-Part-2#uo-name) · [English](EN-UO-Topic-items-Part-2#uo-name) · [Deutsch](DE-UO-Topic-items-Part-2#uo-name) · [Français](FR-UO-Topic-items-Part-2#uo-name) · [Italiano](IT-UO-Topic-items-Part-2#uo-name) · [Español](ES-UO-Topic-items-Part-2#uo-name) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uo-name) · [日本語](JA-UO-Topic-items-Part-2#uo-name) · [한국어](KO-UO-Topic-items-Part-2#uo-name)
+[Українська](UO-Topic-items-Part-2#uoname) · [Русский](RU-UO-Topic-items-Part-2#uoname) · [English](EN-UO-Topic-items-Part-2#uoname) · [Deutsch](DE-UO-Topic-items-Part-2#uoname) · [Français](FR-UO-Topic-items-Part-2#uoname) · [Italiano](IT-UO-Topic-items-Part-2#uoname) · [Español](ES-UO-Topic-items-Part-2#uoname) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uoname) · [日本語](JA-UO-Topic-items-Part-2#uoname) · [한국어](KO-UO-Topic-items-Part-2#uoname)
 
 <a name="uo-name-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -723,7 +723,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 <a name="uo-picking"></a>
 ## UO.Picking
 
-[Українська](UO-Topic-items-Part-2#uo-picking) · [Русский](RU-UO-Topic-items-Part-2#uo-picking) · [English](EN-UO-Topic-items-Part-2#uo-picking) · [Deutsch](DE-UO-Topic-items-Part-2#uo-picking) · [Français](FR-UO-Topic-items-Part-2#uo-picking) · [Italiano](IT-UO-Topic-items-Part-2#uo-picking) · [Español](ES-UO-Topic-items-Part-2#uo-picking) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uo-picking) · [日本語](JA-UO-Topic-items-Part-2#uo-picking) · [한국어](KO-UO-Topic-items-Part-2#uo-picking)
+[Українська](UO-Topic-items-Part-2#uopicking) · [Русский](RU-UO-Topic-items-Part-2#uopicking) · [English](EN-UO-Topic-items-Part-2#uopicking) · [Deutsch](DE-UO-Topic-items-Part-2#uopicking) · [Français](FR-UO-Topic-items-Part-2#uopicking) · [Italiano](IT-UO-Topic-items-Part-2#uopicking) · [Español](ES-UO-Topic-items-Part-2#uopicking) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uopicking) · [日本語](JA-UO-Topic-items-Part-2#uopicking) · [한국어](KO-UO-Topic-items-Part-2#uopicking)
 
 <a name="uo-picking-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -885,7 +885,7 @@ public int Picking() => bridge.Picking();
 <a name="uo-receiveobjectname"></a>
 ## UO.ReceiveObjectName
 
-[Українська](UO-Topic-items-Part-2#uo-receiveobjectname) · [Русский](RU-UO-Topic-items-Part-2#uo-receiveobjectname) · [English](EN-UO-Topic-items-Part-2#uo-receiveobjectname) · [Deutsch](DE-UO-Topic-items-Part-2#uo-receiveobjectname) · [Français](FR-UO-Topic-items-Part-2#uo-receiveobjectname) · [Italiano](IT-UO-Topic-items-Part-2#uo-receiveobjectname) · [Español](ES-UO-Topic-items-Part-2#uo-receiveobjectname) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uo-receiveobjectname) · [日本語](JA-UO-Topic-items-Part-2#uo-receiveobjectname) · [한국어](KO-UO-Topic-items-Part-2#uo-receiveobjectname)
+[Українська](UO-Topic-items-Part-2#uoreceiveobjectname) · [Русский](RU-UO-Topic-items-Part-2#uoreceiveobjectname) · [English](EN-UO-Topic-items-Part-2#uoreceiveobjectname) · [Deutsch](DE-UO-Topic-items-Part-2#uoreceiveobjectname) · [Français](FR-UO-Topic-items-Part-2#uoreceiveobjectname) · [Italiano](IT-UO-Topic-items-Part-2#uoreceiveobjectname) · [Español](ES-UO-Topic-items-Part-2#uoreceiveobjectname) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uoreceiveobjectname) · [日本語](JA-UO-Topic-items-Part-2#uoreceiveobjectname) · [한국어](KO-UO-Topic-items-Part-2#uoreceiveobjectname)
 
 <a name="uo-receiveobjectname-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1055,7 +1055,7 @@ public void ReceiveObjectName(InjectionValue id, InjectionValue timeout) => brid
 <a name="uo-ticksuse"></a>
 ## UO.TicksUse
 
-[Українська](UO-Topic-items-Part-2#uo-ticksuse) · [Русский](RU-UO-Topic-items-Part-2#uo-ticksuse) · [English](EN-UO-Topic-items-Part-2#uo-ticksuse) · [Deutsch](DE-UO-Topic-items-Part-2#uo-ticksuse) · [Français](FR-UO-Topic-items-Part-2#uo-ticksuse) · [Italiano](IT-UO-Topic-items-Part-2#uo-ticksuse) · [Español](ES-UO-Topic-items-Part-2#uo-ticksuse) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uo-ticksuse) · [日本語](JA-UO-Topic-items-Part-2#uo-ticksuse) · [한국어](KO-UO-Topic-items-Part-2#uo-ticksuse)
+[Українська](UO-Topic-items-Part-2#uoticksuse) · [Русский](RU-UO-Topic-items-Part-2#uoticksuse) · [English](EN-UO-Topic-items-Part-2#uoticksuse) · [Deutsch](DE-UO-Topic-items-Part-2#uoticksuse) · [Français](FR-UO-Topic-items-Part-2#uoticksuse) · [Italiano](IT-UO-Topic-items-Part-2#uoticksuse) · [Español](ES-UO-Topic-items-Part-2#uoticksuse) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uoticksuse) · [日本語](JA-UO-Topic-items-Part-2#uoticksuse) · [한국어](KO-UO-Topic-items-Part-2#uoticksuse)
 
 <a name="uo-ticksuse-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1194,7 +1194,7 @@ public int TicksUse() => ticksUse;
 <a name="uo-updateobject"></a>
 ## UO.UpdateObject
 
-[Українська](UO-Topic-items-Part-2#uo-updateobject) · [Русский](RU-UO-Topic-items-Part-2#uo-updateobject) · [English](EN-UO-Topic-items-Part-2#uo-updateobject) · [Deutsch](DE-UO-Topic-items-Part-2#uo-updateobject) · [Français](FR-UO-Topic-items-Part-2#uo-updateobject) · [Italiano](IT-UO-Topic-items-Part-2#uo-updateobject) · [Español](ES-UO-Topic-items-Part-2#uo-updateobject) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uo-updateobject) · [日本語](JA-UO-Topic-items-Part-2#uo-updateobject) · [한국어](KO-UO-Topic-items-Part-2#uo-updateobject)
+[Українська](UO-Topic-items-Part-2#uoupdateobject) · [Русский](RU-UO-Topic-items-Part-2#uoupdateobject) · [English](EN-UO-Topic-items-Part-2#uoupdateobject) · [Deutsch](DE-UO-Topic-items-Part-2#uoupdateobject) · [Français](FR-UO-Topic-items-Part-2#uoupdateobject) · [Italiano](IT-UO-Topic-items-Part-2#uoupdateobject) · [Español](ES-UO-Topic-items-Part-2#uoupdateobject) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uoupdateobject) · [日本語](JA-UO-Topic-items-Part-2#uoupdateobject) · [한국어](KO-UO-Topic-items-Part-2#uoupdateobject)
 
 <a name="uo-updateobject-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1352,7 +1352,7 @@ public void UpdateObject(InjectionValue id) => bridge.UpdateObject(GetObject(id)
 <a name="uo-usefromground"></a>
 ## UO.UseFromGround
 
-[Українська](UO-Topic-items-Part-2#uo-usefromground) · [Русский](RU-UO-Topic-items-Part-2#uo-usefromground) · [English](EN-UO-Topic-items-Part-2#uo-usefromground) · [Deutsch](DE-UO-Topic-items-Part-2#uo-usefromground) · [Français](FR-UO-Topic-items-Part-2#uo-usefromground) · [Italiano](IT-UO-Topic-items-Part-2#uo-usefromground) · [Español](ES-UO-Topic-items-Part-2#uo-usefromground) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uo-usefromground) · [日本語](JA-UO-Topic-items-Part-2#uo-usefromground) · [한국어](KO-UO-Topic-items-Part-2#uo-usefromground)
+[Українська](UO-Topic-items-Part-2#uousefromground) · [Русский](RU-UO-Topic-items-Part-2#uousefromground) · [English](EN-UO-Topic-items-Part-2#uousefromground) · [Deutsch](DE-UO-Topic-items-Part-2#uousefromground) · [Français](FR-UO-Topic-items-Part-2#uousefromground) · [Italiano](IT-UO-Topic-items-Part-2#uousefromground) · [Español](ES-UO-Topic-items-Part-2#uousefromground) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uousefromground) · [日本語](JA-UO-Topic-items-Part-2#uousefromground) · [한국어](KO-UO-Topic-items-Part-2#uousefromground)
 
 <a name="uo-usefromground-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1380,7 +1380,7 @@ int UO.UseFromGround(object? @type, object? color);
 
 - Ignore を考慮して、現在の FindDistance と FindVertical を使用します。検索コンテナは ground として固定され、ネストされたコンテンツは走査されません。携帯電話にはselfは含まれません。生命、知名度、悪名については別個の制限はありません。
 - すべての検索一致で FindItem/FindCount/GetFoundItems を更新しますが、最初の結果のみが適用されます。最も近いものは保証されません。ワールド オブジェクトはモバイルの前にチェックされます。
-- バックパック内のアイテムを拾ったり、キャラクターを動かしたり、サーバーの応答やターゲットの終了を待ちません。一致するものがない場合は、メッセージを出力します。アクションを行わずに検索するには、[UO.FindType](JA-UO-Topic-search-Part-2#uo-findtype) を使用します。
+- バックパック内のアイテムを拾ったり、キャラクターを動かしたり、サーバーの応答やターゲットの終了を待ちません。一致するものがない場合は、メッセージを出力します。アクションを行わずに検索するには、[UO.FindType](JA-UO-Topic-search-Part-2#uofindtype) を使用します。
 
 <a name="uo-usefromground-単独で実行できる-c-スクリプト"></a>
 ### 単独で実行できる C# スクリプト
@@ -1578,7 +1578,7 @@ public int UseFromGround(InjectionValue type, InjectionValue color)
 <a name="uo-useitemonmobile"></a>
 ## UO.UseItemOnMobile
 
-[Українська](UO-Topic-items-Part-2#uo-useitemonmobile) · [Русский](RU-UO-Topic-items-Part-2#uo-useitemonmobile) · [English](EN-UO-Topic-items-Part-2#uo-useitemonmobile) · [Deutsch](DE-UO-Topic-items-Part-2#uo-useitemonmobile) · [Français](FR-UO-Topic-items-Part-2#uo-useitemonmobile) · [Italiano](IT-UO-Topic-items-Part-2#uo-useitemonmobile) · [Español](ES-UO-Topic-items-Part-2#uo-useitemonmobile) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uo-useitemonmobile) · [日本語](JA-UO-Topic-items-Part-2#uo-useitemonmobile) · [한국어](KO-UO-Topic-items-Part-2#uo-useitemonmobile)
+[Українська](UO-Topic-items-Part-2#uouseitemonmobile) · [Русский](RU-UO-Topic-items-Part-2#uouseitemonmobile) · [English](EN-UO-Topic-items-Part-2#uouseitemonmobile) · [Deutsch](DE-UO-Topic-items-Part-2#uouseitemonmobile) · [Français](FR-UO-Topic-items-Part-2#uouseitemonmobile) · [Italiano](IT-UO-Topic-items-Part-2#uouseitemonmobile) · [Español](ES-UO-Topic-items-Part-2#uouseitemonmobile) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uouseitemonmobile) · [日本語](JA-UO-Topic-items-Part-2#uouseitemonmobile) · [한국어](KO-UO-Topic-items-Part-2#uouseitemonmobile)
 
 <a name="uo-useitemonmobile-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1731,7 +1731,7 @@ case "useitemonmobile": bridge.WaitTargetObject(Arg(1)); bridge.UseObject(Arg(0)
 <a name="uo-useobject"></a>
 ## UO.UseObject
 
-[Українська](UO-Topic-items-Part-2#uo-useobject) · [Русский](RU-UO-Topic-items-Part-2#uo-useobject) · [English](EN-UO-Topic-items-Part-2#uo-useobject) · [Deutsch](DE-UO-Topic-items-Part-2#uo-useobject) · [Français](FR-UO-Topic-items-Part-2#uo-useobject) · [Italiano](IT-UO-Topic-items-Part-2#uo-useobject) · [Español](ES-UO-Topic-items-Part-2#uo-useobject) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uo-useobject) · [日本語](JA-UO-Topic-items-Part-2#uo-useobject) · [한국어](KO-UO-Topic-items-Part-2#uo-useobject)
+[Українська](UO-Topic-items-Part-2#uouseobject) · [Русский](RU-UO-Topic-items-Part-2#uouseobject) · [English](EN-UO-Topic-items-Part-2#uouseobject) · [Deutsch](DE-UO-Topic-items-Part-2#uouseobject) · [Français](FR-UO-Topic-items-Part-2#uouseobject) · [Italiano](IT-UO-Topic-items-Part-2#uouseobject) · [Español](ES-UO-Topic-items-Part-2#uouseobject) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uouseobject) · [日本語](JA-UO-Topic-items-Part-2#uouseobject) · [한국어](KO-UO-Topic-items-Part-2#uouseobject)
 
 <a name="uo-useobject-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1933,7 +1933,7 @@ public void UseObject(string id) => UseObject(GetObject(id));
 <a name="uo-usetype"></a>
 ## UO.UseType
 
-[Українська](UO-Topic-items-Part-2#uo-usetype) · [Русский](RU-UO-Topic-items-Part-2#uo-usetype) · [English](EN-UO-Topic-items-Part-2#uo-usetype) · [Deutsch](DE-UO-Topic-items-Part-2#uo-usetype) · [Français](FR-UO-Topic-items-Part-2#uo-usetype) · [Italiano](IT-UO-Topic-items-Part-2#uo-usetype) · [Español](ES-UO-Topic-items-Part-2#uo-usetype) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uo-usetype) · [日本語](JA-UO-Topic-items-Part-2#uo-usetype) · [한국어](KO-UO-Topic-items-Part-2#uo-usetype)
+[Українська](UO-Topic-items-Part-2#uousetype) · [Русский](RU-UO-Topic-items-Part-2#uousetype) · [English](EN-UO-Topic-items-Part-2#uousetype) · [Deutsch](DE-UO-Topic-items-Part-2#uousetype) · [Français](FR-UO-Topic-items-Part-2#uousetype) · [Italiano](IT-UO-Topic-items-Part-2#uousetype) · [Español](ES-UO-Topic-items-Part-2#uousetype) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uousetype) · [日本語](JA-UO-Topic-items-Part-2#uousetype) · [한국어](KO-UO-Topic-items-Part-2#uousetype)
 
 <a name="uo-usetype-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1972,7 +1972,7 @@ UseObject が呼び出される項目の int - serial。一致するものがな
 - 共有所有者とコンテナーの高さは、各スタックの走査を繰り返すことを避けるために、呼び出しごとに 1 回計算されます。円形または過度に深いコンテナのチェーン (ルートが見つからない 128 リンク) は、高さの一致として使用されません。
 - 2 つの object? の共通の互換性のある登録を維持しました。ナップザック上で FindType を使用してコールをブリッジにルーティングします。UseType、Find* を更新し、最初の結果を選択します。予測可能なコンパクトな形式を得るには、不適切な値型の暗黙的な変換ではなく、int/string を使用してください。
 - UseObject はキャスト アクションを送信しますが、コマンドはターゲット、回復、飲酒、ウィンドウのオープン、またはサーバーの障害を待機しません。検索範囲はサーバーが許可する使用範囲を拡張するものではありません。
-- 一致するものがない場合、コンパクト フォームはメッセージを出力し、0 を返します。キャラクター/つながりがない場合、結果は行為の許可とは見なされません。正確な ID には [UO.UseObject](JA-UO-Topic-items-Part-2#uo-useobject) を使用します。
+- 一致するものがない場合、コンパクト フォームはメッセージを出力し、0 を返します。キャラクター/つながりがない場合、結果は行為の許可とは見なされません。正確な ID には [UO.UseObject](JA-UO-Topic-items-Part-2#uouseobject) を使用します。
 
 <a name="uo-usetype-単独で実行できる-c-スクリプト"></a>
 ### 単独で実行できる C# スクリプト
@@ -2332,7 +2332,7 @@ values => new InjectionValue(CompactUseType(values))
 <a name="uo-useworldobject"></a>
 ## UO.UseWorldObject
 
-[Українська](UO-Topic-items-Part-2#uo-useworldobject) · [Русский](RU-UO-Topic-items-Part-2#uo-useworldobject) · [English](EN-UO-Topic-items-Part-2#uo-useworldobject) · [Deutsch](DE-UO-Topic-items-Part-2#uo-useworldobject) · [Français](FR-UO-Topic-items-Part-2#uo-useworldobject) · [Italiano](IT-UO-Topic-items-Part-2#uo-useworldobject) · [Español](ES-UO-Topic-items-Part-2#uo-useworldobject) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uo-useworldobject) · [日本語](JA-UO-Topic-items-Part-2#uo-useworldobject) · [한국어](KO-UO-Topic-items-Part-2#uo-useworldobject)
+[Українська](UO-Topic-items-Part-2#uouseworldobject) · [Русский](RU-UO-Topic-items-Part-2#uouseworldobject) · [English](EN-UO-Topic-items-Part-2#uouseworldobject) · [Deutsch](DE-UO-Topic-items-Part-2#uouseworldobject) · [Français](FR-UO-Topic-items-Part-2#uouseworldobject) · [Italiano](IT-UO-Topic-items-Part-2#uouseworldobject) · [Español](ES-UO-Topic-items-Part-2#uouseworldobject) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uouseworldobject) · [日本語](JA-UO-Topic-items-Part-2#uouseworldobject) · [한국어](KO-UO-Topic-items-Part-2#uouseworldobject)
 
 <a name="uo-useworldobject-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2492,7 +2492,7 @@ public void UserObject(InjectionValue serialOrName)
 <a name="uo-userobject"></a>
 ## UO.UserObject
 
-[Українська](UO-Topic-items-Part-2#uo-userobject) · [Русский](RU-UO-Topic-items-Part-2#uo-userobject) · [English](EN-UO-Topic-items-Part-2#uo-userobject) · [Deutsch](DE-UO-Topic-items-Part-2#uo-userobject) · [Français](FR-UO-Topic-items-Part-2#uo-userobject) · [Italiano](IT-UO-Topic-items-Part-2#uo-userobject) · [Español](ES-UO-Topic-items-Part-2#uo-userobject) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uo-userobject) · [日本語](JA-UO-Topic-items-Part-2#uo-userobject) · [한국어](KO-UO-Topic-items-Part-2#uo-userobject)
+[Українська](UO-Topic-items-Part-2#uouserobject) · [Русский](RU-UO-Topic-items-Part-2#uouserobject) · [English](EN-UO-Topic-items-Part-2#uouserobject) · [Deutsch](DE-UO-Topic-items-Part-2#uouserobject) · [Français](FR-UO-Topic-items-Part-2#uouserobject) · [Italiano](IT-UO-Topic-items-Part-2#uouserobject) · [Español](ES-UO-Topic-items-Part-2#uouserobject) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uouserobject) · [日本語](JA-UO-Topic-items-Part-2#uouserobject) · [한국어](KO-UO-Topic-items-Part-2#uouserobject)
 
 <a name="uo-userobject-c-のシグネチャ"></a>
 ### C# のシグネチャ

@@ -7,7 +7,7 @@
 Each team opens a card with C#-signatures, parameters and several independent examples.
 
 <a id="api-uo-calcdir"></a>
-### [UO.CalcDir](EN-UO-Topic-movement#uo-calcdir)
+### [UO.CalcDir](EN-UO-Topic-movement#uocalcdir)
 
 [Movement](EN-UO-Topic-movement)
 
@@ -15,7 +15,7 @@ Calculates the direction from one world point to another. The character does not
 
 
 <a id="api-uo-finddistance"></a>
-### [UO.FindDistance](EN-UO-Topic-search#uo-finddistance)
+### [UO.FindDistance](EN-UO-Topic-search#uofinddistance)
 
 [Search](EN-UO-Topic-search)
 
@@ -23,7 +23,7 @@ Reads or modifies the default horizontal search radius.
 
 
 <a id="api-uo-getdistance"></a>
-### [UO.GetDistance](EN-UO-Topic-world-geometry#uo-getdistance)
+### [UO.GetDistance](EN-UO-Topic-world-geometry#uogetdistance-1)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 

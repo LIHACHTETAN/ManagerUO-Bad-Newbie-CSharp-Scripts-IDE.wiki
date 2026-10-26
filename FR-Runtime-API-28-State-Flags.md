@@ -7,7 +7,7 @@
 Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
 
 <a id="api-uo-alive"></a>
-### [UO.Alive](FR-UO-Topic-character#uo-alive)
+### [UO.Alive](FR-UO-Topic-character#uoalive)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -15,7 +15,7 @@ Vérifie la présence d'un objet sans signe de mort.
 
 
 <a id="api-uo-dead"></a>
-### [UO.Dead](FR-UO-Topic-character#uo-dead)
+### [UO.Dead](FR-UO-Topic-character#uodead)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -23,7 +23,7 @@ Vérifie la mort du personnage.
 
 
 <a id="api-uo-getalive"></a>
-### [UO.GetAlive](FR-UO-Topic-character#uo-getalive)
+### [UO.GetAlive](FR-UO-Topic-character#uogetalive)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -31,7 +31,7 @@ Vérifie la présence d'un objet sans signe de mort.
 
 
 <a id="api-uo-getdead"></a>
-### [UO.GetDead](FR-UO-Topic-character#uo-getdead)
+### [UO.GetDead](FR-UO-Topic-character#uogetdead)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -39,7 +39,7 @@ Vérifie la mort du personnage.
 
 
 <a id="api-uo-gethidden"></a>
-### [UO.GetHidden](FR-UO-Topic-character-Part-2#uo-gethidden)
+### [UO.GetHidden](FR-UO-Topic-character-Part-2#uogethidden)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -47,7 +47,7 @@ Teste la furtivité du personnage.
 
 
 <a id="api-uo-getpoisoned"></a>
-### [UO.GetPoisoned](FR-UO-Topic-character-Part-2#uo-getpoisoned)
+### [UO.GetPoisoned](FR-UO-Topic-character-Part-2#uogetpoisoned)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -55,7 +55,7 @@ Vérifie l'empoisonnement du personnage.
 
 
 <a id="api-uo-hidden"></a>
-### [UO.Hidden](FR-UO-Topic-character-Part-3#uo-hidden)
+### [UO.Hidden](FR-UO-Topic-character-Part-3#uohidden)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -63,7 +63,7 @@ Teste la furtivité du personnage.
 
 
 <a id="api-uo-isalive"></a>
-### [UO.IsAlive](FR-UO-Topic-character-Part-3#uo-isalive)
+### [UO.IsAlive](FR-UO-Topic-character-Part-3#uoisalive)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -71,7 +71,7 @@ Vérifie la présence d'un objet sans signe de mort.
 
 
 <a id="api-uo-isdead"></a>
-### [UO.IsDead](FR-UO-Topic-character-Part-3#uo-isdead)
+### [UO.IsDead](FR-UO-Topic-character-Part-3#uoisdead)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -79,7 +79,7 @@ Vérifie la mort du personnage.
 
 
 <a id="api-uo-ishidden"></a>
-### [UO.IsHidden](FR-UO-Topic-character-Part-3#uo-ishidden)
+### [UO.IsHidden](FR-UO-Topic-character-Part-3#uoishidden)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -87,7 +87,7 @@ Teste la furtivité du personnage.
 
 
 <a id="api-uo-ispoisoned"></a>
-### [UO.IsPoisoned](FR-UO-Topic-character-Part-3#uo-ispoisoned)
+### [UO.IsPoisoned](FR-UO-Topic-character-Part-3#uoispoisoned)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -95,7 +95,7 @@ Vérifie l'empoisonnement du personnage.
 
 
 <a id="api-uo-poison"></a>
-### [UO.Poison](FR-UO-Topic-character-Part-4#uo-poison)
+### [UO.Poison](FR-UO-Topic-character-Part-4#uopoison)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -103,7 +103,7 @@ Utilise la compétence Empoisonnement, si nécessaire, sur une cible donnée.
 
 
 <a id="api-uo-poisoned"></a>
-### [UO.Poisoned](FR-UO-Topic-character-Part-4#uo-poisoned)
+### [UO.Poisoned](FR-UO-Topic-character-Part-4#uopoisoned)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -111,7 +111,7 @@ Vérifie l'empoisonnement du personnage.
 
 
 <a id="api-uo-ticksdead"></a>
-### [UO.TicksDead](FR-UO-Topic-character-Part-4#uo-ticksdead)
+### [UO.TicksDead](FR-UO-Topic-character-Part-4#uoticksdead)
 
 [Personnage](FR-UO-Topic-character)
 

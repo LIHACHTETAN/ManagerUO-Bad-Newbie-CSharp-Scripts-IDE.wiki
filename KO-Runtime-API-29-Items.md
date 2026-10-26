@@ -7,7 +7,7 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-addtype"></a>
-### [UO.AddType](KO-UO-Topic-items#uo-addtype)
+### [UO.AddType](KO-UO-Topic-items#uoaddtype)
 
 [아이템](KO-UO-Topic-items)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-count"></a>
-### [UO.Count](KO-UO-Topic-search#uo-count)
+### [UO.Count](KO-UO-Topic-search#uocount)
 
 [검색](KO-UO-Topic-search)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-countex"></a>
-### [UO.CountEx](KO-UO-Topic-search#uo-countex)
+### [UO.CountEx](KO-UO-Topic-search#uocountex)
 
 [검색](KO-UO-Topic-search)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-countground"></a>
-### [UO.CountGround](KO-UO-Topic-search#uo-countground)
+### [UO.CountGround](KO-UO-Topic-search#uocountground)
 
 [검색](KO-UO-Topic-search)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-deleteobject"></a>
-### [UO.DeleteObject](KO-UO-Topic-items#uo-deleteobject)
+### [UO.DeleteObject](KO-UO-Topic-items#uodeleteobject)
 
 [아이템](KO-UO-Topic-items)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-dragitem"></a>
-### [UO.DragItem](KO-UO-Topic-items#uo-dragitem)
+### [UO.DragItem](KO-UO-Topic-items#uodragitem)
 
 [아이템](KO-UO-Topic-items)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-euo2type"></a>
-### [UO.EUO2Type](KO-UO-Topic-conversion-compatibility#uo-euo2type)
+### [UO.EUO2Type](KO-UO-Topic-conversion-compatibility#uoeuo2type)
 
 [변환 및 호환성](KO-UO-Topic-conversion-compatibility)
 
@@ -63,7 +63,7 @@ A=0를 사용하여 기수 26의 EasyUO 리터럴 표기법을 디코딩합니�
 
 
 <a id="api-uo-getfounditems"></a>
-### [UO.GetFoundItems](KO-UO-Topic-search-Part-2#uo-getfounditems)
+### [UO.GetFoundItems](KO-UO-Topic-search-Part-2#uogetfounditems)
 
 [검색](KO-UO-Topic-search)
 
@@ -71,7 +71,7 @@ A=0를 사용하여 기수 26의 EasyUO 리터럴 표기법을 디코딩합니�
 
 
 <a id="api-uo-getserial"></a>
-### [UO.GetSerial](KO-UO-Topic-items#uo-getserial)
+### [UO.GetSerial](KO-UO-Topic-items#uogetserial)
 
 [아이템](KO-UO-Topic-items)
 
@@ -79,7 +79,7 @@ A=0를 사용하여 기수 26의 EasyUO 리터럴 표기법을 디코딩합니�
 
 
 <a id="api-uo-gettype"></a>
-### [UO.GetType](KO-UO-Topic-items#uo-gettype)
+### [UO.GetType](KO-UO-Topic-items#uogettype)
 
 [아이템](KO-UO-Topic-items)
 
@@ -87,7 +87,7 @@ A=0를 사용하여 기수 26의 EasyUO 리터럴 표기법을 디코딩합니�
 
 
 <a id="api-uo-getwordcount"></a>
-### [UO.GetWordCount](KO-UO-Topic-files-json-data#uo-getwordcount)
+### [UO.GetWordCount](KO-UO-Topic-files-json-data#uogetwordcount)
 
 [파일 / JSON / 데이터](KO-UO-Topic-files-json-data)
 
@@ -95,7 +95,7 @@ A=0를 사용하여 기수 26의 EasyUO 리터럴 표기법을 디코딩합니�
 
 
 <a id="api-uo-isobjectexists"></a>
-### [UO.IsObjectExists](KO-UO-Topic-items#uo-isobjectexists)
+### [UO.IsObjectExists](KO-UO-Topic-items#uoisobjectexists)
 
 [아이템](KO-UO-Topic-items)
 
@@ -103,7 +103,7 @@ A=0를 사용하여 기수 26의 EasyUO 리터럴 표기법을 디코딩합니�
 
 
 <a id="api-uo-lastobject"></a>
-### [UO.LastObject](KO-UO-Topic-items#uo-lastobject)
+### [UO.LastObject](KO-UO-Topic-items#uolastobject)
 
 [아이템](KO-UO-Topic-items)
 
@@ -111,7 +111,7 @@ A=0를 사용하여 기수 26의 EasyUO 리터럴 표기법을 디코딩합니�
 
 
 <a id="api-uo-linecount"></a>
-### [UO.LineCount](KO-UO-Topic-journal#uo-linecount)
+### [UO.LineCount](KO-UO-Topic-journal#uolinecount)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -119,7 +119,7 @@ A=0를 사용하여 기수 26의 EasyUO 리터럴 표기법을 디코딩합니�
 
 
 <a id="api-uo-linemsgtype"></a>
-### [UO.LineMsgType](KO-UO-Topic-journal#uo-linemsgtype)
+### [UO.LineMsgType](KO-UO-Topic-journal#uolinemsgtype)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -127,7 +127,7 @@ A=0를 사용하여 기수 26의 EasyUO 리터럴 표기법을 디코딩합니�
 
 
 <a id="api-uo-linetype"></a>
-### [UO.LineType](KO-UO-Topic-journal#uo-linetype)
+### [UO.LineType](KO-UO-Topic-journal#uolinetype)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -135,7 +135,7 @@ A=0를 사용하여 기수 26의 EasyUO 리터럴 표기법을 디코딩합니�
 
 
 <a id="api-uo-makefakeitem"></a>
-### [UO.MakeFakeItem](KO-UO-Topic-items#uo-makefakeitem)
+### [UO.MakeFakeItem](KO-UO-Topic-items#uomakefakeitem)
 
 [아이템](KO-UO-Topic-items)
 
@@ -143,7 +143,7 @@ A=0를 사용하여 기수 26의 EasyUO 리터럴 표기법을 디코딩합니�
 
 
 <a id="api-uo-receiveobjectname"></a>
-### [UO.ReceiveObjectName](KO-UO-Topic-items-Part-2#uo-receiveobjectname)
+### [UO.ReceiveObjectName](KO-UO-Topic-items-Part-2#uoreceiveobjectname)
 
 [아이템](KO-UO-Topic-items)
 
@@ -151,7 +151,7 @@ A=0를 사용하여 기수 26의 EasyUO 리터럴 표기법을 디코딩합니�
 
 
 <a id="api-uo-setbadobject"></a>
-### [UO.SetBadObject](KO-UO-Topic-search-Part-2#uo-setbadobject)
+### [UO.SetBadObject](KO-UO-Topic-search-Part-2#uosetbadobject)
 
 [검색](KO-UO-Topic-search)
 

@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-containerof"></a>
-### [UO.ContainerOf](ZH-TW-UO-Topic-containers#uo-containerof)
+### [UO.ContainerOf](ZH-TW-UO-Topic-containers#uocontainerof)
 
 [容器](ZH-TW-UO-Topic-containers)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-containeroff"></a>
-### [UO.ContainerOff](ZH-TW-UO-Topic-containers#uo-containeroff)
+### [UO.ContainerOff](ZH-TW-UO-Topic-containers#uocontaineroff)
 
 [容器](ZH-TW-UO-Topic-containers)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-emptycontainer"></a>
-### [UO.EmptyContainer](ZH-TW-UO-Topic-items#uo-emptycontainer)
+### [UO.EmptyContainer](ZH-TW-UO-Topic-items#uoemptycontainer)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-iscontainer"></a>
-### [UO.IsContainer](ZH-TW-UO-Topic-containers#uo-iscontainer)
+### [UO.IsContainer](ZH-TW-UO-Topic-containers#uoiscontainer)
 
 [容器](ZH-TW-UO-Topic-containers)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-lastcontainer"></a>
-### [UO.LastContainer](ZH-TW-UO-Topic-containers#uo-lastcontainer)
+### [UO.LastContainer](ZH-TW-UO-Topic-containers#uolastcontainer)
 
 [容器](ZH-TW-UO-Topic-containers)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-opencontainer"></a>
-### [UO.OpenContainer](ZH-TW-UO-Topic-containers#uo-opencontainer)
+### [UO.OpenContainer](ZH-TW-UO-Topic-containers#uoopencontainer-1)
 
 [容器](ZH-TW-UO-Topic-containers)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-setreceivingcontainer"></a>
-### [UO.SetReceivingContainer](ZH-TW-UO-Topic-containers#uo-setreceivingcontainer)
+### [UO.SetReceivingContainer](ZH-TW-UO-Topic-containers#uosetreceivingcontainer)
 
 [容器](ZH-TW-UO-Topic-containers)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-unsetreceivingcontainer"></a>
-### [UO.UnsetReceivingContainer](ZH-TW-UO-Topic-containers#uo-unsetreceivingcontainer)
+### [UO.UnsetReceivingContainer](ZH-TW-UO-Topic-containers#uounsetreceivingcontainer)
 
 [容器](ZH-TW-UO-Topic-containers)
 

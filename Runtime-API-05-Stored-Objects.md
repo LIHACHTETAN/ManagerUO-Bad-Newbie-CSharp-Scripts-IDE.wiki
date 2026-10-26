@@ -7,7 +7,7 @@
 Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
 
 <a id="api-uo-addobject"></a>
-### [UO.AddObject](UO-Topic-items#uo-addobject)
+### [UO.AddObject](UO-Topic-items#uoaddobject)
 
 [Предмети](UO-Topic-items)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-easyobject"></a>
-### [UO.EasyObject](UO-Topic-items#uo-easyobject)
+### [UO.EasyObject](UO-Topic-items#uoeasyobject)
 
 [Предмети](UO-Topic-items)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-userobject"></a>
-### [UO.UserObject](UO-Topic-items-Part-2#uo-userobject)
+### [UO.UserObject](UO-Topic-items-Part-2#uouserobject)
 
 [Предмети](UO-Topic-items)
 

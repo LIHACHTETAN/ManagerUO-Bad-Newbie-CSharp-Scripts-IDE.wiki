@@ -2,6 +2,8 @@
 
 # UO API トピック別
 
+[UO.GetGlobalShared](JA-API-UO-GetGlobalShared) · [UO.SetGlobalShared](JA-API-UO-SetGlobalShared)
+
 [UO.LimitMove](JA-API-UO-LimitMove) — 移動距離の上限.
 
 
@@ -42,7 +44,7 @@
 | [プロファイルと構成](JA-UO-Topic-profiles-configuration) |プロファイル、設定の保存、グローバル値、ホットキー。グローバル ランタイム値とローカル プロシージャ変数の有効期間は異なります。 |
 | [スクリプトとランタイム](JA-UO-Topic-scripts-runtime) |スクリプトとプロシージャ、インスタンス情報、イベントを開始、一時停止、停止し、待機します。 Terminate と StopScript は異なる実行レベルで動作します。 |
 | [録音/再生](JA-UO-Topic-record-playback) |サポートされているアクションを記録して繰り返します。記録および再生制限の構成は、コマンドの実装によって決まります。 |
-| [HTTP](JA-UO-Topic-http) | HTTP - クエリと応答の読み取り。ステータスコード、ヘッダー、レスポンスボディは別のデータです。 [UO.Messenger](JA-UO-Topic-http#uo-messenger) ​​- Telegram、Discord、Viber のテキスト メッセージ。 |
+| [HTTP](JA-UO-Topic-http) | HTTP - クエリと応答の読み取り。ステータスコード、ヘッダー、レスポンスボディは別のデータです。 [UO.Messenger](JA-UO-Topic-http#uomessenger) ​​- Telegram、Discord、Viber のテキスト メッセージ。 |
 | [ファイル/JSON/データ](JA-UO-Topic-files-json-data) |ファイル、JSON、C# 配列とコレクション、および互換性のある UO ヘルパー。組み込み関数 C# は UO なしで記述されます。 |
 | [変換と互換性](JA-UO-Topic-conversion-compatibility) |数値、serial、および従来のスクリプト形式を変換します。互換性のある名前には制限または明示的に禁止された操作がある場合があります。これはカードに示されています。 |
 | [ローカリゼーション](JA-UO-Topic-localization) |ローカライズされた cliloc テキストとエンコード情報を取得します。コマンド名 API は、言語を変更するときに翻訳されません。 |

@@ -7,7 +7,7 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-cast"></a>
-### [UO.Cast](KO-UO-Topic-magic#uo-cast)
+### [UO.Cast](KO-UO-Topic-magic#uocast-1)
 
 [마법](KO-UO-Topic-magic)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-castability"></a>
-### [UO.CastAbility](KO-UO-Topic-magic#uo-castability)
+### [UO.CastAbility](KO-UO-Topic-magic#uocastability)
 
 [마법](KO-UO-Topic-magic)
 
@@ -23,7 +23,7 @@ UseAbility를 통해 현재 무기의 현재 선택된 능력을 전환합니다
 
 
 <a id="api-uo-casttoobject"></a>
-### [UO.CastToObject](KO-UO-Topic-magic#uo-casttoobject)
+### [UO.CastToObject](KO-UO-Topic-magic#uocasttoobject-1)
 
 [마법](KO-UO-Topic-magic)
 
@@ -31,7 +31,7 @@ UseAbility를 통해 현재 무기의 현재 선택된 능력을 전환합니다
 
 
 <a id="api-uo-isactivespellability"></a>
-### [UO.IsActiveSpellAbility](KO-UO-Topic-magic#uo-isactivespellability)
+### [UO.IsActiveSpellAbility](KO-UO-Topic-magic#uoisactivespellability)
 
 [마법](KO-UO-Topic-magic)
 
@@ -39,7 +39,7 @@ UseAbility를 통해 현재 무기의 현재 선택된 능력을 전환합니다
 
 
 <a id="api-uo-ticksspell"></a>
-### [UO.TicksSpell](KO-UO-Topic-magic#uo-ticksspell)
+### [UO.TicksSpell](KO-UO-Topic-magic#uoticksspell)
 
 [마법](KO-UO-Topic-magic)
 

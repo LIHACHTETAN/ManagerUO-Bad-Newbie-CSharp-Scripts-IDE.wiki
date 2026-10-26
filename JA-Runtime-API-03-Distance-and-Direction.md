@@ -7,7 +7,7 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-calcdir"></a>
-### [UO.CalcDir](JA-UO-Topic-movement#uo-calcdir)
+### [UO.CalcDir](JA-UO-Topic-movement#uocalcdir)
 
 [移動](JA-UO-Topic-movement)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-finddistance"></a>
-### [UO.FindDistance](JA-UO-Topic-search#uo-finddistance)
+### [UO.FindDistance](JA-UO-Topic-search#uofinddistance)
 
 [検索](JA-UO-Topic-search)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-getdistance"></a>
-### [UO.GetDistance](JA-UO-Topic-world-geometry#uo-getdistance)
+### [UO.GetDistance](JA-UO-Topic-world-geometry#uogetdistance-1)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 

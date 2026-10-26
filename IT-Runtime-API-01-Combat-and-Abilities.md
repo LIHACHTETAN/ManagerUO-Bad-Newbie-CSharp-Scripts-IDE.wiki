@@ -7,7 +7,7 @@
 Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendenti.
 
 <a id="api-uo-attack"></a>
-### [UO.Attack](IT-UO-Topic-combat#uo-attack)
+### [UO.Attack](IT-UO-Topic-combat#uoattack-1)
 
 [Combattimento](IT-UO-Topic-combat)
 
@@ -15,7 +15,7 @@ Dirige una richiesta di attacco a uno specifico serial. Adatto quando il bersagl
 
 
 <a id="api-uo-attacknearest"></a>
-### [UO.AttackNearest](IT-UO-Topic-combat#uo-attacknearest)
+### [UO.AttackNearest](IT-UO-Topic-combat#uoattacknearest)
 
 [Combattimento](IT-UO-Topic-combat)
 
@@ -23,7 +23,7 @@ Seleziona un bersaglio di combattimento adatto e lo passa al gestore dell'attacc
 
 
 <a id="api-uo-iswarmode"></a>
-### [UO.IsWarMode](IT-UO-Topic-combat#uo-iswarmode)
+### [UO.IsWarMode](IT-UO-Topic-combat#uoiswarmode)
 
 [Combattimento](IT-UO-Topic-combat)
 
@@ -31,7 +31,7 @@ Controlla la posizione di combattimento mobile.
 
 
 <a id="api-uo-lastattack"></a>
-### [UO.LastAttack](IT-UO-Topic-combat#uo-lastattack)
+### [UO.LastAttack](IT-UO-Topic-combat#uolastattack)
 
 [Combattimento](IT-UO-Topic-combat)
 
@@ -39,7 +39,7 @@ Legge serial dell'ultimo bersaglio dell'attacco.
 
 
 <a id="api-uo-setwarmode"></a>
-### [UO.SetWarMode](IT-UO-Topic-combat#uo-setwarmode)
+### [UO.SetWarMode](IT-UO-Topic-combat#uosetwarmode)
 
 [Combattimento](IT-UO-Topic-combat)
 
@@ -47,7 +47,7 @@ Richiede la modalità di combattimento o pacifica del personaggio.
 
 
 <a id="api-uo-warmode"></a>
-### [UO.WarMode](IT-UO-Topic-combat#uo-warmode)
+### [UO.WarMode](IT-UO-Topic-combat#uowarmode)
 
 [Combattimento](IT-UO-Topic-combat)
 
@@ -55,7 +55,7 @@ Legge o interroga la modalità di combattimento del personaggio.
 
 
 <a id="api-uo-wartargetid"></a>
-### [UO.WarTargetID](IT-UO-Topic-combat#uo-wartargetid)
+### [UO.WarTargetID](IT-UO-Topic-combat#uowartargetid)
 
 [Combattimento](IT-UO-Topic-combat)
 

@@ -7,7 +7,7 @@
 Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
 
 <a id="api-uo-coldresist"></a>
-### [UO.ColdResist](UO-Topic-character#uo-coldresist)
+### [UO.ColdResist](UO-Topic-character#uocoldresist)
 
 [Персонаж](UO-Topic-character)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-energyresist"></a>
-### [UO.EnergyResist](UO-Topic-character#uo-energyresist)
+### [UO.EnergyResist](UO-Topic-character#uoenergyresist)
 
 [Персонаж](UO-Topic-character)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-fireresist"></a>
-### [UO.FireResist](UO-Topic-character#uo-fireresist)
+### [UO.FireResist](UO-Topic-character#uofireresist)
 
 [Персонаж](UO-Topic-character)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-getcoldresist"></a>
-### [UO.GetColdResist](UO-Topic-character#uo-getcoldresist)
+### [UO.GetColdResist](UO-Topic-character#uogetcoldresist)
 
 [Персонаж](UO-Topic-character)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-getenergyresist"></a>
-### [UO.GetEnergyResist](UO-Topic-character#uo-getenergyresist)
+### [UO.GetEnergyResist](UO-Topic-character#uogetenergyresist)
 
 [Персонаж](UO-Topic-character)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-getfireresist"></a>
-### [UO.GetFireResist](UO-Topic-character-Part-2#uo-getfireresist)
+### [UO.GetFireResist](UO-Topic-character-Part-2#uogetfireresist)
 
 [Персонаж](UO-Topic-character)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-getphysicalresist"></a>
-### [UO.GetPhysicalResist](UO-Topic-character-Part-2#uo-getphysicalresist)
+### [UO.GetPhysicalResist](UO-Topic-character-Part-2#uogetphysicalresist)
 
 [Персонаж](UO-Topic-character)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-getpoisonresist"></a>
-### [UO.GetPoisonResist](UO-Topic-character-Part-2#uo-getpoisonresist)
+### [UO.GetPoisonResist](UO-Topic-character-Part-2#uogetpoisonresist)
 
 [Персонаж](UO-Topic-character)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-getresistcold"></a>
-### [UO.GetResistCold](UO-Topic-character-Part-2#uo-getresistcold)
+### [UO.GetResistCold](UO-Topic-character-Part-2#uogetresistcold)
 
 [Персонаж](UO-Topic-character)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-getresistenergy"></a>
-### [UO.GetResistEnergy](UO-Topic-character-Part-2#uo-getresistenergy)
+### [UO.GetResistEnergy](UO-Topic-character-Part-2#uogetresistenergy)
 
 [Персонаж](UO-Topic-character)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-getresistfire"></a>
-### [UO.GetResistFire](UO-Topic-character-Part-2#uo-getresistfire)
+### [UO.GetResistFire](UO-Topic-character-Part-2#uogetresistfire)
 
 [Персонаж](UO-Topic-character)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-getresistphysical"></a>
-### [UO.GetResistPhysical](UO-Topic-character-Part-2#uo-getresistphysical)
+### [UO.GetResistPhysical](UO-Topic-character-Part-2#uogetresistphysical)
 
 [Персонаж](UO-Topic-character)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-getresistpoison"></a>
-### [UO.GetResistPoison](UO-Topic-character-Part-2#uo-getresistpoison)
+### [UO.GetResistPoison](UO-Topic-character-Part-2#uogetresistpoison)
 
 [Персонаж](UO-Topic-character)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-physicalresist"></a>
-### [UO.PhysicalResist](UO-Topic-character-Part-4#uo-physicalresist)
+### [UO.PhysicalResist](UO-Topic-character-Part-4#uophysicalresist)
 
 [Персонаж](UO-Topic-character)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-poisonresist"></a>
-### [UO.PoisonResist](UO-Topic-character-Part-4#uo-poisonresist)
+### [UO.PoisonResist](UO-Topic-character-Part-4#uopoisonresist)
 
 [Персонаж](UO-Topic-character)
 
@@ -127,7 +127,7 @@
 
 
 <a id="api-uo-resistcold"></a>
-### [UO.ResistCold](UO-Topic-character-Part-4#uo-resistcold)
+### [UO.ResistCold](UO-Topic-character-Part-4#uoresistcold)
 
 [Персонаж](UO-Topic-character)
 
@@ -135,7 +135,7 @@
 
 
 <a id="api-uo-resistenergy"></a>
-### [UO.ResistEnergy](UO-Topic-character-Part-4#uo-resistenergy)
+### [UO.ResistEnergy](UO-Topic-character-Part-4#uoresistenergy)
 
 [Персонаж](UO-Topic-character)
 
@@ -143,7 +143,7 @@
 
 
 <a id="api-uo-resistfire"></a>
-### [UO.ResistFire](UO-Topic-character-Part-4#uo-resistfire)
+### [UO.ResistFire](UO-Topic-character-Part-4#uoresistfire)
 
 [Персонаж](UO-Topic-character)
 
@@ -151,7 +151,7 @@
 
 
 <a id="api-uo-resistphysical"></a>
-### [UO.ResistPhysical](UO-Topic-character-Part-4#uo-resistphysical)
+### [UO.ResistPhysical](UO-Topic-character-Part-4#uoresistphysical)
 
 [Персонаж](UO-Topic-character)
 
@@ -159,7 +159,7 @@
 
 
 <a id="api-uo-resistpoison"></a>
-### [UO.ResistPoison](UO-Topic-character-Part-4#uo-resistpoison)
+### [UO.ResistPoison](UO-Topic-character-Part-4#uoresistpoison)
 
 [Персонаж](UO-Topic-character)
 

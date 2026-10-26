@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-automenu"></a>
-### [UO.AutoMenu](ZH-TW-UO-Topic-menus-context-menus#uo-automenu)
+### [UO.AutoMenu](ZH-TW-UO-Topic-menus-context-menus#uoautomenu)
 
 [選單與上下文選單](ZH-TW-UO-Topic-menus-context-menus)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-cancelallmenuhooks"></a>
-### [UO.CancelAllMenuHooks](ZH-TW-UO-Topic-menus-context-menus#uo-cancelallmenuhooks)
+### [UO.CancelAllMenuHooks](ZH-TW-UO-Topic-menus-context-menus#uocancelallmenuhooks)
 
 [選單與上下文選單](ZH-TW-UO-Topic-menus-context-menus)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-cancelgump"></a>
-### [UO.CancelGump](ZH-TW-UO-Topic-gumps#uo-cancelgump)
+### [UO.CancelGump](ZH-TW-UO-Topic-gumps#uocancelgump)
 
 [Gump 視窗](ZH-TW-UO-Topic-gumps)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-cancelmenu"></a>
-### [UO.CancelMenu](ZH-TW-UO-Topic-menus-context-menus#uo-cancelmenu)
+### [UO.CancelMenu](ZH-TW-UO-Topic-menus-context-menus#uocancelmenu)
 
 [選單與上下文選單](ZH-TW-UO-Topic-menus-context-menus)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-closeclientgump"></a>
-### [UO.CloseClientGump](ZH-TW-UO-Topic-gumps#uo-closeclientgump)
+### [UO.CloseClientGump](ZH-TW-UO-Topic-gumps#uocloseclientgump)
 
 [Gump 視窗](ZH-TW-UO-Topic-gumps)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-closemenu"></a>
-### [UO.CloseMenu](ZH-TW-UO-Topic-menus-context-menus#uo-closemenu)
+### [UO.CloseMenu](ZH-TW-UO-Topic-menus-context-menus#uoclosemenu)
 
 [選單與上下文選單](ZH-TW-UO-Topic-menus-context-menus)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-closesimplegump"></a>
-### [UO.CloseSimpleGump](ZH-TW-UO-Topic-client-ui#uo-closesimplegump)
+### [UO.CloseSimpleGump](ZH-TW-UO-Topic-client-ui#uoclosesimplegump)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-getgump"></a>
-### [UO.GetGump](ZH-TW-UO-Topic-gumps#uo-getgump)
+### [UO.GetGump](ZH-TW-UO-Topic-gumps#uogetgump)
 
 [Gump 視窗](ZH-TW-UO-Topic-gumps)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-getgumpbuttonsdescription"></a>
-### [UO.GetGumpButtonsDescription](ZH-TW-UO-Topic-gumps#uo-getgumpbuttonsdescription)
+### [UO.GetGumpButtonsDescription](ZH-TW-UO-Topic-gumps#uogetgumpbuttonsdescription)
 
 [Gump 視窗](ZH-TW-UO-Topic-gumps)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-getgumpcount"></a>
-### [UO.GetGumpCount](ZH-TW-UO-Topic-gumps#uo-getgumpcount)
+### [UO.GetGumpCount](ZH-TW-UO-Topic-gumps#uogetgumpcount)
 
 [Gump 視窗](ZH-TW-UO-Topic-gumps)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-getgumpfulllines"></a>
-### [UO.GetGumpFullLines](ZH-TW-UO-Topic-gumps#uo-getgumpfulllines)
+### [UO.GetGumpFullLines](ZH-TW-UO-Topic-gumps#uogetgumpfulllines)
 
 [Gump 視窗](ZH-TW-UO-Topic-gumps)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-getgumpid"></a>
-### [UO.GetGumpID](ZH-TW-UO-Topic-gumps#uo-getgumpid)
+### [UO.GetGumpID](ZH-TW-UO-Topic-gumps#uogetgumpid)
 
 [Gump 視窗](ZH-TW-UO-Topic-gumps)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-getgumpinfo"></a>
-### [UO.GetGumpInfo](ZH-TW-UO-Topic-gumps#uo-getgumpinfo)
+### [UO.GetGumpInfo](ZH-TW-UO-Topic-gumps#uogetgumpinfo-1)
 
 [Gump 視窗](ZH-TW-UO-Topic-gumps)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-getgumpscount"></a>
-### [UO.GetGumpsCount](ZH-TW-UO-Topic-gumps#uo-getgumpscount)
+### [UO.GetGumpsCount](ZH-TW-UO-Topic-gumps#uogetgumpscount)
 
 [Gump 視窗](ZH-TW-UO-Topic-gumps)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-getgumpserial"></a>
-### [UO.GetGumpSerial](ZH-TW-UO-Topic-gumps#uo-getgumpserial)
+### [UO.GetGumpSerial](ZH-TW-UO-Topic-gumps#uogetgumpserial)
 
 [Gump 視窗](ZH-TW-UO-Topic-gumps)
 
@@ -127,7 +127,7 @@
 
 
 <a id="api-uo-getgumpshortlines"></a>
-### [UO.GetGumpShortLines](ZH-TW-UO-Topic-gumps#uo-getgumpshortlines)
+### [UO.GetGumpShortLines](ZH-TW-UO-Topic-gumps#uogetgumpshortlines)
 
 [Gump 視窗](ZH-TW-UO-Topic-gumps)
 
@@ -135,7 +135,7 @@
 
 
 <a id="api-uo-getlastmenuitems"></a>
-### [UO.GetLastMenuItems](ZH-TW-UO-Topic-menus-context-menus#uo-getlastmenuitems)
+### [UO.GetLastMenuItems](ZH-TW-UO-Topic-menus-context-menus#uogetlastmenuitems)
 
 [選單與上下文選單](ZH-TW-UO-Topic-menus-context-menus)
 
@@ -143,7 +143,7 @@
 
 
 <a id="api-uo-getmenuitems"></a>
-### [UO.GetMenuItems](ZH-TW-UO-Topic-menus-context-menus#uo-getmenuitems)
+### [UO.GetMenuItems](ZH-TW-UO-Topic-menus-context-menus#uogetmenuitems)
 
 [選單與上下文選單](ZH-TW-UO-Topic-menus-context-menus)
 
@@ -151,7 +151,7 @@
 
 
 <a id="api-uo-getmenuitemsex"></a>
-### [UO.GetMenuItemsEx](ZH-TW-UO-Topic-menus-context-menus#uo-getmenuitemsex)
+### [UO.GetMenuItemsEx](ZH-TW-UO-Topic-menus-context-menus#uogetmenuitemsex)
 
 [選單與上下文選單](ZH-TW-UO-Topic-menus-context-menus)
 
@@ -159,7 +159,7 @@
 
 
 <a id="api-uo-gumpautocheckbox"></a>
-### [UO.GumpAutoCheckBox](ZH-TW-UO-Topic-gumps#uo-gumpautocheckbox)
+### [UO.GumpAutoCheckBox](ZH-TW-UO-Topic-gumps#uogumpautocheckbox)
 
 [Gump 視窗](ZH-TW-UO-Topic-gumps)
 
@@ -167,7 +167,7 @@
 
 
 <a id="api-uo-gumpautoradiobutton"></a>
-### [UO.GumpAutoRadiobutton](ZH-TW-UO-Topic-gumps#uo-gumpautoradiobutton)
+### [UO.GumpAutoRadiobutton](ZH-TW-UO-Topic-gumps#uogumpautoradiobutton)
 
 [Gump 視窗](ZH-TW-UO-Topic-gumps)
 
@@ -175,7 +175,7 @@
 
 
 <a id="api-uo-gumpexists"></a>
-### [UO.GumpExists](ZH-TW-UO-Topic-gumps#uo-gumpexists)
+### [UO.GumpExists](ZH-TW-UO-Topic-gumps#uogumpexists)
 
 [Gump 視窗](ZH-TW-UO-Topic-gumps)
 
@@ -183,7 +183,7 @@
 
 
 <a id="api-uo-gumpobject"></a>
-### [UO.GumpObject](ZH-TW-UO-Topic-gumps#uo-gumpobject)
+### [UO.GumpObject](ZH-TW-UO-Topic-gumps#uogumpobject)
 
 [Gump 視窗](ZH-TW-UO-Topic-gumps)
 
@@ -191,21 +191,21 @@
 
 
 <a id="api-uo-infogump"></a>
-### [UO.InfoGump](ZH-TW-UO-Topic-diagnostics-introspection#uo-infogump)
+### [UO.InfoGump](ZH-TW-UO-Topic-diagnostics-introspection#uoinfogump-1)
 
 [診斷與自省](ZH-TW-UO-Topic-diagnostics-introspection)
 
 開啟伺服器視窗的詳細檢查器：GumpID、序號、位置、尺寸、頁面、按鈕和 ButtonID、文字、輸入欄位和單選按鈕。如果沒有參數，則選擇先前選擇的或最後一個活動的伺服器口令。此參數由 GumpID/serial 解析，然後由列表索引解析。僅-1表示選取/最後一個視窗；其他負數int保留32位ID，例如0x87654321。被檢查的視窗將被選定為 SendGumpSelect(buttonId)。如果沒有合適的窗口，用戶端會報告此情況；該命令不傳回任何內容。
 
 <a id="api-uo-infogumps"></a>
-### [UO.InfoGumps](ZH-TW-UO-Topic-diagnostics-introspection#uo-infogumps)
+### [UO.InfoGumps](ZH-TW-UO-Topic-diagnostics-introspection#uoinfogumps)
 
 [診斷與自省](ZH-TW-UO-Topic-diagnostics-introspection)
 
 如果沒有參數，則開啟活動伺服器視窗的清單、它們的索引、GumpID、serial 和大小。客戶端內部窗戶不包括在此列表中。 InfoGumps(gump) 形式開啟指定視窗的詳細檢查器，類似 InfoGump(gump)。此列表反映了開啟時的狀態。
 
 <a id="api-uo-isgump"></a>
-### [UO.IsGump](ZH-TW-UO-Topic-gumps#uo-isgump)
+### [UO.IsGump](ZH-TW-UO-Topic-gumps#uoisgump)
 
 [Gump 視窗](ZH-TW-UO-Topic-gumps)
 
@@ -213,7 +213,7 @@
 
 
 <a id="api-uo-isgumpcanbeclosed"></a>
-### [UO.IsGumpCanBeClosed](ZH-TW-UO-Topic-gumps#uo-isgumpcanbeclosed)
+### [UO.IsGumpCanBeClosed](ZH-TW-UO-Topic-gumps#uoisgumpcanbeclosed)
 
 [Gump 視窗](ZH-TW-UO-Topic-gumps)
 
@@ -221,7 +221,7 @@
 
 
 <a id="api-uo-lastgump"></a>
-### [UO.LastGump](ZH-TW-UO-Topic-gumps#uo-lastgump)
+### [UO.LastGump](ZH-TW-UO-Topic-gumps#uolastgump)
 
 [Gump 視窗](ZH-TW-UO-Topic-gumps)
 
@@ -229,7 +229,7 @@
 
 
 <a id="api-uo-menuhookpresent"></a>
-### [UO.MenuHookPresent](ZH-TW-UO-Topic-menus-context-menus#uo-menuhookpresent)
+### [UO.MenuHookPresent](ZH-TW-UO-Topic-menus-context-menus#uomenuhookpresent)
 
 [選單與上下文選單](ZH-TW-UO-Topic-menus-context-menus)
 
@@ -237,7 +237,7 @@
 
 
 <a id="api-uo-menupresent"></a>
-### [UO.MenuPresent](ZH-TW-UO-Topic-menus-context-menus#uo-menupresent)
+### [UO.MenuPresent](ZH-TW-UO-Topic-menus-context-menus#uomenupresent)
 
 [選單與上下文選單](ZH-TW-UO-Topic-menus-context-menus)
 
@@ -245,7 +245,7 @@ MenuPresent直接呼叫WaitingMenu。
 
 
 <a id="api-uo-numgumpbutton"></a>
-### [UO.NumGumpButton](ZH-TW-UO-Topic-gumps#uo-numgumpbutton)
+### [UO.NumGumpButton](ZH-TW-UO-Topic-gumps#uonumgumpbutton)
 
 [Gump 視窗](ZH-TW-UO-Topic-gumps)
 
@@ -253,7 +253,7 @@ MenuPresent直接呼叫WaitingMenu。
 
 
 <a id="api-uo-numgumpcheckbox"></a>
-### [UO.NumGumpCheckBox](ZH-TW-UO-Topic-gumps#uo-numgumpcheckbox)
+### [UO.NumGumpCheckBox](ZH-TW-UO-Topic-gumps#uonumgumpcheckbox)
 
 [Gump 視窗](ZH-TW-UO-Topic-gumps)
 
@@ -261,7 +261,7 @@ MenuPresent直接呼叫WaitingMenu。
 
 
 <a id="api-uo-numgumpradiobutton"></a>
-### [UO.NumGumpRadiobutton](ZH-TW-UO-Topic-gumps#uo-numgumpradiobutton)
+### [UO.NumGumpRadiobutton](ZH-TW-UO-Topic-gumps#uonumgumpradiobutton)
 
 [Gump 視窗](ZH-TW-UO-Topic-gumps)
 
@@ -269,7 +269,7 @@ MenuPresent直接呼叫WaitingMenu。
 
 
 <a id="api-uo-reqvirtuesgump"></a>
-### [UO.ReqVirtuesGump](ZH-TW-UO-Topic-quests-virtues#uo-reqvirtuesgump)
+### [UO.ReqVirtuesGump](ZH-TW-UO-Topic-quests-virtues#uoreqvirtuesgump)
 
 [任務與美德](ZH-TW-UO-Topic-quests-virtues)
 
@@ -277,7 +277,7 @@ MenuPresent直接呼叫WaitingMenu。
 
 
 <a id="api-uo-selectgump"></a>
-### [UO.SelectGump](ZH-TW-UO-Topic-gumps#uo-selectgump)
+### [UO.SelectGump](ZH-TW-UO-Topic-gumps#uoselectgump)
 
 [Gump 視窗](ZH-TW-UO-Topic-gumps)
 
@@ -285,7 +285,7 @@ MenuPresent直接呼叫WaitingMenu。
 
 
 <a id="api-uo-sendgumpselect"></a>
-### [UO.SendGumpSelect](ZH-TW-UO-Topic-gumps#uo-sendgumpselect)
+### [UO.SendGumpSelect](ZH-TW-UO-Topic-gumps#uosendgumpselect)
 
 [Gump 視窗](ZH-TW-UO-Topic-gumps)
 
@@ -293,7 +293,7 @@ MenuPresent直接呼叫WaitingMenu。
 
 
 <a id="api-uo-setgump"></a>
-### [UO.SetGump](ZH-TW-UO-Topic-gumps#uo-setgump)
+### [UO.SetGump](ZH-TW-UO-Topic-gumps#uosetgump)
 
 [Gump 視窗](ZH-TW-UO-Topic-gumps)
 
@@ -301,7 +301,7 @@ MenuPresent直接呼叫WaitingMenu。
 
 
 <a id="api-uo-waitgump"></a>
-### [UO.WaitGump](ZH-TW-UO-Topic-gumps#uo-waitgump)
+### [UO.WaitGump](ZH-TW-UO-Topic-gumps#uowaitgump-1)
 
 [Gump 視窗](ZH-TW-UO-Topic-gumps)
 
@@ -309,7 +309,7 @@ MenuPresent直接呼叫WaitingMenu。
 
 
 <a id="api-uo-waitgumpcheck"></a>
-### [UO.WaitGumpCheck](ZH-TW-UO-Topic-gumps#uo-waitgumpcheck)
+### [UO.WaitGumpCheck](ZH-TW-UO-Topic-gumps#uowaitgumpcheck)
 
 [Gump 視窗](ZH-TW-UO-Topic-gumps)
 
@@ -317,7 +317,7 @@ MenuPresent直接呼叫WaitingMenu。
 
 
 <a id="api-uo-waitgumpentry"></a>
-### [UO.WaitGumpEntry](ZH-TW-UO-Topic-gumps#uo-waitgumpentry)
+### [UO.WaitGumpEntry](ZH-TW-UO-Topic-gumps#uowaitgumpentry)
 
 [Gump 視窗](ZH-TW-UO-Topic-gumps)
 
@@ -325,7 +325,7 @@ MenuPresent直接呼叫WaitingMenu。
 
 
 <a id="api-uo-waitingformenu"></a>
-### [UO.WaitingForMenu](ZH-TW-UO-Topic-menus-context-menus#uo-waitingformenu)
+### [UO.WaitingForMenu](ZH-TW-UO-Topic-menus-context-menus#uowaitingformenu)
 
 [選單與上下文選單](ZH-TW-UO-Topic-menus-context-menus)
 
@@ -333,7 +333,7 @@ MenuPresent直接呼叫WaitingMenu。
 
 
 <a id="api-uo-waitingmenu"></a>
-### [UO.WaitingMenu](ZH-TW-UO-Topic-menus-context-menus#uo-waitingmenu)
+### [UO.WaitingMenu](ZH-TW-UO-Topic-menus-context-menus#uowaitingmenu)
 
 [選單與上下文選單](ZH-TW-UO-Topic-menus-context-menus)
 
@@ -341,7 +341,7 @@ MenuPresent直接呼叫WaitingMenu。
 
 
 <a id="api-uo-waitmenu"></a>
-### [UO.WaitMenu](ZH-TW-UO-Topic-menus-context-menus#uo-waitmenu)
+### [UO.WaitMenu](ZH-TW-UO-Topic-menus-context-menus#uowaitmenu-1)
 
 [選單與上下文選單](ZH-TW-UO-Topic-menus-context-menus)
 

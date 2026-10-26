@@ -7,7 +7,7 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-getnotoriety"></a>
-### [UO.GetNotoriety](JA-UO-Topic-mobiles#uo-getnotoriety)
+### [UO.GetNotoriety](JA-UO-Topic-mobiles#uogetnotoriety-1)
 
 [キャラクターと生物](JA-UO-Topic-mobiles)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-notoriety"></a>
-### [UO.Notoriety](JA-UO-Topic-mobiles#uo-notoriety)
+### [UO.Notoriety](JA-UO-Topic-mobiles#uonotoriety)
 
 [キャラクターと生物](JA-UO-Topic-mobiles)
 

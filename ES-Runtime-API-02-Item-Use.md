@@ -7,7 +7,7 @@
 Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos independientes.
 
 <a id="api-uo-useitemonmobile"></a>
-### [UO.UseItemOnMobile](ES-UO-Topic-items-Part-2#uo-useitemonmobile)
+### [UO.UseItemOnMobile](ES-UO-Topic-items-Part-2#uouseitemonmobile)
 
 [Objetos](ES-UO-Topic-items)
 
@@ -15,7 +15,7 @@ Prepara el objetivo del personaje y usa el objeto.
 
 
 <a id="api-uo-useobject"></a>
-### [UO.UseObject](ES-UO-Topic-items-Part-2#uo-useobject)
+### [UO.UseObject](ES-UO-Topic-items-Part-2#uouseobject)
 
 [Objetos](ES-UO-Topic-items)
 
@@ -23,7 +23,7 @@ Solicita el uso de un objeto por serial. Llamadas de puente GameActions.DoubleCl
 
 
 <a id="api-uo-usetype"></a>
-### [UO.UseType](ES-UO-Topic-items-Part-2#uo-usetype)
+### [UO.UseType](ES-UO-Topic-items-Part-2#uousetype)
 
 [Objetos](ES-UO-Topic-items)
 

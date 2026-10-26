@@ -2,6 +2,8 @@
 
 # UO API per argomento
 
+[UO.GetGlobalShared](IT-API-UO-GetGlobalShared) · [UO.SetGlobalShared](IT-API-UO-SetGlobalShared)
+
 [UO.LimitMove](IT-API-UO-LimitMove) — Limite della distanza di movimento.
 
 
@@ -42,7 +44,7 @@ Seleziona un oggetto o un'azione. Ogni collegamento a una squadra rivela la sua 
 | [Profili e configurazione](IT-UO-Topic-profiles-configuration) | Profili, salvataggio delle impostazioni, valori globali e tasti di scelta rapida. Il valore di runtime globale e la variabile di procedura locale hanno durate diverse. |
 | [Script e runtime](IT-UO-Topic-scripts-runtime) | Avvia, metti in pausa, interrompi script e procedure, informazioni sull'istanza, eventi e attesa. Terminate e StopScript operano a diversi livelli di esecuzione. |
 | [Registra/Riproduci](IT-UO-Topic-record-playback) | Registra e ripeti le azioni supportate. La composizione delle restrizioni di registrazione e riproduzione dipende dall'implementazione dei comandi. |
-| [HTTP](IT-UO-Topic-http) | HTTP-query e lettura della risposta. Il codice di stato, l'intestazione e il corpo della risposta sono dati separati. [UO.Messenger](IT-UO-Topic-http#uo-messenger) - messaggi di testo su Telegram, Discord e Viber. |
+| [HTTP](IT-UO-Topic-http) | HTTP-query e lettura della risposta. Il codice di stato, l'intestazione e il corpo della risposta sono dati separati. [UO.Messenger](IT-UO-Topic-http#uomessenger) - messaggi di testo su Telegram, Discord e Viber. |
 | [File/JSON/Dati](IT-UO-Topic-files-json-data) | File, array e raccolte JSON, C# e helper UO compatibili. Le funzioni integrate C# sono scritte senza UO. |
 | [Conversione e compatibilità](IT-UO-Topic-conversion-compatibility) | Converte numeri, serial e formati di script legacy. Un nome compatibile può avere restrizioni o un'operazione esplicitamente vietata: questo è indicato sulla carta. |
 | [Localizzazione](IT-UO-Topic-localization) | Recupero del testo cliloc localizzato e informazioni sulla codifica. I nomi dei comandi API non vengono tradotti quando si cambia la lingua. |

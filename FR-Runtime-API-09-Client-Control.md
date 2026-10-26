@@ -7,7 +7,7 @@
 Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
 
 <a id="api-uo-click"></a>
-### [UO.Click](FR-UO-Topic-mouse-keyboard#uo-click)
+### [UO.Click](FR-UO-Topic-mouse-keyboard#uoclick)
 
 [Souris et clavier](FR-UO-Topic-mouse-keyboard)
 
@@ -15,7 +15,7 @@ Envoie un simple clic sur un objet via GameActions.SingleClick.
 
 
 <a id="api-uo-clickonobject"></a>
-### [UO.ClickOnObject](FR-UO-Topic-items#uo-clickonobject)
+### [UO.ClickOnObject](FR-UO-Topic-items#uoclickonobject)
 
 [Objets](FR-UO-Topic-items)
 
@@ -23,7 +23,7 @@ Envoie un simple clic sur un objet via GameActions.SingleClick.
 
 
 <a id="api-uo-clienthide"></a>
-### [UO.ClientHide](FR-UO-Topic-client-ui#uo-clienthide)
+### [UO.ClientHide](FR-UO-Topic-client-ui#uoclienthide)
 
 [Client UI](FR-UO-Topic-client-ui)
 
@@ -31,14 +31,14 @@ Masque serial un objet chargé ou un autre personnage dans l'affichage ClassicUO
 
 
 <a id="api-uo-hide"></a>
-### [UO.Hide](FR-UO-Topic-client-ui#uo-hide)
+### [UO.Hide](FR-UO-Topic-client-ui#uohide)
 
 [Client UI](FR-UO-Topic-client-ui)
 
 Sans argument, permet à un réticule de masquer localement un élément ou un personnage. Hide(serial) masque l'objet chargé spécifié côté client. Vous ne pouvez pas vous cacher. L'objet serveur n'est pas supprimé, la compétence Masquage n'est pas appliquée ; les mises à jour du serveur peuvent rendre l'objet à nouveau visible.
 
 <a id="api-uo-lclick"></a>
-### [UO.LClick](FR-UO-Topic-mouse-keyboard#uo-lclick)
+### [UO.LClick](FR-UO-Topic-mouse-keyboard#uolclick-1)
 
 [Souris et clavier](FR-UO-Topic-mouse-keyboard)
 
@@ -46,7 +46,7 @@ Synthétise un simple clic de souris : bouton gauche.
 
 
 <a id="api-uo-ldblclick"></a>
-### [UO.LDblClick](FR-UO-Topic-mouse-keyboard#uo-ldblclick)
+### [UO.LDblClick](FR-UO-Topic-mouse-keyboard#uoldblclick)
 
 [Souris et clavier](FR-UO-Topic-mouse-keyboard)
 
@@ -54,7 +54,7 @@ Synthétise un double clic de souris : bouton gauche.
 
 
 <a id="api-uo-rclick"></a>
-### [UO.RClick](FR-UO-Topic-mouse-keyboard#uo-rclick)
+### [UO.RClick](FR-UO-Topic-mouse-keyboard#uorclick)
 
 [Souris et clavier](FR-UO-Topic-mouse-keyboard)
 
@@ -62,7 +62,7 @@ Synthétise un simple clic de souris : bouton droit.
 
 
 <a id="api-uo-rdblclick"></a>
-### [UO.RDblClick](FR-UO-Topic-mouse-keyboard#uo-rdblclick)
+### [UO.RDblClick](FR-UO-Topic-mouse-keyboard#uordblclick)
 
 [Souris et clavier](FR-UO-Topic-mouse-keyboard)
 

@@ -6,7 +6,7 @@
 
 Vollständige integrierte Liste: **182 Datensätze, 8 Schulen**. Dies ist ein Verweis auf Zauberparameterwerte, nicht auf neue Befehle.
 
-[UO.Cast](DE-UO-Topic-magic#uo-cast) · [UO.WaitForTarget](DE-UO-Topic-targeting#uo-waitfortarget) · [UO.CancelWaitTarget](DE-UO-Topic-targeting#uo-cancelwaittarget)
+[UO.Cast](DE-UO-Topic-magic#uocast-1) · [UO.WaitForTarget](DE-UO-Topic-targeting#uowaitfortarget) · [UO.CancelWaitTarget](DE-UO-Topic-targeting#uocancelwaittarget)
 
 ## So wählen Sie aus und rufen an
 
@@ -14,7 +14,7 @@ Der Name in der ersten Spalte ist das einzige Argument: `UO.Cast("Greater Heal")
 
 Der Klient erkennt auch die Worte des Zauberspruchs anhand der Tabelle; Groß- und Kleinschreibung, Leerzeichen und Satzzeichen werden bei der Suche in Büchern nicht berücksichtigt. Wenn die Wörter übereinstimmen, wird die erste Schule in der Tabellenreihenfolge verwendet. Verwenden Sie zur besseren Übersichtlichkeit den genauen Namen. Weitere Namen sind unten aufgeführt.
 
-Cast hat kein zweites Argument. Wählen Sie das Ziel separat aus: mit der Maus oder vorab über [UO.WaitTargetObject](DE-UO-Topic-targeting#uo-waittargetobject). Bereiten Sie für Land [UO.WaitTargetTile](DE-UO-Topic-targeting#uo-waittargettile) und dann Cast mit einem Namen vor. Für einen Zauber ohne Visier ist kein Ziel erforderlich.
+Cast hat kein zweites Argument. Wählen Sie das Ziel separat aus: mit der Maus oder vorab über [UO.WaitTargetObject](DE-UO-Topic-targeting#uowaittargetobject-1). Bereiten Sie für Land [UO.WaitTargetTile](DE-UO-Topic-targeting#uowaittargettile) und dann Cast mit einem Namen vor. Für einen Zauber ohne Visier ist kein Ziel erforderlich.
 
 1/TRUE zeigt die Annahme der Anfrage an, keinen erfolgreichen Effekt. Der Server bestimmt Verfügbarkeit, Ressourcen und Einschränkungen. Meisterschaft beinhaltet auch passive Fähigkeiten: Das Vorhandensein eines Namens macht eine solche Fähigkeit nicht separat einsetzbar. Cast wartet nicht auf Sicht oder Burst-Burst.
 
@@ -287,6 +287,6 @@ Es gibt hier keine automatische Zielvorgabe. Wenn der Server das Cure-Visier öf
 
 
 
-Hier wird der Name Bushido aus der Tabelle verwendet. Die Fähigkeit erfordert Serverunterstützung und geeignete Bedingungen; 1 bestätigt den erzielten Effekt nicht. Bewegungszauber werden auch namentlich aufgerufen über [UO.Cast](DE-UO-Topic-magic#uo-cast); das Ziel wird separat über [UO.WaitTargetObject](DE-UO-Topic-targeting#uo-waittargetobject) angegeben.
+Hier wird der Name Bushido aus der Tabelle verwendet. Die Fähigkeit erfordert Serverunterstützung und geeignete Bedingungen; 1 bestätigt den erzielten Effekt nicht. Bewegungszauber werden auch namentlich aufgerufen über [UO.Cast](DE-UO-Topic-magic#uocast-1); das Ziel wird separat über [UO.WaitTargetObject](DE-UO-Topic-targeting#uowaittargetobject-1) angegeben.
 
 [Home](DE-Home) · [C#](DE-CSharp-Language-Manual) · [IDE](DE-CSharp-IDE) · [API](DE-Runtime-API-Alphabetical-Index) · [Beispiele](DE-Examples-and-Recipes)

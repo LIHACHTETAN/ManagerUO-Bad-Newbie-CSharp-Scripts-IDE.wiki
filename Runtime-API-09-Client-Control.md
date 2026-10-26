@@ -7,7 +7,7 @@
 Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
 
 <a id="api-uo-click"></a>
-### [UO.Click](UO-Topic-mouse-keyboard#uo-click)
+### [UO.Click](UO-Topic-mouse-keyboard#uoclick)
 
 [Миша та клавіатура](UO-Topic-mouse-keyboard)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-clickonobject"></a>
-### [UO.ClickOnObject](UO-Topic-items#uo-clickonobject)
+### [UO.ClickOnObject](UO-Topic-items#uoclickonobject)
 
 [Предмети](UO-Topic-items)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-clienthide"></a>
-### [UO.ClientHide](UO-Topic-client-ui#uo-clienthide)
+### [UO.ClientHide](UO-Topic-client-ui#uoclienthide)
 
 [Client UI](UO-Topic-client-ui)
 
@@ -31,14 +31,14 @@
 
 
 <a id="api-uo-hide"></a>
-### [UO.Hide](UO-Topic-client-ui#uo-hide)
+### [UO.Hide](UO-Topic-client-ui#uohide)
 
 [Client UI](UO-Topic-client-ui)
 
 Без аргументу включає приціл для локального приховування предмета чи персонажа. Hide(serial) приховує зазначений завантажений об'єкт за клієнта. Себе приховати не можна. Серверний об'єкт не видаляється, навичка Hiding не застосовується; серверні оновлення можуть знову зробити об'єкт видимим.
 
 <a id="api-uo-lclick"></a>
-### [UO.LClick](UO-Topic-mouse-keyboard#uo-lclick)
+### [UO.LClick](UO-Topic-mouse-keyboard#uolclick-1)
 
 [Миша та клавіатура](UO-Topic-mouse-keyboard)
 
@@ -46,7 +46,7 @@
 
 
 <a id="api-uo-ldblclick"></a>
-### [UO.LDblClick](UO-Topic-mouse-keyboard#uo-ldblclick)
+### [UO.LDblClick](UO-Topic-mouse-keyboard#uoldblclick)
 
 [Миша та клавіатура](UO-Topic-mouse-keyboard)
 
@@ -54,7 +54,7 @@
 
 
 <a id="api-uo-rclick"></a>
-### [UO.RClick](UO-Topic-mouse-keyboard#uo-rclick)
+### [UO.RClick](UO-Topic-mouse-keyboard#uorclick)
 
 [Миша та клавіатура](UO-Topic-mouse-keyboard)
 
@@ -62,7 +62,7 @@
 
 
 <a id="api-uo-rdblclick"></a>
-### [UO.RDblClick](UO-Topic-mouse-keyboard#uo-rdblclick)
+### [UO.RDblClick](UO-Topic-mouse-keyboard#uordblclick)
 
 [Миша та клавіатура](UO-Topic-mouse-keyboard)
 

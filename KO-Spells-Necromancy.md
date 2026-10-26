@@ -4,7 +4,7 @@
 
 [홈](KO-Home) · [카탈로그](KO-Reference-Catalogs)
 
-[모든 주문 / 모든 주문](KO-Spell-Catalog) · [UO.Cast](KO-UO-Topic-magic#uo-cast)
+[모든 주문 / 모든 주문](KO-Spell-Catalog) · [UO.Cast](KO-UO-Topic-magic#uocast-1)
 
 이름, ID, 대상 및 열 의미 선택에 대한 전체 규칙: [주문 목록](KO-Spell-Catalog).
 

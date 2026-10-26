@@ -7,7 +7,7 @@
 Each team opens a card with C#-signatures, parameters and several independent examples.
 
 <a id="api-uo-coldresist"></a>
-### [UO.ColdResist](EN-UO-Topic-character#uo-coldresist)
+### [UO.ColdResist](EN-UO-Topic-character#uocoldresist)
 
 [Character](EN-UO-Topic-character)
 
@@ -15,7 +15,7 @@ Reads the current character's resistance field: cold.
 
 
 <a id="api-uo-energyresist"></a>
-### [UO.EnergyResist](EN-UO-Topic-character#uo-energyresist)
+### [UO.EnergyResist](EN-UO-Topic-character#uoenergyresist)
 
 [Character](EN-UO-Topic-character)
 
@@ -23,7 +23,7 @@ Reads the current character's resistance field: energy.
 
 
 <a id="api-uo-fireresist"></a>
-### [UO.FireResist](EN-UO-Topic-character#uo-fireresist)
+### [UO.FireResist](EN-UO-Topic-character#uofireresist)
 
 [Character](EN-UO-Topic-character)
 
@@ -31,7 +31,7 @@ Reads the current character's resistance field: fire.
 
 
 <a id="api-uo-getcoldresist"></a>
-### [UO.GetColdResist](EN-UO-Topic-character#uo-getcoldresist)
+### [UO.GetColdResist](EN-UO-Topic-character#uogetcoldresist)
 
 [Character](EN-UO-Topic-character)
 
@@ -39,7 +39,7 @@ Reads the current character's resistance field: cold.
 
 
 <a id="api-uo-getenergyresist"></a>
-### [UO.GetEnergyResist](EN-UO-Topic-character#uo-getenergyresist)
+### [UO.GetEnergyResist](EN-UO-Topic-character#uogetenergyresist)
 
 [Character](EN-UO-Topic-character)
 
@@ -47,7 +47,7 @@ Reads the current character's resistance field: energy.
 
 
 <a id="api-uo-getfireresist"></a>
-### [UO.GetFireResist](EN-UO-Topic-character-Part-2#uo-getfireresist)
+### [UO.GetFireResist](EN-UO-Topic-character-Part-2#uogetfireresist)
 
 [Character](EN-UO-Topic-character)
 
@@ -55,7 +55,7 @@ Reads the current character's resistance field: fire.
 
 
 <a id="api-uo-getphysicalresist"></a>
-### [UO.GetPhysicalResist](EN-UO-Topic-character-Part-2#uo-getphysicalresist)
+### [UO.GetPhysicalResist](EN-UO-Topic-character-Part-2#uogetphysicalresist)
 
 [Character](EN-UO-Topic-character)
 
@@ -63,7 +63,7 @@ Reads the current character's resistance field: physical armor/resistance.
 
 
 <a id="api-uo-getpoisonresist"></a>
-### [UO.GetPoisonResist](EN-UO-Topic-character-Part-2#uo-getpoisonresist)
+### [UO.GetPoisonResist](EN-UO-Topic-character-Part-2#uogetpoisonresist)
 
 [Character](EN-UO-Topic-character)
 
@@ -71,7 +71,7 @@ Reads the current character's resistance field: poison.
 
 
 <a id="api-uo-getresistcold"></a>
-### [UO.GetResistCold](EN-UO-Topic-character-Part-2#uo-getresistcold)
+### [UO.GetResistCold](EN-UO-Topic-character-Part-2#uogetresistcold)
 
 [Character](EN-UO-Topic-character)
 
@@ -79,7 +79,7 @@ Reads the current character's resistance field: cold.
 
 
 <a id="api-uo-getresistenergy"></a>
-### [UO.GetResistEnergy](EN-UO-Topic-character-Part-2#uo-getresistenergy)
+### [UO.GetResistEnergy](EN-UO-Topic-character-Part-2#uogetresistenergy)
 
 [Character](EN-UO-Topic-character)
 
@@ -87,7 +87,7 @@ Reads the current character's resistance field: energy.
 
 
 <a id="api-uo-getresistfire"></a>
-### [UO.GetResistFire](EN-UO-Topic-character-Part-2#uo-getresistfire)
+### [UO.GetResistFire](EN-UO-Topic-character-Part-2#uogetresistfire)
 
 [Character](EN-UO-Topic-character)
 
@@ -95,7 +95,7 @@ Reads the current character's resistance field: fire.
 
 
 <a id="api-uo-getresistphysical"></a>
-### [UO.GetResistPhysical](EN-UO-Topic-character-Part-2#uo-getresistphysical)
+### [UO.GetResistPhysical](EN-UO-Topic-character-Part-2#uogetresistphysical)
 
 [Character](EN-UO-Topic-character)
 
@@ -103,7 +103,7 @@ Reads the current character's resistance field: physical armor/resistance.
 
 
 <a id="api-uo-getresistpoison"></a>
-### [UO.GetResistPoison](EN-UO-Topic-character-Part-2#uo-getresistpoison)
+### [UO.GetResistPoison](EN-UO-Topic-character-Part-2#uogetresistpoison)
 
 [Character](EN-UO-Topic-character)
 
@@ -111,7 +111,7 @@ Reads the current character's resistance field: poison.
 
 
 <a id="api-uo-physicalresist"></a>
-### [UO.PhysicalResist](EN-UO-Topic-character-Part-4#uo-physicalresist)
+### [UO.PhysicalResist](EN-UO-Topic-character-Part-4#uophysicalresist)
 
 [Character](EN-UO-Topic-character)
 
@@ -119,7 +119,7 @@ Reads the current character's resistance field: physical armor/resistance.
 
 
 <a id="api-uo-poisonresist"></a>
-### [UO.PoisonResist](EN-UO-Topic-character-Part-4#uo-poisonresist)
+### [UO.PoisonResist](EN-UO-Topic-character-Part-4#uopoisonresist)
 
 [Character](EN-UO-Topic-character)
 
@@ -127,7 +127,7 @@ Reads the current character's resistance field: poison.
 
 
 <a id="api-uo-resistcold"></a>
-### [UO.ResistCold](EN-UO-Topic-character-Part-4#uo-resistcold)
+### [UO.ResistCold](EN-UO-Topic-character-Part-4#uoresistcold)
 
 [Character](EN-UO-Topic-character)
 
@@ -135,7 +135,7 @@ Reads the current character's resistance field: cold.
 
 
 <a id="api-uo-resistenergy"></a>
-### [UO.ResistEnergy](EN-UO-Topic-character-Part-4#uo-resistenergy)
+### [UO.ResistEnergy](EN-UO-Topic-character-Part-4#uoresistenergy)
 
 [Character](EN-UO-Topic-character)
 
@@ -143,7 +143,7 @@ Reads the current character's resistance field: energy.
 
 
 <a id="api-uo-resistfire"></a>
-### [UO.ResistFire](EN-UO-Topic-character-Part-4#uo-resistfire)
+### [UO.ResistFire](EN-UO-Topic-character-Part-4#uoresistfire)
 
 [Character](EN-UO-Topic-character)
 
@@ -151,7 +151,7 @@ Reads the current character's resistance field: fire.
 
 
 <a id="api-uo-resistphysical"></a>
-### [UO.ResistPhysical](EN-UO-Topic-character-Part-4#uo-resistphysical)
+### [UO.ResistPhysical](EN-UO-Topic-character-Part-4#uoresistphysical)
 
 [Character](EN-UO-Topic-character)
 
@@ -159,7 +159,7 @@ Reads the current character's resistance field: physical armor/resistance.
 
 
 <a id="api-uo-resistpoison"></a>
-### [UO.ResistPoison](EN-UO-Topic-character-Part-4#uo-resistpoison)
+### [UO.ResistPoison](EN-UO-Topic-character-Part-4#uoresistpoison)
 
 [Character](EN-UO-Topic-character)
 

@@ -6,7 +6,7 @@
 
 完整的內建清單：**182 記錄、8 學校**。這是對法術參數值的引用，而不是新指令。
 
-[UO.Cast](ZH-TW-UO-Topic-magic#uo-cast) · [UO.WaitForTarget](ZH-TW-UO-Topic-targeting#uo-waitfortarget) · [UO.CancelWaitTarget](ZH-TW-UO-Topic-targeting#uo-cancelwaittarget)
+[UO.Cast](ZH-TW-UO-Topic-magic#uocast-1) · [UO.WaitForTarget](ZH-TW-UO-Topic-targeting#uowaitfortarget) · [UO.CancelWaitTarget](ZH-TW-UO-Topic-targeting#uocancelwaittarget)
 
 ## 如何選擇和調用
 
@@ -14,7 +14,7 @@
 
 客戶還可以辨識桌上的咒語單字；搜尋書籍時不考慮大小寫、空格和標點符號。如果單字匹配，則採用表格順序中的第一所學校：為了清楚起見，請使用確切的名稱。下面列出了其他名稱。
 
-Cast 沒有第二個參數。單獨選擇目標：使用滑鼠或透過[UO.WaitTargetObject](ZH-TW-UO-Topic-targeting#uo-waittargetobject)提前選擇。對於土地，準備[UO.WaitTargetTile](ZH-TW-UO-Topic-targeting#uo-waittargettile)，然後準備一個名字的Cast。對於沒有視力的法術來說，不需要目標。
+Cast 沒有第二個參數。單獨選擇目標：使用滑鼠或透過[UO.WaitTargetObject](ZH-TW-UO-Topic-targeting#uowaittargetobject-1)提前選擇。對於土地，準備[UO.WaitTargetTile](ZH-TW-UO-Topic-targeting#uowaittargettile)，然後準備一個名字的Cast。對於沒有視力的法術來說，不需要目標。
 
 1/TRUE表示接受請求，並非成功效果。伺服器確定可用性、資源和限制。精通也包含被動能力：名稱的存在並不會使此類能力可以單獨施放。 Cast 不等待瞄準或爆發。
 
@@ -287,6 +287,6 @@ Cast 沒有第二個參數。單獨選擇目標：使用滑鼠或透過[UO.WaitT
 
 
 
-這裡使用表中的武士道名稱。此能力需要伺服器支援和適當的條件； 1未確認所獲得的效果。移動法術也可以透過 [UO.Cast](ZH-TW-UO-Topic-magic#uo-cast) 來命名；目標透過[UO.WaitTargetObject](ZH-TW-UO-Topic-targeting#uo-waittargetobject)單獨指定。
+這裡使用表中的武士道名稱。此能力需要伺服器支援和適當的條件； 1未確認所獲得的效果。移動法術也可以透過 [UO.Cast](ZH-TW-UO-Topic-magic#uocast-1) 來命名；目標透過[UO.WaitTargetObject](ZH-TW-UO-Topic-targeting#uowaittargetobject-1)單獨指定。
 
 [家](ZH-TW-Home) · [C#](ZH-TW-CSharp-Language-Manual) · [IDE](ZH-TW-CSharp-IDE) · [API](ZH-TW-Runtime-API-Alphabetical-Index) · [範例](ZH-TW-Examples-and-Recipes)

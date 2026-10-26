@@ -7,7 +7,7 @@
 Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhängigen Beispielen.
 
 <a id="api-uo-getnotoriety"></a>
-### [UO.GetNotoriety](DE-UO-Topic-mobiles#uo-getnotoriety)
+### [UO.GetNotoriety](DE-UO-Topic-mobiles#uogetnotoriety-1)
 
 [Charaktere und Kreaturen](DE-UO-Topic-mobiles)
 
@@ -15,7 +15,7 @@ Liest den Ruf des Charakters aus dem Clientmodell.
 
 
 <a id="api-uo-notoriety"></a>
-### [UO.Notoriety](DE-UO-Topic-mobiles#uo-notoriety)
+### [UO.Notoriety](DE-UO-Topic-mobiles#uonotoriety)
 
 [Charaktere und Kreaturen](DE-UO-Topic-mobiles)
 

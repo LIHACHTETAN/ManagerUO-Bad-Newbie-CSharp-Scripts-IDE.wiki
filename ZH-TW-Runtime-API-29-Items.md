@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-addtype"></a>
-### [UO.AddType](ZH-TW-UO-Topic-items#uo-addtype)
+### [UO.AddType](ZH-TW-UO-Topic-items#uoaddtype)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-count"></a>
-### [UO.Count](ZH-TW-UO-Topic-search#uo-count)
+### [UO.Count](ZH-TW-UO-Topic-search#uocount)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-countex"></a>
-### [UO.CountEx](ZH-TW-UO-Topic-search#uo-countex)
+### [UO.CountEx](ZH-TW-UO-Topic-search#uocountex)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-countground"></a>
-### [UO.CountGround](ZH-TW-UO-Topic-search#uo-countground)
+### [UO.CountGround](ZH-TW-UO-Topic-search#uocountground)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-deleteobject"></a>
-### [UO.DeleteObject](ZH-TW-UO-Topic-items#uo-deleteobject)
+### [UO.DeleteObject](ZH-TW-UO-Topic-items#uodeleteobject)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-dragitem"></a>
-### [UO.DragItem](ZH-TW-UO-Topic-items#uo-dragitem)
+### [UO.DragItem](ZH-TW-UO-Topic-items#uodragitem)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-euo2type"></a>
-### [UO.EUO2Type](ZH-TW-UO-Topic-conversion-compatibility#uo-euo2type)
+### [UO.EUO2Type](ZH-TW-UO-Topic-conversion-compatibility#uoeuo2type)
 
 [轉換與相容性](ZH-TW-UO-Topic-conversion-compatibility)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-getfounditems"></a>
-### [UO.GetFoundItems](ZH-TW-UO-Topic-search-Part-2#uo-getfounditems)
+### [UO.GetFoundItems](ZH-TW-UO-Topic-search-Part-2#uogetfounditems)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-getserial"></a>
-### [UO.GetSerial](ZH-TW-UO-Topic-items#uo-getserial)
+### [UO.GetSerial](ZH-TW-UO-Topic-items#uogetserial)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-gettype"></a>
-### [UO.GetType](ZH-TW-UO-Topic-items#uo-gettype)
+### [UO.GetType](ZH-TW-UO-Topic-items#uogettype)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-getwordcount"></a>
-### [UO.GetWordCount](ZH-TW-UO-Topic-files-json-data#uo-getwordcount)
+### [UO.GetWordCount](ZH-TW-UO-Topic-files-json-data#uogetwordcount)
 
 [檔案/JSON/資料](ZH-TW-UO-Topic-files-json-data)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-isobjectexists"></a>
-### [UO.IsObjectExists](ZH-TW-UO-Topic-items#uo-isobjectexists)
+### [UO.IsObjectExists](ZH-TW-UO-Topic-items#uoisobjectexists)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-lastobject"></a>
-### [UO.LastObject](ZH-TW-UO-Topic-items#uo-lastobject)
+### [UO.LastObject](ZH-TW-UO-Topic-items#uolastobject)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-linecount"></a>
-### [UO.LineCount](ZH-TW-UO-Topic-journal#uo-linecount)
+### [UO.LineCount](ZH-TW-UO-Topic-journal#uolinecount)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-linemsgtype"></a>
-### [UO.LineMsgType](ZH-TW-UO-Topic-journal#uo-linemsgtype)
+### [UO.LineMsgType](ZH-TW-UO-Topic-journal#uolinemsgtype)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -127,7 +127,7 @@
 
 
 <a id="api-uo-linetype"></a>
-### [UO.LineType](ZH-TW-UO-Topic-journal#uo-linetype)
+### [UO.LineType](ZH-TW-UO-Topic-journal#uolinetype)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -135,7 +135,7 @@
 
 
 <a id="api-uo-makefakeitem"></a>
-### [UO.MakeFakeItem](ZH-TW-UO-Topic-items#uo-makefakeitem)
+### [UO.MakeFakeItem](ZH-TW-UO-Topic-items#uomakefakeitem)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -143,7 +143,7 @@
 
 
 <a id="api-uo-receiveobjectname"></a>
-### [UO.ReceiveObjectName](ZH-TW-UO-Topic-items-Part-2#uo-receiveobjectname)
+### [UO.ReceiveObjectName](ZH-TW-UO-Topic-items-Part-2#uoreceiveobjectname)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -151,7 +151,7 @@
 
 
 <a id="api-uo-setbadobject"></a>
-### [UO.SetBadObject](ZH-TW-UO-Topic-search-Part-2#uo-setbadobject)
+### [UO.SetBadObject](ZH-TW-UO-Topic-search-Part-2#uosetbadobject)
 
 [搜尋](ZH-TW-UO-Topic-search)
 

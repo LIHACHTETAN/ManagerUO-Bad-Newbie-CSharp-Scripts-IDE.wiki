@@ -7,7 +7,7 @@
 Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendenti.
 
 <a id="api-uo-containerof"></a>
-### [UO.ContainerOf](IT-UO-Topic-containers#uo-containerof)
+### [UO.ContainerOf](IT-UO-Topic-containers#uocontainerof)
 
 [Contenitori](IT-UO-Topic-containers)
 
@@ -15,7 +15,7 @@ Legge il genitore immediato dell'elemento.
 
 
 <a id="api-uo-containeroff"></a>
-### [UO.ContainerOff](IT-UO-Topic-containers#uo-containeroff)
+### [UO.ContainerOff](IT-UO-Topic-containers#uocontaineroff)
 
 [Contenitori](IT-UO-Topic-containers)
 
@@ -23,7 +23,7 @@ Reimposta il contenitore di runtime di ricezione designato.
 
 
 <a id="api-uo-emptycontainer"></a>
-### [UO.EmptyContainer](IT-UO-Topic-items#uo-emptycontainer)
+### [UO.EmptyContainer](IT-UO-Topic-items#uoemptycontainer)
 
 [Oggetti](IT-UO-Topic-items)
 
@@ -31,7 +31,7 @@ Trasferisce tutto il contenuto diretto di una cassa, una borsa o un cadavere nel
 
 
 <a id="api-uo-iscontainer"></a>
-### [UO.IsContainer](IT-UO-Topic-containers#uo-iscontainer)
+### [UO.IsContainer](IT-UO-Topic-containers#uoiscontainer)
 
 [Contenitori](IT-UO-Topic-containers)
 
@@ -39,7 +39,7 @@ Controlla il flag Contenitore nei Tiledata del tipo grafico dell'oggetto caricat
 
 
 <a id="api-uo-lastcontainer"></a>
-### [UO.LastContainer](IT-UO-Topic-containers#uo-lastcontainer)
+### [UO.LastContainer](IT-UO-Topic-containers#uolastcontainer)
 
 [Contenitori](IT-UO-Topic-containers)
 
@@ -47,7 +47,7 @@ Legge serial dell'ultimo contenitore.
 
 
 <a id="api-uo-opencontainer"></a>
-### [UO.OpenContainer](IT-UO-Topic-containers#uo-opencontainer)
+### [UO.OpenContainer](IT-UO-Topic-containers#uoopencontainer-1)
 
 [Contenitori](IT-UO-Topic-containers)
 
@@ -55,7 +55,7 @@ Richieste di apertura di un contenitore.
 
 
 <a id="api-uo-setreceivingcontainer"></a>
-### [UO.SetReceivingContainer](IT-UO-Topic-containers#uo-setreceivingcontainer)
+### [UO.SetReceivingContainer](IT-UO-Topic-containers#uosetreceivingcontainer)
 
 [Contenitori](IT-UO-Topic-containers)
 
@@ -63,7 +63,7 @@ Imposta il contenitore di ricezione per il futuro Grab.
 
 
 <a id="api-uo-unsetreceivingcontainer"></a>
-### [UO.UnsetReceivingContainer](IT-UO-Topic-containers#uo-unsetreceivingcontainer)
+### [UO.UnsetReceivingContainer](IT-UO-Topic-containers#uounsetreceivingcontainer)
 
 [Contenitori](IT-UO-Topic-containers)
 

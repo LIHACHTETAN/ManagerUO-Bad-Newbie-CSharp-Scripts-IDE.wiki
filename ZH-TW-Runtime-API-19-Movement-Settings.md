@@ -31,7 +31,7 @@ finally
 <!-- /PATHFINDING-INITIAL-SETTINGS -->
 
 <a id="api-uo-movecheckstamina"></a>
-### [UO.moveCheckStamina](ZH-TW-UO-Topic-movement-Part-2#uo-movecheckstamina)
+### [UO.moveCheckStamina](ZH-TW-UO-Topic-movement-Part-2#uomovecheckstamina)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -39,7 +39,7 @@ finally
 
 
 <a id="api-uo-moveopendoor"></a>
-### [UO.moveOpenDoor](ZH-TW-UO-Topic-movement-Part-2#uo-moveopendoor)
+### [UO.moveOpenDoor](ZH-TW-UO-Topic-movement-Part-2#uomoveopendoor)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -47,7 +47,7 @@ finally
 
 
 <a id="api-uo-movethroughcorner"></a>
-### [UO.moveThroughCorner](ZH-TW-UO-Topic-movement-Part-2#uo-movethroughcorner)
+### [UO.moveThroughCorner](ZH-TW-UO-Topic-movement-Part-2#uomovethroughcorner)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -55,7 +55,7 @@ finally
 
 
 <a id="api-uo-movethroughnpc"></a>
-### [UO.moveThroughNPC](ZH-TW-UO-Topic-movement-Part-2#uo-movethroughnpc)
+### [UO.moveThroughNPC](ZH-TW-UO-Topic-movement-Part-2#uomovethroughnpc)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -63,7 +63,7 @@ finally
 
 
 <a id="api-uo-setwalkmounttimer"></a>
-### [UO.SetWalkMountTimer](ZH-TW-UO-Topic-movement-Part-2#uo-setwalkmounttimer)
+### [UO.SetWalkMountTimer](ZH-TW-UO-Topic-movement-Part-2#uosetwalkmounttimer)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -71,7 +71,7 @@ finally
 
 
 <a id="api-uo-setwalkunmounttimer"></a>
-### [UO.SetWalkUnmountTimer](ZH-TW-UO-Topic-movement-Part-2#uo-setwalkunmounttimer)
+### [UO.SetWalkUnmountTimer](ZH-TW-UO-Topic-movement-Part-2#uosetwalkunmounttimer)
 
 [運動](ZH-TW-UO-Topic-movement)
 

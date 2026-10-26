@@ -4,14 +4,14 @@
 
 [首頁](ZH-TW-Home) · [目錄](ZH-TW-Reference-Catalogs) ​​· [API 按任務](ZH-TW-UO-API-by-Topic)
 
-[UO.Buy](ZH-TW-UO-Topic-shops-vendors#uo-buy) · [UO.Sell](ZH-TW-UO-Topic-shops-vendors#uo-sell) · [UO.AutoBuy](ZH-TW-UO-Topic-shops-vendors#uo-autobuy) · [UO.AutoBuyEx](ZH-TW-UO-Topic-shops-vendors#uo-autobuyex) · [UO.AutoSell](ZH-TW-UO-Topic-shops-vendors#uo-autosell) · [UO.ClearShopList](ZH-TW-UO-Topic-shops-vendors#uo-clearshoplist) · [UO.GetShopList](ZH-TW-UO-Topic-shops-vendors#uo-getshoplist) · [UO.SendShopReply](ZH-TW-UO-Topic-shops-vendors#uo-sendshopreply)
+[UO.Buy](ZH-TW-UO-Topic-shops-vendors#uobuy) · [UO.Sell](ZH-TW-UO-Topic-shops-vendors#uosell) · [UO.AutoBuy](ZH-TW-UO-Topic-shops-vendors#uoautobuy) · [UO.AutoBuyEx](ZH-TW-UO-Topic-shops-vendors#uoautobuyex) · [UO.AutoSell](ZH-TW-UO-Topic-shops-vendors#uoautosell) · [UO.ClearShopList](ZH-TW-UO-Topic-shops-vendors#uoclearshoplist) · [UO.GetShopList](ZH-TW-UO-Topic-shops-vendors#uogetshoplist) · [UO.SendShopReply](ZH-TW-UO-Topic-shops-vendors#uosendshopreply)
 
 ## 到底什麼是列表？
 
 - **命名清單Bad Newbie** - 您的個人資料設定中的一組買入/賣出規則。在購買或出售部分中，建立清單、設定名稱、新增項目並啟用所需的清單。此集合的名稱由使用者選擇；沒有適合所有人的總標題目錄。
 - **規則Buy/AutoBuy和Sell/AutoSell** - 主列表的變更（預設）。 Buy/AutoBuyEx 的名稱參數是產品名稱的過濾器，而不是清單名稱。這些參數無法選擇任意命名集。新規則已啟用並儲存在設定檔中。
 - **GetShopList** - 已開啟的NPC-賣家視窗的行，而不是您儲存的規則清單。如果沒有窗口，則數組為空。 ShopBuyRestock/Rstk是賣家的26層，不是購買規則，也不是開店功能。
-- **AllPrice/MassPriceMove** — 為個人賣家的商品設定價格。這是一個不同的場景；參見[UO.AllPrice](ZH-TW-UO-Topic-shops-vendors#uo-allprice)和[UO.MassPriceMove](ZH-TW-UO-Topic-shops-vendors#uo-masspricemove)。
+- **AllPrice/MassPriceMove** — 為個人賣家的商品設定價格。這是一個不同的場景；參見[UO.AllPrice](ZH-TW-UO-Topic-shops-vendors#uoallprice-1)和[UO.MassPriceMove](ZH-TW-UO-Topic-shops-vendors#uomasspricemove-1)。
 
 ## 程式
 

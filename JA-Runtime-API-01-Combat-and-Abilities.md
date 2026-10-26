@@ -7,7 +7,7 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-attack"></a>
-### [UO.Attack](JA-UO-Topic-combat#uo-attack)
+### [UO.Attack](JA-UO-Topic-combat#uoattack-1)
 
 [戦闘](JA-UO-Topic-combat)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-attacknearest"></a>
-### [UO.AttackNearest](JA-UO-Topic-combat#uo-attacknearest)
+### [UO.AttackNearest](JA-UO-Topic-combat#uoattacknearest)
 
 [戦闘](JA-UO-Topic-combat)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-iswarmode"></a>
-### [UO.IsWarMode](JA-UO-Topic-combat#uo-iswarmode)
+### [UO.IsWarMode](JA-UO-Topic-combat#uoiswarmode)
 
 [戦闘](JA-UO-Topic-combat)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-lastattack"></a>
-### [UO.LastAttack](JA-UO-Topic-combat#uo-lastattack)
+### [UO.LastAttack](JA-UO-Topic-combat#uolastattack)
 
 [戦闘](JA-UO-Topic-combat)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-setwarmode"></a>
-### [UO.SetWarMode](JA-UO-Topic-combat#uo-setwarmode)
+### [UO.SetWarMode](JA-UO-Topic-combat#uosetwarmode)
 
 [戦闘](JA-UO-Topic-combat)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-warmode"></a>
-### [UO.WarMode](JA-UO-Topic-combat#uo-warmode)
+### [UO.WarMode](JA-UO-Topic-combat#uowarmode)
 
 [戦闘](JA-UO-Topic-combat)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-wartargetid"></a>
-### [UO.WarTargetID](JA-UO-Topic-combat#uo-wartargetid)
+### [UO.WarTargetID](JA-UO-Topic-combat#uowartargetid)
 
 [戦闘](JA-UO-Topic-combat)
 

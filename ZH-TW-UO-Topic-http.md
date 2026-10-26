@@ -10,18 +10,18 @@ HTTP-查詢並讀取回應。狀態代碼、標頭和回應正文是單獨的資
 
 |主題 |命令與解釋 |
 | --- | --- |
-| HTTP_Get | [UO.HTTP_Get](ZH-TW-UO-Topic-http#uo-http_get) |
-| HTTP_Post | [UO.HTTP_Post](ZH-TW-UO-Topic-http#uo-http_post) |
-| HTTP_Header | [UO.HTTP_Header](ZH-TW-UO-Topic-http#uo-http_header) |
-| HTTP_Body | [UO.HTTP_Body](ZH-TW-UO-Topic-http#uo-http_body) |
-|外部訊息 | [UO.Messenger](ZH-TW-UO-Topic-http#uo-messenger) - Telegram、Discord 和 Viber |
+| HTTP_Get | [UO.HTTP_Get](ZH-TW-UO-Topic-http#uohttp_get-1) |
+| HTTP_Post | [UO.HTTP_Post](ZH-TW-UO-Topic-http#uohttp_post) |
+| HTTP_Header | [UO.HTTP_Header](ZH-TW-UO-Topic-http#uohttp_header) |
+| HTTP_Body | [UO.HTTP_Body](ZH-TW-UO-Topic-http#uohttp_body-1) |
+|外部訊息 | [UO.Messenger](ZH-TW-UO-Topic-http#uomessenger) - Telegram、Discord 和 Viber |
 
 <a id="все-команды-темы"></a>
 ## 所有主題命令
 
 ### HTTP 請求
 
-[UO.HTTP_Get](ZH-TW-UO-Topic-http#uo-http_get) · [UO.HTTP_Post](ZH-TW-UO-Topic-http#uo-http_post) · [UO.HTTP_Header](ZH-TW-UO-Topic-http#uo-http_header) · [UO.HTTP_Body](ZH-TW-UO-Topic-http#uo-http_body)
+[UO.HTTP_Get](ZH-TW-UO-Topic-http#uohttp_get-1) · [UO.HTTP_Post](ZH-TW-UO-Topic-http#uohttp_post) · [UO.HTTP_Header](ZH-TW-UO-Topic-http#uohttp_header) · [UO.HTTP_Body](ZH-TW-UO-Topic-http#uohttp_body-1)
 
 ## 關於該主題的範例
 
@@ -29,7 +29,7 @@ HTTP-查詢並讀取回應。狀態代碼、標頭和回應正文是單獨的資
 
 ### UO.HTTP_Get
 
-[參數、結果及所有場景](ZH-TW-UO-Topic-http#uo-http_get)
+[參數、結果及所有場景](ZH-TW-UO-Topic-http#uohttp_get-1)
 
 ```csharp
 UO.HTTP_Get("https://example.com/csharp-config.json");
@@ -52,7 +52,7 @@ return 30;
 
 ### UO.HTTP_Body
 
-[參數、結果及所有場景](ZH-TW-UO-Topic-http#uo-http_body)
+[參數、結果及所有場景](ZH-TW-UO-Topic-http#uohttp_body-1)
 
 ```csharp
 UO.HTTP_Get("https://example.com/C#-permission");
@@ -71,7 +71,7 @@ string TrimText(object? value) => (Convert.ToString(value) ?? "").Trim();
 <a name="uo-http_body"></a>
 ## UO.HTTP_Body
 
-[Українська](UO-Topic-http#uo-http_body) · [Русский](RU-UO-Topic-http#uo-http_body) · [English](EN-UO-Topic-http#uo-http_body) · [Deutsch](DE-UO-Topic-http#uo-http_body) · [Français](FR-UO-Topic-http#uo-http_body) · [Italiano](IT-UO-Topic-http#uo-http_body) · [Español](ES-UO-Topic-http#uo-http_body) · [繁體中文](ZH-TW-UO-Topic-http#uo-http_body) · [日本語](JA-UO-Topic-http#uo-http_body) · [한국어](KO-UO-Topic-http#uo-http_body)
+[Українська](UO-Topic-http#uohttp_body-1) · [Русский](RU-UO-Topic-http#uohttp_body-1) · [English](EN-UO-Topic-http#uohttp_body-1) · [Deutsch](DE-UO-Topic-http#uohttp_body-1) · [Français](FR-UO-Topic-http#uohttp_body-1) · [Italiano](IT-UO-Topic-http#uohttp_body-1) · [Español](ES-UO-Topic-http#uohttp_body-1) · [繁體中文](ZH-TW-UO-Topic-http#uohttp_body-1) · [日本語](JA-UO-Topic-http#uohttp_body-1) · [한국어](KO-UO-Topic-http#uohttp_body-1)
 
 <a name="uo-http_body-c-簽章"></a>
 ### C# 簽章
@@ -225,7 +225,7 @@ case "http_body": return new InjectionValue(httpBody);
 <a name="uo-http_get"></a>
 ## UO.HTTP_Get
 
-[Українська](UO-Topic-http#uo-http_get) · [Русский](RU-UO-Topic-http#uo-http_get) · [English](EN-UO-Topic-http#uo-http_get) · [Deutsch](DE-UO-Topic-http#uo-http_get) · [Français](FR-UO-Topic-http#uo-http_get) · [Italiano](IT-UO-Topic-http#uo-http_get) · [Español](ES-UO-Topic-http#uo-http_get) · [繁體中文](ZH-TW-UO-Topic-http#uo-http_get) · [日本語](JA-UO-Topic-http#uo-http_get) · [한국어](KO-UO-Topic-http#uo-http_get)
+[Українська](UO-Topic-http#uohttp_get-1) · [Русский](RU-UO-Topic-http#uohttp_get-1) · [English](EN-UO-Topic-http#uohttp_get-1) · [Deutsch](DE-UO-Topic-http#uohttp_get-1) · [Français](FR-UO-Topic-http#uohttp_get-1) · [Italiano](IT-UO-Topic-http#uohttp_get-1) · [Español](ES-UO-Topic-http#uohttp_get-1) · [繁體中文](ZH-TW-UO-Topic-http#uohttp_get-1) · [日本語](JA-UO-Topic-http#uohttp_get-1) · [한국어](KO-UO-Topic-http#uohttp_get-1)
 
 <a name="uo-http_get-c-簽章"></a>
 ### C# 簽章
@@ -545,7 +545,7 @@ case "http_get":
 <a name="uo-http_header"></a>
 ## UO.HTTP_Header
 
-[Українська](UO-Topic-http#uo-http_header) · [Русский](RU-UO-Topic-http#uo-http_header) · [English](EN-UO-Topic-http#uo-http_header) · [Deutsch](DE-UO-Topic-http#uo-http_header) · [Français](FR-UO-Topic-http#uo-http_header) · [Italiano](IT-UO-Topic-http#uo-http_header) · [Español](ES-UO-Topic-http#uo-http_header) · [繁體中文](ZH-TW-UO-Topic-http#uo-http_header) · [日本語](JA-UO-Topic-http#uo-http_header) · [한국어](KO-UO-Topic-http#uo-http_header)
+[Українська](UO-Topic-http#uohttp_header) · [Русский](RU-UO-Topic-http#uohttp_header) · [English](EN-UO-Topic-http#uohttp_header) · [Deutsch](DE-UO-Topic-http#uohttp_header) · [Français](FR-UO-Topic-http#uohttp_header) · [Italiano](IT-UO-Topic-http#uohttp_header) · [Español](ES-UO-Topic-http#uohttp_header) · [繁體中文](ZH-TW-UO-Topic-http#uohttp_header) · [日本語](JA-UO-Topic-http#uohttp_header) · [한국어](KO-UO-Topic-http#uohttp_header)
 
 <a name="uo-http_header-c-簽章"></a>
 ### C# 簽章
@@ -703,7 +703,7 @@ case "http_header": return new InjectionValue(httpHeader);
 <a name="uo-http_post"></a>
 ## UO.HTTP_Post
 
-[Українська](UO-Topic-http#uo-http_post) · [Русский](RU-UO-Topic-http#uo-http_post) · [English](EN-UO-Topic-http#uo-http_post) · [Deutsch](DE-UO-Topic-http#uo-http_post) · [Français](FR-UO-Topic-http#uo-http_post) · [Italiano](IT-UO-Topic-http#uo-http_post) · [Español](ES-UO-Topic-http#uo-http_post) · [繁體中文](ZH-TW-UO-Topic-http#uo-http_post) · [日本語](JA-UO-Topic-http#uo-http_post) · [한국어](KO-UO-Topic-http#uo-http_post)
+[Українська](UO-Topic-http#uohttp_post) · [Русский](RU-UO-Topic-http#uohttp_post) · [English](EN-UO-Topic-http#uohttp_post) · [Deutsch](DE-UO-Topic-http#uohttp_post) · [Français](FR-UO-Topic-http#uohttp_post) · [Italiano](IT-UO-Topic-http#uohttp_post) · [Español](ES-UO-Topic-http#uohttp_post) · [繁體中文](ZH-TW-UO-Topic-http#uohttp_post) · [日本語](JA-UO-Topic-http#uohttp_post) · [한국어](KO-UO-Topic-http#uohttp_post)
 
 <a name="uo-http_post-c-簽章"></a>
 ### C# 簽章
@@ -881,7 +881,7 @@ case "http_post":
 <a name="uo-messenger"></a>
 ## UO.Messenger
 
-[Українська](UO-Topic-http#uo-messenger) · [Русский](RU-UO-Topic-http#uo-messenger) · [English](EN-UO-Topic-http#uo-messenger) · [Deutsch](DE-UO-Topic-http#uo-messenger) · [Français](FR-UO-Topic-http#uo-messenger) · [Italiano](IT-UO-Topic-http#uo-messenger) · [Español](ES-UO-Topic-http#uo-messenger) · [繁體中文](ZH-TW-UO-Topic-http#uo-messenger) · [日本語](JA-UO-Topic-http#uo-messenger) · [한국어](KO-UO-Topic-http#uo-messenger)
+[Українська](UO-Topic-http#uomessenger) · [Русский](RU-UO-Topic-http#uomessenger) · [English](EN-UO-Topic-http#uomessenger) · [Deutsch](DE-UO-Topic-http#uomessenger) · [Français](FR-UO-Topic-http#uomessenger) · [Italiano](IT-UO-Topic-http#uomessenger) · [Español](ES-UO-Topic-http#uomessenger) · [繁體中文](ZH-TW-UO-Topic-http#uomessenger) · [日本語](JA-UO-Topic-http#uomessenger) · [한국어](KO-UO-Topic-http#uomessenger)
 
 <a name="uo-messenger-c-簽章"></a>
 ### C# 簽章

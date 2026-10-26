@@ -4,7 +4,7 @@
 
 [Главная](RU-Home) · [Каталоги](RU-Reference-Catalogs)
 
-[All spells / Все заклинания](RU-Spell-Catalog) · [UO.Cast](RU-UO-Topic-magic#uo-cast)
+[All spells / Все заклинания](RU-Spell-Catalog) · [UO.Cast](RU-UO-Topic-magic#uocast-1)
 
 Полные правила выбора имени, ID, target и значения колонок: [каталог заклинаний](RU-Spell-Catalog).
 

@@ -7,7 +7,7 @@
 Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhängigen Beispielen.
 
 <a id="api-uo-cast"></a>
-### [UO.Cast](DE-UO-Topic-magic#uo-cast)
+### [UO.Cast](DE-UO-Topic-magic#uocast-1)
 
 [Magie](DE-UO-Topic-magic)
 
@@ -15,7 +15,7 @@ Fordert die Verwendung eines Zauberspruchs mit Namen an. Genau ein Parameter: sp
 
 
 <a id="api-uo-castability"></a>
-### [UO.CastAbility](DE-UO-Topic-magic#uo-castability)
+### [UO.CastAbility](DE-UO-Topic-magic#uocastability)
 
 [Magie](DE-UO-Topic-magic)
 
@@ -23,7 +23,7 @@ Schaltet die aktuell ausgewählte Fähigkeit der aktuellen Waffe über UseAbilit
 
 
 <a id="api-uo-casttoobject"></a>
-### [UO.CastToObject](DE-UO-Topic-magic#uo-casttoobject)
+### [UO.CastToObject](DE-UO-Topic-magic#uocasttoobject-1)
 
 [Magie](DE-UO-Topic-magic)
 
@@ -31,7 +31,7 @@ Platziert ein wartendes Objekt als Ziel und sendet einen Zauber mit Namen oder N
 
 
 <a id="api-uo-isactivespellability"></a>
-### [UO.IsActiveSpellAbility](DE-UO-Topic-magic#uo-isactivespellability)
+### [UO.IsActiveSpellAbility](DE-UO-Topic-magic#uoisactivespellability)
 
 [Magie](DE-UO-Topic-magic)
 
@@ -39,7 +39,7 @@ Platziert ein wartendes Objekt als Ziel und sendet einen Zauber mit Namen oder N
 
 
 <a id="api-uo-ticksspell"></a>
-### [UO.TicksSpell](DE-UO-Topic-magic#uo-ticksspell)
+### [UO.TicksSpell](DE-UO-Topic-magic#uoticksspell)
 
 [Magie](DE-UO-Topic-magic)
 

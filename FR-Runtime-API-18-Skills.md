@@ -7,7 +7,7 @@
 Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
 
 <a id="api-uo-getskillcap"></a>
-### [UO.GetSkillCap](FR-UO-Topic-skills#uo-getskillcap)
+### [UO.GetSkillCap](FR-UO-Topic-skills#uogetskillcap)
 
 [Compétences](FR-UO-Topic-skills)
 
@@ -15,7 +15,7 @@ Lit la limite de compétences reçue du serveur.
 
 
 <a id="api-uo-getskillcurrentvalue"></a>
-### [UO.GetSkillCurrentValue](FR-UO-Topic-skills#uo-getskillcurrentvalue)
+### [UO.GetSkillCurrentValue](FR-UO-Topic-skills#uogetskillcurrentvalue)
 
 [Compétences](FR-UO-Topic-skills)
 
@@ -23,7 +23,7 @@ Lit la valeur effective de la compétence avec les modificateurs.
 
 
 <a id="api-uo-getskilllockstate"></a>
-### [UO.GetSkillLockState](FR-UO-Topic-skills#uo-getskilllockstate)
+### [UO.GetSkillLockState](FR-UO-Topic-skills#uogetskilllockstate)
 
 [Compétences](FR-UO-Topic-skills)
 
@@ -31,7 +31,7 @@ Lit le mode de changement de compétence locale.
 
 
 <a id="api-uo-getskillvalue"></a>
-### [UO.GetSkillValue](FR-UO-Topic-skills#uo-getskillvalue)
+### [UO.GetSkillValue](FR-UO-Topic-skills#uogetskillvalue-1)
 
 [Compétences](FR-UO-Topic-skills)
 
@@ -39,7 +39,7 @@ Lit la valeur de base de la compétence sans modificateurs.
 
 
 <a id="api-uo-setskilllockstate"></a>
-### [UO.SetSkillLockState](FR-UO-Topic-skills#uo-setskilllockstate)
+### [UO.SetSkillLockState](FR-UO-Topic-skills#uosetskilllockstate)
 
 [Compétences](FR-UO-Topic-skills)
 
@@ -47,7 +47,7 @@ Demande un changement en mode compétence.
 
 
 <a id="api-uo-skilllockstate"></a>
-### [UO.SkillLockState](FR-UO-Topic-skills#uo-skilllockstate)
+### [UO.SkillLockState](FR-UO-Topic-skills#uoskilllockstate)
 
 [Compétences](FR-UO-Topic-skills)
 
@@ -55,7 +55,7 @@ Demande un changement en mode compétence.
 
 
 <a id="api-uo-skillval"></a>
-### [UO.SkillVal](FR-UO-Topic-skills#uo-skillval)
+### [UO.SkillVal](FR-UO-Topic-skills#uoskillval)
 
 [Compétences](FR-UO-Topic-skills)
 
@@ -63,7 +63,7 @@ Lit la valeur héritée d'une compétence ou son mode/croissance.
 
 
 <a id="api-uo-ticksskill"></a>
-### [UO.TicksSkill](FR-UO-Topic-skills#uo-ticksskill)
+### [UO.TicksSkill](FR-UO-Topic-skills#uoticksskill)
 
 [Compétences](FR-UO-Topic-skills)
 
@@ -71,7 +71,7 @@ Lit la marque enregistrée TicksSkill.
 
 
 <a id="api-uo-useskill"></a>
-### [UO.UseSkill](FR-UO-Topic-skills#uo-useskill)
+### [UO.UseSkill](FR-UO-Topic-skills#uouseskill-1)
 
 [Compétences](FR-UO-Topic-skills)
 

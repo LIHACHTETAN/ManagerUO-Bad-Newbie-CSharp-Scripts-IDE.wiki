@@ -4,14 +4,14 @@
 
 [홈](KO-Home) · [카탈로그](KO-Reference-Catalogs) · [API 작업별](KO-UO-API-by-Topic)
 
-[UO.Buy](KO-UO-Topic-shops-vendors#uo-buy) · [UO.Sell](KO-UO-Topic-shops-vendors#uo-sell) · [UO.AutoBuy](KO-UO-Topic-shops-vendors#uo-autobuy) · [UO.AutoBuyEx](KO-UO-Topic-shops-vendors#uo-autobuyex) · [UO.AutoSell](KO-UO-Topic-shops-vendors#uo-autosell) · [UO.ClearShopList](KO-UO-Topic-shops-vendors#uo-clearshoplist) · [UO.GetShopList](KO-UO-Topic-shops-vendors#uo-getshoplist) · [UO.SendShopReply](KO-UO-Topic-shops-vendors#uo-sendshopreply)
+[UO.Buy](KO-UO-Topic-shops-vendors#uobuy) · [UO.Sell](KO-UO-Topic-shops-vendors#uosell) · [UO.AutoBuy](KO-UO-Topic-shops-vendors#uoautobuy) · [UO.AutoBuyEx](KO-UO-Topic-shops-vendors#uoautobuyex) · [UO.AutoSell](KO-UO-Topic-shops-vendors#uoautosell) · [UO.ClearShopList](KO-UO-Topic-shops-vendors#uoclearshoplist) · [UO.GetShopList](KO-UO-Topic-shops-vendors#uogetshoplist) · [UO.SendShopReply](KO-UO-Topic-shops-vendors#uosendshopreply)
 
 ## 목록이란 정확히 무엇입니까?
 
 - **이름이 지정된 목록 Bad Newbie** - 프로필 설정의 구매/판매 규칙 세트입니다. 구매 또는 판매 섹션에서 목록을 생성하고, 이름을 설정하고, 항목을 추가하고, 원하는 목록을 활성화하세요. 세트의 이름은 사용자가 선택합니다. 모든 사람을 위한 일반적인 제목 카탈로그는 없습니다.
 - **규칙 Buy/AutoBuy 및 Sell/AutoSell** - 기본 목록으로 변경됩니다(기본값). Buy/AutoBuyEx의 이름 인수는 목록 이름이 아닌 제품 이름에 대한 필터입니다. 이러한 인수는 임의의 명명된 집합을 선택할 수 없습니다. 새 규칙이 활성화되고 프로필에 저장됩니다.
 - **GetShopList** - 이미 열려 있는 NPC 판매자 창의 줄이며 저장된 규칙 목록이 아닙니다. 창이 없으면 배열은 비어 있습니다. ShopBuyRestock/Rstk는 판매자의 26 계층으로, 구매 규칙이나 매장 개설 기능이 아닙니다.
-- **AllPrice/MassPriceMove** — 개인 판매자의 상품 가격을 설정합니다. 이것은 다른 시나리오입니다. [UO.AllPrice](KO-UO-Topic-shops-vendors#uo-allprice) 및 [UO.MassPriceMove](KO-UO-Topic-shops-vendors#uo-masspricemove)를 참조하세요.
+- **AllPrice/MassPriceMove** — 개인 판매자의 상품 가격을 설정합니다. 이것은 다른 시나리오입니다. [UO.AllPrice](KO-UO-Topic-shops-vendors#uoallprice-1) 및 [UO.MassPriceMove](KO-UO-Topic-shops-vendors#uomasspricemove-1)를 참조하세요.
 
 ## 절차
 

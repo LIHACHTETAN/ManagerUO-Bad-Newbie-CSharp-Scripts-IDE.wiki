@@ -7,7 +7,7 @@
 Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhängigen Beispielen.
 
 <a id="api-uo-containerof"></a>
-### [UO.ContainerOf](DE-UO-Topic-containers#uo-containerof)
+### [UO.ContainerOf](DE-UO-Topic-containers#uocontainerof)
 
 [Container](DE-UO-Topic-containers)
 
@@ -15,7 +15,7 @@ Liest das unmittelbare übergeordnete Element des Elements.
 
 
 <a id="api-uo-containeroff"></a>
-### [UO.ContainerOff](DE-UO-Topic-containers#uo-containeroff)
+### [UO.ContainerOff](DE-UO-Topic-containers#uocontaineroff)
 
 [Container](DE-UO-Topic-containers)
 
@@ -23,7 +23,7 @@ Setzt den angegebenen empfangenden Laufzeitcontainer zurück.
 
 
 <a id="api-uo-emptycontainer"></a>
-### [UO.EmptyContainer](DE-UO-Topic-items#uo-emptycontainer)
+### [UO.EmptyContainer](DE-UO-Topic-items#uoemptycontainer)
 
 [Gegenstände](DE-UO-Topic-items)
 
@@ -31,7 +31,7 @@ Setzt den angegebenen empfangenden Laufzeitcontainer zurück.
 
 
 <a id="api-uo-iscontainer"></a>
-### [UO.IsContainer](DE-UO-Topic-containers#uo-iscontainer)
+### [UO.IsContainer](DE-UO-Topic-containers#uoiscontainer)
 
 [Container](DE-UO-Topic-containers)
 
@@ -39,7 +39,7 @@ Setzt den angegebenen empfangenden Laufzeitcontainer zurück.
 
 
 <a id="api-uo-lastcontainer"></a>
-### [UO.LastContainer](DE-UO-Topic-containers#uo-lastcontainer)
+### [UO.LastContainer](DE-UO-Topic-containers#uolastcontainer)
 
 [Container](DE-UO-Topic-containers)
 
@@ -47,7 +47,7 @@ Liest serial des letzten Containers.
 
 
 <a id="api-uo-opencontainer"></a>
-### [UO.OpenContainer](DE-UO-Topic-containers#uo-opencontainer)
+### [UO.OpenContainer](DE-UO-Topic-containers#uoopencontainer-1)
 
 [Container](DE-UO-Topic-containers)
 
@@ -55,7 +55,7 @@ Anfragen zum Öffnen eines Containers.
 
 
 <a id="api-uo-setreceivingcontainer"></a>
-### [UO.SetReceivingContainer](DE-UO-Topic-containers#uo-setreceivingcontainer)
+### [UO.SetReceivingContainer](DE-UO-Topic-containers#uosetreceivingcontainer)
 
 [Container](DE-UO-Topic-containers)
 
@@ -63,7 +63,7 @@ Legt den Empfangsbehälter für den zukünftigen Grab fest.
 
 
 <a id="api-uo-unsetreceivingcontainer"></a>
-### [UO.UnsetReceivingContainer](DE-UO-Topic-containers#uo-unsetreceivingcontainer)
+### [UO.UnsetReceivingContainer](DE-UO-Topic-containers#uounsetreceivingcontainer)
 
 [Container](DE-UO-Topic-containers)
 

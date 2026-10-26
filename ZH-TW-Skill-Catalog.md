@@ -4,7 +4,7 @@
 
 [首頁](ZH-TW-Home) · [目錄](ZH-TW-Reference-Catalogs) ​​· [API 按任務](ZH-TW-UO-API-by-Topic)
 
-[UO.UseSkill](ZH-TW-UO-Topic-skills#uo-useskill) · [UO.SkillVal](ZH-TW-UO-Topic-skills#uo-skillval) · [UO.GetSkillValue](ZH-TW-UO-Topic-skills#uo-getskillvalue) · [UO.GetSkillCurrentValue](ZH-TW-UO-Topic-skills#uo-getskillcurrentvalue) · [UO.SetSkillLockState](ZH-TW-UO-Topic-skills#uo-setskilllockstate)
+[UO.UseSkill](ZH-TW-UO-Topic-skills#uouseskill-1) · [UO.SkillVal](ZH-TW-UO-Topic-skills#uoskillval) · [UO.GetSkillValue](ZH-TW-UO-Topic-skills#uogetskillvalue-1) · [UO.GetSkillCurrentValue](ZH-TW-UO-Topic-skills#uogetskillcurrentvalue) · [UO.SetSkillLockState](ZH-TW-UO-Topic-skills#uosetskilllockstate)
 
 ALL 52 下面是內建字典UseSkill/SkillVal 的名稱。這並不是任意伺服器可以發送給客戶端的所有技能的清單。 GetSkillValue/GetSkillCurrentValue/GetSkillCap透過載入的技能名稱進行搜尋。 Name或從頭開始索引：那裡可能還有其他技能。特別是，Cast目錄中武士道/神秘主義流派的存在不會在UseSkill字典中加入同名行。
 

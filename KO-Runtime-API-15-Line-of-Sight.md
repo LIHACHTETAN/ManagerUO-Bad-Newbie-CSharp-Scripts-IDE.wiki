@@ -7,7 +7,7 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-closeclientuiwindow"></a>
-### [UO.CloseClientUIWindow](KO-UO-Topic-client-ui#uo-closeclientuiwindow)
+### [UO.CloseClientUIWindow](KO-UO-Topic-client-ui#uocloseclientuiwindow)
 
 [Client UI](KO-UO-Topic-client-ui)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-closehandle"></a>
-### [UO.CloseHandle](KO-UO-Topic-client-ui#uo-closehandle)
+### [UO.CloseHandle](KO-UO-Topic-client-ui#uoclosehandle)
 
 [Client UI](KO-UO-Topic-client-ui)
 

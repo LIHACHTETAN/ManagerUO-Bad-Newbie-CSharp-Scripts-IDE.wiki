@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-updateobject"></a>
-### [UO.UpdateObject](ZH-TW-UO-Topic-items-Part-2#uo-updateobject)
+### [UO.UpdateObject](ZH-TW-UO-Topic-items-Part-2#uoupdateobject)
 
 [物品](ZH-TW-UO-Topic-items)
 

@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-getabilityid"></a>
-### [UO.GetAbilityID](ZH-TW-UO-Topic-combat#uo-getabilityid)
+### [UO.GetAbilityID](ZH-TW-UO-Topic-combat#uogetabilityid)
 
 [戰鬥](ZH-TW-UO-Topic-combat)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-getabilityname"></a>
-### [UO.GetAbilityName](ZH-TW-UO-Topic-combat#uo-getabilityname)
+### [UO.GetAbilityName](ZH-TW-UO-Topic-combat#uogetabilityname)
 
 [戰鬥](ZH-TW-UO-Topic-combat)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-getactiveability"></a>
-### [UO.GetActiveAbility](ZH-TW-UO-Topic-combat#uo-getactiveability)
+### [UO.GetActiveAbility](ZH-TW-UO-Topic-combat#uogetactiveability)
 
 [戰鬥](ZH-TW-UO-Topic-combat)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-getweaponabilities"></a>
-### [UO.GetWeaponAbilities](ZH-TW-UO-Topic-combat#uo-getweaponabilities)
+### [UO.GetWeaponAbilities](ZH-TW-UO-Topic-combat#uogetweaponabilities-1)
 
 [戰鬥](ZH-TW-UO-Topic-combat)
 
@@ -39,7 +39,7 @@ Bridge 讀取 Player.Abilities，應用 ((byte)value & 0x7F)，以原始順序�
 
 
 <a id="api-uo-useability"></a>
-### [UO.UseAbility](ZH-TW-UO-Topic-combat#uo-useability)
+### [UO.UseAbility](ZH-TW-UO-Topic-combat#uouseability)
 
 [戰鬥](ZH-TW-UO-Topic-combat)
 
@@ -47,7 +47,7 @@ Bridge 讀取 Player.Abilities，應用 ((byte)value & 0x7F)，以原始順序�
 
 
 <a id="api-uo-useprimaryability"></a>
-### [UO.UsePrimaryAbility](ZH-TW-UO-Topic-combat#uo-useprimaryability)
+### [UO.UsePrimaryAbility](ZH-TW-UO-Topic-combat#uouseprimaryability)
 
 [戰鬥](ZH-TW-UO-Topic-combat)
 
@@ -55,7 +55,7 @@ Bridge 讀取 Player.Abilities，應用 ((byte)value & 0x7F)，以原始順序�
 
 
 <a id="api-uo-usesecondaryability"></a>
-### [UO.UseSecondaryAbility](ZH-TW-UO-Topic-combat#uo-usesecondaryability)
+### [UO.UseSecondaryAbility](ZH-TW-UO-Topic-combat#uousesecondaryability)
 
 [戰鬥](ZH-TW-UO-Topic-combat)
 

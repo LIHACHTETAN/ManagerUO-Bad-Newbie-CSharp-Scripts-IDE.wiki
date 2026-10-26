@@ -7,7 +7,7 @@
 Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos independientes.
 
 <a id="api-uo-partysay"></a>
-### [UO.PartySay](ES-UO-Topic-party#uo-partysay)
+### [UO.PartySay](ES-UO-Topic-party#uopartysay-1)
 
 [Grupo](ES-UO-Topic-party)
 
@@ -15,7 +15,7 @@ Envía un mensaje a todo el grupo.
 
 
 <a id="api-uo-say"></a>
-### [UO.Say](ES-UO-Topic-speech-chat#uo-say)
+### [UO.Say](ES-UO-Topic-speech-chat#uosay-1)
 
 [Voz y chat](ES-UO-Topic-speech-chat)
 
@@ -23,7 +23,7 @@ Envía el discurso normal del personaje al servidor: por ejemplo, una dirección
 
 
 <a id="api-uo-uosay"></a>
-### [UO.UOSay](ES-UO-Topic-speech-chat#uo-uosay)
+### [UO.UOSay](ES-UO-Topic-speech-chat#uouosay)
 
 [Voz y chat](ES-UO-Topic-speech-chat)
 

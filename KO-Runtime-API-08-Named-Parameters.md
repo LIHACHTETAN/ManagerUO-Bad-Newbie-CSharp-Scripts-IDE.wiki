@@ -7,7 +7,7 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-backpack"></a>
-### [UO.Backpack](KO-UO-Topic-containers#uo-backpack)
+### [UO.Backpack](KO-UO-Topic-containers#uobackpack)
 
 [컨테이너](KO-UO-Topic-containers)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-connected"></a>
-### [UO.Connected](KO-UO-Topic-client-connection#uo-connected)
+### [UO.Connected](KO-UO-Topic-client-connection#uoconnected-1)
 
 [클라이언트 및 연결](KO-UO-Topic-client-connection)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-dir"></a>
-### [UO.Dir](KO-UO-Topic-movement#uo-dir)
+### [UO.Dir](KO-UO-Topic-movement#uodir)
 
 [이동](KO-UO-Topic-movement)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-direction"></a>
-### [UO.Direction](KO-UO-Topic-movement#uo-direction)
+### [UO.Direction](KO-UO-Topic-movement#uodirection)
 
 [이동](KO-UO-Topic-movement)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-finditem"></a>
-### [UO.FindItem](KO-UO-Topic-search#uo-finditem)
+### [UO.FindItem](KO-UO-Topic-search#uofinditem)
 
 [검색](KO-UO-Topic-search)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-followers"></a>
-### [UO.Followers](KO-UO-Topic-mobiles#uo-followers)
+### [UO.Followers](KO-UO-Topic-mobiles#uofollowers)
 
 [캐릭터와 생물](KO-UO-Topic-mobiles)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-followersmax"></a>
-### [UO.FollowersMax](KO-UO-Topic-mobiles#uo-followersmax)
+### [UO.FollowersMax](KO-UO-Topic-mobiles#uofollowersmax)
 
 [캐릭터와 생물](KO-UO-Topic-mobiles)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-getfollowers"></a>
-### [UO.GetFollowers](KO-UO-Topic-mobiles#uo-getfollowers)
+### [UO.GetFollowers](KO-UO-Topic-mobiles#uogetfollowers)
 
 [캐릭터와 생물](KO-UO-Topic-mobiles)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-getfollowersmax"></a>
-### [UO.GetFollowersMax](KO-UO-Topic-mobiles#uo-getfollowersmax)
+### [UO.GetFollowersMax](KO-UO-Topic-mobiles#uogetfollowersmax)
 
 [캐릭터와 생물](KO-UO-Topic-mobiles)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-getgold"></a>
-### [UO.GetGold](KO-UO-Topic-character-Part-2#uo-getgold)
+### [UO.GetGold](KO-UO-Topic-character-Part-2#uogetgold)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-getpetscurrent"></a>
-### [UO.GetPetsCurrent](KO-UO-Topic-mobiles#uo-getpetscurrent)
+### [UO.GetPetsCurrent](KO-UO-Topic-mobiles#uogetpetscurrent)
 
 [캐릭터와 생물](KO-UO-Topic-mobiles)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-getpetsmax"></a>
-### [UO.GetPetsMax](KO-UO-Topic-mobiles#uo-getpetsmax)
+### [UO.GetPetsMax](KO-UO-Topic-mobiles#uogetpetsmax)
 
 [캐릭터와 생물](KO-UO-Topic-mobiles)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-getworldnum"></a>
-### [UO.GetWorldNum](KO-UO-Topic-world-geometry#uo-getworldnum)
+### [UO.GetWorldNum](KO-UO-Topic-world-geometry#uogetworldnum)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-gold"></a>
-### [UO.Gold](KO-UO-Topic-character-Part-3#uo-gold)
+### [UO.Gold](KO-UO-Topic-character-Part-3#uogold)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-ismoving"></a>
-### [UO.IsMoving](KO-UO-Topic-movement#uo-ismoving)
+### [UO.IsMoving](KO-UO-Topic-movement#uoismoving)
 
 [이동](KO-UO-Topic-movement)
 
@@ -127,7 +127,7 @@
 
 
 <a id="api-uo-isonline"></a>
-### [UO.IsOnline](KO-UO-Topic-client-connection#uo-isonline)
+### [UO.IsOnline](KO-UO-Topic-client-connection#uoisonline)
 
 [클라이언트 및 연결](KO-UO-Topic-client-connection)
 
@@ -135,7 +135,7 @@
 
 
 <a id="api-uo-laststatus"></a>
-### [UO.LastStatus](KO-UO-Topic-character-Part-3#uo-laststatus)
+### [UO.LastStatus](KO-UO-Topic-character-Part-3#uolaststatus)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -143,7 +143,7 @@
 
 
 <a id="api-uo-lasttarget"></a>
-### [UO.LastTarget](KO-UO-Topic-targeting#uo-lasttarget)
+### [UO.LastTarget](KO-UO-Topic-targeting#uolasttarget)
 
 [Targeting](KO-UO-Topic-targeting)
 
@@ -151,7 +151,7 @@
 
 
 <a id="api-uo-moving"></a>
-### [UO.Moving](KO-UO-Topic-movement#uo-moving)
+### [UO.Moving](KO-UO-Topic-movement#uomoving)
 
 [이동](KO-UO-Topic-movement)
 
@@ -159,7 +159,7 @@
 
 
 <a id="api-uo-name"></a>
-### [UO.Name](KO-UO-Topic-items-Part-2#uo-name)
+### [UO.Name](KO-UO-Topic-items-Part-2#uoname)
 
 [아이템](KO-UO-Topic-items)
 
@@ -167,7 +167,7 @@
 
 
 <a id="api-uo-online"></a>
-### [UO.Online](KO-UO-Topic-client-connection#uo-online)
+### [UO.Online](KO-UO-Topic-client-connection#uoonline)
 
 [클라이언트 및 연결](KO-UO-Topic-client-connection)
 
@@ -175,7 +175,7 @@
 
 
 <a id="api-uo-petscurrent"></a>
-### [UO.PetsCurrent](KO-UO-Topic-mobiles#uo-petscurrent)
+### [UO.PetsCurrent](KO-UO-Topic-mobiles#uopetscurrent)
 
 [캐릭터와 생물](KO-UO-Topic-mobiles)
 
@@ -183,7 +183,7 @@
 
 
 <a id="api-uo-petsmax"></a>
-### [UO.PetsMax](KO-UO-Topic-mobiles#uo-petsmax)
+### [UO.PetsMax](KO-UO-Topic-mobiles#uopetsmax)
 
 [캐릭터와 생물](KO-UO-Topic-mobiles)
 
@@ -191,7 +191,7 @@
 
 
 <a id="api-uo-self"></a>
-### [UO.Self](KO-UO-Topic-character-Part-4#uo-self)
+### [UO.Self](KO-UO-Topic-character-Part-4#uoself)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -199,7 +199,7 @@
 
 
 <a id="api-uo-worldnum"></a>
-### [UO.WorldNum](KO-UO-Topic-world-geometry-Part-2#uo-worldnum)
+### [UO.WorldNum](KO-UO-Topic-world-geometry-Part-2#uoworldnum)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -207,7 +207,7 @@
 
 
 <a id="api-uo-x"></a>
-### [UO.X](KO-UO-Topic-world-geometry-Part-2#uo-x)
+### [UO.X](KO-UO-Topic-world-geometry-Part-2#uox)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -215,7 +215,7 @@
 
 
 <a id="api-uo-y"></a>
-### [UO.Y](KO-UO-Topic-world-geometry-Part-2#uo-y)
+### [UO.Y](KO-UO-Topic-world-geometry-Part-2#uoy)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -223,7 +223,7 @@
 
 
 <a id="api-uo-z"></a>
-### [UO.Z](KO-UO-Topic-world-geometry-Part-2#uo-z)
+### [UO.Z](KO-UO-Topic-world-geometry-Part-2#uoz)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 

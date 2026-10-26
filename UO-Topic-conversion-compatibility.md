@@ -10,9 +10,9 @@
 
 | Тема | Команди та пояснення |
 | --- | --- |
-| Шістнадцяткові та цілі числа | [UO.Hex2Int](UO-Topic-conversion-compatibility#uo-hex2int) · [UO.Int2Hex](UO-Topic-conversion-compatibility#uo-int2hex) |
-| Формати ідентифікаторів EUO та Injection | [UO.EUO2ID](UO-Topic-conversion-compatibility#uo-euo2id) · [UO.EUO2Type](UO-Topic-conversion-compatibility#uo-euo2type) · [UO.EUO2Inj](UO-Topic-conversion-compatibility#uo-euo2inj) · [UO.Inj2EUO](UO-Topic-conversion-compatibility#uo-inj2euo) |
-| Формат EasyUO | [UO.GetEasyUO](UO-Topic-profiles-configuration#uo-geteasyuo) · [UO.SetEasyUO](UO-Topic-profiles-configuration#uo-seteasyuo) |
+| Шістнадцяткові та цілі числа | [UO.Hex2Int](UO-Topic-conversion-compatibility#uohex2int) · [UO.Int2Hex](UO-Topic-conversion-compatibility#uoint2hex-1) |
+| Формати ідентифікаторів EUO та Injection | [UO.EUO2ID](UO-Topic-conversion-compatibility#uoeuo2id-1) · [UO.EUO2Type](UO-Topic-conversion-compatibility#uoeuo2type) · [UO.EUO2Inj](UO-Topic-conversion-compatibility#uoeuo2inj) · [UO.Inj2EUO](UO-Topic-conversion-compatibility#uoinj2euo) |
+| Формат EasyUO | [UO.GetEasyUO](UO-Topic-profiles-configuration#uogeteasyuo) · [UO.SetEasyUO](UO-Topic-profiles-configuration#uoseteasyuo) |
 | Перетворення типів | [C# та стандартна бібліотека](CSharp-Language-Manual) · [C# та стандартна бібліотека](CSharp-Language-Manual) · [C# та стандартна бібліотека](CSharp-Language-Manual) · [C# та стандартна бібліотека](CSharp-Language-Manual) · [C# та стандартна бібліотека](CSharp-Language-Manual) · [C# та стандартна бібліотека](CSharp-Language-Manual) |
 
 <a id="все-команды-темы"></a>
@@ -20,11 +20,11 @@
 
 ### Перетворення
 
-[UO.Hex2Int](UO-Topic-conversion-compatibility#uo-hex2int) · [UO.Int2Hex](UO-Topic-conversion-compatibility#uo-int2hex) · [UO.ScanInt](UO-Topic-conversion-compatibility#uo-scanint) · [UO.EUO2ID](UO-Topic-conversion-compatibility#uo-euo2id) · [UO.EUO2Inj](UO-Topic-conversion-compatibility#uo-euo2inj) · [UO.EUO2Type](UO-Topic-conversion-compatibility#uo-euo2type) · [UO.Inj2EUO](UO-Topic-conversion-compatibility#uo-inj2euo)
+[UO.Hex2Int](UO-Topic-conversion-compatibility#uohex2int) · [UO.Int2Hex](UO-Topic-conversion-compatibility#uoint2hex-1) · [UO.ScanInt](UO-Topic-conversion-compatibility#uoscanint) · [UO.EUO2ID](UO-Topic-conversion-compatibility#uoeuo2id-1) · [UO.EUO2Inj](UO-Topic-conversion-compatibility#uoeuo2inj) · [UO.EUO2Type](UO-Topic-conversion-compatibility#uoeuo2type) · [UO.Inj2EUO](UO-Topic-conversion-compatibility#uoinj2euo)
 
 ### Обмеження сумісності
 
-[UO.BoxHack](UO-Topic-conversion-compatibility#uo-boxhack) · [UO.ShutdownWindows](UO-Topic-conversion-compatibility#uo-shutdownwindows)
+[UO.BoxHack](UO-Topic-conversion-compatibility#uoboxhack) · [UO.ShutdownWindows](UO-Topic-conversion-compatibility#uoshutdownwindows)
 
 ## Приклади на тему
 
@@ -32,7 +32,7 @@
 
 ### UO.Int2Hex
 
-[Параметри, результат та всі сценарії](UO-Topic-conversion-compatibility#uo-int2hex)
+[Параметри, результат та всі сценарії](UO-Topic-conversion-compatibility#uoint2hex-1)
 
 ```csharp
 UO.Print(UO.Int2Hex(1073746484));
@@ -40,7 +40,7 @@ UO.Print(UO.Int2Hex(1073746484));
 
 ### UO.EUO2ID
 
-[Параметри, результат та всі сценарії](UO-Topic-conversion-compatibility#uo-euo2id)
+[Параметри, результат та всі сценарії](UO-Topic-conversion-compatibility#uoeuo2id-1)
 
 ```csharp
 var value = UO.EUO2ID("B");
@@ -54,7 +54,7 @@ UO.Print(Convert.ToString(value));
 <a name="uo-boxhack"></a>
 ## UO.BoxHack
 
-[Українська](UO-Topic-conversion-compatibility#uo-boxhack) · [Русский](RU-UO-Topic-conversion-compatibility#uo-boxhack) · [English](EN-UO-Topic-conversion-compatibility#uo-boxhack) · [Deutsch](DE-UO-Topic-conversion-compatibility#uo-boxhack) · [Français](FR-UO-Topic-conversion-compatibility#uo-boxhack) · [Italiano](IT-UO-Topic-conversion-compatibility#uo-boxhack) · [Español](ES-UO-Topic-conversion-compatibility#uo-boxhack) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uo-boxhack) · [日本語](JA-UO-Topic-conversion-compatibility#uo-boxhack) · [한국어](KO-UO-Topic-conversion-compatibility#uo-boxhack)
+[Українська](UO-Topic-conversion-compatibility#uoboxhack) · [Русский](RU-UO-Topic-conversion-compatibility#uoboxhack) · [English](EN-UO-Topic-conversion-compatibility#uoboxhack) · [Deutsch](DE-UO-Topic-conversion-compatibility#uoboxhack) · [Français](FR-UO-Topic-conversion-compatibility#uoboxhack) · [Italiano](IT-UO-Topic-conversion-compatibility#uoboxhack) · [Español](ES-UO-Topic-conversion-compatibility#uoboxhack) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uoboxhack) · [日本語](JA-UO-Topic-conversion-compatibility#uoboxhack) · [한국어](KO-UO-Topic-conversion-compatibility#uoboxhack)
 
 <a name="uo-boxhack-c-сигнатури"></a>
 ### C#-сигнатури
@@ -201,7 +201,7 @@ case "boxhack":
 <a name="uo-euo2id"></a>
 ## UO.EUO2ID
 
-[Українська](UO-Topic-conversion-compatibility#uo-euo2id) · [Русский](RU-UO-Topic-conversion-compatibility#uo-euo2id) · [English](EN-UO-Topic-conversion-compatibility#uo-euo2id) · [Deutsch](DE-UO-Topic-conversion-compatibility#uo-euo2id) · [Français](FR-UO-Topic-conversion-compatibility#uo-euo2id) · [Italiano](IT-UO-Topic-conversion-compatibility#uo-euo2id) · [Español](ES-UO-Topic-conversion-compatibility#uo-euo2id) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uo-euo2id) · [日本語](JA-UO-Topic-conversion-compatibility#uo-euo2id) · [한국어](KO-UO-Topic-conversion-compatibility#uo-euo2id)
+[Українська](UO-Topic-conversion-compatibility#uoeuo2id-1) · [Русский](RU-UO-Topic-conversion-compatibility#uoeuo2id-1) · [English](EN-UO-Topic-conversion-compatibility#uoeuo2id-1) · [Deutsch](DE-UO-Topic-conversion-compatibility#uoeuo2id-1) · [Français](FR-UO-Topic-conversion-compatibility#uoeuo2id-1) · [Italiano](IT-UO-Topic-conversion-compatibility#uoeuo2id-1) · [Español](ES-UO-Topic-conversion-compatibility#uoeuo2id-1) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uoeuo2id-1) · [日本語](JA-UO-Topic-conversion-compatibility#uoeuo2id-1) · [한국어](KO-UO-Topic-conversion-compatibility#uoeuo2id-1)
 
 <a name="uo-euo2id-c-сигнатури"></a>
 ### C#-сигнатури
@@ -340,7 +340,7 @@ case "euo2id":
 <a name="uo-euo2inj"></a>
 ## UO.EUO2Inj
 
-[Українська](UO-Topic-conversion-compatibility#uo-euo2inj) · [Русский](RU-UO-Topic-conversion-compatibility#uo-euo2inj) · [English](EN-UO-Topic-conversion-compatibility#uo-euo2inj) · [Deutsch](DE-UO-Topic-conversion-compatibility#uo-euo2inj) · [Français](FR-UO-Topic-conversion-compatibility#uo-euo2inj) · [Italiano](IT-UO-Topic-conversion-compatibility#uo-euo2inj) · [Español](ES-UO-Topic-conversion-compatibility#uo-euo2inj) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uo-euo2inj) · [日本語](JA-UO-Topic-conversion-compatibility#uo-euo2inj) · [한국어](KO-UO-Topic-conversion-compatibility#uo-euo2inj)
+[Українська](UO-Topic-conversion-compatibility#uoeuo2inj) · [Русский](RU-UO-Topic-conversion-compatibility#uoeuo2inj) · [English](EN-UO-Topic-conversion-compatibility#uoeuo2inj) · [Deutsch](DE-UO-Topic-conversion-compatibility#uoeuo2inj) · [Français](FR-UO-Topic-conversion-compatibility#uoeuo2inj) · [Italiano](IT-UO-Topic-conversion-compatibility#uoeuo2inj) · [Español](ES-UO-Topic-conversion-compatibility#uoeuo2inj) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uoeuo2inj) · [日本語](JA-UO-Topic-conversion-compatibility#uoeuo2inj) · [한국어](KO-UO-Topic-conversion-compatibility#uoeuo2inj)
 
 <a name="uo-euo2inj-c-сигнатури"></a>
 ### C#-сигнатури
@@ -497,7 +497,7 @@ public string EUO2Inj(InjectionValue easyValue)
 <a name="uo-euo2type"></a>
 ## UO.EUO2Type
 
-[Українська](UO-Topic-conversion-compatibility#uo-euo2type) · [Русский](RU-UO-Topic-conversion-compatibility#uo-euo2type) · [English](EN-UO-Topic-conversion-compatibility#uo-euo2type) · [Deutsch](DE-UO-Topic-conversion-compatibility#uo-euo2type) · [Français](FR-UO-Topic-conversion-compatibility#uo-euo2type) · [Italiano](IT-UO-Topic-conversion-compatibility#uo-euo2type) · [Español](ES-UO-Topic-conversion-compatibility#uo-euo2type) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uo-euo2type) · [日本語](JA-UO-Topic-conversion-compatibility#uo-euo2type) · [한국어](KO-UO-Topic-conversion-compatibility#uo-euo2type)
+[Українська](UO-Topic-conversion-compatibility#uoeuo2type) · [Русский](RU-UO-Topic-conversion-compatibility#uoeuo2type) · [English](EN-UO-Topic-conversion-compatibility#uoeuo2type) · [Deutsch](DE-UO-Topic-conversion-compatibility#uoeuo2type) · [Français](FR-UO-Topic-conversion-compatibility#uoeuo2type) · [Italiano](IT-UO-Topic-conversion-compatibility#uoeuo2type) · [Español](ES-UO-Topic-conversion-compatibility#uoeuo2type) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uoeuo2type) · [日本語](JA-UO-Topic-conversion-compatibility#uoeuo2type) · [한국어](KO-UO-Topic-conversion-compatibility#uoeuo2type)
 
 <a name="uo-euo2type-c-сигнатури"></a>
 ### C#-сигнатури
@@ -636,7 +636,7 @@ case "euo2id":
 <a name="uo-hex2int"></a>
 ## UO.Hex2Int
 
-[Українська](UO-Topic-conversion-compatibility#uo-hex2int) · [Русский](RU-UO-Topic-conversion-compatibility#uo-hex2int) · [English](EN-UO-Topic-conversion-compatibility#uo-hex2int) · [Deutsch](DE-UO-Topic-conversion-compatibility#uo-hex2int) · [Français](FR-UO-Topic-conversion-compatibility#uo-hex2int) · [Italiano](IT-UO-Topic-conversion-compatibility#uo-hex2int) · [Español](ES-UO-Topic-conversion-compatibility#uo-hex2int) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uo-hex2int) · [日本語](JA-UO-Topic-conversion-compatibility#uo-hex2int) · [한국어](KO-UO-Topic-conversion-compatibility#uo-hex2int)
+[Українська](UO-Topic-conversion-compatibility#uohex2int) · [Русский](RU-UO-Topic-conversion-compatibility#uohex2int) · [English](EN-UO-Topic-conversion-compatibility#uohex2int) · [Deutsch](DE-UO-Topic-conversion-compatibility#uohex2int) · [Français](FR-UO-Topic-conversion-compatibility#uohex2int) · [Italiano](IT-UO-Topic-conversion-compatibility#uohex2int) · [Español](ES-UO-Topic-conversion-compatibility#uohex2int) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uohex2int) · [日本語](JA-UO-Topic-conversion-compatibility#uohex2int) · [한국어](KO-UO-Topic-conversion-compatibility#uohex2int)
 
 <a name="uo-hex2int-c-сигнатури"></a>
 ### C#-сигнатури
@@ -772,7 +772,7 @@ public int Hex2Int(InjectionValue value) => NumberConversions.ToInt(value);
 <a name="uo-inj2euo"></a>
 ## UO.Inj2EUO
 
-[Українська](UO-Topic-conversion-compatibility#uo-inj2euo) · [Русский](RU-UO-Topic-conversion-compatibility#uo-inj2euo) · [English](EN-UO-Topic-conversion-compatibility#uo-inj2euo) · [Deutsch](DE-UO-Topic-conversion-compatibility#uo-inj2euo) · [Français](FR-UO-Topic-conversion-compatibility#uo-inj2euo) · [Italiano](IT-UO-Topic-conversion-compatibility#uo-inj2euo) · [Español](ES-UO-Topic-conversion-compatibility#uo-inj2euo) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uo-inj2euo) · [日本語](JA-UO-Topic-conversion-compatibility#uo-inj2euo) · [한국어](KO-UO-Topic-conversion-compatibility#uo-inj2euo)
+[Українська](UO-Topic-conversion-compatibility#uoinj2euo) · [Русский](RU-UO-Topic-conversion-compatibility#uoinj2euo) · [English](EN-UO-Topic-conversion-compatibility#uoinj2euo) · [Deutsch](DE-UO-Topic-conversion-compatibility#uoinj2euo) · [Français](FR-UO-Topic-conversion-compatibility#uoinj2euo) · [Italiano](IT-UO-Topic-conversion-compatibility#uoinj2euo) · [Español](ES-UO-Topic-conversion-compatibility#uoinj2euo) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uoinj2euo) · [日本語](JA-UO-Topic-conversion-compatibility#uoinj2euo) · [한국어](KO-UO-Topic-conversion-compatibility#uoinj2euo)
 
 <a name="uo-inj2euo-c-сигнатури"></a>
 ### C#-сигнатури
@@ -934,7 +934,7 @@ public string Inj2EUO(InjectionValue serialValue)
 <a name="uo-int2hex"></a>
 ## UO.Int2Hex
 
-[Українська](UO-Topic-conversion-compatibility#uo-int2hex) · [Русский](RU-UO-Topic-conversion-compatibility#uo-int2hex) · [English](EN-UO-Topic-conversion-compatibility#uo-int2hex) · [Deutsch](DE-UO-Topic-conversion-compatibility#uo-int2hex) · [Français](FR-UO-Topic-conversion-compatibility#uo-int2hex) · [Italiano](IT-UO-Topic-conversion-compatibility#uo-int2hex) · [Español](ES-UO-Topic-conversion-compatibility#uo-int2hex) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uo-int2hex) · [日本語](JA-UO-Topic-conversion-compatibility#uo-int2hex) · [한국어](KO-UO-Topic-conversion-compatibility#uo-int2hex)
+[Українська](UO-Topic-conversion-compatibility#uoint2hex-1) · [Русский](RU-UO-Topic-conversion-compatibility#uoint2hex-1) · [English](EN-UO-Topic-conversion-compatibility#uoint2hex-1) · [Deutsch](DE-UO-Topic-conversion-compatibility#uoint2hex-1) · [Français](FR-UO-Topic-conversion-compatibility#uoint2hex-1) · [Italiano](IT-UO-Topic-conversion-compatibility#uoint2hex-1) · [Español](ES-UO-Topic-conversion-compatibility#uoint2hex-1) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uoint2hex-1) · [日本語](JA-UO-Topic-conversion-compatibility#uoint2hex-1) · [한국어](KO-UO-Topic-conversion-compatibility#uoint2hex-1)
 
 <a name="uo-int2hex-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1071,7 +1071,7 @@ public string Int2Hex(InjectionValue value) => NumberConversions.ToHex(NumberCon
 <a name="uo-scanint"></a>
 ## UO.ScanInt
 
-[Українська](UO-Topic-conversion-compatibility#uo-scanint) · [Русский](RU-UO-Topic-conversion-compatibility#uo-scanint) · [English](EN-UO-Topic-conversion-compatibility#uo-scanint) · [Deutsch](DE-UO-Topic-conversion-compatibility#uo-scanint) · [Français](FR-UO-Topic-conversion-compatibility#uo-scanint) · [Italiano](IT-UO-Topic-conversion-compatibility#uo-scanint) · [Español](ES-UO-Topic-conversion-compatibility#uo-scanint) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uo-scanint) · [日本語](JA-UO-Topic-conversion-compatibility#uo-scanint) · [한국어](KO-UO-Topic-conversion-compatibility#uo-scanint)
+[Українська](UO-Topic-conversion-compatibility#uoscanint) · [Русский](RU-UO-Topic-conversion-compatibility#uoscanint) · [English](EN-UO-Topic-conversion-compatibility#uoscanint) · [Deutsch](DE-UO-Topic-conversion-compatibility#uoscanint) · [Français](FR-UO-Topic-conversion-compatibility#uoscanint) · [Italiano](IT-UO-Topic-conversion-compatibility#uoscanint) · [Español](ES-UO-Topic-conversion-compatibility#uoscanint) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uoscanint) · [日本語](JA-UO-Topic-conversion-compatibility#uoscanint) · [한국어](KO-UO-Topic-conversion-compatibility#uoscanint)
 
 <a name="uo-scanint-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1222,7 +1222,7 @@ public int ScanInt(InjectionValue textValue, InjectionValue startValue)
 <a name="uo-shutdownwindows"></a>
 ## UO.ShutdownWindows
 
-[Українська](UO-Topic-conversion-compatibility#uo-shutdownwindows) · [Русский](RU-UO-Topic-conversion-compatibility#uo-shutdownwindows) · [English](EN-UO-Topic-conversion-compatibility#uo-shutdownwindows) · [Deutsch](DE-UO-Topic-conversion-compatibility#uo-shutdownwindows) · [Français](FR-UO-Topic-conversion-compatibility#uo-shutdownwindows) · [Italiano](IT-UO-Topic-conversion-compatibility#uo-shutdownwindows) · [Español](ES-UO-Topic-conversion-compatibility#uo-shutdownwindows) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uo-shutdownwindows) · [日本語](JA-UO-Topic-conversion-compatibility#uo-shutdownwindows) · [한국어](KO-UO-Topic-conversion-compatibility#uo-shutdownwindows)
+[Українська](UO-Topic-conversion-compatibility#uoshutdownwindows) · [Русский](RU-UO-Topic-conversion-compatibility#uoshutdownwindows) · [English](EN-UO-Topic-conversion-compatibility#uoshutdownwindows) · [Deutsch](DE-UO-Topic-conversion-compatibility#uoshutdownwindows) · [Français](FR-UO-Topic-conversion-compatibility#uoshutdownwindows) · [Italiano](IT-UO-Topic-conversion-compatibility#uoshutdownwindows) · [Español](ES-UO-Topic-conversion-compatibility#uoshutdownwindows) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uoshutdownwindows) · [日本語](JA-UO-Topic-conversion-compatibility#uoshutdownwindows) · [한국어](KO-UO-Topic-conversion-compatibility#uoshutdownwindows)
 
 <a name="uo-shutdownwindows-c-сигнатури"></a>
 ### C#-сигнатури

@@ -7,7 +7,7 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-attack"></a>
-### [UO.Attack](KO-UO-Topic-combat#uo-attack)
+### [UO.Attack](KO-UO-Topic-combat#uoattack-1)
 
 [전투](KO-UO-Topic-combat)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-attacknearest"></a>
-### [UO.AttackNearest](KO-UO-Topic-combat#uo-attacknearest)
+### [UO.AttackNearest](KO-UO-Topic-combat#uoattacknearest)
 
 [전투](KO-UO-Topic-combat)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-iswarmode"></a>
-### [UO.IsWarMode](KO-UO-Topic-combat#uo-iswarmode)
+### [UO.IsWarMode](KO-UO-Topic-combat#uoiswarmode)
 
 [전투](KO-UO-Topic-combat)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-lastattack"></a>
-### [UO.LastAttack](KO-UO-Topic-combat#uo-lastattack)
+### [UO.LastAttack](KO-UO-Topic-combat#uolastattack)
 
 [전투](KO-UO-Topic-combat)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-setwarmode"></a>
-### [UO.SetWarMode](KO-UO-Topic-combat#uo-setwarmode)
+### [UO.SetWarMode](KO-UO-Topic-combat#uosetwarmode)
 
 [전투](KO-UO-Topic-combat)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-warmode"></a>
-### [UO.WarMode](KO-UO-Topic-combat#uo-warmode)
+### [UO.WarMode](KO-UO-Topic-combat#uowarmode)
 
 [전투](KO-UO-Topic-combat)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-wartargetid"></a>
-### [UO.WarTargetID](KO-UO-Topic-combat#uo-wartargetid)
+### [UO.WarTargetID](KO-UO-Topic-combat#uowartargetid)
 
 [전투](KO-UO-Topic-combat)
 

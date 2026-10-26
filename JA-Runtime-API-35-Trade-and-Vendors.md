@@ -7,7 +7,7 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-canceltrade"></a>
-### [UO.CancelTrade](JA-UO-Topic-trade#uo-canceltrade)
+### [UO.CancelTrade](JA-UO-Topic-trade#uocanceltrade)
 
 [トレード](JA-UO-Topic-trade)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-clearshoplist"></a>
-### [UO.ClearShopList](JA-UO-Topic-shops-vendors#uo-clearshoplist)
+### [UO.ClearShopList](JA-UO-Topic-shops-vendors#uoclearshoplist)
 
 [ショップ＆ベンダー](JA-UO-Topic-shops-vendors)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-confirmtrade"></a>
-### [UO.ConfirmTrade](JA-UO-Topic-trade#uo-confirmtrade)
+### [UO.ConfirmTrade](JA-UO-Topic-trade#uoconfirmtrade-1)
 
 [トレード](JA-UO-Topic-trade)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-getshoplist"></a>
-### [UO.GetShopList](JA-UO-Topic-shops-vendors#uo-getshoplist)
+### [UO.GetShopList](JA-UO-Topic-shops-vendors#uogetshoplist)
 
 [ショップ＆ベンダー](JA-UO-Topic-shops-vendors)
 
@@ -39,7 +39,7 @@ NPC 販売者の最後のアクティブなオファーの製品を読み取り�
 
 
 <a id="api-uo-gettradecontainer"></a>
-### [UO.GetTradeContainer](JA-UO-Topic-trade#uo-gettradecontainer)
+### [UO.GetTradeContainer](JA-UO-Topic-trade#uogettradecontainer-1)
 
 [トレード](JA-UO-Topic-trade)
 
@@ -47,7 +47,7 @@ NPC 販売者の最後のアクティブなオファーの製品を読み取り�
 
 
 <a id="api-uo-gettradeopponent"></a>
-### [UO.GetTradeOpponent](JA-UO-Topic-trade#uo-gettradeopponent)
+### [UO.GetTradeOpponent](JA-UO-Topic-trade#uogettradeopponent)
 
 [トレード](JA-UO-Topic-trade)
 
@@ -55,7 +55,7 @@ NPC 販売者の最後のアクティブなオファーの製品を読み取り�
 
 
 <a id="api-uo-gettradeopponentname"></a>
-### [UO.GetTradeOpponentName](JA-UO-Topic-trade#uo-gettradeopponentname)
+### [UO.GetTradeOpponentName](JA-UO-Topic-trade#uogettradeopponentname)
 
 [トレード](JA-UO-Topic-trade)
 
@@ -63,7 +63,7 @@ NPC 販売者の最後のアクティブなオファーの製品を読み取り�
 
 
 <a id="api-uo-istrade"></a>
-### [UO.IsTrade](JA-UO-Topic-trade#uo-istrade)
+### [UO.IsTrade](JA-UO-Topic-trade#uoistrade)
 
 [トレード](JA-UO-Topic-trade)
 
@@ -71,7 +71,7 @@ NPC 販売者の最後のアクティブなオファーの製品を読み取り�
 
 
 <a id="api-uo-sendshopreply"></a>
-### [UO.SendShopReply](JA-UO-Topic-shops-vendors#uo-sendshopreply)
+### [UO.SendShopReply](JA-UO-Topic-shops-vendors#uosendshopreply)
 
 [ショップ＆ベンダー](JA-UO-Topic-shops-vendors)
 
@@ -79,7 +79,7 @@ NPC 販売者の最後のアクティブなオファーに製品選択を送信�
 
 
 <a id="api-uo-shop"></a>
-### [UO.Shop](JA-UO-Topic-shops-vendors#uo-shop)
+### [UO.Shop](JA-UO-Topic-shops-vendors#uoshop)
 
 [ショップ＆ベンダー](JA-UO-Topic-shops-vendors)
 
@@ -87,7 +87,7 @@ NPC 販売者の最後のアクティブなオファーに製品選択を送信�
 
 
 <a id="api-uo-tradecheck"></a>
-### [UO.TradeCheck](JA-UO-Topic-trade#uo-tradecheck)
+### [UO.TradeCheck](JA-UO-Topic-trade#uotradecheck)
 
 [トレード](JA-UO-Topic-trade)
 
@@ -95,7 +95,7 @@ NPC 販売者の最後のアクティブなオファーに製品選択を送信�
 
 
 <a id="api-uo-tradecontainer"></a>
-### [UO.TradeContainer](JA-UO-Topic-trade#uo-tradecontainer)
+### [UO.TradeContainer](JA-UO-Topic-trade#uotradecontainer)
 
 [トレード](JA-UO-Topic-trade)
 
@@ -103,7 +103,7 @@ NPC 販売者の最後のアクティブなオファーに製品選択を送信�
 
 
 <a id="api-uo-tradecount"></a>
-### [UO.TradeCount](JA-UO-Topic-trade#uo-tradecount)
+### [UO.TradeCount](JA-UO-Topic-trade#uotradecount)
 
 [トレード](JA-UO-Topic-trade)
 
@@ -111,7 +111,7 @@ NPC 販売者の最後のアクティブなオファーに製品選択を送信�
 
 
 <a id="api-uo-tradename"></a>
-### [UO.TradeName](JA-UO-Topic-trade#uo-tradename)
+### [UO.TradeName](JA-UO-Topic-trade#uotradename)
 
 [トレード](JA-UO-Topic-trade)
 
@@ -119,7 +119,7 @@ NPC 販売者の最後のアクティブなオファーに製品選択を送信�
 
 
 <a id="api-uo-tradeopponent"></a>
-### [UO.TradeOpponent](JA-UO-Topic-trade#uo-tradeopponent)
+### [UO.TradeOpponent](JA-UO-Topic-trade#uotradeopponent)
 
 [トレード](JA-UO-Topic-trade)
 
@@ -127,7 +127,7 @@ NPC 販売者の最後のアクティブなオファーに製品選択を送信�
 
 
 <a id="api-uo-vendormenu"></a>
-### [UO.VendorMenu](JA-UO-Topic-shops-vendors#uo-vendormenu)
+### [UO.VendorMenu](JA-UO-Topic-shops-vendors#uovendormenu)
 
 [ショップ＆ベンダー](JA-UO-Topic-shops-vendors)
 

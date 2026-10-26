@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-canceltrade"></a>
-### [UO.CancelTrade](ZH-TW-UO-Topic-trade#uo-canceltrade)
+### [UO.CancelTrade](ZH-TW-UO-Topic-trade#uocanceltrade)
 
 [交易](ZH-TW-UO-Topic-trade)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-clearshoplist"></a>
-### [UO.ClearShopList](ZH-TW-UO-Topic-shops-vendors#uo-clearshoplist)
+### [UO.ClearShopList](ZH-TW-UO-Topic-shops-vendors#uoclearshoplist)
 
 [商店和供應商](ZH-TW-UO-Topic-shops-vendors)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-confirmtrade"></a>
-### [UO.ConfirmTrade](ZH-TW-UO-Topic-trade#uo-confirmtrade)
+### [UO.ConfirmTrade](ZH-TW-UO-Topic-trade#uoconfirmtrade-1)
 
 [交易](ZH-TW-UO-Topic-trade)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-getshoplist"></a>
-### [UO.GetShopList](ZH-TW-UO-Topic-shops-vendors#uo-getshoplist)
+### [UO.GetShopList](ZH-TW-UO-Topic-shops-vendors#uogetshoplist)
 
 [商店和供應商](ZH-TW-UO-Topic-shops-vendors)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-gettradecontainer"></a>
-### [UO.GetTradeContainer](ZH-TW-UO-Topic-trade#uo-gettradecontainer)
+### [UO.GetTradeContainer](ZH-TW-UO-Topic-trade#uogettradecontainer-1)
 
 [交易](ZH-TW-UO-Topic-trade)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-gettradeopponent"></a>
-### [UO.GetTradeOpponent](ZH-TW-UO-Topic-trade#uo-gettradeopponent)
+### [UO.GetTradeOpponent](ZH-TW-UO-Topic-trade#uogettradeopponent)
 
 [交易](ZH-TW-UO-Topic-trade)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-gettradeopponentname"></a>
-### [UO.GetTradeOpponentName](ZH-TW-UO-Topic-trade#uo-gettradeopponentname)
+### [UO.GetTradeOpponentName](ZH-TW-UO-Topic-trade#uogettradeopponentname)
 
 [交易](ZH-TW-UO-Topic-trade)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-istrade"></a>
-### [UO.IsTrade](ZH-TW-UO-Topic-trade#uo-istrade)
+### [UO.IsTrade](ZH-TW-UO-Topic-trade#uoistrade)
 
 [交易](ZH-TW-UO-Topic-trade)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-sendshopreply"></a>
-### [UO.SendShopReply](ZH-TW-UO-Topic-shops-vendors#uo-sendshopreply)
+### [UO.SendShopReply](ZH-TW-UO-Topic-shops-vendors#uosendshopreply)
 
 [商店和供應商](ZH-TW-UO-Topic-shops-vendors)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-shop"></a>
-### [UO.Shop](ZH-TW-UO-Topic-shops-vendors#uo-shop)
+### [UO.Shop](ZH-TW-UO-Topic-shops-vendors#uoshop)
 
 [商店和供應商](ZH-TW-UO-Topic-shops-vendors)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-tradecheck"></a>
-### [UO.TradeCheck](ZH-TW-UO-Topic-trade#uo-tradecheck)
+### [UO.TradeCheck](ZH-TW-UO-Topic-trade#uotradecheck)
 
 [交易](ZH-TW-UO-Topic-trade)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-tradecontainer"></a>
-### [UO.TradeContainer](ZH-TW-UO-Topic-trade#uo-tradecontainer)
+### [UO.TradeContainer](ZH-TW-UO-Topic-trade#uotradecontainer)
 
 [交易](ZH-TW-UO-Topic-trade)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-tradecount"></a>
-### [UO.TradeCount](ZH-TW-UO-Topic-trade#uo-tradecount)
+### [UO.TradeCount](ZH-TW-UO-Topic-trade#uotradecount)
 
 [交易](ZH-TW-UO-Topic-trade)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-tradename"></a>
-### [UO.TradeName](ZH-TW-UO-Topic-trade#uo-tradename)
+### [UO.TradeName](ZH-TW-UO-Topic-trade#uotradename)
 
 [交易](ZH-TW-UO-Topic-trade)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-tradeopponent"></a>
-### [UO.TradeOpponent](ZH-TW-UO-Topic-trade#uo-tradeopponent)
+### [UO.TradeOpponent](ZH-TW-UO-Topic-trade#uotradeopponent)
 
 [交易](ZH-TW-UO-Topic-trade)
 
@@ -127,7 +127,7 @@
 
 
 <a id="api-uo-vendormenu"></a>
-### [UO.VendorMenu](ZH-TW-UO-Topic-shops-vendors#uo-vendormenu)
+### [UO.VendorMenu](ZH-TW-UO-Topic-shops-vendors#uovendormenu)
 
 [商店和供應商](ZH-TW-UO-Topic-shops-vendors)
 

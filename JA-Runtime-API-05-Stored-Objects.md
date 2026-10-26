@@ -7,7 +7,7 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-addobject"></a>
-### [UO.AddObject](JA-UO-Topic-items#uo-addobject)
+### [UO.AddObject](JA-UO-Topic-items#uoaddobject)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-easyobject"></a>
-### [UO.EasyObject](JA-UO-Topic-items#uo-easyobject)
+### [UO.EasyObject](JA-UO-Topic-items#uoeasyobject)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-userobject"></a>
-### [UO.UserObject](JA-UO-Topic-items-Part-2#uo-userobject)
+### [UO.UserObject](JA-UO-Topic-items-Part-2#uouserobject)
 
 [アイテム](JA-UO-Topic-items)
 

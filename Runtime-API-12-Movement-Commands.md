@@ -7,7 +7,7 @@
 Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
 
 <a id="api-uo-addstep"></a>
-### [UO.AddStep](UO-Topic-movement#uo-addstep)
+### [UO.AddStep](UO-Topic-movement#uoaddstep)
 
 [Рух](UO-Topic-movement)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-cancelmove"></a>
-### [UO.CancelMove](UO-Topic-movement#uo-cancelmove)
+### [UO.CancelMove](UO-Topic-movement#uocancelmove)
 
 [Рух](UO-Topic-movement)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-fixwalk"></a>
-### [UO.FixWalk](UO-Topic-movement#uo-fixwalk)
+### [UO.FixWalk](UO-Topic-movement#uofixwalk)
 
 [Рух](UO-Topic-movement)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-getdirection"></a>
-### [UO.GetDirection](UO-Topic-movement#uo-getdirection)
+### [UO.GetDirection](UO-Topic-movement#uogetdirection)
 
 [Рух](UO-Topic-movement)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-getnextstepz"></a>
-### [UO.GetNextStepZ](UO-Topic-world-geometry#uo-getnextstepz)
+### [UO.GetNextStepZ](UO-Topic-world-geometry#uogetnextstepz)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-getwalkmounttimer"></a>
-### [UO.GetWalkMountTimer](UO-Topic-movement#uo-getwalkmounttimer)
+### [UO.GetWalkMountTimer](UO-Topic-movement#uogetwalkmounttimer)
 
 [Рух](UO-Topic-movement)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-getwalkunmounttimer"></a>
-### [UO.GetWalkUnmountTimer](UO-Topic-movement#uo-getwalkunmounttimer)
+### [UO.GetWalkUnmountTimer](UO-Topic-movement#uogetwalkunmounttimer)
 
 [Рух](UO-Topic-movement)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-laststepquseddoor"></a>
-### [UO.LastStepQUsedDoor](UO-Topic-movement#uo-laststepquseddoor)
+### [UO.LastStepQUsedDoor](UO-Topic-movement#uolaststepquseddoor)
 
 [Рух](UO-Topic-movement)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-massmove"></a>
-### [UO.MassMove](UO-Topic-items#uo-massmove)
+### [UO.MassMove](UO-Topic-items#uomassmove-1)
 
 [Предмети](UO-Topic-items)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-masspricemove"></a>
-### [UO.MassPriceMove](UO-Topic-shops-vendors#uo-masspricemove)
+### [UO.MassPriceMove](UO-Topic-shops-vendors#uomasspricemove-1)
 
 [Магазини та продавці](UO-Topic-shops-vendors)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-move"></a>
-### [UO.Move](UO-Topic-movement#uo-move)
+### [UO.Move](UO-Topic-movement#uomove)
 
 [Рух](UO-Topic-movement)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-movebetweentwocorners"></a>
-### [UO.moveBetweenTwoCorners](UO-Topic-movement-Part-2#uo-movebetweentwocorners)
+### [UO.moveBetweenTwoCorners](UO-Topic-movement-Part-2#uomovebetweentwocorners)
 
 [Рух](UO-Topic-movement)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-moveboat"></a>
-### [UO.MoveBoat](UO-Topic-boats#uo-moveboat)
+### [UO.MoveBoat](UO-Topic-boats#uomoveboat-1)
 
 [Човни](UO-Topic-boats)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-moveexitondisconnect"></a>
-### [UO.moveExitOnDisconnect](UO-Topic-movement-Part-2#uo-moveexitondisconnect)
+### [UO.moveExitOnDisconnect](UO-Topic-movement-Part-2#uomoveexitondisconnect)
 
 [Рух](UO-Topic-movement)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-moveheuristicmult"></a>
-### [UO.moveHeuristicMult](UO-Topic-movement-Part-2#uo-moveheuristicmult)
+### [UO.moveHeuristicMult](UO-Topic-movement-Part-2#uomoveheuristicmult)
 
 [Рух](UO-Topic-movement)
 
@@ -127,7 +127,7 @@
 
 
 <a id="api-uo-moveitem"></a>
-### [UO.MoveItem](UO-Topic-items-Part-2#uo-moveitem)
+### [UO.MoveItem](UO-Topic-items-Part-2#uomoveitem)
 
 [Предмети](UO-Topic-items)
 
@@ -135,7 +135,7 @@
 
 
 <a id="api-uo-moveitems"></a>
-### [UO.MoveItems](UO-Topic-items-Part-2#uo-moveitems)
+### [UO.MoveItems](UO-Topic-items-Part-2#uomoveitems)
 
 [Предмети](UO-Topic-items)
 
@@ -143,7 +143,7 @@
 
 
 <a id="api-uo-moveoff"></a>
-### [UO.MoveOff](UO-Topic-movement#uo-moveoff)
+### [UO.MoveOff](UO-Topic-movement#uomoveoff)
 
 [Рух](UO-Topic-movement)
 
@@ -151,7 +151,7 @@
 
 
 <a id="api-uo-moveon"></a>
-### [UO.MoveOn](UO-Topic-movement#uo-moveon)
+### [UO.MoveOn](UO-Topic-movement#uomoveon)
 
 [Рух](UO-Topic-movement)
 
@@ -159,7 +159,7 @@
 
 
 <a id="api-uo-moverstop"></a>
-### [UO.MoverStop](UO-Topic-movement#uo-moverstop)
+### [UO.MoverStop](UO-Topic-movement#uomoverstop)
 
 [Рух](UO-Topic-movement)
 
@@ -167,7 +167,7 @@
 
 
 <a id="api-uo-moveturncost"></a>
-### [UO.moveTurnCost](UO-Topic-movement-Part-2#uo-moveturncost)
+### [UO.moveTurnCost](UO-Topic-movement-Part-2#uomoveturncost)
 
 [Рух](UO-Topic-movement)
 
@@ -175,7 +175,7 @@
 
 
 <a id="api-uo-movexy"></a>
-### [UO.MoveXY](UO-Topic-movement#uo-movexy)
+### [UO.MoveXY](UO-Topic-movement#uomovexy)
 
 [Рух](UO-Topic-movement)
 
@@ -183,7 +183,7 @@
 
 
 <a id="api-uo-movexyz"></a>
-### [UO.MoveXYZ](UO-Topic-movement#uo-movexyz)
+### [UO.MoveXYZ](UO-Topic-movement#uomovexyz)
 
 [Рух](UO-Topic-movement)
 
@@ -191,7 +191,7 @@
 
 
 <a id="api-uo-pmove"></a>
-### [UO.PMove](UO-Topic-movement-Part-2#uo-pmove)
+### [UO.PMove](UO-Topic-movement-Part-2#uopmove)
 
 [Рух](UO-Topic-movement)
 
@@ -199,7 +199,7 @@
 
 
 <a id="api-uo-predicteddirection"></a>
-### [UO.PredictedDirection](UO-Topic-movement-Part-2#uo-predicteddirection)
+### [UO.PredictedDirection](UO-Topic-movement-Part-2#uopredicteddirection)
 
 [Рух](UO-Topic-movement)
 
@@ -207,7 +207,7 @@
 
 
 <a id="api-uo-removeearrings"></a>
-### [UO.RemoveEarrings](UO-Topic-character-Part-4#uo-removeearrings)
+### [UO.RemoveEarrings](UO-Topic-character-Part-4#uoremoveearrings)
 
 [Персонаж](UO-Topic-character)
 
@@ -215,7 +215,7 @@
 
 
 <a id="api-uo-removefigure"></a>
-### [UO.RemoveFigure](UO-Topic-client-ui#uo-removefigure)
+### [UO.RemoveFigure](UO-Topic-client-ui#uoremovefigure)
 
 [Client UI](UO-Topic-client-ui)
 
@@ -223,7 +223,7 @@
 
 
 <a id="api-uo-removefromparty"></a>
-### [UO.RemoveFromParty](UO-Topic-party#uo-removefromparty)
+### [UO.RemoveFromParty](UO-Topic-party#uoremovefromparty)
 
 [Група](UO-Topic-party)
 
@@ -231,7 +231,7 @@
 
 
 <a id="api-uo-removehat"></a>
-### [UO.RemoveHat](UO-Topic-character-Part-4#uo-removehat)
+### [UO.RemoveHat](UO-Topic-character-Part-4#uoremovehat)
 
 [Персонаж](UO-Topic-character)
 
@@ -239,7 +239,7 @@
 
 
 <a id="api-uo-removeneckless"></a>
-### [UO.RemoveNeckless](UO-Topic-character-Part-4#uo-removeneckless)
+### [UO.RemoveNeckless](UO-Topic-character-Part-4#uoremoveneckless)
 
 [Персонаж](UO-Topic-character)
 
@@ -247,7 +247,7 @@
 
 
 <a id="api-uo-removering"></a>
-### [UO.RemoveRing](UO-Topic-character-Part-4#uo-removering)
+### [UO.RemoveRing](UO-Topic-character-Part-4#uoremovering)
 
 [Персонаж](UO-Topic-character)
 
@@ -255,7 +255,7 @@
 
 
 <a id="api-uo-removeuserstatic"></a>
-### [UO.RemoveUserStatic](UO-Topic-world-geometry-Part-2#uo-removeuserstatic)
+### [UO.RemoveUserStatic](UO-Topic-world-geometry-Part-2#uoremoveuserstatic)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -263,7 +263,7 @@
 
 
 <a id="api-uo-specmove"></a>
-### [UO.Specmove](UO-Topic-combat#uo-specmove)
+### [UO.Specmove](UO-Topic-combat#uospecmove)
 
 [Бій](UO-Topic-combat)
 
@@ -271,7 +271,7 @@
 
 
 <a id="api-uo-step"></a>
-### [UO.Step](UO-Topic-movement-Part-2#uo-step)
+### [UO.Step](UO-Topic-movement-Part-2#uostep)
 
 [Рух](UO-Topic-movement)
 
@@ -279,7 +279,7 @@
 
 
 <a id="api-uo-stepq"></a>
-### [UO.StepQ](UO-Topic-movement-Part-2#uo-stepq)
+### [UO.StepQ](UO-Topic-movement-Part-2#uostepq)
 
 [Рух](UO-Topic-movement)
 
@@ -287,7 +287,7 @@
 
 
 <a id="api-uo-stopboat"></a>
-### [UO.StopBoat](UO-Topic-boats#uo-stopboat)
+### [UO.StopBoat](UO-Topic-boats#uostopboat-1)
 
 [Човни](UO-Topic-boats)
 

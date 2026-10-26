@@ -7,7 +7,7 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-addobject"></a>
-### [UO.AddObject](KO-UO-Topic-items#uo-addobject)
+### [UO.AddObject](KO-UO-Topic-items#uoaddobject)
 
 [아이템](KO-UO-Topic-items)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-easyobject"></a>
-### [UO.EasyObject](KO-UO-Topic-items#uo-easyobject)
+### [UO.EasyObject](KO-UO-Topic-items#uoeasyobject)
 
 [아이템](KO-UO-Topic-items)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-userobject"></a>
-### [UO.UserObject](KO-UO-Topic-items-Part-2#uo-userobject)
+### [UO.UserObject](KO-UO-Topic-items-Part-2#uouserobject)
 
 [아이템](KO-UO-Topic-items)
 

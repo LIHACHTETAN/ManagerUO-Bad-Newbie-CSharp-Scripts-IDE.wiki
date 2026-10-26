@@ -10,35 +10,35 @@
 
 | Тема | Команди та пояснення |
 | --- | --- |
-| Атака | [UO.Attack](UO-Topic-combat#uo-attack) |
-| Атака найближчої цілі | [UO.AttackNearest](UO-Topic-combat#uo-attacknearest) |
-| Остання ціль атаки | [UO.LastAttack](UO-Topic-combat#uo-lastattack) |
-| Бойовий режим | [UO.WarMode](UO-Topic-combat#uo-warmode) |
-| Ціль у бойовому режимі | [UO.WarTargetID](UO-Topic-combat#uo-wartargetid) |
-| Здібності зброї | [UO.GetWeaponAbilities](UO-Topic-combat#uo-getweaponabilities) · [UO.GetAbilityID](UO-Topic-combat#uo-getabilityid) · [UO.GetAbilityName](UO-Topic-combat#uo-getabilityname) · [UO.GetActiveAbility](UO-Topic-combat#uo-getactiveability) |
-| Основна здібність | [UO.UsePrimaryAbility](UO-Topic-combat#uo-useprimaryability) |
-| Друга здібність | [UO.UseSecondaryAbility](UO-Topic-combat#uo-usesecondaryability) |
-| Особливі прийоми | [UO.Specmove](UO-Topic-combat#uo-specmove) |
-| Лікування себе бинтом | [UO.BandageSelf](UO-Topic-combat#uo-bandageself) |
+| Атака | [UO.Attack](UO-Topic-combat#uoattack-1) |
+| Атака найближчої цілі | [UO.AttackNearest](UO-Topic-combat#uoattacknearest) |
+| Остання ціль атаки | [UO.LastAttack](UO-Topic-combat#uolastattack) |
+| Бойовий режим | [UO.WarMode](UO-Topic-combat#uowarmode) |
+| Ціль у бойовому режимі | [UO.WarTargetID](UO-Topic-combat#uowartargetid) |
+| Здібності зброї | [UO.GetWeaponAbilities](UO-Topic-combat#uogetweaponabilities-1) · [UO.GetAbilityID](UO-Topic-combat#uogetabilityid) · [UO.GetAbilityName](UO-Topic-combat#uogetabilityname) · [UO.GetActiveAbility](UO-Topic-combat#uogetactiveability) |
+| Основна здібність | [UO.UsePrimaryAbility](UO-Topic-combat#uouseprimaryability) |
+| Друга здібність | [UO.UseSecondaryAbility](UO-Topic-combat#uousesecondaryability) |
+| Особливі прийоми | [UO.Specmove](UO-Topic-combat#uospecmove) |
+| Лікування себе бинтом | [UO.BandageSelf](UO-Topic-combat#uobandageself) |
 
 <a id="все-команды-темы"></a>
 ## Усі команди теми
 
 ### Атака
 
-[UO.Attack](UO-Topic-combat#uo-attack) · [UO.AttackNearest](UO-Topic-combat#uo-attacknearest) · [UO.LastAttack](UO-Topic-combat#uo-lastattack) · [UO.WarMode](UO-Topic-combat#uo-warmode) · [UO.IsWarMode](UO-Topic-combat#uo-iswarmode) · [UO.SetWarMode](UO-Topic-combat#uo-setwarmode) · [UO.WarTargetID](UO-Topic-combat#uo-wartargetid)
+[UO.Attack](UO-Topic-combat#uoattack-1) · [UO.AttackNearest](UO-Topic-combat#uoattacknearest) · [UO.LastAttack](UO-Topic-combat#uolastattack) · [UO.WarMode](UO-Topic-combat#uowarmode) · [UO.IsWarMode](UO-Topic-combat#uoiswarmode) · [UO.SetWarMode](UO-Topic-combat#uosetwarmode) · [UO.WarTargetID](UO-Topic-combat#uowartargetid)
 
 ### Здібності зброї
 
-[UO.GetWeaponAbilities](UO-Topic-combat#uo-getweaponabilities) · [UO.GetAbilityID](UO-Topic-combat#uo-getabilityid) · [UO.GetAbilityName](UO-Topic-combat#uo-getabilityname) · [UO.GetActiveAbility](UO-Topic-combat#uo-getactiveability) · [UO.UseAbility](UO-Topic-combat#uo-useability) · [UO.UsePrimaryAbility](UO-Topic-combat#uo-useprimaryability) · [UO.UseSecondaryAbility](UO-Topic-combat#uo-usesecondaryability) · [UO.Specmove](UO-Topic-combat#uo-specmove)
+[UO.GetWeaponAbilities](UO-Topic-combat#uogetweaponabilities-1) · [UO.GetAbilityID](UO-Topic-combat#uogetabilityid) · [UO.GetAbilityName](UO-Topic-combat#uogetabilityname) · [UO.GetActiveAbility](UO-Topic-combat#uogetactiveability) · [UO.UseAbility](UO-Topic-combat#uouseability) · [UO.UsePrimaryAbility](UO-Topic-combat#uouseprimaryability) · [UO.UseSecondaryAbility](UO-Topic-combat#uousesecondaryability) · [UO.Specmove](UO-Topic-combat#uospecmove)
 
 ### Лікування себе бинтом
 
-[UO.BandageSelf](UO-Topic-combat#uo-bandageself)
+[UO.BandageSelf](UO-Topic-combat#uobandageself)
 
 ## Класи спорядження сервера
 
-[UO.SetClassMask](UO-Topic-combat#uo-setclassmask) · [UO.ClearClassMask](UO-Topic-combat#uo-clearclassmask) · [UO.AttackNearest](UO-Topic-combat#uo-attacknearest)
+[UO.SetClassMask](UO-Topic-combat#uosetclassmask) · [UO.ClearClassMask](UO-Topic-combat#uoclearclassmask) · [UO.AttackNearest](UO-Topic-combat#uoattacknearest)
 
 Назви груп та типи одягнених речей задаються скриптом; порядок імен через `|` задає пріоритет.
 
@@ -48,7 +48,7 @@
 
 ### UO.Attack
 
-[Параметри, результат та всі сценарії](UO-Topic-combat#uo-attack)
+[Параметри, результат та всі сценарії](UO-Topic-combat#uoattack-1)
 
 ```csharp
 var selected = UO.LastTarget();
@@ -71,7 +71,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 
 ### UO.GetWeaponAbilities
 
-[Параметри, результат та всі сценарії](UO-Topic-combat#uo-getweaponabilities)
+[Параметри, результат та всі сценарії](UO-Topic-combat#uogetweaponabilities-1)
 
 ```csharp
 var abilities = UO.GetWeaponAbilities();
@@ -85,7 +85,7 @@ UO.Print(UO.GetArrayLength(abilities));
 <a name="uo-attack"></a>
 ## UO.Attack
 
-[Українська](UO-Topic-combat#uo-attack) · [Русский](RU-UO-Topic-combat#uo-attack) · [English](EN-UO-Topic-combat#uo-attack) · [Deutsch](DE-UO-Topic-combat#uo-attack) · [Français](FR-UO-Topic-combat#uo-attack) · [Italiano](IT-UO-Topic-combat#uo-attack) · [Español](ES-UO-Topic-combat#uo-attack) · [繁體中文](ZH-TW-UO-Topic-combat#uo-attack) · [日本語](JA-UO-Topic-combat#uo-attack) · [한국어](KO-UO-Topic-combat#uo-attack)
+[Українська](UO-Topic-combat#uoattack-1) · [Русский](RU-UO-Topic-combat#uoattack-1) · [English](EN-UO-Topic-combat#uoattack-1) · [Deutsch](DE-UO-Topic-combat#uoattack-1) · [Français](FR-UO-Topic-combat#uoattack-1) · [Italiano](IT-UO-Topic-combat#uoattack-1) · [Español](ES-UO-Topic-combat#uoattack-1) · [繁體中文](ZH-TW-UO-Topic-combat#uoattack-1) · [日本語](JA-UO-Topic-combat#uoattack-1) · [한국어](KO-UO-Topic-combat#uoattack-1)
 
 <a name="uo-attack-c-сигнатури"></a>
 ### C#-сигнатури
@@ -301,7 +301,7 @@ public void Attack(string id) => Attack(GetObject(id));
 <a name="uo-attacknearest"></a>
 ## UO.AttackNearest
 
-[Українська](UO-Topic-combat#uo-attacknearest) · [Русский](RU-UO-Topic-combat#uo-attacknearest) · [English](EN-UO-Topic-combat#uo-attacknearest) · [Deutsch](DE-UO-Topic-combat#uo-attacknearest) · [Français](FR-UO-Topic-combat#uo-attacknearest) · [Italiano](IT-UO-Topic-combat#uo-attacknearest) · [Español](ES-UO-Topic-combat#uo-attacknearest) · [繁體中文](ZH-TW-UO-Topic-combat#uo-attacknearest) · [日本語](JA-UO-Topic-combat#uo-attacknearest) · [한국어](KO-UO-Topic-combat#uo-attacknearest)
+[Українська](UO-Topic-combat#uoattacknearest) · [Русский](RU-UO-Topic-combat#uoattacknearest) · [English](EN-UO-Topic-combat#uoattacknearest) · [Deutsch](DE-UO-Topic-combat#uoattacknearest) · [Français](FR-UO-Topic-combat#uoattacknearest) · [Italiano](IT-UO-Topic-combat#uoattacknearest) · [Español](ES-UO-Topic-combat#uoattacknearest) · [繁體中文](ZH-TW-UO-Topic-combat#uoattacknearest) · [日本語](JA-UO-Topic-combat#uoattacknearest) · [한국어](KO-UO-Topic-combat#uoattacknearest)
 
 <a name="uo-attacknearest-c-сигнатури"></a>
 ### C#-сигнатури
@@ -730,7 +730,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 <a name="uo-bandageself"></a>
 ## UO.BandageSelf
 
-[Українська](UO-Topic-combat#uo-bandageself) · [Русский](RU-UO-Topic-combat#uo-bandageself) · [English](EN-UO-Topic-combat#uo-bandageself) · [Deutsch](DE-UO-Topic-combat#uo-bandageself) · [Français](FR-UO-Topic-combat#uo-bandageself) · [Italiano](IT-UO-Topic-combat#uo-bandageself) · [Español](ES-UO-Topic-combat#uo-bandageself) · [繁體中文](ZH-TW-UO-Topic-combat#uo-bandageself) · [日本語](JA-UO-Topic-combat#uo-bandageself) · [한국어](KO-UO-Topic-combat#uo-bandageself)
+[Українська](UO-Topic-combat#uobandageself) · [Русский](RU-UO-Topic-combat#uobandageself) · [English](EN-UO-Topic-combat#uobandageself) · [Deutsch](DE-UO-Topic-combat#uobandageself) · [Français](FR-UO-Topic-combat#uobandageself) · [Italiano](IT-UO-Topic-combat#uobandageself) · [Español](ES-UO-Topic-combat#uobandageself) · [繁體中文](ZH-TW-UO-Topic-combat#uobandageself) · [日本語](JA-UO-Topic-combat#uobandageself) · [한국어](KO-UO-Topic-combat#uobandageself)
 
 <a name="uo-bandageself-c-сигнатури"></a>
 ### C#-сигнатури
@@ -897,7 +897,7 @@ public void BandageSelf()
 <a name="uo-clearclassmask"></a>
 ## UO.ClearClassMask
 
-[Українська](UO-Topic-combat#uo-clearclassmask) · [Русский](RU-UO-Topic-combat#uo-clearclassmask) · [English](EN-UO-Topic-combat#uo-clearclassmask) · [Deutsch](DE-UO-Topic-combat#uo-clearclassmask) · [Français](FR-UO-Topic-combat#uo-clearclassmask) · [Italiano](IT-UO-Topic-combat#uo-clearclassmask) · [Español](ES-UO-Topic-combat#uo-clearclassmask) · [繁體中文](ZH-TW-UO-Topic-combat#uo-clearclassmask) · [日本語](JA-UO-Topic-combat#uo-clearclassmask) · [한국어](KO-UO-Topic-combat#uo-clearclassmask)
+[Українська](UO-Topic-combat#uoclearclassmask) · [Русский](RU-UO-Topic-combat#uoclearclassmask) · [English](EN-UO-Topic-combat#uoclearclassmask) · [Deutsch](DE-UO-Topic-combat#uoclearclassmask) · [Français](FR-UO-Topic-combat#uoclearclassmask) · [Italiano](IT-UO-Topic-combat#uoclearclassmask) · [Español](ES-UO-Topic-combat#uoclearclassmask) · [繁體中文](ZH-TW-UO-Topic-combat#uoclearclassmask) · [日本語](JA-UO-Topic-combat#uoclearclassmask) · [한국어](KO-UO-Topic-combat#uoclearclassmask)
 
 <a name="uo-clearclassmask-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1084,7 +1084,7 @@ args => new InjectionValue(ClearClassMask(ReadClassName(args[0])))
 <a name="uo-getabilityid"></a>
 ## UO.GetAbilityID
 
-[Українська](UO-Topic-combat#uo-getabilityid) · [Русский](RU-UO-Topic-combat#uo-getabilityid) · [English](EN-UO-Topic-combat#uo-getabilityid) · [Deutsch](DE-UO-Topic-combat#uo-getabilityid) · [Français](FR-UO-Topic-combat#uo-getabilityid) · [Italiano](IT-UO-Topic-combat#uo-getabilityid) · [Español](ES-UO-Topic-combat#uo-getabilityid) · [繁體中文](ZH-TW-UO-Topic-combat#uo-getabilityid) · [日本語](JA-UO-Topic-combat#uo-getabilityid) · [한국어](KO-UO-Topic-combat#uo-getabilityid)
+[Українська](UO-Topic-combat#uogetabilityid) · [Русский](RU-UO-Topic-combat#uogetabilityid) · [English](EN-UO-Topic-combat#uogetabilityid) · [Deutsch](DE-UO-Topic-combat#uogetabilityid) · [Français](FR-UO-Topic-combat#uogetabilityid) · [Italiano](IT-UO-Topic-combat#uogetabilityid) · [Español](ES-UO-Topic-combat#uogetabilityid) · [繁體中文](ZH-TW-UO-Topic-combat#uogetabilityid) · [日本語](JA-UO-Topic-combat#uogetabilityid) · [한국어](KO-UO-Topic-combat#uogetabilityid)
 
 <a name="uo-getabilityid-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1220,7 +1220,7 @@ public int GetAbilityID(string abilityName) => bridge.ResolveAbility(abilityName
 <a name="uo-getabilityname"></a>
 ## UO.GetAbilityName
 
-[Українська](UO-Topic-combat#uo-getabilityname) · [Русский](RU-UO-Topic-combat#uo-getabilityname) · [English](EN-UO-Topic-combat#uo-getabilityname) · [Deutsch](DE-UO-Topic-combat#uo-getabilityname) · [Français](FR-UO-Topic-combat#uo-getabilityname) · [Italiano](IT-UO-Topic-combat#uo-getabilityname) · [Español](ES-UO-Topic-combat#uo-getabilityname) · [繁體中文](ZH-TW-UO-Topic-combat#uo-getabilityname) · [日本語](JA-UO-Topic-combat#uo-getabilityname) · [한국어](KO-UO-Topic-combat#uo-getabilityname)
+[Українська](UO-Topic-combat#uogetabilityname) · [Русский](RU-UO-Topic-combat#uogetabilityname) · [English](EN-UO-Topic-combat#uogetabilityname) · [Deutsch](DE-UO-Topic-combat#uogetabilityname) · [Français](FR-UO-Topic-combat#uogetabilityname) · [Italiano](IT-UO-Topic-combat#uogetabilityname) · [Español](ES-UO-Topic-combat#uogetabilityname) · [繁體中文](ZH-TW-UO-Topic-combat#uogetabilityname) · [日本語](JA-UO-Topic-combat#uogetabilityname) · [한국어](KO-UO-Topic-combat#uogetabilityname)
 
 <a name="uo-getabilityname-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1364,7 +1364,7 @@ public string GetAbilityName(int abilityId) => bridge.GetAbilityName(abilityId);
 <a name="uo-getactiveability"></a>
 ## UO.GetActiveAbility
 
-[Українська](UO-Topic-combat#uo-getactiveability) · [Русский](RU-UO-Topic-combat#uo-getactiveability) · [English](EN-UO-Topic-combat#uo-getactiveability) · [Deutsch](DE-UO-Topic-combat#uo-getactiveability) · [Français](FR-UO-Topic-combat#uo-getactiveability) · [Italiano](IT-UO-Topic-combat#uo-getactiveability) · [Español](ES-UO-Topic-combat#uo-getactiveability) · [繁體中文](ZH-TW-UO-Topic-combat#uo-getactiveability) · [日本語](JA-UO-Topic-combat#uo-getactiveability) · [한국어](KO-UO-Topic-combat#uo-getactiveability)
+[Українська](UO-Topic-combat#uogetactiveability) · [Русский](RU-UO-Topic-combat#uogetactiveability) · [English](EN-UO-Topic-combat#uogetactiveability) · [Deutsch](DE-UO-Topic-combat#uogetactiveability) · [Français](FR-UO-Topic-combat#uogetactiveability) · [Italiano](IT-UO-Topic-combat#uogetactiveability) · [Español](ES-UO-Topic-combat#uogetactiveability) · [繁體中文](ZH-TW-UO-Topic-combat#uogetactiveability) · [日本語](JA-UO-Topic-combat#uogetactiveability) · [한국어](KO-UO-Topic-combat#uogetactiveability)
 
 <a name="uo-getactiveability-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1516,7 +1516,7 @@ case "getactiveability": return new InjectionValue(bridge.GetActiveAbility());
 <a name="uo-getweaponabilities"></a>
 ## UO.GetWeaponAbilities
 
-[Українська](UO-Topic-combat#uo-getweaponabilities) · [Русский](RU-UO-Topic-combat#uo-getweaponabilities) · [English](EN-UO-Topic-combat#uo-getweaponabilities) · [Deutsch](DE-UO-Topic-combat#uo-getweaponabilities) · [Français](FR-UO-Topic-combat#uo-getweaponabilities) · [Italiano](IT-UO-Topic-combat#uo-getweaponabilities) · [Español](ES-UO-Topic-combat#uo-getweaponabilities) · [繁體中文](ZH-TW-UO-Topic-combat#uo-getweaponabilities) · [日本語](JA-UO-Topic-combat#uo-getweaponabilities) · [한국어](KO-UO-Topic-combat#uo-getweaponabilities)
+[Українська](UO-Topic-combat#uogetweaponabilities-1) · [Русский](RU-UO-Topic-combat#uogetweaponabilities-1) · [English](EN-UO-Topic-combat#uogetweaponabilities-1) · [Deutsch](DE-UO-Topic-combat#uogetweaponabilities-1) · [Français](FR-UO-Topic-combat#uogetweaponabilities-1) · [Italiano](IT-UO-Topic-combat#uogetweaponabilities-1) · [Español](ES-UO-Topic-combat#uogetweaponabilities-1) · [繁體中文](ZH-TW-UO-Topic-combat#uogetweaponabilities-1) · [日本語](JA-UO-Topic-combat#uogetweaponabilities-1) · [한국어](KO-UO-Topic-combat#uogetweaponabilities-1)
 
 <a name="uo-getweaponabilities-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1664,7 +1664,7 @@ public InjectionValue GetWeaponAbilities() => new InjectionValue(
 <a name="uo-iswarmode"></a>
 ## UO.IsWarMode
 
-[Українська](UO-Topic-combat#uo-iswarmode) · [Русский](RU-UO-Topic-combat#uo-iswarmode) · [English](EN-UO-Topic-combat#uo-iswarmode) · [Deutsch](DE-UO-Topic-combat#uo-iswarmode) · [Français](FR-UO-Topic-combat#uo-iswarmode) · [Italiano](IT-UO-Topic-combat#uo-iswarmode) · [Español](ES-UO-Topic-combat#uo-iswarmode) · [繁體中文](ZH-TW-UO-Topic-combat#uo-iswarmode) · [日本語](JA-UO-Topic-combat#uo-iswarmode) · [한국어](KO-UO-Topic-combat#uo-iswarmode)
+[Українська](UO-Topic-combat#uoiswarmode) · [Русский](RU-UO-Topic-combat#uoiswarmode) · [English](EN-UO-Topic-combat#uoiswarmode) · [Deutsch](DE-UO-Topic-combat#uoiswarmode) · [Français](FR-UO-Topic-combat#uoiswarmode) · [Italiano](IT-UO-Topic-combat#uoiswarmode) · [Español](ES-UO-Topic-combat#uoiswarmode) · [繁體中文](ZH-TW-UO-Topic-combat#uoiswarmode) · [日本語](JA-UO-Topic-combat#uoiswarmode) · [한국어](KO-UO-Topic-combat#uoiswarmode)
 
 <a name="uo-iswarmode-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1849,7 +1849,7 @@ case "iswarmode": return new InjectionValue(arguments.Length > 0 ? bridge.IsWarM
 <a name="uo-lastattack"></a>
 ## UO.LastAttack
 
-[Українська](UO-Topic-combat#uo-lastattack) · [Русский](RU-UO-Topic-combat#uo-lastattack) · [English](EN-UO-Topic-combat#uo-lastattack) · [Deutsch](DE-UO-Topic-combat#uo-lastattack) · [Français](FR-UO-Topic-combat#uo-lastattack) · [Italiano](IT-UO-Topic-combat#uo-lastattack) · [Español](ES-UO-Topic-combat#uo-lastattack) · [繁體中文](ZH-TW-UO-Topic-combat#uo-lastattack) · [日本語](JA-UO-Topic-combat#uo-lastattack) · [한국어](KO-UO-Topic-combat#uo-lastattack)
+[Українська](UO-Topic-combat#uolastattack) · [Русский](RU-UO-Topic-combat#uolastattack) · [English](EN-UO-Topic-combat#uolastattack) · [Deutsch](DE-UO-Topic-combat#uolastattack) · [Français](FR-UO-Topic-combat#uolastattack) · [Italiano](IT-UO-Topic-combat#uolastattack) · [Español](ES-UO-Topic-combat#uolastattack) · [繁體中文](ZH-TW-UO-Topic-combat#uolastattack) · [日本語](JA-UO-Topic-combat#uolastattack) · [한국어](KO-UO-Topic-combat#uolastattack)
 
 <a name="uo-lastattack-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1998,7 +1998,7 @@ case "lastattack":
 <a name="uo-setclassmask"></a>
 ## UO.SetClassMask
 
-[Українська](UO-Topic-combat#uo-setclassmask) · [Русский](RU-UO-Topic-combat#uo-setclassmask) · [English](EN-UO-Topic-combat#uo-setclassmask) · [Deutsch](DE-UO-Topic-combat#uo-setclassmask) · [Français](FR-UO-Topic-combat#uo-setclassmask) · [Italiano](IT-UO-Topic-combat#uo-setclassmask) · [Español](ES-UO-Topic-combat#uo-setclassmask) · [繁體中文](ZH-TW-UO-Topic-combat#uo-setclassmask) · [日本語](JA-UO-Topic-combat#uo-setclassmask) · [한국어](KO-UO-Topic-combat#uo-setclassmask)
+[Українська](UO-Topic-combat#uosetclassmask) · [Русский](RU-UO-Topic-combat#uosetclassmask) · [English](EN-UO-Topic-combat#uosetclassmask) · [Deutsch](DE-UO-Topic-combat#uosetclassmask) · [Français](FR-UO-Topic-combat#uosetclassmask) · [Italiano](IT-UO-Topic-combat#uosetclassmask) · [Español](ES-UO-Topic-combat#uosetclassmask) · [繁體中文](ZH-TW-UO-Topic-combat#uosetclassmask) · [日本語](JA-UO-Topic-combat#uosetclassmask) · [한국어](KO-UO-Topic-combat#uosetclassmask)
 
 <a name="uo-setclassmask-c-сигнатури"></a>
 ### C#-сигнатури
@@ -2244,7 +2244,7 @@ args => new InjectionValue(SetClassMask(args))
 <a name="uo-setwarmode"></a>
 ## UO.SetWarMode
 
-[Українська](UO-Topic-combat#uo-setwarmode) · [Русский](RU-UO-Topic-combat#uo-setwarmode) · [English](EN-UO-Topic-combat#uo-setwarmode) · [Deutsch](DE-UO-Topic-combat#uo-setwarmode) · [Français](FR-UO-Topic-combat#uo-setwarmode) · [Italiano](IT-UO-Topic-combat#uo-setwarmode) · [Español](ES-UO-Topic-combat#uo-setwarmode) · [繁體中文](ZH-TW-UO-Topic-combat#uo-setwarmode) · [日本語](JA-UO-Topic-combat#uo-setwarmode) · [한국어](KO-UO-Topic-combat#uo-setwarmode)
+[Українська](UO-Topic-combat#uosetwarmode) · [Русский](RU-UO-Topic-combat#uosetwarmode) · [English](EN-UO-Topic-combat#uosetwarmode) · [Deutsch](DE-UO-Topic-combat#uosetwarmode) · [Français](FR-UO-Topic-combat#uosetwarmode) · [Italiano](IT-UO-Topic-combat#uosetwarmode) · [Español](ES-UO-Topic-combat#uosetwarmode) · [繁體中文](ZH-TW-UO-Topic-combat#uosetwarmode) · [日本語](JA-UO-Topic-combat#uosetwarmode) · [한국어](KO-UO-Topic-combat#uosetwarmode)
 
 <a name="uo-setwarmode-c-сигнатури"></a>
 ### C#-сигнатури
@@ -2384,7 +2384,7 @@ case "setwarmode": WarMode(Arg(0)); return InjectionValue.Unit;
 <a name="uo-specmove"></a>
 ## UO.Specmove
 
-[Українська](UO-Topic-combat#uo-specmove) · [Русский](RU-UO-Topic-combat#uo-specmove) · [English](EN-UO-Topic-combat#uo-specmove) · [Deutsch](DE-UO-Topic-combat#uo-specmove) · [Français](FR-UO-Topic-combat#uo-specmove) · [Italiano](IT-UO-Topic-combat#uo-specmove) · [Español](ES-UO-Topic-combat#uo-specmove) · [繁體中文](ZH-TW-UO-Topic-combat#uo-specmove) · [日本語](JA-UO-Topic-combat#uo-specmove) · [한국어](KO-UO-Topic-combat#uo-specmove)
+[Українська](UO-Topic-combat#uospecmove) · [Русский](RU-UO-Topic-combat#uospecmove) · [English](EN-UO-Topic-combat#uospecmove) · [Deutsch](DE-UO-Topic-combat#uospecmove) · [Français](FR-UO-Topic-combat#uospecmove) · [Italiano](IT-UO-Topic-combat#uospecmove) · [Español](ES-UO-Topic-combat#uospecmove) · [繁體中文](ZH-TW-UO-Topic-combat#uospecmove) · [日本語](JA-UO-Topic-combat#uospecmove) · [한국어](KO-UO-Topic-combat#uospecmove)
 
 <a name="uo-specmove-c-сигнатури"></a>
 ### C#-сигнатури
@@ -2552,7 +2552,7 @@ case "specmove": bridge.Step(Arg(0) & 7, arguments.Length > 1 && Arg(1) != 0); b
 <a name="uo-useability"></a>
 ## UO.UseAbility
 
-[Українська](UO-Topic-combat#uo-useability) · [Русский](RU-UO-Topic-combat#uo-useability) · [English](EN-UO-Topic-combat#uo-useability) · [Deutsch](DE-UO-Topic-combat#uo-useability) · [Français](FR-UO-Topic-combat#uo-useability) · [Italiano](IT-UO-Topic-combat#uo-useability) · [Español](ES-UO-Topic-combat#uo-useability) · [繁體中文](ZH-TW-UO-Topic-combat#uo-useability) · [日本語](JA-UO-Topic-combat#uo-useability) · [한국어](KO-UO-Topic-combat#uo-useability)
+[Українська](UO-Topic-combat#uouseability) · [Русский](RU-UO-Topic-combat#uouseability) · [English](EN-UO-Topic-combat#uouseability) · [Deutsch](DE-UO-Topic-combat#uouseability) · [Français](FR-UO-Topic-combat#uouseability) · [Italiano](IT-UO-Topic-combat#uouseability) · [Español](ES-UO-Topic-combat#uouseability) · [繁體中文](ZH-TW-UO-Topic-combat#uouseability) · [日本語](JA-UO-Topic-combat#uouseability) · [한국어](KO-UO-Topic-combat#uouseability)
 
 <a name="uo-useability-c-сигнатури"></a>
 ### C#-сигнатури
@@ -2729,7 +2729,7 @@ public int UseAbility(string abilityName)
 <a name="uo-useprimaryability"></a>
 ## UO.UsePrimaryAbility
 
-[Українська](UO-Topic-combat#uo-useprimaryability) · [Русский](RU-UO-Topic-combat#uo-useprimaryability) · [English](EN-UO-Topic-combat#uo-useprimaryability) · [Deutsch](DE-UO-Topic-combat#uo-useprimaryability) · [Français](FR-UO-Topic-combat#uo-useprimaryability) · [Italiano](IT-UO-Topic-combat#uo-useprimaryability) · [Español](ES-UO-Topic-combat#uo-useprimaryability) · [繁體中文](ZH-TW-UO-Topic-combat#uo-useprimaryability) · [日本語](JA-UO-Topic-combat#uo-useprimaryability) · [한국어](KO-UO-Topic-combat#uo-useprimaryability)
+[Українська](UO-Topic-combat#uouseprimaryability) · [Русский](RU-UO-Topic-combat#uouseprimaryability) · [English](EN-UO-Topic-combat#uouseprimaryability) · [Deutsch](DE-UO-Topic-combat#uouseprimaryability) · [Français](FR-UO-Topic-combat#uouseprimaryability) · [Italiano](IT-UO-Topic-combat#uouseprimaryability) · [Español](ES-UO-Topic-combat#uouseprimaryability) · [繁體中文](ZH-TW-UO-Topic-combat#uouseprimaryability) · [日本語](JA-UO-Topic-combat#uouseprimaryability) · [한국어](KO-UO-Topic-combat#uouseprimaryability)
 
 <a name="uo-useprimaryability-c-сигнатури"></a>
 ### C#-сигнатури
@@ -2866,7 +2866,7 @@ case "useprimaryability": bridge.UsePrimaryAbility(); return InjectionValue.Unit
 <a name="uo-usesecondaryability"></a>
 ## UO.UseSecondaryAbility
 
-[Українська](UO-Topic-combat#uo-usesecondaryability) · [Русский](RU-UO-Topic-combat#uo-usesecondaryability) · [English](EN-UO-Topic-combat#uo-usesecondaryability) · [Deutsch](DE-UO-Topic-combat#uo-usesecondaryability) · [Français](FR-UO-Topic-combat#uo-usesecondaryability) · [Italiano](IT-UO-Topic-combat#uo-usesecondaryability) · [Español](ES-UO-Topic-combat#uo-usesecondaryability) · [繁體中文](ZH-TW-UO-Topic-combat#uo-usesecondaryability) · [日本語](JA-UO-Topic-combat#uo-usesecondaryability) · [한국어](KO-UO-Topic-combat#uo-usesecondaryability)
+[Українська](UO-Topic-combat#uousesecondaryability) · [Русский](RU-UO-Topic-combat#uousesecondaryability) · [English](EN-UO-Topic-combat#uousesecondaryability) · [Deutsch](DE-UO-Topic-combat#uousesecondaryability) · [Français](FR-UO-Topic-combat#uousesecondaryability) · [Italiano](IT-UO-Topic-combat#uousesecondaryability) · [Español](ES-UO-Topic-combat#uousesecondaryability) · [繁體中文](ZH-TW-UO-Topic-combat#uousesecondaryability) · [日本語](JA-UO-Topic-combat#uousesecondaryability) · [한국어](KO-UO-Topic-combat#uousesecondaryability)
 
 <a name="uo-usesecondaryability-c-сигнатури"></a>
 ### C#-сигнатури
@@ -3003,7 +3003,7 @@ case "usesecondaryability": bridge.UseSecondaryAbility(); return InjectionValue.
 <a name="uo-warmode"></a>
 ## UO.WarMode
 
-[Українська](UO-Topic-combat#uo-warmode) · [Русский](RU-UO-Topic-combat#uo-warmode) · [English](EN-UO-Topic-combat#uo-warmode) · [Deutsch](DE-UO-Topic-combat#uo-warmode) · [Français](FR-UO-Topic-combat#uo-warmode) · [Italiano](IT-UO-Topic-combat#uo-warmode) · [Español](ES-UO-Topic-combat#uo-warmode) · [繁體中文](ZH-TW-UO-Topic-combat#uo-warmode) · [日本語](JA-UO-Topic-combat#uo-warmode) · [한국어](KO-UO-Topic-combat#uo-warmode)
+[Українська](UO-Topic-combat#uowarmode) · [Русский](RU-UO-Topic-combat#uowarmode) · [English](EN-UO-Topic-combat#uowarmode) · [Deutsch](DE-UO-Topic-combat#uowarmode) · [Français](FR-UO-Topic-combat#uowarmode) · [Italiano](IT-UO-Topic-combat#uowarmode) · [Español](ES-UO-Topic-combat#uowarmode) · [繁體中文](ZH-TW-UO-Topic-combat#uowarmode) · [日本語](JA-UO-Topic-combat#uowarmode) · [한국어](KO-UO-Topic-combat#uowarmode)
 
 <a name="uo-warmode-c-сигнатури"></a>
 ### C#-сигнатури
@@ -3160,7 +3160,7 @@ public void WarMode(int mode) => bridge.WarMode(mode);
 <a name="uo-wartargetid"></a>
 ## UO.WarTargetID
 
-[Українська](UO-Topic-combat#uo-wartargetid) · [Русский](RU-UO-Topic-combat#uo-wartargetid) · [English](EN-UO-Topic-combat#uo-wartargetid) · [Deutsch](DE-UO-Topic-combat#uo-wartargetid) · [Français](FR-UO-Topic-combat#uo-wartargetid) · [Italiano](IT-UO-Topic-combat#uo-wartargetid) · [Español](ES-UO-Topic-combat#uo-wartargetid) · [繁體中文](ZH-TW-UO-Topic-combat#uo-wartargetid) · [日本語](JA-UO-Topic-combat#uo-wartargetid) · [한국어](KO-UO-Topic-combat#uo-wartargetid)
+[Українська](UO-Topic-combat#uowartargetid) · [Русский](RU-UO-Topic-combat#uowartargetid) · [English](EN-UO-Topic-combat#uowartargetid) · [Deutsch](DE-UO-Topic-combat#uowartargetid) · [Français](FR-UO-Topic-combat#uowartargetid) · [Italiano](IT-UO-Topic-combat#uowartargetid) · [Español](ES-UO-Topic-combat#uowartargetid) · [繁體中文](ZH-TW-UO-Topic-combat#uowartargetid) · [日本語](JA-UO-Topic-combat#uowartargetid) · [한국어](KO-UO-Topic-combat#uowartargetid)
 
 <a name="uo-wartargetid-c-сигнатури"></a>
 ### C#-сигнатури

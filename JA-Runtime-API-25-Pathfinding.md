@@ -7,7 +7,7 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-getscriptpath"></a>
-### [UO.GetScriptPath](JA-UO-Topic-scripts-runtime#uo-getscriptpath)
+### [UO.GetScriptPath](JA-UO-Topic-scripts-runtime#uogetscriptpath)
 
 [スクリプトとランタイム](JA-UO-Topic-scripts-runtime)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-newmovexy"></a>
-### [UO.NewMoveXY](JA-UO-Topic-movement-Part-2#uo-newmovexy)
+### [UO.NewMoveXY](JA-UO-Topic-movement-Part-2#uonewmovexy)
 
 [移動](JA-UO-Topic-movement)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-setmulpath"></a>
-### [UO.SetMulPath](JA-UO-Topic-profiles-configuration#uo-setmulpath)
+### [UO.SetMulPath](JA-UO-Topic-profiles-configuration#uosetmulpath)
 
 [プロファイルと構成](JA-UO-Topic-profiles-configuration)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-shardpath"></a>
-### [UO.ShardPath](JA-UO-Topic-client-connection#uo-shardpath)
+### [UO.ShardPath](JA-UO-Topic-client-connection#uoshardpath)
 
 [クライアントと接続](JA-UO-Topic-client-connection)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-stealthpath"></a>
-### [UO.ClientPath](JA-UO-Topic-profiles-configuration#uo-clientpath)
+### [UO.ClientPath](JA-UO-Topic-profiles-configuration#uoclientpath)
 
 [プロファイルと構成](JA-UO-Topic-profiles-configuration)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-stealthprofilepath"></a>
-### [UO.ClientProfilePath](JA-UO-Topic-profiles-configuration#uo-clientprofilepath)
+### [UO.ClientProfilePath](JA-UO-Topic-profiles-configuration#uoclientprofilepath)
 
 [プロファイルと構成](JA-UO-Topic-profiles-configuration)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-track"></a>
-### [UO.Track](JA-UO-Topic-skills#uo-track)
+### [UO.Track](JA-UO-Topic-skills#uotrack)
 
 [スキル](JA-UO-Topic-skills)
 

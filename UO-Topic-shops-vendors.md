@@ -14,29 +14,29 @@
 
 | Тема | Команди та пояснення |
 | --- | --- |
-| Купівля | [UO.Buy](UO-Topic-shops-vendors#uo-buy) |
-| Продаж | [UO.Sell](UO-Topic-shops-vendors#uo-sell) |
-| Автоматична купівля | [UO.AutoBuy](UO-Topic-shops-vendors#uo-autobuy) |
-| Автоматичний продаж | [UO.AutoSell](UO-Topic-shops-vendors#uo-autosell) |
-| Список товарів | [UO.GetShopList](UO-Topic-shops-vendors#uo-getshoplist) · [UO.ClearShopList](UO-Topic-shops-vendors#uo-clearshoplist) · [UO.Shop](UO-Topic-shops-vendors#uo-shop) |
-| Ціни | [UO.GetPrice](UO-Topic-shops-vendors#uo-getprice) · [UO.AllPrice](UO-Topic-shops-vendors#uo-allprice) · [UO.MassPriceMove](UO-Topic-shops-vendors#uo-masspricemove) |
-| Меню продавця | [UO.VendorMenu](UO-Topic-shops-vendors#uo-vendormenu) |
-| Відповідь продавцю | [UO.SendShopReply](UO-Topic-shops-vendors#uo-sendshopreply) |
+| Купівля | [UO.Buy](UO-Topic-shops-vendors#uobuy) |
+| Продаж | [UO.Sell](UO-Topic-shops-vendors#uosell) |
+| Автоматична купівля | [UO.AutoBuy](UO-Topic-shops-vendors#uoautobuy) |
+| Автоматичний продаж | [UO.AutoSell](UO-Topic-shops-vendors#uoautosell) |
+| Список товарів | [UO.GetShopList](UO-Topic-shops-vendors#uogetshoplist) · [UO.ClearShopList](UO-Topic-shops-vendors#uoclearshoplist) · [UO.Shop](UO-Topic-shops-vendors#uoshop) |
+| Ціни | [UO.GetPrice](UO-Topic-shops-vendors#uogetprice) · [UO.AllPrice](UO-Topic-shops-vendors#uoallprice-1) · [UO.MassPriceMove](UO-Topic-shops-vendors#uomasspricemove-1) |
+| Меню продавця | [UO.VendorMenu](UO-Topic-shops-vendors#uovendormenu) |
+| Відповідь продавцю | [UO.SendShopReply](UO-Topic-shops-vendors#uosendshopreply) |
 
 <a id="все-команды-темы"></a>
 ## Усі команди теми
 
 ### Купівля та продаж
 
-[UO.Buy](UO-Topic-shops-vendors#uo-buy) · [UO.Sell](UO-Topic-shops-vendors#uo-sell) · [UO.AutoBuy](UO-Topic-shops-vendors#uo-autobuy) · [UO.AutoBuyEx](UO-Topic-shops-vendors#uo-autobuyex) · [UO.AutoSell](UO-Topic-shops-vendors#uo-autosell) · [UO.Shop](UO-Topic-shops-vendors#uo-shop) · [UO.GetShopList](UO-Topic-shops-vendors#uo-getshoplist) · [UO.ClearShopList](UO-Topic-shops-vendors#uo-clearshoplist) · [UO.VendorMenu](UO-Topic-shops-vendors#uo-vendormenu) · [UO.SendShopReply](UO-Topic-shops-vendors#uo-sendshopreply)
+[UO.Buy](UO-Topic-shops-vendors#uobuy) · [UO.Sell](UO-Topic-shops-vendors#uosell) · [UO.AutoBuy](UO-Topic-shops-vendors#uoautobuy) · [UO.AutoBuyEx](UO-Topic-shops-vendors#uoautobuyex) · [UO.AutoSell](UO-Topic-shops-vendors#uoautosell) · [UO.Shop](UO-Topic-shops-vendors#uoshop) · [UO.GetShopList](UO-Topic-shops-vendors#uogetshoplist) · [UO.ClearShopList](UO-Topic-shops-vendors#uoclearshoplist) · [UO.VendorMenu](UO-Topic-shops-vendors#uovendormenu) · [UO.SendShopReply](UO-Topic-shops-vendors#uosendshopreply)
 
 ### Ціни
 
-[UO.GetPrice](UO-Topic-shops-vendors#uo-getprice) · [UO.AllPrice](UO-Topic-shops-vendors#uo-allprice) · [UO.MassPriceMove](UO-Topic-shops-vendors#uo-masspricemove)
+[UO.GetPrice](UO-Topic-shops-vendors#uogetprice) · [UO.AllPrice](UO-Topic-shops-vendors#uoallprice-1) · [UO.MassPriceMove](UO-Topic-shops-vendors#uomasspricemove-1)
 
 ### Затримки
 
-[UO.GetAutoBuyDelay](UO-Topic-shops-vendors#uo-getautobuydelay) · [UO.GetAutoSellDelay](UO-Topic-shops-vendors#uo-getautoselldelay) · [UO.SetAutoBuyDelay](UO-Topic-shops-vendors#uo-setautobuydelay) · [UO.SetAutoSellDelay](UO-Topic-shops-vendors#uo-setautoselldelay)
+[UO.GetAutoBuyDelay](UO-Topic-shops-vendors#uogetautobuydelay) · [UO.GetAutoSellDelay](UO-Topic-shops-vendors#uogetautoselldelay) · [UO.SetAutoBuyDelay](UO-Topic-shops-vendors#uosetautobuydelay) · [UO.SetAutoSellDelay](UO-Topic-shops-vendors#uosetautoselldelay)
 
 ## Приклади на тему
 
@@ -44,7 +44,7 @@
 
 ### UO.AllPrice
 
-[Параметри, результат та всі сценарії](UO-Topic-shops-vendors#uo-allprice)
+[Параметри, результат та всі сценарії](UO-Topic-shops-vendors#uoallprice-1)
 
 ```csharp
 UO.AllPrice(125);
@@ -53,7 +53,7 @@ UO.Print("Drop goods into your vendor inventory");
 
 ### UO.MassPriceMove
 
-[Параметри, результат та всі сценарії](UO-Topic-shops-vendors#uo-masspricemove)
+[Параметри, результат та всі сценарії](UO-Topic-shops-vendors#uomasspricemove-1)
 
 ```csharp
 UO.MassPriceMove(350, 50, 0, 125);
@@ -67,7 +67,7 @@ UO.Print("Drag one complete stack into your vendor bag");
 <a name="uo-allprice"></a>
 ## UO.AllPrice
 
-[Українська](UO-Topic-shops-vendors#uo-allprice) · [Русский](RU-UO-Topic-shops-vendors#uo-allprice) · [English](EN-UO-Topic-shops-vendors#uo-allprice) · [Deutsch](DE-UO-Topic-shops-vendors#uo-allprice) · [Français](FR-UO-Topic-shops-vendors#uo-allprice) · [Italiano](IT-UO-Topic-shops-vendors#uo-allprice) · [Español](ES-UO-Topic-shops-vendors#uo-allprice) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uo-allprice) · [日本語](JA-UO-Topic-shops-vendors#uo-allprice) · [한국어](KO-UO-Topic-shops-vendors#uo-allprice)
+[Українська](UO-Topic-shops-vendors#uoallprice-1) · [Русский](RU-UO-Topic-shops-vendors#uoallprice-1) · [English](EN-UO-Topic-shops-vendors#uoallprice-1) · [Deutsch](DE-UO-Topic-shops-vendors#uoallprice-1) · [Français](FR-UO-Topic-shops-vendors#uoallprice-1) · [Italiano](IT-UO-Topic-shops-vendors#uoallprice-1) · [Español](ES-UO-Topic-shops-vendors#uoallprice-1) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uoallprice-1) · [日本語](JA-UO-Topic-shops-vendors#uoallprice-1) · [한국어](KO-UO-Topic-shops-vendors#uoallprice-1)
 
 <a name="uo-allprice-c-сигнатури"></a>
 ### C#-сигнатури
@@ -291,7 +291,7 @@ case "allprice":
 <a name="uo-autobuy"></a>
 ## UO.AutoBuy
 
-[Українська](UO-Topic-shops-vendors#uo-autobuy) · [Русский](RU-UO-Topic-shops-vendors#uo-autobuy) · [English](EN-UO-Topic-shops-vendors#uo-autobuy) · [Deutsch](DE-UO-Topic-shops-vendors#uo-autobuy) · [Français](FR-UO-Topic-shops-vendors#uo-autobuy) · [Italiano](IT-UO-Topic-shops-vendors#uo-autobuy) · [Español](ES-UO-Topic-shops-vendors#uo-autobuy) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uo-autobuy) · [日本語](JA-UO-Topic-shops-vendors#uo-autobuy) · [한국어](KO-UO-Topic-shops-vendors#uo-autobuy)
+[Українська](UO-Topic-shops-vendors#uoautobuy) · [Русский](RU-UO-Topic-shops-vendors#uoautobuy) · [English](EN-UO-Topic-shops-vendors#uoautobuy) · [Deutsch](DE-UO-Topic-shops-vendors#uoautobuy) · [Français](FR-UO-Topic-shops-vendors#uoautobuy) · [Italiano](IT-UO-Topic-shops-vendors#uoautobuy) · [Español](ES-UO-Topic-shops-vendors#uoautobuy) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uoautobuy) · [日本語](JA-UO-Topic-shops-vendors#uoautobuy) · [한국어](KO-UO-Topic-shops-vendors#uoautobuy)
 
 <a name="uo-autobuy-c-сигнатури"></a>
 ### C#-сигнатури
@@ -321,7 +321,7 @@ void - значення немає. Викликайте окремим рядк
 - Ключ правила — graphic і маска hue в Default. Повторний виклик замінює кількість та інші поля цього правила; він не додає ще один ліміт поверх попереднього. Без ціни/імені попередні обмеження цих полів знімаються.
 - Нове/оновлене правило Enabled=true. Загальний перемикач купівлі/продажу встановлюється за наявності правил, що профіль зберігається. Сам вимкнений Default-список автоматично не включається: у налаштуваннях мають бути включені і загальний режим, і список. Інші іменовані списки не змінюються.
 - Обробка починається на час вступу списку товарів. Ліміт витрачається сумарно за рядками, зіставленими одному правилу. Для кожної позиції використовується перше відповідне включене правило. Повторне відкриття магазину дає нову пропозицію та новий ліміт, доки правило активно.
-- Працює у Full з Bad Newbie; в Classic ця автоматизація вимкнена. Не підставляйте ім'я NPC або назву збереженого списку. [AutoBuyEx](UO-Topic-shops-vendors#uo-autobuyex) додає фільтри ціни/імені при купівлі; [ClearShopList](UO-Topic-shops-vendors#uo-clearshoplist) скидає обидві автоматизації повністю.
+- Працює у Full з Bad Newbie; в Classic ця автоматизація вимкнена. Не підставляйте ім'я NPC або назву збереженого списку. [AutoBuyEx](UO-Topic-shops-vendors#uoautobuyex) додає фільтри ціни/імені при купівлі; [ClearShopList](UO-Topic-shops-vendors#uoclearshoplist) скидає обидві автоматизації повністю.
 
 <a name="uo-autobuy-самостійні-c-скрипти"></a>
 ### Самостійні C#-скрипти
@@ -444,7 +444,7 @@ case "autobuy":
 <a name="uo-autobuyex"></a>
 ## UO.AutoBuyEx
 
-[Українська](UO-Topic-shops-vendors#uo-autobuyex) · [Русский](RU-UO-Topic-shops-vendors#uo-autobuyex) · [English](EN-UO-Topic-shops-vendors#uo-autobuyex) · [Deutsch](DE-UO-Topic-shops-vendors#uo-autobuyex) · [Français](FR-UO-Topic-shops-vendors#uo-autobuyex) · [Italiano](IT-UO-Topic-shops-vendors#uo-autobuyex) · [Español](ES-UO-Topic-shops-vendors#uo-autobuyex) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uo-autobuyex) · [日本語](JA-UO-Topic-shops-vendors#uo-autobuyex) · [한국어](KO-UO-Topic-shops-vendors#uo-autobuyex)
+[Українська](UO-Topic-shops-vendors#uoautobuyex) · [Русский](RU-UO-Topic-shops-vendors#uoautobuyex) · [English](EN-UO-Topic-shops-vendors#uoautobuyex) · [Deutsch](DE-UO-Topic-shops-vendors#uoautobuyex) · [Français](FR-UO-Topic-shops-vendors#uoautobuyex) · [Italiano](IT-UO-Topic-shops-vendors#uoautobuyex) · [Español](ES-UO-Topic-shops-vendors#uoautobuyex) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uoautobuyex) · [日本語](JA-UO-Topic-shops-vendors#uoautobuyex) · [한국어](KO-UO-Topic-shops-vendors#uoautobuyex)
 
 <a name="uo-autobuyex-c-сигнатури"></a>
 ### C#-сигнатури
@@ -476,7 +476,7 @@ void - значення немає. Викликайте окремим рядк
 - Ключ правила — graphic і маска hue в Default. Повторний виклик замінює кількість та інші поля цього правила; він не додає ще один ліміт поверх попереднього. Без ціни/імені попередні обмеження цих полів знімаються.
 - Нове/оновлене правило Enabled=true. Загальний перемикач купівлі/продажу встановлюється за наявності правил, що профіль зберігається. Сам вимкнений Default-список автоматично не включається: у налаштуваннях мають бути включені і загальний режим, і список. Інші іменовані списки не змінюються.
 - Обробка починається на час вступу списку товарів. Ліміт витрачається сумарно за рядками, зіставленими одному правилу. Для кожної позиції використовується перше відповідне включене правило. Повторне відкриття магазину дає нову пропозицію та новий ліміт, доки правило активно.
-- Працює у Full з Bad Newbie; в Classic ця автоматизація вимкнена. Не підставляйте ім'я NPC або назву збереженого списку. [AutoBuyEx](UO-Topic-shops-vendors#uo-autobuyex) додає фільтри ціни/імені при купівлі; [ClearShopList](UO-Topic-shops-vendors#uo-clearshoplist) скидає обидві автоматизації повністю.
+- Працює у Full з Bad Newbie; в Classic ця автоматизація вимкнена. Не підставляйте ім'я NPC або назву збереженого списку. [AutoBuyEx](UO-Topic-shops-vendors#uoautobuyex) додає фільтри ціни/імені при купівлі; [ClearShopList](UO-Topic-shops-vendors#uoclearshoplist) скидає обидві автоматизації повністю.
 
 <a name="uo-autobuyex-самостійні-c-скрипти"></a>
 ### Самостійні C#-скрипти
@@ -600,7 +600,7 @@ case "autobuyex":
 <a name="uo-autosell"></a>
 ## UO.AutoSell
 
-[Українська](UO-Topic-shops-vendors#uo-autosell) · [Русский](RU-UO-Topic-shops-vendors#uo-autosell) · [English](EN-UO-Topic-shops-vendors#uo-autosell) · [Deutsch](DE-UO-Topic-shops-vendors#uo-autosell) · [Français](FR-UO-Topic-shops-vendors#uo-autosell) · [Italiano](IT-UO-Topic-shops-vendors#uo-autosell) · [Español](ES-UO-Topic-shops-vendors#uo-autosell) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uo-autosell) · [日本語](JA-UO-Topic-shops-vendors#uo-autosell) · [한국어](KO-UO-Topic-shops-vendors#uo-autosell)
+[Українська](UO-Topic-shops-vendors#uoautosell) · [Русский](RU-UO-Topic-shops-vendors#uoautosell) · [English](EN-UO-Topic-shops-vendors#uoautosell) · [Deutsch](DE-UO-Topic-shops-vendors#uoautosell) · [Français](FR-UO-Topic-shops-vendors#uoautosell) · [Italiano](IT-UO-Topic-shops-vendors#uoautosell) · [Español](ES-UO-Topic-shops-vendors#uoautosell) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uoautosell) · [日本語](JA-UO-Topic-shops-vendors#uoautosell) · [한국어](KO-UO-Topic-shops-vendors#uoautosell)
 
 <a name="uo-autosell-c-сигнатури"></a>
 ### C#-сигнатури
@@ -630,7 +630,7 @@ void - значення немає. Викликайте окремим рядк
 - Ключ правила — graphic і маска hue в Default. Повторний виклик замінює кількість та інші поля цього правила; він не додає ще один ліміт поверх попереднього. Без ціни/імені попередні обмеження цих полів знімаються.
 - Нове/оновлене правило Enabled=true. Загальний перемикач купівлі/продажу встановлюється за наявності правил, що профіль зберігається. Сам вимкнений Default-список автоматично не включається: у налаштуваннях мають бути включені і загальний режим, і список. Інші іменовані списки не змінюються.
 - Обробка починається на час вступу списку товарів. Ліміт витрачається сумарно за рядками, зіставленими одному правилу. Для кожної позиції використовується перше відповідне включене правило. Повторне відкриття магазину дає нову пропозицію та новий ліміт, доки правило активно.
-- Працює у Full з Bad Newbie; в Classic ця автоматизація вимкнена. Не підставляйте ім'я NPC або назву збереженого списку. [AutoBuyEx](UO-Topic-shops-vendors#uo-autobuyex) додає фільтри ціни/імені при купівлі; [ClearShopList](UO-Topic-shops-vendors#uo-clearshoplist) скидає обидві автоматизації повністю.
+- Працює у Full з Bad Newbie; в Classic ця автоматизація вимкнена. Не підставляйте ім'я NPC або назву збереженого списку. [AutoBuyEx](UO-Topic-shops-vendors#uoautobuyex) додає фільтри ціни/імені при купівлі; [ClearShopList](UO-Topic-shops-vendors#uoclearshoplist) скидає обидві автоматизації повністю.
 
 <a name="uo-autosell-самостійні-c-скрипти"></a>
 ### Самостійні C#-скрипти
@@ -753,7 +753,7 @@ case "autosell":
 <a name="uo-buy"></a>
 ## UO.Buy
 
-[Українська](UO-Topic-shops-vendors#uo-buy) · [Русский](RU-UO-Topic-shops-vendors#uo-buy) · [English](EN-UO-Topic-shops-vendors#uo-buy) · [Deutsch](DE-UO-Topic-shops-vendors#uo-buy) · [Français](FR-UO-Topic-shops-vendors#uo-buy) · [Italiano](IT-UO-Topic-shops-vendors#uo-buy) · [Español](ES-UO-Topic-shops-vendors#uo-buy) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uo-buy) · [日本語](JA-UO-Topic-shops-vendors#uo-buy) · [한국어](KO-UO-Topic-shops-vendors#uo-buy)
+[Українська](UO-Topic-shops-vendors#uobuy) · [Русский](RU-UO-Topic-shops-vendors#uobuy) · [English](EN-UO-Topic-shops-vendors#uobuy) · [Deutsch](DE-UO-Topic-shops-vendors#uobuy) · [Français](FR-UO-Topic-shops-vendors#uobuy) · [Italiano](IT-UO-Topic-shops-vendors#uobuy) · [Español](ES-UO-Topic-shops-vendors#uobuy) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uobuy) · [日本語](JA-UO-Topic-shops-vendors#uobuy) · [한국어](KO-UO-Topic-shops-vendors#uobuy)
 
 <a name="uo-buy-c-сигнатури"></a>
 ### C#-сигнатури
@@ -789,7 +789,7 @@ void - значення немає. Викликайте окремим рядк
 - Ключ правила — graphic і маска hue в Default. Повторний виклик замінює кількість та інші поля цього правила; він не додає ще один ліміт поверх попереднього. Без ціни/імені попередні обмеження цих полів знімаються.
 - Нове/оновлене правило Enabled=true. Загальний перемикач купівлі/продажу встановлюється за наявності правил, що профіль зберігається. Сам вимкнений Default-список автоматично не включається: у налаштуваннях мають бути включені і загальний режим, і список. Інші іменовані списки не змінюються.
 - Обробка починається на час вступу списку товарів. Ліміт витрачається сумарно за рядками, зіставленими одному правилу. Для кожної позиції використовується перше відповідне включене правило. Повторне відкриття магазину дає нову пропозицію та новий ліміт, доки правило активно.
-- Працює у Full з Bad Newbie; в Classic ця автоматизація вимкнена. Не підставляйте ім'я NPC або назву збереженого списку. [AutoBuyEx](UO-Topic-shops-vendors#uo-autobuyex) додає фільтри ціни/імені при купівлі; [ClearShopList](UO-Topic-shops-vendors#uo-clearshoplist) скидає обидві автоматизації повністю.
+- Працює у Full з Bad Newbie; в Classic ця автоматизація вимкнена. Не підставляйте ім'я NPC або назву збереженого списку. [AutoBuyEx](UO-Topic-shops-vendors#uoautobuyex) додає фільтри ціни/імені при купівлі; [ClearShopList](UO-Topic-shops-vendors#uoclearshoplist) скидає обидві автоматизації повністю.
 
 <a name="uo-buy-самостійні-c-скрипти"></a>
 ### Самостійні C#-скрипти
@@ -1007,7 +1007,7 @@ case "buy":
 <a name="uo-clearshoplist"></a>
 ## UO.ClearShopList
 
-[Українська](UO-Topic-shops-vendors#uo-clearshoplist) · [Русский](RU-UO-Topic-shops-vendors#uo-clearshoplist) · [English](EN-UO-Topic-shops-vendors#uo-clearshoplist) · [Deutsch](DE-UO-Topic-shops-vendors#uo-clearshoplist) · [Français](FR-UO-Topic-shops-vendors#uo-clearshoplist) · [Italiano](IT-UO-Topic-shops-vendors#uo-clearshoplist) · [Español](ES-UO-Topic-shops-vendors#uo-clearshoplist) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uo-clearshoplist) · [日本語](JA-UO-Topic-shops-vendors#uo-clearshoplist) · [한국어](KO-UO-Topic-shops-vendors#uo-clearshoplist)
+[Українська](UO-Topic-shops-vendors#uoclearshoplist) · [Русский](RU-UO-Topic-shops-vendors#uoclearshoplist) · [English](EN-UO-Topic-shops-vendors#uoclearshoplist) · [Deutsch](DE-UO-Topic-shops-vendors#uoclearshoplist) · [Français](FR-UO-Topic-shops-vendors#uoclearshoplist) · [Italiano](IT-UO-Topic-shops-vendors#uoclearshoplist) · [Español](ES-UO-Topic-shops-vendors#uoclearshoplist) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uoclearshoplist) · [日本語](JA-UO-Topic-shops-vendors#uoclearshoplist) · [한국어](KO-UO-Topic-shops-vendors#uoclearshoplist)
 
 <a name="uo-clearshoplist-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1149,7 +1149,7 @@ case "clearshoplist":
 <a name="uo-getautobuydelay"></a>
 ## UO.GetAutoBuyDelay
 
-[Українська](UO-Topic-shops-vendors#uo-getautobuydelay) · [Русский](RU-UO-Topic-shops-vendors#uo-getautobuydelay) · [English](EN-UO-Topic-shops-vendors#uo-getautobuydelay) · [Deutsch](DE-UO-Topic-shops-vendors#uo-getautobuydelay) · [Français](FR-UO-Topic-shops-vendors#uo-getautobuydelay) · [Italiano](IT-UO-Topic-shops-vendors#uo-getautobuydelay) · [Español](ES-UO-Topic-shops-vendors#uo-getautobuydelay) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uo-getautobuydelay) · [日本語](JA-UO-Topic-shops-vendors#uo-getautobuydelay) · [한국어](KO-UO-Topic-shops-vendors#uo-getautobuydelay)
+[Українська](UO-Topic-shops-vendors#uogetautobuydelay) · [Русский](RU-UO-Topic-shops-vendors#uogetautobuydelay) · [English](EN-UO-Topic-shops-vendors#uogetautobuydelay) · [Deutsch](DE-UO-Topic-shops-vendors#uogetautobuydelay) · [Français](FR-UO-Topic-shops-vendors#uogetautobuydelay) · [Italiano](IT-UO-Topic-shops-vendors#uogetautobuydelay) · [Español](ES-UO-Topic-shops-vendors#uogetautobuydelay) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uogetautobuydelay) · [日本語](JA-UO-Topic-shops-vendors#uogetautobuydelay) · [한국어](KO-UO-Topic-shops-vendors#uogetautobuydelay)
 
 <a name="uo-getautobuydelay-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1303,7 +1303,7 @@ case "getautobuydelay":
 <a name="uo-getautoselldelay"></a>
 ## UO.GetAutoSellDelay
 
-[Українська](UO-Topic-shops-vendors#uo-getautoselldelay) · [Русский](RU-UO-Topic-shops-vendors#uo-getautoselldelay) · [English](EN-UO-Topic-shops-vendors#uo-getautoselldelay) · [Deutsch](DE-UO-Topic-shops-vendors#uo-getautoselldelay) · [Français](FR-UO-Topic-shops-vendors#uo-getautoselldelay) · [Italiano](IT-UO-Topic-shops-vendors#uo-getautoselldelay) · [Español](ES-UO-Topic-shops-vendors#uo-getautoselldelay) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uo-getautoselldelay) · [日本語](JA-UO-Topic-shops-vendors#uo-getautoselldelay) · [한국어](KO-UO-Topic-shops-vendors#uo-getautoselldelay)
+[Українська](UO-Topic-shops-vendors#uogetautoselldelay) · [Русский](RU-UO-Topic-shops-vendors#uogetautoselldelay) · [English](EN-UO-Topic-shops-vendors#uogetautoselldelay) · [Deutsch](DE-UO-Topic-shops-vendors#uogetautoselldelay) · [Français](FR-UO-Topic-shops-vendors#uogetautoselldelay) · [Italiano](IT-UO-Topic-shops-vendors#uogetautoselldelay) · [Español](ES-UO-Topic-shops-vendors#uogetautoselldelay) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uogetautoselldelay) · [日本語](JA-UO-Topic-shops-vendors#uogetautoselldelay) · [한국어](KO-UO-Topic-shops-vendors#uogetautoselldelay)
 
 <a name="uo-getautoselldelay-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1457,7 +1457,7 @@ case "getautoselldelay":
 <a name="uo-getprice"></a>
 ## UO.GetPrice
 
-[Українська](UO-Topic-shops-vendors#uo-getprice) · [Русский](RU-UO-Topic-shops-vendors#uo-getprice) · [English](EN-UO-Topic-shops-vendors#uo-getprice) · [Deutsch](DE-UO-Topic-shops-vendors#uo-getprice) · [Français](FR-UO-Topic-shops-vendors#uo-getprice) · [Italiano](IT-UO-Topic-shops-vendors#uo-getprice) · [Español](ES-UO-Topic-shops-vendors#uo-getprice) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uo-getprice) · [日本語](JA-UO-Topic-shops-vendors#uo-getprice) · [한국어](KO-UO-Topic-shops-vendors#uo-getprice)
+[Українська](UO-Topic-shops-vendors#uogetprice) · [Русский](RU-UO-Topic-shops-vendors#uogetprice) · [English](EN-UO-Topic-shops-vendors#uogetprice) · [Deutsch](DE-UO-Topic-shops-vendors#uogetprice) · [Français](FR-UO-Topic-shops-vendors#uogetprice) · [Italiano](IT-UO-Topic-shops-vendors#uogetprice) · [Español](ES-UO-Topic-shops-vendors#uogetprice) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uogetprice) · [日本語](JA-UO-Topic-shops-vendors#uogetprice) · [한국어](KO-UO-Topic-shops-vendors#uogetprice)
 
 <a name="uo-getprice-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1607,7 +1607,7 @@ case "getprice":
 <a name="uo-getshoplist"></a>
 ## UO.GetShopList
 
-[Українська](UO-Topic-shops-vendors#uo-getshoplist) · [Русский](RU-UO-Topic-shops-vendors#uo-getshoplist) · [English](EN-UO-Topic-shops-vendors#uo-getshoplist) · [Deutsch](DE-UO-Topic-shops-vendors#uo-getshoplist) · [Français](FR-UO-Topic-shops-vendors#uo-getshoplist) · [Italiano](IT-UO-Topic-shops-vendors#uo-getshoplist) · [Español](ES-UO-Topic-shops-vendors#uo-getshoplist) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uo-getshoplist) · [日本語](JA-UO-Topic-shops-vendors#uo-getshoplist) · [한국어](KO-UO-Topic-shops-vendors#uo-getshoplist)
+[Українська](UO-Topic-shops-vendors#uogetshoplist) · [Русский](RU-UO-Topic-shops-vendors#uogetshoplist) · [English](EN-UO-Topic-shops-vendors#uogetshoplist) · [Deutsch](DE-UO-Topic-shops-vendors#uogetshoplist) · [Français](FR-UO-Topic-shops-vendors#uogetshoplist) · [Italiano](IT-UO-Topic-shops-vendors#uogetshoplist) · [Español](ES-UO-Topic-shops-vendors#uogetshoplist) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uogetshoplist) · [日本語](JA-UO-Topic-shops-vendors#uogetshoplist) · [한국어](KO-UO-Topic-shops-vendors#uogetshoplist)
 
 <a name="uo-getshoplist-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1820,7 +1820,7 @@ public InjectionValue GetShopList()
 <a name="uo-masspricemove"></a>
 ## UO.MassPriceMove
 
-[Українська](UO-Topic-shops-vendors#uo-masspricemove) · [Русский](RU-UO-Topic-shops-vendors#uo-masspricemove) · [English](EN-UO-Topic-shops-vendors#uo-masspricemove) · [Deutsch](DE-UO-Topic-shops-vendors#uo-masspricemove) · [Français](FR-UO-Topic-shops-vendors#uo-masspricemove) · [Italiano](IT-UO-Topic-shops-vendors#uo-masspricemove) · [Español](ES-UO-Topic-shops-vendors#uo-masspricemove) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uo-masspricemove) · [日本語](JA-UO-Topic-shops-vendors#uo-masspricemove) · [한국어](KO-UO-Topic-shops-vendors#uo-masspricemove)
+[Українська](UO-Topic-shops-vendors#uomasspricemove-1) · [Русский](RU-UO-Topic-shops-vendors#uomasspricemove-1) · [English](EN-UO-Topic-shops-vendors#uomasspricemove-1) · [Deutsch](DE-UO-Topic-shops-vendors#uomasspricemove-1) · [Français](FR-UO-Topic-shops-vendors#uomasspricemove-1) · [Italiano](IT-UO-Topic-shops-vendors#uomasspricemove-1) · [Español](ES-UO-Topic-shops-vendors#uomasspricemove-1) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uomasspricemove-1) · [日本語](JA-UO-Topic-shops-vendors#uomasspricemove-1) · [한국어](KO-UO-Topic-shops-vendors#uomasspricemove-1)
 
 <a name="uo-masspricemove-c-сигнатури"></a>
 ### C#-сигнатури
@@ -2134,7 +2134,7 @@ case "masspricemove":
 <a name="uo-sell"></a>
 ## UO.Sell
 
-[Українська](UO-Topic-shops-vendors#uo-sell) · [Русский](RU-UO-Topic-shops-vendors#uo-sell) · [English](EN-UO-Topic-shops-vendors#uo-sell) · [Deutsch](DE-UO-Topic-shops-vendors#uo-sell) · [Français](FR-UO-Topic-shops-vendors#uo-sell) · [Italiano](IT-UO-Topic-shops-vendors#uo-sell) · [Español](ES-UO-Topic-shops-vendors#uo-sell) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uo-sell) · [日本語](JA-UO-Topic-shops-vendors#uo-sell) · [한국어](KO-UO-Topic-shops-vendors#uo-sell)
+[Українська](UO-Topic-shops-vendors#uosell) · [Русский](RU-UO-Topic-shops-vendors#uosell) · [English](EN-UO-Topic-shops-vendors#uosell) · [Deutsch](DE-UO-Topic-shops-vendors#uosell) · [Français](FR-UO-Topic-shops-vendors#uosell) · [Italiano](IT-UO-Topic-shops-vendors#uosell) · [Español](ES-UO-Topic-shops-vendors#uosell) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uosell) · [日本語](JA-UO-Topic-shops-vendors#uosell) · [한국어](KO-UO-Topic-shops-vendors#uosell)
 
 <a name="uo-sell-c-сигнатури"></a>
 ### C#-сигнатури
@@ -2166,7 +2166,7 @@ void - значення немає. Викликайте окремим рядк
 - Ключ правила — graphic і маска hue в Default. Повторний виклик замінює кількість та інші поля цього правила; він не додає ще один ліміт поверх попереднього. Без ціни/імені попередні обмеження цих полів знімаються.
 - Нове/оновлене правило Enabled=true. Загальний перемикач купівлі/продажу встановлюється за наявності правил, що профіль зберігається. Сам вимкнений Default-список автоматично не включається: у налаштуваннях мають бути включені і загальний режим, і список. Інші іменовані списки не змінюються.
 - Обробка починається на час вступу списку товарів. Ліміт витрачається сумарно за рядками, зіставленими одному правилу. Для кожної позиції використовується перше відповідне включене правило. Повторне відкриття магазину дає нову пропозицію та новий ліміт, доки правило активно.
-- Працює у Full з Bad Newbie; в Classic ця автоматизація вимкнена. Не підставляйте ім'я NPC або назву збереженого списку. [AutoBuyEx](UO-Topic-shops-vendors#uo-autobuyex) додає фільтри ціни/імені при купівлі; [ClearShopList](UO-Topic-shops-vendors#uo-clearshoplist) скидає обидві автоматизації повністю.
+- Працює у Full з Bad Newbie; в Classic ця автоматизація вимкнена. Не підставляйте ім'я NPC або назву збереженого списку. [AutoBuyEx](UO-Topic-shops-vendors#uoautobuyex) додає фільтри ціни/імені при купівлі; [ClearShopList](UO-Topic-shops-vendors#uoclearshoplist) скидає обидві автоматизації повністю.
 
 <a name="uo-sell-самостійні-c-скрипти"></a>
 ### Самостійні C#-скрипти
@@ -2335,7 +2335,7 @@ case "sell":
 <a name="uo-sendshopreply"></a>
 ## UO.SendShopReply
 
-[Українська](UO-Topic-shops-vendors#uo-sendshopreply) · [Русский](RU-UO-Topic-shops-vendors#uo-sendshopreply) · [English](EN-UO-Topic-shops-vendors#uo-sendshopreply) · [Deutsch](DE-UO-Topic-shops-vendors#uo-sendshopreply) · [Français](FR-UO-Topic-shops-vendors#uo-sendshopreply) · [Italiano](IT-UO-Topic-shops-vendors#uo-sendshopreply) · [Español](ES-UO-Topic-shops-vendors#uo-sendshopreply) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uo-sendshopreply) · [日本語](JA-UO-Topic-shops-vendors#uo-sendshopreply) · [한국어](KO-UO-Topic-shops-vendors#uo-sendshopreply)
+[Українська](UO-Topic-shops-vendors#uosendshopreply) · [Русский](RU-UO-Topic-shops-vendors#uosendshopreply) · [English](EN-UO-Topic-shops-vendors#uosendshopreply) · [Deutsch](DE-UO-Topic-shops-vendors#uosendshopreply) · [Français](FR-UO-Topic-shops-vendors#uosendshopreply) · [Italiano](IT-UO-Topic-shops-vendors#uosendshopreply) · [Español](ES-UO-Topic-shops-vendors#uosendshopreply) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uosendshopreply) · [日本語](JA-UO-Topic-shops-vendors#uosendshopreply) · [한국어](KO-UO-Topic-shops-vendors#uosendshopreply)
 
 <a name="uo-sendshopreply-c-сигнатури"></a>
 ### C#-сигнатури
@@ -2547,7 +2547,7 @@ public void SendShopReply(InjectionValue reply) => bridge.SendShopReply(reply.To
 <a name="uo-setautobuydelay"></a>
 ## UO.SetAutoBuyDelay
 
-[Українська](UO-Topic-shops-vendors#uo-setautobuydelay) · [Русский](RU-UO-Topic-shops-vendors#uo-setautobuydelay) · [English](EN-UO-Topic-shops-vendors#uo-setautobuydelay) · [Deutsch](DE-UO-Topic-shops-vendors#uo-setautobuydelay) · [Français](FR-UO-Topic-shops-vendors#uo-setautobuydelay) · [Italiano](IT-UO-Topic-shops-vendors#uo-setautobuydelay) · [Español](ES-UO-Topic-shops-vendors#uo-setautobuydelay) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uo-setautobuydelay) · [日本語](JA-UO-Topic-shops-vendors#uo-setautobuydelay) · [한국어](KO-UO-Topic-shops-vendors#uo-setautobuydelay)
+[Українська](UO-Topic-shops-vendors#uosetautobuydelay) · [Русский](RU-UO-Topic-shops-vendors#uosetautobuydelay) · [English](EN-UO-Topic-shops-vendors#uosetautobuydelay) · [Deutsch](DE-UO-Topic-shops-vendors#uosetautobuydelay) · [Français](FR-UO-Topic-shops-vendors#uosetautobuydelay) · [Italiano](IT-UO-Topic-shops-vendors#uosetautobuydelay) · [Español](ES-UO-Topic-shops-vendors#uosetautobuydelay) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uosetautobuydelay) · [日本語](JA-UO-Topic-shops-vendors#uosetautobuydelay) · [한국어](KO-UO-Topic-shops-vendors#uosetautobuydelay)
 
 <a name="uo-setautobuydelay-c-сигнатури"></a>
 ### C#-сигнатури
@@ -2706,7 +2706,7 @@ case "setautobuydelay":
 <a name="uo-setautoselldelay"></a>
 ## UO.SetAutoSellDelay
 
-[Українська](UO-Topic-shops-vendors#uo-setautoselldelay) · [Русский](RU-UO-Topic-shops-vendors#uo-setautoselldelay) · [English](EN-UO-Topic-shops-vendors#uo-setautoselldelay) · [Deutsch](DE-UO-Topic-shops-vendors#uo-setautoselldelay) · [Français](FR-UO-Topic-shops-vendors#uo-setautoselldelay) · [Italiano](IT-UO-Topic-shops-vendors#uo-setautoselldelay) · [Español](ES-UO-Topic-shops-vendors#uo-setautoselldelay) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uo-setautoselldelay) · [日本語](JA-UO-Topic-shops-vendors#uo-setautoselldelay) · [한국어](KO-UO-Topic-shops-vendors#uo-setautoselldelay)
+[Українська](UO-Topic-shops-vendors#uosetautoselldelay) · [Русский](RU-UO-Topic-shops-vendors#uosetautoselldelay) · [English](EN-UO-Topic-shops-vendors#uosetautoselldelay) · [Deutsch](DE-UO-Topic-shops-vendors#uosetautoselldelay) · [Français](FR-UO-Topic-shops-vendors#uosetautoselldelay) · [Italiano](IT-UO-Topic-shops-vendors#uosetautoselldelay) · [Español](ES-UO-Topic-shops-vendors#uosetautoselldelay) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uosetautoselldelay) · [日本語](JA-UO-Topic-shops-vendors#uosetautoselldelay) · [한국어](KO-UO-Topic-shops-vendors#uosetautoselldelay)
 
 <a name="uo-setautoselldelay-c-сигнатури"></a>
 ### C#-сигнатури
@@ -2865,7 +2865,7 @@ case "setautoselldelay":
 <a name="uo-shop"></a>
 ## UO.Shop
 
-[Українська](UO-Topic-shops-vendors#uo-shop) · [Русский](RU-UO-Topic-shops-vendors#uo-shop) · [English](EN-UO-Topic-shops-vendors#uo-shop) · [Deutsch](DE-UO-Topic-shops-vendors#uo-shop) · [Français](FR-UO-Topic-shops-vendors#uo-shop) · [Italiano](IT-UO-Topic-shops-vendors#uo-shop) · [Español](ES-UO-Topic-shops-vendors#uo-shop) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uo-shop) · [日本語](JA-UO-Topic-shops-vendors#uo-shop) · [한국어](KO-UO-Topic-shops-vendors#uo-shop)
+[Українська](UO-Topic-shops-vendors#uoshop) · [Русский](RU-UO-Topic-shops-vendors#uoshop) · [English](EN-UO-Topic-shops-vendors#uoshop) · [Deutsch](DE-UO-Topic-shops-vendors#uoshop) · [Français](FR-UO-Topic-shops-vendors#uoshop) · [Italiano](IT-UO-Topic-shops-vendors#uoshop) · [Español](ES-UO-Topic-shops-vendors#uoshop) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uoshop) · [日本語](JA-UO-Topic-shops-vendors#uoshop) · [한국어](KO-UO-Topic-shops-vendors#uoshop)
 
 <a name="uo-shop-c-сигнатури"></a>
 ### C#-сигнатури
@@ -3003,7 +3003,7 @@ case "shop": SystemMessage(string.Join(" | ", bridge.GetShopList())); break;
 <a name="uo-vendormenu"></a>
 ## UO.VendorMenu
 
-[Українська](UO-Topic-shops-vendors#uo-vendormenu) · [Русский](RU-UO-Topic-shops-vendors#uo-vendormenu) · [English](EN-UO-Topic-shops-vendors#uo-vendormenu) · [Deutsch](DE-UO-Topic-shops-vendors#uo-vendormenu) · [Français](FR-UO-Topic-shops-vendors#uo-vendormenu) · [Italiano](IT-UO-Topic-shops-vendors#uo-vendormenu) · [Español](ES-UO-Topic-shops-vendors#uo-vendormenu) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uo-vendormenu) · [日本語](JA-UO-Topic-shops-vendors#uo-vendormenu) · [한국어](KO-UO-Topic-shops-vendors#uo-vendormenu)
+[Українська](UO-Topic-shops-vendors#uovendormenu) · [Русский](RU-UO-Topic-shops-vendors#uovendormenu) · [English](EN-UO-Topic-shops-vendors#uovendormenu) · [Deutsch](DE-UO-Topic-shops-vendors#uovendormenu) · [Français](FR-UO-Topic-shops-vendors#uovendormenu) · [Italiano](IT-UO-Topic-shops-vendors#uovendormenu) · [Español](ES-UO-Topic-shops-vendors#uovendormenu) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uovendormenu) · [日本語](JA-UO-Topic-shops-vendors#uovendormenu) · [한국어](KO-UO-Topic-shops-vendors#uovendormenu)
 
 <a name="uo-vendormenu-c-сигнатури"></a>
 ### C#-сигнатури

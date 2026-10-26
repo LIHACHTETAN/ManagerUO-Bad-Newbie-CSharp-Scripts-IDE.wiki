@@ -7,7 +7,7 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-partysay"></a>
-### [UO.PartySay](KO-UO-Topic-party#uo-partysay)
+### [UO.PartySay](KO-UO-Topic-party#uopartysay-1)
 
 [파티](KO-UO-Topic-party)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-say"></a>
-### [UO.Say](KO-UO-Topic-speech-chat#uo-say)
+### [UO.Say](KO-UO-Topic-speech-chat#uosay-1)
 
 [스피치&채팅](KO-UO-Topic-speech-chat)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-uosay"></a>
-### [UO.UOSay](KO-UO-Topic-speech-chat#uo-uosay)
+### [UO.UOSay](KO-UO-Topic-speech-chat#uouosay)
 
 [스피치&채팅](KO-UO-Topic-speech-chat)
 

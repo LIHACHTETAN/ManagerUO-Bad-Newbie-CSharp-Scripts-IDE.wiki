@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-canceltarget"></a>
-### [UO.CancelTarget](ZH-TW-UO-Topic-targeting#uo-canceltarget)
+### [UO.CancelTarget](ZH-TW-UO-Topic-targeting#uocanceltarget)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-cancelwaittarget"></a>
-### [UO.CancelWaitTarget](ZH-TW-UO-Topic-targeting#uo-cancelwaittarget)
+### [UO.CancelWaitTarget](ZH-TW-UO-Topic-targeting#uocancelwaittarget)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-clientrequestobjecttarget"></a>
-### [UO.ClientRequestObjectTarget](ZH-TW-UO-Topic-targeting#uo-clientrequestobjecttarget)
+### [UO.ClientRequestObjectTarget](ZH-TW-UO-Topic-targeting#uoclientrequestobjecttarget)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-clientrequesttiletarget"></a>
-### [UO.ClientRequestTileTarget](ZH-TW-UO-Topic-targeting#uo-clientrequesttiletarget)
+### [UO.ClientRequestTileTarget](ZH-TW-UO-Topic-targeting#uoclientrequesttiletarget)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-clienttargetresponse"></a>
-### [UO.ClientTargetResponse](ZH-TW-UO-Topic-targeting#uo-clienttargetresponse)
+### [UO.ClientTargetResponse](ZH-TW-UO-Topic-targeting#uoclienttargetresponse)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-clienttargetresponsepresent"></a>
-### [UO.ClientTargetResponsePresent](ZH-TW-UO-Topic-targeting#uo-clienttargetresponsepresent)
+### [UO.ClientTargetResponsePresent](ZH-TW-UO-Topic-targeting#uoclienttargetresponsepresent)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-iswaittargetactive"></a>
-### [UO.IsWaitTargetActive](ZH-TW-UO-Topic-targeting#uo-iswaittargetactive)
+### [UO.IsWaitTargetActive](ZH-TW-UO-Topic-targeting#uoiswaittargetactive)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-target"></a>
-### [UO.Target](ZH-TW-UO-Topic-targeting#uo-target)
+### [UO.Target](ZH-TW-UO-Topic-targeting#uotarget)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-targetbyresource"></a>
-### [UO.TargetByResource](ZH-TW-UO-Topic-targeting#uo-targetbyresource)
+### [UO.TargetByResource](ZH-TW-UO-Topic-targeting#uotargetbyresource)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-targetid"></a>
-### [UO.TargetID](ZH-TW-UO-Topic-targeting#uo-targetid)
+### [UO.TargetID](ZH-TW-UO-Topic-targeting#uotargetid)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-targeting"></a>
-### [UO.Targeting](ZH-TW-UO-Topic-targeting#uo-targeting)
+### [UO.Targeting](ZH-TW-UO-Topic-targeting#uotargeting)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-targetpresent"></a>
-### [UO.TargetPresent](ZH-TW-UO-Topic-targeting#uo-targetpresent)
+### [UO.TargetPresent](ZH-TW-UO-Topic-targeting#uotargetpresent)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-targettoobject"></a>
-### [UO.TargetToObject](ZH-TW-UO-Topic-targeting#uo-targettoobject)
+### [UO.TargetToObject](ZH-TW-UO-Topic-targeting#uotargettoobject)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-targettotile"></a>
-### [UO.TargetToTile](ZH-TW-UO-Topic-targeting#uo-targettotile)
+### [UO.TargetToTile](ZH-TW-UO-Topic-targeting#uotargettotile)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-targettoxyz"></a>
-### [UO.TargetToXYZ](ZH-TW-UO-Topic-targeting#uo-targettoxyz)
+### [UO.TargetToXYZ](ZH-TW-UO-Topic-targeting#uotargettoxyz-1)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
@@ -127,7 +127,7 @@
 
 
 <a id="api-uo-tickstarget"></a>
-### [UO.TicksTarget](ZH-TW-UO-Topic-targeting#uo-tickstarget)
+### [UO.TicksTarget](ZH-TW-UO-Topic-targeting#uotickstarget)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
@@ -135,7 +135,7 @@
 
 
 <a id="api-uo-waitforclienttargetresponse"></a>
-### [UO.WaitForClientTargetResponse](ZH-TW-UO-Topic-targeting#uo-waitforclienttargetresponse)
+### [UO.WaitForClientTargetResponse](ZH-TW-UO-Topic-targeting#uowaitforclienttargetresponse)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
@@ -143,7 +143,7 @@
 
 
 <a id="api-uo-waitfortarget"></a>
-### [UO.WaitForTarget](ZH-TW-UO-Topic-targeting#uo-waitfortarget)
+### [UO.WaitForTarget](ZH-TW-UO-Topic-targeting#uowaitfortarget)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
@@ -151,7 +151,7 @@
 
 
 <a id="api-uo-waittarget"></a>
-### [UO.WaitTarget](ZH-TW-UO-Topic-targeting#uo-waittarget)
+### [UO.WaitTarget](ZH-TW-UO-Topic-targeting#uowaittarget)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
@@ -159,7 +159,7 @@
 
 
 <a id="api-uo-waittargetground"></a>
-### [UO.WaitTargetGround](ZH-TW-UO-Topic-targeting#uo-waittargetground)
+### [UO.WaitTargetGround](ZH-TW-UO-Topic-targeting#uowaittargetground)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
@@ -167,7 +167,7 @@
 
 
 <a id="api-uo-waittargetlast"></a>
-### [UO.WaitTargetLast](ZH-TW-UO-Topic-targeting#uo-waittargetlast)
+### [UO.WaitTargetLast](ZH-TW-UO-Topic-targeting#uowaittargetlast)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
@@ -175,7 +175,7 @@
 
 
 <a id="api-uo-waittargetobject"></a>
-### [UO.WaitTargetObject](ZH-TW-UO-Topic-targeting#uo-waittargetobject)
+### [UO.WaitTargetObject](ZH-TW-UO-Topic-targeting#uowaittargetobject-1)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
@@ -183,7 +183,7 @@
 
 
 <a id="api-uo-waittargetobjecttype"></a>
-### [UO.WaitTargetObjectType](ZH-TW-UO-Topic-targeting#uo-waittargetobjecttype)
+### [UO.WaitTargetObjectType](ZH-TW-UO-Topic-targeting#uowaittargetobjecttype)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
@@ -191,7 +191,7 @@
 
 
 <a id="api-uo-waittargetself"></a>
-### [UO.WaitTargetSelf](ZH-TW-UO-Topic-targeting#uo-waittargetself)
+### [UO.WaitTargetSelf](ZH-TW-UO-Topic-targeting#uowaittargetself)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
@@ -199,7 +199,7 @@
 
 
 <a id="api-uo-waittargettile"></a>
-### [UO.WaitTargetTile](ZH-TW-UO-Topic-targeting#uo-waittargettile)
+### [UO.WaitTargetTile](ZH-TW-UO-Topic-targeting#uowaittargettile)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
@@ -207,7 +207,7 @@
 
 
 <a id="api-uo-waittargettype"></a>
-### [UO.WaitTargetType](ZH-TW-UO-Topic-targeting#uo-waittargettype)
+### [UO.WaitTargetType](ZH-TW-UO-Topic-targeting#uowaittargettype)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 

@@ -7,7 +7,7 @@
 Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
 
 <a id="api-uo-getnotoriety"></a>
-### [UO.GetNotoriety](FR-UO-Topic-mobiles#uo-getnotoriety)
+### [UO.GetNotoriety](FR-UO-Topic-mobiles#uogetnotoriety-1)
 
 [Personnages et créatures](FR-UO-Topic-mobiles)
 
@@ -15,7 +15,7 @@ Lit la réputation du personnage à partir du modèle client.
 
 
 <a id="api-uo-notoriety"></a>
-### [UO.Notoriety](FR-UO-Topic-mobiles#uo-notoriety)
+### [UO.Notoriety](FR-UO-Topic-mobiles#uonotoriety)
 
 [Personnages et créatures](FR-UO-Topic-mobiles)
 

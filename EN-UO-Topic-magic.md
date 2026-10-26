@@ -14,22 +14,22 @@ Spells, abilities and movement with magic. For targeted action, set the target i
 
 | Topic | Commands and explanations |
 | --- | --- |
-| Cast | [UO.Cast](EN-UO-Topic-magic#uo-cast) |
-| CastToObject | [UO.CastToObject](EN-UO-Topic-magic#uo-casttoobject) |
-| CastAbility | [UO.CastAbility](EN-UO-Topic-magic#uo-castability) |
-| Active Spell Ability | [UO.IsActiveSpellAbility](EN-UO-Topic-magic#uo-isactivespellability) |
-| Spell Timers | [UO.TicksSpell](EN-UO-Topic-magic#uo-ticksspell) |
+| Cast | [UO.Cast](EN-UO-Topic-magic#uocast-1) |
+| CastToObject | [UO.CastToObject](EN-UO-Topic-magic#uocasttoobject-1) |
+| CastAbility | [UO.CastAbility](EN-UO-Topic-magic#uocastability) |
+| Active Spell Ability | [UO.IsActiveSpellAbility](EN-UO-Topic-magic#uoisactivespellability) |
+| Spell Timers | [UO.TicksSpell](EN-UO-Topic-magic#uoticksspell) |
 
 <a id="все-команды-темы"></a>
 ## All theme commands
 
 ### Casting
 
-[UO.Cast](EN-UO-Topic-magic#uo-cast) · [UO.CastToObject](EN-UO-Topic-magic#uo-casttoobject) · [UO.CastAbility](EN-UO-Topic-magic#uo-castability) · [UO.IsActiveSpellAbility](EN-UO-Topic-magic#uo-isactivespellability) · [UO.TicksSpell](EN-UO-Topic-magic#uo-ticksspell)
+[UO.Cast](EN-UO-Topic-magic#uocast-1) · [UO.CastToObject](EN-UO-Topic-magic#uocasttoobject-1) · [UO.CastAbility](EN-UO-Topic-magic#uocastability) · [UO.IsActiveSpellAbility](EN-UO-Topic-magic#uoisactivespellability) · [UO.TicksSpell](EN-UO-Topic-magic#uoticksspell)
 
 ### Travel
 
-[UO.AddRecall](EN-UO-Topic-magic#uo-addrecall) · [UO.AddGate](EN-UO-Topic-magic#uo-addgate)
+[UO.AddRecall](EN-UO-Topic-magic#uoaddrecall) · [UO.AddGate](EN-UO-Topic-magic#uoaddgate)
 
 ## Examples on the topic
 
@@ -37,7 +37,7 @@ Each command card has several independent scenarios: direct code, functions and 
 
 ### UO.Cast
 
-[Parameters, result and all scenarios](EN-UO-Topic-magic#uo-cast)
+[Parameters, result and all scenarios](EN-UO-Topic-magic#uocast-1)
 
 ```csharp
 UO.CancelWaitTarget();
@@ -55,7 +55,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 
 ### UO.CastToObject
 
-[Parameters, result and all scenarios](EN-UO-Topic-magic#uo-casttoobject)
+[Parameters, result and all scenarios](EN-UO-Topic-magic#uocasttoobject-1)
 
 ```csharp
 var accepted = UO.CastToObject("Heal", "self");
@@ -69,7 +69,7 @@ UO.Print(Convert.ToString(accepted));
 <a name="uo-addgate"></a>
 ## UO.AddGate
 
-[Українська](UO-Topic-magic#uo-addgate) · [Русский](RU-UO-Topic-magic#uo-addgate) · [English](EN-UO-Topic-magic#uo-addgate) · [Deutsch](DE-UO-Topic-magic#uo-addgate) · [Français](FR-UO-Topic-magic#uo-addgate) · [Italiano](IT-UO-Topic-magic#uo-addgate) · [Español](ES-UO-Topic-magic#uo-addgate) · [繁體中文](ZH-TW-UO-Topic-magic#uo-addgate) · [日本語](JA-UO-Topic-magic#uo-addgate) · [한국어](KO-UO-Topic-magic#uo-addgate)
+[Українська](UO-Topic-magic#uoaddgate) · [Русский](RU-UO-Topic-magic#uoaddgate) · [English](EN-UO-Topic-magic#uoaddgate) · [Deutsch](DE-UO-Topic-magic#uoaddgate) · [Français](FR-UO-Topic-magic#uoaddgate) · [Italiano](IT-UO-Topic-magic#uoaddgate) · [Español](ES-UO-Topic-magic#uoaddgate) · [繁體中文](ZH-TW-UO-Topic-magic#uoaddgate) · [日本語](JA-UO-Topic-magic#uoaddgate) · [한국어](KO-UO-Topic-magic#uoaddgate)
 
 <a name="uo-addgate-c-signatures"></a>
 ### C# signatures
@@ -220,7 +220,7 @@ case "adddir":
 <a name="uo-addrecall"></a>
 ## UO.AddRecall
 
-[Українська](UO-Topic-magic#uo-addrecall) · [Русский](RU-UO-Topic-magic#uo-addrecall) · [English](EN-UO-Topic-magic#uo-addrecall) · [Deutsch](DE-UO-Topic-magic#uo-addrecall) · [Français](FR-UO-Topic-magic#uo-addrecall) · [Italiano](IT-UO-Topic-magic#uo-addrecall) · [Español](ES-UO-Topic-magic#uo-addrecall) · [繁體中文](ZH-TW-UO-Topic-magic#uo-addrecall) · [日本語](JA-UO-Topic-magic#uo-addrecall) · [한국어](KO-UO-Topic-magic#uo-addrecall)
+[Українська](UO-Topic-magic#uoaddrecall) · [Русский](RU-UO-Topic-magic#uoaddrecall) · [English](EN-UO-Topic-magic#uoaddrecall) · [Deutsch](DE-UO-Topic-magic#uoaddrecall) · [Français](FR-UO-Topic-magic#uoaddrecall) · [Italiano](IT-UO-Topic-magic#uoaddrecall) · [Español](ES-UO-Topic-magic#uoaddrecall) · [繁體中文](ZH-TW-UO-Topic-magic#uoaddrecall) · [日本語](JA-UO-Topic-magic#uoaddrecall) · [한국어](KO-UO-Topic-magic#uoaddrecall)
 
 <a name="uo-addrecall-c-signatures"></a>
 ### C# signatures
@@ -366,7 +366,7 @@ case "adddir":
 <a name="uo-cast"></a>
 ## UO.Cast
 
-[Українська](UO-Topic-magic#uo-cast) · [Русский](RU-UO-Topic-magic#uo-cast) · [English](EN-UO-Topic-magic#uo-cast) · [Deutsch](DE-UO-Topic-magic#uo-cast) · [Français](FR-UO-Topic-magic#uo-cast) · [Italiano](IT-UO-Topic-magic#uo-cast) · [Español](ES-UO-Topic-magic#uo-cast) · [繁體中文](ZH-TW-UO-Topic-magic#uo-cast) · [日本語](JA-UO-Topic-magic#uo-cast) · [한국어](KO-UO-Topic-magic#uo-cast)
+[Українська](UO-Topic-magic#uocast-1) · [Русский](RU-UO-Topic-magic#uocast-1) · [English](EN-UO-Topic-magic#uocast-1) · [Deutsch](DE-UO-Topic-magic#uocast-1) · [Français](FR-UO-Topic-magic#uocast-1) · [Italiano](IT-UO-Topic-magic#uocast-1) · [Español](ES-UO-Topic-magic#uocast-1) · [繁體中文](ZH-TW-UO-Topic-magic#uocast-1) · [日本語](JA-UO-Topic-magic#uocast-1) · [한국어](KO-UO-Topic-magic#uocast-1)
 
 <a name="uo-cast-c-signatures"></a>
 ### C# signatures
@@ -595,7 +595,7 @@ public int Cast(string spellName)
 <a name="uo-castability"></a>
 ## UO.CastAbility
 
-[Українська](UO-Topic-magic#uo-castability) · [Русский](RU-UO-Topic-magic#uo-castability) · [English](EN-UO-Topic-magic#uo-castability) · [Deutsch](DE-UO-Topic-magic#uo-castability) · [Français](FR-UO-Topic-magic#uo-castability) · [Italiano](IT-UO-Topic-magic#uo-castability) · [Español](ES-UO-Topic-magic#uo-castability) · [繁體中文](ZH-TW-UO-Topic-magic#uo-castability) · [日本語](JA-UO-Topic-magic#uo-castability) · [한국어](KO-UO-Topic-magic#uo-castability)
+[Українська](UO-Topic-magic#uocastability) · [Русский](RU-UO-Topic-magic#uocastability) · [English](EN-UO-Topic-magic#uocastability) · [Deutsch](DE-UO-Topic-magic#uocastability) · [Français](FR-UO-Topic-magic#uocastability) · [Italiano](IT-UO-Topic-magic#uocastability) · [Español](ES-UO-Topic-magic#uocastability) · [繁體中文](ZH-TW-UO-Topic-magic#uocastability) · [日本語](JA-UO-Topic-magic#uocastability) · [한국어](KO-UO-Topic-magic#uocastability)
 
 <a name="uo-castability-c-signatures"></a>
 ### C# signatures
@@ -769,7 +769,7 @@ public int UseAbility(string abilityName)
 <a name="uo-casttoobject"></a>
 ## UO.CastToObject
 
-[Українська](UO-Topic-magic#uo-casttoobject) · [Русский](RU-UO-Topic-magic#uo-casttoobject) · [English](EN-UO-Topic-magic#uo-casttoobject) · [Deutsch](DE-UO-Topic-magic#uo-casttoobject) · [Français](FR-UO-Topic-magic#uo-casttoobject) · [Italiano](IT-UO-Topic-magic#uo-casttoobject) · [Español](ES-UO-Topic-magic#uo-casttoobject) · [繁體中文](ZH-TW-UO-Topic-magic#uo-casttoobject) · [日本語](JA-UO-Topic-magic#uo-casttoobject) · [한국어](KO-UO-Topic-magic#uo-casttoobject)
+[Українська](UO-Topic-magic#uocasttoobject-1) · [Русский](RU-UO-Topic-magic#uocasttoobject-1) · [English](EN-UO-Topic-magic#uocasttoobject-1) · [Deutsch](DE-UO-Topic-magic#uocasttoobject-1) · [Français](FR-UO-Topic-magic#uocasttoobject-1) · [Italiano](IT-UO-Topic-magic#uocasttoobject-1) · [Español](ES-UO-Topic-magic#uocasttoobject-1) · [繁體中文](ZH-TW-UO-Topic-magic#uocasttoobject-1) · [日本語](JA-UO-Topic-magic#uocasttoobject-1) · [한국어](KO-UO-Topic-magic#uocasttoobject-1)
 
 <a name="uo-casttoobject-c-signatures"></a>
 ### C# signatures
@@ -950,7 +950,7 @@ case "casttoobject":
 <a name="uo-isactivespellability"></a>
 ## UO.IsActiveSpellAbility
 
-[Українська](UO-Topic-magic#uo-isactivespellability) · [Русский](RU-UO-Topic-magic#uo-isactivespellability) · [English](EN-UO-Topic-magic#uo-isactivespellability) · [Deutsch](DE-UO-Topic-magic#uo-isactivespellability) · [Français](FR-UO-Topic-magic#uo-isactivespellability) · [Italiano](IT-UO-Topic-magic#uo-isactivespellability) · [Español](ES-UO-Topic-magic#uo-isactivespellability) · [繁體中文](ZH-TW-UO-Topic-magic#uo-isactivespellability) · [日本語](JA-UO-Topic-magic#uo-isactivespellability) · [한국어](KO-UO-Topic-magic#uo-isactivespellability)
+[Українська](UO-Topic-magic#uoisactivespellability) · [Русский](RU-UO-Topic-magic#uoisactivespellability) · [English](EN-UO-Topic-magic#uoisactivespellability) · [Deutsch](DE-UO-Topic-magic#uoisactivespellability) · [Français](FR-UO-Topic-magic#uoisactivespellability) · [Italiano](IT-UO-Topic-magic#uoisactivespellability) · [Español](ES-UO-Topic-magic#uoisactivespellability) · [繁體中文](ZH-TW-UO-Topic-magic#uoisactivespellability) · [日本語](JA-UO-Topic-magic#uoisactivespellability) · [한국어](KO-UO-Topic-magic#uoisactivespellability)
 
 <a name="uo-isactivespellability-c-signatures"></a>
 ### C# signatures
@@ -1146,7 +1146,7 @@ case "isactivespellability":
 <a name="uo-ticksspell"></a>
 ## UO.TicksSpell
 
-[Українська](UO-Topic-magic#uo-ticksspell) · [Русский](RU-UO-Topic-magic#uo-ticksspell) · [English](EN-UO-Topic-magic#uo-ticksspell) · [Deutsch](DE-UO-Topic-magic#uo-ticksspell) · [Français](FR-UO-Topic-magic#uo-ticksspell) · [Italiano](IT-UO-Topic-magic#uo-ticksspell) · [Español](ES-UO-Topic-magic#uo-ticksspell) · [繁體中文](ZH-TW-UO-Topic-magic#uo-ticksspell) · [日本語](JA-UO-Topic-magic#uo-ticksspell) · [한국어](KO-UO-Topic-magic#uo-ticksspell)
+[Українська](UO-Topic-magic#uoticksspell) · [Русский](RU-UO-Topic-magic#uoticksspell) · [English](EN-UO-Topic-magic#uoticksspell) · [Deutsch](DE-UO-Topic-magic#uoticksspell) · [Français](FR-UO-Topic-magic#uoticksspell) · [Italiano](IT-UO-Topic-magic#uoticksspell) · [Español](ES-UO-Topic-magic#uoticksspell) · [繁體中文](ZH-TW-UO-Topic-magic#uoticksspell) · [日本語](JA-UO-Topic-magic#uoticksspell) · [한국어](KO-UO-Topic-magic#uoticksspell)
 
 <a name="uo-ticksspell-c-signatures"></a>
 ### C# signatures

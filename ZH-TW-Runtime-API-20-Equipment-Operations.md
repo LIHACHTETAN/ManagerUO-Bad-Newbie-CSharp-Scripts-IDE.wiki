@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-dress"></a>
-### [UO.Dress](ZH-TW-UO-Topic-character#uo-dress)
+### [UO.Dress](ZH-TW-UO-Topic-character#uodress)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-dresssavedset"></a>
-### [UO.DressSavedSet](ZH-TW-UO-Topic-character#uo-dresssavedset)
+### [UO.DressSavedSet](ZH-TW-UO-Topic-character#uodresssavedset)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-dressspeed"></a>
-### [UO.DressSpeed](ZH-TW-UO-Topic-character#uo-dressspeed)
+### [UO.DressSpeed](ZH-TW-UO-Topic-character#uodressspeed)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-equip"></a>
-### [UO.Equip](ZH-TW-UO-Topic-character#uo-equip)
+### [UO.Equip](ZH-TW-UO-Topic-character#uoequip)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-equipdressset"></a>
-### [UO.EquipDressSet](ZH-TW-UO-Topic-character#uo-equipdressset)
+### [UO.EquipDressSet](ZH-TW-UO-Topic-character#uoequipdressset)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-equipitems"></a>
-### [UO.EquipItems](ZH-TW-UO-Topic-character#uo-equipitems)
+### [UO.EquipItems](ZH-TW-UO-Topic-character#uoequipitems)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-equiplastweapon"></a>
-### [UO.EquipLastWeapon](ZH-TW-UO-Topic-character#uo-equiplastweapon)
+### [UO.EquipLastWeapon](ZH-TW-UO-Topic-character#uoequiplastweapon)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-equipt"></a>
-### [UO.EquipT](ZH-TW-UO-Topic-character#uo-equipt)
+### [UO.EquipT](ZH-TW-UO-Topic-character#uoequipt)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-getequipment"></a>
-### [UO.GetEquipment](ZH-TW-UO-Topic-character-Part-2#uo-getequipment)
+### [UO.GetEquipment](ZH-TW-UO-Topic-character-Part-2#uogetequipment)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-getlayer"></a>
-### [UO.GetLayer](ZH-TW-UO-Topic-items#uo-getlayer)
+### [UO.GetLayer](ZH-TW-UO-Topic-items#uogetlayer)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-getlayercount"></a>
-### [UO.GetLayerCount](ZH-TW-UO-Topic-world-geometry#uo-getlayercount)
+### [UO.GetLayerCount](ZH-TW-UO-Topic-world-geometry#uogetlayercount)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-getplayerstatustext"></a>
-### [UO.GetPlayerStatusText](ZH-TW-UO-Topic-character-Part-2#uo-getplayerstatustext)
+### [UO.GetPlayerStatusText](ZH-TW-UO-Topic-character-Part-2#uogetplayerstatustext)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-gettilelayer"></a>
-### [UO.GetTileLayer](ZH-TW-UO-Topic-world-geometry#uo-gettilelayer)
+### [UO.GetTileLayer](ZH-TW-UO-Topic-world-geometry#uogettilelayer)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-objatlayer"></a>
-### [UO.ObjAtLayer](ZH-TW-UO-Topic-character-Part-4#uo-objatlayer)
+### [UO.ObjAtLayer](ZH-TW-UO-Topic-character-Part-4#uoobjatlayer)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -119,14 +119,14 @@
 
 
 <a id="api-uo-objatlayerex"></a>
-### [UO.ObjAtLayerEx](ZH-TW-UO-Topic-character-Part-4#uo-objatlayerex)
+### [UO.ObjAtLayerEx](ZH-TW-UO-Topic-character-Part-4#uoobjatlayerex)
 
 讀取指定層中指定載入角色的項目/容器。
 
 傳回給定行動裝置指定層中裝備的物品的序號（ID）。
 
 <a id="api-uo-setdress"></a>
-### [UO.SetDress](ZH-TW-UO-Topic-character-Part-4#uo-setdress)
+### [UO.SetDress](ZH-TW-UO-Topic-character-Part-4#uosetdress)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -134,7 +134,7 @@
 
 
 <a id="api-uo-setdressspeed"></a>
-### [UO.SetDressSpeed](ZH-TW-UO-Topic-character-Part-4#uo-setdressspeed)
+### [UO.SetDressSpeed](ZH-TW-UO-Topic-character-Part-4#uosetdressspeed)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -142,7 +142,7 @@
 
 
 <a id="api-uo-undress"></a>
-### [UO.Undress](ZH-TW-UO-Topic-character-Part-5#uo-undress)
+### [UO.Undress](ZH-TW-UO-Topic-character-Part-5#uoundress)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -150,7 +150,7 @@
 
 
 <a id="api-uo-unequip"></a>
-### [UO.Unequip](ZH-TW-UO-Topic-character-Part-5#uo-unequip)
+### [UO.Unequip](ZH-TW-UO-Topic-character-Part-5#uounequip)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -158,7 +158,7 @@
 
 
 <a id="api-uo-unequipitems"></a>
-### [UO.UnequipItems](ZH-TW-UO-Topic-character-Part-5#uo-unequipitems)
+### [UO.UnequipItems](ZH-TW-UO-Topic-character-Part-5#uounequipitems)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -166,7 +166,7 @@
 
 
 <a id="api-uo-unsetdress"></a>
-### [UO.UnsetDress](ZH-TW-UO-Topic-character-Part-5#uo-unsetdress)
+### [UO.UnsetDress](ZH-TW-UO-Topic-character-Part-5#uounsetdress)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -174,7 +174,7 @@
 
 
 <a id="api-uo-wearitem"></a>
-### [UO.WearItem](ZH-TW-UO-Topic-character-Part-5#uo-wearitem)
+### [UO.WearItem](ZH-TW-UO-Topic-character-Part-5#uowearitem)
 
 [人物](ZH-TW-UO-Topic-character)
 

@@ -7,7 +7,7 @@
 Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
 
 <a id="api-uo-cast"></a>
-### [UO.Cast](FR-UO-Topic-magic#uo-cast)
+### [UO.Cast](FR-UO-Topic-magic#uocast-1)
 
 [Magie](FR-UO-Topic-magic)
 
@@ -15,7 +15,7 @@ Demande l'utilisation d'un sort par nom. Exactement un paramètre : spellName, p
 
 
 <a id="api-uo-castability"></a>
-### [UO.CastAbility](FR-UO-Topic-magic#uo-castability)
+### [UO.CastAbility](FR-UO-Topic-magic#uocastability)
 
 [Magie](FR-UO-Topic-magic)
 
@@ -23,7 +23,7 @@ Bascule la capacité actuellement sélectionnée de l'arme actuelle via UseAbili
 
 
 <a id="api-uo-casttoobject"></a>
-### [UO.CastToObject](FR-UO-Topic-magic#uo-casttoobject)
+### [UO.CastToObject](FR-UO-Topic-magic#uocasttoobject-1)
 
 [Magie](FR-UO-Topic-magic)
 
@@ -31,7 +31,7 @@ Place une cible d'objet en attente et envoie un sort par nom ou numérique ID.
 
 
 <a id="api-uo-isactivespellability"></a>
-### [UO.IsActiveSpellAbility](FR-UO-Topic-magic#uo-isactivespellability)
+### [UO.IsActiveSpellAbility](FR-UO-Topic-magic#uoisactivespellability)
 
 [Magie](FR-UO-Topic-magic)
 
@@ -39,7 +39,7 @@ Vérifie si le serveur a signalé l'état actif de la capacité/du sort sélecti
 
 
 <a id="api-uo-ticksspell"></a>
-### [UO.TicksSpell](FR-UO-Topic-magic#uo-ticksspell)
+### [UO.TicksSpell](FR-UO-Topic-magic#uoticksspell)
 
 [Magie](FR-UO-Topic-magic)
 

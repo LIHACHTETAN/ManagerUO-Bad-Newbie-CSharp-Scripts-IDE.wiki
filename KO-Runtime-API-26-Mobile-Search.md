@@ -7,7 +7,7 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-findbynotoriety"></a>
-### [UO.FindByNotoriety](KO-UO-Topic-search#uo-findbynotoriety)
+### [UO.FindByNotoriety](KO-UO-Topic-search#uofindbynotoriety)
 
 [검색](KO-UO-Topic-search)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-findmobile"></a>
-### [UO.FindMobile](KO-UO-Topic-search-Part-2#uo-findmobile)
+### [UO.FindMobile](KO-UO-Topic-search-Part-2#uofindmobile)
 
 결합 문자열 필터를 사용하여 가장 가까운 로드된 캐릭터/생물을 찾습니다. 플레이어 자신은 제외됩니다.
 

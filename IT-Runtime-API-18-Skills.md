@@ -7,7 +7,7 @@
 Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendenti.
 
 <a id="api-uo-getskillcap"></a>
-### [UO.GetSkillCap](IT-UO-Topic-skills#uo-getskillcap)
+### [UO.GetSkillCap](IT-UO-Topic-skills#uogetskillcap)
 
 [Abilità](IT-UO-Topic-skills)
 
@@ -15,7 +15,7 @@ Legge il limite di abilità ricevuto dal server.
 
 
 <a id="api-uo-getskillcurrentvalue"></a>
-### [UO.GetSkillCurrentValue](IT-UO-Topic-skills#uo-getskillcurrentvalue)
+### [UO.GetSkillCurrentValue](IT-UO-Topic-skills#uogetskillcurrentvalue)
 
 [Abilità](IT-UO-Topic-skills)
 
@@ -23,7 +23,7 @@ Legge il valore effettivo dell'abilità con i modificatori.
 
 
 <a id="api-uo-getskilllockstate"></a>
-### [UO.GetSkillLockState](IT-UO-Topic-skills#uo-getskilllockstate)
+### [UO.GetSkillLockState](IT-UO-Topic-skills#uogetskilllockstate)
 
 [Abilità](IT-UO-Topic-skills)
 
@@ -31,7 +31,7 @@ Legge la modalità di cambio abilità locale.
 
 
 <a id="api-uo-getskillvalue"></a>
-### [UO.GetSkillValue](IT-UO-Topic-skills#uo-getskillvalue)
+### [UO.GetSkillValue](IT-UO-Topic-skills#uogetskillvalue-1)
 
 [Abilità](IT-UO-Topic-skills)
 
@@ -39,7 +39,7 @@ Legge il valore base dell'abilità senza modificatori.
 
 
 <a id="api-uo-setskilllockstate"></a>
-### [UO.SetSkillLockState](IT-UO-Topic-skills#uo-setskilllockstate)
+### [UO.SetSkillLockState](IT-UO-Topic-skills#uosetskilllockstate)
 
 [Abilità](IT-UO-Topic-skills)
 
@@ -47,7 +47,7 @@ Richiede una modifica alla modalità abilità.
 
 
 <a id="api-uo-skilllockstate"></a>
-### [UO.SkillLockState](IT-UO-Topic-skills#uo-skilllockstate)
+### [UO.SkillLockState](IT-UO-Topic-skills#uoskilllockstate)
 
 [Abilità](IT-UO-Topic-skills)
 
@@ -55,7 +55,7 @@ Richiede una modifica alla modalità abilità.
 
 
 <a id="api-uo-skillval"></a>
-### [UO.SkillVal](IT-UO-Topic-skills#uo-skillval)
+### [UO.SkillVal](IT-UO-Topic-skills#uoskillval)
 
 [Abilità](IT-UO-Topic-skills)
 
@@ -63,7 +63,7 @@ Legge il valore ereditato di un'abilità o la sua modalità/crescita.
 
 
 <a id="api-uo-ticksskill"></a>
-### [UO.TicksSkill](IT-UO-Topic-skills#uo-ticksskill)
+### [UO.TicksSkill](IT-UO-Topic-skills#uoticksskill)
 
 [Abilità](IT-UO-Topic-skills)
 
@@ -71,7 +71,7 @@ Legge il contrassegno salvato TicksSkill.
 
 
 <a id="api-uo-useskill"></a>
-### [UO.UseSkill](IT-UO-Topic-skills#uo-useskill)
+### [UO.UseSkill](IT-UO-Topic-skills#uouseskill-1)
 
 [Abilità](IT-UO-Topic-skills)
 

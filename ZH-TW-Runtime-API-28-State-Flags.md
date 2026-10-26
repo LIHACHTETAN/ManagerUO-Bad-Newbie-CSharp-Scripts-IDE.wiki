@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-alive"></a>
-### [UO.Alive](ZH-TW-UO-Topic-character#uo-alive)
+### [UO.Alive](ZH-TW-UO-Topic-character#uoalive)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-dead"></a>
-### [UO.Dead](ZH-TW-UO-Topic-character#uo-dead)
+### [UO.Dead](ZH-TW-UO-Topic-character#uodead)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-getalive"></a>
-### [UO.GetAlive](ZH-TW-UO-Topic-character#uo-getalive)
+### [UO.GetAlive](ZH-TW-UO-Topic-character#uogetalive)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-getdead"></a>
-### [UO.GetDead](ZH-TW-UO-Topic-character#uo-getdead)
+### [UO.GetDead](ZH-TW-UO-Topic-character#uogetdead)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-gethidden"></a>
-### [UO.GetHidden](ZH-TW-UO-Topic-character-Part-2#uo-gethidden)
+### [UO.GetHidden](ZH-TW-UO-Topic-character-Part-2#uogethidden)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-getpoisoned"></a>
-### [UO.GetPoisoned](ZH-TW-UO-Topic-character-Part-2#uo-getpoisoned)
+### [UO.GetPoisoned](ZH-TW-UO-Topic-character-Part-2#uogetpoisoned)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-hidden"></a>
-### [UO.Hidden](ZH-TW-UO-Topic-character-Part-3#uo-hidden)
+### [UO.Hidden](ZH-TW-UO-Topic-character-Part-3#uohidden)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-isalive"></a>
-### [UO.IsAlive](ZH-TW-UO-Topic-character-Part-3#uo-isalive)
+### [UO.IsAlive](ZH-TW-UO-Topic-character-Part-3#uoisalive)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-isdead"></a>
-### [UO.IsDead](ZH-TW-UO-Topic-character-Part-3#uo-isdead)
+### [UO.IsDead](ZH-TW-UO-Topic-character-Part-3#uoisdead)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-ishidden"></a>
-### [UO.IsHidden](ZH-TW-UO-Topic-character-Part-3#uo-ishidden)
+### [UO.IsHidden](ZH-TW-UO-Topic-character-Part-3#uoishidden)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-ispoisoned"></a>
-### [UO.IsPoisoned](ZH-TW-UO-Topic-character-Part-3#uo-ispoisoned)
+### [UO.IsPoisoned](ZH-TW-UO-Topic-character-Part-3#uoispoisoned)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-poison"></a>
-### [UO.Poison](ZH-TW-UO-Topic-character-Part-4#uo-poison)
+### [UO.Poison](ZH-TW-UO-Topic-character-Part-4#uopoison)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-poisoned"></a>
-### [UO.Poisoned](ZH-TW-UO-Topic-character-Part-4#uo-poisoned)
+### [UO.Poisoned](ZH-TW-UO-Topic-character-Part-4#uopoisoned)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-ticksdead"></a>
-### [UO.TicksDead](ZH-TW-UO-Topic-character-Part-4#uo-ticksdead)
+### [UO.TicksDead](ZH-TW-UO-Topic-character-Part-4#uoticksdead)
 
 [人物](ZH-TW-UO-Topic-character)
 

@@ -17,7 +17,7 @@ La casse des clés est significative. La forme courte et `(globalRegion, varName
 Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
 
 <a id="api-uo-clearbadlocationlist"></a>
-### [UO.ClearBadLocationList](FR-UO-Topic-search#uo-clearbadlocationlist)
+### [UO.ClearBadLocationList](FR-UO-Topic-search#uoclearbadlocationlist)
 
 [Rechercher](FR-UO-Topic-search)
 
@@ -25,7 +25,7 @@ Supprime toutes les paires enregistrées par SetBadLocation.
 
 
 <a id="api-uo-clearbadobjectlist"></a>
-### [UO.ClearBadObjectList](FR-UO-Topic-search#uo-clearbadobjectlist)
+### [UO.ClearBadObjectList](FR-UO-Topic-search#uoclearbadobjectlist)
 
 [Rechercher](FR-UO-Topic-search)
 
@@ -33,14 +33,14 @@ Supprime toutes les règles type/hue/radius ajoutées par SetBadObject dans le r
 
 
 <a id="api-uo-getglobal"></a>
-### [UO.GetGlobal](FR-UO-Topic-profiles-configuration#uo-getglobal)
+### [UO.GetGlobal](FR-UO-Topic-profiles-configuration#uogetglobal-1)
 
 [Profils et configuration](FR-UO-Topic-profiles-configuration)
 
 Renvoie la valeur de la variable globale VarName à partir du GlobalRegion spécifié.
 
 <a id="api-uo-glistclear"></a>
-### [UO.GListClear](FR-UO-Topic-profiles-configuration#uo-glistclear)
+### [UO.GListClear](FR-UO-Topic-profiles-configuration#uoglistclear)
 
 [Profils et configuration](FR-UO-Topic-profiles-configuration)
 
@@ -48,7 +48,7 @@ Efface toute la liste temporaire avant une nouvelle série d'actions.
 
 
 <a id="api-uo-glistget"></a>
-### [UO.GListGet](FR-UO-Topic-profiles-configuration#uo-glistget)
+### [UO.GListGet](FR-UO-Topic-profiles-configuration#uoglistget)
 
 [Profils et configuration](FR-UO-Topic-profiles-configuration)
 
@@ -56,7 +56,7 @@ Lit une valeur dans une liste temporaire par nom de règle ou de compteur.
 
 
 <a id="api-uo-glistposname"></a>
-### [UO.GListPosName](FR-UO-Topic-profiles-configuration#uo-glistposname)
+### [UO.GListPosName](FR-UO-Topic-profiles-configuration#uoglistposname)
 
 [Profils et configuration](FR-UO-Topic-profiles-configuration)
 
@@ -64,7 +64,7 @@ Lit le nom de l'enregistrement par sa position pour énumérer les règles.
 
 
 <a id="api-uo-glistposvalue"></a>
-### [UO.GListPosValue](FR-UO-Topic-profiles-configuration#uo-glistposvalue)
+### [UO.GListPosValue](FR-UO-Topic-profiles-configuration#uoglistposvalue)
 
 [Profils et configuration](FR-UO-Topic-profiles-configuration)
 
@@ -72,7 +72,7 @@ Lit la valeur d'une entrée par position, telle que graphic, à partir d'une lis
 
 
 <a id="api-uo-glistset"></a>
-### [UO.GListSet](FR-UO-Topic-profiles-configuration#uo-glistset)
+### [UO.GListSet](FR-UO-Topic-profiles-configuration#uoglistset)
 
 [Profils et configuration](FR-UO-Topic-profiles-configuration)
 
@@ -80,7 +80,7 @@ Lit la valeur d'une entrée par position, telle que graphic, à partir d'une lis
 
 
 <a id="api-uo-glistsize"></a>
-### [UO.GListSize](FR-UO-Topic-profiles-configuration#uo-glistsize)
+### [UO.GListSize](FR-UO-Topic-profiles-configuration#uoglistsize)
 
 [Profils et configuration](FR-UO-Topic-profiles-configuration)
 
@@ -88,7 +88,7 @@ Compte les entrées nommées dans une liste temporaire pour vérifier le vide ou
 
 
 <a id="api-uo-partymemberslist"></a>
-### [UO.PartyMembersList](FR-UO-Topic-party#uo-partymemberslist)
+### [UO.PartyMembersList](FR-UO-Topic-party#uopartymemberslist-1)
 
 [Groupe](FR-UO-Topic-party)
 
@@ -96,7 +96,7 @@ Bridge filtre les entrées Party.Members non vides et les stocke serial dans l'o
 
 
 <a id="api-uo-setglobal"></a>
-### [UO.SetGlobal](FR-UO-Topic-profiles-configuration#uo-setglobal)
+### [UO.SetGlobal](FR-UO-Topic-profiles-configuration#uosetglobal-1)
 
 [Profils et configuration](FR-UO-Topic-profiles-configuration)
 

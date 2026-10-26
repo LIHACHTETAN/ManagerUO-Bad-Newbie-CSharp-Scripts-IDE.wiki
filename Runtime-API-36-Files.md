@@ -7,7 +7,7 @@
 Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
 
 <a id="api-uo-changeprofile"></a>
-### [UO.ChangeProfile](UO-Topic-profiles-configuration#uo-changeprofile)
+### [UO.ChangeProfile](UO-Topic-profiles-configuration#uochangeprofile)
 
 [Профілі та конфігурація](UO-Topic-profiles-configuration)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-extchangeprofile"></a>
-### [UO.ExtChangeProfile](UO-Topic-profiles-configuration#uo-extchangeprofile)
+### [UO.ExtChangeProfile](UO-Topic-profiles-configuration#uoextchangeprofile)
 
 [Профілі та конфігурація](UO-Topic-profiles-configuration)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-getprofile"></a>
-### [UO.GetProfile](UO-Topic-profiles-configuration#uo-getprofile)
+### [UO.GetProfile](UO-Topic-profiles-configuration#uogetprofile)
 
 [Профілі та конфігурація](UO-Topic-profiles-configuration)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-loadhotkeys"></a>
-### [UO.LoadHotkeys](UO-Topic-profiles-configuration#uo-loadhotkeys)
+### [UO.LoadHotkeys](UO-Topic-profiles-configuration#uoloadhotkeys)
 
 [Профілі та конфігурація](UO-Topic-profiles-configuration)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-profilename"></a>
-### [UO.ProfileName](UO-Topic-profiles-configuration#uo-profilename)
+### [UO.ProfileName](UO-Topic-profiles-configuration#uoprofilename)
 
 [Профілі та конфігурація](UO-Topic-profiles-configuration)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-profileshardname"></a>
-### [UO.ProfileShardName](UO-Topic-profiles-configuration#uo-profileshardname)
+### [UO.ProfileShardName](UO-Topic-profiles-configuration#uoprofileshardname)
 
 [Профілі та конфігурація](UO-Topic-profiles-configuration)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-reqprofile"></a>
-### [UO.ReqProfile](UO-Topic-profiles-configuration#uo-reqprofile)
+### [UO.ReqProfile](UO-Topic-profiles-configuration#uoreqprofile)
 
 [Профілі та конфігурація](UO-Topic-profiles-configuration)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-resetprofile"></a>
-### [UO.ResetProfile](UO-Topic-profiles-configuration#uo-resetprofile)
+### [UO.ResetProfile](UO-Topic-profiles-configuration#uoresetprofile)
 
 [Профілі та конфігурація](UO-Topic-profiles-configuration)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-saveconfig"></a>
-### [UO.SaveConfig](UO-Topic-profiles-configuration#uo-saveconfig)
+### [UO.SaveConfig](UO-Topic-profiles-configuration#uosaveconfig)
 
 [Профілі та конфігурація](UO-Topic-profiles-configuration)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-savehotkeys"></a>
-### [UO.SaveHotkeys](UO-Topic-profiles-configuration#uo-savehotkeys)
+### [UO.SaveHotkeys](UO-Topic-profiles-configuration#uosavehotkeys)
 
 [Профілі та конфігурація](UO-Topic-profiles-configuration)
 

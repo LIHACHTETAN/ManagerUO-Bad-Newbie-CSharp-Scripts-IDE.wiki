@@ -10,29 +10,29 @@ Character speech, emotions, chat channels and filters. Local message printing in
 
 | Topic | Commands and explanations |
 | --- | --- |
-| Say | [UO.Say](EN-UO-Topic-speech-chat#uo-say) |
-| SayU | [UO.SayU](EN-UO-Topic-speech-chat#uo-sayu) |
-| UOSay | [UO.UOSay](EN-UO-Topic-speech-chat#uo-uosay) |
-| Emote | [UO.EmoteAction](EN-UO-Topic-speech-chat#uo-emoteaction) · [UO.Bow](EN-UO-Topic-speech-chat#uo-bow) · [UO.Salute](EN-UO-Topic-speech-chat#uo-salute) |
-| Speech Filters | [UO.FilterSpeech](EN-UO-Topic-speech-chat#uo-filterspeech) |
-| Global Chat | [UO.GlobalChatSendMsg](EN-UO-Topic-speech-chat#uo-globalchatsendmsg) · [UO.GlobalChatActiveChannel](EN-UO-Topic-speech-chat#uo-globalchatactivechannel) |
-| Channels | [UO.GlobalChatChannelsList](EN-UO-Topic-speech-chat#uo-globalchatchannelslist) · [UO.GlobalChatJoinChannel](EN-UO-Topic-speech-chat#uo-globalchatjoinchannel) · [UO.GlobalChatLeaveChannel](EN-UO-Topic-speech-chat#uo-globalchatleavechannel) |
-| Ignore Users | [UO.AddChatUserIgnore](EN-UO-Topic-speech-chat#uo-addchatuserignore) · [UO.ClearChatUserIgnore](EN-UO-Topic-speech-chat#uo-clearchatuserignore) |
+| Say | [UO.Say](EN-UO-Topic-speech-chat#uosay-1) |
+| SayU | [UO.SayU](EN-UO-Topic-speech-chat#uosayu) |
+| UOSay | [UO.UOSay](EN-UO-Topic-speech-chat#uouosay) |
+| Emote | [UO.EmoteAction](EN-UO-Topic-speech-chat#uoemoteaction) · [UO.Bow](EN-UO-Topic-speech-chat#uobow) · [UO.Salute](EN-UO-Topic-speech-chat#uosalute) |
+| Speech Filters | [UO.FilterSpeech](EN-UO-Topic-speech-chat#uofilterspeech) |
+| Global Chat | [UO.GlobalChatSendMsg](EN-UO-Topic-speech-chat#uoglobalchatsendmsg-1) · [UO.GlobalChatActiveChannel](EN-UO-Topic-speech-chat#uoglobalchatactivechannel) |
+| Channels | [UO.GlobalChatChannelsList](EN-UO-Topic-speech-chat#uoglobalchatchannelslist) · [UO.GlobalChatJoinChannel](EN-UO-Topic-speech-chat#uoglobalchatjoinchannel) · [UO.GlobalChatLeaveChannel](EN-UO-Topic-speech-chat#uoglobalchatleavechannel) |
+| Ignore Users | [UO.AddChatUserIgnore](EN-UO-Topic-speech-chat#uoaddchatuserignore) · [UO.ClearChatUserIgnore](EN-UO-Topic-speech-chat#uoclearchatuserignore) |
 
 <a id="все-команды-темы"></a>
 ## All theme commands
 
 ### Speech
 
-[UO.Say](EN-UO-Topic-speech-chat#uo-say) · [UO.SayU](EN-UO-Topic-speech-chat#uo-sayu) · [UO.UOSay](EN-UO-Topic-speech-chat#uo-uosay) · [UO.UOSayColor](EN-UO-Topic-speech-chat#uo-uosaycolor) · [UO.Msg](EN-UO-Topic-speech-chat#uo-msg) · [UO.UOAMessage](EN-UO-Topic-speech-chat#uo-uoamessage) · [UO.FixTalk](EN-UO-Topic-speech-chat#uo-fixtalk)
+[UO.Say](EN-UO-Topic-speech-chat#uosay-1) · [UO.SayU](EN-UO-Topic-speech-chat#uosayu) · [UO.UOSay](EN-UO-Topic-speech-chat#uouosay) · [UO.UOSayColor](EN-UO-Topic-speech-chat#uouosaycolor) · [UO.Msg](EN-UO-Topic-speech-chat#uomsg) · [UO.UOAMessage](EN-UO-Topic-speech-chat#uouoamessage) · [UO.FixTalk](EN-UO-Topic-speech-chat#uofixtalk)
 
 ### Emote
 
-[UO.Bow](EN-UO-Topic-speech-chat#uo-bow) · [UO.Salute](EN-UO-Topic-speech-chat#uo-salute) · [UO.EmoteAction](EN-UO-Topic-speech-chat#uo-emoteaction)
+[UO.Bow](EN-UO-Topic-speech-chat#uobow) · [UO.Salute](EN-UO-Topic-speech-chat#uosalute) · [UO.EmoteAction](EN-UO-Topic-speech-chat#uoemoteaction)
 
 ### Filters / Channels
 
-[UO.FilterSpeech](EN-UO-Topic-speech-chat#uo-filterspeech) · [UO.AddChatUserIgnore](EN-UO-Topic-speech-chat#uo-addchatuserignore) · [UO.ClearChatUserIgnore](EN-UO-Topic-speech-chat#uo-clearchatuserignore) · [UO.GlobalChatActiveChannel](EN-UO-Topic-speech-chat#uo-globalchatactivechannel) · [UO.GlobalChatChannelsList](EN-UO-Topic-speech-chat#uo-globalchatchannelslist) · [UO.GlobalChatJoinChannel](EN-UO-Topic-speech-chat#uo-globalchatjoinchannel) · [UO.GlobalChatLeaveChannel](EN-UO-Topic-speech-chat#uo-globalchatleavechannel) · [UO.GlobalChatSendMsg](EN-UO-Topic-speech-chat#uo-globalchatsendmsg)
+[UO.FilterSpeech](EN-UO-Topic-speech-chat#uofilterspeech) · [UO.AddChatUserIgnore](EN-UO-Topic-speech-chat#uoaddchatuserignore) · [UO.ClearChatUserIgnore](EN-UO-Topic-speech-chat#uoclearchatuserignore) · [UO.GlobalChatActiveChannel](EN-UO-Topic-speech-chat#uoglobalchatactivechannel) · [UO.GlobalChatChannelsList](EN-UO-Topic-speech-chat#uoglobalchatchannelslist) · [UO.GlobalChatJoinChannel](EN-UO-Topic-speech-chat#uoglobalchatjoinchannel) · [UO.GlobalChatLeaveChannel](EN-UO-Topic-speech-chat#uoglobalchatleavechannel) · [UO.GlobalChatSendMsg](EN-UO-Topic-speech-chat#uoglobalchatsendmsg-1)
 
 ## Examples on the topic
 
@@ -40,7 +40,7 @@ Each command card has several independent scenarios: direct code, functions and 
 
 ### UO.Say
 
-[Parameters, result and all scenarios](EN-UO-Topic-speech-chat#uo-say)
+[Parameters, result and all scenarios](EN-UO-Topic-speech-chat#uosay-1)
 
 ```csharp
 if (Truth(UO.Connected()))
@@ -53,7 +53,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 
 ### UO.GlobalChatSendMsg
 
-[Parameters, result and all scenarios](EN-UO-Topic-speech-chat#uo-globalchatsendmsg)
+[Parameters, result and all scenarios](EN-UO-Topic-speech-chat#uoglobalchatsendmsg-1)
 
 ```csharp
 UO.GlobalChatSendMsg("Hello");
@@ -66,7 +66,7 @@ UO.GlobalChatSendMsg("Hello");
 <a name="uo-addchatuserignore"></a>
 ## UO.AddChatUserIgnore
 
-[Українська](UO-Topic-speech-chat#uo-addchatuserignore) · [Русский](RU-UO-Topic-speech-chat#uo-addchatuserignore) · [English](EN-UO-Topic-speech-chat#uo-addchatuserignore) · [Deutsch](DE-UO-Topic-speech-chat#uo-addchatuserignore) · [Français](FR-UO-Topic-speech-chat#uo-addchatuserignore) · [Italiano](IT-UO-Topic-speech-chat#uo-addchatuserignore) · [Español](ES-UO-Topic-speech-chat#uo-addchatuserignore) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-addchatuserignore) · [日本語](JA-UO-Topic-speech-chat#uo-addchatuserignore) · [한국어](KO-UO-Topic-speech-chat#uo-addchatuserignore)
+[Українська](UO-Topic-speech-chat#uoaddchatuserignore) · [Русский](RU-UO-Topic-speech-chat#uoaddchatuserignore) · [English](EN-UO-Topic-speech-chat#uoaddchatuserignore) · [Deutsch](DE-UO-Topic-speech-chat#uoaddchatuserignore) · [Français](FR-UO-Topic-speech-chat#uoaddchatuserignore) · [Italiano](IT-UO-Topic-speech-chat#uoaddchatuserignore) · [Español](ES-UO-Topic-speech-chat#uoaddchatuserignore) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uoaddchatuserignore) · [日本語](JA-UO-Topic-speech-chat#uoaddchatuserignore) · [한국어](KO-UO-Topic-speech-chat#uoaddchatuserignore)
 
 <a name="uo-addchatuserignore-c-signatures"></a>
 ### C# signatures
@@ -202,7 +202,7 @@ case "addchatuserignore": bridge.AddChatUserIgnore(Text(0)); return InjectionVal
 <a name="uo-bow"></a>
 ## UO.Bow
 
-[Українська](UO-Topic-speech-chat#uo-bow) · [Русский](RU-UO-Topic-speech-chat#uo-bow) · [English](EN-UO-Topic-speech-chat#uo-bow) · [Deutsch](DE-UO-Topic-speech-chat#uo-bow) · [Français](FR-UO-Topic-speech-chat#uo-bow) · [Italiano](IT-UO-Topic-speech-chat#uo-bow) · [Español](ES-UO-Topic-speech-chat#uo-bow) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-bow) · [日本語](JA-UO-Topic-speech-chat#uo-bow) · [한국어](KO-UO-Topic-speech-chat#uo-bow)
+[Українська](UO-Topic-speech-chat#uobow) · [Русский](RU-UO-Topic-speech-chat#uobow) · [English](EN-UO-Topic-speech-chat#uobow) · [Deutsch](DE-UO-Topic-speech-chat#uobow) · [Français](FR-UO-Topic-speech-chat#uobow) · [Italiano](IT-UO-Topic-speech-chat#uobow) · [Español](ES-UO-Topic-speech-chat#uobow) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uobow) · [日本語](JA-UO-Topic-speech-chat#uobow) · [한국어](KO-UO-Topic-speech-chat#uobow)
 
 <a name="uo-bow-c-signatures"></a>
 ### C# signatures
@@ -346,7 +346,7 @@ case "bow": bridge.Bow(); return InjectionValue.Unit;
 <a name="uo-clearchatuserignore"></a>
 ## UO.ClearChatUserIgnore
 
-[Українська](UO-Topic-speech-chat#uo-clearchatuserignore) · [Русский](RU-UO-Topic-speech-chat#uo-clearchatuserignore) · [English](EN-UO-Topic-speech-chat#uo-clearchatuserignore) · [Deutsch](DE-UO-Topic-speech-chat#uo-clearchatuserignore) · [Français](FR-UO-Topic-speech-chat#uo-clearchatuserignore) · [Italiano](IT-UO-Topic-speech-chat#uo-clearchatuserignore) · [Español](ES-UO-Topic-speech-chat#uo-clearchatuserignore) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-clearchatuserignore) · [日本語](JA-UO-Topic-speech-chat#uo-clearchatuserignore) · [한국어](KO-UO-Topic-speech-chat#uo-clearchatuserignore)
+[Українська](UO-Topic-speech-chat#uoclearchatuserignore) · [Русский](RU-UO-Topic-speech-chat#uoclearchatuserignore) · [English](EN-UO-Topic-speech-chat#uoclearchatuserignore) · [Deutsch](DE-UO-Topic-speech-chat#uoclearchatuserignore) · [Français](FR-UO-Topic-speech-chat#uoclearchatuserignore) · [Italiano](IT-UO-Topic-speech-chat#uoclearchatuserignore) · [Español](ES-UO-Topic-speech-chat#uoclearchatuserignore) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uoclearchatuserignore) · [日本語](JA-UO-Topic-speech-chat#uoclearchatuserignore) · [한국어](KO-UO-Topic-speech-chat#uoclearchatuserignore)
 
 <a name="uo-clearchatuserignore-c-signatures"></a>
 ### C# signatures
@@ -481,7 +481,7 @@ case "clearchatuserignore": bridge.ClearChatUserIgnore(); return InjectionValue.
 <a name="uo-emoteaction"></a>
 ## UO.EmoteAction
 
-[Українська](UO-Topic-speech-chat#uo-emoteaction) · [Русский](RU-UO-Topic-speech-chat#uo-emoteaction) · [English](EN-UO-Topic-speech-chat#uo-emoteaction) · [Deutsch](DE-UO-Topic-speech-chat#uo-emoteaction) · [Français](FR-UO-Topic-speech-chat#uo-emoteaction) · [Italiano](IT-UO-Topic-speech-chat#uo-emoteaction) · [Español](ES-UO-Topic-speech-chat#uo-emoteaction) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-emoteaction) · [日本語](JA-UO-Topic-speech-chat#uo-emoteaction) · [한국어](KO-UO-Topic-speech-chat#uo-emoteaction)
+[Українська](UO-Topic-speech-chat#uoemoteaction) · [Русский](RU-UO-Topic-speech-chat#uoemoteaction) · [English](EN-UO-Topic-speech-chat#uoemoteaction) · [Deutsch](DE-UO-Topic-speech-chat#uoemoteaction) · [Français](FR-UO-Topic-speech-chat#uoemoteaction) · [Italiano](IT-UO-Topic-speech-chat#uoemoteaction) · [Español](ES-UO-Topic-speech-chat#uoemoteaction) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uoemoteaction) · [日本語](JA-UO-Topic-speech-chat#uoemoteaction) · [한국어](KO-UO-Topic-speech-chat#uoemoteaction)
 
 <a name="uo-emoteaction-c-signatures"></a>
 ### C# signatures
@@ -616,7 +616,7 @@ case "emoteaction": bridge.EmoteAction(Text(0)); break;
 <a name="uo-filterspeech"></a>
 ## UO.FilterSpeech
 
-[Українська](UO-Topic-speech-chat#uo-filterspeech) · [Русский](RU-UO-Topic-speech-chat#uo-filterspeech) · [English](EN-UO-Topic-speech-chat#uo-filterspeech) · [Deutsch](DE-UO-Topic-speech-chat#uo-filterspeech) · [Français](FR-UO-Topic-speech-chat#uo-filterspeech) · [Italiano](IT-UO-Topic-speech-chat#uo-filterspeech) · [Español](ES-UO-Topic-speech-chat#uo-filterspeech) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-filterspeech) · [日本語](JA-UO-Topic-speech-chat#uo-filterspeech) · [한국어](KO-UO-Topic-speech-chat#uo-filterspeech)
+[Українська](UO-Topic-speech-chat#uofilterspeech) · [Русский](RU-UO-Topic-speech-chat#uofilterspeech) · [English](EN-UO-Topic-speech-chat#uofilterspeech) · [Deutsch](DE-UO-Topic-speech-chat#uofilterspeech) · [Français](FR-UO-Topic-speech-chat#uofilterspeech) · [Italiano](IT-UO-Topic-speech-chat#uofilterspeech) · [Español](ES-UO-Topic-speech-chat#uofilterspeech) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uofilterspeech) · [日本語](JA-UO-Topic-speech-chat#uofilterspeech) · [한국어](KO-UO-Topic-speech-chat#uofilterspeech)
 
 <a name="uo-filterspeech-c-signatures"></a>
 ### C# signatures
@@ -770,7 +770,7 @@ case "filterspeech": state.SpeechFilter = arguments.Length == 0 || Arg(0) != 0 ?
 <a name="uo-fixtalk"></a>
 ## UO.FixTalk
 
-[Українська](UO-Topic-speech-chat#uo-fixtalk) · [Русский](RU-UO-Topic-speech-chat#uo-fixtalk) · [English](EN-UO-Topic-speech-chat#uo-fixtalk) · [Deutsch](DE-UO-Topic-speech-chat#uo-fixtalk) · [Français](FR-UO-Topic-speech-chat#uo-fixtalk) · [Italiano](IT-UO-Topic-speech-chat#uo-fixtalk) · [Español](ES-UO-Topic-speech-chat#uo-fixtalk) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-fixtalk) · [日本語](JA-UO-Topic-speech-chat#uo-fixtalk) · [한국어](KO-UO-Topic-speech-chat#uo-fixtalk)
+[Українська](UO-Topic-speech-chat#uofixtalk) · [Русский](RU-UO-Topic-speech-chat#uofixtalk) · [English](EN-UO-Topic-speech-chat#uofixtalk) · [Deutsch](DE-UO-Topic-speech-chat#uofixtalk) · [Français](FR-UO-Topic-speech-chat#uofixtalk) · [Italiano](IT-UO-Topic-speech-chat#uofixtalk) · [Español](ES-UO-Topic-speech-chat#uofixtalk) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uofixtalk) · [日本語](JA-UO-Topic-speech-chat#uofixtalk) · [한국어](KO-UO-Topic-speech-chat#uofixtalk)
 
 <a name="uo-fixtalk-c-signatures"></a>
 ### C# signatures
@@ -917,7 +917,7 @@ case "boxhack":
 <a name="uo-globalchatactivechannel"></a>
 ## UO.GlobalChatActiveChannel
 
-[Українська](UO-Topic-speech-chat#uo-globalchatactivechannel) · [Русский](RU-UO-Topic-speech-chat#uo-globalchatactivechannel) · [English](EN-UO-Topic-speech-chat#uo-globalchatactivechannel) · [Deutsch](DE-UO-Topic-speech-chat#uo-globalchatactivechannel) · [Français](FR-UO-Topic-speech-chat#uo-globalchatactivechannel) · [Italiano](IT-UO-Topic-speech-chat#uo-globalchatactivechannel) · [Español](ES-UO-Topic-speech-chat#uo-globalchatactivechannel) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-globalchatactivechannel) · [日本語](JA-UO-Topic-speech-chat#uo-globalchatactivechannel) · [한국어](KO-UO-Topic-speech-chat#uo-globalchatactivechannel)
+[Українська](UO-Topic-speech-chat#uoglobalchatactivechannel) · [Русский](RU-UO-Topic-speech-chat#uoglobalchatactivechannel) · [English](EN-UO-Topic-speech-chat#uoglobalchatactivechannel) · [Deutsch](DE-UO-Topic-speech-chat#uoglobalchatactivechannel) · [Français](FR-UO-Topic-speech-chat#uoglobalchatactivechannel) · [Italiano](IT-UO-Topic-speech-chat#uoglobalchatactivechannel) · [Español](ES-UO-Topic-speech-chat#uoglobalchatactivechannel) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uoglobalchatactivechannel) · [日本語](JA-UO-Topic-speech-chat#uoglobalchatactivechannel) · [한국어](KO-UO-Topic-speech-chat#uoglobalchatactivechannel)
 
 <a name="uo-globalchatactivechannel-c-signatures"></a>
 ### C# signatures
@@ -1063,7 +1063,7 @@ case "globalchatactivechannel": return new InjectionValue(bridge.GlobalChatActiv
 <a name="uo-globalchatchannelslist"></a>
 ## UO.GlobalChatChannelsList
 
-[Українська](UO-Topic-speech-chat#uo-globalchatchannelslist) · [Русский](RU-UO-Topic-speech-chat#uo-globalchatchannelslist) · [English](EN-UO-Topic-speech-chat#uo-globalchatchannelslist) · [Deutsch](DE-UO-Topic-speech-chat#uo-globalchatchannelslist) · [Français](FR-UO-Topic-speech-chat#uo-globalchatchannelslist) · [Italiano](IT-UO-Topic-speech-chat#uo-globalchatchannelslist) · [Español](ES-UO-Topic-speech-chat#uo-globalchatchannelslist) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-globalchatchannelslist) · [日本語](JA-UO-Topic-speech-chat#uo-globalchatchannelslist) · [한국어](KO-UO-Topic-speech-chat#uo-globalchatchannelslist)
+[Українська](UO-Topic-speech-chat#uoglobalchatchannelslist) · [Русский](RU-UO-Topic-speech-chat#uoglobalchatchannelslist) · [English](EN-UO-Topic-speech-chat#uoglobalchatchannelslist) · [Deutsch](DE-UO-Topic-speech-chat#uoglobalchatchannelslist) · [Français](FR-UO-Topic-speech-chat#uoglobalchatchannelslist) · [Italiano](IT-UO-Topic-speech-chat#uoglobalchatchannelslist) · [Español](ES-UO-Topic-speech-chat#uoglobalchatchannelslist) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uoglobalchatchannelslist) · [日本語](JA-UO-Topic-speech-chat#uoglobalchatchannelslist) · [한국어](KO-UO-Topic-speech-chat#uoglobalchatchannelslist)
 
 <a name="uo-globalchatchannelslist-c-signatures"></a>
 ### C# signatures
@@ -1210,7 +1210,7 @@ case "globalchatchannelslist": return StringArray(bridge.GlobalChatChannels());
 <a name="uo-globalchatjoinchannel"></a>
 ## UO.GlobalChatJoinChannel
 
-[Українська](UO-Topic-speech-chat#uo-globalchatjoinchannel) · [Русский](RU-UO-Topic-speech-chat#uo-globalchatjoinchannel) · [English](EN-UO-Topic-speech-chat#uo-globalchatjoinchannel) · [Deutsch](DE-UO-Topic-speech-chat#uo-globalchatjoinchannel) · [Français](FR-UO-Topic-speech-chat#uo-globalchatjoinchannel) · [Italiano](IT-UO-Topic-speech-chat#uo-globalchatjoinchannel) · [Español](ES-UO-Topic-speech-chat#uo-globalchatjoinchannel) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-globalchatjoinchannel) · [日本語](JA-UO-Topic-speech-chat#uo-globalchatjoinchannel) · [한국어](KO-UO-Topic-speech-chat#uo-globalchatjoinchannel)
+[Українська](UO-Topic-speech-chat#uoglobalchatjoinchannel) · [Русский](RU-UO-Topic-speech-chat#uoglobalchatjoinchannel) · [English](EN-UO-Topic-speech-chat#uoglobalchatjoinchannel) · [Deutsch](DE-UO-Topic-speech-chat#uoglobalchatjoinchannel) · [Français](FR-UO-Topic-speech-chat#uoglobalchatjoinchannel) · [Italiano](IT-UO-Topic-speech-chat#uoglobalchatjoinchannel) · [Español](ES-UO-Topic-speech-chat#uoglobalchatjoinchannel) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uoglobalchatjoinchannel) · [日本語](JA-UO-Topic-speech-chat#uoglobalchatjoinchannel) · [한국어](KO-UO-Topic-speech-chat#uoglobalchatjoinchannel)
 
 <a name="uo-globalchatjoinchannel-c-signatures"></a>
 ### C# signatures
@@ -1363,7 +1363,7 @@ case "globalchatjoinchannel": bridge.GlobalChatJoin(Text(0)); return InjectionVa
 <a name="uo-globalchatleavechannel"></a>
 ## UO.GlobalChatLeaveChannel
 
-[Українська](UO-Topic-speech-chat#uo-globalchatleavechannel) · [Русский](RU-UO-Topic-speech-chat#uo-globalchatleavechannel) · [English](EN-UO-Topic-speech-chat#uo-globalchatleavechannel) · [Deutsch](DE-UO-Topic-speech-chat#uo-globalchatleavechannel) · [Français](FR-UO-Topic-speech-chat#uo-globalchatleavechannel) · [Italiano](IT-UO-Topic-speech-chat#uo-globalchatleavechannel) · [Español](ES-UO-Topic-speech-chat#uo-globalchatleavechannel) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-globalchatleavechannel) · [日本語](JA-UO-Topic-speech-chat#uo-globalchatleavechannel) · [한국어](KO-UO-Topic-speech-chat#uo-globalchatleavechannel)
+[Українська](UO-Topic-speech-chat#uoglobalchatleavechannel) · [Русский](RU-UO-Topic-speech-chat#uoglobalchatleavechannel) · [English](EN-UO-Topic-speech-chat#uoglobalchatleavechannel) · [Deutsch](DE-UO-Topic-speech-chat#uoglobalchatleavechannel) · [Français](FR-UO-Topic-speech-chat#uoglobalchatleavechannel) · [Italiano](IT-UO-Topic-speech-chat#uoglobalchatleavechannel) · [Español](ES-UO-Topic-speech-chat#uoglobalchatleavechannel) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uoglobalchatleavechannel) · [日本語](JA-UO-Topic-speech-chat#uoglobalchatleavechannel) · [한국어](KO-UO-Topic-speech-chat#uoglobalchatleavechannel)
 
 <a name="uo-globalchatleavechannel-c-signatures"></a>
 ### C# signatures
@@ -1500,7 +1500,7 @@ case "globalchatleavechannel": bridge.GlobalChatLeave(); return InjectionValue.U
 <a name="uo-globalchatsendmsg"></a>
 ## UO.GlobalChatSendMsg
 
-[Українська](UO-Topic-speech-chat#uo-globalchatsendmsg) · [Русский](RU-UO-Topic-speech-chat#uo-globalchatsendmsg) · [English](EN-UO-Topic-speech-chat#uo-globalchatsendmsg) · [Deutsch](DE-UO-Topic-speech-chat#uo-globalchatsendmsg) · [Français](FR-UO-Topic-speech-chat#uo-globalchatsendmsg) · [Italiano](IT-UO-Topic-speech-chat#uo-globalchatsendmsg) · [Español](ES-UO-Topic-speech-chat#uo-globalchatsendmsg) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-globalchatsendmsg) · [日本語](JA-UO-Topic-speech-chat#uo-globalchatsendmsg) · [한국어](KO-UO-Topic-speech-chat#uo-globalchatsendmsg)
+[Українська](UO-Topic-speech-chat#uoglobalchatsendmsg-1) · [Русский](RU-UO-Topic-speech-chat#uoglobalchatsendmsg-1) · [English](EN-UO-Topic-speech-chat#uoglobalchatsendmsg-1) · [Deutsch](DE-UO-Topic-speech-chat#uoglobalchatsendmsg-1) · [Français](FR-UO-Topic-speech-chat#uoglobalchatsendmsg-1) · [Italiano](IT-UO-Topic-speech-chat#uoglobalchatsendmsg-1) · [Español](ES-UO-Topic-speech-chat#uoglobalchatsendmsg-1) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uoglobalchatsendmsg-1) · [日本語](JA-UO-Topic-speech-chat#uoglobalchatsendmsg-1) · [한국어](KO-UO-Topic-speech-chat#uoglobalchatsendmsg-1)
 
 <a name="uo-globalchatsendmsg-c-signatures"></a>
 ### C# signatures
@@ -1653,7 +1653,7 @@ case "globalchatsendmsg": bridge.GlobalChatSend(Text(0)); return InjectionValue.
 <a name="uo-msg"></a>
 ## UO.Msg
 
-[Українська](UO-Topic-speech-chat#uo-msg) · [Русский](RU-UO-Topic-speech-chat#uo-msg) · [English](EN-UO-Topic-speech-chat#uo-msg) · [Deutsch](DE-UO-Topic-speech-chat#uo-msg) · [Français](FR-UO-Topic-speech-chat#uo-msg) · [Italiano](IT-UO-Topic-speech-chat#uo-msg) · [Español](ES-UO-Topic-speech-chat#uo-msg) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-msg) · [日本語](JA-UO-Topic-speech-chat#uo-msg) · [한국어](KO-UO-Topic-speech-chat#uo-msg)
+[Українська](UO-Topic-speech-chat#uomsg) · [Русский](RU-UO-Topic-speech-chat#uomsg) · [English](EN-UO-Topic-speech-chat#uomsg) · [Deutsch](DE-UO-Topic-speech-chat#uomsg) · [Français](FR-UO-Topic-speech-chat#uomsg) · [Italiano](IT-UO-Topic-speech-chat#uomsg) · [Español](ES-UO-Topic-speech-chat#uomsg) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uomsg) · [日本語](JA-UO-Topic-speech-chat#uomsg) · [한국어](KO-UO-Topic-speech-chat#uomsg)
 
 <a name="uo-msg-c-signatures"></a>
 ### C# signatures
@@ -1679,7 +1679,7 @@ A call to a method with a return type `void` is written as a standalone statemen
 - `UO.Print` adds a new entry to the game message log: first read or save the desired search string/result, then record the diagnostic message. In a fast loop, record messages when changes occur rather than every iteration.
 - Without color, hue 0x03B2 is used. UO.Print(text, color) accepts text first; UO.ColorPrint(color, text) – color first.
 - Despite the Server in the name or the similarity to a network message, the command only prints local text. To speak to the world, use UO.Say.
-- [UO.Print](EN-UO-Topic-client-ui#uo-print) · [UO.CharPrint](EN-UO-Topic-client-ui#uo-charprint) · [UO.Say](EN-UO-Topic-speech-chat#uo-say) · [UO.ConColor](EN-UO-Topic-client-ui#uo-concolor)
+- [UO.Print](EN-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](EN-UO-Topic-client-ui#uocharprint) · [UO.Say](EN-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](EN-UO-Topic-client-ui#uoconcolor)
 
 <a name="uo-msg-standalone-c-scripts"></a>
 ### Standalone C# scripts
@@ -1811,7 +1811,7 @@ public void Msg(string message) => bridge.ServerPrint(message);
 <a name="uo-salute"></a>
 ## UO.Salute
 
-[Українська](UO-Topic-speech-chat#uo-salute) · [Русский](RU-UO-Topic-speech-chat#uo-salute) · [English](EN-UO-Topic-speech-chat#uo-salute) · [Deutsch](DE-UO-Topic-speech-chat#uo-salute) · [Français](FR-UO-Topic-speech-chat#uo-salute) · [Italiano](IT-UO-Topic-speech-chat#uo-salute) · [Español](ES-UO-Topic-speech-chat#uo-salute) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-salute) · [日本語](JA-UO-Topic-speech-chat#uo-salute) · [한국어](KO-UO-Topic-speech-chat#uo-salute)
+[Українська](UO-Topic-speech-chat#uosalute) · [Русский](RU-UO-Topic-speech-chat#uosalute) · [English](EN-UO-Topic-speech-chat#uosalute) · [Deutsch](DE-UO-Topic-speech-chat#uosalute) · [Français](FR-UO-Topic-speech-chat#uosalute) · [Italiano](IT-UO-Topic-speech-chat#uosalute) · [Español](ES-UO-Topic-speech-chat#uosalute) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uosalute) · [日本語](JA-UO-Topic-speech-chat#uosalute) · [한국어](KO-UO-Topic-speech-chat#uosalute)
 
 <a name="uo-salute-c-signatures"></a>
 ### C# signatures
@@ -1953,7 +1953,7 @@ case "salute": bridge.Salute(); return InjectionValue.Unit;
 <a name="uo-say"></a>
 ## UO.Say
 
-[Українська](UO-Topic-speech-chat#uo-say) · [Русский](RU-UO-Topic-speech-chat#uo-say) · [English](EN-UO-Topic-speech-chat#uo-say) · [Deutsch](DE-UO-Topic-speech-chat#uo-say) · [Français](FR-UO-Topic-speech-chat#uo-say) · [Italiano](IT-UO-Topic-speech-chat#uo-say) · [Español](ES-UO-Topic-speech-chat#uo-say) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-say) · [日本語](JA-UO-Topic-speech-chat#uo-say) · [한국어](KO-UO-Topic-speech-chat#uo-say)
+[Українська](UO-Topic-speech-chat#uosay-1) · [Русский](RU-UO-Topic-speech-chat#uosay-1) · [English](EN-UO-Topic-speech-chat#uosay-1) · [Deutsch](DE-UO-Topic-speech-chat#uosay-1) · [Français](FR-UO-Topic-speech-chat#uosay-1) · [Italiano](IT-UO-Topic-speech-chat#uosay-1) · [Español](ES-UO-Topic-speech-chat#uosay-1) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uosay-1) · [日本語](JA-UO-Topic-speech-chat#uosay-1) · [한국어](KO-UO-Topic-speech-chat#uosay-1)
 
 <a name="uo-say-c-signatures"></a>
 ### C# signatures
@@ -1976,7 +1976,7 @@ A call to a method with a return type `void` is written as a standalone statemen
 ### Behavior
 
 - For protocol version 2.0.0 and later, the client sends Unicode speech; for the older one - ASCII speech. The name SayU does not force the old protocol to Unicode. Without an explicit color, SpeechHue of the profile is taken; 0xFFFF in UO.UOSayColor also selects this color. The text is sent to the server, but the script does not execute it as code.
-- [UO.Print](EN-UO-Topic-client-ui#uo-print) · [UO.CharPrint](EN-UO-Topic-client-ui#uo-charprint) · [UO.Say](EN-UO-Topic-speech-chat#uo-say) · [UO.ConColor](EN-UO-Topic-client-ui#uo-concolor)
+- [UO.Print](EN-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](EN-UO-Topic-client-ui#uocharprint) · [UO.Say](EN-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](EN-UO-Topic-client-ui#uoconcolor)
 
 <a name="uo-say-standalone-c-scripts"></a>
 ### Standalone C# scripts
@@ -2116,7 +2116,7 @@ public void Say(string message) => bridge.Say(message);
 <a name="uo-sayu"></a>
 ## UO.SayU
 
-[Українська](UO-Topic-speech-chat#uo-sayu) · [Русский](RU-UO-Topic-speech-chat#uo-sayu) · [English](EN-UO-Topic-speech-chat#uo-sayu) · [Deutsch](DE-UO-Topic-speech-chat#uo-sayu) · [Français](FR-UO-Topic-speech-chat#uo-sayu) · [Italiano](IT-UO-Topic-speech-chat#uo-sayu) · [Español](ES-UO-Topic-speech-chat#uo-sayu) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-sayu) · [日本語](JA-UO-Topic-speech-chat#uo-sayu) · [한국어](KO-UO-Topic-speech-chat#uo-sayu)
+[Українська](UO-Topic-speech-chat#uosayu) · [Русский](RU-UO-Topic-speech-chat#uosayu) · [English](EN-UO-Topic-speech-chat#uosayu) · [Deutsch](DE-UO-Topic-speech-chat#uosayu) · [Français](FR-UO-Topic-speech-chat#uosayu) · [Italiano](IT-UO-Topic-speech-chat#uosayu) · [Español](ES-UO-Topic-speech-chat#uosayu) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uosayu) · [日本語](JA-UO-Topic-speech-chat#uosayu) · [한국어](KO-UO-Topic-speech-chat#uosayu)
 
 <a name="uo-sayu-c-signatures"></a>
 ### C# signatures
@@ -2139,7 +2139,7 @@ A call to a method with a return type `void` is written as a standalone statemen
 ### Behavior
 
 - For protocol version 2.0.0 and later, the client sends Unicode speech; for the older one - ASCII speech. The name SayU does not force the old protocol to Unicode. Without an explicit color, SpeechHue of the profile is taken; 0xFFFF in UO.UOSayColor also selects this color. The text is sent to the server, but the script does not execute it as code.
-- [UO.Print](EN-UO-Topic-client-ui#uo-print) · [UO.CharPrint](EN-UO-Topic-client-ui#uo-charprint) · [UO.Say](EN-UO-Topic-speech-chat#uo-say) · [UO.ConColor](EN-UO-Topic-client-ui#uo-concolor)
+- [UO.Print](EN-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](EN-UO-Topic-client-ui#uocharprint) · [UO.Say](EN-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](EN-UO-Topic-client-ui#uoconcolor)
 
 <a name="uo-sayu-standalone-c-scripts"></a>
 ### Standalone C# scripts
@@ -2280,7 +2280,7 @@ case "sayu": Say(arguments.Length > 0 ? arguments[0].ToString() : string.Empty);
 <a name="uo-uoamessage"></a>
 ## UO.UOAMessage
 
-[Українська](UO-Topic-speech-chat#uo-uoamessage) · [Русский](RU-UO-Topic-speech-chat#uo-uoamessage) · [English](EN-UO-Topic-speech-chat#uo-uoamessage) · [Deutsch](DE-UO-Topic-speech-chat#uo-uoamessage) · [Français](FR-UO-Topic-speech-chat#uo-uoamessage) · [Italiano](IT-UO-Topic-speech-chat#uo-uoamessage) · [Español](ES-UO-Topic-speech-chat#uo-uoamessage) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-uoamessage) · [日本語](JA-UO-Topic-speech-chat#uo-uoamessage) · [한국어](KO-UO-Topic-speech-chat#uo-uoamessage)
+[Українська](UO-Topic-speech-chat#uouoamessage) · [Русский](RU-UO-Topic-speech-chat#uouoamessage) · [English](EN-UO-Topic-speech-chat#uouoamessage) · [Deutsch](DE-UO-Topic-speech-chat#uouoamessage) · [Français](FR-UO-Topic-speech-chat#uouoamessage) · [Italiano](IT-UO-Topic-speech-chat#uouoamessage) · [Español](ES-UO-Topic-speech-chat#uouoamessage) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uouoamessage) · [日本語](JA-UO-Topic-speech-chat#uouoamessage) · [한국어](KO-UO-Topic-speech-chat#uouoamessage)
 
 <a name="uo-uoamessage-c-signatures"></a>
 ### C# signatures
@@ -2443,7 +2443,7 @@ case "uoamessage": bridge.Print(state.FontColor, Text(0)); break;
 <a name="uo-uosay"></a>
 ## UO.UOSay
 
-[Українська](UO-Topic-speech-chat#uo-uosay) · [Русский](RU-UO-Topic-speech-chat#uo-uosay) · [English](EN-UO-Topic-speech-chat#uo-uosay) · [Deutsch](DE-UO-Topic-speech-chat#uo-uosay) · [Français](FR-UO-Topic-speech-chat#uo-uosay) · [Italiano](IT-UO-Topic-speech-chat#uo-uosay) · [Español](ES-UO-Topic-speech-chat#uo-uosay) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-uosay) · [日本語](JA-UO-Topic-speech-chat#uo-uosay) · [한국어](KO-UO-Topic-speech-chat#uo-uosay)
+[Українська](UO-Topic-speech-chat#uouosay) · [Русский](RU-UO-Topic-speech-chat#uouosay) · [English](EN-UO-Topic-speech-chat#uouosay) · [Deutsch](DE-UO-Topic-speech-chat#uouosay) · [Français](FR-UO-Topic-speech-chat#uouosay) · [Italiano](IT-UO-Topic-speech-chat#uouosay) · [Español](ES-UO-Topic-speech-chat#uouosay) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uouosay) · [日本語](JA-UO-Topic-speech-chat#uouosay) · [한국어](KO-UO-Topic-speech-chat#uouosay)
 
 <a name="uo-uosay-c-signatures"></a>
 ### C# signatures
@@ -2466,7 +2466,7 @@ A call to a method with a return type `void` is written as a standalone statemen
 ### Behavior
 
 - For protocol version 2.0.0 and later, the client sends Unicode speech; for the older one - ASCII speech. The name SayU does not force the old protocol to Unicode. Without an explicit color, SpeechHue of the profile is taken; 0xFFFF in UO.UOSayColor also selects this color. The text is sent to the server, but the script does not execute it as code.
-- [UO.Print](EN-UO-Topic-client-ui#uo-print) · [UO.CharPrint](EN-UO-Topic-client-ui#uo-charprint) · [UO.Say](EN-UO-Topic-speech-chat#uo-say) · [UO.ConColor](EN-UO-Topic-client-ui#uo-concolor)
+- [UO.Print](EN-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](EN-UO-Topic-client-ui#uocharprint) · [UO.Say](EN-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](EN-UO-Topic-client-ui#uoconcolor)
 
 <a name="uo-uosay-standalone-c-scripts"></a>
 ### Standalone C# scripts
@@ -2607,7 +2607,7 @@ case "uosay": Say(Text(0)); return InjectionValue.Unit;
 <a name="uo-uosaycolor"></a>
 ## UO.UOSayColor
 
-[Українська](UO-Topic-speech-chat#uo-uosaycolor) · [Русский](RU-UO-Topic-speech-chat#uo-uosaycolor) · [English](EN-UO-Topic-speech-chat#uo-uosaycolor) · [Deutsch](DE-UO-Topic-speech-chat#uo-uosaycolor) · [Français](FR-UO-Topic-speech-chat#uo-uosaycolor) · [Italiano](IT-UO-Topic-speech-chat#uo-uosaycolor) · [Español](ES-UO-Topic-speech-chat#uo-uosaycolor) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-uosaycolor) · [日本語](JA-UO-Topic-speech-chat#uo-uosaycolor) · [한국어](KO-UO-Topic-speech-chat#uo-uosaycolor)
+[Українська](UO-Topic-speech-chat#uouosaycolor) · [Русский](RU-UO-Topic-speech-chat#uouosaycolor) · [English](EN-UO-Topic-speech-chat#uouosaycolor) · [Deutsch](DE-UO-Topic-speech-chat#uouosaycolor) · [Français](FR-UO-Topic-speech-chat#uouosaycolor) · [Italiano](IT-UO-Topic-speech-chat#uouosaycolor) · [Español](ES-UO-Topic-speech-chat#uouosaycolor) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uouosaycolor) · [日本語](JA-UO-Topic-speech-chat#uouosaycolor) · [한국어](KO-UO-Topic-speech-chat#uouosaycolor)
 
 <a name="uo-uosaycolor-c-signatures"></a>
 ### C# signatures
@@ -2632,7 +2632,7 @@ A call to a method with a return type `void` is written as a standalone statemen
 ### Behavior
 
 - For protocol version 2.0.0 and later, the client sends Unicode speech; for the older one - ASCII speech. The name SayU does not force the old protocol to Unicode. Without an explicit color, SpeechHue of the profile is taken; 0xFFFF in UO.UOSayColor also selects this color. The text is sent to the server, but the script does not execute it as code.
-- [UO.Print](EN-UO-Topic-client-ui#uo-print) · [UO.CharPrint](EN-UO-Topic-client-ui#uo-charprint) · [UO.Say](EN-UO-Topic-speech-chat#uo-say) · [UO.ConColor](EN-UO-Topic-client-ui#uo-concolor)
+- [UO.Print](EN-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](EN-UO-Topic-client-ui#uocharprint) · [UO.Say](EN-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](EN-UO-Topic-client-ui#uoconcolor)
 
 <a name="uo-uosaycolor-standalone-c-scripts"></a>
 ### Standalone C# scripts

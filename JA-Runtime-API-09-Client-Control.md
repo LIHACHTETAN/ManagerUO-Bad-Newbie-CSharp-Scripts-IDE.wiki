@@ -7,7 +7,7 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-click"></a>
-### [UO.Click](JA-UO-Topic-mouse-keyboard#uo-click)
+### [UO.Click](JA-UO-Topic-mouse-keyboard#uoclick)
 
 [マウスとキーボード](JA-UO-Topic-mouse-keyboard)
 
@@ -15,7 +15,7 @@ GameActions.SingleClick 経由でオブジェクトのシングルクリック�
 
 
 <a id="api-uo-clickonobject"></a>
-### [UO.ClickOnObject](JA-UO-Topic-items#uo-clickonobject)
+### [UO.ClickOnObject](JA-UO-Topic-items#uoclickonobject)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -23,7 +23,7 @@ GameActions.SingleClick 経由でオブジェクトのシングルクリック�
 
 
 <a id="api-uo-clienthide"></a>
-### [UO.ClientHide](JA-UO-Topic-client-ui#uo-clienthide)
+### [UO.ClientHide](JA-UO-Topic-client-ui#uoclienthide)
 
 [Client UI](JA-UO-Topic-client-ui)
 
@@ -31,14 +31,14 @@ serial のロード済みアイテムまたはその他のキャラクター (�
 
 
 <a id="api-uo-hide"></a>
-### [UO.Hide](JA-UO-Topic-client-ui#uo-hide)
+### [UO.Hide](JA-UO-Topic-client-ui#uohide)
 
 [Client UI](JA-UO-Topic-client-ui)
 
 引数を指定しないと、十字線で項目または文字をローカルに非表示にすることができます。 Hide(serial) は、クライアント側で指定されたロードされたオブジェクトを非表示にします。自分自身を隠すことはできません。サーバー オブジェクトは削除されず、非表示スキルも適用されません。サーバーの更新により、オブジェクトが再び表示される可能性があります。
 
 <a id="api-uo-lclick"></a>
-### [UO.LClick](JA-UO-Topic-mouse-keyboard#uo-lclick)
+### [UO.LClick](JA-UO-Topic-mouse-keyboard#uolclick-1)
 
 [マウスとキーボード](JA-UO-Topic-mouse-keyboard)
 
@@ -46,7 +46,7 @@ serial のロード済みアイテムまたはその他のキャラクター (�
 
 
 <a id="api-uo-ldblclick"></a>
-### [UO.LDblClick](JA-UO-Topic-mouse-keyboard#uo-ldblclick)
+### [UO.LDblClick](JA-UO-Topic-mouse-keyboard#uoldblclick)
 
 [マウスとキーボード](JA-UO-Topic-mouse-keyboard)
 
@@ -54,7 +54,7 @@ serial のロード済みアイテムまたはその他のキャラクター (�
 
 
 <a id="api-uo-rclick"></a>
-### [UO.RClick](JA-UO-Topic-mouse-keyboard#uo-rclick)
+### [UO.RClick](JA-UO-Topic-mouse-keyboard#uorclick)
 
 [マウスとキーボード](JA-UO-Topic-mouse-keyboard)
 
@@ -62,7 +62,7 @@ serial のロード済みアイテムまたはその他のキャラクター (�
 
 
 <a id="api-uo-rdblclick"></a>
-### [UO.RDblClick](JA-UO-Topic-mouse-keyboard#uo-rdblclick)
+### [UO.RDblClick](JA-UO-Topic-mouse-keyboard#uordblclick)
 
 [マウスとキーボード](JA-UO-Topic-mouse-keyboard)
 

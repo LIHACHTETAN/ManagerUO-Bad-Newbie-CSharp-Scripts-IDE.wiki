@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-adddir"></a>
-### [UO.AddDir](ZH-TW-UO-Topic-movement#uo-adddir)
+### [UO.AddDir](ZH-TW-UO-Topic-movement#uoadddir)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-addfigure"></a>
-### [UO.AddFigure](ZH-TW-UO-Topic-client-ui#uo-addfigure)
+### [UO.AddFigure](ZH-TW-UO-Topic-client-ui#uoaddfigure)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-addgate"></a>
-### [UO.AddGate](ZH-TW-UO-Topic-magic#uo-addgate)
+### [UO.AddGate](ZH-TW-UO-Topic-magic#uoaddgate)
 
 [魔法](ZH-TW-UO-Topic-magic)
 
@@ -31,14 +31,14 @@
 
 
 <a id="api-uo-alarm"></a>
-### [UO.Alarm](ZH-TW-UO-Topic-sound-visual-environment#uo-alarm)
+### [UO.Alarm](ZH-TW-UO-Topic-sound-visual-environment#uoalarm)
 
 [Sound & Visual Environment](ZH-TW-UO-Topic-sound-visual-environment)
 
 將單字 Alarm 列印到本地 ClassicUO 系統日誌。用作腳本中條件發生情況的註解。
 
 <a id="api-uo-alwaysrun"></a>
-### [UO.AlwaysRun](ZH-TW-UO-Topic-movement#uo-alwaysrun)
+### [UO.AlwaysRun](ZH-TW-UO-Topic-movement#uoalwaysrun)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -46,7 +46,7 @@
 
 
 <a id="api-uo-apinameexists"></a>
-### [UO.ApiNameExists](ZH-TW-UO-Topic-diagnostics-introspection#uo-apinameexists)
+### [UO.ApiNameExists](ZH-TW-UO-Topic-diagnostics-introspection#uoapinameexists-1)
 
 [診斷與自省](ZH-TW-UO-Topic-diagnostics-introspection)
 
@@ -54,7 +54,7 @@
 
 
 <a id="api-uo-apiparameterexists"></a>
-### [UO.ApiParameterExists](ZH-TW-UO-Topic-diagnostics-introspection#uo-apiparameterexists)
+### [UO.ApiParameterExists](ZH-TW-UO-Topic-diagnostics-introspection#uoapiparameterexists)
 
 [診斷與自省](ZH-TW-UO-Topic-diagnostics-introspection)
 
@@ -62,7 +62,7 @@
 
 
 <a id="api-uo-apisignatureexists"></a>
-### [UO.ApiSignatureExists](ZH-TW-UO-Topic-diagnostics-introspection#uo-apisignatureexists)
+### [UO.ApiSignatureExists](ZH-TW-UO-Topic-diagnostics-introspection#uoapisignatureexists)
 
 [診斷與自省](ZH-TW-UO-Topic-diagnostics-introspection)
 
@@ -70,7 +70,7 @@
 
 
 <a id="api-uo-arm"></a>
-### [UO.Arm](ZH-TW-UO-Topic-character#uo-arm)
+### [UO.Arm](ZH-TW-UO-Topic-character#uoarm)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -78,7 +78,7 @@
 
 
 <a id="api-uo-autobuy"></a>
-### [UO.AutoBuy](ZH-TW-UO-Topic-shops-vendors#uo-autobuy)
+### [UO.AutoBuy](ZH-TW-UO-Topic-shops-vendors#uoautobuy)
 
 [商店和供應商](ZH-TW-UO-Topic-shops-vendors)
 
@@ -86,7 +86,7 @@
 
 
 <a id="api-uo-autobuyex"></a>
-### [UO.AutoBuyEx](ZH-TW-UO-Topic-shops-vendors#uo-autobuyex)
+### [UO.AutoBuyEx](ZH-TW-UO-Topic-shops-vendors#uoautobuyex)
 
 [商店和供應商](ZH-TW-UO-Topic-shops-vendors)
 
@@ -94,7 +94,7 @@
 
 
 <a id="api-uo-autosell"></a>
-### [UO.AutoSell](ZH-TW-UO-Topic-shops-vendors#uo-autosell)
+### [UO.AutoSell](ZH-TW-UO-Topic-shops-vendors#uoautosell)
 
 [商店和供應商](ZH-TW-UO-Topic-shops-vendors)
 
@@ -102,7 +102,7 @@
 
 
 <a id="api-uo-bandageself"></a>
-### [UO.BandageSelf](ZH-TW-UO-Topic-combat#uo-bandageself)
+### [UO.BandageSelf](ZH-TW-UO-Topic-combat#uobandageself)
 
 [戰鬥](ZH-TW-UO-Topic-combat)
 
@@ -110,7 +110,7 @@
 
 
 <a id="api-uo-booksetheader"></a>
-### [UO.BookSetHeader](ZH-TW-UO-Topic-books#uo-booksetheader)
+### [UO.BookSetHeader](ZH-TW-UO-Topic-books#uobooksetheader)
 
 [書籍](ZH-TW-UO-Topic-books)
 
@@ -118,7 +118,7 @@
 
 
 <a id="api-uo-bow"></a>
-### [UO.Bow](ZH-TW-UO-Topic-speech-chat#uo-bow)
+### [UO.Bow](ZH-TW-UO-Topic-speech-chat#uobow)
 
 [語音聊天](ZH-TW-UO-Topic-speech-chat)
 
@@ -126,7 +126,7 @@
 
 
 <a id="api-uo-boxhack"></a>
-### [UO.BoxHack](ZH-TW-UO-Topic-conversion-compatibility#uo-boxhack)
+### [UO.BoxHack](ZH-TW-UO-Topic-conversion-compatibility#uoboxhack)
 
 [轉換與相容性](ZH-TW-UO-Topic-conversion-compatibility)
 
@@ -134,7 +134,7 @@
 
 
 <a id="api-uo-buy"></a>
-### [UO.Buy](ZH-TW-UO-Topic-shops-vendors#uo-buy)
+### [UO.Buy](ZH-TW-UO-Topic-shops-vendors#uobuy)
 
 [商店和供應商](ZH-TW-UO-Topic-shops-vendors)
 
@@ -142,7 +142,7 @@
 
 
 <a id="api-uo-canchangename"></a>
-### [UO.CanChangeName](ZH-TW-UO-Topic-mobiles#uo-canchangename)
+### [UO.CanChangeName](ZH-TW-UO-Topic-mobiles#uocanchangename)
 
 [角色與生物](ZH-TW-UO-Topic-mobiles)
 
@@ -150,7 +150,7 @@
 
 
 <a id="api-uo-checklag"></a>
-### [UO.CheckLag](ZH-TW-UO-Topic-client-connection#uo-checklag)
+### [UO.CheckLag](ZH-TW-UO-Topic-client-connection#uochecklag)
 
 [客戶端與連線](ZH-TW-UO-Topic-client-connection)
 
@@ -158,7 +158,7 @@
 
 
 <a id="api-uo-checklos"></a>
-### [UO.CheckLOS](ZH-TW-UO-Topic-world-geometry#uo-checklos)
+### [UO.CheckLOS](ZH-TW-UO-Topic-world-geometry#uochecklos)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -166,7 +166,7 @@
 
 
 <a id="api-uo-circletrans"></a>
-### [UO.CircleTrans](ZH-TW-UO-Topic-client-ui#uo-circletrans)
+### [UO.CircleTrans](ZH-TW-UO-Topic-client-ui#uocircletrans)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
@@ -174,7 +174,7 @@
 
 
 <a id="api-uo-clearfigures"></a>
-### [UO.ClearFigures](ZH-TW-UO-Topic-client-ui#uo-clearfigures)
+### [UO.ClearFigures](ZH-TW-UO-Topic-client-ui#uoclearfigures)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
@@ -182,7 +182,7 @@
 
 
 <a id="api-uo-clearinfowindow"></a>
-### [UO.ClearInfoWindow](ZH-TW-UO-Topic-client-ui#uo-clearinfowindow)
+### [UO.ClearInfoWindow](ZH-TW-UO-Topic-client-ui#uoclearinfowindow)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
@@ -190,7 +190,7 @@
 
 
 <a id="api-uo-closeuo"></a>
-### [UO.CloseUO](ZH-TW-UO-Topic-client-connection#uo-closeuo)
+### [UO.CloseUO](ZH-TW-UO-Topic-client-connection#uocloseuo)
 
 [客戶端與連線](ZH-TW-UO-Topic-client-connection)
 
@@ -198,7 +198,7 @@
 
 
 <a id="api-uo-concolor"></a>
-### [UO.ConColor](ZH-TW-UO-Topic-client-ui#uo-concolor)
+### [UO.ConColor](ZH-TW-UO-Topic-client-ui#uoconcolor)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
@@ -206,7 +206,7 @@
 
 
 <a id="api-uo-connect"></a>
-### [UO.Connect](ZH-TW-UO-Topic-client-connection#uo-connect)
+### [UO.Connect](ZH-TW-UO-Topic-client-connection#uoconnect)
 
 [客戶端與連線](ZH-TW-UO-Topic-client-connection)
 
@@ -214,7 +214,7 @@
 
 
 <a id="api-uo-consoleentryreply"></a>
-### [UO.ConsoleEntryReply](ZH-TW-UO-Topic-menus-context-menus#uo-consoleentryreply)
+### [UO.ConsoleEntryReply](ZH-TW-UO-Topic-menus-context-menus#uoconsoleentryreply)
 
 [選單與上下文選單](ZH-TW-UO-Topic-menus-context-menus)
 
@@ -222,7 +222,7 @@
 
 
 <a id="api-uo-consoleentryunicodereply"></a>
-### [UO.ConsoleEntryUnicodeReply](ZH-TW-UO-Topic-menus-context-menus#uo-consoleentryunicodereply)
+### [UO.ConsoleEntryUnicodeReply](ZH-TW-UO-Topic-menus-context-menus#uoconsoleentryunicodereply)
 
 [選單與上下文選單](ZH-TW-UO-Topic-menus-context-menus)
 
@@ -230,7 +230,7 @@
 
 
 <a id="api-uo-convertintegertoflags"></a>
-### [UO.ConvertIntegerToFlags](ZH-TW-UO-Topic-world-geometry#uo-convertintegertoflags)
+### [UO.ConvertIntegerToFlags](ZH-TW-UO-Topic-world-geometry#uoconvertintegertoflags)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -238,7 +238,7 @@
 
 
 <a id="api-uo-disarm"></a>
-### [UO.Disarm](ZH-TW-UO-Topic-character#uo-disarm)
+### [UO.Disarm](ZH-TW-UO-Topic-character#uodisarm)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -246,7 +246,7 @@
 
 
 <a id="api-uo-disconnect"></a>
-### [UO.Disconnect](ZH-TW-UO-Topic-client-connection#uo-disconnect)
+### [UO.Disconnect](ZH-TW-UO-Topic-client-connection#uodisconnect)
 
 [客戶端與連線](ZH-TW-UO-Topic-client-connection)
 
@@ -254,14 +254,14 @@
 
 
 <a id="api-uo-dismount"></a>
-### [UO.Dismount](ZH-TW-UO-Topic-character#uo-dismount)
+### [UO.Dismount](ZH-TW-UO-Topic-character#uodismount)
 
 [人物](ZH-TW-UO-Topic-character)
 
 下馬，在背包裡放一個「馬鞍」——一個與馬相關的物體，瞧。
 
 <a id="api-uo-dist"></a>
-### [UO.Dist](ZH-TW-UO-Topic-world-geometry#uo-dist)
+### [UO.Dist](ZH-TW-UO-Topic-world-geometry#uodist)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -269,7 +269,7 @@
 
 
 <a id="api-uo-drag"></a>
-### [UO.Drag](ZH-TW-UO-Topic-items#uo-drag)
+### [UO.Drag](ZH-TW-UO-Topic-items#uodrag)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -277,7 +277,7 @@
 
 
 <a id="api-uo-dump"></a>
-### [UO.Dump](ZH-TW-UO-Topic-diagnostics-introspection#uo-dump)
+### [UO.Dump](ZH-TW-UO-Topic-diagnostics-introspection#uodump)
 
 [診斷與自省](ZH-TW-UO-Topic-diagnostics-introspection)
 
@@ -285,7 +285,7 @@
 
 
 <a id="api-uo-dye"></a>
-### [UO.Dye](ZH-TW-UO-Topic-items#uo-dye)
+### [UO.Dye](ZH-TW-UO-Topic-items#uodye)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -293,7 +293,7 @@
 
 
 <a id="api-uo-emoteaction"></a>
-### [UO.EmoteAction](ZH-TW-UO-Topic-speech-chat#uo-emoteaction)
+### [UO.EmoteAction](ZH-TW-UO-Topic-speech-chat#uoemoteaction)
 
 [語音聊天](ZH-TW-UO-Topic-speech-chat)
 
@@ -301,7 +301,7 @@
 
 
 <a id="api-uo-euo2id"></a>
-### [UO.EUO2ID](ZH-TW-UO-Topic-conversion-compatibility#uo-euo2id)
+### [UO.EUO2ID](ZH-TW-UO-Topic-conversion-compatibility#uoeuo2id-1)
 
 [轉換與相容性](ZH-TW-UO-Topic-conversion-compatibility)
 
@@ -309,7 +309,7 @@
 
 
 <a id="api-uo-euo2inj"></a>
-### [UO.EUO2Inj](ZH-TW-UO-Topic-conversion-compatibility#uo-euo2inj)
+### [UO.EUO2Inj](ZH-TW-UO-Topic-conversion-compatibility#uoeuo2inj)
 
 [轉換與相容性](ZH-TW-UO-Topic-conversion-compatibility)
 
@@ -317,7 +317,7 @@
 
 
 <a id="api-uo-exists"></a>
-### [UO.Exists](ZH-TW-UO-Topic-items#uo-exists)
+### [UO.Exists](ZH-TW-UO-Topic-items#uoexists)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -325,7 +325,7 @@
 
 
 <a id="api-uo-extendedinfo"></a>
-### [UO.ExtendedInfo](ZH-TW-UO-Topic-diagnostics-introspection#uo-extendedinfo)
+### [UO.ExtendedInfo](ZH-TW-UO-Topic-diagnostics-introspection#uoextendedinfo)
 
 [診斷與自省](ZH-TW-UO-Topic-diagnostics-introspection)
 
@@ -333,7 +333,7 @@
 
 
 <a id="api-uo-fillinfowindow"></a>
-### [UO.FillInfoWindow](ZH-TW-UO-Topic-client-ui#uo-fillinfowindow)
+### [UO.FillInfoWindow](ZH-TW-UO-Topic-client-ui#uofillinfowindow-1)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
@@ -341,7 +341,7 @@
 
 
 <a id="api-uo-fillnewwindow"></a>
-### [UO.FillNewWindow](ZH-TW-UO-Topic-client-ui#uo-fillnewwindow)
+### [UO.FillNewWindow](ZH-TW-UO-Topic-client-ui#uofillnewwindow)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
@@ -349,7 +349,7 @@
 
 
 <a id="api-uo-filterspeech"></a>
-### [UO.FilterSpeech](ZH-TW-UO-Topic-speech-chat#uo-filterspeech)
+### [UO.FilterSpeech](ZH-TW-UO-Topic-speech-chat#uofilterspeech)
 
 [語音聊天](ZH-TW-UO-Topic-speech-chat)
 
@@ -357,7 +357,7 @@
 
 
 <a id="api-uo-filterweather"></a>
-### [UO.FilterWeather](ZH-TW-UO-Topic-sound-visual-environment#uo-filterweather)
+### [UO.FilterWeather](ZH-TW-UO-Topic-sound-visual-environment#uofilterweather)
 
 [Sound & Visual Environment](ZH-TW-UO-Topic-sound-visual-environment)
 
@@ -365,7 +365,7 @@
 
 
 <a id="api-uo-fixtalk"></a>
-### [UO.FixTalk](ZH-TW-UO-Topic-speech-chat#uo-fixtalk)
+### [UO.FixTalk](ZH-TW-UO-Topic-speech-chat#uofixtalk)
 
 [語音聊天](ZH-TW-UO-Topic-speech-chat)
 
@@ -373,7 +373,7 @@
 
 
 <a id="api-uo-flying"></a>
-### [UO.Flying](ZH-TW-UO-Topic-character#uo-flying)
+### [UO.Flying](ZH-TW-UO-Topic-character#uoflying)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -381,7 +381,7 @@
 
 
 <a id="api-uo-fontcolor"></a>
-### [UO.FontColor](ZH-TW-UO-Topic-client-ui#uo-fontcolor)
+### [UO.FontColor](ZH-TW-UO-Topic-client-ui#uofontcolor)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
@@ -389,7 +389,7 @@
 
 
 <a id="api-uo-forget"></a>
-### [UO.Forget](ZH-TW-UO-Topic-items#uo-forget)
+### [UO.Forget](ZH-TW-UO-Topic-items#uoforget)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -397,7 +397,7 @@
 
 
 <a id="api-uo-foundedparamid"></a>
-### [UO.FoundedParamId](ZH-TW-UO-Topic-journal#uo-foundedparamid)
+### [UO.FoundedParamId](ZH-TW-UO-Topic-journal#uofoundedparamid)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -405,7 +405,7 @@
 
 
 <a id="api-uo-frozen"></a>
-### [UO.Frozen](ZH-TW-UO-Topic-character#uo-frozen)
+### [UO.Frozen](ZH-TW-UO-Topic-character#uofrozen)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -413,7 +413,7 @@
 
 
 <a id="api-uo-funrunning"></a>
-### [UO.FunRunning](ZH-TW-UO-Topic-scripts-runtime#uo-funrunning)
+### [UO.FunRunning](ZH-TW-UO-Topic-scripts-runtime#uofunrunning)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
@@ -421,7 +421,7 @@
 
 
 <a id="api-uo-gameserveripstring"></a>
-### [UO.GameServerIPString](ZH-TW-UO-Topic-client-connection#uo-gameserveripstring)
+### [UO.GameServerIPString](ZH-TW-UO-Topic-client-connection#uogameserveripstring-1)
 
 [客戶端與連線](ZH-TW-UO-Topic-client-connection)
 
@@ -429,7 +429,7 @@
 
 
 <a id="api-uo-getaltname"></a>
-### [UO.GetAltName](ZH-TW-UO-Topic-items#uo-getaltname)
+### [UO.GetAltName](ZH-TW-UO-Topic-items#uogetaltname)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -437,7 +437,7 @@
 
 
 <a id="api-uo-getautobuydelay"></a>
-### [UO.GetAutoBuyDelay](ZH-TW-UO-Topic-shops-vendors#uo-getautobuydelay)
+### [UO.GetAutoBuyDelay](ZH-TW-UO-Topic-shops-vendors#uogetautobuydelay)
 
 [商店和供應商](ZH-TW-UO-Topic-shops-vendors)
 
@@ -445,7 +445,7 @@
 
 
 <a id="api-uo-getautoselldelay"></a>
-### [UO.GetAutoSellDelay](ZH-TW-UO-Topic-shops-vendors#uo-getautoselldelay)
+### [UO.GetAutoSellDelay](ZH-TW-UO-Topic-shops-vendors#uogetautoselldelay)
 
 [商店和供應商](ZH-TW-UO-Topic-shops-vendors)
 
@@ -453,7 +453,7 @@
 
 
 <a id="api-uo-getbuffbarinfo"></a>
-### [UO.GetBuffBarInfo](ZH-TW-UO-Topic-buffs-effects#uo-getbuffbarinfo)
+### [UO.GetBuffBarInfo](ZH-TW-UO-Topic-buffs-effects#uogetbuffbarinfo-1)
 
 [增益與效果](ZH-TW-UO-Topic-buffs-effects)
 
@@ -461,7 +461,7 @@
 
 
 <a id="api-uo-getcliloc"></a>
-### [UO.GetCliloc](ZH-TW-UO-Topic-localization#uo-getcliloc)
+### [UO.GetCliloc](ZH-TW-UO-Topic-localization#uogetcliloc-1)
 
 [本地化](ZH-TW-UO-Topic-localization)
 
@@ -469,7 +469,7 @@
 
 
 <a id="api-uo-getclilocbyid"></a>
-### [UO.GetClilocByID](ZH-TW-UO-Topic-localization#uo-getclilocbyid)
+### [UO.GetClilocByID](ZH-TW-UO-Topic-localization#uogetclilocbyid-1)
 
 [本地化](ZH-TW-UO-Topic-localization)
 
@@ -477,7 +477,7 @@
 
 
 <a id="api-uo-getcolor"></a>
-### [UO.GetColor](ZH-TW-UO-Topic-items#uo-getcolor)
+### [UO.GetColor](ZH-TW-UO-Topic-items#uogetcolor)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -485,7 +485,7 @@
 
 
 <a id="api-uo-getcontent"></a>
-### [UO.GetContent](ZH-TW-UO-Topic-containers#uo-getcontent)
+### [UO.GetContent](ZH-TW-UO-Topic-containers#uogetcontent)
 
 [容器](ZH-TW-UO-Topic-containers)
 
@@ -493,7 +493,7 @@
 
 
 <a id="api-uo-getdex"></a>
-### [UO.GetDex](ZH-TW-UO-Topic-character#uo-getdex)
+### [UO.GetDex](ZH-TW-UO-Topic-character#uogetdex)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -501,7 +501,7 @@
 
 
 <a id="api-uo-getdir"></a>
-### [UO.GetDir](ZH-TW-UO-Topic-movement#uo-getdir)
+### [UO.GetDir](ZH-TW-UO-Topic-movement#uogetdir)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -509,7 +509,7 @@
 
 
 <a id="api-uo-geteasyuo"></a>
-### [UO.GetEasyUO](ZH-TW-UO-Topic-profiles-configuration#uo-geteasyuo)
+### [UO.GetEasyUO](ZH-TW-UO-Topic-profiles-configuration#uogeteasyuo)
 
 [簡介&配置](ZH-TW-UO-Topic-profiles-configuration)
 
@@ -517,7 +517,7 @@
 
 
 <a id="api-uo-getflags"></a>
-### [UO.GetFlags](ZH-TW-UO-Topic-items#uo-getflags)
+### [UO.GetFlags](ZH-TW-UO-Topic-items#uogetflags)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -525,7 +525,7 @@
 
 
 <a id="api-uo-getflying"></a>
-### [UO.GetFlying](ZH-TW-UO-Topic-character-Part-2#uo-getflying)
+### [UO.GetFlying](ZH-TW-UO-Topic-character-Part-2#uogetflying)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -533,7 +533,7 @@
 
 
 <a id="api-uo-getfrozen"></a>
-### [UO.GetFrozen](ZH-TW-UO-Topic-character-Part-2#uo-getfrozen)
+### [UO.GetFrozen](ZH-TW-UO-Topic-character-Part-2#uogetfrozen)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -541,7 +541,7 @@
 
 
 <a id="api-uo-getgraphic"></a>
-### [UO.GetGraphic](ZH-TW-UO-Topic-items#uo-getgraphic)
+### [UO.GetGraphic](ZH-TW-UO-Topic-items#uogetgraphic)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -549,7 +549,7 @@
 
 
 <a id="api-uo-getinfo"></a>
-### [UO.GetInfo](ZH-TW-UO-Topic-diagnostics-introspection#uo-getinfo)
+### [UO.GetInfo](ZH-TW-UO-Topic-diagnostics-introspection#uogetinfo)
 
 [診斷與自省](ZH-TW-UO-Topic-diagnostics-introspection)
 
@@ -557,7 +557,7 @@
 
 
 <a id="api-uo-getint"></a>
-### [UO.GetInt](ZH-TW-UO-Topic-character-Part-2#uo-getint)
+### [UO.GetInt](ZH-TW-UO-Topic-character-Part-2#uogetint)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -565,7 +565,7 @@
 
 
 <a id="api-uo-getlocked"></a>
-### [UO.GetLocked](ZH-TW-UO-Topic-items#uo-getlocked)
+### [UO.GetLocked](ZH-TW-UO-Topic-items#uogetlocked)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -573,7 +573,7 @@
 
 
 <a id="api-uo-getmapcell"></a>
-### [UO.GetMapCell](ZH-TW-UO-Topic-world-geometry#uo-getmapcell)
+### [UO.GetMapCell](ZH-TW-UO-Topic-world-geometry#uogetmapcell)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -581,7 +581,7 @@
 
 
 <a id="api-uo-getmobile"></a>
-### [UO.GetMobile](ZH-TW-UO-Topic-mobiles#uo-getmobile)
+### [UO.GetMobile](ZH-TW-UO-Topic-mobiles#uogetmobile)
 
 [角色與生物](ZH-TW-UO-Topic-mobiles)
 
@@ -589,7 +589,7 @@
 
 
 <a id="api-uo-getmobiles"></a>
-### [UO.GetMobiles](ZH-TW-UO-Topic-mobiles#uo-getmobiles)
+### [UO.GetMobiles](ZH-TW-UO-Topic-mobiles#uogetmobiles-1)
 
 [角色與生物](ZH-TW-UO-Topic-mobiles)
 
@@ -597,7 +597,7 @@
 
 
 <a id="api-uo-getname"></a>
-### [UO.GetName](ZH-TW-UO-Topic-items#uo-getname)
+### [UO.GetName](ZH-TW-UO-Topic-items#uogetname)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -605,7 +605,7 @@
 
 
 <a id="api-uo-getparalisa"></a>
-### [UO.GetParalisa](ZH-TW-UO-Topic-character-Part-2#uo-getparalisa)
+### [UO.GetParalisa](ZH-TW-UO-Topic-character-Part-2#uogetparalisa)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -613,7 +613,7 @@
 
 
 <a id="api-uo-getparalysed"></a>
-### [UO.GetParalysed](ZH-TW-UO-Topic-character-Part-2#uo-getparalysed)
+### [UO.GetParalysed](ZH-TW-UO-Topic-character-Part-2#uogetparalysed)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -621,7 +621,7 @@
 
 
 <a id="api-uo-getparalyzed"></a>
-### [UO.GetParalyzed](ZH-TW-UO-Topic-character-Part-2#uo-getparalyzed)
+### [UO.GetParalyzed](ZH-TW-UO-Topic-character-Part-2#uogetparalyzed)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -629,7 +629,7 @@
 
 
 <a id="api-uo-getparent"></a>
-### [UO.GetParent](ZH-TW-UO-Topic-containers#uo-getparent)
+### [UO.GetParent](ZH-TW-UO-Topic-containers#uogetparent)
 
 [容器](ZH-TW-UO-Topic-containers)
 
@@ -637,7 +637,7 @@
 
 
 <a id="api-uo-getprice"></a>
-### [UO.GetPrice](ZH-TW-UO-Topic-shops-vendors#uo-getprice)
+### [UO.GetPrice](ZH-TW-UO-Topic-shops-vendors#uogetprice)
 
 [商店和供應商](ZH-TW-UO-Topic-shops-vendors)
 
@@ -645,7 +645,7 @@
 
 
 <a id="api-uo-getquantity"></a>
-### [UO.GetQuantity](ZH-TW-UO-Topic-items#uo-getquantity)
+### [UO.GetQuantity](ZH-TW-UO-Topic-items#uogetquantity)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -653,7 +653,7 @@
 
 
 <a id="api-uo-getquestarrow"></a>
-### [UO.GetQuestArrow](ZH-TW-UO-Topic-quests-virtues#uo-getquestarrow)
+### [UO.GetQuestArrow](ZH-TW-UO-Topic-quests-virtues#uogetquestarrow-1)
 
 [任務與美德](ZH-TW-UO-Topic-quests-virtues)
 
@@ -661,7 +661,7 @@
 
 
 <a id="api-uo-getresist"></a>
-### [UO.GetResist](ZH-TW-UO-Topic-character-Part-2#uo-getresist)
+### [UO.GetResist](ZH-TW-UO-Topic-character-Part-2#uogetresist)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -669,7 +669,7 @@
 
 
 <a id="api-uo-getrun"></a>
-### [UO.GetRun](ZH-TW-UO-Topic-movement#uo-getrun)
+### [UO.GetRun](ZH-TW-UO-Topic-movement#uogetrun)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -677,7 +677,7 @@
 
 
 <a id="api-uo-getstatlockstate"></a>
-### [UO.GetStatLockState](ZH-TW-UO-Topic-character-Part-3#uo-getstatlockstate)
+### [UO.GetStatLockState](ZH-TW-UO-Topic-character-Part-3#uogetstatlockstate)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -685,7 +685,7 @@
 
 
 <a id="api-uo-getstr"></a>
-### [UO.GetStr](ZH-TW-UO-Topic-character-Part-3#uo-getstr)
+### [UO.GetStr](ZH-TW-UO-Topic-character-Part-3#uogetstr)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -693,7 +693,7 @@
 
 
 <a id="api-uo-getsurfacez"></a>
-### [UO.GetSurfaceZ](ZH-TW-UO-Topic-world-geometry#uo-getsurfacez)
+### [UO.GetSurfaceZ](ZH-TW-UO-Topic-world-geometry#uogetsurfacez)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -701,7 +701,7 @@
 
 
 <a id="api-uo-gettitle"></a>
-### [UO.GetTitle](ZH-TW-UO-Topic-character-Part-3#uo-gettitle)
+### [UO.GetTitle](ZH-TW-UO-Topic-character-Part-3#uogettitle)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -709,7 +709,7 @@
 
 
 <a id="api-uo-gettooltip"></a>
-### [UO.GetTooltip](ZH-TW-UO-Topic-items#uo-gettooltip)
+### [UO.GetTooltip](ZH-TW-UO-Topic-items#uogettooltip)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -717,7 +717,7 @@
 
 
 <a id="api-uo-gettooltiprec"></a>
-### [UO.GetTooltipRec](ZH-TW-UO-Topic-items#uo-gettooltiprec)
+### [UO.GetTooltipRec](ZH-TW-UO-Topic-items#uogettooltiprec)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -725,7 +725,7 @@
 
 
 <a id="api-uo-getusercodepage"></a>
-### [UO.GetUserCodepage](ZH-TW-UO-Topic-localization#uo-getusercodepage)
+### [UO.GetUserCodepage](ZH-TW-UO-Topic-localization#uogetusercodepage)
 
 [本地化](ZH-TW-UO-Topic-localization)
 
@@ -733,7 +733,7 @@
 
 
 <a id="api-uo-getword"></a>
-### [UO.GetWord](ZH-TW-UO-Topic-files-json-data#uo-getword)
+### [UO.GetWord](ZH-TW-UO-Topic-files-json-data#uogetword-1)
 
 [檔案/JSON/資料](ZH-TW-UO-Topic-files-json-data)
 
@@ -741,7 +741,7 @@
 
 
 <a id="api-uo-ground"></a>
-### [UO.Ground](ZH-TW-UO-Topic-containers#uo-ground)
+### [UO.Ground](ZH-TW-UO-Topic-containers#uoground)
 
 [容器](ZH-TW-UO-Topic-containers)
 
@@ -749,7 +749,7 @@
 
 
 <a id="api-uo-help"></a>
-### [UO.Help](ZH-TW-UO-Topic-diagnostics-introspection#uo-help)
+### [UO.Help](ZH-TW-UO-Topic-diagnostics-introspection#uohelp)
 
 [診斷與自省](ZH-TW-UO-Topic-diagnostics-introspection)
 
@@ -757,7 +757,7 @@
 
 
 <a id="api-uo-helprequest"></a>
-### [UO.HelpRequest](ZH-TW-UO-Topic-client-ui#uo-helprequest)
+### [UO.HelpRequest](ZH-TW-UO-Topic-client-ui#uohelprequest)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
@@ -765,7 +765,7 @@
 
 
 <a id="api-uo-hex2int"></a>
-### [UO.Hex2Int](ZH-TW-UO-Topic-conversion-compatibility#uo-hex2int)
+### [UO.Hex2Int](ZH-TW-UO-Topic-conversion-compatibility#uohex2int)
 
 [轉換與相容性](ZH-TW-UO-Topic-conversion-compatibility)
 
@@ -773,7 +773,7 @@
 
 
 <a id="api-uo-http-body"></a>
-### [UO.HTTP_Body](ZH-TW-UO-Topic-http#uo-http_body)
+### [UO.HTTP_Body](ZH-TW-UO-Topic-http#uohttp_body-1)
 
 [HTTP](ZH-TW-UO-Topic-http)
 
@@ -781,7 +781,7 @@
 
 
 <a id="api-uo-http-get"></a>
-### [UO.HTTP_Get](ZH-TW-UO-Topic-http#uo-http_get)
+### [UO.HTTP_Get](ZH-TW-UO-Topic-http#uohttp_get-1)
 
 [HTTP](ZH-TW-UO-Topic-http)
 
@@ -789,7 +789,7 @@
 
 
 <a id="api-uo-http-header"></a>
-### [UO.HTTP_Header](ZH-TW-UO-Topic-http#uo-http_header)
+### [UO.HTTP_Header](ZH-TW-UO-Topic-http#uohttp_header)
 
 [HTTP](ZH-TW-UO-Topic-http)
 
@@ -797,7 +797,7 @@
 
 
 <a id="api-uo-http-post"></a>
-### [UO.HTTP_Post](ZH-TW-UO-Topic-http#uo-http_post)
+### [UO.HTTP_Post](ZH-TW-UO-Topic-http#uohttp_post)
 
 [HTTP](ZH-TW-UO-Topic-http)
 
@@ -805,21 +805,21 @@
 
 
 <a id="api-uo-info"></a>
-### [UO.Info](ZH-TW-UO-Topic-diagnostics-introspection#uo-info)
+### [UO.Info](ZH-TW-UO-Topic-diagnostics-introspection#uoinfo)
 
 [診斷與自省](ZH-TW-UO-Topic-diagnostics-introspection)
 
 如果沒有參數，則啟用本地定位以選擇已載入的項目或角色。選擇後，C#物件資訊視窗開啟並顯示日誌中的資訊。 Info(serial) 表單立即在日誌中顯示有關指定物件的文本，且不開啟檢查器。如果互動式選擇不可用，則不帶參數的形式使用lasttarget。對於土地和靜態瓷磚，請使用InfoTile。
 
 <a id="api-uo-infocolor"></a>
-### [UO.InfoColor](ZH-TW-UO-Topic-diagnostics-introspection#uo-infocolor)
+### [UO.InfoColor](ZH-TW-UO-Topic-diagnostics-introspection#uoinfocolor)
 
 [診斷與自省](ZH-TW-UO-Topic-diagnostics-introspection)
 
 以十六進位 0xHHHH 記錄物件的顏色。如果沒有參數，則使用lasttarget；沒有傳回值。
 
 <a id="api-uo-inj2euo"></a>
-### [UO.Inj2EUO](ZH-TW-UO-Topic-conversion-compatibility#uo-inj2euo)
+### [UO.Inj2EUO](ZH-TW-UO-Topic-conversion-compatibility#uoinj2euo)
 
 [轉換與相容性](ZH-TW-UO-Topic-conversion-compatibility)
 
@@ -827,7 +827,7 @@
 
 
 <a id="api-uo-inparty"></a>
-### [UO.InParty](ZH-TW-UO-Topic-party#uo-inparty)
+### [UO.InParty](ZH-TW-UO-Topic-party#uoinparty)
 
 [隊伍](ZH-TW-UO-Topic-party)
 
@@ -835,7 +835,7 @@
 
 
 <a id="api-uo-int"></a>
-### [UO.Int](ZH-TW-UO-Topic-character-Part-3#uo-int)
+### [UO.Int](ZH-TW-UO-Topic-character-Part-3#uoint)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -843,7 +843,7 @@
 
 
 <a id="api-uo-int2hex"></a>
-### [UO.Int2Hex](ZH-TW-UO-Topic-conversion-compatibility#uo-int2hex)
+### [UO.Int2Hex](ZH-TW-UO-Topic-conversion-compatibility#uoint2hex-1)
 
 [轉換與相容性](ZH-TW-UO-Topic-conversion-compatibility)
 
@@ -851,7 +851,7 @@
 
 
 <a id="api-uo-invitetoparty"></a>
-### [UO.InviteToParty](ZH-TW-UO-Topic-party#uo-invitetoparty)
+### [UO.InviteToParty](ZH-TW-UO-Topic-party#uoinvitetoparty)
 
 [隊伍](ZH-TW-UO-Topic-party)
 
@@ -859,7 +859,7 @@
 
 
 <a id="api-uo-isfemale"></a>
-### [UO.IsFemale](ZH-TW-UO-Topic-character-Part-3#uo-isfemale)
+### [UO.IsFemale](ZH-TW-UO-Topic-character-Part-3#uoisfemale)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -867,7 +867,7 @@
 
 
 <a id="api-uo-isflying"></a>
-### [UO.IsFlying](ZH-TW-UO-Topic-character-Part-3#uo-isflying)
+### [UO.IsFlying](ZH-TW-UO-Topic-character-Part-3#uoisflying)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -875,7 +875,7 @@
 
 
 <a id="api-uo-isfrozen"></a>
-### [UO.IsFrozen](ZH-TW-UO-Topic-character-Part-3#uo-isfrozen)
+### [UO.IsFrozen](ZH-TW-UO-Topic-character-Part-3#uoisfrozen)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -883,7 +883,7 @@
 
 
 <a id="api-uo-ishouse"></a>
-### [UO.IsHouse](ZH-TW-UO-Topic-multis-houses#uo-ishouse)
+### [UO.IsHouse](ZH-TW-UO-Topic-multis-houses#uoishouse)
 
 [多用途住宅](ZH-TW-UO-Topic-multis-houses)
 
@@ -891,7 +891,7 @@
 
 
 <a id="api-uo-ismovable"></a>
-### [UO.IsMovable](ZH-TW-UO-Topic-items#uo-ismovable)
+### [UO.IsMovable](ZH-TW-UO-Topic-items#uoismovable)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -899,7 +899,7 @@
 
 
 <a id="api-uo-isparalysed"></a>
-### [UO.IsParalysed](ZH-TW-UO-Topic-character-Part-3#uo-isparalysed)
+### [UO.IsParalysed](ZH-TW-UO-Topic-character-Part-3#uoisparalysed)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -907,7 +907,7 @@
 
 
 <a id="api-uo-isparalyzed"></a>
-### [UO.IsParalyzed](ZH-TW-UO-Topic-character-Part-3#uo-isparalyzed)
+### [UO.IsParalyzed](ZH-TW-UO-Topic-character-Part-3#uoisparalyzed)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -915,7 +915,7 @@
 
 
 <a id="api-uo-isrunning"></a>
-### [UO.IsRunning](ZH-TW-UO-Topic-movement#uo-isrunning)
+### [UO.IsRunning](ZH-TW-UO-Topic-movement#uoisrunning)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -923,7 +923,7 @@
 
 
 <a id="api-uo-isyellowhits"></a>
-### [UO.IsYellowHits](ZH-TW-UO-Topic-character-Part-3#uo-isyellowhits)
+### [UO.IsYellowHits](ZH-TW-UO-Topic-character-Part-3#uoisyellowhits)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -931,7 +931,7 @@
 
 
 <a id="api-uo-keypress"></a>
-### [UO.KeyPress](ZH-TW-UO-Topic-mouse-keyboard#uo-keypress)
+### [UO.KeyPress](ZH-TW-UO-Topic-mouse-keyboard#uokeypress-1)
 
 [滑鼠與鍵盤](ZH-TW-UO-Topic-mouse-keyboard)
 
@@ -939,7 +939,7 @@
 
 
 <a id="api-uo-launch"></a>
-### [UO.Launch](ZH-TW-UO-Topic-scripts-runtime#uo-launch)
+### [UO.Launch](ZH-TW-UO-Topic-scripts-runtime#uolaunch)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
@@ -947,7 +947,7 @@
 
 
 <a id="api-uo-light"></a>
-### [UO.Light](ZH-TW-UO-Topic-sound-visual-environment#uo-light)
+### [UO.Light](ZH-TW-UO-Topic-sound-visual-environment#uolight-1)
 
 [Sound & Visual Environment](ZH-TW-UO-Topic-sound-visual-environment)
 
@@ -955,7 +955,7 @@
 
 
 <a id="api-uo-lineid"></a>
-### [UO.LineID](ZH-TW-UO-Topic-journal#uo-lineid)
+### [UO.LineID](ZH-TW-UO-Topic-journal#uolineid)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -963,7 +963,7 @@
 
 
 <a id="api-uo-lineindex"></a>
-### [UO.LineIndex](ZH-TW-UO-Topic-journal#uo-lineindex)
+### [UO.LineIndex](ZH-TW-UO-Topic-journal#uolineindex)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -971,7 +971,7 @@
 
 
 <a id="api-uo-linename"></a>
-### [UO.LineName](ZH-TW-UO-Topic-journal#uo-linename)
+### [UO.LineName](ZH-TW-UO-Topic-journal#uolinename)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -979,7 +979,7 @@
 
 
 <a id="api-uo-losoptions"></a>
-### [UO.LOSOptions](ZH-TW-UO-Topic-world-geometry-Part-2#uo-losoptions)
+### [UO.LOSOptions](ZH-TW-UO-Topic-world-geometry-Part-2#uolosoptions)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -987,7 +987,7 @@
 
 
 <a id="api-uo-mfgi"></a>
-### [UO.MFGI](ZH-TW-UO-Topic-search-Part-2#uo-mfgi)
+### [UO.MFGI](ZH-TW-UO-Topic-search-Part-2#uomfgi)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
@@ -995,7 +995,7 @@
 
 
 <a id="api-uo-mobilecanberenamed"></a>
-### [UO.MobileCanBeRenamed](ZH-TW-UO-Topic-mobiles#uo-mobilecanberenamed)
+### [UO.MobileCanBeRenamed](ZH-TW-UO-Topic-mobiles#uomobilecanberenamed)
 
 [角色與生物](ZH-TW-UO-Topic-mobiles)
 
@@ -1003,7 +1003,7 @@
 
 
 <a id="api-uo-morph"></a>
-### [UO.Morph](ZH-TW-UO-Topic-client-ui#uo-morph)
+### [UO.Morph](ZH-TW-UO-Topic-client-ui#uomorph)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
@@ -1011,7 +1011,7 @@
 
 
 <a id="api-uo-msg"></a>
-### [UO.Msg](ZH-TW-UO-Topic-speech-chat#uo-msg)
+### [UO.Msg](ZH-TW-UO-Topic-speech-chat#uomsg)
 
 [語音聊天](ZH-TW-UO-Topic-speech-chat)
 
@@ -1019,7 +1019,7 @@
 
 
 <a id="api-uo-opendoor"></a>
-### [UO.OpenDoor](ZH-TW-UO-Topic-movement-Part-2#uo-opendoor)
+### [UO.OpenDoor](ZH-TW-UO-Topic-movement-Part-2#uoopendoor)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -1027,7 +1027,7 @@
 
 
 <a id="api-uo-paralyzed"></a>
-### [UO.Paralyzed](ZH-TW-UO-Topic-character-Part-4#uo-paralyzed)
+### [UO.Paralyzed](ZH-TW-UO-Topic-character-Part-4#uoparalyzed)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -1035,7 +1035,7 @@
 
 
 <a id="api-uo-partyacceptinvite"></a>
-### [UO.PartyAcceptInvite](ZH-TW-UO-Topic-party#uo-partyacceptinvite)
+### [UO.PartyAcceptInvite](ZH-TW-UO-Topic-party#uopartyacceptinvite)
 
 [隊伍](ZH-TW-UO-Topic-party)
 
@@ -1043,7 +1043,7 @@
 
 
 <a id="api-uo-partycanlootme"></a>
-### [UO.PartyCanLootMe](ZH-TW-UO-Topic-party#uo-partycanlootme)
+### [UO.PartyCanLootMe](ZH-TW-UO-Topic-party#uopartycanlootme)
 
 [隊伍](ZH-TW-UO-Topic-party)
 
@@ -1051,7 +1051,7 @@
 
 
 <a id="api-uo-partydeclineinvite"></a>
-### [UO.PartyDeclineInvite](ZH-TW-UO-Topic-party#uo-partydeclineinvite)
+### [UO.PartyDeclineInvite](ZH-TW-UO-Topic-party#uopartydeclineinvite)
 
 [隊伍](ZH-TW-UO-Topic-party)
 
@@ -1059,7 +1059,7 @@
 
 
 <a id="api-uo-partyleave"></a>
-### [UO.PartyLeave](ZH-TW-UO-Topic-party#uo-partyleave)
+### [UO.PartyLeave](ZH-TW-UO-Topic-party#uopartyleave)
 
 [隊伍](ZH-TW-UO-Topic-party)
 
@@ -1067,7 +1067,7 @@
 
 
 <a id="api-uo-picking"></a>
-### [UO.Picking](ZH-TW-UO-Topic-items-Part-2#uo-picking)
+### [UO.Picking](ZH-TW-UO-Topic-items-Part-2#uopicking)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -1075,7 +1075,7 @@
 
 
 <a id="api-uo-playwav"></a>
-### [UO.PlayWav](ZH-TW-UO-Topic-sound-visual-environment#uo-playwav)
+### [UO.PlayWav](ZH-TW-UO-Topic-sound-visual-environment#uoplaywav-1)
 
 [Sound & Visual Environment](ZH-TW-UO-Topic-sound-visual-environment)
 
@@ -1083,7 +1083,7 @@
 
 
 <a id="api-uo-predictedx"></a>
-### [UO.PredictedX](ZH-TW-UO-Topic-movement-Part-2#uo-predictedx)
+### [UO.PredictedX](ZH-TW-UO-Topic-movement-Part-2#uopredictedx)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -1091,7 +1091,7 @@
 
 
 <a id="api-uo-predictedy"></a>
-### [UO.PredictedY](ZH-TW-UO-Topic-movement-Part-2#uo-predictedy)
+### [UO.PredictedY](ZH-TW-UO-Topic-movement-Part-2#uopredictedy)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -1099,7 +1099,7 @@
 
 
 <a id="api-uo-predictedz"></a>
-### [UO.PredictedZ](ZH-TW-UO-Topic-movement-Part-2#uo-predictedz)
+### [UO.PredictedZ](ZH-TW-UO-Topic-movement-Part-2#uopredictedz)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -1107,7 +1107,7 @@
 
 
 <a id="api-uo-press"></a>
-### [UO.Press](ZH-TW-UO-Topic-mouse-keyboard#uo-press)
+### [UO.Press](ZH-TW-UO-Topic-mouse-keyboard#uopress)
 
 [滑鼠與鍵盤](ZH-TW-UO-Topic-mouse-keyboard)
 
@@ -1115,7 +1115,7 @@
 
 
 <a id="api-uo-proxyip"></a>
-### [UO.ProxyIP](ZH-TW-UO-Topic-proxy#uo-proxyip)
+### [UO.ProxyIP](ZH-TW-UO-Topic-proxy#uoproxyip-1)
 
 [代理伺服器](ZH-TW-UO-Topic-proxy)
 
@@ -1123,7 +1123,7 @@
 
 
 <a id="api-uo-proxyport"></a>
-### [UO.ProxyPort](ZH-TW-UO-Topic-proxy#uo-proxyport)
+### [UO.ProxyPort](ZH-TW-UO-Topic-proxy#uoproxyport-1)
 
 [代理伺服器](ZH-TW-UO-Topic-proxy)
 
@@ -1131,7 +1131,7 @@
 
 
 <a id="api-uo-questrequest"></a>
-### [UO.QuestRequest](ZH-TW-UO-Topic-quests-virtues#uo-questrequest)
+### [UO.QuestRequest](ZH-TW-UO-Topic-quests-virtues#uoquestrequest)
 
 [任務與美德](ZH-TW-UO-Topic-quests-virtues)
 
@@ -1139,7 +1139,7 @@
 
 
 <a id="api-uo-random"></a>
-### [UO.Random](ZH-TW-UO-Topic-files-json-data#uo-random)
+### [UO.Random](ZH-TW-UO-Topic-files-json-data#uorandom)
 
 [檔案/JSON/資料](ZH-TW-UO-Topic-files-json-data)
 
@@ -1147,7 +1147,7 @@
 
 
 <a id="api-uo-rename"></a>
-### [UO.Rename](ZH-TW-UO-Topic-mobiles#uo-rename)
+### [UO.Rename](ZH-TW-UO-Topic-mobiles#uorename)
 
 [角色與生物](ZH-TW-UO-Topic-mobiles)
 
@@ -1155,7 +1155,7 @@
 
 
 <a id="api-uo-renamemobile"></a>
-### [UO.RenameMobile](ZH-TW-UO-Topic-mobiles#uo-renamemobile)
+### [UO.RenameMobile](ZH-TW-UO-Topic-mobiles#uorenamemobile)
 
 [角色與生物](ZH-TW-UO-Topic-mobiles)
 
@@ -1163,7 +1163,7 @@
 
 
 <a id="api-uo-requeststats"></a>
-### [UO.RequestStats](ZH-TW-UO-Topic-character-Part-4#uo-requeststats)
+### [UO.RequestStats](ZH-TW-UO-Topic-character-Part-4#uorequeststats)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -1171,7 +1171,7 @@
 
 
 <a id="api-uo-resend"></a>
-### [UO.Resend](ZH-TW-UO-Topic-client-connection#uo-resend)
+### [UO.Resend](ZH-TW-UO-Topic-client-connection#uoresend)
 
 [客戶端與連線](ZH-TW-UO-Topic-client-connection)
 
@@ -1179,7 +1179,7 @@
 
 
 <a id="api-uo-salute"></a>
-### [UO.Salute](ZH-TW-UO-Topic-speech-chat#uo-salute)
+### [UO.Salute](ZH-TW-UO-Topic-speech-chat#uosalute)
 
 [語音聊天](ZH-TW-UO-Topic-speech-chat)
 
@@ -1187,7 +1187,7 @@
 
 
 <a id="api-uo-scanint"></a>
-### [UO.ScanInt](ZH-TW-UO-Topic-conversion-compatibility#uo-scanint)
+### [UO.ScanInt](ZH-TW-UO-Topic-conversion-compatibility#uoscanint)
 
 [轉換與相容性](ZH-TW-UO-Topic-conversion-compatibility)
 
@@ -1195,7 +1195,7 @@
 
 
 <a id="api-uo-set"></a>
-### [UO.Set](ZH-TW-UO-Topic-profiles-configuration#uo-set)
+### [UO.Set](ZH-TW-UO-Topic-profiles-configuration#uoset)
 
 [簡介&配置](ZH-TW-UO-Topic-profiles-configuration)
 
@@ -1203,7 +1203,7 @@
 
 
 <a id="api-uo-setarextparams"></a>
-### [UO.SetARExtParams](ZH-TW-UO-Topic-character-Part-4#uo-setarextparams)
+### [UO.SetARExtParams](ZH-TW-UO-Topic-character-Part-4#uosetarextparams)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -1211,7 +1211,7 @@
 
 
 <a id="api-uo-setarm"></a>
-### [UO.SetArm](ZH-TW-UO-Topic-character-Part-4#uo-setarm)
+### [UO.SetArm](ZH-TW-UO-Topic-character-Part-4#uosetarm)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -1219,7 +1219,7 @@
 
 
 <a id="api-uo-setautobuydelay"></a>
-### [UO.SetAutoBuyDelay](ZH-TW-UO-Topic-shops-vendors#uo-setautobuydelay)
+### [UO.SetAutoBuyDelay](ZH-TW-UO-Topic-shops-vendors#uosetautobuydelay)
 
 [商店和供應商](ZH-TW-UO-Topic-shops-vendors)
 
@@ -1227,7 +1227,7 @@
 
 
 <a id="api-uo-setautoselldelay"></a>
-### [UO.SetAutoSellDelay](ZH-TW-UO-Topic-shops-vendors#uo-setautoselldelay)
+### [UO.SetAutoSellDelay](ZH-TW-UO-Topic-shops-vendors#uosetautoselldelay)
 
 [商店和供應商](ZH-TW-UO-Topic-shops-vendors)
 
@@ -1235,7 +1235,7 @@
 
 
 <a id="api-uo-setbadlocation"></a>
-### [UO.SetBadLocation](ZH-TW-UO-Topic-search-Part-2#uo-setbadlocation)
+### [UO.SetBadLocation](ZH-TW-UO-Topic-search-Part-2#uosetbadlocation)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
@@ -1243,7 +1243,7 @@
 
 
 <a id="api-uo-setcatchbag"></a>
-### [UO.SetCatchBag](ZH-TW-UO-Topic-containers#uo-setcatchbag)
+### [UO.SetCatchBag](ZH-TW-UO-Topic-containers#uosetcatchbag)
 
 [容器](ZH-TW-UO-Topic-containers)
 
@@ -1251,7 +1251,7 @@
 
 
 <a id="api-uo-setdefault"></a>
-### [UO.SetDefault](ZH-TW-UO-Topic-profiles-configuration#uo-setdefault)
+### [UO.SetDefault](ZH-TW-UO-Topic-profiles-configuration#uosetdefault)
 
 [簡介&配置](ZH-TW-UO-Topic-profiles-configuration)
 
@@ -1259,7 +1259,7 @@
 
 
 <a id="api-uo-seteasyuo"></a>
-### [UO.SetEasyUO](ZH-TW-UO-Topic-profiles-configuration#uo-seteasyuo)
+### [UO.SetEasyUO](ZH-TW-UO-Topic-profiles-configuration#uoseteasyuo)
 
 [簡介&配置](ZH-TW-UO-Topic-profiles-configuration)
 
@@ -1267,7 +1267,7 @@
 
 
 <a id="api-uo-setevent"></a>
-### [UO.SetEvent](ZH-TW-UO-Topic-scripts-runtime#uo-setevent)
+### [UO.SetEvent](ZH-TW-UO-Topic-scripts-runtime#uosetevent)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
@@ -1275,7 +1275,7 @@
 
 
 <a id="api-uo-seteventproc"></a>
-### [UO.SetEventProc](ZH-TW-UO-Topic-scripts-runtime#uo-seteventproc)
+### [UO.SetEventProc](ZH-TW-UO-Topic-scripts-runtime#uoseteventproc)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
@@ -1283,7 +1283,7 @@
 
 
 <a id="api-uo-setrec"></a>
-### [UO.SetRec](ZH-TW-UO-Topic-record-playback#uo-setrec)
+### [UO.SetRec](ZH-TW-UO-Topic-record-playback#uosetrec-1)
 
 [錄音/回放](ZH-TW-UO-Topic-record-playback)
 
@@ -1291,7 +1291,7 @@
 
 
 <a id="api-uo-setseason"></a>
-### [UO.SetSeason](ZH-TW-UO-Topic-sound-visual-environment#uo-setseason)
+### [UO.SetSeason](ZH-TW-UO-Topic-sound-visual-environment#uosetseason)
 
 [Sound & Visual Environment](ZH-TW-UO-Topic-sound-visual-environment)
 
@@ -1299,7 +1299,7 @@
 
 
 <a id="api-uo-setshowz"></a>
-### [UO.SetShowZ](ZH-TW-UO-Topic-client-ui#uo-setshowz)
+### [UO.SetShowZ](ZH-TW-UO-Topic-client-ui#uosetshowz)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
@@ -1307,7 +1307,7 @@
 
 
 <a id="api-uo-setsilentmode"></a>
-### [UO.SetSilentMode](ZH-TW-UO-Topic-client-ui#uo-setsilentmode)
+### [UO.SetSilentMode](ZH-TW-UO-Topic-client-ui#uosetsilentmode)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
@@ -1315,7 +1315,7 @@
 
 
 <a id="api-uo-setstatlockstate"></a>
-### [UO.SetStatLockState](ZH-TW-UO-Topic-character-Part-4#uo-setstatlockstate)
+### [UO.SetStatLockState](ZH-TW-UO-Topic-character-Part-4#uosetstatlockstate)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -1323,7 +1323,7 @@
 
 
 <a id="api-uo-setstatstate"></a>
-### [UO.SetStatState](ZH-TW-UO-Topic-character-Part-4#uo-setstatstate)
+### [UO.SetStatState](ZH-TW-UO-Topic-character-Part-4#uosetstatstate)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -1331,7 +1331,7 @@
 
 
 <a id="api-uo-shardname"></a>
-### [UO.ShardName](ZH-TW-UO-Topic-client-connection#uo-shardname)
+### [UO.ShardName](ZH-TW-UO-Topic-client-connection#uoshardname)
 
 [客戶端與連線](ZH-TW-UO-Topic-client-connection)
 
@@ -1339,7 +1339,7 @@
 
 
 <a id="api-uo-shutdownwindows"></a>
-### [UO.ShutdownWindows](ZH-TW-UO-Topic-conversion-compatibility#uo-shutdownwindows)
+### [UO.ShutdownWindows](ZH-TW-UO-Topic-conversion-compatibility#uoshutdownwindows)
 
 [轉換與相容性](ZH-TW-UO-Topic-conversion-compatibility)
 
@@ -1347,7 +1347,7 @@
 
 
 <a id="api-uo-snap"></a>
-### [UO.Snap](ZH-TW-UO-Topic-client-ui#uo-snap)
+### [UO.Snap](ZH-TW-UO-Topic-client-ui#uosnap)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
@@ -1355,7 +1355,7 @@
 
 
 <a id="api-uo-snoop"></a>
-### [UO.Snoop](ZH-TW-UO-Topic-skills#uo-snoop)
+### [UO.Snoop](ZH-TW-UO-Topic-skills#uosnoop)
 
 [技能](ZH-TW-UO-Topic-skills)
 
@@ -1363,7 +1363,7 @@
 
 
 <a id="api-uo-sound"></a>
-### [UO.Sound](ZH-TW-UO-Topic-sound-visual-environment#uo-sound)
+### [UO.Sound](ZH-TW-UO-Topic-sound-visual-environment#uosound)
 
 [Sound & Visual Environment](ZH-TW-UO-Topic-sound-visual-environment)
 
@@ -1371,7 +1371,7 @@
 
 
 <a id="api-uo-stealthcnt"></a>
-### [UO.StealthCnt](ZH-TW-UO-Topic-skills#uo-stealthcnt)
+### [UO.StealthCnt](ZH-TW-UO-Topic-skills#uostealthcnt)
 
 [技能](ZH-TW-UO-Topic-skills)
 
@@ -1379,7 +1379,7 @@
 
 
 <a id="api-uo-stealthinfo"></a>
-### [UO.ClientInfo](ZH-TW-UO-Topic-diagnostics-introspection#uo-clientinfo)
+### [UO.ClientInfo](ZH-TW-UO-Topic-diagnostics-introspection#uoclientinfo)
 
 [診斷與自省](ZH-TW-UO-Topic-diagnostics-introspection)
 
@@ -1394,7 +1394,7 @@
 Reads or changes the requested mobile/player stat/state through the current ClassicUO world model and registered API bridge.
 
 <a id="api-uo-ticksanim"></a>
-### [UO.TicksAnim](ZH-TW-UO-Topic-sound-visual-environment#uo-ticksanim)
+### [UO.TicksAnim](ZH-TW-UO-Topic-sound-visual-environment#uoticksanim)
 
 [Sound & Visual Environment](ZH-TW-UO-Topic-sound-visual-environment)
 
@@ -1402,7 +1402,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 
 
 <a id="api-uo-ticksuse"></a>
-### [UO.TicksUse](ZH-TW-UO-Topic-items-Part-2#uo-ticksuse)
+### [UO.TicksUse](ZH-TW-UO-Topic-items-Part-2#uoticksuse)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -1410,7 +1410,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 
 
 <a id="api-uo-togglefly"></a>
-### [UO.ToggleFly](ZH-TW-UO-Topic-character-Part-4#uo-togglefly)
+### [UO.ToggleFly](ZH-TW-UO-Topic-character-Part-4#uotogglefly)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -1418,7 +1418,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 
 
 <a id="api-uo-unsetarm"></a>
-### [UO.UnsetArm](ZH-TW-UO-Topic-character-Part-5#uo-unsetarm)
+### [UO.UnsetArm](ZH-TW-UO-Topic-character-Part-5#uounsetarm)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -1426,7 +1426,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 
 
 <a id="api-uo-unsetcatchbag"></a>
-### [UO.UnsetCatchBag](ZH-TW-UO-Topic-containers#uo-unsetcatchbag)
+### [UO.UnsetCatchBag](ZH-TW-UO-Topic-containers#uounsetcatchbag)
 
 [容器](ZH-TW-UO-Topic-containers)
 
@@ -1434,7 +1434,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 
 
 <a id="api-uo-usefromground"></a>
-### [UO.UseFromGround](ZH-TW-UO-Topic-items-Part-2#uo-usefromground)
+### [UO.UseFromGround](ZH-TW-UO-Topic-items-Part-2#uousefromground)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -1442,7 +1442,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 
 
 <a id="api-uo-useotherpaperdollscroll"></a>
-### [UO.UseOtherPaperdollScroll](ZH-TW-UO-Topic-character-Part-5#uo-useotherpaperdollscroll)
+### [UO.UseOtherPaperdollScroll](ZH-TW-UO-Topic-character-Part-5#uouseotherpaperdollscroll)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -1450,7 +1450,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 
 
 <a id="api-uo-useproxy"></a>
-### [UO.UseProxy](ZH-TW-UO-Topic-proxy#uo-useproxy)
+### [UO.UseProxy](ZH-TW-UO-Topic-proxy#uouseproxy)
 
 [代理伺服器](ZH-TW-UO-Topic-proxy)
 
@@ -1458,7 +1458,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 
 
 <a id="api-uo-userec"></a>
-### [UO.UseRec](ZH-TW-UO-Topic-record-playback#uo-userec)
+### [UO.UseRec](ZH-TW-UO-Topic-record-playback#uouserec-1)
 
 [錄音/回放](ZH-TW-UO-Topic-record-playback)
 
@@ -1466,7 +1466,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 
 
 <a id="api-uo-useselfpaperdollscroll"></a>
-### [UO.UseSelfPaperdollScroll](ZH-TW-UO-Topic-character-Part-5#uo-useselfpaperdollscroll)
+### [UO.UseSelfPaperdollScroll](ZH-TW-UO-Topic-character-Part-5#uouseselfpaperdollscroll)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -1474,7 +1474,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 
 
 <a id="api-uo-usevirtue"></a>
-### [UO.UseVirtue](ZH-TW-UO-Topic-quests-virtues#uo-usevirtue)
+### [UO.UseVirtue](ZH-TW-UO-Topic-quests-virtues#uousevirtue-1)
 
 [任務與美德](ZH-TW-UO-Topic-quests-virtues)
 
@@ -1482,7 +1482,7 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 
 
 <a id="api-uo-version"></a>
-### [UO.Version](ZH-TW-UO-Topic-diagnostics-introspection#uo-version)
+### [UO.Version](ZH-TW-UO-Topic-diagnostics-introspection#uoversion)
 
 [診斷與自省](ZH-TW-UO-Topic-diagnostics-introspection)
 

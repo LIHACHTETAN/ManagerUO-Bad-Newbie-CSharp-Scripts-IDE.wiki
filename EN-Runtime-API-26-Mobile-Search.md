@@ -7,7 +7,7 @@
 Each team opens a card with C#-signatures, parameters and several independent examples.
 
 <a id="api-uo-findbynotoriety"></a>
-### [UO.FindByNotoriety](EN-UO-Topic-search#uo-findbynotoriety)
+### [UO.FindByNotoriety](EN-UO-Topic-search#uofindbynotoriety)
 
 [Search](EN-UO-Topic-search)
 
@@ -15,7 +15,7 @@ Finds the closest other character/NPC with one of the specified notoriety status
 
 
 <a id="api-uo-findmobile"></a>
-### [UO.FindMobile](EN-UO-Topic-search-Part-2#uo-findmobile)
+### [UO.FindMobile](EN-UO-Topic-search-Part-2#uofindmobile)
 
 Finds one closest loaded character/creature using joint string filters. The player himself is excluded.
 

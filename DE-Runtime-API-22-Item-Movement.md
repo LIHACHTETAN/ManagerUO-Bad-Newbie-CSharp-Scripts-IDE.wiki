@@ -7,7 +7,7 @@
 Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhängigen Beispielen.
 
 <a id="api-uo-drop"></a>
-### [UO.Drop](DE-UO-Topic-items#uo-drop)
+### [UO.Drop](DE-UO-Topic-items#uodrop)
 
 [Gegenstände](DE-UO-Topic-items)
 
@@ -15,7 +15,7 @@ Führt eine vollständige Übertragung des angegebenen Gegenstands durch, standa
 
 
 <a id="api-uo-dropcheckcoord"></a>
-### [UO.DropCheckCoord](DE-UO-Topic-items#uo-dropcheckcoord)
+### [UO.DropCheckCoord](DE-UO-Topic-items#uodropcheckcoord)
 
 [Gegenstände](DE-UO-Topic-items)
 
@@ -23,7 +23,7 @@ Liest oder ändert die Koordinatenbereichsprüfung, wenn Gegenstände auf den Bo
 
 
 <a id="api-uo-dropdelay"></a>
-### [UO.DropDelay](DE-UO-Topic-items#uo-dropdelay)
+### [UO.DropDelay](DE-UO-Topic-items#uodropdelay)
 
 [Gegenstände](DE-UO-Topic-items)
 
@@ -31,7 +31,7 @@ Liest oder ändert die GrabDelay-Laufzeitverzögerung, die von Elementübertragu
 
 
 <a id="api-uo-drophere"></a>
-### [UO.DropHere](DE-UO-Topic-items#uo-drophere)
+### [UO.DropHere](DE-UO-Topic-items#uodrophere)
 
 [Gegenstände](DE-UO-Topic-items)
 
@@ -39,7 +39,7 @@ Liest oder ändert die GrabDelay-Laufzeitverzögerung, die von Elementübertragu
 
 
 <a id="api-uo-dropitem"></a>
-### [UO.DropItem](DE-UO-Topic-items#uo-dropitem)
+### [UO.DropItem](DE-UO-Topic-items#uodropitem)
 
 [Gegenstände](DE-UO-Topic-items)
 
@@ -47,7 +47,7 @@ Setzt einen zuvor erfolgreich per Drag/DragItem aufgenommenen Gegenstand in ders
 
 
 <a id="api-uo-grab"></a>
-### [UO.Grab](DE-UO-Topic-items#uo-grab)
+### [UO.Grab](DE-UO-Topic-items#uograb)
 
 [Gegenstände](DE-UO-Topic-items)
 

@@ -7,7 +7,7 @@
 Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
 
 <a id="api-uo-getskillcap"></a>
-### [UO.GetSkillCap](UO-Topic-skills#uo-getskillcap)
+### [UO.GetSkillCap](UO-Topic-skills#uogetskillcap)
 
 [Навички](UO-Topic-skills)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-getskillcurrentvalue"></a>
-### [UO.GetSkillCurrentValue](UO-Topic-skills#uo-getskillcurrentvalue)
+### [UO.GetSkillCurrentValue](UO-Topic-skills#uogetskillcurrentvalue)
 
 [Навички](UO-Topic-skills)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-getskilllockstate"></a>
-### [UO.GetSkillLockState](UO-Topic-skills#uo-getskilllockstate)
+### [UO.GetSkillLockState](UO-Topic-skills#uogetskilllockstate)
 
 [Навички](UO-Topic-skills)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-getskillvalue"></a>
-### [UO.GetSkillValue](UO-Topic-skills#uo-getskillvalue)
+### [UO.GetSkillValue](UO-Topic-skills#uogetskillvalue-1)
 
 [Навички](UO-Topic-skills)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-setskilllockstate"></a>
-### [UO.SetSkillLockState](UO-Topic-skills#uo-setskilllockstate)
+### [UO.SetSkillLockState](UO-Topic-skills#uosetskilllockstate)
 
 [Навички](UO-Topic-skills)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-skilllockstate"></a>
-### [UO.SkillLockState](UO-Topic-skills#uo-skilllockstate)
+### [UO.SkillLockState](UO-Topic-skills#uoskilllockstate)
 
 [Навички](UO-Topic-skills)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-skillval"></a>
-### [UO.SkillVal](UO-Topic-skills#uo-skillval)
+### [UO.SkillVal](UO-Topic-skills#uoskillval)
 
 [Навички](UO-Topic-skills)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-ticksskill"></a>
-### [UO.TicksSkill](UO-Topic-skills#uo-ticksskill)
+### [UO.TicksSkill](UO-Topic-skills#uoticksskill)
 
 [Навички](UO-Topic-skills)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-useskill"></a>
-### [UO.UseSkill](UO-Topic-skills#uo-useskill)
+### [UO.UseSkill](UO-Topic-skills#uouseskill-1)
 
 [Навички](UO-Topic-skills)
 

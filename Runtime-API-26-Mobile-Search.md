@@ -7,7 +7,7 @@
 Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
 
 <a id="api-uo-findbynotoriety"></a>
-### [UO.FindByNotoriety](UO-Topic-search#uo-findbynotoriety)
+### [UO.FindByNotoriety](UO-Topic-search#uofindbynotoriety)
 
 [Пошук](UO-Topic-search)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-findmobile"></a>
-### [UO.FindMobile](UO-Topic-search-Part-2#uo-findmobile)
+### [UO.FindMobile](UO-Topic-search-Part-2#uofindmobile)
 
 Знаходить одного найближчого завантаженого персонажа/істота за спільними рядковими фільтрами. Самого гравця виключає.
 

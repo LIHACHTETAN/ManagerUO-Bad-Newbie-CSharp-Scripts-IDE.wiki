@@ -7,7 +7,7 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-containerof"></a>
-### [UO.ContainerOf](KO-UO-Topic-containers#uo-containerof)
+### [UO.ContainerOf](KO-UO-Topic-containers#uocontainerof)
 
 [컨테이너](KO-UO-Topic-containers)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-containeroff"></a>
-### [UO.ContainerOff](KO-UO-Topic-containers#uo-containeroff)
+### [UO.ContainerOff](KO-UO-Topic-containers#uocontaineroff)
 
 [컨테이너](KO-UO-Topic-containers)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-emptycontainer"></a>
-### [UO.EmptyContainer](KO-UO-Topic-items#uo-emptycontainer)
+### [UO.EmptyContainer](KO-UO-Topic-items#uoemptycontainer)
 
 [아이템](KO-UO-Topic-items)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-iscontainer"></a>
-### [UO.IsContainer](KO-UO-Topic-containers#uo-iscontainer)
+### [UO.IsContainer](KO-UO-Topic-containers#uoiscontainer)
 
 [컨테이너](KO-UO-Topic-containers)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-lastcontainer"></a>
-### [UO.LastContainer](KO-UO-Topic-containers#uo-lastcontainer)
+### [UO.LastContainer](KO-UO-Topic-containers#uolastcontainer)
 
 [컨테이너](KO-UO-Topic-containers)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-opencontainer"></a>
-### [UO.OpenContainer](KO-UO-Topic-containers#uo-opencontainer)
+### [UO.OpenContainer](KO-UO-Topic-containers#uoopencontainer-1)
 
 [컨테이너](KO-UO-Topic-containers)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-setreceivingcontainer"></a>
-### [UO.SetReceivingContainer](KO-UO-Topic-containers#uo-setreceivingcontainer)
+### [UO.SetReceivingContainer](KO-UO-Topic-containers#uosetreceivingcontainer)
 
 [컨테이너](KO-UO-Topic-containers)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-unsetreceivingcontainer"></a>
-### [UO.UnsetReceivingContainer](KO-UO-Topic-containers#uo-unsetreceivingcontainer)
+### [UO.UnsetReceivingContainer](KO-UO-Topic-containers#uounsetreceivingcontainer)
 
 [컨테이너](KO-UO-Topic-containers)
 

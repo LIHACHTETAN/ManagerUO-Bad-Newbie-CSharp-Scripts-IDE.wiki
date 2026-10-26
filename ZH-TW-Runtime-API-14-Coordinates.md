@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-getx"></a>
-### [UO.GetX](ZH-TW-UO-Topic-world-geometry#uo-getx)
+### [UO.GetX](ZH-TW-UO-Topic-world-geometry#uogetx)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-gety"></a>
-### [UO.GetY](ZH-TW-UO-Topic-world-geometry#uo-gety)
+### [UO.GetY](ZH-TW-UO-Topic-world-geometry#uogety)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-getyellowbar"></a>
-### [UO.GetYellowBar](ZH-TW-UO-Topic-character-Part-3#uo-getyellowbar)
+### [UO.GetYellowBar](ZH-TW-UO-Topic-character-Part-3#uogetyellowbar)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-getz"></a>
-### [UO.GetZ](ZH-TW-UO-Topic-world-geometry-Part-2#uo-getz)
+### [UO.GetZ](ZH-TW-UO-Topic-world-geometry-Part-2#uogetz)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-lasttargetx"></a>
-### [UO.LastTargetX](ZH-TW-UO-Topic-targeting#uo-lasttargetx)
+### [UO.LastTargetX](ZH-TW-UO-Topic-targeting#uolasttargetx)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-lasttargety"></a>
-### [UO.LastTargetY](ZH-TW-UO-Topic-targeting#uo-lasttargety)
+### [UO.LastTargetY](ZH-TW-UO-Topic-targeting#uolasttargety)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-waittargetxyz"></a>
-### [UO.WaitTargetXYZ](ZH-TW-UO-Topic-targeting#uo-waittargetxyz)
+### [UO.WaitTargetXYZ](ZH-TW-UO-Topic-targeting#uowaittargetxyz)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 

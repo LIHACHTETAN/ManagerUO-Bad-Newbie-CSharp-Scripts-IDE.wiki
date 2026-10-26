@@ -7,7 +7,7 @@
 Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
 
 <a id="api-uo-addrecall"></a>
-### [UO.AddRecall](UO-Topic-magic#uo-addrecall)
+### [UO.AddRecall](UO-Topic-magic#uoaddrecall)
 
 [Магія](UO-Topic-magic)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-callsub"></a>
-### [UO.CallSub](UO-Topic-scripts-runtime#uo-callsub)
+### [UO.CallSub](UO-Topic-scripts-runtime#uocallsub)
 
 [Сценарії та середовище виконання](UO-Topic-scripts-runtime)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-connectedtime"></a>
-### [UO.ConnectedTime](UO-Topic-client-connection#uo-connectedtime)
+### [UO.ConnectedTime](UO-Topic-client-connection#uoconnectedtime)
 
 [Клієнт і підключення](UO-Topic-client-connection)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-date"></a>
-### [UO.Date](UO-Topic-scripts-runtime#uo-date)
+### [UO.Date](UO-Topic-scripts-runtime#uodate)
 
 [Сценарії та середовище виконання](UO-Topic-scripts-runtime)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-disconnectedtime"></a>
-### [UO.DisconnectedTime](UO-Topic-client-connection#uo-disconnectedtime)
+### [UO.DisconnectedTime](UO-Topic-client-connection#uodisconnectedtime)
 
 [Клієнт і підключення](UO-Topic-client-connection)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-exec"></a>
-### [UO.Exec](UO-Topic-scripts-runtime#uo-exec)
+### [UO.Exec](UO-Topic-scripts-runtime#uoexec)
 
 [Сценарії та середовище виконання](UO-Topic-scripts-runtime)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-getping"></a>
-### [UO.GetPing](UO-Topic-client-connection#uo-getping)
+### [UO.GetPing](UO-Topic-client-connection#uogetping)
 
 [Клієнт і підключення](UO-Topic-client-connection)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-getrunmounttimer"></a>
-### [UO.GetRunMountTimer](UO-Topic-movement#uo-getrunmounttimer)
+### [UO.GetRunMountTimer](UO-Topic-movement#uogetrunmounttimer)
 
 [Рух](UO-Topic-movement)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-getrununmounttimer"></a>
-### [UO.GetRunUnMountTimer](UO-Topic-movement#uo-getrununmounttimer)
+### [UO.GetRunUnMountTimer](UO-Topic-movement#uogetrununmounttimer)
 
 [Рух](UO-Topic-movement)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-getscriptname"></a>
-### [UO.GetScriptName](UO-Topic-scripts-runtime#uo-getscriptname)
+### [UO.GetScriptName](UO-Topic-scripts-runtime#uogetscriptname)
 
 [Сценарії та середовище виконання](UO-Topic-scripts-runtime)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-getscriptscount"></a>
-### [UO.GetScriptsCount](UO-Topic-scripts-runtime#uo-getscriptscount)
+### [UO.GetScriptsCount](UO-Topic-scripts-runtime#uogetscriptscount)
 
 [Сценарії та середовище виконання](UO-Topic-scripts-runtime)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-getscriptslist"></a>
-### [UO.GetScriptsList](UO-Topic-scripts-runtime#uo-getscriptslist)
+### [UO.GetScriptsList](UO-Topic-scripts-runtime#uogetscriptslist-1)
 
 [Сценарії та середовище виконання](UO-Topic-scripts-runtime)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-getscriptstate"></a>
-### [UO.GetScriptState](UO-Topic-scripts-runtime#uo-getscriptstate)
+### [UO.GetScriptState](UO-Topic-scripts-runtime#uogetscriptstate)
 
 [Сценарії та середовище виконання](UO-Topic-scripts-runtime)
 
@@ -111,14 +111,14 @@
 
 
 <a id="api-uo-hide"></a>
-### [UO.Hide](UO-Topic-client-ui#uo-hide)
+### [UO.Hide](UO-Topic-client-ui#uohide)
 
 [Client UI](UO-Topic-client-ui)
 
 Без аргументу включає приціл для локального приховування предмета чи персонажа. Hide(serial) приховує зазначений завантажений об'єкт за клієнта. Себе приховати не можна. Серверний об'єкт не видаляється, навичка Hiding не застосовується; серверні оновлення можуть знову зробити об'єкт видимим.
 
 <a id="api-uo-linetime"></a>
-### [UO.LineTime](UO-Topic-journal#uo-linetime)
+### [UO.LineTime](UO-Topic-journal#uolinetime)
 
 [Journal](UO-Topic-journal)
 
@@ -126,7 +126,7 @@
 
 
 <a id="api-uo-openide"></a>
-### [UO.OpenIDE](UO-Topic-client-ui#uo-openide)
+### [UO.OpenIDE](UO-Topic-client-ui#uoopenide)
 
 [Client UI](UO-Topic-client-ui)
 
@@ -134,7 +134,7 @@
 
 
 <a id="api-uo-pauseresumescript"></a>
-### [UO.PauseResumeScript](UO-Topic-scripts-runtime#uo-pauseresumescript)
+### [UO.PauseResumeScript](UO-Topic-scripts-runtime#uopauseresumescript)
 
 [Сценарії та середовище виконання](UO-Topic-scripts-runtime)
 
@@ -142,7 +142,7 @@
 
 
 <a id="api-uo-setrunmounttimer"></a>
-### [UO.SetRunMountTimer](UO-Topic-movement-Part-2#uo-setrunmounttimer)
+### [UO.SetRunMountTimer](UO-Topic-movement-Part-2#uosetrunmounttimer)
 
 [Рух](UO-Topic-movement)
 
@@ -150,7 +150,7 @@
 
 
 <a id="api-uo-setrununmounttimer"></a>
-### [UO.SetRunUnmountTimer](UO-Topic-movement-Part-2#uo-setrununmounttimer)
+### [UO.SetRunUnmountTimer](UO-Topic-movement-Part-2#uosetrununmounttimer)
 
 [Рух](UO-Topic-movement)
 
@@ -158,7 +158,7 @@
 
 
 <a id="api-uo-setscriptname"></a>
-### [UO.SetScriptName](UO-Topic-scripts-runtime#uo-setscriptname)
+### [UO.SetScriptName](UO-Topic-scripts-runtime#uosetscriptname)
 
 [Сценарії та середовище виконання](UO-Topic-scripts-runtime)
 
@@ -166,7 +166,7 @@
 
 
 <a id="api-uo-startscript"></a>
-### [UO.StartScript](UO-Topic-scripts-runtime#uo-startscript)
+### [UO.StartScript](UO-Topic-scripts-runtime#uostartscript)
 
 [Сценарії та середовище виконання](UO-Topic-scripts-runtime)
 
@@ -174,7 +174,7 @@
 
 
 <a id="api-uo-stopallscripts"></a>
-### [UO.StopAllScripts](UO-Topic-scripts-runtime#uo-stopallscripts)
+### [UO.StopAllScripts](UO-Topic-scripts-runtime#uostopallscripts)
 
 [Сценарії та середовище виконання](UO-Topic-scripts-runtime)
 
@@ -182,7 +182,7 @@
 
 
 <a id="api-uo-stopscript"></a>
-### [UO.StopScript](UO-Topic-scripts-runtime#uo-stopscript)
+### [UO.StopScript](UO-Topic-scripts-runtime#uostopscript)
 
 [Сценарії та середовище виконання](UO-Topic-scripts-runtime)
 
@@ -190,7 +190,7 @@
 
 
 <a id="api-uo-subexists"></a>
-### [UO.SubExists](UO-Topic-scripts-runtime#uo-subexists)
+### [UO.SubExists](UO-Topic-scripts-runtime#uosubexists)
 
 [Сценарії та середовище виконання](UO-Topic-scripts-runtime)
 
@@ -198,7 +198,7 @@
 
 
 <a id="api-uo-terminate"></a>
-### [UO.Terminate](UO-Topic-scripts-runtime#uo-terminate)
+### [UO.Terminate](UO-Topic-scripts-runtime#uoterminate)
 
 [Сценарії та середовище виконання](UO-Topic-scripts-runtime)
 
@@ -206,7 +206,7 @@
 
 
 <a id="api-uo-time"></a>
-### [UO.Time](UO-Topic-scripts-runtime#uo-time)
+### [UO.Time](UO-Topic-scripts-runtime#uotime)
 
 [Сценарії та середовище виконання](UO-Topic-scripts-runtime)
 
@@ -214,7 +214,7 @@
 
 
 <a id="api-uo-timer"></a>
-### [UO.Timer](UO-Topic-scripts-runtime#uo-timer)
+### [UO.Timer](UO-Topic-scripts-runtime#uotimer)
 
 [Сценарії та середовище виконання](UO-Topic-scripts-runtime)
 
@@ -222,7 +222,7 @@
 
 
 <a id="api-uo-updatefigure"></a>
-### [UO.UpdateFigure](UO-Topic-client-ui#uo-updatefigure)
+### [UO.UpdateFigure](UO-Topic-client-ui#uoupdatefigure)
 
 [Client UI](UO-Topic-client-ui)
 
@@ -237,7 +237,7 @@
 Зупиняє виконання скрипту на вказаний час.
 
 <a id="api-uo-waiting"></a>
-### [UO.Waiting](UO-Topic-scripts-runtime#uo-waiting)
+### [UO.Waiting](UO-Topic-scripts-runtime#uowaiting)
 
 [Сценарії та середовище виконання](UO-Topic-scripts-runtime)
 

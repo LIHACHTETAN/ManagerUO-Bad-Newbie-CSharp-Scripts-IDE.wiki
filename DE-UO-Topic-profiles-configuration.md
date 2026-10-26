@@ -10,31 +10,31 @@ Profile, Speichereinstellungen, globale Werte und Hotkeys. Der globale Laufzeitw
 
 | Thema | Befehle und Erklärungen |
 | --- | --- |
-| GetProfile | [UO.GetProfile](DE-UO-Topic-profiles-configuration#uo-getprofile) |
-| ProfileName | [UO.ProfileName](DE-UO-Topic-profiles-configuration#uo-profilename) |
-| ProfileShardName | [UO.ProfileShardName](DE-UO-Topic-profiles-configuration#uo-profileshardname) |
-| ChangeProfile | [UO.ChangeProfile](DE-UO-Topic-profiles-configuration#uo-changeprofile) |
-| ExtChangeProfile | [UO.ExtChangeProfile](DE-UO-Topic-profiles-configuration#uo-extchangeprofile) |
-| ResetProfile | [UO.ResetProfile](DE-UO-Topic-profiles-configuration#uo-resetprofile) |
-| SaveConfig | [UO.SaveConfig](DE-UO-Topic-profiles-configuration#uo-saveconfig) |
-| Global Variables | [UO.GetGlobal](DE-UO-Topic-profiles-configuration#uo-getglobal) · [UO.SetGlobal](DE-UO-Topic-profiles-configuration#uo-setglobal) · [UO.GListGet](DE-UO-Topic-profiles-configuration#uo-glistget) · [UO.GListSet](DE-UO-Topic-profiles-configuration#uo-glistset) · [UO.GListSize](DE-UO-Topic-profiles-configuration#uo-glistsize) |
-| EasyUO Variables | [UO.GetEasyUO](DE-UO-Topic-profiles-configuration#uo-geteasyuo) · [UO.SetEasyUO](DE-UO-Topic-profiles-configuration#uo-seteasyuo) |
-| MUL Path | [UO.SetMulPath](DE-UO-Topic-profiles-configuration#uo-setmulpath) |
+| GetProfile | [UO.GetProfile](DE-UO-Topic-profiles-configuration#uogetprofile) |
+| ProfileName | [UO.ProfileName](DE-UO-Topic-profiles-configuration#uoprofilename) |
+| ProfileShardName | [UO.ProfileShardName](DE-UO-Topic-profiles-configuration#uoprofileshardname) |
+| ChangeProfile | [UO.ChangeProfile](DE-UO-Topic-profiles-configuration#uochangeprofile) |
+| ExtChangeProfile | [UO.ExtChangeProfile](DE-UO-Topic-profiles-configuration#uoextchangeprofile) |
+| ResetProfile | [UO.ResetProfile](DE-UO-Topic-profiles-configuration#uoresetprofile) |
+| SaveConfig | [UO.SaveConfig](DE-UO-Topic-profiles-configuration#uosaveconfig) |
+| Global Variables | [UO.GetGlobal](DE-UO-Topic-profiles-configuration#uogetglobal-1) · [UO.SetGlobal](DE-UO-Topic-profiles-configuration#uosetglobal-1) · [UO.GListGet](DE-UO-Topic-profiles-configuration#uoglistget) · [UO.GListSet](DE-UO-Topic-profiles-configuration#uoglistset) · [UO.GListSize](DE-UO-Topic-profiles-configuration#uoglistsize) |
+| EasyUO Variables | [UO.GetEasyUO](DE-UO-Topic-profiles-configuration#uogeteasyuo) · [UO.SetEasyUO](DE-UO-Topic-profiles-configuration#uoseteasyuo) |
+| MUL Path | [UO.SetMulPath](DE-UO-Topic-profiles-configuration#uosetmulpath) |
 
 <a id="все-команды-темы"></a>
 ## Alle Theme-Befehle
 
 ### Profile
 
-[UO.GetProfile](DE-UO-Topic-profiles-configuration#uo-getprofile) · [UO.ProfileName](DE-UO-Topic-profiles-configuration#uo-profilename) · [UO.ProfileShardName](DE-UO-Topic-profiles-configuration#uo-profileshardname) · [UO.ChangeProfile](DE-UO-Topic-profiles-configuration#uo-changeprofile) · [UO.ExtChangeProfile](DE-UO-Topic-profiles-configuration#uo-extchangeprofile) · [UO.ResetProfile](DE-UO-Topic-profiles-configuration#uo-resetprofile) · [UO.SaveConfig](DE-UO-Topic-profiles-configuration#uo-saveconfig) · [UO.ReqProfile](DE-UO-Topic-profiles-configuration#uo-reqprofile) · [UO.ClientProfilePath](DE-UO-Topic-profiles-configuration#uo-clientprofilepath) · [UO.ClientPath](DE-UO-Topic-profiles-configuration#uo-clientpath) · [UO.SetMulPath](DE-UO-Topic-profiles-configuration#uo-setmulpath)
+[UO.GetProfile](DE-UO-Topic-profiles-configuration#uogetprofile) · [UO.ProfileName](DE-UO-Topic-profiles-configuration#uoprofilename) · [UO.ProfileShardName](DE-UO-Topic-profiles-configuration#uoprofileshardname) · [UO.ChangeProfile](DE-UO-Topic-profiles-configuration#uochangeprofile) · [UO.ExtChangeProfile](DE-UO-Topic-profiles-configuration#uoextchangeprofile) · [UO.ResetProfile](DE-UO-Topic-profiles-configuration#uoresetprofile) · [UO.SaveConfig](DE-UO-Topic-profiles-configuration#uosaveconfig) · [UO.ReqProfile](DE-UO-Topic-profiles-configuration#uoreqprofile) · [UO.ClientProfilePath](DE-UO-Topic-profiles-configuration#uoclientprofilepath) · [UO.ClientPath](DE-UO-Topic-profiles-configuration#uoclientpath) · [UO.SetMulPath](DE-UO-Topic-profiles-configuration#uosetmulpath)
 
 ### Globale Variablen
 
-[UO.GetGlobal](DE-UO-Topic-profiles-configuration#uo-getglobal) · [UO.SetGlobal](DE-UO-Topic-profiles-configuration#uo-setglobal) · [UO.GetEasyUO](DE-UO-Topic-profiles-configuration#uo-geteasyuo) · [UO.SetEasyUO](DE-UO-Topic-profiles-configuration#uo-seteasyuo) · [UO.GListClear](DE-UO-Topic-profiles-configuration#uo-glistclear) · [UO.GListGet](DE-UO-Topic-profiles-configuration#uo-glistget) · [UO.GListPosName](DE-UO-Topic-profiles-configuration#uo-glistposname) · [UO.GListPosValue](DE-UO-Topic-profiles-configuration#uo-glistposvalue) · [UO.GListSet](DE-UO-Topic-profiles-configuration#uo-glistset) · [UO.GListSize](DE-UO-Topic-profiles-configuration#uo-glistsize)
+[UO.GetGlobal](DE-UO-Topic-profiles-configuration#uogetglobal-1) · [UO.SetGlobal](DE-UO-Topic-profiles-configuration#uosetglobal-1) · [UO.GetEasyUO](DE-UO-Topic-profiles-configuration#uogeteasyuo) · [UO.SetEasyUO](DE-UO-Topic-profiles-configuration#uoseteasyuo) · [UO.GListClear](DE-UO-Topic-profiles-configuration#uoglistclear) · [UO.GListGet](DE-UO-Topic-profiles-configuration#uoglistget) · [UO.GListPosName](DE-UO-Topic-profiles-configuration#uoglistposname) · [UO.GListPosValue](DE-UO-Topic-profiles-configuration#uoglistposvalue) · [UO.GListSet](DE-UO-Topic-profiles-configuration#uoglistset) · [UO.GListSize](DE-UO-Topic-profiles-configuration#uoglistsize)
 
 ### Hotkeys / Einstellungen
 
-[UO.LoadHotkeys](DE-UO-Topic-profiles-configuration#uo-loadhotkeys) · [UO.SaveHotkeys](DE-UO-Topic-profiles-configuration#uo-savehotkeys) · [UO.Set](DE-UO-Topic-profiles-configuration#uo-set) · [UO.SetDefault](DE-UO-Topic-profiles-configuration#uo-setdefault)
+[UO.LoadHotkeys](DE-UO-Topic-profiles-configuration#uoloadhotkeys) · [UO.SaveHotkeys](DE-UO-Topic-profiles-configuration#uosavehotkeys) · [UO.Set](DE-UO-Topic-profiles-configuration#uoset) · [UO.SetDefault](DE-UO-Topic-profiles-configuration#uosetdefault)
 
 ## Beispiele zum Thema
 
@@ -42,7 +42,7 @@ Jede Befehlskarte verfügt über mehrere unabhängige Szenarien: Direktcode, Fun
 
 ### UO.GetGlobal
 
-[Parameter, Ergebnis und alle Szenarien](DE-UO-Topic-profiles-configuration#uo-getglobal)
+[Parameter, Ergebnis und alle Szenarien](DE-UO-Topic-profiles-configuration#uogetglobal-1)
 
 ```csharp
 var text = UO.GetGlobal("manual.delay");
@@ -65,7 +65,7 @@ double Val(object? value) => double.TryParse(Convert.ToString(value), System.Glo
 
 ### UO.SetGlobal
 
-[Parameter, Ergebnis und alle Szenarien](DE-UO-Topic-profiles-configuration#uo-setglobal)
+[Parameter, Ergebnis und alle Szenarien](DE-UO-Topic-profiles-configuration#uosetglobal-1)
 
 ```csharp
 UO.SetGlobal("manual.delay", 350);
@@ -89,7 +89,7 @@ double Val(object? value) => double.TryParse(Convert.ToString(value), System.Glo
 <a name="uo-changeprofile"></a>
 ## UO.ChangeProfile
 
-[Українська](UO-Topic-profiles-configuration#uo-changeprofile) · [Русский](RU-UO-Topic-profiles-configuration#uo-changeprofile) · [English](EN-UO-Topic-profiles-configuration#uo-changeprofile) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-changeprofile) · [Français](FR-UO-Topic-profiles-configuration#uo-changeprofile) · [Italiano](IT-UO-Topic-profiles-configuration#uo-changeprofile) · [Español](ES-UO-Topic-profiles-configuration#uo-changeprofile) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-changeprofile) · [日本語](JA-UO-Topic-profiles-configuration#uo-changeprofile) · [한국어](KO-UO-Topic-profiles-configuration#uo-changeprofile)
+[Українська](UO-Topic-profiles-configuration#uochangeprofile) · [Русский](RU-UO-Topic-profiles-configuration#uochangeprofile) · [English](EN-UO-Topic-profiles-configuration#uochangeprofile) · [Deutsch](DE-UO-Topic-profiles-configuration#uochangeprofile) · [Français](FR-UO-Topic-profiles-configuration#uochangeprofile) · [Italiano](IT-UO-Topic-profiles-configuration#uochangeprofile) · [Español](ES-UO-Topic-profiles-configuration#uochangeprofile) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uochangeprofile) · [日本語](JA-UO-Topic-profiles-configuration#uochangeprofile) · [한국어](KO-UO-Topic-profiles-configuration#uochangeprofile)
 
 <a name="uo-changeprofile-c-signaturen"></a>
 ### C#-Signaturen
@@ -235,7 +235,7 @@ case "changeprofile":
 <a name="uo-clientpath"></a>
 ## UO.ClientPath
 
-[Українська](UO-Topic-profiles-configuration#uo-clientpath) · [Русский](RU-UO-Topic-profiles-configuration#uo-clientpath) · [English](EN-UO-Topic-profiles-configuration#uo-clientpath) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-clientpath) · [Français](FR-UO-Topic-profiles-configuration#uo-clientpath) · [Italiano](IT-UO-Topic-profiles-configuration#uo-clientpath) · [Español](ES-UO-Topic-profiles-configuration#uo-clientpath) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-clientpath) · [日本語](JA-UO-Topic-profiles-configuration#uo-clientpath) · [한국어](KO-UO-Topic-profiles-configuration#uo-clientpath)
+[Українська](UO-Topic-profiles-configuration#uoclientpath) · [Русский](RU-UO-Topic-profiles-configuration#uoclientpath) · [English](EN-UO-Topic-profiles-configuration#uoclientpath) · [Deutsch](DE-UO-Topic-profiles-configuration#uoclientpath) · [Français](FR-UO-Topic-profiles-configuration#uoclientpath) · [Italiano](IT-UO-Topic-profiles-configuration#uoclientpath) · [Español](ES-UO-Topic-profiles-configuration#uoclientpath) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uoclientpath) · [日本語](JA-UO-Topic-profiles-configuration#uoclientpath) · [한국어](KO-UO-Topic-profiles-configuration#uoclientpath)
 
 <a name="uo-clientpath-c-signaturen"></a>
 ### C#-Signaturen
@@ -422,7 +422,7 @@ case "clientpath": return new InjectionValue(bridge.ClientPath);
 <a name="uo-clientprofilepath"></a>
 ## UO.ClientProfilePath
 
-[Українська](UO-Topic-profiles-configuration#uo-clientprofilepath) · [Русский](RU-UO-Topic-profiles-configuration#uo-clientprofilepath) · [English](EN-UO-Topic-profiles-configuration#uo-clientprofilepath) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-clientprofilepath) · [Français](FR-UO-Topic-profiles-configuration#uo-clientprofilepath) · [Italiano](IT-UO-Topic-profiles-configuration#uo-clientprofilepath) · [Español](ES-UO-Topic-profiles-configuration#uo-clientprofilepath) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-clientprofilepath) · [日本語](JA-UO-Topic-profiles-configuration#uo-clientprofilepath) · [한국어](KO-UO-Topic-profiles-configuration#uo-clientprofilepath)
+[Українська](UO-Topic-profiles-configuration#uoclientprofilepath) · [Русский](RU-UO-Topic-profiles-configuration#uoclientprofilepath) · [English](EN-UO-Topic-profiles-configuration#uoclientprofilepath) · [Deutsch](DE-UO-Topic-profiles-configuration#uoclientprofilepath) · [Français](FR-UO-Topic-profiles-configuration#uoclientprofilepath) · [Italiano](IT-UO-Topic-profiles-configuration#uoclientprofilepath) · [Español](ES-UO-Topic-profiles-configuration#uoclientprofilepath) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uoclientprofilepath) · [日本語](JA-UO-Topic-profiles-configuration#uoclientprofilepath) · [한국어](KO-UO-Topic-profiles-configuration#uoclientprofilepath)
 
 <a name="uo-clientprofilepath-c-signaturen"></a>
 ### C#-Signaturen
@@ -611,7 +611,7 @@ case "shardpath":
 <a name="uo-extchangeprofile"></a>
 ## UO.ExtChangeProfile
 
-[Українська](UO-Topic-profiles-configuration#uo-extchangeprofile) · [Русский](RU-UO-Topic-profiles-configuration#uo-extchangeprofile) · [English](EN-UO-Topic-profiles-configuration#uo-extchangeprofile) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-extchangeprofile) · [Français](FR-UO-Topic-profiles-configuration#uo-extchangeprofile) · [Italiano](IT-UO-Topic-profiles-configuration#uo-extchangeprofile) · [Español](ES-UO-Topic-profiles-configuration#uo-extchangeprofile) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-extchangeprofile) · [日本語](JA-UO-Topic-profiles-configuration#uo-extchangeprofile) · [한국어](KO-UO-Topic-profiles-configuration#uo-extchangeprofile)
+[Українська](UO-Topic-profiles-configuration#uoextchangeprofile) · [Русский](RU-UO-Topic-profiles-configuration#uoextchangeprofile) · [English](EN-UO-Topic-profiles-configuration#uoextchangeprofile) · [Deutsch](DE-UO-Topic-profiles-configuration#uoextchangeprofile) · [Français](FR-UO-Topic-profiles-configuration#uoextchangeprofile) · [Italiano](IT-UO-Topic-profiles-configuration#uoextchangeprofile) · [Español](ES-UO-Topic-profiles-configuration#uoextchangeprofile) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uoextchangeprofile) · [日本語](JA-UO-Topic-profiles-configuration#uoextchangeprofile) · [한국어](KO-UO-Topic-profiles-configuration#uoextchangeprofile)
 
 <a name="uo-extchangeprofile-c-signaturen"></a>
 ### C#-Signaturen
@@ -831,7 +831,7 @@ case "extchangeprofile":
 <a name="uo-glistclear"></a>
 ## UO.GListClear
 
-[Українська](UO-Topic-profiles-configuration#uo-glistclear) · [Русский](RU-UO-Topic-profiles-configuration#uo-glistclear) · [English](EN-UO-Topic-profiles-configuration#uo-glistclear) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-glistclear) · [Français](FR-UO-Topic-profiles-configuration#uo-glistclear) · [Italiano](IT-UO-Topic-profiles-configuration#uo-glistclear) · [Español](ES-UO-Topic-profiles-configuration#uo-glistclear) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-glistclear) · [日本語](JA-UO-Topic-profiles-configuration#uo-glistclear) · [한국어](KO-UO-Topic-profiles-configuration#uo-glistclear)
+[Українська](UO-Topic-profiles-configuration#uoglistclear) · [Русский](RU-UO-Topic-profiles-configuration#uoglistclear) · [English](EN-UO-Topic-profiles-configuration#uoglistclear) · [Deutsch](DE-UO-Topic-profiles-configuration#uoglistclear) · [Français](FR-UO-Topic-profiles-configuration#uoglistclear) · [Italiano](IT-UO-Topic-profiles-configuration#uoglistclear) · [Español](ES-UO-Topic-profiles-configuration#uoglistclear) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uoglistclear) · [日本語](JA-UO-Topic-profiles-configuration#uoglistclear) · [한국어](KO-UO-Topic-profiles-configuration#uoglistclear)
 
 <a name="uo-glistclear-c-signaturen"></a>
 ### C#-Signaturen
@@ -995,7 +995,7 @@ public void GListClear() => globalList.Clear();
 <a name="uo-glistget"></a>
 ## UO.GListGet
 
-[Українська](UO-Topic-profiles-configuration#uo-glistget) · [Русский](RU-UO-Topic-profiles-configuration#uo-glistget) · [English](EN-UO-Topic-profiles-configuration#uo-glistget) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-glistget) · [Français](FR-UO-Topic-profiles-configuration#uo-glistget) · [Italiano](IT-UO-Topic-profiles-configuration#uo-glistget) · [Español](ES-UO-Topic-profiles-configuration#uo-glistget) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-glistget) · [日本語](JA-UO-Topic-profiles-configuration#uo-glistget) · [한국어](KO-UO-Topic-profiles-configuration#uo-glistget)
+[Українська](UO-Topic-profiles-configuration#uoglistget) · [Русский](RU-UO-Topic-profiles-configuration#uoglistget) · [English](EN-UO-Topic-profiles-configuration#uoglistget) · [Deutsch](DE-UO-Topic-profiles-configuration#uoglistget) · [Français](FR-UO-Topic-profiles-configuration#uoglistget) · [Italiano](IT-UO-Topic-profiles-configuration#uoglistget) · [Español](ES-UO-Topic-profiles-configuration#uoglistget) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uoglistget) · [日本語](JA-UO-Topic-profiles-configuration#uoglistget) · [한국어](KO-UO-Topic-profiles-configuration#uoglistget)
 
 <a name="uo-glistget-c-signaturen"></a>
 ### C#-Signaturen
@@ -1194,7 +1194,7 @@ public InjectionValue GListGet(InjectionValue nameValue)
 <a name="uo-glistposname"></a>
 ## UO.GListPosName
 
-[Українська](UO-Topic-profiles-configuration#uo-glistposname) · [Русский](RU-UO-Topic-profiles-configuration#uo-glistposname) · [English](EN-UO-Topic-profiles-configuration#uo-glistposname) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-glistposname) · [Français](FR-UO-Topic-profiles-configuration#uo-glistposname) · [Italiano](IT-UO-Topic-profiles-configuration#uo-glistposname) · [Español](ES-UO-Topic-profiles-configuration#uo-glistposname) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-glistposname) · [日本語](JA-UO-Topic-profiles-configuration#uo-glistposname) · [한국어](KO-UO-Topic-profiles-configuration#uo-glistposname)
+[Українська](UO-Topic-profiles-configuration#uoglistposname) · [Русский](RU-UO-Topic-profiles-configuration#uoglistposname) · [English](EN-UO-Topic-profiles-configuration#uoglistposname) · [Deutsch](DE-UO-Topic-profiles-configuration#uoglistposname) · [Français](FR-UO-Topic-profiles-configuration#uoglistposname) · [Italiano](IT-UO-Topic-profiles-configuration#uoglistposname) · [Español](ES-UO-Topic-profiles-configuration#uoglistposname) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uoglistposname) · [日本語](JA-UO-Topic-profiles-configuration#uoglistposname) · [한국어](KO-UO-Topic-profiles-configuration#uoglistposname)
 
 <a name="uo-glistposname-c-signaturen"></a>
 ### C#-Signaturen
@@ -1383,7 +1383,7 @@ public string GListPosName(int index) => index >= 0 && index < globalList.Count 
 <a name="uo-glistposvalue"></a>
 ## UO.GListPosValue
 
-[Українська](UO-Topic-profiles-configuration#uo-glistposvalue) · [Русский](RU-UO-Topic-profiles-configuration#uo-glistposvalue) · [English](EN-UO-Topic-profiles-configuration#uo-glistposvalue) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-glistposvalue) · [Français](FR-UO-Topic-profiles-configuration#uo-glistposvalue) · [Italiano](IT-UO-Topic-profiles-configuration#uo-glistposvalue) · [Español](ES-UO-Topic-profiles-configuration#uo-glistposvalue) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-glistposvalue) · [日本語](JA-UO-Topic-profiles-configuration#uo-glistposvalue) · [한국어](KO-UO-Topic-profiles-configuration#uo-glistposvalue)
+[Українська](UO-Topic-profiles-configuration#uoglistposvalue) · [Русский](RU-UO-Topic-profiles-configuration#uoglistposvalue) · [English](EN-UO-Topic-profiles-configuration#uoglistposvalue) · [Deutsch](DE-UO-Topic-profiles-configuration#uoglistposvalue) · [Français](FR-UO-Topic-profiles-configuration#uoglistposvalue) · [Italiano](IT-UO-Topic-profiles-configuration#uoglistposvalue) · [Español](ES-UO-Topic-profiles-configuration#uoglistposvalue) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uoglistposvalue) · [日本語](JA-UO-Topic-profiles-configuration#uoglistposvalue) · [한국어](KO-UO-Topic-profiles-configuration#uoglistposvalue)
 
 <a name="uo-glistposvalue-c-signaturen"></a>
 ### C#-Signaturen
@@ -1556,7 +1556,7 @@ public InjectionValue GListPosValue(int index) => index >= 0 && index < globalLi
 <a name="uo-glistset"></a>
 ## UO.GListSet
 
-[Українська](UO-Topic-profiles-configuration#uo-glistset) · [Русский](RU-UO-Topic-profiles-configuration#uo-glistset) · [English](EN-UO-Topic-profiles-configuration#uo-glistset) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-glistset) · [Français](FR-UO-Topic-profiles-configuration#uo-glistset) · [Italiano](IT-UO-Topic-profiles-configuration#uo-glistset) · [Español](ES-UO-Topic-profiles-configuration#uo-glistset) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-glistset) · [日本語](JA-UO-Topic-profiles-configuration#uo-glistset) · [한국어](KO-UO-Topic-profiles-configuration#uo-glistset)
+[Українська](UO-Topic-profiles-configuration#uoglistset) · [Русский](RU-UO-Topic-profiles-configuration#uoglistset) · [English](EN-UO-Topic-profiles-configuration#uoglistset) · [Deutsch](DE-UO-Topic-profiles-configuration#uoglistset) · [Français](FR-UO-Topic-profiles-configuration#uoglistset) · [Italiano](IT-UO-Topic-profiles-configuration#uoglistset) · [Español](ES-UO-Topic-profiles-configuration#uoglistset) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uoglistset) · [日本語](JA-UO-Topic-profiles-configuration#uoglistset) · [한국어](KO-UO-Topic-profiles-configuration#uoglistset)
 
 <a name="uo-glistset-c-signaturen"></a>
 ### C#-Signaturen
@@ -1741,7 +1741,7 @@ public void GListSet(InjectionValue nameValue, InjectionValue value)
 <a name="uo-glistsize"></a>
 ## UO.GListSize
 
-[Українська](UO-Topic-profiles-configuration#uo-glistsize) · [Русский](RU-UO-Topic-profiles-configuration#uo-glistsize) · [English](EN-UO-Topic-profiles-configuration#uo-glistsize) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-glistsize) · [Français](FR-UO-Topic-profiles-configuration#uo-glistsize) · [Italiano](IT-UO-Topic-profiles-configuration#uo-glistsize) · [Español](ES-UO-Topic-profiles-configuration#uo-glistsize) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-glistsize) · [日本語](JA-UO-Topic-profiles-configuration#uo-glistsize) · [한국어](KO-UO-Topic-profiles-configuration#uo-glistsize)
+[Українська](UO-Topic-profiles-configuration#uoglistsize) · [Русский](RU-UO-Topic-profiles-configuration#uoglistsize) · [English](EN-UO-Topic-profiles-configuration#uoglistsize) · [Deutsch](DE-UO-Topic-profiles-configuration#uoglistsize) · [Français](FR-UO-Topic-profiles-configuration#uoglistsize) · [Italiano](IT-UO-Topic-profiles-configuration#uoglistsize) · [Español](ES-UO-Topic-profiles-configuration#uoglistsize) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uoglistsize) · [日本語](JA-UO-Topic-profiles-configuration#uoglistsize) · [한국어](KO-UO-Topic-profiles-configuration#uoglistsize)
 
 <a name="uo-glistsize-c-signaturen"></a>
 ### C#-Signaturen
@@ -1906,7 +1906,7 @@ public int GListSize() => globalList.Count;
 <a name="uo-geteasyuo"></a>
 ## UO.GetEasyUO
 
-[Українська](UO-Topic-profiles-configuration#uo-geteasyuo) · [Русский](RU-UO-Topic-profiles-configuration#uo-geteasyuo) · [English](EN-UO-Topic-profiles-configuration#uo-geteasyuo) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-geteasyuo) · [Français](FR-UO-Topic-profiles-configuration#uo-geteasyuo) · [Italiano](IT-UO-Topic-profiles-configuration#uo-geteasyuo) · [Español](ES-UO-Topic-profiles-configuration#uo-geteasyuo) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-geteasyuo) · [日本語](JA-UO-Topic-profiles-configuration#uo-geteasyuo) · [한국어](KO-UO-Topic-profiles-configuration#uo-geteasyuo)
+[Українська](UO-Topic-profiles-configuration#uogeteasyuo) · [Русский](RU-UO-Topic-profiles-configuration#uogeteasyuo) · [English](EN-UO-Topic-profiles-configuration#uogeteasyuo) · [Deutsch](DE-UO-Topic-profiles-configuration#uogeteasyuo) · [Français](FR-UO-Topic-profiles-configuration#uogeteasyuo) · [Italiano](IT-UO-Topic-profiles-configuration#uogeteasyuo) · [Español](ES-UO-Topic-profiles-configuration#uogeteasyuo) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uogeteasyuo) · [日本語](JA-UO-Topic-profiles-configuration#uogeteasyuo) · [한국어](KO-UO-Topic-profiles-configuration#uogeteasyuo)
 
 <a name="uo-geteasyuo-c-signaturen"></a>
 ### C#-Signaturen
@@ -2148,7 +2148,7 @@ Globals -> SharedGlobalStore -> named mutex -> atomic JSON replacement
 <a name="uo-getprofile"></a>
 ## UO.GetProfile
 
-[Українська](UO-Topic-profiles-configuration#uo-getprofile) · [Русский](RU-UO-Topic-profiles-configuration#uo-getprofile) · [English](EN-UO-Topic-profiles-configuration#uo-getprofile) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-getprofile) · [Français](FR-UO-Topic-profiles-configuration#uo-getprofile) · [Italiano](IT-UO-Topic-profiles-configuration#uo-getprofile) · [Español](ES-UO-Topic-profiles-configuration#uo-getprofile) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-getprofile) · [日本語](JA-UO-Topic-profiles-configuration#uo-getprofile) · [한국어](KO-UO-Topic-profiles-configuration#uo-getprofile)
+[Українська](UO-Topic-profiles-configuration#uogetprofile) · [Русский](RU-UO-Topic-profiles-configuration#uogetprofile) · [English](EN-UO-Topic-profiles-configuration#uogetprofile) · [Deutsch](DE-UO-Topic-profiles-configuration#uogetprofile) · [Français](FR-UO-Topic-profiles-configuration#uogetprofile) · [Italiano](IT-UO-Topic-profiles-configuration#uogetprofile) · [Español](ES-UO-Topic-profiles-configuration#uogetprofile) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uogetprofile) · [日本語](JA-UO-Topic-profiles-configuration#uogetprofile) · [한국어](KO-UO-Topic-profiles-configuration#uogetprofile)
 
 <a name="uo-getprofile-c-signaturen"></a>
 ### C#-Signaturen
@@ -2328,7 +2328,7 @@ public string GetProfile(InjectionValue serial) => bridge.GetProfile(GetObject(s
 <a name="uo-loadhotkeys"></a>
 ## UO.LoadHotkeys
 
-[Українська](UO-Topic-profiles-configuration#uo-loadhotkeys) · [Русский](RU-UO-Topic-profiles-configuration#uo-loadhotkeys) · [English](EN-UO-Topic-profiles-configuration#uo-loadhotkeys) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-loadhotkeys) · [Français](FR-UO-Topic-profiles-configuration#uo-loadhotkeys) · [Italiano](IT-UO-Topic-profiles-configuration#uo-loadhotkeys) · [Español](ES-UO-Topic-profiles-configuration#uo-loadhotkeys) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-loadhotkeys) · [日本語](JA-UO-Topic-profiles-configuration#uo-loadhotkeys) · [한국어](KO-UO-Topic-profiles-configuration#uo-loadhotkeys)
+[Українська](UO-Topic-profiles-configuration#uoloadhotkeys) · [Русский](RU-UO-Topic-profiles-configuration#uoloadhotkeys) · [English](EN-UO-Topic-profiles-configuration#uoloadhotkeys) · [Deutsch](DE-UO-Topic-profiles-configuration#uoloadhotkeys) · [Français](FR-UO-Topic-profiles-configuration#uoloadhotkeys) · [Italiano](IT-UO-Topic-profiles-configuration#uoloadhotkeys) · [Español](ES-UO-Topic-profiles-configuration#uoloadhotkeys) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uoloadhotkeys) · [日本語](JA-UO-Topic-profiles-configuration#uoloadhotkeys) · [한국어](KO-UO-Topic-profiles-configuration#uoloadhotkeys)
 
 <a name="uo-loadhotkeys-c-signaturen"></a>
 ### C#-Signaturen
@@ -2464,7 +2464,7 @@ case "loadhotkeys": bridge.LoadHotkeys(); break;
 <a name="uo-profilename"></a>
 ## UO.ProfileName
 
-[Українська](UO-Topic-profiles-configuration#uo-profilename) · [Русский](RU-UO-Topic-profiles-configuration#uo-profilename) · [English](EN-UO-Topic-profiles-configuration#uo-profilename) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-profilename) · [Français](FR-UO-Topic-profiles-configuration#uo-profilename) · [Italiano](IT-UO-Topic-profiles-configuration#uo-profilename) · [Español](ES-UO-Topic-profiles-configuration#uo-profilename) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-profilename) · [日本語](JA-UO-Topic-profiles-configuration#uo-profilename) · [한국어](KO-UO-Topic-profiles-configuration#uo-profilename)
+[Українська](UO-Topic-profiles-configuration#uoprofilename) · [Русский](RU-UO-Topic-profiles-configuration#uoprofilename) · [English](EN-UO-Topic-profiles-configuration#uoprofilename) · [Deutsch](DE-UO-Topic-profiles-configuration#uoprofilename) · [Français](FR-UO-Topic-profiles-configuration#uoprofilename) · [Italiano](IT-UO-Topic-profiles-configuration#uoprofilename) · [Español](ES-UO-Topic-profiles-configuration#uoprofilename) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uoprofilename) · [日本語](JA-UO-Topic-profiles-configuration#uoprofilename) · [한국어](KO-UO-Topic-profiles-configuration#uoprofilename)
 
 <a name="uo-profilename-c-signaturen"></a>
 ### C#-Signaturen
@@ -2610,7 +2610,7 @@ case "profilename": return new InjectionValue(bridge.ProfileName);
 <a name="uo-profileshardname"></a>
 ## UO.ProfileShardName
 
-[Українська](UO-Topic-profiles-configuration#uo-profileshardname) · [Русский](RU-UO-Topic-profiles-configuration#uo-profileshardname) · [English](EN-UO-Topic-profiles-configuration#uo-profileshardname) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-profileshardname) · [Français](FR-UO-Topic-profiles-configuration#uo-profileshardname) · [Italiano](IT-UO-Topic-profiles-configuration#uo-profileshardname) · [Español](ES-UO-Topic-profiles-configuration#uo-profileshardname) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-profileshardname) · [日本語](JA-UO-Topic-profiles-configuration#uo-profileshardname) · [한국어](KO-UO-Topic-profiles-configuration#uo-profileshardname)
+[Українська](UO-Topic-profiles-configuration#uoprofileshardname) · [Русский](RU-UO-Topic-profiles-configuration#uoprofileshardname) · [English](EN-UO-Topic-profiles-configuration#uoprofileshardname) · [Deutsch](DE-UO-Topic-profiles-configuration#uoprofileshardname) · [Français](FR-UO-Topic-profiles-configuration#uoprofileshardname) · [Italiano](IT-UO-Topic-profiles-configuration#uoprofileshardname) · [Español](ES-UO-Topic-profiles-configuration#uoprofileshardname) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uoprofileshardname) · [日本語](JA-UO-Topic-profiles-configuration#uoprofileshardname) · [한국어](KO-UO-Topic-profiles-configuration#uoprofileshardname)
 
 <a name="uo-profileshardname-c-signaturen"></a>
 ### C#-Signaturen
@@ -2758,7 +2758,7 @@ case "shardname":
 <a name="uo-reqprofile"></a>
 ## UO.ReqProfile
 
-[Українська](UO-Topic-profiles-configuration#uo-reqprofile) · [Русский](RU-UO-Topic-profiles-configuration#uo-reqprofile) · [English](EN-UO-Topic-profiles-configuration#uo-reqprofile) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-reqprofile) · [Français](FR-UO-Topic-profiles-configuration#uo-reqprofile) · [Italiano](IT-UO-Topic-profiles-configuration#uo-reqprofile) · [Español](ES-UO-Topic-profiles-configuration#uo-reqprofile) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-reqprofile) · [日本語](JA-UO-Topic-profiles-configuration#uo-reqprofile) · [한국어](KO-UO-Topic-profiles-configuration#uo-reqprofile)
+[Українська](UO-Topic-profiles-configuration#uoreqprofile) · [Русский](RU-UO-Topic-profiles-configuration#uoreqprofile) · [English](EN-UO-Topic-profiles-configuration#uoreqprofile) · [Deutsch](DE-UO-Topic-profiles-configuration#uoreqprofile) · [Français](FR-UO-Topic-profiles-configuration#uoreqprofile) · [Italiano](IT-UO-Topic-profiles-configuration#uoreqprofile) · [Español](ES-UO-Topic-profiles-configuration#uoreqprofile) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uoreqprofile) · [日本語](JA-UO-Topic-profiles-configuration#uoreqprofile) · [한국어](KO-UO-Topic-profiles-configuration#uoreqprofile)
 
 <a name="uo-reqprofile-c-signaturen"></a>
 ### C#-Signaturen
@@ -2927,7 +2927,7 @@ case "reqprofile":
 <a name="uo-resetprofile"></a>
 ## UO.ResetProfile
 
-[Українська](UO-Topic-profiles-configuration#uo-resetprofile) · [Русский](RU-UO-Topic-profiles-configuration#uo-resetprofile) · [English](EN-UO-Topic-profiles-configuration#uo-resetprofile) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-resetprofile) · [Français](FR-UO-Topic-profiles-configuration#uo-resetprofile) · [Italiano](IT-UO-Topic-profiles-configuration#uo-resetprofile) · [Español](ES-UO-Topic-profiles-configuration#uo-resetprofile) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-resetprofile) · [日本語](JA-UO-Topic-profiles-configuration#uo-resetprofile) · [한국어](KO-UO-Topic-profiles-configuration#uo-resetprofile)
+[Українська](UO-Topic-profiles-configuration#uoresetprofile) · [Русский](RU-UO-Topic-profiles-configuration#uoresetprofile) · [English](EN-UO-Topic-profiles-configuration#uoresetprofile) · [Deutsch](DE-UO-Topic-profiles-configuration#uoresetprofile) · [Français](FR-UO-Topic-profiles-configuration#uoresetprofile) · [Italiano](IT-UO-Topic-profiles-configuration#uoresetprofile) · [Español](ES-UO-Topic-profiles-configuration#uoresetprofile) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uoresetprofile) · [日本語](JA-UO-Topic-profiles-configuration#uoresetprofile) · [한국어](KO-UO-Topic-profiles-configuration#uoresetprofile)
 
 <a name="uo-resetprofile-c-signaturen"></a>
 ### C#-Signaturen
@@ -3063,7 +3063,7 @@ case "resetprofile": bridge.ResetProfile(); break;
 <a name="uo-saveconfig"></a>
 ## UO.SaveConfig
 
-[Українська](UO-Topic-profiles-configuration#uo-saveconfig) · [Русский](RU-UO-Topic-profiles-configuration#uo-saveconfig) · [English](EN-UO-Topic-profiles-configuration#uo-saveconfig) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-saveconfig) · [Français](FR-UO-Topic-profiles-configuration#uo-saveconfig) · [Italiano](IT-UO-Topic-profiles-configuration#uo-saveconfig) · [Español](ES-UO-Topic-profiles-configuration#uo-saveconfig) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-saveconfig) · [日本語](JA-UO-Topic-profiles-configuration#uo-saveconfig) · [한국어](KO-UO-Topic-profiles-configuration#uo-saveconfig)
+[Українська](UO-Topic-profiles-configuration#uosaveconfig) · [Русский](RU-UO-Topic-profiles-configuration#uosaveconfig) · [English](EN-UO-Topic-profiles-configuration#uosaveconfig) · [Deutsch](DE-UO-Topic-profiles-configuration#uosaveconfig) · [Français](FR-UO-Topic-profiles-configuration#uosaveconfig) · [Italiano](IT-UO-Topic-profiles-configuration#uosaveconfig) · [Español](ES-UO-Topic-profiles-configuration#uosaveconfig) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uosaveconfig) · [日本語](JA-UO-Topic-profiles-configuration#uosaveconfig) · [한국어](KO-UO-Topic-profiles-configuration#uosaveconfig)
 
 <a name="uo-saveconfig-c-signaturen"></a>
 ### C#-Signaturen
@@ -3199,7 +3199,7 @@ public void SaveConfig() => bridge.SaveConfig();
 <a name="uo-savehotkeys"></a>
 ## UO.SaveHotkeys
 
-[Українська](UO-Topic-profiles-configuration#uo-savehotkeys) · [Русский](RU-UO-Topic-profiles-configuration#uo-savehotkeys) · [English](EN-UO-Topic-profiles-configuration#uo-savehotkeys) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-savehotkeys) · [Français](FR-UO-Topic-profiles-configuration#uo-savehotkeys) · [Italiano](IT-UO-Topic-profiles-configuration#uo-savehotkeys) · [Español](ES-UO-Topic-profiles-configuration#uo-savehotkeys) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-savehotkeys) · [日本語](JA-UO-Topic-profiles-configuration#uo-savehotkeys) · [한국어](KO-UO-Topic-profiles-configuration#uo-savehotkeys)
+[Українська](UO-Topic-profiles-configuration#uosavehotkeys) · [Русский](RU-UO-Topic-profiles-configuration#uosavehotkeys) · [English](EN-UO-Topic-profiles-configuration#uosavehotkeys) · [Deutsch](DE-UO-Topic-profiles-configuration#uosavehotkeys) · [Français](FR-UO-Topic-profiles-configuration#uosavehotkeys) · [Italiano](IT-UO-Topic-profiles-configuration#uosavehotkeys) · [Español](ES-UO-Topic-profiles-configuration#uosavehotkeys) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uosavehotkeys) · [日本語](JA-UO-Topic-profiles-configuration#uosavehotkeys) · [한국어](KO-UO-Topic-profiles-configuration#uosavehotkeys)
 
 <a name="uo-savehotkeys-c-signaturen"></a>
 ### C#-Signaturen
@@ -3335,7 +3335,7 @@ case "savehotkeys": bridge.SaveHotkeys(); break;
 <a name="uo-set"></a>
 ## UO.Set
 
-[Українська](UO-Topic-profiles-configuration#uo-set) · [Русский](RU-UO-Topic-profiles-configuration#uo-set) · [English](EN-UO-Topic-profiles-configuration#uo-set) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-set) · [Français](FR-UO-Topic-profiles-configuration#uo-set) · [Italiano](IT-UO-Topic-profiles-configuration#uo-set) · [Español](ES-UO-Topic-profiles-configuration#uo-set) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-set) · [日本語](JA-UO-Topic-profiles-configuration#uo-set) · [한국어](KO-UO-Topic-profiles-configuration#uo-set)
+[Українська](UO-Topic-profiles-configuration#uoset) · [Русский](RU-UO-Topic-profiles-configuration#uoset) · [English](EN-UO-Topic-profiles-configuration#uoset) · [Deutsch](DE-UO-Topic-profiles-configuration#uoset) · [Français](FR-UO-Topic-profiles-configuration#uoset) · [Italiano](IT-UO-Topic-profiles-configuration#uoset) · [Español](ES-UO-Topic-profiles-configuration#uoset) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uoset) · [日本語](JA-UO-Topic-profiles-configuration#uoset) · [한국어](KO-UO-Topic-profiles-configuration#uoset)
 
 <a name="uo-set-c-signaturen"></a>
 ### C#-Signaturen
@@ -3526,7 +3526,7 @@ public void Set(string name, string valueStr)
 <a name="uo-setdefault"></a>
 ## UO.SetDefault
 
-[Українська](UO-Topic-profiles-configuration#uo-setdefault) · [Русский](RU-UO-Topic-profiles-configuration#uo-setdefault) · [English](EN-UO-Topic-profiles-configuration#uo-setdefault) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-setdefault) · [Français](FR-UO-Topic-profiles-configuration#uo-setdefault) · [Italiano](IT-UO-Topic-profiles-configuration#uo-setdefault) · [Español](ES-UO-Topic-profiles-configuration#uo-setdefault) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-setdefault) · [日本語](JA-UO-Topic-profiles-configuration#uo-setdefault) · [한국어](KO-UO-Topic-profiles-configuration#uo-setdefault)
+[Українська](UO-Topic-profiles-configuration#uosetdefault) · [Русский](RU-UO-Topic-profiles-configuration#uosetdefault) · [English](EN-UO-Topic-profiles-configuration#uosetdefault) · [Deutsch](DE-UO-Topic-profiles-configuration#uosetdefault) · [Français](FR-UO-Topic-profiles-configuration#uosetdefault) · [Italiano](IT-UO-Topic-profiles-configuration#uosetdefault) · [Español](ES-UO-Topic-profiles-configuration#uosetdefault) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uosetdefault) · [日本語](JA-UO-Topic-profiles-configuration#uosetdefault) · [한국어](KO-UO-Topic-profiles-configuration#uosetdefault)
 
 <a name="uo-setdefault-c-signaturen"></a>
 ### C#-Signaturen
@@ -3677,7 +3677,7 @@ case "setdefault":
 <a name="uo-seteasyuo"></a>
 ## UO.SetEasyUO
 
-[Українська](UO-Topic-profiles-configuration#uo-seteasyuo) · [Русский](RU-UO-Topic-profiles-configuration#uo-seteasyuo) · [English](EN-UO-Topic-profiles-configuration#uo-seteasyuo) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-seteasyuo) · [Français](FR-UO-Topic-profiles-configuration#uo-seteasyuo) · [Italiano](IT-UO-Topic-profiles-configuration#uo-seteasyuo) · [Español](ES-UO-Topic-profiles-configuration#uo-seteasyuo) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-seteasyuo) · [日本語](JA-UO-Topic-profiles-configuration#uo-seteasyuo) · [한국어](KO-UO-Topic-profiles-configuration#uo-seteasyuo)
+[Українська](UO-Topic-profiles-configuration#uoseteasyuo) · [Русский](RU-UO-Topic-profiles-configuration#uoseteasyuo) · [English](EN-UO-Topic-profiles-configuration#uoseteasyuo) · [Deutsch](DE-UO-Topic-profiles-configuration#uoseteasyuo) · [Français](FR-UO-Topic-profiles-configuration#uoseteasyuo) · [Italiano](IT-UO-Topic-profiles-configuration#uoseteasyuo) · [Español](ES-UO-Topic-profiles-configuration#uoseteasyuo) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uoseteasyuo) · [日本語](JA-UO-Topic-profiles-configuration#uoseteasyuo) · [한국어](KO-UO-Topic-profiles-configuration#uoseteasyuo)
 
 <a name="uo-seteasyuo-c-signaturen"></a>
 ### C#-Signaturen
@@ -3918,7 +3918,7 @@ Globals -> SharedGlobalStore -> named mutex -> atomic JSON replacement
 <a name="uo-setmulpath"></a>
 ## UO.SetMulPath
 
-[Українська](UO-Topic-profiles-configuration#uo-setmulpath) · [Русский](RU-UO-Topic-profiles-configuration#uo-setmulpath) · [English](EN-UO-Topic-profiles-configuration#uo-setmulpath) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-setmulpath) · [Français](FR-UO-Topic-profiles-configuration#uo-setmulpath) · [Italiano](IT-UO-Topic-profiles-configuration#uo-setmulpath) · [Español](ES-UO-Topic-profiles-configuration#uo-setmulpath) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-setmulpath) · [日本語](JA-UO-Topic-profiles-configuration#uo-setmulpath) · [한국어](KO-UO-Topic-profiles-configuration#uo-setmulpath)
+[Українська](UO-Topic-profiles-configuration#uosetmulpath) · [Русский](RU-UO-Topic-profiles-configuration#uosetmulpath) · [English](EN-UO-Topic-profiles-configuration#uosetmulpath) · [Deutsch](DE-UO-Topic-profiles-configuration#uosetmulpath) · [Français](FR-UO-Topic-profiles-configuration#uosetmulpath) · [Italiano](IT-UO-Topic-profiles-configuration#uosetmulpath) · [Español](ES-UO-Topic-profiles-configuration#uosetmulpath) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uosetmulpath) · [日本語](JA-UO-Topic-profiles-configuration#uosetmulpath) · [한국어](KO-UO-Topic-profiles-configuration#uosetmulpath)
 
 <a name="uo-setmulpath-c-signaturen"></a>
 ### C#-Signaturen

@@ -2,6 +2,8 @@
 
 # 주제별 UO API
 
+[UO.GetGlobalShared](KO-API-UO-GetGlobalShared) · [UO.SetGlobalShared](KO-API-UO-SetGlobalShared)
+
 [UO.LimitMove](KO-API-UO-LimitMove) — 이동 거리 제한.
 
 
@@ -42,7 +44,7 @@
 | [프로필 및 구성](KO-UO-Topic-profiles-configuration) | 프로필, 설정 저장, 전역 값 및 단축키. 전역 런타임 값과 로컬 프로시저 변수의 수명은 다릅니다. |
 | [스크립트 및 런타임](KO-UO-Topic-scripts-runtime) | 시작, 일시 중지, 중지 스크립트 및 프로시저, 인스턴스 정보, 이벤트 및 대기. Terminate 및 StopScript는 서로 다른 실행 수준에서 작동합니다. |
 | [녹화/재생](KO-UO-Topic-record-playback) | 지원되는 작업을 기록하고 반복하세요. 녹음 및 재생 제한의 구성은 명령 구현에 따라 결정됩니다. |
-| [HTTP](KO-UO-Topic-http) | HTTP-질의 및 응답 읽기. 상태 코드, 헤더, 응답 본문은 별도의 데이터입니다. [UO.Messenger](KO-UO-Topic-http#uo-messenger) - Telegram, Discord 및 Viber의 문자 메시지. |
+| [HTTP](KO-UO-Topic-http) | HTTP-질의 및 응답 읽기. 상태 코드, 헤더, 응답 본문은 별도의 데이터입니다. [UO.Messenger](KO-UO-Topic-http#uomessenger) - Telegram, Discord 및 Viber의 문자 메시지. |
 | [파일/JSON/데이터](KO-UO-Topic-files-json-data) | 파일, JSON, C# 배열 및 컬렉션, 호환되는 UO 도우미. 내장 기능 C#는 UO 없이 작성됩니다. |
 | [변환 및 호환성](KO-UO-Topic-conversion-compatibility) | 숫자, serial 및 레거시 스크립트 형식을 변환합니다. 호환 가능한 이름에는 제한 사항이 있거나 명시적으로 금지된 작업이 있을 수 있습니다. 이는 카드에 표시되어 있습니다. |
 | [현지화](KO-UO-Topic-localization) | 지역화된 cliloc 텍스트 및 인코딩 정보를 검색합니다. 언어를 변경할 때 명령 이름 API은 번역되지 않습니다. |

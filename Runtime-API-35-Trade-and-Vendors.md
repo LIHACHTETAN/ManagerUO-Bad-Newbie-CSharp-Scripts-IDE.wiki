@@ -7,7 +7,7 @@
 Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
 
 <a id="api-uo-canceltrade"></a>
-### [UO.CancelTrade](UO-Topic-trade#uo-canceltrade)
+### [UO.CancelTrade](UO-Topic-trade#uocanceltrade)
 
 [Торгівля](UO-Topic-trade)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-clearshoplist"></a>
-### [UO.ClearShopList](UO-Topic-shops-vendors#uo-clearshoplist)
+### [UO.ClearShopList](UO-Topic-shops-vendors#uoclearshoplist)
 
 [Магазини та продавці](UO-Topic-shops-vendors)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-confirmtrade"></a>
-### [UO.ConfirmTrade](UO-Topic-trade#uo-confirmtrade)
+### [UO.ConfirmTrade](UO-Topic-trade#uoconfirmtrade-1)
 
 [Торгівля](UO-Topic-trade)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-getshoplist"></a>
-### [UO.GetShopList](UO-Topic-shops-vendors#uo-getshoplist)
+### [UO.GetShopList](UO-Topic-shops-vendors#uogetshoplist)
 
 [Магазини та продавці](UO-Topic-shops-vendors)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-gettradecontainer"></a>
-### [UO.GetTradeContainer](UO-Topic-trade#uo-gettradecontainer)
+### [UO.GetTradeContainer](UO-Topic-trade#uogettradecontainer-1)
 
 [Торгівля](UO-Topic-trade)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-gettradeopponent"></a>
-### [UO.GetTradeOpponent](UO-Topic-trade#uo-gettradeopponent)
+### [UO.GetTradeOpponent](UO-Topic-trade#uogettradeopponent)
 
 [Торгівля](UO-Topic-trade)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-gettradeopponentname"></a>
-### [UO.GetTradeOpponentName](UO-Topic-trade#uo-gettradeopponentname)
+### [UO.GetTradeOpponentName](UO-Topic-trade#uogettradeopponentname)
 
 [Торгівля](UO-Topic-trade)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-istrade"></a>
-### [UO.IsTrade](UO-Topic-trade#uo-istrade)
+### [UO.IsTrade](UO-Topic-trade#uoistrade)
 
 [Торгівля](UO-Topic-trade)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-sendshopreply"></a>
-### [UO.SendShopReply](UO-Topic-shops-vendors#uo-sendshopreply)
+### [UO.SendShopReply](UO-Topic-shops-vendors#uosendshopreply)
 
 [Магазини та продавці](UO-Topic-shops-vendors)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-shop"></a>
-### [UO.Shop](UO-Topic-shops-vendors#uo-shop)
+### [UO.Shop](UO-Topic-shops-vendors#uoshop)
 
 [Магазини та продавці](UO-Topic-shops-vendors)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-tradecheck"></a>
-### [UO.TradeCheck](UO-Topic-trade#uo-tradecheck)
+### [UO.TradeCheck](UO-Topic-trade#uotradecheck)
 
 [Торгівля](UO-Topic-trade)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-tradecontainer"></a>
-### [UO.TradeContainer](UO-Topic-trade#uo-tradecontainer)
+### [UO.TradeContainer](UO-Topic-trade#uotradecontainer)
 
 [Торгівля](UO-Topic-trade)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-tradecount"></a>
-### [UO.TradeCount](UO-Topic-trade#uo-tradecount)
+### [UO.TradeCount](UO-Topic-trade#uotradecount)
 
 [Торгівля](UO-Topic-trade)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-tradename"></a>
-### [UO.TradeName](UO-Topic-trade#uo-tradename)
+### [UO.TradeName](UO-Topic-trade#uotradename)
 
 [Торгівля](UO-Topic-trade)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-tradeopponent"></a>
-### [UO.TradeOpponent](UO-Topic-trade#uo-tradeopponent)
+### [UO.TradeOpponent](UO-Topic-trade#uotradeopponent)
 
 [Торгівля](UO-Topic-trade)
 
@@ -127,7 +127,7 @@
 
 
 <a id="api-uo-vendormenu"></a>
-### [UO.VendorMenu](UO-Topic-shops-vendors#uo-vendormenu)
+### [UO.VendorMenu](UO-Topic-shops-vendors#uovendormenu)
 
 [Магазини та продавці](UO-Topic-shops-vendors)
 

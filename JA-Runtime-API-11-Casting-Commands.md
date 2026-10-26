@@ -7,7 +7,7 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-cast"></a>
-### [UO.Cast](JA-UO-Topic-magic#uo-cast)
+### [UO.Cast](JA-UO-Topic-magic#uocast-1)
 
 [魔法](JA-UO-Topic-magic)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-castability"></a>
-### [UO.CastAbility](JA-UO-Topic-magic#uo-castability)
+### [UO.CastAbility](JA-UO-Topic-magic#uocastability)
 
 [魔法](JA-UO-Topic-magic)
 
@@ -23,7 +23,7 @@ UseAbility を介して、現在の武器の現在選択されている能力を
 
 
 <a id="api-uo-casttoobject"></a>
-### [UO.CastToObject](JA-UO-Topic-magic#uo-casttoobject)
+### [UO.CastToObject](JA-UO-Topic-magic#uocasttoobject-1)
 
 [魔法](JA-UO-Topic-magic)
 
@@ -31,7 +31,7 @@ UseAbility を介して、現在の武器の現在選択されている能力を
 
 
 <a id="api-uo-isactivespellability"></a>
-### [UO.IsActiveSpellAbility](JA-UO-Topic-magic#uo-isactivespellability)
+### [UO.IsActiveSpellAbility](JA-UO-Topic-magic#uoisactivespellability)
 
 [魔法](JA-UO-Topic-magic)
 
@@ -39,7 +39,7 @@ UseAbility を介して、現在の武器の現在選択されている能力を
 
 
 <a id="api-uo-ticksspell"></a>
-### [UO.TicksSpell](JA-UO-Topic-magic#uo-ticksspell)
+### [UO.TicksSpell](JA-UO-Topic-magic#uoticksspell)
 
 [魔法](JA-UO-Topic-magic)
 

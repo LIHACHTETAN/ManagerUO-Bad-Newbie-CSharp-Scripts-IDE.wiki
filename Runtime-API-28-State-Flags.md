@@ -7,7 +7,7 @@
 Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
 
 <a id="api-uo-alive"></a>
-### [UO.Alive](UO-Topic-character#uo-alive)
+### [UO.Alive](UO-Topic-character#uoalive)
 
 [Персонаж](UO-Topic-character)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-dead"></a>
-### [UO.Dead](UO-Topic-character#uo-dead)
+### [UO.Dead](UO-Topic-character#uodead)
 
 [Персонаж](UO-Topic-character)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-getalive"></a>
-### [UO.GetAlive](UO-Topic-character#uo-getalive)
+### [UO.GetAlive](UO-Topic-character#uogetalive)
 
 [Персонаж](UO-Topic-character)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-getdead"></a>
-### [UO.GetDead](UO-Topic-character#uo-getdead)
+### [UO.GetDead](UO-Topic-character#uogetdead)
 
 [Персонаж](UO-Topic-character)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-gethidden"></a>
-### [UO.GetHidden](UO-Topic-character-Part-2#uo-gethidden)
+### [UO.GetHidden](UO-Topic-character-Part-2#uogethidden)
 
 [Персонаж](UO-Topic-character)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-getpoisoned"></a>
-### [UO.GetPoisoned](UO-Topic-character-Part-2#uo-getpoisoned)
+### [UO.GetPoisoned](UO-Topic-character-Part-2#uogetpoisoned)
 
 [Персонаж](UO-Topic-character)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-hidden"></a>
-### [UO.Hidden](UO-Topic-character-Part-3#uo-hidden)
+### [UO.Hidden](UO-Topic-character-Part-3#uohidden)
 
 [Персонаж](UO-Topic-character)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-isalive"></a>
-### [UO.IsAlive](UO-Topic-character-Part-3#uo-isalive)
+### [UO.IsAlive](UO-Topic-character-Part-3#uoisalive)
 
 [Персонаж](UO-Topic-character)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-isdead"></a>
-### [UO.IsDead](UO-Topic-character-Part-3#uo-isdead)
+### [UO.IsDead](UO-Topic-character-Part-3#uoisdead)
 
 [Персонаж](UO-Topic-character)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-ishidden"></a>
-### [UO.IsHidden](UO-Topic-character-Part-3#uo-ishidden)
+### [UO.IsHidden](UO-Topic-character-Part-3#uoishidden)
 
 [Персонаж](UO-Topic-character)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-ispoisoned"></a>
-### [UO.IsPoisoned](UO-Topic-character-Part-3#uo-ispoisoned)
+### [UO.IsPoisoned](UO-Topic-character-Part-3#uoispoisoned)
 
 [Персонаж](UO-Topic-character)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-poison"></a>
-### [UO.Poison](UO-Topic-character-Part-4#uo-poison)
+### [UO.Poison](UO-Topic-character-Part-4#uopoison)
 
 [Персонаж](UO-Topic-character)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-poisoned"></a>
-### [UO.Poisoned](UO-Topic-character-Part-4#uo-poisoned)
+### [UO.Poisoned](UO-Topic-character-Part-4#uopoisoned)
 
 [Персонаж](UO-Topic-character)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-ticksdead"></a>
-### [UO.TicksDead](UO-Topic-character-Part-4#uo-ticksdead)
+### [UO.TicksDead](UO-Topic-character-Part-4#uoticksdead)
 
 [Персонаж](UO-Topic-character)
 

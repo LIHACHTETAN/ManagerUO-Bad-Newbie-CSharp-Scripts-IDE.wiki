@@ -10,34 +10,34 @@ Lecture des fenêtres du serveur et envoi des réponses : boutons, cases à coch
 
 | Sujet | Commandes et explications |
 | --- | --- |
-| GetGump | [UO.GetGump](FR-UO-Topic-gumps#uo-getgump) |
-| GetGumpInfo | [UO.GetGumpInfo](FR-UO-Topic-gumps#uo-getgumpinfo) |
-| Gump ID / Serial | [UO.GetGumpID](FR-UO-Topic-gumps#uo-getgumpid) · [UO.GetGumpSerial](FR-UO-Topic-gumps#uo-getgumpserial) |
-| Text Lines | [UO.GetGumpTextLines](FR-UO-Topic-gumps#uo-getgumptextlines) · [UO.GetGumpFullLines](FR-UO-Topic-gumps#uo-getgumpfulllines) · [UO.GetGumpShortLines](FR-UO-Topic-gumps#uo-getgumpshortlines) |
-| Buttons | [UO.GetGumpButtonsDescription](FR-UO-Topic-gumps#uo-getgumpbuttonsdescription) · [UO.NumGumpButton](FR-UO-Topic-gumps#uo-numgumpbutton) |
-| CheckBox | [UO.NumGumpCheckBox](FR-UO-Topic-gumps#uo-numgumpcheckbox) · [UO.GumpAutoCheckBox](FR-UO-Topic-gumps#uo-gumpautocheckbox) |
-| RadioButton | [UO.NumGumpRadiobutton](FR-UO-Topic-gumps#uo-numgumpradiobutton) · [UO.GumpAutoRadiobutton](FR-UO-Topic-gumps#uo-gumpautoradiobutton) |
-| TextEntry | [UO.NumGumpTextEntry](FR-UO-Topic-gumps#uo-numgumptextentry) · [UO.GumpAutoTextEntry](FR-UO-Topic-gumps#uo-gumpautotextentry) |
-| WaitGump | [UO.WaitGump](FR-UO-Topic-gumps#uo-waitgump) |
-| SelectGump | [UO.SelectGump](FR-UO-Topic-gumps#uo-selectgump) |
-| SendGumpSelect | [UO.SendGumpSelect](FR-UO-Topic-gumps#uo-sendgumpselect) |
-| Ignore Gumps | [UO.AddGumpIgnoreByID](FR-UO-Topic-gumps#uo-addgumpignorebyid) · [UO.AddGumpIgnoreBySerial](FR-UO-Topic-gumps#uo-addgumpignorebyserial) · [UO.ClearGumpsIgnore](FR-UO-Topic-gumps#uo-cleargumpsignore) |
-| Close Gump | [UO.IsGumpCanBeClosed](FR-UO-Topic-gumps#uo-isgumpcanbeclosed) · [UO.CloseClientGump](FR-UO-Topic-gumps#uo-closeclientgump) · [UO.CancelGump](FR-UO-Topic-gumps#uo-cancelgump) |
+| GetGump | [UO.GetGump](FR-UO-Topic-gumps#uogetgump) |
+| GetGumpInfo | [UO.GetGumpInfo](FR-UO-Topic-gumps#uogetgumpinfo-1) |
+| Gump ID / Serial | [UO.GetGumpID](FR-UO-Topic-gumps#uogetgumpid) · [UO.GetGumpSerial](FR-UO-Topic-gumps#uogetgumpserial) |
+| Text Lines | [UO.GetGumpTextLines](FR-UO-Topic-gumps#uogetgumptextlines) · [UO.GetGumpFullLines](FR-UO-Topic-gumps#uogetgumpfulllines) · [UO.GetGumpShortLines](FR-UO-Topic-gumps#uogetgumpshortlines) |
+| Buttons | [UO.GetGumpButtonsDescription](FR-UO-Topic-gumps#uogetgumpbuttonsdescription) · [UO.NumGumpButton](FR-UO-Topic-gumps#uonumgumpbutton) |
+| CheckBox | [UO.NumGumpCheckBox](FR-UO-Topic-gumps#uonumgumpcheckbox) · [UO.GumpAutoCheckBox](FR-UO-Topic-gumps#uogumpautocheckbox) |
+| RadioButton | [UO.NumGumpRadiobutton](FR-UO-Topic-gumps#uonumgumpradiobutton) · [UO.GumpAutoRadiobutton](FR-UO-Topic-gumps#uogumpautoradiobutton) |
+| TextEntry | [UO.NumGumpTextEntry](FR-UO-Topic-gumps#uonumgumptextentry) · [UO.GumpAutoTextEntry](FR-UO-Topic-gumps#uogumpautotextentry) |
+| WaitGump | [UO.WaitGump](FR-UO-Topic-gumps#uowaitgump-1) |
+| SelectGump | [UO.SelectGump](FR-UO-Topic-gumps#uoselectgump) |
+| SendGumpSelect | [UO.SendGumpSelect](FR-UO-Topic-gumps#uosendgumpselect) |
+| Ignore Gumps | [UO.AddGumpIgnoreByID](FR-UO-Topic-gumps#uoaddgumpignorebyid) · [UO.AddGumpIgnoreBySerial](FR-UO-Topic-gumps#uoaddgumpignorebyserial) · [UO.ClearGumpsIgnore](FR-UO-Topic-gumps#uocleargumpsignore) |
+| Close Gump | [UO.IsGumpCanBeClosed](FR-UO-Topic-gumps#uoisgumpcanbeclosed) · [UO.CloseClientGump](FR-UO-Topic-gumps#uocloseclientgump) · [UO.CancelGump](FR-UO-Topic-gumps#uocancelgump) |
 
 <a id="все-команды-темы"></a>
 ## Toutes les commandes du thème
 
 ### Informations sur Gump
 
-[UO.GetGump](FR-UO-Topic-gumps#uo-getgump) · [UO.GetGumpID](FR-UO-Topic-gumps#uo-getgumpid) · [UO.GetGumpSerial](FR-UO-Topic-gumps#uo-getgumpserial) · [UO.GetGumpCount](FR-UO-Topic-gumps#uo-getgumpcount) · [UO.GetGumpsCount](FR-UO-Topic-gumps#uo-getgumpscount) · [UO.GetGumpInfo](FR-UO-Topic-gumps#uo-getgumpinfo) · [UO.GetGumpButtonsDescription](FR-UO-Topic-gumps#uo-getgumpbuttonsdescription) · [UO.GetGumpFullLines](FR-UO-Topic-gumps#uo-getgumpfulllines) · [UO.GetGumpShortLines](FR-UO-Topic-gumps#uo-getgumpshortlines) · [UO.GetGumpTextLines](FR-UO-Topic-gumps#uo-getgumptextlines) · [UO.GumpObject](FR-UO-Topic-gumps#uo-gumpobject) · [UO.LastGump](FR-UO-Topic-gumps#uo-lastgump) · [UO.IsGump](FR-UO-Topic-gumps#uo-isgump) · [UO.GumpExists](FR-UO-Topic-gumps#uo-gumpexists) · [UO.IsGumpCanBeClosed](FR-UO-Topic-gumps#uo-isgumpcanbeclosed)
+[UO.GetGump](FR-UO-Topic-gumps#uogetgump) · [UO.GetGumpID](FR-UO-Topic-gumps#uogetgumpid) · [UO.GetGumpSerial](FR-UO-Topic-gumps#uogetgumpserial) · [UO.GetGumpCount](FR-UO-Topic-gumps#uogetgumpcount) · [UO.GetGumpsCount](FR-UO-Topic-gumps#uogetgumpscount) · [UO.GetGumpInfo](FR-UO-Topic-gumps#uogetgumpinfo-1) · [UO.GetGumpButtonsDescription](FR-UO-Topic-gumps#uogetgumpbuttonsdescription) · [UO.GetGumpFullLines](FR-UO-Topic-gumps#uogetgumpfulllines) · [UO.GetGumpShortLines](FR-UO-Topic-gumps#uogetgumpshortlines) · [UO.GetGumpTextLines](FR-UO-Topic-gumps#uogetgumptextlines) · [UO.GumpObject](FR-UO-Topic-gumps#uogumpobject) · [UO.LastGump](FR-UO-Topic-gumps#uolastgump) · [UO.IsGump](FR-UO-Topic-gumps#uoisgump) · [UO.GumpExists](FR-UO-Topic-gumps#uogumpexists) · [UO.IsGumpCanBeClosed](FR-UO-Topic-gumps#uoisgumpcanbeclosed)
 
 ### Réponses
 
-[UO.NumGumpButton](FR-UO-Topic-gumps#uo-numgumpbutton) · [UO.NumGumpCheckBox](FR-UO-Topic-gumps#uo-numgumpcheckbox) · [UO.NumGumpRadiobutton](FR-UO-Topic-gumps#uo-numgumpradiobutton) · [UO.NumGumpTextEntry](FR-UO-Topic-gumps#uo-numgumptextentry) · [UO.GumpAutoCheckBox](FR-UO-Topic-gumps#uo-gumpautocheckbox) · [UO.GumpAutoRadiobutton](FR-UO-Topic-gumps#uo-gumpautoradiobutton) · [UO.GumpAutoTextEntry](FR-UO-Topic-gumps#uo-gumpautotextentry) · [UO.WaitGump](FR-UO-Topic-gumps#uo-waitgump) · [UO.WaitGumpCheck](FR-UO-Topic-gumps#uo-waitgumpcheck) · [UO.WaitGumpEntry](FR-UO-Topic-gumps#uo-waitgumpentry) · [UO.SelectGump](FR-UO-Topic-gumps#uo-selectgump) · [UO.SendGumpSelect](FR-UO-Topic-gumps#uo-sendgumpselect) · [UO.SetGump](FR-UO-Topic-gumps#uo-setgump)
+[UO.NumGumpButton](FR-UO-Topic-gumps#uonumgumpbutton) · [UO.NumGumpCheckBox](FR-UO-Topic-gumps#uonumgumpcheckbox) · [UO.NumGumpRadiobutton](FR-UO-Topic-gumps#uonumgumpradiobutton) · [UO.NumGumpTextEntry](FR-UO-Topic-gumps#uonumgumptextentry) · [UO.GumpAutoCheckBox](FR-UO-Topic-gumps#uogumpautocheckbox) · [UO.GumpAutoRadiobutton](FR-UO-Topic-gumps#uogumpautoradiobutton) · [UO.GumpAutoTextEntry](FR-UO-Topic-gumps#uogumpautotextentry) · [UO.WaitGump](FR-UO-Topic-gumps#uowaitgump-1) · [UO.WaitGumpCheck](FR-UO-Topic-gumps#uowaitgumpcheck) · [UO.WaitGumpEntry](FR-UO-Topic-gumps#uowaitgumpentry) · [UO.SelectGump](FR-UO-Topic-gumps#uoselectgump) · [UO.SendGumpSelect](FR-UO-Topic-gumps#uosendgumpselect) · [UO.SetGump](FR-UO-Topic-gumps#uosetgump)
 
 ### Ignore / Fermer
 
-[UO.AddGumpIgnoreByID](FR-UO-Topic-gumps#uo-addgumpignorebyid) · [UO.AddGumpIgnoreBySerial](FR-UO-Topic-gumps#uo-addgumpignorebyserial) · [UO.ClearGumpsIgnore](FR-UO-Topic-gumps#uo-cleargumpsignore) · [UO.CancelGump](FR-UO-Topic-gumps#uo-cancelgump) · [UO.CloseClientGump](FR-UO-Topic-gumps#uo-closeclientgump)
+[UO.AddGumpIgnoreByID](FR-UO-Topic-gumps#uoaddgumpignorebyid) · [UO.AddGumpIgnoreBySerial](FR-UO-Topic-gumps#uoaddgumpignorebyserial) · [UO.ClearGumpsIgnore](FR-UO-Topic-gumps#uocleargumpsignore) · [UO.CancelGump](FR-UO-Topic-gumps#uocancelgump) · [UO.CloseClientGump](FR-UO-Topic-gumps#uocloseclientgump)
 
 ## Exemples sur le sujet
 
@@ -45,7 +45,7 @@ Chaque carte de commande possède plusieurs scénarios indépendants : code dire
 
 ### UO.GetGumpInfo
 
-[Paramètres, résultat et tous les scénarios](FR-UO-Topic-gumps#uo-getgumpinfo)
+[Paramètres, résultat et tous les scénarios](FR-UO-Topic-gumps#uogetgumpinfo-1)
 
 ```csharp
 var info = UO.GetGumpInfo(0);
@@ -62,7 +62,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 
 ### UO.WaitGump
 
-[Paramètres, résultat et tous les scénarios](FR-UO-Topic-gumps#uo-waitgump)
+[Paramètres, résultat et tous les scénarios](FR-UO-Topic-gumps#uowaitgump-1)
 
 ```csharp
 UO.WaitGump(100);
@@ -76,7 +76,7 @@ UO.UseObject("0x40001234");
 <a name="uo-addgumpignorebyid"></a>
 ## UO.AddGumpIgnoreByID
 
-[Українська](UO-Topic-gumps#uo-addgumpignorebyid) · [Русский](RU-UO-Topic-gumps#uo-addgumpignorebyid) · [English](EN-UO-Topic-gumps#uo-addgumpignorebyid) · [Deutsch](DE-UO-Topic-gumps#uo-addgumpignorebyid) · [Français](FR-UO-Topic-gumps#uo-addgumpignorebyid) · [Italiano](IT-UO-Topic-gumps#uo-addgumpignorebyid) · [Español](ES-UO-Topic-gumps#uo-addgumpignorebyid) · [繁體中文](ZH-TW-UO-Topic-gumps#uo-addgumpignorebyid) · [日本語](JA-UO-Topic-gumps#uo-addgumpignorebyid) · [한국어](KO-UO-Topic-gumps#uo-addgumpignorebyid)
+[Українська](UO-Topic-gumps#uoaddgumpignorebyid) · [Русский](RU-UO-Topic-gumps#uoaddgumpignorebyid) · [English](EN-UO-Topic-gumps#uoaddgumpignorebyid) · [Deutsch](DE-UO-Topic-gumps#uoaddgumpignorebyid) · [Français](FR-UO-Topic-gumps#uoaddgumpignorebyid) · [Italiano](IT-UO-Topic-gumps#uoaddgumpignorebyid) · [Español](ES-UO-Topic-gumps#uoaddgumpignorebyid) · [繁體中文](ZH-TW-UO-Topic-gumps#uoaddgumpignorebyid) · [日本語](JA-UO-Topic-gumps#uoaddgumpignorebyid) · [한국어](KO-UO-Topic-gumps#uoaddgumpignorebyid)
 
 <a name="uo-addgumpignorebyid-signatures-c"></a>
 ### Signatures C#
@@ -209,7 +209,7 @@ case "addgumpignorebyid": state.IgnoredGumpIds.Add(Arg(0)); return InjectionValu
 <a name="uo-addgumpignorebyserial"></a>
 ## UO.AddGumpIgnoreBySerial
 
-[Українська](UO-Topic-gumps#uo-addgumpignorebyserial) · [Русский](RU-UO-Topic-gumps#uo-addgumpignorebyserial) · [English](EN-UO-Topic-gumps#uo-addgumpignorebyserial) · [Deutsch](DE-UO-Topic-gumps#uo-addgumpignorebyserial) · [Français](FR-UO-Topic-gumps#uo-addgumpignorebyserial) · [Italiano](IT-UO-Topic-gumps#uo-addgumpignorebyserial) · [Español](ES-UO-Topic-gumps#uo-addgumpignorebyserial) · [繁體中文](ZH-TW-UO-Topic-gumps#uo-addgumpignorebyserial) · [日本語](JA-UO-Topic-gumps#uo-addgumpignorebyserial) · [한국어](KO-UO-Topic-gumps#uo-addgumpignorebyserial)
+[Українська](UO-Topic-gumps#uoaddgumpignorebyserial) · [Русский](RU-UO-Topic-gumps#uoaddgumpignorebyserial) · [English](EN-UO-Topic-gumps#uoaddgumpignorebyserial) · [Deutsch](DE-UO-Topic-gumps#uoaddgumpignorebyserial) · [Français](FR-UO-Topic-gumps#uoaddgumpignorebyserial) · [Italiano](IT-UO-Topic-gumps#uoaddgumpignorebyserial) · [Español](ES-UO-Topic-gumps#uoaddgumpignorebyserial) · [繁體中文](ZH-TW-UO-Topic-gumps#uoaddgumpignorebyserial) · [日本語](JA-UO-Topic-gumps#uoaddgumpignorebyserial) · [한국어](KO-UO-Topic-gumps#uoaddgumpignorebyserial)
 
 <a name="uo-addgumpignorebyserial-signatures-c"></a>
 ### Signatures C#
@@ -342,7 +342,7 @@ case "addgumpignorebyserial": state.IgnoredGumpSerials.Add(Arg(0)); return Injec
 <a name="uo-cancelgump"></a>
 ## UO.CancelGump
 
-[Українська](UO-Topic-gumps#uo-cancelgump) · [Русский](RU-UO-Topic-gumps#uo-cancelgump) · [English](EN-UO-Topic-gumps#uo-cancelgump) · [Deutsch](DE-UO-Topic-gumps#uo-cancelgump) · [Français](FR-UO-Topic-gumps#uo-cancelgump) · [Italiano](IT-UO-Topic-gumps#uo-cancelgump) · [Español](ES-UO-Topic-gumps#uo-cancelgump) · [繁體中文](ZH-TW-UO-Topic-gumps#uo-cancelgump) · [日本語](JA-UO-Topic-gumps#uo-cancelgump) · [한국어](KO-UO-Topic-gumps#uo-cancelgump)
+[Українська](UO-Topic-gumps#uocancelgump) · [Русский](RU-UO-Topic-gumps#uocancelgump) · [English](EN-UO-Topic-gumps#uocancelgump) · [Deutsch](DE-UO-Topic-gumps#uocancelgump) · [Français](FR-UO-Topic-gumps#uocancelgump) · [Italiano](IT-UO-Topic-gumps#uocancelgump) · [Español](ES-UO-Topic-gumps#uocancelgump) · [繁體中文](ZH-TW-UO-Topic-gumps#uocancelgump) · [日本語](JA-UO-Topic-gumps#uocancelgump) · [한국어](KO-UO-Topic-gumps#uocancelgump)
 
 <a name="uo-cancelgump-signatures-c"></a>
 ### Signatures C#
@@ -502,7 +502,7 @@ case "cancelgump": bridge.CloseSimpleGump(arguments.Length > 0 ? Arg(0) : -1); b
 <a name="uo-cleargumpsignore"></a>
 ## UO.ClearGumpsIgnore
 
-[Українська](UO-Topic-gumps#uo-cleargumpsignore) · [Русский](RU-UO-Topic-gumps#uo-cleargumpsignore) · [English](EN-UO-Topic-gumps#uo-cleargumpsignore) · [Deutsch](DE-UO-Topic-gumps#uo-cleargumpsignore) · [Français](FR-UO-Topic-gumps#uo-cleargumpsignore) · [Italiano](IT-UO-Topic-gumps#uo-cleargumpsignore) · [Español](ES-UO-Topic-gumps#uo-cleargumpsignore) · [繁體中文](ZH-TW-UO-Topic-gumps#uo-cleargumpsignore) · [日本語](JA-UO-Topic-gumps#uo-cleargumpsignore) · [한국어](KO-UO-Topic-gumps#uo-cleargumpsignore)
+[Українська](UO-Topic-gumps#uocleargumpsignore) · [Русский](RU-UO-Topic-gumps#uocleargumpsignore) · [English](EN-UO-Topic-gumps#uocleargumpsignore) · [Deutsch](DE-UO-Topic-gumps#uocleargumpsignore) · [Français](FR-UO-Topic-gumps#uocleargumpsignore) · [Italiano](IT-UO-Topic-gumps#uocleargumpsignore) · [Español](ES-UO-Topic-gumps#uocleargumpsignore) · [繁體中文](ZH-TW-UO-Topic-gumps#uocleargumpsignore) · [日本語](JA-UO-Topic-gumps#uocleargumpsignore) · [한국어](KO-UO-Topic-gumps#uocleargumpsignore)
 
 <a name="uo-cleargumpsignore-signatures-c"></a>
 ### Signatures C#
@@ -638,7 +638,7 @@ case "cleargumpsignore":
 <a name="uo-closeclientgump"></a>
 ## UO.CloseClientGump
 
-[Українська](UO-Topic-gumps#uo-closeclientgump) · [Русский](RU-UO-Topic-gumps#uo-closeclientgump) · [English](EN-UO-Topic-gumps#uo-closeclientgump) · [Deutsch](DE-UO-Topic-gumps#uo-closeclientgump) · [Français](FR-UO-Topic-gumps#uo-closeclientgump) · [Italiano](IT-UO-Topic-gumps#uo-closeclientgump) · [Español](ES-UO-Topic-gumps#uo-closeclientgump) · [繁體中文](ZH-TW-UO-Topic-gumps#uo-closeclientgump) · [日本語](JA-UO-Topic-gumps#uo-closeclientgump) · [한국어](KO-UO-Topic-gumps#uo-closeclientgump)
+[Українська](UO-Topic-gumps#uocloseclientgump) · [Русский](RU-UO-Topic-gumps#uocloseclientgump) · [English](EN-UO-Topic-gumps#uocloseclientgump) · [Deutsch](DE-UO-Topic-gumps#uocloseclientgump) · [Français](FR-UO-Topic-gumps#uocloseclientgump) · [Italiano](IT-UO-Topic-gumps#uocloseclientgump) · [Español](ES-UO-Topic-gumps#uocloseclientgump) · [繁體中文](ZH-TW-UO-Topic-gumps#uocloseclientgump) · [日本語](JA-UO-Topic-gumps#uocloseclientgump) · [한국어](KO-UO-Topic-gumps#uocloseclientgump)
 
 <a name="uo-closeclientgump-signatures-c"></a>
 ### Signatures C#
@@ -787,7 +787,7 @@ case "closeclientgump": bridge.CloseClientGump(Arg(0)); return InjectionValue.Un
 <a name="uo-getgump"></a>
 ## UO.GetGump
 
-[Українська](UO-Topic-gumps#uo-getgump) · [Русский](RU-UO-Topic-gumps#uo-getgump) · [English](EN-UO-Topic-gumps#uo-getgump) · [Deutsch](DE-UO-Topic-gumps#uo-getgump) · [Français](FR-UO-Topic-gumps#uo-getgump) · [Italiano](IT-UO-Topic-gumps#uo-getgump) · [Español](ES-UO-Topic-gumps#uo-getgump) · [繁體中文](ZH-TW-UO-Topic-gumps#uo-getgump) · [日本語](JA-UO-Topic-gumps#uo-getgump) · [한국어](KO-UO-Topic-gumps#uo-getgump)
+[Українська](UO-Topic-gumps#uogetgump) · [Русский](RU-UO-Topic-gumps#uogetgump) · [English](EN-UO-Topic-gumps#uogetgump) · [Deutsch](DE-UO-Topic-gumps#uogetgump) · [Français](FR-UO-Topic-gumps#uogetgump) · [Italiano](IT-UO-Topic-gumps#uogetgump) · [Español](ES-UO-Topic-gumps#uogetgump) · [繁體中文](ZH-TW-UO-Topic-gumps#uogetgump) · [日本語](JA-UO-Topic-gumps#uogetgump) · [한국어](KO-UO-Topic-gumps#uogetgump)
 
 <a name="uo-getgump-signatures-c"></a>
 ### Signatures C#
@@ -1005,7 +1005,7 @@ public InjectionValue GetGump(int gumpId, string identifier, int key)
 <a name="uo-getgumpbuttonsdescription"></a>
 ## UO.GetGumpButtonsDescription
 
-[Українська](UO-Topic-gumps#uo-getgumpbuttonsdescription) · [Русский](RU-UO-Topic-gumps#uo-getgumpbuttonsdescription) · [English](EN-UO-Topic-gumps#uo-getgumpbuttonsdescription) · [Deutsch](DE-UO-Topic-gumps#uo-getgumpbuttonsdescription) · [Français](FR-UO-Topic-gumps#uo-getgumpbuttonsdescription) · [Italiano](IT-UO-Topic-gumps#uo-getgumpbuttonsdescription) · [Español](ES-UO-Topic-gumps#uo-getgumpbuttonsdescription) · [繁體中文](ZH-TW-UO-Topic-gumps#uo-getgumpbuttonsdescription) · [日本語](JA-UO-Topic-gumps#uo-getgumpbuttonsdescription) · [한국어](KO-UO-Topic-gumps#uo-getgumpbuttonsdescription)
+[Українська](UO-Topic-gumps#uogetgumpbuttonsdescription) · [Русский](RU-UO-Topic-gumps#uogetgumpbuttonsdescription) · [English](EN-UO-Topic-gumps#uogetgumpbuttonsdescription) · [Deutsch](DE-UO-Topic-gumps#uogetgumpbuttonsdescription) · [Français](FR-UO-Topic-gumps#uogetgumpbuttonsdescription) · [Italiano](IT-UO-Topic-gumps#uogetgumpbuttonsdescription) · [Español](ES-UO-Topic-gumps#uogetgumpbuttonsdescription) · [繁體中文](ZH-TW-UO-Topic-gumps#uogetgumpbuttonsdescription) · [日本語](JA-UO-Topic-gumps#uogetgumpbuttonsdescription) · [한국어](KO-UO-Topic-gumps#uogetgumpbuttonsdescription)
 
 <a name="uo-getgumpbuttonsdescription-signatures-c"></a>
 ### Signatures C#
@@ -1167,7 +1167,7 @@ case "getgumpbuttonsdescription": return GumpLinesResult(bridge.GetGumpButtonsDe
 <a name="uo-getgumpcount"></a>
 ## UO.GetGumpCount
 
-[Українська](UO-Topic-gumps#uo-getgumpcount) · [Русский](RU-UO-Topic-gumps#uo-getgumpcount) · [English](EN-UO-Topic-gumps#uo-getgumpcount) · [Deutsch](DE-UO-Topic-gumps#uo-getgumpcount) · [Français](FR-UO-Topic-gumps#uo-getgumpcount) · [Italiano](IT-UO-Topic-gumps#uo-getgumpcount) · [Español](ES-UO-Topic-gumps#uo-getgumpcount) · [繁體中文](ZH-TW-UO-Topic-gumps#uo-getgumpcount) · [日本語](JA-UO-Topic-gumps#uo-getgumpcount) · [한국어](KO-UO-Topic-gumps#uo-getgumpcount)
+[Українська](UO-Topic-gumps#uogetgumpcount) · [Русский](RU-UO-Topic-gumps#uogetgumpcount) · [English](EN-UO-Topic-gumps#uogetgumpcount) · [Deutsch](DE-UO-Topic-gumps#uogetgumpcount) · [Français](FR-UO-Topic-gumps#uogetgumpcount) · [Italiano](IT-UO-Topic-gumps#uogetgumpcount) · [Español](ES-UO-Topic-gumps#uogetgumpcount) · [繁體中文](ZH-TW-UO-Topic-gumps#uogetgumpcount) · [日本語](JA-UO-Topic-gumps#uogetgumpcount) · [한국어](KO-UO-Topic-gumps#uogetgumpcount)
 
 <a name="uo-getgumpcount-signatures-c"></a>
 ### Signatures C#
@@ -1322,7 +1322,7 @@ public int GetGumpCount() => bridge.GetGumpCount();
 <a name="uo-getgumpfulllines"></a>
 ## UO.GetGumpFullLines
 
-[Українська](UO-Topic-gumps#uo-getgumpfulllines) · [Русский](RU-UO-Topic-gumps#uo-getgumpfulllines) · [English](EN-UO-Topic-gumps#uo-getgumpfulllines) · [Deutsch](DE-UO-Topic-gumps#uo-getgumpfulllines) · [Français](FR-UO-Topic-gumps#uo-getgumpfulllines) · [Italiano](IT-UO-Topic-gumps#uo-getgumpfulllines) · [Español](ES-UO-Topic-gumps#uo-getgumpfulllines) · [繁體中文](ZH-TW-UO-Topic-gumps#uo-getgumpfulllines) · [日本語](JA-UO-Topic-gumps#uo-getgumpfulllines) · [한국어](KO-UO-Topic-gumps#uo-getgumpfulllines)
+[Українська](UO-Topic-gumps#uogetgumpfulllines) · [Русский](RU-UO-Topic-gumps#uogetgumpfulllines) · [English](EN-UO-Topic-gumps#uogetgumpfulllines) · [Deutsch](DE-UO-Topic-gumps#uogetgumpfulllines) · [Français](FR-UO-Topic-gumps#uogetgumpfulllines) · [Italiano](IT-UO-Topic-gumps#uogetgumpfulllines) · [Español](ES-UO-Topic-gumps#uogetgumpfulllines) · [繁體中文](ZH-TW-UO-Topic-gumps#uogetgumpfulllines) · [日本語](JA-UO-Topic-gumps#uogetgumpfulllines) · [한국어](KO-UO-Topic-gumps#uogetgumpfulllines)
 
 <a name="uo-getgumpfulllines-signatures-c"></a>
 ### Signatures C#
@@ -1484,7 +1484,7 @@ case "getgumpfulllines": return GumpLinesResult(bridge.GetGumpFullLines(Arg(0)))
 <a name="uo-getgumpid"></a>
 ## UO.GetGumpID
 
-[Українська](UO-Topic-gumps#uo-getgumpid) · [Русский](RU-UO-Topic-gumps#uo-getgumpid) · [English](EN-UO-Topic-gumps#uo-getgumpid) · [Deutsch](DE-UO-Topic-gumps#uo-getgumpid) · [Français](FR-UO-Topic-gumps#uo-getgumpid) · [Italiano](IT-UO-Topic-gumps#uo-getgumpid) · [Español](ES-UO-Topic-gumps#uo-getgumpid) · [繁體中文](ZH-TW-UO-Topic-gumps#uo-getgumpid) · [日本語](JA-UO-Topic-gumps#uo-getgumpid) · [한국어](KO-UO-Topic-gumps#uo-getgumpid)
+[Українська](UO-Topic-gumps#uogetgumpid) · [Русский](RU-UO-Topic-gumps#uogetgumpid) · [English](EN-UO-Topic-gumps#uogetgumpid) · [Deutsch](DE-UO-Topic-gumps#uogetgumpid) · [Français](FR-UO-Topic-gumps#uogetgumpid) · [Italiano](IT-UO-Topic-gumps#uogetgumpid) · [Español](ES-UO-Topic-gumps#uogetgumpid) · [繁體中文](ZH-TW-UO-Topic-gumps#uogetgumpid) · [日本語](JA-UO-Topic-gumps#uogetgumpid) · [한국어](KO-UO-Topic-gumps#uogetgumpid)
 
 <a name="uo-getgumpid-signatures-c"></a>
 ### Signatures C#
@@ -1639,7 +1639,7 @@ case "getgumpid": return new InjectionValue(bridge.GetGumpId(Arg(0)));
 <a name="uo-getgumpinfo"></a>
 ## UO.GetGumpInfo
 
-[Українська](UO-Topic-gumps#uo-getgumpinfo) · [Русский](RU-UO-Topic-gumps#uo-getgumpinfo) · [English](EN-UO-Topic-gumps#uo-getgumpinfo) · [Deutsch](DE-UO-Topic-gumps#uo-getgumpinfo) · [Français](FR-UO-Topic-gumps#uo-getgumpinfo) · [Italiano](IT-UO-Topic-gumps#uo-getgumpinfo) · [Español](ES-UO-Topic-gumps#uo-getgumpinfo) · [繁體中文](ZH-TW-UO-Topic-gumps#uo-getgumpinfo) · [日本語](JA-UO-Topic-gumps#uo-getgumpinfo) · [한국어](KO-UO-Topic-gumps#uo-getgumpinfo)
+[Українська](UO-Topic-gumps#uogetgumpinfo-1) · [Русский](RU-UO-Topic-gumps#uogetgumpinfo-1) · [English](EN-UO-Topic-gumps#uogetgumpinfo-1) · [Deutsch](DE-UO-Topic-gumps#uogetgumpinfo-1) · [Français](FR-UO-Topic-gumps#uogetgumpinfo-1) · [Italiano](IT-UO-Topic-gumps#uogetgumpinfo-1) · [Español](ES-UO-Topic-gumps#uogetgumpinfo-1) · [繁體中文](ZH-TW-UO-Topic-gumps#uogetgumpinfo-1) · [日本語](JA-UO-Topic-gumps#uogetgumpinfo-1) · [한국어](KO-UO-Topic-gumps#uogetgumpinfo-1)
 
 <a name="uo-getgumpinfo-signatures-c"></a>
 ### Signatures C#
@@ -1860,7 +1860,7 @@ case "getgumpinfo":
 <a name="uo-getgumpserial"></a>
 ## UO.GetGumpSerial
 
-[Українська](UO-Topic-gumps#uo-getgumpserial) · [Русский](RU-UO-Topic-gumps#uo-getgumpserial) · [English](EN-UO-Topic-gumps#uo-getgumpserial) · [Deutsch](DE-UO-Topic-gumps#uo-getgumpserial) · [Français](FR-UO-Topic-gumps#uo-getgumpserial) · [Italiano](IT-UO-Topic-gumps#uo-getgumpserial) · [Español](ES-UO-Topic-gumps#uo-getgumpserial) · [繁體中文](ZH-TW-UO-Topic-gumps#uo-getgumpserial) · [日本語](JA-UO-Topic-gumps#uo-getgumpserial) · [한국어](KO-UO-Topic-gumps#uo-getgumpserial)
+[Українська](UO-Topic-gumps#uogetgumpserial) · [Русский](RU-UO-Topic-gumps#uogetgumpserial) · [English](EN-UO-Topic-gumps#uogetgumpserial) · [Deutsch](DE-UO-Topic-gumps#uogetgumpserial) · [Français](FR-UO-Topic-gumps#uogetgumpserial) · [Italiano](IT-UO-Topic-gumps#uogetgumpserial) · [Español](ES-UO-Topic-gumps#uogetgumpserial) · [繁體中文](ZH-TW-UO-Topic-gumps#uogetgumpserial) · [日本語](JA-UO-Topic-gumps#uogetgumpserial) · [한국어](KO-UO-Topic-gumps#uogetgumpserial)
 
 <a name="uo-getgumpserial-signatures-c"></a>
 ### Signatures C#
@@ -2010,7 +2010,7 @@ case "getgumpserial": return new InjectionValue(bridge.GetGumpSerial(Arg(0)));
 <a name="uo-getgumpshortlines"></a>
 ## UO.GetGumpShortLines
 
-[Українська](UO-Topic-gumps#uo-getgumpshortlines) · [Русский](RU-UO-Topic-gumps#uo-getgumpshortlines) · [English](EN-UO-Topic-gumps#uo-getgumpshortlines) · [Deutsch](DE-UO-Topic-gumps#uo-getgumpshortlines) · [Français](FR-UO-Topic-gumps#uo-getgumpshortlines) · [Italiano](IT-UO-Topic-gumps#uo-getgumpshortlines) · [Español](ES-UO-Topic-gumps#uo-getgumpshortlines) · [繁體中文](ZH-TW-UO-Topic-gumps#uo-getgumpshortlines) · [日本語](JA-UO-Topic-gumps#uo-getgumpshortlines) · [한국어](KO-UO-Topic-gumps#uo-getgumpshortlines)
+[Українська](UO-Topic-gumps#uogetgumpshortlines) · [Русский](RU-UO-Topic-gumps#uogetgumpshortlines) · [English](EN-UO-Topic-gumps#uogetgumpshortlines) · [Deutsch](DE-UO-Topic-gumps#uogetgumpshortlines) · [Français](FR-UO-Topic-gumps#uogetgumpshortlines) · [Italiano](IT-UO-Topic-gumps#uogetgumpshortlines) · [Español](ES-UO-Topic-gumps#uogetgumpshortlines) · [繁體中文](ZH-TW-UO-Topic-gumps#uogetgumpshortlines) · [日本語](JA-UO-Topic-gumps#uogetgumpshortlines) · [한국어](KO-UO-Topic-gumps#uogetgumpshortlines)
 
 <a name="uo-getgumpshortlines-signatures-c"></a>
 ### Signatures C#
@@ -2172,7 +2172,7 @@ case "getgumpshortlines": return GumpLinesResult(bridge.GetGumpShortLines(Arg(0)
 <a name="uo-getgumptextlines"></a>
 ## UO.GetGumpTextLines
 
-[Українська](UO-Topic-gumps#uo-getgumptextlines) · [Русский](RU-UO-Topic-gumps#uo-getgumptextlines) · [English](EN-UO-Topic-gumps#uo-getgumptextlines) · [Deutsch](DE-UO-Topic-gumps#uo-getgumptextlines) · [Français](FR-UO-Topic-gumps#uo-getgumptextlines) · [Italiano](IT-UO-Topic-gumps#uo-getgumptextlines) · [Español](ES-UO-Topic-gumps#uo-getgumptextlines) · [繁體中文](ZH-TW-UO-Topic-gumps#uo-getgumptextlines) · [日本語](JA-UO-Topic-gumps#uo-getgumptextlines) · [한국어](KO-UO-Topic-gumps#uo-getgumptextlines)
+[Українська](UO-Topic-gumps#uogetgumptextlines) · [Русский](RU-UO-Topic-gumps#uogetgumptextlines) · [English](EN-UO-Topic-gumps#uogetgumptextlines) · [Deutsch](DE-UO-Topic-gumps#uogetgumptextlines) · [Français](FR-UO-Topic-gumps#uogetgumptextlines) · [Italiano](IT-UO-Topic-gumps#uogetgumptextlines) · [Español](ES-UO-Topic-gumps#uogetgumptextlines) · [繁體中文](ZH-TW-UO-Topic-gumps#uogetgumptextlines) · [日本語](JA-UO-Topic-gumps#uogetgumptextlines) · [한국어](KO-UO-Topic-gumps#uogetgumptextlines)
 
 <a name="uo-getgumptextlines-signatures-c"></a>
 ### Signatures C#
@@ -2334,7 +2334,7 @@ case "getgumptextlines": return StringArray(bridge.GetGumpTextLines(Arg(0)));
 <a name="uo-getgumpscount"></a>
 ## UO.GetGumpsCount
 
-[Українська](UO-Topic-gumps#uo-getgumpscount) · [Русский](RU-UO-Topic-gumps#uo-getgumpscount) · [English](EN-UO-Topic-gumps#uo-getgumpscount) · [Deutsch](DE-UO-Topic-gumps#uo-getgumpscount) · [Français](FR-UO-Topic-gumps#uo-getgumpscount) · [Italiano](IT-UO-Topic-gumps#uo-getgumpscount) · [Español](ES-UO-Topic-gumps#uo-getgumpscount) · [繁體中文](ZH-TW-UO-Topic-gumps#uo-getgumpscount) · [日本語](JA-UO-Topic-gumps#uo-getgumpscount) · [한국어](KO-UO-Topic-gumps#uo-getgumpscount)
+[Українська](UO-Topic-gumps#uogetgumpscount) · [Русский](RU-UO-Topic-gumps#uogetgumpscount) · [English](EN-UO-Topic-gumps#uogetgumpscount) · [Deutsch](DE-UO-Topic-gumps#uogetgumpscount) · [Français](FR-UO-Topic-gumps#uogetgumpscount) · [Italiano](IT-UO-Topic-gumps#uogetgumpscount) · [Español](ES-UO-Topic-gumps#uogetgumpscount) · [繁體中文](ZH-TW-UO-Topic-gumps#uogetgumpscount) · [日本語](JA-UO-Topic-gumps#uogetgumpscount) · [한국어](KO-UO-Topic-gumps#uogetgumpscount)
 
 <a name="uo-getgumpscount-signatures-c"></a>
 ### Signatures C#
@@ -2493,7 +2493,7 @@ case "getgumpscount": return new InjectionValue(bridge.GetGumpCount());
 <a name="uo-gumpautocheckbox"></a>
 ## UO.GumpAutoCheckBox
 
-[Українська](UO-Topic-gumps#uo-gumpautocheckbox) · [Русский](RU-UO-Topic-gumps#uo-gumpautocheckbox) · [English](EN-UO-Topic-gumps#uo-gumpautocheckbox) · [Deutsch](DE-UO-Topic-gumps#uo-gumpautocheckbox) · [Français](FR-UO-Topic-gumps#uo-gumpautocheckbox) · [Italiano](IT-UO-Topic-gumps#uo-gumpautocheckbox) · [Español](ES-UO-Topic-gumps#uo-gumpautocheckbox) · [繁體中文](ZH-TW-UO-Topic-gumps#uo-gumpautocheckbox) · [日本語](JA-UO-Topic-gumps#uo-gumpautocheckbox) · [한국어](KO-UO-Topic-gumps#uo-gumpautocheckbox)
+[Українська](UO-Topic-gumps#uogumpautocheckbox) · [Русский](RU-UO-Topic-gumps#uogumpautocheckbox) · [English](EN-UO-Topic-gumps#uogumpautocheckbox) · [Deutsch](DE-UO-Topic-gumps#uogumpautocheckbox) · [Français](FR-UO-Topic-gumps#uogumpautocheckbox) · [Italiano](IT-UO-Topic-gumps#uogumpautocheckbox) · [Español](ES-UO-Topic-gumps#uogumpautocheckbox) · [繁體中文](ZH-TW-UO-Topic-gumps#uogumpautocheckbox) · [日本語](JA-UO-Topic-gumps#uogumpautocheckbox) · [한국어](KO-UO-Topic-gumps#uogumpautocheckbox)
 
 <a name="uo-gumpautocheckbox-signatures-c"></a>
 ### Signatures C#
@@ -2634,7 +2634,7 @@ case "gumpautocheckbox": QueueGumpControl("checkbox", Arg(0), Text(1)); return I
 <a name="uo-gumpautoradiobutton"></a>
 ## UO.GumpAutoRadiobutton
 
-[Українська](UO-Topic-gumps#uo-gumpautoradiobutton) · [Русский](RU-UO-Topic-gumps#uo-gumpautoradiobutton) · [English](EN-UO-Topic-gumps#uo-gumpautoradiobutton) · [Deutsch](DE-UO-Topic-gumps#uo-gumpautoradiobutton) · [Français](FR-UO-Topic-gumps#uo-gumpautoradiobutton) · [Italiano](IT-UO-Topic-gumps#uo-gumpautoradiobutton) · [Español](ES-UO-Topic-gumps#uo-gumpautoradiobutton) · [繁體中文](ZH-TW-UO-Topic-gumps#uo-gumpautoradiobutton) · [日本語](JA-UO-Topic-gumps#uo-gumpautoradiobutton) · [한국어](KO-UO-Topic-gumps#uo-gumpautoradiobutton)
+[Українська](UO-Topic-gumps#uogumpautoradiobutton) · [Русский](RU-UO-Topic-gumps#uogumpautoradiobutton) · [English](EN-UO-Topic-gumps#uogumpautoradiobutton) · [Deutsch](DE-UO-Topic-gumps#uogumpautoradiobutton) · [Français](FR-UO-Topic-gumps#uogumpautoradiobutton) · [Italiano](IT-UO-Topic-gumps#uogumpautoradiobutton) · [Español](ES-UO-Topic-gumps#uogumpautoradiobutton) · [繁體中文](ZH-TW-UO-Topic-gumps#uogumpautoradiobutton) · [日本語](JA-UO-Topic-gumps#uogumpautoradiobutton) · [한국어](KO-UO-Topic-gumps#uogumpautoradiobutton)
 
 <a name="uo-gumpautoradiobutton-signatures-c"></a>
 ### Signatures C#
@@ -2775,7 +2775,7 @@ case "gumpautoradiobutton": QueueGumpControl("radio", Arg(0), Text(1)); return I
 <a name="uo-gumpautotextentry"></a>
 ## UO.GumpAutoTextEntry
 
-[Українська](UO-Topic-gumps#uo-gumpautotextentry) · [Русский](RU-UO-Topic-gumps#uo-gumpautotextentry) · [English](EN-UO-Topic-gumps#uo-gumpautotextentry) · [Deutsch](DE-UO-Topic-gumps#uo-gumpautotextentry) · [Français](FR-UO-Topic-gumps#uo-gumpautotextentry) · [Italiano](IT-UO-Topic-gumps#uo-gumpautotextentry) · [Español](ES-UO-Topic-gumps#uo-gumpautotextentry) · [繁體中文](ZH-TW-UO-Topic-gumps#uo-gumpautotextentry) · [日本語](JA-UO-Topic-gumps#uo-gumpautotextentry) · [한국어](KO-UO-Topic-gumps#uo-gumpautotextentry)
+[Українська](UO-Topic-gumps#uogumpautotextentry) · [Русский](RU-UO-Topic-gumps#uogumpautotextentry) · [English](EN-UO-Topic-gumps#uogumpautotextentry) · [Deutsch](DE-UO-Topic-gumps#uogumpautotextentry) · [Français](FR-UO-Topic-gumps#uogumpautotextentry) · [Italiano](IT-UO-Topic-gumps#uogumpautotextentry) · [Español](ES-UO-Topic-gumps#uogumpautotextentry) · [繁體中文](ZH-TW-UO-Topic-gumps#uogumpautotextentry) · [日本語](JA-UO-Topic-gumps#uogumpautotextentry) · [한국어](KO-UO-Topic-gumps#uogumpautotextentry)
 
 <a name="uo-gumpautotextentry-signatures-c"></a>
 ### Signatures C#
@@ -2917,7 +2917,7 @@ case "gumpautotextentry": QueueGumpControl("textentry", Arg(0), Text(1)); return
 <a name="uo-gumpexists"></a>
 ## UO.GumpExists
 
-[Українська](UO-Topic-gumps#uo-gumpexists) · [Русский](RU-UO-Topic-gumps#uo-gumpexists) · [English](EN-UO-Topic-gumps#uo-gumpexists) · [Deutsch](DE-UO-Topic-gumps#uo-gumpexists) · [Français](FR-UO-Topic-gumps#uo-gumpexists) · [Italiano](IT-UO-Topic-gumps#uo-gumpexists) · [Español](ES-UO-Topic-gumps#uo-gumpexists) · [繁體中文](ZH-TW-UO-Topic-gumps#uo-gumpexists) · [日本語](JA-UO-Topic-gumps#uo-gumpexists) · [한국어](KO-UO-Topic-gumps#uo-gumpexists)
+[Українська](UO-Topic-gumps#uogumpexists) · [Русский](RU-UO-Topic-gumps#uogumpexists) · [English](EN-UO-Topic-gumps#uogumpexists) · [Deutsch](DE-UO-Topic-gumps#uogumpexists) · [Français](FR-UO-Topic-gumps#uogumpexists) · [Italiano](IT-UO-Topic-gumps#uogumpexists) · [Español](ES-UO-Topic-gumps#uogumpexists) · [繁體中文](ZH-TW-UO-Topic-gumps#uogumpexists) · [日本語](JA-UO-Topic-gumps#uogumpexists) · [한국어](KO-UO-Topic-gumps#uogumpexists)
 
 <a name="uo-gumpexists-signatures-c"></a>
 ### Signatures C#
@@ -3092,7 +3092,7 @@ public int GumpExists(InjectionValue firstId, InjectionValue secondId)
 <a name="uo-gumpobject"></a>
 ## UO.GumpObject
 
-[Українська](UO-Topic-gumps#uo-gumpobject) · [Русский](RU-UO-Topic-gumps#uo-gumpobject) · [English](EN-UO-Topic-gumps#uo-gumpobject) · [Deutsch](DE-UO-Topic-gumps#uo-gumpobject) · [Français](FR-UO-Topic-gumps#uo-gumpobject) · [Italiano](IT-UO-Topic-gumps#uo-gumpobject) · [Español](ES-UO-Topic-gumps#uo-gumpobject) · [繁體中文](ZH-TW-UO-Topic-gumps#uo-gumpobject) · [日本語](JA-UO-Topic-gumps#uo-gumpobject) · [한국어](KO-UO-Topic-gumps#uo-gumpobject)
+[Українська](UO-Topic-gumps#uogumpobject) · [Русский](RU-UO-Topic-gumps#uogumpobject) · [English](EN-UO-Topic-gumps#uogumpobject) · [Deutsch](DE-UO-Topic-gumps#uogumpobject) · [Français](FR-UO-Topic-gumps#uogumpobject) · [Italiano](IT-UO-Topic-gumps#uogumpobject) · [Español](ES-UO-Topic-gumps#uogumpobject) · [繁體中文](ZH-TW-UO-Topic-gumps#uogumpobject) · [日本語](JA-UO-Topic-gumps#uogumpobject) · [한국어](KO-UO-Topic-gumps#uogumpobject)
 
 <a name="uo-gumpobject-signatures-c"></a>
 ### Signatures C#
@@ -3246,7 +3246,7 @@ case "gumpobject": bridge.SelectGump(Arg(0)); break;
 <a name="uo-isgump"></a>
 ## UO.IsGump
 
-[Українська](UO-Topic-gumps#uo-isgump) · [Русский](RU-UO-Topic-gumps#uo-isgump) · [English](EN-UO-Topic-gumps#uo-isgump) · [Deutsch](DE-UO-Topic-gumps#uo-isgump) · [Français](FR-UO-Topic-gumps#uo-isgump) · [Italiano](IT-UO-Topic-gumps#uo-isgump) · [Español](ES-UO-Topic-gumps#uo-isgump) · [繁體中文](ZH-TW-UO-Topic-gumps#uo-isgump) · [日本語](JA-UO-Topic-gumps#uo-isgump) · [한국어](KO-UO-Topic-gumps#uo-isgump)
+[Українська](UO-Topic-gumps#uoisgump) · [Русский](RU-UO-Topic-gumps#uoisgump) · [English](EN-UO-Topic-gumps#uoisgump) · [Deutsch](DE-UO-Topic-gumps#uoisgump) · [Français](FR-UO-Topic-gumps#uoisgump) · [Italiano](IT-UO-Topic-gumps#uoisgump) · [Español](ES-UO-Topic-gumps#uoisgump) · [繁體中文](ZH-TW-UO-Topic-gumps#uoisgump) · [日本語](JA-UO-Topic-gumps#uoisgump) · [한국어](KO-UO-Topic-gumps#uoisgump)
 
 <a name="uo-isgump-signatures-c"></a>
 ### Signatures C#
@@ -3398,7 +3398,7 @@ case "isgump": return new InjectionValue(bridge.GetGumpCount() > 0 ? 1 : 0);
 <a name="uo-isgumpcanbeclosed"></a>
 ## UO.IsGumpCanBeClosed
 
-[Українська](UO-Topic-gumps#uo-isgumpcanbeclosed) · [Русский](RU-UO-Topic-gumps#uo-isgumpcanbeclosed) · [English](EN-UO-Topic-gumps#uo-isgumpcanbeclosed) · [Deutsch](DE-UO-Topic-gumps#uo-isgumpcanbeclosed) · [Français](FR-UO-Topic-gumps#uo-isgumpcanbeclosed) · [Italiano](IT-UO-Topic-gumps#uo-isgumpcanbeclosed) · [Español](ES-UO-Topic-gumps#uo-isgumpcanbeclosed) · [繁體中文](ZH-TW-UO-Topic-gumps#uo-isgumpcanbeclosed) · [日本語](JA-UO-Topic-gumps#uo-isgumpcanbeclosed) · [한국어](KO-UO-Topic-gumps#uo-isgumpcanbeclosed)
+[Українська](UO-Topic-gumps#uoisgumpcanbeclosed) · [Русский](RU-UO-Topic-gumps#uoisgumpcanbeclosed) · [English](EN-UO-Topic-gumps#uoisgumpcanbeclosed) · [Deutsch](DE-UO-Topic-gumps#uoisgumpcanbeclosed) · [Français](FR-UO-Topic-gumps#uoisgumpcanbeclosed) · [Italiano](IT-UO-Topic-gumps#uoisgumpcanbeclosed) · [Español](ES-UO-Topic-gumps#uoisgumpcanbeclosed) · [繁體中文](ZH-TW-UO-Topic-gumps#uoisgumpcanbeclosed) · [日本語](JA-UO-Topic-gumps#uoisgumpcanbeclosed) · [한국어](KO-UO-Topic-gumps#uoisgumpcanbeclosed)
 
 <a name="uo-isgumpcanbeclosed-signatures-c"></a>
 ### Signatures C#
@@ -3546,7 +3546,7 @@ case "isgumpcanbeclosed": return new InjectionValue(bridge.IsGumpCanBeClosed(Arg
 <a name="uo-lastgump"></a>
 ## UO.LastGump
 
-[Українська](UO-Topic-gumps#uo-lastgump) · [Русский](RU-UO-Topic-gumps#uo-lastgump) · [English](EN-UO-Topic-gumps#uo-lastgump) · [Deutsch](DE-UO-Topic-gumps#uo-lastgump) · [Français](FR-UO-Topic-gumps#uo-lastgump) · [Italiano](IT-UO-Topic-gumps#uo-lastgump) · [Español](ES-UO-Topic-gumps#uo-lastgump) · [繁體中文](ZH-TW-UO-Topic-gumps#uo-lastgump) · [日本語](JA-UO-Topic-gumps#uo-lastgump) · [한국어](KO-UO-Topic-gumps#uo-lastgump)
+[Українська](UO-Topic-gumps#uolastgump) · [Русский](RU-UO-Topic-gumps#uolastgump) · [English](EN-UO-Topic-gumps#uolastgump) · [Deutsch](DE-UO-Topic-gumps#uolastgump) · [Français](FR-UO-Topic-gumps#uolastgump) · [Italiano](IT-UO-Topic-gumps#uolastgump) · [Español](ES-UO-Topic-gumps#uolastgump) · [繁體中文](ZH-TW-UO-Topic-gumps#uolastgump) · [日本語](JA-UO-Topic-gumps#uolastgump) · [한국어](KO-UO-Topic-gumps#uolastgump)
 
 <a name="uo-lastgump-signatures-c"></a>
 ### Signatures C#
@@ -3726,7 +3726,7 @@ public InjectionValue LastGump(string identifier, int key) => ConvertGumpValue(i
 <a name="uo-numgumpbutton"></a>
 ## UO.NumGumpButton
 
-[Українська](UO-Topic-gumps#uo-numgumpbutton) · [Русский](RU-UO-Topic-gumps#uo-numgumpbutton) · [English](EN-UO-Topic-gumps#uo-numgumpbutton) · [Deutsch](DE-UO-Topic-gumps#uo-numgumpbutton) · [Français](FR-UO-Topic-gumps#uo-numgumpbutton) · [Italiano](IT-UO-Topic-gumps#uo-numgumpbutton) · [Español](ES-UO-Topic-gumps#uo-numgumpbutton) · [繁體中文](ZH-TW-UO-Topic-gumps#uo-numgumpbutton) · [日本語](JA-UO-Topic-gumps#uo-numgumpbutton) · [한국어](KO-UO-Topic-gumps#uo-numgumpbutton)
+[Українська](UO-Topic-gumps#uonumgumpbutton) · [Русский](RU-UO-Topic-gumps#uonumgumpbutton) · [English](EN-UO-Topic-gumps#uonumgumpbutton) · [Deutsch](DE-UO-Topic-gumps#uonumgumpbutton) · [Français](FR-UO-Topic-gumps#uonumgumpbutton) · [Italiano](IT-UO-Topic-gumps#uonumgumpbutton) · [Español](ES-UO-Topic-gumps#uonumgumpbutton) · [繁體中文](ZH-TW-UO-Topic-gumps#uonumgumpbutton) · [日本語](JA-UO-Topic-gumps#uonumgumpbutton) · [한국어](KO-UO-Topic-gumps#uonumgumpbutton)
 
 <a name="uo-numgumpbutton-signatures-c"></a>
 ### Signatures C#
@@ -3884,7 +3884,7 @@ case "numgumpbutton": return (bridge is IApiGumpAccess buttons
 <a name="uo-numgumpcheckbox"></a>
 ## UO.NumGumpCheckBox
 
-[Українська](UO-Topic-gumps#uo-numgumpcheckbox) · [Русский](RU-UO-Topic-gumps#uo-numgumpcheckbox) · [English](EN-UO-Topic-gumps#uo-numgumpcheckbox) · [Deutsch](DE-UO-Topic-gumps#uo-numgumpcheckbox) · [Français](FR-UO-Topic-gumps#uo-numgumpcheckbox) · [Italiano](IT-UO-Topic-gumps#uo-numgumpcheckbox) · [Español](ES-UO-Topic-gumps#uo-numgumpcheckbox) · [繁體中文](ZH-TW-UO-Topic-gumps#uo-numgumpcheckbox) · [日本語](JA-UO-Topic-gumps#uo-numgumpcheckbox) · [한국어](KO-UO-Topic-gumps#uo-numgumpcheckbox)
+[Українська](UO-Topic-gumps#uonumgumpcheckbox) · [Русский](RU-UO-Topic-gumps#uonumgumpcheckbox) · [English](EN-UO-Topic-gumps#uonumgumpcheckbox) · [Deutsch](DE-UO-Topic-gumps#uonumgumpcheckbox) · [Français](FR-UO-Topic-gumps#uonumgumpcheckbox) · [Italiano](IT-UO-Topic-gumps#uonumgumpcheckbox) · [Español](ES-UO-Topic-gumps#uonumgumpcheckbox) · [繁體中文](ZH-TW-UO-Topic-gumps#uonumgumpcheckbox) · [日本語](JA-UO-Topic-gumps#uonumgumpcheckbox) · [한국어](KO-UO-Topic-gumps#uonumgumpcheckbox)
 
 <a name="uo-numgumpcheckbox-signatures-c"></a>
 ### Signatures C#
@@ -4040,7 +4040,7 @@ case "numgumpcheckbox": return SetIndexedGumpValue(Arg(0), "checkbox", Arg(1), T
 <a name="uo-numgumpradiobutton"></a>
 ## UO.NumGumpRadiobutton
 
-[Українська](UO-Topic-gumps#uo-numgumpradiobutton) · [Русский](RU-UO-Topic-gumps#uo-numgumpradiobutton) · [English](EN-UO-Topic-gumps#uo-numgumpradiobutton) · [Deutsch](DE-UO-Topic-gumps#uo-numgumpradiobutton) · [Français](FR-UO-Topic-gumps#uo-numgumpradiobutton) · [Italiano](IT-UO-Topic-gumps#uo-numgumpradiobutton) · [Español](ES-UO-Topic-gumps#uo-numgumpradiobutton) · [繁體中文](ZH-TW-UO-Topic-gumps#uo-numgumpradiobutton) · [日本語](JA-UO-Topic-gumps#uo-numgumpradiobutton) · [한국어](KO-UO-Topic-gumps#uo-numgumpradiobutton)
+[Українська](UO-Topic-gumps#uonumgumpradiobutton) · [Русский](RU-UO-Topic-gumps#uonumgumpradiobutton) · [English](EN-UO-Topic-gumps#uonumgumpradiobutton) · [Deutsch](DE-UO-Topic-gumps#uonumgumpradiobutton) · [Français](FR-UO-Topic-gumps#uonumgumpradiobutton) · [Italiano](IT-UO-Topic-gumps#uonumgumpradiobutton) · [Español](ES-UO-Topic-gumps#uonumgumpradiobutton) · [繁體中文](ZH-TW-UO-Topic-gumps#uonumgumpradiobutton) · [日本語](JA-UO-Topic-gumps#uonumgumpradiobutton) · [한국어](KO-UO-Topic-gumps#uonumgumpradiobutton)
 
 <a name="uo-numgumpradiobutton-signatures-c"></a>
 ### Signatures C#
@@ -4196,7 +4196,7 @@ case "numgumpradiobutton": return SetIndexedGumpValue(Arg(0), "radio", Arg(1), T
 <a name="uo-numgumptextentry"></a>
 ## UO.NumGumpTextEntry
 
-[Українська](UO-Topic-gumps#uo-numgumptextentry) · [Русский](RU-UO-Topic-gumps#uo-numgumptextentry) · [English](EN-UO-Topic-gumps#uo-numgumptextentry) · [Deutsch](DE-UO-Topic-gumps#uo-numgumptextentry) · [Français](FR-UO-Topic-gumps#uo-numgumptextentry) · [Italiano](IT-UO-Topic-gumps#uo-numgumptextentry) · [Español](ES-UO-Topic-gumps#uo-numgumptextentry) · [繁體中文](ZH-TW-UO-Topic-gumps#uo-numgumptextentry) · [日本語](JA-UO-Topic-gumps#uo-numgumptextentry) · [한국어](KO-UO-Topic-gumps#uo-numgumptextentry)
+[Українська](UO-Topic-gumps#uonumgumptextentry) · [Русский](RU-UO-Topic-gumps#uonumgumptextentry) · [English](EN-UO-Topic-gumps#uonumgumptextentry) · [Deutsch](DE-UO-Topic-gumps#uonumgumptextentry) · [Français](FR-UO-Topic-gumps#uonumgumptextentry) · [Italiano](IT-UO-Topic-gumps#uonumgumptextentry) · [Español](ES-UO-Topic-gumps#uonumgumptextentry) · [繁體中文](ZH-TW-UO-Topic-gumps#uonumgumptextentry) · [日本語](JA-UO-Topic-gumps#uonumgumptextentry) · [한국어](KO-UO-Topic-gumps#uonumgumptextentry)
 
 <a name="uo-numgumptextentry-signatures-c"></a>
 ### Signatures C#
@@ -4352,7 +4352,7 @@ case "numgumptextentry": return SetIndexedGumpValue(Arg(0), "textentry", Arg(1),
 <a name="uo-selectgump"></a>
 ## UO.SelectGump
 
-[Українська](UO-Topic-gumps#uo-selectgump) · [Русский](RU-UO-Topic-gumps#uo-selectgump) · [English](EN-UO-Topic-gumps#uo-selectgump) · [Deutsch](DE-UO-Topic-gumps#uo-selectgump) · [Français](FR-UO-Topic-gumps#uo-selectgump) · [Italiano](IT-UO-Topic-gumps#uo-selectgump) · [Español](ES-UO-Topic-gumps#uo-selectgump) · [繁體中文](ZH-TW-UO-Topic-gumps#uo-selectgump) · [日本語](JA-UO-Topic-gumps#uo-selectgump) · [한국어](KO-UO-Topic-gumps#uo-selectgump)
+[Українська](UO-Topic-gumps#uoselectgump) · [Русский](RU-UO-Topic-gumps#uoselectgump) · [English](EN-UO-Topic-gumps#uoselectgump) · [Deutsch](DE-UO-Topic-gumps#uoselectgump) · [Français](FR-UO-Topic-gumps#uoselectgump) · [Italiano](IT-UO-Topic-gumps#uoselectgump) · [Español](ES-UO-Topic-gumps#uoselectgump) · [繁體中文](ZH-TW-UO-Topic-gumps#uoselectgump) · [日本語](JA-UO-Topic-gumps#uoselectgump) · [한국어](KO-UO-Topic-gumps#uoselectgump)
 
 <a name="uo-selectgump-signatures-c"></a>
 ### Signatures C#
@@ -4506,7 +4506,7 @@ public void SelectGump(InjectionValue id) => bridge.SelectGump(NumberConversions
 <a name="uo-sendgumpselect"></a>
 ## UO.SendGumpSelect
 
-[Українська](UO-Topic-gumps#uo-sendgumpselect) · [Русский](RU-UO-Topic-gumps#uo-sendgumpselect) · [English](EN-UO-Topic-gumps#uo-sendgumpselect) · [Deutsch](DE-UO-Topic-gumps#uo-sendgumpselect) · [Français](FR-UO-Topic-gumps#uo-sendgumpselect) · [Italiano](IT-UO-Topic-gumps#uo-sendgumpselect) · [Español](ES-UO-Topic-gumps#uo-sendgumpselect) · [繁體中文](ZH-TW-UO-Topic-gumps#uo-sendgumpselect) · [日本語](JA-UO-Topic-gumps#uo-sendgumpselect) · [한국어](KO-UO-Topic-gumps#uo-sendgumpselect)
+[Українська](UO-Topic-gumps#uosendgumpselect) · [Русский](RU-UO-Topic-gumps#uosendgumpselect) · [English](EN-UO-Topic-gumps#uosendgumpselect) · [Deutsch](DE-UO-Topic-gumps#uosendgumpselect) · [Français](FR-UO-Topic-gumps#uosendgumpselect) · [Italiano](IT-UO-Topic-gumps#uosendgumpselect) · [Español](ES-UO-Topic-gumps#uosendgumpselect) · [繁體中文](ZH-TW-UO-Topic-gumps#uosendgumpselect) · [日本語](JA-UO-Topic-gumps#uosendgumpselect) · [한국어](KO-UO-Topic-gumps#uosendgumpselect)
 
 <a name="uo-sendgumpselect-signatures-c"></a>
 ### Signatures C#
@@ -4759,7 +4759,7 @@ public int SendGumpSelect(InjectionValue serial, InjectionValue gumpId, Injectio
 <a name="uo-setgump"></a>
 ## UO.SetGump
 
-[Українська](UO-Topic-gumps#uo-setgump) · [Русский](RU-UO-Topic-gumps#uo-setgump) · [English](EN-UO-Topic-gumps#uo-setgump) · [Deutsch](DE-UO-Topic-gumps#uo-setgump) · [Français](FR-UO-Topic-gumps#uo-setgump) · [Italiano](IT-UO-Topic-gumps#uo-setgump) · [Español](ES-UO-Topic-gumps#uo-setgump) · [繁體中文](ZH-TW-UO-Topic-gumps#uo-setgump) · [日本語](JA-UO-Topic-gumps#uo-setgump) · [한국어](KO-UO-Topic-gumps#uo-setgump)
+[Українська](UO-Topic-gumps#uosetgump) · [Русский](RU-UO-Topic-gumps#uosetgump) · [English](EN-UO-Topic-gumps#uosetgump) · [Deutsch](DE-UO-Topic-gumps#uosetgump) · [Français](FR-UO-Topic-gumps#uosetgump) · [Italiano](IT-UO-Topic-gumps#uosetgump) · [Español](ES-UO-Topic-gumps#uosetgump) · [繁體中文](ZH-TW-UO-Topic-gumps#uosetgump) · [日本語](JA-UO-Topic-gumps#uosetgump) · [한국어](KO-UO-Topic-gumps#uosetgump)
 
 <a name="uo-setgump-signatures-c"></a>
 ### Signatures C#
@@ -4940,7 +4940,7 @@ public void SetGump(InjectionValue gumpId, InjectionValue identifier, InjectionV
 <a name="uo-waitgump"></a>
 ## UO.WaitGump
 
-[Українська](UO-Topic-gumps#uo-waitgump) · [Русский](RU-UO-Topic-gumps#uo-waitgump) · [English](EN-UO-Topic-gumps#uo-waitgump) · [Deutsch](DE-UO-Topic-gumps#uo-waitgump) · [Français](FR-UO-Topic-gumps#uo-waitgump) · [Italiano](IT-UO-Topic-gumps#uo-waitgump) · [Español](ES-UO-Topic-gumps#uo-waitgump) · [繁體中文](ZH-TW-UO-Topic-gumps#uo-waitgump) · [日本語](JA-UO-Topic-gumps#uo-waitgump) · [한국어](KO-UO-Topic-gumps#uo-waitgump)
+[Українська](UO-Topic-gumps#uowaitgump-1) · [Русский](RU-UO-Topic-gumps#uowaitgump-1) · [English](EN-UO-Topic-gumps#uowaitgump-1) · [Deutsch](DE-UO-Topic-gumps#uowaitgump-1) · [Français](FR-UO-Topic-gumps#uowaitgump-1) · [Italiano](IT-UO-Topic-gumps#uowaitgump-1) · [Español](ES-UO-Topic-gumps#uowaitgump-1) · [繁體中文](ZH-TW-UO-Topic-gumps#uowaitgump-1) · [日本語](JA-UO-Topic-gumps#uowaitgump-1) · [한국어](KO-UO-Topic-gumps#uowaitgump-1)
 
 <a name="uo-waitgump-signatures-c"></a>
 ### Signatures C#
@@ -5580,7 +5580,7 @@ values =>
 <a name="uo-waitgumpcheck"></a>
 ## UO.WaitGumpCheck
 
-[Українська](UO-Topic-gumps#uo-waitgumpcheck) · [Русский](RU-UO-Topic-gumps#uo-waitgumpcheck) · [English](EN-UO-Topic-gumps#uo-waitgumpcheck) · [Deutsch](DE-UO-Topic-gumps#uo-waitgumpcheck) · [Français](FR-UO-Topic-gumps#uo-waitgumpcheck) · [Italiano](IT-UO-Topic-gumps#uo-waitgumpcheck) · [Español](ES-UO-Topic-gumps#uo-waitgumpcheck) · [繁體中文](ZH-TW-UO-Topic-gumps#uo-waitgumpcheck) · [日本語](JA-UO-Topic-gumps#uo-waitgumpcheck) · [한국어](KO-UO-Topic-gumps#uo-waitgumpcheck)
+[Українська](UO-Topic-gumps#uowaitgumpcheck) · [Русский](RU-UO-Topic-gumps#uowaitgumpcheck) · [English](EN-UO-Topic-gumps#uowaitgumpcheck) · [Deutsch](DE-UO-Topic-gumps#uowaitgumpcheck) · [Français](FR-UO-Topic-gumps#uowaitgumpcheck) · [Italiano](IT-UO-Topic-gumps#uowaitgumpcheck) · [Español](ES-UO-Topic-gumps#uowaitgumpcheck) · [繁體中文](ZH-TW-UO-Topic-gumps#uowaitgumpcheck) · [日本語](JA-UO-Topic-gumps#uowaitgumpcheck) · [한국어](KO-UO-Topic-gumps#uowaitgumpcheck)
 
 <a name="uo-waitgumpcheck-signatures-c"></a>
 ### Signatures C#
@@ -5796,7 +5796,7 @@ case "waitgumpcheck":
 <a name="uo-waitgumpentry"></a>
 ## UO.WaitGumpEntry
 
-[Українська](UO-Topic-gumps#uo-waitgumpentry) · [Русский](RU-UO-Topic-gumps#uo-waitgumpentry) · [English](EN-UO-Topic-gumps#uo-waitgumpentry) · [Deutsch](DE-UO-Topic-gumps#uo-waitgumpentry) · [Français](FR-UO-Topic-gumps#uo-waitgumpentry) · [Italiano](IT-UO-Topic-gumps#uo-waitgumpentry) · [Español](ES-UO-Topic-gumps#uo-waitgumpentry) · [繁體中文](ZH-TW-UO-Topic-gumps#uo-waitgumpentry) · [日本語](JA-UO-Topic-gumps#uo-waitgumpentry) · [한국어](KO-UO-Topic-gumps#uo-waitgumpentry)
+[Українська](UO-Topic-gumps#uowaitgumpentry) · [Русский](RU-UO-Topic-gumps#uowaitgumpentry) · [English](EN-UO-Topic-gumps#uowaitgumpentry) · [Deutsch](DE-UO-Topic-gumps#uowaitgumpentry) · [Français](FR-UO-Topic-gumps#uowaitgumpentry) · [Italiano](IT-UO-Topic-gumps#uowaitgumpentry) · [Español](ES-UO-Topic-gumps#uowaitgumpentry) · [繁體中文](ZH-TW-UO-Topic-gumps#uowaitgumpentry) · [日本語](JA-UO-Topic-gumps#uowaitgumpentry) · [한국어](KO-UO-Topic-gumps#uowaitgumpentry)
 
 <a name="uo-waitgumpentry-signatures-c"></a>
 ### Signatures C#

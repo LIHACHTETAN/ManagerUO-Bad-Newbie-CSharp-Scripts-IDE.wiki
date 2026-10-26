@@ -7,7 +7,7 @@
 Each team opens a card with C#-signatures, parameters and several independent examples.
 
 <a id="api-uo-attack"></a>
-### [UO.Attack](EN-UO-Topic-combat#uo-attack)
+### [UO.Attack](EN-UO-Topic-combat#uoattack-1)
 
 [Combat](EN-UO-Topic-combat)
 
@@ -15,7 +15,7 @@ Directs an attack request to a specific serial. Suitable when the target has alr
 
 
 <a id="api-uo-attacknearest"></a>
-### [UO.AttackNearest](EN-UO-Topic-combat#uo-attacknearest)
+### [UO.AttackNearest](EN-UO-Topic-combat#uoattacknearest)
 
 [Combat](EN-UO-Topic-combat)
 
@@ -23,7 +23,7 @@ Selects one suitable combat target and passes it to the attack handler. Filters 
 
 
 <a id="api-uo-iswarmode"></a>
-### [UO.IsWarMode](EN-UO-Topic-combat#uo-iswarmode)
+### [UO.IsWarMode](EN-UO-Topic-combat#uoiswarmode)
 
 [Combat](EN-UO-Topic-combat)
 
@@ -31,7 +31,7 @@ Checks mobile's fighting stance.
 
 
 <a id="api-uo-lastattack"></a>
-### [UO.LastAttack](EN-UO-Topic-combat#uo-lastattack)
+### [UO.LastAttack](EN-UO-Topic-combat#uolastattack)
 
 [Combat](EN-UO-Topic-combat)
 
@@ -39,7 +39,7 @@ Reads the serial of the last attack target.
 
 
 <a id="api-uo-setwarmode"></a>
-### [UO.SetWarMode](EN-UO-Topic-combat#uo-setwarmode)
+### [UO.SetWarMode](EN-UO-Topic-combat#uosetwarmode)
 
 [Combat](EN-UO-Topic-combat)
 
@@ -47,7 +47,7 @@ Requests the character's combat or peaceful mode.
 
 
 <a id="api-uo-warmode"></a>
-### [UO.WarMode](EN-UO-Topic-combat#uo-warmode)
+### [UO.WarMode](EN-UO-Topic-combat#uowarmode)
 
 [Combat](EN-UO-Topic-combat)
 
@@ -55,7 +55,7 @@ Reads or queries the character's combat mode.
 
 
 <a id="api-uo-wartargetid"></a>
-### [UO.WarTargetID](EN-UO-Topic-combat#uo-wartargetid)
+### [UO.WarTargetID](EN-UO-Topic-combat#uowartargetid)
 
 [Combat](EN-UO-Topic-combat)
 

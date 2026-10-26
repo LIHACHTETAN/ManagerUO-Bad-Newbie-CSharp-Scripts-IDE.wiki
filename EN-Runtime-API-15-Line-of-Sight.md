@@ -7,7 +7,7 @@
 Each team opens a card with C#-signatures, parameters and several independent examples.
 
 <a id="api-uo-closeclientuiwindow"></a>
-### [UO.CloseClientUIWindow](EN-UO-Topic-client-ui#uo-closeclientuiwindow)
+### [UO.CloseClientUIWindow](EN-UO-Topic-client-ui#uocloseclientuiwindow)
 
 [Client UI](EN-UO-Topic-client-ui)
 
@@ -15,7 +15,7 @@ Closes the local client window of the specified type for a specific object. For 
 
 
 <a id="api-uo-closehandle"></a>
-### [UO.CloseHandle](EN-UO-Topic-client-ui#uo-closehandle)
+### [UO.CloseHandle](EN-UO-Topic-client-ui#uoclosehandle)
 
 [Client UI](EN-UO-Topic-client-ui)
 

@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-changeprofile"></a>
-### [UO.ChangeProfile](ZH-TW-UO-Topic-profiles-configuration#uo-changeprofile)
+### [UO.ChangeProfile](ZH-TW-UO-Topic-profiles-configuration#uochangeprofile)
 
 [簡介&配置](ZH-TW-UO-Topic-profiles-configuration)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-extchangeprofile"></a>
-### [UO.ExtChangeProfile](ZH-TW-UO-Topic-profiles-configuration#uo-extchangeprofile)
+### [UO.ExtChangeProfile](ZH-TW-UO-Topic-profiles-configuration#uoextchangeprofile)
 
 [簡介&配置](ZH-TW-UO-Topic-profiles-configuration)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-getprofile"></a>
-### [UO.GetProfile](ZH-TW-UO-Topic-profiles-configuration#uo-getprofile)
+### [UO.GetProfile](ZH-TW-UO-Topic-profiles-configuration#uogetprofile)
 
 [簡介&配置](ZH-TW-UO-Topic-profiles-configuration)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-loadhotkeys"></a>
-### [UO.LoadHotkeys](ZH-TW-UO-Topic-profiles-configuration#uo-loadhotkeys)
+### [UO.LoadHotkeys](ZH-TW-UO-Topic-profiles-configuration#uoloadhotkeys)
 
 [簡介&配置](ZH-TW-UO-Topic-profiles-configuration)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-profilename"></a>
-### [UO.ProfileName](ZH-TW-UO-Topic-profiles-configuration#uo-profilename)
+### [UO.ProfileName](ZH-TW-UO-Topic-profiles-configuration#uoprofilename)
 
 [簡介&配置](ZH-TW-UO-Topic-profiles-configuration)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-profileshardname"></a>
-### [UO.ProfileShardName](ZH-TW-UO-Topic-profiles-configuration#uo-profileshardname)
+### [UO.ProfileShardName](ZH-TW-UO-Topic-profiles-configuration#uoprofileshardname)
 
 [簡介&配置](ZH-TW-UO-Topic-profiles-configuration)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-reqprofile"></a>
-### [UO.ReqProfile](ZH-TW-UO-Topic-profiles-configuration#uo-reqprofile)
+### [UO.ReqProfile](ZH-TW-UO-Topic-profiles-configuration#uoreqprofile)
 
 [簡介&配置](ZH-TW-UO-Topic-profiles-configuration)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-resetprofile"></a>
-### [UO.ResetProfile](ZH-TW-UO-Topic-profiles-configuration#uo-resetprofile)
+### [UO.ResetProfile](ZH-TW-UO-Topic-profiles-configuration#uoresetprofile)
 
 [簡介&配置](ZH-TW-UO-Topic-profiles-configuration)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-saveconfig"></a>
-### [UO.SaveConfig](ZH-TW-UO-Topic-profiles-configuration#uo-saveconfig)
+### [UO.SaveConfig](ZH-TW-UO-Topic-profiles-configuration#uosaveconfig)
 
 [簡介&配置](ZH-TW-UO-Topic-profiles-configuration)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-savehotkeys"></a>
-### [UO.SaveHotkeys](ZH-TW-UO-Topic-profiles-configuration#uo-savehotkeys)
+### [UO.SaveHotkeys](ZH-TW-UO-Topic-profiles-configuration#uosavehotkeys)
 
 [簡介&配置](ZH-TW-UO-Topic-profiles-configuration)
 

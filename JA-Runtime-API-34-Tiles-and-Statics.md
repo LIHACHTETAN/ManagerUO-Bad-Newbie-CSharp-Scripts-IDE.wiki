@@ -7,7 +7,7 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-adduserstatic"></a>
-### [UO.AddUserStatic](JA-UO-Topic-world-geometry#uo-adduserstatic)
+### [UO.AddUserStatic](JA-UO-Topic-world-geometry#uoadduserstatic)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-clearuserstatics"></a>
-### [UO.ClearUserStatics](JA-UO-Topic-world-geometry#uo-clearuserstatics)
+### [UO.ClearUserStatics](JA-UO-Topic-world-geometry#uoclearuserstatics)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-getlandscapetile"></a>
-### [UO.GetLandscapeTile](JA-UO-Topic-world-geometry#uo-getlandscapetile)
+### [UO.GetLandscapeTile](JA-UO-Topic-world-geometry#uogetlandscapetile)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-getlandtileat"></a>
-### [UO.GetLandTileAt](JA-UO-Topic-world-geometry#uo-getlandtileat)
+### [UO.GetLandTileAt](JA-UO-Topic-world-geometry#uogetlandtileat)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-getlandtiledata"></a>
-### [UO.GetLandTileData](JA-UO-Topic-world-geometry#uo-getlandtiledata)
+### [UO.GetLandTileData](JA-UO-Topic-world-geometry#uogetlandtiledata)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-getstaticart"></a>
-### [UO.GetStaticArt](JA-UO-Topic-world-geometry#uo-getstaticart)
+### [UO.GetStaticArt](JA-UO-Topic-world-geometry#uogetstaticart)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-getstatictileat"></a>
-### [UO.GetStaticTileAt](JA-UO-Topic-world-geometry#uo-getstatictileat)
+### [UO.GetStaticTileAt](JA-UO-Topic-world-geometry#uogetstatictileat)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-getstatictiledata"></a>
-### [UO.GetStaticTileData](JA-UO-Topic-world-geometry#uo-getstatictiledata)
+### [UO.GetStaticTileData](JA-UO-Topic-world-geometry#uogetstatictiledata)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-getstatictiles"></a>
-### [UO.GetStaticTiles](JA-UO-Topic-world-geometry#uo-getstatictiles)
+### [UO.GetStaticTiles](JA-UO-Topic-world-geometry#uogetstatictiles)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-gettileflags"></a>
-### [UO.GetTileFlags](JA-UO-Topic-world-geometry#uo-gettileflags)
+### [UO.GetTileFlags](JA-UO-Topic-world-geometry#uogettileflags)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-gettileheight"></a>
-### [UO.GetTileHeight](JA-UO-Topic-world-geometry#uo-gettileheight)
+### [UO.GetTileHeight](JA-UO-Topic-world-geometry#uogettileheight)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -95,7 +95,7 @@ tiledata エントリから高さ graphic を読み取ります。
 
 
 <a id="api-uo-gettilename"></a>
-### [UO.GetTileName](JA-UO-Topic-world-geometry#uo-gettilename)
+### [UO.GetTileName](JA-UO-Topic-world-geometry#uogettilename)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -103,7 +103,7 @@ tiledata エントリから名前 graphic を読み取ります。
 
 
 <a id="api-uo-gettilexym"></a>
-### [UO.GetTileXYM](JA-UO-Topic-world-geometry#uo-gettilexym)
+### [UO.GetTileXYM](JA-UO-Topic-world-geometry#uogettilexym)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -111,7 +111,7 @@ tiledata エントリから名前 graphic を読み取ります。
 
 
 <a id="api-uo-getuserstatic"></a>
-### [UO.GetUserStatic](JA-UO-Topic-world-geometry#uo-getuserstatic)
+### [UO.GetUserStatic](JA-UO-Topic-world-geometry#uogetuserstatic)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -119,7 +119,7 @@ tiledata エントリから名前 graphic を読み取ります。
 
 
 <a id="api-uo-getuserstatics"></a>
-### [UO.GetUserStatics](JA-UO-Topic-world-geometry#uo-getuserstatics)
+### [UO.GetUserStatics](JA-UO-Topic-world-geometry#uogetuserstatics)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -127,14 +127,14 @@ tiledata エントリから名前 graphic を読み取ります。
 
 
 <a id="api-uo-infotile"></a>
-### [UO.InfoTile](JA-UO-Topic-diagnostics-introspection#uo-infotile)
+### [UO.InfoTile](JA-UO-Topic-diagnostics-introspection#uoinfotile)
 
 [診断と内観](JA-UO-Topic-diagnostics-introspection)
 
 引数を指定しないと、土地または静的タイルの選択が可能になり、選択されたタイルに関する情報が表示されます。アイテムやキャラクターはそのようなタイルとは見なされません。座標を含むフォームには、ログ内の現在のマップのセルに関する情報が表示されます。インタラクティブな選択を行わない場合は、キャラクターの座標が使用されます。
 
 <a id="api-uo-isminetile"></a>
-### [UO.IsMineTile](JA-UO-Topic-world-geometry-Part-2#uo-isminetile)
+### [UO.IsMineTile](JA-UO-Topic-world-geometry-Part-2#uoisminetile)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -142,7 +142,7 @@ tiledata エントリから名前 graphic を読み取ります。
 
 
 <a id="api-uo-istreetile"></a>
-### [UO.IsTreeTile](JA-UO-Topic-world-geometry-Part-2#uo-istreetile)
+### [UO.IsTreeTile](JA-UO-Topic-world-geometry-Part-2#uoistreetile)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -150,7 +150,7 @@ tiledata エントリから名前 graphic を読み取ります。
 
 
 <a id="api-uo-iswatertile"></a>
-### [UO.IsWaterTile](JA-UO-Topic-world-geometry-Part-2#uo-iswatertile)
+### [UO.IsWaterTile](JA-UO-Topic-world-geometry-Part-2#uoiswatertile)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -158,7 +158,7 @@ tiledata エントリから名前 graphic を読み取ります。
 
 
 <a id="api-uo-lasttile"></a>
-### [UO.LastTile](JA-UO-Topic-targeting#uo-lasttile)
+### [UO.LastTile](JA-UO-Topic-targeting#uolasttile)
 
 [Targeting](JA-UO-Topic-targeting)
 
@@ -166,7 +166,7 @@ tiledata エントリから名前 graphic を読み取ります。
 
 
 <a id="api-uo-privategettile"></a>
-### [UO.PrivateGetTile](JA-UO-Topic-world-geometry-Part-2#uo-privategettile)
+### [UO.PrivateGetTile](JA-UO-Topic-world-geometry-Part-2#uoprivategettile)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -174,7 +174,7 @@ tiledata エントリから名前 graphic を読み取ります。
 
 
 <a id="api-uo-readstaticsxy"></a>
-### [UO.ReadStaticsXY](JA-UO-Topic-world-geometry-Part-2#uo-readstaticsxy)
+### [UO.ReadStaticsXY](JA-UO-Topic-world-geometry-Part-2#uoreadstaticsxy)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -182,7 +182,7 @@ tiledata エントリから名前 graphic を読み取ります。
 
 
 <a id="api-uo-userstaticexists"></a>
-### [UO.UserStaticExists](JA-UO-Topic-world-geometry-Part-2#uo-userstaticexists)
+### [UO.UserStaticExists](JA-UO-Topic-world-geometry-Part-2#uouserstaticexists)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 

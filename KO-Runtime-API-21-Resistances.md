@@ -7,7 +7,7 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-coldresist"></a>
-### [UO.ColdResist](KO-UO-Topic-character#uo-coldresist)
+### [UO.ColdResist](KO-UO-Topic-character#uocoldresist)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-energyresist"></a>
-### [UO.EnergyResist](KO-UO-Topic-character#uo-energyresist)
+### [UO.EnergyResist](KO-UO-Topic-character#uoenergyresist)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-fireresist"></a>
-### [UO.FireResist](KO-UO-Topic-character#uo-fireresist)
+### [UO.FireResist](KO-UO-Topic-character#uofireresist)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-getcoldresist"></a>
-### [UO.GetColdResist](KO-UO-Topic-character#uo-getcoldresist)
+### [UO.GetColdResist](KO-UO-Topic-character#uogetcoldresist)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-getenergyresist"></a>
-### [UO.GetEnergyResist](KO-UO-Topic-character#uo-getenergyresist)
+### [UO.GetEnergyResist](KO-UO-Topic-character#uogetenergyresist)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-getfireresist"></a>
-### [UO.GetFireResist](KO-UO-Topic-character-Part-2#uo-getfireresist)
+### [UO.GetFireResist](KO-UO-Topic-character-Part-2#uogetfireresist)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-getphysicalresist"></a>
-### [UO.GetPhysicalResist](KO-UO-Topic-character-Part-2#uo-getphysicalresist)
+### [UO.GetPhysicalResist](KO-UO-Topic-character-Part-2#uogetphysicalresist)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-getpoisonresist"></a>
-### [UO.GetPoisonResist](KO-UO-Topic-character-Part-2#uo-getpoisonresist)
+### [UO.GetPoisonResist](KO-UO-Topic-character-Part-2#uogetpoisonresist)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-getresistcold"></a>
-### [UO.GetResistCold](KO-UO-Topic-character-Part-2#uo-getresistcold)
+### [UO.GetResistCold](KO-UO-Topic-character-Part-2#uogetresistcold)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-getresistenergy"></a>
-### [UO.GetResistEnergy](KO-UO-Topic-character-Part-2#uo-getresistenergy)
+### [UO.GetResistEnergy](KO-UO-Topic-character-Part-2#uogetresistenergy)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-getresistfire"></a>
-### [UO.GetResistFire](KO-UO-Topic-character-Part-2#uo-getresistfire)
+### [UO.GetResistFire](KO-UO-Topic-character-Part-2#uogetresistfire)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-getresistphysical"></a>
-### [UO.GetResistPhysical](KO-UO-Topic-character-Part-2#uo-getresistphysical)
+### [UO.GetResistPhysical](KO-UO-Topic-character-Part-2#uogetresistphysical)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-getresistpoison"></a>
-### [UO.GetResistPoison](KO-UO-Topic-character-Part-2#uo-getresistpoison)
+### [UO.GetResistPoison](KO-UO-Topic-character-Part-2#uogetresistpoison)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-physicalresist"></a>
-### [UO.PhysicalResist](KO-UO-Topic-character-Part-4#uo-physicalresist)
+### [UO.PhysicalResist](KO-UO-Topic-character-Part-4#uophysicalresist)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-poisonresist"></a>
-### [UO.PoisonResist](KO-UO-Topic-character-Part-4#uo-poisonresist)
+### [UO.PoisonResist](KO-UO-Topic-character-Part-4#uopoisonresist)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -127,7 +127,7 @@
 
 
 <a id="api-uo-resistcold"></a>
-### [UO.ResistCold](KO-UO-Topic-character-Part-4#uo-resistcold)
+### [UO.ResistCold](KO-UO-Topic-character-Part-4#uoresistcold)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -135,7 +135,7 @@
 
 
 <a id="api-uo-resistenergy"></a>
-### [UO.ResistEnergy](KO-UO-Topic-character-Part-4#uo-resistenergy)
+### [UO.ResistEnergy](KO-UO-Topic-character-Part-4#uoresistenergy)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -143,7 +143,7 @@
 
 
 <a id="api-uo-resistfire"></a>
-### [UO.ResistFire](KO-UO-Topic-character-Part-4#uo-resistfire)
+### [UO.ResistFire](KO-UO-Topic-character-Part-4#uoresistfire)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -151,7 +151,7 @@
 
 
 <a id="api-uo-resistphysical"></a>
-### [UO.ResistPhysical](KO-UO-Topic-character-Part-4#uo-resistphysical)
+### [UO.ResistPhysical](KO-UO-Topic-character-Part-4#uoresistphysical)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -159,7 +159,7 @@
 
 
 <a id="api-uo-resistpoison"></a>
-### [UO.ResistPoison](KO-UO-Topic-character-Part-4#uo-resistpoison)
+### [UO.ResistPoison](KO-UO-Topic-character-Part-4#uoresistpoison)
 
 [캐릭터](KO-UO-Topic-character)
 

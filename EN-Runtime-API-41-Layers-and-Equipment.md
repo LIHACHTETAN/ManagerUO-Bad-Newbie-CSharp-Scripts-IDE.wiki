@@ -7,14 +7,14 @@
 Each team opens a card with C#-signatures, parameters and several independent examples.
 
 <a id="api-uo-mount"></a>
-### [UO.Mount](EN-UO-Topic-character-Part-4#uo-mount)
+### [UO.Mount](EN-UO-Topic-character-Part-4#uomount)
 
 [Character](EN-UO-Topic-character)
 
 Offers to mount the horse, specifying the "saddle" made by the Dismount team.
 
 <a id="api-uo-sell"></a>
-### [UO.Sell](EN-UO-Topic-shops-vendors#uo-sell)
+### [UO.Sell](EN-UO-Topic-shops-vendors#uosell)
 
 [Shops & Vendors](EN-UO-Topic-shops-vendors)
 

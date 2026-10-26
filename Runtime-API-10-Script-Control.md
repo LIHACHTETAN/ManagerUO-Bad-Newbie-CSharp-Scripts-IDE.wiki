@@ -7,7 +7,7 @@
 Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
 
 <a id="api-uo-updateobject"></a>
-### [UO.UpdateObject](UO-Topic-items-Part-2#uo-updateobject)
+### [UO.UpdateObject](UO-Topic-items-Part-2#uoupdateobject)
 
 [Предмети](UO-Topic-items)
 

@@ -7,7 +7,7 @@
 Каждая команда открывает карточку с C#-сигнатурами, параметрами и несколькими самостоятельными примерами.
 
 <a id="api-uo-addchatuserignore"></a>
-### [UO.AddChatUserIgnore](RU-UO-Topic-speech-chat#uo-addchatuserignore)
+### [UO.AddChatUserIgnore](RU-UO-Topic-speech-chat#uoaddchatuserignore)
 
 [Речь и чат](RU-UO-Topic-speech-chat)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-addgumpignorebyid"></a>
-### [UO.AddGumpIgnoreByID](RU-UO-Topic-gumps#uo-addgumpignorebyid)
+### [UO.AddGumpIgnoreByID](RU-UO-Topic-gumps#uoaddgumpignorebyid)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-addgumpignorebyserial"></a>
-### [UO.AddGumpIgnoreBySerial](RU-UO-Topic-gumps#uo-addgumpignorebyserial)
+### [UO.AddGumpIgnoreBySerial](RU-UO-Topic-gumps#uoaddgumpignorebyserial)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-addignorelist"></a>
-### [UO.AddIgnoreList](RU-UO-Topic-search#uo-addignorelist)
+### [UO.AddIgnoreList](RU-UO-Topic-search#uoaddignorelist)
 
 [Поиск](RU-UO-Topic-search)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-addjournalignore"></a>
-### [UO.AddJournalIgnore](RU-UO-Topic-journal#uo-addjournalignore)
+### [UO.AddJournalIgnore](RU-UO-Topic-journal#uoaddjournalignore)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-clearchatuserignore"></a>
-### [UO.ClearChatUserIgnore](RU-UO-Topic-speech-chat#uo-clearchatuserignore)
+### [UO.ClearChatUserIgnore](RU-UO-Topic-speech-chat#uoclearchatuserignore)
 
 [Речь и чат](RU-UO-Topic-speech-chat)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-cleargumpsignore"></a>
-### [UO.ClearGumpsIgnore](RU-UO-Topic-gumps#uo-cleargumpsignore)
+### [UO.ClearGumpsIgnore](RU-UO-Topic-gumps#uocleargumpsignore)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-clearignorelist"></a>
-### [UO.ClearIgnoreList](RU-UO-Topic-search#uo-clearignorelist)
+### [UO.ClearIgnoreList](RU-UO-Topic-search#uoclearignorelist)
 
 [Поиск](RU-UO-Topic-search)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-clearjournalignore"></a>
-### [UO.ClearJournalIgnore](RU-UO-Topic-journal#uo-clearjournalignore)
+### [UO.ClearJournalIgnore](RU-UO-Topic-journal#uoclearjournalignore)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-deleteignorelist"></a>
-### [UO.DeleteIgnoreList](RU-UO-Topic-search#uo-deleteignorelist)
+### [UO.DeleteIgnoreList](RU-UO-Topic-search#uodeleteignorelist)
 
 [Поиск](RU-UO-Topic-search)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-getignorelist"></a>
-### [UO.GetIgnoreList](RU-UO-Topic-search-Part-2#uo-getignorelist)
+### [UO.GetIgnoreList](RU-UO-Topic-search-Part-2#uogetignorelist)
 
 [Поиск](RU-UO-Topic-search)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-ignore"></a>
-### [UO.Ignore](RU-UO-Topic-search-Part-2#uo-ignore)
+### [UO.Ignore](RU-UO-Topic-search-Part-2#uoignore)
 
 [Поиск](RU-UO-Topic-search)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-ignoreoff"></a>
-### [UO.IgnoreOff](RU-UO-Topic-search-Part-2#uo-ignoreoff)
+### [UO.IgnoreOff](RU-UO-Topic-search-Part-2#uoignoreoff)
 
 [Поиск](RU-UO-Topic-search)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-ignorereset"></a>
-### [UO.IgnoreReset](RU-UO-Topic-search-Part-2#uo-ignorereset)
+### [UO.IgnoreReset](RU-UO-Topic-search-Part-2#uoignorereset)
 
 [Поиск](RU-UO-Topic-search)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-selectignorelist"></a>
-### [UO.SelectIgnoreList](RU-UO-Topic-search-Part-2#uo-selectignorelist)
+### [UO.SelectIgnoreList](RU-UO-Topic-search-Part-2#uoselectignorelist)
 
 [Поиск](RU-UO-Topic-search)
 

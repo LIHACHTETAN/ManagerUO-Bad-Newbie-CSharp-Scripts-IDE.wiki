@@ -7,7 +7,7 @@
 Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhängigen Beispielen.
 
 <a id="api-uo-changeprofile"></a>
-### [UO.ChangeProfile](DE-UO-Topic-profiles-configuration#uo-changeprofile)
+### [UO.ChangeProfile](DE-UO-Topic-profiles-configuration#uochangeprofile)
 
 [Profile & Konfiguration](DE-UO-Topic-profiles-configuration)
 
@@ -15,7 +15,7 @@ Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhä
 
 
 <a id="api-uo-extchangeprofile"></a>
-### [UO.ExtChangeProfile](DE-UO-Topic-profiles-configuration#uo-extchangeprofile)
+### [UO.ExtChangeProfile](DE-UO-Topic-profiles-configuration#uoextchangeprofile)
 
 [Profile & Konfiguration](DE-UO-Topic-profiles-configuration)
 
@@ -23,7 +23,7 @@ Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhä
 
 
 <a id="api-uo-getprofile"></a>
-### [UO.GetProfile](DE-UO-Topic-profiles-configuration#uo-getprofile)
+### [UO.GetProfile](DE-UO-Topic-profiles-configuration#uogetprofile)
 
 [Profile & Konfiguration](DE-UO-Topic-profiles-configuration)
 
@@ -31,7 +31,7 @@ Liest die öffentliche Zeichenbeschreibung, die der Server für das Profilfenste
 
 
 <a id="api-uo-loadhotkeys"></a>
-### [UO.LoadHotkeys](DE-UO-Topic-profiles-configuration#uo-loadhotkeys)
+### [UO.LoadHotkeys](DE-UO-Topic-profiles-configuration#uoloadhotkeys)
 
 [Profile & Konfiguration](DE-UO-Topic-profiles-configuration)
 
@@ -39,7 +39,7 @@ Lädt gespeicherte Makros und Hotkeys.
 
 
 <a id="api-uo-profilename"></a>
-### [UO.ProfileName](DE-UO-Topic-profiles-configuration#uo-profilename)
+### [UO.ProfileName](DE-UO-Topic-profiles-configuration#uoprofilename)
 
 [Profile & Konfiguration](DE-UO-Topic-profiles-configuration)
 
@@ -47,7 +47,7 @@ Liest den Namen des aktuellen Profils.
 
 
 <a id="api-uo-profileshardname"></a>
-### [UO.ProfileShardName](DE-UO-Topic-profiles-configuration#uo-profileshardname)
+### [UO.ProfileShardName](DE-UO-Topic-profiles-configuration#uoprofileshardname)
 
 [Profile & Konfiguration](DE-UO-Topic-profiles-configuration)
 
@@ -55,7 +55,7 @@ Liest den Shard-Namen.
 
 
 <a id="api-uo-reqprofile"></a>
-### [UO.ReqProfile](DE-UO-Topic-profiles-configuration#uo-reqprofile)
+### [UO.ReqProfile](DE-UO-Topic-profiles-configuration#uoreqprofile)
 
 [Profile & Konfiguration](DE-UO-Topic-profiles-configuration)
 
@@ -63,7 +63,7 @@ Druckt den bekannten Profiltext des Charakters.
 
 
 <a id="api-uo-resetprofile"></a>
-### [UO.ResetProfile](DE-UO-Topic-profiles-configuration#uo-resetprofile)
+### [UO.ResetProfile](DE-UO-Topic-profiles-configuration#uoresetprofile)
 
 [Profile & Konfiguration](DE-UO-Topic-profiles-configuration)
 
@@ -71,7 +71,7 @@ Setzt das aktive Profil auf die Standardwerte zurück.
 
 
 <a id="api-uo-saveconfig"></a>
-### [UO.SaveConfig](DE-UO-Topic-profiles-configuration#uo-saveconfig)
+### [UO.SaveConfig](DE-UO-Topic-profiles-configuration#uosaveconfig)
 
 [Profile & Konfiguration](DE-UO-Topic-profiles-configuration)
 
@@ -79,7 +79,7 @@ Speichert das aktuelle ClassicUO-Profil.
 
 
 <a id="api-uo-savehotkeys"></a>
-### [UO.SaveHotkeys](DE-UO-Topic-profiles-configuration#uo-savehotkeys)
+### [UO.SaveHotkeys](DE-UO-Topic-profiles-configuration#uosavehotkeys)
 
 [Profile & Konfiguration](DE-UO-Topic-profiles-configuration)
 

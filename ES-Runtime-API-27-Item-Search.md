@@ -7,7 +7,7 @@
 Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos independientes.
 
 <a id="api-uo-addfindlist"></a>
-### [UO.AddFindList](ES-UO-Topic-search#uo-addfindlist)
+### [UO.AddFindList](ES-UO-Topic-search#uoaddfindlist)
 
 [Buscar](ES-UO-Topic-search)
 
@@ -15,7 +15,7 @@ Agrega la regla type/hue al conjunto nombrado para UO.FindList. El conjunto le p
 
 
 <a id="api-uo-clearfindlist"></a>
-### [UO.ClearFindList](ES-UO-Topic-search#uo-clearfindlist)
+### [UO.ClearFindList](ES-UO-Topic-search#uoclearfindlist)
 
 [Buscar](ES-UO-Topic-search)
 
@@ -23,7 +23,7 @@ Elimina las definiciones de un conjunto de búsqueda con nombre o de todos los c
 
 
 <a id="api-uo-deletefindlist"></a>
-### [UO.DeleteFindList](ES-UO-Topic-search#uo-deletefindlist)
+### [UO.DeleteFindList](ES-UO-Topic-search#uodeletefindlist)
 
 [Buscar](ES-UO-Topic-search)
 
@@ -31,7 +31,7 @@ Elimina todas las definiciones que coinciden con la lista especificada, lista/ty
 
 
 <a id="api-uo-findanytype"></a>
-### [UO.FindAnyType](ES-UO-Topic-search#uo-findanytype)
+### [UO.FindAnyType](ES-UO-Topic-search#uofindanytype)
 
 [Buscar](ES-UO-Topic-search)
 
@@ -39,7 +39,7 @@ Encuentra el mobile cargado más cercano a uno de los cuerpos graphic dados. Se 
 
 
 <a id="api-uo-findatcoord"></a>
-### [UO.FindAtCoord](ES-UO-Topic-search#uo-findatcoord)
+### [UO.FindAtCoord](ES-UO-Topic-search#uofindatcoord)
 
 [Buscar](ES-UO-Topic-search)
 
@@ -47,7 +47,7 @@ Busca objetos del mundo cargados en un mosaico X/Y exacto del mapa actual.
 
 
 <a id="api-uo-findcount"></a>
-### [UO.FindCount](ES-UO-Topic-search#uo-findcount)
+### [UO.FindCount](ES-UO-Topic-search#uofindcount)
 
 [Buscar](ES-UO-Topic-search)
 
@@ -55,7 +55,7 @@ Lee el número de unos en la pila especificada si se pasa ID. La forma sin argum
 
 
 <a id="api-uo-findfullquantity"></a>
-### [UO.FindFullQuantity](ES-UO-Topic-search#uo-findfullquantity)
+### [UO.FindFullQuantity](ES-UO-Topic-search#uofindfullquantity-1)
 
 [Buscar](ES-UO-Topic-search)
 
@@ -63,7 +63,7 @@ Lee el número total de unidades en la última instantánea de búsqueda.
 
 
 <a id="api-uo-findlist"></a>
-### [UO.FindList](ES-UO-Topic-search#uo-findlist)
+### [UO.FindList](ES-UO-Topic-search#uofindlist)
 
 [Buscar](ES-UO-Topic-search)
 
@@ -71,7 +71,7 @@ Busca elementos descargados o móviles en múltiples type/hue. Devuelve el prime
 
 
 <a id="api-uo-findman"></a>
-### [UO.FindMan](ES-UO-Topic-search-Part-2#uo-findman)
+### [UO.FindMan](ES-UO-Topic-search-Part-2#uofindman)
 
 [Buscar](ES-UO-Topic-search)
 
@@ -79,7 +79,7 @@ Encuentra uno serial por notoriedad, distancia, altura, cuerpo y hue. Se utiliza
 
 
 <a id="api-uo-findnotoriety"></a>
-### [UO.FindNotoriety](ES-UO-Topic-search-Part-2#uo-findnotoriety)
+### [UO.FindNotoriety](ES-UO-Topic-search-Part-2#uofindnotoriety)
 
 [Buscar](ES-UO-Topic-search)
 
@@ -87,7 +87,7 @@ Busca otro mobile uno por uno body/type y notoriedad permitida. Adecuado cuando 
 
 
 <a id="api-uo-findquantity"></a>
-### [UO.FindQuantity](ES-UO-Topic-search-Part-2#uo-findquantity)
+### [UO.FindQuantity](ES-UO-Topic-search-Part-2#uofindquantity)
 
 [Buscar](ES-UO-Topic-search)
 
@@ -95,7 +95,7 @@ Lee la cantidad actual en el primer resultado de la búsqueda.
 
 
 <a id="api-uo-findtype"></a>
-### [UO.FindType](ES-UO-Topic-search-Part-2#uo-findtype)
+### [UO.FindType](ES-UO-Topic-search-Part-2#uofindtype)
 
 [Buscar](ES-UO-Topic-search)
 
@@ -103,7 +103,7 @@ Busca entre elementos y personajes ya descargados por el cliente. Puedes buscar 
 
 
 <a id="api-uo-findtypeex"></a>
-### [UO.FindTypeEx](ES-UO-Topic-search-Part-2#uo-findtypeex)
+### [UO.FindTypeEx](ES-UO-Topic-search-Part-2#uofindtypeex)
 
 [Buscar](ES-UO-Topic-search)
 
@@ -111,7 +111,7 @@ Busca un gráfico y color en un contenedor o en el suelo y devuelve uno encontra
 
 
 <a id="api-uo-findvertical"></a>
-### [UO.FindVertical](ES-UO-Topic-search-Part-2#uo-findvertical)
+### [UO.FindVertical](ES-UO-Topic-search-Part-2#uofindvertical)
 
 [Buscar](ES-UO-Topic-search)
 
@@ -119,7 +119,7 @@ Lee o modifica la diferencia de altura permitida en la búsqueda predeterminada.
 
 
 <a id="api-uo-getfindedlist"></a>
-### [UO.GetFindedList](ES-UO-Topic-search-Part-2#uo-getfindedlist)
+### [UO.GetFindedList](ES-UO-Topic-search-Part-2#uogetfindedlist)
 
 [Buscar](ES-UO-Topic-search)
 
@@ -127,7 +127,7 @@ Crea una copia de la lista ID de la última búsqueda normal.
 
 
 <a id="api-uo-infofindlist"></a>
-### [UO.InfoFindList](ES-UO-Topic-search-Part-2#uo-infofindlist)
+### [UO.InfoFindList](ES-UO-Topic-search-Part-2#uoinfofindlist)
 
 [Buscar](ES-UO-Topic-search)
 

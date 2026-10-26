@@ -4,7 +4,7 @@
 
 [Home](DE-Home) · [Kataloge](DE-Reference-Catalogs) · [API nach Aufgabe](DE-UO-API-by-Topic)
 
-[UO.UseSkill](DE-UO-Topic-skills#uo-useskill) · [UO.SkillVal](DE-UO-Topic-skills#uo-skillval) · [UO.GetSkillValue](DE-UO-Topic-skills#uo-getskillvalue) · [UO.GetSkillCurrentValue](DE-UO-Topic-skills#uo-getskillcurrentvalue) · [UO.SetSkillLockState](DE-UO-Topic-skills#uo-setskilllockstate)
+[UO.UseSkill](DE-UO-Topic-skills#uouseskill-1) · [UO.SkillVal](DE-UO-Topic-skills#uoskillval) · [UO.GetSkillValue](DE-UO-Topic-skills#uogetskillvalue-1) · [UO.GetSkillCurrentValue](DE-UO-Topic-skills#uogetskillcurrentvalue) · [UO.SetSkillLockState](DE-UO-Topic-skills#uosetskilllockstate)
 
 Unter ALL 52 steht der Name des integrierten Wörterbuchs UseSkill/SkillVal. Dies ist keine Liste aller Fähigkeiten, die ein beliebiger Server an einen Client senden kann. GetSkillValue/GetSkillCurrentValue/GetSkillCap werden nach dem geladenen Skill-Namen gesucht.Name oder Index von Grund auf neu: Möglicherweise sind dort zusätzliche Skills vorhanden. Insbesondere führt die Anwesenheit der Bushido/Mystik-Schule im Cast-Katalog nicht dazu, dass eine Zeile mit demselben Namen zum UseSkill-Wörterbuch hinzugefügt wird.
 

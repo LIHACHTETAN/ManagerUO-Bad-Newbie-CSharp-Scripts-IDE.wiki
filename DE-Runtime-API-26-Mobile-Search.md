@@ -7,7 +7,7 @@
 Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhängigen Beispielen.
 
 <a id="api-uo-findbynotoriety"></a>
-### [UO.FindByNotoriety](DE-UO-Topic-search#uo-findbynotoriety)
+### [UO.FindByNotoriety](DE-UO-Topic-search#uofindbynotoriety)
 
 [Suchen](DE-UO-Topic-search)
 
@@ -15,7 +15,7 @@ Findet den nächstgelegenen anderen Charakter/NPC mit einem der angegebenen Beka
 
 
 <a id="api-uo-findmobile"></a>
-### [UO.FindMobile](DE-UO-Topic-search-Part-2#uo-findmobile)
+### [UO.FindMobile](DE-UO-Topic-search-Part-2#uofindmobile)
 
 Findet mithilfe gemeinsamer Zeichenfolgenfilter den nächstgelegenen geladenen Charakter bzw. die geladene Kreatur. Der Spieler selbst ist ausgeschlossen.
 

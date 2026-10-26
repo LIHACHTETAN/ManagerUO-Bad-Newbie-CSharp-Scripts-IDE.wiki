@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-calcdir"></a>
-### [UO.CalcDir](ZH-TW-UO-Topic-movement#uo-calcdir)
+### [UO.CalcDir](ZH-TW-UO-Topic-movement#uocalcdir)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-finddistance"></a>
-### [UO.FindDistance](ZH-TW-UO-Topic-search#uo-finddistance)
+### [UO.FindDistance](ZH-TW-UO-Topic-search#uofinddistance)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-getdistance"></a>
-### [UO.GetDistance](ZH-TW-UO-Topic-world-geometry#uo-getdistance)
+### [UO.GetDistance](ZH-TW-UO-Topic-world-geometry#uogetdistance-1)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 

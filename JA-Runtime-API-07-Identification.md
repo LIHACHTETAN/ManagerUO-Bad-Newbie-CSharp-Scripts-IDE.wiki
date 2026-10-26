@@ -7,7 +7,7 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-charactertitle"></a>
-### [UO.CharacterTitle](JA-UO-Topic-character#uo-charactertitle)
+### [UO.CharacterTitle](JA-UO-Topic-character#uocharactertitle)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-charname"></a>
-### [UO.CharName](JA-UO-Topic-character#uo-charname)
+### [UO.CharName](JA-UO-Topic-character#uocharname)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-chartitle"></a>
-### [UO.CharTitle](JA-UO-Topic-character#uo-chartitle)
+### [UO.CharTitle](JA-UO-Topic-character#uochartitle)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-getrace"></a>
-### [UO.GetRace](JA-UO-Topic-character-Part-2#uo-getrace)
+### [UO.GetRace](JA-UO-Topic-character-Part-2#uogetrace)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-getsex"></a>
-### [UO.GetSex](JA-UO-Topic-character-Part-3#uo-getsex)
+### [UO.GetSex](JA-UO-Topic-character-Part-3#uogetsex)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -47,21 +47,21 @@
 
 
 <a id="api-uo-info"></a>
-### [UO.Info](JA-UO-Topic-diagnostics-introspection#uo-info)
+### [UO.Info](JA-UO-Topic-diagnostics-introspection#uoinfo)
 
 [診断と内観](JA-UO-Topic-diagnostics-introspection)
 
 引数を指定しないと、ロードされたアイテムまたはキャラクターを選択するためのローカル ターゲティングが有効になります。選択後、「C# オブジェクト情報」ウィンドウが開き、ログ内の情報が表示されます。 Info(serial) フォームは、ログ内の指定されたオブジェクトに関するテキストをすぐに表示し、インスペクターを開きません。インタラクティブな選択が利用できない場合、引数のないフォームでは lasttarget が使用されます。土地タイルと固定タイルには InfoTile を使用します。
 
 <a id="api-uo-infocolor"></a>
-### [UO.InfoColor](JA-UO-Topic-diagnostics-introspection#uo-infocolor)
+### [UO.InfoColor](JA-UO-Topic-diagnostics-introspection#uoinfocolor)
 
 [診断と内観](JA-UO-Topic-diagnostics-introspection)
 
 オブジェクトの色を 16 進数 0xHHHH で記録します。引数を指定しないと、lasttarget が使用されます。戻り値はありません。
 
 <a id="api-uo-race"></a>
-### [UO.Race](JA-UO-Topic-character-Part-4#uo-race)
+### [UO.Race](JA-UO-Topic-character-Part-4#uorace)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -69,7 +69,7 @@
 
 
 <a id="api-uo-sex"></a>
-### [UO.Sex](JA-UO-Topic-character-Part-4#uo-sex)
+### [UO.Sex](JA-UO-Topic-character-Part-4#uosex)
 
 [キャラクター](JA-UO-Topic-character)
 

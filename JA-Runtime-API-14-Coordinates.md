@@ -7,7 +7,7 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-getx"></a>
-### [UO.GetX](JA-UO-Topic-world-geometry#uo-getx)
+### [UO.GetX](JA-UO-Topic-world-geometry#uogetx)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-gety"></a>
-### [UO.GetY](JA-UO-Topic-world-geometry#uo-gety)
+### [UO.GetY](JA-UO-Topic-world-geometry#uogety)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-getyellowbar"></a>
-### [UO.GetYellowBar](JA-UO-Topic-character-Part-3#uo-getyellowbar)
+### [UO.GetYellowBar](JA-UO-Topic-character-Part-3#uogetyellowbar)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-getz"></a>
-### [UO.GetZ](JA-UO-Topic-world-geometry-Part-2#uo-getz)
+### [UO.GetZ](JA-UO-Topic-world-geometry-Part-2#uogetz)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-lasttargetx"></a>
-### [UO.LastTargetX](JA-UO-Topic-targeting#uo-lasttargetx)
+### [UO.LastTargetX](JA-UO-Topic-targeting#uolasttargetx)
 
 [Targeting](JA-UO-Topic-targeting)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-lasttargety"></a>
-### [UO.LastTargetY](JA-UO-Topic-targeting#uo-lasttargety)
+### [UO.LastTargetY](JA-UO-Topic-targeting#uolasttargety)
 
 [Targeting](JA-UO-Topic-targeting)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-waittargetxyz"></a>
-### [UO.WaitTargetXYZ](JA-UO-Topic-targeting#uo-waittargetxyz)
+### [UO.WaitTargetXYZ](JA-UO-Topic-targeting#uowaittargetxyz)
 
 [Targeting](JA-UO-Topic-targeting)
 

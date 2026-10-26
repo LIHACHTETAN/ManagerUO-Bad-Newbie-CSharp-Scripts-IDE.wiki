@@ -4,7 +4,7 @@
 
 [首頁](ZH-TW-Home) · [產品目錄](ZH-TW-Reference-Catalogs)
 
-[所有法術/所有法術](ZH-TW-Spell-Catalog) · [UO.Cast](ZH-TW-UO-Topic-magic#uo-cast)
+[所有法術/所有法術](ZH-TW-Spell-Catalog) · [UO.Cast](ZH-TW-UO-Topic-magic#uocast-1)
 
 選擇名稱、ID、目標和列含義的完整規則：[拼字目錄](ZH-TW-Spell-Catalog)。
 

@@ -7,14 +7,14 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-mount"></a>
-### [UO.Mount](ZH-TW-UO-Topic-character-Part-4#uo-mount)
+### [UO.Mount](ZH-TW-UO-Topic-character-Part-4#uomount)
 
 [人物](ZH-TW-UO-Topic-character)
 
 提供上馬的機會，表示由指令Dismount製作的「馬鞍」。
 
 <a id="api-uo-sell"></a>
-### [UO.Sell](ZH-TW-UO-Topic-shops-vendors#uo-sell)
+### [UO.Sell](ZH-TW-UO-Topic-shops-vendors#uosell)
 
 [商店和供應商](ZH-TW-UO-Topic-shops-vendors)
 

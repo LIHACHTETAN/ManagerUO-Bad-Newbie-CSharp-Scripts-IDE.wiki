@@ -7,7 +7,7 @@
 Each team opens a card with C#-signatures, parameters and several independent examples.
 
 <a id="api-uo-getnotoriety"></a>
-### [UO.GetNotoriety](EN-UO-Topic-mobiles#uo-getnotoriety)
+### [UO.GetNotoriety](EN-UO-Topic-mobiles#uogetnotoriety-1)
 
 [Characters and creatures](EN-UO-Topic-mobiles)
 
@@ -15,7 +15,7 @@ Reads the character's reputation from the client model.
 
 
 <a id="api-uo-notoriety"></a>
-### [UO.Notoriety](EN-UO-Topic-mobiles#uo-notoriety)
+### [UO.Notoriety](EN-UO-Topic-mobiles#uonotoriety)
 
 [Characters and creatures](EN-UO-Topic-mobiles)
 

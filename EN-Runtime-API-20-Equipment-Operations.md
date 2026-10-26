@@ -7,7 +7,7 @@
 Each team opens a card with C#-signatures, parameters and several independent examples.
 
 <a id="api-uo-dress"></a>
-### [UO.Dress](EN-UO-Topic-character#uo-dress)
+### [UO.Dress](EN-UO-Topic-character#uodress)
 
 [Character](EN-UO-Topic-character)
 
@@ -15,7 +15,7 @@ Restores a previously saved named clothing set.
 
 
 <a id="api-uo-dresssavedset"></a>
-### [UO.DressSavedSet](EN-UO-Topic-character#uo-dresssavedset)
+### [UO.DressSavedSet](EN-UO-Topic-character#uodresssavedset)
 
 [Character](EN-UO-Topic-character)
 
@@ -23,7 +23,7 @@ Restores a set of clothes saved by calling UO.SetDress() without a name.
 
 
 <a id="api-uo-dressspeed"></a>
-### [UO.DressSpeed](EN-UO-Topic-character#uo-dressspeed)
+### [UO.DressSpeed](EN-UO-Topic-character#uodressspeed)
 
 [Character](EN-UO-Topic-character)
 
@@ -31,7 +31,7 @@ Reads or sets the pause between dressing/undressing operations in the current ru
 
 
 <a id="api-uo-equip"></a>
-### [UO.Equip](EN-UO-Topic-character#uo-equip)
+### [UO.Equip](EN-UO-Topic-character#uoequip)
 
 [Character](EN-UO-Topic-character)
 
@@ -39,7 +39,7 @@ Equips the selected item to the specified layer of your character.
 
 
 <a id="api-uo-equipdressset"></a>
-### [UO.EquipDressSet](EN-UO-Topic-character#uo-equipdressset)
+### [UO.EquipDressSet](EN-UO-Topic-character#uoequipdressset)
 
 [Character](EN-UO-Topic-character)
 
@@ -47,7 +47,7 @@ Alternate name DressSavedSet: Restores the same unnamed set of clothes.
 
 
 <a id="api-uo-equipitems"></a>
-### [UO.EquipItems](EN-UO-Topic-character#uo-equipitems)
+### [UO.EquipItems](EN-UO-Topic-character#uoequipitems)
 
 [Character](EN-UO-Topic-character)
 
@@ -55,7 +55,7 @@ Equip one item or an array of items. The layer of each item is determined by its
 
 
 <a id="api-uo-equiplastweapon"></a>
-### [UO.EquipLastWeapon](EN-UO-Topic-character#uo-equiplastweapon)
+### [UO.EquipLastWeapon](EN-UO-Topic-character#uoequiplastweapon)
 
 [Character](EN-UO-Topic-character)
 
@@ -63,7 +63,7 @@ Requests re-equipment of the last saved right and left hand items.
 
 
 <a id="api-uo-equipt"></a>
-### [UO.EquipT](EN-UO-Topic-character#uo-equipt)
+### [UO.EquipT](EN-UO-Topic-character#uoequipt)
 
 [Character](EN-UO-Topic-character)
 
@@ -71,7 +71,7 @@ Requests re-equipment of the last saved right and left hand items.
 
 
 <a id="api-uo-getequipment"></a>
-### [UO.GetEquipment](EN-UO-Topic-character-Part-2#uo-getequipment)
+### [UO.GetEquipment](EN-UO-Topic-character-Part-2#uogetequipment)
 
 [Character](EN-UO-Topic-character)
 
@@ -79,7 +79,7 @@ Reads the list of equipment on non-zero object layers.
 
 
 <a id="api-uo-getlayer"></a>
-### [UO.GetLayer](EN-UO-Topic-items#uo-getlayer)
+### [UO.GetLayer](EN-UO-Topic-items#uogetlayer)
 
 [Items](EN-UO-Topic-items)
 
@@ -87,7 +87,7 @@ Reads the list of equipment on non-zero object layers.
 
 
 <a id="api-uo-getlayercount"></a>
-### [UO.GetLayerCount](EN-UO-Topic-world-geometry#uo-getlayercount)
+### [UO.GetLayerCount](EN-UO-Topic-world-geometry#uogetlayercount)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
@@ -95,7 +95,7 @@ Counts non-earth geometry records in one cell.
 
 
 <a id="api-uo-getplayerstatustext"></a>
-### [UO.GetPlayerStatusText](EN-UO-Topic-character-Part-2#uo-getplayerstatustext)
+### [UO.GetPlayerStatusText](EN-UO-Topic-character-Part-2#uogetplayerstatustext)
 
 [Character](EN-UO-Topic-character)
 
@@ -103,7 +103,7 @@ Generates a short text of the object's name and health.
 
 
 <a id="api-uo-gettilelayer"></a>
-### [UO.GetTileLayer](EN-UO-Topic-world-geometry#uo-gettilelayer)
+### [UO.GetTileLayer](EN-UO-Topic-world-geometry#uogettilelayer)
 
 [World & Geometry](EN-UO-Topic-world-geometry)
 
@@ -111,7 +111,7 @@ Reads the equipment layer number from the tiledata entry.
 
 
 <a id="api-uo-objatlayer"></a>
-### [UO.ObjAtLayer](EN-UO-Topic-character-Part-4#uo-objatlayer)
+### [UO.ObjAtLayer](EN-UO-Topic-character-Part-4#uoobjatlayer)
 
 [Character](EN-UO-Topic-character)
 
@@ -119,14 +119,14 @@ Finds an item on the specified layer of your own character's equipment.
 
 
 <a id="api-uo-objatlayerex"></a>
-### [UO.ObjAtLayerEx](EN-UO-Topic-character-Part-4#uo-objatlayerex)
+### [UO.ObjAtLayerEx](EN-UO-Topic-character-Part-4#uoobjatlayerex)
 
 Reads an item/container in the specified layer for the specified loaded character.
 
 Returns the serial number (ID) of the item equipped in the specified layer of the given mobile.
 
 <a id="api-uo-setdress"></a>
-### [UO.SetDress](EN-UO-Topic-character-Part-4#uo-setdress)
+### [UO.SetDress](EN-UO-Topic-character-Part-4#uosetdress)
 
 [Character](EN-UO-Topic-character)
 
@@ -134,7 +134,7 @@ Remembers currently worn clothing and armor for subsequent restoration.
 
 
 <a id="api-uo-setdressspeed"></a>
-### [UO.SetDressSpeed](EN-UO-Topic-character-Part-4#uo-setdressspeed)
+### [UO.SetDressSpeed](EN-UO-Topic-character-Part-4#uosetdressspeed)
 
 [Character](EN-UO-Topic-character)
 
@@ -142,7 +142,7 @@ Sets a pause between requests to change clothes.
 
 
 <a id="api-uo-undress"></a>
-### [UO.Undress](EN-UO-Topic-character-Part-5#uo-undress)
+### [UO.Undress](EN-UO-Topic-character-Part-5#uoundress)
 
 [Character](EN-UO-Topic-character)
 
@@ -150,7 +150,7 @@ Removes clothing and armor from layers 3,4,5,6,7,8,10,12,13,14,17,18,19,20,22,23
 
 
 <a id="api-uo-unequip"></a>
-### [UO.Unequip](EN-UO-Topic-character-Part-5#uo-unequip)
+### [UO.Unequip](EN-UO-Topic-character-Part-5#uounequip)
 
 [Character](EN-UO-Topic-character)
 
@@ -158,7 +158,7 @@ Removes his item from the specified layer into his own backpack.
 
 
 <a id="api-uo-unequipitems"></a>
-### [UO.UnequipItems](EN-UO-Topic-character-Part-5#uo-unequipitems)
+### [UO.UnequipItems](EN-UO-Topic-character-Part-5#uounequipitems)
 
 [Character](EN-UO-Topic-character)
 
@@ -166,7 +166,7 @@ Takes the listed personal items into the backpack. ID of someone else's item doe
 
 
 <a id="api-uo-unsetdress"></a>
-### [UO.UnsetDress](EN-UO-Topic-character-Part-5#uo-unsetdress)
+### [UO.UnsetDress](EN-UO-Topic-character-Part-5#uounsetdress)
 
 [Character](EN-UO-Topic-character)
 
@@ -174,7 +174,7 @@ Deletes an entry for a named set of clothes without removing the items.
 
 
 <a id="api-uo-wearitem"></a>
-### [UO.WearItem](EN-UO-Topic-character-Part-5#uo-wearitem)
+### [UO.WearItem](EN-UO-Topic-character-Part-5#uowearitem)
 
 [Character](EN-UO-Topic-character)
 

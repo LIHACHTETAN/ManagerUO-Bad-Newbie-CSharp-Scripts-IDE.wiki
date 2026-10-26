@@ -31,7 +31,7 @@ finally
 <!-- /PATHFINDING-INITIAL-SETTINGS -->
 
 <a id="api-uo-movecheckstamina"></a>
-### [UO.moveCheckStamina](KO-UO-Topic-movement-Part-2#uo-movecheckstamina)
+### [UO.moveCheckStamina](KO-UO-Topic-movement-Part-2#uomovecheckstamina)
 
 [이동](KO-UO-Topic-movement)
 
@@ -39,7 +39,7 @@ finally
 
 
 <a id="api-uo-moveopendoor"></a>
-### [UO.moveOpenDoor](KO-UO-Topic-movement-Part-2#uo-moveopendoor)
+### [UO.moveOpenDoor](KO-UO-Topic-movement-Part-2#uomoveopendoor)
 
 [이동](KO-UO-Topic-movement)
 
@@ -47,7 +47,7 @@ finally
 
 
 <a id="api-uo-movethroughcorner"></a>
-### [UO.moveThroughCorner](KO-UO-Topic-movement-Part-2#uo-movethroughcorner)
+### [UO.moveThroughCorner](KO-UO-Topic-movement-Part-2#uomovethroughcorner)
 
 [이동](KO-UO-Topic-movement)
 
@@ -55,7 +55,7 @@ finally
 
 
 <a id="api-uo-movethroughnpc"></a>
-### [UO.moveThroughNPC](KO-UO-Topic-movement-Part-2#uo-movethroughnpc)
+### [UO.moveThroughNPC](KO-UO-Topic-movement-Part-2#uomovethroughnpc)
 
 [이동](KO-UO-Topic-movement)
 
@@ -63,7 +63,7 @@ finally
 
 
 <a id="api-uo-setwalkmounttimer"></a>
-### [UO.SetWalkMountTimer](KO-UO-Topic-movement-Part-2#uo-setwalkmounttimer)
+### [UO.SetWalkMountTimer](KO-UO-Topic-movement-Part-2#uosetwalkmounttimer)
 
 [이동](KO-UO-Topic-movement)
 
@@ -71,7 +71,7 @@ finally
 
 
 <a id="api-uo-setwalkunmounttimer"></a>
-### [UO.SetWalkUnmountTimer](KO-UO-Topic-movement-Part-2#uo-setwalkunmounttimer)
+### [UO.SetWalkUnmountTimer](KO-UO-Topic-movement-Part-2#uosetwalkunmounttimer)
 
 [이동](KO-UO-Topic-movement)
 

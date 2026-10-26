@@ -6,7 +6,7 @@
 
 Full built-in list: **182 records, 8 schools**. This is a reference to spell parameter values, not new commands.
 
-[UO.Cast](EN-UO-Topic-magic#uo-cast) · [UO.WaitForTarget](EN-UO-Topic-targeting#uo-waitfortarget) · [UO.CancelWaitTarget](EN-UO-Topic-targeting#uo-cancelwaittarget)
+[UO.Cast](EN-UO-Topic-magic#uocast-1) · [UO.WaitForTarget](EN-UO-Topic-targeting#uowaitfortarget) · [UO.CancelWaitTarget](EN-UO-Topic-targeting#uocancelwaittarget)
 
 ## How to select and call
 
@@ -14,7 +14,7 @@ The name in the first column is the only argument: `UO.Cast("Greater Heal")`. ID
 
 The client also recognizes the words of the spell from the table; case, spaces and punctuation are not taken into account when searching through books. If the words match, the first school in table order is taken: use the exact name for clarity. Additional names are listed below.
 
-Cast does not have a second argument. Select the target separately: with the mouse or in advance via [UO.WaitTargetObject](EN-UO-Topic-targeting#uo-waittargetobject). For land, prepare [UO.WaitTargetTile](EN-UO-Topic-targeting#uo-waittargettile), then Cast with one name. For a spell without a sight, a target is not needed.
+Cast does not have a second argument. Select the target separately: with the mouse or in advance via [UO.WaitTargetObject](EN-UO-Topic-targeting#uowaittargetobject-1). For land, prepare [UO.WaitTargetTile](EN-UO-Topic-targeting#uowaittargettile), then Cast with one name. For a spell without a sight, a target is not needed.
 
 1/TRUE indicates acceptance of the request, not a successful effect. The server determines availability, resources, and limitations. Mastery also contains passive abilities: the presence of a name does not make such an ability separately castable. Cast does not wait for aiming or burst burst.
 
@@ -287,6 +287,6 @@ There is no automatic target set here. When the server opens the Cure sight, cli
 
 
 
-The name Bushido from the table is used here. The ability requires server support and suitable conditions; 1 does not confirm the obtained effect. Move spells are also called by name via [UO.Cast](EN-UO-Topic-magic#uo-cast); the target is specified separately via [UO.WaitTargetObject](EN-UO-Topic-targeting#uo-waittargetobject).
+The name Bushido from the table is used here. The ability requires server support and suitable conditions; 1 does not confirm the obtained effect. Move spells are also called by name via [UO.Cast](EN-UO-Topic-magic#uocast-1); the target is specified separately via [UO.WaitTargetObject](EN-UO-Topic-targeting#uowaittargetobject-1).
 
 [Home](EN-Home) · [C#](EN-CSharp-Language-Manual) · [IDE](EN-CSharp-IDE) · [API](EN-Runtime-API-Alphabetical-Index) · [Examples](EN-Examples-and-Recipes)

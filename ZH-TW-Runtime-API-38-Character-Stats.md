@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-armor"></a>
-### [UO.Armor](ZH-TW-UO-Topic-character#uo-armor)
+### [UO.Armor](ZH-TW-UO-Topic-character#uoarmor)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-charprint"></a>
-### [UO.CharPrint](ZH-TW-UO-Topic-client-ui#uo-charprint)
+### [UO.CharPrint](ZH-TW-UO-Topic-client-ui#uocharprint)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-clientmarkchar"></a>
-### [UO.ClientMarkChar](ZH-TW-UO-Topic-client-ui#uo-clientmarkchar)
+### [UO.ClientMarkChar](ZH-TW-UO-Topic-client-ui#uoclientmarkchar)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-dex"></a>
-### [UO.Dex](ZH-TW-UO-Topic-character#uo-dex)
+### [UO.Dex](ZH-TW-UO-Topic-character#uodex)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-dexterity"></a>
-### [UO.Dexterity](ZH-TW-UO-Topic-character#uo-dexterity)
+### [UO.Dexterity](ZH-TW-UO-Topic-character#uodexterity)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-getarmor"></a>
-### [UO.GetArmor](ZH-TW-UO-Topic-character#uo-getarmor)
+### [UO.GetArmor](ZH-TW-UO-Topic-character#uogetarmor)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-getarstatus"></a>
-### [UO.GetARStatus](ZH-TW-UO-Topic-character#uo-getarstatus)
+### [UO.GetARStatus](ZH-TW-UO-Topic-character#uogetarstatus)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-getcharslistforshard"></a>
-### [UO.GetCharsListForShard](ZH-TW-UO-Topic-client-connection#uo-getcharslistforshard)
+### [UO.GetCharsListForShard](ZH-TW-UO-Topic-client-connection#uogetcharslistforshard)
 
 [客戶端與連線](ZH-TW-UO-Topic-client-connection)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-getdexterity"></a>
-### [UO.GetDexterity](ZH-TW-UO-Topic-character#uo-getdexterity)
+### [UO.GetDexterity](ZH-TW-UO-Topic-character#uogetdexterity)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-gethp"></a>
-### [UO.GetHP](ZH-TW-UO-Topic-character-Part-2#uo-gethp)
+### [UO.GetHP](ZH-TW-UO-Topic-character-Part-2#uogethp)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-getintelligence"></a>
-### [UO.GetIntelligence](ZH-TW-UO-Topic-character-Part-2#uo-getintelligence)
+### [UO.GetIntelligence](ZH-TW-UO-Topic-character-Part-2#uogetintelligence)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-getlife"></a>
-### [UO.GetLife](ZH-TW-UO-Topic-character-Part-2#uo-getlife)
+### [UO.GetLife](ZH-TW-UO-Topic-character-Part-2#uogetlife)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-getluck"></a>
-### [UO.GetLuck](ZH-TW-UO-Topic-character-Part-2#uo-getluck)
+### [UO.GetLuck](ZH-TW-UO-Topic-character-Part-2#uogetluck)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-getmana"></a>
-### [UO.GetMana](ZH-TW-UO-Topic-character-Part-2#uo-getmana)
+### [UO.GetMana](ZH-TW-UO-Topic-character-Part-2#uogetmana)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-getmaxhp"></a>
-### [UO.GetMaxHP](ZH-TW-UO-Topic-character-Part-2#uo-getmaxhp)
+### [UO.GetMaxHP](ZH-TW-UO-Topic-character-Part-2#uogetmaxhp)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -127,7 +127,7 @@
 
 
 <a id="api-uo-getmaxlife"></a>
-### [UO.GetMaxLife](ZH-TW-UO-Topic-character-Part-2#uo-getmaxlife)
+### [UO.GetMaxLife](ZH-TW-UO-Topic-character-Part-2#uogetmaxlife)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -135,7 +135,7 @@
 
 
 <a id="api-uo-getmaxmana"></a>
-### [UO.GetMaxMana](ZH-TW-UO-Topic-character-Part-2#uo-getmaxmana)
+### [UO.GetMaxMana](ZH-TW-UO-Topic-character-Part-2#uogetmaxmana)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -143,7 +143,7 @@
 
 
 <a id="api-uo-getmaxstam"></a>
-### [UO.GetMaxStam](ZH-TW-UO-Topic-character-Part-2#uo-getmaxstam)
+### [UO.GetMaxStam](ZH-TW-UO-Topic-character-Part-2#uogetmaxstam)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -151,7 +151,7 @@
 
 
 <a id="api-uo-getmaxstamina"></a>
-### [UO.GetMaxStamina](ZH-TW-UO-Topic-character-Part-2#uo-getmaxstamina)
+### [UO.GetMaxStamina](ZH-TW-UO-Topic-character-Part-2#uogetmaxstamina)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -159,7 +159,7 @@
 
 
 <a id="api-uo-getmaxweight"></a>
-### [UO.GetMaxWeight](ZH-TW-UO-Topic-character-Part-2#uo-getmaxweight)
+### [UO.GetMaxWeight](ZH-TW-UO-Topic-character-Part-2#uogetmaxweight)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -167,7 +167,7 @@
 
 
 <a id="api-uo-getpausescriptondisconnectstatus"></a>
-### [UO.GetPauseScriptOnDisconnectStatus](ZH-TW-UO-Topic-scripts-runtime#uo-getpausescriptondisconnectstatus)
+### [UO.GetPauseScriptOnDisconnectStatus](ZH-TW-UO-Topic-scripts-runtime#uogetpausescriptondisconnectstatus)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
@@ -175,7 +175,7 @@
 
 
 <a id="api-uo-getstam"></a>
-### [UO.GetStam](ZH-TW-UO-Topic-character-Part-3#uo-getstam)
+### [UO.GetStam](ZH-TW-UO-Topic-character-Part-3#uogetstam)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -183,7 +183,7 @@
 
 
 <a id="api-uo-getstamina"></a>
-### [UO.GetStamina](ZH-TW-UO-Topic-character-Part-3#uo-getstamina)
+### [UO.GetStamina](ZH-TW-UO-Topic-character-Part-3#uogetstamina)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -191,7 +191,7 @@
 
 
 <a id="api-uo-getstatus"></a>
-### [UO.GetStatus](ZH-TW-UO-Topic-character-Part-3#uo-getstatus)
+### [UO.GetStatus](ZH-TW-UO-Topic-character-Part-3#uogetstatus)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -199,7 +199,7 @@
 
 
 <a id="api-uo-getstrength"></a>
-### [UO.GetStrength](ZH-TW-UO-Topic-character-Part-3#uo-getstrength)
+### [UO.GetStrength](ZH-TW-UO-Topic-character-Part-3#uogetstrength)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -207,7 +207,7 @@
 
 
 <a id="api-uo-getweight"></a>
-### [UO.GetWeight](ZH-TW-UO-Topic-character-Part-3#uo-getweight)
+### [UO.GetWeight](ZH-TW-UO-Topic-character-Part-3#uogetweight)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -215,7 +215,7 @@
 
 
 <a id="api-uo-hp"></a>
-### [UO.HP](ZH-TW-UO-Topic-character-Part-3#uo-hp)
+### [UO.HP](ZH-TW-UO-Topic-character-Part-3#uohp)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -223,7 +223,7 @@
 
 
 <a id="api-uo-intelligence"></a>
-### [UO.Intelligence](ZH-TW-UO-Topic-character-Part-3#uo-intelligence)
+### [UO.Intelligence](ZH-TW-UO-Topic-character-Part-3#uointelligence)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -231,7 +231,7 @@
 
 
 <a id="api-uo-isnpc"></a>
-### [UO.IsNpc](ZH-TW-UO-Topic-mobiles#uo-isnpc)
+### [UO.IsNpc](ZH-TW-UO-Topic-mobiles#uoisnpc-1)
 
 [角色與生物](ZH-TW-UO-Topic-mobiles)
 
@@ -239,7 +239,7 @@
 
 
 <a id="api-uo-laststatusx"></a>
-### [UO.LastStatusX](ZH-TW-UO-Topic-character-Part-3#uo-laststatusx)
+### [UO.LastStatusX](ZH-TW-UO-Topic-character-Part-3#uolaststatusx)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -247,7 +247,7 @@
 
 
 <a id="api-uo-laststatusy"></a>
-### [UO.LastStatusY](ZH-TW-UO-Topic-character-Part-3#uo-laststatusy)
+### [UO.LastStatusY](ZH-TW-UO-Topic-character-Part-3#uolaststatusy)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -255,7 +255,7 @@
 
 
 <a id="api-uo-life"></a>
-### [UO.Life](ZH-TW-UO-Topic-character-Part-3#uo-life)
+### [UO.Life](ZH-TW-UO-Topic-character-Part-3#uolife)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -263,7 +263,7 @@
 
 
 <a id="api-uo-luck"></a>
-### [UO.Luck](ZH-TW-UO-Topic-character-Part-3#uo-luck)
+### [UO.Luck](ZH-TW-UO-Topic-character-Part-3#uoluck)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -271,7 +271,7 @@
 
 
 <a id="api-uo-mana"></a>
-### [UO.Mana](ZH-TW-UO-Topic-character-Part-3#uo-mana)
+### [UO.Mana](ZH-TW-UO-Topic-character-Part-3#uomana)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -279,7 +279,7 @@
 
 
 <a id="api-uo-maxhp"></a>
-### [UO.MaxHP](ZH-TW-UO-Topic-character-Part-3#uo-maxhp)
+### [UO.MaxHP](ZH-TW-UO-Topic-character-Part-3#uomaxhp)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -287,7 +287,7 @@
 
 
 <a id="api-uo-maxlife"></a>
-### [UO.MaxLife](ZH-TW-UO-Topic-character-Part-3#uo-maxlife)
+### [UO.MaxLife](ZH-TW-UO-Topic-character-Part-3#uomaxlife)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -295,7 +295,7 @@
 
 
 <a id="api-uo-maxmana"></a>
-### [UO.MaxMana](ZH-TW-UO-Topic-character-Part-3#uo-maxmana)
+### [UO.MaxMana](ZH-TW-UO-Topic-character-Part-3#uomaxmana)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -303,7 +303,7 @@
 
 
 <a id="api-uo-maxstam"></a>
-### [UO.MaxStam](ZH-TW-UO-Topic-character-Part-3#uo-maxstam)
+### [UO.MaxStam](ZH-TW-UO-Topic-character-Part-3#uomaxstam)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -311,7 +311,7 @@
 
 
 <a id="api-uo-maxstamina"></a>
-### [UO.MaxStamina](ZH-TW-UO-Topic-character-Part-4#uo-maxstamina)
+### [UO.MaxStamina](ZH-TW-UO-Topic-character-Part-4#uomaxstamina)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -319,7 +319,7 @@
 
 
 <a id="api-uo-maxweight"></a>
-### [UO.MaxWeight](ZH-TW-UO-Topic-character-Part-4#uo-maxweight)
+### [UO.MaxWeight](ZH-TW-UO-Topic-character-Part-4#uomaxweight)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -327,7 +327,7 @@
 
 
 <a id="api-uo-setarstatus"></a>
-### [UO.SetARStatus](ZH-TW-UO-Topic-character-Part-4#uo-setarstatus)
+### [UO.SetARStatus](ZH-TW-UO-Topic-character-Part-4#uosetarstatus)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -335,7 +335,7 @@
 
 
 <a id="api-uo-setpausescriptondisconnectstatus"></a>
-### [UO.SetPauseScriptOnDisconnectStatus](ZH-TW-UO-Topic-scripts-runtime#uo-setpausescriptondisconnectstatus)
+### [UO.SetPauseScriptOnDisconnectStatus](ZH-TW-UO-Topic-scripts-runtime#uosetpausescriptondisconnectstatus)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
@@ -343,7 +343,7 @@
 
 
 <a id="api-uo-stam"></a>
-### [UO.Stam](ZH-TW-UO-Topic-character-Part-4#uo-stam)
+### [UO.Stam](ZH-TW-UO-Topic-character-Part-4#uostam)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -351,7 +351,7 @@
 
 
 <a id="api-uo-stamina"></a>
-### [UO.Stamina](ZH-TW-UO-Topic-character-Part-4#uo-stamina)
+### [UO.Stamina](ZH-TW-UO-Topic-character-Part-4#uostamina)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -359,7 +359,7 @@
 
 
 <a id="api-uo-strength"></a>
-### [UO.Strength](ZH-TW-UO-Topic-character-Part-4#uo-strength)
+### [UO.Strength](ZH-TW-UO-Topic-character-Part-4#uostrength)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -367,7 +367,7 @@
 
 
 <a id="api-uo-weight"></a>
-### [UO.Weight](ZH-TW-UO-Topic-character-Part-5#uo-weight)
+### [UO.Weight](ZH-TW-UO-Topic-character-Part-5#uoweight)
 
 [人物](ZH-TW-UO-Topic-character)
 

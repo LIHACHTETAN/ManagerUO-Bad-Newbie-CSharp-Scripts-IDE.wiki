@@ -15,7 +15,7 @@
 <a name="uo-getz"></a>
 ## UO.GetZ
 
-[Українська](UO-Topic-world-geometry-Part-2#uo-getz) · [Русский](RU-UO-Topic-world-geometry-Part-2#uo-getz) · [English](EN-UO-Topic-world-geometry-Part-2#uo-getz) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uo-getz) · [Français](FR-UO-Topic-world-geometry-Part-2#uo-getz) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uo-getz) · [Español](ES-UO-Topic-world-geometry-Part-2#uo-getz) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uo-getz) · [日本語](JA-UO-Topic-world-geometry-Part-2#uo-getz) · [한국어](KO-UO-Topic-world-geometry-Part-2#uo-getz)
+[Українська](UO-Topic-world-geometry-Part-2#uogetz) · [Русский](RU-UO-Topic-world-geometry-Part-2#uogetz) · [English](EN-UO-Topic-world-geometry-Part-2#uogetz) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uogetz) · [Français](FR-UO-Topic-world-geometry-Part-2#uogetz) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uogetz) · [Español](ES-UO-Topic-world-geometry-Part-2#uogetz) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uogetz) · [日本語](JA-UO-Topic-world-geometry-Part-2#uogetz) · [한국어](KO-UO-Topic-world-geometry-Part-2#uogetz)
 
 <a name="uo-getz-firmas-de-c"></a>
 ### Firmas de C#
@@ -236,7 +236,7 @@ public int GetZ(string id) => GetZ(GetObject(id));
 <a name="uo-isminetile"></a>
 ## UO.IsMineTile
 
-[Українська](UO-Topic-world-geometry-Part-2#uo-isminetile) · [Русский](RU-UO-Topic-world-geometry-Part-2#uo-isminetile) · [English](EN-UO-Topic-world-geometry-Part-2#uo-isminetile) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uo-isminetile) · [Français](FR-UO-Topic-world-geometry-Part-2#uo-isminetile) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uo-isminetile) · [Español](ES-UO-Topic-world-geometry-Part-2#uo-isminetile) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uo-isminetile) · [日本語](JA-UO-Topic-world-geometry-Part-2#uo-isminetile) · [한국어](KO-UO-Topic-world-geometry-Part-2#uo-isminetile)
+[Українська](UO-Topic-world-geometry-Part-2#uoisminetile) · [Русский](RU-UO-Topic-world-geometry-Part-2#uoisminetile) · [English](EN-UO-Topic-world-geometry-Part-2#uoisminetile) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uoisminetile) · [Français](FR-UO-Topic-world-geometry-Part-2#uoisminetile) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uoisminetile) · [Español](ES-UO-Topic-world-geometry-Part-2#uoisminetile) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uoisminetile) · [日本語](JA-UO-Topic-world-geometry-Part-2#uoisminetile) · [한국어](KO-UO-Topic-world-geometry-Part-2#uoisminetile)
 
 <a name="uo-isminetile-firmas-de-c"></a>
 ### Firmas de C#
@@ -384,7 +384,7 @@ public int IsMineTile(InjectionValue x, InjectionValue y) => bridge.IsMineTile(N
 <a name="uo-istreetile"></a>
 ## UO.IsTreeTile
 
-[Українська](UO-Topic-world-geometry-Part-2#uo-istreetile) · [Русский](RU-UO-Topic-world-geometry-Part-2#uo-istreetile) · [English](EN-UO-Topic-world-geometry-Part-2#uo-istreetile) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uo-istreetile) · [Français](FR-UO-Topic-world-geometry-Part-2#uo-istreetile) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uo-istreetile) · [Español](ES-UO-Topic-world-geometry-Part-2#uo-istreetile) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uo-istreetile) · [日本語](JA-UO-Topic-world-geometry-Part-2#uo-istreetile) · [한국어](KO-UO-Topic-world-geometry-Part-2#uo-istreetile)
+[Українська](UO-Topic-world-geometry-Part-2#uoistreetile) · [Русский](RU-UO-Topic-world-geometry-Part-2#uoistreetile) · [English](EN-UO-Topic-world-geometry-Part-2#uoistreetile) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uoistreetile) · [Français](FR-UO-Topic-world-geometry-Part-2#uoistreetile) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uoistreetile) · [Español](ES-UO-Topic-world-geometry-Part-2#uoistreetile) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uoistreetile) · [日本語](JA-UO-Topic-world-geometry-Part-2#uoistreetile) · [한국어](KO-UO-Topic-world-geometry-Part-2#uoistreetile)
 
 <a name="uo-istreetile-firmas-de-c"></a>
 ### Firmas de C#
@@ -532,7 +532,7 @@ public int IsTreeTile(InjectionValue x, InjectionValue y) => bridge.IsTreeTile(N
 <a name="uo-iswatertile"></a>
 ## UO.IsWaterTile
 
-[Українська](UO-Topic-world-geometry-Part-2#uo-iswatertile) · [Русский](RU-UO-Topic-world-geometry-Part-2#uo-iswatertile) · [English](EN-UO-Topic-world-geometry-Part-2#uo-iswatertile) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uo-iswatertile) · [Français](FR-UO-Topic-world-geometry-Part-2#uo-iswatertile) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uo-iswatertile) · [Español](ES-UO-Topic-world-geometry-Part-2#uo-iswatertile) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uo-iswatertile) · [日本語](JA-UO-Topic-world-geometry-Part-2#uo-iswatertile) · [한국어](KO-UO-Topic-world-geometry-Part-2#uo-iswatertile)
+[Українська](UO-Topic-world-geometry-Part-2#uoiswatertile) · [Русский](RU-UO-Topic-world-geometry-Part-2#uoiswatertile) · [English](EN-UO-Topic-world-geometry-Part-2#uoiswatertile) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uoiswatertile) · [Français](FR-UO-Topic-world-geometry-Part-2#uoiswatertile) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uoiswatertile) · [Español](ES-UO-Topic-world-geometry-Part-2#uoiswatertile) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uoiswatertile) · [日本語](JA-UO-Topic-world-geometry-Part-2#uoiswatertile) · [한국어](KO-UO-Topic-world-geometry-Part-2#uoiswatertile)
 
 <a name="uo-iswatertile-firmas-de-c"></a>
 ### Firmas de C#
@@ -680,7 +680,7 @@ public int IsWaterTile(InjectionValue x, InjectionValue y) => bridge.IsWaterTile
 <a name="uo-isworldcellpassable"></a>
 ## UO.IsWorldCellPassable
 
-[Українська](UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [Русский](RU-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [English](EN-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [Français](FR-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [Español](ES-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [日本語](JA-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [한국어](KO-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable)
+[Українська](UO-Topic-world-geometry-Part-2#uoisworldcellpassable) · [Русский](RU-UO-Topic-world-geometry-Part-2#uoisworldcellpassable) · [English](EN-UO-Topic-world-geometry-Part-2#uoisworldcellpassable) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uoisworldcellpassable) · [Français](FR-UO-Topic-world-geometry-Part-2#uoisworldcellpassable) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uoisworldcellpassable) · [Español](ES-UO-Topic-world-geometry-Part-2#uoisworldcellpassable) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uoisworldcellpassable) · [日本語](JA-UO-Topic-world-geometry-Part-2#uoisworldcellpassable) · [한국어](KO-UO-Topic-world-geometry-Part-2#uoisworldcellpassable)
 
 <a name="uo-isworldcellpassable-firmas-de-c"></a>
 ### Firmas de C#
@@ -882,7 +882,7 @@ case "isworldcellpassable":
 <a name="uo-losoptions"></a>
 ## UO.LOSOptions
 
-[Українська](UO-Topic-world-geometry-Part-2#uo-losoptions) · [Русский](RU-UO-Topic-world-geometry-Part-2#uo-losoptions) · [English](EN-UO-Topic-world-geometry-Part-2#uo-losoptions) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uo-losoptions) · [Français](FR-UO-Topic-world-geometry-Part-2#uo-losoptions) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uo-losoptions) · [Español](ES-UO-Topic-world-geometry-Part-2#uo-losoptions) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uo-losoptions) · [日本語](JA-UO-Topic-world-geometry-Part-2#uo-losoptions) · [한국어](KO-UO-Topic-world-geometry-Part-2#uo-losoptions)
+[Українська](UO-Topic-world-geometry-Part-2#uolosoptions) · [Русский](RU-UO-Topic-world-geometry-Part-2#uolosoptions) · [English](EN-UO-Topic-world-geometry-Part-2#uolosoptions) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uolosoptions) · [Français](FR-UO-Topic-world-geometry-Part-2#uolosoptions) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uolosoptions) · [Español](ES-UO-Topic-world-geometry-Part-2#uolosoptions) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uolosoptions) · [日本語](JA-UO-Topic-world-geometry-Part-2#uolosoptions) · [한국어](KO-UO-Topic-world-geometry-Part-2#uolosoptions)
 
 <a name="uo-losoptions-firmas-de-c"></a>
 ### Firmas de C#
@@ -1042,7 +1042,7 @@ case "losoptions": if (arguments.Length > 0) state.LosOptions = Arg(0); return n
 <a name="uo-privategettile"></a>
 ## UO.PrivateGetTile
 
-[Українська](UO-Topic-world-geometry-Part-2#uo-privategettile) · [Русский](RU-UO-Topic-world-geometry-Part-2#uo-privategettile) · [English](EN-UO-Topic-world-geometry-Part-2#uo-privategettile) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uo-privategettile) · [Français](FR-UO-Topic-world-geometry-Part-2#uo-privategettile) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uo-privategettile) · [Español](ES-UO-Topic-world-geometry-Part-2#uo-privategettile) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uo-privategettile) · [日本語](JA-UO-Topic-world-geometry-Part-2#uo-privategettile) · [한국어](KO-UO-Topic-world-geometry-Part-2#uo-privategettile)
+[Українська](UO-Topic-world-geometry-Part-2#uoprivategettile) · [Русский](RU-UO-Topic-world-geometry-Part-2#uoprivategettile) · [English](EN-UO-Topic-world-geometry-Part-2#uoprivategettile) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uoprivategettile) · [Français](FR-UO-Topic-world-geometry-Part-2#uoprivategettile) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uoprivategettile) · [Español](ES-UO-Topic-world-geometry-Part-2#uoprivategettile) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uoprivategettile) · [日本語](JA-UO-Topic-world-geometry-Part-2#uoprivategettile) · [한국어](KO-UO-Topic-world-geometry-Part-2#uoprivategettile)
 
 <a name="uo-privategettile-firmas-de-c"></a>
 ### Firmas de C#
@@ -1189,7 +1189,7 @@ public string PrivateGetTile(int x, int y, int unknown, int minTile, int maxTile
 <a name="uo-readstaticsxy"></a>
 ## UO.ReadStaticsXY
 
-[Українська](UO-Topic-world-geometry-Part-2#uo-readstaticsxy) · [Русский](RU-UO-Topic-world-geometry-Part-2#uo-readstaticsxy) · [English](EN-UO-Topic-world-geometry-Part-2#uo-readstaticsxy) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uo-readstaticsxy) · [Français](FR-UO-Topic-world-geometry-Part-2#uo-readstaticsxy) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uo-readstaticsxy) · [Español](ES-UO-Topic-world-geometry-Part-2#uo-readstaticsxy) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uo-readstaticsxy) · [日本語](JA-UO-Topic-world-geometry-Part-2#uo-readstaticsxy) · [한국어](KO-UO-Topic-world-geometry-Part-2#uo-readstaticsxy)
+[Українська](UO-Topic-world-geometry-Part-2#uoreadstaticsxy) · [Русский](RU-UO-Topic-world-geometry-Part-2#uoreadstaticsxy) · [English](EN-UO-Topic-world-geometry-Part-2#uoreadstaticsxy) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uoreadstaticsxy) · [Français](FR-UO-Topic-world-geometry-Part-2#uoreadstaticsxy) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uoreadstaticsxy) · [Español](ES-UO-Topic-world-geometry-Part-2#uoreadstaticsxy) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uoreadstaticsxy) · [日本語](JA-UO-Topic-world-geometry-Part-2#uoreadstaticsxy) · [한국어](KO-UO-Topic-world-geometry-Part-2#uoreadstaticsxy)
 
 <a name="uo-readstaticsxy-firmas-de-c"></a>
 ### Firmas de C#
@@ -1348,7 +1348,7 @@ case "readstaticsxy":
 <a name="uo-removeuserstatic"></a>
 ## UO.RemoveUserStatic
 
-[Українська](UO-Topic-world-geometry-Part-2#uo-removeuserstatic) · [Русский](RU-UO-Topic-world-geometry-Part-2#uo-removeuserstatic) · [English](EN-UO-Topic-world-geometry-Part-2#uo-removeuserstatic) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uo-removeuserstatic) · [Français](FR-UO-Topic-world-geometry-Part-2#uo-removeuserstatic) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uo-removeuserstatic) · [Español](ES-UO-Topic-world-geometry-Part-2#uo-removeuserstatic) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uo-removeuserstatic) · [日本語](JA-UO-Topic-world-geometry-Part-2#uo-removeuserstatic) · [한국어](KO-UO-Topic-world-geometry-Part-2#uo-removeuserstatic)
+[Українська](UO-Topic-world-geometry-Part-2#uoremoveuserstatic) · [Русский](RU-UO-Topic-world-geometry-Part-2#uoremoveuserstatic) · [English](EN-UO-Topic-world-geometry-Part-2#uoremoveuserstatic) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uoremoveuserstatic) · [Français](FR-UO-Topic-world-geometry-Part-2#uoremoveuserstatic) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uoremoveuserstatic) · [Español](ES-UO-Topic-world-geometry-Part-2#uoremoveuserstatic) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uoremoveuserstatic) · [日本語](JA-UO-Topic-world-geometry-Part-2#uoremoveuserstatic) · [한국어](KO-UO-Topic-world-geometry-Part-2#uoremoveuserstatic)
 
 <a name="uo-removeuserstatic-firmas-de-c"></a>
 ### Firmas de C#
@@ -1511,7 +1511,7 @@ case "removeuserstatic":
 <a name="uo-userstaticexists"></a>
 ## UO.UserStaticExists
 
-[Українська](UO-Topic-world-geometry-Part-2#uo-userstaticexists) · [Русский](RU-UO-Topic-world-geometry-Part-2#uo-userstaticexists) · [English](EN-UO-Topic-world-geometry-Part-2#uo-userstaticexists) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uo-userstaticexists) · [Français](FR-UO-Topic-world-geometry-Part-2#uo-userstaticexists) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uo-userstaticexists) · [Español](ES-UO-Topic-world-geometry-Part-2#uo-userstaticexists) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uo-userstaticexists) · [日本語](JA-UO-Topic-world-geometry-Part-2#uo-userstaticexists) · [한국어](KO-UO-Topic-world-geometry-Part-2#uo-userstaticexists)
+[Українська](UO-Topic-world-geometry-Part-2#uouserstaticexists) · [Русский](RU-UO-Topic-world-geometry-Part-2#uouserstaticexists) · [English](EN-UO-Topic-world-geometry-Part-2#uouserstaticexists) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uouserstaticexists) · [Français](FR-UO-Topic-world-geometry-Part-2#uouserstaticexists) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uouserstaticexists) · [Español](ES-UO-Topic-world-geometry-Part-2#uouserstaticexists) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uouserstaticexists) · [日本語](JA-UO-Topic-world-geometry-Part-2#uouserstaticexists) · [한국어](KO-UO-Topic-world-geometry-Part-2#uouserstaticexists)
 
 <a name="uo-userstaticexists-firmas-de-c"></a>
 ### Firmas de C#
@@ -1661,7 +1661,7 @@ public int UserStaticExists(InjectionValue id)
 <a name="uo-worldnum"></a>
 ## UO.WorldNum
 
-[Українська](UO-Topic-world-geometry-Part-2#uo-worldnum) · [Русский](RU-UO-Topic-world-geometry-Part-2#uo-worldnum) · [English](EN-UO-Topic-world-geometry-Part-2#uo-worldnum) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uo-worldnum) · [Français](FR-UO-Topic-world-geometry-Part-2#uo-worldnum) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uo-worldnum) · [Español](ES-UO-Topic-world-geometry-Part-2#uo-worldnum) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uo-worldnum) · [日本語](JA-UO-Topic-world-geometry-Part-2#uo-worldnum) · [한국어](KO-UO-Topic-world-geometry-Part-2#uo-worldnum)
+[Українська](UO-Topic-world-geometry-Part-2#uoworldnum) · [Русский](RU-UO-Topic-world-geometry-Part-2#uoworldnum) · [English](EN-UO-Topic-world-geometry-Part-2#uoworldnum) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uoworldnum) · [Français](FR-UO-Topic-world-geometry-Part-2#uoworldnum) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uoworldnum) · [Español](ES-UO-Topic-world-geometry-Part-2#uoworldnum) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uoworldnum) · [日本語](JA-UO-Topic-world-geometry-Part-2#uoworldnum) · [한국어](KO-UO-Topic-world-geometry-Part-2#uoworldnum)
 
 <a name="uo-worldnum-firmas-de-c"></a>
 ### Firmas de C#
@@ -1813,7 +1813,7 @@ case "worldnum": return new InjectionValue(bridge.WorldNumber);
 <a name="uo-x"></a>
 ## UO.X
 
-[Українська](UO-Topic-world-geometry-Part-2#uo-x) · [Русский](RU-UO-Topic-world-geometry-Part-2#uo-x) · [English](EN-UO-Topic-world-geometry-Part-2#uo-x) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uo-x) · [Français](FR-UO-Topic-world-geometry-Part-2#uo-x) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uo-x) · [Español](ES-UO-Topic-world-geometry-Part-2#uo-x) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uo-x) · [日本語](JA-UO-Topic-world-geometry-Part-2#uo-x) · [한국어](KO-UO-Topic-world-geometry-Part-2#uo-x)
+[Українська](UO-Topic-world-geometry-Part-2#uox) · [Русский](RU-UO-Topic-world-geometry-Part-2#uox) · [English](EN-UO-Topic-world-geometry-Part-2#uox) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uox) · [Français](FR-UO-Topic-world-geometry-Part-2#uox) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uox) · [Español](ES-UO-Topic-world-geometry-Part-2#uox) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uox) · [日本語](JA-UO-Topic-world-geometry-Part-2#uox) · [한국어](KO-UO-Topic-world-geometry-Part-2#uox)
 
 <a name="uo-x-firmas-de-c"></a>
 ### Firmas de C#
@@ -1968,7 +1968,7 @@ Código interno de implementación; no es un script independiente.
 <a name="uo-y"></a>
 ## UO.Y
 
-[Українська](UO-Topic-world-geometry-Part-2#uo-y) · [Русский](RU-UO-Topic-world-geometry-Part-2#uo-y) · [English](EN-UO-Topic-world-geometry-Part-2#uo-y) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uo-y) · [Français](FR-UO-Topic-world-geometry-Part-2#uo-y) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uo-y) · [Español](ES-UO-Topic-world-geometry-Part-2#uo-y) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uo-y) · [日本語](JA-UO-Topic-world-geometry-Part-2#uo-y) · [한국어](KO-UO-Topic-world-geometry-Part-2#uo-y)
+[Українська](UO-Topic-world-geometry-Part-2#uoy) · [Русский](RU-UO-Topic-world-geometry-Part-2#uoy) · [English](EN-UO-Topic-world-geometry-Part-2#uoy) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uoy) · [Français](FR-UO-Topic-world-geometry-Part-2#uoy) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uoy) · [Español](ES-UO-Topic-world-geometry-Part-2#uoy) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uoy) · [日本語](JA-UO-Topic-world-geometry-Part-2#uoy) · [한국어](KO-UO-Topic-world-geometry-Part-2#uoy)
 
 <a name="uo-y-firmas-de-c"></a>
 ### Firmas de C#
@@ -2123,7 +2123,7 @@ Código interno de implementación; no es un script independiente.
 <a name="uo-z"></a>
 ## UO.Z
 
-[Українська](UO-Topic-world-geometry-Part-2#uo-z) · [Русский](RU-UO-Topic-world-geometry-Part-2#uo-z) · [English](EN-UO-Topic-world-geometry-Part-2#uo-z) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uo-z) · [Français](FR-UO-Topic-world-geometry-Part-2#uo-z) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uo-z) · [Español](ES-UO-Topic-world-geometry-Part-2#uo-z) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uo-z) · [日本語](JA-UO-Topic-world-geometry-Part-2#uo-z) · [한국어](KO-UO-Topic-world-geometry-Part-2#uo-z)
+[Українська](UO-Topic-world-geometry-Part-2#uoz) · [Русский](RU-UO-Topic-world-geometry-Part-2#uoz) · [English](EN-UO-Topic-world-geometry-Part-2#uoz) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uoz) · [Français](FR-UO-Topic-world-geometry-Part-2#uoz) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uoz) · [Español](ES-UO-Topic-world-geometry-Part-2#uoz) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uoz) · [日本語](JA-UO-Topic-world-geometry-Part-2#uoz) · [한국어](KO-UO-Topic-world-geometry-Part-2#uoz)
 
 <a name="uo-z-firmas-de-c"></a>
 ### Firmas de C#
