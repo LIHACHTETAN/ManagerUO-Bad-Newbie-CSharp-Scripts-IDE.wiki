@@ -24,6 +24,8 @@
 
 [Referencia completa de construcciones C#](ES-CSharp-Complete-Reference): palabras clave, operadores y directivas con ejemplos completos separados.
 
+- [EnhancedMap: servidor, participantes y mapa compartido](ES-Settings-Enhanced-Map)
+
 ## Age of Power
 
 - [Guía del servidor](ES-Age-of-Power)

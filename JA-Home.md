@@ -24,6 +24,8 @@
 
 [C#](JA-CSharp-Complete-Reference) 構成要素 - キーワード、演算子、ディレクティブと個別の完全な例。
 
+- [EnhancedMap：サーバー、参加者、共有マップ](JA-Settings-Enhanced-Map)
+
 ## Age of Power
 
 - [シャードガイド](JA-Age-of-Power)

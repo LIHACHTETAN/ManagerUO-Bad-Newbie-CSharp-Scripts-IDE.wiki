@@ -24,6 +24,8 @@
 
 [Vollständige Referenz von C#](DE-CSharp-Complete-Reference)-Konstrukten – Schlüsselwörter, Operatoren und Anweisungen mit separaten vollständigen Beispielen.
 
+- [EnhancedMap: Server, Teilnehmer und gemeinsame Karte](DE-Settings-Enhanced-Map)
+
 ## Age of Power
 
 - [Handbuch zum Shard](DE-Age-of-Power)

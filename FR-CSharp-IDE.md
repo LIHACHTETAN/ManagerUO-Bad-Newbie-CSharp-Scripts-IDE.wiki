@@ -12,7 +12,8 @@ L'éditeur Monaco s'exécute dans le shell Eclipse Theia. Roslyn fournit une vé
 | `.cs` | Un programme C# complet typique avec des espaces de noms et des classes : `ICSharpScript`, `Main` ou des opérateurs de niveau supérieur. |
 | `.csproj` | Projet SDK avec `NuGet`, `ProjectReference` et build/run normal. |
 | `.sln`, `.slnx` | Fichiers texte de l'espace de travail : ouverture et sauvegarde. Ce ne sont pas des scripts autonomes à exécuter. |
-| `.dll` | Bibliothèque via le projet `Reference`/`HintPath` ou la directive de script `#r`. DLL n'est pas exécuté en tant que script et n'est pas enregistré en tant que texte C#. |
+| `.dll` | Une assembly managée possédant un point d’entrée de script peut être exécutée comme artefact. Référencez une bibliothèque sans point d’entrée avec Reference/HintPath ou #r. Après Compile, transférez aussi .dll.csharp.json et les dépendances. |
+| `.cse` | Script protégé : Run fonctionne sans mot de passe ; la protection et la récupération du source par Decrypt demandent un mot de passe. |
 | Autres formats de texte | Créez, ouvrez et enregistrez avec l'extension d'origine, sans être obligé de la renommer en `.csx`. |
 | Formats binaires | Visualisation disponible ou application associée. Ne décodez pas et ne stockez pas de données binaires sous forme de texte C#. |
 
@@ -55,3 +56,8 @@ Client et Full_Client incluent les scripts C# et AutoLoad et partagent une sessi
 <!-- MANAGER-NATIVE-API-OBSERVATION -->
 
 Dans Manager, l’onglet Scripts sous la liste des personnages ouvre le débogage. Le panneau affiche les appels UO natifs réellement exécutés, leurs arguments, résultats et erreurs. Sélectionnez une ligne pour voir les arguments. L’observation démarre à l’ouverture, sans redémarrer le script. Les opérations traitées directement par C#, dont UO.Wait, peuvent ne pas apparaître dans cette liste. La sortie du script reste disponible séparément.
+
+<!-- CSHARP-ENTRY-SELECTION -->
+## Main et le fichier sélectionné
+
+Écrivez les commandes directement dans un fichier .csx. Main désigne son exécution principale dans la liste. Un fichier .cs accepte les instructions de niveau supérieur, static Main ou ICSharpScript. Start, Pause et Stop ciblent le fichier et l’exécution sélectionnés. Pause et Stop sont désactivés pour un fichier chargé qui n’a pas démarré.

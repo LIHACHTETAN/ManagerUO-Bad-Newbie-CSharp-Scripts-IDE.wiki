@@ -24,6 +24,8 @@
 
 [Полный справочник конструкций C#](RU-CSharp-Complete-Reference) — ключевые слова, операторы и директивы с отдельными полными примерами.
 
+- [EnhancedMap: сервер, участники и общая карта](RU-Settings-Enhanced-Map)
+
 ## Age of Power
 
 - [Руководство по шарду](RU-Age-of-Power)

@@ -12,7 +12,8 @@ El editor Monaco se ejecuta en el shell Eclipse Theia. Roslyn proporciona verifi
 | `.cs` | Un típico programa C# completo con espacios de nombres y clases: `ICSharpScript`, `Main` u operadores de nivel superior. |
 | `.csproj` | Proyecto SDK con `NuGet`, `ProjectReference` y compilación/ejecución normal. |
 | `.sln`, `.slnx` | Archivos de texto del espacio de trabajo: abrir y guardar. No son scripts independientes para ejecutar. |
-| `.dll` | Biblioteca a través del proyecto `Reference`/`HintPath` o la directiva de script `#r`. DLL no se ejecuta como script y no se guarda como texto C#. |
+| `.dll` | Un ensamblado administrado con punto de entrada de script puede ejecutarse como artefacto. Una biblioteca sin entrada se referencia con Reference/HintPath o #r. Tras Compile, transfiere también .dll.csharp.json y las dependencias. |
+| `.cse` | Script protegido: Run funciona sin contraseña; la protección y la recuperación del código mediante Decrypt requieren contraseña. |
 | Otros formatos de texto | Cree, abra y guarde con la extensión original, sin verse obligado a cambiarle el nombre a `.csx`. |
 | Formatos binarios | Disponible visualización o aplicación asociada. No decodifique ni almacene datos binarios como texto C#. |
 
@@ -55,3 +56,8 @@ Client y Full_Client incluyen scripts C# y AutoLoad y comparten una sesión con 
 <!-- MANAGER-NATIVE-API-OBSERVATION -->
 
 En Manager, la pestaña Scripts bajo la tabla de personajes abre la depuración. El panel muestra las llamadas UO nativas ejecutadas, sus argumentos, resultados y errores. Selecciona una fila para ver los argumentos. La observación empieza al abrir el panel sin reiniciar el script. Las operaciones gestionadas directamente por C#, incluido UO.Wait, pueden no aparecer en la lista. La salida del script está disponible por separado.
+
+<!-- CSHARP-ENTRY-SELECTION -->
+## Main y el archivo seleccionado
+
+Escribe los comandos directamente en el archivo .csx. Main identifica su ejecución principal en la lista. Un archivo .cs admite instrucciones de nivel superior, static Main o ICSharpScript. Start, Pause y Stop actúan sobre el archivo y la ejecución seleccionados. Pause y Stop se desactivan para un archivo cargado que aún no se ha iniciado.

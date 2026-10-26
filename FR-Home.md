@@ -24,6 +24,8 @@
 
 [Référence complète des constructions C#](FR-CSharp-Complete-Reference) - mots-clés, opérateurs et directives avec des exemples complets séparés.
 
+- [EnhancedMap : serveur, participants et carte partagée](FR-Settings-Enhanced-Map)
+
 ## Age of Power
 
 - [Guide du serveur](FR-Age-of-Power)

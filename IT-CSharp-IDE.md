@@ -12,7 +12,8 @@ L'editor Monaco viene eseguito nella shell Eclipse Theia. Roslyn fornisce contro
 | `.cs` | Un tipico programma C# completo con spazi dei nomi e classi: `ICSharpScript`, `Main` o operatori di livello superiore. |
 | `.csproj` | Progetto SDK con `NuGet`, `ProjectReference` e build/run normale. |
 | `.sln`, `.slnx` | File di testo dell'area di lavoro: apertura e salvataggio. Non sono script autonomi da eseguire. |
-| `.dll` | Libreria tramite progetto `Reference`/`HintPath` o direttiva di script `#r`. DLL non viene eseguito come script e non viene salvato come testo C#. |
+| `.dll` | Un assembly gestito con punto di ingresso dello script può essere eseguito come artefatto. Una libreria senza ingresso si collega tramite Reference/HintPath o #r. Dopo Compile trasferisci anche .dll.csharp.json e le dipendenze. |
+| `.cse` | Script protetto: Run funziona senza password; protezione e recupero del sorgente tramite Decrypt richiedono una password. |
 | Altri formati di testo | Crea, apri e salva con l'estensione originale, senza essere costretto a rinominarlo in `.csx`. |
 | Formati binari | Visualizzazione disponibile o applicazione associata. Non decodificare o memorizzare dati binari come testo C#. |
 
@@ -55,3 +56,8 @@ Client e Full_Client includono gli script C# e AutoLoad e condividono una sessio
 <!-- MANAGER-NATIVE-API-OBSERVATION -->
 
 In Manager, la scheda Script sotto la tabella dei personaggi apre il debug. Il pannello mostra le chiamate UO native effettive con parametri, risultati ed errori. Seleziona una riga per vedere i parametri. L’osservazione parte aprendo il pannello, senza riavviare lo script. Le operazioni gestite direttamente da C#, incluso UO.Wait, potrebbero non apparire nell’elenco. L’output dello script è disponibile separatamente.
+
+<!-- CSHARP-ENTRY-SELECTION -->
+## Main e file selezionato
+
+Scrivi i comandi direttamente nel file .csx. Main identifica l’esecuzione principale nell’elenco. Un file .cs supporta istruzioni di primo livello, static Main o ICSharpScript. Start, Pause e Stop riguardano file ed esecuzione selezionati. Pause e Stop sono disabilitati per un file caricato ma non avviato.

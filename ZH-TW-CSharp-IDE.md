@@ -12,7 +12,8 @@ Monaco 編輯器在 Eclipse Theia shell 中運作。 Roslyn 提供編譯檢查�
 | `.cs` |一個典型的完整 C# 程序，具有命名空間和類別：`ICSharpScript`、`Main` 或頂級運算符。 |
 | `.csproj` |專案 SDK 與 `NuGet`、`ProjectReference` 和正常建置/運作。 |
 | `.sln`、`.slnx` |工作區文字檔：開啟與儲存。它們不是要運行的獨立腳本。 |
-| `.dll` |透過 `Reference`/`HintPath` 專案或`#r` 腳本指令的函式庫。 DLL 不作為腳本運行，也不保存為 C#-文本。 |
+| `.dll` | 具有可執行指令碼進入點的受控組件可作為成品執行。沒有進入點的程式庫使用 Reference/HintPath 或 #r 引用。Compile 後也要一起攜帶 .dll.csharp.json 與相依項目。 |
+| `.cse` | 受保護指令碼：Run 不需要密碼；建立保護與透過 Decrypt 還原原始碼時需要密碼。 |
 |其他文字格式 |使用原始副檔名建立、開啟和儲存，而無需強制將其重新命名為`.csx`。 |
 |二進位格式 |可用檢視或相關應用程式。不要將二進位資料解碼或儲存為C#-文字。 |
 
@@ -55,3 +56,8 @@ Client 和 Full_Client 都支援 C# 腳本及 AutoLoad，並與 Manager 共用�
 <!-- MANAGER-NATIVE-API-OBSERVATION -->
 
 在 Manager 中，角色表格下方的「腳本」分頁可開啟偵錯。面板顯示實際執行的原生 UO 指令、參數、結果及錯誤；選取一列可查看參數。開啟面板即可開始觀察，不必重新啟動腳本。直接由 C# 處理的操作（包括 UO.Wait）可能不會列入。腳本輸出另行顯示。
+
+<!-- CSHARP-ENTRY-SELECTION -->
+## Main 與選取的檔案
+
+在 .csx 中直接撰寫指令。執行清單中的 Main 代表主要執行。一般 .cs 支援最上層陳述式、static Main 或 ICSharpScript。Start、Pause、Stop 作用於選取的檔案與執行；已載入但尚未啟動的檔案無法暫停或停止。

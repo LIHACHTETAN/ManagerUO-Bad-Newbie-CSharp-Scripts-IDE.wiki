@@ -12,7 +12,8 @@ Der Monaco-Editor läuft in der Eclipse Theia-Shell. Roslyn bietet Kompilierungs
 | `.cs` | Ein typisches vollständiges C#-Programm mit Namespaces und Klassen: `ICSharpScript`, `Main` oder Operatoren der obersten Ebene. |
 | `.csproj` | Projekt SDK mit `NuGet`, `ProjectReference` und normalem Build/Run. |
 | `.sln`, `.slnx` | Textdateien im Arbeitsbereich: Öffnen und Speichern. Es handelt sich nicht um eigenständige Skripte, die ausgeführt werden können. |
-| `.dll` | Bibliothek über `Reference`/`HintPath`-Projekt oder `#r`-Skriptanweisung. DLL wird nicht als Skript ausgeführt und nicht als C#-Text gespeichert. |
+| `.dll` | Eine verwaltete Assembly mit ausführbarem Skripteinstieg kann als Artefakt laufen. Bibliotheken ohne Einstieg werden über Reference/HintPath oder #r eingebunden. Übertragen Sie nach Compile auch die .dll.csharp.json und Abhängigkeiten. |
+| `.cse` | Geschütztes Skript: Run benötigt kein Passwort; Schutz und Wiederherstellung des Quelltexts mit Decrypt benötigen ein Passwort. |
 | Andere Textformate | Erstellen, öffnen und speichern Sie mit der ursprünglichen Erweiterung, ohne sie in `.csx` umbenennen zu müssen. |
 | Binärformate | Verfügbare Anzeige oder zugehörige Anwendung. Binäre Daten nicht als C#-Text dekodieren oder speichern. |
 
@@ -55,3 +56,8 @@ Client und Full_Client enthalten C#-Skripte und AutoLoad und verwenden mit Manag
 <!-- MANAGER-NATIVE-API-OBSERVATION -->
 
 In Manager öffnet der Tab Skripte unter der Charaktertabelle die Fehlersuche. Die Ansicht zeigt tatsächlich ausgeführte native UO-Befehle, Parameter, Ergebnisse und Fehler. Wählen Sie eine Zeile für die Parameter. Die Beobachtung beginnt beim Öffnen ohne Skriptneustart. Direkt in C# behandelte Vorgänge, darunter UO.Wait, erscheinen möglicherweise nicht in dieser Liste. Die Skriptausgabe ist separat verfügbar.
+
+<!-- CSHARP-ENTRY-SELECTION -->
+## Main und die gewählte Datei
+
+Schreiben Sie Befehle direkt in eine .csx-Datei. Main bezeichnet in der Ausführungsliste den Hauptlauf. .cs unterstützt Anweisungen auf oberster Ebene, static Main oder ICSharpScript. Start, Pause und Stop betreffen Datei und Lauf der aktuellen Auswahl. Bei einer geladenen, noch nicht gestarteten Datei sind Pause und Stop deaktiviert.

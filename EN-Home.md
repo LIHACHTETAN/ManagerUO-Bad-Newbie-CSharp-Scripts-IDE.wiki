@@ -24,6 +24,8 @@
 
 [Complete reference of C#](EN-CSharp-Complete-Reference) constructs - keywords, operators and directives with separate complete examples.
 
+- [EnhancedMap: server, participants and shared map](EN-Settings-Enhanced-Map)
+
 ## Age of Power
 
 - [Shard guide](EN-Age-of-Power)

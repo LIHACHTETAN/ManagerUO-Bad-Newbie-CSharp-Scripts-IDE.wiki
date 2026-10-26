@@ -34,6 +34,8 @@
 
 [Усі доступні мови](Languages)
 
+- [EnhancedMap: сервер, учасники та спільна карта](Settings-Enhanced-Map)
+
 ## Age of Power
 
 - [Довідник шарду Age of Power](Age-of-Power)

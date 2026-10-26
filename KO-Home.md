@@ -24,6 +24,8 @@
 
 [C#](KO-CSharp-Complete-Reference) 구성에 대한 전체 참조 - 별도의 완전한 예가 포함된 키워드, 연산자 및 지시어.
 
+- [EnhancedMap: 서버, 참가자와 공유 지도](KO-Settings-Enhanced-Map)
+
 ## Age of Power
 
 - [샤드 안내](KO-Age-of-Power)

@@ -12,7 +12,8 @@ The Monaco editor runs in the Eclipse Theia shell. Roslyn provides compilation c
 | `.cs` | A typical complete C# program with namespaces and classes: `ICSharpScript`, `Main` or top-level operators. |
 | `.csproj` | Project SDK with `NuGet`, `ProjectReference` and normal build/run. |
 | `.sln`, `.slnx` | Workspace text files: opening and saving. They are not standalone scripts to run. |
-| `.dll` | Library via `Reference`/`HintPath` project or `#r` script directive. DLL is not run as a script and is not saved as C#-text. |
+| `.dll` | A managed assembly with a runnable script entry point can run as an artifact. Reference a library without an entry point through `Reference`/`HintPath` or `#r`. After Compile, transfer its `.dll.csharp.json` and dependencies too. |
+| `.cse` | Protected script: Run works without a password; a password is required to create protection and recover source through Decrypt. |
 | Other text formats | Create, open and save with the original extension, without being forced to rename it to `.csx`. |
 | Binary formats | Available viewing or associated application. Do not decode or store binary data as C#-text. |
 
@@ -55,3 +56,8 @@ Client and Full_Client include C# scripts and AutoLoad and share a session with 
 <!-- MANAGER-NATIVE-API-OBSERVATION -->
 
 In Manager, the Scripts tab beneath the character table opens debugging. The panel shows actual native UO command calls, arguments, results and errors; select a row to inspect its arguments. Observation starts when the panel opens without restarting the script. Operations handled directly by C#, including UO.Wait, may not appear in this list. Script output is available separately.
+
+<!-- CSHARP-ENTRY-SELECTION -->
+## Main and the selected file
+
+Write commands directly in a `.csx` file. The Main label in the run list identifies its main execution. A `.cs` file supports top-level statements, conventional static Main or ICSharpScript. Start, Pause and Stop target the selected file and run. Pause and Stop are disabled for a loaded file that has not started.

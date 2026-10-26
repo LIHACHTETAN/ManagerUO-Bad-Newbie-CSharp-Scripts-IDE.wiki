@@ -24,6 +24,8 @@
 
 [C#](ZH-TW-CSharp-Complete-Reference) 建構的完整參考 - 關鍵字、運算子和指令以及單獨的完整範例。
 
+- [EnhancedMap：伺服器、參與者與共用地圖](ZH-TW-Settings-Enhanced-Map)
+
 ## Age of Power
 
 - [遊戲伺服器指南](ZH-TW-Age-of-Power)

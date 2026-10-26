@@ -1,0 +1,70 @@
+[Українська](Settings-Enhanced-Map) · [Русский](RU-Settings-Enhanced-Map) · [English](EN-Settings-Enhanced-Map) · [Deutsch](DE-Settings-Enhanced-Map) · [Français](FR-Settings-Enhanced-Map) · [Italiano](IT-Settings-Enhanced-Map) · [Español](ES-Settings-Enhanced-Map) · [繁體中文](ZH-TW-Settings-Enhanced-Map) · [日本語](JA-Settings-Enhanced-Map) · [한국어](KO-Settings-Enhanced-Map)
+
+# EnhancedMap：伺服器、參與者與共用地圖
+
+Manager、Full_Client 與 Client 的內建地圖可連線至相容的 EnhancedMap 伺服器。三個程式共用伺服器設定與地圖資料。在 Manager 選取角色後，由該角色的遊戲工作階段持有地圖連線；關閉遊戲畫面後仍可繼續運作。
+
+## 連線
+
+1. 開啟地圖的連線區域，新增伺服器設定。
+2. 輸入設定名稱、位址、連接埠及地圖伺服器使用者名稱並儲存。常見連接埠為 8887，請依伺服器設定填寫。
+3. 輸入密碼並連線。帳號資料由地圖伺服器管理員提供。
+4. 視需要啟用記住密碼、自動連線及斷線重連，並設定重試間隔。
+
+## 參與者、鏡頭與訊息
+
+- 清單顯示同一伺服器房間的使用者，並分別顯示收到的生命、耐力與魔力。
+- 顯示於地圖會將目標置中；追蹤會讓地圖鏡頭跟隨參與者。要移動角色，請使用地圖的移動操作。
+- 聊天將文字傳送給參與者。共用標記包含座標、地圖與說明；可以刪除自己的標記。
+- 警示傳送座標。Panic 會在角色更新中啟用求助旗標，直到關閉、離開遊戲世界或切換連線。
+- 使用者離開遊戲後仍可連線至地圖伺服器；重設為 0,0 的位置不會繪製標記。
+
+## 儲存與相容性
+
+伺服器設定儲存於 `Game Manager/Enhanced Map/connections.json`。連線密碼受目前 Windows 使用者保護，並放在同一可攜式資料夾。移至另一台電腦後請重新輸入密碼。伺服器設定為共用資料，選取的伺服器則屬於各角色設定。
+
+支援 EnhancedMap 二進位通訊協定 2 與 3。不相容的伺服器會顯示原因與解決方式。協定文字採用 Latin-1，請替換不支援的字元。可在地圖資料區匯入 Definitions、Icon 與 Maps；無效圖片會顯示個別診斷。
+
+## 伺服器指令
+
+最低權限 1 為房間管理員，2 為伺服器管理員。adduser、addroom、setpassword 與 setroompassword 的密碼填入獨立遮罩欄位，不包含在下表文字參數中。權限由伺服器檢查。
+
+| 指令 | 文字參數 | 最低權限 |
+| --- | --- | --- |
+| `adduser` | 使用者 房間 等級 | 1 |
+| `removeuser` | 使用者 | 1 |
+| `addroom` | 房間 | 2 |
+| `removeroom` | 房間 | 2 |
+| `setpassword` | 使用者 | 1 |
+| `setroom` | 使用者 房間 | 2 |
+| `allusersonline` | — | 2 |
+| `userinfo` | 使用者 | 2 |
+| `kick` | 使用者 | 1 |
+| `ban` | 使用者 | 1 |
+| `enableuser` | 使用者 | 1 |
+| `allusersinroom` | 房間（選填） | 1 |
+| `allusers` | — | 2 |
+| `statistics` | — | 2 |
+| `setprivileges` | 使用者 等級 | 2 |
+| `setloginsys` | 0 或 1 | 2 |
+| `setroompassword` | 房間 | 2 |
+| `getroompassword` | 房間 | 2 |
+| `allrooms` | — | 2 |
+| `getport` | — | 2 |
+| `setkicktime` | 秒數 | 2 |
+| `setmaxusersconnection` | 數量 | 2 |
+| `sendmsg` | 訊息 | 2 |
+
+sendmsg 是否可用取決於伺服器版本。房間規則、帳號及支援指令也由伺服器決定。
+
+## C# 座標範例
+
+以下是已連線角色可執行的完整簡短 .csx 範例，不需要宣告 Main。
+
+```csharp
+var characterX = UO.GetX("self");
+var characterY = UO.GetY("self");
+UO.Print($"X={characterX}; Y={characterY}");
+```
+
+[UO.GetX](ZH-TW-UO-Topic-world-geometry#uo-getx) · [UO.GetY](ZH-TW-UO-Topic-world-geometry#uo-gety) · [C# Scripts IDE](ZH-TW-CSharp-IDE)
