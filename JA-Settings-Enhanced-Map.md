@@ -67,4 +67,4 @@ var characterY = UO.GetY("self");
 UO.Print($"X={characterX}; Y={characterY}");
 ```
 
-[UO.GetX](JA-UO-Topic-world-geometry#uo-getx) · [UO.GetY](JA-UO-Topic-world-geometry#uo-gety) · [C# Scripts IDE](JA-CSharp-IDE)
+[UO.GetX](JA-UO-Topic-world-geometry#uogetx) · [UO.GetY](JA-UO-Topic-world-geometry#uogety) · [C# Scripts IDE](JA-CSharp-IDE)
