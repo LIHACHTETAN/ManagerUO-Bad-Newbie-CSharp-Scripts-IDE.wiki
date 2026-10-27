@@ -57,3 +57,15 @@ Más detalles:
 - [Configuración y perfiles](ES-Settings-and-Profiles)
 
 [Inicio](ES-Home) · [C#](ES-CSharp-Language-Manual) · [IDE](ES-CSharp-IDE) · [API](ES-Runtime-API-Alphabetical-Index) · [Ejemplos](ES-Examples-and-Recipes)
+
+## Indicadores de vendas y pociones
+
+Abre Options → Bad Newbie → Indicadores de vendas y pociones para activarlos y elegir colores y duraciones. La posición común se configura arriba en Indicadores de lanzamiento → Posición de mi indicador: izquierda, derecha, arriba o abajo. La longitud 0 oculta todas las barras. Las barras activas y sus etiquetas quedan separadas.
+
+La venda inicia la estimación de curación tras seleccionar al paciente. La poción muestra el uso durante el tiempo configurado. Ambas funcionan sin un hechizo activo. Manager guarda los mismos ajustes Bad Newbie para el perfil seleccionado.
+
+## Casas de jugadores en el mapa
+
+Activa Loaded house footprints en el menú del mapa del cliente, o Casas cargadas en Manager. Los contornos de casas normales y personalizadas recibidas del servidor incluyen huecos interiores y cambios de forma. Los dos mapas comparten estos datos.
+
+Las casas lejanas que el servidor aún no ha enviado son desconocidas. La conexión EnhancedMap intercambia datos compatibles de los participantes; no descarga automáticamente todas las casas del mundo.

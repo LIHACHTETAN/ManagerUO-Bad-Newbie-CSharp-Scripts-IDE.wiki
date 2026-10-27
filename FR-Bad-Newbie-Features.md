@@ -57,3 +57,15 @@ Plus de détails :
 - [Paramètres et profils](FR-Settings-and-Profiles)
 
 [Accueil](FR-Home) · [C#](FR-CSharp-Language-Manual) · [IDE](FR-CSharp-IDE) · [API](FR-Runtime-API-Alphabetical-Index) · [Exemples](FR-Examples-and-Recipes)
+
+## Indicateurs de bandage et de potion
+
+Ouvrez Options → Bad Newbie → Indicateurs de bandage et de potion pour régler activation, couleurs et durées. Leur position commune se règle au-dessus dans Indicateurs de sort → Position de mon indicateur : gauche, droite, dessus ou dessous. Une longueur de 0 masque toutes les barres. Les barres actives et leurs libellés sont séparés.
+
+Le bandage commence après le choix du patient et estime la durée des soins. La potion affiche l’utilisation pendant la durée choisie. Les deux fonctionnent sans sort actif. Manager enregistre les mêmes paramètres Bad Newbie pour le profil sélectionné.
+
+## Maisons de joueurs sur la carte
+
+Activez Loaded house footprints dans le menu contextuel de la carte du client, ou Maisons chargées dans Manager. Les contours des maisons classiques et personnalisées reçues du serveur incluent les espaces intérieurs et les changements de forme. Les deux cartes partagent ces données.
+
+Les maisons lointaines que le serveur n’a pas encore transmises sont inconnues. Une connexion EnhancedMap échange les données prises en charge des participants ; elle ne télécharge pas automatiquement toutes les maisons du monde.

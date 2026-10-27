@@ -57,3 +57,15 @@ More details:
 - [Settings and profiles](EN-Settings-and-Profiles)
 
 [Home](EN-Home) · [C#](EN-CSharp-Language-Manual) · [IDE](EN-CSharp-IDE) · [API](EN-Runtime-API-Alphabetical-Index) · [Examples](EN-Examples-and-Recipes)
+
+## Bandage and potion indicators
+
+Open Options → Bad Newbie → Bandage and potion indicators to enable the bars and choose colors and display times. Their shared position is configured above in Cast indicators → My indicator position: Left, Right, Above or Below. Length 0 hides all bars. Active bars and captions occupy separate positions.
+
+The bandage timer begins after selecting a patient and estimates healing time. The potion bar displays item use for the configured duration. Both bars work independently while no spell is being cast. Manager exposes the same controls in Bad Newbie settings and saves them for the selected profile.
+
+## Player-built houses on the map
+
+Enable Loaded house footprints in the client map context menu, or Loaded houses in Manager. The maps show outlines of regular and custom houses received from the game server, including internal holes and shape updates. The client map and Manager share this house information.
+
+The map cannot know distant houses the server has not sent to the client. Connecting to an EnhancedMap server exchanges supported participant data; it does not automatically download every house in the game world.

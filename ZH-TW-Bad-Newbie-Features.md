@@ -57,3 +57,15 @@
 - [設定與設定檔](ZH-TW-Settings-and-Profiles)
 
 [家](ZH-TW-Home) · [C#](ZH-TW-CSharp-Language-Manual) · [IDE](ZH-TW-CSharp-IDE) · [API](ZH-TW-Runtime-API-Alphabetical-Index) · [範例](ZH-TW-Examples-and-Recipes)
+
+## 繃帶與藥水指示條
+
+在 Options → Bad Newbie → 繃帶與藥水指示條設定啟用、顏色和顯示時間。共用位置在上方的施法指示條 → 我的指示條位置設定，可選左、右、上、下。長度 0 會隱藏全部指示條。作用中的指示條和文字會分開顯示。
+
+選擇治療對象後，繃帶指示條開始估算治療時間；藥水指示條依設定時間顯示物品使用。沒有施法時，兩者也可獨立顯示。Manager 的 Bad Newbie 設定提供相同選項，並儲存至所選設定檔。
+
+## 地圖上的玩家房屋
+
+在客戶端地圖選單啟用 Loaded house footprints，或在 Manager 啟用已載入房屋。地圖會顯示遊戲伺服器已傳送的標準與自訂房屋輪廓，包括內部空洞和形狀更新。兩個地圖共用這些房屋資料。
+
+伺服器尚未傳送的遠處房屋無法得知。EnhancedMap 連線可交換支援的參與者資料，但不會自動下載整個遊戲世界的房屋。

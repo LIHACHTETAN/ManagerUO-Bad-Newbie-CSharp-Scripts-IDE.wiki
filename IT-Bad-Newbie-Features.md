@@ -57,3 +57,15 @@ Maggiori dettagli:
 - [Impostazioni e Profili](IT-Settings-and-Profiles)
 
 [Home](IT-Home) · [C#](IT-CSharp-Language-Manual) · [IDE](IT-CSharp-IDE) · [API](IT-Runtime-API-Alphabetical-Index) · [Esempi](IT-Examples-and-Recipes)
+
+## Indicatori di bende e pozioni
+
+Apri Options → Bad Newbie → Indicatori di bende e pozioni per attivazione, colori e durate. La posizione comune si imposta sopra in Indicatori di lancio → Posizione del mio indicatore: sinistra, destra, sopra o sotto. La lunghezza 0 nasconde tutte le barre. Barre attive e didascalie rimangono separate.
+
+La benda avvia la stima del tempo di cura dopo la scelta del paziente. La pozione mostra l’uso per la durata impostata. Entrambe funzionano senza un incantesimo attivo. Manager salva gli stessi parametri Bad Newbie nel profilo selezionato.
+
+## Case dei giocatori sulla mappa
+
+Attiva Loaded house footprints nel menu della mappa del client, oppure Case caricate in Manager. I contorni delle case normali e personalizzate ricevute dal server includono vuoti interni e modifiche della forma. Le due mappe condividono questi dati.
+
+Le case lontane non ancora trasmesse dal server sono sconosciute. Una connessione EnhancedMap scambia i dati supportati dei partecipanti e non scarica automaticamente tutte le case del mondo.

@@ -57,3 +57,15 @@ Weitere Details:
 - [Einstellungen und Profile](DE-Settings-and-Profiles)
 
 [Home](DE-Home) · [C#](DE-CSharp-Language-Manual) · [IDE](DE-CSharp-IDE) · [API](DE-Runtime-API-Alphabetical-Index) · [Beispiele](DE-Examples-and-Recipes)
+
+## Verband- und Trankindikatoren
+
+Unter Options → Bad Newbie → Verband- und Trankindikatoren lassen sich die Balken, Farben und Anzeigedauern einstellen. Die gemeinsame Position steht darüber unter Zauberindikatoren → Position meines Indikators: links, rechts, oben oder unten. Länge 0 blendet alle Balken aus. Aktive Balken und Beschriftungen bleiben getrennt.
+
+Der Verbandtimer beginnt nach der Patientenauswahl und schätzt die Heilzeit. Der Trankbalken zeigt die Gegenstandsbenutzung für die eingestellte Dauer. Beide funktionieren auch ohne aktiven Zauber. Manager speichert dieselben Einstellungen für das gewählte Profil unter Bad Newbie.
+
+## Spielerhäuser auf der Karte
+
+Aktivieren Sie Loaded house footprints im Kontextmenü der Clientkarte bzw. Geladene Häuser in Manager. Normale und selbst gestaltete Häuser werden mit den vom Spielserver erhaltenen Umrissen, Innenlöchern und Formänderungen angezeigt. Beide Karten verwenden dieselben Hausdaten.
+
+Entfernte, noch nicht vom Server übermittelte Häuser sind unbekannt. Eine EnhancedMap-Verbindung tauscht unterstützte Teilnehmerdaten aus und lädt nicht automatisch alle Häuser der Spielwelt.
