@@ -103,3 +103,56 @@ int CalculateTotal()
 
 UO.Print(CalculateTotal());
 ~~~
+
+
+<!-- CSHARP-RUNNING-AND-PROCEDURES -->
+## Large files and value inspection
+
+`.cs` and `.csproj` remain ordinary, complete C#. When repeated variable snapshots would expand generated code excessively, only optional value capture is omitted. This lighter mode retains execution checkpoints, breakpoints and Pause/Step/Stop; it does not limit source length, syntax or execution. Locals and fields may be unavailable, and values from an earlier run are not substituted. Shared UO globals through `UO.SetGlobal`/`UO.GetGlobal` are independent and remain available.
+
+## Reading an error
+
+Problems, editor hover and the extended message retain the genuine error code and text, file, line and column. Causes, supportable expectations and examples use the selected language. A token is shown only when a matching source snapshot is available; the current editor line may already differ from the checked source. An example illustrates an error category and is not a guaranteed automatic repair. Native failures retain their origin; mentioning `CSxxxx` in a message does not turn one into a compiler error.
+
+## Explicitly opened scripts
+
+An explicitly loaded nested file retains its runnable Main entry after catalogue refresh. Workspace indexing alone does not load or execute other documents. Refreshing the catalogue is not an unload command.
+
+## Two independent procedure settings
+
+The Manager profile and script-set editors expose two independent settings. **Do not run scripts simultaneously** rejects a concurrent procedure launch while global exclusion applies; it is not a per-file queue.
+
+**Run only one named procedure per file** is off by default. When enabled, independent named procedures from one file wait for the current procedure to finish; other files have separate queues. Global exclusion may additionally reject a file or procedure launch. Main remains the controller; ordinary C# method calls, async and Task are unchanged.
+
+If the logical execution flow already owns this file’s slot, a nested named start reports an explicit settings conflict instead of waiting on itself. This also applies across await and Task.Run. Call an ordinary C# method, start the next procedure through Main after its parent finishes, or disable the option. Stop requests cancellation of active and waiting procedures.
+
+Complete `.csx` example. Enable the per-file option for Healing followed by Weapon. Main keeps the registrations alive until both procedures finish. Every using var is inside the block, as required by this C# script format.
+
+~~~csharp
+{
+    using var healing = Callbacks.Register("Healing", async _ =>
+    {
+        UO.Print("healing-start");
+        await WaitAsync(200);
+        UO.Print("healing-end");
+    });
+    using var weapon = Callbacks.Register("Weapon", _ =>
+    {
+        UO.Print("weapon");
+        return System.Threading.Tasks.Task.CompletedTask;
+    });
+
+    UO.Exec("Healing");
+    UO.Exec("Weapon");
+    while (UO.FunRunning("Healing") != 0 || UO.FunRunning("Weapon") != 0)
+    {
+        await WaitAsync(10);
+    }
+}
+~~~
+
+## Standalone C# language examples
+
+The local Client and Full_Client source projects contain 22 readable standalone programs in `Project_Client/tests/CSharpLanguageSemantics/Scripts` and `Project_Full/tests/CSharpLanguageSemantics/Scripts`. Expected results are in `language-cases.json`. The matrix has 88 cases: source or serialized compiled form, each with observation on and off. These are concrete language examples, not a claim that every possible program or the whole .NET API has been verified.
+
+<!-- /CSHARP-RUNNING-AND-PROCEDURES -->

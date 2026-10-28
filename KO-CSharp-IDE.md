@@ -103,3 +103,56 @@ int CalculateTotal()
 
 UO.Print(CalculateTotal());
 ~~~
+
+
+<!-- CSHARP-RUNNING-AND-PROCEDURES -->
+## 큰 파일과 값 검사
+
+`.cs`와 `.csproj`는 일반적인 완전한 C#으로 유지됩니다. 반복된 변수 스냅샷이 생성 코드를 지나치게 늘리는 경우 선택적인 값 캡처만 생략합니다. 이 경량 모드는 실행 검사점, 중단점 및 Pause/Step/Stop을 유지하며 소스 길이, 구문 또는 실행을 제한하지 않습니다. 지역 변수와 필드를 표시할 수 없을 수 있지만 이전 실행의 값으로 대신하지 않습니다. `UO.SetGlobal`/`UO.GetGlobal`을 통한 공유 UO 값은 독립적으로 계속 사용할 수 있습니다.
+
+## 오류 읽기
+
+Problems, 편집기 도움말 및 확장 메시지는 실제 오류 코드와 원문, 파일, 줄, 열을 유지합니다. 원인, 근거 있는 예상 항목, 예제는 선택한 언어로 표시됩니다. 일치하는 소스 스냅샷이 있을 때만 토큰을 표시하며 현재 편집기 줄은 검사 당시와 달라졌을 수 있습니다. 예제는 오류 유형을 설명할 뿐 자동 수정을 보장하지 않습니다. 네이티브 오류는 원래 출처를 유지하며 메시지에 `CSxxxx`가 있다고 컴파일러 오류가 되지 않습니다.
+
+## 명시적으로 연 스크립트
+
+명시적으로 불러온 하위 폴더 파일은 카탈로그 새로 고침 후에도 실행 가능한 Main 항목을 유지합니다. 작업 영역 인덱싱만으로 다른 문서를 불러오거나 실행하지 않습니다. 카탈로그 새로 고침은 불러오기 해제 명령이 아닙니다.
+
+## 서로 독립적인 두 가지 프로시저 설정
+
+Manager의 프로필 및 스크립트 모음 편집기에는 두 가지 독립적인 설정이 있습니다. **스크립트를 동시에 실행하지 않음**는 전역 배타 실행이 적용되는 동안 동시 시작을 거부하며 파일별 대기열이 아닙니다.
+
+**파일마다 명명된 프로시저 하나만 실행**는 기본적으로 꺼져 있습니다. 켜면 같은 파일에서 독립적으로 시작한 명명된 프로시저가 현재 프로시저의 종료를 기다립니다. 다른 파일에는 별도의 대기열이 있습니다. 전역 배타 실행은 파일이나 프로시저의 시작을 추가로 거부할 수도 있습니다. Main은 제어 역할을 유지하며 일반 C# 메서드 호출, async 및 Task는 변경되지 않습니다.
+
+논리 실행 흐름이 이미 이 파일의 실행 자리를 보유한다면 중첩된 명명 시작은 자기 자신을 기다리는 대신 명확한 설정 충돌을 알립니다. await와 Task.Run을 거쳐도 같습니다. 일반 C# 메서드를 호출하거나 부모가 끝난 뒤 Main에서 다음 프로시저를 시작하거나 이 옵션을 끄세요. Stop은 실행 중이거나 대기 중인 프로시저의 취소를 요청합니다.
+
+완전한 `.csx` 예제입니다. 파일별 옵션을 켜면 Healing 다음에 Weapon이 실행됩니다. 두 프로시저가 끝날 때까지 Main이 등록을 유지합니다. `.csx`에서 올바른 리소스 범위를 유지하도록 모든 using var를 블록 안에 둡니다.
+
+~~~csharp
+{
+    using var healing = Callbacks.Register("Healing", async _ =>
+    {
+        UO.Print("healing-start");
+        await WaitAsync(200);
+        UO.Print("healing-end");
+    });
+    using var weapon = Callbacks.Register("Weapon", _ =>
+    {
+        UO.Print("weapon");
+        return System.Threading.Tasks.Task.CompletedTask;
+    });
+
+    UO.Exec("Healing");
+    UO.Exec("Weapon");
+    while (UO.FunRunning("Healing") != 0 || UO.FunRunning("Weapon") != 0)
+    {
+        await WaitAsync(10);
+    }
+}
+~~~
+
+## 독립적인 C# 언어 예제
+
+로컬 Client 및 Full_Client 소스 프로젝트의 `Project_Client/tests/CSharpLanguageSemantics/Scripts`와 `Project_Full/tests/CSharpLanguageSemantics/Scripts`에는 읽기 쉬운 독립 프로그램22개가 있습니다. 예상 결과는 `language-cases.json`에 있습니다. 소스 또는 직렬화된 컴파일 형식을 관찰 켜기/끄기와 조합하여88개 사례를 구성합니다. 이는 구체적인 언어 예제이며 가능한 모든 프로그램이나 전체 .NET API를 검증했다는 뜻은 아닙니다.
+
+<!-- /CSHARP-RUNNING-AND-PROCEDURES -->

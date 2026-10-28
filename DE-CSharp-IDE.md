@@ -103,3 +103,56 @@ int CalculateTotal()
 
 UO.Print(CalculateTotal());
 ~~~
+
+
+<!-- CSHARP-RUNNING-AND-PROCEDURES -->
+## Große Dateien und Werteinspektion
+
+`.cs` und `.csproj` bleiben normales, vollständiges C#. Würden wiederholte Variablenaufnahmen den erzeugten Code übermäßig vergrößern, entfällt nur die optionale Werterfassung. Dieser Modus behält Ausführungskontrollpunkte, Haltepunkte und Pause/Step/Stop bei; Quelllänge, Syntax und Ausführung werden nicht begrenzt. Locals und Felder können fehlen; Werte eines früheren Laufs werden nicht eingesetzt. Gemeinsame UO-Werte über `UO.SetGlobal`/`UO.GetGlobal` bleiben unabhängig verfügbar.
+
+## Eine Fehlermeldung lesen
+
+Problems, Editorhinweise und die erweiterte Meldung behalten den tatsächlichen Fehlercode und Text sowie Datei, Zeile und Spalte. Ursachen, belegbare Erwartungen und Beispiele erscheinen in der gewählten Sprache. Ein Token wird nur mit passender Quellaufnahme gezeigt; die aktuelle Editorzeile kann bereits abweichen. Ein Beispiel erläutert eine Fehlerkategorie und ist keine garantierte automatische Korrektur. Native Fehler behalten ihren Ursprung; eine Erwähnung von `CSxxxx` macht daraus keinen Compilerfehler.
+
+## Ausdrücklich geöffnete Skripte
+
+Eine ausdrücklich geladene Datei in einem Unterordner behält ihren ausführbaren Main-Eintrag nach einer Katalogaktualisierung. Die Arbeitsbereichsindizierung lädt oder startet allein keine anderen Dokumente. Eine Katalogaktualisierung ist kein Entladebefehl.
+
+## Zwei unabhängige Prozeduroptionen
+
+Die Manager-Editoren für Profil und Skriptsatz bieten zwei unabhängige Optionen. **Skripte nicht gleichzeitig ausführen** lehnt einen gleichzeitigen Prozedurstart ab, solange der globale Ausschluss gilt; dies ist keine Warteschlange pro Datei.
+
+**Nur eine benannte Prozedur pro Datei** ist standardmäßig ausgeschaltet. Aktiviert warten unabhängige benannte Prozeduren derselben Datei auf das Ende der aktuellen Prozedur; andere Dateien haben eigene Warteschlangen. Der globale Ausschluss kann einen Datei- oder Prozedurstart zusätzlich ablehnen. Main bleibt die Steuerung; normale C#-Methodenaufrufe, async und Task bleiben unverändert.
+
+Besitzt der logische Ablauf bereits den Platz dieser Datei, meldet ein verschachtelter benannter Start einen verständlichen Einstellungskonflikt, statt auf sich selbst zu warten. Dies gilt auch über await und Task.Run hinweg. Rufen Sie eine normale C#-Methode auf, starten Sie die nächste Prozedur nach Ende der übergeordneten über Main oder schalten Sie die Option aus. Stop fordert den Abbruch aktiver und wartender Prozeduren an.
+
+Vollständiges `.csx`-Beispiel. Aktivieren Sie die Dateioption für die Reihenfolge Healing, danach Weapon. Main hält beide Registrierungen bis zum Abschluss offen. Jedes using var steht innerhalb des Blocks, wie dieses C#-Skriptformat verlangt.
+
+~~~csharp
+{
+    using var healing = Callbacks.Register("Healing", async _ =>
+    {
+        UO.Print("healing-start");
+        await WaitAsync(200);
+        UO.Print("healing-end");
+    });
+    using var weapon = Callbacks.Register("Weapon", _ =>
+    {
+        UO.Print("weapon");
+        return System.Threading.Tasks.Task.CompletedTask;
+    });
+
+    UO.Exec("Healing");
+    UO.Exec("Weapon");
+    while (UO.FunRunning("Healing") != 0 || UO.FunRunning("Weapon") != 0)
+    {
+        await WaitAsync(10);
+    }
+}
+~~~
+
+## Eigenständige C#-Sprachbeispiele
+
+Die lokalen Client- und Full_Client-Quellprojekte enthalten 22 lesbare eigenständige Programme unter `Project_Client/tests/CSharpLanguageSemantics/Scripts` und `Project_Full/tests/CSharpLanguageSemantics/Scripts`. Erwartete Ergebnisse stehen in `language-cases.json`. Die Matrix enthält 88 Fälle: Quelltext oder serialisierte kompilierte Form, jeweils mit ein- und ausgeschalteter Beobachtung. Dies sind konkrete Sprachbeispiele, keine Bestätigung aller möglichen Programme oder der gesamten .NET-API.
+
+<!-- /CSHARP-RUNNING-AND-PROCEDURES -->

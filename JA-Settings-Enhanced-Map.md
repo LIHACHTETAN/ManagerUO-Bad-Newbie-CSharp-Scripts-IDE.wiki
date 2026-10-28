@@ -72,3 +72,14 @@ UO.Print($"X={characterX}; Y={characterY}");
 ## Manager の地図操作
 
 ボタン、設定、接続、マーカー、座標、距離は地図の上部にまとめられています。地図は操作欄の下から表示されます。幅の狭いウィンドウでは操作欄が折り返され、高さが足りない場合は上部をスクロールできます。メニューとパネルは地図の表示範囲内に収まり、Manager のタブと独立ウィンドウの両方で使用できます。
+
+
+<!-- ENHANCEDMAP-CONTEXT-ENTRY -->
+## グラフィカルクライアントで EnhancedMap を開く
+
+Client または Full_Client の地図内を右クリックし、コンテキストメニューの中央付近にある **EnhancedMap サーバー** を選択します。従来の接続、参加者、チャット、マーカー、コマンドの画面が開きます。再選択すると既存の画面を前面に出します。地図に重なる独立ボタンは削除されました。Manager の地図上部の操作は従来どおりです。
+
+<!-- OPTIONS-ACCEPTANCE-PENDING -->
+その他の Options ページとボタンの全面的な確認は、まだ完了が確認されていません。
+<!-- /OPTIONS-ACCEPTANCE-PENDING -->
+<!-- /ENHANCEDMAP-CONTEXT-ENTRY -->

@@ -72,3 +72,14 @@ UO.Print($"X={characterX}; Y={characterY}");
 ## Manager 地圖控制項
 
 按鈕、選項、連線、標記、座標與距離集中在地圖上方。地圖畫布位於控制列下方。視窗較窄時控制項會換行；高度不足時可捲動上方控制列。選單與面板限制在地圖的可見範圍內，適用於 Manager 分頁與獨立視窗。
+
+
+<!-- ENHANCEDMAP-CONTEXT-ENTRY -->
+## 在圖形客戶端開啟 EnhancedMap
+
+在 Client 或 Full_Client 的地圖內按滑鼠右鍵，於快顯功能表中間選取 **EnhancedMap 伺服器**。這會開啟既有的連線、參與者、聊天、標記及命令視窗；再次選取會將該視窗移到最上層。覆蓋在地圖上的獨立按鈕已移除。Manager 地圖上方的控制項仍按原方式運作。
+
+<!-- OPTIONS-ACCEPTANCE-PENDING -->
+尚未確認其他 Options 頁面及按鈕已完成全面檢查。
+<!-- /OPTIONS-ACCEPTANCE-PENDING -->
+<!-- /ENHANCEDMAP-CONTEXT-ENTRY -->

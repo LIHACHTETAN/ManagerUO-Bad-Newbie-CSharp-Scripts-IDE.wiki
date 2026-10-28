@@ -103,3 +103,56 @@ int CalculateTotal()
 
 UO.Print(CalculateTotal());
 ~~~
+
+
+<!-- CSHARP-RUNNING-AND-PROCEDURES -->
+## 大きなファイルと値の確認
+
+`.cs` と `.csproj` は通常の完全な C# のままです。変数のスナップショットを繰り返すと生成コードが過度に増える場合、省略するのは任意の値取得だけです。この軽量モードでも実行チェックポイント、ブレークポイント、Pause/Step/Stop は維持され、ソースの長さ・構文・実行は制限されません。ローカル変数やフィールドを表示できない場合がありますが、前回の実行値で代用しません。`UO.SetGlobal`/`UO.GetGlobal` による共有 UO 値は独立して利用できます。
+
+## エラーの読み方
+
+Problems、エディターのヒント、詳細メッセージには、実際のエラーコードと原文、ファイル、行、列が保持されます。原因、根拠のある期待内容、例は選択した言語で表示されます。対応するソースのスナップショットがある場合のみトークンを表示します。現在の編集行は検査時から変わっている可能性があります。例はエラーの種類を説明するもので、自動修正を保証しません。ネイティブエラーは元の種類を保ち、文中に `CSxxxx` があってもコンパイラーエラーにはなりません。
+
+## 明示的に開いたスクリプト
+
+明示的に読み込んだサブフォルダーのファイルは、カタログ更新後も実行可能な Main を保持します。ワークスペースの索引作成だけで他の文書を読み込んだり実行したりしません。カタログ更新は読み込み解除の命令ではありません。
+
+## 独立した2つのプロシージャ設定
+
+Manager のプロファイルとスクリプトセットの編集画面には、独立した2つの設定があります。**スクリプトを同時に実行しない** は全体の排他が有効な間、並行する起動を拒否します。ファイル別の待ち行列ではありません。
+
+**ファイルごとに名前付きプロシージャを1つだけ実行** は初期状態では無効です。有効にすると、同じファイルから独立して起動した名前付きプロシージャは、実行中のものが終わるまで待ちます。他のファイルには別の待ち行列があります。全体の排他により、ファイルやプロシージャの起動が別途拒否される場合もあります。Main は制御役のままで、通常の C# メソッド呼び出し、async、Task は変更されません。
+
+論理的な実行フローがそのファイルの枠を既に保持している場合、入れ子の名前付き起動は自分自身を待たず、設定の競合を明示します。await や Task.Run をまたいでも同様です。通常の C# メソッドを呼ぶか、親の完了後に Main から次のプロシージャを起動するか、この設定を無効にしてください。Stop は実行中および待機中のプロシージャにキャンセルを要求します。
+
+完全な `.csx` の例です。ファイル別設定を有効にすると Healing の後に Weapon が実行されます。両方が終わるまで Main が登録を保持します。すべての using var は、`.csx` で適切なリソース範囲を保つためブロック内にあります。
+
+~~~csharp
+{
+    using var healing = Callbacks.Register("Healing", async _ =>
+    {
+        UO.Print("healing-start");
+        await WaitAsync(200);
+        UO.Print("healing-end");
+    });
+    using var weapon = Callbacks.Register("Weapon", _ =>
+    {
+        UO.Print("weapon");
+        return System.Threading.Tasks.Task.CompletedTask;
+    });
+
+    UO.Exec("Healing");
+    UO.Exec("Weapon");
+    while (UO.FunRunning("Healing") != 0 || UO.FunRunning("Weapon") != 0)
+    {
+        await WaitAsync(10);
+    }
+}
+~~~
+
+## 独立した C# 言語の例
+
+ローカルの Client と Full_Client ソースには、`Project_Client/tests/CSharpLanguageSemantics/Scripts` と `Project_Full/tests/CSharpLanguageSemantics/Scripts` に読みやすい独立した22本のプログラムがあります。期待結果は `language-cases.json` に記載されています。ソースまたはシリアル化したコンパイル済み形式と、観察の有効・無効を組み合わせた88ケースです。具体的な言語の例であり、すべてのプログラムや .NET API 全体の検証を意味しません。
+
+<!-- /CSHARP-RUNNING-AND-PROCEDURES -->

@@ -72,3 +72,14 @@ UO.Print($"X={characterX}; Y={characterY}");
 ## Commandes de la carte Manager
 
 Boutons, options, connexions, repères, coordonnées et distances sont regroupés au-dessus de la carte. Le canevas commence sous les commandes. Dans une fenêtre étroite, les commandes passent à la ligne ; une faible hauteur permet de faire défiler la barre. Menus et panneaux restent dans les limites visibles de la carte, dans l’onglet Manager comme dans une fenêtre détachée.
+
+
+<!-- ENHANCEDMAP-CONTEXT-ENTRY -->
+## Ouvrir EnhancedMap dans le client graphique
+
+Dans Client ou Full_Client, faites un clic droit dans la carte et choisissez **Serveur EnhancedMap** au milieu du menu contextuel. La fenêtre habituelle de connexions, participants, discussion, marqueurs et commandes s’ouvre ; un second choix remet cette fenêtre au premier plan. Le bouton séparé sur la carte a été retiré. Les commandes supérieures de la carte du Manager fonctionnent comme avant.
+
+<!-- OPTIONS-ACCEPTANCE-PENDING -->
+La vérification complète des autres pages et boutons Options n’a pas encore été confirmée.
+<!-- /OPTIONS-ACCEPTANCE-PENDING -->
+<!-- /ENHANCEDMAP-CONTEXT-ENTRY -->

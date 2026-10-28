@@ -72,3 +72,14 @@ UO.Print($"X={characterX}; Y={characterY}");
 ## Manager map controls
 
 Buttons, options, connections, markers, coordinates and distances are grouped above the map. The map canvas starts below its controls. Narrow windows wrap controls onto additional rows; short windows provide header scrolling. Menus and panels stay within the visible map bounds. This applies to the Manager tab and detached window.
+
+
+<!-- ENHANCEDMAP-CONTEXT-ENTRY -->
+## Opening EnhancedMap in the graphical client
+
+In Client or Full_Client, right-click inside the map and select **EnhancedMap server** in the middle part of its context menu. This opens the existing connections, participants, chat, labels and commands window; choosing it again raises the existing window. The separate button over the map has been removed. Manager’s top map controls continue to work as before.
+
+<!-- OPTIONS-ACCEPTANCE-PENDING -->
+A complete review of the other Options pages and buttons has not yet been confirmed.
+<!-- /OPTIONS-ACCEPTANCE-PENDING -->
+<!-- /ENHANCEDMAP-CONTEXT-ENTRY -->

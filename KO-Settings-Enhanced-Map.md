@@ -72,3 +72,14 @@ UO.Print($"X={characterX}; Y={characterY}");
 ## Manager 지도 조작
 
 버튼, 옵션, 연결, 표식, 좌표와 거리는 지도 위에 모여 있습니다. 지도 영역은 조작 패널 아래에서 시작됩니다. 좁은 창에서는 여러 줄로 배치되며 높이가 낮으면 상단 패널을 스크롤할 수 있습니다. 메뉴와 패널은 지도의 보이는 경계 안에 유지되며 Manager 탭과 분리된 창 모두에 적용됩니다.
+
+
+<!-- ENHANCEDMAP-CONTEXT-ENTRY -->
+## 그래픽 클라이언트에서 EnhancedMap 열기
+
+Client 또는 Full_Client의 지도 안에서 오른쪽 버튼을 클릭하고 상황에 맞는 메뉴 중간의 **EnhancedMap 서버**를 선택하세요. 기존 연결, 참가자, 채팅, 표시 및 명령 창이 열리며 다시 선택하면 이미 열린 창을 앞으로 가져옵니다. 지도 위의 별도 버튼은 제거되었습니다. Manager 지도 상단의 컨트롤은 이전처럼 작동합니다.
+
+<!-- OPTIONS-ACCEPTANCE-PENDING -->
+다른 Options 페이지와 버튼의 전체 확인은 아직 완료가 확인되지 않았습니다.
+<!-- /OPTIONS-ACCEPTANCE-PENDING -->
+<!-- /ENHANCEDMAP-CONTEXT-ENTRY -->

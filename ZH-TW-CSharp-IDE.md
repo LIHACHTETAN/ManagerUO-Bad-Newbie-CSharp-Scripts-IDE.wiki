@@ -103,3 +103,56 @@ int CalculateTotal()
 
 UO.Print(CalculateTotal());
 ~~~
+
+
+<!-- CSHARP-RUNNING-AND-PROCEDURES -->
+## 大型檔案與值檢視
+
+`.cs` 與 `.csproj` 仍是一般完整的 C#。如果重複的變數快照會過度擴大產生的程式碼，只會省略可選的值擷取。此輕量模式保留執行檢查點、中斷點及 Pause/Step/Stop，不限制原始碼長度、語法或執行。區域變數與欄位可能無法顯示，也不會以先前執行的值代替。透過 `UO.SetGlobal`/`UO.GetGlobal` 使用的共用 UO 值獨立運作，仍可使用。
+
+## 閱讀錯誤資訊
+
+Problems、編輯器提示與詳細訊息保留真正的錯誤碼、原始訊息、檔案、行與欄。原因、可確定的預期項目及範例使用所選語言。只有具備相符的原始碼快照時才顯示語彙單元；目前編輯器中的行可能已與檢查時不同。範例用來說明錯誤類別，並非保證有效的自動修正。原生錯誤保留其來源；訊息提到 `CSxxxx` 並不會使它變成編譯器錯誤。
+
+## 明確開啟的腳本
+
+明確載入的子資料夾檔案，在重新整理目錄後仍保留可執行的 Main 入口。工作區索引本身不會載入或執行其他文件。重新整理目錄並非卸載命令。
+
+## 兩項獨立的程序設定
+
+Manager 的設定檔與腳本集編輯器提供兩項獨立設定。**不要同時執行指令碼** 會在全域互斥生效時拒絕並行啟動程序；它不是依檔案排隊。
+
+**每個檔案只執行一個具名程序** 預設關閉。啟用後，同一檔案中獨立啟動的具名程序會等候目前程序結束；其他檔案有各自的佇列。全域互斥也可能另外拒絕檔案或程序的啟動。Main 仍是控制者；一般 C# 方法呼叫、async 與 Task 均維持原有行為。
+
+若邏輯執行流程已擁有該檔案的名額，巢狀具名啟動會回報明確的設定衝突，而非等待自己。跨越 await 與 Task.Run 時也一樣。請呼叫一般 C# 方法、等父程序結束後透過 Main 啟動下一程序，或關閉此選項。Stop 會要求取消執行中及等候中的程序。
+
+完整 `.csx` 範例。啟用依檔案設定後，Healing 會先於 Weapon 執行。Main 會保留註冊，直到兩個程序都結束。所有 using var 都放在區塊內，以維持 `.csx` 中正確的資源範圍。
+
+~~~csharp
+{
+    using var healing = Callbacks.Register("Healing", async _ =>
+    {
+        UO.Print("healing-start");
+        await WaitAsync(200);
+        UO.Print("healing-end");
+    });
+    using var weapon = Callbacks.Register("Weapon", _ =>
+    {
+        UO.Print("weapon");
+        return System.Threading.Tasks.Task.CompletedTask;
+    });
+
+    UO.Exec("Healing");
+    UO.Exec("Weapon");
+    while (UO.FunRunning("Healing") != 0 || UO.FunRunning("Weapon") != 0)
+    {
+        await WaitAsync(10);
+    }
+}
+~~~
+
+## 獨立的 C# 語言範例
+
+本機 Client 與 Full_Client 原始碼專案在 `Project_Client/tests/CSharpLanguageSemantics/Scripts` 及 `Project_Full/tests/CSharpLanguageSemantics/Scripts` 中包含 22 個可閱讀的獨立程式。預期結果記於 `language-cases.json`。矩陣共有 88 種情況：原始碼或序列化的已編譯形式，各自搭配開啟及關閉觀察。這是具體語言範例，並不表示已驗證所有可能的程式或整個 .NET API。
+
+<!-- /CSHARP-RUNNING-AND-PROCEDURES -->

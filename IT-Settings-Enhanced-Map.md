@@ -72,3 +72,14 @@ UO.Print($"X={characterX}; Y={characterY}");
 ## Controlli della mappa Manager
 
 Pulsanti, opzioni, connessioni, marcatori, coordinate e distanze sono riuniti sopra la mappa. L’area della mappa inizia sotto i controlli. Le finestre strette dispongono i controlli su più righe; quelle basse permettono di scorrere la barra. Menu e pannelli restano nei limiti visibili della mappa, sia nella scheda Manager sia nella finestra separata.
+
+
+<!-- ENHANCEDMAP-CONTEXT-ENTRY -->
+## Aprire EnhancedMap nel client grafico
+
+In Client o Full_Client fare clic destro nella mappa e scegliere **Server EnhancedMap** nella parte centrale del menu contestuale. Si apre la finestra esistente di connessioni, partecipanti, chat, indicatori e comandi; un’altra selezione la porta in primo piano. Il pulsante separato sopra la mappa è stato rimosso. I controlli superiori della mappa del Manager funzionano come prima.
+
+<!-- OPTIONS-ACCEPTANCE-PENDING -->
+La verifica completa delle altre pagine e dei pulsanti Options non è ancora confermata.
+<!-- /OPTIONS-ACCEPTANCE-PENDING -->
+<!-- /ENHANCEDMAP-CONTEXT-ENTRY -->

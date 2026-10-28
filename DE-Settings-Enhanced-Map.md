@@ -72,3 +72,14 @@ UO.Print($"X={characterX}; Y={characterY}");
 ## Kartensteuerung in Manager
 
 Schaltflächen, Optionen, Verbindungen, Markierungen, Koordinaten und Entfernungen stehen über der Karte. Die Kartenfläche beginnt darunter. Schmale Fenster umbrechen die Bedienelemente; bei geringer Höhe lässt sich die obere Leiste scrollen. Menüs und Bereiche bleiben innerhalb der sichtbaren Kartengrenzen, sowohl im Manager-Tab als auch im abgetrennten Fenster.
+
+
+<!-- ENHANCEDMAP-CONTEXT-ENTRY -->
+## EnhancedMap im grafischen Client öffnen
+
+Klicken Sie in Client oder Full_Client mit der rechten Maustaste in die Karte und wählen Sie **EnhancedMap-Server** im mittleren Teil des Kontextmenüs. Das bekannte Fenster für Verbindungen, Teilnehmer, Chat, Markierungen und Befehle öffnet sich; erneutes Wählen holt es nach vorne. Die separate Schaltfläche über der Karte wurde entfernt. Die oberen Kartensteuerungen von Manager funktionieren wie zuvor.
+
+<!-- OPTIONS-ACCEPTANCE-PENDING -->
+Eine vollständige Überprüfung der übrigen Options-Seiten und Schaltflächen ist noch nicht bestätigt.
+<!-- /OPTIONS-ACCEPTANCE-PENDING -->
+<!-- /ENHANCEDMAP-CONTEXT-ENTRY -->

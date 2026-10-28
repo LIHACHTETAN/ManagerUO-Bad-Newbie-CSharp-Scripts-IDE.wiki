@@ -72,3 +72,14 @@ UO.Print($"X={characterX}; Y={characterY}");
 ## Controles del mapa de Manager
 
 Los botones, opciones, conexiones, marcadores, coordenadas y distancias están encima del mapa. El lienzo comienza debajo de los controles. En ventanas estrechas los controles pasan a otras filas; con poca altura la barra permite desplazamiento. Los menús y paneles permanecen dentro de los límites visibles del mapa, tanto en la pestaña de Manager como en una ventana separada.
+
+
+<!-- ENHANCEDMAP-CONTEXT-ENTRY -->
+## Abrir EnhancedMap en el cliente gráfico
+
+En Client o Full_Client, pulse con el botón derecho dentro del mapa y elija **Servidor EnhancedMap** en la parte central del menú contextual. Se abre la ventana existente de conexiones, participantes, chat, marcas y comandos; al elegirlo otra vez se trae esa ventana al frente. Se ha retirado el botón separado sobre el mapa. Los controles superiores del mapa del Manager siguen funcionando como antes.
+
+<!-- OPTIONS-ACCEPTANCE-PENDING -->
+Todavía no se ha confirmado una revisión completa de las demás páginas y botones de Options.
+<!-- /OPTIONS-ACCEPTANCE-PENDING -->
+<!-- /ENHANCEDMAP-CONTEXT-ENTRY -->

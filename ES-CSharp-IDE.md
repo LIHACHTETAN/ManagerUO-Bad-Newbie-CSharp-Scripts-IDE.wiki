@@ -103,3 +103,56 @@ int CalculateTotal()
 
 UO.Print(CalculateTotal());
 ~~~
+
+
+<!-- CSHARP-RUNNING-AND-PROCEDURES -->
+## Archivos grandes e inspección de valores
+
+`.cs` y `.csproj` siguen siendo C# normal y completo. Si las instantáneas repetidas de variables ampliarían demasiado el código generado, solo se omite la captura opcional de valores. Este modo conserva puntos de control, puntos de interrupción y Pause/Step/Stop; no limita longitud, sintaxis ni ejecución. Las variables locales y campos pueden no estar disponibles; no se sustituyen por valores de una ejecución anterior. Los valores UO compartidos mediante `UO.SetGlobal`/`UO.GetGlobal` siguen disponibles de forma independiente.
+
+## Leer un error
+
+Problems, las ayudas del editor y el mensaje ampliado conservan el código y texto originales del error, archivo, línea y columna. Las causas, expectativas justificables y ejemplos usan el idioma elegido. Solo se muestra un token si existe una instantánea de origen correspondiente; la línea actual del editor ya puede ser distinta. El ejemplo ilustra una categoría de error y no garantiza una reparación automática. Los errores nativos conservan su origen: mencionar `CSxxxx` no los convierte en errores del compilador.
+
+## Scripts abiertos explícitamente
+
+Un archivo anidado cargado explícitamente conserva su entrada Main ejecutable después de actualizar el catálogo. La indexación del espacio de trabajo no carga ni ejecuta por sí sola otros documentos. Actualizar el catálogo no es una orden de descarga.
+
+## Dos opciones de procedimientos independientes
+
+Los editores de perfiles y conjuntos de scripts del Manager ofrecen dos opciones independientes. **No ejecutar scripts simultáneamente** rechaza un inicio concurrente mientras se aplique la exclusión global; no es una cola por archivo.
+
+**Una sola función con nombre por archivo** está desactivada de forma predeterminada. Al activarla, los procedimientos con nombre independientes del mismo archivo esperan a que termine el actual; otros archivos tienen sus propias colas. La exclusión global también puede rechazar el inicio de un archivo o procedimiento. Main sigue siendo el controlador; las llamadas normales a métodos C#, async y Task no cambian.
+
+Si el flujo lógico ya ocupa el turno de este archivo, un inicio con nombre anidado informa de un conflicto explícito de configuración en vez de esperarse a sí mismo. También se aplica tras await y Task.Run. Llame a un método C# normal, inicie el siguiente procedimiento mediante Main cuando termine el padre o desactive la opción. Stop solicita la cancelación de los procedimientos activos y en espera.
+
+Ejemplo `.csx` completo. Active la opción por archivo para ejecutar Healing y después Weapon. Main mantiene los registros hasta que terminen ambos procedimientos. Cada using var está dentro del bloque para mantener el ámbito correcto de los recursos en `.csx`.
+
+~~~csharp
+{
+    using var healing = Callbacks.Register("Healing", async _ =>
+    {
+        UO.Print("healing-start");
+        await WaitAsync(200);
+        UO.Print("healing-end");
+    });
+    using var weapon = Callbacks.Register("Weapon", _ =>
+    {
+        UO.Print("weapon");
+        return System.Threading.Tasks.Task.CompletedTask;
+    });
+
+    UO.Exec("Healing");
+    UO.Exec("Weapon");
+    while (UO.FunRunning("Healing") != 0 || UO.FunRunning("Weapon") != 0)
+    {
+        await WaitAsync(10);
+    }
+}
+~~~
+
+## Ejemplos independientes del lenguaje C#
+
+Los proyectos fuente locales Client y Full_Client incluyen 22 programas independientes legibles en `Project_Client/tests/CSharpLanguageSemantics/Scripts` y `Project_Full/tests/CSharpLanguageSemantics/Scripts`. Los resultados esperados están en `language-cases.json`. La matriz tiene 88 casos: fuente o formato compilado serializado, cada uno con observación activada y desactivada. Son ejemplos concretos, no una comprobación de todos los programas posibles ni de toda la API .NET.
+
+<!-- /CSHARP-RUNNING-AND-PROCEDURES -->
