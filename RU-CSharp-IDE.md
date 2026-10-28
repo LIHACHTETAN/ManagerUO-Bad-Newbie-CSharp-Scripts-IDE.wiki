@@ -143,4 +143,42 @@ UO.Print(CalculateTotal());
 
 В локальных исходниках Client и Full_Client есть 22 читаемые самостоятельные программы в `Project_Client/tests/CSharpLanguageSemantics/Scripts` и `Project_Full/tests/CSharpLanguageSemantics/Scripts`. В `language-cases.json` указаны ожидаемые результаты. Матрица содержит 88 случаев: исходный или сериализованный скомпилированный вариант, каждый с включённым и выключенным наблюдением. Это конкретные примеры конструкций языка, а не утверждение о проверке всех возможных программ или всего .NET API.
 
+<!-- CSHARP-CANCELLATION-CLEANUP -->
+## Обработчики отмены CLR
+
+Прямые вызовы стандартных CancellationToken.Register и UnsafeRegister сохраняют выполнение cleanup для блочной и краткой формы callback, ссылки на метод и переменной delegate. Остальные обычные потоки скрипта продолжают подчиняться Stop.
+
+Косвенные регистрации через delegate регистратора, dynamic, reflection, стороннюю библиотеку или expression tree автоматически не переписываются. Для такого callback можно явно применить ClassicUO.CSharp.CSharpExecutionScope.CancellationCleanup, как во втором полном примере. Это API управления cleanup, а не отдельный синтаксис языка.
+
+После Stop игровые UO-команды остаются заблокированными. CLR cleanup может завершить освобождение ресурсов. CancelAsync не ожидает завершения async void callback: его продолжение является отдельной работой CLR.
+
+Прямая регистрация; файл cleanup-direct.log создаётся рядом с программой при отмене.
+
+~~~csharp
+{
+    var log = System.IO.Path.Combine(System.AppContext.BaseDirectory, "cleanup-direct.log");
+    using var registration = Cancellation.Register(() =>
+    {
+        System.IO.File.AppendAllText(log, "cleanup" + System.Environment.NewLine);
+    });
+    while (true)
+        await WaitAsync(100);
+}
+~~~
+
+Явный wrapper для косвенного вызова регистратора; cleanup-indirect.log также сохраняется рядом с программой.
+
+~~~csharp
+{
+    var log = System.IO.Path.Combine(System.AppContext.BaseDirectory, "cleanup-indirect.log");
+    System.Action cleanup = () => System.IO.File.AppendAllText(log, "cleanup" + System.Environment.NewLine);
+    System.Func<System.Action, System.Threading.CancellationTokenRegistration> register = Cancellation.Register;
+    using var registration = register(
+        global::ClassicUO.CSharp.CSharpExecutionScope.CancellationCleanup(cleanup)!);
+    while (true)
+        await WaitAsync(100);
+}
+~~~
+<!-- /CSHARP-CANCELLATION-CLEANUP -->
+
 <!-- /CSHARP-RUNNING-AND-PROCEDURES -->

@@ -143,4 +143,42 @@ Manager 的設定檔與腳本集編輯器提供兩項獨立設定。**不要同�
 
 本機 Client 與 Full_Client 原始碼專案在 `Project_Client/tests/CSharpLanguageSemantics/Scripts` 及 `Project_Full/tests/CSharpLanguageSemantics/Scripts` 中包含 22 個可閱讀的獨立程式。預期結果記於 `language-cases.json`。矩陣共有 88 種情況：原始碼或序列化的已編譯形式，各自搭配開啟及關閉觀察。這是具體語言範例，並不表示已驗證所有可能的程式或整個 .NET API。
 
+<!-- CSHARP-CANCELLATION-CLEANUP -->
+## CLR 取消處理常式
+
+直接呼叫標準 CancellationToken.Register 或 UnsafeRegister 時，區塊與運算式 callback、方法群組及 delegate 變數都會保留 cleanup。其他一般指令碼流程仍遵守 Stop。
+
+透過註冊器 delegate、dynamic、反射、第三方程式庫或運算式樹狀結構進行的間接註冊不會自動改寫。可依第二個完整範例，明確以 ClassicUO.CSharp.CSharpExecutionScope.CancellationCleanup 包裝 callback。這是 cleanup API，不是另一套語言語法。
+
+Stop 之後，UO 遊戲指令仍受阻擋。CLR cleanup 可以完成資源釋放。CancelAsync 不會等待 async void callback 完成；其後續執行是獨立的 CLR 工作。
+
+直接註冊；取消時會在程式旁建立 cleanup-direct.log。
+
+~~~csharp
+{
+    var log = System.IO.Path.Combine(System.AppContext.BaseDirectory, "cleanup-direct.log");
+    using var registration = Cancellation.Register(() =>
+    {
+        System.IO.File.AppendAllText(log, "cleanup" + System.Environment.NewLine);
+    });
+    while (true)
+        await WaitAsync(100);
+}
+~~~
+
+間接呼叫註冊器時使用的明確包裝；cleanup-indirect.log 同樣儲存在程式旁。
+
+~~~csharp
+{
+    var log = System.IO.Path.Combine(System.AppContext.BaseDirectory, "cleanup-indirect.log");
+    System.Action cleanup = () => System.IO.File.AppendAllText(log, "cleanup" + System.Environment.NewLine);
+    System.Func<System.Action, System.Threading.CancellationTokenRegistration> register = Cancellation.Register;
+    using var registration = register(
+        global::ClassicUO.CSharp.CSharpExecutionScope.CancellationCleanup(cleanup)!);
+    while (true)
+        await WaitAsync(100);
+}
+~~~
+<!-- /CSHARP-CANCELLATION-CLEANUP -->
+
 <!-- /CSHARP-RUNNING-AND-PROCEDURES -->

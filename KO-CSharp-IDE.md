@@ -143,4 +143,42 @@ Manager의 프로필 및 스크립트 모음 편집기에는 두 가지 독립�
 
 로컬 Client 및 Full_Client 소스 프로젝트의 `Project_Client/tests/CSharpLanguageSemantics/Scripts`와 `Project_Full/tests/CSharpLanguageSemantics/Scripts`에는 읽기 쉬운 독립 프로그램22개가 있습니다. 예상 결과는 `language-cases.json`에 있습니다. 소스 또는 직렬화된 컴파일 형식을 관찰 켜기/끄기와 조합하여88개 사례를 구성합니다. 이는 구체적인 언어 예제이며 가능한 모든 프로그램이나 전체 .NET API를 검증했다는 뜻은 아닙니다.
 
+<!-- CSHARP-CANCELLATION-CLEANUP -->
+## CLR 취소 처리기
+
+표준 CancellationToken.Register와 UnsafeRegister를 직접 호출하면 블록 및 식 callback, 메서드 그룹, delegate 변수의 cleanup이 유지됩니다. 다른 일반 스크립트 흐름은 계속 Stop을 따릅니다.
+
+등록자 delegate, dynamic, 리플렉션, 외부 라이브러리 또는 식 트리를 통한 간접 등록은 자동으로 다시 작성하지 않습니다. 두 번째 전체 예제처럼 callback에 ClassicUO.CSharp.CSharpExecutionScope.CancellationCleanup을 명시적으로 적용할 수 있습니다. 이는 cleanup API이며 별도의 언어 문법이 아닙니다.
+
+Stop 이후에도 UO 게임 명령은 차단됩니다. CLR cleanup은 리소스 해제를 완료할 수 있습니다. CancelAsync는 async void callback의 완료를 기다리지 않으며, 이후 실행은 별도의 CLR 작업입니다.
+
+직접 등록 예제입니다. 취소하면 프로그램 옆에 cleanup-direct.log가 생성됩니다.
+
+~~~csharp
+{
+    var log = System.IO.Path.Combine(System.AppContext.BaseDirectory, "cleanup-direct.log");
+    using var registration = Cancellation.Register(() =>
+    {
+        System.IO.File.AppendAllText(log, "cleanup" + System.Environment.NewLine);
+    });
+    while (true)
+        await WaitAsync(100);
+}
+~~~
+
+간접 등록 호출용 명시적 래퍼입니다. cleanup-indirect.log도 프로그램 옆에 저장됩니다.
+
+~~~csharp
+{
+    var log = System.IO.Path.Combine(System.AppContext.BaseDirectory, "cleanup-indirect.log");
+    System.Action cleanup = () => System.IO.File.AppendAllText(log, "cleanup" + System.Environment.NewLine);
+    System.Func<System.Action, System.Threading.CancellationTokenRegistration> register = Cancellation.Register;
+    using var registration = register(
+        global::ClassicUO.CSharp.CSharpExecutionScope.CancellationCleanup(cleanup)!);
+    while (true)
+        await WaitAsync(100);
+}
+~~~
+<!-- /CSHARP-CANCELLATION-CLEANUP -->
+
 <!-- /CSHARP-RUNNING-AND-PROCEDURES -->

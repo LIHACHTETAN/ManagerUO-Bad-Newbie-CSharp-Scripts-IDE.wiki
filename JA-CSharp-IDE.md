@@ -143,4 +143,42 @@ Manager のプロファイルとスクリプトセットの編集画面には、
 
 ローカルの Client と Full_Client ソースには、`Project_Client/tests/CSharpLanguageSemantics/Scripts` と `Project_Full/tests/CSharpLanguageSemantics/Scripts` に読みやすい独立した22本のプログラムがあります。期待結果は `language-cases.json` に記載されています。ソースまたはシリアル化したコンパイル済み形式と、観察の有効・無効を組み合わせた88ケースです。具体的な言語の例であり、すべてのプログラムや .NET API 全体の検証を意味しません。
 
+<!-- CSHARP-CANCELLATION-CLEANUP -->
+## CLR のキャンセルハンドラー
+
+標準の CancellationToken.Register と UnsafeRegister の直接呼び出しでは、ブロック形式と式形式の callback、メソッドグループ、delegate 変数の cleanup を保持します。他の通常のスクリプト処理は引き続き Stop に従います。
+
+登録用 delegate、dynamic、リフレクション、外部ライブラリ、式ツリーを使う間接登録は自動的に書き換えません。2番目の完全な例のように、callback に ClassicUO.CSharp.CSharpExecutionScope.CancellationCleanup を明示的に適用できます。これは cleanup API であり、別の言語構文ではありません。
+
+Stop 後も UO ゲームコマンドはブロックされます。CLR cleanup はリソースの解放を完了できます。CancelAsync は async void callback の完了を待ちません。その継続処理は別の CLR 処理です。
+
+直接登録の例。キャンセル時にプログラムの隣へ cleanup-direct.log を作成します。
+
+~~~csharp
+{
+    var log = System.IO.Path.Combine(System.AppContext.BaseDirectory, "cleanup-direct.log");
+    using var registration = Cancellation.Register(() =>
+    {
+        System.IO.File.AppendAllText(log, "cleanup" + System.Environment.NewLine);
+    });
+    while (true)
+        await WaitAsync(100);
+}
+~~~
+
+間接的な登録呼び出し用の明示的なラッパー。cleanup-indirect.log もプログラムの隣に保存します。
+
+~~~csharp
+{
+    var log = System.IO.Path.Combine(System.AppContext.BaseDirectory, "cleanup-indirect.log");
+    System.Action cleanup = () => System.IO.File.AppendAllText(log, "cleanup" + System.Environment.NewLine);
+    System.Func<System.Action, System.Threading.CancellationTokenRegistration> register = Cancellation.Register;
+    using var registration = register(
+        global::ClassicUO.CSharp.CSharpExecutionScope.CancellationCleanup(cleanup)!);
+    while (true)
+        await WaitAsync(100);
+}
+~~~
+<!-- /CSHARP-CANCELLATION-CLEANUP -->
+
 <!-- /CSHARP-RUNNING-AND-PROCEDURES -->
