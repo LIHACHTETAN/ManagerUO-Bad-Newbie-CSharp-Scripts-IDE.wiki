@@ -79,7 +79,7 @@ Pulsanti, opzioni, connessioni, marcatori, coordinate e distanze sono riuniti so
 
 In Client o Full_Client fare clic destro nella mappa e scegliere **Server EnhancedMap** nella parte centrale del menu contestuale. Si apre la finestra esistente di connessioni, partecipanti, chat, indicatori e comandi; un’altra selezione la porta in primo piano. Il pulsante separato sopra la mappa è stato rimosso. I controlli superiori della mappa del Manager funzionano come prima.
 
-<!-- OPTIONS-ACCEPTANCE-PENDING -->
-La verifica completa delle altre pagine e dei pulsanti Options non è ancora confermata.
-<!-- /OPTIONS-ACCEPTANCE-PENDING -->
+<!-- OPTIONS-PAGE-HELP -->
+In Options, Default ripristina la pagina selezionata, Apply applica le modifiche mantenendo aperta la pagina e Cancel scarta le modifiche non ancora applicate. I contenuti lunghi scorrono nella pagina e i controlli restano nei suoi limiti. Dopo aver ridimensionato la finestra di gioco con Options già aperto, chiudere e riaprire Options se occorre aggiornare la disposizione.
+<!-- /OPTIONS-PAGE-HELP -->
 <!-- /ENHANCEDMAP-CONTEXT-ENTRY -->

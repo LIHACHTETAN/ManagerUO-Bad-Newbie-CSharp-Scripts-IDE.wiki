@@ -79,7 +79,7 @@ UO.Print($"X={characterX}; Y={characterY}");
 
 Client 또는 Full_Client의 지도 안에서 오른쪽 버튼을 클릭하고 상황에 맞는 메뉴 중간의 **EnhancedMap 서버**를 선택하세요. 기존 연결, 참가자, 채팅, 표시 및 명령 창이 열리며 다시 선택하면 이미 열린 창을 앞으로 가져옵니다. 지도 위의 별도 버튼은 제거되었습니다. Manager 지도 상단의 컨트롤은 이전처럼 작동합니다.
 
-<!-- OPTIONS-ACCEPTANCE-PENDING -->
-다른 Options 페이지와 버튼의 전체 확인은 아직 완료가 확인되지 않았습니다.
-<!-- /OPTIONS-ACCEPTANCE-PENDING -->
+<!-- OPTIONS-PAGE-HELP -->
+Options에서 Default는 선택한 페이지를 초기화하고, Apply는 현재 페이지를 유지하며 변경 사항을 적용하고, Cancel은 아직 적용하지 않은 변경 사항을 버립니다. 긴 내용은 페이지 안에서 스크롤되며 컨트롤은 페이지 범위 안에 배치됩니다. Options가 열린 상태에서 게임 창 크기를 변경했다면 배치를 갱신하기 위해 Options를 닫았다가 다시 열어야 할 수 있습니다.
+<!-- /OPTIONS-PAGE-HELP -->
 <!-- /ENHANCEDMAP-CONTEXT-ENTRY -->

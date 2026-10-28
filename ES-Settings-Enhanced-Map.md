@@ -79,7 +79,7 @@ Los botones, opciones, conexiones, marcadores, coordenadas y distancias están e
 
 En Client o Full_Client, pulse con el botón derecho dentro del mapa y elija **Servidor EnhancedMap** en la parte central del menú contextual. Se abre la ventana existente de conexiones, participantes, chat, marcas y comandos; al elegirlo otra vez se trae esa ventana al frente. Se ha retirado el botón separado sobre el mapa. Los controles superiores del mapa del Manager siguen funcionando como antes.
 
-<!-- OPTIONS-ACCEPTANCE-PENDING -->
-Todavía no se ha confirmado una revisión completa de las demás páginas y botones de Options.
-<!-- /OPTIONS-ACCEPTANCE-PENDING -->
+<!-- OPTIONS-PAGE-HELP -->
+En Options, Default restablece la página seleccionada, Apply aplica los cambios manteniendo esa página abierta y Cancel descarta los cambios que aún no se han aplicado. El contenido largo se desplaza dentro de la página y los controles permanecen en sus límites. Tras cambiar el tamaño de la ventana del juego con Options abierto, ciérrelo y vuelva a abrirlo si necesita actualizar la distribución.
+<!-- /OPTIONS-PAGE-HELP -->
 <!-- /ENHANCEDMAP-CONTEXT-ENTRY -->

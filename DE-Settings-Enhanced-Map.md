@@ -79,7 +79,7 @@ Schaltflächen, Optionen, Verbindungen, Markierungen, Koordinaten und Entfernung
 
 Klicken Sie in Client oder Full_Client mit der rechten Maustaste in die Karte und wählen Sie **EnhancedMap-Server** im mittleren Teil des Kontextmenüs. Das bekannte Fenster für Verbindungen, Teilnehmer, Chat, Markierungen und Befehle öffnet sich; erneutes Wählen holt es nach vorne. Die separate Schaltfläche über der Karte wurde entfernt. Die oberen Kartensteuerungen von Manager funktionieren wie zuvor.
 
-<!-- OPTIONS-ACCEPTANCE-PENDING -->
-Eine vollständige Überprüfung der übrigen Options-Seiten und Schaltflächen ist noch nicht bestätigt.
-<!-- /OPTIONS-ACCEPTANCE-PENDING -->
+<!-- OPTIONS-PAGE-HELP -->
+In Options setzt Default die ausgewählte Seite zurück, Apply übernimmt Änderungen bei geöffneter aktueller Seite und Cancel verwirft noch nicht übernommene Änderungen. Lange Inhalte werden innerhalb der Seite gescrollt; Bedienelemente bleiben in ihren Grenzen. Wurde das Spielfenster bei geöffnetem Options verändert, schließen und öffnen Sie Options bei Bedarf erneut, um das Layout zu aktualisieren.
+<!-- /OPTIONS-PAGE-HELP -->
 <!-- /ENHANCEDMAP-CONTEXT-ENTRY -->

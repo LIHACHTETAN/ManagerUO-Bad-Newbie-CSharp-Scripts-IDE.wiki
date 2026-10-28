@@ -130,24 +130,12 @@ Manager 的設定檔與腳本集編輯器提供兩項獨立設定。**不要同�
 
 ~~~csharp
 {
-    using var healing = Callbacks.Register("Healing", async _ =>
-    {
-        UO.Print("healing-start");
-        await WaitAsync(200);
-        UO.Print("healing-end");
-    });
-    using var weapon = Callbacks.Register("Weapon", _ =>
-    {
-        UO.Print("weapon");
-        return System.Threading.Tasks.Task.CompletedTask;
-    });
-
+    using var healing = Callbacks.Register("Healing", async _ => { UO.Print("healing-start"); await WaitAsync(200); UO.Print("healing-end"); });
+    using var weapon = Callbacks.Register("Weapon", _ => { UO.Print("weapon"); return System.Threading.Tasks.Task.CompletedTask; });
     UO.Exec("Healing");
     UO.Exec("Weapon");
     while (UO.FunRunning("Healing") != 0 || UO.FunRunning("Weapon") != 0)
-    {
         await WaitAsync(10);
-    }
 }
 ~~~
 

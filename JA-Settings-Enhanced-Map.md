@@ -79,7 +79,7 @@ UO.Print($"X={characterX}; Y={characterY}");
 
 Client または Full_Client の地図内を右クリックし、コンテキストメニューの中央付近にある **EnhancedMap サーバー** を選択します。従来の接続、参加者、チャット、マーカー、コマンドの画面が開きます。再選択すると既存の画面を前面に出します。地図に重なる独立ボタンは削除されました。Manager の地図上部の操作は従来どおりです。
 
-<!-- OPTIONS-ACCEPTANCE-PENDING -->
-その他の Options ページとボタンの全面的な確認は、まだ完了が確認されていません。
-<!-- /OPTIONS-ACCEPTANCE-PENDING -->
+<!-- OPTIONS-PAGE-HELP -->
+Options の Default は選択したページを初期状態に戻し、Apply は現在のページを開いたまま変更を適用し、Cancel は未適用の変更を破棄します。長い内容はページ内でスクロールでき、操作項目はその範囲内に配置されます。Options を開いた状態でゲームウィンドウのサイズを変えた場合、配置の更新が必要なら閉じてから開き直してください。
+<!-- /OPTIONS-PAGE-HELP -->
 <!-- /ENHANCEDMAP-CONTEXT-ENTRY -->

@@ -79,7 +79,7 @@ Boutons, options, connexions, repères, coordonnées et distances sont regroupé
 
 Dans Client ou Full_Client, faites un clic droit dans la carte et choisissez **Serveur EnhancedMap** au milieu du menu contextuel. La fenêtre habituelle de connexions, participants, discussion, marqueurs et commandes s’ouvre ; un second choix remet cette fenêtre au premier plan. Le bouton séparé sur la carte a été retiré. Les commandes supérieures de la carte du Manager fonctionnent comme avant.
 
-<!-- OPTIONS-ACCEPTANCE-PENDING -->
-La vérification complète des autres pages et boutons Options n’a pas encore été confirmée.
-<!-- /OPTIONS-ACCEPTANCE-PENDING -->
+<!-- OPTIONS-PAGE-HELP -->
+Dans Options, Default réinitialise la page sélectionnée, Apply applique les modifications en gardant cette page ouverte et Cancel abandonne les modifications non appliquées. Le contenu long défile dans la page et les commandes restent dans ses limites. Après un redimensionnement de la fenêtre de jeu alors qu’Options est ouvert, fermez puis rouvrez Options si la disposition doit être actualisée.
+<!-- /OPTIONS-PAGE-HELP -->
 <!-- /ENHANCEDMAP-CONTEXT-ENTRY -->

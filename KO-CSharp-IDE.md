@@ -130,24 +130,12 @@ Manager의 프로필 및 스크립트 모음 편집기에는 두 가지 독립�
 
 ~~~csharp
 {
-    using var healing = Callbacks.Register("Healing", async _ =>
-    {
-        UO.Print("healing-start");
-        await WaitAsync(200);
-        UO.Print("healing-end");
-    });
-    using var weapon = Callbacks.Register("Weapon", _ =>
-    {
-        UO.Print("weapon");
-        return System.Threading.Tasks.Task.CompletedTask;
-    });
-
+    using var healing = Callbacks.Register("Healing", async _ => { UO.Print("healing-start"); await WaitAsync(200); UO.Print("healing-end"); });
+    using var weapon = Callbacks.Register("Weapon", _ => { UO.Print("weapon"); return System.Threading.Tasks.Task.CompletedTask; });
     UO.Exec("Healing");
     UO.Exec("Weapon");
     while (UO.FunRunning("Healing") != 0 || UO.FunRunning("Weapon") != 0)
-    {
         await WaitAsync(10);
-    }
 }
 ~~~
 

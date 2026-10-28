@@ -79,7 +79,7 @@ Buttons, options, connections, markers, coordinates and distances are grouped ab
 
 In Client or Full_Client, right-click inside the map and select **EnhancedMap server** in the middle part of its context menu. This opens the existing connections, participants, chat, labels and commands window; choosing it again raises the existing window. The separate button over the map has been removed. Manager’s top map controls continue to work as before.
 
-<!-- OPTIONS-ACCEPTANCE-PENDING -->
-A complete review of the other Options pages and buttons has not yet been confirmed.
-<!-- /OPTIONS-ACCEPTANCE-PENDING -->
+<!-- OPTIONS-PAGE-HELP -->
+In Options, Default resets the selected page, Apply commits changes while keeping that page open, and Cancel discards changes that have not been applied. Long content scrolls inside its page and controls fit its bounds. After resizing the game window while Options is already open, close and reopen Options if the layout needs refreshing.
+<!-- /OPTIONS-PAGE-HELP -->
 <!-- /ENHANCEDMAP-CONTEXT-ENTRY -->
