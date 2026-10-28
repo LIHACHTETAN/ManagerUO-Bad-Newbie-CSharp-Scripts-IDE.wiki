@@ -68,3 +68,7 @@ UO.Print($"X={characterX}; Y={characterY}");
 ```
 
 [UO.GetX](KO-UO-Topic-world-geometry#uogetx) · [UO.GetY](KO-UO-Topic-world-geometry#uogety) · [C# Scripts IDE](KO-CSharp-IDE)
+
+## Manager 지도 조작
+
+버튼, 옵션, 연결, 표식, 좌표와 거리는 지도 위에 모여 있습니다. 지도 영역은 조작 패널 아래에서 시작됩니다. 좁은 창에서는 여러 줄로 배치되며 높이가 낮으면 상단 패널을 스크롤할 수 있습니다. 메뉴와 패널은 지도의 보이는 경계 안에 유지되며 Manager 탭과 분리된 창 모두에 적용됩니다.

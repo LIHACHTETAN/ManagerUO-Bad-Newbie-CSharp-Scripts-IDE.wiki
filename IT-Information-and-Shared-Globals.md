@@ -10,7 +10,15 @@ Hide nasconde localmente un oggetto caricato senza usare Hiding. Resend/Resync a
 
 Mount e Dismount inviano l’uso dell’oggetto senza doppio clic manuale o attacco in modalità guerra. int è il serial attuale dell’oggetto sul layer Mount, non un successo. La risposta server è asincrona: Mount può restituire ancora 0 e Dismount il serial prima della rimozione. Controllare poi ObjAtLayer("Mount").
 
-SetGlobal e GetGlobal condividono valori tra tutti gli script, profili e processi Full Client/Client. I valori sono stringhe; una chiave assente dà "N/A". Le maiuscole contano; le forme region usano region/name. Manager/Game Manager/CSharp/globals.json persiste e viene riletto con blocco fra processi. Le forme Shared usano lo stesso archivio.
+`UO.SetGlobal` e `UO.GetGlobal` condividono uno spazio di nomi tra tutti gli script e i profili della stessa installazione portatile, comprese le sessioni online Manager/Full Client/Client e l’IDE offline. Variabili locali, campi e costanti C# restano nel proprio ambito e nella propria esecuzione; non diventano automaticamente chiavi condivise. I valori memorizzati sono stringhe; una chiave assente restituisce `"N/A"`. Le maiuscole contano; le forme `region` usano la coppia `region/name`. Il file comune `Manager/Game Manager/CSharp/globals.json` viene riletto con blocco fra processi e persiste dopo il riavvio. Le forme Shared indicano esplicitamente lo stesso archivio. La vista `Globals` aggiorna i valori condivisi indipendentemente dall’avvio degli script, anche nell’IDE offline.
+
+Questo esempio completo `shared-status.csx` scrive una chiave condivisa e la rilegge. La variabile `status` appartiene a questo codice C#; la chiave `manual.example.status` è disponibile per altri script e profili.
+
+~~~csharp
+string status = "ready";
+UO.SetGlobal("manual.example.status", status);
+UO.Print(UO.GetGlobal("manual.example.status"));
+~~~
 
 Configurare il prefisso in C# Scripts IDE; # è un esempio. Separare i parametri con spazi e racchiudere il testo fra virgolette. id significa serial, type significa graphic. xy x y [z] seleziona il primo oggetto caricato nel punto; type da solo il primo risultato. Il terzo argomento di InfoTile(x,y,map) è la mappa, non Z.
 

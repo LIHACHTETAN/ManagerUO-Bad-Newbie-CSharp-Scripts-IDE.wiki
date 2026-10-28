@@ -10,7 +10,15 @@ Hide は読み込み済みの物件をローカルで隠し、Hiding スキル�
 
 Mount と Dismount は手動ダブルクリックや戦闘モードの攻撃処理を使わず、使用要求を送ります。int は Mount レイヤー上の現在のアイテム serial であり、成功フラグではありません。応答は非同期なので Mount はまだ 0、Dismount は取り外し前の serial を返す場合があります。応答後に ObjAtLayer("Mount") を確認してください。
 
-SetGlobal と GetGlobal はすべてのスクリプト、プロファイル、Full Client/Client プロセスで共有されます。値は文字列で、存在しないキーは "N/A" です。キーは大文字と小文字を区別し、region 形式は region/name の組を使用します。Manager/Game Manager/CSharp/globals.json をプロセス間ロックで読み直し、再起動後も保持します。Shared 形式も同じ保存先です。
+`UO.SetGlobal` と `UO.GetGlobal` は、同じポータブルインストール内の全スクリプトとプロファイルで名前空間を共有します。オンラインの Manager／Full Client／Client セッションとオフライン IDE も同じ保存先です。C# のローカル変数、フィールド、定数は各スコープと実行に属し、自動的に共有キーにはなりません。保存値は文字列で、存在しないキーは `"N/A"` を返します。キーは大文字と小文字を区別し、`region` 形式は `region/name` の組を使います。共通ファイル `Manager/Game Manager/CSharp/globals.json` をプロセス間ロックで読み直し、再起動後も保持します。Shared 形式も明示的に同じ保存先を使います。`Globals` 表示はスクリプトの起動と無関係に共有値を更新でき、オフライン IDE でも同様です。
+
+完全な `shared-status.csx` の例は、共有キーを書き込んで読み返します。`status` 変数はこの C# コードに属し、`manual.example.status` キーは他のスクリプトやプロファイルから利用できます。
+
+~~~csharp
+string status = "ready";
+UO.SetGlobal("manual.example.status", status);
+UO.Print(UO.GetGlobal("manual.example.status"));
+~~~
 
 プレフィックスは C# Scripts IDE で設定し、# は例です。引数は空白区切りで、引用符内の文字列は一つの引数です。id は serial、type は graphic です。xy x y [z] は位置にある最初の読み込み済み対象、type のみは最初の一致対象です。InfoTile(x,y,map) の第3引数は Z ではなくマップです。
 

@@ -10,7 +10,15 @@ Hide 只在本機隱藏已載入物件，不使用 Hiding 技能。Resend/Resync
 
 Mount 與 Dismount 直接傳送使用物件請求，不需要手動雙擊，也不會套用戰鬥模式攻擊行為。int 是 Mount 層目前物品的 serial，並非成功旗標。伺服器回覆是非同步的：Mount 可能仍回傳 0，Dismount 可能回傳移除前的 serial。請在回覆後檢查 ObjAtLayer("Mount")。
 
-SetGlobal 與 GetGlobal 在所有腳本、設定檔及 Full Client/Client 處理程序之間共用。值為字串；不存在的鍵回傳 "N/A"，鍵區分大小寫；region 形式使用 region/name。Manager/Game Manager/CSharp/globals.json 持久保存，並在跨程序鎖定下重新讀取。Shared 形式使用同一儲存區。
+`UO.SetGlobal` 與 `UO.GetGlobal` 在同一可攜式安裝中的所有腳本及設定檔共用一個命名空間，包括線上的 Manager／Full Client／Client 工作階段及離線 IDE。C# 區域變數、欄位與常數仍屬於自己的作用域和執行個體，不會自動成為共用鍵。儲存值為字串；不存在的鍵回傳 `"N/A"`。鍵區分大小寫；`region` 形式使用 `region/name` 組合。共用檔案 `Manager/Game Manager/CSharp/globals.json` 會在跨程序鎖定下重新讀取，且重新啟動後仍保留。Shared 形式明確指向同一儲存區。`Globals` 檢視可獨立於腳本啟動更新共用值，離線 IDE 也適用。
+
+此完整的 `shared-status.csx` 範例寫入共用鍵後再讀取。`status` 變數屬於此 C# 程式碼；`manual.example.status` 鍵則可供其他腳本及設定檔使用。
+
+~~~csharp
+string status = "ready";
+UO.SetGlobal("manual.example.status", status);
+UO.Print(UO.GetGlobal("manual.example.status"));
+~~~
 
 在 C# Scripts IDE 設定前綴；# 僅為範例。參數以空白分隔，引號將文字保留為單一參數。id 是 serial，type 是 graphic。xy x y [z] 選擇該位置第一個已載入物件；只有 type 時選第一個符合物件。InfoTile(x,y,map) 第三個參數是地圖，不是 Z。
 

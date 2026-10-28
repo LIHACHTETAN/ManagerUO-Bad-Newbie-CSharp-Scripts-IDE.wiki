@@ -29,7 +29,26 @@ L'éditeur Monaco s'exécute dans le shell Eclipse Theia. Roslyn fournit une vé
 
 Pour `.csx` et `.cs` régulier, arrêtez-vous à la première ligne exécutable, fichier et ligne actuels, points d'arrêt, `Pause`/`Continue`, passez à la ligne suivante (`Step`) et annulez (`Stop`) sont disponibles.
 
-Mettez en pause et arrêtez d'interagir avec des points d'exécution contrôlés. Un appel de blocage arbitraire vers une bibliothèque tierce nécessite une prise en charge native de l'annulation. L'entrée et la sortie de méthodes tierces arbitraires, l'observation de variables locales et l'évaluation d'expressions arbitraires nécessitent un débogueur CLR distinct ; ces possibilités ne sont pas mises en œuvre ici. Ligne par ligne `Step` ne doit pas être considéré comme complet `StepInto`/`StepOut`.
+La pause et l’arrêt agissent aux points de contrôle du code source. Un appel bloquant à une bibliothèque tierce nécessite sa propre prise en charge de l’annulation. `Step` passe à la prochaine ligne source instrumentée ; un `StepInto`/`StepOut` arbitraire nécessite un débogueur managé.
+
+## Instantanés des variables de l’exécution sélectionnée
+
+`Locals`, les champs et les constantes du code source C# affichent des instantanés enregistrés aux points de contrôle par le code instrumenté en cours d’exécution. Sélectionnez l’exécution réelle et son cadre source : ses valeurs appartiennent uniquement à cette exécution, même si d’autres scripts s’exécutent en parallèle. L’instantané reste stable pendant la pause ; les dernières valeurs capturées sont conservées après la fin.
+
+L’aperçu utilise des données copiées et n’appelle aucun getter utilisateur, énumérateur, `ToString` ou expression arbitraire. Il s’agit de cadres source, pas d’une pile CLR complète. Les valeurs pointeur, `ref`, ref-like et non capturées sont indiquées comme indisponibles. `Watch` lit uniquement un identifiant capturé dans la portée C# sélectionnée ; les expressions telles que `count + 1` et les appels de méthodes ne sont pas évalués.
+
+Exemple complet `inspection.csx` : lancez Debug et placez un point d’arrêt sur `UO.Print`. Examinez `count`, `state` et `limit` ; saisissez dans `Watch` un nom capturé comme `count`.
+
+~~~csharp
+const int limit = 3;
+int count = 2;
+string state = "ready";
+UO.Print(state + ": " + count + "/" + limit);
+~~~
+
+## Erreurs de la tentative de lancement actuelle
+
+Un script chargé conserve ses erreurs après sa fin et sa modification jusqu’à sa prochaine tentative de lancement. Une nouvelle tentative efface uniquement les anciennes erreurs de son fichier propriétaire et affiche les erreurs de cette tentative ; une exécution réussie laisse sa liste vide. Pour un projet, le `.csproj` lancé possède les diagnostics, même si l’erreur se trouve dans un autre fichier source. Le déchargement efface les erreurs de ce propriétaire ; celles des autres scripts restent intactes. Les réponses tardives d’une ancienne exécution ou validation sont ignorées. Les documents jamais lancés conservent la validation courante de l’éditeur.
 
 Le fichier éditeur et l'ensemble d'exécution automatique sont gérés séparément. Pour l'exécuter au prochain démarrage du profil de gestionnaire, enregistrez le script pris en charge dans l'ensemble Scripts de ce profil.
 

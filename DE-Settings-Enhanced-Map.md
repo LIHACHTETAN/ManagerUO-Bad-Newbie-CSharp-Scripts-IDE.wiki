@@ -68,3 +68,7 @@ UO.Print($"X={characterX}; Y={characterY}");
 ```
 
 [UO.GetX](DE-UO-Topic-world-geometry#uogetx) · [UO.GetY](DE-UO-Topic-world-geometry#uogety) · [C# Scripts IDE](DE-CSharp-IDE)
+
+## Kartensteuerung in Manager
+
+Schaltflächen, Optionen, Verbindungen, Markierungen, Koordinaten und Entfernungen stehen über der Karte. Die Kartenfläche beginnt darunter. Schmale Fenster umbrechen die Bedienelemente; bei geringer Höhe lässt sich die obere Leiste scrollen. Menüs und Bereiche bleiben innerhalb der sichtbaren Kartengrenzen, sowohl im Manager-Tab als auch im abgetrennten Fenster.

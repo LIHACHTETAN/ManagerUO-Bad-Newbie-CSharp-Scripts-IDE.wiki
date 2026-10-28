@@ -10,7 +10,15 @@ Hide blendet geladene Objekte lokal aus, ohne Hiding zu verwenden. Resend/Resync
 
 Mount und Dismount senden die Objektbenutzung ohne manuellen Doppelklick oder Angriff im Kampfmodus. int ist die aktuelle serial des Gegenstands auf Layer Mount, kein Erfolgsflag. Die Serverantwort erfolgt später: Mount kann noch 0 und Dismount die serial vor dem Absteigen liefern. Prüfen Sie danach ObjAtLayer("Mount").
 
-SetGlobal und GetGlobal teilen Werte zwischen allen Skripten, Profilen und Full-/Client-Prozessen. Werte sind Zeichenfolgen; fehlende Schlüssel ergeben "N/A". Groß-/Kleinschreibung zählt; region-Formen verwenden region/name. Manager/Game Manager/CSharp/globals.json bleibt nach Neustarts erhalten und wird mit Prozesssperre frisch gelesen. Shared-Formen verwenden denselben Speicher.
+`UO.SetGlobal` und `UO.GetGlobal` teilen einen Namensraum zwischen allen Skripten und Profilen derselben portablen Installation, einschließlich Online-Sitzungen von Manager/Full Client/Client und der Offline-IDE. Lokale C#-Variablen, Felder und Konstanten bleiben in ihrem eigenen Gültigkeitsbereich und Lauf; sie werden nicht automatisch zu gemeinsamen Schlüsseln. Gespeicherte Werte sind Zeichenfolgen; fehlende Schlüssel ergeben `"N/A"`. Groß-/Kleinschreibung zählt; `region`-Formen verwenden das Paar `region/name`. Die gemeinsame Datei `Manager/Game Manager/CSharp/globals.json` wird unter einer Prozesssperre frisch gelesen und bleibt nach Neustarts erhalten. Shared-Formen verwenden ausdrücklich denselben Speicher. Die Ansicht `Globals` aktualisiert gemeinsame Werte unabhängig von Skriptstarts, auch in der Offline-IDE.
+
+Dieses vollständige Beispiel `shared-status.csx` schreibt einen gemeinsamen Schlüssel und liest ihn zurück. Die Variable `status` gehört zu diesem C#-Code; der Schlüssel `manual.example.status` steht anderen Skripten und Profilen zur Verfügung.
+
+~~~csharp
+string status = "ready";
+UO.SetGlobal("manual.example.status", status);
+UO.Print(UO.GetGlobal("manual.example.status"));
+~~~
 
 Das Präfix wird in C# Scripts IDE festgelegt; # ist hier ein Beispiel. Parameter werden durch Leerzeichen getrennt, Text durch Anführungszeichen zusammengefasst. id bedeutet serial, type bedeutet graphic. xy x y [z] wählt das erste geladene Objekt am Ort; type allein den ersten passenden Treffer. Bei InfoTile(x,y,map) ist das dritte Argument die Karte, nicht Z.
 

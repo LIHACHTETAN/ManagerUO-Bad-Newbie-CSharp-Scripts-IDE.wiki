@@ -29,7 +29,26 @@ The Monaco editor runs in the Eclipse Theia shell. Roslyn provides compilation c
 
 For `.csx` and regular `.cs`, stop at first executable line, current file and line, breakpoints, `Pause`/`Continue`, go to next line (`Step`) and cancel (`Stop`) are available.
 
-Pause and stop interact with controlled execution points. An arbitrary blocking call to a third party library requires native cancellation support. Entering and exiting arbitrary third-party methods, observing any local variables, and evaluating arbitrary expressions require a separate CLR debugger; these possibilities are not implemented here. Line-by-line `Step` should not be considered complete `StepInto`/`StepOut`.
+Pause and Stop act at source checkpoints. A blocking call to a third-party library needs its own cancellation support. `Step` advances to the next instrumented source line; arbitrary `StepInto`/`StepOut` requires a managed debugger.
+
+## Variable snapshots for the selected run
+
+`Locals` and C# source fields/constants show snapshots recorded by the running, instrumented source at its checkpoints. Select the actual run and source frame: its values belong only to that run, even while other scripts run concurrently. A paused snapshot stays stable; completed runs retain their last captured values.
+
+Previews use copied data and do not invoke user getters, enumerators, `ToString` or arbitrary expressions. These are source frames, not a full CLR stack. Pointer, `ref`, ref-like and uncaptured values are marked unavailable. `Watch` reads only a captured identifier in the selected C# scope; expressions such as `count + 1` and method calls are not evaluated.
+
+Complete `inspection.csx` example: start Debug and set a breakpoint on `UO.Print`. Inspect `count`, `state` and `limit`; enter a captured name such as `count` in `Watch`.
+
+~~~csharp
+const int limit = 3;
+int count = 2;
+string state = "ready";
+UO.Print(state + ": " + count + "/" + limit);
+~~~
+
+## Errors from the current launch attempt
+
+A loaded script keeps its errors after completion and editing until its next launch attempt. A new attempt clears only that owning file’s previous errors and shows current-attempt errors; a successful run leaves its list empty. For a project, the launched `.csproj` owns diagnostics even when the error is in another source file. Unload clears that owner’s errors; other scripts’ errors remain. Late replies from an older run or validation are discarded. Documents that have never been launched retain normal live editor validation.
 
 The editor file and autorun set are managed separately. To run the next time you start the manager profile, save the supported script in the Scripts set of this profile.
 

@@ -68,3 +68,7 @@ UO.Print($"X={characterX}; Y={characterY}");
 ```
 
 [UO.GetX](IT-UO-Topic-world-geometry#uogetx) · [UO.GetY](IT-UO-Topic-world-geometry#uogety) · [C# Scripts IDE](IT-CSharp-IDE)
+
+## Controlli della mappa Manager
+
+Pulsanti, opzioni, connessioni, marcatori, coordinate e distanze sono riuniti sopra la mappa. L’area della mappa inizia sotto i controlli. Le finestre strette dispongono i controlli su più righe; quelle basse permettono di scorrere la barra. Menu e pannelli restano nei limiti visibili della mappa, sia nella scheda Manager sia nella finestra separata.

@@ -10,7 +10,15 @@ Hide hides a loaded object locally without using Hiding. Resend/Resync clears th
 
 Mount and Dismount send a protocol use-object request without a manual double-click or the war-mode attack policy. The int result is the current Mount-layer item serial, not a success flag. Server confirmation is asynchronous: Mount may still return 0 and Dismount may return the serial before removal is confirmed. Read ObjAtLayer("Mount") after the server reply.
 
-SetGlobal and GetGlobal share one namespace across every script/profile, including separate Full Client and Client processes. Values are strings; an absent key returns "N/A". Keys are case sensitive; region overloads identify a region/name pair. Manager/Game Manager/CSharp/globals.json is read fresh under a process-shared lock and survives restart. Shared forms explicitly alias this same store.
+`UO.SetGlobal` and `UO.GetGlobal` share one namespace across all scripts and profiles in the same portable installation, including online Manager/Full Client/Client sessions and the offline IDE. C# locals, fields and constants remain in their own scope and run; they do not automatically become shared keys. Stored values are strings; an absent key returns `"N/A"`. Keys are case sensitive; `region` overloads identify a `region/name` pair. The common `Manager/Game Manager/CSharp/globals.json` file is read fresh under a process-shared lock and survives restart. Shared forms explicitly alias this same store. The `Globals` view refreshes shared values independently of script execution, including in the offline IDE.
+
+This complete `shared-status.csx` example writes a shared key and reads it back. The `status` variable belongs to this C# code; the `manual.example.status` key is available to other scripts and profiles.
+
+~~~csharp
+string status = "ready";
+UO.SetGlobal("manual.example.status", status);
+UO.Print(UO.GetGlobal("manual.example.status"));
+~~~
 
 Configure the prefix in C# Scripts IDE; # below is an example. Separate parameters with spaces; quotes keep text in one argument. id means serial and type means graphic. xy x y [z] selects the first loaded object at the point; type alone resolves the first matching loaded object. The third argument of InfoTile(x,y,map) is a map number, not Z.
 

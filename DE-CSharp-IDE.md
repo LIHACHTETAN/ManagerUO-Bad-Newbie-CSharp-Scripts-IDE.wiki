@@ -29,7 +29,26 @@ Der Monaco-Editor läuft in der Eclipse Theia-Shell. Roslyn bietet Kompilierungs
 
 Für `.csx` und reguläres `.cs` sind Stopp bei der ersten ausführbaren Zeile, aktuelle Datei und Zeile, Haltepunkte, `Pause`/`Continue`, Gehe zur nächsten Zeile (`Step`) und Abbrechen (`Stop`) verfügbar.
 
-Pause und Stopp interagieren mit kontrollierten Ausführungspunkten. Ein willkürlicher Blockierungsaufruf an eine Bibliothek eines Drittanbieters erfordert native Abbruchunterstützung. Das Eingeben und Beenden beliebiger Methoden von Drittanbietern, das Beobachten lokaler Variablen und das Auswerten beliebiger Ausdrücke erfordern einen separaten CLR-Debugger; Diese Möglichkeiten werden hier nicht umgesetzt. Zeile für Zeile `Step` sollte nicht als vollständig betrachtet werden `StepInto`/`StepOut`.
+Pause und Stopp wirken an Kontrollpunkten im Quellcode. Ein blockierender Aufruf einer fremden Bibliothek benötigt eigene Unterstützung für den Abbruch. `Step` geht zur nächsten instrumentierten Quellcodezeile; beliebiges `StepInto`/`StepOut` erfordert einen verwalteten Debugger.
+
+## Variablenaufnahmen des ausgewählten Laufs
+
+`Locals` sowie Felder und Konstanten des C#-Quellcodes zeigen Aufnahmen, die der laufende instrumentierte Code an Kontrollpunkten erfasst hat. Wählen Sie den tatsächlichen Lauf und Quellcoderahmen: Seine Werte gehören nur zu diesem Lauf, auch bei parallel laufenden Skripten. Eine Aufnahme bleibt während der Pause stabil; nach Abschluss bleiben die zuletzt erfassten Werte erhalten.
+
+Die Vorschau verwendet kopierte Daten und ruft keine benutzerdefinierten Getter, Enumerator-Methoden, `ToString` oder beliebigen Ausdrücke auf. Es werden Quellcoderahmen gezeigt, kein vollständiger CLR-Stapel. Zeiger-, `ref`-, ref-like- und nicht erfasste Werte sind als nicht verfügbar markiert. `Watch` liest nur einen erfassten Bezeichner im gewählten C#-Gültigkeitsbereich; Ausdrücke wie `count + 1` und Methodenaufrufe werden nicht ausgewertet.
+
+Vollständiges Beispiel `inspection.csx`: Starten Sie Debug und setzen Sie einen Haltepunkt bei `UO.Print`. Prüfen Sie `count`, `state` und `limit`; geben Sie in `Watch` einen erfassten Namen wie `count` ein.
+
+~~~csharp
+const int limit = 3;
+int count = 2;
+string state = "ready";
+UO.Print(state + ": " + count + "/" + limit);
+~~~
+
+## Fehler des aktuellen Startversuchs
+
+Ein geladenes Skript behält seine Fehler nach Abschluss und Bearbeitung bis zum nächsten Startversuch. Ein neuer Versuch löscht nur die bisherigen Fehler der zugehörigen Datei und zeigt die Fehler dieses Versuchs; nach einem erfolgreichen Lauf bleibt ihre Liste leer. Bei Projekten gehört die Diagnose zur gestarteten `.csproj`, auch wenn der Fehler in einer anderen Quelldatei liegt. Entladen löscht die Fehler dieses Besitzers; Fehler anderer Skripte bleiben erhalten. Verspätete Antworten älterer Läufe oder Prüfungen werden verworfen. Noch nie gestartete Dokumente behalten die laufende Prüfung des Editors.
 
 Die Editordatei und das Autorun-Set werden separat verwaltet. Um das nächste Mal auszuführen, wenn Sie das Managerprofil starten, speichern Sie das unterstützte Skript im Skriptsatz dieses Profils.
 

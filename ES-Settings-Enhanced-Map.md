@@ -68,3 +68,7 @@ UO.Print($"X={characterX}; Y={characterY}");
 ```
 
 [UO.GetX](ES-UO-Topic-world-geometry#uogetx) · [UO.GetY](ES-UO-Topic-world-geometry#uogety) · [C# Scripts IDE](ES-CSharp-IDE)
+
+## Controles del mapa de Manager
+
+Los botones, opciones, conexiones, marcadores, coordenadas y distancias están encima del mapa. El lienzo comienza debajo de los controles. En ventanas estrechas los controles pasan a otras filas; con poca altura la barra permite desplazamiento. Los menús y paneles permanecen dentro de los límites visibles del mapa, tanto en la pestaña de Manager como en una ventana separada.

@@ -10,7 +10,15 @@ Hide oculta localmente un objeto cargado sin usar Hiding. Resend/Resync cancela 
 
 Mount y Dismount envían una solicitud de uso sin doble clic manual ni ataque en modo combate. int es el serial actual del objeto de la capa Mount, no una señal de éxito. La respuesta del servidor es asíncrona: Mount puede devolver todavía 0 y Dismount el serial anterior a la retirada. Consulte después ObjAtLayer("Mount").
 
-SetGlobal y GetGlobal comparten valores entre todos los scripts, perfiles y procesos Full Client/Client. Los valores son cadenas; una clave ausente devuelve "N/A". Se distingue mayúsculas; las formas region usan region/name. Manager/Game Manager/CSharp/globals.json persiste y se relee bajo bloqueo entre procesos. Las formas Shared usan el mismo almacén.
+`UO.SetGlobal` y `UO.GetGlobal` comparten un espacio de nombres entre todos los scripts y perfiles de la misma instalación portátil, incluidas las sesiones en línea Manager/Full Client/Client y el IDE sin conexión. Las variables locales, los campos y las constantes C# permanecen en su propio ámbito y ejecución; no se convierten automáticamente en claves compartidas. Los valores almacenados son cadenas; una clave ausente devuelve `"N/A"`. Se distinguen mayúsculas; las formas `region` usan el par `region/name`. El archivo común `Manager/Game Manager/CSharp/globals.json` se relee bajo bloqueo entre procesos y persiste tras reiniciar. Las formas Shared designan explícitamente el mismo almacén. La vista `Globals` actualiza los valores compartidos sin depender del inicio de scripts, también en el IDE sin conexión.
+
+Este ejemplo completo `shared-status.csx` escribe una clave compartida y la vuelve a leer. La variable `status` pertenece a este código C#; la clave `manual.example.status` está disponible para otros scripts y perfiles.
+
+~~~csharp
+string status = "ready";
+UO.SetGlobal("manual.example.status", status);
+UO.Print(UO.GetGlobal("manual.example.status"));
+~~~
 
 Configure el prefijo en C# Scripts IDE; # es un ejemplo. Separe parámetros con espacios y use comillas para un solo texto. id significa serial, type significa graphic. xy x y [z] elige el primer objeto cargado en el punto; type solo el primer resultado. El tercer argumento de InfoTile(x,y,map) es el mapa, no Z.
 

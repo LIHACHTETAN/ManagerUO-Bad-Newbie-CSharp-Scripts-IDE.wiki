@@ -68,3 +68,7 @@ UO.Print($"X={characterX}; Y={characterY}");
 ```
 
 [UO.GetX](FR-UO-Topic-world-geometry#uogetx) · [UO.GetY](FR-UO-Topic-world-geometry#uogety) · [C# Scripts IDE](FR-CSharp-IDE)
+
+## Commandes de la carte Manager
+
+Boutons, options, connexions, repères, coordonnées et distances sont regroupés au-dessus de la carte. Le canevas commence sous les commandes. Dans une fenêtre étroite, les commandes passent à la ligne ; une faible hauteur permet de faire défiler la barre. Menus et panneaux restent dans les limites visibles de la carte, dans l’onglet Manager comme dans une fenêtre détachée.

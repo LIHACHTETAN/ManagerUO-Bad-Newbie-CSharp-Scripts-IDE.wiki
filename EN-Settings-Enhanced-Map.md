@@ -68,3 +68,7 @@ UO.Print($"X={characterX}; Y={characterY}");
 ```
 
 [UO.GetX](EN-UO-Topic-world-geometry#uogetx) · [UO.GetY](EN-UO-Topic-world-geometry#uogety) · [C# Scripts IDE](EN-CSharp-IDE)
+
+## Manager map controls
+
+Buttons, options, connections, markers, coordinates and distances are grouped above the map. The map canvas starts below its controls. Narrow windows wrap controls onto additional rows; short windows provide header scrolling. Menus and panels stay within the visible map bounds. This applies to the Manager tab and detached window.

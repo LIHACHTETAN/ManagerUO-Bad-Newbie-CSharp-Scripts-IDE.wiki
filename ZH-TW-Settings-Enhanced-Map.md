@@ -68,3 +68,7 @@ UO.Print($"X={characterX}; Y={characterY}");
 ```
 
 [UO.GetX](ZH-TW-UO-Topic-world-geometry#uogetx) · [UO.GetY](ZH-TW-UO-Topic-world-geometry#uogety) · [C# Scripts IDE](ZH-TW-CSharp-IDE)
+
+## Manager 地圖控制項
+
+按鈕、選項、連線、標記、座標與距離集中在地圖上方。地圖畫布位於控制列下方。視窗較窄時控制項會換行；高度不足時可捲動上方控制列。選單與面板限制在地圖的可見範圍內，適用於 Manager 分頁與獨立視窗。

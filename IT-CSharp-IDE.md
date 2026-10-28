@@ -29,7 +29,26 @@ L'editor Monaco viene eseguito nella shell Eclipse Theia. Roslyn fornisce contro
 
 Per `.csx` e normale `.cs`, ferma alla prima riga eseguibile, file e riga correnti, punti di interruzione, `Pause`/`Continue`, vai alla riga successiva (`Step`) e annulla (`Stop`) sono disponibili.
 
-Pausa e arresto interagiscono con punti di esecuzione controllati. Una chiamata di blocco arbitraria a una libreria di terze parti richiede il supporto di annullamento nativo. L'inserimento e l'uscita da metodi arbitrari di terze parti, l'osservazione di eventuali variabili locali e la valutazione di espressioni arbitrarie richiedono un debugger CLR separato; queste possibilità non sono implementate qui. Riga per riga `Step` non deve essere considerato completo `StepInto`/`StepOut`.
+Pausa e arresto agiscono nei punti di controllo del codice sorgente. Una chiamata bloccante a una libreria esterna richiede il proprio supporto per l’annullamento. `Step` passa alla successiva riga sorgente strumentata; `StepInto`/`StepOut` arbitrari richiedono un debugger gestito.
+
+## Istantanee delle variabili dell’esecuzione selezionata
+
+`Locals`, i campi e le costanti del sorgente C# mostrano istantanee registrate dal codice strumentato nei punti di controllo. Selezionare l’esecuzione effettiva e il relativo frame sorgente: i valori appartengono solo a quell’esecuzione, anche quando altri script sono eseguiti in parallelo. L’istantanea rimane stabile durante la pausa; al termine restano gli ultimi valori acquisiti.
+
+L’anteprima usa dati copiati e non richiama getter utente, enumeratori, `ToString` o espressioni arbitrarie. Sono frame sorgente, non l’intero stack CLR. I valori puntatore, `ref`, ref-like e non acquisiti sono indicati come non disponibili. `Watch` legge soltanto un identificatore acquisito nell’ambito C# selezionato; non valuta espressioni come `count + 1` o chiamate di metodi.
+
+Esempio completo `inspection.csx`: avviare Debug e impostare un punto di interruzione su `UO.Print`. Esaminare `count`, `state` e `limit`; in `Watch` inserire un nome acquisito, per esempio `count`.
+
+~~~csharp
+const int limit = 3;
+int count = 2;
+string state = "ready";
+UO.Print(state + ": " + count + "/" + limit);
+~~~
+
+## Errori del tentativo di avvio corrente
+
+Uno script caricato conserva gli errori dopo la conclusione e la modifica fino al tentativo di avvio successivo. Un nuovo tentativo cancella soltanto gli errori precedenti del file proprietario e mostra quelli del tentativo corrente; un’esecuzione riuscita lascia vuoto il suo elenco. Per un progetto, i messaggi appartengono al `.csproj` avviato anche quando l’errore è in un altro file sorgente. Lo scaricamento cancella gli errori di quel proprietario; quelli degli altri script rimangono. Le risposte tardive di vecchie esecuzioni o verifiche vengono scartate. I documenti mai avviati mantengono la verifica corrente dell’editor.
 
 Il file dell'editor e il set di esecuzione automatica vengono gestiti separatamente. Per eseguire al successivo avvio del profilo manager, salvare lo script supportato nel set di script di questo profilo.
 

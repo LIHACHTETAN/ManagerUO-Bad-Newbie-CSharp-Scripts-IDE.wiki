@@ -10,7 +10,15 @@ Hide masque localement un objet chargé sans utiliser Hiding. Resend/Resync annu
 
 Mount et Dismount envoient une requête d’utilisation sans double-clic manuel ni attaque en mode combat. int est le serial actuel de l’objet sur la couche Mount, pas un succès. La réponse serveur est asynchrone : Mount peut encore retourner 0 et Dismount l’ancien serial. Vérifiez ensuite ObjAtLayer("Mount").
 
-SetGlobal et GetGlobal partagent les valeurs entre tous les scripts, profils et processus Full Client/Client. Les valeurs sont des chaînes ; une clé absente donne "N/A". La casse compte ; les formes region utilisent region/name. Manager/Game Manager/CSharp/globals.json persiste et se relit sous verrou interprocessus. Les formes Shared utilisent le même stockage.
+`UO.SetGlobal` et `UO.GetGlobal` partagent un espace de noms entre tous les scripts et profils d’une même installation portable, y compris les sessions en ligne Manager/Full Client/Client et l’IDE hors ligne. Les variables locales, champs et constantes C# restent dans leur propre portée et exécution ; ils ne deviennent pas automatiquement des clés partagées. Les valeurs stockées sont des chaînes ; une clé absente renvoie `"N/A"`. La casse compte ; les formes `region` utilisent la paire `region/name`. Le fichier commun `Manager/Game Manager/CSharp/globals.json` est relu sous verrou interprocessus et persiste après redémarrage. Les formes Shared désignent explicitement ce même stockage. La vue `Globals` actualise les valeurs partagées indépendamment du lancement des scripts, y compris dans l’IDE hors ligne.
+
+Cet exemple complet `shared-status.csx` écrit une clé partagée et la relit. La variable `status` appartient à ce code C# ; la clé `manual.example.status` est accessible aux autres scripts et profils.
+
+~~~csharp
+string status = "ready";
+UO.SetGlobal("manual.example.status", status);
+UO.Print(UO.GetGlobal("manual.example.status"));
+~~~
 
 Configurez le préfixe dans C# Scripts IDE ; # est un exemple. Séparez les paramètres par des espaces, utilisez des guillemets pour un texte unique. id désigne serial, type désigne graphic. xy x y [z] choisit le premier objet chargé à cet endroit ; type seul choisit le premier résultat. Dans InfoTile(x,y,map), le troisième argument est la carte, pas Z.
 
