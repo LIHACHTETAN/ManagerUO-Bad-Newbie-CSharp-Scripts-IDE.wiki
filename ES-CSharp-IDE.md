@@ -80,3 +80,26 @@ En Manager, la pestaña Scripts bajo la tabla de personajes abre la depuración.
 ## Main y el archivo seleccionado
 
 Escribe los comandos directamente en el archivo .csx. Main identifica su ejecución principal en la lista. Un archivo .cs admite instrucciones de nivel superior, static Main o ICSharpScript. Start, Pause y Stop actúan sobre el archivo y la ejecución seleccionados. Pause y Stop se desactivan para un archivo cargado que aún no se ha iniciado.
+
+
+<!-- CSHARP-COMPILER-SAFETY -->
+## El código C# válido tiene prioridad
+
+Las reglas de C# se comprueban sobre el código fuente original del usuario. Los errores reales del compilador conservan el archivo, la línea y la columna originales; el código de inspección generado no debe introducir errores en código válido.
+
+Una constante local solo se captura después de su declaración, cuando su lectura es válida en el ámbito actual. Un valor no disponible se omite y puede aparecer en un punto de control posterior. Las constantes de campo mantienen las reglas habituales de C#.
+
+Si la inspección de variables es incompatible con una construcción, se repite la compilación sin leer valores. Los puntos de control de ejecución se conservan cuando pueden insertarse correctamente. El último recurso usa el C# original sin transformaciones generadas: ese modo no ofrece capturas de variables locales/campos C# ni puntos de control del código fuente para `Pause`/`Step`. El almacenamiento compartido de `UO.SetGlobal`/`UO.GetGlobal` es independiente de la inspección de variables locales.
+
+Este ejemplo `.csx` completo imprime `5`. El depurador no lee la constante local `limit` antes de su declaración.
+
+~~~csharp
+int CalculateTotal()
+{
+    int value = 2;
+    const int limit = 3;
+    return value + limit;
+}
+
+UO.Print(CalculateTotal());
+~~~

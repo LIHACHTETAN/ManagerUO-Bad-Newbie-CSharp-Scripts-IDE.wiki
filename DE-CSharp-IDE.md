@@ -80,3 +80,26 @@ In Manager öffnet der Tab Skripte unter der Charaktertabelle die Fehlersuche. D
 ## Main und die gewählte Datei
 
 Schreiben Sie Befehle direkt in eine .csx-Datei. Main bezeichnet in der Ausführungsliste den Hauptlauf. .cs unterstützt Anweisungen auf oberster Ebene, static Main oder ICSharpScript. Start, Pause und Stop betreffen Datei und Lauf der aktuellen Auswahl. Bei einer geladenen, noch nicht gestarteten Datei sind Pause und Stop deaktiviert.
+
+
+<!-- CSHARP-COMPILER-SAFETY -->
+## Gültiger C#-Code hat Vorrang vor der Variablenanzeige
+
+Die C#-Regeln werden anhand des ursprünglichen Benutzercodes geprüft. Echte Compilerfehler behalten die ursprüngliche Datei, Zeile und Spalte; erzeugter Anzeigecode darf keine Fehler in gültigen Code einführen.
+
+Eine lokale Konstante wird erst nach ihrer Deklaration erfasst, wenn sie im aktuellen Gültigkeitsbereich gelesen werden darf. Ein nicht verfügbarer Wert wird ausgelassen und kann an einem späteren Kontrollpunkt erscheinen. Für Feldkonstanten gelten weiterhin die normalen C#-Regeln.
+
+Ist die Variablenanzeige mit einem Konstrukt unvereinbar, wird ohne das Lesen von Werten erneut kompiliert. Kontrollpunkte zur Ausführungssteuerung bleiben erhalten, sofern sie korrekt eingefügt werden können. Als letzter Rückfall dient der ursprüngliche C#-Code ohne erzeugte Umformungen: In diesem Modus fehlen Aufnahmen lokaler C#-Variablen/Felder und Quellcode-Kontrollpunkte für `Pause`/`Step`. Der gemeinsame Speicher von `UO.SetGlobal`/`UO.GetGlobal` ist von der Anzeige lokaler Variablen unabhängig.
+
+Dieses vollständige `.csx`-Beispiel gibt `5` aus. Der Debugger liest die lokale Konstante `limit` nicht vor ihrer Deklaration.
+
+~~~csharp
+int CalculateTotal()
+{
+    int value = 2;
+    const int limit = 3;
+    return value + limit;
+}
+
+UO.Print(CalculateTotal());
+~~~

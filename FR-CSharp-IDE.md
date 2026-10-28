@@ -80,3 +80,26 @@ Dans Manager, l’onglet Scripts sous la liste des personnages ouvre le débogag
 ## Main et le fichier sélectionné
 
 Écrivez les commandes directement dans un fichier .csx. Main désigne son exécution principale dans la liste. Un fichier .cs accepte les instructions de niveau supérieur, static Main ou ICSharpScript. Start, Pause et Stop ciblent le fichier et l’exécution sélectionnés. Pause et Stop sont désactivés pour un fichier chargé qui n’a pas démarré.
+
+
+<!-- CSHARP-COMPILER-SAFETY -->
+## Le code C# valide reste prioritaire
+
+Les règles C# sont vérifiées sur le code source original de l’utilisateur. Les véritables erreurs du compilateur conservent le fichier, la ligne et la colonne d’origine ; le code d’inspection généré ne doit pas introduire d’erreurs dans du code valide.
+
+Une constante locale n’est capturée qu’après sa déclaration, lorsque sa lecture est permise dans la portée courante. Une valeur indisponible est omise et peut apparaître à un point de contrôle ultérieur. Les constantes de champ conservent les règles C# habituelles.
+
+Si l’inspection des variables est incompatible avec une construction, la compilation est retentée sans lecture des valeurs. Les points de contrôle de l’exécution sont conservés lorsqu’ils peuvent être insérés correctement. En dernier recours, le C# original est utilisé sans transformation générée : ce mode ne fournit ni captures des variables locales/champs C# ni points de contrôle du code source pour `Pause`/`Step`. Le stockage partagé de `UO.SetGlobal`/`UO.GetGlobal` reste indépendant de l’inspection des variables locales.
+
+Cet exemple `.csx` complet affiche `5`. Le débogueur ne lit pas la constante locale `limit` avant sa déclaration.
+
+~~~csharp
+int CalculateTotal()
+{
+    int value = 2;
+    const int limit = 3;
+    return value + limit;
+}
+
+UO.Print(CalculateTotal());
+~~~

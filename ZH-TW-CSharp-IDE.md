@@ -80,3 +80,26 @@ Client 和 Full_Client 都支援 C# 腳本及 AutoLoad，並與 Manager 共用�
 ## Main 與選取的檔案
 
 在 .csx 中直接撰寫指令。執行清單中的 Main 代表主要執行。一般 .cs 支援最上層陳述式、static Main 或 ICSharpScript。Start、Pause、Stop 作用於選取的檔案與執行；已載入但尚未啟動的檔案無法暫停或停止。
+
+
+<!-- CSHARP-COMPILER-SAFETY -->
+## 有效的 C# 程式碼優先於變數檢視
+
+C# 規則以使用者的原始程式碼為準。真正的編譯器錯誤保留原始檔案、行與欄位置；產生的檢視程式碼不得讓有效程式碼出現錯誤。
+
+區域常數只會在宣告之後、目前範圍允許讀取時加入快照。無法取得的值會略過，之後的檢查點可能再顯示。欄位常數仍遵循一般 C# 規則。
+
+若變數檢視與某種語法不相容，會在不讀取變數值的情況下重新編譯。能正確插入的執行控制檢查點仍會保留。最後的備援方式直接使用未經產生式轉換的原始 C#；此模式沒有 C# 區域變數或欄位的快照，也沒有供 `Pause`/`Step` 使用的原始碼檢查點。`UO.SetGlobal`/`UO.GetGlobal` 的共用儲存區不受區域變數檢視影響。
+
+以下完整的 `.csx` 範例輸出 `5`。偵錯器不會在區域常數 `limit` 宣告之前讀取它。
+
+~~~csharp
+int CalculateTotal()
+{
+    int value = 2;
+    const int limit = 3;
+    return value + limit;
+}
+
+UO.Print(CalculateTotal());
+~~~

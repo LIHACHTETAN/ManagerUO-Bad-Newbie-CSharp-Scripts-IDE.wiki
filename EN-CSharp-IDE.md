@@ -80,3 +80,26 @@ In Manager, the Scripts tab beneath the character table opens debugging. The pan
 ## Main and the selected file
 
 Write commands directly in a `.csx` file. The Main label in the run list identifies its main execution. A `.cs` file supports top-level statements, conventional static Main or ICSharpScript. Start, Pause and Stop target the selected file and run. Pause and Stop are disabled for a loaded file that has not started.
+
+
+<!-- CSHARP-COMPILER-SAFETY -->
+## Valid C# takes priority over variable inspection
+
+C# rules are checked against the user’s original source. Genuine compiler errors retain the original file, line and column; generated inspection code must not introduce errors into valid code.
+
+A local constant enters a snapshot only after its declaration, where reading it is legal in the current scope. An unavailable value is omitted and may appear at a later checkpoint. Field constants retain ordinary C# rules.
+
+If variable inspection is incompatible with a construct, compilation is retried without reading values. Execution-control checkpoints are retained when they can be inserted correctly. The final fallback uses original C# without generated transformations: that mode has no snapshots of C# locals/fields or source checkpoints for `Pause`/`Step`. The shared `UO.SetGlobal`/`UO.GetGlobal` store is independent of local-variable inspection.
+
+This complete `.csx` example prints `5`. The debugger does not read the local `limit` before its declaration.
+
+~~~csharp
+int CalculateTotal()
+{
+    int value = 2;
+    const int limit = 3;
+    return value + limit;
+}
+
+UO.Print(CalculateTotal());
+~~~

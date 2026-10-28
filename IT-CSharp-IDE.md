@@ -80,3 +80,26 @@ In Manager, la scheda Script sotto la tabella dei personaggi apre il debug. Il p
 ## Main e file selezionato
 
 Scrivi i comandi direttamente nel file .csx. Main identifica l’esecuzione principale nell’elenco. Un file .cs supporta istruzioni di primo livello, static Main o ICSharpScript. Start, Pause e Stop riguardano file ed esecuzione selezionati. Pause e Stop sono disabilitati per un file caricato ma non avviato.
+
+
+<!-- CSHARP-COMPILER-SAFETY -->
+## Il codice C# valido ha priorità
+
+Le regole C# vengono verificate sul codice sorgente originale dell’utente. Gli errori reali del compilatore mantengono file, riga e colonna originali; il codice generato per l’ispezione non deve introdurre errori nel codice valido.
+
+Una costante locale viene acquisita solo dopo la dichiarazione, quando la lettura è consentita nell’ambito corrente. Un valore non disponibile viene omesso e può comparire a un punto di controllo successivo. Le costanti di campo mantengono le normali regole C#.
+
+Se l’ispezione delle variabili è incompatibile con un costrutto, la compilazione viene ripetuta senza leggere i valori. I punti di controllo dell’esecuzione restano attivi quando possono essere inseriti correttamente. L’ultima alternativa usa il C# originale senza trasformazioni generate: in tale modalità non sono disponibili istantanee delle variabili locali o dei campi C# né punti di controllo del sorgente per `Pause`/`Step`. L’archivio condiviso di `UO.SetGlobal`/`UO.GetGlobal` è indipendente dall’ispezione delle variabili locali.
+
+Questo esempio `.csx` completo stampa `5`. Il debugger non legge la costante locale `limit` prima della dichiarazione.
+
+~~~csharp
+int CalculateTotal()
+{
+    int value = 2;
+    const int limit = 3;
+    return value + limit;
+}
+
+UO.Print(CalculateTotal());
+~~~
