@@ -197,8 +197,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ActivateHandle`](EN-Runtime-Helpers-2#helper-29cd54cec880ce23).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ActivateHandle`](EN-Runtime-Helpers-6#helper-6051ff22f14bcce9): `bridge.ActivateHandle()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ActivateHandle`](EN-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoactivatehandle).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ActivateHandle`](EN-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgeactivatehandle): `bridge.ActivateHandle()`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -370,10 +370,10 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `dynamic` / `Any`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-9#helper-94fcaa9dd57afb0a).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::TryMapFigureArg`](EN-Runtime-Helpers-3#helper-35cf24539e81de11): `TryMapFigureArg(0, out int[] figure, out string figureText)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetMapFigure`](EN-Runtime-Helpers-7#helper-75867d3798246055): `bridge.SetMapFigure(id, figure[0], figure[1], figure[2], figure[3], figure[4], figure[5], figure[6], figure[7], figure[8], figure[9], figureText)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::SerializeMapFigure`](EN-Runtime-Helpers-8#helper-82885928c6e118ce): `SerializeMapFigure(figure, figureText)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::TryMapFigureArg`](EN-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytrymapfigurearg): `TryMapFigureArg(0, out int[] figure, out string figureText)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetMapFigure`](EN-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgesetmapfigure): `bridge.SetMapFigure(id, figure[0], figure[1], figure[2], figure[3], figure[4], figure[5], figure[6], figure[7], figure[8], figure[9], figureText)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::SerializeMapFigure`](EN-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityserializemapfigure): `SerializeMapFigure(figure, figureText)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -549,9 +549,9 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](EN-Runtime-Helpers-4#helper-4166d51365284e2d).
-- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](EN-Runtime-Helpers-C#helper-c6b2d2eeab816add): `CharPrint(bridge.Self, color, msg)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](EN-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuocharprint).
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](EN-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuocharprint): `CharPrint(bridge.Self, color, msg)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -567,10 +567,10 @@ public void CharPrint(int color, string msg) => CharPrint(bridge.Self, color, ms
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](EN-Runtime-Helpers-E#helper-e6466a2cd818449b).
-- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](EN-Runtime-Helpers-C#helper-c6b2d2eeab816add): `CharPrint(bridge.Self, NumberConversions.ToInt(color), msg)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-9#helper-9b3e2faa64b683f5): `NumberConversions.ToInt(color)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](EN-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuocharprint).
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](EN-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuocharprint): `CharPrint(bridge.Self, NumberConversions.ToInt(color), msg)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-9#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(color)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -586,10 +586,10 @@ public void CharPrint(string color, string msg) => CharPrint(bridge.Self, Number
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](EN-Runtime-Helpers-2#helper-23b284b581d4eff4).
-- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](EN-Runtime-Helpers-C#helper-c6b2d2eeab816add): `CharPrint(GetObject(id), NumberConversions.ToInt(color), (string)msg)`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](EN-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](EN-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuocharprint).
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](EN-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuocharprint): `CharPrint(GetObject(id), NumberConversions.ToInt(color), (string)msg)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](EN-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(color)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -607,8 +607,8 @@ public void CharPrint(InjectionValue id, InjectionValue color, InjectionValue ms
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](EN-Runtime-Helpers-C#helper-c6b2d2eeab816add).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CharPrint`](EN-Runtime-Helpers-C#helper-cc35463a1ff678fd): `bridge.CharPrint(id, color, msg)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](EN-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuocharprint).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CharPrint`](EN-Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgecharprint): `bridge.CharPrint(id, color, msg)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -744,8 +744,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.CircleTrans`](EN-Runtime-Helpers-E#helper-e00f11bc787f52de).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CircleTrans`](EN-Runtime-Helpers-F#helper-f82f7b8c0202ae8a): `bridge.CircleTrans()`.
+- [`InjectionScript.Runtime.InjectionApiUO.CircleTrans`](EN-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuocircletrans).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CircleTrans`](EN-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgecircletrans): `bridge.CircleTrans()`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -761,8 +761,8 @@ public int CircleTrans() => bridge.CircleTrans();
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.CircleTrans`](EN-Runtime-Helpers-D#helper-d60653e1e790917d).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CircleTrans`](EN-Runtime-Helpers-5#helper-5f9c3819d88f5ee7): `bridge.CircleTrans(enabled)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CircleTrans`](EN-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuocircletrans).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CircleTrans`](EN-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgecircletrans): `bridge.CircleTrans(enabled)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -909,8 +909,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-C#helper-c03cec55412ccfa2).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearMapFigures`](EN-Runtime-Helpers-D#helper-d8671edf399a1709): `bridge.ClearMapFigures()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearMapFigures`](EN-Runtime-Helpers-D#classicuogamemanagersclassicuoinjectionapibridgeclearmapfigures): `bridge.ClearMapFigures()`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -1050,8 +1050,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-7#helper-7b60ca5d159440b4).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClear`](EN-Runtime-Helpers-4#helper-488d2e1c9f8a315a): `bridge.TextClear()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClear`](EN-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgetextclear): `bridge.TextClear()`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -1210,9 +1210,9 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `dynamic` / `Any`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-7#helper-7c38c5d10758ead5).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientHide`](EN-Runtime-Helpers-2#helper-207c56325672a43e): `bridge.ClientHide(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientHide`](EN-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgeclienthide): `bridge.ClientHide(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -1352,10 +1352,10 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ClientMarkChar`](EN-Runtime-Helpers-C#helper-c93867236dc9ea37).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientMarkChar`](EN-Runtime-Helpers-3#helper-385eb9360b147d46): `bridge.ClientMarkChar(NumberConversions.ToInt(actionIndex), GetObject(id))`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(actionIndex)`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](EN-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ClientMarkChar`](EN-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoclientmarkchar).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientMarkChar`](EN-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgeclientmarkchar): `bridge.ClientMarkChar(NumberConversions.ToInt(actionIndex), GetObject(id))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(actionIndex)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](EN-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -1513,9 +1513,9 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-F#helper-fb3378221a657d3f).
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](EN-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-4).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](EN-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosystemmessage): `SystemMessage(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -1679,10 +1679,10 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-7#helper-70cefee220f133ae).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CharPrintEx`](EN-Runtime-Helpers-B#helper-bbd923faacaec229): `bridge.CharPrintEx(Arg(0), Arg(1), Arg(2), Text(3))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(3)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-3).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CharPrintEx`](EN-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgecharprintex): `bridge.CharPrintEx(Arg(0), Arg(1), Arg(2), Text(3))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(3)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -1848,9 +1848,9 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-9#helper-90ee0776a55f40f1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseClientWindow`](EN-Runtime-Helpers-6#helper-6b064fd7a70d83c1): `bridge.CloseClientWindow(Arg(0), Arg(1))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseClientWindow`](EN-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgecloseclientwindow): `bridge.CloseClientWindow(Arg(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -1999,8 +1999,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.CloseHandle`](EN-Runtime-Helpers-C#helper-cd31cbfe4370e6c4).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseHandle`](EN-Runtime-Helpers-E#helper-ec566364e3fede18): `bridge.CloseHandle()`.
+- [`InjectionScript.Runtime.InjectionApiUO.CloseHandle`](EN-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoclosehandle).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseHandle`](EN-Runtime-Helpers-E#classicuogamemanagersclassicuoinjectionapibridgeclosehandle): `bridge.CloseHandle()`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2152,9 +2152,9 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-3#helper-306d12871cfc2393).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseSimpleGump`](EN-Runtime-Helpers-5#helper-54e26b70a29761a4): `bridge.CloseSimpleGump(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-3).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseSimpleGump`](EN-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeclosesimplegump): `bridge.CloseSimpleGump(Arg(0))`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2318,10 +2318,10 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ColorPrint`](EN-Runtime-Helpers-5#helper-5728cbe63315896a).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](EN-Runtime-Helpers-C#helper-c717484eee38f833): `bridge.Print(NumberConversions.ToInt(color), msg.ToString())`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](EN-Runtime-Helpers-6#helper-62aab63838058ca3): `msg.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ColorPrint`](EN-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocolorprint).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](EN-Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgeprint): `bridge.Print(NumberConversions.ToInt(color), msg.ToString())`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(color)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `msg.ToString()`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2469,8 +2469,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ConColor`](EN-Runtime-Helpers-8#helper-893dcbb12d3c5ddf).
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ConColor`](EN-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoconcolor).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(color)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2633,9 +2633,9 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ConsolePrint`](EN-Runtime-Helpers-2#helper-22d94c2148dcd0f6).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](EN-Runtime-Helpers-4#helper-41a6467268a37a5e): `bridge.Print(msg.ToString())`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](EN-Runtime-Helpers-6#helper-62aab63838058ca3): `msg.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ConsolePrint`](EN-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoconsoleprint).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](EN-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeprint): `bridge.Print(msg.ToString())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `msg.ToString()`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2770,10 +2770,10 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-8#helper-80c5f9c3300a8c95).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextPrint`](EN-Runtime-Helpers-7#helper-7ea4efb7a9a3052c): `bridge.TextPrint(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextOpen`](EN-Runtime-Helpers-1#helper-1a586c0558acf8ce): `bridge.TextOpen()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextPrint`](EN-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgetextprint): `bridge.TextPrint(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextOpen`](EN-Runtime-Helpers-1#classicuogamemanagersclassicuoinjectionapibridgetextopen): `bridge.TextOpen()`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2914,11 +2914,11 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-A#helper-a1d9f645af88ef54).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClear`](EN-Runtime-Helpers-4#helper-488d2e1c9f8a315a): `bridge.TextClear()`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextPrint`](EN-Runtime-Helpers-7#helper-7ea4efb7a9a3052c): `bridge.TextPrint(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextOpen`](EN-Runtime-Helpers-1#helper-1a586c0558acf8ce): `bridge.TextOpen()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClear`](EN-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgetextclear): `bridge.TextClear()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextPrint`](EN-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgetextprint): `bridge.TextPrint(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextOpen`](EN-Runtime-Helpers-1#classicuogamemanagersclassicuoinjectionapibridgetextopen): `bridge.TextOpen()`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -3081,8 +3081,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-8#helper-89671fd2258300b2).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](EN-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, state.FontColor)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-1).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](EN-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliasarg): `Arg(0, state.FontColor)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -3228,8 +3228,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-4#helper-4f826a5e374c9f15).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.HelpRequest`](EN-Runtime-Helpers-F#helper-fd3c134a852fbffb): `bridge.HelpRequest()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-8).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.HelpRequest`](EN-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgehelprequest): `bridge.HelpRequest()`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -3466,9 +3466,9 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Morph`](EN-Runtime-Helpers-6#helper-602327d3972ac4dc).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Morph`](EN-Runtime-Helpers-1#helper-1cd0af3bc01b64c1): `bridge.Morph(type)`.
-- [`InjectionScript.Runtime.InjectionApiUO.Timer`](EN-Runtime-Helpers-D#helper-da88028ce0608a94): `Timer()`.
+- [`InjectionScript.Runtime.InjectionApiUO.Morph`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuomorph).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Morph`](EN-Runtime-Helpers-1#classicuogamemanagersclassicuoinjectionapibridgemorph): `bridge.Morph(type)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Timer`](EN-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotimer): `Timer()`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -3492,9 +3492,9 @@ public void Morph(int type)
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Morph`](EN-Runtime-Helpers-5#helper-5a9beab88b0c9f6f).
-- [`InjectionScript.Runtime.InjectionApiUO.Morph`](EN-Runtime-Helpers-6#helper-602327d3972ac4dc): `Morph(ResolveType(type))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](EN-Runtime-Helpers-B#helper-b7d1434bbe1d3ee1): `ResolveType(type)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Morph`](EN-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuomorph).
+- [`InjectionScript.Runtime.InjectionApiUO.Morph`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuomorph): `Morph(ResolveType(type))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](EN-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(type)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -3627,8 +3627,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.OpenIDE`](EN-Runtime-Helpers-B#helper-b5e0620052939f11).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenIDE`](EN-Runtime-Helpers-3#helper-36856a299c9b6306): `bridge.OpenIDE(string.Empty)`.
+- [`InjectionScript.Runtime.InjectionApiUO.OpenIDE`](EN-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoopenide).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenIDE`](EN-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgeopenide): `bridge.OpenIDE(string.Empty)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -3644,9 +3644,9 @@ public void OpenIDE() => bridge.OpenIDE(string.Empty);
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.OpenIDE`](EN-Runtime-Helpers-5#helper-5cf2a477abae6eea).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenIDE`](EN-Runtime-Helpers-3#helper-36856a299c9b6306): `bridge.OpenIDE(filePath.ToString())`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](EN-Runtime-Helpers-6#helper-62aab63838058ca3): `filePath.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.OpenIDE`](EN-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoopenide).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenIDE`](EN-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgeopenide): `bridge.OpenIDE(filePath.ToString())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `filePath.ToString()`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -3813,9 +3813,9 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Print`](EN-Runtime-Helpers-4#helper-4c2c34ebac4ab5a7).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](EN-Runtime-Helpers-4#helper-41a6467268a37a5e): `bridge.Print(msg.ToString())`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](EN-Runtime-Helpers-6#helper-62aab63838058ca3): `msg.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.Print`](EN-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoprint).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](EN-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeprint): `bridge.Print(msg.ToString())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `msg.ToString()`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -3837,10 +3837,10 @@ public void Print(InjectionValue msg)
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Print`](EN-Runtime-Helpers-5#helper-53434bcf4a88ec2d).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](EN-Runtime-Helpers-C#helper-c717484eee38f833): `bridge.Print(NumberConversions.ToInt(color), msg.ToString())`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](EN-Runtime-Helpers-6#helper-62aab63838058ca3): `msg.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.Print`](EN-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoprint).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](EN-Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgeprint): `bridge.Print(NumberConversions.ToInt(color), msg.ToString())`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(color)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `msg.ToString()`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -3887,7 +3887,7 @@ int — the result of bridge.RemoveMapFigure: 1/0 by the presence of a removed f
 
 - First calls bridge.RemoveMapFigure, then state.MapFigures.Remove(id), then returns the bridge result. Unknown ID does not create a shape or trigger a server action.
 - The local figure of the map is not an object of the world. Other shapes and server geometry do not change.
-- WorldMapGump stores pictures in the process's static dictionary. Regular scripts/chat/macros of one world/profile use a common GetPersistentState and a counter ID; Individual Manager processes do not share drawings. World.Clear/YokoScripts.Clear and loading profile state do not clear or restore this dictionary (loader only restores UserStatics). Therefore, drawings can survive a world/profile change in the same process, taking into account worldNum; the new state can re-emphasize an already existing ID drawing. ClearFigures explicitly clears drawings and current state records. Success - writing/deleting data, not proof of display.
+- The setting belongs to this script execution. A new run copies the independent engine/chat defaults once, not the graphical Profile. A script setter changes neither the GUI nor other runs already executing. Named objects, types, equipment sets, Ignore lists and globals deliberately retain their documented shared scope. A standalone chat command changes the lasting engine context: later commands read that value and new runs copy it. Existing runs keep their own values. Chat automation has its own controller and keeps operating after the command returns; GUI automation uses separate settings.
 
 <a name="uo-removefigure-standalone-c-scripts"></a>
 ### Standalone C# scripts
@@ -4000,9 +4000,9 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `dynamic` / `Any`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-3#helper-375a2e2749cb27c5).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RemoveMapFigure`](EN-Runtime-Helpers-9#helper-9ea2278d07741555): `bridge.RemoveMapFigure(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-19).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RemoveMapFigure`](EN-Runtime-Helpers-9#classicuogamemanagersclassicuoinjectionapibridgeremovemapfigure): `bridge.RemoveMapFigure(id)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -4171,8 +4171,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ServerPrint`](EN-Runtime-Helpers-4#helper-4c8b1074e87c7147).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ServerPrint`](EN-Runtime-Helpers-A#helper-a346bde8beea23df): `bridge.ServerPrint(message)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ServerPrint`](EN-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoserverprint).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ServerPrint`](EN-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgeserverprint): `bridge.ServerPrint(message)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -4310,8 +4310,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.SetShowZ`](EN-Runtime-Helpers-0#helper-0001c359ff180853).
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(stateValue)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SetShowZ`](EN-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuosetshowz).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(stateValue)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -4351,7 +4351,7 @@ void - no value. Call on a separate line; completion does not confirm the server
 ### Behavior
 
 - Stores SilentMode as 0/1. GumpLinesResult reads the flag: with 0 the non-empty results GetGumpShortLines/GetGumpFullLines/GetGumpButtonsDescription are additionally printed into a text window and open it; with 1 this additional display is suppressed. The returned array does not change. Other Print, sounds and server messages are not suppressed.
-- In a regular client host, this state data is taken from the GetPersistentState manager and is common to scripts/chat/macros of the same world/profile, and does not belong to one script. Another process or an apparently separate InjectionRuntimeState has a different state. Loading/clearing a profile can replace it; saved serial are still checked against the loaded world.
+- The setting belongs to this script execution. A new run copies the independent engine/chat defaults once, not the graphical Profile. A script setter changes neither the GUI nor other runs already executing. Named objects, types, equipment sets, Ignore lists and globals deliberately retain their documented shared scope. A standalone chat command changes the lasting engine context: later commands read that value and new runs copy it. Existing runs keep their own values. Chat automation has its own controller and keeps operating after the command returns; GUI automation uses separate settings.
 
 <a name="uo-setsilentmode-standalone-c-scripts"></a>
 ### Standalone C# scripts
@@ -4449,8 +4449,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-6#helper-647432a633a9e16d).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-15).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -4585,8 +4585,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-1#helper-1eba0520ab4ebf71).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShowJournal`](EN-Runtime-Helpers-B#helper-b1efd5ddca8003bd): `bridge.ShowJournal()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShowJournal`](EN-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgeshowjournal): `bridge.ShowJournal()`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -4725,8 +4725,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Snap`](EN-Runtime-Helpers-D#helper-dc807891033dd955).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Snap`](EN-Runtime-Helpers-2#helper-2a14269a99e31840): `bridge.Snap(null, 100, true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Snap`](EN-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuosnap).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Snap`](EN-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgesnap): `bridge.Snap(null, 100, true)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -4742,8 +4742,8 @@ public int Snap() => bridge.Snap(null, 100, true);
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Snap`](EN-Runtime-Helpers-D#helper-df92ca5d6a13eed2).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Snap`](EN-Runtime-Helpers-2#helper-2a14269a99e31840): `bridge.Snap(name, 100, true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Snap`](EN-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuosnap-1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Snap`](EN-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgesnap): `bridge.Snap(name, 100, true)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -4759,8 +4759,8 @@ public int Snap(string name) => bridge.Snap(name, 100, true);
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Snap`](EN-Runtime-Helpers-7#helper-73e809a5f83cd494).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Snap`](EN-Runtime-Helpers-2#helper-2a14269a99e31840): `bridge.Snap(name, Math.Max(1, Math.Min(100, quality)), true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Snap`](EN-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuosnap).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Snap`](EN-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgesnap): `bridge.Snap(name, Math.Max(1, Math.Min(100, quality)), true)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -4776,11 +4776,11 @@ public int Snap(string name, int quality) => bridge.Snap(name, Math.Max(1, Math.
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Snap]`](EN-Runtime-Helpers-B#helper-bd5c7087ebd39f47).
-- [`InjectionScript.Runtime.InjectionApiUO.Snap`](EN-Runtime-Helpers-7#helper-7a14a2c9e3eca7f4): `Snap(values[0].ToString(), NumberConversions.ToInt(values[1]), ToBoolean(values[2]))`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](EN-Runtime-Helpers-6#helper-62aab63838058ca3): `values[0].ToString()`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](EN-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[2])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Snap]`](EN-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-snap).
+- [`InjectionScript.Runtime.InjectionApiUO.Snap`](EN-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuosnap-1): `Snap(values[0].ToString(), NumberConversions.ToInt(values[1]), ToBoolean(values[2]))`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `values[0].ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](EN-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotoboolean): `ToBoolean(values[2])`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
 
@@ -4918,8 +4918,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.TextClear`](EN-Runtime-Helpers-0#helper-009cc8c5e186a5b0).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClear`](EN-Runtime-Helpers-4#helper-488d2e1c9f8a315a): `bridge.TextClear()`.
+- [`InjectionScript.Runtime.InjectionApiUO.TextClear`](EN-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuotextclear).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClear`](EN-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgetextclear): `bridge.TextClear()`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -5056,8 +5056,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.TextClose`](EN-Runtime-Helpers-9#helper-943f68a281f99c3d).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClose`](EN-Runtime-Helpers-C#helper-ca59d5df4fb0f279): `bridge.TextClose()`.
+- [`InjectionScript.Runtime.InjectionApiUO.TextClose`](EN-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuotextclose).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClose`](EN-Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgetextclose): `bridge.TextClose()`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -5193,8 +5193,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.TextOpen`](EN-Runtime-Helpers-6#helper-68926b02930238ec).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextOpen`](EN-Runtime-Helpers-1#helper-1a586c0558acf8ce): `bridge.TextOpen()`.
+- [`InjectionScript.Runtime.InjectionApiUO.TextOpen`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuotextopen).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextOpen`](EN-Runtime-Helpers-1#classicuogamemanagersclassicuoinjectionapibridgetextopen): `bridge.TextOpen()`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -5331,8 +5331,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.TextPrint`](EN-Runtime-Helpers-C#helper-c869807c1683b0ea).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextPrint`](EN-Runtime-Helpers-7#helper-7ea4efb7a9a3052c): `bridge.TextPrint(text)`.
+- [`InjectionScript.Runtime.InjectionApiUO.TextPrint`](EN-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuotextprint).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextPrint`](EN-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgetextprint): `bridge.TextPrint(text)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -5377,7 +5377,7 @@ Numeric flag int: 1 - parsing was successful and bridge. SetMapFigure returned a
 - TryMapFigureArg accepts Array or |string. The first 9 fields are converted; numeric text is checked by TryStr2Int. Unsupported view/short notation - 0, other view conversion errors may break the script.
 - If the bridge fails, the existing runtime entry is not replaced. On success, saves SerializeMapFigure with 10 numeric fields and text. The figure is local only, not a server item.
 - kind: 0 line, 1 ellipse (32 contour segment), 2 rectangle contour, 3 arrow, 4 text. coord=0 — world coordinates with conversion to the map, coord=1 — pixels relative to the map drawing area. x1/y1 and x2/y2 - ends/boundaries; for the world arrow x2=y2=0 sets the beginning of the Player and the goal of x1/y1. color — 0x00BBGGRR (low byte red), outline color. brushColor/brushStyle are saved, but the render does not read them: there is no fill. worldNum<0 shows on any map, otherwise only the specified one. The text is drawn at the first point (+3 pixels for non-text shapes) in the map font, not the outline color.
-- WorldMapGump stores pictures in the process's static dictionary. Regular scripts/chat/macros of one world/profile use a common GetPersistentState and a counter ID; Individual Manager processes do not share drawings. World.Clear/YokoScripts.Clear and loading profile state do not clear or restore this dictionary (loader only restores UserStatics). Therefore, drawings can survive a world/profile change in the same process, taking into account worldNum; the new state can re-emphasize an already existing ID drawing. ClearFigures explicitly clears drawings and current state records. Success - writing/deleting data, not proof of display.
+- The setting belongs to this script execution. A new run copies the independent engine/chat defaults once, not the graphical Profile. A script setter changes neither the GUI nor other runs already executing. Named objects, types, equipment sets, Ignore lists and globals deliberately retain their documented shared scope. A standalone chat command changes the lasting engine context: later commands read that value and new runs copy it. Existing runs keep their own values. Chat automation has its own controller and keeps operating after the command returns; GUI automation uses separate settings.
 
 <a name="uo-updatefigure-standalone-c-scripts"></a>
 ### Standalone C# scripts
@@ -5501,11 +5501,11 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `dynamic` / `Any`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-8#helper-8bc5c88d4cb43eac).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::TryMapFigureArg`](EN-Runtime-Helpers-3#helper-35cf24539e81de11): `TryMapFigureArg(1, out int[] figure, out string figureText)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetMapFigure`](EN-Runtime-Helpers-7#helper-75867d3798246055): `bridge.SetMapFigure(id, figure[0], figure[1], figure[2], figure[3], figure[4], figure[5], figure[6], figure[7], figure[8], figure[9], figureText)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::SerializeMapFigure`](EN-Runtime-Helpers-8#helper-82885928c6e118ce): `SerializeMapFigure(figure, figureText)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-18).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::TryMapFigureArg`](EN-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytrymapfigurearg): `TryMapFigureArg(1, out int[] figure, out string figureText)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetMapFigure`](EN-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgesetmapfigure): `bridge.SetMapFigure(id, figure[0], figure[1], figure[2], figure[3], figure[4], figure[5], figure[6], figure[7], figure[8], figure[9], figureText)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::SerializeMapFigure`](EN-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityserializemapfigure): `SerializeMapFigure(figure, figureText)`.
 
 Internal implementation code; this is not a standalone script.
 

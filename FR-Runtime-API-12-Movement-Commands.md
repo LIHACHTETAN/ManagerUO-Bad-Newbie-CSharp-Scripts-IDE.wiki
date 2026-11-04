@@ -22,14 +22,6 @@ Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusie
 Désactive l'autorisation de mouvements supplémentaires par le script via MoveOff.
 
 
-<a id="api-uo-fixwalk"></a>
-### [UO.FixWalk](FR-UO-Topic-movement#uofixwalk)
-
-[Mouvement](FR-UO-Topic-movement)
-
-Imprime un avis indiquant que le correctif client natif existant FixWalk n'est pas requis par ClassicUO.
-
-
 <a id="api-uo-getdirection"></a>
 ### [UO.GetDirection](FR-UO-Topic-movement#uogetdirection)
 

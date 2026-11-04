@@ -22,14 +22,6 @@ Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhä
 Deaktiviert die weitere Bewegung durch das Skript über MoveOff.
 
 
-<a id="api-uo-fixwalk"></a>
-### [UO.FixWalk](DE-UO-Topic-movement#uofixwalk)
-
-[Bewegung](DE-UO-Topic-movement)
-
-Gibt einen Hinweis aus, dass der ältere native Client-Patch FixWalk von ClassicUO nicht benötigt wird.
-
-
 <a id="api-uo-getdirection"></a>
 ### [UO.GetDirection](DE-UO-Topic-movement#uogetdirection)
 

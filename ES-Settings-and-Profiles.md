@@ -116,3 +116,14 @@ Para crear una copia, cierra el administrador y todas las sesiones del juego y c
 Las contraseñas guardadas están cifradas y solo se restauran con la misma cuenta de Windows. Las claves API y la configuración de IA externa se almacenan por separado.
 
 Antes de la primera copia, vuelve a guardar las contraseñas en el nuevo administrador. Copia por separado los archivos del juego y los scripts fuera de la carpeta de configuración.
+<!-- EXECUTION-OWNERSHIP -->
+
+## Estado de ejecución y ajustes del juego
+
+El ajuste pertenece a la ejecución actual del script. Cada nuevo inicio copia una vez los valores independientes del motor/chat, no el Profile gráfico. Un setter del script no cambia la interfaz ni otros scripts que ya se ejecutan. Los objetos con nombre, tipos, conjuntos de equipo, listas Ignore y valores globales conservan deliberadamente su ámbito compartido documentado.
+
+Una orden aislada del chat cambia el contexto persistente del motor. Las órdenes posteriores leen ese valor y las nuevas ejecuciones lo copian; las ya iniciadas conservan sus valores. La automatización del chat tiene un controlador propio que continúa después de volver de la orden. La automatización gráfica usa ajustes separados.
+
+La casilla gráfica C# IDE controla el editor, no la ejecución del motor. El permiso explícito del módulo de sesión en Manager es un control separado.
+
+[Estado de ejecución y ajustes del juego](ES-Script-Gameplay-Settings)

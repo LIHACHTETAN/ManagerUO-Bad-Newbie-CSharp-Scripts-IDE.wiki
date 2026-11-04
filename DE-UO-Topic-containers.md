@@ -240,8 +240,8 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `int` / `Integer`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-A#helper-a66c65e9431dafe7).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Backpack`](DE-Runtime-Helpers-8#helper-81fd871a61dae74c): `bridge.Backpack`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Backpack`](DE-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgebackpack): `bridge.Backpack`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -402,9 +402,9 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `string` / `String`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ContainerOf`](DE-Runtime-Helpers-4#helper-41e73c232bfdd3f0).
-- [`InjectionScript.Runtime.InjectionApiUO.TryGetObject`](DE-Runtime-Helpers-F#helper-f5c47458d1e7c6ae): `TryGetObject(name, out int id)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ContainerOf`](DE-Runtime-Helpers-6#helper-63d13feedcdef39f): `bridge.ContainerOf(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ContainerOf`](DE-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuocontainerof).
+- [`InjectionScript.Runtime.InjectionApiUO.TryGetObject`](DE-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuotrygetobject): `TryGetObject(name, out int id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ContainerOf`](DE-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgecontainerof): `bridge.ContainerOf(id)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -562,8 +562,8 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.UnsetReceivingContainer`](DE-Runtime-Helpers-6#helper-6e1579df57826268).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UnsetReceivingContainer`](DE-Runtime-Helpers-7#helper-77f7bed12f84aed1): `bridge.UnsetReceivingContainer()`.
+- [`InjectionScript.Runtime.InjectionApiUO.UnsetReceivingContainer`](DE-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuounsetreceivingcontainer).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UnsetReceivingContainer`](DE-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgeunsetreceivingcontainer): `bridge.UnsetReceivingContainer()`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -746,14 +746,14 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `dynamic` / `Any`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-B#helper-b1d6f5673537865d).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](DE-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
-- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](DE-Runtime-Helpers-F#helper-f7c6a60c5d22cc91): `NumberConversions.TryStr2Int(text, out int literal)`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](DE-Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(text)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetEquipment`](DE-Runtime-Helpers-9#helper-9b12cbe8922ba590): `bridge.GetEquipment(container)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetContent`](DE-Runtime-Helpers-2#helper-27a18aa011b7f9f7): `bridge.GetContent(container)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Backpack`](DE-Runtime-Helpers-8#helper-81fd871a61dae74c): `bridge.Backpack`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-7).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](DE-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
+- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](DE-Runtime-Helpers-F#injectionscriptruntimenumberconversionstrystr2int): `NumberConversions.TryStr2Int(text, out int literal)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](DE-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuogetobject): `GetObject(text)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetEquipment`](DE-Runtime-Helpers-9#classicuogamemanagersclassicuoinjectionapibridgegetequipment): `bridge.GetEquipment(container)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetContent`](DE-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgegetcontent): `bridge.GetContent(container)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Backpack`](DE-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgebackpack): `bridge.Backpack`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -972,9 +972,9 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `dynamic` / `Any`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-C#helper-cdfc110d7103dbb3).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ContainerOf`](DE-Runtime-Helpers-6#helper-63d13feedcdef39f): `bridge.ContainerOf(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ContainerOf`](DE-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgecontainerof): `bridge.ContainerOf(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -1171,7 +1171,7 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `int` / `Integer`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-1#helper-1da3669ea6f4da62).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-8).
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -1331,9 +1331,9 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `int` / `Integer`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-F#helper-f9cab30a51909ffd).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsContainer`](DE-Runtime-Helpers-8#helper-88b67d2b832dbfba): `bridge.IsContainer(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-15).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsContainer`](DE-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgeiscontainer): `bridge.IsContainer(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -1479,8 +1479,8 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `dynamic` / `Any`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-0#helper-02bd12984c988caf).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLastContainer`](DE-Runtime-Helpers-8#helper-812b8fce4650610a): `bridge.GetLastContainer()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-19).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLastContainer`](DE-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgegetlastcontainer): `bridge.GetLastContainer()`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -1629,9 +1629,9 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.OpenContainer`](DE-Runtime-Helpers-1#helper-16d312481b015d81).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenContainer`](DE-Runtime-Helpers-8#helper-84a5017954c13902): `bridge.OpenContainer(GetObject(id), 0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](DE-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.OpenContainer`](DE-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoopencontainer).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenContainer`](DE-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgeopencontainer): `bridge.OpenContainer(GetObject(id), 0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](DE-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -1647,10 +1647,10 @@ public void OpenContainer(InjectionValue id) => bridge.OpenContainer(GetObject(i
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.OpenContainer`](DE-Runtime-Helpers-4#helper-420f7647ab5de84e).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenContainer`](DE-Runtime-Helpers-8#helper-84a5017954c13902): `bridge.OpenContainer(GetObject(id), NumberConversions.ToInt(timeout))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](DE-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(timeout)`.
+- [`InjectionScript.Runtime.InjectionApiUO.OpenContainer`](DE-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoopencontainer).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenContainer`](DE-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgeopencontainer): `bridge.OpenContainer(GetObject(id), NumberConversions.ToInt(timeout))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](DE-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(timeout)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -1691,7 +1691,7 @@ void: Kein Rückgabewert. Sie können var result = UO.SetCatchBag(...) nicht ver
 - UO.SetCatchBag() und UO.SetReceivingContainer() haben unterschiedliche Formwerte ohne Argumente: Der erste übernimmt lastobject, der zweite setzt den Container zurück.
 - Explizites Zurücksetzen: UO.UnsetCatchBag(), UO.UnsetReceivingContainer() oder UO.SetCatchBag(0). Nach dem Reset nutzt Grab seinen Rucksack ohne gesonderte Zuweisung.
 - Die Einstellung serial bedeutet nicht, dass der Server die Platzierung des Artikels dort zulässt. Bei der eigentlichen Übertragung werden Entfernung, Existenz und Verfügbarkeit geprüft.
-- In einem regulären Client-Host werden diese Statusdaten vom GetPersistentState-Manager übernommen und gelten für Skripte/Chat/Makros derselben Welt/dieselben Profils und gehören nicht zu einem einzigen Skript. Ein anderer Prozess oder ein scheinbar separater InjectionRuntimeState hat einen anderen Zustand. Das Laden/Löschen eines Profils kann es ersetzen; Die gespeicherten serial werden weiterhin mit der geladenen Welt verglichen.
+- Die Einstellung gehört zur aktuellen Skriptausführung. Ein neuer Lauf kopiert einmal die unabhängigen Engine-/Chat-Standardwerte, nicht das grafische Profile. Ein Skript-Setter ändert weder die GUI noch bereits laufende Skripte. Benannte Objekte, Typen, Ausrüstungssets, Ignore-Listen und globale Werte behalten bewusst ihren dokumentierten gemeinsamen Gültigkeitsbereich. Ein einzelner Chatbefehl ändert den dauerhaften Engine-Kontext. Spätere Befehle lesen diesen Wert, neue Läufe kopieren ihn; vorhandene Läufe behalten ihre Werte. Die Chat-Automatisierung hat einen eigenen Controller, der nach der Rückkehr des Befehls weiterarbeitet. GUI-Automatisierung verwendet getrennte Einstellungen.
 
 <a name="uo-setcatchbag-eigenständige-c-skripte"></a>
 ### Eigenständige C#-Skripte
@@ -1795,9 +1795,9 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-5#helper-500e871f74be673c).
-- [`InjectionScript.Runtime.InjectionApiUO.SetReceivingContainer`](DE-Runtime-Helpers-9#helper-9e425a6d23b4daea): `SetReceivingContainer(arguments.Length > 0 ? arguments[0].ToString() : "lastobject")`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](DE-Runtime-Helpers-6#helper-62aab63838058ca3): `arguments[0].ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-4).
+- [`InjectionScript.Runtime.InjectionApiUO.SetReceivingContainer`](DE-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuosetreceivingcontainer): `SetReceivingContainer(arguments.Length > 0 ? arguments[0].ToString() : "lastobject")`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](DE-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `arguments[0].ToString()`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -1817,9 +1817,9 @@ case "setcatchbag":
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-5#helper-500e871f74be673c).
-- [`InjectionScript.Runtime.InjectionApiUO.SetReceivingContainer`](DE-Runtime-Helpers-9#helper-9e425a6d23b4daea): `SetReceivingContainer(arguments.Length > 0 ? arguments[0].ToString() : "lastobject")`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](DE-Runtime-Helpers-6#helper-62aab63838058ca3): `arguments[0].ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-4).
+- [`InjectionScript.Runtime.InjectionApiUO.SetReceivingContainer`](DE-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuosetreceivingcontainer): `SetReceivingContainer(arguments.Length > 0 ? arguments[0].ToString() : "lastobject")`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](DE-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `arguments[0].ToString()`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -1865,7 +1865,7 @@ void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt
 
 - Die Zeichenfolge wird mit GetObject aufgelöst, mit Ausnahme des speziellen my/backpack. Bridge.SetReceivingContainer weist State zu.ReceivingContainer. Der Artikel wird durch diesen Aufruf nicht übernommen.
 - Nach der Räumung verwendet Grab den Rucksack ohne expliziten Zweck. Ein positives ID allein bestätigt nicht, dass der Container geladen ist oder für den Server zugänglich ist.
-- In einem regulären Client-Host werden diese Statusdaten vom GetPersistentState-Manager übernommen und gelten für Skripte/Chat/Makros derselben Welt/dieselben Profils und gehören nicht zu einem einzigen Skript. Ein anderer Prozess oder ein scheinbar separater InjectionRuntimeState hat einen anderen Zustand. Das Laden/Löschen eines Profils kann es ersetzen; Die gespeicherten serial werden weiterhin mit der geladenen Welt verglichen.
+- Die Einstellung gehört zur aktuellen Skriptausführung. Ein neuer Lauf kopiert einmal die unabhängigen Engine-/Chat-Standardwerte, nicht das grafische Profile. Ein Skript-Setter ändert weder die GUI noch bereits laufende Skripte. Benannte Objekte, Typen, Ausrüstungssets, Ignore-Listen und globale Werte behalten bewusst ihren dokumentierten gemeinsamen Gültigkeitsbereich. Ein einzelner Chatbefehl ändert den dauerhaften Engine-Kontext. Spätere Befehle lesen diesen Wert, neue Läufe kopieren ihn; vorhandene Läufe behalten ihre Werte. Die Chat-Automatisierung hat einen eigenen Controller, der nach der Rückkehr des Befehls weiterarbeitet. GUI-Automatisierung verwendet getrennte Einstellungen.
 
 <a name="uo-setreceivingcontainer-eigenständige-c-skripte"></a>
 ### Eigenständige C#-Skripte
@@ -1965,8 +1965,8 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.SetReceivingContainer`](DE-Runtime-Helpers-8#helper-89796c5f99edc758).
-- [`InjectionScript.Runtime.InjectionApiUO.UnsetReceivingContainer`](DE-Runtime-Helpers-6#helper-6e1579df57826268): `UnsetReceivingContainer()`.
+- [`InjectionScript.Runtime.InjectionApiUO.SetReceivingContainer`](DE-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuosetreceivingcontainer).
+- [`InjectionScript.Runtime.InjectionApiUO.UnsetReceivingContainer`](DE-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuounsetreceivingcontainer): `UnsetReceivingContainer()`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -1982,9 +1982,9 @@ public void SetReceivingContainer() => UnsetReceivingContainer();
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.SetReceivingContainer`](DE-Runtime-Helpers-3#helper-3d8a5f52e74cacb2).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UnsetReceivingContainer`](DE-Runtime-Helpers-7#helper-77f7bed12f84aed1): `bridge.UnsetReceivingContainer()`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetReceivingContainer`](DE-Runtime-Helpers-D#helper-dea455047ce3c896): `bridge.SetReceivingContainer(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SetReceivingContainer`](DE-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuosetreceivingcontainer).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UnsetReceivingContainer`](DE-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgeunsetreceivingcontainer): `bridge.UnsetReceivingContainer()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetReceivingContainer`](DE-Runtime-Helpers-D#classicuogamemanagersclassicuoinjectionapibridgesetreceivingcontainer): `bridge.SetReceivingContainer(id)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -2012,10 +2012,10 @@ public void SetReceivingContainer(int id)
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.SetReceivingContainer`](DE-Runtime-Helpers-9#helper-9e425a6d23b4daea).
-- [`InjectionScript.Runtime.InjectionApiUO.SetReceivingContainer`](DE-Runtime-Helpers-3#helper-3d8a5f52e74cacb2): `SetReceivingContainer(bridge.Backpack)`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](DE-Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Backpack`](DE-Runtime-Helpers-8#helper-81fd871a61dae74c): `bridge.Backpack`.
+- [`InjectionScript.Runtime.InjectionApiUO.SetReceivingContainer`](DE-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuosetreceivingcontainer).
+- [`InjectionScript.Runtime.InjectionApiUO.SetReceivingContainer`](DE-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuosetreceivingcontainer): `SetReceivingContainer(bridge.Backpack)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](DE-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Backpack`](DE-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgebackpack): `bridge.Backpack`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -2076,7 +2076,7 @@ void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt
 
 - ExecuteLegacyManualAlias ruft UnsetReceivingContainer auf; Bridge weist ReceivingContainer=0 zu. Nachfolgendes Grab verwendet einen Rucksack. Dies ist keine Beutelentfernung.
 - Ändert oder zeigt nur die angegebenen lokalen Daten an. Für diesen Befehl gibt es keine Serverbestätigung.
-- In einem regulären Client-Host werden diese Statusdaten vom GetPersistentState-Manager übernommen und gelten für Skripte/Chat/Makros derselben Welt/dieselben Profils und gehören nicht zu einem einzigen Skript. Ein anderer Prozess oder ein scheinbar separater InjectionRuntimeState hat einen anderen Zustand. Das Laden/Löschen eines Profils kann es ersetzen; Die gespeicherten serial werden weiterhin mit der geladenen Welt verglichen.
+- Die Einstellung gehört zur aktuellen Skriptausführung. Ein neuer Lauf kopiert einmal die unabhängigen Engine-/Chat-Standardwerte, nicht das grafische Profile. Ein Skript-Setter ändert weder die GUI noch bereits laufende Skripte. Benannte Objekte, Typen, Ausrüstungssets, Ignore-Listen und globale Werte behalten bewusst ihren dokumentierten gemeinsamen Gültigkeitsbereich. Ein einzelner Chatbefehl ändert den dauerhaften Engine-Kontext. Spätere Befehle lesen diesen Wert, neue Läufe kopieren ihn; vorhandene Läufe behalten ihre Werte. Die Chat-Automatisierung hat einen eigenen Controller, der nach der Rückkehr des Befehls weiterarbeitet. GUI-Automatisierung verwendet getrennte Einstellungen.
 
 <a name="uo-unsetcatchbag-eigenständige-c-skripte"></a>
 ### Eigenständige C#-Skripte
@@ -2171,8 +2171,8 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-1#helper-19d7a64d56d60a30).
-- [`InjectionScript.Runtime.InjectionApiUO.UnsetReceivingContainer`](DE-Runtime-Helpers-6#helper-6e1579df57826268): `UnsetReceivingContainer()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-7).
+- [`InjectionScript.Runtime.InjectionApiUO.UnsetReceivingContainer`](DE-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuounsetreceivingcontainer): `UnsetReceivingContainer()`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -2213,7 +2213,7 @@ void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt
 
 - UnsetReceivingContainer weist ReceivingContainer=0 zu. Nachfolgendes Grab verwendet einen Rucksack ohne expliziten Zweck. Artikel werden nicht übertragen.
 - Ändert oder zeigt nur die angegebenen lokalen Daten an. Für diesen Befehl gibt es keine Serverbestätigung.
-- In einem regulären Client-Host werden diese Statusdaten vom GetPersistentState-Manager übernommen und gelten für Skripte/Chat/Makros derselben Welt/dieselben Profils und gehören nicht zu einem einzigen Skript. Ein anderer Prozess oder ein scheinbar separater InjectionRuntimeState hat einen anderen Zustand. Das Laden/Löschen eines Profils kann es ersetzen; Die gespeicherten serial werden weiterhin mit der geladenen Welt verglichen.
+- Die Einstellung gehört zur aktuellen Skriptausführung. Ein neuer Lauf kopiert einmal die unabhängigen Engine-/Chat-Standardwerte, nicht das grafische Profile. Ein Skript-Setter ändert weder die GUI noch bereits laufende Skripte. Benannte Objekte, Typen, Ausrüstungssets, Ignore-Listen und globale Werte behalten bewusst ihren dokumentierten gemeinsamen Gültigkeitsbereich. Ein einzelner Chatbefehl ändert den dauerhaften Engine-Kontext. Spätere Befehle lesen diesen Wert, neue Läufe kopieren ihn; vorhandene Läufe behalten ihre Werte. Die Chat-Automatisierung hat einen eigenen Controller, der nach der Rückkehr des Befehls weiterarbeitet. GUI-Automatisierung verwendet getrennte Einstellungen.
 
 <a name="uo-unsetreceivingcontainer-eigenständige-c-skripte"></a>
 ### Eigenständige C#-Skripte
@@ -2308,8 +2308,8 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.UnsetReceivingContainer`](DE-Runtime-Helpers-6#helper-6e1579df57826268).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UnsetReceivingContainer`](DE-Runtime-Helpers-7#helper-77f7bed12f84aed1): `bridge.UnsetReceivingContainer()`.
+- [`InjectionScript.Runtime.InjectionApiUO.UnsetReceivingContainer`](DE-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuounsetreceivingcontainer).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UnsetReceivingContainer`](DE-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgeunsetreceivingcontainer): `bridge.UnsetReceivingContainer()`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 

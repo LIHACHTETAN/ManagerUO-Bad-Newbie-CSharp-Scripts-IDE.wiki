@@ -6,7 +6,6 @@
 
 - [UO.ActivateHandle](EN-UO-Topic-client-ui#uoactivatehandle)
 - [UO.Alarm](EN-UO-Topic-sound-visual-environment#uoalarm)
-- [UO.BoxHack](EN-UO-Topic-conversion-compatibility#uoboxhack)
 - [UO.CancelTarget](EN-UO-Topic-targeting#uocanceltarget)
 - [UO.Cast](EN-UO-Topic-magic#uocast-1)
 - [UO.ClientRequestObjectTarget](EN-UO-Topic-targeting#uoclientrequestobjecttarget)
@@ -37,3 +36,37 @@
 - [UO.X](EN-UO-Topic-world-geometry-Part-2#uox)
 - [UO.Y](EN-UO-Topic-world-geometry-Part-2#uoy)
 - [UO.Z](EN-UO-Topic-world-geometry-Part-2#uoz)
+<!-- GAMEPLAY-API -->
+
+## Execution state and gameplay settings
+
+- [UO.AutoloadFile](EN-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) — startup-file selection.
+- [UO.BackNewbieAutoBuyDelay](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) — automatic-buy delay.
+- [UO.BackNewbieAutoBuyEnabled](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) — automatic buying.
+- [UO.BackNewbieAutoBuyLists](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuylists) — buy-rule lists.
+- [UO.BackNewbieAutoBuyRules](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules) — buy rules.
+- [UO.BackNewbieAutoCloseDoorDelayMs](EN-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) — door-close delay.
+- [UO.BackNewbieAutoCloseDoors](EN-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) — closing doors behind the player.
+- [UO.BackNewbieAutoLootBagSerial](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootbagserial) — loot destination bag.
+- [UO.BackNewbieAutoLootDelay](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) — loot delay.
+- [UO.BackNewbieAutoLootEnabled](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) — automatic looting.
+- [UO.BackNewbieAutoLootFromGround](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootfromground) — looting from the ground.
+- [UO.BackNewbieAutoLootLists](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootlists) — loot-rule lists.
+- [UO.BackNewbieAutoLootRange](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrange) — loot radius.
+- [UO.BackNewbieAutoLootRules](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules) — loot rules.
+- [UO.BackNewbieAutoNavigateAroundObstacles](EN-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) — obstacle avoidance for Step commands.
+- [UO.BackNewbieAutoSellDelay](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselldelay) — automatic-sell delay.
+- [UO.BackNewbieAutoSellEnabled](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellenabled) — automatic selling.
+- [UO.BackNewbieAutoSellLists](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselllists) — sell-rule lists.
+- [UO.BackNewbieAutoSellRules](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellrules) — sell rules.
+- [UO.BackNewbieObstacleLookAhead](EN-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) — route look-ahead.
+- [UO.BackNewbieObstacleScanDistance](EN-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) — lateral detour budget.
+- [UO.BackNewbieViewRange](EN-UO-Topic-gameplay-settings#uobacknewbieviewrange) — requested visibility range.
+- [UO.IgnoreDistanceCheck](EN-UO-Topic-gameplay-settings#uoignoredistancecheck) — skipping the local distance check.
+- [UO.IgnoreStaminaCheck](EN-UO-Topic-gameplay-settings#uoignorestaminacheck) — skipping the local stamina threshold.
+- [UO.KeepGumpOpen](EN-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) — keeping a game window open.
+- [UO.YokoAutoloadFile](EN-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) — startup-file selection.
+- [UO.YokoCommandPrefix](EN-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) — chat-command prefix.
+- [UO.YokoPauseScriptsOnDisconnect](EN-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) — pause after connection loss.
+- [UO.YokoSingleProcedureExecution](EN-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) — single-procedure admission.
+- [UO.YokoSingleProcedurePerFile](EN-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) — serial procedures from one file.

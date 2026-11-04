@@ -199,8 +199,8 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Undress`](RU-Runtime-Helpers-F#helper-f0d77fe7952b4f1e).
-- [`InjectionScript.Runtime.InjectionApiUO.Unequip`](RU-Runtime-Helpers-6#helper-656f4979bb61a402): `Unequip(dressLayers, "Clothing removed.")`.
+- [`InjectionScript.Runtime.InjectionApiUO.Undress`](RU-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoundress).
+- [`InjectionScript.Runtime.InjectionApiUO.Unequip`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuounequip): `Unequip(dressLayers, "Clothing removed.")`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -385,11 +385,11 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-5#helper-5d39f42d4dfb3cb8).
-- [`InjectionScript.Runtime.InjectionApiUO.Unequip`](RU-Runtime-Helpers-A#helper-a5cd17d603d3b216): `Unequip(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](RU-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Unequip`](RU-Runtime-Helpers-F#helper-f94cf662ee168973): `bridge.Unequip(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-25).
+- [`InjectionScript.Runtime.InjectionApiUO.Unequip`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuounequip): `Unequip(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Unequip`](RU-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeunequip): `bridge.Unequip(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -407,9 +407,9 @@ case "unequip":
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Unequip`](RU-Runtime-Helpers-A#helper-a5cd17d603d3b216).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Unequip`](RU-Runtime-Helpers-F#helper-f94cf662ee168973): `bridge.Unequip(ConvertLayer(layer))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ConvertLayer`](RU-Runtime-Helpers-6#helper-690790caec713dac): `ConvertLayer(layer)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Unequip`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuounequip).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Unequip`](RU-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeunequip): `bridge.Unequip(ConvertLayer(layer))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ConvertLayer`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoconvertlayer): `ConvertLayer(layer)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -615,9 +615,9 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-3#helper-3681766f89a6de1f).
-- [`InjectionScript.Runtime.InjectionApiUO.ChangeEquipmentItems`](RU-Runtime-Helpers-5#helper-5f5c00389279fed9): `ChangeEquipmentItems(ArrayArg(0), false)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::ArrayArg`](RU-Runtime-Helpers-E#helper-e16b7932322fcc42): `ArrayArg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-20).
+- [`InjectionScript.Runtime.InjectionApiUO.ChangeEquipmentItems`](RU-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuochangeequipmentitems): `ChangeEquipmentItems(ArrayArg(0), false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::ArrayArg`](RU-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarrayarg): `ArrayArg(0)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -663,7 +663,7 @@ void — значения нет. Вызывайте отдельной стро
 - Набор хранится в состоянии runtime. Сам вызов не создаёт файл и не гарантирует перенос набора в другой профиль или новый runtime. Сначала сохраните нужный набор в используемом состоянии. Загрузка/сохранение общего состояния клиента — отдельный механизм.
 - Удаление касается только записи выбранного имени. Вещи остаются на персонаже, другие имена и другой вид наборов не затрагиваются. Повторное удаление отсутствующей записи допустимо. У UnsetDress и UnsetArm имя обязательно.
 - [UO.SetDress](RU-UO-Topic-character-Part-4#uosetdress) · [UO.Dress](RU-UO-Topic-character#uodress) · [UO.DressSavedSet](RU-UO-Topic-character#uodresssavedset) · [UO.SetArm](RU-UO-Topic-character-Part-4#uosetarm) · [UO.Arm](RU-UO-Topic-character#uoarm) · [UO.DressSpeed](RU-UO-Topic-character#uodressspeed)
-- В обычном клиентском host эти данные состояния берутся из GetPersistentState менеджера и общие для скриптов/чата/макросов одного мира/профиля, а не принадлежат одному скрипту. Другой процесс или явно отдельный InjectionRuntimeState имеет другое состояние. Загрузка/очистка профиля может его заменить; сохранённые serial всё равно проверяются по загруженному миру.
+- Настройка принадлежит текущему выполнению скрипта. Новый запуск один раз копирует независимые engine/chat defaults, а не графический Profile. Setter скрипта не меняет GUI или другие уже запущенные скрипты. Именованные объекты, типы, наборы экипировки, списки Ignore и globals намеренно сохраняют свою документированную общую область. Отдельная команда чата меняет постоянный контекст движка: значение читают следующие команды и копируют новые запуски. Уже работающие скрипты сохраняют свои значения. У автоматизации чата свой контроллер, продолжающий работать после возврата команды; настройки GUI-автоматизации отдельные.
 
 <a name="uo-unsetarm-самостоятельные-c-скрипты"></a>
 ### Самостоятельные C#-скрипты
@@ -763,9 +763,9 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.UnsetArm`](RU-Runtime-Helpers-E#helper-e9e9969b9c5d6118).
-- [`InjectionScript.Runtime.State.RuntimeDictionary.Remove`](RU-Runtime-Helpers-C#helper-c398e54996674988): `armSets.Remove(name)`.
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](RU-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("Arm set removed.")`.
+- [`InjectionScript.Runtime.InjectionApiUO.UnsetArm`](RU-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuounsetarm).
+- [`InjectionScript.Runtime.State.RuntimeDictionary.Remove`](RU-Runtime-Helpers-C#injectionscriptruntimestateruntimedictionaryremove): `armSets.Remove(name)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](RU-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosystemmessage): `SystemMessage("Arm set removed.")`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -817,7 +817,7 @@ void — значения нет. Вызывайте отдельной стро
 - Набор хранится в состоянии runtime. Сам вызов не создаёт файл и не гарантирует перенос набора в другой профиль или новый runtime. Сначала сохраните нужный набор в используемом состоянии. Загрузка/сохранение общего состояния клиента — отдельный механизм.
 - Удаление касается только записи выбранного имени. Вещи остаются на персонаже, другие имена и другой вид наборов не затрагиваются. Повторное удаление отсутствующей записи допустимо. У UnsetDress и UnsetArm имя обязательно.
 - [UO.SetDress](RU-UO-Topic-character-Part-4#uosetdress) · [UO.Dress](RU-UO-Topic-character#uodress) · [UO.DressSavedSet](RU-UO-Topic-character#uodresssavedset) · [UO.SetArm](RU-UO-Topic-character-Part-4#uosetarm) · [UO.Arm](RU-UO-Topic-character#uoarm) · [UO.DressSpeed](RU-UO-Topic-character#uodressspeed)
-- В обычном клиентском host эти данные состояния берутся из GetPersistentState менеджера и общие для скриптов/чата/макросов одного мира/профиля, а не принадлежат одному скрипту. Другой процесс или явно отдельный InjectionRuntimeState имеет другое состояние. Загрузка/очистка профиля может его заменить; сохранённые serial всё равно проверяются по загруженному миру.
+- Настройка принадлежит текущему выполнению скрипта. Новый запуск один раз копирует независимые engine/chat defaults, а не графический Profile. Setter скрипта не меняет GUI или другие уже запущенные скрипты. Именованные объекты, типы, наборы экипировки, списки Ignore и globals намеренно сохраняют свою документированную общую область. Отдельная команда чата меняет постоянный контекст движка: значение читают следующие команды и копируют новые запуски. Уже работающие скрипты сохраняют свои значения. У автоматизации чата свой контроллер, продолжающий работать после возврата команды; настройки GUI-автоматизации отдельные.
 
 <a name="uo-unsetdress-самостоятельные-c-скрипты"></a>
 ### Самостоятельные C#-скрипты
@@ -917,9 +917,9 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.UnsetDress`](RU-Runtime-Helpers-4#helper-49cbd857b7f6fb4b).
-- [`InjectionScript.Runtime.State.RuntimeDictionary.Remove`](RU-Runtime-Helpers-C#helper-c398e54996674988): `dressSets.Remove(name)`.
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](RU-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("Dress set removed.")`.
+- [`InjectionScript.Runtime.InjectionApiUO.UnsetDress`](RU-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuounsetdress).
+- [`InjectionScript.Runtime.State.RuntimeDictionary.Remove`](RU-Runtime-Helpers-C#injectionscriptruntimestateruntimedictionaryremove): `dressSets.Remove(name)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](RU-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosystemmessage): `SystemMessage("Dress set removed.")`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1083,9 +1083,9 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-E#helper-e26a29101106942c).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](RU-Runtime-Helpers-7#helper-712e0fa86f80746d): `bridge.UseObject(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-29).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](RU-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgeuseobject): `bridge.UseObject(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1226,9 +1226,9 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-2#helper-2ac8d003e9261d3a).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](RU-Runtime-Helpers-7#helper-712e0fa86f80746d): `bridge.UseObject(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](RU-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-21).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](RU-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgeuseobject): `bridge.UseObject(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](RU-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1435,9 +1435,9 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-A#helper-a3af1f402d37b20e).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Equip`](RU-Runtime-Helpers-8#helper-8fc98d218995ad68): `bridge.Equip(Arg(0), Arg(1))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-34).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Equip`](RU-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgeequip): `bridge.Equip(Arg(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1608,8 +1608,8 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-6#helper-6e37075a9fed271e).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Weight`](RU-Runtime-Helpers-B#helper-ba8d744b2c98ef05): `bridge.Weight`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-21).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Weight`](RU-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgeweight): `bridge.Weight`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 

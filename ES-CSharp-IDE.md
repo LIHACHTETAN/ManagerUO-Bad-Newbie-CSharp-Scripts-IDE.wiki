@@ -120,15 +120,21 @@ Un archivo anidado cargado explícitamente conserva su entrada Main ejecutable d
 
 ## Dos opciones de procedimientos independientes
 
-Los editores de perfiles y conjuntos de scripts del Manager ofrecen dos opciones independientes. **No ejecutar scripts simultáneamente** rechaza un inicio concurrente mientras se aplique la exclusión global; no es una cola por archivo.
+El gestor comprueba nuevas solicitudes de procedimientos. true rechaza la admisión mientras otro procedimiento está activo, pausado o deteniéndose; no termina ejecuciones existentes.
 
-**Una sola función con nombre por archivo** está desactivada de forma predeterminada. Al activarla, los procedimientos con nombre independientes del mismo archivo esperan a que termine el actual; otros archivos tienen sus propias colas. La exclusión global también puede rechazar el inicio de un archivo o procedimiento. Main sigue siendo el controlador; las llamadas normales a métodos C#, async y Task no cambian.
+Los procedimientos gestionados de un archivo usan una cola de admisión cancelable. La espera no bloquea el hilo del juego. Las llamadas directas normales a métodos C# conservan su semántica habitual.
 
-Si el flujo lógico ya ocupa el turno de este archivo, un inicio con nombre anidado informa de un conflicto explícito de configuración en vez de esperarse a sí mismo. También se aplica tras await y Task.Run. Llame a un método C# normal, inicie el siguiente procedimiento mediante Main cuando termine el padre o desactive la opción. Stop solicita la cancelación de los procedimientos activos y en espera.
+El ajuste pertenece a la ejecución actual del script. Cada nuevo inicio copia una vez los valores independientes del motor/chat, no el Profile gráfico. Un setter del script no cambia la interfaz ni otros scripts que ya se ejecutan. Los objetos con nombre, tipos, conjuntos de equipo, listas Ignore y valores globales conservan deliberadamente su ámbito compartido documentado.
 
-Ejemplo `.csx` completo. Active la opción por archivo para ejecutar Healing y después Weapon. Main mantiene los registros hasta que terminen ambos procedimientos. Cada using var está dentro del bloque para mantener el ámbito correcto de los recursos en `.csx`.
+Una orden aislada del chat cambia el contexto persistente del motor. Las órdenes posteriores leen ese valor y las nuevas ejecuciones lo copian; las ya iniciadas conservan sus valores. La automatización del chat tiene un controlador propio que continúa después de volver de la orden. La automatización gráfica usa ajustes separados.
+
+La casilla gráfica C# IDE controla el editor, no la ejecución del motor. El permiso explícito del módulo de sesión en Manager es un control separado.
+
+Sustituya los seriales o nombres de demostración antes de ejecutar. Cada bloque es un archivo `.csx` completo e independiente, sin envoltorios ocultos.
 
 ~~~csharp
+UO.YokoSingleProcedureExecution(false);
+UO.YokoSingleProcedurePerFile(true);
 {
     using var healing = Callbacks.Register("Healing", async _ => { UO.Print("healing-start"); await WaitAsync(200); UO.Print("healing-end"); });
     using var weapon = Callbacks.Register("Weapon", _ => { UO.Print("weapon"); return System.Threading.Tasks.Task.CompletedTask; });
@@ -182,3 +188,14 @@ Wrapper explícito para una llamada indirecta al registrador; cleanup-indirect.l
 <!-- /CSHARP-CANCELLATION-CLEANUP -->
 
 <!-- /CSHARP-RUNNING-AND-PROCEDURES -->
+<!-- EXECUTION-OWNERSHIP -->
+
+## Estado de ejecución y ajustes del juego
+
+El ajuste pertenece a la ejecución actual del script. Cada nuevo inicio copia una vez los valores independientes del motor/chat, no el Profile gráfico. Un setter del script no cambia la interfaz ni otros scripts que ya se ejecutan. Los objetos con nombre, tipos, conjuntos de equipo, listas Ignore y valores globales conservan deliberadamente su ámbito compartido documentado.
+
+Una orden aislada del chat cambia el contexto persistente del motor. Las órdenes posteriores leen ese valor y las nuevas ejecuciones lo copian; las ya iniciadas conservan sus valores. La automatización del chat tiene un controlador propio que continúa después de volver de la orden. La automatización gráfica usa ajustes separados.
+
+La casilla gráfica C# IDE controla el editor, no la ejecución del motor. El permiso explícito del módulo de sesión en Manager es un control separado.
+
+[Estado de ejecución y ajustes del juego](ES-Script-Gameplay-Settings)

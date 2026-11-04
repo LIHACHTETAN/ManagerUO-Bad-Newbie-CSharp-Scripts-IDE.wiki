@@ -24,7 +24,6 @@ Charaktersprache, Emotionen, Chatkanäle und Filter. Der lokale Nachrichtendruck
 
 ### Rede
 
-[UO.Say](DE-UO-Topic-speech-chat#uosay-1) · [UO.SayU](DE-UO-Topic-speech-chat#uosayu) · [UO.UOSay](DE-UO-Topic-speech-chat#uouosay) · [UO.UOSayColor](DE-UO-Topic-speech-chat#uouosaycolor) · [UO.Msg](DE-UO-Topic-speech-chat#uomsg) · [UO.UOAMessage](DE-UO-Topic-speech-chat#uouoamessage) · [UO.FixTalk](DE-UO-Topic-speech-chat#uofixtalk)
 
 ### Emote
 
@@ -185,9 +184,9 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-0#helper-09563d39850bb9de).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AddChatUserIgnore`](DE-Runtime-Helpers-6#helper-6aed3108867cf0c8): `bridge.AddChatUserIgnore(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](DE-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AddChatUserIgnore`](DE-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgeaddchatuserignore): `bridge.AddChatUserIgnore(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](DE-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -330,8 +329,8 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-B#helper-b5c49ece93be294e).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Bow`](DE-Runtime-Helpers-7#helper-7e1c42317e683b25): `bridge.Bow()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Bow`](DE-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgebow): `bridge.Bow()`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -465,8 +464,8 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-5#helper-55c3395fc29a09fc).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearChatUserIgnore`](DE-Runtime-Helpers-D#helper-df67821e71bcc138): `bridge.ClearChatUserIgnore()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearChatUserIgnore`](DE-Runtime-Helpers-D#classicuogamemanagersclassicuoinjectionapibridgeclearchatuserignore): `bridge.ClearChatUserIgnore()`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -599,9 +598,9 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-B#helper-b444e90bbe174b77).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EmoteAction`](DE-Runtime-Helpers-5#helper-51064afdc3c824fd): `bridge.EmoteAction(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](DE-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-3).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EmoteAction`](DE-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeemoteaction): `bridge.EmoteAction(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](DE-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliastext): `Text(0)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -735,9 +734,9 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-E#helper-e816ec42616b9761).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](DE-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetSpeechFilter`](DE-Runtime-Helpers-8#helper-86f8746f23acdc2f): `bridge.SetSpeechFilter(state.SpeechFilter)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-3).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](DE-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliasarg): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetSpeechFilter`](DE-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgesetspeechfilter): `bridge.SetSpeechFilter(state.SpeechFilter)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -753,161 +752,14 @@ case "filterspeech": state.SpeechFilter = arguments.Length == 0 || Arg(0) != 0 ?
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-E#helper-e816ec42616b9761).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](DE-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetSpeechFilter`](DE-Runtime-Helpers-8#helper-86f8746f23acdc2f): `bridge.SetSpeechFilter(state.SpeechFilter)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-3).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](DE-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliasarg): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetSpeechFilter`](DE-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgesetspeechfilter): `bridge.SetSpeechFilter(state.SpeechFilter)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
 ```csharp INTERNALIMPLEMENTATION
 case "filterspeech": state.SpeechFilter = arguments.Length == 0 || Arg(0) != 0 ? 1 : 0; bridge.SetSpeechFilter(state.SpeechFilter); break;
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
-
----
-
-<a name="uo-fixtalk"></a>
-## UO.FixTalk
-
-[Українська](UO-Topic-speech-chat#uofixtalk) · [Русский](RU-UO-Topic-speech-chat#uofixtalk) · [English](EN-UO-Topic-speech-chat#uofixtalk) · [Deutsch](DE-UO-Topic-speech-chat#uofixtalk) · [Français](FR-UO-Topic-speech-chat#uofixtalk) · [Italiano](IT-UO-Topic-speech-chat#uofixtalk) · [Español](ES-UO-Topic-speech-chat#uofixtalk) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uofixtalk) · [日本語](JA-UO-Topic-speech-chat#uofixtalk) · [한국어](KO-UO-Topic-speech-chat#uofixtalk)
-
-<a name="uo-fixtalk-c-signaturen"></a>
-### C#-Signaturen
-
-```csharp
-void UO.FixTalk();
-```
-
-Gibt einen Hinweis aus, dass der ältere native Client-Patch FixTalk von ClassicUO nicht benötigt wird.
-
-<a name="uo-fixtalk-parameter"></a>
-### Parameter
-
-Es gibt keine Parameter.
-
-<a name="uo-fixtalk-rückgabewert"></a>
-### Rückgabewert
-
-void – kein Rückgabewert.
-
-<a name="uo-fixtalk-verhalten"></a>
-### Verhalten
-
-- Der Zweig ExecuteLegacyManualAlias ruft nur SystemMessage auf. Bewegung, Sprache, Container oder Netzwerkprotokoll werden nicht korrigiert.
-
-<a name="uo-fixtalk-eigenständige-c-skripte"></a>
-### Eigenständige C#-Skripte
-
-Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
-
-<a name="uo-fixtalk-einfaches-beispiel"></a>
-#### Einfaches Beispiel
-
-Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
-
-Der Befehl steht in einer eigenen Anweisung. Die Meldung davor zeigt den Beginn des Aufrufs und bestätigt keine Serveraktion.
-
-```csharp
-UO.Print("Calling UO.FixTalk");
-UO.FixTalk();
-```
-
-<a name="uo-fixtalk-1-kompatibilitätshinweis--direct-script"></a>
-#### 1. Kompatibilitätshinweis – Direct Script
-
-**Parameter und Ablauf:**
-
-- Die Meldung beschreibt, dass der alte Patch nicht benötigt wird.
-
-```csharp
-UO.FixTalk();
-```
-
-<a name="uo-fixtalk-2-prozedur-aufrufen--skriptfunktion"></a>
-#### 2. Prozedur aufrufen – Skriptfunktion
-
-**Parameter und Ablauf:**
-
-- Das Kompatibilitätsverfahren verändert die Spielwelt nicht.
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    CompatibilityNotice();
-    return null;
-}
-
-void CompatibilityNotice()
-{
-    UO.FixTalk();
-}
-```
-
-<a name="uo-fixtalk-3-skriptfortsetzung--skriptklasse"></a>
-#### 3. Skriptfortsetzung – Skriptklasse
-
-**Parameter und Ablauf:**
-
-- Nach der Diagnosemeldung wird die Ausführung fortgesetzt.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        UO.FixTalk();
-        UO.Print("continued");
-        return null;
-    }
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-fixtalk-implementierung-des-befehls"></a>
-### Implementierung des Befehls
-
-C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
-
-<a name="uo-fixtalk-uofixtalk--uofixtalk"></a>
-#### `UO.FixTalk()` — `UO.FixTalk()`
-
-**Parameter:** Keine Parameter.
-
-**Ergebnis:** `void` / `Unit`.
-
-**Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-0#helper-0801ea8753b9905a).
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](DE-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.")`.
-
-Interner Implementierungscode; kein eigenständiges Skript.
-
-```csharp INTERNALIMPLEMENTATION
-case "boxhack":
-
-                case "fixtalk":
-
-                case "fixwalk":
-
-                    SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.");
-
-                    break;
 ```
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
@@ -1047,8 +899,8 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `dynamic` / `Any`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-F#helper-f699f03db152709c).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatActiveChannel`](DE-Runtime-Helpers-1#helper-1d3bf3541ea9ea75): `bridge.GlobalChatActiveChannel()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-12).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatActiveChannel`](DE-Runtime-Helpers-1#classicuogamemanagersclassicuoinjectionapibridgeglobalchatactivechannel): `bridge.GlobalChatActiveChannel()`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -1193,9 +1045,9 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `dynamic` / `Any`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-A#helper-ab8887dbb9e34da5).
-- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](DE-Runtime-Helpers-D#helper-da043bae27ec249f): `StringArray(bridge.GlobalChatChannels())`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatChannels`](DE-Runtime-Helpers-1#helper-118ee599099eb245): `bridge.GlobalChatChannels()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-17).
+- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](DE-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuostringarray): `StringArray(bridge.GlobalChatChannels())`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatChannels`](DE-Runtime-Helpers-1#classicuogamemanagersclassicuoinjectionapibridgeglobalchatchannels): `bridge.GlobalChatChannels()`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -1346,9 +1198,9 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-2#helper-22e59a9eced3b948).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatJoin`](DE-Runtime-Helpers-8#helper-8dde0acad3ce0eab): `bridge.GlobalChatJoin(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](DE-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-13).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatJoin`](DE-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgeglobalchatjoin): `bridge.GlobalChatJoin(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](DE-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -1484,8 +1336,8 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-F#helper-f22f86662f5910e3).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatLeave`](DE-Runtime-Helpers-A#helper-a07dd956e0152d3b): `bridge.GlobalChatLeave()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-13).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatLeave`](DE-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgeglobalchatleave): `bridge.GlobalChatLeave()`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -1636,9 +1488,9 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-6#helper-6a1f49a0b42e2c49).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatSend`](DE-Runtime-Helpers-F#helper-f754b355dd89436c): `bridge.GlobalChatSend(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](DE-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-10).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatSend`](DE-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeglobalchatsend): `bridge.GlobalChatSend(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](DE-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -1795,8 +1647,8 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Msg`](DE-Runtime-Helpers-0#helper-0153fb60b97570b9).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ServerPrint`](DE-Runtime-Helpers-A#helper-a346bde8beea23df): `bridge.ServerPrint(message)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Msg`](DE-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuomsg).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ServerPrint`](DE-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgeserverprint): `bridge.ServerPrint(message)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -1937,8 +1789,8 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-B#helper-b3399a6a704b1b77).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Salute`](DE-Runtime-Helpers-8#helper-8bbd2de8d27cc8d9): `bridge.Salute()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-13).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Salute`](DE-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgesalute): `bridge.Salute()`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -2100,8 +1952,8 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Say`](DE-Runtime-Helpers-7#helper-768e8e197d391cd4).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Say`](DE-Runtime-Helpers-8#helper-8bd8b705484ddc52): `bridge.Say(message)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Say`](DE-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuosay).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Say`](DE-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgesay): `bridge.Say(message)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -2263,9 +2115,9 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-4#helper-42b888ecdbe82df7).
-- [`InjectionScript.Runtime.InjectionApiUO.Say`](DE-Runtime-Helpers-7#helper-768e8e197d391cd4): `Say(arguments.Length > 0 ? arguments[0].ToString() : string.Empty)`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](DE-Runtime-Helpers-6#helper-62aab63838058ca3): `arguments[0].ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-1).
+- [`InjectionScript.Runtime.InjectionApiUO.Say`](DE-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuosay): `Say(arguments.Length > 0 ? arguments[0].ToString() : string.Empty)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](DE-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `arguments[0].ToString()`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -2426,9 +2278,9 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-9#helper-9d04d05271e2912b).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](DE-Runtime-Helpers-C#helper-c717484eee38f833): `bridge.Print(state.FontColor, Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](DE-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](DE-Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgeprint): `bridge.Print(state.FontColor, Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](DE-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliastext): `Text(0)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -2590,9 +2442,9 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-5#helper-582011eed19aca09).
-- [`InjectionScript.Runtime.InjectionApiUO.Say`](DE-Runtime-Helpers-7#helper-768e8e197d391cd4): `Say(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](DE-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-24).
+- [`InjectionScript.Runtime.InjectionApiUO.Say`](DE-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuosay): `Say(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](DE-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -2756,10 +2608,10 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-B#helper-b6f1a0b6298c4afc).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Say`](DE-Runtime-Helpers-F#helper-f3521d4999bb4b41): `bridge.Say(Text(0), Arg(1))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](DE-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-16).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Say`](DE-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgesay): `bridge.Say(Text(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](DE-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(1)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 

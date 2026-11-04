@@ -120,15 +120,21 @@ Un fichier de sous-dossier chargé explicitement conserve son entrée Main exéc
 
 ## Deux options de procédures indépendantes
 
-Les éditeurs de profil et de jeu de scripts du Manager proposent deux options indépendantes. **Ne pas exécuter les scripts simultanément** refuse un lancement concurrent tant que l’exclusion globale s’applique ; ce n’est pas une file d’attente par fichier.
+Le gestionnaire contrôle les nouvelles demandes de procédures. true refuse l’admission si une autre procédure s’exécute, est en pause ou s’arrête ; les exécutions existantes ne sont pas terminées.
 
-**Une seule procédure nommée par fichier** est désactivée par défaut. Une fois activée, les procédures nommées indépendantes d’un même fichier attendent la fin de la procédure courante ; les autres fichiers ont leurs propres files. L’exclusion globale peut aussi refuser le lancement d’un fichier ou d’une procédure. Main reste le contrôleur ; les appels ordinaires de méthodes C#, async et Task sont inchangés.
+Les procédures gérées d’un même fichier utilisent une file d’admission annulable. L’attente ne bloque pas le thread du jeu. Les appels directs ordinaires de méthodes C# gardent leur sens habituel.
 
-Si le flux logique détient déjà la place de ce fichier, un lancement nommé imbriqué signale un conflit explicite de configuration au lieu de s’attendre lui-même. Cela reste vrai après await et Task.Run. Appelez une méthode C# ordinaire, lancez la procédure suivante via Main après la fin de sa parente, ou désactivez l’option. Stop demande l’annulation des procédures actives et en attente.
+Ce paramètre appartient à l’exécution actuelle du script. Un nouveau lancement copie une fois les valeurs indépendantes du moteur/chat, jamais le Profile graphique. Le setter d’un script ne modifie ni l’interface ni les autres scripts en cours. Les objets nommés, types, ensembles d’équipement, listes Ignore et valeurs globales gardent volontairement leur portée partagée documentée.
 
-Exemple `.csx` complet. Activez l’option par fichier pour exécuter Healing puis Weapon. Main maintient les inscriptions jusqu’à la fin des deux procédures. Chaque using var est dans le bloc, comme l’exige ce format de script C#.
+Une commande isolée du chat modifie le contexte durable du moteur. Les commandes suivantes lisent cette valeur et les nouveaux lancements la copient ; les scripts déjà actifs conservent leurs valeurs. L’automatisation du chat possède son propre contrôleur, actif après le retour de la commande. L’automatisation graphique a des paramètres distincts.
+
+La case C# IDE graphique commande l’éditeur et non l’exécution du moteur. L’autorisation explicite du module d’une session dans Manager est un contrôle distinct.
+
+Remplacez les identifiants et noms de démonstration avant l’exécution. Chaque bloc est un fichier `.csx` autonome complet, sans enveloppe cachée.
 
 ~~~csharp
+UO.YokoSingleProcedureExecution(false);
+UO.YokoSingleProcedurePerFile(true);
 {
     using var healing = Callbacks.Register("Healing", async _ => { UO.Print("healing-start"); await WaitAsync(200); UO.Print("healing-end"); });
     using var weapon = Callbacks.Register("Weapon", _ => { UO.Print("weapon"); return System.Threading.Tasks.Task.CompletedTask; });
@@ -182,3 +188,14 @@ Wrapper explicite pour un appel indirect du mécanisme d’inscription; cleanup-
 <!-- /CSHARP-CANCELLATION-CLEANUP -->
 
 <!-- /CSHARP-RUNNING-AND-PROCEDURES -->
+<!-- EXECUTION-OWNERSHIP -->
+
+## État d’exécution et paramètres de jeu
+
+Ce paramètre appartient à l’exécution actuelle du script. Un nouveau lancement copie une fois les valeurs indépendantes du moteur/chat, jamais le Profile graphique. Le setter d’un script ne modifie ni l’interface ni les autres scripts en cours. Les objets nommés, types, ensembles d’équipement, listes Ignore et valeurs globales gardent volontairement leur portée partagée documentée.
+
+Une commande isolée du chat modifie le contexte durable du moteur. Les commandes suivantes lisent cette valeur et les nouveaux lancements la copient ; les scripts déjà actifs conservent leurs valeurs. L’automatisation du chat possède son propre contrôleur, actif après le retour de la commande. L’automatisation graphique a des paramètres distincts.
+
+La case C# IDE graphique commande l’éditeur et non l’exécution du moteur. L’autorisation explicite du module d’une session dans Manager est un contrôle distinct.
+
+[État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings)

@@ -24,7 +24,6 @@
 
 ### 相容性限制
 
-[UO.BoxHack](ZH-TW-UO-Topic-conversion-compatibility#uoboxhack) · [UO.ShutdownWindows](ZH-TW-UO-Topic-conversion-compatibility#uoshutdownwindows)
 
 ## 關於該主題的範例
 
@@ -48,153 +47,6 @@ UO.Print(Convert.ToString(value));
 ```
 
 ## 完整指令說明
-
----
-
-<a name="uo-boxhack"></a>
-## UO.BoxHack
-
-[Українська](UO-Topic-conversion-compatibility#uoboxhack) · [Русский](RU-UO-Topic-conversion-compatibility#uoboxhack) · [English](EN-UO-Topic-conversion-compatibility#uoboxhack) · [Deutsch](DE-UO-Topic-conversion-compatibility#uoboxhack) · [Français](FR-UO-Topic-conversion-compatibility#uoboxhack) · [Italiano](IT-UO-Topic-conversion-compatibility#uoboxhack) · [Español](ES-UO-Topic-conversion-compatibility#uoboxhack) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uoboxhack) · [日本語](JA-UO-Topic-conversion-compatibility#uoboxhack) · [한국어](KO-UO-Topic-conversion-compatibility#uoboxhack)
-
-<a name="uo-boxhack-c-簽章"></a>
-### C# 簽章
-
-```csharp
-void UO.BoxHack();
-```
-
-列印通知，表示 ClassicUO 不需要舊版機用戶端補丁 BoxHack。
-
-<a name="uo-boxhack-參數"></a>
-### 參數
-
-沒有參數。
-
-<a name="uo-boxhack-傳回值"></a>
-### 傳回值
-
-void - 無回傳值。
-
-<a name="uo-boxhack-行為"></a>
-### 行為
-
-- ExecuteLegacyManualAlias分支僅呼叫SystemMessage。它不糾正運動、語音、容器或網路協定。
-
-<a name="uo-boxhack-獨立的-c-腳本"></a>
-### 獨立的 C# 腳本
-
-每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
-
-<a name="uo-boxhack-簡單範例"></a>
-#### 簡單範例
-
-將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
-
-指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
-
-```csharp
-UO.Print("Calling UO.BoxHack");
-UO.BoxHack();
-```
-
-<a name="uo-boxhack-1相容性聲明---直接腳本"></a>
-#### 1。相容性聲明 - 直接腳本
-
-**參數與執行流程：**
-
-- 該訊息描述了不需要舊補丁。
-
-```csharp
-UO.BoxHack();
-```
-
-<a name="uo-boxhack-2呼叫過程-腳本函數"></a>
-#### 2。呼叫過程-腳本函數
-
-**參數與執行流程：**
-
-- 相容性程式不會改變遊戲世界。
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    CompatibilityNotice();
-    return null;
-}
-
-void CompatibilityNotice()
-{
-    UO.BoxHack();
-}
-```
-
-<a name="uo-boxhack-3腳本延續---腳本類"></a>
-#### 3。腳本延續 - 腳本類
-
-**參數與執行流程：**
-
-- 診斷訊息出現後，繼續執行。
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        UO.BoxHack();
-        UO.Print("continued");
-        return null;
-    }
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-boxhack-命令實作"></a>
-### 命令實作
-
-C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
-
-<a name="uo-boxhack-uoboxhack--uoboxhack"></a>
-#### `UO.BoxHack()` — `UO.BoxHack()`
-
-**參數:** 沒有參數。
-
-**結果:** `void` / `Unit`.
-
-**呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-4#helper-42d052e9ec1072e3).
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](ZH-TW-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.")`.
-
-內部實作程式碼，不能作為獨立腳本執行。
-
-```csharp INTERNALIMPLEMENTATION
-case "boxhack":
-
-                case "fixtalk":
-
-                case "fixwalk":
-
-                    SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.");
-
-                    break;
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -321,9 +173,9 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-B#helper-b32bf6513d81c2d9).
-- [`InjectionScript.Runtime.InjectionApiUO.DecodeEasyUoId`](ZH-TW-Runtime-Helpers-7#helper-7e2f3bcc3adc75c3): `DecodeEasyUoId(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-4).
+- [`InjectionScript.Runtime.InjectionApiUO.DecodeEasyUoId`](ZH-TW-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuodecodeeasyuoid): `DecodeEasyUoId(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -460,9 +312,9 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.EUO2Inj`](ZH-TW-Runtime-Helpers-7#helper-799f5b754d15a611).
-- [`InjectionScript.Runtime.InjectionValue.ToString`](ZH-TW-Runtime-Helpers-6#helper-62aab63838058ca3): `easyValue.ToString()`.
-- [`InjectionScript.Runtime.NumberConversions.ToHex`](ZH-TW-Runtime-Helpers-C#helper-ca6d04a4be1afbf0): `NumberConversions.ToHex(unchecked((int)value))`.
+- [`InjectionScript.Runtime.InjectionApiUO.EUO2Inj`](ZH-TW-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoeuo2inj).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `easyValue.ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToHex`](ZH-TW-Runtime-Helpers-C#injectionscriptruntimenumberconversionstohex): `NumberConversions.ToHex(unchecked((int)value))`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -617,9 +469,9 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-C#helper-ce33b78a55472106).
-- [`InjectionScript.Runtime.InjectionApiUO.DecodeEasyUoId`](ZH-TW-Runtime-Helpers-7#helper-7e2f3bcc3adc75c3): `DecodeEasyUoId(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-5).
+- [`InjectionScript.Runtime.InjectionApiUO.DecodeEasyUoId`](ZH-TW-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuodecodeeasyuoid): `DecodeEasyUoId(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -756,8 +608,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Hex2Int`](ZH-TW-Runtime-Helpers-A#helper-a02791b3a003926a).
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(value)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Hex2Int`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuohex2int).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(value)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -894,8 +746,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Inj2EUO`](ZH-TW-Runtime-Helpers-7#helper-747d9022e3296b9e).
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(serialValue)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Inj2EUO`](ZH-TW-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoinj2euo).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(serialValue)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1054,9 +906,9 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Int2Hex`](ZH-TW-Runtime-Helpers-1#helper-19f8a4eace7437b6).
-- [`InjectionScript.Runtime.NumberConversions.ToHex`](ZH-TW-Runtime-Helpers-C#helper-ca6d04a4be1afbf0): `NumberConversions.ToHex(NumberConversions.ToInt(value))`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(value)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Int2Hex`](ZH-TW-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoint2hex).
+- [`InjectionScript.Runtime.NumberConversions.ToHex`](ZH-TW-Runtime-Helpers-C#injectionscriptruntimenumberconversionstohex): `NumberConversions.ToHex(NumberConversions.ToInt(value))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(value)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1192,10 +1044,10 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ScanInt`](ZH-TW-Runtime-Helpers-9#helper-93aa1a3abe2b81ca).
-- [`InjectionScript.Runtime.InjectionValue.ToString`](ZH-TW-Runtime-Helpers-6#helper-62aab63838058ca3): `textValue.ToString()`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(startValue)`.
-- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](ZH-TW-Runtime-Helpers-F#helper-f7c6a60c5d22cc91): `NumberConversions.TryStr2Int(match.Value, out int value)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ScanInt`](ZH-TW-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoscanint).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `textValue.ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(startValue)`.
+- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimenumberconversionstrystr2int): `NumberConversions.TryStr2Int(match.Value, out int value)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1339,7 +1191,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-1#helper-1a75130fcbd459ed).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-5).
 
 內部實作程式碼，不能作為獨立腳本執行。
 

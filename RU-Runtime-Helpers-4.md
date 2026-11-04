@@ -58,7 +58,7 @@ private static string EventName(object? value)
 **Вызовы:** `NormalizeLocalDisplayFont`, `world.MessageManager.HandleMessage`.
 
 **Вызовы:**
-- [`ClassicUO.Game.GameActions.NormalizeLocalDisplayFont`](RU-Runtime-Helpers-D#helper-de5905c7df93a0ae): `NormalizeLocalDisplayFont(message, ref font, ref unicode)`.
+- [`ClassicUO.Game.GameActions.NormalizeLocalDisplayFont`](RU-Runtime-Helpers-D#classicuogamegameactionsnormalizelocaldisplayfont): `NormalizeLocalDisplayFont(message, ref font, ref unicode)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1704,8 +1704,8 @@ public string ContainerOf(InjectionValue name)
 **Условия:** `!string.IsNullOrEmpty(liveText)`.
 
 **Вызовы:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.BookGetPageText`](RU-Runtime-Helpers-B#helper-b3e14f363e684ee9): `bridge.BookGetPageText(pageNumber)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.BookGetPageText`](RU-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgebookgetpagetext): `bridge.BookGetPageText(pageNumber)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1741,8 +1741,8 @@ case "bookgetpagetext":
 **Результат:** `new InjectionValue(bridge.ChangeProfileSelection(Text(0), string.Empty, string.Empty))`.
 
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ChangeProfileSelection`](RU-Runtime-Helpers-8#helper-8cd1cf66093f5349): `bridge.ChangeProfileSelection(Text(0), string.Empty, string.Empty)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](RU-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ChangeProfileSelection`](RU-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgechangeprofileselection): `bridge.ChangeProfileSelection(Text(0), string.Empty, string.Empty)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1764,7 +1764,7 @@ case "changeprofile":
 **Результат:** `new InjectionValue(bridge.FindQuantity())`.
 
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindQuantity`](RU-Runtime-Helpers-D#helper-d1fd026ba4599c59): `bridge.FindQuantity()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindQuantity`](RU-Runtime-Helpers-D#classicuogamemanagersclassicuoinjectionapibridgefindquantity): `bridge.FindQuantity()`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1784,7 +1784,7 @@ case "findquantity": return new InjectionValue(bridge.FindQuantity());
 **Результат:** `new InjectionValue(bridge.GetIgnoreList().Select(value => new InjectionValue(value)).ToArray())`.
 
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetIgnoreList`](RU-Runtime-Helpers-F#helper-f63415c959555d7e): `bridge.GetIgnoreList()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetIgnoreList`](RU-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgegetignorelist): `bridge.GetIgnoreList()`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1806,10 +1806,10 @@ case "getignorelist":
 **Результат:** `new InjectionValue(bridge.GetName(Arg(0)) + " " + bridge.GetHP(Arg(0)) + "/" + bridge.GetMaxHP(Arg(0)))`.
 
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetName`](RU-Runtime-Helpers-8#helper-85a5bc26826c730b): `bridge.GetName(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetHP`](RU-Runtime-Helpers-7#helper-7b13f416bc6d88d7): `bridge.GetHP(Arg(0))`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMaxHP`](RU-Runtime-Helpers-D#helper-d074ec26f30ffa73): `bridge.GetMaxHP(Arg(0))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetName`](RU-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgegetname): `bridge.GetName(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetHP`](RU-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgegethp): `bridge.GetHP(Arg(0))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMaxHP`](RU-Runtime-Helpers-D#classicuogamemanagersclassicuoinjectionapibridgegetmaxhp): `bridge.GetMaxHP(Arg(0))`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1829,8 +1829,8 @@ case "getplayerstatustext": return new InjectionValue(bridge.GetName(Arg(0)) + "
 **Результат:** `new InjectionValue(bridge.GetSkillValue(Text(0), false, true))`.
 
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetSkillValue`](RU-Runtime-Helpers-F#helper-fb34eeee9450033d): `bridge.GetSkillValue(Text(0), false, true)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](RU-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetSkillValue`](RU-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgegetskillvalue): `bridge.GetSkillValue(Text(0), false, true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1850,8 +1850,8 @@ case "getskillcap": return new InjectionValue(bridge.GetSkillValue(Text(0), fals
 **Результат:** `new InjectionValue(bridge.GetStatLockState(Arg(0)))`.
 
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetStatLockState`](RU-Runtime-Helpers-F#helper-f0be3ce657e88344): `bridge.GetStatLockState(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetStatLockState`](RU-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgegetstatlockstate): `bridge.GetStatLockState(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1873,8 +1873,8 @@ case "getstatlockstate": return new InjectionValue(bridge.GetStatLockState(Arg(0
 **Результат:** `[]`.
 
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTooltipRecords`](RU-Runtime-Helpers-F#helper-f1fa2dac15e6c48d): `bridge.GetTooltipRecords(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTooltipRecords`](RU-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgegettooltiprecords): `bridge.GetTooltipRecords(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1906,7 +1906,7 @@ case "gettooltiprec":
 **Результат:** `InjectionValue.Unit`.
 
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.HelpRequest`](RU-Runtime-Helpers-F#helper-fd3c134a852fbffb): `bridge.HelpRequest()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.HelpRequest`](RU-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgehelprequest): `bridge.HelpRequest()`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1926,8 +1926,8 @@ case "helprequest": bridge.HelpRequest(); return InjectionValue.Unit;
 **Результат:** `new InjectionValue(bridge.IsNpc(Arg(0)))`.
 
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsNpc`](RU-Runtime-Helpers-0#helper-00a76c3e63d68c20): `bridge.IsNpc(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsNpc`](RU-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgeisnpc): `bridge.IsNpc(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1947,7 +1947,7 @@ case "isnpc": return new InjectionValue(bridge.IsNpc(Arg(0)));
 **Результат:** `new InjectionValue(bridge.LastStatus)`.
 
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastStatus`](RU-Runtime-Helpers-3#helper-39519c232bd67abc): `bridge.LastStatus`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastStatus`](RU-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgelaststatus): `bridge.LastStatus`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1967,8 +1967,8 @@ case "laststatus": return new InjectionValue(bridge.LastStatus);
 **Результат:** `new InjectionValue(bridge.CanChangeName(Arg(0)))`.
 
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CanChangeName`](RU-Runtime-Helpers-4#helper-44335a6fff696da5): `bridge.CanChangeName(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CanChangeName`](RU-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgecanchangename): `bridge.CanChangeName(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1988,15 +1988,15 @@ case "mobilecanberenamed": return new InjectionValue(bridge.CanChangeName(Arg(0)
 **Результат:** `new InjectionValue(bridge.MoveItems(Arg(0), ResolveType(arguments[1]), Arg(2), Arg(3), Arg(4), Arg(5), Arg(6), Arg(7)))`.
 
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MoveItems`](RU-Runtime-Helpers-7#helper-7261a5608a571268): `bridge.MoveItems(Arg(0), ResolveType(arguments[1]), Arg(2), Arg(3), Arg(4), Arg(5), Arg(6), Arg(7))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](RU-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[1])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(2)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(3)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(4)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(5)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(6)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(7)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MoveItems`](RU-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgemoveitems): `bridge.MoveItems(Arg(0), ResolveType(arguments[1]), Arg(2), Arg(3), Arg(4), Arg(5), Arg(6), Arg(7))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(arguments[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(2)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(3)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(4)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(5)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(6)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(7)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2016,7 +2016,7 @@ case "moveitems": return new InjectionValue(bridge.MoveItems(Arg(0), ResolveType
 **Результат:** `new InjectionValue(bridge.Race)`.
 
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Race`](RU-Runtime-Helpers-7#helper-7b5a3501085f9747): `bridge.Race`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Race`](RU-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgerace): `bridge.Race`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2038,8 +2038,8 @@ case "race": return new InjectionValue(bridge.Race);
 **Результат:** `(removed)`.
 
 **Вызовы:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RemoveUserStatic`](RU-Runtime-Helpers-3#helper-317327557b75a109): `bridge.RemoveUserStatic(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RemoveUserStatic`](RU-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgeremoveuserstatic): `bridge.RemoveUserStatic(id)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2071,8 +2071,8 @@ case "removeuserstatic":
 **Результат:** `InjectionValue.Unit`.
 
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestStats`](RU-Runtime-Helpers-C#helper-c9d10f51d414e453): `bridge.RequestStats(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestStats`](RU-Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgerequeststats): `bridge.RequestStats(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2094,9 +2094,9 @@ case "requeststats": bridge.RequestStats(Arg(0)); return InjectionValue.Unit;
 **Условия:** `string.IsNullOrWhiteSpace(Text(1))`.
 
 **Вызовы:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](RU-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(1)`.
-- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](RU-Runtime-Helpers-F#helper-f1e1a34fe9b9b2fe): `SetEvent(arguments[0], InjectionValue.False)`.
-- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](RU-Runtime-Helpers-B#helper-bdda263848663aa6): `SetEvent(arguments[0], InjectionValue.True, InjectionValue.True, arguments[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](RU-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuosetevent): `SetEvent(arguments[0], InjectionValue.False)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](RU-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosetevent): `SetEvent(arguments[0], InjectionValue.True, InjectionValue.True, arguments[1])`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2130,7 +2130,7 @@ case "seteventproc":
 **Результат:** `InjectionValue.Unit`.
 
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UsePrimaryAbility`](RU-Runtime-Helpers-3#helper-300738f8b2e1d3f3): `bridge.UsePrimaryAbility()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UsePrimaryAbility`](RU-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgeuseprimaryability): `bridge.UsePrimaryAbility()`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2150,39 +2150,13 @@ case "useprimaryability": bridge.UsePrimaryAbility(); return InjectionValue.Unit
 **Результат:** `new InjectionValue(bridge.UseVirtue(Text(0)))`.
 
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseVirtue`](RU-Runtime-Helpers-F#helper-fc4696da57854248): `bridge.UseVirtue(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](RU-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseVirtue`](RU-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeusevirtue): `bridge.UseVirtue(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
 ```csharp INTERNALIMPLEMENTATION
 case "usevirtue": return new InjectionValue(bridge.UseVirtue(Text(0)));
-```
-
-<a id="helper-42d052e9ec1072e3"></a>
-## `InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`
-
-Ветка обрабатывает только указанное имя команды.
-
-**Параметры:** Параметров нет.
-
-**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3076`.
-
-**Вызовы:**
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](RU-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.")`.
-
-Внутренний код реализации, не самостоятельный скрипт.
-
-```csharp INTERNALIMPLEMENTATION
-case "boxhack":
-
-                case "fixtalk":
-
-                case "fixwalk":
-
-                    SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.");
-
-                    break;
 ```
 
 <a id="helper-44f2ee4f5c0a76b4"></a>
@@ -2197,10 +2171,10 @@ case "boxhack":
 **Условия:** `arguments.Length == 0`.
 
 **Вызовы:**
-- [`InjectionScript.Runtime.InjectionApiUO.IgnoreReset`](RU-Runtime-Helpers-5#helper-54efd6ebcecd42b1): `IgnoreReset()`.
-- [`InjectionScript.Runtime.State.NamedIgnoreLists.Clear`](RU-Runtime-Helpers-F#helper-f3810679ce130441): `state.IgnoreTypeLists.Clear()`.
-- [`InjectionScript.Runtime.State.NamedIgnoreLists.Remove`](RU-Runtime-Helpers-0#helper-01fdb791c0805bea): `state.IgnoreTypeLists.Remove(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](RU-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.IgnoreReset`](RU-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoignorereset): `IgnoreReset()`.
+- [`InjectionScript.Runtime.State.NamedIgnoreLists.Clear`](RU-Runtime-Helpers-F#injectionscriptruntimestatenamedignorelistsclear): `state.IgnoreTypeLists.Clear()`.
+- [`InjectionScript.Runtime.State.NamedIgnoreLists.Remove`](RU-Runtime-Helpers-0#injectionscriptruntimestatenamedignorelistsremove): `state.IgnoreTypeLists.Remove(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](RU-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliastext): `Text(0)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2234,8 +2208,8 @@ case "clearignorelist":
 **Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3066`.
 
 **Вызовы:**
-- [`InjectionScript.Runtime.InjectionApiUO.Say`](RU-Runtime-Helpers-7#helper-768e8e197d391cd4): `Say(arguments.Length > 0 ? arguments[0].ToString() : string.Empty)`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](RU-Runtime-Helpers-6#helper-62aab63838058ca3): `arguments[0].ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.Say`](RU-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuosay): `Say(arguments.Length > 0 ? arguments[0].ToString() : string.Empty)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `arguments[0].ToString()`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2253,8 +2227,8 @@ case "sayu": Say(arguments.Length > 0 ? arguments[0].ToString() : string.Empty);
 **Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2904`.
 
 **Вызовы:**
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](RU-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(string.Join(" | ", bridge.GetShopList()))`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetShopList`](RU-Runtime-Helpers-B#helper-b861abcc841afd40): `bridge.GetShopList()`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](RU-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosystemmessage): `SystemMessage(string.Join(" | ", bridge.GetShopList()))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetShopList`](RU-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetshoplist): `bridge.GetShopList()`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2274,9 +2248,9 @@ case "shop": SystemMessage(string.Join(" | ", bridge.GetShopList())); break;
 **Условия:** `arguments.Length > 0`.
 
 **Вызовы:**
-- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetObject`](RU-Runtime-Helpers-2#helper-2ffb92e92dd69aeb): `WaitTargetObject(arguments[0].ToString())`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](RU-Runtime-Helpers-6#helper-62aab63838058ca3): `arguments[0].ToString()`.
-- [`InjectionScript.Runtime.InjectionApiUO.CancelTarget`](RU-Runtime-Helpers-1#helper-114c01138961e82b): `CancelTarget()`.
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetObject`](RU-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuowaittargetobject): `WaitTargetObject(arguments[0].ToString())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `arguments[0].ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.CancelTarget`](RU-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuocanceltarget): `CancelTarget()`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -3409,13 +3383,13 @@ public int WaitingForMenu(InjectionValue delay, InjectionValue menuCount, Inject
 **Вызовы:** `AddUserStatic`, `NumberConversions.ToInt`.
 
 **Вызовы:**
-- [`InjectionScript.Runtime.InjectionApiUO.AddUserStatic`](RU-Runtime-Helpers-2#helper-2a732a826c4f3400): `AddUserStatic( NumberConversions.ToInt(values[0]), NumberConversions.ToInt(values[1]), NumberConversions.ToInt(values[2]), NumberConversions.ToInt(values[3]), NumberConversions.ToInt(values[4]), NumberConversions.ToInt(values[5]))`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[2])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[3])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[4])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[5])`.
+- [`InjectionScript.Runtime.InjectionApiUO.AddUserStatic`](RU-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoadduserstatic): `AddUserStatic( NumberConversions.ToInt(values[0]), NumberConversions.ToInt(values[1]), NumberConversions.ToInt(values[2]), NumberConversions.ToInt(values[3]), NumberConversions.ToInt(values[4]), NumberConversions.ToInt(values[5]))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[2])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[3])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[4])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[5])`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -3445,8 +3419,8 @@ values => new InjectionValue(AddUserStatic(
 **Вызовы:** `ClearClassMask`, `ReadClassName`.
 
 **Вызовы:**
-- [`InjectionScript.Runtime.InjectionApiUO.ClearClassMask`](RU-Runtime-Helpers-0#helper-05e4c63b67c51d20): `ClearClassMask(ReadClassName(args[0]))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ReadClassName`](RU-Runtime-Helpers-F#helper-f745a2499208f808): `ReadClassName(args[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ClearClassMask`](RU-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoclearclassmask): `ClearClassMask(ReadClassName(args[0]))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ReadClassName`](RU-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoreadclassname): `ReadClassName(args[0])`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -3472,7 +3446,7 @@ args => new InjectionValue(ClearClassMask(ReadClassName(args[0])))
 **Вызовы:** `CompactFindTypeExtended`.
 
 **Вызовы:**
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](RU-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](RU-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuocompactfindtypeextended): `CompactFindTypeExtended(values)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -3498,7 +3472,7 @@ values => CompactFindTypeExtended(values)
 **Вызовы:** `bridge.GetLocked`.
 
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](RU-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](RU-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgegetlocked): `bridge.GetLocked(serial)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -3518,8 +3492,8 @@ serial => bridge.GetLocked(serial)
 **Результат:** `bridge.GetNotoriety(bridge.Self)`.
 
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetNotoriety`](RU-Runtime-Helpers-2#helper-21db4f1b9aa0cfa5): `bridge.GetNotoriety(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](RU-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetNotoriety`](RU-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgegetnotoriety): `bridge.GetNotoriety(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](RU-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -3545,7 +3519,7 @@ serial => bridge.GetLocked(serial)
 **Вызовы:** `bridge.GetLocked`.
 
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](RU-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](RU-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgegetlocked): `bridge.GetLocked(serial)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -3565,7 +3539,7 @@ serial => bridge.GetLocked(serial)
 **Результат:** `bridge.PoisonResistance`.
 
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PoisonResistance`](RU-Runtime-Helpers-C#helper-c53f0f7e6b12691c): `bridge.PoisonResistance`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PoisonResistance`](RU-Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgepoisonresistance): `bridge.PoisonResistance`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -3591,7 +3565,7 @@ serial => bridge.GetLocked(serial)
 **Вызовы:** `bridge.Hidden`.
 
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Hidden`](RU-Runtime-Helpers-4#helper-4279efbf302dcf28): `bridge.Hidden(serial)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Hidden`](RU-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgehidden): `bridge.Hidden(serial)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -3615,7 +3589,7 @@ serial => bridge.Hidden(serial)
 **Результат:** ``.
 
 **Вызовы:**
-- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](RU-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuocompactwaitgump): `CompactWaitGump(values)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -3643,8 +3617,8 @@ values =>
 **Результат:** `bridge.GetZ(bridge.Self)`.
 
 **Вызовы:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](RU-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](RU-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](RU-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgegetz): `bridge.GetZ(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](RU-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 

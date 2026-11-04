@@ -166,8 +166,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetZ`](EN-Runtime-Helpers-7#helper-7c2c437d03dd3523).
-- [`InjectionScript.Runtime.InjectionApiUO.GetZ`](EN-Runtime-Helpers-F#helper-fec2024fe8a09d3d): `GetZ("self")`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetZ`](EN-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuogetz).
+- [`InjectionScript.Runtime.InjectionApiUO.GetZ`](EN-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuogetz): `GetZ("self")`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -183,10 +183,10 @@ public int GetZ() => GetZ("self");
 **Result:** `int` / `Any`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-7#helper-7d4fbd6a2829aca8).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](EN-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(Arg(0, bridge.Self))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0, bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](EN-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgegetz): `bridge.GetZ(Arg(0, bridge.Self))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0, bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -202,8 +202,8 @@ case "getz": return new InjectionValue(bridge.GetZ(Arg(0, bridge.Self)));
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetZ`](EN-Runtime-Helpers-7#helper-752272810a7d883a).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](EN-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetZ`](EN-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuogetz-1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](EN-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgegetz): `bridge.GetZ(id)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -219,9 +219,9 @@ public int GetZ(int id) => bridge.GetZ(id);
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetZ`](EN-Runtime-Helpers-F#helper-fec2024fe8a09d3d).
-- [`InjectionScript.Runtime.InjectionApiUO.GetZ`](EN-Runtime-Helpers-7#helper-752272810a7d883a): `GetZ(GetObject(id))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](EN-Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetZ`](EN-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuogetz).
+- [`InjectionScript.Runtime.InjectionApiUO.GetZ`](EN-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuogetz-1): `GetZ(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -367,9 +367,9 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.IsMineTile`](EN-Runtime-Helpers-3#helper-3488b2e2badf1f09).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMineTile`](EN-Runtime-Helpers-5#helper-51970045b9265b56): `bridge.IsMineTile(NumberConversions.ToInt(x), NumberConversions.ToInt(y))`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(x)`.
+- [`InjectionScript.Runtime.InjectionApiUO.IsMineTile`](EN-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoisminetile).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMineTile`](EN-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeisminetile): `bridge.IsMineTile(NumberConversions.ToInt(x), NumberConversions.ToInt(y))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(x)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -515,9 +515,9 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.IsTreeTile`](EN-Runtime-Helpers-6#helper-6dcd41d0b81b99cc).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsTreeTile`](EN-Runtime-Helpers-8#helper-8578db0117182c4c): `bridge.IsTreeTile(NumberConversions.ToInt(x), NumberConversions.ToInt(y))`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(x)`.
+- [`InjectionScript.Runtime.InjectionApiUO.IsTreeTile`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoistreetile).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsTreeTile`](EN-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgeistreetile): `bridge.IsTreeTile(NumberConversions.ToInt(x), NumberConversions.ToInt(y))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(x)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -663,9 +663,9 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.IsWaterTile`](EN-Runtime-Helpers-1#helper-174e3f1711c255a3).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsWaterTile`](EN-Runtime-Helpers-7#helper-7c40fe2ad071ff48): `bridge.IsWaterTile(NumberConversions.ToInt(x), NumberConversions.ToInt(y))`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(x)`.
+- [`InjectionScript.Runtime.InjectionApiUO.IsWaterTile`](EN-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoiswatertile).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsWaterTile`](EN-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgeiswatertile): `bridge.IsWaterTile(NumberConversions.ToInt(x), NumberConversions.ToInt(y))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(x)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -851,9 +851,9 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `dynamic` / `Array`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-A#helper-a658a6365e8b74ee).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(5)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CheckWorldStep`](EN-Runtime-Helpers-3#helper-3c55a22e7586f433): `bridge.CheckWorldStep(Arg(0), Arg(1), Arg(2), Arg(3), Arg(4), Arg(6))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-21).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(5)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CheckWorldStep`](EN-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgecheckworldstep): `bridge.CheckWorldStep(Arg(0), Arg(1), Arg(2), Arg(3), Arg(4), Arg(6))`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -909,7 +909,7 @@ int - state.LosOptions after possible write. This is a parameter code/mask, not 
 
 - ExecuteClientApiCompatibility assigns state. LosOptions given an argument and returns the same field. The call does not execute CheckLOS and does not check walls.
 - The setting belongs to runtime. It does not guarantee server visibility and is not a way to navigate through obstacles.
-- In a regular client host, this state data is taken from the GetPersistentState manager and is common to scripts/chat/macros of the same world/profile, and does not belong to one script. Another process or an apparently separate InjectionRuntimeState has a different state. Loading/clearing a profile can replace it; saved serial are still checked against the loaded world.
+- The setting belongs to this script execution. A new run copies the independent engine/chat defaults once, not the graphical Profile. A script setter changes neither the GUI nor other runs already executing. Named objects, types, equipment sets, Ignore lists and globals deliberately retain their documented shared scope. A standalone chat command changes the lasting engine context: later commands read that value and new runs copy it. Existing runs keep their own values. Chat automation has its own controller and keeps operating after the command returns; GUI automation uses separate settings.
 - Low byte (value & 0xFF) selects algorithm 1..4; other low byte values ​​in CheckLosCell use the 3 algorithm. Algorithms 1/2 block Wall and Impassable, 3 additionally NoShoot, and 4 enables NoShoot only with 0x200 and allows Window obstacles only with 0x400. Bit 0x100 additionally checks both side cells of each diagonal beam step for any selected algorithm. value=0 disables the additional CheckLosCell/diagonal checks, but BadLocations and CheckWorldStep remain. For example 4+0x100+0x200+0x400 selects custom with three flags; setter stores the original int, not the normalized algorithm.
 - A beam of non-zero length reads only the currently loaded _world.Map/World.Map: via CheckWorldStep you need WorldNum == _world.MapIndex and a live Player.Pathfinder. Another facet is not loaded or requested; there is no map/character/pathfinder or the step is unavailable - 0. Excluding identical X/Y skips the entire cycle of cells: with X/Y in 0..65535, WorldNum in 0..255 and abs(Zfrom-Zto)<=20 returns 1 even without a loaded card or with a different card number. This is not a proof of geometry or reachability. The result is local, not a LOS server solution.
 - CheckLosCell bypasses the loaded Land/Static/Multi/Item of one cell. Impassable Land blocks with abs(rayZ-land.Z)<=20. The Static/Multi/Item flags are only valid in the range tile.Z-2 .. tile.Z+max(1,Height)+2; allowed custom Window is skipped until Wall/Impassable/NoShoot is checked. X/Y beam uses Bresenham, maximum 4096 steps; Z is taken from surfaces CheckWorldStep, not interpolated to Zto, final height tolerance is 20.
@@ -1009,8 +1009,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `dynamic` / `Any`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-E#helper-e5ca073e2ccb7f25).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-20).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -1026,8 +1026,8 @@ case "losoptions": if (arguments.Length > 0) state.LosOptions = Arg(0); return n
 **Result:** `dynamic` / `Any`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-E#helper-e5ca073e2ccb7f25).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-20).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -1171,8 +1171,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `string` / `String`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.PrivateGetTile`](EN-Runtime-Helpers-5#helper-570ab35c8ec26b8b).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PrivateGetTile`](EN-Runtime-Helpers-F#helper-f125a59b04870f35): `bridge.PrivateGetTile(x, y, unknown, minTile, maxTile)`.
+- [`InjectionScript.Runtime.InjectionApiUO.PrivateGetTile`](EN-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoprivategettile).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PrivateGetTile`](EN-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeprivategettile): `bridge.PrivateGetTile(x, y, unknown, minTile, maxTile)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -1329,9 +1329,9 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `dynamic` / `Any`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-1#helper-1da96ec3e607319a).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetStaticTiles`](EN-Runtime-Helpers-D#helper-dd71c8c75041b3cd): `bridge.GetStaticTiles(Arg(0), Arg(1), Arg(2))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-15).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetStaticTiles`](EN-Runtime-Helpers-D#classicuogamemanagersclassicuoinjectionapibridgegetstatictiles): `bridge.GetStaticTiles(Arg(0), Arg(1), Arg(2))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -1374,7 +1374,7 @@ Numeric flag int: 1 - the record was deleted, 0 - ID was missing.
 
 - First state.UserStatics.Remove; only if the deletion is successful, bridge.RemoveUserStatic(id) is called. Deletion does not apply to standard static map files.
 - The local custom geometry is removed from the current state. Server items and other ID items do not change.
-- In a regular client host, this state data is taken from the GetPersistentState manager and is common to scripts/chat/macros of the same world/profile, and does not belong to one script. Another process or an apparently separate InjectionRuntimeState has a different state. Loading/clearing a profile can replace it; saved serial are still checked against the loaded world.
+- The setting belongs to this script execution. A new run copies the independent engine/chat defaults once, not the graphical Profile. A script setter changes neither the GUI nor other runs already executing. Named objects, types, equipment sets, Ignore lists and globals deliberately retain their documented shared scope. A standalone chat command changes the lasting engine context: later commands read that value and new runs copy it. Existing runs keep their own values. Chat automation has its own controller and keeps operating after the command returns; GUI automation uses separate settings.
 
 <a name="uo-removeuserstatic-standalone-c-scripts"></a>
 ### Standalone C# scripts
@@ -1482,9 +1482,9 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `dynamic` / `Any`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-4#helper-4fdf839bc9bfac86).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RemoveUserStatic`](EN-Runtime-Helpers-3#helper-317327557b75a109): `bridge.RemoveUserStatic(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-14).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RemoveUserStatic`](EN-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgeremoveuserstatic): `bridge.RemoveUserStatic(id)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -1537,7 +1537,7 @@ Numerical flag int: 1 - the key is in the state. UserStatics, 0 - absent.
 
 - Only ContainsKey is checked in the runtime dictionary. The visibility of an object on the map, the successful creation of a bridge object, and the server world are not checked.
 - Reads the current local state. There is no package, target or automatic update; individual reads may see different states.
-- In a regular client host, this state data is taken from the GetPersistentState manager and is common to scripts/chat/macros of the same world/profile, and does not belong to one script. Another process or an apparently separate InjectionRuntimeState has a different state. Loading/clearing a profile can replace it; saved serial are still checked against the loaded world.
+- The setting belongs to this script execution. A new run copies the independent engine/chat defaults once, not the graphical Profile. A script setter changes neither the GUI nor other runs already executing. Named objects, types, equipment sets, Ignore lists and globals deliberately retain their documented shared scope. A standalone chat command changes the lasting engine context: later commands read that value and new runs copy it. Existing runs keep their own values. Chat automation has its own controller and keeps operating after the command returns; GUI automation uses separate settings.
 
 <a name="uo-userstaticexists-standalone-c-scripts"></a>
 ### Standalone C# scripts
@@ -1643,8 +1643,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.UserStaticExists`](EN-Runtime-Helpers-E#helper-ea378349ef2393b3).
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.UserStaticExists`](EN-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuouserstaticexists).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(id)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -1797,8 +1797,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `dynamic` / `Any`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-9#helper-9e8aa075762c2ad0).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](EN-Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-23).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](EN-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeworldnumber): `bridge.WorldNumber`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -1946,9 +1946,9 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [X]`](EN-Runtime-Helpers-2#helper-2bb7984554dd8617).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](EN-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [X]`](EN-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-x).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](EN-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgegetx): `bridge.GetX(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
 
@@ -1959,7 +1959,7 @@ Internal implementation code; this is not a standalone script.
 ```
 
 **API creation:** These functions register the API. They do not run again for every command call.
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](EN-Runtime-Helpers-1#helper-1127a889e367028d).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](EN-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
@@ -2101,9 +2101,9 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Y]`](EN-Runtime-Helpers-2#helper-257d48171c4454ff).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](EN-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Y]`](EN-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-y).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](EN-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgegety): `bridge.GetY(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
 
@@ -2114,7 +2114,7 @@ Internal implementation code; this is not a standalone script.
 ```
 
 **API creation:** These functions register the API. They do not run again for every command call.
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](EN-Runtime-Helpers-1#helper-1127a889e367028d).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](EN-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
@@ -2264,9 +2264,9 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Z]`](EN-Runtime-Helpers-4#helper-459ab911d199795e).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](EN-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Z]`](EN-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-z).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](EN-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgegetz): `bridge.GetZ(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
 
@@ -2277,6 +2277,6 @@ Internal implementation code; this is not a standalone script.
 ```
 
 **API creation:** These functions register the API. They do not run again for every command call.
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](EN-Runtime-Helpers-1#helper-1127a889e367028d).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](EN-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->

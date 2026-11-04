@@ -39,7 +39,6 @@ Mouvement des personnages, construction de chemins, portes, obstacles et retards
 
 ### Mouvement
 
-[UO.Move](FR-UO-Topic-movement#uomove) · [UO.MoveXY](FR-UO-Topic-movement#uomovexy) · [UO.MoveXYZ](FR-UO-Topic-movement#uomovexyz) · [UO.NewMoveXY](FR-UO-Topic-movement-Part-2#uonewmovexy) · [UO.Step](FR-UO-Topic-movement-Part-2#uostep) · [UO.StepQ](FR-UO-Topic-movement-Part-2#uostepq) · [UO.PMove](FR-UO-Topic-movement-Part-2#uopmove) · [UO.MoveOn](FR-UO-Topic-movement#uomoveon) · [UO.MoveOff](FR-UO-Topic-movement#uomoveoff) · [UO.MoverStop](FR-UO-Topic-movement#uomoverstop) · [UO.CancelMove](FR-UO-Topic-movement#uocancelmove) · [UO.Moving](FR-UO-Topic-movement#uomoving) · [UO.IsMoving](FR-UO-Topic-movement#uoismoving) · [UO.GetRun](FR-UO-Topic-movement#uogetrun) · [UO.IsRunning](FR-UO-Topic-movement#uoisrunning) · [UO.AlwaysRun](FR-UO-Topic-movement#uoalwaysrun) · [UO.FixWalk](FR-UO-Topic-movement#uofixwalk)
 
 ### Direction
 
@@ -240,9 +239,9 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](FR-Runtime-Helpers-6#helper-685bbe2236caf830).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](FR-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList(name)`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](FR-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](FR-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](FR-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliaslegacylist): `LegacyList(name)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](FR-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `value.ToString()`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -386,9 +385,9 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](FR-Runtime-Helpers-1#helper-17111d5c209122e5).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](FR-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList(name)`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](FR-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](FR-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-1).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](FR-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliaslegacylist): `LegacyList(name)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](FR-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `value.ToString()`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -415,9 +414,8 @@ case "adddir":
 <a name="uo-alwaysrun"></a>
 ## UO.AlwaysRun
 
-[Українська](UO-Topic-movement#uoalwaysrun) · [Русский](RU-UO-Topic-movement#uoalwaysrun) · [English](EN-UO-Topic-movement#uoalwaysrun) · [Deutsch](DE-UO-Topic-movement#uoalwaysrun) · [Français](FR-UO-Topic-movement#uoalwaysrun) · [Italiano](IT-UO-Topic-movement#uoalwaysrun) · [Español](ES-UO-Topic-movement#uoalwaysrun) · [繁體中文](ZH-TW-UO-Topic-movement#uoalwaysrun) · [日本語](JA-UO-Topic-movement#uoalwaysrun) · [한국어](KO-UO-Topic-movement#uoalwaysrun)
+[Українська](UO-Topic-movement#uoalwaysrun) · [English](EN-UO-Topic-movement#uoalwaysrun) · [Русский](RU-UO-Topic-movement#uoalwaysrun) · [Deutsch](DE-UO-Topic-movement#uoalwaysrun) · [Français](FR-UO-Topic-movement#uoalwaysrun) · [Italiano](IT-UO-Topic-movement#uoalwaysrun) · [Español](ES-UO-Topic-movement#uoalwaysrun) · [繁體中文](ZH-TW-UO-Topic-movement#uoalwaysrun) · [日本語](JA-UO-Topic-movement#uoalwaysrun) · [한국어](KO-UO-Topic-movement#uoalwaysrun)
 
-<a name="uo-alwaysrun-signatures-c"></a>
 ### Signatures C#
 
 ```csharp
@@ -425,148 +423,57 @@ int UO.AlwaysRun();
 void UO.AlwaysRun(object? enabled);
 ```
 
-Lit ou modifie le paramètre de fonctionnement constant du profil ClassicUO actuel.
+### Rôle
 
-<a name="uo-alwaysrun-paramètres"></a>
+course permanente de cette exécution.
+
 ### Paramètres
 
-- `enabled` - `0` désactive le fonctionnement constant ; toute valeur non nulle l'active.
+`value` — course permanente de cette exécution. `0` / `1`.
 
-<a name="uo-alwaysrun-valeur-de-retour"></a>
-### Valeur de retour
+### Valeur renvoyée
 
-Le formulaire sans argument renvoie `1` si le paramètre est activé, `0` sinon. La forme d'argument renvoie `null`.
+`int` → CLR `int`.
 
-<a name="uo-alwaysrun-comportement"></a>
-### Comportement
+Valeur initiale: `0`.
 
-- La valeur est lue à partir du profil actuel. Le paramètre change `AlwaysRun` et enregistre le profil actuel. Sans profil actif, le getter renvoie `0` et le setter signale une erreur dans le journal client et ne modifie pas le paramètre.
+### Portée
 
-<a name="uo-alwaysrun-scripts-c-autonomes"></a>
-### Scripts C# autonomes
+Ce paramètre appartient à l’exécution actuelle du script. Un nouveau lancement copie une fois les valeurs indépendantes du moteur/chat, jamais le Profile graphique. Le setter d’un script ne modifie ni l’interface ni les autres scripts en cours. Les objets nommés, types, ensembles d’équipement, listes Ignore et valeurs globales gardent volontairement leur portée partagée documentée.
 
-Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
+Une commande isolée du chat modifie le contexte durable du moteur. Les commandes suivantes lisent cette valeur et les nouveaux lancements la copient ; les scripts déjà actifs conservent leurs valeurs. L’automatisation du chat possède son propre contrôleur, actif après le retour de la commande. L’automatisation graphique a des paramètres distincts.
 
-<a name="uo-alwaysrun-exemple-simple"></a>
-#### Exemple simple
+### Comportement réel
 
-Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
+`InjectionRuntimeState.AlwaysRun → ScriptGameActionContext → PlayerMobile.Walk`.
 
-Le résultat d’un seul appel est affiché dans le journal. Un nombre n’est pas converti en `bool` ; un tableau est affiché par son nombre d’éléments.
+Pour cette exécution, true fixe `moveCheckStamina=0`, false fixe 1. Le passage entre personnages utilise le seuil distinct `moveThroughNPC`, que GUI IgnoreStamina ne remplace pas. Le serveur peut refuser le mouvement.
 
-```csharp
-var result = UO.AlwaysRun();
-UO.Print("AlwaysRun: " + Convert.ToString(result));
-```
+Voir [état d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings).
 
-<a name="uo-alwaysrun-1-lisez-le-paramètre--1-signifie-que-le-fonctionnement-constant-est-activé---scénario-direct"></a>
-#### 1. Lisez le paramètre ; 1 signifie que le fonctionnement constant est activé. - scénario direct
+### Exemples autonomes
 
-**Paramètres et déroulement de l’exécution :**
-
-- Lisez le paramètre ; 1 signifie que le fonctionnement constant est activé.
+Remplacez les identifiants et noms de démonstration avant l’exécution. Chaque bloc est un fichier `.csx` autonome complet, sans enveloppe cachée.
 
 ```csharp
-var isAlwaysRunning = UO.AlwaysRun();
-UO.Print(Convert.ToString(isAlwaysRunning));
+int current = UO.AlwaysRun();
+UO.Print("AlwaysRun: " + current);
 ```
-
-<a name="uo-alwaysrun-2-activez-lexécution-constante-et-enregistrez-les-paramètres-de-profil-actuels---fonction-de-script"></a>
-#### 2. Activez l'exécution constante et enregistrez les paramètres de profil actuels. - fonction de script
-
-**Paramètres et déroulement de l’exécution :**
-
-- Activez l'exécution constante et enregistrez les paramètres de profil actuels.
 
 ```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.AlwaysRun(1);
-    return null;
-}
+int previous = UO.AlwaysRun();
+UO.AlwaysRun(1);
+UO.Print("Local running policy: " + UO.AlwaysRun());
+UO.AlwaysRun(previous);
 ```
 
-<a name="uo-alwaysrun-3-désactivez-lexécution-constante-uniquement-si-elle-est-actuellement-activée---cours-de-script"></a>
-#### 3. Désactivez l'exécution constante uniquement si elle est actuellement activée. - cours de script
+### Dans le chat
 
-**Paramètres et déroulement de l’exécution :**
+Utilisez le préfixe actuel du chat, initialement `,`. Séparez les arguments par des espaces. Une lecture affiche la valeur ; une écriture ne renvoie pas de texte. Bool accepte `true`/`false` ou `1`/`0`. Mettez entre guillemets les chaînes contenant des espaces et l’argument JSON entier. C# et le chat utilisent le même registre natif.
 
-- Désactivez l'exécution constante uniquement si elle est actuellement activée.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        if (Truth(UO.AlwaysRun() != 0))
-        {
-            UO.AlwaysRun(0);
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
+```text
+,AlwaysRun 0
 ```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-alwaysrun-implémentation-de-la-commande"></a>
-### Implémentation de la commande
-
-C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
-
-<a name="uo-alwaysrun-uoalwaysrun--uoalwaysrun"></a>
-#### `UO.AlwaysRun()` — `UO.AlwaysRun()`
-
-**Paramètres:** Aucun paramètre.
-
-**Résultat:** `int` / `Integer`.
-
-**Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.AlwaysRun`](FR-Runtime-Helpers-A#helper-ac455260eed42009).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AlwaysRun`](FR-Runtime-Helpers-A#helper-a4c9a7424f4cc4c4): `bridge.AlwaysRun()`.
-
-Code interne de l’implémentation ; ce n’est pas un script autonome.
-
-```csharp INTERNALIMPLEMENTATION
-public int AlwaysRun() => bridge.AlwaysRun();
-```
-
-<a name="uo-alwaysrun-uoalwaysrunenabled--uoalwaysruninteger"></a>
-#### `UO.AlwaysRun(enabled)` — `UO.AlwaysRun(Integer)`
-
-**Paramètres:** `enabled` (Integer)
-
-**Résultat:** `void` / `Unit`.
-
-**Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.AlwaysRun`](FR-Runtime-Helpers-B#helper-be2e98974c040621).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AlwaysRun`](FR-Runtime-Helpers-4#helper-47521b8be5519992): `bridge.AlwaysRun(enabled)`.
-
-Code interne de l’implémentation ; ce n’est pas un script autonome.
-
-```csharp INTERNALIMPLEMENTATION
-public void AlwaysRun(int enabled) => bridge.AlwaysRun(enabled);
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -760,9 +667,9 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-3#helper-32ffd4a835a5d606).
-- [`InjectionScript.Runtime.InjectionApiUO.CalculateDirection`](FR-Runtime-Helpers-6#helper-6ae8d30e9c9f4c69): `CalculateDirection(Arg(0), Arg(1), Arg(2), Arg(3))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](FR-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility).
+- [`InjectionScript.Runtime.InjectionApiUO.CalculateDirection`](FR-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuocalculatedirection): `CalculateDirection(Arg(0), Arg(1), Arg(2), Arg(3))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](FR-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -901,8 +808,8 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](FR-Runtime-Helpers-0#helper-0b81f3e8d845601e).
-- [`InjectionScript.Runtime.InjectionApiUO.MoveOff`](FR-Runtime-Helpers-E#helper-ea8c1cf03da978bf): `MoveOff()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](FR-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-1).
+- [`InjectionScript.Runtime.InjectionApiUO.MoveOff`](FR-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuomoveoff): `MoveOff()`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -1056,9 +963,9 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Dir]`](FR-Runtime-Helpers-3#helper-313e2091bc968b14).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](FR-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](FR-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Dir]`](FR-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-dir).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](FR-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetdir): `bridge.GetDir(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](FR-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
 
@@ -1069,7 +976,7 @@ Code interne de l’implémentation ; ce n’est pas un script autonome.
 ```
 
 **Création de l’API:** Ces fonctions enregistrent l’API. Elles ne sont pas exécutées à nouveau pour chaque appel de commande.
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](FR-Runtime-Helpers-1#helper-1127a889e367028d).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](FR-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
@@ -1217,9 +1124,9 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Direction]`](FR-Runtime-Helpers-2#helper-28f4310893d7bccc).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](FR-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](FR-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Direction]`](FR-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-direction).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](FR-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetdir): `bridge.GetDir(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](FR-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
 
@@ -1230,154 +1137,7 @@ Code interne de l’implémentation ; ce n’est pas un script autonome.
 ```
 
 **Création de l’API:** Ces fonctions enregistrent l’API. Elles ne sont pas exécutées à nouveau pour chaque appel de commande.
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](FR-Runtime-Helpers-1#helper-1127a889e367028d).
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
-
----
-
-<a name="uo-fixwalk"></a>
-## UO.FixWalk
-
-[Українська](UO-Topic-movement#uofixwalk) · [Русский](RU-UO-Topic-movement#uofixwalk) · [English](EN-UO-Topic-movement#uofixwalk) · [Deutsch](DE-UO-Topic-movement#uofixwalk) · [Français](FR-UO-Topic-movement#uofixwalk) · [Italiano](IT-UO-Topic-movement#uofixwalk) · [Español](ES-UO-Topic-movement#uofixwalk) · [繁體中文](ZH-TW-UO-Topic-movement#uofixwalk) · [日本語](JA-UO-Topic-movement#uofixwalk) · [한국어](KO-UO-Topic-movement#uofixwalk)
-
-<a name="uo-fixwalk-signatures-c"></a>
-### Signatures C#
-
-```csharp
-void UO.FixWalk();
-```
-
-Imprime un avis indiquant que le correctif client natif existant FixWalk n'est pas requis par ClassicUO.
-
-<a name="uo-fixwalk-paramètres"></a>
-### Paramètres
-
-Il n'y a pas de paramètres.
-
-<a name="uo-fixwalk-valeur-de-retour"></a>
-### Valeur de retour
-
-void - aucune valeur de retour.
-
-<a name="uo-fixwalk-comportement"></a>
-### Comportement
-
-- La branche ExecuteLegacyManualAlias appelle uniquement SystemMessage. Il ne corrige pas le mouvement, la parole, les conteneurs ou le protocole réseau.
-
-<a name="uo-fixwalk-scripts-c-autonomes"></a>
-### Scripts C# autonomes
-
-Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.
-
-<a name="uo-fixwalk-exemple-simple"></a>
-#### Exemple simple
-
-Exécutez ce code dans un fichier `.csx` séparé. Les arguments sont visibles dans l’appel ; remplacez les noms, serials et adresses d’exemple par les vôtres.
-
-La commande forme une instruction séparée. Le message précédent indique le début de l’appel et ne confirme aucune action du serveur.
-
-```csharp
-UO.Print("Calling UO.FixWalk");
-UO.FixWalk();
-```
-
-<a name="uo-fixwalk-1-avis-de-compatibilité---script-direct"></a>
-#### 1. Avis de compatibilité - Script direct
-
-**Paramètres et déroulement de l’exécution :**
-
-- Le message décrit le manque de besoin de l'ancien correctif.
-
-```csharp
-UO.FixWalk();
-```
-
-<a name="uo-fixwalk-2-procédure-dappel---fonction-script"></a>
-#### 2. Procédure d'appel - fonction script
-
-**Paramètres et déroulement de l’exécution :**
-
-- La procédure de compatibilité ne change pas le monde du jeu.
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    CompatibilityNotice();
-    return null;
-}
-
-void CompatibilityNotice()
-{
-    UO.FixWalk();
-}
-```
-
-<a name="uo-fixwalk-3-suite-du-script---classe-de-script"></a>
-#### 3. Suite du script - Classe de script
-
-**Paramètres et déroulement de l’exécution :**
-
-- Après le message de diagnostic, l'exécution continue.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        UO.FixWalk();
-        UO.Print("continued");
-        return null;
-    }
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-fixwalk-implémentation-de-la-commande"></a>
-### Implémentation de la commande
-
-C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs numériques à 0 ; utilisez bool seulement si la signature renvoie bool.
-
-<a name="uo-fixwalk-uofixwalk--uofixwalk"></a>
-#### `UO.FixWalk()` — `UO.FixWalk()`
-
-**Paramètres:** Aucun paramètre.
-
-**Résultat:** `void` / `Unit`.
-
-**Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](FR-Runtime-Helpers-0#helper-06d9ae6e2892a47c).
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](FR-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.")`.
-
-Code interne de l’implémentation ; ce n’est pas un script autonome.
-
-```csharp INTERNALIMPLEMENTATION
-case "boxhack":
-
-                case "fixtalk":
-
-                case "fixwalk":
-
-                    SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.");
-
-                    break;
-```
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](FR-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
@@ -1883,9 +1643,9 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](FR-Runtime-Helpers-7#helper-7919b7b812b312c4).
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](FR-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](FR-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](FR-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoregister-follow).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](FR-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](FR-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
 
@@ -1909,9 +1669,9 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](FR-Runtime-Helpers-7#helper-7919b7b812b312c4).
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](FR-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](FR-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](FR-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoregister-follow).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](FR-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](FR-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
 
@@ -1935,9 +1695,9 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](FR-Runtime-Helpers-7#helper-7919b7b812b312c4).
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](FR-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](FR-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](FR-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoregister-follow).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](FR-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](FR-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
 
@@ -1961,9 +1721,9 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](FR-Runtime-Helpers-7#helper-7919b7b812b312c4).
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](FR-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](FR-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](FR-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoregister-follow).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](FR-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](FR-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
 
@@ -1987,11 +1747,11 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](FR-Runtime-Helpers-F#helper-ffb51c852a49da33).
-- [`InjectionScript.Runtime.FollowStopCondition.Parse`](FR-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[3])`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](FR-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](FR-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](FR-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[2])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](FR-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoregister-follow).
+- [`InjectionScript.Runtime.FollowStopCondition.Parse`](FR-Runtime-Helpers-8#injectionscriptruntimefollowstopconditionparse): `FollowStopCondition.Parse(values[3])`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](FR-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](FR-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](FR-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotoboolean): `ToBoolean(values[2])`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
 
@@ -2019,10 +1779,10 @@ values =>
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](FR-Runtime-Helpers-E#helper-eca321d6e19568f7).
-- [`InjectionScript.Runtime.FollowStopCondition.Parse`](FR-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](FR-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](FR-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[4])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](FR-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregister-follow).
+- [`InjectionScript.Runtime.FollowStopCondition.Parse`](FR-Runtime-Helpers-8#injectionscriptruntimefollowstopconditionparse): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](FR-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](FR-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotoboolean): `ToBoolean(values[4])`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
 
@@ -2054,10 +1814,10 @@ values =>
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](FR-Runtime-Helpers-E#helper-eca321d6e19568f7).
-- [`InjectionScript.Runtime.FollowStopCondition.Parse`](FR-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](FR-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](FR-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[4])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](FR-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregister-follow).
+- [`InjectionScript.Runtime.FollowStopCondition.Parse`](FR-Runtime-Helpers-8#injectionscriptruntimefollowstopconditionparse): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](FR-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](FR-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotoboolean): `ToBoolean(values[4])`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
 
@@ -2229,8 +1989,8 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](FR-Runtime-Helpers-F#helper-f980607d06f5862f).
-- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](FR-Runtime-Helpers-F#helper-fd1142a34d004147): `GetDir("self")`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](FR-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuogetdir).
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](FR-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuogetdir-1): `GetDir("self")`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -2246,8 +2006,8 @@ public int GetDir() => GetDir("self");
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](FR-Runtime-Helpers-5#helper-524e6476c4489f1e).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](FR-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](FR-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuogetdir).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](FR-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetdir): `bridge.GetDir(id)`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -2263,9 +2023,9 @@ public int GetDir(int id) => bridge.GetDir(id);
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](FR-Runtime-Helpers-F#helper-fd1142a34d004147).
-- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](FR-Runtime-Helpers-5#helper-524e6476c4489f1e): `GetDir(GetObject(id))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](FR-Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](FR-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuogetdir-1).
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](FR-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuogetdir): `GetDir(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](FR-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -2421,9 +2181,9 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDirection]`](FR-Runtime-Helpers-E#helper-e83f04da6df95964).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](FR-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](FR-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDirection]`](FR-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-getdirection).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](FR-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetdir): `bridge.GetDir(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](FR-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
 
@@ -2434,7 +2194,7 @@ Code interne de l’implémentation ; ce n’est pas un script autonome.
 ```
 
 **Création de l’API:** Ces fonctions enregistrent l’API. Elles ne sont pas exécutées à nouveau pour chaque appel de commande.
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](FR-Runtime-Helpers-1#helper-1127a889e367028d).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](FR-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
 
 <a name="uo-getdirection-uogetdirectionobjid--uogetdirectionany"></a>
 #### `UO.GetDirection(objID)` — `UO.GetDirection(Any)`
@@ -2444,9 +2204,9 @@ Code interne de l’implémentation ; ce n’est pas un script autonome.
 **Résultat:** `dynamic` / `Any`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-D#helper-d349da02eec52ab6).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](FR-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](FR-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](FR-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetdir): `bridge.GetDir(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](FR-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -2624,14 +2384,14 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `dynamic` / `Any`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-0#helper-084436625bc54921).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-13).
 - La carte et les X/Y/Z initiaux viennent du personnage ; tolérance Z : 255. moveThroughNPC fournit le seuil d’endurance ; moveOpenDoor permet de planifier par les portes. GetPathArray n’ouvre pas les portes et ne déplace pas le personnage.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](FR-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](FR-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](FR-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(bridge.Self)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](FR-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](FR-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](FR-Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](FR-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgegetx): `bridge.GetX(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](FR-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgegety): `bridge.GetY(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](FR-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgegetz): `bridge.GetZ(bridge.Self)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](FR-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](FR-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](FR-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeworldnumber): `bridge.WorldNumber`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -2821,8 +2581,8 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `dynamic` / `Array`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](FR-Runtime-Helpers-3#helper-3745760ae2b1009d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](FR-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](FR-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](FR-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
 
@@ -2840,8 +2600,8 @@ values => CompactGetPathArray3D(values)
 **Résultat:** `dynamic` / `Array`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](FR-Runtime-Helpers-3#helper-3745760ae2b1009d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](FR-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](FR-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](FR-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
 
@@ -2859,8 +2619,8 @@ values => CompactGetPathArray3D(values)
 **Résultat:** `dynamic` / `Array`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](FR-Runtime-Helpers-3#helper-3745760ae2b1009d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](FR-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](FR-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](FR-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
 
@@ -2878,8 +2638,8 @@ values => CompactGetPathArray3D(values)
 **Résultat:** `dynamic` / `Array`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](FR-Runtime-Helpers-3#helper-3745760ae2b1009d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](FR-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](FR-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](FR-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
 
@@ -2897,8 +2657,8 @@ values => CompactGetPathArray3D(values)
 **Résultat:** `dynamic` / `Array`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](FR-Runtime-Helpers-3#helper-3745760ae2b1009d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](FR-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](FR-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](FR-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
 
@@ -2916,8 +2676,8 @@ values => CompactGetPathArray3D(values)
 **Résultat:** `dynamic` / `Array`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](FR-Runtime-Helpers-3#helper-3745760ae2b1009d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](FR-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](FR-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](FR-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
 
@@ -2935,8 +2695,8 @@ values => CompactGetPathArray3D(values)
 **Résultat:** `dynamic` / `Array`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](FR-Runtime-Helpers-3#helper-3745760ae2b1009d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](FR-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](FR-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](FR-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
 
@@ -3114,9 +2874,9 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetRun`](FR-Runtime-Helpers-7#helper-7a1dc780695f5b7f).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](FR-Runtime-Helpers-A#helper-a10a815b62b6f713): `bridge.GetRun(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](FR-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetRun`](FR-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuogetrun).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](FR-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgegetrun): `bridge.GetRun(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](FR-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -3132,9 +2892,9 @@ public int GetRun() => bridge.GetRun(bridge.Self);
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetRun`](FR-Runtime-Helpers-B#helper-b08929da7711b8ca).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](FR-Runtime-Helpers-A#helper-a10a815b62b6f713): `bridge.GetRun(GetObject(id))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](FR-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetRun`](FR-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuogetrun).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](FR-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgegetrun): `bridge.GetRun(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](FR-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -3281,7 +3041,7 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `dynamic` / `Any`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-3#helper-30b91a6684eafd46).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-10).
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -3428,7 +3188,7 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `dynamic` / `Any`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-D#helper-d1ff5c2d53324701).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-7).
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -3472,7 +3232,7 @@ int de 200 à 2000 inclus - intervalle configuré en millisecondes. La valeur pa
 - L'équipe elle-même ne commence pas à bouger, ne monte pas sur la monture et ne change pas le mode marche/course. Le mode est sélectionné pendant la conduite ; le mode de vitesse et le vol spécifiés par le serveur sont également pris en compte par le client.
 - Le paramétrage est général pour le déplacement de ce client : il peut être utilisé par le contrôle manuel, la carte d'itinéraire et d'autres scripts. En le modifiant temporairement, conserver la valeur précédente et la restaurer après l'opération ; ne changez pas un mode en même temps à partir de plusieurs procédures.
 - Les pas de virage et de déviation sont différents des mouvements normaux. La confirmation du serveur, les retards de communication et les obstacles peuvent augmenter le temps réel. Le client n'envoie pas une série d'étapes accélérées pour rattraper les images manquantes.
-- Dans un hôte client standard, ces données d'état sont extraites du gestionnaire GetPersistentState et sont communes aux scripts/chat/macros du même monde/profil, et n'appartiennent pas à un seul script. Un autre processus ou un InjectionRuntimeState apparemment séparé a un état différent. Charger/effacer un profil peut le remplacer ; Les serial enregistrés sont toujours comparés au monde chargé.
+- Ce paramètre appartient à l’exécution actuelle du script. Un nouveau lancement copie une fois les valeurs indépendantes du moteur/chat, jamais le Profile graphique. Le setter d’un script ne modifie ni l’interface ni les autres scripts en cours. Les objets nommés, types, ensembles d’équipement, listes Ignore et valeurs globales gardent volontairement leur portée partagée documentée. Une commande isolée du chat modifie le contexte durable du moteur. Les commandes suivantes lisent cette valeur et les nouveaux lancements la copient ; les scripts déjà actifs conservent leurs valeurs. L’automatisation du chat possède son propre contrôleur, actif après le retour de la commande. L’automatisation graphique a des paramètres distincts.
 
 <a name="uo-getwalkmounttimer-scripts-c-autonomes"></a>
 ### Scripts C# autonomes
@@ -3576,7 +3336,7 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `dynamic` / `Any`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-9#helper-94b3a30973f11448).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-10).
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -3620,7 +3380,7 @@ int de 400 à 2000 inclus - intervalle configuré en millisecondes. La valeur pa
 - L'équipe elle-même ne commence pas à bouger, ne monte pas sur la monture et ne change pas le mode marche/course. Le mode est sélectionné pendant la conduite ; le mode de vitesse et le vol spécifiés par le serveur sont également pris en compte par le client.
 - Le paramétrage est général pour le déplacement de ce client : il peut être utilisé par le contrôle manuel, la carte d'itinéraire et d'autres scripts. En le modifiant temporairement, conserver la valeur précédente et la restaurer après l'opération ; ne changez pas un mode en même temps à partir de plusieurs procédures.
 - Les pas de virage et de déviation sont différents des mouvements normaux. La confirmation du serveur, les retards de communication et les obstacles peuvent augmenter le temps réel. Le client n'envoie pas une série d'étapes accélérées pour rattraper les images manquantes.
-- Dans un hôte client standard, ces données d'état sont extraites du gestionnaire GetPersistentState et sont communes aux scripts/chat/macros du même monde/profil, et n'appartiennent pas à un seul script. Un autre processus ou un InjectionRuntimeState apparemment séparé a un état différent. Charger/effacer un profil peut le remplacer ; Les serial enregistrés sont toujours comparés au monde chargé.
+- Ce paramètre appartient à l’exécution actuelle du script. Un nouveau lancement copie une fois les valeurs indépendantes du moteur/chat, jamais le Profile graphique. Le setter d’un script ne modifie ni l’interface ni les autres scripts en cours. Les objets nommés, types, ensembles d’équipement, listes Ignore et valeurs globales gardent volontairement leur portée partagée documentée. Une commande isolée du chat modifie le contexte durable du moteur. Les commandes suivantes lisent cette valeur et les nouveaux lancements la copient ; les scripts déjà actifs conservent leurs valeurs. L’automatisation du chat possède son propre contrôleur, actif après le retour de la commande. L’automatisation graphique a des paramètres distincts.
 
 <a name="uo-getwalkunmounttimer-scripts-c-autonomes"></a>
 ### Scripts C# autonomes
@@ -3724,7 +3484,7 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `dynamic` / `Any`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-8#helper-8a6f53c3b388b9ba).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-10).
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -3889,8 +3649,8 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.IsMoving`](FR-Runtime-Helpers-3#helper-3926f7f50155d8c9).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](FR-Runtime-Helpers-F#helper-f441b7694ce5c2a7): `bridge.IsMoving()`.
+- [`InjectionScript.Runtime.InjectionApiUO.IsMoving`](FR-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoismoving).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](FR-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeismoving): `bridge.IsMoving()`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -4065,10 +3825,10 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-5#helper-5e617299a76d225d).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](FR-Runtime-Helpers-A#helper-a10a815b62b6f713): `bridge.GetRun(Arg(0, bridge.Self))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](FR-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0, bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](FR-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-17).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](FR-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgegetrun): `bridge.GetRun(Arg(0, bridge.Self))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](FR-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0, bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](FR-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -4110,7 +3870,7 @@ int — marque enregistrée. L'habituel StepQ le réinitialise à 0 et, lorsque 
 
 - Le contrôle ne lit pas l'état de la porte sur le serveur. L'appel de secours OpenDoor ne modifie pas le top zéro.
 - Si StepQ échoue prématurément en raison de la connexion/endurance, la réinitialisation n'est pas encore effectuée, donc la valeur précédente peut rester.
-- Dans un hôte client standard, ces données d'état sont extraites du gestionnaire GetPersistentState et sont communes aux scripts/chat/macros du même monde/profil, et n'appartiennent pas à un seul script. Un autre processus ou un InjectionRuntimeState apparemment séparé a un état différent. Charger/effacer un profil peut le remplacer ; Les serial enregistrés sont toujours comparés au monde chargé.
+- Ce paramètre appartient à l’exécution actuelle du script. Un nouveau lancement copie une fois les valeurs indépendantes du moteur/chat, jamais le Profile graphique. Le setter d’un script ne modifie ni l’interface ni les autres scripts en cours. Les objets nommés, types, ensembles d’équipement, listes Ignore et valeurs globales gardent volontairement leur portée partagée documentée. Une commande isolée du chat modifie le contexte durable du moteur. Les commandes suivantes lisent cette valeur et les nouveaux lancements la copient ; les scripts déjà actifs conservent leurs valeurs. L’automatisation du chat possède son propre contrôleur, actif après le retour de la commande. L’automatisation graphique a des paramètres distincts.
 
 <a name="uo-laststepquseddoor-scripts-c-autonomes"></a>
 ### Scripts C# autonomes
@@ -4211,8 +3971,8 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `dynamic` / `Any`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-F#helper-f6f5f16c273c671c).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](FR-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-17).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](FR-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -4232,8 +3992,8 @@ case "laststepquseddoor":
 **Résultat:** `dynamic` / `Any`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-F#helper-f6f5f16c273c671c).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](FR-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-17).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](FR-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -4391,9 +4151,9 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Move`](FR-Runtime-Helpers-1#helper-154b50b709d95991).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Move`](FR-Runtime-Helpers-5#helper-51e2f2df2f86bdb0): `bridge.Move()`.
-- [`InjectionScript.Runtime.InjectionApiUO.Timer`](FR-Runtime-Helpers-D#helper-da88028ce0608a94): `Timer()`.
+- [`InjectionScript.Runtime.InjectionApiUO.Move`](FR-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuomove).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Move`](FR-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgemove): `bridge.Move()`.
+- [`InjectionScript.Runtime.InjectionApiUO.Timer`](FR-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotimer): `Timer()`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -4446,7 +4206,7 @@ void - aucune valeur de retour. Appelez sur une ligne séparée ; ce n'est pas 
 
 - Modifie l'indicateur MoveEnabled dans l'état d'exécution. Il ne s'agit pas d'un verrouillage de caractères universel : NewMoveXY, MoveXYZ, Step et la souris ne sont pas contrôlés par ce flag.
 - MoveOff n'arrête pas un Pathfinder déjà en cours d'exécution ; cela nécessite MoverStop.
-- Dans un hôte client standard, ces données d'état sont extraites du gestionnaire GetPersistentState et sont communes aux scripts/chat/macros du même monde/profil, et n'appartiennent pas à un seul script. Un autre processus ou un InjectionRuntimeState apparemment séparé a un état différent. Charger/effacer un profil peut le remplacer ; Les serial enregistrés sont toujours comparés au monde chargé.
+- Ce paramètre appartient à l’exécution actuelle du script. Un nouveau lancement copie une fois les valeurs indépendantes du moteur/chat, jamais le Profile graphique. Le setter d’un script ne modifie ni l’interface ni les autres scripts en cours. Les objets nommés, types, ensembles d’équipement, listes Ignore et valeurs globales gardent volontairement leur portée partagée documentée. Une commande isolée du chat modifie le contexte durable du moteur. Les commandes suivantes lisent cette valeur et les nouveaux lancements la copient ; les scripts déjà actifs conservent leurs valeurs. L’automatisation du chat possède son propre contrôleur, actif après le retour de la commande. L’automatisation graphique a des paramètres distincts.
 
 <a name="uo-moveoff-scripts-c-autonomes"></a>
 ### Scripts C# autonomes
@@ -4546,8 +4306,8 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.MoveOff`](FR-Runtime-Helpers-E#helper-ea8c1cf03da978bf).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnableMove`](FR-Runtime-Helpers-4#helper-4522f6fec946a11c): `bridge.EnableMove(false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.MoveOff`](FR-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuomoveoff).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnableMove`](FR-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeenablemove): `bridge.EnableMove(false)`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -4588,7 +4348,7 @@ void - aucune valeur de retour. Appelez sur une ligne séparée ; ce n'est pas 
 
 - Modifie l'indicateur MoveEnabled dans l'état d'exécution. Il ne s'agit pas d'un verrouillage de caractères universel : NewMoveXY, MoveXYZ, Step et la souris ne sont pas contrôlés par ce flag.
 - MoveOff n'arrête pas un Pathfinder déjà en cours d'exécution ; cela nécessite MoverStop.
-- Dans un hôte client standard, ces données d'état sont extraites du gestionnaire GetPersistentState et sont communes aux scripts/chat/macros du même monde/profil, et n'appartiennent pas à un seul script. Un autre processus ou un InjectionRuntimeState apparemment séparé a un état différent. Charger/effacer un profil peut le remplacer ; Les serial enregistrés sont toujours comparés au monde chargé.
+- Ce paramètre appartient à l’exécution actuelle du script. Un nouveau lancement copie une fois les valeurs indépendantes du moteur/chat, jamais le Profile graphique. Le setter d’un script ne modifie ni l’interface ni les autres scripts en cours. Les objets nommés, types, ensembles d’équipement, listes Ignore et valeurs globales gardent volontairement leur portée partagée documentée. Une commande isolée du chat modifie le contexte durable du moteur. Les commandes suivantes lisent cette valeur et les nouveaux lancements la copient ; les scripts déjà actifs conservent leurs valeurs. L’automatisation du chat possède son propre contrôleur, actif après le retour de la commande. L’automatisation graphique a des paramètres distincts.
 
 <a name="uo-moveon-scripts-c-autonomes"></a>
 ### Scripts C# autonomes
@@ -4689,8 +4449,8 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.MoveOn`](FR-Runtime-Helpers-3#helper-390b4557b5fb67a5).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnableMove`](FR-Runtime-Helpers-4#helper-4522f6fec946a11c): `bridge.EnableMove(true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.MoveOn`](FR-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuomoveon).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnableMove`](FR-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeenablemove): `bridge.EnableMove(true)`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -4863,11 +4623,11 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `dynamic` / `Any`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-1#helper-1d551c3e6f81d380).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::MoveTo`](FR-Runtime-Helpers-1#helper-199391bf84b8bf39): `MoveTo(Arg(0), Arg(1), bridge.GetZ(bridge.Self), Arg(3), Arg(4) != 0, 255, Arg(2) != 0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](FR-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](FR-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](FR-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-13).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::MoveTo`](FR-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitymoveto): `MoveTo(Arg(0), Arg(1), bridge.GetZ(bridge.Self), Arg(3), Arg(4) != 0, 255, Arg(2) != 0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](FR-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](FR-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgegetz): `bridge.GetZ(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](FR-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -5112,8 +4872,8 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](FR-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](FR-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](FR-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-movexyz).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](FR-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuocompactmovexyz): `CompactMoveXYZ(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
 
@@ -5131,8 +4891,8 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](FR-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](FR-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](FR-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-movexyz).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](FR-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuocompactmovexyz): `CompactMoveXYZ(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
 
@@ -5150,8 +4910,8 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](FR-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](FR-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](FR-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-movexyz).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](FR-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuocompactmovexyz): `CompactMoveXYZ(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
 
@@ -5169,8 +4929,8 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](FR-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](FR-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](FR-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-movexyz).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](FR-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuocompactmovexyz): `CompactMoveXYZ(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
 
@@ -5188,8 +4948,8 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](FR-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](FR-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](FR-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-movexyz).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](FR-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuocompactmovexyz): `CompactMoveXYZ(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
 
@@ -5338,8 +5098,8 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-C#helper-cb77bbb81037f93d).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StopMoving`](FR-Runtime-Helpers-F#helper-f8d64fb3c413a3c5): `bridge.StopMoving()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-12).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StopMoving`](FR-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgestopmoving): `bridge.StopMoving()`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -5504,8 +5264,8 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Moving]`](FR-Runtime-Helpers-F#helper-f340681abf4115e4).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](FR-Runtime-Helpers-F#helper-f441b7694ce5c2a7): `bridge.IsMoving()`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Moving]`](FR-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-moving).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](FR-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeismoving): `bridge.IsMoving()`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
 
@@ -5516,7 +5276,7 @@ Code interne de l’implémentation ; ce n’est pas un script autonome.
 ```
 
 **Création de l’API:** Ces fonctions enregistrent l’API. Elles ne sont pas exécutées à nouveau pour chaque appel de commande.
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](FR-Runtime-Helpers-1#helper-1127a889e367028d).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](FR-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 

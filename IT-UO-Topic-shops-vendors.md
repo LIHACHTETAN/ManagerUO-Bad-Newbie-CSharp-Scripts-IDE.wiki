@@ -217,10 +217,10 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `void` / `Unit`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-A#helper-aed77d8ac966e6e8).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AllPrice`](IT-Runtime-Helpers-5#helper-5b9f824779189978): `bridge.AllPrice(arguments.Length > 0 ? NumberConversions.ToInt(arguments[0]) : -1, arguments.Length > 1 ? ResolveType(arguments[1]) : 0)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](IT-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AllPrice`](IT-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeallprice): `bridge.AllPrice(arguments.Length > 0 ? NumberConversions.ToInt(arguments[0]) : -1, arguments.Length > 1 ? ResolveType(arguments[1]) : 0)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](IT-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(arguments[1])`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -242,10 +242,10 @@ case "allprice":
 **Risultato:** `void` / `Unit`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-A#helper-aed77d8ac966e6e8).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AllPrice`](IT-Runtime-Helpers-5#helper-5b9f824779189978): `bridge.AllPrice(arguments.Length > 0 ? NumberConversions.ToInt(arguments[0]) : -1, arguments.Length > 1 ? ResolveType(arguments[1]) : 0)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](IT-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AllPrice`](IT-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeallprice): `bridge.AllPrice(arguments.Length > 0 ? NumberConversions.ToInt(arguments[0]) : -1, arguments.Length > 1 ? ResolveType(arguments[1]) : 0)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](IT-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(arguments[1])`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -267,10 +267,10 @@ case "allprice":
 **Risultato:** `void` / `Unit`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-A#helper-aed77d8ac966e6e8).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AllPrice`](IT-Runtime-Helpers-5#helper-5b9f824779189978): `bridge.AllPrice(arguments.Length > 0 ? NumberConversions.ToInt(arguments[0]) : -1, arguments.Length > 1 ? ResolveType(arguments[1]) : 0)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](IT-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AllPrice`](IT-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeallprice): `bridge.AllPrice(arguments.Length > 0 ? NumberConversions.ToInt(arguments[0]) : -1, arguments.Length > 1 ? ResolveType(arguments[1]) : 0)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](IT-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(arguments[1])`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -291,1166 +291,479 @@ case "allprice":
 <a name="uo-autobuy"></a>
 ## UO.AutoBuy
 
-[Українська](UO-Topic-shops-vendors#uoautobuy) · [Русский](RU-UO-Topic-shops-vendors#uoautobuy) · [English](EN-UO-Topic-shops-vendors#uoautobuy) · [Deutsch](DE-UO-Topic-shops-vendors#uoautobuy) · [Français](FR-UO-Topic-shops-vendors#uoautobuy) · [Italiano](IT-UO-Topic-shops-vendors#uoautobuy) · [Español](ES-UO-Topic-shops-vendors#uoautobuy) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uoautobuy) · [日本語](JA-UO-Topic-shops-vendors#uoautobuy) · [한국어](KO-UO-Topic-shops-vendors#uoautobuy)
+[Українська](UO-Topic-shops-vendors#uoautobuy) · [English](EN-UO-Topic-shops-vendors#uoautobuy) · [Русский](RU-UO-Topic-shops-vendors#uoautobuy) · [Deutsch](DE-UO-Topic-shops-vendors#uoautobuy) · [Français](FR-UO-Topic-shops-vendors#uoautobuy) · [Italiano](IT-UO-Topic-shops-vendors#uoautobuy) · [Español](ES-UO-Topic-shops-vendors#uoautobuy) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uoautobuy) · [日本語](JA-UO-Topic-shops-vendors#uoautobuy) · [한국어](KO-UO-Topic-shops-vendors#uoautobuy)
 
-<a name="uo-autobuy-firme-c"></a>
 ### Firme C#
 
 ```csharp
 void UO.AutoBuy(object? itemType, object? itemColor, object? quantity);
 ```
 
-Crea, aggiorna o elimina una regola di acquisto automatico nell'elenco predefinito principale dell'attuale profilo Bad Newbie. Il comando configura l'elaborazione futura dell'offerta del venditore NPC; non dice compra/vendi, non apre un negozio e non conferma la transazione. Procedura completa: [elenchi dei negozi](IT-Shop-Lists).
+### Scopo
 
-<a name="uo-autobuy-parametri"></a>
+Crea, aggiorna o elimina una regola nell’elenco default di questa esecuzione. Una nuova regola è abilitata, ma un elenco disabilitato non viene abilitato automaticamente. Il profilo grafico non cambia.
+
 ### Parametri
 
-- `itemType` - Prodotto grafico 0..65535: ad esempio 0x0F7A - Black Pearl, 0x0F51 - pugnale. Questo non è il serial del venditore/oggetto e non il body del personaggio. Un numero negativo o un numero maggiore di 65535 viene rifiutato. Qui 0xFFFF è uno specifico graphic, non una maschera di tutti i beni.
-- `itemColor` — Tonalità prodotto: numero negativo o 0xFFFF — qualsiasi; 0 - solo articoli non verniciati. Per un hue preciso utilizzare 0..65534. Non utilizzare colori al di fuori di questo intervallo: un valore positivo viene convertito in ushort. Necessario.
-- `quantity` — Il numero di UNITÀ di merce per offerta di negozio ricevuta, non il numero di pile e non il saldo desiderato nello zaino. Il positivo è limitato a 65535. 0/negative rimuove la regola di corrispondenza type+color da Default; non è “l’intera quantità”. Necessario.
+- `type` / `itemType` — Grafica/tipo esatto dell’oggetto, 0…65535, non il serial.
+- `color` / `itemColor` — -1 o 65535 indica ogni colore;0 indica senza tinta. Per un colore esatto usare 0…65534.
+- `quantity` — Limite positivo di unità per offerta, massimo 65535. Zero o valori negativi eliminano la regola, diversamente da Amount=0 nel DTO tipizzato. Non è una scorta desiderata nello zaino.
 
-<a name="uo-autobuy-valore-restituito"></a>
 ### Valore restituito
 
-void - nessun valore. Chiamata su una linea separata, senza risultato var = e senza se. La fine della chiamata significa la fine della configurazione, non una transazione riuscita. Se non è presente alcun profilo o non è valido graphic la regola non viene creata; Non esiste un risultato numerico dell'errore. Controlla la transazione effettiva in base al contenuto dello zaino, dell'oro e della risposta del server.
+`void`. La lettura consulta solo lo stato. La scrittura configura le successive azioni pertinenti e non conferma risultati del server.
 
-<a name="uo-autobuy-comportamento"></a>
-### Comportamento
+### Ambito
 
-- Tutti gli argomenti 3 sono obbligatori. Questa è un'impostazione di regole, non una funzione di attesa.
-- La chiave della regola è graphic e la maschera hue in Default. La chiamata ripetuta sostituisce la quantità e gli altri campi di questa regola; non aggiunge un altro limite al precedente. Senza prezzo/nome, le precedenti restrizioni su questi campi vengono rimosse.
-- Regola nuova/aggiornata Abilitata=true. Il cambio generale di acquisto/vendita viene impostato in base alla presenza di regole e il profilo viene salvato. La stessa lista Default disabilitata non viene abilitata automaticamente: sia la modalità generale che la lista devono essere abilitate nelle impostazioni. Gli altri elenchi nominati non vengono modificati.
-- La lavorazione inizia quando arriva una lista di merci. Il limite viene speso in totale tra le righe corrispondenti a una regola. Per ciascuna posizione viene utilizzata la prima regola corrispondente abilitata. La riapertura del negozio dà una nuova offerta e un nuovo limite mentre la regola è attiva.
-- Funziona al massimo con Bad Newbie; in Classic questa automazione è disabilitata. Non sostituire nei parametri il nome NPC o il nome della lista salvata. [AutoBuyEx](IT-UO-Topic-shops-vendors#uoautobuyex) aggiunge filtri prezzo/nome al momento dell'acquisto; [ClearShopList](IT-UO-Topic-shops-vendors#uoclearshoplist) resetta completamente entrambe le automazioni.
+L’impostazione appartiene all’esecuzione corrente dello script. Ogni nuovo avvio copia una volta i valori indipendenti del motore/chat, non il Profile grafico. Il setter dello script non cambia la GUI o gli altri script già avviati. Oggetti con nome, tipi, gruppi di equipaggiamento, elenchi Ignore e valori globali mantengono intenzionalmente il proprio ambito condiviso documentato.
 
-<a name="uo-autobuy-script-c-autonomi"></a>
-### Script C# autonomi
+Un comando isolato della chat modifica il contesto persistente del motore. I comandi successivi leggono quel valore e le nuove esecuzioni lo copiano; quelle già attive mantengono i propri valori. L’automazione della chat ha un controller autonomo che continua dopo il ritorno del comando. L’automazione della GUI usa impostazioni separate.
 
-Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+### Comportamento reale
 
-<a name="uo-autobuy-esempio-semplice"></a>
-#### Esempio semplice
+Il controller gestisce una vera offerta del venditore ricevuta dal server, applica limiti di quantità/prezzo e invia richieste di acquisto/vendita. La lettura non apre il commercio. Il ritardo è pianificato dopo la richiesta, non è Wait e non cambia una scadenza esistente. L’automazione dello script termina quando l’esecuzione finisce o viene fermata con Stop. Mantenere attiva l’esecuzione per le azioni desiderate; uno script che imposta soltanto regole e termina non lascia un controller in background.
 
-Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+L’automazione dello script opera durante la sua esecuzione; il termine o Stop rimuove il controller. Nell’esempio 5000 è l’attesa in millisecondi durante cui aprire manualmente l’offerta del PNG desiderato. Configurare una regola non apre il negozio e non conferma una transazione.
 
-Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+Si applicano le regole di tutti gli elenchi abilitati (`Enabled=true`), indipendentemente dall’elenco aperto nell’editor grafico. L’elenco `default` viene mantenuto; i riferimenti mancanti vengono recuperati come elenchi disabilitati.
 
-```csharp
-UO.Print("Calling UO.AutoBuy");
-UO.AutoBuy(0x0F7A, -1, 1);
-```
+Vedere [stato di esecuzione e impostazioni di gioco](IT-Script-Gameplay-Settings).
 
-<a name="uo-autobuy-1-preparare-lacquisto-di-una-unità-di-reagente---script-diretto"></a>
-#### 1. Preparare l'acquisto di una unità di reagente - script diretto
+### Esempi autonomi
 
-**Parametri e flusso di esecuzione:**
-
-- 0x0F7A - Reagente graphic, non ID NPC. Quantità - 1; colore: qualsiasi. Non è specificato alcun tetto massimo di prezzo in questo modulo. Lo script in sé non dice nulla e non apre il negozio. La regola continua ad applicarsi per le frasi successive finché non la modifichi/disattivi.
+Sostituire serial e nomi dimostrativi prima dell’esecuzione. Ogni blocco è un file `.csx` completo e autonomo, senza involucri nascosti.
 
 ```csharp
-UO.AutoBuy(0x0F7A, -1, 1);
+UO.AutoBuy(0x0E21, -1, 10);
+UO.Wait(5000);
 ```
-
-<a name="uo-autobuy-2-imposta-una-fornitura-di-reagenti-per-unofferta-del-negozio---funzione-script"></a>
-#### 2. Imposta una fornitura di reagenti per un'offerta del negozio - funzione script
-
-**Parametri e flusso di esecuzione:**
-
-- 20 - al massimo una risposta del negozio, e non “portare la quantità a 20”. AutoBuy non ha argomenti di prezzo e nome. Se sono necessari, utilizzare AutoBuyEx; il suo esempio completo è disponibile al link sottostante. La mancanza di beni, denaro e regole del server determinano il risultato.
 
 ```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.AutoBuy(0x0F7A, 0, 20);
-    return null;
-}
+UO.AutoBuy(0x0E21, -1, 10);
+UO.Wait(5000);
+UO.AutoBuy(0x0E21, -1, 0);
 ```
 
-<a name="uo-autobuy-3-rimuovi-le-regole-selezionate-senza-reimpostare-altri-elenchi---classe-script"></a>
-#### 3. Rimuovi le regole selezionate senza reimpostare altri elenchi - classe script
+### Nella chat
 
-**Parametri e flusso di esecuzione:**
+Usare il prefisso corrente della chat, inizialmente `,`. Separare gli argomenti con spazi. La lettura stampa il valore; la scrittura non stampa un risultato. Bool accetta `true`/`false` o `1`/`0`. Racchiudere tra virgolette le stringhe con spazi e l’intero argomento JSON. C# e chat usano lo stesso registro nativo.
 
-- L'assistente accetta graphic. Vengono cancellate solo le regole predefinite con AnyHue; le singole regole hue=0 vengono mantenute. Ciò non annulla un accordo già inviato al server. Per rimuovere un colore esatto passare lo stesso hue con cui è stata creata la regola.
-
-<a name="uo-autobuy-elenchi-shop--elenchi-di-acquisto-e-vendita"></a>
-### Elenchi Shop / Elenchi di acquisto e vendita
-
-[Shop liste / Liste di acquisto e vendita](IT-Shop-Lists)
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        DisableReagentRule(0x0F7A);
-        DisableReagentRule(0x0F84);
-        return null;
-    }
-
-    void DisableReagentRule(dynamic itemType)
-    {
-        UO.AutoBuy(itemType, -1, 0);
-    }
-}
+```text
+,AutoBuy 0x0E21 -1 10
 ```
 
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-autobuy-implementazione-del-comando"></a>
-### Implementazione del comando
-
-C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
-
-<a name="uo-autobuy-uoautobuyitemtype-itemcolor-quantity--uoautobuyanyanyany"></a>
-#### `UO.AutoBuy(itemType, itemColor, quantity)` — `UO.AutoBuy(Any,Any,Any)`
-
-**Parametri:** `itemType` (Any), `itemColor` (Any), `quantity` (Any)
-
-**Risultato:** `void` / `Unit`.
-
-**Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-9#helper-93e8a14e717f019c).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoBuyRule`](IT-Runtime-Helpers-7#helper-726bf434367a64c1): `bridge.SetAutoBuyRule(Arg(0), Arg(1), Arg(2), 0, string.Empty)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-
-Codice interno di implementazione; non è uno script autonomo.
-
-```csharp INTERNALIMPLEMENTATION
-case "autobuy":
-
-                    bridge.SetAutoBuyRule(Arg(0), Arg(1), Arg(2), 0, string.Empty); return InjectionValue.Unit;
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+[Acquisto e vendita: proprietari delle regole e offerte del venditore](IT-Shop-Lists)
 
 ---
 
 <a name="uo-autobuyex"></a>
 ## UO.AutoBuyEx
 
-[Українська](UO-Topic-shops-vendors#uoautobuyex) · [Русский](RU-UO-Topic-shops-vendors#uoautobuyex) · [English](EN-UO-Topic-shops-vendors#uoautobuyex) · [Deutsch](DE-UO-Topic-shops-vendors#uoautobuyex) · [Français](FR-UO-Topic-shops-vendors#uoautobuyex) · [Italiano](IT-UO-Topic-shops-vendors#uoautobuyex) · [Español](ES-UO-Topic-shops-vendors#uoautobuyex) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uoautobuyex) · [日本語](JA-UO-Topic-shops-vendors#uoautobuyex) · [한국어](KO-UO-Topic-shops-vendors#uoautobuyex)
+[Українська](UO-Topic-shops-vendors#uoautobuyex) · [English](EN-UO-Topic-shops-vendors#uoautobuyex) · [Русский](RU-UO-Topic-shops-vendors#uoautobuyex) · [Deutsch](DE-UO-Topic-shops-vendors#uoautobuyex) · [Français](FR-UO-Topic-shops-vendors#uoautobuyex) · [Italiano](IT-UO-Topic-shops-vendors#uoautobuyex) · [Español](ES-UO-Topic-shops-vendors#uoautobuyex) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uoautobuyex) · [日本語](JA-UO-Topic-shops-vendors#uoautobuyex) · [한국어](KO-UO-Topic-shops-vendors#uoautobuyex)
 
-<a name="uo-autobuyex-firme-c"></a>
 ### Firme C#
 
 ```csharp
 void UO.AutoBuyEx(object? itemType, object? itemColor, object? quantity, object? price, object? name);
 ```
 
-Crea, aggiorna o elimina una regola di acquisto automatico nell'elenco predefinito principale dell'attuale profilo Bad Newbie. Il comando configura l'elaborazione futura dell'offerta del venditore NPC; non dice compra/vendi, non apre un negozio e non conferma la transazione. Procedura completa: [elenchi dei negozi](IT-Shop-Lists).
+### Scopo
 
-<a name="uo-autobuyex-parametri"></a>
+Crea, aggiorna o elimina una regola nell’elenco default di questa esecuzione. Una nuova regola è abilitata, ma un elenco disabilitato non viene abilitato automaticamente. Il profilo grafico non cambia.
+
 ### Parametri
 
-- `itemType` - Prodotto grafico 0..65535: ad esempio 0x0F7A - Black Pearl, 0x0F51 - pugnale. Questo non è il serial del venditore/oggetto e non il body del personaggio. Un numero negativo o un numero maggiore di 65535 viene rifiutato. Qui 0xFFFF è uno specifico graphic, non una maschera di tutti i beni.
-- `itemColor` — Tonalità prodotto: numero negativo o 0xFFFF — qualsiasi; 0 - solo articoli non verniciati. Per un hue preciso utilizzare 0..65534. Non utilizzare colori al di fuori di questo intervallo: un valore positivo viene convertito in ushort. Necessario.
-- `quantity` — Il numero di UNITÀ di merce per offerta di negozio ricevuta, non il numero di pile e non il saldo desiderato nello zaino. Il positivo è limitato a 65535. 0/negative rimuove la regola di corrispondenza type+color da Default; non è “l’intera quantità”. Necessario.
-- `price` — Prezzo massimo di UNA unità, non dell'intera transazione. 0/negativo – nessun tetto massimo di prezzo. Sono ammessi i prodotti più costosi rispetto al limite positivo. Il prezzo non viene scambiato o modificato sul server. Necessario.
-- `name` — Sottostringa del nome PRODOTTO, senza distinzione tra maiuscole e minuscole; gli spazi sul bordo vengono rimossi, linea vuota - nessun filtro. Questo non è il nome del venditore o il nome dell'inserzione. Ad esempio, "Black Pearl" controlla il testo della posizione del negozio se il server ha inviato esattamente questo nome. Necessario.
+- `type` / `itemType` — Grafica/tipo esatto dell’oggetto, 0…65535, non il serial.
+- `color` / `itemColor` — -1 o 65535 indica ogni colore;0 indica senza tinta. Per un colore esatto usare 0…65534.
+- `quantity` — Limite positivo di unità per offerta, massimo 65535. Zero o valori negativi eliminano la regola, diversamente da Amount=0 nel DTO tipizzato. Non è una scorta desiderata nello zaino.
+- `maxPrice` / `price` — Prezzo unitario massimo nell’offerta del venditore; 0 significa illimitato. Non usato per il bottino.
+- `name` — Parte facoltativa del nome senza distinzione tra maiuscole e minuscole; vuoto accetta ogni nome.
 
-<a name="uo-autobuyex-valore-restituito"></a>
 ### Valore restituito
 
-void - nessun valore. Chiamata su una linea separata, senza risultato var = e senza se. La fine della chiamata significa la fine della configurazione, non una transazione riuscita. Se non è presente alcun profilo o non è valido graphic la regola non viene creata; Non esiste un risultato numerico dell'errore. Controlla la transazione effettiva in base al contenuto dello zaino, dell'oro e della risposta del server.
+`void`. La lettura consulta solo lo stato. La scrittura configura le successive azioni pertinenti e non conferma risultati del server.
 
-<a name="uo-autobuyex-comportamento"></a>
-### Comportamento
+### Ambito
 
-- Tutti gli argomenti 5 sono obbligatori. Questa è un'impostazione di regole, non una funzione di attesa.
-- La chiave della regola è graphic e la maschera hue in Default. La chiamata ripetuta sostituisce la quantità e gli altri campi di questa regola; non aggiunge un altro limite al precedente. Senza prezzo/nome, le precedenti restrizioni su questi campi vengono rimosse.
-- Regola nuova/aggiornata Abilitata=true. Il cambio generale di acquisto/vendita viene impostato in base alla presenza di regole e il profilo viene salvato. La stessa lista Default disabilitata non viene abilitata automaticamente: sia la modalità generale che la lista devono essere abilitate nelle impostazioni. Gli altri elenchi nominati non vengono modificati.
-- La lavorazione inizia quando arriva una lista di merci. Il limite viene speso in totale tra le righe corrispondenti a una regola. Per ciascuna posizione viene utilizzata la prima regola corrispondente abilitata. La riapertura del negozio dà una nuova offerta e un nuovo limite mentre la regola è attiva.
-- Funziona al massimo con Bad Newbie; in Classic questa automazione è disabilitata. Non sostituire nei parametri il nome NPC o il nome della lista salvata. [AutoBuyEx](IT-UO-Topic-shops-vendors#uoautobuyex) aggiunge filtri prezzo/nome al momento dell'acquisto; [ClearShopList](IT-UO-Topic-shops-vendors#uoclearshoplist) resetta completamente entrambe le automazioni.
+L’impostazione appartiene all’esecuzione corrente dello script. Ogni nuovo avvio copia una volta i valori indipendenti del motore/chat, non il Profile grafico. Il setter dello script non cambia la GUI o gli altri script già avviati. Oggetti con nome, tipi, gruppi di equipaggiamento, elenchi Ignore e valori globali mantengono intenzionalmente il proprio ambito condiviso documentato.
 
-<a name="uo-autobuyex-script-c-autonomi"></a>
-### Script C# autonomi
+Un comando isolato della chat modifica il contesto persistente del motore. I comandi successivi leggono quel valore e le nuove esecuzioni lo copiano; quelle già attive mantengono i propri valori. L’automazione della chat ha un controller autonomo che continua dopo il ritorno del comando. L’automazione della GUI usa impostazioni separate.
 
-Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+### Comportamento reale
 
-<a name="uo-autobuyex-esempio-semplice"></a>
-#### Esempio semplice
+Il controller gestisce una vera offerta del venditore ricevuta dal server, applica limiti di quantità/prezzo e invia richieste di acquisto/vendita. La lettura non apre il commercio. Il ritardo è pianificato dopo la richiesta, non è Wait e non cambia una scadenza esistente. L’automazione dello script termina quando l’esecuzione finisce o viene fermata con Stop. Mantenere attiva l’esecuzione per le azioni desiderate; uno script che imposta soltanto regole e termina non lascia un controller in background.
 
-Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+L’automazione dello script opera durante la sua esecuzione; il termine o Stop rimuove il controller. Nell’esempio 5000 è l’attesa in millisecondi durante cui aprire manualmente l’offerta del PNG desiderato. Configurare una regola non apre il negozio e non conferma una transazione.
 
-Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+Si applicano le regole di tutti gli elenchi abilitati (`Enabled=true`), indipendentemente dall’elenco aperto nell’editor grafico. L’elenco `default` viene mantenuto; i riferimenti mancanti vengono recuperati come elenchi disabilitati.
 
-```csharp
-UO.Print("Calling UO.AutoBuyEx");
-UO.AutoBuyEx(0x0F7A, -1, 1, 5, "");
-```
+Vedere [stato di esecuzione e impostazioni di gioco](IT-Script-Gameplay-Settings).
 
-<a name="uo-autobuyex-1-preparare-lacquisto-di-una-unità-di-reagente---script-diretto"></a>
-#### 1. Preparare l'acquisto di una unità di reagente - script diretto
+### Esempi autonomi
 
-**Parametri e flusso di esecuzione:**
-
-- 0x0F7A - Reagente graphic, non ID NPC. Quantità - 1; colore: qualsiasi. Prezzo massimo 5 per unità. Lo script in sé non dice nulla e non apre il negozio. La regola continua ad applicarsi per le frasi successive finché non la modifichi/disattivi.
+Sostituire serial e nomi dimostrativi prima dell’esecuzione. Ogni blocco è un file `.csx` completo e autonomo, senza involucri nascosti.
 
 ```csharp
-UO.AutoBuyEx(0x0F7A, -1, 1, 5, "");
+UO.AutoBuyEx(0x0E21, -1, 10, 4, "");
+UO.Wait(5000);
 ```
-
-<a name="uo-autobuyex-2-imposta-una-fornitura-di-reagenti-per-unofferta-del-negozio---funzione-script"></a>
-#### 2. Imposta una fornitura di reagenti per un'offerta del negozio - funzione script
-
-**Parametri e flusso di esecuzione:**
-
-- 20 - massimo in una risposta del negozio e non "portare la quantità a 20". 5 – prezzo per unità, “Black Pearl” – sottostringa del nome del prodotto. Se il server chiama il reagente in modo diverso, cambiare il filtro o passare "". La mancanza di beni, denaro e regole del server determinano il risultato.
 
 ```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.AutoBuyEx(0x0F7A, 0, 20, 5, "Black Pearl");
-    return null;
-}
+UO.AutoBuyEx(0x0E21, 0, 5, 4, "bandage");
+UO.Wait(5000);
+UO.AutoBuyEx(0x0E21, 0, 0, 0, "");
 ```
 
-<a name="uo-autobuyex-3-rimuovi-le-regole-selezionate-senza-reimpostare-altri-elenchi---classe-script"></a>
-#### 3. Rimuovi le regole selezionate senza reimpostare altri elenchi - classe script
+### Nella chat
 
-**Parametri e flusso di esecuzione:**
+Usare il prefisso corrente della chat, inizialmente `,`. Separare gli argomenti con spazi. La lettura stampa il valore; la scrittura non stampa un risultato. Bool accetta `true`/`false` o `1`/`0`. Racchiudere tra virgolette le stringhe con spazi e l’intero argomento JSON. C# e chat usano lo stesso registro nativo.
 
-- L'assistente accetta graphic. Vengono cancellate solo le regole predefinite con AnyHue; le singole regole hue=0 vengono mantenute. Ciò non annulla un accordo già inviato al server. Per rimuovere un colore esatto passare lo stesso hue con cui è stata creata la regola.
-
-<a name="uo-autobuyex-elenchi-shop--elenchi-di-acquisto-e-vendita"></a>
-### Elenchi Shop / Elenchi di acquisto e vendita
-
-[Shop liste / Liste di acquisto e vendita](IT-Shop-Lists)
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        DisableReagentRule(0x0F7A);
-        DisableReagentRule(0x0F84);
-        return null;
-    }
-
-    void DisableReagentRule(dynamic itemType)
-    {
-        UO.AutoBuyEx(itemType, -1, 0, 0, "");
-    }
-}
+```text
+,AutoBuyEx 0x0E21 -1 10 4 ""
 ```
 
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-autobuyex-implementazione-del-comando"></a>
-### Implementazione del comando
-
-C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
-
-<a name="uo-autobuyex-uoautobuyexitemtype-itemcolor-quantity-price-name--uoautobuyexanyanyanyanyany"></a>
-#### `UO.AutoBuyEx(itemType, itemColor, quantity, price, name)` — `UO.AutoBuyEx(Any,Any,Any,Any,Any)`
-
-**Parametri:** `itemType` (Any), `itemColor` (Any), `quantity` (Any), `price` (Any), `name` (Any)
-
-**Risultato:** `void` / `Unit`.
-
-**Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-6#helper-66e07c7a9ac06227).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoBuyRule`](IT-Runtime-Helpers-7#helper-726bf434367a64c1): `bridge.SetAutoBuyRule(Arg(0), Arg(1), Arg(2), Arg(3), Text(4))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](IT-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(4)`.
-
-Codice interno di implementazione; non è uno script autonomo.
-
-```csharp INTERNALIMPLEMENTATION
-case "autobuyex":
-
-                    bridge.SetAutoBuyRule(Arg(0), Arg(1), Arg(2), Arg(3), Text(4)); return InjectionValue.Unit;
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+[Acquisto e vendita: proprietari delle regole e offerte del venditore](IT-Shop-Lists)
 
 ---
 
 <a name="uo-autosell"></a>
 ## UO.AutoSell
 
-[Українська](UO-Topic-shops-vendors#uoautosell) · [Русский](RU-UO-Topic-shops-vendors#uoautosell) · [English](EN-UO-Topic-shops-vendors#uoautosell) · [Deutsch](DE-UO-Topic-shops-vendors#uoautosell) · [Français](FR-UO-Topic-shops-vendors#uoautosell) · [Italiano](IT-UO-Topic-shops-vendors#uoautosell) · [Español](ES-UO-Topic-shops-vendors#uoautosell) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uoautosell) · [日本語](JA-UO-Topic-shops-vendors#uoautosell) · [한국어](KO-UO-Topic-shops-vendors#uoautosell)
+[Українська](UO-Topic-shops-vendors#uoautosell) · [English](EN-UO-Topic-shops-vendors#uoautosell) · [Русский](RU-UO-Topic-shops-vendors#uoautosell) · [Deutsch](DE-UO-Topic-shops-vendors#uoautosell) · [Français](FR-UO-Topic-shops-vendors#uoautosell) · [Italiano](IT-UO-Topic-shops-vendors#uoautosell) · [Español](ES-UO-Topic-shops-vendors#uoautosell) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uoautosell) · [日本語](JA-UO-Topic-shops-vendors#uoautosell) · [한국어](KO-UO-Topic-shops-vendors#uoautosell)
 
-<a name="uo-autosell-firme-c"></a>
 ### Firme C#
 
 ```csharp
 void UO.AutoSell(object? itemType, object? itemColor, object? quantity);
 ```
 
-Crea, aggiorna o elimina una regola di vendita automatica nell'elenco predefinito principale dell'attuale profilo Bad Newbie. Il comando configura l'elaborazione futura dell'offerta del venditore NPC; non dice compra/vendi, non apre un negozio e non conferma la transazione. Procedura completa: [elenchi dei negozi](IT-Shop-Lists).
+### Scopo
 
-<a name="uo-autosell-parametri"></a>
+Crea, aggiorna o elimina una regola nell’elenco default di questa esecuzione. Una nuova regola è abilitata, ma un elenco disabilitato non viene abilitato automaticamente. Il profilo grafico non cambia.
+
 ### Parametri
 
-- `itemType` - Prodotto grafico 0..65535: ad esempio 0x0F7A - Black Pearl, 0x0F51 - pugnale. Questo non è il serial del venditore/oggetto e non il body del personaggio. Un numero negativo o un numero maggiore di 65535 viene rifiutato. Qui 0xFFFF è uno specifico graphic, non una maschera di tutti i beni.
-- `itemColor` — Tonalità prodotto: numero negativo o 0xFFFF — qualsiasi; 0 - solo articoli non verniciati. Per un hue preciso utilizzare 0..65534. Non utilizzare colori al di fuori di questo intervallo: un valore positivo viene convertito in ushort. Necessario.
-- `quantity` — Il numero di UNITÀ di merce per offerta di negozio ricevuta, non il numero di pile e non il saldo desiderato nello zaino. Il positivo è limitato a 65535. 0/negative rimuove la regola di corrispondenza type+color da Default; non è “l’intera quantità”. Necessario.
+- `type` / `itemType` — Grafica/tipo esatto dell’oggetto, 0…65535, non il serial.
+- `color` / `itemColor` — -1 o 65535 indica ogni colore;0 indica senza tinta. Per un colore esatto usare 0…65534.
+- `quantity` — Limite positivo di unità per offerta, massimo 65535. Zero o valori negativi eliminano la regola, diversamente da Amount=0 nel DTO tipizzato. Non è una scorta desiderata nello zaino.
 
-<a name="uo-autosell-valore-restituito"></a>
 ### Valore restituito
 
-void - nessun valore. Chiamata su una linea separata, senza risultato var = e senza se. La fine della chiamata significa la fine della configurazione, non una transazione riuscita. Se non è presente alcun profilo o non è valido graphic la regola non viene creata; Non esiste un risultato numerico dell'errore. Controlla la transazione effettiva in base al contenuto dello zaino, dell'oro e della risposta del server.
+`void`. La lettura consulta solo lo stato. La scrittura configura le successive azioni pertinenti e non conferma risultati del server.
 
-<a name="uo-autosell-comportamento"></a>
-### Comportamento
+### Ambito
 
-- Tutti gli argomenti 3 sono obbligatori. Questa è un'impostazione di regole, non una funzione di attesa.
-- La chiave della regola è graphic e la maschera hue in Default. La chiamata ripetuta sostituisce la quantità e gli altri campi di questa regola; non aggiunge un altro limite al precedente. Senza prezzo/nome, le precedenti restrizioni su questi campi vengono rimosse.
-- Regola nuova/aggiornata Abilitata=true. Il cambio generale di acquisto/vendita viene impostato in base alla presenza di regole e il profilo viene salvato. La stessa lista Default disabilitata non viene abilitata automaticamente: sia la modalità generale che la lista devono essere abilitate nelle impostazioni. Gli altri elenchi nominati non vengono modificati.
-- La lavorazione inizia quando arriva una lista di merci. Il limite viene speso in totale tra le righe corrispondenti a una regola. Per ciascuna posizione viene utilizzata la prima regola corrispondente abilitata. La riapertura del negozio dà una nuova offerta e un nuovo limite mentre la regola è attiva.
-- Funziona al massimo con Bad Newbie; in Classic questa automazione è disabilitata. Non sostituire nei parametri il nome NPC o il nome della lista salvata. [AutoBuyEx](IT-UO-Topic-shops-vendors#uoautobuyex) aggiunge filtri prezzo/nome al momento dell'acquisto; [ClearShopList](IT-UO-Topic-shops-vendors#uoclearshoplist) resetta completamente entrambe le automazioni.
+L’impostazione appartiene all’esecuzione corrente dello script. Ogni nuovo avvio copia una volta i valori indipendenti del motore/chat, non il Profile grafico. Il setter dello script non cambia la GUI o gli altri script già avviati. Oggetti con nome, tipi, gruppi di equipaggiamento, elenchi Ignore e valori globali mantengono intenzionalmente il proprio ambito condiviso documentato.
 
-<a name="uo-autosell-script-c-autonomi"></a>
-### Script C# autonomi
+Un comando isolato della chat modifica il contesto persistente del motore. I comandi successivi leggono quel valore e le nuove esecuzioni lo copiano; quelle già attive mantengono i propri valori. L’automazione della chat ha un controller autonomo che continua dopo il ritorno del comando. L’automazione della GUI usa impostazioni separate.
 
-Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+### Comportamento reale
 
-<a name="uo-autosell-esempio-semplice"></a>
-#### Esempio semplice
+Il controller gestisce una vera offerta del venditore ricevuta dal server, applica limiti di quantità/prezzo e invia richieste di acquisto/vendita. La lettura non apre il commercio. Il ritardo è pianificato dopo la richiesta, non è Wait e non cambia una scadenza esistente. L’automazione dello script termina quando l’esecuzione finisce o viene fermata con Stop. Mantenere attiva l’esecuzione per le azioni desiderate; uno script che imposta soltanto regole e termina non lascia un controller in background.
 
-Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+L’automazione dello script opera durante la sua esecuzione; il termine o Stop rimuove il controller. Nell’esempio 5000 è l’attesa in millisecondi durante cui aprire manualmente l’offerta del PNG desiderato. Configurare una regola non apre il negozio e non conferma una transazione.
 
-Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+Si applicano le regole di tutti gli elenchi abilitati (`Enabled=true`), indipendentemente dall’elenco aperto nell’editor grafico. L’elenco `default` viene mantenuto; i riferimenti mancanti vengono recuperati come elenchi disabilitati.
 
-```csharp
-UO.Print("Calling UO.AutoSell");
-UO.AutoSell(0x0F51, -1, 1);
-```
+Vedere [stato di esecuzione e impostazioni di gioco](IT-Script-Gameplay-Settings).
 
-<a name="uo-autosell-1-consenti-la-vendita-di-un-pugnale---sceneggiatura-diretta"></a>
-#### 1. Consenti la vendita di un pugnale - sceneggiatura diretta
+### Esempi autonomi
 
-**Parametri e flusso di esecuzione:**
-
-- 0x0F51 - graphic pugnale, qualsiasi hue, 1 - uno per frase. Il team non seleziona un serial specifico e non verifica l'utilità/valore dell'oggetto. Seleziona l'esatto type/colore del tuo articolo.
+Sostituire serial e nomi dimostrativi prima dell’esecuzione. Ogni blocco è un file `.csx` completo e autonomo, senza involucri nascosti.
 
 ```csharp
-UO.AutoSell(0x0F51, -1, 1);
+UO.AutoSell(0x0F51, -1, 3);
+UO.Wait(5000);
 ```
-
-<a name="uo-autosell-2-vendere-solo-una-veste-di-un-certo-colore-è-una-funzione-del-copione"></a>
-#### 2. Vendere solo una veste di un certo colore è una funzione del copione
-
-**Parametri e flusso di esecuzione:**
-
-- 0x1F03 è un esempio di una veste standard graphic, 0x0044 è un esempio di hue. Sostituiscili entrambi con il tuo prodotto. 5 — unità, non prezzo; i parametri prezzo minimo e nome Sell/AutoSell non sono accettati. Il server deve includere l'articolo nell'offerta di vendita.
 
 ```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.AutoSell(0x1F03, 0x0044, 5);
-    return null;
-}
+UO.AutoSell(0x0F51, -1, 3);
+UO.Wait(5000);
+UO.AutoSell(0x0F51, -1, 0);
 ```
 
-<a name="uo-autosell-3-disabilita-due-tipi-di-vendite-prima-di-andare-a-npc---classe-di-script"></a>
-#### 3. Disabilita due tipi di vendite prima di andare a NPC - classe di script
+### Nella chat
 
-**Parametri e flusso di esecuzione:**
+Usare il prefisso corrente della chat, inizialmente `,`. Separare gli argomenti con spazi. La lettura stampa il valore; la scrittura non stampa un risultato. Bool accetta `true`/`false` o `1`/`0`. Racchiudere tra virgolette le stringhe con spazi e l’intero argomento JSON. C# e chat usano lo stesso registro nativo.
 
-- Il nome della procedura è arbitrario; itemType e hue sono i suoi parametri. Vengono mantenute altre regole, acquisti ed elenchi con nomi personalizzati. Se anche un'altra lista abilitata vende questi articoli, disabilita la regola corrispondente in essa tramite le impostazioni.
-
-<a name="uo-autosell-elenchi-shop--elenchi-di-acquisto-e-vendita"></a>
-### Elenchi Shop / Elenchi di acquisto e vendita
-
-[Shop liste / Liste di acquisto e vendita](IT-Shop-Lists)
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        RemoveSaleRule(0x0F51, -1);
-        RemoveSaleRule(0x1F03, 0x0044);
-        return null;
-    }
-
-    void RemoveSaleRule(dynamic itemType, dynamic hue)
-    {
-        UO.AutoSell(itemType, hue, 0);
-    }
-}
+```text
+,AutoSell 0x0F51 -1 3
 ```
 
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-autosell-implementazione-del-comando"></a>
-### Implementazione del comando
-
-C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
-
-<a name="uo-autosell-uoautosellitemtype-itemcolor-quantity--uoautosellanyanyany"></a>
-#### `UO.AutoSell(itemType, itemColor, quantity)` — `UO.AutoSell(Any,Any,Any)`
-
-**Parametri:** `itemType` (Any), `itemColor` (Any), `quantity` (Any)
-
-**Risultato:** `void` / `Unit`.
-
-**Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-F#helper-fc46178a6c1a60e3).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoSellRule`](IT-Runtime-Helpers-D#helper-d55f5268ccb2cbd3): `bridge.SetAutoSellRule(Arg(0), Arg(1), Arg(2))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-
-Codice interno di implementazione; non è uno script autonomo.
-
-```csharp INTERNALIMPLEMENTATION
-case "autosell":
-
-                    bridge.SetAutoSellRule(Arg(0), Arg(1), Arg(2)); return InjectionValue.Unit;
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+[Acquisto e vendita: proprietari delle regole e offerte del venditore](IT-Shop-Lists)
 
 ---
 
 <a name="uo-buy"></a>
 ## UO.Buy
 
-[Українська](UO-Topic-shops-vendors#uobuy) · [Русский](RU-UO-Topic-shops-vendors#uobuy) · [English](EN-UO-Topic-shops-vendors#uobuy) · [Deutsch](DE-UO-Topic-shops-vendors#uobuy) · [Français](FR-UO-Topic-shops-vendors#uobuy) · [Italiano](IT-UO-Topic-shops-vendors#uobuy) · [Español](ES-UO-Topic-shops-vendors#uobuy) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uobuy) · [日本語](JA-UO-Topic-shops-vendors#uobuy) · [한국어](KO-UO-Topic-shops-vendors#uobuy)
+[Українська](UO-Topic-shops-vendors#uobuy) · [English](EN-UO-Topic-shops-vendors#uobuy) · [Русский](RU-UO-Topic-shops-vendors#uobuy) · [Deutsch](DE-UO-Topic-shops-vendors#uobuy) · [Français](FR-UO-Topic-shops-vendors#uobuy) · [Italiano](IT-UO-Topic-shops-vendors#uobuy) · [Español](ES-UO-Topic-shops-vendors#uobuy) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uobuy) · [日本語](JA-UO-Topic-shops-vendors#uobuy) · [한국어](KO-UO-Topic-shops-vendors#uobuy)
 
-<a name="uo-buy-firme-c"></a>
 ### Firme C#
 
 ```csharp
-void UO.Buy(object? @type);
-void UO.Buy(object? @type, object? color);
-void UO.Buy(object? @type, object? color, object? quantity);
-void UO.Buy(object? @type, object? color, object? quantity, object? maxPrice);
-void UO.Buy(object? @type, object? color, object? quantity, object? maxPrice, object? name);
+void UO.Buy(object? type);
+void UO.Buy(object? type, object? color);
+void UO.Buy(object? type, object? color, object? quantity);
+void UO.Buy(object? type, object? color, object? quantity, object? maxPrice);
+void UO.Buy(object? type, object? color, object? quantity, object? maxPrice, object? name);
 ```
 
-Crea, aggiorna o elimina una regola di acquisto automatico nell'elenco predefinito principale dell'attuale profilo Bad Newbie. Il comando configura l'elaborazione futura dell'offerta del venditore NPC; non dice compra/vendi, non apre un negozio e non conferma la transazione. Procedura completa: [elenchi dei negozi](IT-Shop-Lists).
+### Scopo
 
-<a name="uo-buy-parametri"></a>
+Crea, aggiorna o elimina una regola nell’elenco default di questa esecuzione. Una nuova regola è abilitata, ma un elenco disabilitato non viene abilitato automaticamente. Il profilo grafico non cambia.
+
 ### Parametri
 
-- `type` - Prodotto grafico 0..65535: ad esempio 0x0F7A - Black Pearl, 0x0F51 - pugnale. Questo non è il serial del venditore/oggetto e non il body del personaggio. Un numero negativo o un numero maggiore di 65535 viene rifiutato. Qui 0xFFFF è uno specifico graphic, non una maschera di tutti i beni.
-- `color` — Tonalità prodotto: numero negativo o 0xFFFF — qualsiasi; 0 - solo articoli non verniciati. Per un hue preciso utilizzare 0..65534. Non utilizzare colori al di fuori di questo intervallo: un valore positivo viene convertito in ushort. L'impostazione predefinita è 1.
-- `quantity` — Il numero di UNITÀ di merce per offerta di negozio ricevuta, non il numero di pile e non il saldo desiderato nello zaino. Il positivo è limitato a 65535. 0/negative rimuove la regola di corrispondenza type+color da Default; non è “l’intera quantità”. L'impostazione predefinita è 1.
-- `maxPrice` — Prezzo massimo di UNA unità, non dell'intera transazione. 0/negativo – nessun tetto massimo di prezzo. Sono ammessi i prodotti più costosi rispetto al limite positivo. Il prezzo non viene scambiato o modificato sul server. L'impostazione predefinita è 0.
-- `name` — Sottostringa del nome PRODOTTO, senza distinzione tra maiuscole e minuscole; gli spazi sul bordo vengono rimossi, linea vuota - nessun filtro. Questo non è il nome del venditore o il nome dell'inserzione. Ad esempio, "Black Pearl" controlla il testo della posizione del negozio se il server ha inviato esattamente questo nome. L'impostazione predefinita è una stringa vuota.
+- `type` / `itemType` — Grafica/tipo esatto dell’oggetto, 0…65535, non il serial.
+- `color` / `itemColor` — -1 o 65535 indica ogni colore;0 indica senza tinta. Per un colore esatto usare 0…65534.
+- `quantity` — Limite positivo di unità per offerta, massimo 65535. Zero o valori negativi eliminano la regola, diversamente da Amount=0 nel DTO tipizzato. Non è una scorta desiderata nello zaino.
+- `maxPrice` / `price` — Prezzo unitario massimo nell’offerta del venditore; 0 significa illimitato. Non usato per il bottino.
+- `name` — Parte facoltativa del nome senza distinzione tra maiuscole e minuscole; vuoto accetta ogni nome.
 
-<a name="uo-buy-valore-restituito"></a>
+Valore iniziale: `color=-1`, `quantity=1`, `maxPrice=0`, `name=""`.
+
 ### Valore restituito
 
-void - nessun valore. Chiamata su una linea separata, senza risultato var = e senza se. La fine della chiamata significa la fine della configurazione, non una transazione riuscita. Se non è presente alcun profilo o non è valido graphic la regola non viene creata; Non esiste un risultato numerico dell'errore. Controlla la transazione effettiva in base al contenuto dello zaino, dell'oro e della risposta del server.
+`void`. La lettura consulta solo lo stato. La scrittura configura le successive azioni pertinenti e non conferma risultati del server.
 
-<a name="uo-buy-comportamento"></a>
-### Comportamento
+### Ambito
 
-- Buy accetta argomenti da 1 a 5; manca a destra colore=-1, quantità=1, maxPrice=0, nome="".
-- La chiave della regola è graphic e la maschera hue in Default. La chiamata ripetuta sostituisce la quantità e gli altri campi di questa regola; non aggiunge un altro limite al precedente. Senza prezzo/nome, le precedenti restrizioni su questi campi vengono rimosse.
-- Regola nuova/aggiornata Abilitata=true. Il cambio generale di acquisto/vendita viene impostato in base alla presenza di regole e il profilo viene salvato. La stessa lista Default disabilitata non viene abilitata automaticamente: sia la modalità generale che la lista devono essere abilitate nelle impostazioni. Gli altri elenchi nominati non vengono modificati.
-- La lavorazione inizia quando arriva una lista di merci. Il limite viene speso in totale tra le righe corrispondenti a una regola. Per ciascuna posizione viene utilizzata la prima regola corrispondente abilitata. La riapertura del negozio dà una nuova offerta e un nuovo limite mentre la regola è attiva.
-- Funziona al massimo con Bad Newbie; in Classic questa automazione è disabilitata. Non sostituire nei parametri il nome NPC o il nome della lista salvata. [AutoBuyEx](IT-UO-Topic-shops-vendors#uoautobuyex) aggiunge filtri prezzo/nome al momento dell'acquisto; [ClearShopList](IT-UO-Topic-shops-vendors#uoclearshoplist) resetta completamente entrambe le automazioni.
+L’impostazione appartiene all’esecuzione corrente dello script. Ogni nuovo avvio copia una volta i valori indipendenti del motore/chat, non il Profile grafico. Il setter dello script non cambia la GUI o gli altri script già avviati. Oggetti con nome, tipi, gruppi di equipaggiamento, elenchi Ignore e valori globali mantengono intenzionalmente il proprio ambito condiviso documentato.
 
-<a name="uo-buy-script-c-autonomi"></a>
-### Script C# autonomi
+Un comando isolato della chat modifica il contesto persistente del motore. I comandi successivi leggono quel valore e le nuove esecuzioni lo copiano; quelle già attive mantengono i propri valori. L’automazione della chat ha un controller autonomo che continua dopo il ritorno del comando. L’automazione della GUI usa impostazioni separate.
 
-Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+### Comportamento reale
 
-<a name="uo-buy-esempio-semplice"></a>
-#### Esempio semplice
+Il controller gestisce una vera offerta del venditore ricevuta dal server, applica limiti di quantità/prezzo e invia richieste di acquisto/vendita. La lettura non apre il commercio. Il ritardo è pianificato dopo la richiesta, non è Wait e non cambia una scadenza esistente. L’automazione dello script termina quando l’esecuzione finisce o viene fermata con Stop. Mantenere attiva l’esecuzione per le azioni desiderate; uno script che imposta soltanto regole e termina non lascia un controller in background.
 
-Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+L’automazione dello script opera durante la sua esecuzione; il termine o Stop rimuove il controller. Nell’esempio 5000 è l’attesa in millisecondi durante cui aprire manualmente l’offerta del PNG desiderato. Configurare una regola non apre il negozio e non conferma una transazione.
 
-Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+Si applicano le regole di tutti gli elenchi abilitati (`Enabled=true`), indipendentemente dall’elenco aperto nell’editor grafico. L’elenco `default` viene mantenuto; i riferimenti mancanti vengono recuperati come elenchi disabilitati.
 
-```csharp
-UO.Print("Calling UO.Buy");
-UO.Buy(0x0F7A);
-```
+Vedere [stato di esecuzione e impostazioni di gioco](IT-Script-Gameplay-Settings).
 
-<a name="uo-buy-1-preparare-lacquisto-di-una-unità-di-reagente---script-diretto"></a>
-#### 1. Preparare l'acquisto di una unità di reagente - script diretto
+### Esempi autonomi
 
-**Parametri e flusso di esecuzione:**
-
-- 0x0F7A - Reagente graphic, non ID NPC. Quantità - 1; colore: qualsiasi. Non è specificato alcun tetto massimo di prezzo in questo modulo. Lo script in sé non dice nulla e non apre il negozio. La regola continua ad applicarsi per le frasi successive finché non la modifichi/disattivi.
+Sostituire serial e nomi dimostrativi prima dell’esecuzione. Ogni blocco è un file `.csx` completo e autonomo, senza involucri nascosti.
 
 ```csharp
-UO.Buy(0x0F7A);
+UO.Buy(0x0E21);
+UO.Wait(5000);
 ```
-
-<a name="uo-buy-2-imposta-una-fornitura-di-reagenti-per-unofferta-del-negozio---funzione-script"></a>
-#### 2. Imposta una fornitura di reagenti per un'offerta del negozio - funzione script
-
-**Parametri e flusso di esecuzione:**
-
-- 20 - massimo in una risposta del negozio e non "portare la quantità a 20". 5 – prezzo per unità, “Black Pearl” – sottostringa del nome del prodotto. Se il server chiama il reagente in modo diverso, cambiare il filtro o passare "". La mancanza di beni, denaro e regole del server determinano il risultato.
 
 ```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.Buy(0x0F7A, 0, 20, 5, "Black Pearl");
-    return null;
-}
+UO.Buy(0x0E21, -1, 10, 4, "");
+UO.Wait(5000);
+UO.Buy(0x0E21, -1, 0);
 ```
 
-<a name="uo-buy-3-rimuovi-le-regole-selezionate-senza-reimpostare-altri-elenchi---classe-script"></a>
-#### 3. Rimuovi le regole selezionate senza reimpostare altri elenchi - classe script
+### Nella chat
 
-**Parametri e flusso di esecuzione:**
+Usare il prefisso corrente della chat, inizialmente `,`. Separare gli argomenti con spazi. La lettura stampa il valore; la scrittura non stampa un risultato. Bool accetta `true`/`false` o `1`/`0`. Racchiudere tra virgolette le stringhe con spazi e l’intero argomento JSON. C# e chat usano lo stesso registro nativo.
 
-- L'assistente accetta graphic. Vengono cancellate solo le regole predefinite con AnyHue; le singole regole hue=0 vengono mantenute. Ciò non annulla un accordo già inviato al server. Per rimuovere un colore esatto passare lo stesso hue con cui è stata creata la regola.
-
-<a name="uo-buy-elenchi-shop--elenchi-di-acquisto-e-vendita"></a>
-### Elenchi Shop / Elenchi di acquisto e vendita
-
-[Shop liste / Liste di acquisto e vendita](IT-Shop-Lists)
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        DisableReagentRule(0x0F7A);
-        DisableReagentRule(0x0F84);
-        return null;
-    }
-
-    void DisableReagentRule(dynamic itemType)
-    {
-        UO.Buy(itemType, -1, 0);
-    }
-}
+```text
+,Buy 0x0E21 -1 10 4 ""
 ```
 
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-buy-implementazione-del-comando"></a>
-### Implementazione del comando
-
-C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
-
-<a name="uo-buy-uobuytype--uobuyany"></a>
-#### `UO.Buy(type)` — `UO.Buy(Any)`
-
-**Parametri:** `type` (Any)
-
-**Risultato:** `void` / `Unit`.
-
-**Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-0#helper-0a3dd67c724297a1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoBuyRule`](IT-Runtime-Helpers-7#helper-726bf434367a64c1): `bridge.SetAutoBuyRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1, arguments.Length > 3 ? Arg(3) : 0, arguments.Length > 4 ? Text(4) : string.Empty)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](IT-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](IT-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(4)`.
-
-Codice interno di implementazione; non è uno script autonomo.
-
-```csharp INTERNALIMPLEMENTATION
-case "buy":
-
-                    bridge.SetAutoBuyRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1, arguments.Length > 3 ? Arg(3) : 0, arguments.Length > 4 ? Text(4) : string.Empty);
-
-                    break;
-```
-
-<a name="uo-buy-uobuytype-color--uobuyanyany"></a>
-#### `UO.Buy(type, color)` — `UO.Buy(Any,Any)`
-
-**Parametri:** `type` (Any), `color` (Any)
-
-**Risultato:** `void` / `Unit`.
-
-**Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-0#helper-0a3dd67c724297a1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoBuyRule`](IT-Runtime-Helpers-7#helper-726bf434367a64c1): `bridge.SetAutoBuyRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1, arguments.Length > 3 ? Arg(3) : 0, arguments.Length > 4 ? Text(4) : string.Empty)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](IT-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](IT-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(4)`.
-
-Codice interno di implementazione; non è uno script autonomo.
-
-```csharp INTERNALIMPLEMENTATION
-case "buy":
-
-                    bridge.SetAutoBuyRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1, arguments.Length > 3 ? Arg(3) : 0, arguments.Length > 4 ? Text(4) : string.Empty);
-
-                    break;
-```
-
-<a name="uo-buy-uobuytype-color-quantity--uobuyanyanyany"></a>
-#### `UO.Buy(type, color, quantity)` — `UO.Buy(Any,Any,Any)`
-
-**Parametri:** `type` (Any), `color` (Any), `quantity` (Any)
-
-**Risultato:** `void` / `Unit`.
-
-**Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-0#helper-0a3dd67c724297a1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoBuyRule`](IT-Runtime-Helpers-7#helper-726bf434367a64c1): `bridge.SetAutoBuyRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1, arguments.Length > 3 ? Arg(3) : 0, arguments.Length > 4 ? Text(4) : string.Empty)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](IT-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](IT-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(4)`.
-
-Codice interno di implementazione; non è uno script autonomo.
-
-```csharp INTERNALIMPLEMENTATION
-case "buy":
-
-                    bridge.SetAutoBuyRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1, arguments.Length > 3 ? Arg(3) : 0, arguments.Length > 4 ? Text(4) : string.Empty);
-
-                    break;
-```
-
-<a name="uo-buy-uobuytype-color-quantity-maxprice--uobuyanyanyanyany"></a>
-#### `UO.Buy(type, color, quantity, maxPrice)` — `UO.Buy(Any,Any,Any,Any)`
-
-**Parametri:** `type` (Any), `color` (Any), `quantity` (Any), `maxPrice` (Any)
-
-**Risultato:** `void` / `Unit`.
-
-**Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-0#helper-0a3dd67c724297a1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoBuyRule`](IT-Runtime-Helpers-7#helper-726bf434367a64c1): `bridge.SetAutoBuyRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1, arguments.Length > 3 ? Arg(3) : 0, arguments.Length > 4 ? Text(4) : string.Empty)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](IT-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](IT-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(4)`.
-
-Codice interno di implementazione; non è uno script autonomo.
-
-```csharp INTERNALIMPLEMENTATION
-case "buy":
-
-                    bridge.SetAutoBuyRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1, arguments.Length > 3 ? Arg(3) : 0, arguments.Length > 4 ? Text(4) : string.Empty);
-
-                    break;
-```
-
-<a name="uo-buy-uobuytype-color-quantity-maxprice-name--uobuyanyanyanyanyany"></a>
-#### `UO.Buy(type, color, quantity, maxPrice, name)` — `UO.Buy(Any,Any,Any,Any,Any)`
-
-**Parametri:** `type` (Any), `color` (Any), `quantity` (Any), `maxPrice` (Any), `name` (Any)
-
-**Risultato:** `void` / `Unit`.
-
-**Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-0#helper-0a3dd67c724297a1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoBuyRule`](IT-Runtime-Helpers-7#helper-726bf434367a64c1): `bridge.SetAutoBuyRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1, arguments.Length > 3 ? Arg(3) : 0, arguments.Length > 4 ? Text(4) : string.Empty)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](IT-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](IT-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(4)`.
-
-Codice interno di implementazione; non è uno script autonomo.
-
-```csharp INTERNALIMPLEMENTATION
-case "buy":
-
-                    bridge.SetAutoBuyRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1, arguments.Length > 3 ? Arg(3) : 0, arguments.Length > 4 ? Text(4) : string.Empty);
-
-                    break;
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+[Acquisto e vendita: proprietari delle regole e offerte del venditore](IT-Shop-Lists)
 
 ---
 
 <a name="uo-clearshoplist"></a>
 ## UO.ClearShopList
 
-[Українська](UO-Topic-shops-vendors#uoclearshoplist) · [Русский](RU-UO-Topic-shops-vendors#uoclearshoplist) · [English](EN-UO-Topic-shops-vendors#uoclearshoplist) · [Deutsch](DE-UO-Topic-shops-vendors#uoclearshoplist) · [Français](FR-UO-Topic-shops-vendors#uoclearshoplist) · [Italiano](IT-UO-Topic-shops-vendors#uoclearshoplist) · [Español](ES-UO-Topic-shops-vendors#uoclearshoplist) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uoclearshoplist) · [日本語](JA-UO-Topic-shops-vendors#uoclearshoplist) · [한국어](KO-UO-Topic-shops-vendors#uoclearshoplist)
+[Українська](UO-Topic-shops-vendors#uoclearshoplist) · [English](EN-UO-Topic-shops-vendors#uoclearshoplist) · [Русский](RU-UO-Topic-shops-vendors#uoclearshoplist) · [Deutsch](DE-UO-Topic-shops-vendors#uoclearshoplist) · [Français](FR-UO-Topic-shops-vendors#uoclearshoplist) · [Italiano](IT-UO-Topic-shops-vendors#uoclearshoplist) · [Español](ES-UO-Topic-shops-vendors#uoclearshoplist) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uoclearshoplist) · [日本語](JA-UO-Topic-shops-vendors#uoclearshoplist) · [한국어](KO-UO-Topic-shops-vendors#uoclearshoplist)
 
-<a name="uo-clearshoplist-firme-c"></a>
 ### Firme C#
 
 ```csharp
 void UO.ClearShopList();
 ```
 
-Rimuove le regole per l'acquisto e la vendita automatica del profilo attivo.
+### Scopo
 
-<a name="uo-clearshoplist-parametri"></a>
+Svuota le regole di acquisto/vendita del proprietario e disabilita entrambi gli automatismi. Definizioni degli elenchi e regole del bottino restano. Le richieste già inviate al server non vengono annullate.
+
 ### Parametri
 
-Non ci sono parametri.
+Nessun parametro.
 
-<a name="uo-clearshoplist-valore-restituito"></a>
 ### Valore restituito
 
-void: nessun valore restituito.
+`void`. La lettura consulta solo lo stato. La scrittura configura le successive azioni pertinenti e non conferma risultati del server.
 
-<a name="uo-clearshoplist-comportamento"></a>
-### Comportamento
+### Ambito
 
-- Cancella BackNewbieAutoBuyRules e BackNewbieAutoSellRules, disattiva AutoBuy/AutoSell condivisi, aggiorna OptionsGump e salva il profilo. L'elenco del bottino non cambia; l'assenza di un profilo dà un'azione vuota.
+L’impostazione appartiene all’esecuzione corrente dello script. Ogni nuovo avvio copia una volta i valori indipendenti del motore/chat, non il Profile grafico. Il setter dello script non cambia la GUI o gli altri script già avviati. Oggetti con nome, tipi, gruppi di equipaggiamento, elenchi Ignore e valori globali mantengono intenzionalmente il proprio ambito condiviso documentato.
 
-<a name="uo-clearshoplist-script-c-autonomi"></a>
-### Script C# autonomi
+Un comando isolato della chat modifica il contesto persistente del motore. I comandi successivi leggono quel valore e le nuove esecuzioni lo copiano; quelle già attive mantengono i propri valori. L’automazione della chat ha un controller autonomo che continua dopo il ritorno del comando. L’automazione della GUI usa impostazioni separate.
 
-Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+### Comportamento reale
 
-<a name="uo-clearshoplist-esempio-semplice"></a>
-#### Esempio semplice
+Il controller gestisce una vera offerta del venditore ricevuta dal server, applica limiti di quantità/prezzo e invia richieste di acquisto/vendita. La lettura non apre il commercio. Il ritardo è pianificato dopo la richiesta, non è Wait e non cambia una scadenza esistente. L’automazione dello script termina quando l’esecuzione finisce o viene fermata con Stop. Mantenere attiva l’esecuzione per le azioni desiderate; uno script che imposta soltanto regole e termina non lascia un controller in background.
 
-Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+L’automazione dello script opera durante la sua esecuzione; il termine o Stop rimuove il controller. Nell’esempio 5000 è l’attesa in millisecondi durante cui aprire manualmente l’offerta del PNG desiderato. Configurare una regola non apre il negozio e non conferma una transazione.
 
-Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+Si applicano le regole di tutti gli elenchi abilitati (`Enabled=true`), indipendentemente dall’elenco aperto nell’editor grafico. L’elenco `default` viene mantenuto; i riferimenti mancanti vengono recuperati come elenchi disabilitati.
 
-```csharp
-UO.Print("Calling UO.ClearShopList");
-UO.ClearShopList();
-```
+Vedere [stato di esecuzione e impostazioni di gioco](IT-Script-Gameplay-Settings).
 
-<a name="uo-clearshoplist-1-stato-chiaro-sceneggiatura-diretta"></a>
-#### 1. Stato chiaro: sceneggiatura diretta
+### Esempi autonomi
 
-**Parametri e flusso di esecuzione:**
-
-- Rimuove le regole per l'acquisto e la vendita automatica del profilo attivo.
+Sostituire serial e nomi dimostrativi prima dell’esecuzione. Ogni blocco è un file `.csx` completo e autonomo, senza involucri nascosti.
 
 ```csharp
 UO.ClearShopList();
+UO.Print("Buy enabled: " + UO.BackNewbieAutoBuyEnabled());
+UO.Print("Sell enabled: " + UO.BackNewbieAutoSellEnabled());
 ```
-
-<a name="uo-clearshoplist-2-cancella-dopo-linstallazione---funzione-script"></a>
-#### 2. Cancella dopo l'installazione - funzione script
-
-**Parametri e flusso di esecuzione:**
-
-- Rimuovi la regola per l'acquisto di bende insieme al resto delle regole commerciali.
 
 ```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.AutoBuy(0x0E21, -1, 10);
-    UO.ClearShopList();
-    return null;
-}
+UO.Buy(0x0E21, -1, 10);
+UO.Wait(5000);
+UO.ClearShopList();
 ```
 
-<a name="uo-clearshoplist-3-rieliminazione-classe-di-script"></a>
-#### 3. Rieliminazione: classe di script
+### Nella chat
 
-**Parametri e flusso di esecuzione:**
+Usare il prefisso corrente della chat, inizialmente `,`. Separare gli argomenti con spazi. La lettura stampa il valore; la scrittura non stampa un risultato. Bool accetta `true`/`false` o `1`/`0`. Racchiudere tra virgolette le stringhe con spazi e l’intero argomento JSON. C# e chat usano lo stesso registro nativo.
 
-- La cancellazione di un set vuoto è accettabile e non crea una nuova impostazione.
-
-<a name="uo-clearshoplist-elenchi-shop--elenchi-di-acquisto-e-vendita"></a>
-### Elenchi Shop / Elenchi di acquisto e vendita
-
-[Shop liste / Liste di acquisto e vendita](IT-Shop-Lists)
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        UO.ClearShopList();
-        UO.ClearShopList();
-        return null;
-    }
-}
+```text
+,ClearShopList
 ```
 
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-clearshoplist-implementazione-del-comando"></a>
-### Implementazione del comando
-
-C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
-
-<a name="uo-clearshoplist-uoclearshoplist--uoclearshoplist"></a>
-#### `UO.ClearShopList()` — `UO.ClearShopList()`
-
-**Parametri:** Nessun parametro.
-
-**Risultato:** `void` / `Unit`.
-
-**Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-8#helper-87168b9cbcf46ef5).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearAutoShopRules`](IT-Runtime-Helpers-C#helper-c1920a4db418e1d5): `bridge.ClearAutoShopRules()`.
-
-Codice interno di implementazione; non è uno script autonomo.
-
-```csharp INTERNALIMPLEMENTATION
-case "clearshoplist":
-
-                    bridge.ClearAutoShopRules(); return InjectionValue.Unit;
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+[Acquisto e vendita: proprietari delle regole e offerte del venditore](IT-Shop-Lists)
 
 ---
 
 <a name="uo-getautobuydelay"></a>
 ## UO.GetAutoBuyDelay
 
-[Українська](UO-Topic-shops-vendors#uogetautobuydelay) · [Русский](RU-UO-Topic-shops-vendors#uogetautobuydelay) · [English](EN-UO-Topic-shops-vendors#uogetautobuydelay) · [Deutsch](DE-UO-Topic-shops-vendors#uogetautobuydelay) · [Français](FR-UO-Topic-shops-vendors#uogetautobuydelay) · [Italiano](IT-UO-Topic-shops-vendors#uogetautobuydelay) · [Español](ES-UO-Topic-shops-vendors#uogetautobuydelay) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uogetautobuydelay) · [日本語](JA-UO-Topic-shops-vendors#uogetautobuydelay) · [한국어](KO-UO-Topic-shops-vendors#uogetautobuydelay)
+[Українська](UO-Topic-shops-vendors#uogetautobuydelay) · [English](EN-UO-Topic-shops-vendors#uogetautobuydelay) · [Русский](RU-UO-Topic-shops-vendors#uogetautobuydelay) · [Deutsch](DE-UO-Topic-shops-vendors#uogetautobuydelay) · [Français](FR-UO-Topic-shops-vendors#uogetautobuydelay) · [Italiano](IT-UO-Topic-shops-vendors#uogetautobuydelay) · [Español](ES-UO-Topic-shops-vendors#uogetautobuydelay) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uogetautobuydelay) · [日本語](JA-UO-Topic-shops-vendors#uogetautobuydelay) · [한국어](KO-UO-Topic-shops-vendors#uogetautobuydelay)
 
-<a name="uo-getautobuydelay-firme-c"></a>
 ### Firme C#
 
 ```csharp
 dynamic UO.GetAutoBuyDelay();
 ```
 
-Legge l'attuale ritardo di acquisto automatico dal profilo cliente.
+### Scopo
 
-<a name="uo-getautobuydelay-parametri"></a>
+ritardo degli acquisti automatici.
+
 ### Parametri
 
-Non ci sono parametri.
+Nessun parametro.
 
-<a name="uo-getautobuydelay-valore-restituito"></a>
 ### Valore restituito
 
-int: ritardo corrente in millisecondi. I valori scritti dal setter sono limitati a 0…65535. 0 significa nessun ritardo aggiuntivo; questo non è un errore Se non è presente alcun profilo caricato, viene restituito 3. La lettura non restituisce la quantità dell'articolo né conferma la transazione.
+`dynamic` → CLR `int`.
 
-<a name="uo-getautobuydelay-comportamento"></a>
-### Comportamento
+Valore iniziale: `3`.
 
-- L'impostazione è generale per il profilo corrente: le modifiche in un altro script o UI saranno visibili la prossima volta che lo leggerai. Zero è un'impostazione valida, non un segno di dati mancanti e non un motivo per ripristinare la vecchia cache degli script.
-- Il valore predefinito è 3 ms. Dopo aver inviato un'operazione automatica, il gestore imposta l'ora per la successiva operazione consentita. Gli elenchi fornitori arrivati ​​prima non vengono elaborati da questo passaggio; getter non attiva un'attesa e non invia un acquisto/vendita.
-- Questo non è un ritardo di MassMove, Drag/Drop o trading manuale. Il nuovo valore viene applicato quando si pianifica il ritardo successivo; il momento già assegnato non viene ricalcolato.
+### Ambito
 
-<a name="uo-getautobuydelay-script-c-autonomi"></a>
-### Script C# autonomi
+L’impostazione appartiene all’esecuzione corrente dello script. Ogni nuovo avvio copia una volta i valori indipendenti del motore/chat, non il Profile grafico. Il setter dello script non cambia la GUI o gli altri script già avviati. Oggetti con nome, tipi, gruppi di equipaggiamento, elenchi Ignore e valori globali mantengono intenzionalmente il proprio ambito condiviso documentato.
 
-Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+Un comando isolato della chat modifica il contesto persistente del motore. I comandi successivi leggono quel valore e le nuove esecuzioni lo copiano; quelle già attive mantengono i propri valori. L’automazione della chat ha un controller autonomo che continua dopo il ritorno del comando. L’automazione della GUI usa impostazioni separate.
 
-<a name="uo-getautobuydelay-esempio-semplice"></a>
-#### Esempio semplice
+### Comportamento reale
 
-Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+`owner gameplay settings → BackNewbieAutomationManager per-owner deadline`.
 
-Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+Il controller gestisce una vera offerta del venditore ricevuta dal server, applica limiti di quantità/prezzo e invia richieste di acquisto/vendita. La lettura non apre il commercio. Il ritardo è pianificato dopo la richiesta, non è Wait e non cambia una scadenza esistente. L’automazione dello script termina quando l’esecuzione finisce o viene fermata con Stop. Mantenere attiva l’esecuzione per le azioni desiderate; uno script che imposta soltanto regole e termina non lascia un controller in background.
 
-```csharp
-object? result = UO.GetAutoBuyDelay();
-UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
-```
+Vedere [stato di esecuzione e impostazioni di gioco](IT-Script-Gameplay-Settings).
 
-<a name="uo-getautobuydelay-1-visualizza-il-ritardo-corrente---script-diretto"></a>
-#### 1. Visualizza il ritardo corrente - script diretto
+### Esempi autonomi
 
-**Parametri e flusso di esecuzione:**
-
-- Non ci sono argomenti. ritardo: tempo in millisecondi.
-- Il valore riflette il profilo al momento della chiamata. La var salvata non verrà aggiornata in seguito.
+Sostituire serial e nomi dimostrativi prima dell’esecuzione. Ogni blocco è un file `.csx` completo e autonomo, senza involucri nascosti.
 
 ```csharp
-var delay = UO.GetAutoBuyDelay();
-UO.Print("Delay ms: " + Convert.ToString(delay));
+int delay = Convert.ToInt32(UO.GetAutoBuyDelay());
+UO.Print("Delay ms: " + delay);
 ```
-
-<a name="uo-getautobuydelay-2-modifica-limpostazione-e-leggi-il-valore-limitato---funzione-script"></a>
-#### 2. Modifica l'impostazione e leggi il valore limitato - funzione script
-
-**Parametri e flusso di esecuzione:**
-
-- il setter ottiene 70000 ms; il massimo consentito è 65535. Nell'esempio viene modificata l'impostazione del profilo.
-- effettivo deve contenere 65535 quando il profilo viene caricato. Getter restituisce il valore vincolato effettivo anziché l'argomento originale 70000.
 
 ```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.SetAutoBuyDelay(70000);
-    var actual = UO.GetAutoBuyDelay();
-    UO.Print(Convert.ToString(actual));
-    return null;
-}
+UO.SetAutoBuyDelay(70000);
+UO.Print("Clamped ms: " + UO.GetAutoBuyDelay());
+UO.SetAutoBuyDelay(0);
+UO.Print("No extra delay: " + UO.GetAutoBuyDelay());
 ```
 
-<a name="uo-getautobuydelay-3-distinguere-tra-ritardo-zero-e-diverso-da-zero-classe-di-scenario"></a>
-#### 3. Distinguere tra ritardo zero e diverso da zero: classe di scenario
+### Nella chat
 
-**Parametri e flusso di esecuzione:**
+Usare il prefisso corrente della chat, inizialmente `,`. Separare gli argomenti con spazi. La lettura stampa il valore; la scrittura non stampa un risultato. Bool accetta `true`/`false` o `1`/`0`. Racchiudere tra virgolette le stringhe con spazi e l’intero argomento JSON. C# e chat usano lo stesso registro nativo.
 
-- Lo zero viene controllato esplicitamente. Questo esempio non modifica il profilo.
-- La latenza zero non significa che l'operazione è stata completata. Per l'esito della transazione, controlla gli oggetti del gioco.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        var current = UO.GetAutoBuyDelay();
-        if (Truth(current == 0))
-        {
-            UO.Print("No additional delay");
-        }
-        else
-        {
-            UO.Print("Delay: " + Convert.ToString(current) + " ms");
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
+```text
+,GetAutoBuyDelay
 ```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-getautobuydelay-implementazione-del-comando"></a>
-### Implementazione del comando
-
-C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
-
-<a name="uo-getautobuydelay-uogetautobuydelay--uogetautobuydelay"></a>
-#### `UO.GetAutoBuyDelay()` — `UO.GetAutoBuyDelay()`
-
-**Parametri:** Nessun parametro.
-
-**Risultato:** `dynamic` / `Any`.
-
-**Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-E#helper-e39f6889d8a752f2).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetAutoBuyDelay`](IT-Runtime-Helpers-2#helper-2218d689dd4a99fb): `bridge.GetAutoBuyDelay()`.
-
-Codice interno di implementazione; non è uno script autonomo.
-
-```csharp INTERNALIMPLEMENTATION
-case "getautobuydelay":
-
-                    return new InjectionValue(bridge.GetAutoBuyDelay());
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
 <a name="uo-getautoselldelay"></a>
 ## UO.GetAutoSellDelay
 
-[Українська](UO-Topic-shops-vendors#uogetautoselldelay) · [Русский](RU-UO-Topic-shops-vendors#uogetautoselldelay) · [English](EN-UO-Topic-shops-vendors#uogetautoselldelay) · [Deutsch](DE-UO-Topic-shops-vendors#uogetautoselldelay) · [Français](FR-UO-Topic-shops-vendors#uogetautoselldelay) · [Italiano](IT-UO-Topic-shops-vendors#uogetautoselldelay) · [Español](ES-UO-Topic-shops-vendors#uogetautoselldelay) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uogetautoselldelay) · [日本語](JA-UO-Topic-shops-vendors#uogetautoselldelay) · [한국어](KO-UO-Topic-shops-vendors#uogetautoselldelay)
+[Українська](UO-Topic-shops-vendors#uogetautoselldelay) · [English](EN-UO-Topic-shops-vendors#uogetautoselldelay) · [Русский](RU-UO-Topic-shops-vendors#uogetautoselldelay) · [Deutsch](DE-UO-Topic-shops-vendors#uogetautoselldelay) · [Français](FR-UO-Topic-shops-vendors#uogetautoselldelay) · [Italiano](IT-UO-Topic-shops-vendors#uogetautoselldelay) · [Español](ES-UO-Topic-shops-vendors#uogetautoselldelay) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uogetautoselldelay) · [日本語](JA-UO-Topic-shops-vendors#uogetautoselldelay) · [한국어](KO-UO-Topic-shops-vendors#uogetautoselldelay)
 
-<a name="uo-getautoselldelay-firme-c"></a>
 ### Firme C#
 
 ```csharp
 dynamic UO.GetAutoSellDelay();
 ```
 
-Legge l'attuale ritardo della vendita automatica dal profilo cliente.
+### Scopo
 
-<a name="uo-getautoselldelay-parametri"></a>
+ritardo delle vendite automatiche.
+
 ### Parametri
 
-Non ci sono parametri.
+Nessun parametro.
 
-<a name="uo-getautoselldelay-valore-restituito"></a>
 ### Valore restituito
 
-int: ritardo corrente in millisecondi. I valori scritti dal setter sono limitati a 0…65535. 0 significa nessun ritardo aggiuntivo; questo non è un errore Se non è presente alcun profilo caricato, viene restituito 3. La lettura non restituisce la quantità dell'articolo né conferma la transazione.
+`dynamic` → CLR `int`.
 
-<a name="uo-getautoselldelay-comportamento"></a>
-### Comportamento
+Valore iniziale: `3`.
 
-- L'impostazione è generale per il profilo corrente: le modifiche in un altro script o UI saranno visibili la prossima volta che lo leggerai. Zero è un'impostazione valida, non un segno di dati mancanti e non un motivo per ripristinare la vecchia cache degli script.
-- Il valore predefinito è 3 ms. Dopo aver inviato un'operazione automatica, il gestore imposta l'ora per la successiva operazione consentita. Gli elenchi fornitori arrivati ​​prima non vengono elaborati da questo passaggio; getter non attiva un'attesa e non invia un acquisto/vendita.
-- Questo non è un ritardo di MassMove, Drag/Drop o trading manuale. Il nuovo valore viene applicato quando si pianifica il ritardo successivo; il momento già assegnato non viene ricalcolato.
+### Ambito
 
-<a name="uo-getautoselldelay-script-c-autonomi"></a>
-### Script C# autonomi
+L’impostazione appartiene all’esecuzione corrente dello script. Ogni nuovo avvio copia una volta i valori indipendenti del motore/chat, non il Profile grafico. Il setter dello script non cambia la GUI o gli altri script già avviati. Oggetti con nome, tipi, gruppi di equipaggiamento, elenchi Ignore e valori globali mantengono intenzionalmente il proprio ambito condiviso documentato.
 
-Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+Un comando isolato della chat modifica il contesto persistente del motore. I comandi successivi leggono quel valore e le nuove esecuzioni lo copiano; quelle già attive mantengono i propri valori. L’automazione della chat ha un controller autonomo che continua dopo il ritorno del comando. L’automazione della GUI usa impostazioni separate.
 
-<a name="uo-getautoselldelay-esempio-semplice"></a>
-#### Esempio semplice
+### Comportamento reale
 
-Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+`owner gameplay settings → BackNewbieAutomationManager per-owner deadline`.
 
-Il risultato di una sola chiamata viene mostrato nel diario. Un numero non viene convertito in `bool`; per un array viene mostrato il numero di elementi.
+Il controller gestisce una vera offerta del venditore ricevuta dal server, applica limiti di quantità/prezzo e invia richieste di acquisto/vendita. La lettura non apre il commercio. Il ritardo è pianificato dopo la richiesta, non è Wait e non cambia una scadenza esistente. L’automazione dello script termina quando l’esecuzione finisce o viene fermata con Stop. Mantenere attiva l’esecuzione per le azioni desiderate; uno script che imposta soltanto regole e termina non lascia un controller in background.
 
-```csharp
-object? result = UO.GetAutoSellDelay();
-UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
-```
+Vedere [stato di esecuzione e impostazioni di gioco](IT-Script-Gameplay-Settings).
 
-<a name="uo-getautoselldelay-1-visualizza-il-ritardo-corrente---script-diretto"></a>
-#### 1. Visualizza il ritardo corrente - script diretto
+### Esempi autonomi
 
-**Parametri e flusso di esecuzione:**
-
-- Non ci sono argomenti. ritardo: tempo in millisecondi.
-- Il valore riflette il profilo al momento della chiamata. La var salvata non verrà aggiornata in seguito.
+Sostituire serial e nomi dimostrativi prima dell’esecuzione. Ogni blocco è un file `.csx` completo e autonomo, senza involucri nascosti.
 
 ```csharp
-var delay = UO.GetAutoSellDelay();
-UO.Print("Delay ms: " + Convert.ToString(delay));
+int delay = Convert.ToInt32(UO.GetAutoSellDelay());
+UO.Print("Delay ms: " + delay);
 ```
-
-<a name="uo-getautoselldelay-2-modifica-limpostazione-e-leggi-il-valore-limitato---funzione-script"></a>
-#### 2. Modifica l'impostazione e leggi il valore limitato - funzione script
-
-**Parametri e flusso di esecuzione:**
-
-- il setter ottiene 70000 ms; il massimo consentito è 65535. Nell'esempio viene modificata l'impostazione del profilo.
-- effettivo deve contenere 65535 quando il profilo viene caricato. Getter restituisce il valore vincolato effettivo anziché l'argomento originale 70000.
 
 ```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.SetAutoSellDelay(70000);
-    var actual = UO.GetAutoSellDelay();
-    UO.Print(Convert.ToString(actual));
-    return null;
-}
+UO.SetAutoSellDelay(70000);
+UO.Print("Clamped ms: " + UO.GetAutoSellDelay());
+UO.SetAutoSellDelay(0);
+UO.Print("No extra delay: " + UO.GetAutoSellDelay());
 ```
 
-<a name="uo-getautoselldelay-3-distinguere-tra-ritardo-zero-e-diverso-da-zero-classe-di-scenario"></a>
-#### 3. Distinguere tra ritardo zero e diverso da zero: classe di scenario
+### Nella chat
 
-**Parametri e flusso di esecuzione:**
+Usare il prefisso corrente della chat, inizialmente `,`. Separare gli argomenti con spazi. La lettura stampa il valore; la scrittura non stampa un risultato. Bool accetta `true`/`false` o `1`/`0`. Racchiudere tra virgolette le stringhe con spazi e l’intero argomento JSON. C# e chat usano lo stesso registro nativo.
 
-- Lo zero viene controllato esplicitamente. Questo esempio non modifica il profilo.
-- La latenza zero non significa che l'operazione è stata completata. Per l'esito della transazione, controlla gli oggetti del gioco.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        var current = UO.GetAutoSellDelay();
-        if (Truth(current == 0))
-        {
-            UO.Print("No additional delay");
-        }
-        else
-        {
-            UO.Print("Delay: " + Convert.ToString(current) + " ms");
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
+```text
+,GetAutoSellDelay
 ```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-getautoselldelay-implementazione-del-comando"></a>
-### Implementazione del comando
-
-C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
-
-<a name="uo-getautoselldelay-uogetautoselldelay--uogetautoselldelay"></a>
-#### `UO.GetAutoSellDelay()` — `UO.GetAutoSellDelay()`
-
-**Parametri:** Nessun parametro.
-
-**Risultato:** `dynamic` / `Any`.
-
-**Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-2#helper-2098720bb3eed1b3).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetAutoSellDelay`](IT-Runtime-Helpers-3#helper-317a2f2f2d849370): `bridge.GetAutoSellDelay()`.
-
-Codice interno di implementazione; non è uno script autonomo.
-
-```csharp INTERNALIMPLEMENTATION
-case "getautoselldelay":
-
-                    return new InjectionValue(bridge.GetAutoSellDelay());
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1588,9 +901,9 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `dynamic` / `Any`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-E#helper-e2ce8e4784b7520d).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetPrice`](IT-Runtime-Helpers-E#helper-e858867fe568fe87): `bridge.GetPrice(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-15).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetPrice`](IT-Runtime-Helpers-E#classicuogamemanagersclassicuoinjectionapibridgegetprice): `bridge.GetPrice(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -1802,8 +1115,8 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `dynamic` / `Any`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetShopList`](IT-Runtime-Helpers-3#helper-379443e621178acc).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetShopList`](IT-Runtime-Helpers-B#helper-b861abcc841afd40): `bridge.GetShopList()`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetShopList`](IT-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuogetshoplist).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetShopList`](IT-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetshoplist): `bridge.GetShopList()`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -1983,11 +1296,11 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `void` / `Unit`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-6#helper-67208c850e822939).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MassPriceMove`](IT-Runtime-Helpers-3#helper-3e5bed6dcd51e7e1): `bridge.MassPriceMove(-1, 0, 0, 0, -1, -1, -1, 0)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](IT-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[2])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveTransferDestination`](IT-Runtime-Helpers-2#helper-2fdb8b9792e2fa57): `ResolveTransferDestination(arguments[4], true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MassPriceMove`](IT-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgemasspricemove): `bridge.MassPriceMove(-1, 0, 0, 0, -1, -1, -1, 0)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](IT-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(arguments[2])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveTransferDestination`](IT-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoresolvetransferdestination): `ResolveTransferDestination(arguments[4], true)`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -2021,11 +1334,11 @@ case "masspricemove":
 **Risultato:** `void` / `Unit`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-6#helper-67208c850e822939).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MassPriceMove`](IT-Runtime-Helpers-3#helper-3e5bed6dcd51e7e1): `bridge.MassPriceMove(-1, 0, 0, 0, -1, -1, -1, 0)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](IT-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[2])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveTransferDestination`](IT-Runtime-Helpers-2#helper-2fdb8b9792e2fa57): `ResolveTransferDestination(arguments[4], true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MassPriceMove`](IT-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgemasspricemove): `bridge.MassPriceMove(-1, 0, 0, 0, -1, -1, -1, 0)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](IT-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(arguments[2])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveTransferDestination`](IT-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoresolvetransferdestination): `ResolveTransferDestination(arguments[4], true)`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -2059,11 +1372,11 @@ case "masspricemove":
 **Risultato:** `void` / `Unit`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-6#helper-67208c850e822939).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MassPriceMove`](IT-Runtime-Helpers-3#helper-3e5bed6dcd51e7e1): `bridge.MassPriceMove(-1, 0, 0, 0, -1, -1, -1, 0)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](IT-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[2])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveTransferDestination`](IT-Runtime-Helpers-2#helper-2fdb8b9792e2fa57): `ResolveTransferDestination(arguments[4], true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MassPriceMove`](IT-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgemasspricemove): `bridge.MassPriceMove(-1, 0, 0, 0, -1, -1, -1, 0)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](IT-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(arguments[2])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveTransferDestination`](IT-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoresolvetransferdestination): `ResolveTransferDestination(arguments[4], true)`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -2097,11 +1410,11 @@ case "masspricemove":
 **Risultato:** `void` / `Unit`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-6#helper-67208c850e822939).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MassPriceMove`](IT-Runtime-Helpers-3#helper-3e5bed6dcd51e7e1): `bridge.MassPriceMove(-1, 0, 0, 0, -1, -1, -1, 0)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](IT-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[2])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveTransferDestination`](IT-Runtime-Helpers-2#helper-2fdb8b9792e2fa57): `ResolveTransferDestination(arguments[4], true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MassPriceMove`](IT-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgemasspricemove): `bridge.MassPriceMove(-1, 0, 0, 0, -1, -1, -1, 0)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](IT-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(arguments[2])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveTransferDestination`](IT-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoresolvetransferdestination): `ResolveTransferDestination(arguments[4], true)`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -2134,201 +1447,72 @@ case "masspricemove":
 <a name="uo-sell"></a>
 ## UO.Sell
 
-[Українська](UO-Topic-shops-vendors#uosell) · [Русский](RU-UO-Topic-shops-vendors#uosell) · [English](EN-UO-Topic-shops-vendors#uosell) · [Deutsch](DE-UO-Topic-shops-vendors#uosell) · [Français](FR-UO-Topic-shops-vendors#uosell) · [Italiano](IT-UO-Topic-shops-vendors#uosell) · [Español](ES-UO-Topic-shops-vendors#uosell) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uosell) · [日本語](JA-UO-Topic-shops-vendors#uosell) · [한국어](KO-UO-Topic-shops-vendors#uosell)
+[Українська](UO-Topic-shops-vendors#uosell) · [English](EN-UO-Topic-shops-vendors#uosell) · [Русский](RU-UO-Topic-shops-vendors#uosell) · [Deutsch](DE-UO-Topic-shops-vendors#uosell) · [Français](FR-UO-Topic-shops-vendors#uosell) · [Italiano](IT-UO-Topic-shops-vendors#uosell) · [Español](ES-UO-Topic-shops-vendors#uosell) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uosell) · [日本語](JA-UO-Topic-shops-vendors#uosell) · [한국어](KO-UO-Topic-shops-vendors#uosell)
 
-<a name="uo-sell-firme-c"></a>
 ### Firme C#
 
 ```csharp
-void UO.Sell(object? @type);
-void UO.Sell(object? @type, object? color);
-void UO.Sell(object? @type, object? color, object? quantity);
+void UO.Sell(object? type);
+void UO.Sell(object? type, object? color);
+void UO.Sell(object? type, object? color, object? quantity);
 ```
 
-Crea, aggiorna o elimina una regola di vendita automatica nell'elenco predefinito principale dell'attuale profilo Bad Newbie. Il comando configura l'elaborazione futura dell'offerta del venditore NPC; non dice compra/vendi, non apre un negozio e non conferma la transazione. Procedura completa: [elenchi dei negozi](IT-Shop-Lists).
+### Scopo
 
-<a name="uo-sell-parametri"></a>
+Crea, aggiorna o elimina una regola nell’elenco default di questa esecuzione. Una nuova regola è abilitata, ma un elenco disabilitato non viene abilitato automaticamente. Il profilo grafico non cambia.
+
 ### Parametri
 
-- `type` - Prodotto grafico 0..65535: ad esempio 0x0F7A - Black Pearl, 0x0F51 - pugnale. Questo non è il serial del venditore/oggetto e non il body del personaggio. Un numero negativo o un numero maggiore di 65535 viene rifiutato. Qui 0xFFFF è uno specifico graphic, non una maschera di tutti i beni.
-- `color` — Tonalità prodotto: numero negativo o 0xFFFF — qualsiasi; 0 - solo articoli non verniciati. Per un hue preciso utilizzare 0..65534. Non utilizzare colori al di fuori di questo intervallo: un valore positivo viene convertito in ushort. L'impostazione predefinita è 1.
-- `quantity` — Il numero di UNITÀ di merce per offerta di negozio ricevuta, non il numero di pile e non il saldo desiderato nello zaino. Il positivo è limitato a 65535. 0/negative rimuove la regola di corrispondenza type+color da Default; non è “l’intera quantità”. L'impostazione predefinita è 1.
+- `type` / `itemType` — Grafica/tipo esatto dell’oggetto, 0…65535, non il serial.
+- `color` / `itemColor` — -1 o 65535 indica ogni colore;0 indica senza tinta. Per un colore esatto usare 0…65534.
+- `quantity` — Limite positivo di unità per offerta, massimo 65535. Zero o valori negativi eliminano la regola, diversamente da Amount=0 nel DTO tipizzato. Non è una scorta desiderata nello zaino.
 
-<a name="uo-sell-valore-restituito"></a>
+Valore iniziale: `color=-1`, `quantity=1`.
+
 ### Valore restituito
 
-void - nessun valore. Chiamata su una linea separata, senza risultato var = e senza se. La fine della chiamata significa la fine della configurazione, non una transazione riuscita. Se non è presente alcun profilo o non è valido graphic la regola non viene creata; Non esiste un risultato numerico dell'errore. Controlla la transazione effettiva in base al contenuto dello zaino, dell'oro e della risposta del server.
+`void`. La lettura consulta solo lo stato. La scrittura configura le successive azioni pertinenti e non conferma risultati del server.
 
-<a name="uo-sell-comportamento"></a>
-### Comportamento
+### Ambito
 
-- Sell accetta argomenti da 1 a 3; manca a destra colore=-1, quantità=1.
-- La chiave della regola è graphic e la maschera hue in Default. La chiamata ripetuta sostituisce la quantità e gli altri campi di questa regola; non aggiunge un altro limite al precedente. Senza prezzo/nome, le precedenti restrizioni su questi campi vengono rimosse.
-- Regola nuova/aggiornata Abilitata=true. Il cambio generale di acquisto/vendita viene impostato in base alla presenza di regole e il profilo viene salvato. La stessa lista Default disabilitata non viene abilitata automaticamente: sia la modalità generale che la lista devono essere abilitate nelle impostazioni. Gli altri elenchi nominati non vengono modificati.
-- La lavorazione inizia quando arriva una lista di merci. Il limite viene speso in totale tra le righe corrispondenti a una regola. Per ciascuna posizione viene utilizzata la prima regola corrispondente abilitata. La riapertura del negozio dà una nuova offerta e un nuovo limite mentre la regola è attiva.
-- Funziona al massimo con Bad Newbie; in Classic questa automazione è disabilitata. Non sostituire nei parametri il nome NPC o il nome della lista salvata. [AutoBuyEx](IT-UO-Topic-shops-vendors#uoautobuyex) aggiunge filtri prezzo/nome al momento dell'acquisto; [ClearShopList](IT-UO-Topic-shops-vendors#uoclearshoplist) resetta completamente entrambe le automazioni.
+L’impostazione appartiene all’esecuzione corrente dello script. Ogni nuovo avvio copia una volta i valori indipendenti del motore/chat, non il Profile grafico. Il setter dello script non cambia la GUI o gli altri script già avviati. Oggetti con nome, tipi, gruppi di equipaggiamento, elenchi Ignore e valori globali mantengono intenzionalmente il proprio ambito condiviso documentato.
 
-<a name="uo-sell-script-c-autonomi"></a>
-### Script C# autonomi
+Un comando isolato della chat modifica il contesto persistente del motore. I comandi successivi leggono quel valore e le nuove esecuzioni lo copiano; quelle già attive mantengono i propri valori. L’automazione della chat ha un controller autonomo che continua dopo il ritorno del comando. L’automazione della GUI usa impostazioni separate.
 
-Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+### Comportamento reale
 
-<a name="uo-sell-esempio-semplice"></a>
-#### Esempio semplice
+Il controller gestisce una vera offerta del venditore ricevuta dal server, applica limiti di quantità/prezzo e invia richieste di acquisto/vendita. La lettura non apre il commercio. Il ritardo è pianificato dopo la richiesta, non è Wait e non cambia una scadenza esistente. L’automazione dello script termina quando l’esecuzione finisce o viene fermata con Stop. Mantenere attiva l’esecuzione per le azioni desiderate; uno script che imposta soltanto regole e termina non lascia un controller in background.
 
-Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+L’automazione dello script opera durante la sua esecuzione; il termine o Stop rimuove il controller. Nell’esempio 5000 è l’attesa in millisecondi durante cui aprire manualmente l’offerta del PNG desiderato. Configurare una regola non apre il negozio e non conferma una transazione.
 
-Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+Si applicano le regole di tutti gli elenchi abilitati (`Enabled=true`), indipendentemente dall’elenco aperto nell’editor grafico. L’elenco `default` viene mantenuto; i riferimenti mancanti vengono recuperati come elenchi disabilitati.
 
-```csharp
-UO.Print("Calling UO.Sell");
-UO.Sell(0x0F51);
-```
+Vedere [stato di esecuzione e impostazioni di gioco](IT-Script-Gameplay-Settings).
 
-<a name="uo-sell-1-consenti-la-vendita-di-un-pugnale---sceneggiatura-diretta"></a>
-#### 1. Consenti la vendita di un pugnale - sceneggiatura diretta
+### Esempi autonomi
 
-**Parametri e flusso di esecuzione:**
-
-- 0x0F51 - graphic pugnale, qualsiasi hue, 1 - uno per frase. Il team non seleziona un serial specifico e non verifica l'utilità/valore dell'oggetto. Seleziona l'esatto type/colore del tuo articolo.
+Sostituire serial e nomi dimostrativi prima dell’esecuzione. Ogni blocco è un file `.csx` completo e autonomo, senza involucri nascosti.
 
 ```csharp
 UO.Sell(0x0F51);
+UO.Wait(5000);
 ```
-
-<a name="uo-sell-2-vendere-solo-una-veste-di-un-certo-colore-è-una-funzione-del-copione"></a>
-#### 2. Vendere solo una veste di un certo colore è una funzione del copione
-
-**Parametri e flusso di esecuzione:**
-
-- 0x1F03 è un esempio di una veste standard graphic, 0x0044 è un esempio di hue. Sostituiscili entrambi con il tuo prodotto. 5 — unità, non prezzo; i parametri prezzo minimo e nome Sell/AutoSell non sono accettati. Il server deve includere l'articolo nell'offerta di vendita.
 
 ```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.Sell(0x1F03, 0x0044, 5);
-    return null;
-}
+UO.Sell(0x0F51, -1, 3);
+UO.Wait(5000);
+UO.Sell(0x0F51, -1, 0);
 ```
 
-<a name="uo-sell-3-disabilita-due-tipi-di-vendite-prima-di-andare-a-npc---classe-di-script"></a>
-#### 3. Disabilita due tipi di vendite prima di andare a NPC - classe di script
+### Nella chat
 
-**Parametri e flusso di esecuzione:**
+Usare il prefisso corrente della chat, inizialmente `,`. Separare gli argomenti con spazi. La lettura stampa il valore; la scrittura non stampa un risultato. Bool accetta `true`/`false` o `1`/`0`. Racchiudere tra virgolette le stringhe con spazi e l’intero argomento JSON. C# e chat usano lo stesso registro nativo.
 
-- Il nome della procedura è arbitrario; itemType e hue sono i suoi parametri. Vengono mantenute altre regole, acquisti ed elenchi con nomi personalizzati. Se anche un'altra lista abilitata vende questi articoli, disabilita la regola corrispondente in essa tramite le impostazioni.
-
-<a name="uo-sell-elenchi-shop--elenchi-di-acquisto-e-vendita"></a>
-### Elenchi Shop / Elenchi di acquisto e vendita
-
-[Shop liste / Liste di acquisto e vendita](IT-Shop-Lists)
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        RemoveSaleRule(0x0F51, -1);
-        RemoveSaleRule(0x1F03, 0x0044);
-        return null;
-    }
-
-    void RemoveSaleRule(dynamic itemType, dynamic hue)
-    {
-        UO.Sell(itemType, hue, 0);
-    }
-}
+```text
+,Sell 0x0F51 -1 3
 ```
 
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-sell-implementazione-del-comando"></a>
-### Implementazione del comando
-
-C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
-
-<a name="uo-sell-uoselltype--uosellany"></a>
-#### `UO.Sell(type)` — `UO.Sell(Any)`
-
-**Parametri:** `type` (Any)
-
-**Risultato:** `void` / `Unit`.
-
-**Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-A#helper-a6a019538844062c).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoSellRule`](IT-Runtime-Helpers-D#helper-d55f5268ccb2cbd3): `bridge.SetAutoSellRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](IT-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
-
-Codice interno di implementazione; non è uno script autonomo.
-
-```csharp INTERNALIMPLEMENTATION
-case "sell":
-
-                    bridge.SetAutoSellRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1);
-
-                    break;
-```
-
-<a name="uo-sell-uoselltype-color--uosellanyany"></a>
-#### `UO.Sell(type, color)` — `UO.Sell(Any,Any)`
-
-**Parametri:** `type` (Any), `color` (Any)
-
-**Risultato:** `void` / `Unit`.
-
-**Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-A#helper-a6a019538844062c).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoSellRule`](IT-Runtime-Helpers-D#helper-d55f5268ccb2cbd3): `bridge.SetAutoSellRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](IT-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
-
-Codice interno di implementazione; non è uno script autonomo.
-
-```csharp INTERNALIMPLEMENTATION
-case "sell":
-
-                    bridge.SetAutoSellRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1);
-
-                    break;
-```
-
-<a name="uo-sell-uoselltype-color-quantity--uosellanyanyany"></a>
-#### `UO.Sell(type, color, quantity)` — `UO.Sell(Any,Any,Any)`
-
-**Parametri:** `type` (Any), `color` (Any), `quantity` (Any)
-
-**Risultato:** `void` / `Unit`.
-
-**Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-A#helper-a6a019538844062c).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoSellRule`](IT-Runtime-Helpers-D#helper-d55f5268ccb2cbd3): `bridge.SetAutoSellRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](IT-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
-
-Codice interno di implementazione; non è uno script autonomo.
-
-```csharp INTERNALIMPLEMENTATION
-case "sell":
-
-                    bridge.SetAutoSellRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1);
-
-                    break;
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+[Acquisto e vendita: proprietari delle regole e offerte del venditore](IT-Shop-Lists)
 
 ---
 
@@ -2530,9 +1714,9 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `void` / `Unit`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.SendShopReply`](IT-Runtime-Helpers-A#helper-ac096816286b3ce8).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SendShopReply`](IT-Runtime-Helpers-F#helper-f2ddd7d7cdb30875): `bridge.SendShopReply(reply.ToString())`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](IT-Runtime-Helpers-6#helper-62aab63838058ca3): `reply.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.SendShopReply`](IT-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuosendshopreply).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SendShopReply`](IT-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgesendshopreply): `bridge.SendShopReply(reply.ToString())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](IT-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `reply.ToString()`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -2547,318 +1731,130 @@ public void SendShopReply(InjectionValue reply) => bridge.SendShopReply(reply.To
 <a name="uo-setautobuydelay"></a>
 ## UO.SetAutoBuyDelay
 
-[Українська](UO-Topic-shops-vendors#uosetautobuydelay) · [Русский](RU-UO-Topic-shops-vendors#uosetautobuydelay) · [English](EN-UO-Topic-shops-vendors#uosetautobuydelay) · [Deutsch](DE-UO-Topic-shops-vendors#uosetautobuydelay) · [Français](FR-UO-Topic-shops-vendors#uosetautobuydelay) · [Italiano](IT-UO-Topic-shops-vendors#uosetautobuydelay) · [Español](ES-UO-Topic-shops-vendors#uosetautobuydelay) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uosetautobuydelay) · [日本語](JA-UO-Topic-shops-vendors#uosetautobuydelay) · [한국어](KO-UO-Topic-shops-vendors#uosetautobuydelay)
+[Українська](UO-Topic-shops-vendors#uosetautobuydelay) · [English](EN-UO-Topic-shops-vendors#uosetautobuydelay) · [Русский](RU-UO-Topic-shops-vendors#uosetautobuydelay) · [Deutsch](DE-UO-Topic-shops-vendors#uosetautobuydelay) · [Français](FR-UO-Topic-shops-vendors#uosetautobuydelay) · [Italiano](IT-UO-Topic-shops-vendors#uosetautobuydelay) · [Español](ES-UO-Topic-shops-vendors#uosetautobuydelay) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uosetautobuydelay) · [日本語](JA-UO-Topic-shops-vendors#uosetautobuydelay) · [한국어](KO-UO-Topic-shops-vendors#uosetautobuydelay)
 
-<a name="uo-setautobuydelay-firme-c"></a>
 ### Firme C#
 
 ```csharp
 void UO.SetAutoBuyDelay(object? value);
 ```
 
-Imposta il ritardo di acquisto automatico e salva il profilo corrente.
+### Scopo
 
-<a name="uo-setautobuydelay-parametri"></a>
+ritardo degli acquisti automatici.
+
 ### Parametri
 
-- `value` — Numero richiesto di millisecondi. Un valore negativo è limitato a 0, un valore maggiore di 65535 è limitato al numero 65535. 0 disabilita il ritardo aggiuntivo, ma non disabilita il trading automatico stesso.
+`value` — ritardo degli acquisti automatici. millisecondi. `0…65535`.
 
-<a name="uo-setautobuydelay-valore-restituito"></a>
 ### Valore restituito
 
-void: nessun valore restituito. Chiama come una linea separata, quindi usa GetAutoBuyDelay() per leggere l'impostazione effettiva. Se non è presente alcun profilo, il setter non salva nulla; getter in questo stato fornisce lo standard 3 ms.
+`void`.
 
-<a name="uo-setautobuydelay-comportamento"></a>
-### Comportamento
+Valore iniziale: `3`.
 
-- L'impostazione è generale per il profilo corrente: le modifiche in un altro script o UI saranno visibili la prossima volta che lo leggerai. Zero è un'impostazione valida, non un segno di dati mancanti e non un motivo per ripristinare la vecchia cache degli script.
-- Il valore predefinito è 3 ms. Dopo aver inviato un'operazione automatica, il gestore imposta l'ora per la successiva operazione consentita. Gli elenchi fornitori arrivati ​​prima non vengono elaborati da questo passaggio; getter non attiva un'attesa e non invia un acquisto/vendita.
-- Questo non è un ritardo di MassMove, Drag/Drop o trading manuale. Il nuovo valore viene applicato quando si pianifica il ritardo successivo; il momento già assegnato non viene ricalcolato.
-- In un normale host client, questi dati di stato vengono presi dal gestore GetPersistentState e sono comuni a script/chat/macro dello stesso mondo/profilo e non appartengono a uno script. Un altro processo o un InjectionRuntimeState apparentemente separato ha uno stato diverso. Caricare/cancellare un profilo può sostituirlo; salvati serial vengono ancora confrontati con il mondo caricato.
+### Ambito
 
-<a name="uo-setautobuydelay-script-c-autonomi"></a>
-### Script C# autonomi
+L’impostazione appartiene all’esecuzione corrente dello script. Ogni nuovo avvio copia una volta i valori indipendenti del motore/chat, non il Profile grafico. Il setter dello script non cambia la GUI o gli altri script già avviati. Oggetti con nome, tipi, gruppi di equipaggiamento, elenchi Ignore e valori globali mantengono intenzionalmente il proprio ambito condiviso documentato.
 
-Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+Un comando isolato della chat modifica il contesto persistente del motore. I comandi successivi leggono quel valore e le nuove esecuzioni lo copiano; quelle già attive mantengono i propri valori. L’automazione della chat ha un controller autonomo che continua dopo il ritorno del comando. L’automazione della GUI usa impostazioni separate.
 
-<a name="uo-setautobuydelay-esempio-semplice"></a>
-#### Esempio semplice
+### Comportamento reale
 
-Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+`owner gameplay settings → BackNewbieAutomationManager per-owner deadline`.
 
-Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+Il controller gestisce una vera offerta del venditore ricevuta dal server, applica limiti di quantità/prezzo e invia richieste di acquisto/vendita. La lettura non apre il commercio. Il ritardo è pianificato dopo la richiesta, non è Wait e non cambia una scadenza esistente. L’automazione dello script termina quando l’esecuzione finisce o viene fermata con Stop. Mantenere attiva l’esecuzione per le azioni desiderate; uno script che imposta soltanto regole e termina non lascia un controller in background.
 
-```csharp
-UO.Print("Calling UO.SetAutoBuyDelay");
-UO.SetAutoBuyDelay(350);
-```
+Vedere [stato di esecuzione e impostazioni di gioco](IT-Script-Gameplay-Settings).
 
-<a name="uo-setautobuydelay-1-imposta-lintervallo-350-ms---script-diretto"></a>
-#### 1. Imposta l'intervallo 350 ms - script diretto
+### Esempi autonomi
 
-**Parametri e flusso di esecuzione:**
-
-- Valore=350 — millisecondi tra le operazioni automatiche consentite.
-- L'impostazione viene salvata nel profilo corrente ed è visibile ad altri script.
+Sostituire serial e nomi dimostrativi prima dell’esecuzione. Ogni blocco è un file `.csx` completo e autonomo, senza involucri nascosti.
 
 ```csharp
-UO.SetAutoBuyDelay(350);
-UO.Print(Convert.ToString(UO.GetAutoBuyDelay()));
+int delay = Convert.ToInt32(UO.GetAutoBuyDelay());
+UO.Print("Delay ms: " + delay);
 ```
-
-<a name="uo-setautobuydelay-2-rimuovere-ulteriore-ritardo---funzione-script"></a>
-#### 2. Rimuovere ulteriore ritardo - funzione script
-
-**Parametri e flusso di esecuzione:**
-
-- Valore=0 ha un significato indipendente; non viene sostituito dal precedente valore diverso da zero.
-- Cambia solo il ritardo. Le regole, gli elenchi e il cambio automatico generale del trading vengono impostati separatamente.
 
 ```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.SetAutoBuyDelay(0);
-    var actual = UO.GetAutoBuyDelay();
-    if (Truth(actual == 0))
-    {
-        UO.Print("Delay disabled");
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+UO.SetAutoBuyDelay(70000);
+UO.Print("Clamped ms: " + UO.GetAutoBuyDelay());
+UO.SetAutoBuyDelay(0);
+UO.Print("No extra delay: " + UO.GetAutoBuyDelay());
 ```
 
-<a name="uo-setautobuydelay-3-applica-valore-calcolato---classe-script"></a>
-#### 3. Applica valore calcolato - Classe script
+### Nella chat
 
-**Parametri e flusso di esecuzione:**
+Usare il prefisso corrente della chat, inizialmente `,`. Separare gli argomenti con spazi. La lettura stampa il valore; la scrittura non stampa un risultato. Bool accetta `true`/`false` o `1`/`0`. Racchiudere tra virgolette le stringhe con spazi e l’intero argomento JSON. C# e chat usano lo stesso registro nativo.
 
-- richiesto=70000 supera il massimo. applicato legge il profilo dopo le restrizioni del setter.
-- Quando il profilo viene caricato, il risultato sarà 65535. Per ripristinare il ritardo standard, chiama esplicitamente il setter con 3.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        var requested = 70000;
-        UO.SetAutoBuyDelay(requested);
-        var applied = UO.GetAutoBuyDelay();
-        UO.Print("Requested: " + Convert.ToString(requested));
-        UO.Print("Applied: " + Convert.ToString(applied));
-        return null;
-    }
-}
+```text
+,SetAutoBuyDelay 0
 ```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-setautobuydelay-implementazione-del-comando"></a>
-### Implementazione del comando
-
-C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
-
-<a name="uo-setautobuydelay-uosetautobuydelayvalue--uosetautobuydelayany"></a>
-#### `UO.SetAutoBuyDelay(value)` — `UO.SetAutoBuyDelay(Any)`
-
-**Parametri:** `value` (Any)
-
-**Risultato:** `void` / `Unit`.
-
-**Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-F#helper-f164857b005353fc).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoBuyDelay`](IT-Runtime-Helpers-9#helper-96e0e556261c7083): `bridge.SetAutoBuyDelay(state.AutoBuyDelay)`.
-
-Codice interno di implementazione; non è uno script autonomo.
-
-```csharp INTERNALIMPLEMENTATION
-case "setautobuydelay":
-
-                    state.AutoBuyDelay = Math.Max(0, Arg(0));
-
-                    bridge.SetAutoBuyDelay(state.AutoBuyDelay);
-
-                    return InjectionValue.Unit;
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
 <a name="uo-setautoselldelay"></a>
 ## UO.SetAutoSellDelay
 
-[Українська](UO-Topic-shops-vendors#uosetautoselldelay) · [Русский](RU-UO-Topic-shops-vendors#uosetautoselldelay) · [English](EN-UO-Topic-shops-vendors#uosetautoselldelay) · [Deutsch](DE-UO-Topic-shops-vendors#uosetautoselldelay) · [Français](FR-UO-Topic-shops-vendors#uosetautoselldelay) · [Italiano](IT-UO-Topic-shops-vendors#uosetautoselldelay) · [Español](ES-UO-Topic-shops-vendors#uosetautoselldelay) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uosetautoselldelay) · [日本語](JA-UO-Topic-shops-vendors#uosetautoselldelay) · [한국어](KO-UO-Topic-shops-vendors#uosetautoselldelay)
+[Українська](UO-Topic-shops-vendors#uosetautoselldelay) · [English](EN-UO-Topic-shops-vendors#uosetautoselldelay) · [Русский](RU-UO-Topic-shops-vendors#uosetautoselldelay) · [Deutsch](DE-UO-Topic-shops-vendors#uosetautoselldelay) · [Français](FR-UO-Topic-shops-vendors#uosetautoselldelay) · [Italiano](IT-UO-Topic-shops-vendors#uosetautoselldelay) · [Español](ES-UO-Topic-shops-vendors#uosetautoselldelay) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uosetautoselldelay) · [日本語](JA-UO-Topic-shops-vendors#uosetautoselldelay) · [한국어](KO-UO-Topic-shops-vendors#uosetautoselldelay)
 
-<a name="uo-setautoselldelay-firme-c"></a>
 ### Firme C#
 
 ```csharp
 void UO.SetAutoSellDelay(object? value);
 ```
 
-Imposta il ritardo della vendita automatica e salva il profilo corrente.
+### Scopo
 
-<a name="uo-setautoselldelay-parametri"></a>
+ritardo delle vendite automatiche.
+
 ### Parametri
 
-- `value` — Numero richiesto di millisecondi. Un valore negativo è limitato a 0, un valore maggiore di 65535 è limitato al numero 65535. 0 disabilita il ritardo aggiuntivo, ma non disabilita il trading automatico stesso.
+`value` — ritardo delle vendite automatiche. millisecondi. `0…65535`.
 
-<a name="uo-setautoselldelay-valore-restituito"></a>
 ### Valore restituito
 
-void: nessun valore restituito. Chiama come una linea separata, quindi usa GetAutoSellDelay() per leggere l'impostazione effettiva. Se non è presente alcun profilo, il setter non salva nulla; getter in questo stato fornisce lo standard 3 ms.
+`void`.
 
-<a name="uo-setautoselldelay-comportamento"></a>
-### Comportamento
+Valore iniziale: `3`.
 
-- L'impostazione è generale per il profilo corrente: le modifiche in un altro script o UI saranno visibili la prossima volta che lo leggerai. Zero è un'impostazione valida, non un segno di dati mancanti e non un motivo per ripristinare la vecchia cache degli script.
-- Il valore predefinito è 3 ms. Dopo aver inviato un'operazione automatica, il gestore imposta l'ora per la successiva operazione consentita. Gli elenchi fornitori arrivati ​​prima non vengono elaborati da questo passaggio; getter non attiva un'attesa e non invia un acquisto/vendita.
-- Questo non è un ritardo di MassMove, Drag/Drop o trading manuale. Il nuovo valore viene applicato quando si pianifica il ritardo successivo; il momento già assegnato non viene ricalcolato.
-- In un normale host client, questi dati di stato vengono presi dal gestore GetPersistentState e sono comuni a script/chat/macro dello stesso mondo/profilo e non appartengono a uno script. Un altro processo o un InjectionRuntimeState apparentemente separato ha uno stato diverso. Caricare/cancellare un profilo può sostituirlo; salvati serial vengono ancora confrontati con il mondo caricato.
+### Ambito
 
-<a name="uo-setautoselldelay-script-c-autonomi"></a>
-### Script C# autonomi
+L’impostazione appartiene all’esecuzione corrente dello script. Ogni nuovo avvio copia una volta i valori indipendenti del motore/chat, non il Profile grafico. Il setter dello script non cambia la GUI o gli altri script già avviati. Oggetti con nome, tipi, gruppi di equipaggiamento, elenchi Ignore e valori globali mantengono intenzionalmente il proprio ambito condiviso documentato.
 
-Ogni esempio può essere salvato come file separato `.csx` ed eseguito in IDE. Le funzioni oggetto `UO` e attesa forniscono l'host della sessione di gioco corrente. Sostituisci i nomi, le coordinate e gli indirizzi demo serial con i tuoi.
+Un comando isolato della chat modifica il contesto persistente del motore. I comandi successivi leggono quel valore e le nuove esecuzioni lo copiano; quelle già attive mantengono i propri valori. L’automazione della chat ha un controller autonomo che continua dopo il ritorno del comando. L’automazione della GUI usa impostazioni separate.
 
-<a name="uo-setautoselldelay-esempio-semplice"></a>
-#### Esempio semplice
+### Comportamento reale
 
-Esegui questo codice in un file `.csx` separato. Gli argomenti sono visibili nella chiamata; sostituisci nomi, serial e indirizzi di esempio con i tuoi.
+`owner gameplay settings → BackNewbieAutomationManager per-owner deadline`.
 
-Il comando è un’istruzione separata. Il messaggio precedente indica l’inizio della chiamata e non conferma un’azione del server.
+Il controller gestisce una vera offerta del venditore ricevuta dal server, applica limiti di quantità/prezzo e invia richieste di acquisto/vendita. La lettura non apre il commercio. Il ritardo è pianificato dopo la richiesta, non è Wait e non cambia una scadenza esistente. L’automazione dello script termina quando l’esecuzione finisce o viene fermata con Stop. Mantenere attiva l’esecuzione per le azioni desiderate; uno script che imposta soltanto regole e termina non lascia un controller in background.
 
-```csharp
-UO.Print("Calling UO.SetAutoSellDelay");
-UO.SetAutoSellDelay(350);
-```
+Vedere [stato di esecuzione e impostazioni di gioco](IT-Script-Gameplay-Settings).
 
-<a name="uo-setautoselldelay-1-imposta-lintervallo-350-ms---script-diretto"></a>
-#### 1. Imposta l'intervallo 350 ms - script diretto
+### Esempi autonomi
 
-**Parametri e flusso di esecuzione:**
-
-- Valore=350 — millisecondi tra le operazioni automatiche consentite.
-- L'impostazione viene salvata nel profilo corrente ed è visibile ad altri script.
+Sostituire serial e nomi dimostrativi prima dell’esecuzione. Ogni blocco è un file `.csx` completo e autonomo, senza involucri nascosti.
 
 ```csharp
-UO.SetAutoSellDelay(350);
-UO.Print(Convert.ToString(UO.GetAutoSellDelay()));
+int delay = Convert.ToInt32(UO.GetAutoSellDelay());
+UO.Print("Delay ms: " + delay);
 ```
-
-<a name="uo-setautoselldelay-2-rimuovere-ulteriore-ritardo---funzione-script"></a>
-#### 2. Rimuovere ulteriore ritardo - funzione script
-
-**Parametri e flusso di esecuzione:**
-
-- Valore=0 ha un significato indipendente; non viene sostituito dal precedente valore diverso da zero.
-- Cambia solo il ritardo. Le regole, gli elenchi e il cambio automatico generale del trading vengono impostati separatamente.
 
 ```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.SetAutoSellDelay(0);
-    var actual = UO.GetAutoSellDelay();
-    if (Truth(actual == 0))
-    {
-        UO.Print("Delay disabled");
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+UO.SetAutoSellDelay(70000);
+UO.Print("Clamped ms: " + UO.GetAutoSellDelay());
+UO.SetAutoSellDelay(0);
+UO.Print("No extra delay: " + UO.GetAutoSellDelay());
 ```
 
-<a name="uo-setautoselldelay-3-applica-valore-calcolato---classe-script"></a>
-#### 3. Applica valore calcolato - Classe script
+### Nella chat
 
-**Parametri e flusso di esecuzione:**
+Usare il prefisso corrente della chat, inizialmente `,`. Separare gli argomenti con spazi. La lettura stampa il valore; la scrittura non stampa un risultato. Bool accetta `true`/`false` o `1`/`0`. Racchiudere tra virgolette le stringhe con spazi e l’intero argomento JSON. C# e chat usano lo stesso registro nativo.
 
-- richiesto=70000 supera il massimo. applicato legge il profilo dopo le restrizioni del setter.
-- Quando il profilo viene caricato, il risultato sarà 65535. Per ripristinare il ritardo standard, chiama esplicitamente il setter con 3.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        var requested = 70000;
-        UO.SetAutoSellDelay(requested);
-        var applied = UO.GetAutoSellDelay();
-        UO.Print("Requested: " + Convert.ToString(requested));
-        UO.Print("Applied: " + Convert.ToString(applied));
-        return null;
-    }
-}
+```text
+,SetAutoSellDelay 0
 ```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-setautoselldelay-implementazione-del-comando"></a>
-### Implementazione del comando
-
-C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag numerici con 0; usare bool solo se la firma restituisce bool.
-
-<a name="uo-setautoselldelay-uosetautoselldelayvalue--uosetautoselldelayany"></a>
-#### `UO.SetAutoSellDelay(value)` — `UO.SetAutoSellDelay(Any)`
-
-**Parametri:** `value` (Any)
-
-**Risultato:** `void` / `Unit`.
-
-**Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-E#helper-e262adfdf2cca49b).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoSellDelay`](IT-Runtime-Helpers-3#helper-37b931df20630f69): `bridge.SetAutoSellDelay(state.AutoSellDelay)`.
-
-Codice interno di implementazione; non è uno script autonomo.
-
-```csharp INTERNALIMPLEMENTATION
-case "setautoselldelay":
-
-                    state.AutoSellDelay = Math.Max(0, Arg(0));
-
-                    bridge.SetAutoSellDelay(state.AutoSellDelay);
-
-                    return InjectionValue.Unit;
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2986,9 +1982,9 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `void` / `Unit`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-4#helper-4d33b58c3cd2975f).
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](IT-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(string.Join(" | ", bridge.GetShopList()))`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetShopList`](IT-Runtime-Helpers-B#helper-b861abcc841afd40): `bridge.GetShopList()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-2).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](IT-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosystemmessage): `SystemMessage(string.Join(" | ", bridge.GetShopList()))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetShopList`](IT-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetshoplist): `bridge.GetShopList()`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -3132,12 +2128,12 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `void` / `Unit`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-3#helper-33895f859f1c4a3d).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AddMenuHook`](IT-Runtime-Helpers-6#helper-62800ff204dc86e1): `bridge.AddMenuHook(Text(0), Text(1), true)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](IT-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](IT-Runtime-Helpers-7#helper-712e0fa86f80746d): `bridge.UseObject(Arg(0, bridge.LastTarget))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](IT-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](IT-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AddMenuHook`](IT-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgeaddmenuhook): `bridge.AddMenuHook(Text(0), Text(1), true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](IT-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliastext): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](IT-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgeuseobject): `bridge.UseObject(Arg(0, bridge.LastTarget))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](IT-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliasarg): `Arg(0, bridge.LastTarget)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](IT-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgelasttarget): `bridge.LastTarget`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -3159,12 +2155,12 @@ case "vendormenu":
 **Risultato:** `void` / `Unit`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-3#helper-33895f859f1c4a3d).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AddMenuHook`](IT-Runtime-Helpers-6#helper-62800ff204dc86e1): `bridge.AddMenuHook(Text(0), Text(1), true)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](IT-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](IT-Runtime-Helpers-7#helper-712e0fa86f80746d): `bridge.UseObject(Arg(0, bridge.LastTarget))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](IT-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](IT-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AddMenuHook`](IT-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgeaddmenuhook): `bridge.AddMenuHook(Text(0), Text(1), true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](IT-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliastext): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](IT-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgeuseobject): `bridge.UseObject(Arg(0, bridge.LastTarget))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](IT-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliasarg): `Arg(0, bridge.LastTarget)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](IT-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgelasttarget): `bridge.LastTarget`.
 
 Codice interno di implementazione; non è uno script autonomo.
 

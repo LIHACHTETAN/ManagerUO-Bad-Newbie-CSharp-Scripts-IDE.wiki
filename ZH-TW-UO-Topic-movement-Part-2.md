@@ -230,8 +230,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [NewMoveXY]`](ZH-TW-Runtime-Helpers-D#helper-dccedb2ab265720d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`](ZH-TW-Runtime-Helpers-A#helper-a4e473d71697583a): `CompactNewMoveXY(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [NewMoveXY]`](ZH-TW-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoregister-newmovexy).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuocompactnewmovexy): `CompactNewMoveXY(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -249,8 +249,8 @@ values => new InjectionValue(CompactNewMoveXY(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [NewMoveXY]`](ZH-TW-Runtime-Helpers-D#helper-dccedb2ab265720d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`](ZH-TW-Runtime-Helpers-A#helper-a4e473d71697583a): `CompactNewMoveXY(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [NewMoveXY]`](ZH-TW-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoregister-newmovexy).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuocompactnewmovexy): `CompactNewMoveXY(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -268,8 +268,8 @@ values => new InjectionValue(CompactNewMoveXY(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [NewMoveXY]`](ZH-TW-Runtime-Helpers-D#helper-dccedb2ab265720d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`](ZH-TW-Runtime-Helpers-A#helper-a4e473d71697583a): `CompactNewMoveXY(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [NewMoveXY]`](ZH-TW-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoregister-newmovexy).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuocompactnewmovexy): `CompactNewMoveXY(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -287,8 +287,8 @@ values => new InjectionValue(CompactNewMoveXY(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [NewMoveXY]`](ZH-TW-Runtime-Helpers-D#helper-dccedb2ab265720d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`](ZH-TW-Runtime-Helpers-A#helper-a4e473d71697583a): `CompactNewMoveXY(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [NewMoveXY]`](ZH-TW-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoregister-newmovexy).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuocompactnewmovexy): `CompactNewMoveXY(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -306,8 +306,8 @@ values => new InjectionValue(CompactNewMoveXY(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [NewMoveXY]`](ZH-TW-Runtime-Helpers-D#helper-dccedb2ab265720d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`](ZH-TW-Runtime-Helpers-A#helper-a4e473d71697583a): `CompactNewMoveXY(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [NewMoveXY]`](ZH-TW-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoregister-newmovexy).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuocompactnewmovexy): `CompactNewMoveXY(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -325,8 +325,8 @@ values => new InjectionValue(CompactNewMoveXY(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [NewMoveXY]`](ZH-TW-Runtime-Helpers-D#helper-dccedb2ab265720d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`](ZH-TW-Runtime-Helpers-A#helper-a4e473d71697583a): `CompactNewMoveXY(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [NewMoveXY]`](ZH-TW-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoregister-newmovexy).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuocompactnewmovexy): `CompactNewMoveXY(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -344,8 +344,8 @@ values => new InjectionValue(CompactNewMoveXY(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [NewMoveXY]`](ZH-TW-Runtime-Helpers-D#helper-dccedb2ab265720d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`](ZH-TW-Runtime-Helpers-A#helper-a4e473d71697583a): `CompactNewMoveXY(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [NewMoveXY]`](ZH-TW-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoregister-newmovexy).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuocompactnewmovexy): `CompactNewMoveXY(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -363,8 +363,8 @@ values => new InjectionValue(CompactNewMoveXY(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [NewMoveXY]`](ZH-TW-Runtime-Helpers-D#helper-dccedb2ab265720d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`](ZH-TW-Runtime-Helpers-A#helper-a4e473d71697583a): `CompactNewMoveXY(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [NewMoveXY]`](ZH-TW-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoregister-newmovexy).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuocompactnewmovexy): `CompactNewMoveXY(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -382,8 +382,8 @@ values => new InjectionValue(CompactNewMoveXY(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [NewMoveXY]`](ZH-TW-Runtime-Helpers-D#helper-dccedb2ab265720d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`](ZH-TW-Runtime-Helpers-A#helper-a4e473d71697583a): `CompactNewMoveXY(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [NewMoveXY]`](ZH-TW-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoregister-newmovexy).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuocompactnewmovexy): `CompactNewMoveXY(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -526,8 +526,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-C#helper-c0d3da23d94e3998).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenDoor`](ZH-TW-Runtime-Helpers-D#helper-ddf8ee58689cc375): `bridge.OpenDoor()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenDoor`](ZH-TW-Runtime-Helpers-D#classicuogamemanagersclassicuoinjectionapibridgeopendoor): `bridge.OpenDoor()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -546,8 +546,8 @@ PMove 等待尋路與移動完成。XY 形式要求精確 XY，XYZ 也要求指�
 
 [UO.PMove](ZH-TW-API-UO-PMove)
 
+<a name="uo-predicteddirection"></a>
 ## UO.PredictedDirection
-
 [Українська](UO-Topic-movement-Part-2#uopredicteddirection) · [Русский](RU-UO-Topic-movement-Part-2#uopredicteddirection) · [English](EN-UO-Topic-movement-Part-2#uopredicteddirection) · [Deutsch](DE-UO-Topic-movement-Part-2#uopredicteddirection) · [Français](FR-UO-Topic-movement-Part-2#uopredicteddirection) · [Italiano](IT-UO-Topic-movement-Part-2#uopredicteddirection) · [Español](ES-UO-Topic-movement-Part-2#uopredicteddirection) · [繁體中文](ZH-TW-UO-Topic-movement-Part-2#uopredicteddirection) · [日本語](JA-UO-Topic-movement-Part-2#uopredicteddirection) · [한국어](KO-UO-Topic-movement-Part-2#uopredicteddirection)
 
 <a name="uo-predicteddirection-c-簽章"></a>
@@ -702,8 +702,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-7#helper-770d91d53b0686e0).
-- [`InjectionScript.Runtime.InjectionApiUO.ReadPredictedCoordinate`](ZH-TW-Runtime-Helpers-0#helper-02c64c37bac8c5c8): `ReadPredictedCoordinate(3)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-18).
+- [`InjectionScript.Runtime.InjectionApiUO.ReadPredictedCoordinate`](ZH-TW-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoreadpredictedcoordinate): `ReadPredictedCoordinate(3)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -872,8 +872,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-C#helper-cdc90c06e994f906).
-- [`InjectionScript.Runtime.InjectionApiUO.ReadPredictedCoordinate`](ZH-TW-Runtime-Helpers-0#helper-02c64c37bac8c5c8): `ReadPredictedCoordinate(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-13).
+- [`InjectionScript.Runtime.InjectionApiUO.ReadPredictedCoordinate`](ZH-TW-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoreadpredictedcoordinate): `ReadPredictedCoordinate(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1042,8 +1042,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-6#helper-66a58ac13d344457).
-- [`InjectionScript.Runtime.InjectionApiUO.ReadPredictedCoordinate`](ZH-TW-Runtime-Helpers-0#helper-02c64c37bac8c5c8): `ReadPredictedCoordinate(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-13).
+- [`InjectionScript.Runtime.InjectionApiUO.ReadPredictedCoordinate`](ZH-TW-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoreadpredictedcoordinate): `ReadPredictedCoordinate(1)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1212,8 +1212,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-0#helper-02edaf3c1614fe51).
-- [`InjectionScript.Runtime.InjectionApiUO.ReadPredictedCoordinate`](ZH-TW-Runtime-Helpers-0#helper-02c64c37bac8c5c8): `ReadPredictedCoordinate(2)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-22).
+- [`InjectionScript.Runtime.InjectionApiUO.ReadPredictedCoordinate`](ZH-TW-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoreadpredictedcoordinate): `ReadPredictedCoordinate(2)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1257,7 +1257,7 @@ void - 沒有值。使用單獨的線路撥打電話。若要讀取應用的間�
 - 隊伍本身不會開始移動，不會登上坐騎，也不會改變步行/跑步模式。駕駛時選擇模式；客戶端也會考慮伺服器指定的速度模式和航班。
 - 此設定對於該客戶端的移動是通用的：可以透過手動控制、地圖路線和其他腳本來使用。暫時更改，保留先前的值，操作結束後恢復；不要同時從多個程式更改一種模式。
 - 轉身和斜步與正常動作不同。伺服器確認、通訊延遲和障礙可能會增加實際時間。客戶端不會發送一系列加速步驟來彌補遺失的幀。
-- 在常規用戶端主機中，此狀態資料取自GetPersistentState管理器，並且對於同一世界/設定檔的腳本/聊天/巨集是通用的，且不屬於一個腳本。另一個進程或明顯獨立的InjectionRuntimeState具有不同的狀態。載入/清除設定檔可以取代它；已儲存的serial仍然會根據載入的世界進行檢查。
+- 此設定屬於目前這次指令碼執行。新執行只複製一次獨立的引擎／聊天預設值，不會讀取圖形介面的 Profile。指令碼的設定方法不會修改 GUI 或其他已在執行的指令碼。具名物件、型別、裝備組、Ignore 清單及全域值刻意保留各自已記載的共用範圍。 單獨的聊天指令會修改持續存在的引擎環境。後續指令可讀取此值，新執行也會複製；已執行的指令碼維持原值。聊天自動化有自己的控制器，在指令返回後繼續運作；GUI 自動化使用另一份設定。
 
 <a name="uo-setrunmounttimer-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -1378,10 +1378,10 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-9#helper-9c3305da89b5f235).
-- [`InjectionScript.Runtime.InjectionApiUO.ClampMoveTimer`](ZH-TW-Runtime-Helpers-C#helper-c37e2908ba1bbb7a): `ClampMoveTimer(Arg(0), 100)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetMovementTimers`](ZH-TW-Runtime-Helpers-5#helper-5ff537eb0063d9d2): `bridge.SetMovementTimers(state.RunMountTimer, state.RunUnmountTimer, state.WalkMountTimer, state.WalkUnmountTimer)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-17).
+- [`InjectionScript.Runtime.InjectionApiUO.ClampMoveTimer`](ZH-TW-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoclampmovetimer): `ClampMoveTimer(Arg(0), 100)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetMovementTimers`](ZH-TW-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgesetmovementtimers): `bridge.SetMovementTimers(state.RunMountTimer, state.RunUnmountTimer, state.WalkMountTimer, state.WalkUnmountTimer)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1431,7 +1431,7 @@ void - 沒有值。使用單獨的線路撥打電話。若要讀取應用的間�
 - 隊伍本身不會開始移動，不會登上坐騎，也不會改變步行/跑步模式。駕駛時選擇模式；客戶端也會考慮伺服器指定的速度模式和航班。
 - 此設定對於該客戶端的移動是通用的：可以透過手動控制、地圖路線和其他腳本來使用。暫時更改，保留先前的值，操作結束後恢復；不要同時從多個程式更改一種模式。
 - 轉身和斜步與正常動作不同。伺服器確認、通訊延遲和障礙可能會增加實際時間。客戶端不會發送一系列加速步驟來彌補遺失的幀。
-- 在常規用戶端主機中，此狀態資料取自GetPersistentState管理器，並且對於同一世界/設定檔的腳本/聊天/巨集是通用的，且不屬於一個腳本。另一個進程或明顯獨立的InjectionRuntimeState具有不同的狀態。載入/清除設定檔可以取代它；已儲存的serial仍然會根據載入的世界進行檢查。
+- 此設定屬於目前這次指令碼執行。新執行只複製一次獨立的引擎／聊天預設值，不會讀取圖形介面的 Profile。指令碼的設定方法不會修改 GUI 或其他已在執行的指令碼。具名物件、型別、裝備組、Ignore 清單及全域值刻意保留各自已記載的共用範圍。 單獨的聊天指令會修改持續存在的引擎環境。後續指令可讀取此值，新執行也會複製；已執行的指令碼維持原值。聊天自動化有自己的控制器，在指令返回後繼續運作；GUI 自動化使用另一份設定。
 
 <a name="uo-setrununmounttimer-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -1552,10 +1552,10 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-F#helper-f7bbd8d82fe16e41).
-- [`InjectionScript.Runtime.InjectionApiUO.ClampMoveTimer`](ZH-TW-Runtime-Helpers-C#helper-c37e2908ba1bbb7a): `ClampMoveTimer(Arg(0), 200)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetMovementTimers`](ZH-TW-Runtime-Helpers-5#helper-5ff537eb0063d9d2): `bridge.SetMovementTimers(state.RunMountTimer, state.RunUnmountTimer, state.WalkMountTimer, state.WalkUnmountTimer)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-26).
+- [`InjectionScript.Runtime.InjectionApiUO.ClampMoveTimer`](ZH-TW-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoclampmovetimer): `ClampMoveTimer(Arg(0), 200)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetMovementTimers`](ZH-TW-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgesetmovementtimers): `bridge.SetMovementTimers(state.RunMountTimer, state.RunUnmountTimer, state.WalkMountTimer, state.WalkUnmountTimer)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1605,7 +1605,7 @@ void - 沒有值。使用單獨的線路撥打電話。若要讀取應用的間�
 - 隊伍本身不會開始移動，不會登上坐騎，也不會改變步行/跑步模式。駕駛時選擇模式；客戶端也會考慮伺服器指定的速度模式和航班。
 - 此設定對於該客戶端的移動是通用的：可以透過手動控制、地圖路線和其他腳本來使用。暫時更改，保留先前的值，操作結束後恢復；不要同時從多個程式更改一種模式。
 - 轉身和斜步與正常動作不同。伺服器確認、通訊延遲和障礙可能會增加實際時間。客戶端不會發送一系列加速步驟來彌補遺失的幀。
-- 在常規用戶端主機中，此狀態資料取自GetPersistentState管理器，並且對於同一世界/設定檔的腳本/聊天/巨集是通用的，且不屬於一個腳本。另一個進程或明顯獨立的InjectionRuntimeState具有不同的狀態。載入/清除設定檔可以取代它；已儲存的serial仍然會根據載入的世界進行檢查。
+- 此設定屬於目前這次指令碼執行。新執行只複製一次獨立的引擎／聊天預設值，不會讀取圖形介面的 Profile。指令碼的設定方法不會修改 GUI 或其他已在執行的指令碼。具名物件、型別、裝備組、Ignore 清單及全域值刻意保留各自已記載的共用範圍。 單獨的聊天指令會修改持續存在的引擎環境。後續指令可讀取此值，新執行也會複製；已執行的指令碼維持原值。聊天自動化有自己的控制器，在指令返回後繼續運作；GUI 自動化使用另一份設定。
 
 <a name="uo-setwalkmounttimer-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -1726,10 +1726,10 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-A#helper-a0626f26deffd451).
-- [`InjectionScript.Runtime.InjectionApiUO.ClampMoveTimer`](ZH-TW-Runtime-Helpers-C#helper-c37e2908ba1bbb7a): `ClampMoveTimer(Arg(0), 200)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetMovementTimers`](ZH-TW-Runtime-Helpers-5#helper-5ff537eb0063d9d2): `bridge.SetMovementTimers(state.RunMountTimer, state.RunUnmountTimer, state.WalkMountTimer, state.WalkUnmountTimer)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-30).
+- [`InjectionScript.Runtime.InjectionApiUO.ClampMoveTimer`](ZH-TW-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoclampmovetimer): `ClampMoveTimer(Arg(0), 200)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetMovementTimers`](ZH-TW-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgesetmovementtimers): `bridge.SetMovementTimers(state.RunMountTimer, state.RunUnmountTimer, state.WalkMountTimer, state.WalkUnmountTimer)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1779,7 +1779,7 @@ void - 沒有值。使用單獨的線路撥打電話。若要讀取應用的間�
 - 隊伍本身不會開始移動，不會登上坐騎，也不會改變步行/跑步模式。駕駛時選擇模式；客戶端也會考慮伺服器指定的速度模式和航班。
 - 此設定對於該客戶端的移動是通用的：可以透過手動控制、地圖路線和其他腳本來使用。暫時更改，保留先前的值，操作結束後恢復；不要同時從多個程式更改一種模式。
 - 轉身和斜步與正常動作不同。伺服器確認、通訊延遲和障礙可能會增加實際時間。客戶端不會發送一系列加速步驟來彌補遺失的幀。
-- 在常規用戶端主機中，此狀態資料取自GetPersistentState管理器，並且對於同一世界/設定檔的腳本/聊天/巨集是通用的，且不屬於一個腳本。另一個進程或明顯獨立的InjectionRuntimeState具有不同的狀態。載入/清除設定檔可以取代它；已儲存的serial仍然會根據載入的世界進行檢查。
+- 此設定屬於目前這次指令碼執行。新執行只複製一次獨立的引擎／聊天預設值，不會讀取圖形介面的 Profile。指令碼的設定方法不會修改 GUI 或其他已在執行的指令碼。具名物件、型別、裝備組、Ignore 清單及全域值刻意保留各自已記載的共用範圍。 單獨的聊天指令會修改持續存在的引擎環境。後續指令可讀取此值，新執行也會複製；已執行的指令碼維持原值。聊天自動化有自己的控制器，在指令返回後繼續運作；GUI 自動化使用另一份設定。
 
 <a name="uo-setwalkunmounttimer-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -1900,10 +1900,10 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-B#helper-b560dc2de798ee58).
-- [`InjectionScript.Runtime.InjectionApiUO.ClampMoveTimer`](ZH-TW-Runtime-Helpers-C#helper-c37e2908ba1bbb7a): `ClampMoveTimer(Arg(0), 400)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetMovementTimers`](ZH-TW-Runtime-Helpers-5#helper-5ff537eb0063d9d2): `bridge.SetMovementTimers(state.RunMountTimer, state.RunUnmountTimer, state.WalkMountTimer, state.WalkUnmountTimer)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-14).
+- [`InjectionScript.Runtime.InjectionApiUO.ClampMoveTimer`](ZH-TW-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoclampmovetimer): `ClampMoveTimer(Arg(0), 400)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetMovementTimers`](ZH-TW-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgesetmovementtimers): `bridge.SetMovementTimers(state.RunMountTimer, state.RunUnmountTimer, state.WalkMountTimer, state.WalkUnmountTimer)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2085,12 +2085,12 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-8#helper-89f6b9c79991faa6).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsOnline`](ZH-TW-Runtime-Helpers-C#helper-c5014b34d35385e7): `bridge.IsOnline()`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenDoor`](ZH-TW-Runtime-Helpers-D#helper-ddf8ee58689cc375): `bridge.OpenDoor()`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Step`](ZH-TW-Runtime-Helpers-C#helper-c70034395d6b6275): `bridge.Step(Arg(0) & 7, Arg(1) != 0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Stamina`](ZH-TW-Runtime-Helpers-E#helper-eb1c328eaa78d880): `bridge.Stamina`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-15).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsOnline`](ZH-TW-Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgeisonline): `bridge.IsOnline()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenDoor`](ZH-TW-Runtime-Helpers-D#classicuogamemanagersclassicuoinjectionapibridgeopendoor): `bridge.OpenDoor()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Step`](ZH-TW-Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgestep): `bridge.Step(Arg(0) & 7, Arg(1) != 0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Stamina`](ZH-TW-Runtime-Helpers-E#classicuogamemanagersclassicuoinjectionapibridgestamina): `bridge.Stamina`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2287,8 +2287,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](ZH-TW-Runtime-Helpers-5#helper-549cdc104f16c78d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactStepQ`](ZH-TW-Runtime-Helpers-3#helper-333d17afc18c5d7b): `CompactStepQ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](ZH-TW-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoregister-stepq).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactStepQ`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuocompactstepq): `CompactStepQ(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -2306,8 +2306,8 @@ values => new InjectionValue(CompactStepQ(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](ZH-TW-Runtime-Helpers-5#helper-549cdc104f16c78d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactStepQ`](ZH-TW-Runtime-Helpers-3#helper-333d17afc18c5d7b): `CompactStepQ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](ZH-TW-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoregister-stepq).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactStepQ`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuocompactstepq): `CompactStepQ(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -2325,8 +2325,8 @@ values => new InjectionValue(CompactStepQ(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](ZH-TW-Runtime-Helpers-5#helper-549cdc104f16c78d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactStepQ`](ZH-TW-Runtime-Helpers-3#helper-333d17afc18c5d7b): `CompactStepQ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](ZH-TW-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoregister-stepq).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactStepQ`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuocompactstepq): `CompactStepQ(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -2344,8 +2344,8 @@ values => new InjectionValue(CompactStepQ(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](ZH-TW-Runtime-Helpers-5#helper-549cdc104f16c78d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactStepQ`](ZH-TW-Runtime-Helpers-3#helper-333d17afc18c5d7b): `CompactStepQ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](ZH-TW-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoregister-stepq).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactStepQ`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuocompactstepq): `CompactStepQ(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -2389,7 +2389,7 @@ int 是目前儲存的值。不帶參數僅讀取；帶參數傳回應用上述�
 
 - 此設定儲存在運行時狀態中，並在啟動時由相應命令使用；變更不會自動覆蓋已建置的路徑。
 - 傳回原始值顯示為正常完成。崩潰後，不會執行以下恢復行。
-- 在常規用戶端主機中，此狀態資料取自GetPersistentState管理器，並且對於同一世界/設定檔的腳本/聊天/巨集是通用的，且不屬於一個腳本。另一個進程或明顯獨立的InjectionRuntimeState具有不同的狀態。載入/清除設定檔可以取代它；已儲存的serial仍然會根據載入的世界進行檢查。
+- 此設定屬於目前這次指令碼執行。新執行只複製一次獨立的引擎／聊天預設值，不會讀取圖形介面的 Profile。指令碼的設定方法不會修改 GUI 或其他已在執行的指令碼。具名物件、型別、裝備組、Ignore 清單及全域值刻意保留各自已記載的共用範圍。 單獨的聊天指令會修改持續存在的引擎環境。後續指令可讀取此值，新執行也會複製；已執行的指令碼維持原值。聊天自動化有自己的控制器，在指令返回後繼續運作；GUI 自動化使用另一份設定。
 
 <a name="uo-movebetweentwocorners-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -2491,8 +2491,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-9#helper-95999ac8bffaeeb1).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-24).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2512,8 +2512,8 @@ case "movebetweentwocorners":
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-9#helper-95999ac8bffaeeb1).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-24).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2532,9 +2532,8 @@ case "movebetweentwocorners":
 <a name="uo-movecheckstamina"></a>
 ## UO.moveCheckStamina
 
-[Українська](UO-Topic-movement-Part-2#uomovecheckstamina) · [Русский](RU-UO-Topic-movement-Part-2#uomovecheckstamina) · [English](EN-UO-Topic-movement-Part-2#uomovecheckstamina) · [Deutsch](DE-UO-Topic-movement-Part-2#uomovecheckstamina) · [Français](FR-UO-Topic-movement-Part-2#uomovecheckstamina) · [Italiano](IT-UO-Topic-movement-Part-2#uomovecheckstamina) · [Español](ES-UO-Topic-movement-Part-2#uomovecheckstamina) · [繁體中文](ZH-TW-UO-Topic-movement-Part-2#uomovecheckstamina) · [日本語](JA-UO-Topic-movement-Part-2#uomovecheckstamina) · [한국어](KO-UO-Topic-movement-Part-2#uomovecheckstamina)
+[Українська](UO-Topic-movement-Part-2#uomovecheckstamina) · [English](EN-UO-Topic-movement-Part-2#uomovecheckstamina) · [Русский](RU-UO-Topic-movement-Part-2#uomovecheckstamina) · [Deutsch](DE-UO-Topic-movement-Part-2#uomovecheckstamina) · [Français](FR-UO-Topic-movement-Part-2#uomovecheckstamina) · [Italiano](IT-UO-Topic-movement-Part-2#uomovecheckstamina) · [Español](ES-UO-Topic-movement-Part-2#uomovecheckstamina) · [繁體中文](ZH-TW-UO-Topic-movement-Part-2#uomovecheckstamina) · [日本語](JA-UO-Topic-movement-Part-2#uomovecheckstamina) · [한국어](KO-UO-Topic-movement-Part-2#uomovecheckstamina)
 
-<a name="uo-movecheckstamina-c-簽章"></a>
 ### C# 簽章
 
 ```csharp
@@ -2542,153 +2541,57 @@ dynamic UO.moveCheckStamina();
 dynamic UO.moveCheckStamina(object? value);
 ```
 
-移動指令的最低耐力。
+### 用途
 
-<a name="uo-movecheckstamina-參數"></a>
+本次執行的最低移動體力.
+
 ### 參數
 
-- `value` — 可選的新值。整數>=0；負數變成0。零關閉閾值檢查。
+`value` — 本次執行的最低移動體力. `0…int.MaxValue`.
 
-<a name="uo-movecheckstamina-傳回值"></a>
 ### 傳回值
 
-int 是目前儲存的值。不帶參數僅讀取；帶參數傳回應用上述規則後的值。這是一種設置，而不是運動的結果。
+`dynamic` → CLR `int`: `UO.moveCheckStamina()` / `UO.moveCheckStamina(value)`.
 
-<a name="uo-movecheckstamina-行為"></a>
-### 行為
+預設值: `0`.
 
-- 此設定儲存在運行時狀態中，並在啟動時由相應命令使用；變更不會自動覆蓋已建置的路徑。
-- 傳回原始值顯示為正常完成。崩潰後，不會執行以下恢復行。
-- 預設為1。值0禁用此本地檢查；正值設定最小耐力。低於閾值時，發射將被拒絕或停止移動，而不是等待耐力恢復。
-- 在常規用戶端主機中，此狀態資料取自GetPersistentState管理器，並且對於同一世界/設定檔的腳本/聊天/巨集是通用的，且不屬於一個腳本。另一個進程或明顯獨立的InjectionRuntimeState具有不同的狀態。載入/清除設定檔可以取代它；已儲存的serial仍然會根據載入的世界進行檢查。
+### 作用範圍
 
-<a name="uo-movecheckstamina-獨立的-c-腳本"></a>
-### 獨立的 C# 腳本
+此設定屬於目前這次指令碼執行。新執行只複製一次獨立的引擎／聊天預設值，不會讀取圖形介面的 Profile。指令碼的設定方法不會修改 GUI 或其他已在執行的指令碼。具名物件、型別、裝備組、Ignore 清單及全域值刻意保留各自已記載的共用範圍。
 
-每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+單獨的聊天指令會修改持續存在的引擎環境。後續指令可讀取此值，新執行也會複製；已執行的指令碼維持原值。聊天自動化有自己的控制器，在指令返回後繼續運作；GUI 自動化使用另一份設定。
 
-<a name="uo-movecheckstamina-簡單範例"></a>
-#### 簡單範例
+### 實際行為
 
-將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+`InjectionRuntimeState.MoveCheckStamina → Pathfinder / PlayerMobile.Walk`.
 
-將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+本次執行的 true 設定 `moveCheckStamina=0`，false 設定為 1。穿越角色使用獨立的 `moveThroughNPC` 門檻，GUI IgnoreStamina 不會取代明確值。伺服器仍可拒絕移動。
 
-```csharp
-object? result = UO.moveCheckStamina();
-UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
-```
+另請參閱[執行狀態與遊戲設定](ZH-TW-Script-Gameplay-Settings)。
 
-<a name="uo-movecheckstamina-1讀取設定-直接腳本"></a>
-#### 1。讀取設定-直接腳本
+### 獨立範例
 
-**參數與執行流程：**
-
-- 沒有爭論，狀態就不會改變。
-- value 是該設定的數值。
+執行前請將範例 serial 或名稱替換成自己的值。每個區塊都是完整且獨立的 `.csx`，沒有隱藏包裝。
 
 ```csharp
-var value = UO.moveCheckStamina();
-UO.Print(Convert.ToString(value));
+int threshold = Convert.ToInt32(UO.moveCheckStamina());
+UO.Print("Local minimum stamina: " + threshold);
 ```
-
-<a name="uo-movecheckstamina-2設定顯式值---腳本函數"></a>
-#### 2。設定顯式值 - 腳本函數
-
-**參數與執行流程：**
-
-- 值=15。整數>=0；負數變成0。零關閉閾值檢查。
-- 應用程式顯示的是節省的價值，而不是目標的成功實現。
 
 ```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    var applied = UO.moveCheckStamina(15);
-    UO.Print("Applied: " + Convert.ToString(applied));
-    return null;
-}
+UO.moveCheckStamina(25);
+UO.Print("Explicit minimum: " + UO.moveCheckStamina());
+UO.IgnoreStaminaCheck(true);
+UO.Print("Ignore maps to zero: " + UO.moveCheckStamina());
 ```
 
-<a name="uo-movecheckstamina-3應用於腳本的某一部分---腳本類"></a>
-#### 3。應用於腳本的某一部分 - 腳本類
+### 透過聊天
 
-**參數與執行流程：**
+使用目前的聊天前綴，初始值為 `,`。參數以空格分隔。讀取會輸出目前值，設定不輸出結果。Bool 接受 `true`／`false` 或 `1`／`0`。含空格的字串及完整 JSON 參數必須加引號。C# 與聊天使用同一個原生指令登錄。
 
-- previous 儲存初始設定； NewMoveXY 僅限於 3000 毫秒。
-- 最後一條指令在正常運動返回後恢復設定。
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        var previous = UO.moveCheckStamina();
-        UO.moveCheckStamina(15);
-        var ok = UO.NewMoveXY(UO.GetX() + 2, UO.GetY(), true, 0, false, 0, 3000);
-        UO.moveCheckStamina(previous);
-        UO.Print(Convert.ToString(ok));
-        return null;
-    }
-}
+```text
+,moveCheckStamina 0
 ```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-movecheckstamina-命令實作"></a>
-### 命令實作
-
-C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
-
-<a name="uo-movecheckstamina-uomovecheckstamina--uomovecheckstamina"></a>
-#### `UO.moveCheckStamina()` — `UO.moveCheckStamina()`
-
-**參數:** 沒有參數。
-
-**結果:** `dynamic` / `Any`.
-
-**呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-9#helper-9e5cc5730719b100).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-
-內部實作程式碼，不能作為獨立腳本執行。
-
-```csharp INTERNALIMPLEMENTATION
-case "movecheckstamina": if (arguments.Length > 0) state.MoveCheckStamina = Math.Max(0, Arg(0)); return new InjectionValue(state.MoveCheckStamina);
-```
-
-<a name="uo-movecheckstamina-uomovecheckstaminavalue--uomovecheckstaminaany"></a>
-#### `UO.moveCheckStamina(value)` — `UO.moveCheckStamina(Any)`
-
-**參數:** `value` (Any)
-
-**結果:** `dynamic` / `Any`.
-
-**呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-9#helper-9e5cc5730719b100).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-
-內部實作程式碼，不能作為獨立腳本執行。
-
-```csharp INTERNALIMPLEMENTATION
-case "movecheckstamina": if (arguments.Length > 0) state.MoveCheckStamina = Math.Max(0, Arg(0)); return new InjectionValue(state.MoveCheckStamina);
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2722,7 +2625,7 @@ int 是目前儲存的值。不帶參數僅讀取；帶參數傳回應用上述�
 
 - 此設定儲存在運行時狀態中，並在啟動時由相應命令使用；變更不會自動覆蓋已建置的路徑。
 - 傳回原始值顯示為正常完成。崩潰後，不會執行以下恢復行。
-- 在常規用戶端主機中，此狀態資料取自GetPersistentState管理器，並且對於同一世界/設定檔的腳本/聊天/巨集是通用的，且不屬於一個腳本。另一個進程或明顯獨立的InjectionRuntimeState具有不同的狀態。載入/清除設定檔可以取代它；已儲存的serial仍然會根據載入的世界進行檢查。
+- 此設定屬於目前這次指令碼執行。新執行只複製一次獨立的引擎／聊天預設值，不會讀取圖形介面的 Profile。指令碼的設定方法不會修改 GUI 或其他已在執行的指令碼。具名物件、型別、裝備組、Ignore 清單及全域值刻意保留各自已記載的共用範圍。 單獨的聊天指令會修改持續存在的引擎環境。後續指令可讀取此值，新執行也會複製；已執行的指令碼維持原值。聊天自動化有自己的控制器，在指令返回後繼續運作；GUI 自動化使用另一份設定。
 
 <a name="uo-moveexitondisconnect-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -2824,8 +2727,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-0#helper-019826e0e763b75a).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-25).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2841,8 +2744,8 @@ case "moveexitondisconnect": if (arguments.Length > 0) state.MoveExitOnDisconnec
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-0#helper-019826e0e763b75a).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-25).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2908,7 +2811,7 @@ int 是目前儲存的值。不帶參數僅讀取；帶參數傳回應用上述�
 
 - 此設定儲存在運行時狀態中，並在啟動時由相應命令使用；變更不會自動覆蓋已建置的路徑。
 - 傳回原始值顯示為正常完成。崩潰後，不會執行以下恢復行。
-- 在常規用戶端主機中，此狀態資料取自GetPersistentState管理器，並且對於同一世界/設定檔的腳本/聊天/巨集是通用的，且不屬於一個腳本。另一個進程或明顯獨立的InjectionRuntimeState具有不同的狀態。載入/清除設定檔可以取代它；已儲存的serial仍然會根據載入的世界進行檢查。
+- 此設定屬於目前這次指令碼執行。新執行只複製一次獨立的引擎／聊天預設值，不會讀取圖形介面的 Profile。指令碼的設定方法不會修改 GUI 或其他已在執行的指令碼。具名物件、型別、裝備組、Ignore 清單及全域值刻意保留各自已記載的共用範圍。 單獨的聊天指令會修改持續存在的引擎環境。後續指令可讀取此值，新執行也會複製；已執行的指令碼維持原值。聊天自動化有自己的控制器，在指令返回後繼續運作；GUI 自動化使用另一份設定。
 
 <a name="uo-moveheuristicmult-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -3010,8 +2913,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-9#helper-9c7bfc3f94bf2071).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-26).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3027,8 +2930,8 @@ case "moveheuristicmult": if (arguments.Length > 0) state.MoveHeuristicMultiplie
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-9#helper-9c7bfc3f94bf2071).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-26).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3072,7 +2975,7 @@ int 是目前儲存的值。不帶參數僅讀取；帶參數傳回應用上述�
 - 傳回原始值顯示為正常完成。崩潰後，不會執行以下恢復行。
 - 預設為0。在1，門禁單元在 A* 期間被認為可以通過；在該步驟之前嘗試打開特定的相鄰門。如果沒有已知的門對象，則使用OpenDoor查詢。
 - 該標誌本身不會關閉門。關閉由角色打開的門是一個單獨的客戶端設定；鎖上的門或伺服器禁令可能會擾亂路線。
-- 在常規用戶端主機中，此狀態資料取自GetPersistentState管理器，並且對於同一世界/設定檔的腳本/聊天/巨集是通用的，且不屬於一個腳本。另一個進程或明顯獨立的InjectionRuntimeState具有不同的狀態。載入/清除設定檔可以取代它；已儲存的serial仍然會根據載入的世界進行檢查。
+- 此設定屬於目前這次指令碼執行。新執行只複製一次獨立的引擎／聊天預設值，不會讀取圖形介面的 Profile。指令碼的設定方法不會修改 GUI 或其他已在執行的指令碼。具名物件、型別、裝備組、Ignore 清單及全域值刻意保留各自已記載的共用範圍。 單獨的聊天指令會修改持續存在的引擎環境。後續指令可讀取此值，新執行也會複製；已執行的指令碼維持原值。聊天自動化有自己的控制器，在指令返回後繼續運作；GUI 自動化使用另一份設定。
 
 <a name="uo-moveopendoor-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -3174,8 +3077,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-0#helper-02921e12b30a84e0).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-26).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3191,8 +3094,8 @@ case "moveopendoor": if (arguments.Length > 0) state.MoveOpenDoor = Arg(0) != 0 
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-0#helper-02921e12b30a84e0).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-26).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3234,7 +3137,7 @@ int 是目前儲存的值。不帶參數僅讀取；帶參數傳回應用上述�
 
 - 此設定儲存在運行時狀態中，並在啟動時由相應命令使用；變更不會自動覆蓋已建置的路徑。
 - 傳回原始值顯示為正常完成。崩潰後，不會執行以下恢復行。
-- 在常規用戶端主機中，此狀態資料取自GetPersistentState管理器，並且對於同一世界/設定檔的腳本/聊天/巨集是通用的，且不屬於一個腳本。另一個進程或明顯獨立的InjectionRuntimeState具有不同的狀態。載入/清除設定檔可以取代它；已儲存的serial仍然會根據載入的世界進行檢查。
+- 此設定屬於目前這次指令碼執行。新執行只複製一次獨立的引擎／聊天預設值，不會讀取圖形介面的 Profile。指令碼的設定方法不會修改 GUI 或其他已在執行的指令碼。具名物件、型別、裝備組、Ignore 清單及全域值刻意保留各自已記載的共用範圍。 單獨的聊天指令會修改持續存在的引擎環境。後續指令可讀取此值，新執行也會複製；已執行的指令碼維持原值。聊天自動化有自己的控制器，在指令返回後繼續運作；GUI 自動化使用另一份設定。
 
 <a name="uo-movethroughcorner-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -3336,8 +3239,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-1#helper-178059224763d02d).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-19).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3353,8 +3256,8 @@ case "movethroughcorner": if (arguments.Length > 0) state.MoveThroughCorner = Ar
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-1#helper-178059224763d02d).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-19).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3397,7 +3300,7 @@ int 是目前儲存的值。不帶參數僅讀取；帶參數傳回應用上述�
 - 此設定儲存在運行時狀態中，並在啟動時由相應命令使用；變更不會自動覆蓋已建置的路徑。
 - 傳回原始值顯示為正常完成。崩潰後，不會執行以下恢復行。
 - 數值體力門檻：目前 Stamina >= 門檻時才允許嘗試穿過角色。預設 1000；0 允許在任何體力下嘗試。伺服器仍可拒絕移動。
-- 在常規用戶端主機中，此狀態資料取自GetPersistentState管理器，並且對於同一世界/設定檔的腳本/聊天/巨集是通用的，且不屬於一個腳本。另一個進程或明顯獨立的InjectionRuntimeState具有不同的狀態。載入/清除設定檔可以取代它；已儲存的serial仍然會根據載入的世界進行檢查。
+- 此設定屬於目前這次指令碼執行。新執行只複製一次獨立的引擎／聊天預設值，不會讀取圖形介面的 Profile。指令碼的設定方法不會修改 GUI 或其他已在執行的指令碼。具名物件、型別、裝備組、Ignore 清單及全域值刻意保留各自已記載的共用範圍。 單獨的聊天指令會修改持續存在的引擎環境。後續指令可讀取此值，新執行也會複製；已執行的指令碼維持原值。聊天自動化有自己的控制器，在指令返回後繼續運作；GUI 自動化使用另一份設定。
 
 <a name="uo-movethroughnpc-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -3499,8 +3402,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-F#helper-f9b0c8595e148d08).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-28).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3516,8 +3419,8 @@ case "movethroughnpc": if (arguments.Length > 0) state.MoveThroughNpc = Math.Max
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-F#helper-f9b0c8595e148d08).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-28).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3559,7 +3462,7 @@ int 是目前儲存的值。不帶參數僅讀取；帶參數傳回應用上述�
 
 - 此設定儲存在運行時狀態中，並在啟動時由相應命令使用；變更不會自動覆蓋已建置的路徑。
 - 傳回原始值顯示為正常完成。崩潰後，不會執行以下恢復行。
-- 在常規用戶端主機中，此狀態資料取自GetPersistentState管理器，並且對於同一世界/設定檔的腳本/聊天/巨集是通用的，且不屬於一個腳本。另一個進程或明顯獨立的InjectionRuntimeState具有不同的狀態。載入/清除設定檔可以取代它；已儲存的serial仍然會根據載入的世界進行檢查。
+- 此設定屬於目前這次指令碼執行。新執行只複製一次獨立的引擎／聊天預設值，不會讀取圖形介面的 Profile。指令碼的設定方法不會修改 GUI 或其他已在執行的指令碼。具名物件、型別、裝備組、Ignore 清單及全域值刻意保留各自已記載的共用範圍。 單獨的聊天指令會修改持續存在的引擎環境。後續指令可讀取此值，新執行也會複製；已執行的指令碼維持原值。聊天自動化有自己的控制器，在指令返回後繼續運作；GUI 自動化使用另一份設定。
 
 <a name="uo-moveturncost-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -3661,8 +3564,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-0#helper-0e870fcf2f8238aa).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-27).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3678,8 +3581,8 @@ case "moveturncost": if (arguments.Length > 0) state.MoveTurnCost = Math.Max(0, 
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-0#helper-0e870fcf2f8238aa).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-27).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 

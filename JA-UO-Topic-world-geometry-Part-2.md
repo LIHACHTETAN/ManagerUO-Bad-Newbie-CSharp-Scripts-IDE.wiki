@@ -166,8 +166,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetZ`](JA-Runtime-Helpers-7#helper-7c2c437d03dd3523).
-- [`InjectionScript.Runtime.InjectionApiUO.GetZ`](JA-Runtime-Helpers-F#helper-fec2024fe8a09d3d): `GetZ("self")`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetZ`](JA-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuogetz).
+- [`InjectionScript.Runtime.InjectionApiUO.GetZ`](JA-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuogetz): `GetZ("self")`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -183,10 +183,10 @@ public int GetZ() => GetZ("self");
 **結果:** `int` / `Any`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-7#helper-7d4fbd6a2829aca8).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](JA-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(Arg(0, bridge.Self))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0, bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](JA-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgegetz): `bridge.GetZ(Arg(0, bridge.Self))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0, bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -202,8 +202,8 @@ case "getz": return new InjectionValue(bridge.GetZ(Arg(0, bridge.Self)));
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetZ`](JA-Runtime-Helpers-7#helper-752272810a7d883a).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](JA-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetZ`](JA-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuogetz-1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](JA-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgegetz): `bridge.GetZ(id)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -219,9 +219,9 @@ public int GetZ(int id) => bridge.GetZ(id);
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetZ`](JA-Runtime-Helpers-F#helper-fec2024fe8a09d3d).
-- [`InjectionScript.Runtime.InjectionApiUO.GetZ`](JA-Runtime-Helpers-7#helper-752272810a7d883a): `GetZ(GetObject(id))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetZ`](JA-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuogetz).
+- [`InjectionScript.Runtime.InjectionApiUO.GetZ`](JA-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuogetz-1): `GetZ(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -367,9 +367,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.IsMineTile`](JA-Runtime-Helpers-3#helper-3488b2e2badf1f09).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMineTile`](JA-Runtime-Helpers-5#helper-51970045b9265b56): `bridge.IsMineTile(NumberConversions.ToInt(x), NumberConversions.ToInt(y))`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(x)`.
+- [`InjectionScript.Runtime.InjectionApiUO.IsMineTile`](JA-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoisminetile).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMineTile`](JA-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeisminetile): `bridge.IsMineTile(NumberConversions.ToInt(x), NumberConversions.ToInt(y))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(x)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -515,9 +515,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.IsTreeTile`](JA-Runtime-Helpers-6#helper-6dcd41d0b81b99cc).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsTreeTile`](JA-Runtime-Helpers-8#helper-8578db0117182c4c): `bridge.IsTreeTile(NumberConversions.ToInt(x), NumberConversions.ToInt(y))`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(x)`.
+- [`InjectionScript.Runtime.InjectionApiUO.IsTreeTile`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoistreetile).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsTreeTile`](JA-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgeistreetile): `bridge.IsTreeTile(NumberConversions.ToInt(x), NumberConversions.ToInt(y))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(x)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -663,9 +663,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.IsWaterTile`](JA-Runtime-Helpers-1#helper-174e3f1711c255a3).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsWaterTile`](JA-Runtime-Helpers-7#helper-7c40fe2ad071ff48): `bridge.IsWaterTile(NumberConversions.ToInt(x), NumberConversions.ToInt(y))`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(x)`.
+- [`InjectionScript.Runtime.InjectionApiUO.IsWaterTile`](JA-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoiswatertile).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsWaterTile`](JA-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgeiswatertile): `bridge.IsWaterTile(NumberConversions.ToInt(x), NumberConversions.ToInt(y))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(x)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -851,9 +851,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `dynamic` / `Array`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-A#helper-a658a6365e8b74ee).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(5)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CheckWorldStep`](JA-Runtime-Helpers-3#helper-3c55a22e7586f433): `bridge.CheckWorldStep(Arg(0), Arg(1), Arg(2), Arg(3), Arg(4), Arg(6))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-21).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(5)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CheckWorldStep`](JA-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgecheckworldstep): `bridge.CheckWorldStep(Arg(0), Arg(1), Arg(2), Arg(3), Arg(4), Arg(6))`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -909,7 +909,7 @@ int - 可能な記録後の状態。LosOptions。これはパラメーター コ
 
 - ExecuteClientApiCompatibility は状態を割り当てます。 LosOptions には引数が与えられ、同じフィールドが返されます。この呼び出しは CheckLOS を実行せず、壁をチェックしません。
 - 設定はランタイムに属します。これはサーバーの可視性を保証するものではなく、障害物を通り抜ける方法でもありません。
-- 通常のクライアント ホストでは、この状態データは GetPersistentState マネージャーから取得され、同じワールド/プロファイルのスクリプト/チャット/マクロに共通であり、1 つのスクリプトに属しません。別のプロセス、または明らかに別個の InjectionRuntimeState の状態は異なります。プロファイルをロード/クリアすると、プロファイルを置き換えることができます。保存された serial はロードされたワールドに対して引き続きチェックされます。
+- この設定は現在のスクリプト実行に属します。新しい実行は独立したエンジン／チャットの既定値を一度だけコピーし、GUI の Profile は読みません。スクリプトの設定メソッドは GUI や実行中の他のスクリプトを変更しません。名前付きオブジェクト、型、装備セット、Ignore リスト、グローバル値は、記載された共有範囲を意図的に維持します。 単独のチャットコマンドは持続するエンジン環境を変更します。後続のコマンドはその値を読み、新しい実行はコピーします。実行中のスクリプトの値は変わりません。チャットの自動処理には専用のコントローラーがあり、コマンド終了後も動作します。GUI の自動処理は別の設定を使います。
 - マイナー byte (値 & 0xFF) はアルゴリズム 1..4 を選択します。 CheckLosCell のマイナー byte の他の値には、3 アルゴリズムが使用されます。アルゴリズム1/2は壁と通行不能をブロックし、3はさらにNoShootをブロックし、4は0x200でのみNoShootを有効にし、0x400でのみ窓の障害物を許可します。ビット 0x100 は、選択されたアルゴリズムの各対角ビーム ステップの両側のセルをさらにチェックします。 value=0 は追加の CheckLosCell/対角チェックを無効にしますが、BadLocations と CheckWorldStep は残ります。たとえば、4+0x100+0x200+0x400 は 3 つのフラグを持つカスタムを選択します。 setter は、正規化されたアルゴリズムではなく、元の int を保持します。
 - ゼロ以外の長さのビームは、現在ロードされている _world.Map/World.Map のみを読み取ります。 CheckWorldStep を介して、WorldNum == _world.MapIndex とライブ Player.Pathfinder が必要です。別のファセットはロードまたは要求されていません。マップ/キャラクター/パスファインダーがないか、ステップが利用できません - 0。同一の X/Y を除外すると、セルのサイクル全体がスキップされます。X/Y が 0..65535、WorldNum が 0..255 で、abs(Zfrom-Zto)<=20 は、ロードされているカードがなくても、または異なるカード番号があっても、1 を返します。これは、ジオメトリや到達可能性を証明するものではありません。結果はローカルであり、LOS サーバー ソリューションではありません。
 - CheckLosCell は、1 つのセルのロードされた Land/Static/Multi/Item をバイパスします。 ABS(rayZ-land.Z)<=20 の通行不能な土地ブロック。 Static/Multi/Item フラグは、tile.Z-2 .. tile.Z+max(1,Height)+2; の範囲でのみ有効です。許可されたカスタム ウィンドウは、Wall/Impassable/NoShoot がチェックされるまでスキップされます。 X/Y ビームはブレゼンハムを使用し、最大 4096 ステップ。 Z はサーフェス CheckWorldStep から取得され、Zto に補間されません。最終的な高さの許容差は 20 です。
@@ -1009,8 +1009,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `dynamic` / `Any`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-E#helper-e5ca073e2ccb7f25).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-20).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1026,8 +1026,8 @@ case "losoptions": if (arguments.Length > 0) state.LosOptions = Arg(0); return n
 **結果:** `dynamic` / `Any`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-E#helper-e5ca073e2ccb7f25).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-20).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1171,8 +1171,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `string` / `String`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.PrivateGetTile`](JA-Runtime-Helpers-5#helper-570ab35c8ec26b8b).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PrivateGetTile`](JA-Runtime-Helpers-F#helper-f125a59b04870f35): `bridge.PrivateGetTile(x, y, unknown, minTile, maxTile)`.
+- [`InjectionScript.Runtime.InjectionApiUO.PrivateGetTile`](JA-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoprivategettile).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PrivateGetTile`](JA-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeprivategettile): `bridge.PrivateGetTile(x, y, unknown, minTile, maxTile)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1329,9 +1329,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `dynamic` / `Any`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-1#helper-1da96ec3e607319a).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetStaticTiles`](JA-Runtime-Helpers-D#helper-dd71c8c75041b3cd): `bridge.GetStaticTiles(Arg(0), Arg(1), Arg(2))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-15).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetStaticTiles`](JA-Runtime-Helpers-D#classicuogamemanagersclassicuoinjectionapibridgegetstatictiles): `bridge.GetStaticTiles(Arg(0), Arg(1), Arg(2))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1374,7 +1374,7 @@ dynamic UO.RemoveUserStatic(object? id);
 
 - 最初の状態。UserStatics。削除します。削除が成功した場合のみ、bridge.RemoveUserStatic(id) が呼び出されます。削除は標準の静的マップ ファイルには適用されません。
 - ローカルのカスタム ジオメトリが現在の状態から削除されます。サーバー項目およびその他の ID 項目は変更されません。
-- 通常のクライアント ホストでは、この状態データは GetPersistentState マネージャーから取得され、同じワールド/プロファイルのスクリプト/チャット/マクロに共通であり、1 つのスクリプトに属しません。別のプロセス、または明らかに別個の InjectionRuntimeState の状態は異なります。プロファイルをロード/クリアすると、プロファイルを置き換えることができます。保存された serial はロードされたワールドに対して引き続きチェックされます。
+- この設定は現在のスクリプト実行に属します。新しい実行は独立したエンジン／チャットの既定値を一度だけコピーし、GUI の Profile は読みません。スクリプトの設定メソッドは GUI や実行中の他のスクリプトを変更しません。名前付きオブジェクト、型、装備セット、Ignore リスト、グローバル値は、記載された共有範囲を意図的に維持します。 単独のチャットコマンドは持続するエンジン環境を変更します。後続のコマンドはその値を読み、新しい実行はコピーします。実行中のスクリプトの値は変わりません。チャットの自動処理には専用のコントローラーがあり、コマンド終了後も動作します。GUI の自動処理は別の設定を使います。
 
 <a name="uo-removeuserstatic-単独で実行できる-c-スクリプト"></a>
 ### 単独で実行できる C# スクリプト
@@ -1482,9 +1482,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `dynamic` / `Any`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-4#helper-4fdf839bc9bfac86).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RemoveUserStatic`](JA-Runtime-Helpers-3#helper-317327557b75a109): `bridge.RemoveUserStatic(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-14).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RemoveUserStatic`](JA-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgeremoveuserstatic): `bridge.RemoveUserStatic(id)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1537,7 +1537,7 @@ int UO.UserStaticExists(object? id);
 
 - 実行時辞書では ContainsKey のみがチェックされます。マップ上のオブジェクトの可視性、ブリッジ オブジェクトの正常な作成、およびサーバー ワールドはチェックされません。
 - 現在のローカル状態を読み取ります。パッケージ、ターゲット、自動アップデートはありません。個々の読み取りでは異なる状態が表示される場合があります。
-- 通常のクライアント ホストでは、この状態データは GetPersistentState マネージャーから取得され、同じワールド/プロファイルのスクリプト/チャット/マクロに共通であり、1 つのスクリプトに属しません。別のプロセス、または明らかに別個の InjectionRuntimeState の状態は異なります。プロファイルをロード/クリアすると、プロファイルを置き換えることができます。保存された serial はロードされたワールドに対して引き続きチェックされます。
+- この設定は現在のスクリプト実行に属します。新しい実行は独立したエンジン／チャットの既定値を一度だけコピーし、GUI の Profile は読みません。スクリプトの設定メソッドは GUI や実行中の他のスクリプトを変更しません。名前付きオブジェクト、型、装備セット、Ignore リスト、グローバル値は、記載された共有範囲を意図的に維持します。 単独のチャットコマンドは持続するエンジン環境を変更します。後続のコマンドはその値を読み、新しい実行はコピーします。実行中のスクリプトの値は変わりません。チャットの自動処理には専用のコントローラーがあり、コマンド終了後も動作します。GUI の自動処理は別の設定を使います。
 
 <a name="uo-userstaticexists-単独で実行できる-c-スクリプト"></a>
 ### 単独で実行できる C# スクリプト
@@ -1643,8 +1643,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.UserStaticExists`](JA-Runtime-Helpers-E#helper-ea378349ef2393b3).
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.UserStaticExists`](JA-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuouserstaticexists).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(id)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1797,8 +1797,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `dynamic` / `Any`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-9#helper-9e8aa075762c2ad0).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](JA-Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-23).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](JA-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeworldnumber): `bridge.WorldNumber`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1946,9 +1946,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [X]`](JA-Runtime-Helpers-2#helper-2bb7984554dd8617).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](JA-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [X]`](JA-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-x).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](JA-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgegetx): `bridge.GetX(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
 
@@ -1959,7 +1959,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 ```
 
 **API の作成:** これらの関数は API を登録します。コマンドを呼ぶたびに実行されるものではありません。
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](JA-Runtime-Helpers-1#helper-1127a889e367028d).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](JA-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
@@ -2101,9 +2101,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Y]`](JA-Runtime-Helpers-2#helper-257d48171c4454ff).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](JA-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Y]`](JA-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-y).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](JA-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgegety): `bridge.GetY(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
 
@@ -2114,7 +2114,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 ```
 
 **API の作成:** これらの関数は API を登録します。コマンドを呼ぶたびに実行されるものではありません。
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](JA-Runtime-Helpers-1#helper-1127a889e367028d).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](JA-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
@@ -2264,9 +2264,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Z]`](JA-Runtime-Helpers-4#helper-459ab911d199795e).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](JA-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Z]`](JA-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-z).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](JA-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgegetz): `bridge.GetZ(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
 
@@ -2277,6 +2277,6 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 ```
 
 **API の作成:** これらの関数は API を登録します。コマンドを呼ぶたびに実行されるものではありません。
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](JA-Runtime-Helpers-1#helper-1127a889e367028d).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](JA-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->

@@ -125,14 +125,6 @@ Gibt den Titel und den Autor des geöffneten bearbeitbaren Buchs an.
 Sendet die Aktion des Bogencharakters über GameActions.EmoteAction.
 
 
-<a id="api-uo-boxhack"></a>
-### [UO.BoxHack](DE-UO-Topic-conversion-compatibility#uoboxhack)
-
-[Konvertierung & Kompatibilität](DE-UO-Topic-conversion-compatibility)
-
-Gibt einen Hinweis aus, dass der ältere native Client-Patch BoxHack von ClassicUO nicht benötigt wird.
-
-
 <a id="api-uo-buy"></a>
 ### [UO.Buy](DE-UO-Topic-shops-vendors#uobuy)
 
@@ -362,14 +354,6 @@ Aktiviert oder deaktiviert den Client-Sprachfilter.
 [Sound & Visual Environment](DE-UO-Topic-sound-visual-environment)
 
 Aktiviert oder deaktiviert den Client-Wetterfilter.
-
-
-<a id="api-uo-fixtalk"></a>
-### [UO.FixTalk](DE-UO-Topic-speech-chat#uofixtalk)
-
-[Sprache und Chat](DE-UO-Topic-speech-chat)
-
-Gibt einen Hinweis aus, dass der ältere native Client-Patch FixTalk von ClassicUO nicht benötigt wird.
 
 
 <a id="api-uo-flying"></a>
@@ -1487,3 +1471,14 @@ Fordert die Anwendung der Tugend.
 [Diagnose und Selbstbeobachtung](DE-UO-Topic-diagnostics-introspection)
 
 Druckt den Namen und die Laufzeitversion des Produkts.
+<!-- EXECUTION-OWNERSHIP -->
+
+## Ausführungszustand und Spieleinstellungen
+
+Die Einstellung gehört zur aktuellen Skriptausführung. Ein neuer Lauf kopiert einmal die unabhängigen Engine-/Chat-Standardwerte, nicht das grafische Profile. Ein Skript-Setter ändert weder die GUI noch bereits laufende Skripte. Benannte Objekte, Typen, Ausrüstungssets, Ignore-Listen und globale Werte behalten bewusst ihren dokumentierten gemeinsamen Gültigkeitsbereich.
+
+Ein einzelner Chatbefehl ändert den dauerhaften Engine-Kontext. Spätere Befehle lesen diesen Wert, neue Läufe kopieren ihn; vorhandene Läufe behalten ihre Werte. Die Chat-Automatisierung hat einen eigenen Controller, der nach der Rückkehr des Befehls weiterarbeitet. GUI-Automatisierung verwendet getrennte Einstellungen.
+
+Das grafische Kontrollkästchen C# IDE steuert den Editor und nicht die Engine-Ausführung. Die ausdrückliche Modulfreigabe einer Manager-Sitzung ist davon getrennt.
+
+[Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings)

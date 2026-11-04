@@ -184,10 +184,10 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-9#helper-97e5d5bf7186fd53).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMobiles`](KO-Runtime-Helpers-D#helper-df514fc24611d9e9): `bridge.GetMobiles()`.
-- [`InjectionScript.Runtime.State.RuntimeDictionary.Set`](KO-Runtime-Helpers-7#helper-7a1287893d4f497e): `state.Objects.Set(arguments.Length > 0 ? Text(0) : "findman", mobile)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](KO-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-3).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMobiles`](KO-Runtime-Helpers-D#classicuogamemanagersclassicuoinjectionapibridgegetmobiles): `bridge.GetMobiles()`.
+- [`InjectionScript.Runtime.State.RuntimeDictionary.Set`](KO-Runtime-Helpers-7#injectionscriptruntimestateruntimedictionaryset): `state.Objects.Set(arguments.Length > 0 ? Text(0) : "findman", mobile)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](KO-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliastext): `Text(0)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -213,8 +213,8 @@ case "findman":
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](KO-Runtime-Helpers-6#helper-63f844a063d41b62).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](KO-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](KO-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findman).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](KO-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocompactfindman): `CompactFindMan(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -232,8 +232,8 @@ values => new InjectionValue(CompactFindMan(values))
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](KO-Runtime-Helpers-6#helper-63f844a063d41b62).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](KO-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](KO-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findman).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](KO-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocompactfindman): `CompactFindMan(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -251,8 +251,8 @@ values => new InjectionValue(CompactFindMan(values))
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](KO-Runtime-Helpers-6#helper-63f844a063d41b62).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](KO-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](KO-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findman).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](KO-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocompactfindman): `CompactFindMan(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -270,8 +270,8 @@ values => new InjectionValue(CompactFindMan(values))
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](KO-Runtime-Helpers-6#helper-63f844a063d41b62).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](KO-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](KO-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findman).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](KO-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocompactfindman): `CompactFindMan(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -289,8 +289,8 @@ values => new InjectionValue(CompactFindMan(values))
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](KO-Runtime-Helpers-6#helper-63f844a063d41b62).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](KO-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](KO-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findman).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](KO-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocompactfindman): `CompactFindMan(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -308,8 +308,8 @@ values => new InjectionValue(CompactFindMan(values))
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](KO-Runtime-Helpers-6#helper-63f844a063d41b62).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](KO-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](KO-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findman).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](KO-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocompactfindman): `CompactFindMan(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -327,8 +327,8 @@ values => new InjectionValue(CompactFindMan(values))
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](KO-Runtime-Helpers-6#helper-63f844a063d41b62).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](KO-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](KO-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findman).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](KO-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocompactfindman): `CompactFindMan(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -552,8 +552,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](KO-Runtime-Helpers-8#helper-82c664293d06153a).
-- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](KO-Runtime-Helpers-3#helper-37310f1df27789e1): `FindMobile(new InjectionValue("all"), new InjectionValue("all"), new InjectionValue("all"), new InjectionValue("all"))`.
+- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](KO-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuofindmobile).
+- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuofindmobile): `FindMobile(new InjectionValue("all"), new InjectionValue("all"), new InjectionValue("all"), new InjectionValue("all"))`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -571,8 +571,8 @@ public int FindMobile() => FindMobile(new InjectionValue("all"), new InjectionVa
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](KO-Runtime-Helpers-D#helper-d9141fe30e2b7e6a).
-- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](KO-Runtime-Helpers-3#helper-37310f1df27789e1): `FindMobile(stateFilter, new InjectionValue("all"), new InjectionValue("all"), new InjectionValue("all"))`.
+- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](KO-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuofindmobile).
+- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuofindmobile): `FindMobile(stateFilter, new InjectionValue("all"), new InjectionValue("all"), new InjectionValue("all"))`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -590,8 +590,8 @@ public int FindMobile(InjectionValue stateFilter) => FindMobile(stateFilter, new
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](KO-Runtime-Helpers-C#helper-c40cf04bc1df54c0).
-- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](KO-Runtime-Helpers-3#helper-37310f1df27789e1): `FindMobile(stateFilter, rangeFilter, new InjectionValue("all"), new InjectionValue("all"))`.
+- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](KO-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuofindmobile).
+- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuofindmobile): `FindMobile(stateFilter, rangeFilter, new InjectionValue("all"), new InjectionValue("all"))`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -609,8 +609,8 @@ public int FindMobile(InjectionValue stateFilter, InjectionValue rangeFilter) =>
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](KO-Runtime-Helpers-A#helper-ab6c551967ac809e).
-- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](KO-Runtime-Helpers-3#helper-37310f1df27789e1): `FindMobile(stateFilter, rangeFilter, verticalFilter, new InjectionValue("all"))`.
+- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](KO-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuofindmobile).
+- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuofindmobile): `FindMobile(stateFilter, rangeFilter, verticalFilter, new InjectionValue("all"))`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -628,8 +628,8 @@ public int FindMobile(InjectionValue stateFilter, InjectionValue rangeFilter, In
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindMobile]`](KO-Runtime-Helpers-C#helper-c5537f2d211ea9d1).
-- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](KO-Runtime-Helpers-3#helper-37310f1df27789e1): `FindMobile(values[0], values[1], values[2], values[3])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindMobile]`](KO-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoregister-findmobile).
+- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuofindmobile): `FindMobile(values[0], values[1], values[2], values[3])`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -649,8 +649,8 @@ values => new InjectionValue(
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindMobile]`](KO-Runtime-Helpers-3#helper-3b33ff494f4be826).
-- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](KO-Runtime-Helpers-5#helper-54ae6763c6d5807d): `FindMobile(values[0], values[1], values[2], values[3], values[4])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindMobile]`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-findmobile).
+- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](KO-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuofindmobile): `FindMobile(values[0], values[1], values[2], values[3], values[4])`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -827,8 +827,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](KO-Runtime-Helpers-3#helper-349450745b0ef0ed).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](KO-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findnotoriety).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](KO-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactfindnotoriety): `CompactFindNotoriety(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -846,8 +846,8 @@ values => new InjectionValue(CompactFindNotoriety(values))
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](KO-Runtime-Helpers-3#helper-349450745b0ef0ed).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](KO-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findnotoriety).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](KO-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactfindnotoriety): `CompactFindNotoriety(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -865,8 +865,8 @@ values => new InjectionValue(CompactFindNotoriety(values))
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](KO-Runtime-Helpers-3#helper-349450745b0ef0ed).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](KO-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findnotoriety).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](KO-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactfindnotoriety): `CompactFindNotoriety(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -884,8 +884,8 @@ values => new InjectionValue(CompactFindNotoriety(values))
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](KO-Runtime-Helpers-3#helper-349450745b0ef0ed).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](KO-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findnotoriety).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](KO-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactfindnotoriety): `CompactFindNotoriety(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -903,8 +903,8 @@ values => new InjectionValue(CompactFindNotoriety(values))
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](KO-Runtime-Helpers-3#helper-349450745b0ef0ed).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](KO-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findnotoriety).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](KO-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactfindnotoriety): `CompactFindNotoriety(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -922,8 +922,8 @@ values => new InjectionValue(CompactFindNotoriety(values))
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](KO-Runtime-Helpers-3#helper-349450745b0ef0ed).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](KO-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findnotoriety).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](KO-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactfindnotoriety): `CompactFindNotoriety(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -1074,8 +1074,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-4#helper-496cd933fe013ff9).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindQuantity`](KO-Runtime-Helpers-D#helper-d1fd026ba4599c59): `bridge.FindQuantity()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindQuantity`](KO-Runtime-Helpers-D#classicuogamemanagersclassicuoinjectionapibridgefindquantity): `bridge.FindQuantity()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1366,9 +1366,9 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `string` / `String`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.FindType`](KO-Runtime-Helpers-0#helper-0bcf4904598b7439).
-- [`InjectionScript.Runtime.InjectionApiUO.FindType`](KO-Runtime-Helpers-8#helper-8df9db3f1df05390): `FindType(ResolveType(type))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](KO-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(type)`.
+- [`InjectionScript.Runtime.InjectionApiUO.FindType`](KO-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuofindtype).
+- [`InjectionScript.Runtime.InjectionApiUO.FindType`](KO-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuofindtype-1): `FindType(ResolveType(type))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(type)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1386,11 +1386,11 @@ public string FindType(InjectionValue type)
 **결과:** `string` / `String`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.FindType`](KO-Runtime-Helpers-7#helper-7de8216d2a645787).
-- [`InjectionScript.Runtime.InjectionApiUO.FindType`](KO-Runtime-Helpers-4#helper-4c39f6d71e8788ef): `FindType(ResolveType(type), -1, ConvertContainer(color), -1, color.String.Equals("my", StringComparison.OrdinalIgnoreCase))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](KO-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(type)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ConvertContainer`](KO-Runtime-Helpers-E#helper-e8f71ea40db7e56e): `ConvertContainer(color)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
+- [`InjectionScript.Runtime.InjectionApiUO.FindType`](KO-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuofindtype).
+- [`InjectionScript.Runtime.InjectionApiUO.FindType`](KO-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuofindtype): `FindType(ResolveType(type), -1, ConvertContainer(color), -1, color.String.Equals("my", StringComparison.OrdinalIgnoreCase))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(type)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ConvertContainer`](KO-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoconvertcontainer): `ConvertContainer(color)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(color)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1428,8 +1428,8 @@ public string FindType(InjectionValue type, InjectionValue color)
 **결과:** `string` / `String`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.FindType`](KO-Runtime-Helpers-8#helper-8060738c230a8785).
-- [`InjectionScript.Runtime.InjectionApiUO.FindType`](KO-Runtime-Helpers-2#helper-2ab81841a345092b): `FindType(type, color, container, new InjectionValue(-1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.FindType`](KO-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuofindtype).
+- [`InjectionScript.Runtime.InjectionApiUO.FindType`](KO-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuofindtype): `FindType(type, color, container, new InjectionValue(-1))`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1447,11 +1447,11 @@ public string FindType(InjectionValue type, InjectionValue color, InjectionValue
 **결과:** `string` / `String`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.FindType`](KO-Runtime-Helpers-2#helper-2ab81841a345092b).
-- [`InjectionScript.Runtime.InjectionApiUO.FindType`](KO-Runtime-Helpers-4#helper-4c39f6d71e8788ef): `FindType(ResolveType(type), NumberConversions.ToInt(color), ConvertContainer(container), NumberConversions.ToInt(range), true)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](KO-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(type)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ConvertContainer`](KO-Runtime-Helpers-E#helper-e8f71ea40db7e56e): `ConvertContainer(container)`.
+- [`InjectionScript.Runtime.InjectionApiUO.FindType`](KO-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuofindtype).
+- [`InjectionScript.Runtime.InjectionApiUO.FindType`](KO-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuofindtype): `FindType(ResolveType(type), NumberConversions.ToInt(color), ConvertContainer(container), NumberConversions.ToInt(range), true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(type)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(color)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ConvertContainer`](KO-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoconvertcontainer): `ConvertContainer(container)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1479,8 +1479,8 @@ public string FindType(InjectionValue type, InjectionValue color, InjectionValue
 **결과:** `string` / `String`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](KO-Runtime-Helpers-B#helper-b1b92b1fab6922d0).
-- [`InjectionScript.Runtime.InjectionApiUO.FindType`](KO-Runtime-Helpers-5#helper-5bf18893f49e3e3e): `FindType(values[0], values[1], values[2], values[3], values[4])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](KO-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-findtype).
+- [`InjectionScript.Runtime.InjectionApiUO.FindType`](KO-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuofindtype): `FindType(values[0], values[1], values[2], values[3], values[4])`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -1500,8 +1500,8 @@ values =>
 **결과:** `string` / `String`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](KO-Runtime-Helpers-7#helper-79ad20afd9049d96).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindType`](KO-Runtime-Helpers-D#helper-d2dcfa8f8037ede2): `CompactFindType(values[0], values[1], values[2], values[3], values[4], values[5])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](KO-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoregister-findtype).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindType`](KO-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuocompactfindtype): `CompactFindType(values[0], values[1], values[2], values[3], values[4], values[5])`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -1521,8 +1521,8 @@ values =>
 **결과:** `string` / `String`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](KO-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](KO-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](KO-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoregister-findtype).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](KO-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuocompactfindtypeextended): `CompactFindTypeExtended(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -1540,8 +1540,8 @@ values => CompactFindTypeExtended(values)
 **결과:** `string` / `String`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](KO-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](KO-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](KO-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoregister-findtype).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](KO-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuocompactfindtypeextended): `CompactFindTypeExtended(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -1559,8 +1559,8 @@ values => CompactFindTypeExtended(values)
 **결과:** `string` / `String`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](KO-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](KO-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](KO-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoregister-findtype).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](KO-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuocompactfindtypeextended): `CompactFindTypeExtended(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -1578,8 +1578,8 @@ values => CompactFindTypeExtended(values)
 **결과:** `string` / `String`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](KO-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](KO-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](KO-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoregister-findtype).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](KO-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuocompactfindtypeextended): `CompactFindTypeExtended(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -1597,8 +1597,8 @@ values => CompactFindTypeExtended(values)
 **결과:** `string` / `String`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](KO-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](KO-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](KO-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoregister-findtype).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](KO-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuocompactfindtypeextended): `CompactFindTypeExtended(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -1616,8 +1616,8 @@ values => CompactFindTypeExtended(values)
 **결과:** `string` / `String`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](KO-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](KO-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](KO-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoregister-findtype).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](KO-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuocompactfindtypeextended): `CompactFindTypeExtended(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -1635,8 +1635,8 @@ values => CompactFindTypeExtended(values)
 **결과:** `string` / `String`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](KO-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](KO-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](KO-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoregister-findtype).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](KO-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuocompactfindtypeextended): `CompactFindTypeExtended(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -1654,8 +1654,8 @@ values => CompactFindTypeExtended(values)
 **결과:** `string` / `String`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](KO-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](KO-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](KO-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoregister-findtype).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](KO-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuocompactfindtypeextended): `CompactFindTypeExtended(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -1848,11 +1848,11 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-6#helper-69f8cd050831ea82).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindType`](KO-Runtime-Helpers-0#helper-045e1b40d9b8d484): `bridge.FindType(ResolveType(arguments[0]), Arg(1), StealthContainer(2), -1, Arg(3) != 0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](KO-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::StealthContainer`](KO-Runtime-Helpers-0#helper-09b9a361f969b594): `StealthContainer(2)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-7).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindType`](KO-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgefindtype): `bridge.FindType(ResolveType(arguments[0]), Arg(1), StealthContainer(2), -1, Arg(3) != 0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::StealthContainer`](KO-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitystealthcontainer): `StealthContainer(2)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2038,11 +2038,11 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-5#helper-5cc810478c26d940).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindTypes`](KO-Runtime-Helpers-3#helper-3e7af55ca025133f): `bridge.FindTypes(arguments[0].Kind == InjectionValueKind.Array ? arguments[0].Array.Select(ResolveType).ToArray() : new[] { ResolveType(arguments[0]) }, ArrayArg(1), searchContainers.Select(ConvertClientSearchContainer).ToArray(), Arg(3) != 0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](KO-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::ArrayArg`](KO-Runtime-Helpers-E#helper-e16b7932322fcc42): `ArrayArg(1)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(3)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindTypes`](KO-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgefindtypes): `bridge.FindTypes(arguments[0].Kind == InjectionValueKind.Array ? arguments[0].Array.Select(ResolveType).ToArray() : new[] { ResolveType(arguments[0]) }, ArrayArg(1), searchContainers.Select(ConvertClientSearchContainer).ToArray(), Arg(3) != 0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::ArrayArg`](KO-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarrayarg): `ArrayArg(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(3)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2239,10 +2239,10 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-C#helper-c8671ba0e30df4a1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetFindVertical`](KO-Runtime-Helpers-8#helper-8a6e36f69d4d46ac): `bridge.SetFindVertical(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetFindVertical`](KO-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgesetfindvertical): `bridge.SetFindVertical(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgegetfindvertical): `bridge.GetFindVertical()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2262,10 +2262,10 @@ case "findvertical":
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-C#helper-c8671ba0e30df4a1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetFindVertical`](KO-Runtime-Helpers-8#helper-8a6e36f69d4d46ac): `bridge.SetFindVertical(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetFindVertical`](KO-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgesetfindvertical): `bridge.SetFindVertical(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](KO-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgegetfindvertical): `bridge.GetFindVertical()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2441,8 +2441,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-3#helper-32658dbfd60faba1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFoundItems`](KO-Runtime-Helpers-5#helper-5b5b73bb7c444dbf): `bridge.GetFoundItems()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-7).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFoundItems`](KO-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgegetfounditems): `bridge.GetFoundItems()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2616,8 +2616,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-2#helper-298d95c7a9af2f69).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFoundItems`](KO-Runtime-Helpers-5#helper-5b5b73bb7c444dbf): `bridge.GetFoundItems()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFoundItems`](KO-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgegetfounditems): `bridge.GetFoundItems()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2786,8 +2786,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-4#helper-4b08700f5a626ef4).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetIgnoreList`](KO-Runtime-Helpers-F#helper-f63415c959555d7e): `bridge.GetIgnoreList()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-3).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetIgnoreList`](KO-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgegetignorelist): `bridge.GetIgnoreList()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2957,8 +2957,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-3#helper-3ee46aa96884a1b4).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetWorldItems`](KO-Runtime-Helpers-2#helper-23d42981a758d0ff): `bridge.GetWorldItems()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-12).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetWorldItems`](KO-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgegetworlditems): `bridge.GetWorldItems()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2976,8 +2976,8 @@ case "getworlditems":
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](KO-Runtime-Helpers-A#helper-a64048af6a052cfa).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](KO-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](KO-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-getworlditems).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](KO-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuocompactgetworlditems): `CompactGetWorldItems(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -2995,8 +2995,8 @@ values => CompactGetWorldItems(values)
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](KO-Runtime-Helpers-A#helper-a64048af6a052cfa).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](KO-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](KO-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-getworlditems).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](KO-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuocompactgetworlditems): `CompactGetWorldItems(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -3014,8 +3014,8 @@ values => CompactGetWorldItems(values)
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](KO-Runtime-Helpers-A#helper-a64048af6a052cfa).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](KO-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](KO-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-getworlditems).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](KO-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuocompactgetworlditems): `CompactGetWorldItems(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -3033,8 +3033,8 @@ values => CompactGetWorldItems(values)
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](KO-Runtime-Helpers-A#helper-a64048af6a052cfa).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](KO-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](KO-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-getworlditems).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](KO-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuocompactgetworlditems): `CompactGetWorldItems(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -3052,8 +3052,8 @@ values => CompactGetWorldItems(values)
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](KO-Runtime-Helpers-A#helper-a64048af6a052cfa).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](KO-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](KO-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-getworlditems).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](KO-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuocompactgetworlditems): `CompactGetWorldItems(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -3071,8 +3071,8 @@ values => CompactGetWorldItems(values)
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](KO-Runtime-Helpers-A#helper-a64048af6a052cfa).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](KO-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](KO-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-getworlditems).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](KO-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuocompactgetworlditems): `CompactGetWorldItems(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -3118,7 +3118,7 @@ void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 �
 
 - Ignore(id)는 bridge.Ignore(serial)를 호출하여 State.IgnoredSerials에 serial를 추가합니다. Ignore(id,stateValue)는 Ignore 또는 Unignore를 선택합니다. 비어 있지 않은 문자열은 참으로 간주될 수 없습니다. 나열된 이스케이프 단어는 별도로 처리됩니다.
 - 이는 개체를 숨기거나 삭제하는 것이 아닌 검색 필터입니다. AddIgnoreList 유형의 명명된 필터는 별도로 저장됩니다.
-- 일반 클라이언트 호스트에서 이 상태 데이터는 GetPersistentState 관리자에서 가져오며 동일한 월드/프로필의 스크립트/채팅/매크로에 공통되며 하나의 스크립트에 속하지 않습니다. 다른 프로세스 또는 명백히 별도의 InjectionRuntimeState가 다른 상태를 갖습니다. 프로필을 로드/삭제하면 프로필을 대체할 수 있습니다. 저장된 serial는 여전히 로드된 세계와 비교하여 확인됩니다.
+- 이 설정은 현재 스크립트 실행에 속합니다. 새 실행은 독립된 엔진/채팅 기본값을 한 번 복사하며 GUI의 Profile을 읽지 않습니다. 스크립트 설정 메서드는 GUI나 이미 실행 중인 다른 스크립트를 변경하지 않습니다. 이름 있는 객체, 형식, 장비 세트, Ignore 목록과 전역 값은 문서에 명시된 공유 범위를 의도적으로 유지합니다. 독립된 채팅 명령은 지속되는 엔진 컨텍스트를 변경합니다. 다음 명령은 그 값을 읽고 새 실행은 복사하지만, 이미 실행 중인 스크립트의 값은 유지됩니다. 채팅 자동화에는 명령이 반환된 뒤에도 작동하는 별도 컨트롤러가 있습니다. GUI 자동화는 별도 설정을 사용합니다.
 
 <a name="uo-ignore-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트
@@ -3220,9 +3220,9 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-7#helper-7548cbe7e24542d9).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Ignore`](KO-Runtime-Helpers-5#helper-5126554ba770d524): `bridge.Ignore(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-8).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Ignore`](KO-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeignore): `bridge.Ignore(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3238,8 +3238,8 @@ case "ignore": bridge.Ignore(Arg(0)); return InjectionValue.Unit;
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Ignore`](KO-Runtime-Helpers-6#helper-648ab5d0b9c490ae).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Ignore`](KO-Runtime-Helpers-5#helper-5126554ba770d524): `bridge.Ignore(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Ignore`](KO-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoignore).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Ignore`](KO-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeignore): `bridge.Ignore(id)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3255,9 +3255,9 @@ public void Ignore(int id) => bridge.Ignore(id);
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Ignore`](KO-Runtime-Helpers-F#helper-f539198b3c3c5dc6).
-- [`InjectionScript.Runtime.InjectionApiUO.Ignore`](KO-Runtime-Helpers-6#helper-648ab5d0b9c490ae): `Ignore(GetObject(id))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Ignore`](KO-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoignore).
+- [`InjectionScript.Runtime.InjectionApiUO.Ignore`](KO-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoignore): `Ignore(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3273,11 +3273,11 @@ public void Ignore(string id) => Ignore(GetObject(id));
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Ignore`](KO-Runtime-Helpers-C#helper-c16646f8f796896c).
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(stateValue)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Ignore`](KO-Runtime-Helpers-5#helper-5126554ba770d524): `bridge.Ignore(serial)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Unignore`](KO-Runtime-Helpers-A#helper-a8c1df64624a4cf0): `bridge.Unignore(serial)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Ignore`](KO-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoignore).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(stateValue)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Ignore`](KO-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeignore): `bridge.Ignore(serial)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Unignore`](KO-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgeunignore): `bridge.Unignore(serial)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3344,7 +3344,7 @@ void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 �
 
 - Bridge.Unignore는 State.IgnoredSerials에서 ID를 제거합니다. 다른 serial 및 명명된 AddIgnoreList 필터는 지워지지 않습니다. 아이템은 월드에서 제거되지 않습니다.
 - 검색 필터의 로컬 변경 패킷이 전송되지 않습니다.
-- 일반 클라이언트 호스트에서 이 상태 데이터는 GetPersistentState 관리자에서 가져오며 동일한 월드/프로필의 스크립트/채팅/매크로에 공통되며 하나의 스크립트에 속하지 않습니다. 다른 프로세스 또는 명백히 별도의 InjectionRuntimeState가 다른 상태를 갖습니다. 프로필을 로드/삭제하면 프로필을 대체할 수 있습니다. 저장된 serial는 여전히 로드된 세계와 비교하여 확인됩니다.
+- 이 설정은 현재 스크립트 실행에 속합니다. 새 실행은 독립된 엔진/채팅 기본값을 한 번 복사하며 GUI의 Profile을 읽지 않습니다. 스크립트 설정 메서드는 GUI나 이미 실행 중인 다른 스크립트를 변경하지 않습니다. 이름 있는 객체, 형식, 장비 세트, Ignore 목록과 전역 값은 문서에 명시된 공유 범위를 의도적으로 유지합니다. 독립된 채팅 명령은 지속되는 엔진 컨텍스트를 변경합니다. 다음 명령은 그 값을 읽고 새 실행은 복사하지만, 이미 실행 중인 스크립트의 값은 유지됩니다. 채팅 자동화에는 명령이 반환된 뒤에도 작동하는 별도 컨트롤러가 있습니다. GUI 자동화는 별도 설정을 사용합니다.
 
 <a name="uo-ignoreoff-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트
@@ -3460,9 +3460,9 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-7#helper-773dbe2e8f23effc).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Unignore`](KO-Runtime-Helpers-A#helper-a8c1df64624a4cf0): `bridge.Unignore(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-7).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Unignore`](KO-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgeunignore): `bridge.Unignore(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3503,7 +3503,7 @@ void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 �
 
 - Bridge.IgnoreReset는 State.IgnoredSerials.Clear를 호출합니다. 전체 브리지 세션에서 다른 검색으로 추가된 항목을 포함하여 이 필터에서 모든 serial를 제거합니다.
 - 명명된 AddIgnoreList을 지우거나 개체를 삭제하거나 FindType의 결과를 재설정하지 않습니다.
-- 일반 클라이언트 호스트에서 이 상태 데이터는 GetPersistentState 관리자에서 가져오며 동일한 월드/프로필의 스크립트/채팅/매크로에 공통되며 하나의 스크립트에 속하지 않습니다. 다른 프로세스 또는 명백히 별도의 InjectionRuntimeState가 다른 상태를 갖습니다. 프로필을 로드/삭제하면 프로필을 대체할 수 있습니다. 저장된 serial는 여전히 로드된 세계와 비교하여 확인됩니다.
+- 이 설정은 현재 스크립트 실행에 속합니다. 새 실행은 독립된 엔진/채팅 기본값을 한 번 복사하며 GUI의 Profile을 읽지 않습니다. 스크립트 설정 메서드는 GUI나 이미 실행 중인 다른 스크립트를 변경하지 않습니다. 이름 있는 객체, 형식, 장비 세트, Ignore 목록과 전역 값은 문서에 명시된 공유 범위를 의도적으로 유지합니다. 독립된 채팅 명령은 지속되는 엔진 컨텍스트를 변경합니다. 다음 명령은 그 값을 읽고 새 실행은 복사하지만, 이미 실행 중인 스크립트의 값은 유지됩니다. 채팅 자동화에는 명령이 반환된 뒤에도 작동하는 별도 컨트롤러가 있습니다. GUI 자동화는 별도 설정을 사용합니다.
 
 <a name="uo-ignorereset-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트
@@ -3599,8 +3599,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.IgnoreReset`](KO-Runtime-Helpers-5#helper-54efd6ebcecd42b1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IgnoreReset`](KO-Runtime-Helpers-B#helper-be6aa4f1671a990d): `bridge.IgnoreReset()`.
+- [`InjectionScript.Runtime.InjectionApiUO.IgnoreReset`](KO-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoignorereset).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IgnoreReset`](KO-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgeignorereset): `bridge.IgnoreReset()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3827,9 +3827,9 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-5#helper-545117d72a8959d0).
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](KO-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(string.Join(" | ", bridge.GetFoundItems().Select(id => $"0x{id:X8}")))`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFoundItems`](KO-Runtime-Helpers-5#helper-5b5b73bb7c444dbf): `bridge.GetFoundItems()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-3).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](KO-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosystemmessage): `SystemMessage(string.Join(" | ", bridge.GetFoundItems().Select(id => $"0x{id:X8}")))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFoundItems`](KO-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgegetfounditems): `bridge.GetFoundItems()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3879,7 +3879,7 @@ void - 값이 없습니다. var 결과 = 및 확인 =true 없이 별도의 줄�
 - 필터는 FindType/FindTypeEx/FindTypesArrayEx, FindList, FindAtCoord, FindNotoriety, Count/CountEx 및 확장 선택 항목 GetMobiles, GetWorldItems, UseType을 고려합니다. WaitTarget, Attack/AttackNearest/FindMan. includeIgnored=true(제공된 경우)는 serial 및 type/hue를 모두 우회합니다. 인수가 없는 전체 열거형 GetContent/GetEquipment, GetWorldItems() 및 동사 FindMobile(human,near,...) 는 이러한 규칙을 사용하지 않습니다.
 - GetIgnoreList는 명시적으로 추가된 serial만 반환합니다. 명명된 목록의 행은 이 배열에 포함되지 않습니다. IgnoreReset는 전체 serial 필터를 지우고, IgnoreOff(serial)는 하나의 serial-예외를 제거합니다. 명명된 규칙은 유지됩니다. 인수가 없는 ClearIgnoreList()는 두 보기를 모두 지웁니다.
 - 상태는 클라이언트 프로필 스크립트의 일반 상태에 속합니다. 변경 사항은 이 상태의 다른 스크립트에 영향을 미칩니다. 설정은 저장된 스냅샷에 포함됩니다. 규칙을 변경한 후 다른 스크립트는 이미 이전에 찍은 스냅샷으로 검색을 수행할 수 있습니다. 다음 검색에서는 업데이트가 표시됩니다.
-- 일반 클라이언트 호스트에서 이 상태 데이터는 GetPersistentState 관리자에서 가져오며 동일한 월드/프로필의 스크립트/채팅/매크로에 공통되며 하나의 스크립트에 속하지 않습니다. 다른 프로세스 또는 명백히 별도의 InjectionRuntimeState가 다른 상태를 갖습니다. 프로필을 로드/삭제하면 프로필을 대체할 수 있습니다. 저장된 serial는 여전히 로드된 세계와 비교하여 확인됩니다.
+- 이 설정은 현재 스크립트 실행에 속합니다. 새 실행은 독립된 엔진/채팅 기본값을 한 번 복사하며 GUI의 Profile을 읽지 않습니다. 스크립트 설정 메서드는 GUI나 이미 실행 중인 다른 스크립트를 변경하지 않습니다. 이름 있는 객체, 형식, 장비 세트, Ignore 목록과 전역 값은 문서에 명시된 공유 범위를 의도적으로 유지합니다. 독립된 채팅 명령은 지속되는 엔진 컨텍스트를 변경합니다. 다음 명령은 그 값을 읽고 새 실행은 복사하지만, 이미 실행 중인 스크립트의 값은 유지됩니다. 채팅 자동화에는 명령이 반환된 뒤에도 작동하는 별도 컨트롤러가 있습니다. GUI 자동화는 별도 설정을 사용합니다.
 
 <a name="uo-selectignorelist-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트
@@ -3997,8 +3997,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-7#helper-7c2cd0ef9771fda9).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](KO-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-3).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](KO-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliastext): `Text(0)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -4041,7 +4041,7 @@ void - 반환 값이 없습니다. 별도의 회선으로 전화하세요. true/
 - 키는 X/Y, 카드 없음, Z로 구성됩니다. 좌표는 0..65535 내의 정수여야 합니다. 범위를 벗어나면 스크립트 오류가 발생합니다.
 - 호출 스크립트의 런타임에는 금지 사항이 적용됩니다. 새 경로나 요청은 이에 대한 스냅샷을 받습니다. 이미 실행 중인 경로는 내부 재계산을 포함하여 스냅샷을 저장합니다. 목록을 변경한 후 새로운 경로를 시작하세요.
 - 이는 맵 변경이 아닙니다. 일반적인 수동 이동 및 기타 런타임 경로는 이 금지를 받지 않습니다. 금지로 표시되어 있어도 원래 사각형을 떠날 수 있습니다.
-- 일반 클라이언트 호스트에서 이 상태 데이터는 GetPersistentState 관리자에서 가져오며 동일한 월드/프로필의 스크립트/채팅/매크로에 공통되며 하나의 스크립트에 속하지 않습니다. 다른 프로세스 또는 명백히 별도의 InjectionRuntimeState가 다른 상태를 갖습니다. 프로필을 로드/삭제하면 프로필을 대체할 수 있습니다. 저장된 serial는 여전히 로드된 세계와 비교하여 확인됩니다.
+- 이 설정은 현재 스크립트 실행에 속합니다. 새 실행은 독립된 엔진/채팅 기본값을 한 번 복사하며 GUI의 Profile을 읽지 않습니다. 스크립트 설정 메서드는 GUI나 이미 실행 중인 다른 스크립트를 변경하지 않습니다. 이름 있는 객체, 형식, 장비 세트, Ignore 목록과 전역 값은 문서에 명시된 공유 범위를 의도적으로 유지합니다. 독립된 채팅 명령은 지속되는 엔진 컨텍스트를 변경합니다. 다음 명령은 그 값을 읽고 새 실행은 복사하지만, 이미 실행 중인 스크립트의 값은 유지됩니다. 채팅 자동화에는 명령이 반환된 뒤에도 작동하는 별도 컨트롤러가 있습니다. GUI 자동화는 별도 설정을 사용합니다.
 
 <a name="uo-setbadlocation-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트
@@ -4144,8 +4144,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-1#helper-1f983c64867d67ed).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-16).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -4205,7 +4205,7 @@ void - 반환 값이 없습니다. 별도의 회선으로 전화하세요. true/
 - 클라이언트가 접근할 수 있는 문을 포함하여 컨테이너=0로 로드된 동적 항목이 고려됩니다. 컨테이너 내부의 항목, NPC 및 지도 통계는 이 필터에 의해 선택되지 않습니다. 문자의 경우 avoidMobiles를 사용하고, 개별 셀의 경우 SetBadLocation를 사용합니다.
 - MoveXY/NewMoveXY/MoveXYZ/PMove 또는 GetPathArray/GetPathArray3D를 시작하면 항목의 규칙과 위치에 대한 스냅샷이 생성됩니다. 세계와 목록을 추가로 변경해도 이 스냅샷은 변경되지 않습니다. 새로운 출시는 새로운 데이터를 받습니다.
 - 필터는 서버에 아무 것도 보내지 않으며 닫힌 컨테이너에 콘텐츠를 강제로 로드하지 않으며 수동 이동을 변경하지 않습니다. X/Y 규칙에는 별도의 Z 제한이 없습니다.
-- 일반 클라이언트 호스트에서 이 상태 데이터는 GetPersistentState 관리자에서 가져오며 동일한 월드/프로필의 스크립트/채팅/매크로에 공통되며 하나의 스크립트에 속하지 않습니다. 다른 프로세스 또는 명백히 별도의 InjectionRuntimeState가 다른 상태를 갖습니다. 프로필을 로드/삭제하면 프로필을 대체할 수 있습니다. 저장된 serial는 여전히 로드된 세계와 비교하여 확인됩니다.
+- 이 설정은 현재 스크립트 실행에 속합니다. 새 실행은 독립된 엔진/채팅 기본값을 한 번 복사하며 GUI의 Profile을 읽지 않습니다. 스크립트 설정 메서드는 GUI나 이미 실행 중인 다른 스크립트를 변경하지 않습니다. 이름 있는 객체, 형식, 장비 세트, Ignore 목록과 전역 값은 문서에 명시된 공유 범위를 의도적으로 유지합니다. 독립된 채팅 명령은 지속되는 엔진 컨텍스트를 변경합니다. 다음 명령은 그 값을 읽고 새 실행은 복사하지만, 이미 실행 중인 스크립트의 값은 유지됩니다. 채팅 자동화에는 명령이 반환된 뒤에도 작동하는 별도 컨트롤러가 있습니다. GUI 자동화는 별도 설정을 사용합니다.
 
 <a name="uo-setbadobject-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트
@@ -4313,9 +4313,9 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-C#helper-c95131d0d6e60f0d).
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](KO-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-15).
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(1)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 

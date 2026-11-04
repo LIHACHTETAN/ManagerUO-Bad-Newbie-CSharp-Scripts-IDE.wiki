@@ -120,15 +120,21 @@ Eine ausdrücklich geladene Datei in einem Unterordner behält ihren ausführbar
 
 ## Zwei unabhängige Prozeduroptionen
 
-Die Manager-Editoren für Profil und Skriptsatz bieten zwei unabhängige Optionen. **Skripte nicht gleichzeitig ausführen** lehnt einen gleichzeitigen Prozedurstart ab, solange der globale Ausschluss gilt; dies ist keine Warteschlange pro Datei.
+Der Manager prüft neue Prozeduranfragen. true lehnt die Zulassung ab, solange eine andere Prozedur läuft, pausiert oder stoppt; vorhandene Läufe werden nicht beendet.
 
-**Nur eine benannte Prozedur pro Datei** ist standardmäßig ausgeschaltet. Aktiviert warten unabhängige benannte Prozeduren derselben Datei auf das Ende der aktuellen Prozedur; andere Dateien haben eigene Warteschlangen. Der globale Ausschluss kann einen Datei- oder Prozedurstart zusätzlich ablehnen. Main bleibt die Steuerung; normale C#-Methodenaufrufe, async und Task bleiben unverändert.
+Verwaltete Prozeduren derselben Datei nutzen eine abbrechbare Zulassungswarteschlange. Das Warten blockiert den Spielthread nicht. Gewöhnliche direkte C#-Methodenaufrufe bleiben unverändert.
 
-Besitzt der logische Ablauf bereits den Platz dieser Datei, meldet ein verschachtelter benannter Start einen verständlichen Einstellungskonflikt, statt auf sich selbst zu warten. Dies gilt auch über await und Task.Run hinweg. Rufen Sie eine normale C#-Methode auf, starten Sie die nächste Prozedur nach Ende der übergeordneten über Main oder schalten Sie die Option aus. Stop fordert den Abbruch aktiver und wartender Prozeduren an.
+Die Einstellung gehört zur aktuellen Skriptausführung. Ein neuer Lauf kopiert einmal die unabhängigen Engine-/Chat-Standardwerte, nicht das grafische Profile. Ein Skript-Setter ändert weder die GUI noch bereits laufende Skripte. Benannte Objekte, Typen, Ausrüstungssets, Ignore-Listen und globale Werte behalten bewusst ihren dokumentierten gemeinsamen Gültigkeitsbereich.
 
-Vollständiges `.csx`-Beispiel. Aktivieren Sie die Dateioption für die Reihenfolge Healing, danach Weapon. Main hält beide Registrierungen bis zum Abschluss offen. Jedes using var steht innerhalb des Blocks, wie dieses C#-Skriptformat verlangt.
+Ein einzelner Chatbefehl ändert den dauerhaften Engine-Kontext. Spätere Befehle lesen diesen Wert, neue Läufe kopieren ihn; vorhandene Läufe behalten ihre Werte. Die Chat-Automatisierung hat einen eigenen Controller, der nach der Rückkehr des Befehls weiterarbeitet. GUI-Automatisierung verwendet getrennte Einstellungen.
+
+Das grafische Kontrollkästchen C# IDE steuert den Editor und nicht die Engine-Ausführung. Die ausdrückliche Modulfreigabe einer Manager-Sitzung ist davon getrennt.
+
+Beispiel-Serials und Namen vor dem Ausführen ersetzen. Jeder Block ist eine vollständige eigene `.csx` ohne versteckte Hülle.
 
 ~~~csharp
+UO.YokoSingleProcedureExecution(false);
+UO.YokoSingleProcedurePerFile(true);
 {
     using var healing = Callbacks.Register("Healing", async _ => { UO.Print("healing-start"); await WaitAsync(200); UO.Print("healing-end"); });
     using var weapon = Callbacks.Register("Weapon", _ => { UO.Print("weapon"); return System.Threading.Tasks.Task.CompletedTask; });
@@ -182,3 +188,14 @@ Expliziter Wrapper für einen indirekten Registrar-Aufruf; cleanup-indirect.log 
 <!-- /CSHARP-CANCELLATION-CLEANUP -->
 
 <!-- /CSHARP-RUNNING-AND-PROCEDURES -->
+<!-- EXECUTION-OWNERSHIP -->
+
+## Ausführungszustand und Spieleinstellungen
+
+Die Einstellung gehört zur aktuellen Skriptausführung. Ein neuer Lauf kopiert einmal die unabhängigen Engine-/Chat-Standardwerte, nicht das grafische Profile. Ein Skript-Setter ändert weder die GUI noch bereits laufende Skripte. Benannte Objekte, Typen, Ausrüstungssets, Ignore-Listen und globale Werte behalten bewusst ihren dokumentierten gemeinsamen Gültigkeitsbereich.
+
+Ein einzelner Chatbefehl ändert den dauerhaften Engine-Kontext. Spätere Befehle lesen diesen Wert, neue Läufe kopieren ihn; vorhandene Läufe behalten ihre Werte. Die Chat-Automatisierung hat einen eigenen Controller, der nach der Rückkehr des Befehls weiterarbeitet. GUI-Automatisierung verwendet getrennte Einstellungen.
+
+Das grafische Kontrollkästchen C# IDE steuert den Editor und nicht die Engine-Ausführung. Die ausdrückliche Modulfreigabe einer Manager-Sitzung ist davon getrennt.
+
+[Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings)

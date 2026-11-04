@@ -184,10 +184,10 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](RU-Runtime-Helpers-9#helper-97e5d5bf7186fd53).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMobiles`](RU-Runtime-Helpers-D#helper-df514fc24611d9e9): `bridge.GetMobiles()`.
-- [`InjectionScript.Runtime.State.RuntimeDictionary.Set`](RU-Runtime-Helpers-7#helper-7a1287893d4f497e): `state.Objects.Set(arguments.Length > 0 ? Text(0) : "findman", mobile)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](RU-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](RU-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-3).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMobiles`](RU-Runtime-Helpers-D#classicuogamemanagersclassicuoinjectionapibridgegetmobiles): `bridge.GetMobiles()`.
+- [`InjectionScript.Runtime.State.RuntimeDictionary.Set`](RU-Runtime-Helpers-7#injectionscriptruntimestateruntimedictionaryset): `state.Objects.Set(arguments.Length > 0 ? Text(0) : "findman", mobile)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](RU-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliastext): `Text(0)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -213,8 +213,8 @@ case "findman":
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](RU-Runtime-Helpers-6#helper-63f844a063d41b62).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](RU-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findman).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](RU-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocompactfindman): `CompactFindMan(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -232,8 +232,8 @@ values => new InjectionValue(CompactFindMan(values))
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](RU-Runtime-Helpers-6#helper-63f844a063d41b62).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](RU-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findman).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](RU-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocompactfindman): `CompactFindMan(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -251,8 +251,8 @@ values => new InjectionValue(CompactFindMan(values))
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](RU-Runtime-Helpers-6#helper-63f844a063d41b62).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](RU-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findman).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](RU-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocompactfindman): `CompactFindMan(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -270,8 +270,8 @@ values => new InjectionValue(CompactFindMan(values))
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](RU-Runtime-Helpers-6#helper-63f844a063d41b62).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](RU-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findman).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](RU-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocompactfindman): `CompactFindMan(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -289,8 +289,8 @@ values => new InjectionValue(CompactFindMan(values))
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](RU-Runtime-Helpers-6#helper-63f844a063d41b62).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](RU-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findman).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](RU-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocompactfindman): `CompactFindMan(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -308,8 +308,8 @@ values => new InjectionValue(CompactFindMan(values))
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](RU-Runtime-Helpers-6#helper-63f844a063d41b62).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](RU-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findman).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](RU-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocompactfindman): `CompactFindMan(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -327,8 +327,8 @@ values => new InjectionValue(CompactFindMan(values))
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](RU-Runtime-Helpers-6#helper-63f844a063d41b62).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](RU-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findman).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](RU-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocompactfindman): `CompactFindMan(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -552,8 +552,8 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](RU-Runtime-Helpers-8#helper-82c664293d06153a).
-- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](RU-Runtime-Helpers-3#helper-37310f1df27789e1): `FindMobile(new InjectionValue("all"), new InjectionValue("all"), new InjectionValue("all"), new InjectionValue("all"))`.
+- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](RU-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuofindmobile).
+- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuofindmobile): `FindMobile(new InjectionValue("all"), new InjectionValue("all"), new InjectionValue("all"), new InjectionValue("all"))`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -571,8 +571,8 @@ public int FindMobile() => FindMobile(new InjectionValue("all"), new InjectionVa
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](RU-Runtime-Helpers-D#helper-d9141fe30e2b7e6a).
-- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](RU-Runtime-Helpers-3#helper-37310f1df27789e1): `FindMobile(stateFilter, new InjectionValue("all"), new InjectionValue("all"), new InjectionValue("all"))`.
+- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](RU-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuofindmobile).
+- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuofindmobile): `FindMobile(stateFilter, new InjectionValue("all"), new InjectionValue("all"), new InjectionValue("all"))`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -590,8 +590,8 @@ public int FindMobile(InjectionValue stateFilter) => FindMobile(stateFilter, new
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](RU-Runtime-Helpers-C#helper-c40cf04bc1df54c0).
-- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](RU-Runtime-Helpers-3#helper-37310f1df27789e1): `FindMobile(stateFilter, rangeFilter, new InjectionValue("all"), new InjectionValue("all"))`.
+- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](RU-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuofindmobile).
+- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuofindmobile): `FindMobile(stateFilter, rangeFilter, new InjectionValue("all"), new InjectionValue("all"))`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -609,8 +609,8 @@ public int FindMobile(InjectionValue stateFilter, InjectionValue rangeFilter) =>
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](RU-Runtime-Helpers-A#helper-ab6c551967ac809e).
-- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](RU-Runtime-Helpers-3#helper-37310f1df27789e1): `FindMobile(stateFilter, rangeFilter, verticalFilter, new InjectionValue("all"))`.
+- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuofindmobile).
+- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuofindmobile): `FindMobile(stateFilter, rangeFilter, verticalFilter, new InjectionValue("all"))`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -628,8 +628,8 @@ public int FindMobile(InjectionValue stateFilter, InjectionValue rangeFilter, In
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindMobile]`](RU-Runtime-Helpers-C#helper-c5537f2d211ea9d1).
-- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](RU-Runtime-Helpers-3#helper-37310f1df27789e1): `FindMobile(values[0], values[1], values[2], values[3])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindMobile]`](RU-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoregister-findmobile).
+- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuofindmobile): `FindMobile(values[0], values[1], values[2], values[3])`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -649,8 +649,8 @@ values => new InjectionValue(
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindMobile]`](RU-Runtime-Helpers-3#helper-3b33ff494f4be826).
-- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](RU-Runtime-Helpers-5#helper-54ae6763c6d5807d): `FindMobile(values[0], values[1], values[2], values[3], values[4])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindMobile]`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-findmobile).
+- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](RU-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuofindmobile): `FindMobile(values[0], values[1], values[2], values[3], values[4])`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -827,8 +827,8 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](RU-Runtime-Helpers-3#helper-349450745b0ef0ed).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](RU-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findnotoriety).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](RU-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactfindnotoriety): `CompactFindNotoriety(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -846,8 +846,8 @@ values => new InjectionValue(CompactFindNotoriety(values))
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](RU-Runtime-Helpers-3#helper-349450745b0ef0ed).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](RU-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findnotoriety).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](RU-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactfindnotoriety): `CompactFindNotoriety(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -865,8 +865,8 @@ values => new InjectionValue(CompactFindNotoriety(values))
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](RU-Runtime-Helpers-3#helper-349450745b0ef0ed).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](RU-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findnotoriety).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](RU-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactfindnotoriety): `CompactFindNotoriety(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -884,8 +884,8 @@ values => new InjectionValue(CompactFindNotoriety(values))
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](RU-Runtime-Helpers-3#helper-349450745b0ef0ed).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](RU-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findnotoriety).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](RU-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactfindnotoriety): `CompactFindNotoriety(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -903,8 +903,8 @@ values => new InjectionValue(CompactFindNotoriety(values))
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](RU-Runtime-Helpers-3#helper-349450745b0ef0ed).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](RU-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findnotoriety).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](RU-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactfindnotoriety): `CompactFindNotoriety(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -922,8 +922,8 @@ values => new InjectionValue(CompactFindNotoriety(values))
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](RU-Runtime-Helpers-3#helper-349450745b0ef0ed).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](RU-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findnotoriety).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](RU-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactfindnotoriety): `CompactFindNotoriety(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -1074,8 +1074,8 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-4#helper-496cd933fe013ff9).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindQuantity`](RU-Runtime-Helpers-D#helper-d1fd026ba4599c59): `bridge.FindQuantity()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindQuantity`](RU-Runtime-Helpers-D#classicuogamemanagersclassicuoinjectionapibridgefindquantity): `bridge.FindQuantity()`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1366,9 +1366,9 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `string` / `String`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.FindType`](RU-Runtime-Helpers-0#helper-0bcf4904598b7439).
-- [`InjectionScript.Runtime.InjectionApiUO.FindType`](RU-Runtime-Helpers-8#helper-8df9db3f1df05390): `FindType(ResolveType(type))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](RU-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(type)`.
+- [`InjectionScript.Runtime.InjectionApiUO.FindType`](RU-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuofindtype).
+- [`InjectionScript.Runtime.InjectionApiUO.FindType`](RU-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuofindtype-1): `FindType(ResolveType(type))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(type)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1386,11 +1386,11 @@ public string FindType(InjectionValue type)
 **Результат:** `string` / `String`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.FindType`](RU-Runtime-Helpers-7#helper-7de8216d2a645787).
-- [`InjectionScript.Runtime.InjectionApiUO.FindType`](RU-Runtime-Helpers-4#helper-4c39f6d71e8788ef): `FindType(ResolveType(type), -1, ConvertContainer(color), -1, color.String.Equals("my", StringComparison.OrdinalIgnoreCase))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](RU-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(type)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ConvertContainer`](RU-Runtime-Helpers-E#helper-e8f71ea40db7e56e): `ConvertContainer(color)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
+- [`InjectionScript.Runtime.InjectionApiUO.FindType`](RU-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuofindtype).
+- [`InjectionScript.Runtime.InjectionApiUO.FindType`](RU-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuofindtype): `FindType(ResolveType(type), -1, ConvertContainer(color), -1, color.String.Equals("my", StringComparison.OrdinalIgnoreCase))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(type)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ConvertContainer`](RU-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoconvertcontainer): `ConvertContainer(color)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(color)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1428,8 +1428,8 @@ public string FindType(InjectionValue type, InjectionValue color)
 **Результат:** `string` / `String`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.FindType`](RU-Runtime-Helpers-8#helper-8060738c230a8785).
-- [`InjectionScript.Runtime.InjectionApiUO.FindType`](RU-Runtime-Helpers-2#helper-2ab81841a345092b): `FindType(type, color, container, new InjectionValue(-1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.FindType`](RU-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuofindtype).
+- [`InjectionScript.Runtime.InjectionApiUO.FindType`](RU-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuofindtype): `FindType(type, color, container, new InjectionValue(-1))`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1447,11 +1447,11 @@ public string FindType(InjectionValue type, InjectionValue color, InjectionValue
 **Результат:** `string` / `String`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.FindType`](RU-Runtime-Helpers-2#helper-2ab81841a345092b).
-- [`InjectionScript.Runtime.InjectionApiUO.FindType`](RU-Runtime-Helpers-4#helper-4c39f6d71e8788ef): `FindType(ResolveType(type), NumberConversions.ToInt(color), ConvertContainer(container), NumberConversions.ToInt(range), true)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](RU-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(type)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ConvertContainer`](RU-Runtime-Helpers-E#helper-e8f71ea40db7e56e): `ConvertContainer(container)`.
+- [`InjectionScript.Runtime.InjectionApiUO.FindType`](RU-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuofindtype).
+- [`InjectionScript.Runtime.InjectionApiUO.FindType`](RU-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuofindtype): `FindType(ResolveType(type), NumberConversions.ToInt(color), ConvertContainer(container), NumberConversions.ToInt(range), true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(type)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(color)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ConvertContainer`](RU-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoconvertcontainer): `ConvertContainer(container)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1479,8 +1479,8 @@ public string FindType(InjectionValue type, InjectionValue color, InjectionValue
 **Результат:** `string` / `String`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](RU-Runtime-Helpers-B#helper-b1b92b1fab6922d0).
-- [`InjectionScript.Runtime.InjectionApiUO.FindType`](RU-Runtime-Helpers-5#helper-5bf18893f49e3e3e): `FindType(values[0], values[1], values[2], values[3], values[4])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](RU-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-findtype).
+- [`InjectionScript.Runtime.InjectionApiUO.FindType`](RU-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuofindtype): `FindType(values[0], values[1], values[2], values[3], values[4])`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -1500,8 +1500,8 @@ values =>
 **Результат:** `string` / `String`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](RU-Runtime-Helpers-7#helper-79ad20afd9049d96).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindType`](RU-Runtime-Helpers-D#helper-d2dcfa8f8037ede2): `CompactFindType(values[0], values[1], values[2], values[3], values[4], values[5])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](RU-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoregister-findtype).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindType`](RU-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuocompactfindtype): `CompactFindType(values[0], values[1], values[2], values[3], values[4], values[5])`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -1521,8 +1521,8 @@ values =>
 **Результат:** `string` / `String`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](RU-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](RU-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](RU-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoregister-findtype).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](RU-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuocompactfindtypeextended): `CompactFindTypeExtended(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -1540,8 +1540,8 @@ values => CompactFindTypeExtended(values)
 **Результат:** `string` / `String`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](RU-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](RU-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](RU-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoregister-findtype).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](RU-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuocompactfindtypeextended): `CompactFindTypeExtended(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -1559,8 +1559,8 @@ values => CompactFindTypeExtended(values)
 **Результат:** `string` / `String`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](RU-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](RU-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](RU-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoregister-findtype).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](RU-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuocompactfindtypeextended): `CompactFindTypeExtended(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -1578,8 +1578,8 @@ values => CompactFindTypeExtended(values)
 **Результат:** `string` / `String`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](RU-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](RU-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](RU-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoregister-findtype).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](RU-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuocompactfindtypeextended): `CompactFindTypeExtended(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -1597,8 +1597,8 @@ values => CompactFindTypeExtended(values)
 **Результат:** `string` / `String`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](RU-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](RU-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](RU-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoregister-findtype).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](RU-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuocompactfindtypeextended): `CompactFindTypeExtended(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -1616,8 +1616,8 @@ values => CompactFindTypeExtended(values)
 **Результат:** `string` / `String`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](RU-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](RU-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](RU-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoregister-findtype).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](RU-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuocompactfindtypeextended): `CompactFindTypeExtended(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -1635,8 +1635,8 @@ values => CompactFindTypeExtended(values)
 **Результат:** `string` / `String`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](RU-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](RU-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](RU-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoregister-findtype).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](RU-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuocompactfindtypeextended): `CompactFindTypeExtended(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -1654,8 +1654,8 @@ values => CompactFindTypeExtended(values)
 **Результат:** `string` / `String`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](RU-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](RU-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](RU-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoregister-findtype).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](RU-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuocompactfindtypeextended): `CompactFindTypeExtended(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -1848,11 +1848,11 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-6#helper-69f8cd050831ea82).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindType`](RU-Runtime-Helpers-0#helper-045e1b40d9b8d484): `bridge.FindType(ResolveType(arguments[0]), Arg(1), StealthContainer(2), -1, Arg(3) != 0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](RU-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::StealthContainer`](RU-Runtime-Helpers-0#helper-09b9a361f969b594): `StealthContainer(2)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-7).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindType`](RU-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgefindtype): `bridge.FindType(ResolveType(arguments[0]), Arg(1), StealthContainer(2), -1, Arg(3) != 0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::StealthContainer`](RU-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitystealthcontainer): `StealthContainer(2)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2038,11 +2038,11 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-5#helper-5cc810478c26d940).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindTypes`](RU-Runtime-Helpers-3#helper-3e7af55ca025133f): `bridge.FindTypes(arguments[0].Kind == InjectionValueKind.Array ? arguments[0].Array.Select(ResolveType).ToArray() : new[] { ResolveType(arguments[0]) }, ArrayArg(1), searchContainers.Select(ConvertClientSearchContainer).ToArray(), Arg(3) != 0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](RU-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::ArrayArg`](RU-Runtime-Helpers-E#helper-e16b7932322fcc42): `ArrayArg(1)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(3)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindTypes`](RU-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgefindtypes): `bridge.FindTypes(arguments[0].Kind == InjectionValueKind.Array ? arguments[0].Array.Select(ResolveType).ToArray() : new[] { ResolveType(arguments[0]) }, ArrayArg(1), searchContainers.Select(ConvertClientSearchContainer).ToArray(), Arg(3) != 0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::ArrayArg`](RU-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarrayarg): `ArrayArg(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(3)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2239,10 +2239,10 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-C#helper-c8671ba0e30df4a1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetFindVertical`](RU-Runtime-Helpers-8#helper-8a6e36f69d4d46ac): `bridge.SetFindVertical(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](RU-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetFindVertical`](RU-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgesetfindvertical): `bridge.SetFindVertical(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](RU-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgegetfindvertical): `bridge.GetFindVertical()`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2262,10 +2262,10 @@ case "findvertical":
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-C#helper-c8671ba0e30df4a1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetFindVertical`](RU-Runtime-Helpers-8#helper-8a6e36f69d4d46ac): `bridge.SetFindVertical(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](RU-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetFindVertical`](RU-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgesetfindvertical): `bridge.SetFindVertical(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](RU-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgegetfindvertical): `bridge.GetFindVertical()`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2441,8 +2441,8 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-3#helper-32658dbfd60faba1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFoundItems`](RU-Runtime-Helpers-5#helper-5b5b73bb7c444dbf): `bridge.GetFoundItems()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-7).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFoundItems`](RU-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgegetfounditems): `bridge.GetFoundItems()`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2616,8 +2616,8 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-2#helper-298d95c7a9af2f69).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFoundItems`](RU-Runtime-Helpers-5#helper-5b5b73bb7c444dbf): `bridge.GetFoundItems()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFoundItems`](RU-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgegetfounditems): `bridge.GetFoundItems()`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2786,8 +2786,8 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-4#helper-4b08700f5a626ef4).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetIgnoreList`](RU-Runtime-Helpers-F#helper-f63415c959555d7e): `bridge.GetIgnoreList()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-3).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetIgnoreList`](RU-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgegetignorelist): `bridge.GetIgnoreList()`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2957,8 +2957,8 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-3#helper-3ee46aa96884a1b4).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetWorldItems`](RU-Runtime-Helpers-2#helper-23d42981a758d0ff): `bridge.GetWorldItems()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-12).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetWorldItems`](RU-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgegetworlditems): `bridge.GetWorldItems()`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2976,8 +2976,8 @@ case "getworlditems":
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](RU-Runtime-Helpers-A#helper-a64048af6a052cfa).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](RU-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-getworlditems).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](RU-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuocompactgetworlditems): `CompactGetWorldItems(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -2995,8 +2995,8 @@ values => CompactGetWorldItems(values)
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](RU-Runtime-Helpers-A#helper-a64048af6a052cfa).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](RU-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-getworlditems).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](RU-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuocompactgetworlditems): `CompactGetWorldItems(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -3014,8 +3014,8 @@ values => CompactGetWorldItems(values)
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](RU-Runtime-Helpers-A#helper-a64048af6a052cfa).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](RU-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-getworlditems).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](RU-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuocompactgetworlditems): `CompactGetWorldItems(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -3033,8 +3033,8 @@ values => CompactGetWorldItems(values)
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](RU-Runtime-Helpers-A#helper-a64048af6a052cfa).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](RU-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-getworlditems).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](RU-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuocompactgetworlditems): `CompactGetWorldItems(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -3052,8 +3052,8 @@ values => CompactGetWorldItems(values)
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](RU-Runtime-Helpers-A#helper-a64048af6a052cfa).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](RU-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-getworlditems).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](RU-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuocompactgetworlditems): `CompactGetWorldItems(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -3071,8 +3071,8 @@ values => CompactGetWorldItems(values)
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](RU-Runtime-Helpers-A#helper-a64048af6a052cfa).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](RU-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-getworlditems).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](RU-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuocompactgetworlditems): `CompactGetWorldItems(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -3118,7 +3118,7 @@ void — значения нет. Вызывайте отдельной стро
 
 - Ignore(id) вызывает bridge.Ignore(serial), добавляющий serial в State.IgnoredSerials. Ignore(id,stateValue) выбирает Ignore либо Unignore. Нельзя считать любую непустую строку истинной: перечисленные выключающие слова обрабатываются отдельно.
 - Это фильтр поиска, не скрытие и не удаление объекта. Именованные фильтры типов AddIgnoreList хранятся отдельно.
-- В обычном клиентском host эти данные состояния берутся из GetPersistentState менеджера и общие для скриптов/чата/макросов одного мира/профиля, а не принадлежат одному скрипту. Другой процесс или явно отдельный InjectionRuntimeState имеет другое состояние. Загрузка/очистка профиля может его заменить; сохранённые serial всё равно проверяются по загруженному миру.
+- Настройка принадлежит текущему выполнению скрипта. Новый запуск один раз копирует независимые engine/chat defaults, а не графический Profile. Setter скрипта не меняет GUI или другие уже запущенные скрипты. Именованные объекты, типы, наборы экипировки, списки Ignore и globals намеренно сохраняют свою документированную общую область. Отдельная команда чата меняет постоянный контекст движка: значение читают следующие команды и копируют новые запуски. Уже работающие скрипты сохраняют свои значения. У автоматизации чата свой контроллер, продолжающий работать после возврата команды; настройки GUI-автоматизации отдельные.
 
 <a name="uo-ignore-самостоятельные-c-скрипты"></a>
 ### Самостоятельные C#-скрипты
@@ -3220,9 +3220,9 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-7#helper-7548cbe7e24542d9).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Ignore`](RU-Runtime-Helpers-5#helper-5126554ba770d524): `bridge.Ignore(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-8).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Ignore`](RU-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeignore): `bridge.Ignore(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -3238,8 +3238,8 @@ case "ignore": bridge.Ignore(Arg(0)); return InjectionValue.Unit;
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Ignore`](RU-Runtime-Helpers-6#helper-648ab5d0b9c490ae).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Ignore`](RU-Runtime-Helpers-5#helper-5126554ba770d524): `bridge.Ignore(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Ignore`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoignore).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Ignore`](RU-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeignore): `bridge.Ignore(id)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -3255,9 +3255,9 @@ public void Ignore(int id) => bridge.Ignore(id);
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Ignore`](RU-Runtime-Helpers-F#helper-f539198b3c3c5dc6).
-- [`InjectionScript.Runtime.InjectionApiUO.Ignore`](RU-Runtime-Helpers-6#helper-648ab5d0b9c490ae): `Ignore(GetObject(id))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](RU-Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Ignore`](RU-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoignore).
+- [`InjectionScript.Runtime.InjectionApiUO.Ignore`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoignore): `Ignore(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -3273,11 +3273,11 @@ public void Ignore(string id) => Ignore(GetObject(id));
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Ignore`](RU-Runtime-Helpers-C#helper-c16646f8f796896c).
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](RU-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(stateValue)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Ignore`](RU-Runtime-Helpers-5#helper-5126554ba770d524): `bridge.Ignore(serial)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Unignore`](RU-Runtime-Helpers-A#helper-a8c1df64624a4cf0): `bridge.Unignore(serial)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Ignore`](RU-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoignore).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](RU-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(stateValue)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Ignore`](RU-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeignore): `bridge.Ignore(serial)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Unignore`](RU-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgeunignore): `bridge.Unignore(serial)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -3344,7 +3344,7 @@ void — значения нет. Вызывайте отдельной стро
 
 - Bridge.Unignore удаляет ID из State.IgnoredSerials. Другие serial и именованные фильтры AddIgnoreList не очищаются; предметы не удаляются из мира.
 - Локальное изменение фильтра поиска; пакеты не отправляются.
-- В обычном клиентском host эти данные состояния берутся из GetPersistentState менеджера и общие для скриптов/чата/макросов одного мира/профиля, а не принадлежат одному скрипту. Другой процесс или явно отдельный InjectionRuntimeState имеет другое состояние. Загрузка/очистка профиля может его заменить; сохранённые serial всё равно проверяются по загруженному миру.
+- Настройка принадлежит текущему выполнению скрипта. Новый запуск один раз копирует независимые engine/chat defaults, а не графический Profile. Setter скрипта не меняет GUI или другие уже запущенные скрипты. Именованные объекты, типы, наборы экипировки, списки Ignore и globals намеренно сохраняют свою документированную общую область. Отдельная команда чата меняет постоянный контекст движка: значение читают следующие команды и копируют новые запуски. Уже работающие скрипты сохраняют свои значения. У автоматизации чата свой контроллер, продолжающий работать после возврата команды; настройки GUI-автоматизации отдельные.
 
 <a name="uo-ignoreoff-самостоятельные-c-скрипты"></a>
 ### Самостоятельные C#-скрипты
@@ -3460,9 +3460,9 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-7#helper-773dbe2e8f23effc).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Unignore`](RU-Runtime-Helpers-A#helper-a8c1df64624a4cf0): `bridge.Unignore(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-7).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Unignore`](RU-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgeunignore): `bridge.Unignore(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -3503,7 +3503,7 @@ void — значения нет. Вызывайте отдельной стро
 
 - Bridge.IgnoreReset вызывает State.IgnoredSerials.Clear. Удаляет все serial из этого фильтра, включая добавленные другим поиском в общей bridge-сессии.
 - Не очищает именованные AddIgnoreList, не удаляет объекты и не сбрасывает результаты FindType.
-- В обычном клиентском host эти данные состояния берутся из GetPersistentState менеджера и общие для скриптов/чата/макросов одного мира/профиля, а не принадлежат одному скрипту. Другой процесс или явно отдельный InjectionRuntimeState имеет другое состояние. Загрузка/очистка профиля может его заменить; сохранённые serial всё равно проверяются по загруженному миру.
+- Настройка принадлежит текущему выполнению скрипта. Новый запуск один раз копирует независимые engine/chat defaults, а не графический Profile. Setter скрипта не меняет GUI или другие уже запущенные скрипты. Именованные объекты, типы, наборы экипировки, списки Ignore и globals намеренно сохраняют свою документированную общую область. Отдельная команда чата меняет постоянный контекст движка: значение читают следующие команды и копируют новые запуски. Уже работающие скрипты сохраняют свои значения. У автоматизации чата свой контроллер, продолжающий работать после возврата команды; настройки GUI-автоматизации отдельные.
 
 <a name="uo-ignorereset-самостоятельные-c-скрипты"></a>
 ### Самостоятельные C#-скрипты
@@ -3599,8 +3599,8 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.IgnoreReset`](RU-Runtime-Helpers-5#helper-54efd6ebcecd42b1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IgnoreReset`](RU-Runtime-Helpers-B#helper-be6aa4f1671a990d): `bridge.IgnoreReset()`.
+- [`InjectionScript.Runtime.InjectionApiUO.IgnoreReset`](RU-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoignorereset).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IgnoreReset`](RU-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgeignorereset): `bridge.IgnoreReset()`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -3827,9 +3827,9 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](RU-Runtime-Helpers-5#helper-545117d72a8959d0).
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](RU-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(string.Join(" | ", bridge.GetFoundItems().Select(id => $"0x{id:X8}")))`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFoundItems`](RU-Runtime-Helpers-5#helper-5b5b73bb7c444dbf): `bridge.GetFoundItems()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](RU-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-3).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](RU-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosystemmessage): `SystemMessage(string.Join(" | ", bridge.GetFoundItems().Select(id => $"0x{id:X8}")))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFoundItems`](RU-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgegetfounditems): `bridge.GetFoundItems()`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -3879,7 +3879,7 @@ void — значения нет. Используйте отдельной ст
 - Фильтр учитывают FindType/FindTypeEx/FindTypesArrayEx, FindList, FindAtCoord, FindNotoriety, Count/CountEx и расширенные выборки GetMobiles, GetWorldItems, UseType, WaitTarget, Attack/AttackNearest/FindMan. includeIgnored=true, где он предусмотрен, обходит и serial, и type/hue. Полное перечисление GetContent/GetEquipment, GetWorldItems() без аргументов и словесный FindMobile(human,near,...) не используют эти правила.
 - GetIgnoreList возвращает только явно добавленные serial; строки именованного списка в этот массив не входят. IgnoreReset очищает весь serial-фильтр, IgnoreOff(serial) снимает одно serial-исключение; именованные правила сохраняются. ClearIgnoreList() без аргументов очищает оба вида.
 - Состояние принадлежит общему состоянию скриптов профиля клиента; изменение влияет на другие скрипты с этим состоянием. Настройки входят в сохраняемый снимок. После изменения правил другой скрипт может уже выполнять поиск со снятым ранее снимком — следующий поиск увидит обновление.
-- В обычном клиентском host эти данные состояния берутся из GetPersistentState менеджера и общие для скриптов/чата/макросов одного мира/профиля, а не принадлежат одному скрипту. Другой процесс или явно отдельный InjectionRuntimeState имеет другое состояние. Загрузка/очистка профиля может его заменить; сохранённые serial всё равно проверяются по загруженному миру.
+- Настройка принадлежит текущему выполнению скрипта. Новый запуск один раз копирует независимые engine/chat defaults, а не графический Profile. Setter скрипта не меняет GUI или другие уже запущенные скрипты. Именованные объекты, типы, наборы экипировки, списки Ignore и globals намеренно сохраняют свою документированную общую область. Отдельная команда чата меняет постоянный контекст движка: значение читают следующие команды и копируют новые запуски. Уже работающие скрипты сохраняют свои значения. У автоматизации чата свой контроллер, продолжающий работать после возврата команды; настройки GUI-автоматизации отдельные.
 
 <a name="uo-selectignorelist-самостоятельные-c-скрипты"></a>
 ### Самостоятельные C#-скрипты
@@ -3997,8 +3997,8 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](RU-Runtime-Helpers-7#helper-7c2cd0ef9771fda9).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](RU-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](RU-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-3).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](RU-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliastext): `Text(0)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -4041,7 +4041,7 @@ void — возвращаемого значения нет. Вызывайте 
 - Ключ состоит из X/Y, без карты и Z. Координаты должны быть целыми в пределах 0..65535; выход за диапазон вызывает ошибку скрипта.
 - Запреты относятся к runtime вызвавшего скрипта. Новый маршрут или запрос получает их снимок. Уже идущий маршрут сохраняет свой снимок, включая внутренний перерасчёт. После изменения списка запустите новый маршрут.
 - Это не изменение карты: обычное ручное движение и маршруты другого runtime не получают этот запрет. Исходную клетку можно покинуть, даже если она отмечена запрещённой.
-- В обычном клиентском host эти данные состояния берутся из GetPersistentState менеджера и общие для скриптов/чата/макросов одного мира/профиля, а не принадлежат одному скрипту. Другой процесс или явно отдельный InjectionRuntimeState имеет другое состояние. Загрузка/очистка профиля может его заменить; сохранённые serial всё равно проверяются по загруженному миру.
+- Настройка принадлежит текущему выполнению скрипта. Новый запуск один раз копирует независимые engine/chat defaults, а не графический Profile. Setter скрипта не меняет GUI или другие уже запущенные скрипты. Именованные объекты, типы, наборы экипировки, списки Ignore и globals намеренно сохраняют свою документированную общую область. Отдельная команда чата меняет постоянный контекст движка: значение читают следующие команды и копируют новые запуски. Уже работающие скрипты сохраняют свои значения. У автоматизации чата свой контроллер, продолжающий работать после возврата команды; настройки GUI-автоматизации отдельные.
 
 <a name="uo-setbadlocation-самостоятельные-c-скрипты"></a>
 ### Самостоятельные C#-скрипты
@@ -4144,8 +4144,8 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-1#helper-1f983c64867d67ed).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-16).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -4205,7 +4205,7 @@ void — возвращаемого значения нет. Вызывайте 
 - Учитываются загруженные динамические предметы с Container=0, включая доступные клиенту двери. Предметы внутри контейнеров, NPC и статика карты этим фильтром не выбираются. Для персонажей используйте avoidMobiles, для отдельных клеток — SetBadLocation.
 - При начале MoveXY/NewMoveXY/MoveXYZ/PMove либо GetPathArray/GetPathArray3D создаётся снимок правил и положений предметов. Дальнейшие изменения мира и списка не меняют этот снимок; новый запуск получает новые данные.
 - Фильтр не отправляет ничего серверу, не заставляет закрытый контейнер загрузить содержимое и не меняет ручное движение. Правила X/Y не имеют отдельного ограничения по Z.
-- В обычном клиентском host эти данные состояния берутся из GetPersistentState менеджера и общие для скриптов/чата/макросов одного мира/профиля, а не принадлежат одному скрипту. Другой процесс или явно отдельный InjectionRuntimeState имеет другое состояние. Загрузка/очистка профиля может его заменить; сохранённые serial всё равно проверяются по загруженному миру.
+- Настройка принадлежит текущему выполнению скрипта. Новый запуск один раз копирует независимые engine/chat defaults, а не графический Profile. Setter скрипта не меняет GUI или другие уже запущенные скрипты. Именованные объекты, типы, наборы экипировки, списки Ignore и globals намеренно сохраняют свою документированную общую область. Отдельная команда чата меняет постоянный контекст движка: значение читают следующие команды и копируют новые запуски. Уже работающие скрипты сохраняют свои значения. У автоматизации чата свой контроллер, продолжающий работать после возврата команды; настройки GUI-автоматизации отдельные.
 
 <a name="uo-setbadobject-самостоятельные-c-скрипты"></a>
 ### Самостоятельные C#-скрипты
@@ -4313,9 +4313,9 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-C#helper-c95131d0d6e60f0d).
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](RU-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-15).
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(1)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 

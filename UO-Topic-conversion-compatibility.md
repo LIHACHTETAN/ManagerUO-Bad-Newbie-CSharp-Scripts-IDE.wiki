@@ -24,7 +24,6 @@
 
 ### Обмеження сумісності
 
-[UO.BoxHack](UO-Topic-conversion-compatibility#uoboxhack) · [UO.ShutdownWindows](UO-Topic-conversion-compatibility#uoshutdownwindows)
 
 ## Приклади на тему
 
@@ -48,153 +47,6 @@ UO.Print(Convert.ToString(value));
 ```
 
 ## Повний опис команд
-
----
-
-<a name="uo-boxhack"></a>
-## UO.BoxHack
-
-[Українська](UO-Topic-conversion-compatibility#uoboxhack) · [Русский](RU-UO-Topic-conversion-compatibility#uoboxhack) · [English](EN-UO-Topic-conversion-compatibility#uoboxhack) · [Deutsch](DE-UO-Topic-conversion-compatibility#uoboxhack) · [Français](FR-UO-Topic-conversion-compatibility#uoboxhack) · [Italiano](IT-UO-Topic-conversion-compatibility#uoboxhack) · [Español](ES-UO-Topic-conversion-compatibility#uoboxhack) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uoboxhack) · [日本語](JA-UO-Topic-conversion-compatibility#uoboxhack) · [한국어](KO-UO-Topic-conversion-compatibility#uoboxhack)
-
-<a name="uo-boxhack-c-сигнатури"></a>
-### C#-сигнатури
-
-```csharp
-void UO.BoxHack();
-```
-
-Друкує повідомлення, що застарілий патч нативного клієнта BoxHack не потрібний ClassicUO.
-
-<a name="uo-boxhack-параметри"></a>
-### Параметри
-
-Параметрів немає.
-
-<a name="uo-boxhack-повернене-значення"></a>
-### Повернене значення
-
-void - значення, що повертається немає.
-
-<a name="uo-boxhack-поведінка"></a>
-### Поведінка
-
-- Гілка ExecuteLegacyManualAlias тільки викликає SystemMessage. Вона не виправляє рух, мовлення, контейнери чи мережевий протокол.
-
-<a name="uo-boxhack-самостійні-c-скрипти"></a>
-### Самостійні C#-скрипти
-
-Кожен приклад можна зберегти окремим файлом `.csx` та запускати в IDE. Об'єкт `UO` та функції очікування надає host поточної ігрової сесії. Демонстраційні serial, імена, координати та адреси замініть своїми.
-
-<a name="uo-boxhack-простий-приклад"></a>
-#### Простий приклад
-
-Виконайте цей код як окремий файл `.csx`. Аргументи видно безпосередньо у виклику; демонстраційні імена, serial та адреси замініть своїми.
-
-Команда викликається окремим рядком. Повідомлення перед нею показує початок виклику, а не підтвердження дії сервера.
-
-```csharp
-UO.Print("Calling UO.BoxHack");
-UO.BoxHack();
-```
-
-<a name="uo-boxhack-1-сповіщення-про-сумісність--прямий-скрипт"></a>
-#### 1. Сповіщення про сумісність — прямий скрипт
-
-**Параметри та порядок виконання:**
-
-- Повідомлення описує відсутність потреби у старому патчі.
-
-```csharp
-UO.BoxHack();
-```
-
-<a name="uo-boxhack-2-виклик-у-процедурі--функція-сценарію"></a>
-#### 2. Виклик у процедурі – функція сценарію
-
-**Параметри та порядок виконання:**
-
-- Процедура сумісності не змінює світ ігор.
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    CompatibilityNotice();
-    return null;
-}
-
-void CompatibilityNotice()
-{
-    UO.BoxHack();
-}
-```
-
-<a name="uo-boxhack-3-продовження-скрипту--клас-сценарію"></a>
-#### 3. Продовження скрипту – клас сценарію
-
-**Параметри та порядок виконання:**
-
-- Після діагностичного повідомлення виконання продовжується.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        UO.BoxHack();
-        UO.Print("continued");
-        return null;
-    }
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-boxhack-реалізація-команди"></a>
-### Реалізація команди
-
-C# враховує регістр. Використовуйте точне ім’я UO. Числові прапорці порівнюйте з 0; bool використовуйте лише там, де сигнатура повертає bool.
-
-<a name="uo-boxhack-uoboxhack--uoboxhack"></a>
-#### `UO.BoxHack()` — `UO.BoxHack()`
-
-**Параметри:** Немає параметрів.
-
-**Результат:** `void` / `Unit`.
-
-**Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-4#helper-42d052e9ec1072e3).
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.")`.
-
-Внутрішній код реалізації, не самостійний скрипт.
-
-```csharp INTERNALIMPLEMENTATION
-case "boxhack":
-
-                case "fixtalk":
-
-                case "fixwalk":
-
-                    SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.");
-
-                    break;
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -321,9 +173,9 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `dynamic` / `Any`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-B#helper-b32bf6513d81c2d9).
-- [`InjectionScript.Runtime.InjectionApiUO.DecodeEasyUoId`](Runtime-Helpers-7#helper-7e2f3bcc3adc75c3): `DecodeEasyUoId(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-4).
+- [`InjectionScript.Runtime.InjectionApiUO.DecodeEasyUoId`](Runtime-Helpers-7#injectionscriptruntimeinjectionapiuodecodeeasyuoid): `DecodeEasyUoId(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -460,9 +312,9 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `string` / `String`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.EUO2Inj`](Runtime-Helpers-7#helper-799f5b754d15a611).
-- [`InjectionScript.Runtime.InjectionValue.ToString`](Runtime-Helpers-6#helper-62aab63838058ca3): `easyValue.ToString()`.
-- [`InjectionScript.Runtime.NumberConversions.ToHex`](Runtime-Helpers-C#helper-ca6d04a4be1afbf0): `NumberConversions.ToHex(unchecked((int)value))`.
+- [`InjectionScript.Runtime.InjectionApiUO.EUO2Inj`](Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoeuo2inj).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `easyValue.ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToHex`](Runtime-Helpers-C#injectionscriptruntimenumberconversionstohex): `NumberConversions.ToHex(unchecked((int)value))`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -617,9 +469,9 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `dynamic` / `Any`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-C#helper-ce33b78a55472106).
-- [`InjectionScript.Runtime.InjectionApiUO.DecodeEasyUoId`](Runtime-Helpers-7#helper-7e2f3bcc3adc75c3): `DecodeEasyUoId(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-5).
+- [`InjectionScript.Runtime.InjectionApiUO.DecodeEasyUoId`](Runtime-Helpers-7#injectionscriptruntimeinjectionapiuodecodeeasyuoid): `DecodeEasyUoId(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -756,8 +608,8 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Hex2Int`](Runtime-Helpers-A#helper-a02791b3a003926a).
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(value)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Hex2Int`](Runtime-Helpers-A#injectionscriptruntimeinjectionapiuohex2int).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(value)`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -894,8 +746,8 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `string` / `String`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Inj2EUO`](Runtime-Helpers-7#helper-747d9022e3296b9e).
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(serialValue)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Inj2EUO`](Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoinj2euo).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(serialValue)`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -1054,9 +906,9 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `string` / `String`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Int2Hex`](Runtime-Helpers-1#helper-19f8a4eace7437b6).
-- [`InjectionScript.Runtime.NumberConversions.ToHex`](Runtime-Helpers-C#helper-ca6d04a4be1afbf0): `NumberConversions.ToHex(NumberConversions.ToInt(value))`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(value)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Int2Hex`](Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoint2hex).
+- [`InjectionScript.Runtime.NumberConversions.ToHex`](Runtime-Helpers-C#injectionscriptruntimenumberconversionstohex): `NumberConversions.ToHex(NumberConversions.ToInt(value))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(value)`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -1192,10 +1044,10 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ScanInt`](Runtime-Helpers-9#helper-93aa1a3abe2b81ca).
-- [`InjectionScript.Runtime.InjectionValue.ToString`](Runtime-Helpers-6#helper-62aab63838058ca3): `textValue.ToString()`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(startValue)`.
-- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](Runtime-Helpers-F#helper-f7c6a60c5d22cc91): `NumberConversions.TryStr2Int(match.Value, out int value)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ScanInt`](Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoscanint).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `textValue.ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(startValue)`.
+- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](Runtime-Helpers-F#injectionscriptruntimenumberconversionstrystr2int): `NumberConversions.TryStr2Int(match.Value, out int value)`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -1339,7 +1191,7 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-1#helper-1a75130fcbd459ed).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-5).
 
 Внутрішній код реалізації, не самостійний скрипт.
 

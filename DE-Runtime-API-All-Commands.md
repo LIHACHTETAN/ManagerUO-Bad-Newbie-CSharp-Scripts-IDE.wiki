@@ -47,7 +47,6 @@ Das Verzeichnis wird aus einem C#-Wrapper erstellt: **750-Namen**, **1161-Überl
 - [UO.BookSetPageText](DE-UO-Topic-books#uobooksetpagetext-1) — 1
 - [UO.BookSetText](DE-UO-Topic-books#uobooksettext) — 1
 - [UO.Bow](DE-UO-Topic-speech-chat#uobow) — 1
-- [UO.BoxHack](DE-UO-Topic-conversion-compatibility#uoboxhack) — 1
 - [UO.Buy](DE-UO-Topic-shops-vendors#uobuy) — 5
 - [UO.CalcDir](DE-UO-Topic-movement#uocalcdir) — 1
 - [UO.CallSub](DE-UO-Topic-scripts-runtime#uocallsub) — 1
@@ -120,7 +119,7 @@ Das Verzeichnis wird aus einem C#-Wrapper erstellt: **750-Namen**, **1161-Überl
 - [UO.ConvertIntegerToFlags](DE-UO-Topic-world-geometry#uoconvertintegertoflags) — 1
 - [UO.Count](DE-UO-Topic-search#uocount) — 3
 - [UO.CountEx](DE-UO-Topic-search#uocountex) — 1
-- [UO.CountGround](DE-UO-Topic-search#uocountground) — 2
+- [UO.CountGround](DE-UO-Topic-search#uo-countground) — 2
 - [UO.Date](DE-UO-Topic-scripts-runtime#uodate) — 1
 - [UO.Dead](DE-UO-Topic-character#uodead) — 2
 - [UO.DeleteFindList](DE-UO-Topic-search#uodeletefindlist) — 3
@@ -186,8 +185,6 @@ Das Verzeichnis wird aus einem C#-Wrapper erstellt: **750-Namen**, **1161-Überl
 - [UO.FindTypesArrayEx](DE-UO-Topic-search-Part-2#uofindtypesarrayex) — 1
 - [UO.FindVertical](DE-UO-Topic-search-Part-2#uofindvertical) — 2
 - [UO.FireResist](DE-UO-Topic-character#uofireresist) — 1
-- [UO.FixTalk](DE-UO-Topic-speech-chat#uofixtalk) — 1
-- [UO.FixWalk](DE-UO-Topic-movement#uofixwalk) — 1
 - [UO.Flying](DE-UO-Topic-character#uoflying) — 2
 - [UO.Follow](DE-UO-Topic-movement#uofollow) — 7
 - [UO.Followers](DE-UO-Topic-mobiles#uofollowers) — 1
@@ -756,3 +753,37 @@ Das Verzeichnis wird aus einem C#-Wrapper erstellt: **750-Namen**, **1161-Überl
 - [UO.X](DE-UO-Topic-world-geometry-Part-2#uox) — 1
 - [UO.Y](DE-UO-Topic-world-geometry-Part-2#uoy) — 1
 - [UO.Z](DE-UO-Topic-world-geometry-Part-2#uoz) — 1
+<!-- GAMEPLAY-API -->
+
+## Ausführungszustand und Spieleinstellungen
+
+- [UO.AutoloadFile](DE-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) — Auswahl der Startdatei.
+- [UO.BackNewbieAutoBuyDelay](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) — Verzögerung automatischer Käufe.
+- [UO.BackNewbieAutoBuyEnabled](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) — automatisches Kaufen.
+- [UO.BackNewbieAutoBuyLists](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuylists) — Listen mit Kaufregeln.
+- [UO.BackNewbieAutoBuyRules](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules) — Kaufregeln.
+- [UO.BackNewbieAutoCloseDoorDelayMs](DE-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) — Verzögerung beim Türschließen.
+- [UO.BackNewbieAutoCloseDoors](DE-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) — Türen hinter dem Spieler schließen.
+- [UO.BackNewbieAutoLootBagSerial](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootbagserial) — Zieltasche für Beute.
+- [UO.BackNewbieAutoLootDelay](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) — Verzögerung beim Beutesammeln.
+- [UO.BackNewbieAutoLootEnabled](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) — automatisches Beutesammeln.
+- [UO.BackNewbieAutoLootFromGround](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootfromground) — Beute vom Boden aufnehmen.
+- [UO.BackNewbieAutoLootLists](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootlists) — Listen mit Beuteregeln.
+- [UO.BackNewbieAutoLootRange](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrange) — Suchradius für Beute.
+- [UO.BackNewbieAutoLootRules](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules) — Beuteregeln.
+- [UO.BackNewbieAutoNavigateAroundObstacles](DE-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) — Hindernisse bei Step-Befehlen umgehen.
+- [UO.BackNewbieAutoSellDelay](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselldelay) — Verzögerung automatischer Verkäufe.
+- [UO.BackNewbieAutoSellEnabled](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellenabled) — automatisches Verkaufen.
+- [UO.BackNewbieAutoSellLists](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselllists) — Listen mit Verkaufsregeln.
+- [UO.BackNewbieAutoSellRules](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellrules) — Verkaufsregeln.
+- [UO.BackNewbieObstacleLookAhead](DE-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) — Vorausschau auf dem Weg.
+- [UO.BackNewbieObstacleScanDistance](DE-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) — seitliches Umgehungsbudget.
+- [UO.BackNewbieViewRange](DE-UO-Topic-gameplay-settings#uobacknewbieviewrange) — angeforderte Sichtweite.
+- [UO.IgnoreDistanceCheck](DE-UO-Topic-gameplay-settings#uoignoredistancecheck) — lokale Entfernungsprüfung überspringen.
+- [UO.IgnoreStaminaCheck](DE-UO-Topic-gameplay-settings#uoignorestaminacheck) — lokale Ausdauerschwelle überspringen.
+- [UO.KeepGumpOpen](DE-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) — Spielfenster geöffnet halten.
+- [UO.YokoAutoloadFile](DE-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) — Auswahl der Startdatei.
+- [UO.YokoCommandPrefix](DE-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) — Präfix für Chatbefehle.
+- [UO.YokoPauseScriptsOnDisconnect](DE-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) — Pause bei Verbindungsverlust.
+- [UO.YokoSingleProcedureExecution](DE-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) — Zulassung einer einzigen Prozedur.
+- [UO.YokoSingleProcedurePerFile](DE-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) — Prozeduren derselben Datei nacheinander ausführen.

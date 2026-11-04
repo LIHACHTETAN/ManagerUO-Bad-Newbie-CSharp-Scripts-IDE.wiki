@@ -125,14 +125,6 @@
 Відправляє дію персонажа bow через GameActions.EmoteAction.
 
 
-<a id="api-uo-boxhack"></a>
-### [UO.BoxHack](UO-Topic-conversion-compatibility#uoboxhack)
-
-[Перетворення та сумісність](UO-Topic-conversion-compatibility)
-
-Друкує повідомлення, що застарілий патч нативного клієнта BoxHack не потрібний ClassicUO.
-
-
 <a id="api-uo-buy"></a>
 ### [UO.Buy](UO-Topic-shops-vendors#uobuy)
 
@@ -362,14 +354,6 @@
 [Sound & Visual Environment](UO-Topic-sound-visual-environment)
 
 Вмикає або вимикає клієнтський погодний фільтр.
-
-
-<a id="api-uo-fixtalk"></a>
-### [UO.FixTalk](UO-Topic-speech-chat#uofixtalk)
-
-[Мова та чат](UO-Topic-speech-chat)
-
-Друкує повідомлення, що застарілий патч нативного клієнта FixTalk не потрібний ClassicUO.
 
 
 <a id="api-uo-flying"></a>
@@ -1487,3 +1471,14 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 [Діагностика та самоаналіз](UO-Topic-diagnostics-introspection)
 
 Друкує назву та версію runtime продукту.
+<!-- EXECUTION-OWNERSHIP -->
+
+## Стан виконання та ігрові налаштування
+
+Налаштування належить поточному виконанню скрипта. Новий запуск один раз копіює власні engine/chat defaults, а не графічний Profile. Setter скрипта не змінює GUI або інші вже запущені скрипти. Іменовані об’єкти, типи, набори спорядження, списки Ignore та globals навмисно залишаються спільними у своїй задокументованій області.
+
+Окрема команда чату змінює постійний контекст рушія: значення доступне наступним командам і копіюється новим запускам. Уже запущені скрипти зберігають свої значення. Автоматизація чату має власний контролер і продовжує працювати після повернення команди; GUI-автоматизація має окремі налаштування.
+
+Галочка C# IDE у GUI керує редактором, а не виконанням рушія. Явний дозвіл модуля сесії в Manager є окремим керуванням.
+
+[Стан виконання та ігрові налаштування](Script-Gameplay-Settings)

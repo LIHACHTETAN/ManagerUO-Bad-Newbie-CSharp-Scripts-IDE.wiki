@@ -216,9 +216,9 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-4#helper-48e2e9ffdaced83c).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ChangeProfileSelection`](ZH-TW-Runtime-Helpers-8#helper-8cd1cf66093f5349): `bridge.ChangeProfileSelection(Text(0), string.Empty, string.Empty)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ChangeProfileSelection`](ZH-TW-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgechangeprofileselection): `bridge.ChangeProfileSelection(Text(0), string.Empty, string.Empty)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -406,8 +406,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-C#helper-cd6115196f08b7e0).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientPath`](ZH-TW-Runtime-Helpers-3#helper-3422af6b90270cdd): `bridge.ClientPath`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-3).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientPath`](ZH-TW-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgeclientpath): `bridge.ClientPath`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -593,8 +593,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-A#helper-a7ddadfc918f28b2).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CurrentProfilePath`](ZH-TW-Runtime-Helpers-0#helper-03791d9cd245078e): `bridge.CurrentProfilePath`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CurrentProfilePath`](ZH-TW-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgecurrentprofilepath): `bridge.CurrentProfilePath`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -742,9 +742,9 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-0#helper-01a1be0f4a8d445a).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ChangeProfileSelection`](ZH-TW-Runtime-Helpers-8#helper-8cd1cf66093f5349): `bridge.ChangeProfileSelection(requestedProfile, requestedShard, requestedCharacter)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-7).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ChangeProfileSelection`](ZH-TW-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgechangeprofileselection): `bridge.ChangeProfileSelection(requestedProfile, requestedShard, requestedCharacter)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -772,9 +772,9 @@ case "extchangeprofile":
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-0#helper-01a1be0f4a8d445a).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ChangeProfileSelection`](ZH-TW-Runtime-Helpers-8#helper-8cd1cf66093f5349): `bridge.ChangeProfileSelection(requestedProfile, requestedShard, requestedCharacter)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-7).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ChangeProfileSelection`](ZH-TW-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgechangeprofileselection): `bridge.ChangeProfileSelection(requestedProfile, requestedShard, requestedCharacter)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -802,9 +802,9 @@ case "extchangeprofile":
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-0#helper-01a1be0f4a8d445a).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ChangeProfileSelection`](ZH-TW-Runtime-Helpers-8#helper-8cd1cf66093f5349): `bridge.ChangeProfileSelection(requestedProfile, requestedShard, requestedCharacter)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-7).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ChangeProfileSelection`](ZH-TW-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgechangeprofileselection): `bridge.ChangeProfileSelection(requestedProfile, requestedShard, requestedCharacter)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -980,7 +980,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.GListClear`](ZH-TW-Runtime-Helpers-0#helper-0185522eca3ac0ef).
+- [`InjectionScript.Runtime.InjectionApiUO.GListClear`](ZH-TW-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoglistclear).
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1168,8 +1168,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.GListGet`](ZH-TW-Runtime-Helpers-0#helper-07e0ea2a2ee1cbee).
-- [`InjectionScript.Runtime.InjectionValue.ToString`](ZH-TW-Runtime-Helpers-6#helper-62aab63838058ca3): `nameValue.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.GListGet`](ZH-TW-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoglistget).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `nameValue.ToString()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1368,7 +1368,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.GListPosName`](ZH-TW-Runtime-Helpers-1#helper-149313f30e67ae7e).
+- [`InjectionScript.Runtime.InjectionApiUO.GListPosName`](ZH-TW-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoglistposname).
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1541,7 +1541,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.GListPosValue`](ZH-TW-Runtime-Helpers-A#helper-ae7ded435b32a801).
+- [`InjectionScript.Runtime.InjectionApiUO.GListPosValue`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoglistposvalue).
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1707,8 +1707,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.GListSet`](ZH-TW-Runtime-Helpers-C#helper-c6196ee8d35de5e7).
-- [`InjectionScript.Runtime.InjectionValue.ToString`](ZH-TW-Runtime-Helpers-6#helper-62aab63838058ca3): `nameValue.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.GListSet`](ZH-TW-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoglistset).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `nameValue.ToString()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1891,7 +1891,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.GListSize`](ZH-TW-Runtime-Helpers-D#helper-d377d3de4a07781d).
+- [`InjectionScript.Runtime.InjectionApiUO.GListSize`](ZH-TW-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoglistsize).
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2034,9 +2034,9 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetEasyUO`](ZH-TW-Runtime-Helpers-2#helper-205e7a43f3e4400d).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetEasyUO`](ZH-TW-Runtime-Helpers-8#helper-8487d2f608321491): `bridge.GetEasyUO(NumberConversions.ToInt(number))`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(number)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetEasyUO`](ZH-TW-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuogeteasyuo).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetEasyUO`](ZH-TW-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgegeteasyuo): `bridge.GetEasyUO(NumberConversions.ToInt(number))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(number)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2311,9 +2311,9 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetProfile`](ZH-TW-Runtime-Helpers-B#helper-b2188aa159bbcf8f).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetProfile`](ZH-TW-Runtime-Helpers-5#helper-5990082e102ee666): `bridge.GetProfile(GetObject(serial))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(serial)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetProfile`](ZH-TW-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuogetprofile).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetProfile`](ZH-TW-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgegetprofile): `bridge.GetProfile(GetObject(serial))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(serial)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2448,8 +2448,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-2#helper-28cf5f8d3d289284).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LoadHotkeys`](ZH-TW-Runtime-Helpers-F#helper-f64758d6b573bfc5): `bridge.LoadHotkeys()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LoadHotkeys`](ZH-TW-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeloadhotkeys): `bridge.LoadHotkeys()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2594,8 +2594,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-F#helper-f388616b2852ce1d).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ProfileName`](ZH-TW-Runtime-Helpers-A#helper-afe83dff6caaf76f): `bridge.ProfileName`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-21).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ProfileName`](ZH-TW-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgeprofilename): `bridge.ProfileName`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2740,8 +2740,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-A#helper-af6cc269e52fb6a8).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShardName`](ZH-TW-Runtime-Helpers-5#helper-5684d2f5dc1b72c2): `bridge.ShardName`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-26).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShardName`](ZH-TW-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeshardname): `bridge.ShardName`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2884,9 +2884,9 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-0#helper-0e597eef8a2f6657).
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](ZH-TW-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(GetProfile(arguments.Length > 0 ? arguments[0] : new InjectionValue("lasttarget")))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetProfile`](ZH-TW-Runtime-Helpers-B#helper-b2188aa159bbcf8f): `GetProfile(arguments.Length > 0 ? arguments[0] : new InjectionValue("lasttarget"))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-5).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](ZH-TW-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosystemmessage): `SystemMessage(GetProfile(arguments.Length > 0 ? arguments[0] : new InjectionValue("lasttarget")))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetProfile`](ZH-TW-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuogetprofile): `GetProfile(arguments.Length > 0 ? arguments[0] : new InjectionValue("lasttarget"))`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2906,9 +2906,9 @@ case "reqprofile":
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-0#helper-0e597eef8a2f6657).
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](ZH-TW-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(GetProfile(arguments.Length > 0 ? arguments[0] : new InjectionValue("lasttarget")))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetProfile`](ZH-TW-Runtime-Helpers-B#helper-b2188aa159bbcf8f): `GetProfile(arguments.Length > 0 ? arguments[0] : new InjectionValue("lasttarget"))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-5).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](ZH-TW-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosystemmessage): `SystemMessage(GetProfile(arguments.Length > 0 ? arguments[0] : new InjectionValue("lasttarget")))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetProfile`](ZH-TW-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuogetprofile): `GetProfile(arguments.Length > 0 ? arguments[0] : new InjectionValue("lasttarget"))`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3047,8 +3047,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-C#helper-c9cec2dc5efa45f3).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ResetProfile`](ZH-TW-Runtime-Helpers-0#helper-0b4cbedf06f0c46b): `bridge.ResetProfile()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ResetProfile`](ZH-TW-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgeresetprofile): `bridge.ResetProfile()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3183,8 +3183,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.SaveConfig`](ZH-TW-Runtime-Helpers-D#helper-d550dc34614cab80).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SaveConfig`](ZH-TW-Runtime-Helpers-5#helper-5a556197256f5342): `bridge.SaveConfig()`.
+- [`InjectionScript.Runtime.InjectionApiUO.SaveConfig`](ZH-TW-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuosaveconfig).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SaveConfig`](ZH-TW-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgesaveconfig): `bridge.SaveConfig()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3319,8 +3319,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-3#helper-3a60414d2527c7fc).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SaveHotkeys`](ZH-TW-Runtime-Helpers-A#helper-a3639fbb024ad35f): `bridge.SaveHotkeys()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SaveHotkeys`](ZH-TW-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgesavehotkeys): `bridge.SaveHotkeys()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3455,9 +3455,9 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Set`](ZH-TW-Runtime-Helpers-4#helper-4024f7cce074d2cc).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetFindDistance`](ZH-TW-Runtime-Helpers-9#helper-9e86f2c1751a8fb7): `bridge.SetFindDistance(value)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGrabDelay`](ZH-TW-Runtime-Helpers-9#helper-99c1232bc8992938): `bridge.SetGrabDelay(value)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Set`](ZH-TW-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoset).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetFindDistance`](ZH-TW-Runtime-Helpers-9#classicuogamemanagersclassicuoinjectionapibridgesetfinddistance): `bridge.SetFindDistance(value)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGrabDelay`](ZH-TW-Runtime-Helpers-9#classicuogamemanagersclassicuoinjectionapibridgesetgrabdelay): `bridge.SetGrabDelay(value)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3501,9 +3501,9 @@ public void Set(string name, int value)
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Set`](ZH-TW-Runtime-Helpers-A#helper-ae035b8db8f18f06).
-- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](ZH-TW-Runtime-Helpers-F#helper-f7c6a60c5d22cc91): `NumberConversions.TryStr2Int(valueStr, out var value)`.
-- [`InjectionScript.Runtime.InjectionApiUO.Set`](ZH-TW-Runtime-Helpers-4#helper-4024f7cce074d2cc): `Set(name, valueInt)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Set`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoset).
+- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimenumberconversionstrystr2int): `NumberConversions.TryStr2Int(valueStr, out var value)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Set`](ZH-TW-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoset): `Set(name, valueInt)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3553,7 +3553,7 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 
 - ExecuteLegacyManualAlias 呼叫 state.Objects.Set(Text(0),Arg(1))。沒有互動選擇； serial的存在尚未被驗證。
 - 這是記錄物件名稱，而不是重置設定檔或將所有設定更改為預設值。在後續呼叫中，別名將再次解析。
-- 在常規用戶端主機中，此狀態資料取自GetPersistentState管理器，並且對於同一世界/設定檔的腳本/聊天/巨集是通用的，且不屬於一個腳本。另一個進程或明顯獨立的InjectionRuntimeState具有不同的狀態。載入/清除設定檔可以取代它；已儲存的serial仍然會根據載入的世界進行檢查。
+- 此設定屬於目前這次指令碼執行。新執行只複製一次獨立的引擎／聊天預設值，不會讀取圖形介面的 Profile。指令碼的設定方法不會修改 GUI 或其他已在執行的指令碼。具名物件、型別、裝備組、Ignore 清單及全域值刻意保留各自已記載的共用範圍。 單獨的聊天指令會修改持續存在的引擎環境。後續指令可讀取此值，新執行也會複製；已執行的指令碼維持原值。聊天自動化有自己的控制器，在指令返回後繼續運作；GUI 自動化使用另一份設定。
 
 <a name="uo-setdefault-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -3655,10 +3655,10 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-1#helper-1d212f3bf5c64e7c).
-- [`InjectionScript.Runtime.State.RuntimeDictionary.Set`](ZH-TW-Runtime-Helpers-7#helper-7a1287893d4f497e): `state.Objects.Set(Text(0), Arg(1))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](ZH-TW-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-3).
+- [`InjectionScript.Runtime.State.RuntimeDictionary.Set`](ZH-TW-Runtime-Helpers-7#injectionscriptruntimestateruntimedictionaryset): `state.Objects.Set(Text(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](ZH-TW-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliastext): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliasarg): `Arg(1)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3797,10 +3797,10 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.SetEasyUO`](ZH-TW-Runtime-Helpers-A#helper-a3c6ad4e4efe6b33).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetEasyUO`](ZH-TW-Runtime-Helpers-5#helper-52a91cc86def7a37): `bridge.SetEasyUO(NumberConversions.ToInt(number), value.ToString())`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(number)`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](ZH-TW-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.SetEasyUO`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoseteasyuo).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetEasyUO`](ZH-TW-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeseteasyuo): `bridge.SetEasyUO(NumberConversions.ToInt(number), value.ToString())`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(number)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `value.ToString()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -4041,8 +4041,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.SetMulPath`](ZH-TW-Runtime-Helpers-4#helper-4dc7a96757270342).
-- [`InjectionScript.Runtime.InjectionValue.ToString`](ZH-TW-Runtime-Helpers-6#helper-62aab63838058ca3): `pathValue.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.SetMulPath`](ZH-TW-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuosetmulpath).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `pathValue.ToString()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 

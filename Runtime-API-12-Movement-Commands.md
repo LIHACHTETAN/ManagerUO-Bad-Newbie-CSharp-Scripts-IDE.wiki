@@ -22,14 +22,6 @@
 Відключає дозвіл подальшого руху скриптом через MoveOff.
 
 
-<a id="api-uo-fixwalk"></a>
-### [UO.FixWalk](UO-Topic-movement#uofixwalk)
-
-[Рух](UO-Topic-movement)
-
-Друкує повідомлення, що застарілий патч нативного клієнта FixWalk не потрібний ClassicUO.
-
-
 <a id="api-uo-getdirection"></a>
 ### [UO.GetDirection](UO-Topic-movement#uogetdirection)
 

@@ -13,7 +13,11 @@ Distance is max(abs(targetX-startX), abs(targetY-startY)). This measures the spe
 
 The bound covers MoveXY, NewMoveXY, MoveXYZ, PMove, Follow, GetPathArray/GetPathArray3D and movement from the Manager map. Map access works with or without a game window; movement requires an active game session. Unlimited distance does not permit crossing walls or changing facets.
 
-The setting is shared by scripts and the map of the current profile and saved with API state. A new profile starts at 2000; another script does not reset an explicitly chosen value. Call UO.LimitMove(2000) to restore the default.
+The setting belongs to this script execution. A new run copies the independent engine/chat defaults once, not the graphical Profile. A script setter changes neither the GUI nor other runs already executing. Named objects, types, equipment sets, Ignore lists and globals deliberately retain their documented shared scope.
+
+A standalone chat command changes the lasting engine context: later commands read that value and new runs copy it. Existing runs keep their own values. Chat automation has its own controller and keeps operating after the command returns; GUI automation uses separate settings.
+
+See [execution state and gameplay settings](EN-Script-Gameplay-Settings).
 
 ## Examples
 

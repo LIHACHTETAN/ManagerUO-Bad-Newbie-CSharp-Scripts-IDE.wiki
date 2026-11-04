@@ -197,8 +197,8 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ActivateHandle`](Runtime-Helpers-2#helper-29cd54cec880ce23).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ActivateHandle`](Runtime-Helpers-6#helper-6051ff22f14bcce9): `bridge.ActivateHandle()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ActivateHandle`](Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoactivatehandle).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ActivateHandle`](Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgeactivatehandle): `bridge.ActivateHandle()`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -370,10 +370,10 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `dynamic` / `Any`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-9#helper-94fcaa9dd57afb0a).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::TryMapFigureArg`](Runtime-Helpers-3#helper-35cf24539e81de11): `TryMapFigureArg(0, out int[] figure, out string figureText)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetMapFigure`](Runtime-Helpers-7#helper-75867d3798246055): `bridge.SetMapFigure(id, figure[0], figure[1], figure[2], figure[3], figure[4], figure[5], figure[6], figure[7], figure[8], figure[9], figureText)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::SerializeMapFigure`](Runtime-Helpers-8#helper-82885928c6e118ce): `SerializeMapFigure(figure, figureText)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::TryMapFigureArg`](Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytrymapfigurearg): `TryMapFigureArg(0, out int[] figure, out string figureText)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetMapFigure`](Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgesetmapfigure): `bridge.SetMapFigure(id, figure[0], figure[1], figure[2], figure[3], figure[4], figure[5], figure[6], figure[7], figure[8], figure[9], figureText)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::SerializeMapFigure`](Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityserializemapfigure): `SerializeMapFigure(figure, figureText)`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -549,9 +549,9 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](Runtime-Helpers-4#helper-4166d51365284e2d).
-- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](Runtime-Helpers-C#helper-c6b2d2eeab816add): `CharPrint(bridge.Self, color, msg)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](Runtime-Helpers-4#injectionscriptruntimeinjectionapiuocharprint).
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](Runtime-Helpers-C#injectionscriptruntimeinjectionapiuocharprint): `CharPrint(bridge.Self, color, msg)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -567,10 +567,10 @@ public void CharPrint(int color, string msg) => CharPrint(bridge.Self, color, ms
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](Runtime-Helpers-E#helper-e6466a2cd818449b).
-- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](Runtime-Helpers-C#helper-c6b2d2eeab816add): `CharPrint(bridge.Self, NumberConversions.ToInt(color), msg)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-9#helper-9b3e2faa64b683f5): `NumberConversions.ToInt(color)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](Runtime-Helpers-E#injectionscriptruntimeinjectionapiuocharprint).
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](Runtime-Helpers-C#injectionscriptruntimeinjectionapiuocharprint): `CharPrint(bridge.Self, NumberConversions.ToInt(color), msg)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-9#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(color)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -586,10 +586,10 @@ public void CharPrint(string color, string msg) => CharPrint(bridge.Self, Number
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](Runtime-Helpers-2#helper-23b284b581d4eff4).
-- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](Runtime-Helpers-C#helper-c6b2d2eeab816add): `CharPrint(GetObject(id), NumberConversions.ToInt(color), (string)msg)`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](Runtime-Helpers-2#injectionscriptruntimeinjectionapiuocharprint).
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](Runtime-Helpers-C#injectionscriptruntimeinjectionapiuocharprint): `CharPrint(GetObject(id), NumberConversions.ToInt(color), (string)msg)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(color)`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -607,8 +607,8 @@ public void CharPrint(InjectionValue id, InjectionValue color, InjectionValue ms
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](Runtime-Helpers-C#helper-c6b2d2eeab816add).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CharPrint`](Runtime-Helpers-C#helper-cc35463a1ff678fd): `bridge.CharPrint(id, color, msg)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](Runtime-Helpers-C#injectionscriptruntimeinjectionapiuocharprint).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CharPrint`](Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgecharprint): `bridge.CharPrint(id, color, msg)`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -744,8 +744,8 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.CircleTrans`](Runtime-Helpers-E#helper-e00f11bc787f52de).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CircleTrans`](Runtime-Helpers-F#helper-f82f7b8c0202ae8a): `bridge.CircleTrans()`.
+- [`InjectionScript.Runtime.InjectionApiUO.CircleTrans`](Runtime-Helpers-E#injectionscriptruntimeinjectionapiuocircletrans).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CircleTrans`](Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgecircletrans): `bridge.CircleTrans()`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -761,8 +761,8 @@ public int CircleTrans() => bridge.CircleTrans();
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.CircleTrans`](Runtime-Helpers-D#helper-d60653e1e790917d).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CircleTrans`](Runtime-Helpers-5#helper-5f9c3819d88f5ee7): `bridge.CircleTrans(enabled)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CircleTrans`](Runtime-Helpers-D#injectionscriptruntimeinjectionapiuocircletrans).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CircleTrans`](Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgecircletrans): `bridge.CircleTrans(enabled)`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -909,8 +909,8 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-C#helper-c03cec55412ccfa2).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearMapFigures`](Runtime-Helpers-D#helper-d8671edf399a1709): `bridge.ClearMapFigures()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearMapFigures`](Runtime-Helpers-D#classicuogamemanagersclassicuoinjectionapibridgeclearmapfigures): `bridge.ClearMapFigures()`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -1050,8 +1050,8 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-7#helper-7b60ca5d159440b4).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClear`](Runtime-Helpers-4#helper-488d2e1c9f8a315a): `bridge.TextClear()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClear`](Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgetextclear): `bridge.TextClear()`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -1210,9 +1210,9 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `dynamic` / `Any`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-7#helper-7c38c5d10758ead5).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientHide`](Runtime-Helpers-2#helper-207c56325672a43e): `bridge.ClientHide(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientHide`](Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgeclienthide): `bridge.ClientHide(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -1352,10 +1352,10 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ClientMarkChar`](Runtime-Helpers-C#helper-c93867236dc9ea37).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientMarkChar`](Runtime-Helpers-3#helper-385eb9360b147d46): `bridge.ClientMarkChar(NumberConversions.ToInt(actionIndex), GetObject(id))`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(actionIndex)`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ClientMarkChar`](Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoclientmarkchar).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientMarkChar`](Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgeclientmarkchar): `bridge.ClientMarkChar(NumberConversions.ToInt(actionIndex), GetObject(id))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(actionIndex)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -1513,9 +1513,9 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-F#helper-fb3378221a657d3f).
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-4).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosystemmessage): `SystemMessage(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -1679,10 +1679,10 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-7#helper-70cefee220f133ae).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CharPrintEx`](Runtime-Helpers-B#helper-bbd923faacaec229): `bridge.CharPrintEx(Arg(0), Arg(1), Arg(2), Text(3))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(3)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-3).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CharPrintEx`](Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgecharprintex): `bridge.CharPrintEx(Arg(0), Arg(1), Arg(2), Text(3))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(3)`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -1848,9 +1848,9 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-9#helper-90ee0776a55f40f1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseClientWindow`](Runtime-Helpers-6#helper-6b064fd7a70d83c1): `bridge.CloseClientWindow(Arg(0), Arg(1))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseClientWindow`](Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgecloseclientwindow): `bridge.CloseClientWindow(Arg(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -1999,8 +1999,8 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.CloseHandle`](Runtime-Helpers-C#helper-cd31cbfe4370e6c4).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseHandle`](Runtime-Helpers-E#helper-ec566364e3fede18): `bridge.CloseHandle()`.
+- [`InjectionScript.Runtime.InjectionApiUO.CloseHandle`](Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoclosehandle).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseHandle`](Runtime-Helpers-E#classicuogamemanagersclassicuoinjectionapibridgeclosehandle): `bridge.CloseHandle()`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -2152,9 +2152,9 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-3#helper-306d12871cfc2393).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseSimpleGump`](Runtime-Helpers-5#helper-54e26b70a29761a4): `bridge.CloseSimpleGump(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-3).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseSimpleGump`](Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeclosesimplegump): `bridge.CloseSimpleGump(Arg(0))`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -2318,10 +2318,10 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ColorPrint`](Runtime-Helpers-5#helper-5728cbe63315896a).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](Runtime-Helpers-C#helper-c717484eee38f833): `bridge.Print(NumberConversions.ToInt(color), msg.ToString())`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](Runtime-Helpers-6#helper-62aab63838058ca3): `msg.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ColorPrint`](Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocolorprint).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgeprint): `bridge.Print(NumberConversions.ToInt(color), msg.ToString())`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(color)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `msg.ToString()`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -2469,8 +2469,8 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ConColor`](Runtime-Helpers-8#helper-893dcbb12d3c5ddf).
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ConColor`](Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoconcolor).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(color)`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -2633,9 +2633,9 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ConsolePrint`](Runtime-Helpers-2#helper-22d94c2148dcd0f6).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](Runtime-Helpers-4#helper-41a6467268a37a5e): `bridge.Print(msg.ToString())`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](Runtime-Helpers-6#helper-62aab63838058ca3): `msg.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ConsolePrint`](Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoconsoleprint).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeprint): `bridge.Print(msg.ToString())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `msg.ToString()`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -2770,10 +2770,10 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-8#helper-80c5f9c3300a8c95).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextPrint`](Runtime-Helpers-7#helper-7ea4efb7a9a3052c): `bridge.TextPrint(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextOpen`](Runtime-Helpers-1#helper-1a586c0558acf8ce): `bridge.TextOpen()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextPrint`](Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgetextprint): `bridge.TextPrint(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextOpen`](Runtime-Helpers-1#classicuogamemanagersclassicuoinjectionapibridgetextopen): `bridge.TextOpen()`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -2914,11 +2914,11 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-A#helper-a1d9f645af88ef54).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClear`](Runtime-Helpers-4#helper-488d2e1c9f8a315a): `bridge.TextClear()`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextPrint`](Runtime-Helpers-7#helper-7ea4efb7a9a3052c): `bridge.TextPrint(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextOpen`](Runtime-Helpers-1#helper-1a586c0558acf8ce): `bridge.TextOpen()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClear`](Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgetextclear): `bridge.TextClear()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextPrint`](Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgetextprint): `bridge.TextPrint(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextOpen`](Runtime-Helpers-1#classicuogamemanagersclassicuoinjectionapibridgetextopen): `bridge.TextOpen()`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -3081,8 +3081,8 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-8#helper-89671fd2258300b2).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, state.FontColor)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-1).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliasarg): `Arg(0, state.FontColor)`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -3228,8 +3228,8 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-4#helper-4f826a5e374c9f15).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.HelpRequest`](Runtime-Helpers-F#helper-fd3c134a852fbffb): `bridge.HelpRequest()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-8).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.HelpRequest`](Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgehelprequest): `bridge.HelpRequest()`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -3466,9 +3466,9 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Morph`](Runtime-Helpers-6#helper-602327d3972ac4dc).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Morph`](Runtime-Helpers-1#helper-1cd0af3bc01b64c1): `bridge.Morph(type)`.
-- [`InjectionScript.Runtime.InjectionApiUO.Timer`](Runtime-Helpers-D#helper-da88028ce0608a94): `Timer()`.
+- [`InjectionScript.Runtime.InjectionApiUO.Morph`](Runtime-Helpers-6#injectionscriptruntimeinjectionapiuomorph).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Morph`](Runtime-Helpers-1#classicuogamemanagersclassicuoinjectionapibridgemorph): `bridge.Morph(type)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Timer`](Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotimer): `Timer()`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -3492,9 +3492,9 @@ public void Morph(int type)
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Morph`](Runtime-Helpers-5#helper-5a9beab88b0c9f6f).
-- [`InjectionScript.Runtime.InjectionApiUO.Morph`](Runtime-Helpers-6#helper-602327d3972ac4dc): `Morph(ResolveType(type))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](Runtime-Helpers-B#helper-b7d1434bbe1d3ee1): `ResolveType(type)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Morph`](Runtime-Helpers-5#injectionscriptruntimeinjectionapiuomorph).
+- [`InjectionScript.Runtime.InjectionApiUO.Morph`](Runtime-Helpers-6#injectionscriptruntimeinjectionapiuomorph): `Morph(ResolveType(type))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(type)`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -3627,8 +3627,8 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.OpenIDE`](Runtime-Helpers-B#helper-b5e0620052939f11).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenIDE`](Runtime-Helpers-3#helper-36856a299c9b6306): `bridge.OpenIDE(string.Empty)`.
+- [`InjectionScript.Runtime.InjectionApiUO.OpenIDE`](Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoopenide).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenIDE`](Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgeopenide): `bridge.OpenIDE(string.Empty)`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -3644,9 +3644,9 @@ public void OpenIDE() => bridge.OpenIDE(string.Empty);
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.OpenIDE`](Runtime-Helpers-5#helper-5cf2a477abae6eea).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenIDE`](Runtime-Helpers-3#helper-36856a299c9b6306): `bridge.OpenIDE(filePath.ToString())`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](Runtime-Helpers-6#helper-62aab63838058ca3): `filePath.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.OpenIDE`](Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoopenide).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenIDE`](Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgeopenide): `bridge.OpenIDE(filePath.ToString())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `filePath.ToString()`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -3813,9 +3813,9 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Print`](Runtime-Helpers-4#helper-4c2c34ebac4ab5a7).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](Runtime-Helpers-4#helper-41a6467268a37a5e): `bridge.Print(msg.ToString())`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](Runtime-Helpers-6#helper-62aab63838058ca3): `msg.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.Print`](Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoprint).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeprint): `bridge.Print(msg.ToString())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `msg.ToString()`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -3837,10 +3837,10 @@ public void Print(InjectionValue msg)
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Print`](Runtime-Helpers-5#helper-53434bcf4a88ec2d).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](Runtime-Helpers-C#helper-c717484eee38f833): `bridge.Print(NumberConversions.ToInt(color), msg.ToString())`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](Runtime-Helpers-6#helper-62aab63838058ca3): `msg.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.Print`](Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoprint).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgeprint): `bridge.Print(NumberConversions.ToInt(color), msg.ToString())`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(color)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `msg.ToString()`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -3887,7 +3887,7 @@ int — результат bridge.RemoveMapFigure: 1/0 за наявності �
 
 - Спочатку викликає bridge.RemoveMapFigure, потім state.MapFigures.Remove(id), потім повертає bridge-результат. Невідомий ID не створює фігури і не викликає серверної дії.
 - Локальна фігура карти не є предметом світу. Інші фігури та серверна геометрія не змінюються.
-- WorldMapGump зберігає малюнки у статичному словнику процесу. Звичайні скрипти/чат/макроси одного світу/профілю використовують загальний GetPersistentState та лічильник ID; окремі процеси Manager не ділять малюнки. World.Clear/YokoScripts.Clear та завантаження стану профілю не очищають і не відновлюють цей словник (loader відновлює тільки UserStatics). Тому малюнки можуть пережити зміну світу/профілю в тому самому процесі з урахуванням worldNum; новий стан може повторно виділити вже існуючий ID малюнка. ClearFigures явно очищає малюнки та записи поточного стану. Успіх - запис/видалення даних, не доказ показу.
+- Налаштування належить поточному виконанню скрипта. Новий запуск один раз копіює власні engine/chat defaults, а не графічний Profile. Setter скрипта не змінює GUI або інші вже запущені скрипти. Іменовані об’єкти, типи, набори спорядження, списки Ignore та globals навмисно залишаються спільними у своїй задокументованій області. Окрема команда чату змінює постійний контекст рушія: значення доступне наступним командам і копіюється новим запускам. Уже запущені скрипти зберігають свої значення. Автоматизація чату має власний контролер і продовжує працювати після повернення команди; GUI-автоматизація має окремі налаштування.
 
 <a name="uo-removefigure-самостійні-c-скрипти"></a>
 ### Самостійні C#-скрипти
@@ -4000,9 +4000,9 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `dynamic` / `Any`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-3#helper-375a2e2749cb27c5).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RemoveMapFigure`](Runtime-Helpers-9#helper-9ea2278d07741555): `bridge.RemoveMapFigure(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-19).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RemoveMapFigure`](Runtime-Helpers-9#classicuogamemanagersclassicuoinjectionapibridgeremovemapfigure): `bridge.RemoveMapFigure(id)`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -4171,8 +4171,8 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ServerPrint`](Runtime-Helpers-4#helper-4c8b1074e87c7147).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ServerPrint`](Runtime-Helpers-A#helper-a346bde8beea23df): `bridge.ServerPrint(message)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ServerPrint`](Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoserverprint).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ServerPrint`](Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgeserverprint): `bridge.ServerPrint(message)`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -4310,8 +4310,8 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.SetShowZ`](Runtime-Helpers-0#helper-0001c359ff180853).
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(stateValue)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SetShowZ`](Runtime-Helpers-0#injectionscriptruntimeinjectionapiuosetshowz).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(stateValue)`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -4351,7 +4351,7 @@ void - значення немає. Викликайте окремим рядк
 ### Поведінка
 
 - Зберігає SilentMode як 0/1. GumpLinesResult читає прапор: при 0 непусті результати GetGumpShortLines/GetGumpFullLines/GetGumpButtonsDescription додатково друкуються у текстове вікно та відкривають його; при 1 цей додатковий показ пригнічується. Повертається масив не змінюється. Інші Print, звуки та повідомлення сервера не придушуються.
-- У звичайному клієнтському host ці дані стану беруться з GetPersistentState менеджера та загальні для скриптів/чату/макросів одного світу/профілю, а не належать одному скрипту. Інший процес або явно окремий InjectionRuntimeState має інший стан. Завантаження/очищення профілю може його замінити; збережені serial все одно перевіряються по завантаженому світу.
+- Налаштування належить поточному виконанню скрипта. Новий запуск один раз копіює власні engine/chat defaults, а не графічний Profile. Setter скрипта не змінює GUI або інші вже запущені скрипти. Іменовані об’єкти, типи, набори спорядження, списки Ignore та globals навмисно залишаються спільними у своїй задокументованій області. Окрема команда чату змінює постійний контекст рушія: значення доступне наступним командам і копіюється новим запускам. Уже запущені скрипти зберігають свої значення. Автоматизація чату має власний контролер і продовжує працювати після повернення команди; GUI-автоматизація має окремі налаштування.
 
 <a name="uo-setsilentmode-самостійні-c-скрипти"></a>
 ### Самостійні C#-скрипти
@@ -4449,8 +4449,8 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-6#helper-647432a633a9e16d).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-15).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -4585,8 +4585,8 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-1#helper-1eba0520ab4ebf71).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShowJournal`](Runtime-Helpers-B#helper-b1efd5ddca8003bd): `bridge.ShowJournal()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShowJournal`](Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgeshowjournal): `bridge.ShowJournal()`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -4725,8 +4725,8 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Snap`](Runtime-Helpers-D#helper-dc807891033dd955).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Snap`](Runtime-Helpers-2#helper-2a14269a99e31840): `bridge.Snap(null, 100, true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Snap`](Runtime-Helpers-D#injectionscriptruntimeinjectionapiuosnap).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Snap`](Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgesnap): `bridge.Snap(null, 100, true)`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -4742,8 +4742,8 @@ public int Snap() => bridge.Snap(null, 100, true);
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Snap`](Runtime-Helpers-D#helper-df92ca5d6a13eed2).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Snap`](Runtime-Helpers-2#helper-2a14269a99e31840): `bridge.Snap(name, 100, true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Snap`](Runtime-Helpers-D#injectionscriptruntimeinjectionapiuosnap-1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Snap`](Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgesnap): `bridge.Snap(name, 100, true)`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -4759,8 +4759,8 @@ public int Snap(string name) => bridge.Snap(name, 100, true);
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Snap`](Runtime-Helpers-7#helper-73e809a5f83cd494).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Snap`](Runtime-Helpers-2#helper-2a14269a99e31840): `bridge.Snap(name, Math.Max(1, Math.Min(100, quality)), true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Snap`](Runtime-Helpers-7#injectionscriptruntimeinjectionapiuosnap).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Snap`](Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgesnap): `bridge.Snap(name, Math.Max(1, Math.Min(100, quality)), true)`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -4776,11 +4776,11 @@ public int Snap(string name, int quality) => bridge.Snap(name, Math.Max(1, Math.
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Snap]`](Runtime-Helpers-B#helper-bd5c7087ebd39f47).
-- [`InjectionScript.Runtime.InjectionApiUO.Snap`](Runtime-Helpers-7#helper-7a14a2c9e3eca7f4): `Snap(values[0].ToString(), NumberConversions.ToInt(values[1]), ToBoolean(values[2]))`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](Runtime-Helpers-6#helper-62aab63838058ca3): `values[0].ToString()`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[2])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Snap]`](Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-snap).
+- [`InjectionScript.Runtime.InjectionApiUO.Snap`](Runtime-Helpers-7#injectionscriptruntimeinjectionapiuosnap-1): `Snap(values[0].ToString(), NumberConversions.ToInt(values[1]), ToBoolean(values[2]))`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `values[0].ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotoboolean): `ToBoolean(values[2])`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
 
@@ -4918,8 +4918,8 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.TextClear`](Runtime-Helpers-0#helper-009cc8c5e186a5b0).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClear`](Runtime-Helpers-4#helper-488d2e1c9f8a315a): `bridge.TextClear()`.
+- [`InjectionScript.Runtime.InjectionApiUO.TextClear`](Runtime-Helpers-0#injectionscriptruntimeinjectionapiuotextclear).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClear`](Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgetextclear): `bridge.TextClear()`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -5056,8 +5056,8 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.TextClose`](Runtime-Helpers-9#helper-943f68a281f99c3d).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClose`](Runtime-Helpers-C#helper-ca59d5df4fb0f279): `bridge.TextClose()`.
+- [`InjectionScript.Runtime.InjectionApiUO.TextClose`](Runtime-Helpers-9#injectionscriptruntimeinjectionapiuotextclose).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClose`](Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgetextclose): `bridge.TextClose()`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -5193,8 +5193,8 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.TextOpen`](Runtime-Helpers-6#helper-68926b02930238ec).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextOpen`](Runtime-Helpers-1#helper-1a586c0558acf8ce): `bridge.TextOpen()`.
+- [`InjectionScript.Runtime.InjectionApiUO.TextOpen`](Runtime-Helpers-6#injectionscriptruntimeinjectionapiuotextopen).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextOpen`](Runtime-Helpers-1#classicuogamemanagersclassicuoinjectionapibridgetextopen): `bridge.TextOpen()`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -5331,8 +5331,8 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.TextPrint`](Runtime-Helpers-C#helper-c869807c1683b0ea).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextPrint`](Runtime-Helpers-7#helper-7ea4efb7a9a3052c): `bridge.TextPrint(text)`.
+- [`InjectionScript.Runtime.InjectionApiUO.TextPrint`](Runtime-Helpers-C#injectionscriptruntimeinjectionapiuotextprint).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextPrint`](Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgetextprint): `bridge.TextPrint(text)`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -5377,7 +5377,7 @@ dynamic UO.UpdateFigure(object? figureID, object? figure);
 - TryMapFigureArg приймає Array чи |string. Перші 9 полів перетворюються; числовий текст перевіряється TryStr2Int. Непідтримуваний вигляд/короткий запис - 0, помилки перетворення іншого виду можуть переривати скрипт.
 - У разі відмови bridge існуючий runtime-запис не замінюється. При успіху зберігається SerializeMapFigure з 10 числовими полями та текстом. Фігура лише локальна, не серверний предмет.
 - kind: 0 лінія, 1 еліпс (32 відрізка контуру), 2 контур прямокутника, 3 стрілка, 4 текст. coord = 0 - світові координати з перетворенням на карту, coord = 1 - пікселі щодо області малювання карти. x1/y1 та x2/y2 - кінці/кордону; у світової стрілки x2=y2=0 задає початок Player і ціль x1/y1. color — 0x00BBGGRR (молодший червоний byte), колір контуру. brushColor/brushStyle зберігаються, але рендер їх не читає: заливання немає. worldNum<0 показує на будь-якій карті, інакше тільки вказаній. Текст малюється в першій точці (+3 пікселя у нетекстових фігур) шрифтом карти, не кольором контуру.
-- WorldMapGump зберігає малюнки у статичному словнику процесу. Звичайні скрипти/чат/макроси одного світу/профілю використовують загальний GetPersistentState та лічильник ID; окремі процеси Manager не ділять малюнки. World.Clear/YokoScripts.Clear та завантаження стану профілю не очищають і не відновлюють цей словник (loader відновлює тільки UserStatics). Тому малюнки можуть пережити зміну світу/профілю в тому самому процесі з урахуванням worldNum; новий стан може повторно виділити вже існуючий ID малюнка. ClearFigures явно очищає малюнки та записи поточного стану. Успіх - запис/видалення даних, не доказ показу.
+- Налаштування належить поточному виконанню скрипта. Новий запуск один раз копіює власні engine/chat defaults, а не графічний Profile. Setter скрипта не змінює GUI або інші вже запущені скрипти. Іменовані об’єкти, типи, набори спорядження, списки Ignore та globals навмисно залишаються спільними у своїй задокументованій області. Окрема команда чату змінює постійний контекст рушія: значення доступне наступним командам і копіюється новим запускам. Уже запущені скрипти зберігають свої значення. Автоматизація чату має власний контролер і продовжує працювати після повернення команди; GUI-автоматизація має окремі налаштування.
 
 <a name="uo-updatefigure-самостійні-c-скрипти"></a>
 ### Самостійні C#-скрипти
@@ -5501,11 +5501,11 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `dynamic` / `Any`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-8#helper-8bc5c88d4cb43eac).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::TryMapFigureArg`](Runtime-Helpers-3#helper-35cf24539e81de11): `TryMapFigureArg(1, out int[] figure, out string figureText)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetMapFigure`](Runtime-Helpers-7#helper-75867d3798246055): `bridge.SetMapFigure(id, figure[0], figure[1], figure[2], figure[3], figure[4], figure[5], figure[6], figure[7], figure[8], figure[9], figureText)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::SerializeMapFigure`](Runtime-Helpers-8#helper-82885928c6e118ce): `SerializeMapFigure(figure, figureText)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-18).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::TryMapFigureArg`](Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytrymapfigurearg): `TryMapFigureArg(1, out int[] figure, out string figureText)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetMapFigure`](Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgesetmapfigure): `bridge.SetMapFigure(id, figure[0], figure[1], figure[2], figure[3], figure[4], figure[5], figure[6], figure[7], figure[8], figure[9], figureText)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::SerializeMapFigure`](Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityserializemapfigure): `SerializeMapFigure(figure, figureText)`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 

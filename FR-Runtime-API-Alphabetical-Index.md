@@ -49,7 +49,6 @@ Tous les noms C# enregistrés sont présentés sur des cartes séparées. La cas
 - [UO.BookSetPageText](FR-UO-Topic-books#uobooksetpagetext-1)
 - [UO.BookSetText](FR-UO-Topic-books#uobooksettext)
 - [UO.Bow](FR-UO-Topic-speech-chat#uobow)
-- [UO.BoxHack](FR-UO-Topic-conversion-compatibility#uoboxhack)
 - [UO.Buy](FR-UO-Topic-shops-vendors#uobuy)
 - [UO.CalcDir](FR-UO-Topic-movement#uocalcdir)
 - [UO.CallSub](FR-UO-Topic-scripts-runtime#uocallsub)
@@ -122,7 +121,7 @@ Tous les noms C# enregistrés sont présentés sur des cartes séparées. La cas
 - [UO.ConvertIntegerToFlags](FR-UO-Topic-world-geometry#uoconvertintegertoflags)
 - [UO.Count](FR-UO-Topic-search#uocount)
 - [UO.CountEx](FR-UO-Topic-search#uocountex)
-- [UO.CountGround](FR-UO-Topic-search#uocountground)
+- [UO.CountGround](FR-UO-Topic-search#uo-countground)
 - [UO.Date](FR-UO-Topic-scripts-runtime#uodate)
 - [UO.Dead](FR-UO-Topic-character#uodead)
 - [UO.DeleteFindList](FR-UO-Topic-search#uodeletefindlist)
@@ -188,8 +187,6 @@ Tous les noms C# enregistrés sont présentés sur des cartes séparées. La cas
 - [UO.FindTypesArrayEx](FR-UO-Topic-search-Part-2#uofindtypesarrayex)
 - [UO.FindVertical](FR-UO-Topic-search-Part-2#uofindvertical)
 - [UO.FireResist](FR-UO-Topic-character#uofireresist)
-- [UO.FixTalk](FR-UO-Topic-speech-chat#uofixtalk)
-- [UO.FixWalk](FR-UO-Topic-movement#uofixwalk)
 - [UO.Flying](FR-UO-Topic-character#uoflying)
 - [UO.Follow](FR-UO-Topic-movement#uofollow)
 - [UO.Followers](FR-UO-Topic-mobiles#uofollowers)
@@ -758,3 +755,37 @@ Tous les noms C# enregistrés sont présentés sur des cartes séparées. La cas
 - [UO.X](FR-UO-Topic-world-geometry-Part-2#uox)
 - [UO.Y](FR-UO-Topic-world-geometry-Part-2#uoy)
 - [UO.Z](FR-UO-Topic-world-geometry-Part-2#uoz)
+<!-- GAMEPLAY-API -->
+
+## État d’exécution et paramètres de jeu
+
+- [UO.AutoloadFile](FR-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) — sélection du fichier de démarrage.
+- [UO.BackNewbieAutoBuyDelay](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) — délai des achats automatiques.
+- [UO.BackNewbieAutoBuyEnabled](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) — achat automatique.
+- [UO.BackNewbieAutoBuyLists](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuylists) — listes de règles d’achat.
+- [UO.BackNewbieAutoBuyRules](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules) — règles d’achat.
+- [UO.BackNewbieAutoCloseDoorDelayMs](FR-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) — délai de fermeture des portes.
+- [UO.BackNewbieAutoCloseDoors](FR-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) — fermeture des portes derrière le joueur.
+- [UO.BackNewbieAutoLootBagSerial](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootbagserial) — sac de destination du butin.
+- [UO.BackNewbieAutoLootDelay](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) — délai de ramassage du butin.
+- [UO.BackNewbieAutoLootEnabled](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) — ramassage automatique du butin.
+- [UO.BackNewbieAutoLootFromGround](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootfromground) — ramassage au sol.
+- [UO.BackNewbieAutoLootLists](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootlists) — listes de règles de butin.
+- [UO.BackNewbieAutoLootRange](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrange) — rayon de ramassage.
+- [UO.BackNewbieAutoLootRules](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules) — règles de butin.
+- [UO.BackNewbieAutoNavigateAroundObstacles](FR-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) — évitement des obstacles pour Step.
+- [UO.BackNewbieAutoSellDelay](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselldelay) — délai des ventes automatiques.
+- [UO.BackNewbieAutoSellEnabled](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellenabled) — vente automatique.
+- [UO.BackNewbieAutoSellLists](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselllists) — listes de règles de vente.
+- [UO.BackNewbieAutoSellRules](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellrules) — règles de vente.
+- [UO.BackNewbieObstacleLookAhead](FR-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) — anticipation du trajet.
+- [UO.BackNewbieObstacleScanDistance](FR-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) — budget latéral de contournement.
+- [UO.BackNewbieViewRange](FR-UO-Topic-gameplay-settings#uobacknewbieviewrange) — portée de visibilité demandée.
+- [UO.IgnoreDistanceCheck](FR-UO-Topic-gameplay-settings#uoignoredistancecheck) — désactivation de la vérification locale de distance.
+- [UO.IgnoreStaminaCheck](FR-UO-Topic-gameplay-settings#uoignorestaminacheck) — désactivation du seuil local d’endurance.
+- [UO.KeepGumpOpen](FR-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) — maintien d’une fenêtre de jeu ouverte.
+- [UO.YokoAutoloadFile](FR-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) — sélection du fichier de démarrage.
+- [UO.YokoCommandPrefix](FR-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) — préfixe des commandes du chat.
+- [UO.YokoPauseScriptsOnDisconnect](FR-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) — pause après une perte de connexion.
+- [UO.YokoSingleProcedureExecution](FR-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) — admission d’une seule procédure.
+- [UO.YokoSingleProcedurePerFile](FR-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) — exécution séquentielle des procédures d’un fichier.

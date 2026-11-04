@@ -125,14 +125,6 @@
 透過發送弓角色的動作 GameActions.EmoteAction.
 
 
-<a id="api-uo-boxhack"></a>
-### [UO.BoxHack](ZH-TW-UO-Topic-conversion-compatibility#uoboxhack)
-
-[轉換與相容性](ZH-TW-UO-Topic-conversion-compatibility)
-
-列印通知，表示 ClassicUO 不需要舊版機用戶端補丁 BoxHack。
-
-
 <a id="api-uo-buy"></a>
 ### [UO.Buy](ZH-TW-UO-Topic-shops-vendors#uobuy)
 
@@ -362,14 +354,6 @@
 [Sound & Visual Environment](ZH-TW-UO-Topic-sound-visual-environment)
 
 啟用或停用客戶端天氣過濾器。
-
-
-<a id="api-uo-fixtalk"></a>
-### [UO.FixTalk](ZH-TW-UO-Topic-speech-chat#uofixtalk)
-
-[語音聊天](ZH-TW-UO-Topic-speech-chat)
-
-列印通知，表示 ClassicUO 不需要舊版機用戶端補丁 FixTalk。
 
 
 <a id="api-uo-flying"></a>
@@ -1487,3 +1471,14 @@ Reads or changes the requested mobile/player stat/state through the current Clas
 [診斷與自省](ZH-TW-UO-Topic-diagnostics-introspection)
 
 列印產品的名稱和運行時版本。
+<!-- EXECUTION-OWNERSHIP -->
+
+## 執行狀態與遊戲設定
+
+此設定屬於目前這次指令碼執行。新執行只複製一次獨立的引擎／聊天預設值，不會讀取圖形介面的 Profile。指令碼的設定方法不會修改 GUI 或其他已在執行的指令碼。具名物件、型別、裝備組、Ignore 清單及全域值刻意保留各自已記載的共用範圍。
+
+單獨的聊天指令會修改持續存在的引擎環境。後續指令可讀取此值，新執行也會複製；已執行的指令碼維持原值。聊天自動化有自己的控制器，在指令返回後繼續運作；GUI 自動化使用另一份設定。
+
+GUI 的 C# IDE 核取方塊只控制編輯器，不控制引擎執行。Manager 中明確的工作階段模組權限為另一項控制。
+
+[執行狀態與遊戲設定](ZH-TW-Script-Gameplay-Settings)

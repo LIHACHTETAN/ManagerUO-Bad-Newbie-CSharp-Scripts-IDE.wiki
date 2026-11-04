@@ -24,7 +24,6 @@ Convierte números, serial y formatos de secuencias de comandos heredados. Un no
 
 ### Límites de compatibilidad
 
-[UO.BoxHack](ES-UO-Topic-conversion-compatibility#uoboxhack) · [UO.ShutdownWindows](ES-UO-Topic-conversion-compatibility#uoshutdownwindows)
 
 ## Ejemplos sobre el tema.
 
@@ -48,153 +47,6 @@ UO.Print(Convert.ToString(value));
 ```
 
 ## Referencia completa de comandos
-
----
-
-<a name="uo-boxhack"></a>
-## UO.BoxHack
-
-[Українська](UO-Topic-conversion-compatibility#uoboxhack) · [Русский](RU-UO-Topic-conversion-compatibility#uoboxhack) · [English](EN-UO-Topic-conversion-compatibility#uoboxhack) · [Deutsch](DE-UO-Topic-conversion-compatibility#uoboxhack) · [Français](FR-UO-Topic-conversion-compatibility#uoboxhack) · [Italiano](IT-UO-Topic-conversion-compatibility#uoboxhack) · [Español](ES-UO-Topic-conversion-compatibility#uoboxhack) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uoboxhack) · [日本語](JA-UO-Topic-conversion-compatibility#uoboxhack) · [한국어](KO-UO-Topic-conversion-compatibility#uoboxhack)
-
-<a name="uo-boxhack-firmas-de-c"></a>
-### Firmas de C#
-
-```csharp
-void UO.BoxHack();
-```
-
-Imprime un aviso de que ClassicUO no requiere el parche de cliente nativo heredado BoxHack.
-
-<a name="uo-boxhack-parámetros"></a>
-### Parámetros
-
-No hay parámetros.
-
-<a name="uo-boxhack-valor-devuelto"></a>
-### Valor devuelto
-
-void: sin valor de retorno.
-
-<a name="uo-boxhack-comportamiento"></a>
-### Comportamiento
-
-- La rama ExecuteLegacyManualAlias solo llama a SystemMessage. No corrige el movimiento, la voz, los contenedores ni el protocolo de red.
-
-<a name="uo-boxhack-scripts-independientes-de-c"></a>
-### Scripts independientes de C#
-
-Cada ejemplo se puede guardar como un archivo independiente `.csx` y ejecutar en IDE. Las funciones de objeto `UO` y de espera proporcionan el anfitrión de la sesión de juego actual. Reemplace los nombres, coordenadas y direcciones de la demostración serial por los suyos propios.
-
-<a name="uo-boxhack-ejemplo-sencillo"></a>
-#### Ejemplo sencillo
-
-Ejecuta este código en un archivo `.csx` independiente. Los argumentos aparecen en la llamada; sustituye los nombres, seriales y direcciones de ejemplo por los tuyos.
-
-El comando es una instrucción independiente. El mensaje anterior indica el inicio de la llamada y no confirma una acción del servidor.
-
-```csharp
-UO.Print("Calling UO.BoxHack");
-UO.BoxHack();
-```
-
-<a name="uo-boxhack-1-aviso-de-compatibilidad-secuencia-de-comandos-directa"></a>
-#### 1. Aviso de compatibilidad: secuencia de comandos directa
-
-**Parámetros y flujo de ejecución:**
-
-- El mensaje describe la falta de necesidad del parche antiguo.
-
-```csharp
-UO.BoxHack();
-```
-
-<a name="uo-boxhack-2-procedimiento-de-llamada-función-de-script"></a>
-#### 2. Procedimiento de llamada: función de script
-
-**Parámetros y flujo de ejecución:**
-
-- El procedimiento de compatibilidad no cambia el mundo del juego.
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    CompatibilityNotice();
-    return null;
-}
-
-void CompatibilityNotice()
-{
-    UO.BoxHack();
-}
-```
-
-<a name="uo-boxhack-3-continuación-de-guión---clase-de-guión"></a>
-#### 3. Continuación de guión - Clase de guión
-
-**Parámetros y flujo de ejecución:**
-
-- Después del mensaje de diagnóstico, la ejecución continúa.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        UO.BoxHack();
-        UO.Print("continued");
-        return null;
-    }
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-boxhack-implementación-del-comando"></a>
-### Implementación del comando
-
-C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicadores numéricos con 0; use bool solo si la firma devuelve bool.
-
-<a name="uo-boxhack-uoboxhack--uoboxhack"></a>
-#### `UO.BoxHack()` — `UO.BoxHack()`
-
-**Parámetros:** Sin parámetros.
-
-**Resultado:** `void` / `Unit`.
-
-**Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ES-Runtime-Helpers-4#helper-42d052e9ec1072e3).
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](ES-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.")`.
-
-Código interno de implementación; no es un script independiente.
-
-```csharp INTERNALIMPLEMENTATION
-case "boxhack":
-
-                case "fixtalk":
-
-                case "fixwalk":
-
-                    SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.");
-
-                    break;
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -321,9 +173,9 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `dynamic` / `Any`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-B#helper-b32bf6513d81c2d9).
-- [`InjectionScript.Runtime.InjectionApiUO.DecodeEasyUoId`](ES-Runtime-Helpers-7#helper-7e2f3bcc3adc75c3): `DecodeEasyUoId(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ES-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-4).
+- [`InjectionScript.Runtime.InjectionApiUO.DecodeEasyUoId`](ES-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuodecodeeasyuoid): `DecodeEasyUoId(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -460,9 +312,9 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `string` / `String`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.EUO2Inj`](ES-Runtime-Helpers-7#helper-799f5b754d15a611).
-- [`InjectionScript.Runtime.InjectionValue.ToString`](ES-Runtime-Helpers-6#helper-62aab63838058ca3): `easyValue.ToString()`.
-- [`InjectionScript.Runtime.NumberConversions.ToHex`](ES-Runtime-Helpers-C#helper-ca6d04a4be1afbf0): `NumberConversions.ToHex(unchecked((int)value))`.
+- [`InjectionScript.Runtime.InjectionApiUO.EUO2Inj`](ES-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoeuo2inj).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `easyValue.ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToHex`](ES-Runtime-Helpers-C#injectionscriptruntimenumberconversionstohex): `NumberConversions.ToHex(unchecked((int)value))`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -617,9 +469,9 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `dynamic` / `Any`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-C#helper-ce33b78a55472106).
-- [`InjectionScript.Runtime.InjectionApiUO.DecodeEasyUoId`](ES-Runtime-Helpers-7#helper-7e2f3bcc3adc75c3): `DecodeEasyUoId(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ES-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-5).
+- [`InjectionScript.Runtime.InjectionApiUO.DecodeEasyUoId`](ES-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuodecodeeasyuoid): `DecodeEasyUoId(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -756,8 +608,8 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Hex2Int`](ES-Runtime-Helpers-A#helper-a02791b3a003926a).
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](ES-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(value)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Hex2Int`](ES-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuohex2int).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ES-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(value)`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -894,8 +746,8 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `string` / `String`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Inj2EUO`](ES-Runtime-Helpers-7#helper-747d9022e3296b9e).
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](ES-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(serialValue)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Inj2EUO`](ES-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoinj2euo).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ES-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(serialValue)`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -1054,9 +906,9 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `string` / `String`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Int2Hex`](ES-Runtime-Helpers-1#helper-19f8a4eace7437b6).
-- [`InjectionScript.Runtime.NumberConversions.ToHex`](ES-Runtime-Helpers-C#helper-ca6d04a4be1afbf0): `NumberConversions.ToHex(NumberConversions.ToInt(value))`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](ES-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(value)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Int2Hex`](ES-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoint2hex).
+- [`InjectionScript.Runtime.NumberConversions.ToHex`](ES-Runtime-Helpers-C#injectionscriptruntimenumberconversionstohex): `NumberConversions.ToHex(NumberConversions.ToInt(value))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ES-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(value)`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -1192,10 +1044,10 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ScanInt`](ES-Runtime-Helpers-9#helper-93aa1a3abe2b81ca).
-- [`InjectionScript.Runtime.InjectionValue.ToString`](ES-Runtime-Helpers-6#helper-62aab63838058ca3): `textValue.ToString()`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](ES-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(startValue)`.
-- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](ES-Runtime-Helpers-F#helper-f7c6a60c5d22cc91): `NumberConversions.TryStr2Int(match.Value, out int value)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ScanInt`](ES-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoscanint).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `textValue.ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ES-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(startValue)`.
+- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](ES-Runtime-Helpers-F#injectionscriptruntimenumberconversionstrystr2int): `NumberConversions.TryStr2Int(match.Value, out int value)`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -1339,7 +1191,7 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ES-Runtime-Helpers-1#helper-1a75130fcbd459ed).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ES-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-5).
 
 Código interno de implementación; no es un script independiente.
 

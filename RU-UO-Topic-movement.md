@@ -39,7 +39,6 @@
 
 ### Движение
 
-[UO.Move](RU-UO-Topic-movement#uomove) · [UO.MoveXY](RU-UO-Topic-movement#uomovexy) · [UO.MoveXYZ](RU-UO-Topic-movement#uomovexyz) · [UO.NewMoveXY](RU-UO-Topic-movement-Part-2#uonewmovexy) · [UO.Step](RU-UO-Topic-movement-Part-2#uostep) · [UO.StepQ](RU-UO-Topic-movement-Part-2#uostepq) · [UO.PMove](RU-UO-Topic-movement-Part-2#uopmove) · [UO.MoveOn](RU-UO-Topic-movement#uomoveon) · [UO.MoveOff](RU-UO-Topic-movement#uomoveoff) · [UO.MoverStop](RU-UO-Topic-movement#uomoverstop) · [UO.CancelMove](RU-UO-Topic-movement#uocancelmove) · [UO.Moving](RU-UO-Topic-movement#uomoving) · [UO.IsMoving](RU-UO-Topic-movement#uoismoving) · [UO.GetRun](RU-UO-Topic-movement#uogetrun) · [UO.IsRunning](RU-UO-Topic-movement#uoisrunning) · [UO.AlwaysRun](RU-UO-Topic-movement#uoalwaysrun) · [UO.FixWalk](RU-UO-Topic-movement#uofixwalk)
 
 ### Direction
 
@@ -240,9 +239,9 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](RU-Runtime-Helpers-6#helper-685bbe2236caf830).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](RU-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList(name)`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](RU-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](RU-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliaslegacylist): `LegacyList(name)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `value.ToString()`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -386,9 +385,9 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](RU-Runtime-Helpers-1#helper-17111d5c209122e5).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](RU-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList(name)`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](RU-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](RU-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-1).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](RU-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliaslegacylist): `LegacyList(name)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `value.ToString()`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -415,9 +414,8 @@ case "adddir":
 <a name="uo-alwaysrun"></a>
 ## UO.AlwaysRun
 
-[Українська](UO-Topic-movement#uoalwaysrun) · [Русский](RU-UO-Topic-movement#uoalwaysrun) · [English](EN-UO-Topic-movement#uoalwaysrun) · [Deutsch](DE-UO-Topic-movement#uoalwaysrun) · [Français](FR-UO-Topic-movement#uoalwaysrun) · [Italiano](IT-UO-Topic-movement#uoalwaysrun) · [Español](ES-UO-Topic-movement#uoalwaysrun) · [繁體中文](ZH-TW-UO-Topic-movement#uoalwaysrun) · [日本語](JA-UO-Topic-movement#uoalwaysrun) · [한국어](KO-UO-Topic-movement#uoalwaysrun)
+[Українська](UO-Topic-movement#uoalwaysrun) · [English](EN-UO-Topic-movement#uoalwaysrun) · [Русский](RU-UO-Topic-movement#uoalwaysrun) · [Deutsch](DE-UO-Topic-movement#uoalwaysrun) · [Français](FR-UO-Topic-movement#uoalwaysrun) · [Italiano](IT-UO-Topic-movement#uoalwaysrun) · [Español](ES-UO-Topic-movement#uoalwaysrun) · [繁體中文](ZH-TW-UO-Topic-movement#uoalwaysrun) · [日本語](JA-UO-Topic-movement#uoalwaysrun) · [한국어](KO-UO-Topic-movement#uoalwaysrun)
 
-<a name="uo-alwaysrun-c-сигнатуры"></a>
 ### C#-сигнатуры
 
 ```csharp
@@ -425,148 +423,57 @@ int UO.AlwaysRun();
 void UO.AlwaysRun(object? enabled);
 ```
 
-Читает или меняет настройку постоянного бега текущего профиля ClassicUO.
+### Назначение
 
-<a name="uo-alwaysrun-параметры"></a>
+постоянный бег этого выполнения.
+
 ### Параметры
 
-- `enabled` — `0` отключает постоянный бег; любое ненулевое значение включает его.
+`value` — постоянный бег этого выполнения. `0` / `1`.
 
-<a name="uo-alwaysrun-возвращает"></a>
-### Возвращает
+### Возвращаемое значение
 
-Форма без аргументов возвращает `1`, если настройка включена, иначе `0`. Форма с аргументом возвращает `null`.
+`int` → CLR `int`.
 
-<a name="uo-alwaysrun-поведение"></a>
-### Поведение
+Начальное значение: `0`.
 
-- Значение читается из текущего профиля. Установка изменяет `AlwaysRun` и сохраняет текущий профиль. Без активного профиля getter возвращает `0`, а setter сообщает об ошибке в клиентский журнал и не меняет настройку.
+### Область действия
 
-<a name="uo-alwaysrun-самостоятельные-c-скрипты"></a>
-### Самостоятельные C#-скрипты
+Настройка принадлежит текущему выполнению скрипта. Новый запуск один раз копирует независимые engine/chat defaults, а не графический Profile. Setter скрипта не меняет GUI или другие уже запущенные скрипты. Именованные объекты, типы, наборы экипировки, списки Ignore и globals намеренно сохраняют свою документированную общую область.
 
-Каждый пример можно сохранить отдельным файлом `.csx` и запускать в IDE. Объект `UO` и функции ожидания предоставляет host текущей игровой сессии. Демонстрационные serial, имена, координаты и адреса замените своими.
+Отдельная команда чата меняет постоянный контекст движка: значение читают следующие команды и копируют новые запуски. Уже работающие скрипты сохраняют свои значения. У автоматизации чата свой контроллер, продолжающий работать после возврата команды; настройки GUI-автоматизации отдельные.
 
-<a name="uo-alwaysrun-простой-пример"></a>
-#### Простой пример
+### Реальное поведение
 
-Выполните этот код как отдельный файл `.csx`. Аргументы видны прямо в вызове; демонстрационные имена, serial и адреса замените своими.
+`InjectionRuntimeState.AlwaysRun → ScriptGameActionContext → PlayerMobile.Walk`.
 
-Результат одного вызова выводится в журнал. Число не преобразуется в `bool`; для массива показано количество элементов.
+Для данного выполнения true задаёт `moveCheckStamina=0`, false — 1. Проход через персонажей задаётся отдельным порогом `moveThroughNPC`; его явное значение не подменяется GUI IgnoreStamina. Сервер может отклонить движение.
 
-```csharp
-var result = UO.AlwaysRun();
-UO.Print("AlwaysRun: " + Convert.ToString(result));
-```
+Подробнее: [состояние выполнения и игровые настройки](RU-Script-Gameplay-Settings).
 
-<a name="uo-alwaysrun-1-прочитать-настройку-1-означает-что-постоянный-бег-включён--прямой-скрипт"></a>
-#### 1. Прочитать настройку; 1 означает, что постоянный бег включён. — прямой скрипт
+### Самостоятельные примеры
 
-**Параметры и ход выполнения:**
-
-- Прочитать настройку; 1 означает, что постоянный бег включён.
+Перед запуском замените демонстрационные serial или имена своими. Каждый блок — полный отдельный `.csx` без скрытой обёртки.
 
 ```csharp
-var isAlwaysRunning = UO.AlwaysRun();
-UO.Print(Convert.ToString(isAlwaysRunning));
+int current = UO.AlwaysRun();
+UO.Print("AlwaysRun: " + current);
 ```
-
-<a name="uo-alwaysrun-2-включить-постоянный-бег-и-сохранить-настройку-текущего-профиля--функция-сценария"></a>
-#### 2. Включить постоянный бег и сохранить настройку текущего профиля. — функция сценария
-
-**Параметры и ход выполнения:**
-
-- Включить постоянный бег и сохранить настройку текущего профиля.
 
 ```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.AlwaysRun(1);
-    return null;
-}
+int previous = UO.AlwaysRun();
+UO.AlwaysRun(1);
+UO.Print("Local running policy: " + UO.AlwaysRun());
+UO.AlwaysRun(previous);
 ```
 
-<a name="uo-alwaysrun-3-отключить-постоянный-бег-только-если-он-сейчас-включён--класс-сценария"></a>
-#### 3. Отключить постоянный бег, только если он сейчас включён. — класс сценария
+### Через чат
 
-**Параметры и ход выполнения:**
+Используйте действующий префикс чата (изначально `,`). Параметры разделяются пробелами. Getter печатает значение, setter не печатает результата. Для bool допустимы `true`/`false` и `1`/`0`. Строки с пробелами и весь JSON заключайте в кавычки. C# и чат используют один native registry.
 
-- Отключить постоянный бег, только если он сейчас включён.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        if (Truth(UO.AlwaysRun() != 0))
-        {
-            UO.AlwaysRun(0);
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
+```text
+,AlwaysRun 0
 ```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-alwaysrun-реализация-команды"></a>
-### Реализация команды
-
-C# учитывает регистр. Используйте точное имя UO. Числовые флаги сравнивайте с 0; bool используйте только там, где сигнатура возвращает bool.
-
-<a name="uo-alwaysrun-uoalwaysrun--uoalwaysrun"></a>
-#### `UO.AlwaysRun()` — `UO.AlwaysRun()`
-
-**Параметры:** Параметров нет.
-
-**Результат:** `int` / `Integer`.
-
-**При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.AlwaysRun`](RU-Runtime-Helpers-A#helper-ac455260eed42009).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AlwaysRun`](RU-Runtime-Helpers-A#helper-a4c9a7424f4cc4c4): `bridge.AlwaysRun()`.
-
-Внутренний код реализации, не самостоятельный скрипт.
-
-```csharp INTERNALIMPLEMENTATION
-public int AlwaysRun() => bridge.AlwaysRun();
-```
-
-<a name="uo-alwaysrun-uoalwaysrunenabled--uoalwaysruninteger"></a>
-#### `UO.AlwaysRun(enabled)` — `UO.AlwaysRun(Integer)`
-
-**Параметры:** `enabled` (Integer)
-
-**Результат:** `void` / `Unit`.
-
-**При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.AlwaysRun`](RU-Runtime-Helpers-B#helper-be2e98974c040621).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AlwaysRun`](RU-Runtime-Helpers-4#helper-47521b8be5519992): `bridge.AlwaysRun(enabled)`.
-
-Внутренний код реализации, не самостоятельный скрипт.
-
-```csharp INTERNALIMPLEMENTATION
-public void AlwaysRun(int enabled) => bridge.AlwaysRun(enabled);
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -760,9 +667,9 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-3#helper-32ffd4a835a5d606).
-- [`InjectionScript.Runtime.InjectionApiUO.CalculateDirection`](RU-Runtime-Helpers-6#helper-6ae8d30e9c9f4c69): `CalculateDirection(Arg(0), Arg(1), Arg(2), Arg(3))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility).
+- [`InjectionScript.Runtime.InjectionApiUO.CalculateDirection`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuocalculatedirection): `CalculateDirection(Arg(0), Arg(1), Arg(2), Arg(3))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -901,8 +808,8 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](RU-Runtime-Helpers-0#helper-0b81f3e8d845601e).
-- [`InjectionScript.Runtime.InjectionApiUO.MoveOff`](RU-Runtime-Helpers-E#helper-ea8c1cf03da978bf): `MoveOff()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](RU-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-1).
+- [`InjectionScript.Runtime.InjectionApiUO.MoveOff`](RU-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuomoveoff): `MoveOff()`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1056,9 +963,9 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Dir]`](RU-Runtime-Helpers-3#helper-313e2091bc968b14).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](RU-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](RU-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Dir]`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-dir).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](RU-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetdir): `bridge.GetDir(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](RU-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -1069,7 +976,7 @@ C# учитывает регистр. Используйте точное имя
 ```
 
 **Создание API:** Эти функции создают регистрацию API; они не выполняются заново при каждом вызове команды.
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](RU-Runtime-Helpers-1#helper-1127a889e367028d).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](RU-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
@@ -1217,9 +1124,9 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Direction]`](RU-Runtime-Helpers-2#helper-28f4310893d7bccc).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](RU-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](RU-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Direction]`](RU-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-direction).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](RU-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetdir): `bridge.GetDir(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](RU-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -1230,154 +1137,7 @@ C# учитывает регистр. Используйте точное имя
 ```
 
 **Создание API:** Эти функции создают регистрацию API; они не выполняются заново при каждом вызове команды.
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](RU-Runtime-Helpers-1#helper-1127a889e367028d).
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
-
----
-
-<a name="uo-fixwalk"></a>
-## UO.FixWalk
-
-[Українська](UO-Topic-movement#uofixwalk) · [Русский](RU-UO-Topic-movement#uofixwalk) · [English](EN-UO-Topic-movement#uofixwalk) · [Deutsch](DE-UO-Topic-movement#uofixwalk) · [Français](FR-UO-Topic-movement#uofixwalk) · [Italiano](IT-UO-Topic-movement#uofixwalk) · [Español](ES-UO-Topic-movement#uofixwalk) · [繁體中文](ZH-TW-UO-Topic-movement#uofixwalk) · [日本語](JA-UO-Topic-movement#uofixwalk) · [한국어](KO-UO-Topic-movement#uofixwalk)
-
-<a name="uo-fixwalk-c-сигнатуры"></a>
-### C#-сигнатуры
-
-```csharp
-void UO.FixWalk();
-```
-
-Печатает уведомление, что устаревший патч нативного клиента FixWalk не требуется ClassicUO.
-
-<a name="uo-fixwalk-параметры"></a>
-### Параметры
-
-Параметров нет.
-
-<a name="uo-fixwalk-возвращает"></a>
-### Возвращает
-
-void — возвращаемого значения нет.
-
-<a name="uo-fixwalk-поведение"></a>
-### Поведение
-
-- Ветка ExecuteLegacyManualAlias только вызывает SystemMessage. Она не исправляет движение, речь, контейнеры или сетевой протокол.
-
-<a name="uo-fixwalk-самостоятельные-c-скрипты"></a>
-### Самостоятельные C#-скрипты
-
-Каждый пример можно сохранить отдельным файлом `.csx` и запускать в IDE. Объект `UO` и функции ожидания предоставляет host текущей игровой сессии. Демонстрационные serial, имена, координаты и адреса замените своими.
-
-<a name="uo-fixwalk-простой-пример"></a>
-#### Простой пример
-
-Выполните этот код как отдельный файл `.csx`. Аргументы видны прямо в вызове; демонстрационные имена, serial и адреса замените своими.
-
-Команда вызывается отдельной строкой. Сообщение перед ней показывает начало вызова, а не подтверждение действия сервера.
-
-```csharp
-UO.Print("Calling UO.FixWalk");
-UO.FixWalk();
-```
-
-<a name="uo-fixwalk-1-уведомление-о-совместимости--прямой-скрипт"></a>
-#### 1. Уведомление о совместимости — прямой скрипт
-
-**Параметры и ход выполнения:**
-
-- Сообщение описывает отсутствие необходимости в старом патче.
-
-```csharp
-UO.FixWalk();
-```
-
-<a name="uo-fixwalk-2-вызов-в-процедуре--функция-сценария"></a>
-#### 2. Вызов в процедуре — функция сценария
-
-**Параметры и ход выполнения:**
-
-- Процедура совместимости не изменяет игровой мир.
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    CompatibilityNotice();
-    return null;
-}
-
-void CompatibilityNotice()
-{
-    UO.FixWalk();
-}
-```
-
-<a name="uo-fixwalk-3-продолжение-скрипта--класс-сценария"></a>
-#### 3. Продолжение скрипта — класс сценария
-
-**Параметры и ход выполнения:**
-
-- После диагностического сообщения выполнение продолжается.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        UO.FixWalk();
-        UO.Print("continued");
-        return null;
-    }
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-fixwalk-реализация-команды"></a>
-### Реализация команды
-
-C# учитывает регистр. Используйте точное имя UO. Числовые флаги сравнивайте с 0; bool используйте только там, где сигнатура возвращает bool.
-
-<a name="uo-fixwalk-uofixwalk--uofixwalk"></a>
-#### `UO.FixWalk()` — `UO.FixWalk()`
-
-**Параметры:** Параметров нет.
-
-**Результат:** `void` / `Unit`.
-
-**При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](RU-Runtime-Helpers-0#helper-06d9ae6e2892a47c).
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](RU-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.")`.
-
-Внутренний код реализации, не самостоятельный скрипт.
-
-```csharp INTERNALIMPLEMENTATION
-case "boxhack":
-
-                case "fixtalk":
-
-                case "fixwalk":
-
-                    SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.");
-
-                    break;
-```
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](RU-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
@@ -1883,9 +1643,9 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](RU-Runtime-Helpers-7#helper-7919b7b812b312c4).
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](RU-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](RU-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoregister-follow).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](RU-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -1909,9 +1669,9 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](RU-Runtime-Helpers-7#helper-7919b7b812b312c4).
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](RU-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](RU-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoregister-follow).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](RU-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -1935,9 +1695,9 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](RU-Runtime-Helpers-7#helper-7919b7b812b312c4).
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](RU-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](RU-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoregister-follow).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](RU-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -1961,9 +1721,9 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](RU-Runtime-Helpers-7#helper-7919b7b812b312c4).
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](RU-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](RU-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoregister-follow).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](RU-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -1987,11 +1747,11 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](RU-Runtime-Helpers-F#helper-ffb51c852a49da33).
-- [`InjectionScript.Runtime.FollowStopCondition.Parse`](RU-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[3])`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](RU-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](RU-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[2])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](RU-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoregister-follow).
+- [`InjectionScript.Runtime.FollowStopCondition.Parse`](RU-Runtime-Helpers-8#injectionscriptruntimefollowstopconditionparse): `FollowStopCondition.Parse(values[3])`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](RU-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](RU-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotoboolean): `ToBoolean(values[2])`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -2019,10 +1779,10 @@ values =>
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](RU-Runtime-Helpers-E#helper-eca321d6e19568f7).
-- [`InjectionScript.Runtime.FollowStopCondition.Parse`](RU-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](RU-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[4])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](RU-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregister-follow).
+- [`InjectionScript.Runtime.FollowStopCondition.Parse`](RU-Runtime-Helpers-8#injectionscriptruntimefollowstopconditionparse): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](RU-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotoboolean): `ToBoolean(values[4])`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -2054,10 +1814,10 @@ values =>
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](RU-Runtime-Helpers-E#helper-eca321d6e19568f7).
-- [`InjectionScript.Runtime.FollowStopCondition.Parse`](RU-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](RU-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[4])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](RU-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregister-follow).
+- [`InjectionScript.Runtime.FollowStopCondition.Parse`](RU-Runtime-Helpers-8#injectionscriptruntimefollowstopconditionparse): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](RU-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotoboolean): `ToBoolean(values[4])`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -2229,8 +1989,8 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](RU-Runtime-Helpers-F#helper-f980607d06f5862f).
-- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](RU-Runtime-Helpers-F#helper-fd1142a34d004147): `GetDir("self")`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](RU-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuogetdir).
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](RU-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuogetdir-1): `GetDir("self")`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2246,8 +2006,8 @@ public int GetDir() => GetDir("self");
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](RU-Runtime-Helpers-5#helper-524e6476c4489f1e).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](RU-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](RU-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuogetdir).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](RU-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetdir): `bridge.GetDir(id)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2263,9 +2023,9 @@ public int GetDir(int id) => bridge.GetDir(id);
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](RU-Runtime-Helpers-F#helper-fd1142a34d004147).
-- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](RU-Runtime-Helpers-5#helper-524e6476c4489f1e): `GetDir(GetObject(id))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](RU-Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](RU-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuogetdir-1).
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](RU-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuogetdir): `GetDir(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2421,9 +2181,9 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDirection]`](RU-Runtime-Helpers-E#helper-e83f04da6df95964).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](RU-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](RU-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDirection]`](RU-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-getdirection).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](RU-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetdir): `bridge.GetDir(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](RU-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -2434,7 +2194,7 @@ C# учитывает регистр. Используйте точное имя
 ```
 
 **Создание API:** Эти функции создают регистрацию API; они не выполняются заново при каждом вызове команды.
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](RU-Runtime-Helpers-1#helper-1127a889e367028d).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](RU-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
 
 <a name="uo-getdirection-uogetdirectionobjid--uogetdirectionany"></a>
 #### `UO.GetDirection(objID)` — `UO.GetDirection(Any)`
@@ -2444,9 +2204,9 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-D#helper-d349da02eec52ab6).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](RU-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](RU-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetdir): `bridge.GetDir(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2624,14 +2384,14 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-0#helper-084436625bc54921).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-13).
 - Текущая карта и начальные X/Y/Z берутся у персонажа; допуск Z — 255. moveThroughNPC задаёт порог выносливости для прохода через персонажей, moveOpenDoor разрешает план через двери. GetPathArray не открывает двери и не двигает персонажа.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](RU-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](RU-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](RU-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(bridge.Self)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](RU-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](RU-Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](RU-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgegetx): `bridge.GetX(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](RU-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgegety): `bridge.GetY(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](RU-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgegetz): `bridge.GetZ(bridge.Self)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](RU-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](RU-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeworldnumber): `bridge.WorldNumber`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2821,8 +2581,8 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `dynamic` / `Array`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](RU-Runtime-Helpers-3#helper-3745760ae2b1009d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](RU-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](RU-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -2840,8 +2600,8 @@ values => CompactGetPathArray3D(values)
 **Результат:** `dynamic` / `Array`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](RU-Runtime-Helpers-3#helper-3745760ae2b1009d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](RU-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](RU-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -2859,8 +2619,8 @@ values => CompactGetPathArray3D(values)
 **Результат:** `dynamic` / `Array`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](RU-Runtime-Helpers-3#helper-3745760ae2b1009d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](RU-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](RU-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -2878,8 +2638,8 @@ values => CompactGetPathArray3D(values)
 **Результат:** `dynamic` / `Array`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](RU-Runtime-Helpers-3#helper-3745760ae2b1009d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](RU-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](RU-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -2897,8 +2657,8 @@ values => CompactGetPathArray3D(values)
 **Результат:** `dynamic` / `Array`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](RU-Runtime-Helpers-3#helper-3745760ae2b1009d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](RU-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](RU-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -2916,8 +2676,8 @@ values => CompactGetPathArray3D(values)
 **Результат:** `dynamic` / `Array`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](RU-Runtime-Helpers-3#helper-3745760ae2b1009d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](RU-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](RU-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -2935,8 +2695,8 @@ values => CompactGetPathArray3D(values)
 **Результат:** `dynamic` / `Array`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](RU-Runtime-Helpers-3#helper-3745760ae2b1009d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](RU-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](RU-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -3114,9 +2874,9 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetRun`](RU-Runtime-Helpers-7#helper-7a1dc780695f5b7f).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](RU-Runtime-Helpers-A#helper-a10a815b62b6f713): `bridge.GetRun(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](RU-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetRun`](RU-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuogetrun).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](RU-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgegetrun): `bridge.GetRun(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](RU-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -3132,9 +2892,9 @@ public int GetRun() => bridge.GetRun(bridge.Self);
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetRun`](RU-Runtime-Helpers-B#helper-b08929da7711b8ca).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](RU-Runtime-Helpers-A#helper-a10a815b62b6f713): `bridge.GetRun(GetObject(id))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](RU-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetRun`](RU-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuogetrun).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](RU-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgegetrun): `bridge.GetRun(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](RU-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -3281,7 +3041,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-3#helper-30b91a6684eafd46).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-10).
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -3428,7 +3188,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-D#helper-d1ff5c2d53324701).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-7).
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -3472,7 +3232,7 @@ int от 200 до 2000 включительно — настроенный ин�
 - Команда сама не начинает движение, не садится на ездовое животное и не меняет режим ходьбы/бега. Режим выбирается при движении; заданный сервером режим скорости и полёт также учитываются клиентом.
 - Настройка общая для движения этого клиента: её могут использовать ручное управление, маршрут карты и другие скрипты. Временно меняя её, сохраните прежнее значение и восстановите после операции; не меняйте один режим одновременно из нескольких процедур.
 - Поворот и отклонённый шаг отличаются от обычного перемещения. Серверное подтверждение, задержки связи и препятствия могут увеличить фактическое время. Клиент не отправляет серию ускоренных шагов, чтобы догнать пропущенные кадры.
-- В обычном клиентском host эти данные состояния берутся из GetPersistentState менеджера и общие для скриптов/чата/макросов одного мира/профиля, а не принадлежат одному скрипту. Другой процесс или явно отдельный InjectionRuntimeState имеет другое состояние. Загрузка/очистка профиля может его заменить; сохранённые serial всё равно проверяются по загруженному миру.
+- Настройка принадлежит текущему выполнению скрипта. Новый запуск один раз копирует независимые engine/chat defaults, а не графический Profile. Setter скрипта не меняет GUI или другие уже запущенные скрипты. Именованные объекты, типы, наборы экипировки, списки Ignore и globals намеренно сохраняют свою документированную общую область. Отдельная команда чата меняет постоянный контекст движка: значение читают следующие команды и копируют новые запуски. Уже работающие скрипты сохраняют свои значения. У автоматизации чата свой контроллер, продолжающий работать после возврата команды; настройки GUI-автоматизации отдельные.
 
 <a name="uo-getwalkmounttimer-самостоятельные-c-скрипты"></a>
 ### Самостоятельные C#-скрипты
@@ -3576,7 +3336,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-9#helper-94b3a30973f11448).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-10).
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -3620,7 +3380,7 @@ int от 400 до 2000 включительно — настроенный ин�
 - Команда сама не начинает движение, не садится на ездовое животное и не меняет режим ходьбы/бега. Режим выбирается при движении; заданный сервером режим скорости и полёт также учитываются клиентом.
 - Настройка общая для движения этого клиента: её могут использовать ручное управление, маршрут карты и другие скрипты. Временно меняя её, сохраните прежнее значение и восстановите после операции; не меняйте один режим одновременно из нескольких процедур.
 - Поворот и отклонённый шаг отличаются от обычного перемещения. Серверное подтверждение, задержки связи и препятствия могут увеличить фактическое время. Клиент не отправляет серию ускоренных шагов, чтобы догнать пропущенные кадры.
-- В обычном клиентском host эти данные состояния берутся из GetPersistentState менеджера и общие для скриптов/чата/макросов одного мира/профиля, а не принадлежат одному скрипту. Другой процесс или явно отдельный InjectionRuntimeState имеет другое состояние. Загрузка/очистка профиля может его заменить; сохранённые serial всё равно проверяются по загруженному миру.
+- Настройка принадлежит текущему выполнению скрипта. Новый запуск один раз копирует независимые engine/chat defaults, а не графический Profile. Setter скрипта не меняет GUI или другие уже запущенные скрипты. Именованные объекты, типы, наборы экипировки, списки Ignore и globals намеренно сохраняют свою документированную общую область. Отдельная команда чата меняет постоянный контекст движка: значение читают следующие команды и копируют новые запуски. Уже работающие скрипты сохраняют свои значения. У автоматизации чата свой контроллер, продолжающий работать после возврата команды; настройки GUI-автоматизации отдельные.
 
 <a name="uo-getwalkunmounttimer-самостоятельные-c-скрипты"></a>
 ### Самостоятельные C#-скрипты
@@ -3724,7 +3484,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-8#helper-8a6f53c3b388b9ba).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-10).
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -3889,8 +3649,8 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.IsMoving`](RU-Runtime-Helpers-3#helper-3926f7f50155d8c9).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](RU-Runtime-Helpers-F#helper-f441b7694ce5c2a7): `bridge.IsMoving()`.
+- [`InjectionScript.Runtime.InjectionApiUO.IsMoving`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoismoving).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](RU-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeismoving): `bridge.IsMoving()`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -4065,10 +3825,10 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-5#helper-5e617299a76d225d).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](RU-Runtime-Helpers-A#helper-a10a815b62b6f713): `bridge.GetRun(Arg(0, bridge.Self))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0, bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](RU-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-17).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](RU-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgegetrun): `bridge.GetRun(Arg(0, bridge.Self))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0, bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](RU-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -4110,7 +3870,7 @@ int — сохранённая отметка. Обычный StepQ сбрасы
 
 - Проверка не читает состояние двери с сервера. Резервный вызов OpenDoor не меняет нулевую отметку.
 - При раннем отказе StepQ из-за соединения/выносливости сброс ещё не выполняется, поэтому может остаться предыдущее значение.
-- В обычном клиентском host эти данные состояния берутся из GetPersistentState менеджера и общие для скриптов/чата/макросов одного мира/профиля, а не принадлежат одному скрипту. Другой процесс или явно отдельный InjectionRuntimeState имеет другое состояние. Загрузка/очистка профиля может его заменить; сохранённые serial всё равно проверяются по загруженному миру.
+- Настройка принадлежит текущему выполнению скрипта. Новый запуск один раз копирует независимые engine/chat defaults, а не графический Profile. Setter скрипта не меняет GUI или другие уже запущенные скрипты. Именованные объекты, типы, наборы экипировки, списки Ignore и globals намеренно сохраняют свою документированную общую область. Отдельная команда чата меняет постоянный контекст движка: значение читают следующие команды и копируют новые запуски. Уже работающие скрипты сохраняют свои значения. У автоматизации чата свой контроллер, продолжающий работать после возврата команды; настройки GUI-автоматизации отдельные.
 
 <a name="uo-laststepquseddoor-самостоятельные-c-скрипты"></a>
 ### Самостоятельные C#-скрипты
@@ -4211,8 +3971,8 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-F#helper-f6f5f16c273c671c).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-17).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -4232,8 +3992,8 @@ case "laststepquseddoor":
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-F#helper-f6f5f16c273c671c).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-17).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -4391,9 +4151,9 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Move`](RU-Runtime-Helpers-1#helper-154b50b709d95991).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Move`](RU-Runtime-Helpers-5#helper-51e2f2df2f86bdb0): `bridge.Move()`.
-- [`InjectionScript.Runtime.InjectionApiUO.Timer`](RU-Runtime-Helpers-D#helper-da88028ce0608a94): `Timer()`.
+- [`InjectionScript.Runtime.InjectionApiUO.Move`](RU-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuomove).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Move`](RU-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgemove): `bridge.Move()`.
+- [`InjectionScript.Runtime.InjectionApiUO.Timer`](RU-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotimer): `Timer()`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -4446,7 +4206,7 @@ void — возвращаемого значения нет. Вызывайте 
 
 - Меняет флаг MoveEnabled в состоянии runtime. Это не универсальная блокировка персонажа: NewMoveXY, MoveXYZ, Step и мышь не управляются этим флагом.
 - MoveOff не останавливает уже работающий Pathfinder; для него нужна MoverStop.
-- В обычном клиентском host эти данные состояния берутся из GetPersistentState менеджера и общие для скриптов/чата/макросов одного мира/профиля, а не принадлежат одному скрипту. Другой процесс или явно отдельный InjectionRuntimeState имеет другое состояние. Загрузка/очистка профиля может его заменить; сохранённые serial всё равно проверяются по загруженному миру.
+- Настройка принадлежит текущему выполнению скрипта. Новый запуск один раз копирует независимые engine/chat defaults, а не графический Profile. Setter скрипта не меняет GUI или другие уже запущенные скрипты. Именованные объекты, типы, наборы экипировки, списки Ignore и globals намеренно сохраняют свою документированную общую область. Отдельная команда чата меняет постоянный контекст движка: значение читают следующие команды и копируют новые запуски. Уже работающие скрипты сохраняют свои значения. У автоматизации чата свой контроллер, продолжающий работать после возврата команды; настройки GUI-автоматизации отдельные.
 
 <a name="uo-moveoff-самостоятельные-c-скрипты"></a>
 ### Самостоятельные C#-скрипты
@@ -4546,8 +4306,8 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.MoveOff`](RU-Runtime-Helpers-E#helper-ea8c1cf03da978bf).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnableMove`](RU-Runtime-Helpers-4#helper-4522f6fec946a11c): `bridge.EnableMove(false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.MoveOff`](RU-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuomoveoff).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnableMove`](RU-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeenablemove): `bridge.EnableMove(false)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -4588,7 +4348,7 @@ void — возвращаемого значения нет. Вызывайте 
 
 - Меняет флаг MoveEnabled в состоянии runtime. Это не универсальная блокировка персонажа: NewMoveXY, MoveXYZ, Step и мышь не управляются этим флагом.
 - MoveOff не останавливает уже работающий Pathfinder; для него нужна MoverStop.
-- В обычном клиентском host эти данные состояния берутся из GetPersistentState менеджера и общие для скриптов/чата/макросов одного мира/профиля, а не принадлежат одному скрипту. Другой процесс или явно отдельный InjectionRuntimeState имеет другое состояние. Загрузка/очистка профиля может его заменить; сохранённые serial всё равно проверяются по загруженному миру.
+- Настройка принадлежит текущему выполнению скрипта. Новый запуск один раз копирует независимые engine/chat defaults, а не графический Profile. Setter скрипта не меняет GUI или другие уже запущенные скрипты. Именованные объекты, типы, наборы экипировки, списки Ignore и globals намеренно сохраняют свою документированную общую область. Отдельная команда чата меняет постоянный контекст движка: значение читают следующие команды и копируют новые запуски. Уже работающие скрипты сохраняют свои значения. У автоматизации чата свой контроллер, продолжающий работать после возврата команды; настройки GUI-автоматизации отдельные.
 
 <a name="uo-moveon-самостоятельные-c-скрипты"></a>
 ### Самостоятельные C#-скрипты
@@ -4689,8 +4449,8 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.MoveOn`](RU-Runtime-Helpers-3#helper-390b4557b5fb67a5).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnableMove`](RU-Runtime-Helpers-4#helper-4522f6fec946a11c): `bridge.EnableMove(true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.MoveOn`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuomoveon).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnableMove`](RU-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeenablemove): `bridge.EnableMove(true)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -4863,11 +4623,11 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-1#helper-1d551c3e6f81d380).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::MoveTo`](RU-Runtime-Helpers-1#helper-199391bf84b8bf39): `MoveTo(Arg(0), Arg(1), bridge.GetZ(bridge.Self), Arg(3), Arg(4) != 0, 255, Arg(2) != 0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](RU-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](RU-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-13).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::MoveTo`](RU-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitymoveto): `MoveTo(Arg(0), Arg(1), bridge.GetZ(bridge.Self), Arg(3), Arg(4) != 0, 255, Arg(2) != 0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](RU-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgegetz): `bridge.GetZ(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](RU-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -5112,8 +4872,8 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](RU-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](RU-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](RU-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-movexyz).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](RU-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuocompactmovexyz): `CompactMoveXYZ(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -5131,8 +4891,8 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](RU-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](RU-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](RU-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-movexyz).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](RU-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuocompactmovexyz): `CompactMoveXYZ(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -5150,8 +4910,8 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](RU-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](RU-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](RU-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-movexyz).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](RU-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuocompactmovexyz): `CompactMoveXYZ(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -5169,8 +4929,8 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](RU-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](RU-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](RU-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-movexyz).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](RU-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuocompactmovexyz): `CompactMoveXYZ(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -5188,8 +4948,8 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](RU-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](RU-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](RU-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-movexyz).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](RU-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuocompactmovexyz): `CompactMoveXYZ(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -5338,8 +5098,8 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-C#helper-cb77bbb81037f93d).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StopMoving`](RU-Runtime-Helpers-F#helper-f8d64fb3c413a3c5): `bridge.StopMoving()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-12).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StopMoving`](RU-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgestopmoving): `bridge.StopMoving()`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -5504,8 +5264,8 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Moving]`](RU-Runtime-Helpers-F#helper-f340681abf4115e4).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](RU-Runtime-Helpers-F#helper-f441b7694ce5c2a7): `bridge.IsMoving()`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Moving]`](RU-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-moving).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](RU-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeismoving): `bridge.IsMoving()`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -5516,7 +5276,7 @@ C# учитывает регистр. Используйте точное имя
 ```
 
 **Создание API:** Эти функции создают регистрацию API; они не выполняются заново при каждом вызове команды.
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](RU-Runtime-Helpers-1#helper-1127a889e367028d).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](RU-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 

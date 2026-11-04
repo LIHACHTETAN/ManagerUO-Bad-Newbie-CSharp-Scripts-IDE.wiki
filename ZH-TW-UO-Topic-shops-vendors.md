@@ -217,10 +217,10 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-A#helper-aed77d8ac966e6e8).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AllPrice`](ZH-TW-Runtime-Helpers-5#helper-5b9f824779189978): `bridge.AllPrice(arguments.Length > 0 ? NumberConversions.ToInt(arguments[0]) : -1, arguments.Length > 1 ? ResolveType(arguments[1]) : 0)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AllPrice`](ZH-TW-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeallprice): `bridge.AllPrice(arguments.Length > 0 ? NumberConversions.ToInt(arguments[0]) : -1, arguments.Length > 1 ? ResolveType(arguments[1]) : 0)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(arguments[1])`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -242,10 +242,10 @@ case "allprice":
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-A#helper-aed77d8ac966e6e8).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AllPrice`](ZH-TW-Runtime-Helpers-5#helper-5b9f824779189978): `bridge.AllPrice(arguments.Length > 0 ? NumberConversions.ToInt(arguments[0]) : -1, arguments.Length > 1 ? ResolveType(arguments[1]) : 0)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AllPrice`](ZH-TW-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeallprice): `bridge.AllPrice(arguments.Length > 0 ? NumberConversions.ToInt(arguments[0]) : -1, arguments.Length > 1 ? ResolveType(arguments[1]) : 0)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(arguments[1])`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -267,10 +267,10 @@ case "allprice":
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-A#helper-aed77d8ac966e6e8).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AllPrice`](ZH-TW-Runtime-Helpers-5#helper-5b9f824779189978): `bridge.AllPrice(arguments.Length > 0 ? NumberConversions.ToInt(arguments[0]) : -1, arguments.Length > 1 ? ResolveType(arguments[1]) : 0)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AllPrice`](ZH-TW-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeallprice): `bridge.AllPrice(arguments.Length > 0 ? NumberConversions.ToInt(arguments[0]) : -1, arguments.Length > 1 ? ResolveType(arguments[1]) : 0)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(arguments[1])`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -291,1166 +291,479 @@ case "allprice":
 <a name="uo-autobuy"></a>
 ## UO.AutoBuy
 
-[Українська](UO-Topic-shops-vendors#uoautobuy) · [Русский](RU-UO-Topic-shops-vendors#uoautobuy) · [English](EN-UO-Topic-shops-vendors#uoautobuy) · [Deutsch](DE-UO-Topic-shops-vendors#uoautobuy) · [Français](FR-UO-Topic-shops-vendors#uoautobuy) · [Italiano](IT-UO-Topic-shops-vendors#uoautobuy) · [Español](ES-UO-Topic-shops-vendors#uoautobuy) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uoautobuy) · [日本語](JA-UO-Topic-shops-vendors#uoautobuy) · [한국어](KO-UO-Topic-shops-vendors#uoautobuy)
+[Українська](UO-Topic-shops-vendors#uoautobuy) · [English](EN-UO-Topic-shops-vendors#uoautobuy) · [Русский](RU-UO-Topic-shops-vendors#uoautobuy) · [Deutsch](DE-UO-Topic-shops-vendors#uoautobuy) · [Français](FR-UO-Topic-shops-vendors#uoautobuy) · [Italiano](IT-UO-Topic-shops-vendors#uoautobuy) · [Español](ES-UO-Topic-shops-vendors#uoautobuy) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uoautobuy) · [日本語](JA-UO-Topic-shops-vendors#uoautobuy) · [한국어](KO-UO-Topic-shops-vendors#uoautobuy)
 
-<a name="uo-autobuy-c-簽章"></a>
 ### C# 簽章
 
 ```csharp
 void UO.AutoBuy(object? itemType, object? itemColor, object? quantity);
 ```
 
-在目前設定檔Bad Newbie的主預設清單中建立、更新或刪除自動購買規則。團隊配置NPC-賣家報價的未來處理；不說買/賣，不開店，也不確認交易。完整程序：[商店列表](ZH-TW-Shop-Lists)。
+### 用途
 
-<a name="uo-autobuy-參數"></a>
+建立、更新或移除此執行之 default 清單的規則。新規則會啟用，但不會自動啟用已停用的清單。圖形設定檔不會改變。
+
 ### 參數
 
-- `itemType` - 圖形產品0..65535：例如0x0F7A - 黑珍珠，0x0F51 - 匕首。這不是供應商/物品的serial，也不是角色的body。負數或大於65535的數將被拒絕。這裡0xFFFF是特定的graphic，不是所有商品的口罩。
-- `itemColor` — 產品色調：負數或 0xFFFF — 任意； 0 - 僅限未上漆的物品。對於精確的hue，請使用0..65534。請勿使用此範圍以外的顏色：正值將轉換為 ushort。必需的。
-- `quantity` — 每個商店報價收到的商品單位數量，而不是堆疊數量，也不是背包中所需的餘額。正值僅限於65535。 0/負數從Default中刪除匹配規則type+color；它不是「全部數量」。必需的。
+- `type` / `itemType` — 精確物品 graphic/type，0…65535，不是 serial。
+- `color` / `itemColor` — -1 或65535表示任何顏色；0表示未染色。精確顏色請用0…65534。
+- `quantity` — 每次報價的正數單位上限，最多65535。0或負值會刪除規則，與具型別 DTO 的 Amount=0不同。這不是背包目標存量。
 
-<a name="uo-autobuy-傳回值"></a>
 ### 傳回值
 
-void - 無值。在單獨的一行上調用，不帶 var result = 且不帶 if。通話結束意味著設定結束，而不是交易成功。如果沒有設定檔或graphic無效，則不會建立規則；沒有錯誤的數值結果。透過背包內容、金幣以及伺服器回應來查看實際交易情況。
+`void`. 讀取僅取得目前狀態。設定只影響後續符合條件的操作，不代表伺服器已成功執行。
 
-<a name="uo-autobuy-行為"></a>
-### 行為
+### 作用範圍
 
-- 所有 3 參數都是必需的。這是一個規則設置，而不是一個等待函數。
-- 預設情況下，規則鍵為graphic，遮罩為hue。重複呼叫替換了該規則的數量等欄位；它不會在前一個限制之上添加另一個限制。如果沒有價格/名稱，先前對這些欄位的限制將被刪除。
-- 新的/更新的 Enabled=true 規則。一般的買/賣開關是根據規則的存在來設定的，並且設定檔被儲存。停用的預設清單本身不會自動啟用：必須在設定中啟用常規模式和清單。其他命名清單未更改。
-- 當貨物清單到達時，處理開始。该限制是在与一条规则匹配的行之间总共花费的。对于每个位置，使用第一个匹配的启用规则。当规则生效时，重新开业商店会提供新的优惠和新的限制。
-- 與 Bad Newbie 完全配合使用；在 Classic 中，此自動化功能已停用。請勿替換參數中的名稱NPC或已儲存清單的名稱。 [AutoBuyEx](ZH-TW-UO-Topic-shops-vendors#uoautobuyex) 購買時添加價格/名稱過濾器； [ClearShopList](ZH-TW-UO-Topic-shops-vendors#uoclearshoplist) ​​完全重置這兩個自動化。
+此設定屬於目前這次指令碼執行。新執行只複製一次獨立的引擎／聊天預設值，不會讀取圖形介面的 Profile。指令碼的設定方法不會修改 GUI 或其他已在執行的指令碼。具名物件、型別、裝備組、Ignore 清單及全域值刻意保留各自已記載的共用範圍。
 
-<a name="uo-autobuy-獨立的-c-腳本"></a>
-### 獨立的 C# 腳本
+單獨的聊天指令會修改持續存在的引擎環境。後續指令可讀取此值，新執行也會複製；已執行的指令碼維持原值。聊天自動化有自己的控制器，在指令返回後繼續運作；GUI 自動化使用另一份設定。
 
-每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+### 實際行為
 
-<a name="uo-autobuy-簡單範例"></a>
-#### 簡單範例
+控制器處理伺服器實際傳來的商人報價，套用數量／價格限制並傳送購買／出售請求。讀取不會開啟交易。延遲在請求之後排定，不是 Wait，也不重排既有期限。 腳本自動化會在該執行完成或 Stop 時結束。請在所需操作期間保持執行有效；只設定規則後就返回的腳本不會留下背景控制器。
 
-將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+腳本自動化僅在此執行仍有效時運作；完成或 Stop 會移除其控制器。範例的 5000 是等待毫秒數，請在此期間手動開啟所需 NPC 的報價。設定規則不會開啟交易，也不代表交易成功。
 
-指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+所有已啟用清單（`Enabled=true`）的規則都會執行，不受 GUI 編輯器目前顯示哪個清單影響。`default` 清單會保留；失去目標的清單參照會恢復成停用清單。
 
-```csharp
-UO.Print("Calling UO.AutoBuy");
-UO.AutoBuy(0x0F7A, -1, 1);
-```
+另請參閱[執行狀態與遊戲設定](ZH-TW-Script-Gameplay-Settings)。
 
-<a name="uo-autobuy-1準備購買一單位試劑-直接腳本"></a>
-#### 1。準備購買一單位試劑-直接腳本
+### 獨立範例
 
-**參數與執行流程：**
-
-- 0x0F7A - graphic 試劑，而非 ID NPC。數量 - 1；顏色 - 任意。本表格未規定價格上限。腳本本身沒有說什麼，也沒有打開商店。該規則繼續適用於後續句子，直到您更改/停用它。
+執行前請將範例 serial 或名稱替換成自己的值。每個區塊都是完整且獨立的 `.csx`，沒有隱藏包裝。
 
 ```csharp
-UO.AutoBuy(0x0F7A, -1, 1);
+UO.AutoBuy(0x0E21, -1, 10);
+UO.Wait(5000);
 ```
-
-<a name="uo-autobuy-2為一個商店報價設定試劑供應---腳本功能"></a>
-#### 2。為一個商店報價設定試劑供應 - 腳本功能
-
-**參數與執行流程：**
-
-- 20 - 最多一個商店回應，而不是「將數量增加到20」。 AutoBuy 沒有價格和名稱參數。如果需要的話，使用AutoBuyEx；其完整範例可在下面的連結中找到。物品、金錢和伺服器規則的缺乏決定了結果。
 
 ```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.AutoBuy(0x0F7A, 0, 20);
-    return null;
-}
+UO.AutoBuy(0x0E21, -1, 10);
+UO.Wait(5000);
+UO.AutoBuy(0x0E21, -1, 0);
 ```
 
-<a name="uo-autobuy-3刪除選定的規則而不重置其他清單---腳本類"></a>
-#### 3。刪除選定的規則而不重置其他清單 - 腳本類
+### 透過聊天
 
-**參數與執行流程：**
+使用目前的聊天前綴，初始值為 `,`。參數以空格分隔。讀取會輸出目前值，設定不輸出結果。Bool 接受 `true`／`false` 或 `1`／`0`。含空格的字串及完整 JSON 參數必須加引號。C# 與聊天使用同一個原生指令登錄。
 
-- 助理接受graphic。僅刪除帶有AnyHue的預設規則；保留各個規則hue=0。這不會取消已傳送到伺服器的交易。若要刪除精確的顏色，請傳遞建立規則所使用的相同hue。
-
-<a name="uo-autobuy-shop-列表--買賣列表"></a>
-### Shop 列表 / 買賣列表
-
-[Shop列表/買賣列表](ZH-TW-Shop-Lists)
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        DisableReagentRule(0x0F7A);
-        DisableReagentRule(0x0F84);
-        return null;
-    }
-
-    void DisableReagentRule(dynamic itemType)
-    {
-        UO.AutoBuy(itemType, -1, 0);
-    }
-}
+```text
+,AutoBuy 0x0E21 -1 10
 ```
 
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-autobuy-命令實作"></a>
-### 命令實作
-
-C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
-
-<a name="uo-autobuy-uoautobuyitemtype-itemcolor-quantity--uoautobuyanyanyany"></a>
-#### `UO.AutoBuy(itemType, itemColor, quantity)` — `UO.AutoBuy(Any,Any,Any)`
-
-**參數:** `itemType` (Any), `itemColor` (Any), `quantity` (Any)
-
-**結果:** `void` / `Unit`.
-
-**呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-9#helper-93e8a14e717f019c).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoBuyRule`](ZH-TW-Runtime-Helpers-7#helper-726bf434367a64c1): `bridge.SetAutoBuyRule(Arg(0), Arg(1), Arg(2), 0, string.Empty)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-
-內部實作程式碼，不能作為獨立腳本執行。
-
-```csharp INTERNALIMPLEMENTATION
-case "autobuy":
-
-                    bridge.SetAutoBuyRule(Arg(0), Arg(1), Arg(2), 0, string.Empty); return InjectionValue.Unit;
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+[購買與出售：規則擁有者與商人報價](ZH-TW-Shop-Lists)
 
 ---
 
 <a name="uo-autobuyex"></a>
 ## UO.AutoBuyEx
 
-[Українська](UO-Topic-shops-vendors#uoautobuyex) · [Русский](RU-UO-Topic-shops-vendors#uoautobuyex) · [English](EN-UO-Topic-shops-vendors#uoautobuyex) · [Deutsch](DE-UO-Topic-shops-vendors#uoautobuyex) · [Français](FR-UO-Topic-shops-vendors#uoautobuyex) · [Italiano](IT-UO-Topic-shops-vendors#uoautobuyex) · [Español](ES-UO-Topic-shops-vendors#uoautobuyex) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uoautobuyex) · [日本語](JA-UO-Topic-shops-vendors#uoautobuyex) · [한국어](KO-UO-Topic-shops-vendors#uoautobuyex)
+[Українська](UO-Topic-shops-vendors#uoautobuyex) · [English](EN-UO-Topic-shops-vendors#uoautobuyex) · [Русский](RU-UO-Topic-shops-vendors#uoautobuyex) · [Deutsch](DE-UO-Topic-shops-vendors#uoautobuyex) · [Français](FR-UO-Topic-shops-vendors#uoautobuyex) · [Italiano](IT-UO-Topic-shops-vendors#uoautobuyex) · [Español](ES-UO-Topic-shops-vendors#uoautobuyex) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uoautobuyex) · [日本語](JA-UO-Topic-shops-vendors#uoautobuyex) · [한국어](KO-UO-Topic-shops-vendors#uoautobuyex)
 
-<a name="uo-autobuyex-c-簽章"></a>
 ### C# 簽章
 
 ```csharp
 void UO.AutoBuyEx(object? itemType, object? itemColor, object? quantity, object? price, object? name);
 ```
 
-在目前設定檔Bad Newbie的主預設清單中建立、更新或刪除自動購買規則。團隊配置NPC-賣家報價的未來處理；不說買/賣，不開店，也不確認交易。完整程序：[商店列表](ZH-TW-Shop-Lists)。
+### 用途
 
-<a name="uo-autobuyex-參數"></a>
+建立、更新或移除此執行之 default 清單的規則。新規則會啟用，但不會自動啟用已停用的清單。圖形設定檔不會改變。
+
 ### 參數
 
-- `itemType` - 圖形產品0..65535：例如0x0F7A - 黑珍珠，0x0F51 - 匕首。這不是供應商/物品的serial，也不是角色的body。負數或大於65535的數將被拒絕。這裡0xFFFF是特定的graphic，不是所有商品的口罩。
-- `itemColor` — 產品色調：負數或 0xFFFF — 任意； 0 - 僅限未上漆的物品。對於精確的hue，請使用0..65534。請勿使用此範圍以外的顏色：正值將轉換為 ushort。必需的。
-- `quantity` — 每個商店報價收到的商品單位數量，而不是堆疊數量，也不是背包中所需的餘額。正值僅限於65535。 0/負數從Default中刪除匹配規則type+color；它不是「全部數量」。必需的。
-- `price` — 一個單位的最高價格，而不是整個交易。 0/負 – 沒有價格上限。價格高於正限的產品可以通過。價格不在伺服器上交易或更改。必需的。
-- `name` — 產品名稱的子字串，不區分大小寫；邊緣空間被刪除，空行 - 無過濾器。這不是賣家的姓名或清單的名稱。例如，「Black Pearl」會檢查商店位置的文本，如果伺服器發送的正是這樣的名稱。必需的。
+- `type` / `itemType` — 精確物品 graphic/type，0…65535，不是 serial。
+- `color` / `itemColor` — -1 或65535表示任何顏色；0表示未染色。精確顏色請用0…65534。
+- `quantity` — 每次報價的正數單位上限，最多65535。0或負值會刪除規則，與具型別 DTO 的 Amount=0不同。這不是背包目標存量。
+- `maxPrice` / `price` — 商人報價的最高單價；0 表示不限。拾取戰利品不使用此欄位。
+- `name` — 可選的不分大小寫名稱片段；空字串接受任何名稱。
 
-<a name="uo-autobuyex-傳回值"></a>
 ### 傳回值
 
-void - 無值。在單獨的一行上調用，不帶 var result = 且不帶 if。通話結束意味著設定結束，而不是交易成功。如果沒有設定檔或graphic無效，則不會建立規則；沒有錯誤的數值結果。透過背包內容、金幣以及伺服器回應來查看實際交易情況。
+`void`. 讀取僅取得目前狀態。設定只影響後續符合條件的操作，不代表伺服器已成功執行。
 
-<a name="uo-autobuyex-行為"></a>
-### 行為
+### 作用範圍
 
-- 所有 5 參數都是必需的。這是一個規則設置，而不是一個等待函數。
-- 預設情況下，規則鍵為graphic，遮罩為hue。重複呼叫替換了該規則的數量等欄位；它不會在前一個限制之上添加另一個限制。如果沒有價格/名稱，先前對這些欄位的限制將被刪除。
-- 新的/更新的 Enabled=true 規則。一般的買/賣開關是根據規則的存在來設定的，並且設定檔被儲存。停用的預設清單本身不會自動啟用：必須在設定中啟用常規模式和清單。其他命名清單未更改。
-- 當貨物清單到達時，處理開始。该限制是在与一条规则匹配的行之间总共花费的。对于每个位置，使用第一个匹配的启用规则。当规则生效时，重新开业商店会提供新的优惠和新的限制。
-- 與 Bad Newbie 完全配合使用；在 Classic 中，此自動化功能已停用。請勿替換參數中的名稱NPC或已儲存清單的名稱。 [AutoBuyEx](ZH-TW-UO-Topic-shops-vendors#uoautobuyex) 購買時添加價格/名稱過濾器； [ClearShopList](ZH-TW-UO-Topic-shops-vendors#uoclearshoplist) ​​完全重置這兩個自動化。
+此設定屬於目前這次指令碼執行。新執行只複製一次獨立的引擎／聊天預設值，不會讀取圖形介面的 Profile。指令碼的設定方法不會修改 GUI 或其他已在執行的指令碼。具名物件、型別、裝備組、Ignore 清單及全域值刻意保留各自已記載的共用範圍。
 
-<a name="uo-autobuyex-獨立的-c-腳本"></a>
-### 獨立的 C# 腳本
+單獨的聊天指令會修改持續存在的引擎環境。後續指令可讀取此值，新執行也會複製；已執行的指令碼維持原值。聊天自動化有自己的控制器，在指令返回後繼續運作；GUI 自動化使用另一份設定。
 
-每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+### 實際行為
 
-<a name="uo-autobuyex-簡單範例"></a>
-#### 簡單範例
+控制器處理伺服器實際傳來的商人報價，套用數量／價格限制並傳送購買／出售請求。讀取不會開啟交易。延遲在請求之後排定，不是 Wait，也不重排既有期限。 腳本自動化會在該執行完成或 Stop 時結束。請在所需操作期間保持執行有效；只設定規則後就返回的腳本不會留下背景控制器。
 
-將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+腳本自動化僅在此執行仍有效時運作；完成或 Stop 會移除其控制器。範例的 5000 是等待毫秒數，請在此期間手動開啟所需 NPC 的報價。設定規則不會開啟交易，也不代表交易成功。
 
-指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+所有已啟用清單（`Enabled=true`）的規則都會執行，不受 GUI 編輯器目前顯示哪個清單影響。`default` 清單會保留；失去目標的清單參照會恢復成停用清單。
 
-```csharp
-UO.Print("Calling UO.AutoBuyEx");
-UO.AutoBuyEx(0x0F7A, -1, 1, 5, "");
-```
+另請參閱[執行狀態與遊戲設定](ZH-TW-Script-Gameplay-Settings)。
 
-<a name="uo-autobuyex-1準備購買一單位試劑-直接腳本"></a>
-#### 1。準備購買一單位試劑-直接腳本
+### 獨立範例
 
-**參數與執行流程：**
-
-- 0x0F7A - graphic 試劑，而非 ID NPC。數量 - 1；顏色 - 任意。每單位價格上限5。腳本本身沒有說什麼，也沒有打開商店。該規則繼續適用於後續句子，直到您更改/停用它。
+執行前請將範例 serial 或名稱替換成自己的值。每個區塊都是完整且獨立的 `.csx`，沒有隱藏包裝。
 
 ```csharp
-UO.AutoBuyEx(0x0F7A, -1, 1, 5, "");
+UO.AutoBuyEx(0x0E21, -1, 10, 4, "");
+UO.Wait(5000);
 ```
-
-<a name="uo-autobuyex-2為一個商店報價設定試劑供應---腳本功能"></a>
-#### 2。為一個商店報價設定試劑供應 - 腳本功能
-
-**參數與執行流程：**
-
-- 20 - 一家商店回應的最大值，而不是「將數量增加到20」。 5 — 每單位價格，「Black Pearl」 — 產品名稱的子字串。如果伺服器對試劑的呼叫不同，請變更過濾器或傳遞「」。物品、金錢和伺服器規則的缺乏決定了結果。
 
 ```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.AutoBuyEx(0x0F7A, 0, 20, 5, "Black Pearl");
-    return null;
-}
+UO.AutoBuyEx(0x0E21, 0, 5, 4, "bandage");
+UO.Wait(5000);
+UO.AutoBuyEx(0x0E21, 0, 0, 0, "");
 ```
 
-<a name="uo-autobuyex-3刪除選定的規則而不重置其他清單---腳本類"></a>
-#### 3。刪除選定的規則而不重置其他清單 - 腳本類
+### 透過聊天
 
-**參數與執行流程：**
+使用目前的聊天前綴，初始值為 `,`。參數以空格分隔。讀取會輸出目前值，設定不輸出結果。Bool 接受 `true`／`false` 或 `1`／`0`。含空格的字串及完整 JSON 參數必須加引號。C# 與聊天使用同一個原生指令登錄。
 
-- 助理接受graphic。僅刪除帶有AnyHue的預設規則；保留各個規則hue=0。這不會取消已傳送到伺服器的交易。若要刪除精確的顏色，請傳遞建立規則所使用的相同hue。
-
-<a name="uo-autobuyex-shop-列表--買賣列表"></a>
-### Shop 列表 / 買賣列表
-
-[Shop列表/買賣列表](ZH-TW-Shop-Lists)
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        DisableReagentRule(0x0F7A);
-        DisableReagentRule(0x0F84);
-        return null;
-    }
-
-    void DisableReagentRule(dynamic itemType)
-    {
-        UO.AutoBuyEx(itemType, -1, 0, 0, "");
-    }
-}
+```text
+,AutoBuyEx 0x0E21 -1 10 4 ""
 ```
 
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-autobuyex-命令實作"></a>
-### 命令實作
-
-C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
-
-<a name="uo-autobuyex-uoautobuyexitemtype-itemcolor-quantity-price-name--uoautobuyexanyanyanyanyany"></a>
-#### `UO.AutoBuyEx(itemType, itemColor, quantity, price, name)` — `UO.AutoBuyEx(Any,Any,Any,Any,Any)`
-
-**參數:** `itemType` (Any), `itemColor` (Any), `quantity` (Any), `price` (Any), `name` (Any)
-
-**結果:** `void` / `Unit`.
-
-**呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-6#helper-66e07c7a9ac06227).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoBuyRule`](ZH-TW-Runtime-Helpers-7#helper-726bf434367a64c1): `bridge.SetAutoBuyRule(Arg(0), Arg(1), Arg(2), Arg(3), Text(4))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(4)`.
-
-內部實作程式碼，不能作為獨立腳本執行。
-
-```csharp INTERNALIMPLEMENTATION
-case "autobuyex":
-
-                    bridge.SetAutoBuyRule(Arg(0), Arg(1), Arg(2), Arg(3), Text(4)); return InjectionValue.Unit;
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+[購買與出售：規則擁有者與商人報價](ZH-TW-Shop-Lists)
 
 ---
 
 <a name="uo-autosell"></a>
 ## UO.AutoSell
 
-[Українська](UO-Topic-shops-vendors#uoautosell) · [Русский](RU-UO-Topic-shops-vendors#uoautosell) · [English](EN-UO-Topic-shops-vendors#uoautosell) · [Deutsch](DE-UO-Topic-shops-vendors#uoautosell) · [Français](FR-UO-Topic-shops-vendors#uoautosell) · [Italiano](IT-UO-Topic-shops-vendors#uoautosell) · [Español](ES-UO-Topic-shops-vendors#uoautosell) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uoautosell) · [日本語](JA-UO-Topic-shops-vendors#uoautosell) · [한국어](KO-UO-Topic-shops-vendors#uoautosell)
+[Українська](UO-Topic-shops-vendors#uoautosell) · [English](EN-UO-Topic-shops-vendors#uoautosell) · [Русский](RU-UO-Topic-shops-vendors#uoautosell) · [Deutsch](DE-UO-Topic-shops-vendors#uoautosell) · [Français](FR-UO-Topic-shops-vendors#uoautosell) · [Italiano](IT-UO-Topic-shops-vendors#uoautosell) · [Español](ES-UO-Topic-shops-vendors#uoautosell) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uoautosell) · [日本語](JA-UO-Topic-shops-vendors#uoautosell) · [한국어](KO-UO-Topic-shops-vendors#uoautosell)
 
-<a name="uo-autosell-c-簽章"></a>
 ### C# 簽章
 
 ```csharp
 void UO.AutoSell(object? itemType, object? itemColor, object? quantity);
 ```
 
-在目前設定檔Bad Newbie的主預設清單中建立、更新或刪除自動銷售規則。團隊配置NPC-賣家報價的未來處理；不說買/賣，不開店，也不確認交易。完整程序：[商店列表](ZH-TW-Shop-Lists)。
+### 用途
 
-<a name="uo-autosell-參數"></a>
+建立、更新或移除此執行之 default 清單的規則。新規則會啟用，但不會自動啟用已停用的清單。圖形設定檔不會改變。
+
 ### 參數
 
-- `itemType` - 圖形產品0..65535：例如0x0F7A - 黑珍珠，0x0F51 - 匕首。這不是供應商/物品的serial，也不是角色的body。負數或大於65535的數將被拒絕。這裡0xFFFF是特定的graphic，不是所有商品的口罩。
-- `itemColor` — 產品色調：負數或 0xFFFF — 任意； 0 - 僅限未上漆的物品。對於精確的hue，請使用0..65534。請勿使用此範圍以外的顏色：正值將轉換為 ushort。必需的。
-- `quantity` — 每個商店報價收到的商品單位數量，而不是堆疊數量，也不是背包中所需的餘額。正值僅限於65535。 0/負數從Default中刪除匹配規則type+color；它不是「全部數量」。必需的。
+- `type` / `itemType` — 精確物品 graphic/type，0…65535，不是 serial。
+- `color` / `itemColor` — -1 或65535表示任何顏色；0表示未染色。精確顏色請用0…65534。
+- `quantity` — 每次報價的正數單位上限，最多65535。0或負值會刪除規則，與具型別 DTO 的 Amount=0不同。這不是背包目標存量。
 
-<a name="uo-autosell-傳回值"></a>
 ### 傳回值
 
-void - 無值。在單獨的一行上調用，不帶 var result = 且不帶 if。通話結束意味著設定結束，而不是交易成功。如果沒有設定檔或graphic無效，則不會建立規則；沒有錯誤的數值結果。透過背包內容、金幣以及伺服器回應來查看實際交易情況。
+`void`. 讀取僅取得目前狀態。設定只影響後續符合條件的操作，不代表伺服器已成功執行。
 
-<a name="uo-autosell-行為"></a>
-### 行為
+### 作用範圍
 
-- 所有 3 參數都是必需的。這是一個規則設置，而不是一個等待函數。
-- 預設情況下，規則鍵為graphic，遮罩為hue。重複呼叫替換了該規則的數量等欄位；它不會在前一個限制之上添加另一個限制。如果沒有價格/名稱，先前對這些欄位的限制將被刪除。
-- 新的/更新的 Enabled=true 規則。一般的買/賣開關是根據規則的存在來設定的，並且設定檔被儲存。停用的預設清單本身不會自動啟用：必須在設定中啟用常規模式和清單。其他命名清單未更改。
-- 當貨物清單到達時，處理開始。该限制是在与一条规则匹配的行之间总共花费的。对于每个位置，使用第一个匹配的启用规则。当规则生效时，重新开业商店会提供新的优惠和新的限制。
-- 與 Bad Newbie 完全配合使用；在 Classic 中，此自動化功能已停用。請勿替換參數中的名稱NPC或已儲存清單的名稱。 [AutoBuyEx](ZH-TW-UO-Topic-shops-vendors#uoautobuyex) 購買時添加價格/名稱過濾器； [ClearShopList](ZH-TW-UO-Topic-shops-vendors#uoclearshoplist) ​​完全重置這兩個自動化。
+此設定屬於目前這次指令碼執行。新執行只複製一次獨立的引擎／聊天預設值，不會讀取圖形介面的 Profile。指令碼的設定方法不會修改 GUI 或其他已在執行的指令碼。具名物件、型別、裝備組、Ignore 清單及全域值刻意保留各自已記載的共用範圍。
 
-<a name="uo-autosell-獨立的-c-腳本"></a>
-### 獨立的 C# 腳本
+單獨的聊天指令會修改持續存在的引擎環境。後續指令可讀取此值，新執行也會複製；已執行的指令碼維持原值。聊天自動化有自己的控制器，在指令返回後繼續運作；GUI 自動化使用另一份設定。
 
-每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+### 實際行為
 
-<a name="uo-autosell-簡單範例"></a>
-#### 簡單範例
+控制器處理伺服器實際傳來的商人報價，套用數量／價格限制並傳送購買／出售請求。讀取不會開啟交易。延遲在請求之後排定，不是 Wait，也不重排既有期限。 腳本自動化會在該執行完成或 Stop 時結束。請在所需操作期間保持執行有效；只設定規則後就返回的腳本不會留下背景控制器。
 
-將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+腳本自動化僅在此執行仍有效時運作；完成或 Stop 會移除其控制器。範例的 5000 是等待毫秒數，請在此期間手動開啟所需 NPC 的報價。設定規則不會開啟交易，也不代表交易成功。
 
-指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+所有已啟用清單（`Enabled=true`）的規則都會執行，不受 GUI 編輯器目前顯示哪個清單影響。`default` 清單會保留；失去目標的清單參照會恢復成停用清單。
 
-```csharp
-UO.Print("Calling UO.AutoSell");
-UO.AutoSell(0x0F51, -1, 1);
-```
+另請參閱[執行狀態與遊戲設定](ZH-TW-Script-Gameplay-Settings)。
 
-<a name="uo-autosell-1允許出售一把匕首---直接腳本"></a>
-#### 1。允許出售一把匕首 - 直接腳本
+### 獨立範例
 
-**參數與執行流程：**
-
-- 0x0F51 - graphic 匕首，任 hue、1 - 每句話一個。團隊沒有選擇特定的serial，也沒有測試該項目的有用性/價值。選擇您的商品的確切type/顏色。
+執行前請將範例 serial 或名稱替換成自己的值。每個區塊都是完整且獨立的 `.csx`，沒有隱藏包裝。
 
 ```csharp
-UO.AutoSell(0x0F51, -1, 1);
+UO.AutoSell(0x0F51, -1, 3);
+UO.Wait(5000);
 ```
-
-<a name="uo-autosell-2僅出售某種顏色的長袍是腳本的功能"></a>
-#### 2。僅出售某種顏色的長袍是腳本的功能
-
-**參數與執行流程：**
-
-- 0x1F03 是標準graphic 長袍的範例，0x0044 是hue 的範例。將兩者替換為您的產品。 5 — 單位，而非價格；不接受最低價格及名稱參數Sell/AutoSell。伺服器必須將商品包含在銷售報價中。
 
 ```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.AutoSell(0x1F03, 0x0044, 5);
-    return null;
-}
+UO.AutoSell(0x0F51, -1, 3);
+UO.Wait(5000);
+UO.AutoSell(0x0F51, -1, 0);
 ```
 
-<a name="uo-autosell-3在進入npc之前停用兩種類型的銷售---腳本類"></a>
-#### 3。在進入NPC之前停用兩種類型的銷售 - 腳本類
+### 透過聊天
 
-**參數與執行流程：**
+使用目前的聊天前綴，初始值為 `,`。參數以空格分隔。讀取會輸出目前值，設定不輸出結果。Bool 接受 `true`／`false` 或 `1`／`0`。含空格的字串及完整 JSON 參數必須加引號。C# 與聊天使用同一個原生指令登錄。
 
-- 程式名稱是任意的； itemType和hue是它的參數。其他規則、採購和自訂命名清單均保留。如果另一個啟用的清單也出售這些商品，請透過設定來停用其中相應的規則。
-
-<a name="uo-autosell-shop-列表--買賣列表"></a>
-### Shop 列表 / 買賣列表
-
-[Shop列表/買賣列表](ZH-TW-Shop-Lists)
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        RemoveSaleRule(0x0F51, -1);
-        RemoveSaleRule(0x1F03, 0x0044);
-        return null;
-    }
-
-    void RemoveSaleRule(dynamic itemType, dynamic hue)
-    {
-        UO.AutoSell(itemType, hue, 0);
-    }
-}
+```text
+,AutoSell 0x0F51 -1 3
 ```
 
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-autosell-命令實作"></a>
-### 命令實作
-
-C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
-
-<a name="uo-autosell-uoautosellitemtype-itemcolor-quantity--uoautosellanyanyany"></a>
-#### `UO.AutoSell(itemType, itemColor, quantity)` — `UO.AutoSell(Any,Any,Any)`
-
-**參數:** `itemType` (Any), `itemColor` (Any), `quantity` (Any)
-
-**結果:** `void` / `Unit`.
-
-**呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-F#helper-fc46178a6c1a60e3).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoSellRule`](ZH-TW-Runtime-Helpers-D#helper-d55f5268ccb2cbd3): `bridge.SetAutoSellRule(Arg(0), Arg(1), Arg(2))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-
-內部實作程式碼，不能作為獨立腳本執行。
-
-```csharp INTERNALIMPLEMENTATION
-case "autosell":
-
-                    bridge.SetAutoSellRule(Arg(0), Arg(1), Arg(2)); return InjectionValue.Unit;
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+[購買與出售：規則擁有者與商人報價](ZH-TW-Shop-Lists)
 
 ---
 
 <a name="uo-buy"></a>
 ## UO.Buy
 
-[Українська](UO-Topic-shops-vendors#uobuy) · [Русский](RU-UO-Topic-shops-vendors#uobuy) · [English](EN-UO-Topic-shops-vendors#uobuy) · [Deutsch](DE-UO-Topic-shops-vendors#uobuy) · [Français](FR-UO-Topic-shops-vendors#uobuy) · [Italiano](IT-UO-Topic-shops-vendors#uobuy) · [Español](ES-UO-Topic-shops-vendors#uobuy) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uobuy) · [日本語](JA-UO-Topic-shops-vendors#uobuy) · [한국어](KO-UO-Topic-shops-vendors#uobuy)
+[Українська](UO-Topic-shops-vendors#uobuy) · [English](EN-UO-Topic-shops-vendors#uobuy) · [Русский](RU-UO-Topic-shops-vendors#uobuy) · [Deutsch](DE-UO-Topic-shops-vendors#uobuy) · [Français](FR-UO-Topic-shops-vendors#uobuy) · [Italiano](IT-UO-Topic-shops-vendors#uobuy) · [Español](ES-UO-Topic-shops-vendors#uobuy) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uobuy) · [日本語](JA-UO-Topic-shops-vendors#uobuy) · [한국어](KO-UO-Topic-shops-vendors#uobuy)
 
-<a name="uo-buy-c-簽章"></a>
 ### C# 簽章
 
 ```csharp
-void UO.Buy(object? @type);
-void UO.Buy(object? @type, object? color);
-void UO.Buy(object? @type, object? color, object? quantity);
-void UO.Buy(object? @type, object? color, object? quantity, object? maxPrice);
-void UO.Buy(object? @type, object? color, object? quantity, object? maxPrice, object? name);
+void UO.Buy(object? type);
+void UO.Buy(object? type, object? color);
+void UO.Buy(object? type, object? color, object? quantity);
+void UO.Buy(object? type, object? color, object? quantity, object? maxPrice);
+void UO.Buy(object? type, object? color, object? quantity, object? maxPrice, object? name);
 ```
 
-在目前設定檔Bad Newbie的主預設清單中建立、更新或刪除自動購買規則。團隊配置NPC-賣家報價的未來處理；不說買/賣，不開店，也不確認交易。完整程序：[商店列表](ZH-TW-Shop-Lists)。
+### 用途
 
-<a name="uo-buy-參數"></a>
+建立、更新或移除此執行之 default 清單的規則。新規則會啟用，但不會自動啟用已停用的清單。圖形設定檔不會改變。
+
 ### 參數
 
-- `type` - 圖形產品0..65535：例如0x0F7A - 黑珍珠，0x0F51 - 匕首。這不是供應商/物品的serial，也不是角色的body。負數或大於65535的數將被拒絕。這裡0xFFFF是特定的graphic，不是所有商品的口罩。
-- `color` — 產品色調：負數或 0xFFFF — 任意； 0 - 僅限未上漆的物品。對於精確的hue，請使用0..65534。請勿使用此範圍以外的顏色：正值將轉換為 ushort。預設為1。
-- `quantity` — 每個商店報價收到的商品單位數量，而不是堆疊數量，也不是背包中所需的餘額。正值仅限于65535。 0/负数从Default中删除匹配规则type+color；它不是“全部数量”。預設為1。
-- `maxPrice` — 一個單位的最高價格，而不是整個交易。 0/負 – 沒有價格上限。價格高於正限的產品可以通過。價格不在伺服器上交易或更改。預設為0。
-- `name` — 產品名稱的子字串，不區分大小寫；邊緣空間被刪除，空白行 - 無過濾器。這不是賣家的姓名或清單的名稱。例如，「Black Pearl」會檢查商店位置的文本，如果伺服器發送的正是這樣的名稱。預設為空字串。
+- `type` / `itemType` — 精確物品 graphic/type，0…65535，不是 serial。
+- `color` / `itemColor` — -1 或65535表示任何顏色；0表示未染色。精確顏色請用0…65534。
+- `quantity` — 每次報價的正數單位上限，最多65535。0或負值會刪除規則，與具型別 DTO 的 Amount=0不同。這不是背包目標存量。
+- `maxPrice` / `price` — 商人報價的最高單價；0 表示不限。拾取戰利品不使用此欄位。
+- `name` — 可選的不分大小寫名稱片段；空字串接受任何名稱。
 
-<a name="uo-buy-傳回值"></a>
+預設值: `color=-1`, `quantity=1`, `maxPrice=0`, `name=""`.
+
 ### 傳回值
 
-void - 無值。在單獨的一行上調用，不帶 var result = 且不帶 if。通話結束意味著設定結束，而不是交易成功。如果沒有設定檔或graphic無效，則不會建立規則；沒有錯誤的數值結果。透過背包內容、金幣以及伺服器回應來查看實際交易情況。
+`void`. 讀取僅取得目前狀態。設定只影響後續符合條件的操作，不代表伺服器已成功執行。
 
-<a name="uo-buy-行為"></a>
-### 行為
+### 作用範圍
 
-- Buy 接受從 1 到 5 的參數；右側缺少顏色=-1，數量=1，maxPrice=0，名稱=“”。
-- 預設情況下，規則鍵為graphic，遮罩為hue。重複呼叫替換了該規則的數量等欄位；它不會在前一個限制之上添加另一個限制。如果沒有價格/名稱，先前對這些欄位的限制將被刪除。
-- 新的/更新的 Enabled=true 規則。一般的買/賣開關是根據規則的存在來設定的，並且設定檔被儲存。停用的預設清單本身不會自動啟用：必須在設定中啟用常規模式和清單。其他命名清單未更改。
-- 當貨物清單到達時，處理開始。该限制是在与一条规则匹配的行之间总共花费的。对于每个位置，使用第一个匹配的启用规则。当规则生效时，重新开业商店会提供新的优惠和新的限制。
-- 與 Bad Newbie 完全配合使用；在 Classic 中，此自動化功能已停用。請勿替換參數中的名稱NPC或已儲存清單的名稱。 [AutoBuyEx](ZH-TW-UO-Topic-shops-vendors#uoautobuyex) 購買時添加價格/名稱過濾器； [ClearShopList](ZH-TW-UO-Topic-shops-vendors#uoclearshoplist) ​​完全重置這兩個自動化。
+此設定屬於目前這次指令碼執行。新執行只複製一次獨立的引擎／聊天預設值，不會讀取圖形介面的 Profile。指令碼的設定方法不會修改 GUI 或其他已在執行的指令碼。具名物件、型別、裝備組、Ignore 清單及全域值刻意保留各自已記載的共用範圍。
 
-<a name="uo-buy-獨立的-c-腳本"></a>
-### 獨立的 C# 腳本
+單獨的聊天指令會修改持續存在的引擎環境。後續指令可讀取此值，新執行也會複製；已執行的指令碼維持原值。聊天自動化有自己的控制器，在指令返回後繼續運作；GUI 自動化使用另一份設定。
 
-每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+### 實際行為
 
-<a name="uo-buy-簡單範例"></a>
-#### 簡單範例
+控制器處理伺服器實際傳來的商人報價，套用數量／價格限制並傳送購買／出售請求。讀取不會開啟交易。延遲在請求之後排定，不是 Wait，也不重排既有期限。 腳本自動化會在該執行完成或 Stop 時結束。請在所需操作期間保持執行有效；只設定規則後就返回的腳本不會留下背景控制器。
 
-將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+腳本自動化僅在此執行仍有效時運作；完成或 Stop 會移除其控制器。範例的 5000 是等待毫秒數，請在此期間手動開啟所需 NPC 的報價。設定規則不會開啟交易，也不代表交易成功。
 
-指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+所有已啟用清單（`Enabled=true`）的規則都會執行，不受 GUI 編輯器目前顯示哪個清單影響。`default` 清單會保留；失去目標的清單參照會恢復成停用清單。
 
-```csharp
-UO.Print("Calling UO.Buy");
-UO.Buy(0x0F7A);
-```
+另請參閱[執行狀態與遊戲設定](ZH-TW-Script-Gameplay-Settings)。
 
-<a name="uo-buy-1準備購買一單位試劑-直接腳本"></a>
-#### 1。準備購買一單位試劑-直接腳本
+### 獨立範例
 
-**參數與執行流程：**
-
-- 0x0F7A - graphic 試劑，而非 ID NPC。數量 - 1；顏色 - 任意。本表格未規定價格上限。腳本本身沒有說什麼，也沒有打開商店。該規則繼續適用於後續句子，直到您更改/停用它。
+執行前請將範例 serial 或名稱替換成自己的值。每個區塊都是完整且獨立的 `.csx`，沒有隱藏包裝。
 
 ```csharp
-UO.Buy(0x0F7A);
+UO.Buy(0x0E21);
+UO.Wait(5000);
 ```
-
-<a name="uo-buy-2為一個商店報價設定試劑供應---腳本功能"></a>
-#### 2。為一個商店報價設定試劑供應 - 腳本功能
-
-**參數與執行流程：**
-
-- 20 - 一家商店回應的最大值，而不是「將數量增加到20」。 5 — 每單位價格，「Black Pearl」 — 產品名稱的子字串。如果伺服器對試劑的呼叫不同，請變更過濾器或傳遞「」。物品、金錢和伺服器規則的缺乏決定了結果。
 
 ```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.Buy(0x0F7A, 0, 20, 5, "Black Pearl");
-    return null;
-}
+UO.Buy(0x0E21, -1, 10, 4, "");
+UO.Wait(5000);
+UO.Buy(0x0E21, -1, 0);
 ```
 
-<a name="uo-buy-3刪除選定的規則而不重置其他清單---腳本類"></a>
-#### 3。刪除選定的規則而不重置其他清單 - 腳本類
+### 透過聊天
 
-**參數與執行流程：**
+使用目前的聊天前綴，初始值為 `,`。參數以空格分隔。讀取會輸出目前值，設定不輸出結果。Bool 接受 `true`／`false` 或 `1`／`0`。含空格的字串及完整 JSON 參數必須加引號。C# 與聊天使用同一個原生指令登錄。
 
-- 助理接受graphic。僅刪除帶有AnyHue的預設規則；保留各個規則hue=0。這不會取消已傳送到伺服器的交易。若要刪除精確的顏色，請傳遞建立規則所使用的相同hue。
-
-<a name="uo-buy-shop-列表--買賣列表"></a>
-### Shop 列表 / 買賣列表
-
-[Shop列表/買賣列表](ZH-TW-Shop-Lists)
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        DisableReagentRule(0x0F7A);
-        DisableReagentRule(0x0F84);
-        return null;
-    }
-
-    void DisableReagentRule(dynamic itemType)
-    {
-        UO.Buy(itemType, -1, 0);
-    }
-}
+```text
+,Buy 0x0E21 -1 10 4 ""
 ```
 
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-buy-命令實作"></a>
-### 命令實作
-
-C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
-
-<a name="uo-buy-uobuytype--uobuyany"></a>
-#### `UO.Buy(type)` — `UO.Buy(Any)`
-
-**參數:** `type` (Any)
-
-**結果:** `void` / `Unit`.
-
-**呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-0#helper-0a3dd67c724297a1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoBuyRule`](ZH-TW-Runtime-Helpers-7#helper-726bf434367a64c1): `bridge.SetAutoBuyRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1, arguments.Length > 3 ? Arg(3) : 0, arguments.Length > 4 ? Text(4) : string.Empty)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](ZH-TW-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(4)`.
-
-內部實作程式碼，不能作為獨立腳本執行。
-
-```csharp INTERNALIMPLEMENTATION
-case "buy":
-
-                    bridge.SetAutoBuyRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1, arguments.Length > 3 ? Arg(3) : 0, arguments.Length > 4 ? Text(4) : string.Empty);
-
-                    break;
-```
-
-<a name="uo-buy-uobuytype-color--uobuyanyany"></a>
-#### `UO.Buy(type, color)` — `UO.Buy(Any,Any)`
-
-**參數:** `type` (Any), `color` (Any)
-
-**結果:** `void` / `Unit`.
-
-**呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-0#helper-0a3dd67c724297a1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoBuyRule`](ZH-TW-Runtime-Helpers-7#helper-726bf434367a64c1): `bridge.SetAutoBuyRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1, arguments.Length > 3 ? Arg(3) : 0, arguments.Length > 4 ? Text(4) : string.Empty)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](ZH-TW-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(4)`.
-
-內部實作程式碼，不能作為獨立腳本執行。
-
-```csharp INTERNALIMPLEMENTATION
-case "buy":
-
-                    bridge.SetAutoBuyRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1, arguments.Length > 3 ? Arg(3) : 0, arguments.Length > 4 ? Text(4) : string.Empty);
-
-                    break;
-```
-
-<a name="uo-buy-uobuytype-color-quantity--uobuyanyanyany"></a>
-#### `UO.Buy(type, color, quantity)` — `UO.Buy(Any,Any,Any)`
-
-**參數:** `type` (Any), `color` (Any), `quantity` (Any)
-
-**結果:** `void` / `Unit`.
-
-**呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-0#helper-0a3dd67c724297a1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoBuyRule`](ZH-TW-Runtime-Helpers-7#helper-726bf434367a64c1): `bridge.SetAutoBuyRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1, arguments.Length > 3 ? Arg(3) : 0, arguments.Length > 4 ? Text(4) : string.Empty)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](ZH-TW-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(4)`.
-
-內部實作程式碼，不能作為獨立腳本執行。
-
-```csharp INTERNALIMPLEMENTATION
-case "buy":
-
-                    bridge.SetAutoBuyRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1, arguments.Length > 3 ? Arg(3) : 0, arguments.Length > 4 ? Text(4) : string.Empty);
-
-                    break;
-```
-
-<a name="uo-buy-uobuytype-color-quantity-maxprice--uobuyanyanyanyany"></a>
-#### `UO.Buy(type, color, quantity, maxPrice)` — `UO.Buy(Any,Any,Any,Any)`
-
-**參數:** `type` (Any), `color` (Any), `quantity` (Any), `maxPrice` (Any)
-
-**結果:** `void` / `Unit`.
-
-**呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-0#helper-0a3dd67c724297a1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoBuyRule`](ZH-TW-Runtime-Helpers-7#helper-726bf434367a64c1): `bridge.SetAutoBuyRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1, arguments.Length > 3 ? Arg(3) : 0, arguments.Length > 4 ? Text(4) : string.Empty)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](ZH-TW-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(4)`.
-
-內部實作程式碼，不能作為獨立腳本執行。
-
-```csharp INTERNALIMPLEMENTATION
-case "buy":
-
-                    bridge.SetAutoBuyRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1, arguments.Length > 3 ? Arg(3) : 0, arguments.Length > 4 ? Text(4) : string.Empty);
-
-                    break;
-```
-
-<a name="uo-buy-uobuytype-color-quantity-maxprice-name--uobuyanyanyanyanyany"></a>
-#### `UO.Buy(type, color, quantity, maxPrice, name)` — `UO.Buy(Any,Any,Any,Any,Any)`
-
-**參數:** `type` (Any), `color` (Any), `quantity` (Any), `maxPrice` (Any), `name` (Any)
-
-**結果:** `void` / `Unit`.
-
-**呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-0#helper-0a3dd67c724297a1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoBuyRule`](ZH-TW-Runtime-Helpers-7#helper-726bf434367a64c1): `bridge.SetAutoBuyRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1, arguments.Length > 3 ? Arg(3) : 0, arguments.Length > 4 ? Text(4) : string.Empty)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](ZH-TW-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(4)`.
-
-內部實作程式碼，不能作為獨立腳本執行。
-
-```csharp INTERNALIMPLEMENTATION
-case "buy":
-
-                    bridge.SetAutoBuyRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1, arguments.Length > 3 ? Arg(3) : 0, arguments.Length > 4 ? Text(4) : string.Empty);
-
-                    break;
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+[購買與出售：規則擁有者與商人報價](ZH-TW-Shop-Lists)
 
 ---
 
 <a name="uo-clearshoplist"></a>
 ## UO.ClearShopList
 
-[Українська](UO-Topic-shops-vendors#uoclearshoplist) · [Русский](RU-UO-Topic-shops-vendors#uoclearshoplist) · [English](EN-UO-Topic-shops-vendors#uoclearshoplist) · [Deutsch](DE-UO-Topic-shops-vendors#uoclearshoplist) · [Français](FR-UO-Topic-shops-vendors#uoclearshoplist) · [Italiano](IT-UO-Topic-shops-vendors#uoclearshoplist) · [Español](ES-UO-Topic-shops-vendors#uoclearshoplist) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uoclearshoplist) · [日本語](JA-UO-Topic-shops-vendors#uoclearshoplist) · [한국어](KO-UO-Topic-shops-vendors#uoclearshoplist)
+[Українська](UO-Topic-shops-vendors#uoclearshoplist) · [English](EN-UO-Topic-shops-vendors#uoclearshoplist) · [Русский](RU-UO-Topic-shops-vendors#uoclearshoplist) · [Deutsch](DE-UO-Topic-shops-vendors#uoclearshoplist) · [Français](FR-UO-Topic-shops-vendors#uoclearshoplist) · [Italiano](IT-UO-Topic-shops-vendors#uoclearshoplist) · [Español](ES-UO-Topic-shops-vendors#uoclearshoplist) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uoclearshoplist) · [日本語](JA-UO-Topic-shops-vendors#uoclearshoplist) · [한국어](KO-UO-Topic-shops-vendors#uoclearshoplist)
 
-<a name="uo-clearshoplist-c-簽章"></a>
 ### C# 簽章
 
 ```csharp
 void UO.ClearShopList();
 ```
 
-刪除自動購買和出售活動設定檔的規則。
+### 用途
 
-<a name="uo-clearshoplist-參數"></a>
+清除此擁有者的購買／出售規則並停用兩項自動化。清單定義及戰利品規則保留，已傳送的伺服器請求不會撤銷。
+
 ### 參數
 
 沒有參數。
 
-<a name="uo-clearshoplist-傳回值"></a>
 ### 傳回值
 
-void - 無回傳值。
+`void`. 讀取僅取得目前狀態。設定只影響後續符合條件的操作，不代表伺服器已成功執行。
 
-<a name="uo-clearshoplist-行為"></a>
-### 行為
+### 作用範圍
 
-- 清除BackNewbieAutoBuyRules和BackNewbieAutoSellRules，關閉共享AutoBuy/AutoSell，更新OptionsGump並儲存設定檔。戰利品清單不變；缺少設定檔會產生空操作。
+此設定屬於目前這次指令碼執行。新執行只複製一次獨立的引擎／聊天預設值，不會讀取圖形介面的 Profile。指令碼的設定方法不會修改 GUI 或其他已在執行的指令碼。具名物件、型別、裝備組、Ignore 清單及全域值刻意保留各自已記載的共用範圍。
 
-<a name="uo-clearshoplist-獨立的-c-腳本"></a>
-### 獨立的 C# 腳本
+單獨的聊天指令會修改持續存在的引擎環境。後續指令可讀取此值，新執行也會複製；已執行的指令碼維持原值。聊天自動化有自己的控制器，在指令返回後繼續運作；GUI 自動化使用另一份設定。
 
-每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+### 實際行為
 
-<a name="uo-clearshoplist-簡單範例"></a>
-#### 簡單範例
+控制器處理伺服器實際傳來的商人報價，套用數量／價格限制並傳送購買／出售請求。讀取不會開啟交易。延遲在請求之後排定，不是 Wait，也不重排既有期限。 腳本自動化會在該執行完成或 Stop 時結束。請在所需操作期間保持執行有效；只設定規則後就返回的腳本不會留下背景控制器。
 
-將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+腳本自動化僅在此執行仍有效時運作；完成或 Stop 會移除其控制器。範例的 5000 是等待毫秒數，請在此期間手動開啟所需 NPC 的報價。設定規則不會開啟交易，也不代表交易成功。
 
-指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+所有已啟用清單（`Enabled=true`）的規則都會執行，不受 GUI 編輯器目前顯示哪個清單影響。`default` 清單會保留；失去目標的清單參照會恢復成停用清單。
 
-```csharp
-UO.Print("Calling UO.ClearShopList");
-UO.ClearShopList();
-```
+另請參閱[執行狀態與遊戲設定](ZH-TW-Script-Gameplay-Settings)。
 
-<a name="uo-clearshoplist-1清除狀態-直接腳本"></a>
-#### 1。清除狀態-直接腳本
+### 獨立範例
 
-**參數與執行流程：**
-
-- 刪除自動購買和出售活動設定檔的規則。
+執行前請將範例 serial 或名稱替換成自己的值。每個區塊都是完整且獨立的 `.csx`，沒有隱藏包裝。
 
 ```csharp
 UO.ClearShopList();
+UO.Print("Buy enabled: " + UO.BackNewbieAutoBuyEnabled());
+UO.Print("Sell enabled: " + UO.BackNewbieAutoSellEnabled());
 ```
-
-<a name="uo-clearshoplist-2設定後清除-腳本功能"></a>
-#### 2。設定後清除-腳本功能
-
-**參數與執行流程：**
-
-- 刪除購買繃帶的規則以及其他交易規則。
 
 ```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.AutoBuy(0x0E21, -1, 10);
-    UO.ClearShopList();
-    return null;
-}
+UO.Buy(0x0E21, -1, 10);
+UO.Wait(5000);
+UO.ClearShopList();
 ```
 
-<a name="uo-clearshoplist-3重新清除---腳本類"></a>
-#### 3。重新清除 - 腳本類
+### 透過聊天
 
-**參數與執行流程：**
+使用目前的聊天前綴，初始值為 `,`。參數以空格分隔。讀取會輸出目前值，設定不輸出結果。Bool 接受 `true`／`false` 或 `1`／`0`。含空格的字串及完整 JSON 參數必須加引號。C# 與聊天使用同一個原生指令登錄。
 
-- 清除空集是可以接受的，並且不會建立新設定。
-
-<a name="uo-clearshoplist-shop-列表--買賣列表"></a>
-### Shop 列表 / 買賣列表
-
-[Shop列表/買賣列表](ZH-TW-Shop-Lists)
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        UO.ClearShopList();
-        UO.ClearShopList();
-        return null;
-    }
-}
+```text
+,ClearShopList
 ```
 
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-clearshoplist-命令實作"></a>
-### 命令實作
-
-C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
-
-<a name="uo-clearshoplist-uoclearshoplist--uoclearshoplist"></a>
-#### `UO.ClearShopList()` — `UO.ClearShopList()`
-
-**參數:** 沒有參數。
-
-**結果:** `void` / `Unit`.
-
-**呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-8#helper-87168b9cbcf46ef5).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearAutoShopRules`](ZH-TW-Runtime-Helpers-C#helper-c1920a4db418e1d5): `bridge.ClearAutoShopRules()`.
-
-內部實作程式碼，不能作為獨立腳本執行。
-
-```csharp INTERNALIMPLEMENTATION
-case "clearshoplist":
-
-                    bridge.ClearAutoShopRules(); return InjectionValue.Unit;
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+[購買與出售：規則擁有者與商人報價](ZH-TW-Shop-Lists)
 
 ---
 
 <a name="uo-getautobuydelay"></a>
 ## UO.GetAutoBuyDelay
 
-[Українська](UO-Topic-shops-vendors#uogetautobuydelay) · [Русский](RU-UO-Topic-shops-vendors#uogetautobuydelay) · [English](EN-UO-Topic-shops-vendors#uogetautobuydelay) · [Deutsch](DE-UO-Topic-shops-vendors#uogetautobuydelay) · [Français](FR-UO-Topic-shops-vendors#uogetautobuydelay) · [Italiano](IT-UO-Topic-shops-vendors#uogetautobuydelay) · [Español](ES-UO-Topic-shops-vendors#uogetautobuydelay) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uogetautobuydelay) · [日本語](JA-UO-Topic-shops-vendors#uogetautobuydelay) · [한국어](KO-UO-Topic-shops-vendors#uogetautobuydelay)
+[Українська](UO-Topic-shops-vendors#uogetautobuydelay) · [English](EN-UO-Topic-shops-vendors#uogetautobuydelay) · [Русский](RU-UO-Topic-shops-vendors#uogetautobuydelay) · [Deutsch](DE-UO-Topic-shops-vendors#uogetautobuydelay) · [Français](FR-UO-Topic-shops-vendors#uogetautobuydelay) · [Italiano](IT-UO-Topic-shops-vendors#uogetautobuydelay) · [Español](ES-UO-Topic-shops-vendors#uogetautobuydelay) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uogetautobuydelay) · [日本語](JA-UO-Topic-shops-vendors#uogetautobuydelay) · [한국어](KO-UO-Topic-shops-vendors#uogetautobuydelay)
 
-<a name="uo-getautobuydelay-c-簽章"></a>
 ### C# 簽章
 
 ```csharp
 dynamic UO.GetAutoBuyDelay();
 ```
 
-從客戶檔案中讀取當前的自動購買延遲。
+### 用途
 
-<a name="uo-getautobuydelay-參數"></a>
+自動購買延遲.
+
 ### 參數
 
 沒有參數。
 
-<a name="uo-getautobuydelay-傳回值"></a>
 ### 傳回值
 
-int — 目前延遲（以毫秒為單位）。 setter寫入的值僅限於0…65535。 0表示沒有額外延遲；這不是錯誤。如果沒有載入的設定文件，則傳回3。讀取不會返回商品數量或確認交易。
+`dynamic` → CLR `int`.
 
-<a name="uo-getautobuydelay-行為"></a>
-### 行為
+預設值: `3`.
 
-- 此設定對於目前設定檔是通用的：另一個腳本或 UI 中的變更在您下次閱讀時可見。零是一個有效的設置，不是丟失資料的標誌，也不是返回舊腳本快取的原因。
-- 預設值為3毫秒。發送自動操作後，管理員設定下一次允許操作的時間。此通道不處理較早到達的供應商清單； getter 不會觸發等待，也不會發送買入/賣出本身。
-- 這不是MassMove、Drag/Drop的延遲或手動交易。調度下一個延遲時套用新值；已指派的時刻不會重新計算。
+### 作用範圍
 
-<a name="uo-getautobuydelay-獨立的-c-腳本"></a>
-### 獨立的 C# 腳本
+此設定屬於目前這次指令碼執行。新執行只複製一次獨立的引擎／聊天預設值，不會讀取圖形介面的 Profile。指令碼的設定方法不會修改 GUI 或其他已在執行的指令碼。具名物件、型別、裝備組、Ignore 清單及全域值刻意保留各自已記載的共用範圍。
 
-每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+單獨的聊天指令會修改持續存在的引擎環境。後續指令可讀取此值，新執行也會複製；已執行的指令碼維持原值。聊天自動化有自己的控制器，在指令返回後繼續運作；GUI 自動化使用另一份設定。
 
-<a name="uo-getautobuydelay-簡單範例"></a>
-#### 簡單範例
+### 實際行為
 
-將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+`owner gameplay settings → BackNewbieAutomationManager per-owner deadline`.
 
-將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+控制器處理伺服器實際傳來的商人報價，套用數量／價格限制並傳送購買／出售請求。讀取不會開啟交易。延遲在請求之後排定，不是 Wait，也不重排既有期限。 腳本自動化會在該執行完成或 Stop 時結束。請在所需操作期間保持執行有效；只設定規則後就返回的腳本不會留下背景控制器。
 
-```csharp
-object? result = UO.GetAutoBuyDelay();
-UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
-```
+另請參閱[執行狀態與遊戲設定](ZH-TW-Script-Gameplay-Settings)。
 
-<a name="uo-getautobuydelay-1顯示目前延遲-直接腳本"></a>
-#### 1。顯示目前延遲-直接腳本
+### 獨立範例
 
-**參數與執行流程：**
-
-- 沒有爭論。延遲——以毫秒為單位的時間。
-- 該值反映了調用時的設定檔。儲存的 var 以後不會更新。
+執行前請將範例 serial 或名稱替換成自己的值。每個區塊都是完整且獨立的 `.csx`，沒有隱藏包裝。
 
 ```csharp
-var delay = UO.GetAutoBuyDelay();
-UO.Print("Delay ms: " + Convert.ToString(delay));
+int delay = Convert.ToInt32(UO.GetAutoBuyDelay());
+UO.Print("Delay ms: " + delay);
 ```
-
-<a name="uo-getautobuydelay-2更改設定並讀取限值---腳本功能"></a>
-#### 2。更改設定並讀取限值 - 腳本功能
-
-**參數與執行流程：**
-
-- setter 獲得 70000 毫秒；允許的最大值為65535。此範例更改設定檔設定。
-- 載入設定檔時，實際必須包含65535。 Getter 傳回實際的約束值而非原始參數70000。
 
 ```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.SetAutoBuyDelay(70000);
-    var actual = UO.GetAutoBuyDelay();
-    UO.Print(Convert.ToString(actual));
-    return null;
-}
+UO.SetAutoBuyDelay(70000);
+UO.Print("Clamped ms: " + UO.GetAutoBuyDelay());
+UO.SetAutoBuyDelay(0);
+UO.Print("No extra delay: " + UO.GetAutoBuyDelay());
 ```
 
-<a name="uo-getautobuydelay-3區分零延遲和非零延遲場景類"></a>
-#### 3。區分零延遲和非零延遲－場景類
+### 透過聊天
 
-**參數與執行流程：**
+使用目前的聊天前綴，初始值為 `,`。參數以空格分隔。讀取會輸出目前值，設定不輸出結果。Bool 接受 `true`／`false` 或 `1`／`0`。含空格的字串及完整 JSON 參數必須加引號。C# 與聊天使用同一個原生指令登錄。
 
-- 明確檢查零。此範例不會變更設定檔。
-- 零延遲並不意味著操作已完成。交易結果請查看遊戲物件。
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        var current = UO.GetAutoBuyDelay();
-        if (Truth(current == 0))
-        {
-            UO.Print("No additional delay");
-        }
-        else
-        {
-            UO.Print("Delay: " + Convert.ToString(current) + " ms");
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
+```text
+,GetAutoBuyDelay
 ```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-getautobuydelay-命令實作"></a>
-### 命令實作
-
-C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
-
-<a name="uo-getautobuydelay-uogetautobuydelay--uogetautobuydelay"></a>
-#### `UO.GetAutoBuyDelay()` — `UO.GetAutoBuyDelay()`
-
-**參數:** 沒有參數。
-
-**結果:** `dynamic` / `Any`.
-
-**呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-E#helper-e39f6889d8a752f2).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetAutoBuyDelay`](ZH-TW-Runtime-Helpers-2#helper-2218d689dd4a99fb): `bridge.GetAutoBuyDelay()`.
-
-內部實作程式碼，不能作為獨立腳本執行。
-
-```csharp INTERNALIMPLEMENTATION
-case "getautobuydelay":
-
-                    return new InjectionValue(bridge.GetAutoBuyDelay());
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
 <a name="uo-getautoselldelay"></a>
 ## UO.GetAutoSellDelay
 
-[Українська](UO-Topic-shops-vendors#uogetautoselldelay) · [Русский](RU-UO-Topic-shops-vendors#uogetautoselldelay) · [English](EN-UO-Topic-shops-vendors#uogetautoselldelay) · [Deutsch](DE-UO-Topic-shops-vendors#uogetautoselldelay) · [Français](FR-UO-Topic-shops-vendors#uogetautoselldelay) · [Italiano](IT-UO-Topic-shops-vendors#uogetautoselldelay) · [Español](ES-UO-Topic-shops-vendors#uogetautoselldelay) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uogetautoselldelay) · [日本語](JA-UO-Topic-shops-vendors#uogetautoselldelay) · [한국어](KO-UO-Topic-shops-vendors#uogetautoselldelay)
+[Українська](UO-Topic-shops-vendors#uogetautoselldelay) · [English](EN-UO-Topic-shops-vendors#uogetautoselldelay) · [Русский](RU-UO-Topic-shops-vendors#uogetautoselldelay) · [Deutsch](DE-UO-Topic-shops-vendors#uogetautoselldelay) · [Français](FR-UO-Topic-shops-vendors#uogetautoselldelay) · [Italiano](IT-UO-Topic-shops-vendors#uogetautoselldelay) · [Español](ES-UO-Topic-shops-vendors#uogetautoselldelay) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uogetautoselldelay) · [日本語](JA-UO-Topic-shops-vendors#uogetautoselldelay) · [한국어](KO-UO-Topic-shops-vendors#uogetautoselldelay)
 
-<a name="uo-getautoselldelay-c-簽章"></a>
 ### C# 簽章
 
 ```csharp
 dynamic UO.GetAutoSellDelay();
 ```
 
-從客戶檔案中讀取當前的自動銷售延遲。
+### 用途
 
-<a name="uo-getautoselldelay-參數"></a>
+自動出售延遲.
+
 ### 參數
 
 沒有參數。
 
-<a name="uo-getautoselldelay-傳回值"></a>
 ### 傳回值
 
-int — 目前延遲（以毫秒為單位）。 setter寫入的值僅限於0…65535。 0表示沒有額外延遲；這不是錯誤。如果沒有載入的設定文件，則傳回3。讀取不會返回商品數量或確認交易。
+`dynamic` → CLR `int`.
 
-<a name="uo-getautoselldelay-行為"></a>
-### 行為
+預設值: `3`.
 
-- 此設定對於目前設定檔是通用的：另一個腳本或 UI 中的變更在您下次閱讀時可見。零是一個有效的設置，不是丟失資料的標誌，也不是返回舊腳本快取的原因。
-- 預設值為3毫秒。發送自動操作後，管理員設定下一次允許操作的時間。此通道不處理較早到達的供應商清單； getter 不會觸發等待，也不會發送買入/賣出本身。
-- 這不是MassMove、Drag/Drop的延遲或手動交易。調度下一個延遲時套用新值；已指派的時刻不會重新計算。
+### 作用範圍
 
-<a name="uo-getautoselldelay-獨立的-c-腳本"></a>
-### 獨立的 C# 腳本
+此設定屬於目前這次指令碼執行。新執行只複製一次獨立的引擎／聊天預設值，不會讀取圖形介面的 Profile。指令碼的設定方法不會修改 GUI 或其他已在執行的指令碼。具名物件、型別、裝備組、Ignore 清單及全域值刻意保留各自已記載的共用範圍。
 
-每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+單獨的聊天指令會修改持續存在的引擎環境。後續指令可讀取此值，新執行也會複製；已執行的指令碼維持原值。聊天自動化有自己的控制器，在指令返回後繼續運作；GUI 自動化使用另一份設定。
 
-<a name="uo-getautoselldelay-簡單範例"></a>
-#### 簡單範例
+### 實際行為
 
-將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+`owner gameplay settings → BackNewbieAutomationManager per-owner deadline`.
 
-將一次呼叫的結果輸出到日誌。數值不會轉換成 `bool`；若結果是陣列，則顯示元素數量。
+控制器處理伺服器實際傳來的商人報價，套用數量／價格限制並傳送購買／出售請求。讀取不會開啟交易。延遲在請求之後排定，不是 Wait，也不重排既有期限。 腳本自動化會在該執行完成或 Stop 時結束。請在所需操作期間保持執行有效；只設定規則後就返回的腳本不會留下背景控制器。
 
-```csharp
-object? result = UO.GetAutoSellDelay();
-UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(result));
-```
+另請參閱[執行狀態與遊戲設定](ZH-TW-Script-Gameplay-Settings)。
 
-<a name="uo-getautoselldelay-1顯示目前延遲-直接腳本"></a>
-#### 1。顯示目前延遲-直接腳本
+### 獨立範例
 
-**參數與執行流程：**
-
-- 沒有爭論。延遲——以毫秒為單位的時間。
-- 該值反映了調用時的設定檔。儲存的 var 以後不會更新。
+執行前請將範例 serial 或名稱替換成自己的值。每個區塊都是完整且獨立的 `.csx`，沒有隱藏包裝。
 
 ```csharp
-var delay = UO.GetAutoSellDelay();
-UO.Print("Delay ms: " + Convert.ToString(delay));
+int delay = Convert.ToInt32(UO.GetAutoSellDelay());
+UO.Print("Delay ms: " + delay);
 ```
-
-<a name="uo-getautoselldelay-2更改設定並讀取限值---腳本功能"></a>
-#### 2。更改設定並讀取限值 - 腳本功能
-
-**參數與執行流程：**
-
-- setter 獲得 70000 毫秒；允許的最大值為65535。此範例更改設定檔設定。
-- 載入設定檔時，實際必須包含65535。 Getter 傳回實際的約束值而非原始參數70000。
 
 ```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.SetAutoSellDelay(70000);
-    var actual = UO.GetAutoSellDelay();
-    UO.Print(Convert.ToString(actual));
-    return null;
-}
+UO.SetAutoSellDelay(70000);
+UO.Print("Clamped ms: " + UO.GetAutoSellDelay());
+UO.SetAutoSellDelay(0);
+UO.Print("No extra delay: " + UO.GetAutoSellDelay());
 ```
 
-<a name="uo-getautoselldelay-3區分零延遲和非零延遲場景類"></a>
-#### 3。區分零延遲和非零延遲－場景類
+### 透過聊天
 
-**參數與執行流程：**
+使用目前的聊天前綴，初始值為 `,`。參數以空格分隔。讀取會輸出目前值，設定不輸出結果。Bool 接受 `true`／`false` 或 `1`／`0`。含空格的字串及完整 JSON 參數必須加引號。C# 與聊天使用同一個原生指令登錄。
 
-- 明確檢查零。此範例不會變更設定檔。
-- 零延遲並不意味著操作已完成。交易結果請查看遊戲物件。
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        var current = UO.GetAutoSellDelay();
-        if (Truth(current == 0))
-        {
-            UO.Print("No additional delay");
-        }
-        else
-        {
-            UO.Print("Delay: " + Convert.ToString(current) + " ms");
-        }
-
-        return null;
-    }
-
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
+```text
+,GetAutoSellDelay
 ```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-getautoselldelay-命令實作"></a>
-### 命令實作
-
-C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
-
-<a name="uo-getautoselldelay-uogetautoselldelay--uogetautoselldelay"></a>
-#### `UO.GetAutoSellDelay()` — `UO.GetAutoSellDelay()`
-
-**參數:** 沒有參數。
-
-**結果:** `dynamic` / `Any`.
-
-**呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-2#helper-2098720bb3eed1b3).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetAutoSellDelay`](ZH-TW-Runtime-Helpers-3#helper-317a2f2f2d849370): `bridge.GetAutoSellDelay()`.
-
-內部實作程式碼，不能作為獨立腳本執行。
-
-```csharp INTERNALIMPLEMENTATION
-case "getautoselldelay":
-
-                    return new InjectionValue(bridge.GetAutoSellDelay());
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -1588,9 +901,9 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-E#helper-e2ce8e4784b7520d).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetPrice`](ZH-TW-Runtime-Helpers-E#helper-e858867fe568fe87): `bridge.GetPrice(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-15).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetPrice`](ZH-TW-Runtime-Helpers-E#classicuogamemanagersclassicuoinjectionapibridgegetprice): `bridge.GetPrice(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1802,8 +1115,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetShopList`](ZH-TW-Runtime-Helpers-3#helper-379443e621178acc).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetShopList`](ZH-TW-Runtime-Helpers-B#helper-b861abcc841afd40): `bridge.GetShopList()`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetShopList`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuogetshoplist).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetShopList`](ZH-TW-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetshoplist): `bridge.GetShopList()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1983,11 +1296,11 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-6#helper-67208c850e822939).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MassPriceMove`](ZH-TW-Runtime-Helpers-3#helper-3e5bed6dcd51e7e1): `bridge.MassPriceMove(-1, 0, 0, 0, -1, -1, -1, 0)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[2])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveTransferDestination`](ZH-TW-Runtime-Helpers-2#helper-2fdb8b9792e2fa57): `ResolveTransferDestination(arguments[4], true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MassPriceMove`](ZH-TW-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgemasspricemove): `bridge.MassPriceMove(-1, 0, 0, 0, -1, -1, -1, 0)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(arguments[2])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveTransferDestination`](ZH-TW-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoresolvetransferdestination): `ResolveTransferDestination(arguments[4], true)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2021,11 +1334,11 @@ case "masspricemove":
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-6#helper-67208c850e822939).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MassPriceMove`](ZH-TW-Runtime-Helpers-3#helper-3e5bed6dcd51e7e1): `bridge.MassPriceMove(-1, 0, 0, 0, -1, -1, -1, 0)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[2])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveTransferDestination`](ZH-TW-Runtime-Helpers-2#helper-2fdb8b9792e2fa57): `ResolveTransferDestination(arguments[4], true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MassPriceMove`](ZH-TW-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgemasspricemove): `bridge.MassPriceMove(-1, 0, 0, 0, -1, -1, -1, 0)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(arguments[2])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveTransferDestination`](ZH-TW-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoresolvetransferdestination): `ResolveTransferDestination(arguments[4], true)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2059,11 +1372,11 @@ case "masspricemove":
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-6#helper-67208c850e822939).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MassPriceMove`](ZH-TW-Runtime-Helpers-3#helper-3e5bed6dcd51e7e1): `bridge.MassPriceMove(-1, 0, 0, 0, -1, -1, -1, 0)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[2])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveTransferDestination`](ZH-TW-Runtime-Helpers-2#helper-2fdb8b9792e2fa57): `ResolveTransferDestination(arguments[4], true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MassPriceMove`](ZH-TW-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgemasspricemove): `bridge.MassPriceMove(-1, 0, 0, 0, -1, -1, -1, 0)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(arguments[2])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveTransferDestination`](ZH-TW-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoresolvetransferdestination): `ResolveTransferDestination(arguments[4], true)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2097,11 +1410,11 @@ case "masspricemove":
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-6#helper-67208c850e822939).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MassPriceMove`](ZH-TW-Runtime-Helpers-3#helper-3e5bed6dcd51e7e1): `bridge.MassPriceMove(-1, 0, 0, 0, -1, -1, -1, 0)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(arguments[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[2])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveTransferDestination`](ZH-TW-Runtime-Helpers-2#helper-2fdb8b9792e2fa57): `ResolveTransferDestination(arguments[4], true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MassPriceMove`](ZH-TW-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgemasspricemove): `bridge.MassPriceMove(-1, 0, 0, 0, -1, -1, -1, 0)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(arguments[2])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveTransferDestination`](ZH-TW-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoresolvetransferdestination): `ResolveTransferDestination(arguments[4], true)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2134,201 +1447,72 @@ case "masspricemove":
 <a name="uo-sell"></a>
 ## UO.Sell
 
-[Українська](UO-Topic-shops-vendors#uosell) · [Русский](RU-UO-Topic-shops-vendors#uosell) · [English](EN-UO-Topic-shops-vendors#uosell) · [Deutsch](DE-UO-Topic-shops-vendors#uosell) · [Français](FR-UO-Topic-shops-vendors#uosell) · [Italiano](IT-UO-Topic-shops-vendors#uosell) · [Español](ES-UO-Topic-shops-vendors#uosell) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uosell) · [日本語](JA-UO-Topic-shops-vendors#uosell) · [한국어](KO-UO-Topic-shops-vendors#uosell)
+[Українська](UO-Topic-shops-vendors#uosell) · [English](EN-UO-Topic-shops-vendors#uosell) · [Русский](RU-UO-Topic-shops-vendors#uosell) · [Deutsch](DE-UO-Topic-shops-vendors#uosell) · [Français](FR-UO-Topic-shops-vendors#uosell) · [Italiano](IT-UO-Topic-shops-vendors#uosell) · [Español](ES-UO-Topic-shops-vendors#uosell) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uosell) · [日本語](JA-UO-Topic-shops-vendors#uosell) · [한국어](KO-UO-Topic-shops-vendors#uosell)
 
-<a name="uo-sell-c-簽章"></a>
 ### C# 簽章
 
 ```csharp
-void UO.Sell(object? @type);
-void UO.Sell(object? @type, object? color);
-void UO.Sell(object? @type, object? color, object? quantity);
+void UO.Sell(object? type);
+void UO.Sell(object? type, object? color);
+void UO.Sell(object? type, object? color, object? quantity);
 ```
 
-在目前設定檔Bad Newbie的主預設清單中建立、更新或刪除自動銷售規則。團隊配置NPC-賣家報價的未來處理；不說買/賣，不開店，也不確認交易。完整程序：[商店列表](ZH-TW-Shop-Lists)。
+### 用途
 
-<a name="uo-sell-參數"></a>
+建立、更新或移除此執行之 default 清單的規則。新規則會啟用，但不會自動啟用已停用的清單。圖形設定檔不會改變。
+
 ### 參數
 
-- `type` - 圖形產品0..65535：例如0x0F7A - 黑珍珠，0x0F51 - 匕首。這不是供應商/物品的serial，也不是角色的body。負數或大於65535的數將被拒絕。這裡0xFFFF是特定的graphic，不是所有商品的口罩。
-- `color` — 產品色調：負數或 0xFFFF — 任意； 0 - 僅限未上漆的物品。對於精確的hue，請使用0..65534。請勿使用此範圍以外的顏色：正值將轉換為 ushort。預設為1。
-- `quantity` — 每個商店報價收到的商品單位數量，而不是堆疊數量，也不是背包中所需的餘額。正值仅限于65535。 0/负数从Default中删除匹配规则type+color；它不是“全部数量”。預設為1。
+- `type` / `itemType` — 精確物品 graphic/type，0…65535，不是 serial。
+- `color` / `itemColor` — -1 或65535表示任何顏色；0表示未染色。精確顏色請用0…65534。
+- `quantity` — 每次報價的正數單位上限，最多65535。0或負值會刪除規則，與具型別 DTO 的 Amount=0不同。這不是背包目標存量。
 
-<a name="uo-sell-傳回值"></a>
+預設值: `color=-1`, `quantity=1`.
+
 ### 傳回值
 
-void - 無值。在單獨的一行上調用，不帶 var result = 且不帶 if。通話結束意味著設定結束，而不是交易成功。如果沒有設定檔或graphic無效，則不會建立規則；沒有錯誤的數值結果。透過背包內容、金幣以及伺服器回應來查看實際交易情況。
+`void`. 讀取僅取得目前狀態。設定只影響後續符合條件的操作，不代表伺服器已成功執行。
 
-<a name="uo-sell-行為"></a>
-### 行為
+### 作用範圍
 
-- Sell接受1到3參數；右側缺失顏色=-1，數量=1。
-- 預設情況下，規則鍵為graphic，遮罩為hue。重複呼叫替換了該規則的數量等欄位；它不會在前一個限制之上添加另一個限制。如果沒有價格/名稱，先前對這些欄位的限制將被刪除。
-- 新的/更新的 Enabled=true 規則。一般的買/賣開關是根據規則的存在來設定的，並且設定檔被儲存。停用的預設清單本身不會自動啟用：必須在設定中啟用常規模式和清單。其他命名清單未更改。
-- 當貨物清單到達時，處理開始。该限制是在与一条规则匹配的行之间总共花费的。对于每个位置，使用第一个匹配的启用规则。当规则生效时，重新开业商店会提供新的优惠和新的限制。
-- 與 Bad Newbie 完全配合使用；在 Classic 中，此自動化功能已停用。請勿替換參數中的名稱NPC或已儲存清單的名稱。 [AutoBuyEx](ZH-TW-UO-Topic-shops-vendors#uoautobuyex) 購買時添加價格/名稱過濾器； [ClearShopList](ZH-TW-UO-Topic-shops-vendors#uoclearshoplist) ​​完全重置這兩個自動化。
+此設定屬於目前這次指令碼執行。新執行只複製一次獨立的引擎／聊天預設值，不會讀取圖形介面的 Profile。指令碼的設定方法不會修改 GUI 或其他已在執行的指令碼。具名物件、型別、裝備組、Ignore 清單及全域值刻意保留各自已記載的共用範圍。
 
-<a name="uo-sell-獨立的-c-腳本"></a>
-### 獨立的 C# 腳本
+單獨的聊天指令會修改持續存在的引擎環境。後續指令可讀取此值，新執行也會複製；已執行的指令碼維持原值。聊天自動化有自己的控制器，在指令返回後繼續運作；GUI 自動化使用另一份設定。
 
-每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+### 實際行為
 
-<a name="uo-sell-簡單範例"></a>
-#### 簡單範例
+控制器處理伺服器實際傳來的商人報價，套用數量／價格限制並傳送購買／出售請求。讀取不會開啟交易。延遲在請求之後排定，不是 Wait，也不重排既有期限。 腳本自動化會在該執行完成或 Stop 時結束。請在所需操作期間保持執行有效；只設定規則後就返回的腳本不會留下背景控制器。
 
-將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+腳本自動化僅在此執行仍有效時運作；完成或 Stop 會移除其控制器。範例的 5000 是等待毫秒數，請在此期間手動開啟所需 NPC 的報價。設定規則不會開啟交易，也不代表交易成功。
 
-指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+所有已啟用清單（`Enabled=true`）的規則都會執行，不受 GUI 編輯器目前顯示哪個清單影響。`default` 清單會保留；失去目標的清單參照會恢復成停用清單。
 
-```csharp
-UO.Print("Calling UO.Sell");
-UO.Sell(0x0F51);
-```
+另請參閱[執行狀態與遊戲設定](ZH-TW-Script-Gameplay-Settings)。
 
-<a name="uo-sell-1允許出售一把匕首---直接腳本"></a>
-#### 1。允許出售一把匕首 - 直接腳本
+### 獨立範例
 
-**參數與執行流程：**
-
-- 0x0F51 - graphic 匕首，任 hue、1 - 每句話一個。團隊沒有選擇特定的serial，也沒有測試該項目的有用性/價值。選擇您的商品的確切type/顏色。
+執行前請將範例 serial 或名稱替換成自己的值。每個區塊都是完整且獨立的 `.csx`，沒有隱藏包裝。
 
 ```csharp
 UO.Sell(0x0F51);
+UO.Wait(5000);
 ```
-
-<a name="uo-sell-2僅出售某種顏色的長袍是腳本的功能"></a>
-#### 2。僅出售某種顏色的長袍是腳本的功能
-
-**參數與執行流程：**
-
-- 0x1F03 是標準graphic 長袍的範例，0x0044 是hue 的範例。將兩者替換為您的產品。 5 — 單位，而非價格；不接受最低價格及名稱參數Sell/AutoSell。伺服器必須將商品包含在銷售報價中。
 
 ```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.Sell(0x1F03, 0x0044, 5);
-    return null;
-}
+UO.Sell(0x0F51, -1, 3);
+UO.Wait(5000);
+UO.Sell(0x0F51, -1, 0);
 ```
 
-<a name="uo-sell-3在進入npc之前停用兩種類型的銷售---腳本類"></a>
-#### 3。在進入NPC之前停用兩種類型的銷售 - 腳本類
+### 透過聊天
 
-**參數與執行流程：**
+使用目前的聊天前綴，初始值為 `,`。參數以空格分隔。讀取會輸出目前值，設定不輸出結果。Bool 接受 `true`／`false` 或 `1`／`0`。含空格的字串及完整 JSON 參數必須加引號。C# 與聊天使用同一個原生指令登錄。
 
-- 程式名稱是任意的； itemType和hue是它的參數。其他規則、採購和自訂命名清單均保留。如果另一個啟用的清單也出售這些商品，請透過設定來停用其中相應的規則。
-
-<a name="uo-sell-shop-列表--買賣列表"></a>
-### Shop 列表 / 買賣列表
-
-[Shop列表/買賣列表](ZH-TW-Shop-Lists)
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        RemoveSaleRule(0x0F51, -1);
-        RemoveSaleRule(0x1F03, 0x0044);
-        return null;
-    }
-
-    void RemoveSaleRule(dynamic itemType, dynamic hue)
-    {
-        UO.Sell(itemType, hue, 0);
-    }
-}
+```text
+,Sell 0x0F51 -1 3
 ```
 
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-sell-命令實作"></a>
-### 命令實作
-
-C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
-
-<a name="uo-sell-uoselltype--uosellany"></a>
-#### `UO.Sell(type)` — `UO.Sell(Any)`
-
-**參數:** `type` (Any)
-
-**結果:** `void` / `Unit`.
-
-**呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-A#helper-a6a019538844062c).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoSellRule`](ZH-TW-Runtime-Helpers-D#helper-d55f5268ccb2cbd3): `bridge.SetAutoSellRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
-
-內部實作程式碼，不能作為獨立腳本執行。
-
-```csharp INTERNALIMPLEMENTATION
-case "sell":
-
-                    bridge.SetAutoSellRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1);
-
-                    break;
-```
-
-<a name="uo-sell-uoselltype-color--uosellanyany"></a>
-#### `UO.Sell(type, color)` — `UO.Sell(Any,Any)`
-
-**參數:** `type` (Any), `color` (Any)
-
-**結果:** `void` / `Unit`.
-
-**呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-A#helper-a6a019538844062c).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoSellRule`](ZH-TW-Runtime-Helpers-D#helper-d55f5268ccb2cbd3): `bridge.SetAutoSellRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
-
-內部實作程式碼，不能作為獨立腳本執行。
-
-```csharp INTERNALIMPLEMENTATION
-case "sell":
-
-                    bridge.SetAutoSellRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1);
-
-                    break;
-```
-
-<a name="uo-sell-uoselltype-color-quantity--uosellanyanyany"></a>
-#### `UO.Sell(type, color, quantity)` — `UO.Sell(Any,Any,Any)`
-
-**參數:** `type` (Any), `color` (Any), `quantity` (Any)
-
-**結果:** `void` / `Unit`.
-
-**呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-A#helper-a6a019538844062c).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoSellRule`](ZH-TW-Runtime-Helpers-D#helper-d55f5268ccb2cbd3): `bridge.SetAutoSellRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
-
-內部實作程式碼，不能作為獨立腳本執行。
-
-```csharp INTERNALIMPLEMENTATION
-case "sell":
-
-                    bridge.SetAutoSellRule(Arg(0), arguments.Length > 1 ? Arg(1) : -1, arguments.Length > 2 ? Arg(2) : 1);
-
-                    break;
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
+[購買與出售：規則擁有者與商人報價](ZH-TW-Shop-Lists)
 
 ---
 
@@ -2530,9 +1714,9 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.SendShopReply`](ZH-TW-Runtime-Helpers-A#helper-ac096816286b3ce8).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SendShopReply`](ZH-TW-Runtime-Helpers-F#helper-f2ddd7d7cdb30875): `bridge.SendShopReply(reply.ToString())`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](ZH-TW-Runtime-Helpers-6#helper-62aab63838058ca3): `reply.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.SendShopReply`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuosendshopreply).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SendShopReply`](ZH-TW-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgesendshopreply): `bridge.SendShopReply(reply.ToString())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `reply.ToString()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2547,318 +1731,130 @@ public void SendShopReply(InjectionValue reply) => bridge.SendShopReply(reply.To
 <a name="uo-setautobuydelay"></a>
 ## UO.SetAutoBuyDelay
 
-[Українська](UO-Topic-shops-vendors#uosetautobuydelay) · [Русский](RU-UO-Topic-shops-vendors#uosetautobuydelay) · [English](EN-UO-Topic-shops-vendors#uosetautobuydelay) · [Deutsch](DE-UO-Topic-shops-vendors#uosetautobuydelay) · [Français](FR-UO-Topic-shops-vendors#uosetautobuydelay) · [Italiano](IT-UO-Topic-shops-vendors#uosetautobuydelay) · [Español](ES-UO-Topic-shops-vendors#uosetautobuydelay) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uosetautobuydelay) · [日本語](JA-UO-Topic-shops-vendors#uosetautobuydelay) · [한국어](KO-UO-Topic-shops-vendors#uosetautobuydelay)
+[Українська](UO-Topic-shops-vendors#uosetautobuydelay) · [English](EN-UO-Topic-shops-vendors#uosetautobuydelay) · [Русский](RU-UO-Topic-shops-vendors#uosetautobuydelay) · [Deutsch](DE-UO-Topic-shops-vendors#uosetautobuydelay) · [Français](FR-UO-Topic-shops-vendors#uosetautobuydelay) · [Italiano](IT-UO-Topic-shops-vendors#uosetautobuydelay) · [Español](ES-UO-Topic-shops-vendors#uosetautobuydelay) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uosetautobuydelay) · [日本語](JA-UO-Topic-shops-vendors#uosetautobuydelay) · [한국어](KO-UO-Topic-shops-vendors#uosetautobuydelay)
 
-<a name="uo-setautobuydelay-c-簽章"></a>
 ### C# 簽章
 
 ```csharp
 void UO.SetAutoBuyDelay(object? value);
 ```
 
-設定自動購買延遲並儲存目前設定檔。
+### 用途
 
-<a name="uo-setautobuydelay-參數"></a>
+自動購買延遲.
+
 ### 參數
 
-- `value` — 所需的毫秒數。負值限制為0，大於65535的值限制為數字65535。 0 停用額外延遲，但不停用自動交易本身。
+`value` — 自動購買延遲. 毫秒. `0…65535`.
 
-<a name="uo-setautobuydelay-傳回值"></a>
 ### 傳回值
 
-void - 無回傳值。作為單獨的一行調用，然後使用GetAutoBuyDelay()讀取有效設定。如果沒有配置文件，setter 不會保存任何內容；此狀態下的吸氣劑給出標準的3毫秒。
+`void`.
 
-<a name="uo-setautobuydelay-行為"></a>
-### 行為
+預設值: `3`.
 
-- 此設定對於目前設定檔是通用的：另一個腳本或 UI 中的變更在您下次閱讀時可見。零是一個有效的設置，不是丟失資料的標誌，也不是返回舊腳本快取的原因。
-- 預設值為3毫秒。發送自動操作後，管理員設定下一次允許操作的時間。此通道不處理較早到達的供應商清單； getter 不會觸發等待，也不會發送買入/賣出本身。
-- 這不是MassMove、Drag/Drop的延遲或手動交易。調度下一個延遲時套用新值；已指派的時刻不會重新計算。
-- 在常規用戶端主機中，此狀態資料取自GetPersistentState管理器，並且對於同一世界/設定檔的腳本/聊天/巨集是通用的，且不屬於一個腳本。另一個進程或明顯獨立的InjectionRuntimeState具有不同的狀態。載入/清除設定檔可以取代它；已儲存的serial仍然會根據載入的世界進行檢查。
+### 作用範圍
 
-<a name="uo-setautobuydelay-獨立的-c-腳本"></a>
-### 獨立的 C# 腳本
+此設定屬於目前這次指令碼執行。新執行只複製一次獨立的引擎／聊天預設值，不會讀取圖形介面的 Profile。指令碼的設定方法不會修改 GUI 或其他已在執行的指令碼。具名物件、型別、裝備組、Ignore 清單及全域值刻意保留各自已記載的共用範圍。
 
-每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+單獨的聊天指令會修改持續存在的引擎環境。後續指令可讀取此值，新執行也會複製；已執行的指令碼維持原值。聊天自動化有自己的控制器，在指令返回後繼續運作；GUI 自動化使用另一份設定。
 
-<a name="uo-setautobuydelay-簡單範例"></a>
-#### 簡單範例
+### 實際行為
 
-將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+`owner gameplay settings → BackNewbieAutomationManager per-owner deadline`.
 
-指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+控制器處理伺服器實際傳來的商人報價，套用數量／價格限制並傳送購買／出售請求。讀取不會開啟交易。延遲在請求之後排定，不是 Wait，也不重排既有期限。 腳本自動化會在該執行完成或 Stop 時結束。請在所需操作期間保持執行有效；只設定規則後就返回的腳本不會留下背景控制器。
 
-```csharp
-UO.Print("Calling UO.SetAutoBuyDelay");
-UO.SetAutoBuyDelay(350);
-```
+另請參閱[執行狀態與遊戲設定](ZH-TW-Script-Gameplay-Settings)。
 
-<a name="uo-setautobuydelay-1設定間隔350-ms---直接腳本"></a>
-#### 1。設定間隔350 ms - 直接腳本
+### 獨立範例
 
-**參數與執行流程：**
-
-- Value=350 — 允許的自動操作之間的毫秒數。
-- 該設定保存在目前設定檔中，並且對其他腳本可見。
+執行前請將範例 serial 或名稱替換成自己的值。每個區塊都是完整且獨立的 `.csx`，沒有隱藏包裝。
 
 ```csharp
-UO.SetAutoBuyDelay(350);
-UO.Print(Convert.ToString(UO.GetAutoBuyDelay()));
+int delay = Convert.ToInt32(UO.GetAutoBuyDelay());
+UO.Print("Delay ms: " + delay);
 ```
-
-<a name="uo-setautobuydelay-2刪除額外的延遲---腳本功能"></a>
-#### 2。刪除額外的延遲 - 腳本功能
-
-**參數與執行流程：**
-
-- 值=0有獨立意義；不被先前的非零值取代。
-- 僅延遲發生變化。規則、清單和一般自動交易開關是單獨設定的。
 
 ```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.SetAutoBuyDelay(0);
-    var actual = UO.GetAutoBuyDelay();
-    if (Truth(actual == 0))
-    {
-        UO.Print("Delay disabled");
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+UO.SetAutoBuyDelay(70000);
+UO.Print("Clamped ms: " + UO.GetAutoBuyDelay());
+UO.SetAutoBuyDelay(0);
+UO.Print("No extra delay: " + UO.GetAutoBuyDelay());
 ```
 
-<a name="uo-setautobuydelay-3應用計算值---腳本類"></a>
-#### 3。應用計算值 - 腳本類
+### 透過聊天
 
-**參數與執行流程：**
+使用目前的聊天前綴，初始值為 `,`。參數以空格分隔。讀取會輸出目前值，設定不輸出結果。Bool 接受 `true`／`false` 或 `1`／`0`。含空格的字串及完整 JSON 參數必須加引號。C# 與聊天使用同一個原生指令登錄。
 
-- 請求=70000超過最大值。應用程式在設定器限制後讀取設定檔。
-- 載入設定檔後，結果將為65535。若要恢復到標準延遲，請使用 3 明確呼叫 setter。
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        var requested = 70000;
-        UO.SetAutoBuyDelay(requested);
-        var applied = UO.GetAutoBuyDelay();
-        UO.Print("Requested: " + Convert.ToString(requested));
-        UO.Print("Applied: " + Convert.ToString(applied));
-        return null;
-    }
-}
+```text
+,SetAutoBuyDelay 0
 ```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-setautobuydelay-命令實作"></a>
-### 命令實作
-
-C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
-
-<a name="uo-setautobuydelay-uosetautobuydelayvalue--uosetautobuydelayany"></a>
-#### `UO.SetAutoBuyDelay(value)` — `UO.SetAutoBuyDelay(Any)`
-
-**參數:** `value` (Any)
-
-**結果:** `void` / `Unit`.
-
-**呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-F#helper-f164857b005353fc).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoBuyDelay`](ZH-TW-Runtime-Helpers-9#helper-96e0e556261c7083): `bridge.SetAutoBuyDelay(state.AutoBuyDelay)`.
-
-內部實作程式碼，不能作為獨立腳本執行。
-
-```csharp INTERNALIMPLEMENTATION
-case "setautobuydelay":
-
-                    state.AutoBuyDelay = Math.Max(0, Arg(0));
-
-                    bridge.SetAutoBuyDelay(state.AutoBuyDelay);
-
-                    return InjectionValue.Unit;
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
 <a name="uo-setautoselldelay"></a>
 ## UO.SetAutoSellDelay
 
-[Українська](UO-Topic-shops-vendors#uosetautoselldelay) · [Русский](RU-UO-Topic-shops-vendors#uosetautoselldelay) · [English](EN-UO-Topic-shops-vendors#uosetautoselldelay) · [Deutsch](DE-UO-Topic-shops-vendors#uosetautoselldelay) · [Français](FR-UO-Topic-shops-vendors#uosetautoselldelay) · [Italiano](IT-UO-Topic-shops-vendors#uosetautoselldelay) · [Español](ES-UO-Topic-shops-vendors#uosetautoselldelay) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uosetautoselldelay) · [日本語](JA-UO-Topic-shops-vendors#uosetautoselldelay) · [한국어](KO-UO-Topic-shops-vendors#uosetautoselldelay)
+[Українська](UO-Topic-shops-vendors#uosetautoselldelay) · [English](EN-UO-Topic-shops-vendors#uosetautoselldelay) · [Русский](RU-UO-Topic-shops-vendors#uosetautoselldelay) · [Deutsch](DE-UO-Topic-shops-vendors#uosetautoselldelay) · [Français](FR-UO-Topic-shops-vendors#uosetautoselldelay) · [Italiano](IT-UO-Topic-shops-vendors#uosetautoselldelay) · [Español](ES-UO-Topic-shops-vendors#uosetautoselldelay) · [繁體中文](ZH-TW-UO-Topic-shops-vendors#uosetautoselldelay) · [日本語](JA-UO-Topic-shops-vendors#uosetautoselldelay) · [한국어](KO-UO-Topic-shops-vendors#uosetautoselldelay)
 
-<a name="uo-setautoselldelay-c-簽章"></a>
 ### C# 簽章
 
 ```csharp
 void UO.SetAutoSellDelay(object? value);
 ```
 
-設定自動銷售延遲並儲存目前設定檔。
+### 用途
 
-<a name="uo-setautoselldelay-參數"></a>
+自動出售延遲.
+
 ### 參數
 
-- `value` — 所需的毫秒數。負值限制為0，大於65535的值限制為數字65535。 0 停用額外延遲，但不停用自動交易本身。
+`value` — 自動出售延遲. 毫秒. `0…65535`.
 
-<a name="uo-setautoselldelay-傳回值"></a>
 ### 傳回值
 
-void - 無回傳值。作為單獨的一行調用，然後使用GetAutoSellDelay()讀取有效設定。如果沒有配置文件，setter 不會保存任何內容；此狀態下的吸氣劑給出標準的3毫秒。
+`void`.
 
-<a name="uo-setautoselldelay-行為"></a>
-### 行為
+預設值: `3`.
 
-- 此設定對於目前設定檔是通用的：另一個腳本或 UI 中的變更在您下次閱讀時可見。零是一個有效的設置，不是丟失資料的標誌，也不是返回舊腳本快取的原因。
-- 預設值為3毫秒。發送自動操作後，管理員設定下一次允許操作的時間。此通道不處理較早到達的供應商清單； getter 不會觸發等待，也不會發送買入/賣出本身。
-- 這不是MassMove、Drag/Drop的延遲或手動交易。調度下一個延遲時套用新值；已指派的時刻不會重新計算。
-- 在常規用戶端主機中，此狀態資料取自GetPersistentState管理器，並且對於同一世界/設定檔的腳本/聊天/巨集是通用的，且不屬於一個腳本。另一個進程或明顯獨立的InjectionRuntimeState具有不同的狀態。載入/清除設定檔可以取代它；已儲存的serial仍然會根據載入的世界進行檢查。
+### 作用範圍
 
-<a name="uo-setautoselldelay-獨立的-c-腳本"></a>
-### 獨立的 C# 腳本
+此設定屬於目前這次指令碼執行。新執行只複製一次獨立的引擎／聊天預設值，不會讀取圖形介面的 Profile。指令碼的設定方法不會修改 GUI 或其他已在執行的指令碼。具名物件、型別、裝備組、Ignore 清單及全域值刻意保留各自已記載的共用範圍。
 
-每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。
+單獨的聊天指令會修改持續存在的引擎環境。後續指令可讀取此值，新執行也會複製；已執行的指令碼維持原值。聊天自動化有自己的控制器，在指令返回後繼續運作；GUI 自動化使用另一份設定。
 
-<a name="uo-setautoselldelay-簡單範例"></a>
-#### 簡單範例
+### 實際行為
 
-將這段程式碼存為獨立的 `.csx` 檔案執行。參數直接出現在呼叫中；請將範例名稱、serial 和網址替換成自己的值。
+`owner gameplay settings → BackNewbieAutomationManager per-owner deadline`.
 
-指令是獨立的陳述式。前面的訊息表示呼叫開始，並非伺服器已完成動作的確認。
+控制器處理伺服器實際傳來的商人報價，套用數量／價格限制並傳送購買／出售請求。讀取不會開啟交易。延遲在請求之後排定，不是 Wait，也不重排既有期限。 腳本自動化會在該執行完成或 Stop 時結束。請在所需操作期間保持執行有效；只設定規則後就返回的腳本不會留下背景控制器。
 
-```csharp
-UO.Print("Calling UO.SetAutoSellDelay");
-UO.SetAutoSellDelay(350);
-```
+另請參閱[執行狀態與遊戲設定](ZH-TW-Script-Gameplay-Settings)。
 
-<a name="uo-setautoselldelay-1設定間隔350-ms---直接腳本"></a>
-#### 1。設定間隔350 ms - 直接腳本
+### 獨立範例
 
-**參數與執行流程：**
-
-- Value=350 — 允許的自動操作之間的毫秒數。
-- 該設定保存在目前設定檔中，並且對其他腳本可見。
+執行前請將範例 serial 或名稱替換成自己的值。每個區塊都是完整且獨立的 `.csx`，沒有隱藏包裝。
 
 ```csharp
-UO.SetAutoSellDelay(350);
-UO.Print(Convert.ToString(UO.GetAutoSellDelay()));
+int delay = Convert.ToInt32(UO.GetAutoSellDelay());
+UO.Print("Delay ms: " + delay);
 ```
-
-<a name="uo-setautoselldelay-2刪除額外的延遲---腳本功能"></a>
-#### 2。刪除額外的延遲 - 腳本功能
-
-**參數與執行流程：**
-
-- 值=0有獨立意義；不被先前的非零值取代。
-- 僅延遲發生變化。規則、清單和一般自動交易開關是單獨設定的。
 
 ```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.SetAutoSellDelay(0);
-    var actual = UO.GetAutoSellDelay();
-    if (Truth(actual == 0))
-    {
-        UO.Print("Delay disabled");
-    }
-
-    return null;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
+UO.SetAutoSellDelay(70000);
+UO.Print("Clamped ms: " + UO.GetAutoSellDelay());
+UO.SetAutoSellDelay(0);
+UO.Print("No extra delay: " + UO.GetAutoSellDelay());
 ```
 
-<a name="uo-setautoselldelay-3應用計算值---腳本類"></a>
-#### 3。應用計算值 - 腳本類
+### 透過聊天
 
-**參數與執行流程：**
+使用目前的聊天前綴，初始值為 `,`。參數以空格分隔。讀取會輸出目前值，設定不輸出結果。Bool 接受 `true`／`false` 或 `1`／`0`。含空格的字串及完整 JSON 參數必須加引號。C# 與聊天使用同一個原生指令登錄。
 
-- 請求=70000超過最大值。應用程式在設定器限制後讀取設定檔。
-- 載入設定檔後，結果將為65535。若要恢復到標準延遲，請使用 3 明確呼叫 setter。
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        var requested = 70000;
-        UO.SetAutoSellDelay(requested);
-        var applied = UO.GetAutoSellDelay();
-        UO.Print("Requested: " + Convert.ToString(requested));
-        UO.Print("Applied: " + Convert.ToString(applied));
-        return null;
-    }
-}
+```text
+,SetAutoSellDelay 0
 ```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-setautoselldelay-命令實作"></a>
-### 命令實作
-
-C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較；只有回傳型別為 bool 時才使用 bool。
-
-<a name="uo-setautoselldelay-uosetautoselldelayvalue--uosetautoselldelayany"></a>
-#### `UO.SetAutoSellDelay(value)` — `UO.SetAutoSellDelay(Any)`
-
-**參數:** `value` (Any)
-
-**結果:** `void` / `Unit`.
-
-**呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-E#helper-e262adfdf2cca49b).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoSellDelay`](ZH-TW-Runtime-Helpers-3#helper-37b931df20630f69): `bridge.SetAutoSellDelay(state.AutoSellDelay)`.
-
-內部實作程式碼，不能作為獨立腳本執行。
-
-```csharp INTERNALIMPLEMENTATION
-case "setautoselldelay":
-
-                    state.AutoSellDelay = Math.Max(0, Arg(0));
-
-                    bridge.SetAutoSellDelay(state.AutoSellDelay);
-
-                    return InjectionValue.Unit;
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -2986,9 +1982,9 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-4#helper-4d33b58c3cd2975f).
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](ZH-TW-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(string.Join(" | ", bridge.GetShopList()))`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetShopList`](ZH-TW-Runtime-Helpers-B#helper-b861abcc841afd40): `bridge.GetShopList()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-2).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](ZH-TW-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosystemmessage): `SystemMessage(string.Join(" | ", bridge.GetShopList()))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetShopList`](ZH-TW-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetshoplist): `bridge.GetShopList()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3132,12 +2128,12 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-3#helper-33895f859f1c4a3d).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AddMenuHook`](ZH-TW-Runtime-Helpers-6#helper-62800ff204dc86e1): `bridge.AddMenuHook(Text(0), Text(1), true)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](ZH-TW-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](ZH-TW-Runtime-Helpers-7#helper-712e0fa86f80746d): `bridge.UseObject(Arg(0, bridge.LastTarget))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](ZH-TW-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AddMenuHook`](ZH-TW-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgeaddmenuhook): `bridge.AddMenuHook(Text(0), Text(1), true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](ZH-TW-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliastext): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](ZH-TW-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgeuseobject): `bridge.UseObject(Arg(0, bridge.LastTarget))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliasarg): `Arg(0, bridge.LastTarget)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](ZH-TW-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgelasttarget): `bridge.LastTarget`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3159,12 +2155,12 @@ case "vendormenu":
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-3#helper-33895f859f1c4a3d).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AddMenuHook`](ZH-TW-Runtime-Helpers-6#helper-62800ff204dc86e1): `bridge.AddMenuHook(Text(0), Text(1), true)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](ZH-TW-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](ZH-TW-Runtime-Helpers-7#helper-712e0fa86f80746d): `bridge.UseObject(Arg(0, bridge.LastTarget))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](ZH-TW-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AddMenuHook`](ZH-TW-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgeaddmenuhook): `bridge.AddMenuHook(Text(0), Text(1), true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](ZH-TW-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliastext): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](ZH-TW-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgeuseobject): `bridge.UseObject(Arg(0, bridge.LastTarget))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliasarg): `Arg(0, bridge.LastTarget)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](ZH-TW-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgelasttarget): `bridge.LastTarget`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 

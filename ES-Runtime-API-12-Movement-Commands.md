@@ -22,14 +22,6 @@ Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos indepe
 Desactiva permitir un mayor movimiento por parte del script a través de MoveOff.
 
 
-<a id="api-uo-fixwalk"></a>
-### [UO.FixWalk](ES-UO-Topic-movement#uofixwalk)
-
-[Movimiento](ES-UO-Topic-movement)
-
-Imprime un aviso de que ClassicUO no requiere el parche de cliente nativo heredado FixWalk.
-
-
 <a id="api-uo-getdirection"></a>
 ### [UO.GetDirection](ES-UO-Topic-movement#uogetdirection)
 

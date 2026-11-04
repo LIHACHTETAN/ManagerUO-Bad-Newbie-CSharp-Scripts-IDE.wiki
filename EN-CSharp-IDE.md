@@ -120,15 +120,21 @@ An explicitly loaded nested file retains its runnable Main entry after catalogue
 
 ## Two independent procedure settings
 
-The Manager profile and script-set editors expose two independent settings. **Do not run scripts simultaneously** rejects a concurrent procedure launch while global exclusion applies; it is not a per-file queue.
+The manager checks admission of new procedure requests. true rejects admission while another procedure is running, paused or stopping; it does not terminate existing runs.
 
-**Run only one named procedure per file** is off by default. When enabled, independent named procedures from one file wait for the current procedure to finish; other files have separate queues. Global exclusion may additionally reject a file or procedure launch. Main remains the controller; ordinary C# method calls, async and Task are unchanged.
+Managed procedures from one file use a cancellable admission queue. Waiting does not block the game thread. Ordinary direct C# method calls keep their normal semantics.
 
-If the logical execution flow already owns this file’s slot, a nested named start reports an explicit settings conflict instead of waiting on itself. This also applies across await and Task.Run. Call an ordinary C# method, start the next procedure through Main after its parent finishes, or disable the option. Stop requests cancellation of active and waiting procedures.
+The setting belongs to this script execution. A new run copies the independent engine/chat defaults once, not the graphical Profile. A script setter changes neither the GUI nor other runs already executing. Named objects, types, equipment sets, Ignore lists and globals deliberately retain their documented shared scope.
 
-Complete `.csx` example. Enable the per-file option for Healing followed by Weapon. Main keeps the registrations alive until both procedures finish. Every using var is inside the block, as required by this C# script format.
+A standalone chat command changes the lasting engine context: later commands read that value and new runs copy it. Existing runs keep their own values. Chat automation has its own controller and keeps operating after the command returns; GUI automation uses separate settings.
+
+The graphical C# IDE checkbox controls the editor, not engine execution. Explicit session-module permission in Manager is a separate control.
+
+Replace demonstration serials or names with your own before running. Each block is a complete, separate `.csx` without a hidden wrapper.
 
 ~~~csharp
+UO.YokoSingleProcedureExecution(false);
+UO.YokoSingleProcedurePerFile(true);
 {
     using var healing = Callbacks.Register("Healing", async _ => { UO.Print("healing-start"); await WaitAsync(200); UO.Print("healing-end"); });
     using var weapon = Callbacks.Register("Weapon", _ => { UO.Print("weapon"); return System.Threading.Tasks.Task.CompletedTask; });
@@ -182,3 +188,14 @@ An explicit wrapper for an indirect registrar call; cleanup-indirect.log is also
 <!-- /CSHARP-CANCELLATION-CLEANUP -->
 
 <!-- /CSHARP-RUNNING-AND-PROCEDURES -->
+<!-- EXECUTION-OWNERSHIP -->
+
+## Execution state and gameplay settings
+
+The setting belongs to this script execution. A new run copies the independent engine/chat defaults once, not the graphical Profile. A script setter changes neither the GUI nor other runs already executing. Named objects, types, equipment sets, Ignore lists and globals deliberately retain their documented shared scope.
+
+A standalone chat command changes the lasting engine context: later commands read that value and new runs copy it. Existing runs keep their own values. Chat automation has its own controller and keeps operating after the command returns; GUI automation uses separate settings.
+
+The graphical C# IDE checkbox controls the editor, not engine execution. Explicit session-module permission in Manager is a separate control.
+
+[Execution state and gameplay settings](EN-Script-Gameplay-Settings)

@@ -24,7 +24,6 @@
 
 ### 互換性の制限
 
-[UO.BoxHack](JA-UO-Topic-conversion-compatibility#uoboxhack) · [UO.ShutdownWindows](JA-UO-Topic-conversion-compatibility#uoshutdownwindows)
 
 ## このトピックに関する例
 
@@ -48,153 +47,6 @@ UO.Print(Convert.ToString(value));
 ```
 
 ## コマンドの完全なリファレンス
-
----
-
-<a name="uo-boxhack"></a>
-## UO.BoxHack
-
-[Українська](UO-Topic-conversion-compatibility#uoboxhack) · [Русский](RU-UO-Topic-conversion-compatibility#uoboxhack) · [English](EN-UO-Topic-conversion-compatibility#uoboxhack) · [Deutsch](DE-UO-Topic-conversion-compatibility#uoboxhack) · [Français](FR-UO-Topic-conversion-compatibility#uoboxhack) · [Italiano](IT-UO-Topic-conversion-compatibility#uoboxhack) · [Español](ES-UO-Topic-conversion-compatibility#uoboxhack) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uoboxhack) · [日本語](JA-UO-Topic-conversion-compatibility#uoboxhack) · [한국어](KO-UO-Topic-conversion-compatibility#uoboxhack)
-
-<a name="uo-boxhack-c-のシグネチャ"></a>
-### C# のシグネチャ
-
-```csharp
-void UO.BoxHack();
-```
-
-従来のネイティブ クライアント パッチ BoxHack が ClassicUO に必要ないという通知を出力します。
-
-<a name="uo-boxhack-引数"></a>
-### 引数
-
-パラメータはありません。
-
-<a name="uo-boxhack-戻り値"></a>
-### 戻り値
-
-void - 戻り値はありません。
-
-<a name="uo-boxhack-動作"></a>
-### 動作
-
-- ExecuteLegacyManualAlias ブランチは SystemMessage のみを呼び出します。動き、音声、コンテナ、ネットワーク プロトコルは修正されません。
-
-<a name="uo-boxhack-単独で実行できる-c-スクリプト"></a>
-### 単独で実行できる C# スクリプト
-
-各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。
-
-<a name="uo-boxhack-簡単な例"></a>
-#### 簡単な例
-
-このコードを独立した `.csx` ファイルとして実行します。引数は呼び出しに直接記載されています。例の名前、serial、アドレスを自分の値に置き換えてください。
-
-コマンドは独立した文です。直前のメッセージは呼び出しの開始を示し、サーバーの動作完了を確認するものではありません。
-
-```csharp
-UO.Print("Calling UO.BoxHack");
-UO.BoxHack();
-```
-
-<a name="uo-boxhack-1互換性に関する通知---ダイレクト-スクリプト"></a>
-#### 1。互換性に関する通知 - ダイレクト スクリプト
-
-**引数と実行の流れ：**
-
-- このメッセージには、古いパッチが必要ないことが説明されています。
-
-```csharp
-UO.BoxHack();
-```
-
-<a name="uo-boxhack-2プロシージャの呼び出し---スクリプト関数"></a>
-#### 2。プロシージャの呼び出し - スクリプト関数
-
-**引数と実行の流れ：**
-
-- 互換性手順によってゲームの世界が変わるわけではありません。
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    CompatibilityNotice();
-    return null;
-}
-
-void CompatibilityNotice()
-{
-    UO.BoxHack();
-}
-```
-
-<a name="uo-boxhack-3スクリプトの継続---スクリプト-クラス"></a>
-#### 3。スクリプトの継続 - スクリプト クラス
-
-**引数と実行の流れ：**
-
-- 診断メッセージの後、実行は続行されます。
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        UO.BoxHack();
-        UO.Print("continued");
-        return null;
-    }
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-boxhack-コマンドの実装"></a>
-### コマンドの実装
-
-C# は大文字と小文字を区別します。正確な UO 名を使用してください。数値フラグは 0 と比較し、戻り値が bool の場合だけ bool を使います。
-
-<a name="uo-boxhack-uoboxhack--uoboxhack"></a>
-#### `UO.BoxHack()` — `UO.BoxHack()`
-
-**引数:** 引数はありません。
-
-**結果:** `void` / `Unit`.
-
-**呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-4#helper-42d052e9ec1072e3).
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](JA-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.")`.
-
-内部実装のコードです。単独のスクリプトとして実行できません。
-
-```csharp INTERNALIMPLEMENTATION
-case "boxhack":
-
-                case "fixtalk":
-
-                case "fixwalk":
-
-                    SystemMessage($"{name}: obsolete native-client patch; ClassicUO does not require it.");
-
-                    break;
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
 
@@ -321,9 +173,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `dynamic` / `Any`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-B#helper-b32bf6513d81c2d9).
-- [`InjectionScript.Runtime.InjectionApiUO.DecodeEasyUoId`](JA-Runtime-Helpers-7#helper-7e2f3bcc3adc75c3): `DecodeEasyUoId(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-4).
+- [`InjectionScript.Runtime.InjectionApiUO.DecodeEasyUoId`](JA-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuodecodeeasyuoid): `DecodeEasyUoId(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -460,9 +312,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `string` / `String`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.EUO2Inj`](JA-Runtime-Helpers-7#helper-799f5b754d15a611).
-- [`InjectionScript.Runtime.InjectionValue.ToString`](JA-Runtime-Helpers-6#helper-62aab63838058ca3): `easyValue.ToString()`.
-- [`InjectionScript.Runtime.NumberConversions.ToHex`](JA-Runtime-Helpers-C#helper-ca6d04a4be1afbf0): `NumberConversions.ToHex(unchecked((int)value))`.
+- [`InjectionScript.Runtime.InjectionApiUO.EUO2Inj`](JA-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoeuo2inj).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `easyValue.ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToHex`](JA-Runtime-Helpers-C#injectionscriptruntimenumberconversionstohex): `NumberConversions.ToHex(unchecked((int)value))`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -617,9 +469,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `dynamic` / `Any`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-C#helper-ce33b78a55472106).
-- [`InjectionScript.Runtime.InjectionApiUO.DecodeEasyUoId`](JA-Runtime-Helpers-7#helper-7e2f3bcc3adc75c3): `DecodeEasyUoId(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-5).
+- [`InjectionScript.Runtime.InjectionApiUO.DecodeEasyUoId`](JA-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuodecodeeasyuoid): `DecodeEasyUoId(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -756,8 +608,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Hex2Int`](JA-Runtime-Helpers-A#helper-a02791b3a003926a).
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(value)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Hex2Int`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuohex2int).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(value)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -894,8 +746,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `string` / `String`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Inj2EUO`](JA-Runtime-Helpers-7#helper-747d9022e3296b9e).
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(serialValue)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Inj2EUO`](JA-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoinj2euo).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(serialValue)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1054,9 +906,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `string` / `String`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Int2Hex`](JA-Runtime-Helpers-1#helper-19f8a4eace7437b6).
-- [`InjectionScript.Runtime.NumberConversions.ToHex`](JA-Runtime-Helpers-C#helper-ca6d04a4be1afbf0): `NumberConversions.ToHex(NumberConversions.ToInt(value))`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(value)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Int2Hex`](JA-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoint2hex).
+- [`InjectionScript.Runtime.NumberConversions.ToHex`](JA-Runtime-Helpers-C#injectionscriptruntimenumberconversionstohex): `NumberConversions.ToHex(NumberConversions.ToInt(value))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(value)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1192,10 +1044,10 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ScanInt`](JA-Runtime-Helpers-9#helper-93aa1a3abe2b81ca).
-- [`InjectionScript.Runtime.InjectionValue.ToString`](JA-Runtime-Helpers-6#helper-62aab63838058ca3): `textValue.ToString()`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(startValue)`.
-- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](JA-Runtime-Helpers-F#helper-f7c6a60c5d22cc91): `NumberConversions.TryStr2Int(match.Value, out int value)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ScanInt`](JA-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoscanint).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `textValue.ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(startValue)`.
+- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](JA-Runtime-Helpers-F#injectionscriptruntimenumberconversionstrystr2int): `NumberConversions.TryStr2Int(match.Value, out int value)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1339,7 +1191,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-1#helper-1a75130fcbd459ed).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-5).
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 

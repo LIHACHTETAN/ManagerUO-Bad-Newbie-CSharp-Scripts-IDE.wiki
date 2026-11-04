@@ -125,14 +125,6 @@ Especifica el título y el autor del libro editable abierto.
 Envía la acción del personaje del arco a través de GameActions.EmoteAction.
 
 
-<a id="api-uo-boxhack"></a>
-### [UO.BoxHack](ES-UO-Topic-conversion-compatibility#uoboxhack)
-
-[Conversión y compatibilidad](ES-UO-Topic-conversion-compatibility)
-
-Imprime un aviso de que ClassicUO no requiere el parche de cliente nativo heredado BoxHack.
-
-
 <a id="api-uo-buy"></a>
 ### [UO.Buy](ES-UO-Topic-shops-vendors#uobuy)
 
@@ -362,14 +354,6 @@ Habilita o deshabilita el filtro de voz del cliente.
 [Sound & Visual Environment](ES-UO-Topic-sound-visual-environment)
 
 Activa o desactiva el filtro meteorológico del cliente.
-
-
-<a id="api-uo-fixtalk"></a>
-### [UO.FixTalk](ES-UO-Topic-speech-chat#uofixtalk)
-
-[Voz y chat](ES-UO-Topic-speech-chat)
-
-Imprime un aviso de que ClassicUO no requiere el parche de cliente nativo heredado FixTalk.
 
 
 <a id="api-uo-flying"></a>
@@ -1487,3 +1471,14 @@ Pide la aplicación de la virtud.
 [Diagnóstico e introspección](ES-UO-Topic-diagnostics-introspection)
 
 Imprime el nombre y la versión de ejecución del producto.
+<!-- EXECUTION-OWNERSHIP -->
+
+## Estado de ejecución y ajustes del juego
+
+El ajuste pertenece a la ejecución actual del script. Cada nuevo inicio copia una vez los valores independientes del motor/chat, no el Profile gráfico. Un setter del script no cambia la interfaz ni otros scripts que ya se ejecutan. Los objetos con nombre, tipos, conjuntos de equipo, listas Ignore y valores globales conservan deliberadamente su ámbito compartido documentado.
+
+Una orden aislada del chat cambia el contexto persistente del motor. Las órdenes posteriores leen ese valor y las nuevas ejecuciones lo copian; las ya iniciadas conservan sus valores. La automatización del chat tiene un controlador propio que continúa después de volver de la orden. La automatización gráfica usa ajustes separados.
+
+La casilla gráfica C# IDE controla el editor, no la ejecución del motor. El permiso explícito del módulo de sesión en Manager es un control separado.
+
+[Estado de ejecución y ajustes del juego](ES-Script-Gameplay-Settings)

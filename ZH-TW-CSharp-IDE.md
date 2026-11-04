@@ -120,15 +120,21 @@ Problems、編輯器提示與詳細訊息保留真正的錯誤碼、原始訊息
 
 ## 兩項獨立的程序設定
 
-Manager 的設定檔與腳本集編輯器提供兩項獨立設定。**不要同時執行指令碼** 會在全域互斥生效時拒絕並行啟動程序；它不是依檔案排隊。
+管理器檢查新的程序啟動請求。true 會在其他程序執行、暫停或停止中時拒絕准入，不會結束已存在的執行。
 
-**每個檔案只執行一個具名程序** 預設關閉。啟用後，同一檔案中獨立啟動的具名程序會等候目前程序結束；其他檔案有各自的佇列。全域互斥也可能另外拒絕檔案或程序的啟動。Main 仍是控制者；一般 C# 方法呼叫、async 與 Task 均維持原有行為。
+同一檔案的受控程序使用可取消的准入佇列。等待不阻塞遊戲執行緒。一般直接呼叫 C# 方法仍保持原本語意。
 
-若邏輯執行流程已擁有該檔案的名額，巢狀具名啟動會回報明確的設定衝突，而非等待自己。跨越 await 與 Task.Run 時也一樣。請呼叫一般 C# 方法、等父程序結束後透過 Main 啟動下一程序，或關閉此選項。Stop 會要求取消執行中及等候中的程序。
+此設定屬於目前這次指令碼執行。新執行只複製一次獨立的引擎／聊天預設值，不會讀取圖形介面的 Profile。指令碼的設定方法不會修改 GUI 或其他已在執行的指令碼。具名物件、型別、裝備組、Ignore 清單及全域值刻意保留各自已記載的共用範圍。
 
-完整 `.csx` 範例。啟用依檔案設定後，Healing 會先於 Weapon 執行。Main 會保留註冊，直到兩個程序都結束。所有 using var 都放在區塊內，以維持 `.csx` 中正確的資源範圍。
+單獨的聊天指令會修改持續存在的引擎環境。後續指令可讀取此值，新執行也會複製；已執行的指令碼維持原值。聊天自動化有自己的控制器，在指令返回後繼續運作；GUI 自動化使用另一份設定。
+
+GUI 的 C# IDE 核取方塊只控制編輯器，不控制引擎執行。Manager 中明確的工作階段模組權限為另一項控制。
+
+執行前請將範例 serial 或名稱替換成自己的值。每個區塊都是完整且獨立的 `.csx`，沒有隱藏包裝。
 
 ~~~csharp
+UO.YokoSingleProcedureExecution(false);
+UO.YokoSingleProcedurePerFile(true);
 {
     using var healing = Callbacks.Register("Healing", async _ => { UO.Print("healing-start"); await WaitAsync(200); UO.Print("healing-end"); });
     using var weapon = Callbacks.Register("Weapon", _ => { UO.Print("weapon"); return System.Threading.Tasks.Task.CompletedTask; });
@@ -182,3 +188,14 @@ Stop 之後，UO 遊戲指令仍受阻擋。CLR cleanup 可以完成資源釋放
 <!-- /CSHARP-CANCELLATION-CLEANUP -->
 
 <!-- /CSHARP-RUNNING-AND-PROCEDURES -->
+<!-- EXECUTION-OWNERSHIP -->
+
+## 執行狀態與遊戲設定
+
+此設定屬於目前這次指令碼執行。新執行只複製一次獨立的引擎／聊天預設值，不會讀取圖形介面的 Profile。指令碼的設定方法不會修改 GUI 或其他已在執行的指令碼。具名物件、型別、裝備組、Ignore 清單及全域值刻意保留各自已記載的共用範圍。
+
+單獨的聊天指令會修改持續存在的引擎環境。後續指令可讀取此值，新執行也會複製；已執行的指令碼維持原值。聊天自動化有自己的控制器，在指令返回後繼續運作；GUI 自動化使用另一份設定。
+
+GUI 的 C# IDE 核取方塊只控制編輯器，不控制引擎執行。Manager 中明確的工作階段模組權限為另一項控制。
+
+[執行狀態與遊戲設定](ZH-TW-Script-Gameplay-Settings)

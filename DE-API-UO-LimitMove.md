@@ -13,7 +13,11 @@ Die Entfernung ist max(abs(targetX-startX), abs(targetY-startY)). Gemeint ist di
 
 Die Grenze gilt für MoveXY, NewMoveXY, MoveXYZ, PMove, Follow, GetPathArray/GetPathArray3D und Bewegung über die Manager-Karte. Kartendaten werden mit und ohne Spielfenster geladen. Bewegung benötigt eine aktive Spielsitzung; Wände und Kartengrenzen bleiben gültig.
 
-Die Einstellung wird von Skripten und Karte desselben Profils gemeinsam verwendet und mit dem API-Zustand gespeichert. Neue Profile beginnen bei 2000; ein anderes Skript setzt einen gewählten Wert nicht zurück. UO.LimitMove(2000) stellt den Standard wieder her.
+Die Einstellung gehört zur aktuellen Skriptausführung. Ein neuer Lauf kopiert einmal die unabhängigen Engine-/Chat-Standardwerte, nicht das grafische Profile. Ein Skript-Setter ändert weder die GUI noch bereits laufende Skripte. Benannte Objekte, Typen, Ausrüstungssets, Ignore-Listen und globale Werte behalten bewusst ihren dokumentierten gemeinsamen Gültigkeitsbereich.
+
+Ein einzelner Chatbefehl ändert den dauerhaften Engine-Kontext. Spätere Befehle lesen diesen Wert, neue Läufe kopieren ihn; vorhandene Läufe behalten ihre Werte. Die Chat-Automatisierung hat einen eigenen Controller, der nach der Rückkehr des Befehls weiterarbeitet. GUI-Automatisierung verwendet getrennte Einstellungen.
+
+Siehe [Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings).
 
 ## Beispiele
 

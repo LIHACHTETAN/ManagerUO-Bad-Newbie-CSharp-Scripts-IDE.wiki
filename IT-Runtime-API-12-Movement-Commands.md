@@ -22,14 +22,6 @@ Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendent
 Disabilita consentendo ulteriori movimenti da parte dello script tramite MoveOff.
 
 
-<a id="api-uo-fixwalk"></a>
-### [UO.FixWalk](IT-UO-Topic-movement#uofixwalk)
-
-[Movimento](IT-UO-Topic-movement)
-
-Stampa un avviso che la patch del client nativo legacy FixWalk non è richiesta da ClassicUO.
-
-
 <a id="api-uo-getdirection"></a>
 ### [UO.GetDirection](IT-UO-Topic-movement#uogetdirection)
 

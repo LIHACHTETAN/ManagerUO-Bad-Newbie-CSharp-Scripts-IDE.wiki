@@ -13,3 +13,14 @@ Los puntos de deshacer se agregan a bucles y sentencias controladas. `finally` s
 Los scripts compilados dinámicamente tienen las capacidades del código .NET normal. Los permisos de archivos y juegos API están determinados por el proceso local y la sesión seleccionada.
 
 La solicitud de cancelación es cooperativa. `Task.Delay` sin transferencia `Cancellation`, la espera de tareas de terceros y llamadas a la biblioteca sin cancelar el soporte puede continuar después de presionar `Stop`. Una vez realizada una solicitud de cancelación, se prohíben otras actividades de juego relacionadas con esa ejecución; esto no obliga a que ningún código .NET finalice inmediatamente.
+<!-- EXECUTION-OWNERSHIP -->
+
+## Estado de ejecución y ajustes del juego
+
+El ajuste pertenece a la ejecución actual del script. Cada nuevo inicio copia una vez los valores independientes del motor/chat, no el Profile gráfico. Un setter del script no cambia la interfaz ni otros scripts que ya se ejecutan. Los objetos con nombre, tipos, conjuntos de equipo, listas Ignore y valores globales conservan deliberadamente su ámbito compartido documentado.
+
+Una orden aislada del chat cambia el contexto persistente del motor. Las órdenes posteriores leen ese valor y las nuevas ejecuciones lo copian; las ya iniciadas conservan sus valores. La automatización del chat tiene un controlador propio que continúa después de volver de la orden. La automatización gráfica usa ajustes separados.
+
+La casilla gráfica C# IDE controla el editor, no la ejecución del motor. El permiso explícito del módulo de sesión en Manager es un control separado.
+
+[Estado de ejecución y ajustes del juego](ES-Script-Gameplay-Settings)

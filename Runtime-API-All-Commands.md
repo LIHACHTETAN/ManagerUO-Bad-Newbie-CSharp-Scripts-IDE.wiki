@@ -47,7 +47,6 @@
 - [UO.BookSetPageText](UO-Topic-books#uobooksetpagetext-1) — 1
 - [UO.BookSetText](UO-Topic-books#uobooksettext) — 1
 - [UO.Bow](UO-Topic-speech-chat#uobow) — 1
-- [UO.BoxHack](UO-Topic-conversion-compatibility#uoboxhack) — 1
 - [UO.Buy](UO-Topic-shops-vendors#uobuy) — 5
 - [UO.CalcDir](UO-Topic-movement#uocalcdir) — 1
 - [UO.CallSub](UO-Topic-scripts-runtime#uocallsub) — 1
@@ -120,7 +119,7 @@
 - [UO.ConvertIntegerToFlags](UO-Topic-world-geometry#uoconvertintegertoflags) — 1
 - [UO.Count](UO-Topic-search#uocount) — 3
 - [UO.CountEx](UO-Topic-search#uocountex) — 1
-- [UO.CountGround](UO-Topic-search#uocountground) — 2
+- [UO.CountGround](UO-Topic-search#uo-countground) — 2
 - [UO.Date](UO-Topic-scripts-runtime#uodate) — 1
 - [UO.Dead](UO-Topic-character#uodead) — 2
 - [UO.DeleteFindList](UO-Topic-search#uodeletefindlist) — 3
@@ -186,8 +185,6 @@
 - [UO.FindTypesArrayEx](UO-Topic-search-Part-2#uofindtypesarrayex) — 1
 - [UO.FindVertical](UO-Topic-search-Part-2#uofindvertical) — 2
 - [UO.FireResist](UO-Topic-character#uofireresist) — 1
-- [UO.FixTalk](UO-Topic-speech-chat#uofixtalk) — 1
-- [UO.FixWalk](UO-Topic-movement#uofixwalk) — 1
 - [UO.Flying](UO-Topic-character#uoflying) — 2
 - [UO.Follow](UO-Topic-movement#uofollow) — 7
 - [UO.Followers](UO-Topic-mobiles#uofollowers) — 1
@@ -756,3 +753,37 @@
 - [UO.X](UO-Topic-world-geometry-Part-2#uox) — 1
 - [UO.Y](UO-Topic-world-geometry-Part-2#uoy) — 1
 - [UO.Z](UO-Topic-world-geometry-Part-2#uoz) — 1
+<!-- GAMEPLAY-API -->
+
+## Стан виконання та ігрові налаштування
+
+- [UO.AutoloadFile](UO-Topic-gameplay-settings-Part-3#uoautoloadfile) — вибір стартового файлу.
+- [UO.BackNewbieAutoBuyDelay](UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) — затримка автоматичної купівлі.
+- [UO.BackNewbieAutoBuyEnabled](UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) — автоматична купівля.
+- [UO.BackNewbieAutoBuyLists](UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuylists) — списки правил купівлі.
+- [UO.BackNewbieAutoBuyRules](UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules) — правила купівлі.
+- [UO.BackNewbieAutoCloseDoorDelayMs](UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) — затримка закриття дверей.
+- [UO.BackNewbieAutoCloseDoors](UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) — закриття дверей позаду.
+- [UO.BackNewbieAutoLootBagSerial](UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootbagserial) — сумка для здобичі.
+- [UO.BackNewbieAutoLootDelay](UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) — затримка збирання здобичі.
+- [UO.BackNewbieAutoLootEnabled](UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) — автоматичне збирання здобичі.
+- [UO.BackNewbieAutoLootFromGround](UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootfromground) — збирання з землі.
+- [UO.BackNewbieAutoLootLists](UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootlists) — списки правил здобичі.
+- [UO.BackNewbieAutoLootRange](UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrange) — радіус збирання здобичі.
+- [UO.BackNewbieAutoLootRules](UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules) — правила здобичі.
+- [UO.BackNewbieAutoNavigateAroundObstacles](UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) — обхід перешкод у командах Step.
+- [UO.BackNewbieAutoSellDelay](UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselldelay) — затримка автоматичного продажу.
+- [UO.BackNewbieAutoSellEnabled](UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellenabled) — автоматичний продаж.
+- [UO.BackNewbieAutoSellLists](UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselllists) — списки правил продажу.
+- [UO.BackNewbieAutoSellRules](UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellrules) — правила продажу.
+- [UO.BackNewbieObstacleLookAhead](UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) — перевірка маршруту наперед.
+- [UO.BackNewbieObstacleScanDistance](UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) — бічний бюджет обходу.
+- [UO.BackNewbieViewRange](UO-Topic-gameplay-settings#uobacknewbieviewrange) — запитана дальність видимості.
+- [UO.IgnoreDistanceCheck](UO-Topic-gameplay-settings#uoignoredistancecheck) — пропуск локальної перевірки відстані.
+- [UO.IgnoreStaminaCheck](UO-Topic-gameplay-settings#uoignorestaminacheck) — пропуск локального порога витривалості.
+- [UO.KeepGumpOpen](UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) — утримання ігрового вікна відкритим.
+- [UO.YokoAutoloadFile](UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) — вибір стартового файлу.
+- [UO.YokoCommandPrefix](UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) — префікс команд чату.
+- [UO.YokoPauseScriptsOnDisconnect](UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) — пауза після втрати з’єднання.
+- [UO.YokoSingleProcedureExecution](UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) — допуск однієї процедури.
+- [UO.YokoSingleProcedurePerFile](UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) — послідовні процедури одного файлу.

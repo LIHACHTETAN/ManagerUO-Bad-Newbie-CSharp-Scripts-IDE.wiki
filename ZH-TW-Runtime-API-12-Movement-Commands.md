@@ -22,14 +22,6 @@
 禁止腳本透過 MoveOff 進一步移動。
 
 
-<a id="api-uo-fixwalk"></a>
-### [UO.FixWalk](ZH-TW-UO-Topic-movement#uofixwalk)
-
-[運動](ZH-TW-UO-Topic-movement)
-
-列印通知，表示 ClassicUO 不需要舊版機用戶端補丁 FixWalk。
-
-
 <a id="api-uo-getdirection"></a>
 ### [UO.GetDirection](ZH-TW-UO-Topic-movement#uogetdirection)
 

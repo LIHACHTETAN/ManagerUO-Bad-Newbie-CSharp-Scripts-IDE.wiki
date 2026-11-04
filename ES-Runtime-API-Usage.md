@@ -6,7 +6,6 @@
 
 - [UO.ActivateHandle](ES-UO-Topic-client-ui#uoactivatehandle)
 - [UO.Alarm](ES-UO-Topic-sound-visual-environment#uoalarm)
-- [UO.BoxHack](ES-UO-Topic-conversion-compatibility#uoboxhack)
 - [UO.CancelTarget](ES-UO-Topic-targeting#uocanceltarget)
 - [UO.Cast](ES-UO-Topic-magic#uocast-1)
 - [UO.ClientRequestObjectTarget](ES-UO-Topic-targeting#uoclientrequestobjecttarget)
@@ -37,3 +36,37 @@
 - [UO.X](ES-UO-Topic-world-geometry-Part-2#uox)
 - [UO.Y](ES-UO-Topic-world-geometry-Part-2#uoy)
 - [UO.Z](ES-UO-Topic-world-geometry-Part-2#uoz)
+<!-- GAMEPLAY-API -->
+
+## Estado de ejecución y ajustes del juego
+
+- [UO.AutoloadFile](ES-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) — selección del archivo de inicio.
+- [UO.BackNewbieAutoBuyDelay](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) — retraso de las compras automáticas.
+- [UO.BackNewbieAutoBuyEnabled](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) — compra automática.
+- [UO.BackNewbieAutoBuyLists](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuylists) — listas de reglas de compra.
+- [UO.BackNewbieAutoBuyRules](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules) — reglas de compra.
+- [UO.BackNewbieAutoCloseDoorDelayMs](ES-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) — retraso del cierre de puertas.
+- [UO.BackNewbieAutoCloseDoors](ES-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) — cierre de puertas detrás del jugador.
+- [UO.BackNewbieAutoLootBagSerial](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootbagserial) — bolsa de destino del botín.
+- [UO.BackNewbieAutoLootDelay](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) — retraso de recogida del botín.
+- [UO.BackNewbieAutoLootEnabled](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) — recogida automática del botín.
+- [UO.BackNewbieAutoLootFromGround](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootfromground) — recogida desde el suelo.
+- [UO.BackNewbieAutoLootLists](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootlists) — listas de reglas de botín.
+- [UO.BackNewbieAutoLootRange](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrange) — radio de recogida.
+- [UO.BackNewbieAutoLootRules](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules) — reglas de botín.
+- [UO.BackNewbieAutoNavigateAroundObstacles](ES-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) — evasión de obstáculos para Step.
+- [UO.BackNewbieAutoSellDelay](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselldelay) — retraso de las ventas automáticas.
+- [UO.BackNewbieAutoSellEnabled](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellenabled) — venta automática.
+- [UO.BackNewbieAutoSellLists](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselllists) — listas de reglas de venta.
+- [UO.BackNewbieAutoSellRules](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellrules) — reglas de venta.
+- [UO.BackNewbieObstacleLookAhead](ES-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) — comprobación anticipada de la ruta.
+- [UO.BackNewbieObstacleScanDistance](ES-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) — presupuesto lateral de desvío.
+- [UO.BackNewbieViewRange](ES-UO-Topic-gameplay-settings#uobacknewbieviewrange) — alcance de visibilidad solicitado.
+- [UO.IgnoreDistanceCheck](ES-UO-Topic-gameplay-settings#uoignoredistancecheck) — omisión del control local de distancia.
+- [UO.IgnoreStaminaCheck](ES-UO-Topic-gameplay-settings#uoignorestaminacheck) — omisión del umbral local de resistencia.
+- [UO.KeepGumpOpen](ES-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) — mantenimiento de una ventana de juego abierta.
+- [UO.YokoAutoloadFile](ES-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) — selección del archivo de inicio.
+- [UO.YokoCommandPrefix](ES-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) — prefijo de órdenes del chat.
+- [UO.YokoPauseScriptsOnDisconnect](ES-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) — pausa tras perder la conexión.
+- [UO.YokoSingleProcedureExecution](ES-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) — admisión de un solo procedimiento.
+- [UO.YokoSingleProcedurePerFile](ES-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) — ejecución secuencial de procedimientos de un archivo.

@@ -22,14 +22,6 @@
 MoveOff를 통한 스크립트의 추가 이동 허용을 비활성화합니다.
 
 
-<a id="api-uo-fixwalk"></a>
-### [UO.FixWalk](KO-UO-Topic-movement#uofixwalk)
-
-[이동](KO-UO-Topic-movement)
-
-레거시 네이티브 클라이언트 패치 FixWalk가 필요하지 않음 ClassicUO을 알리는 알림을 인쇄합니다.
-
-
 <a id="api-uo-getdirection"></a>
 ### [UO.GetDirection](KO-UO-Topic-movement#uogetdirection)
 

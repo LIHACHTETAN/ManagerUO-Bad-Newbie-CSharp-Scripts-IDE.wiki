@@ -22,14 +22,6 @@ Each team opens a card with C#-signatures, parameters and several independent ex
 Disables allowing further movement by the script via MoveOff.
 
 
-<a id="api-uo-fixwalk"></a>
-### [UO.FixWalk](EN-UO-Topic-movement#uofixwalk)
-
-[Movement](EN-UO-Topic-movement)
-
-Prints a notice that the legacy native client patch FixWalk is not required by ClassicUO.
-
-
 <a id="api-uo-getdirection"></a>
 ### [UO.GetDirection](EN-UO-Topic-movement#uogetdirection)
 

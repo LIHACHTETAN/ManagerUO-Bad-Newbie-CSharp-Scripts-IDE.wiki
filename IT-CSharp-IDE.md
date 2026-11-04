@@ -120,15 +120,21 @@ Un file in una sottocartella caricato esplicitamente conserva la voce Main esegu
 
 ## Due impostazioni indipendenti per le procedure
 
-Gli editor di profilo e insieme di script del Manager offrono due impostazioni indipendenti. **Non eseguire gli script contemporaneamente** rifiuta un avvio concorrente quando vale l’esclusione globale; non è una coda per file.
+Il gestore controlla le nuove richieste di procedure. true rifiuta l’ammissione mentre un’altra procedura è attiva, in pausa o in arresto; le esecuzioni già presenti non vengono terminate.
 
-**Una sola procedura denominata per file** è disattivata per impostazione predefinita. Se attivata, le procedure nominate indipendenti dello stesso file attendono la fine di quella corrente; gli altri file hanno code separate. L’esclusione globale può anche rifiutare l’avvio di un file o di una procedura. Main resta il controllore; normali chiamate a metodi C#, async e Task non cambiano.
+Le procedure gestite di un file usano una coda di ammissione annullabile. L’attesa non blocca il thread del gioco. Le normali chiamate dirette di metodi C# restano normali chiamate.
 
-Se il flusso logico possiede già il posto di questo file, un avvio nominato annidato segnala un conflitto esplicito di impostazione invece di attendere se stesso. Vale anche dopo await e Task.Run. Chiamare un normale metodo C#, avviare la procedura successiva tramite Main dopo la fine della procedura genitore oppure disattivare l’opzione. Stop richiede l’annullamento delle procedure attive e in attesa.
+L’impostazione appartiene all’esecuzione corrente dello script. Ogni nuovo avvio copia una volta i valori indipendenti del motore/chat, non il Profile grafico. Il setter dello script non cambia la GUI o gli altri script già avviati. Oggetti con nome, tipi, gruppi di equipaggiamento, elenchi Ignore e valori globali mantengono intenzionalmente il proprio ambito condiviso documentato.
 
-Esempio `.csx` completo. Attivare l’opzione per file per eseguire Healing e poi Weapon. Main mantiene le registrazioni fino al termine di entrambe le procedure. Ogni using var è nel blocco per mantenere il corretto ambito delle risorse in `.csx`.
+Un comando isolato della chat modifica il contesto persistente del motore. I comandi successivi leggono quel valore e le nuove esecuzioni lo copiano; quelle già attive mantengono i propri valori. L’automazione della chat ha un controller autonomo che continua dopo il ritorno del comando. L’automazione della GUI usa impostazioni separate.
+
+La casella grafica C# IDE controlla l’editor, non l’esecuzione del motore. L’autorizzazione esplicita del modulo di sessione in Manager è un controllo separato.
+
+Sostituire serial e nomi dimostrativi prima dell’esecuzione. Ogni blocco è un file `.csx` completo e autonomo, senza involucri nascosti.
 
 ~~~csharp
+UO.YokoSingleProcedureExecution(false);
+UO.YokoSingleProcedurePerFile(true);
 {
     using var healing = Callbacks.Register("Healing", async _ => { UO.Print("healing-start"); await WaitAsync(200); UO.Print("healing-end"); });
     using var weapon = Callbacks.Register("Weapon", _ => { UO.Print("weapon"); return System.Threading.Tasks.Task.CompletedTask; });
@@ -182,3 +188,14 @@ Wrapper esplicito per una chiamata indiretta al registratore; anche cleanup-indi
 <!-- /CSHARP-CANCELLATION-CLEANUP -->
 
 <!-- /CSHARP-RUNNING-AND-PROCEDURES -->
+<!-- EXECUTION-OWNERSHIP -->
+
+## Stato di esecuzione e impostazioni di gioco
+
+L’impostazione appartiene all’esecuzione corrente dello script. Ogni nuovo avvio copia una volta i valori indipendenti del motore/chat, non il Profile grafico. Il setter dello script non cambia la GUI o gli altri script già avviati. Oggetti con nome, tipi, gruppi di equipaggiamento, elenchi Ignore e valori globali mantengono intenzionalmente il proprio ambito condiviso documentato.
+
+Un comando isolato della chat modifica il contesto persistente del motore. I comandi successivi leggono quel valore e le nuove esecuzioni lo copiano; quelle già attive mantengono i propri valori. L’automazione della chat ha un controller autonomo che continua dopo il ritorno del comando. L’automazione della GUI usa impostazioni separate.
+
+La casella grafica C# IDE controlla l’editor, non l’esecuzione del motore. L’autorizzazione esplicita del modulo di sessione in Manager è un controllo separato.
+
+[Stato di esecuzione e impostazioni di gioco](IT-Script-Gameplay-Settings)

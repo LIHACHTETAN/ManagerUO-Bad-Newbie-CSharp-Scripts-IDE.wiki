@@ -49,7 +49,6 @@
 - [UO.BookSetPageText](RU-UO-Topic-books#uobooksetpagetext-1)
 - [UO.BookSetText](RU-UO-Topic-books#uobooksettext)
 - [UO.Bow](RU-UO-Topic-speech-chat#uobow)
-- [UO.BoxHack](RU-UO-Topic-conversion-compatibility#uoboxhack)
 - [UO.Buy](RU-UO-Topic-shops-vendors#uobuy)
 - [UO.CalcDir](RU-UO-Topic-movement#uocalcdir)
 - [UO.CallSub](RU-UO-Topic-scripts-runtime#uocallsub)
@@ -122,7 +121,7 @@
 - [UO.ConvertIntegerToFlags](RU-UO-Topic-world-geometry#uoconvertintegertoflags)
 - [UO.Count](RU-UO-Topic-search#uocount)
 - [UO.CountEx](RU-UO-Topic-search#uocountex)
-- [UO.CountGround](RU-UO-Topic-search#uocountground)
+- [UO.CountGround](RU-UO-Topic-search#uo-countground)
 - [UO.Date](RU-UO-Topic-scripts-runtime#uodate)
 - [UO.Dead](RU-UO-Topic-character#uodead)
 - [UO.DeleteFindList](RU-UO-Topic-search#uodeletefindlist)
@@ -188,8 +187,6 @@
 - [UO.FindTypesArrayEx](RU-UO-Topic-search-Part-2#uofindtypesarrayex)
 - [UO.FindVertical](RU-UO-Topic-search-Part-2#uofindvertical)
 - [UO.FireResist](RU-UO-Topic-character#uofireresist)
-- [UO.FixTalk](RU-UO-Topic-speech-chat#uofixtalk)
-- [UO.FixWalk](RU-UO-Topic-movement#uofixwalk)
 - [UO.Flying](RU-UO-Topic-character#uoflying)
 - [UO.Follow](RU-UO-Topic-movement#uofollow)
 - [UO.Followers](RU-UO-Topic-mobiles#uofollowers)
@@ -758,3 +755,37 @@
 - [UO.X](RU-UO-Topic-world-geometry-Part-2#uox)
 - [UO.Y](RU-UO-Topic-world-geometry-Part-2#uoy)
 - [UO.Z](RU-UO-Topic-world-geometry-Part-2#uoz)
+<!-- GAMEPLAY-API -->
+
+## Состояние выполнения и игровые настройки
+
+- [UO.AutoloadFile](RU-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) — выбор стартового файла.
+- [UO.BackNewbieAutoBuyDelay](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) — задержка автоматической покупки.
+- [UO.BackNewbieAutoBuyEnabled](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) — автоматическая покупка.
+- [UO.BackNewbieAutoBuyLists](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuylists) — списки правил покупки.
+- [UO.BackNewbieAutoBuyRules](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules) — правила покупки.
+- [UO.BackNewbieAutoCloseDoorDelayMs](RU-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) — задержка закрытия двери.
+- [UO.BackNewbieAutoCloseDoors](RU-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) — закрытие дверей позади игрока.
+- [UO.BackNewbieAutoLootBagSerial](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootbagserial) — сумка для добычи.
+- [UO.BackNewbieAutoLootDelay](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) — задержка сбора добычи.
+- [UO.BackNewbieAutoLootEnabled](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) — автоматический сбор добычи.
+- [UO.BackNewbieAutoLootFromGround](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootfromground) — сбор с земли.
+- [UO.BackNewbieAutoLootLists](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootlists) — списки правил добычи.
+- [UO.BackNewbieAutoLootRange](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrange) — радиус сбора добычи.
+- [UO.BackNewbieAutoLootRules](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules) — правила добычи.
+- [UO.BackNewbieAutoNavigateAroundObstacles](RU-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) — обход препятствий в командах Step.
+- [UO.BackNewbieAutoSellDelay](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselldelay) — задержка автоматической продажи.
+- [UO.BackNewbieAutoSellEnabled](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellenabled) — автоматическая продажа.
+- [UO.BackNewbieAutoSellLists](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselllists) — списки правил продажи.
+- [UO.BackNewbieAutoSellRules](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellrules) — правила продажи.
+- [UO.BackNewbieObstacleLookAhead](RU-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) — проверка маршрута вперёд.
+- [UO.BackNewbieObstacleScanDistance](RU-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) — боковой бюджет обхода.
+- [UO.BackNewbieViewRange](RU-UO-Topic-gameplay-settings#uobacknewbieviewrange) — запрошенная дальность видимости.
+- [UO.IgnoreDistanceCheck](RU-UO-Topic-gameplay-settings#uoignoredistancecheck) — пропуск локальной проверки расстояния.
+- [UO.IgnoreStaminaCheck](RU-UO-Topic-gameplay-settings#uoignorestaminacheck) — пропуск локального порога выносливости.
+- [UO.KeepGumpOpen](RU-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) — удержание игрового окна открытым.
+- [UO.YokoAutoloadFile](RU-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) — выбор стартового файла.
+- [UO.YokoCommandPrefix](RU-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) — префикс команд чата.
+- [UO.YokoPauseScriptsOnDisconnect](RU-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) — пауза после потери соединения.
+- [UO.YokoSingleProcedureExecution](RU-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) — допуск одной процедуры.
+- [UO.YokoSingleProcedurePerFile](RU-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) — последовательные процедуры одного файла.

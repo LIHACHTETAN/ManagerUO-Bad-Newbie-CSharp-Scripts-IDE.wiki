@@ -22,14 +22,6 @@
 MoveOff を介したスクリプトによるさらなる移動の許可を無効にします。
 
 
-<a id="api-uo-fixwalk"></a>
-### [UO.FixWalk](JA-UO-Topic-movement#uofixwalk)
-
-[移動](JA-UO-Topic-movement)
-
-従来のネイティブ クライアント パッチ FixWalk が ClassicUO に必要ないという通知を出力します。
-
-
 <a id="api-uo-getdirection"></a>
 ### [UO.GetDirection](JA-UO-Topic-movement#uogetdirection)
 

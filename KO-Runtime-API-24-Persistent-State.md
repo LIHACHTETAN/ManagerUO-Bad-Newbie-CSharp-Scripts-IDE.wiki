@@ -125,14 +125,6 @@ Alarm라는 단어를 로컬 syslog ClassicUO에 인쇄합니다. 스크립트�
 GameActions.EmoteAction을 통해 활 캐릭터의 동작을 보냅니다.
 
 
-<a id="api-uo-boxhack"></a>
-### [UO.BoxHack](KO-UO-Topic-conversion-compatibility#uoboxhack)
-
-[변환 및 호환성](KO-UO-Topic-conversion-compatibility)
-
-레거시 네이티브 클라이언트 패치 BoxHack가 필요하지 않음 ClassicUO을 알리는 알림을 인쇄합니다.
-
-
 <a id="api-uo-buy"></a>
 ### [UO.Buy](KO-UO-Topic-shops-vendors#uobuy)
 
@@ -362,14 +354,6 @@ A=0를 사용하여 기수 26의 EasyUO 리터럴 표기법을 디코딩합니�
 [Sound & Visual Environment](KO-UO-Topic-sound-visual-environment)
 
 클라이언트 날씨 필터를 활성화하거나 비활성화합니다.
-
-
-<a id="api-uo-fixtalk"></a>
-### [UO.FixTalk](KO-UO-Topic-speech-chat#uofixtalk)
-
-[스피치&채팅](KO-UO-Topic-speech-chat)
-
-레거시 네이티브 클라이언트 패치 FixTalk가 필요하지 않음 ClassicUO을 알리는 알림을 인쇄합니다.
 
 
 <a id="api-uo-flying"></a>
@@ -1487,3 +1471,14 @@ Grab에 대한 수신 컨테이너를 지웁니다.
 [진단 및 성찰](KO-UO-Topic-diagnostics-introspection)
 
 제품의 이름과 런타임 버전을 인쇄합니다.
+<!-- EXECUTION-OWNERSHIP -->
+
+## 실행 상태와 게임 설정
+
+이 설정은 현재 스크립트 실행에 속합니다. 새 실행은 독립된 엔진/채팅 기본값을 한 번 복사하며 GUI의 Profile을 읽지 않습니다. 스크립트 설정 메서드는 GUI나 이미 실행 중인 다른 스크립트를 변경하지 않습니다. 이름 있는 객체, 형식, 장비 세트, Ignore 목록과 전역 값은 문서에 명시된 공유 범위를 의도적으로 유지합니다.
+
+독립된 채팅 명령은 지속되는 엔진 컨텍스트를 변경합니다. 다음 명령은 그 값을 읽고 새 실행은 복사하지만, 이미 실행 중인 스크립트의 값은 유지됩니다. 채팅 자동화에는 명령이 반환된 뒤에도 작동하는 별도 컨트롤러가 있습니다. GUI 자동화는 별도 설정을 사용합니다.
+
+GUI의 C# IDE 체크 상자는 편집기만 제어하며 엔진 실행은 제어하지 않습니다. Manager의 명시적인 세션 모듈 권한은 별도 제어입니다.
+
+[실행 상태와 게임 설정](KO-Script-Gameplay-Settings)

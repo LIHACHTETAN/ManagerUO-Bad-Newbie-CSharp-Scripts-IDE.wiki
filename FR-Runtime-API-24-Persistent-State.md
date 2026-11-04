@@ -125,14 +125,6 @@ Spécifie le titre et l'auteur du livre modifiable ouvert.
 Envoie l'action du personnage à l'arc via GameActions.EmoteAction.
 
 
-<a id="api-uo-boxhack"></a>
-### [UO.BoxHack](FR-UO-Topic-conversion-compatibility#uoboxhack)
-
-[Conversion et compatibilité](FR-UO-Topic-conversion-compatibility)
-
-Imprime un avis indiquant que le correctif client natif existant BoxHack n'est pas requis par ClassicUO.
-
-
 <a id="api-uo-buy"></a>
 ### [UO.Buy](FR-UO-Topic-shops-vendors#uobuy)
 
@@ -362,14 +354,6 @@ Active ou désactive le filtre vocal du client.
 [Sound & Visual Environment](FR-UO-Topic-sound-visual-environment)
 
 Active ou désactive le filtre météo client.
-
-
-<a id="api-uo-fixtalk"></a>
-### [UO.FixTalk](FR-UO-Topic-speech-chat#uofixtalk)
-
-[Discours et discussion](FR-UO-Topic-speech-chat)
-
-Imprime un avis indiquant que le correctif client natif existant FixTalk n'est pas requis par ClassicUO.
 
 
 <a id="api-uo-flying"></a>
@@ -1487,3 +1471,14 @@ Demande l’application de la vertu.
 [Diagnostic & Introspection](FR-UO-Topic-diagnostics-introspection)
 
 Imprime le nom et la version d'exécution du produit.
+<!-- EXECUTION-OWNERSHIP -->
+
+## État d’exécution et paramètres de jeu
+
+Ce paramètre appartient à l’exécution actuelle du script. Un nouveau lancement copie une fois les valeurs indépendantes du moteur/chat, jamais le Profile graphique. Le setter d’un script ne modifie ni l’interface ni les autres scripts en cours. Les objets nommés, types, ensembles d’équipement, listes Ignore et valeurs globales gardent volontairement leur portée partagée documentée.
+
+Une commande isolée du chat modifie le contexte durable du moteur. Les commandes suivantes lisent cette valeur et les nouveaux lancements la copient ; les scripts déjà actifs conservent leurs valeurs. L’automatisation du chat possède son propre contrôleur, actif après le retour de la commande. L’automatisation graphique a des paramètres distincts.
+
+La case C# IDE graphique commande l’éditeur et non l’exécution du moteur. L’autorisation explicite du module d’une session dans Manager est un contrôle distinct.
+
+[État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings)

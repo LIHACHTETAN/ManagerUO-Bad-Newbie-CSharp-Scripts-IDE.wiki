@@ -49,7 +49,6 @@
 - [UO.BookSetPageText](JA-UO-Topic-books#uobooksetpagetext-1)
 - [UO.BookSetText](JA-UO-Topic-books#uobooksettext)
 - [UO.Bow](JA-UO-Topic-speech-chat#uobow)
-- [UO.BoxHack](JA-UO-Topic-conversion-compatibility#uoboxhack)
 - [UO.Buy](JA-UO-Topic-shops-vendors#uobuy)
 - [UO.CalcDir](JA-UO-Topic-movement#uocalcdir)
 - [UO.CallSub](JA-UO-Topic-scripts-runtime#uocallsub)
@@ -122,7 +121,7 @@
 - [UO.ConvertIntegerToFlags](JA-UO-Topic-world-geometry#uoconvertintegertoflags)
 - [UO.Count](JA-UO-Topic-search#uocount)
 - [UO.CountEx](JA-UO-Topic-search#uocountex)
-- [UO.CountGround](JA-UO-Topic-search#uocountground)
+- [UO.CountGround](JA-UO-Topic-search#uo-countground)
 - [UO.Date](JA-UO-Topic-scripts-runtime#uodate)
 - [UO.Dead](JA-UO-Topic-character#uodead)
 - [UO.DeleteFindList](JA-UO-Topic-search#uodeletefindlist)
@@ -188,8 +187,6 @@
 - [UO.FindTypesArrayEx](JA-UO-Topic-search-Part-2#uofindtypesarrayex)
 - [UO.FindVertical](JA-UO-Topic-search-Part-2#uofindvertical)
 - [UO.FireResist](JA-UO-Topic-character#uofireresist)
-- [UO.FixTalk](JA-UO-Topic-speech-chat#uofixtalk)
-- [UO.FixWalk](JA-UO-Topic-movement#uofixwalk)
 - [UO.Flying](JA-UO-Topic-character#uoflying)
 - [UO.Follow](JA-UO-Topic-movement#uofollow)
 - [UO.Followers](JA-UO-Topic-mobiles#uofollowers)
@@ -758,3 +755,37 @@
 - [UO.X](JA-UO-Topic-world-geometry-Part-2#uox)
 - [UO.Y](JA-UO-Topic-world-geometry-Part-2#uoy)
 - [UO.Z](JA-UO-Topic-world-geometry-Part-2#uoz)
+<!-- GAMEPLAY-API -->
+
+## 実行状態とゲーム設定
+
+- [UO.AutoloadFile](JA-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) — 起動ファイルの選択.
+- [UO.BackNewbieAutoBuyDelay](JA-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) — 自動購入の遅延.
+- [UO.BackNewbieAutoBuyEnabled](JA-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) — 自動購入.
+- [UO.BackNewbieAutoBuyLists](JA-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuylists) — 購入ルールのリスト.
+- [UO.BackNewbieAutoBuyRules](JA-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules) — 購入ルール.
+- [UO.BackNewbieAutoCloseDoorDelayMs](JA-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) — 扉を閉じるまでの遅延.
+- [UO.BackNewbieAutoCloseDoors](JA-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) — 通過後に扉を閉じる設定.
+- [UO.BackNewbieAutoLootBagSerial](JA-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootbagserial) — 戦利品の格納バッグ.
+- [UO.BackNewbieAutoLootDelay](JA-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) — 戦利品取得の遅延.
+- [UO.BackNewbieAutoLootEnabled](JA-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) — 戦利品の自動取得.
+- [UO.BackNewbieAutoLootFromGround](JA-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootfromground) — 地面からの取得.
+- [UO.BackNewbieAutoLootLists](JA-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootlists) — 戦利品ルールのリスト.
+- [UO.BackNewbieAutoLootRange](JA-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrange) — 取得半径.
+- [UO.BackNewbieAutoLootRules](JA-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules) — 戦利品ルール.
+- [UO.BackNewbieAutoNavigateAroundObstacles](JA-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) — Step コマンドの障害物回避.
+- [UO.BackNewbieAutoSellDelay](JA-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselldelay) — 自動売却の遅延.
+- [UO.BackNewbieAutoSellEnabled](JA-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellenabled) — 自動売却.
+- [UO.BackNewbieAutoSellLists](JA-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselllists) — 売却ルールのリスト.
+- [UO.BackNewbieAutoSellRules](JA-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellrules) — 売却ルール.
+- [UO.BackNewbieObstacleLookAhead](JA-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) — 経路の先読み.
+- [UO.BackNewbieObstacleScanDistance](JA-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) — 横方向の迂回範囲.
+- [UO.BackNewbieViewRange](JA-UO-Topic-gameplay-settings#uobacknewbieviewrange) — 要求する可視距離.
+- [UO.IgnoreDistanceCheck](JA-UO-Topic-gameplay-settings#uoignoredistancecheck) — ローカル距離確認の省略.
+- [UO.IgnoreStaminaCheck](JA-UO-Topic-gameplay-settings#uoignorestaminacheck) — ローカルスタミナ閾値の省略.
+- [UO.KeepGumpOpen](JA-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) — ゲームウィンドウの表示維持.
+- [UO.YokoAutoloadFile](JA-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) — 起動ファイルの選択.
+- [UO.YokoCommandPrefix](JA-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) — チャットコマンドの接頭辞.
+- [UO.YokoPauseScriptsOnDisconnect](JA-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) — 切断後の一時停止.
+- [UO.YokoSingleProcedureExecution](JA-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) — 単一プロシージャの受付.
+- [UO.YokoSingleProcedurePerFile](JA-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) — 同じファイルのプロシージャの直列実行.

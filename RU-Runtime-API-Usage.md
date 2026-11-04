@@ -6,7 +6,6 @@
 
 - [UO.ActivateHandle](RU-UO-Topic-client-ui#uoactivatehandle)
 - [UO.Alarm](RU-UO-Topic-sound-visual-environment#uoalarm)
-- [UO.BoxHack](RU-UO-Topic-conversion-compatibility#uoboxhack)
 - [UO.CancelTarget](RU-UO-Topic-targeting#uocanceltarget)
 - [UO.Cast](RU-UO-Topic-magic#uocast-1)
 - [UO.ClientRequestObjectTarget](RU-UO-Topic-targeting#uoclientrequestobjecttarget)
@@ -37,3 +36,37 @@
 - [UO.X](RU-UO-Topic-world-geometry-Part-2#uox)
 - [UO.Y](RU-UO-Topic-world-geometry-Part-2#uoy)
 - [UO.Z](RU-UO-Topic-world-geometry-Part-2#uoz)
+<!-- GAMEPLAY-API -->
+
+## Состояние выполнения и игровые настройки
+
+- [UO.AutoloadFile](RU-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) — выбор стартового файла.
+- [UO.BackNewbieAutoBuyDelay](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) — задержка автоматической покупки.
+- [UO.BackNewbieAutoBuyEnabled](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) — автоматическая покупка.
+- [UO.BackNewbieAutoBuyLists](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuylists) — списки правил покупки.
+- [UO.BackNewbieAutoBuyRules](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules) — правила покупки.
+- [UO.BackNewbieAutoCloseDoorDelayMs](RU-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) — задержка закрытия двери.
+- [UO.BackNewbieAutoCloseDoors](RU-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) — закрытие дверей позади игрока.
+- [UO.BackNewbieAutoLootBagSerial](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootbagserial) — сумка для добычи.
+- [UO.BackNewbieAutoLootDelay](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) — задержка сбора добычи.
+- [UO.BackNewbieAutoLootEnabled](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) — автоматический сбор добычи.
+- [UO.BackNewbieAutoLootFromGround](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootfromground) — сбор с земли.
+- [UO.BackNewbieAutoLootLists](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootlists) — списки правил добычи.
+- [UO.BackNewbieAutoLootRange](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrange) — радиус сбора добычи.
+- [UO.BackNewbieAutoLootRules](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules) — правила добычи.
+- [UO.BackNewbieAutoNavigateAroundObstacles](RU-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) — обход препятствий в командах Step.
+- [UO.BackNewbieAutoSellDelay](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselldelay) — задержка автоматической продажи.
+- [UO.BackNewbieAutoSellEnabled](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellenabled) — автоматическая продажа.
+- [UO.BackNewbieAutoSellLists](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselllists) — списки правил продажи.
+- [UO.BackNewbieAutoSellRules](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellrules) — правила продажи.
+- [UO.BackNewbieObstacleLookAhead](RU-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) — проверка маршрута вперёд.
+- [UO.BackNewbieObstacleScanDistance](RU-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) — боковой бюджет обхода.
+- [UO.BackNewbieViewRange](RU-UO-Topic-gameplay-settings#uobacknewbieviewrange) — запрошенная дальность видимости.
+- [UO.IgnoreDistanceCheck](RU-UO-Topic-gameplay-settings#uoignoredistancecheck) — пропуск локальной проверки расстояния.
+- [UO.IgnoreStaminaCheck](RU-UO-Topic-gameplay-settings#uoignorestaminacheck) — пропуск локального порога выносливости.
+- [UO.KeepGumpOpen](RU-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) — удержание игрового окна открытым.
+- [UO.YokoAutoloadFile](RU-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) — выбор стартового файла.
+- [UO.YokoCommandPrefix](RU-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) — префикс команд чата.
+- [UO.YokoPauseScriptsOnDisconnect](RU-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) — пауза после потери соединения.
+- [UO.YokoSingleProcedureExecution](RU-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) — допуск одной процедуры.
+- [UO.YokoSingleProcedurePerFile](RU-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) — последовательные процедуры одного файла.

@@ -13,7 +13,11 @@ La distanza è max(abs(targetX-startX), abs(targetY-startY)). Misura la destinaz
 
 Il limite copre MoveXY, NewMoveXY, MoveXYZ, PMove, Follow, GetPathArray/GetPathArray3D e gli spostamenti dalla mappa di Manager. I dati della mappa vengono caricati con o senza finestra di gioco. Serve una sessione attiva; muri e confini della mappa restano validi.
 
-La configurazione è condivisa dagli script e dalla mappa dello stesso profilo e salvata con lo stato API. Un nuovo profilo inizia da 2000; un altro script non azzera un valore scelto. UO.LimitMove(2000) ripristina il valore iniziale.
+L’impostazione appartiene all’esecuzione corrente dello script. Ogni nuovo avvio copia una volta i valori indipendenti del motore/chat, non il Profile grafico. Il setter dello script non cambia la GUI o gli altri script già avviati. Oggetti con nome, tipi, gruppi di equipaggiamento, elenchi Ignore e valori globali mantengono intenzionalmente il proprio ambito condiviso documentato.
+
+Un comando isolato della chat modifica il contesto persistente del motore. I comandi successivi leggono quel valore e le nuove esecuzioni lo copiano; quelle già attive mantengono i propri valori. L’automazione della chat ha un controller autonomo che continua dopo il ritorno del comando. L’automazione della GUI usa impostazioni separate.
+
+Vedere [stato di esecuzione e impostazioni di gioco](IT-Script-Gameplay-Settings).
 
 ## Esempi
 

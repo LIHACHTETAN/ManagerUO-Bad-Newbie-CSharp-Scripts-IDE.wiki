@@ -49,7 +49,6 @@
 - [UO.BookSetPageText](KO-UO-Topic-books#uobooksetpagetext-1)
 - [UO.BookSetText](KO-UO-Topic-books#uobooksettext)
 - [UO.Bow](KO-UO-Topic-speech-chat#uobow)
-- [UO.BoxHack](KO-UO-Topic-conversion-compatibility#uoboxhack)
 - [UO.Buy](KO-UO-Topic-shops-vendors#uobuy)
 - [UO.CalcDir](KO-UO-Topic-movement#uocalcdir)
 - [UO.CallSub](KO-UO-Topic-scripts-runtime#uocallsub)
@@ -122,7 +121,7 @@
 - [UO.ConvertIntegerToFlags](KO-UO-Topic-world-geometry#uoconvertintegertoflags)
 - [UO.Count](KO-UO-Topic-search#uocount)
 - [UO.CountEx](KO-UO-Topic-search#uocountex)
-- [UO.CountGround](KO-UO-Topic-search#uocountground)
+- [UO.CountGround](KO-UO-Topic-search#uo-countground)
 - [UO.Date](KO-UO-Topic-scripts-runtime#uodate)
 - [UO.Dead](KO-UO-Topic-character#uodead)
 - [UO.DeleteFindList](KO-UO-Topic-search#uodeletefindlist)
@@ -188,8 +187,6 @@
 - [UO.FindTypesArrayEx](KO-UO-Topic-search-Part-2#uofindtypesarrayex)
 - [UO.FindVertical](KO-UO-Topic-search-Part-2#uofindvertical)
 - [UO.FireResist](KO-UO-Topic-character#uofireresist)
-- [UO.FixTalk](KO-UO-Topic-speech-chat#uofixtalk)
-- [UO.FixWalk](KO-UO-Topic-movement#uofixwalk)
 - [UO.Flying](KO-UO-Topic-character#uoflying)
 - [UO.Follow](KO-UO-Topic-movement#uofollow)
 - [UO.Followers](KO-UO-Topic-mobiles#uofollowers)
@@ -758,3 +755,37 @@
 - [UO.X](KO-UO-Topic-world-geometry-Part-2#uox)
 - [UO.Y](KO-UO-Topic-world-geometry-Part-2#uoy)
 - [UO.Z](KO-UO-Topic-world-geometry-Part-2#uoz)
+<!-- GAMEPLAY-API -->
+
+## 실행 상태와 게임 설정
+
+- [UO.AutoloadFile](KO-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) — 시작 파일 선택.
+- [UO.BackNewbieAutoBuyDelay](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) — 자동 구매 지연.
+- [UO.BackNewbieAutoBuyEnabled](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) — 자동 구매.
+- [UO.BackNewbieAutoBuyLists](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuylists) — 구매 규칙 목록.
+- [UO.BackNewbieAutoBuyRules](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules) — 구매 규칙.
+- [UO.BackNewbieAutoCloseDoorDelayMs](KO-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) — 문 닫기 지연.
+- [UO.BackNewbieAutoCloseDoors](KO-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) — 지나간 문 자동 닫기.
+- [UO.BackNewbieAutoLootBagSerial](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootbagserial) — 전리품 대상 가방.
+- [UO.BackNewbieAutoLootDelay](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) — 전리품 획득 지연.
+- [UO.BackNewbieAutoLootEnabled](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) — 자동 전리품 획득.
+- [UO.BackNewbieAutoLootFromGround](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootfromground) — 바닥 물건 획득.
+- [UO.BackNewbieAutoLootLists](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootlists) — 전리품 규칙 목록.
+- [UO.BackNewbieAutoLootRange](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrange) — 획득 반경.
+- [UO.BackNewbieAutoLootRules](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules) — 전리품 규칙.
+- [UO.BackNewbieAutoNavigateAroundObstacles](KO-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) — Step 명령의 장애물 회피.
+- [UO.BackNewbieAutoSellDelay](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselldelay) — 자동 판매 지연.
+- [UO.BackNewbieAutoSellEnabled](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellenabled) — 자동 판매.
+- [UO.BackNewbieAutoSellLists](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselllists) — 판매 규칙 목록.
+- [UO.BackNewbieAutoSellRules](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellrules) — 판매 규칙.
+- [UO.BackNewbieObstacleLookAhead](KO-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) — 경로 앞부분 확인.
+- [UO.BackNewbieObstacleScanDistance](KO-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) — 측면 우회 범위.
+- [UO.BackNewbieViewRange](KO-UO-Topic-gameplay-settings#uobacknewbieviewrange) — 요청한 가시 거리.
+- [UO.IgnoreDistanceCheck](KO-UO-Topic-gameplay-settings#uoignoredistancecheck) — 로컬 거리 검사 건너뛰기.
+- [UO.IgnoreStaminaCheck](KO-UO-Topic-gameplay-settings#uoignorestaminacheck) — 로컬 기력 기준 건너뛰기.
+- [UO.KeepGumpOpen](KO-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) — 게임 창 열린 상태 유지.
+- [UO.YokoAutoloadFile](KO-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) — 시작 파일 선택.
+- [UO.YokoCommandPrefix](KO-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) — 채팅 명령 접두사.
+- [UO.YokoPauseScriptsOnDisconnect](KO-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) — 연결 끊김 후 일시 중지.
+- [UO.YokoSingleProcedureExecution](KO-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) — 단일 프로시저 시작 제한.
+- [UO.YokoSingleProcedurePerFile](KO-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) — 같은 파일의 프로시저 순차 실행.

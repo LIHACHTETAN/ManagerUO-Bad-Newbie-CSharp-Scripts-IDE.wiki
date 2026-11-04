@@ -34,3 +34,16 @@
 [Info / Hide / Mount / Global](EN-Information-and-Shared-Globals)
 
 [Command modes and offline IDE](EN-Command-Modes-and-Offline-IDE)
+<!-- EXECUTION-OWNERSHIP -->
+
+## Execution state and gameplay settings
+
+The setting belongs to this script execution. A new run copies the independent engine/chat defaults once, not the graphical Profile. A script setter changes neither the GUI nor other runs already executing. Named objects, types, equipment sets, Ignore lists and globals deliberately retain their documented shared scope.
+
+A standalone chat command changes the lasting engine context: later commands read that value and new runs copy it. Existing runs keep their own values. Chat automation has its own controller and keeps operating after the command returns; GUI automation uses separate settings.
+
+The graphical C# IDE checkbox controls the editor, not engine execution. Explicit session-module permission in Manager is a separate control.
+
+[Execution state and gameplay settings](EN-Script-Gameplay-Settings)
+
+[Manager: windows, journals and map](EN-Manager-Workspace-and-Journals)

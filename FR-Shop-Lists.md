@@ -1,55 +1,58 @@
-[Українська](Shop-Lists) · [Русский](RU-Shop-Lists) · [English](EN-Shop-Lists) · [Deutsch](DE-Shop-Lists) · [Français](FR-Shop-Lists) · [Italiano](IT-Shop-Lists) · [Español](ES-Shop-Lists) · [繁體中文](ZH-TW-Shop-Lists) · [日本語](JA-Shop-Lists) · [한국어](KO-Shop-Lists)
+# Achat et vente : propriétaires des règles et offres du marchand
 
-# Achat et vente : listes de règles et fenêtre du vendeur
+[Українська](Shop-Lists) · [English](EN-Shop-Lists) · [Русский](RU-Shop-Lists) · [Deutsch](DE-Shop-Lists) · [Français](FR-Shop-Lists) · [Italiano](IT-Shop-Lists) · [Español](ES-Shop-Lists) · [繁體中文](ZH-TW-Shop-Lists) · [日本語](JA-Shop-Lists) · [한국어](KO-Shop-Lists)
 
-[Accueil](FR-Home) · [Catalogues](FR-Reference-Catalogs) · [API par tâche](FR-UO-API-by-Topic)
+Ce paramètre appartient à l’exécution actuelle du script. Un nouveau lancement copie une fois les valeurs indépendantes du moteur/chat, jamais le Profile graphique. Le setter d’un script ne modifie ni l’interface ni les autres scripts en cours. Les objets nommés, types, ensembles d’équipement, listes Ignore et valeurs globales gardent volontairement leur portée partagée documentée.
 
-[UO.Buy](FR-UO-Topic-shops-vendors#uobuy) · [UO.Sell](FR-UO-Topic-shops-vendors#uosell) · [UO.AutoBuy](FR-UO-Topic-shops-vendors#uoautobuy) · [UO.AutoBuyEx](FR-UO-Topic-shops-vendors#uoautobuyex) · [UO.AutoSell](FR-UO-Topic-shops-vendors#uoautosell) · [UO.ClearShopList](FR-UO-Topic-shops-vendors#uoclearshoplist) · [UO.GetShopList](FR-UO-Topic-shops-vendors#uogetshoplist) · [UO.SendShopReply](FR-UO-Topic-shops-vendors#uosendshopreply)
+Une commande isolée du chat modifie le contexte durable du moteur. Les commandes suivantes lisent cette valeur et les nouveaux lancements la copient ; les scripts déjà actifs conservent leurs valeurs. L’automatisation du chat possède son propre contrôleur, actif après le retour de la commande. L’automatisation graphique a des paramètres distincts.
 
-## Qu’est-ce qu’une liste exactement ?
+Les règles de toutes les listes activées (`Enabled=true`) sont appliquées, quelle que soit la liste affichée par l’éditeur graphique. La liste `default` est conservée ; les références orphelines sont récupérées sous forme de listes désactivées.
 
-- **Listes nommées Bad Newbie** - vos ensembles de règles d'achat/vente dans les paramètres de votre profil. Dans la section acheter ou vendre, créez une liste, définissez un nom, ajoutez des articles et activez les listes souhaitées. Le nom de l'ensemble est choisi par l'utilisateur ; Il n’existe pas de catalogue général de titres pour tout le monde.
-- **Règles Buy/AutoBuy et Sell/AutoSell** - modifications apportées à la liste principale (par défaut). L'argument name de Buy/AutoBuyEx est un filtre pour le nom du produit, PAS le nom de la liste. Ces arguments ne peuvent pas sélectionner un ensemble nommé arbitrairement. Les nouvelles règles sont activées et enregistrées dans le profil.
-- **GetShopList** - lignes de la fenêtre du vendeur NPC déjà ouverte, et non une liste de vos règles enregistrées. S'il n'y a pas de fenêtre, le tableau est vide. ShopBuyRestock/Rstk est la couche 26 du vendeur, PAS une règle d'achat ni une fonction d'ouverture de magasin.
-- **AllPrice/MassPriceMove** — fixation du prix des biens d'un vendeur personnel. Il s'agit d'un scénario différent ; voir [UO.AllPrice](FR-UO-Topic-shops-vendors#uoallprice-1) et [UO.MassPriceMove](FR-UO-Topic-shops-vendors#uomasspricemove-1).
+Le contrôleur traite une véritable offre du vendeur reçue du serveur, applique les limites de quantité/prix et envoie la demande d’achat/vente. La lecture n’ouvre aucun commerce. Le délai est planifié après la demande ; ce n’est pas Wait et une échéance existante ne change pas. L’automatisme du script s’arrête à la fin de son exécution ou avec Stop. Gardez l’exécution active pendant les actions voulues ; un script qui configure seulement des règles puis se termine ne laisse aucun contrôleur en arrière-plan.
 
-## Procédure
+L’automatisme du script fonctionne pendant son exécution ; la fin ou Stop retire son contrôleur. Dans cet exemple, 5000 est une attente en millisecondes pendant laquelle vous ouvrez manuellement l’offre du PNJ voulu. Configurer une règle n’ouvre pas le commerce et ne confirme aucune transaction.
 
-1. Configurez la liste dans Bad Newbie ou ajoutez une règle à l'aide du script ci-dessous.
-2. Rendez-vous sur le vendeur NPC et ouvrez son achat/vente en utilisant la méthode disponible sur le serveur (menu contextuel ou vocal).
-3. Lorsqu'une offre est reçue, l'automatisation fait correspondre type, hue, la quantité, le prix et le nom avec les règles activées. Les équipes de personnalisation n’ouvrent pas le magasin et ne créent pas de produits elles-mêmes.
-4. Vérifiez le résultat en fonction des modifications apportées au contenu/or et aux messages du serveur. L'unité dans la commande setup ne constitue pas une confirmation de la transaction.
+Crée, remplace ou supprime une règle dans la liste default de cette exécution. Une nouvelle règle est activée, mais une liste désactivée ne l’est pas automatiquement. Le profil graphique ne change pas.
 
-## Paramètres de règle
+-1 ou 65535 accepte toute couleur ;0 signifie sans teinte. Utilisez 0…65534 pour une couleur précise.
 
-- type est graphic de biens 0..65535, PAS serial de choses. Le type négatif est rejeté ; 65535 voici un graphique spécifique, pas un masque « tout ».
-- couleur - hue ; -1 ou 65535 signifie n'importe quelle couleur. Pour une couleur précise, utilisez 0..65534.
-- quantité — nombre d'unités de produit ; le positif est limité à 65535. 0/negative supprime la règle de correspondance type+color de la liste principale et ne signifie PAS « tout acheter ». Buy/Sell sans quantité a la valeur 1.
-- maxPrice — prix maximum d'une unité à l'achat ; 0/négatif signifie aucune limite de prix. Pas le montant total de l'achat.
-- name — sous-chaîne facultative du nom du produit, insensible à la casse ; une chaîne vide ne filtre pas le nom. Ce n'est PAS le nom de l'annonce ou le serial du vendeur.
+Limite positive d’unités par offre, plafonnée à 65535. Zéro ou un nombre négatif supprime la règle, contrairement à Amount=0 du DTO typé. Ce n’est pas un stock cible du sac.
 
-Une règle répétée avec le même type et le même masque de couleur met à jour la règle existante. La quantité limite la sélection totale par cette règle dans une réponse de magasin ; il ne s’agit pas d’un ordre « d’amener le sac à dos jusqu’au reste de N ». Pour chaque position, la première règle activée correspondante est sélectionnée. Les règles qui se chevauchent n’additionnent pas les limites pour le même produit.
+Vide les règles d’achat/vente de ce propriétaire et désactive les deux automatismes. Les définitions de listes et règles de butin restent intactes. Une demande déjà envoyée au serveur n’est pas annulée.
 
-## Exemples
+Valeur initiale: Buy/Sell `color=-1`, `quantity=1`; Buy `maxPrice=0`, `name=""`.
 
-### Préparer l'achat d'un réactif avec un prix plafond
+C# utilise un tableau typé : la lecture renvoie une copie distincte, l’écriture remplace tout le tableau. Modifier uniquement l’objet renvoyé ne change pas l’automatisation. Le chat transmet du JSON avec des noms de champs en snake_case.
 
+Voir [état d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings).
 
+## Exemples autonomes
 
-0x0F7A est un exemple de graphiques Black Pearl standard ; vérifiez le type sur votre serveur. 20 — unités, 5 — prix par unité. Un nom vide n'applique pas de filtre de texte. Le script enregistre la règle et se termine ; L'automatisation client traite la prochaine offre du magasin.
+Remplacez les identifiants et noms de démonstration avant l’exécution. Chaque bloc est un fichier `.csx` autonome complet, sans enveloppe cachée.
 
-### Vendez un produit puis supprimez votre propre règle
+### règles d’achat
 
+```csharp
+UO.BackNewbieAutoBuyRules(Array.Empty<global::ClassicUO.CSharp.GameplayItemRule>());
+UO.BackNewbieAutoBuyLists(new[] { new global::ClassicUO.CSharp.GameplayRuleList { Id = "default", Name = "Default", Enabled = true } });
+UO.Buy(0x0E21, -1, 10, 4, "");
+UO.Wait(5000);
+```
 
+### règles de vente
 
-La règle s'applique à 0x0F51 de n'importe quelle couleur ; vendre jusqu'à 3 d'unités avec offre disponible. 15000 - exemple d'heure, pas de confirmation de transaction. La suppression d'une règle n'annule pas une vente déjà envoyée au serveur. L'exemple écrase une règle de correspondance existante ; ne l'utilisez pas sur la règle enregistrée souhaitée.
+```csharp
+UO.BackNewbieAutoSellRules(Array.Empty<global::ClassicUO.CSharp.GameplayItemRule>());
+UO.BackNewbieAutoSellLists(new[] { new global::ClassicUO.CSharp.GameplayRuleList { Id = "default", Name = "Default", Enabled = true } });
+UO.Sell(0x0F51, -1, 3);
+UO.Wait(5000);
+```
 
-### Lire l'assortiment actuel du magasin ouvert
+### UO.GetShopList
 
+```csharp
+foreach (string row in UO.GetShopList())
+    UO.Print(row);
+```
 
-
-Chaque ligne comporte des champs serial|graphic|hue|amount|price|name. serial - ID positions de la fenêtre courante, graphic/hue - caractéristiques du produit, montant - quantité disponible, prix - prix unitaire, nom - nom du texte. Il peut y avoir un séparateur dans le nom : ne considérez pas un nombre arbitraire de parties comme un nouveau format. Les données sont valides pour cette fenêtre ; GetShopList n'achète ni ne vend rien.
-
-ClearShopList efface les tableaux de règles d'achat et de vente et désactive les deux automatisations. Il s'agit d'une réinitialisation massive et non du démarrage inoffensif de chaque script. Pour supprimer une règle, passez quantité=0 au Buy/Sell correspondant.
-
-[Accueil](FR-Home) · [C#](FR-CSharp-Language-Manual) · [IDE](FR-CSharp-IDE) · [API](FR-Runtime-API-Alphabetical-Index) · [Exemples](FR-Examples-and-Recipes)
+[UO.AutoBuy](FR-UO-Topic-shops-vendors#uoautobuy) · [UO.AutoBuyEx](FR-UO-Topic-shops-vendors#uoautobuyex) · [UO.AutoSell](FR-UO-Topic-shops-vendors#uoautosell) · [UO.Buy](FR-UO-Topic-shops-vendors#uobuy) · [UO.Sell](FR-UO-Topic-shops-vendors#uosell) · [UO.ClearShopList](FR-UO-Topic-shops-vendors#uoclearshoplist) · [UO.GetShopList](FR-UO-Topic-shops-vendors#uogetshoplist) · [UO.SendShopReply](FR-UO-Topic-shops-vendors#uosendshopreply)
