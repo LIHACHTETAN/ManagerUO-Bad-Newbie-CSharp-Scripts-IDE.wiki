@@ -171,7 +171,7 @@ Liest den Statuszähler deines Charakters: maximales Gewicht in Steinen.
 
 [Skripte & Laufzeit](DE-UO-Topic-scripts-runtime)
 
-Liest die Skriptpauseneinstellung, wenn der Manager deaktiviert ist.
+Liest die Trennungs-Pausenrichtlinie des aktuellen C#-Ausführungseigentümers.
 
 
 <a id="api-uo-getstam"></a>
@@ -339,7 +339,7 @@ Aktiviert oder deaktiviert die automatische Wiederverbindung.
 
 [Skripte & Laufzeit](DE-UO-Topic-scripts-runtime)
 
-Ändert die Regel für Skripte, anzuhalten, wenn die Verbindung unterbrochen wird.
+Ändert die Trennungs-Pausenrichtlinie des aktuellen C#-Ausführungseigentümers.
 
 
 <a id="api-uo-stam"></a>

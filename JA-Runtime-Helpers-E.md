@@ -1038,7 +1038,7 @@ public int Stamina => Invoke(() => CurrentPlayer?.Stamina ?? 0);
 <a id="helper-eda7eea71c434f7f"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TargetLast`
 
-示された呼び出しと状態更新を実行します。
+サーバーのターゲットへの明示的なスクリプト応答は、有害・有益な犯罪行為の GUI 確認を開きません。サーバーの規則と有効なカーソルの検証は維持され、手動の GUI ターゲット選択には引き続き確認が適用されます。
 
 **引数:** `引数はありません。`
 
@@ -1616,7 +1616,7 @@ public int CountGround(InjectionValue type, InjectionValue color)
 **条件:** `index >= arguments.Length`.
 
 **呼び出し:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(index)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(index)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1648,8 +1648,8 @@ int[] ArrayArg(int index)
 **結果:** `InjectionValue.Unit`.
 
 **呼び出し:**
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](JA-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](JA-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosystemmessage): `SystemMessage(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1675,8 +1675,8 @@ case "addtojournal":
 **結果:** `InjectionValue.Unit`.
 
 **呼び出し:**
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](JA-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(arguments.Length > 0 ? Text(0) : "Alarm")`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](JA-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosystemmessage): `SystemMessage(arguments.Length > 0 ? Text(0) : "Alarm")`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1698,7 +1698,7 @@ case "alarm":
 **結果:** `InjectionValue.Unit`.
 
 **呼び出し:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.BookClearText`](JA-Runtime-Helpers-4#helper-4db928076a593dac): `bridge.BookClearText()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.BookClearText`](JA-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgebookcleartext): `bridge.BookClearText()`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1724,8 +1724,8 @@ case "bookcleartext":
 **結果:** `InjectionValue.Unit`.
 
 **呼び出し:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.DeleteSystemJournal`](JA-Runtime-Helpers-A#helper-a39e54070f27000e): `bridge.DeleteSystemJournal()`.
-- [`InjectionScript.Runtime.InjectionApiUO.SelectJournalEntry`](JA-Runtime-Helpers-F#helper-f235666fb4823fd4): `SelectJournalEntry(null)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.DeleteSystemJournal`](JA-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgedeletesystemjournal): `bridge.DeleteSystemJournal()`.
+- [`InjectionScript.Runtime.InjectionApiUO.SelectJournalEntry`](JA-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoselectjournalentry): `SelectJournalEntry(null)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1745,8 +1745,8 @@ case "clearsystemjournal": bridge.DeleteSystemJournal(); SelectJournalEntry(null
 **結果:** `InjectionValue.Unit`.
 
 **呼び出し:**
-- [`InjectionScript.Runtime.InjectionApiUO.Click`](JA-Runtime-Helpers-C#helper-c3c0e744ec0ddecc): `Click(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Click`](JA-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoclick): `Click(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1766,7 +1766,7 @@ case "clickonobject": Click(Arg(0)); return InjectionValue.Unit;
 **結果:** `new InjectionValue(bridge.IsOnline())`.
 
 **呼び出し:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsOnline`](JA-Runtime-Helpers-C#helper-c5014b34d35385e7): `bridge.IsOnline()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsOnline`](JA-Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgeisonline): `bridge.IsOnline()`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1786,7 +1786,7 @@ case "connected": return new InjectionValue(bridge.IsOnline());
 **結果:** `new InjectionValue(bridge.EnergyResistance)`.
 
 **呼び出し:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnergyResistance`](JA-Runtime-Helpers-E#helper-e183783d59183dc5): `bridge.EnergyResistance`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnergyResistance`](JA-Runtime-Helpers-E#classicuogamemanagersclassicuoinjectionapibridgeenergyresistance): `bridge.EnergyResistance`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1806,9 +1806,9 @@ case "energyresist": return new InjectionValue(bridge.EnergyResistance);
 **結果:** `new InjectionValue(bridge.FindAtCoord(Arg(0), Arg(1)))`.
 
 **呼び出し:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindAtCoord`](JA-Runtime-Helpers-4#helper-43e7c07e39ca820d): `bridge.FindAtCoord(Arg(0), Arg(1))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindAtCoord`](JA-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgefindatcoord): `bridge.FindAtCoord(Arg(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(1)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1847,7 +1847,7 @@ case "foundedparamid":
 **結果:** `new InjectionValue(bridge.GetAutoBuyDelay())`.
 
 **呼び出し:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetAutoBuyDelay`](JA-Runtime-Helpers-2#helper-2218d689dd4a99fb): `bridge.GetAutoBuyDelay()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetAutoBuyDelay`](JA-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgegetautobuydelay): `bridge.GetAutoBuyDelay()`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1869,9 +1869,9 @@ case "getautobuydelay":
 **結果:** `GumpLinesResult(bridge.GetGumpButtonsDescription(Arg(0)))`.
 
 **呼び出し:**
-- [`InjectionScript.Runtime.InjectionApiUO.GumpLinesResult`](JA-Runtime-Helpers-0#helper-0ffacfc2b4f045e4): `GumpLinesResult(bridge.GetGumpButtonsDescription(Arg(0)))`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpButtonsDescription`](JA-Runtime-Helpers-3#helper-352001114b04db6b): `bridge.GetGumpButtonsDescription(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GumpLinesResult`](JA-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuogumplinesresult): `GumpLinesResult(bridge.GetGumpButtonsDescription(Arg(0)))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpButtonsDescription`](JA-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgegetgumpbuttonsdescription): `bridge.GetGumpButtonsDescription(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1891,9 +1891,9 @@ case "getgumpbuttonsdescription": return GumpLinesResult(bridge.GetGumpButtonsDe
 **結果:** `GumpLinesResult(bridge.GetGumpShortLines(Arg(0)))`.
 
 **呼び出し:**
-- [`InjectionScript.Runtime.InjectionApiUO.GumpLinesResult`](JA-Runtime-Helpers-0#helper-0ffacfc2b4f045e4): `GumpLinesResult(bridge.GetGumpShortLines(Arg(0)))`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpShortLines`](JA-Runtime-Helpers-C#helper-c945c64a1da5990f): `bridge.GetGumpShortLines(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GumpLinesResult`](JA-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuogumplinesresult): `GumpLinesResult(bridge.GetGumpShortLines(Arg(0)))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpShortLines`](JA-Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgegetgumpshortlines): `bridge.GetGumpShortLines(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1913,9 +1913,9 @@ case "getgumpshortlines": return GumpLinesResult(bridge.GetGumpShortLines(Arg(0)
 **結果:** `StringArray(bridge.GetGumpTextLines(Arg(0)))`.
 
 **呼び出し:**
-- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](JA-Runtime-Helpers-D#helper-da043bae27ec249f): `StringArray(bridge.GetGumpTextLines(Arg(0)))`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpTextLines`](JA-Runtime-Helpers-B#helper-be77d177108fe6c2): `bridge.GetGumpTextLines(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](JA-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuostringarray): `StringArray(bridge.GetGumpTextLines(Arg(0)))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetGumpTextLines`](JA-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetgumptextlines): `bridge.GetGumpTextLines(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1935,13 +1935,13 @@ case "getgumptextlines": return StringArray(bridge.GetGumpTextLines(Arg(0)));
 **結果:** `FindPortableTiles(Arg(0), Arg(1), Arg(2), Arg(3), Arg(4), ArrayArg(5), false)`.
 
 **呼び出し:**
-- [`InjectionScript.Runtime.InjectionApiUO.FindPortableTiles`](JA-Runtime-Helpers-F#helper-fdd414f5fdb81c43): `FindPortableTiles(Arg(0), Arg(1), Arg(2), Arg(3), Arg(4), ArrayArg(5), false)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(2)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(3)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(4)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::ArrayArg`](JA-Runtime-Helpers-E#helper-e16b7932322fcc42): `ArrayArg(5)`.
+- [`InjectionScript.Runtime.InjectionApiUO.FindPortableTiles`](JA-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuofindportabletiles): `FindPortableTiles(Arg(0), Arg(1), Arg(2), Arg(3), Arg(4), ArrayArg(5), false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(2)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(3)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(4)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::ArrayArg`](JA-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarrayarg): `ArrayArg(5)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1963,8 +1963,8 @@ case "getlandtilesarrayex":
 **結果:** `new InjectionValue(bridge.GetNotoriety(Arg(0)))`.
 
 **呼び出し:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetNotoriety`](JA-Runtime-Helpers-2#helper-21db4f1b9aa0cfa5): `bridge.GetNotoriety(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetNotoriety`](JA-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgegetnotoriety): `bridge.GetNotoriety(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1984,8 +1984,8 @@ case "getnotoriety": return new InjectionValue(bridge.GetNotoriety(Arg(0)));
 **結果:** `new InjectionValue(bridge.GetPrice(Arg(0)))`.
 
 **呼び出し:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetPrice`](JA-Runtime-Helpers-E#helper-e858867fe568fe87): `bridge.GetPrice(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetPrice`](JA-Runtime-Helpers-E#classicuogamemanagersclassicuoinjectionapibridgegetprice): `bridge.GetPrice(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2007,8 +2007,8 @@ case "getprice":
 **結果:** `new InjectionValue(bridge.GetSkillLockState(Text(0)))`.
 
 **呼び出し:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetSkillLockState`](JA-Runtime-Helpers-B#helper-b47b0bdf8849fe10): `bridge.GetSkillLockState(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetSkillLockState`](JA-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetskilllockstate): `bridge.GetSkillLockState(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2030,13 +2030,13 @@ case "getskilllockstate": return new InjectionValue(bridge.GetSkillLockState(Tex
 **結果:** `[]`.
 
 **呼び出し:**
-- [`InjectionScript.Runtime.InjectionApiUO.FindPortableTiles`](JA-Runtime-Helpers-F#helper-fdd414f5fdb81c43): `FindPortableTiles(Arg(0), Arg(1), Arg(2), Arg(3), Arg(4), new[] { Arg(5) }, true)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(2)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(3)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(4)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(5)`.
+- [`InjectionScript.Runtime.InjectionApiUO.FindPortableTiles`](JA-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuofindportabletiles): `FindPortableTiles(Arg(0), Arg(1), Arg(2), Arg(3), Arg(4), new[] { Arg(5) }, true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(2)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(3)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(4)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(5)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2058,7 +2058,7 @@ case "getstatictilesarray":
 **結果:** `new InjectionValue(bridge.Intelligence)`.
 
 **呼び出し:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Intelligence`](JA-Runtime-Helpers-0#helper-0a24187e0c144474): `bridge.Intelligence`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Intelligence`](JA-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgeintelligence): `bridge.Intelligence`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2078,9 +2078,9 @@ case "int": return new InjectionValue(bridge.Intelligence);
 **結果:** `new InjectionValue(bridge.Hidden(Arg(0, bridge.Self)))`.
 
 **呼び出し:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Hidden`](JA-Runtime-Helpers-4#helper-4279efbf302dcf28): `bridge.Hidden(Arg(0, bridge.Self))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0, bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Hidden`](JA-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgehidden): `bridge.Hidden(Arg(0, bridge.Self))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0, bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2102,7 +2102,7 @@ case "ishidden": return new InjectionValue(bridge.Hidden(Arg(0, bridge.Self)));
 **条件:** `arguments.Length > 0`.
 
 **呼び出し:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2122,7 +2122,7 @@ case "losoptions": if (arguments.Length > 0) state.LosOptions = Arg(0); return n
 **結果:** `new InjectionValue(bridge.GetLastObject())`.
 
 **呼び出し:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLastObject`](JA-Runtime-Helpers-9#helper-90260f15826fa88b): `bridge.GetLastObject()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLastObject`](JA-Runtime-Helpers-9#classicuogamemanagersclassicuoinjectionapibridgegetlastobject): `bridge.GetLastObject()`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2142,7 +2142,7 @@ case "lastobject": return new InjectionValue(bridge.GetLastObject());
 **結果:** `new InjectionValue(GetFoundedTextIndex())`.
 
 **呼び出し:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetFoundedTextIndex`](JA-Runtime-Helpers-7#helper-79dc02fd3f22786f): `GetFoundedTextIndex()`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetFoundedTextIndex`](JA-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuogetfoundedtextindex): `GetFoundedTextIndex()`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2162,8 +2162,8 @@ case "lineindex": return new InjectionValue(GetFoundedTextIndex());
 **結果:** `new InjectionValue(bridge.GetMaxHP(bridge.Self))`.
 
 **呼び出し:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMaxHP`](JA-Runtime-Helpers-D#helper-d074ec26f30ffa73): `bridge.GetMaxHP(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMaxHP`](JA-Runtime-Helpers-D#classicuogamemanagersclassicuoinjectionapibridgegetmaxhp): `bridge.GetMaxHP(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2183,8 +2183,8 @@ case "maxlife": return new InjectionValue(bridge.GetMaxHP(bridge.Self));
 **結果:** `InjectionValue.Unit`.
 
 **呼び出し:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PauseResumeScript`](JA-Runtime-Helpers-E#helper-eb45b6d1694177c2): `bridge.PauseResumeScript(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PauseResumeScript`](JA-Runtime-Helpers-E#classicuogamemanagersclassicuoinjectionapibridgepauseresumescript): `bridge.PauseResumeScript(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2204,7 +2204,7 @@ case "pauseresumescript": bridge.PauseResumeScript(Arg(0)); return InjectionValu
 **結果:** `new InjectionValue(bridge.Followers)`.
 
 **呼び出し:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Followers`](JA-Runtime-Helpers-E#helper-ed45f403e8e17b24): `bridge.Followers`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Followers`](JA-Runtime-Helpers-E#classicuogamemanagersclassicuoinjectionapibridgefollowers): `bridge.Followers`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2224,8 +2224,8 @@ case "petscurrent": return new InjectionValue(bridge.Followers);
 **結果:** `InjectionValue.Unit`.
 
 **呼び出し:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoSellDelay`](JA-Runtime-Helpers-3#helper-37b931df20630f69): `bridge.SetAutoSellDelay(state.AutoSellDelay)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoSellDelay`](JA-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgesetautoselldelay): `bridge.SetAutoSellDelay(state.AutoSellDelay)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2253,10 +2253,10 @@ case "setautoselldelay":
 **条件:** `arguments.Length > 1`.
 
 **呼び出し:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetJournalLine`](JA-Runtime-Helpers-8#helper-8b45c5b28accf6aa): `bridge.SetJournalLine(Arg(0), Text(1))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(1)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetJournalLine`](JA-Runtime-Helpers-5#helper-58d3c68d5de2b9af): `bridge.SetJournalLine(Arg(0))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetJournalLine`](JA-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgesetjournalline): `bridge.SetJournalLine(Arg(0), Text(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(1)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetJournalLine`](JA-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgesetjournalline): `bridge.SetJournalLine(Arg(0))`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2282,7 +2282,7 @@ case "setjournalline":
 **結果:** `InjectionValue.Unit`.
 
 **呼び出し:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StopBoat`](JA-Runtime-Helpers-3#helper-37051420ade6521c): `bridge.StopBoat()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StopBoat`](JA-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgestopboat): `bridge.StopBoat()`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2302,8 +2302,8 @@ case "stopboat": bridge.StopBoat(); return InjectionValue.Unit;
 **結果:** `InjectionValue.Unit`.
 
 **呼び出し:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](JA-Runtime-Helpers-7#helper-712e0fa86f80746d): `bridge.UseObject(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](JA-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgeuseobject): `bridge.UseObject(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2323,7 +2323,7 @@ case "useotherpaperdollscroll": bridge.UseObject(Arg(0)); return InjectionValue.
 **結果:** `WaitJournalLine(arguments, true)`.
 
 **呼び出し:**
-- [`InjectionScript.Runtime.InjectionApiUO.WaitJournalLine`](JA-Runtime-Helpers-A#helper-ac3cd057f080e6dd): `WaitJournalLine(arguments, true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.WaitJournalLine`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuowaitjournalline): `WaitJournalLine(arguments, true)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2539,7 +2539,7 @@ private InjectionValue ExecuteLegacyManualAlias(string name, params InjectionVal
 **ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2889`.
 
 **呼び出し:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Dismount`](JA-Runtime-Helpers-2#helper-25c0883e925315b4): `bridge.Dismount()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Dismount`](JA-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgedismount): `bridge.Dismount()`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2559,7 +2559,7 @@ case "dismount": bridge.Dismount(); break;
 **結果:** `ExecuteEmptyContainer(arguments)`.
 
 **呼び出し:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteEmptyContainer`](JA-Runtime-Helpers-2#helper-2dc73ae83515b4f2): `ExecuteEmptyContainer(arguments)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteEmptyContainer`](JA-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoexecuteemptycontainer): `ExecuteEmptyContainer(arguments)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2577,8 +2577,8 @@ case "emptycontainer": return ExecuteEmptyContainer(arguments);
 **ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2953`.
 
 **呼び出し:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](JA-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetSpeechFilter`](JA-Runtime-Helpers-8#helper-86f8746f23acdc2f): `bridge.SetSpeechFilter(state.SpeechFilter)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](JA-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliasarg): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetSpeechFilter`](JA-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgesetspeechfilter): `bridge.SetSpeechFilter(state.SpeechFilter)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -3146,11 +3146,11 @@ private static HashSet<int> ReadEquipmentGroup(InjectionValue value, bool allowE
 **条件:** `!metadata.NativeSubrutineExists(name, 1)`.
 
 **呼び出し:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](JA-Runtime-Helpers-1#helper-1127a889e367028d): `AddInteger(() => getter(bridge.Self), names)`.
-- [`InjectionScript.Runtime.Metadata.NativeSubrutineExists`](JA-Runtime-Helpers-D#helper-d277bd32545f6cd4): `metadata.NativeSubrutineExists(name, 1)`.
-- [`InjectionScript.Runtime.Metadata.Add`](JA-Runtime-Helpers-9#helper-9e27344c28b77f5b): `metadata.Add(new NativeSubrutineDefinition(name, (Func<InjectionValue, int>)(value => getter(GetObject(value)))))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](JA-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger): `AddInteger(() => getter(bridge.Self), names)`.
+- [`InjectionScript.Runtime.Metadata.NativeSubrutineExists`](JA-Runtime-Helpers-D#injectionscriptruntimemetadatanativesubrutineexists): `metadata.NativeSubrutineExists(name, 1)`.
+- [`InjectionScript.Runtime.Metadata.Add`](JA-Runtime-Helpers-9#injectionscriptruntimemetadataadd): `metadata.Add(new NativeSubrutineDefinition(name, (Func<InjectionValue, int>)(value => getter(GetObject(value)))))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(value)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -3508,7 +3508,7 @@ public int Waiting() => bridge.GetWaitTargetQueue().Length > 0 ? 1 : 0;
 **呼び出し:** `CompactAttackNearest`.
 
 **呼び出し:**
-- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](JA-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuocompactattacknearest): `CompactAttackNearest(values)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -3532,12 +3532,12 @@ values => new InjectionValue(CompactAttackNearest(values))
 **結果:** ``.
 
 **呼び出し:**
-- [`InjectionScript.Runtime.FollowStopCondition.Parse`](JA-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[2])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[3])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](JA-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[4])`.
+- [`InjectionScript.Runtime.FollowStopCondition.Parse`](JA-Runtime-Helpers-8#injectionscriptruntimefollowstopconditionparse): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[2])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[3])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](JA-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotoboolean): `ToBoolean(values[4])`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -3571,8 +3571,8 @@ values =>
 **結果:** `bridge.GetDir(bridge.Self)`.
 
 **呼び出し:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](JA-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](JA-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetdir): `bridge.GetDir(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -3592,7 +3592,7 @@ values =>
 **結果:** `bridge.FireResistance`.
 
 **呼び出し:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FireResistance`](JA-Runtime-Helpers-5#helper-5f7dd6e1f7fb49cb): `bridge.FireResistance`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FireResistance`](JA-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgefireresistance): `bridge.FireResistance`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -3612,7 +3612,7 @@ values =>
 **結果:** `bridge.PoisonResistance`.
 
 **呼び出し:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PoisonResistance`](JA-Runtime-Helpers-C#helper-c53f0f7e6b12691c): `bridge.PoisonResistance`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PoisonResistance`](JA-Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgepoisonresistance): `bridge.PoisonResistance`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -3638,7 +3638,7 @@ values =>
 **呼び出し:** `bridge.Flying`.
 
 **呼び出し:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Flying`](JA-Runtime-Helpers-E#helper-eb9172be848e2db4): `bridge.Flying(serial)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Flying`](JA-Runtime-Helpers-E#classicuogamemanagersclassicuoinjectionapibridgeflying): `bridge.Flying(serial)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -3664,7 +3664,7 @@ serial => bridge.Flying(serial)
 **呼び出し:** `CompactLaunch`.
 
 **呼び出し:**
-- [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](JA-Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](JA-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocompactlaunch): `CompactLaunch(values)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -3690,7 +3690,7 @@ values => new InjectionValue(CompactLaunch(values))
 **呼び出し:** `CompactUseType`.
 
 **呼び出し:**
-- [`InjectionScript.Runtime.InjectionApiUO.CompactUseType`](JA-Runtime-Helpers-F#helper-fe13ff5d3dc984d4): `CompactUseType(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CompactUseType`](JA-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactusetype): `CompactUseType(values)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 

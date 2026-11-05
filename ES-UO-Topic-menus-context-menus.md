@@ -189,9 +189,9 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ES-Runtime-Helpers-B#helper-b5a1aaeac4db1917).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AddMenuHook`](ES-Runtime-Helpers-6#helper-62800ff204dc86e1): `bridge.AddMenuHook(arguments[0].ToString(), arguments[1].ToString(), true)`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](ES-Runtime-Helpers-6#helper-62aab63838058ca3): `arguments[0].ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ES-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AddMenuHook`](ES-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgeaddmenuhook): `bridge.AddMenuHook(arguments[0].ToString(), arguments[1].ToString(), true)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `arguments[0].ToString()`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -329,8 +329,8 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-5#helper-5d0fb477b04eb64e).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearMenuHooks`](ES-Runtime-Helpers-4#helper-4093f957f4a9f620): `bridge.ClearMenuHooks()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearMenuHooks`](ES-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeclearmenuhooks): `bridge.ClearMenuHooks()`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -464,8 +464,8 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ES-Runtime-Helpers-6#helper-6b8a413e6e01e9de).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearMenuHooks`](ES-Runtime-Helpers-4#helper-4093f957f4a9f620): `bridge.ClearMenuHooks()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearMenuHooks`](ES-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeclearmenuhooks): `bridge.ClearMenuHooks()`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -599,8 +599,8 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-F#helper-fcfa5ca733504de5).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearContextMenu`](ES-Runtime-Helpers-1#helper-1fe5ea627519f4a1): `bridge.ClearContextMenu()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearContextMenu`](ES-Runtime-Helpers-1#classicuogamemanagersclassicuoinjectionapibridgeclearcontextmenu): `bridge.ClearContextMenu()`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -737,8 +737,8 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-2#helper-2101e20177ad39a6).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseMenu`](ES-Runtime-Helpers-7#helper-75da68b15225de74): `bridge.CloseMenu()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseMenu`](ES-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgeclosemenu): `bridge.CloseMenu()`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -871,9 +871,9 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-B#helper-b4d790a925d5619c).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ReplyServerPrompt`](ES-Runtime-Helpers-F#helper-fa1dd6bd15c9fbeb): `bridge.ReplyServerPrompt(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ES-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-3).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ReplyServerPrompt`](ES-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgereplyserverprompt): `bridge.ReplyServerPrompt(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -1008,9 +1008,9 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-C#helper-c42afa26aa1b7747).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ReplyServerPrompt`](ES-Runtime-Helpers-F#helper-fa1dd6bd15c9fbeb): `bridge.ReplyServerPrompt(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ES-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ReplyServerPrompt`](ES-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgereplyserverprompt): `bridge.ReplyServerPrompt(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -1160,9 +1160,9 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `dynamic` / `Any`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-5#helper-5b1e5fe065df28d0).
-- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](ES-Runtime-Helpers-D#helper-da043bae27ec249f): `StringArray(bridge.GetContextMenu())`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetContextMenu`](ES-Runtime-Helpers-5#helper-5aa8284336e1c877): `bridge.GetContextMenu()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-8).
+- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](ES-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuostringarray): `StringArray(bridge.GetContextMenu())`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetContextMenu`](ES-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgegetcontextmenu): `bridge.GetContextMenu()`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -1313,9 +1313,9 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `dynamic` / `Any`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-D#helper-d43a5d5e58f4574b).
-- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](ES-Runtime-Helpers-D#helper-da043bae27ec249f): `StringArray(bridge.GetLastMenuItems())`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLastMenuItems`](ES-Runtime-Helpers-E#helper-e9ab1447f350d576): `bridge.GetLastMenuItems()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-6).
+- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](ES-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuostringarray): `StringArray(bridge.GetLastMenuItems())`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLastMenuItems`](ES-Runtime-Helpers-E#classicuogamemanagersclassicuoinjectionapibridgegetlastmenuitems): `bridge.GetLastMenuItems()`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -1466,10 +1466,10 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `dynamic` / `Any`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-6#helper-6d2cfed2c462cfe9).
-- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](ES-Runtime-Helpers-D#helper-da043bae27ec249f): `StringArray(bridge.GetMenuItems(Text(0), false))`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMenuItems`](ES-Runtime-Helpers-0#helper-007451697e3063b0): `bridge.GetMenuItems(Text(0), false)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ES-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-9).
+- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](ES-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuostringarray): `StringArray(bridge.GetMenuItems(Text(0), false))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMenuItems`](ES-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgegetmenuitems): `bridge.GetMenuItems(Text(0), false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -1620,10 +1620,10 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `dynamic` / `Any`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-F#helper-fba3d54c9d334e2a).
-- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](ES-Runtime-Helpers-D#helper-da043bae27ec249f): `StringArray(bridge.GetMenuItems(Text(0), true))`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMenuItems`](ES-Runtime-Helpers-0#helper-007451697e3063b0): `bridge.GetMenuItems(Text(0), true)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ES-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-8).
+- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](ES-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuostringarray): `StringArray(bridge.GetMenuItems(Text(0), true))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMenuItems`](ES-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgegetmenuitems): `bridge.GetMenuItems(Text(0), true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -1761,8 +1761,8 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `dynamic` / `Any`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-0#helper-0f0f8a149464c280).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MenuHookPresent`](ES-Runtime-Helpers-5#helper-5cac47b67425f76b): `bridge.MenuHookPresent()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-21).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MenuHookPresent`](ES-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgemenuhookpresent): `bridge.MenuHookPresent()`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -1905,8 +1905,8 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `dynamic` / `Any`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-D#helper-d6f4fb62dbe5bb03).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MenuPresent`](ES-Runtime-Helpers-0#helper-076caedfd3dc2711): `bridge.MenuPresent()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-11).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MenuPresent`](ES-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgemenupresent): `bridge.MenuPresent()`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -1945,7 +1945,7 @@ void - sin valor. Llame en una línea separada; la finalización no confirma la 
 <a name="uo-requestcontextmenu-comportamiento"></a>
 ### Comportamiento
 
-- Llamadas de puente GameActions.OpenPopupMenu. La respuesta se guarda por separado y se lee GetContextMenu; El comando no selecciona la barra de menú.
+- Una solicitud explícita del script no requiere Mayús e ignora la preferencia de interfaz HoldShiftForContext. Lea la respuesta por separado con GetContextMenu; no se selecciona ninguna opción. Los clics normales de la interfaz mantienen su comprobación de Mayús.
 - Bridge envía la solicitud en la transmisión del juego. Se aplican las reglas del servidor; No hay espera de confirmación incorporada.
 
 <a name="uo-requestcontextmenu-scripts-independientes-de-c"></a>
@@ -1987,7 +1987,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 
 **Parámetros y flujo de ejecución:**
 
-- Llamadas de puente GameActions.OpenPopupMenu. La respuesta se guarda por separado y se lee GetContextMenu; El comando no selecciona la barra de menú.
+- Una solicitud explícita del script no requiere Mayús e ignora la preferencia de interfaz HoldShiftForContext. Lea la respuesta por separado con GetContextMenu; no se selecciona ninguna opción. Los clics normales de la interfaz mantienen su comprobación de Mayús.
 
 ```csharp
 return  RunScenario();
@@ -2062,9 +2062,9 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-6#helper-64030c7faa9d8334).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestContextMenu`](ES-Runtime-Helpers-D#helper-d8aa8bddee0bd98d): `bridge.RequestContextMenu(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ES-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-14).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestContextMenu`](ES-Runtime-Helpers-D#classicuogamemanagersclassicuoinjectionapibridgerequestcontextmenu): `bridge.RequestContextMenu(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ES-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -2201,9 +2201,9 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-7#helper-74c7c5f8331e76b1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetContextMenuHook`](ES-Runtime-Helpers-2#helper-2cf5f101752a3007): `bridge.SetContextMenuHook(Arg(0), Arg(1))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ES-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-19).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetContextMenuHook`](ES-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgesetcontextmenuhook): `bridge.SetContextMenuHook(Arg(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ES-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -2349,9 +2349,9 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-C#helper-ca2bf5c629352996).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitMenu`](ES-Runtime-Helpers-4#helper-4f492f6405e8fa07): `bridge.WaitMenu(arguments.Select(value => value.ToString()).ToArray())`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](ES-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-19).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitMenu`](ES-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgewaitmenu): `bridge.WaitMenu(arguments.Select(value => value.ToString()).ToArray())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `value.ToString()`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -2367,7 +2367,7 @@ case "waitmenu": bridge.WaitMenu(arguments.Select(value => value.ToString()).ToA
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.WaitMenu`](ES-Runtime-Helpers-1#helper-1dd638591e5553ef).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitMenu`](ES-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuowaitmenu).
 
 Código interno de implementación; no es un script independiente.
 
@@ -2385,7 +2385,7 @@ public void WaitMenu(string prompt, string choice)
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.WaitMenu`](ES-Runtime-Helpers-2#helper-20cd9b71fe8a3996).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitMenu`](ES-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuowaitmenu).
 
 Código interno de implementación; no es un script independiente.
 
@@ -2403,7 +2403,7 @@ public void WaitMenu(string prompt1, string choice1, string prompt2, string choi
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.WaitMenu`](ES-Runtime-Helpers-5#helper-54212fbd911f8ed9).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitMenu`](ES-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuowaitmenu).
 
 Código interno de implementación; no es un script independiente.
 
@@ -2545,9 +2545,9 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-B#helper-b7165142cbef3cf4).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGumpValue`](ES-Runtime-Helpers-E#helper-e73dfb2513a1160a): `bridge.SetGumpValue(-1, "textentry", -1, Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ES-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-17).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGumpValue`](ES-Runtime-Helpers-E#classicuogamemanagersclassicuoinjectionapibridgesetgumpvalue): `bridge.SetGumpValue(-1, "textentry", -1, Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -2699,8 +2699,8 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](ES-Runtime-Helpers-C#helper-c266c0e309441c25).
-- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](ES-Runtime-Helpers-6#helper-60bebe6b17e89fb4): `WaitingForMenu(delay, InjectionValue.Zero, InjectionValue.Zero, new InjectionValue(string.Empty), InjectionValue.Zero)`.
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](ES-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuowaitingformenu).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuowaitingformenu): `WaitingForMenu(delay, InjectionValue.Zero, InjectionValue.Zero, new InjectionValue(string.Empty), InjectionValue.Zero)`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -2716,8 +2716,8 @@ public int WaitingForMenu(InjectionValue delay) => WaitingForMenu(delay, Injecti
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](ES-Runtime-Helpers-1#helper-1d8ff5e268bceb82).
-- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](ES-Runtime-Helpers-6#helper-60bebe6b17e89fb4): `WaitingForMenu(delay, menuCount, InjectionValue.Zero, new InjectionValue(string.Empty), InjectionValue.Zero)`.
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](ES-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuowaitingformenu).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuowaitingformenu): `WaitingForMenu(delay, menuCount, InjectionValue.Zero, new InjectionValue(string.Empty), InjectionValue.Zero)`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -2733,8 +2733,8 @@ public int WaitingForMenu(InjectionValue delay, InjectionValue menuCount) => Wai
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](ES-Runtime-Helpers-4#helper-4e33d14c3de6e531).
-- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](ES-Runtime-Helpers-6#helper-60bebe6b17e89fb4): `WaitingForMenu(delay, menuCount, blockMenu, new InjectionValue(string.Empty), InjectionValue.Zero)`.
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](ES-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuowaitingformenu).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuowaitingformenu): `WaitingForMenu(delay, menuCount, blockMenu, new InjectionValue(string.Empty), InjectionValue.Zero)`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -2750,8 +2750,8 @@ public int WaitingForMenu(InjectionValue delay, InjectionValue menuCount, Inject
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](ES-Runtime-Helpers-1#helper-16bd62baa91c74d2).
-- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](ES-Runtime-Helpers-6#helper-60bebe6b17e89fb4): `WaitingForMenu(delay, menuCount, blockMenu, menuName, InjectionValue.Zero)`.
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](ES-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuowaitingformenu-1).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuowaitingformenu): `WaitingForMenu(delay, menuCount, blockMenu, menuName, InjectionValue.Zero)`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -2767,14 +2767,14 @@ public int WaitingForMenu(InjectionValue delay, InjectionValue menuCount, Inject
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](ES-Runtime-Helpers-6#helper-60bebe6b17e89fb4).
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](ES-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(delayValue)`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](ES-Runtime-Helpers-6#helper-62aab63838058ca3): `menuNameValue.ToString()`.
-- [`InjectionScript.Runtime.InjectionApiUO.TriggerWaitAction`](ES-Runtime-Helpers-4#helper-4b34b4cd7f79f627): `TriggerWaitAction(skillOrSerial)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLastMenuIdentity`](ES-Runtime-Helpers-B#helper-b1dc7714eb69ca02): `bridge.GetLastMenuIdentity()`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLastMenuCaption`](ES-Runtime-Helpers-D#helper-de73435894a0a88c): `bridge.GetLastMenuCaption()`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseMenu`](ES-Runtime-Helpers-7#helper-75da68b15225de74): `bridge.CloseMenu()`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Wait`](ES-Runtime-Helpers-1#helper-1cb3a0d87fe32793): `bridge.Wait(Math.Min(25, Math.Max(1, delay)))`.
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingForMenu`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuowaitingformenu).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ES-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(delayValue)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `menuNameValue.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.TriggerWaitAction`](ES-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuotriggerwaitaction): `TriggerWaitAction(skillOrSerial)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLastMenuIdentity`](ES-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetlastmenuidentity): `bridge.GetLastMenuIdentity()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLastMenuCaption`](ES-Runtime-Helpers-D#classicuogamemanagersclassicuoinjectionapibridgegetlastmenucaption): `bridge.GetLastMenuCaption()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseMenu`](ES-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgeclosemenu): `bridge.CloseMenu()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Wait`](ES-Runtime-Helpers-1#classicuogamemanagersclassicuoinjectionapibridgewait): `bridge.Wait(Math.Min(25, Math.Max(1, delay)))`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -3003,8 +3003,8 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.WaitingMenu`](ES-Runtime-Helpers-6#helper-65f2988ae4ec998c).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitingMenu`](ES-Runtime-Helpers-A#helper-aaf35b54c1fdea1d): `bridge.WaitingMenu()`.
+- [`InjectionScript.Runtime.InjectionApiUO.WaitingMenu`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuowaitingmenu).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitingMenu`](ES-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgewaitingmenu): `bridge.WaitingMenu()`.
 
 Código interno de implementación; no es un script independiente.
 

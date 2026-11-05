@@ -16,7 +16,7 @@
 **結果:** `true`.
 
 **呼叫:**
-- [`ClassicUO.CSharp.CSharpCallbacks.IsRunning`](ZH-TW-Runtime-Helpers-B#helper-b47230c0e087c395): `IsRunning(runningName)`.
+- [`ClassicUO.CSharp.CSharpCallbacks.IsRunning`](ZH-TW-Runtime-Helpers-B#classicuocsharpcsharpcallbacksisrunning): `IsRunning(runningName)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -44,8 +44,8 @@ case "FunRunning":
 **呼叫:** `Convert.ToString`.
 
 **呼叫:**
-- [`ClassicUO.CSharp.CSharpCallbacks.Exists`](ZH-TW-Runtime-Helpers-8#helper-8072c760856f7bb8): `Exists(routine)`.
-- [`ClassicUO.CSharp.CSharpCallbacks.Cancel`](ZH-TW-Runtime-Helpers-2#helper-26fe27ab5990004a): `Cancel(routine)`.
+- [`ClassicUO.CSharp.CSharpCallbacks.Exists`](ZH-TW-Runtime-Helpers-8#classicuocsharpcsharpcallbacksexists): `Exists(routine)`.
+- [`ClassicUO.CSharp.CSharpCallbacks.Cancel`](ZH-TW-Runtime-Helpers-2#classicuocsharpcsharpcallbackscancel): `Cancel(routine)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -896,11 +896,11 @@ public int SetMapFigure(int figureId, int kind, int coord, int x1, int y1, int x
 <a id="helper-7a9010838e65ce91"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetPauseScriptOnDisconnectStatus`
 
-執行所示呼叫及狀態更新。
+UO.YokoPauseScriptsOnDisconnect 的數值相容別名：0 停用原則，非零整數為目前執行啟用原則。GUI 偏好、其他執行的預設值與其他擁有者皆不變。 此原則控制斷線時的行為，不是手動暫停或恢復指令。請分別查詢連線與目前暫停狀態。
 
 **參數:** `int enabled`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:317`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:345`.
 
 `public void SetPauseScriptOnDisconnectStatus(int enabled)`
 
@@ -908,12 +908,13 @@ public int SetMapFigure(int figureId, int kind, int coord, int x1, int y1, int x
 
 **呼叫:**
 
-—
+- `Invoke`
+- `WriteGameplaySetting`
 
 內部實作程式碼，不能作為獨立腳本執行。
 
 ```csharp INTERNALIMPLEMENTATION
-public void SetPauseScriptOnDisconnectStatus(int enabled) => _manager.PauseScriptsOnDisconnect = enabled != 0;
+public void SetPauseScriptOnDisconnectStatus(int enabled) => Invoke(() => WriteGameplaySetting("YokoPauseScriptsOnDisconnect", new InjectionValue(enabled != 0 ? 1 : 0)));
 ```
 
 
@@ -2108,7 +2109,7 @@ public string EUO2Inj(InjectionValue easyValue)
 **結果:** `InjectionValue.Unit`.
 
 **呼叫:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2128,7 +2129,7 @@ case "addgumpignorebyserial": state.IgnoredGumpSerials.Add(Arg(0)); return Injec
 **結果:** `InjectionValue.Unit`.
 
 **呼叫:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClear`](ZH-TW-Runtime-Helpers-4#helper-488d2e1c9f8a315a): `bridge.TextClear()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClear`](ZH-TW-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgetextclear): `bridge.TextClear()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2148,8 +2149,8 @@ case "clearinfowindow": bridge.TextClear(); return InjectionValue.Unit;
 **結果:** `InjectionValue.True`.
 
 **呼叫:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientHide`](ZH-TW-Runtime-Helpers-2#helper-207c56325672a43e): `bridge.ClientHide(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientHide`](ZH-TW-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgeclienthide): `bridge.ClientHide(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2169,11 +2170,11 @@ case "clienthide": bridge.ClientHide(Arg(0)); return InjectionValue.True;
 **結果:** `InjectionValue.Unit`.
 
 **呼叫:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CharPrintEx`](ZH-TW-Runtime-Helpers-B#helper-bbd923faacaec229): `bridge.CharPrintEx(Arg(0), Arg(1), Arg(2), Text(3))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(2)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(3)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CharPrintEx`](ZH-TW-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgecharprintex): `bridge.CharPrintEx(Arg(0), Arg(1), Arg(2), Text(3))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(2)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(3)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2195,7 +2196,7 @@ case "clientprintex":
 **結果:** `new InjectionValue(bridge.GetAutoReconnect())`.
 
 **呼叫:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetAutoReconnect`](ZH-TW-Runtime-Helpers-9#helper-9f6ecc1ff0f77a59): `bridge.GetAutoReconnect()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetAutoReconnect`](ZH-TW-Runtime-Helpers-9#classicuogamemanagersclassicuoinjectionapibridgegetautoreconnect): `bridge.GetAutoReconnect()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2215,9 +2216,9 @@ case "getarstatus": return new InjectionValue(bridge.GetAutoReconnect());
 **結果:** `new InjectionValue(arguments.Length > 0 ? bridge.GetIntelligence(Arg(0)) : bridge.Intelligence)`.
 
 **呼叫:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetIntelligence`](ZH-TW-Runtime-Helpers-D#helper-d4242322ce171f1b): `bridge.GetIntelligence(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Intelligence`](ZH-TW-Runtime-Helpers-0#helper-0a24187e0c144474): `bridge.Intelligence`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetIntelligence`](ZH-TW-Runtime-Helpers-D#classicuogamemanagersclassicuoinjectionapibridgegetintelligence): `bridge.GetIntelligence(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Intelligence`](ZH-TW-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgeintelligence): `bridge.Intelligence`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2237,9 +2238,9 @@ case "getint": return new InjectionValue(arguments.Length > 0 ? bridge.GetIntell
 **結果:** `new InjectionValue(bridge.GetZ(Arg(0, bridge.Self)))`.
 
 **呼叫:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](ZH-TW-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(Arg(0, bridge.Self))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0, bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](ZH-TW-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgegetz): `bridge.GetZ(Arg(0, bridge.Self))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0, bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2259,8 +2260,8 @@ case "getz": return new InjectionValue(bridge.GetZ(Arg(0, bridge.Self)));
 **結果:** `InjectionValue.Unit`.
 
 **呼叫:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Unignore`](ZH-TW-Runtime-Helpers-A#helper-a8c1df64624a4cf0): `bridge.Unignore(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Unignore`](ZH-TW-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgeunignore): `bridge.Unignore(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2280,8 +2281,8 @@ case "ignoreoff": bridge.Unignore(Arg(0)); return InjectionValue.Unit;
 **結果:** `InjectionValue.Unit`.
 
 **呼叫:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Ignore`](ZH-TW-Runtime-Helpers-5#helper-5126554ba770d524): `bridge.Ignore(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Ignore`](ZH-TW-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeignore): `bridge.Ignore(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2301,8 +2302,8 @@ case "ignore": bridge.Ignore(Arg(0)); return InjectionValue.Unit;
 **結果:** `new InjectionValue(bridge.Exists(Arg(0)))`.
 
 **呼叫:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Exists`](ZH-TW-Runtime-Helpers-5#helper-55a39ddd7420e4b6): `bridge.Exists(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Exists`](ZH-TW-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeexists): `bridge.Exists(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2322,7 +2323,7 @@ case "isobjectexists": return new InjectionValue(bridge.Exists(Arg(0)));
 **結果:** `new InjectionValue(Waiting())`.
 
 **呼叫:**
-- [`InjectionScript.Runtime.InjectionApiUO.Waiting`](ZH-TW-Runtime-Helpers-E#helper-e1bada92fcb5c152): `Waiting()`.
+- [`InjectionScript.Runtime.InjectionApiUO.Waiting`](ZH-TW-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuowaiting): `Waiting()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2342,7 +2343,7 @@ case "iswaittargetactive": return new InjectionValue(Waiting());
 **結果:** `new InjectionValue(bridge.JournalMatchCount())`.
 
 **呼叫:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.JournalMatchCount`](ZH-TW-Runtime-Helpers-6#helper-65c6654762b535b4): `bridge.JournalMatchCount()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.JournalMatchCount`](ZH-TW-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgejournalmatchcount): `bridge.JournalMatchCount()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2362,9 +2363,9 @@ case "linecount": return new InjectionValue(bridge.JournalMatchCount());
 **結果:** `InjectionValue.Unit`.
 
 **呼叫:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MoveBoat`](ZH-TW-Runtime-Helpers-3#helper-325b0fc7a7004202): `bridge.MoveBoat(Arg(0), Arg(1))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MoveBoat`](ZH-TW-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgemoveboat): `bridge.MoveBoat(Arg(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(1)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2384,10 +2385,10 @@ case "moveboat": bridge.MoveBoat(Arg(0), Arg(1)); return InjectionValue.Unit;
 **結果:** `SetIndexedGumpValue(Arg(0), "checkbox", Arg(1), Text(2))`.
 
 **呼叫:**
-- [`InjectionScript.Runtime.InjectionApiUO.SetIndexedGumpValue`](ZH-TW-Runtime-Helpers-4#helper-4a1554e8782dbe71): `SetIndexedGumpValue(Arg(0), "checkbox", Arg(1), Text(2))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(2)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SetIndexedGumpValue`](ZH-TW-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuosetindexedgumpvalue): `SetIndexedGumpValue(Arg(0), "checkbox", Arg(1), Text(2))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(2)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2407,9 +2408,9 @@ case "numgumpcheckbox": return SetIndexedGumpValue(Arg(0), "checkbox", Arg(1), T
 **結果:** `new InjectionValue(bridge.ObjAtLayerEx(Arg(0), Arg(1)))`.
 
 **呼叫:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ObjAtLayerEx`](ZH-TW-Runtime-Helpers-4#helper-4c0cced5e4e97076): `bridge.ObjAtLayerEx(Arg(0), Arg(1))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ObjAtLayerEx`](ZH-TW-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeobjatlayerex): `bridge.ObjAtLayerEx(Arg(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(1)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2429,7 +2430,7 @@ case "objatlayerex": return new InjectionValue(bridge.ObjAtLayerEx(Arg(0), Arg(1
 **結果:** `InjectionValue.Unit`.
 
 **呼叫:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartyAcceptInvite`](ZH-TW-Runtime-Helpers-2#helper-27205c40bd7c2bd4): `bridge.PartyAcceptInvite()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartyAcceptInvite`](ZH-TW-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgepartyacceptinvite): `bridge.PartyAcceptInvite()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2449,7 +2450,7 @@ case "partyacceptinvite": bridge.PartyAcceptInvite(); return InjectionValue.Unit
 **結果:** `InjectionValue.Unit`.
 
 **呼叫:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartyDeclineInvite`](ZH-TW-Runtime-Helpers-4#helper-4dd2b45d8ec7b8b8): `bridge.PartyDeclineInvite()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartyDeclineInvite`](ZH-TW-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgepartydeclineinvite): `bridge.PartyDeclineInvite()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2469,7 +2470,7 @@ case "partydeclineinvite": bridge.PartyDeclineInvite(); return InjectionValue.Un
 **結果:** `InjectionValue.Unit`.
 
 **呼叫:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartyLeave`](ZH-TW-Runtime-Helpers-E#helper-ec77b11e3257b27d): `bridge.PartyLeave()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartyLeave`](ZH-TW-Runtime-Helpers-E#classicuogamemanagersclassicuoinjectionapibridgepartyleave): `bridge.PartyLeave()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2489,7 +2490,7 @@ case "partyleave": bridge.PartyLeave(); return InjectionValue.Unit;
 **結果:** `new InjectionValue(ReadPredictedCoordinate(3))`.
 
 **呼叫:**
-- [`InjectionScript.Runtime.InjectionApiUO.ReadPredictedCoordinate`](ZH-TW-Runtime-Helpers-0#helper-02c64c37bac8c5c8): `ReadPredictedCoordinate(3)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ReadPredictedCoordinate`](ZH-TW-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoreadpredictedcoordinate): `ReadPredictedCoordinate(3)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2509,9 +2510,9 @@ case "predicteddirection": return new InjectionValue(ReadPredictedCoordinate(3))
 **結果:** `InjectionValue.Unit`.
 
 **呼叫:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetContextMenuHook`](ZH-TW-Runtime-Helpers-2#helper-2cf5f101752a3007): `bridge.SetContextMenuHook(Arg(0), Arg(1))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetContextMenuHook`](ZH-TW-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgesetcontextmenuhook): `bridge.SetContextMenuHook(Arg(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(1)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2529,8 +2530,8 @@ case "setcontextmenuhook": bridge.SetContextMenuHook(Arg(0), Arg(1)); return Inj
 **來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2863`.
 
 **呼叫:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](ZH-TW-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList("AddFindList")`.
-- [`InjectionScript.Runtime.InjectionApiUO.LegacyListEntryMatches`](ZH-TW-Runtime-Helpers-5#helper-5f48c993d7580aa5): `LegacyListEntryMatches(value, arguments)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](ZH-TW-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliaslegacylist): `LegacyList("AddFindList")`.
+- [`InjectionScript.Runtime.InjectionApiUO.LegacyListEntryMatches`](ZH-TW-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuolegacylistentrymatches): `LegacyListEntryMatches(value, arguments)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2554,8 +2555,8 @@ case "deletefindlist":
 **來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2962`.
 
 **呼叫:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SelectGump`](ZH-TW-Runtime-Helpers-7#helper-75060c8b443810f6): `bridge.SelectGump(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SelectGump`](ZH-TW-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgeselectgump): `bridge.SelectGump(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliasarg): `Arg(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2573,7 +2574,7 @@ case "gumpobject": bridge.SelectGump(Arg(0)); break;
 **來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3025`.
 
 **呼叫:**
-- [`InjectionScript.Runtime.InjectionApiUO.Unequip`](ZH-TW-Runtime-Helpers-A#helper-a5cd17d603d3b216): `Unequip("Ring")`.
+- [`InjectionScript.Runtime.InjectionApiUO.Unequip`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuounequip): `Unequip("Ring")`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2591,7 +2592,7 @@ case "removering": Unequip("Ring"); break;
 **來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2871`.
 
 **呼叫:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](ZH-TW-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](ZH-TW-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliastext): `Text(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3086,21 +3087,21 @@ public int MaxWeight() => bridge.MaxWeight;
 **條件:** `!PortablePathSearch.ValidPoint(x, y, z)`; `state.MoveExitOnDisconnect != 0 && bridge.IsOnline() == 0`; `state.MoveCheckStamina > 0 && bridge.Stamina < state.MoveCheckStamina`; `!PortablePathSearch.ValidPoint(currentX, currentY, currentZ)`.
 
 **呼叫:**
-- [`InjectionScript.Runtime.PortablePathSearch.ValidPoint`](ZH-TW-Runtime-Helpers-B#helper-b3a51ac22c8b06b3): `PortablePathSearch.ValidPoint(x, y, z)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsOnline`](ZH-TW-Runtime-Helpers-C#helper-c5014b34d35385e7): `bridge.IsOnline()`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](ZH-TW-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](ZH-TW-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](ZH-TW-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(bridge.Self)`.
-- [`InjectionScript.Runtime.PortablePathSearch.ValidPoint`](ZH-TW-Runtime-Helpers-B#helper-b3a51ac22c8b06b3): `PortablePathSearch.ValidPoint(currentX, currentY, currentZ)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MoveTo`](ZH-TW-Runtime-Helpers-6#helper-6305c09aff24a0c3): `bridge.MoveTo( x, y, z, safeAccuracy, running, state.MoveCheckStamina, openDoors, state.MoveThroughCorner != 0, throughNpcs, Math.Max(1, state.MoveHeuristicMultiplier), Math.Max(0, state.MoveTurnCost), state.MoveExitOnDisconnect != 0, safeAccuracyZ, optimized, state.MoveBetweenTwoCorners != 0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StopMoving`](ZH-TW-Runtime-Helpers-F#helper-f8d64fb3c413a3c5): `bridge.StopMoving()`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Move`](ZH-TW-Runtime-Helpers-5#helper-51e2f2df2f86bdb0): `bridge.Move()`.
-- [`InjectionScript.Runtime.InjectionApiUO.MoveToCanonical::IsCurrentRequest`](ZH-TW-Runtime-Helpers-2#helper-2bc0657030c1388e): `IsCurrentRequest()`.
-- [`InjectionScript.Runtime.InjectionApiUO.MoveToCanonical::StopOwnRequest`](ZH-TW-Runtime-Helpers-F#helper-f2b7989475d167a7): `StopOwnRequest()`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.InvokeStepCallback`](ZH-TW-Runtime-Helpers-E#helper-e67ac025750db13c): `bridge.InvokeStepCallback(stepCallback, currentX, currentY, currentZ)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Wait`](ZH-TW-Runtime-Helpers-1#helper-1cb3a0d87fe32793): `bridge.Wait(5)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Stamina`](ZH-TW-Runtime-Helpers-E#helper-eb1c328eaa78d880): `bridge.Stamina`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`InjectionScript.Runtime.PortablePathSearch.ValidPoint`](ZH-TW-Runtime-Helpers-B#injectionscriptruntimeportablepathsearchvalidpoint): `PortablePathSearch.ValidPoint(x, y, z)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsOnline`](ZH-TW-Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgeisonline): `bridge.IsOnline()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](ZH-TW-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgegetx): `bridge.GetX(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](ZH-TW-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgegety): `bridge.GetY(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](ZH-TW-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgegetz): `bridge.GetZ(bridge.Self)`.
+- [`InjectionScript.Runtime.PortablePathSearch.ValidPoint`](ZH-TW-Runtime-Helpers-B#injectionscriptruntimeportablepathsearchvalidpoint): `PortablePathSearch.ValidPoint(currentX, currentY, currentZ)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MoveTo`](ZH-TW-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgemoveto): `bridge.MoveTo( x, y, z, safeAccuracy, running, state.MoveCheckStamina, openDoors, state.MoveThroughCorner != 0, throughNpcs, Math.Max(1, state.MoveHeuristicMultiplier), Math.Max(0, state.MoveTurnCost), state.MoveExitOnDisconnect != 0, safeAccuracyZ, optimized, state.MoveBetweenTwoCorners != 0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StopMoving`](ZH-TW-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgestopmoving): `bridge.StopMoving()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Move`](ZH-TW-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgemove): `bridge.Move()`.
+- [`InjectionScript.Runtime.InjectionApiUO.MoveToCanonical::IsCurrentRequest`](ZH-TW-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuomovetocanonicaliscurrentrequest): `IsCurrentRequest()`.
+- [`InjectionScript.Runtime.InjectionApiUO.MoveToCanonical::StopOwnRequest`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuomovetocanonicalstopownrequest): `StopOwnRequest()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.InvokeStepCallback`](ZH-TW-Runtime-Helpers-E#classicuogamemanagersclassicuoinjectionapibridgeinvokestepcallback): `bridge.InvokeStepCallback(stepCallback, currentX, currentY, currentZ)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Wait`](ZH-TW-Runtime-Helpers-1#classicuogamemanagersclassicuoinjectionapibridgewait): `bridge.Wait(5)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Stamina`](ZH-TW-Runtime-Helpers-E#classicuogamemanagersclassicuoinjectionapibridgestamina): `bridge.Stamina`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3562,7 +3563,7 @@ public void WaitingForJournalText(int startTime, int maxDelay, string text, int 
 **呼叫:** `CompactFindType`.
 
 **呼叫:**
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindType`](ZH-TW-Runtime-Helpers-D#helper-d2dcfa8f8037ede2): `CompactFindType(values[0], values[1], values[2], values[3], values[4], values[5])`.
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindType`](ZH-TW-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuocompactfindtype): `CompactFindType(values[0], values[1], values[2], values[3], values[4], values[5])`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3588,9 +3589,9 @@ values =>
 **呼叫:** `follow.Follow`, `GetObject`, `NumberConversions.ToInt`.
 
 **呼叫:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[2])`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[2])`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3622,7 +3623,7 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **呼叫:** `bridge.Flying`.
 
 **呼叫:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Flying`](ZH-TW-Runtime-Helpers-E#helper-eb9172be848e2db4): `bridge.Flying(serial)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Flying`](ZH-TW-Runtime-Helpers-E#classicuogamemanagersclassicuoinjectionapibridgeflying): `bridge.Flying(serial)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3642,7 +3643,7 @@ serial => bridge.Flying(serial)
 **結果:** `bridge.MaxWeight`.
 
 **呼叫:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MaxWeight`](ZH-TW-Runtime-Helpers-3#helper-3b0194126ceaafa7): `bridge.MaxWeight`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MaxWeight`](ZH-TW-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgemaxweight): `bridge.MaxWeight`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3662,7 +3663,7 @@ serial => bridge.Flying(serial)
 **結果:** `bridge.Strength`.
 
 **呼叫:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Strength`](ZH-TW-Runtime-Helpers-1#helper-126cfe9679ef7bc9): `bridge.Strength`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Strength`](ZH-TW-Runtime-Helpers-1#classicuogamemanagersclassicuoinjectionapibridgestrength): `bridge.Strength`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3682,7 +3683,7 @@ serial => bridge.Flying(serial)
 **結果:** `getter(bridge.Self)`.
 
 **呼叫:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3702,7 +3703,7 @@ serial => bridge.Flying(serial)
 **結果:** `getter(bridge.Self)`.
 
 **呼叫:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3722,7 +3723,7 @@ serial => bridge.Flying(serial)
 **結果:** `getter(bridge.Self)`.
 
 **呼叫:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3825,11 +3826,11 @@ public bool TryGet(string name, IEnumerable<InjectionValue> argumentValues, out 
 **條件:** `!ValidPoint(startX, startY, startZ) || !ValidPoint(finishX, finishY, finishZ)`; `start.Estimate > limit`.
 
 **呼叫:**
-- [`InjectionScript.Runtime.PortablePathSearch.ValidPoint`](ZH-TW-Runtime-Helpers-B#helper-b3a51ac22c8b06b3): `ValidPoint(startX, startY, startZ)`.
-- [`InjectionScript.Runtime.PortablePathSearch.ValidPoint`](ZH-TW-Runtime-Helpers-B#helper-b3a51ac22c8b06b3): `ValidPoint(finishX, finishY, finishZ)`.
-- [`InjectionScript.Runtime.PortablePathSearch.Find::Estimate`](ZH-TW-Runtime-Helpers-F#helper-f2dd10406166df99): `Estimate(startX, startY)`.
-- [`InjectionScript.Runtime.PortablePathSearch.Find::Estimate`](ZH-TW-Runtime-Helpers-F#helper-f2dd10406166df99): `Estimate(x, y)`.
-- [`InjectionScript.Runtime.PortablePathSearch.ValidPoint`](ZH-TW-Runtime-Helpers-B#helper-b3a51ac22c8b06b3): `ValidPoint(x, y, z.Value)`.
+- [`InjectionScript.Runtime.PortablePathSearch.ValidPoint`](ZH-TW-Runtime-Helpers-B#injectionscriptruntimeportablepathsearchvalidpoint): `ValidPoint(startX, startY, startZ)`.
+- [`InjectionScript.Runtime.PortablePathSearch.ValidPoint`](ZH-TW-Runtime-Helpers-B#injectionscriptruntimeportablepathsearchvalidpoint): `ValidPoint(finishX, finishY, finishZ)`.
+- [`InjectionScript.Runtime.PortablePathSearch.Find::Estimate`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimeportablepathsearchfindestimate): `Estimate(startX, startY)`.
+- [`InjectionScript.Runtime.PortablePathSearch.Find::Estimate`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimeportablepathsearchfindestimate): `Estimate(x, y)`.
+- [`InjectionScript.Runtime.PortablePathSearch.ValidPoint`](ZH-TW-Runtime-Helpers-B#injectionscriptruntimeportablepathsearchvalidpoint): `ValidPoint(x, y, z.Value)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 

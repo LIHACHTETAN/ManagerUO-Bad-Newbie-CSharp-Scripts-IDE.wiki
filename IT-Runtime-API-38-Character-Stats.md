@@ -171,7 +171,7 @@ Legge il contatore dello stato del tuo personaggio: peso massimo in pietre.
 
 [Script e runtime](IT-UO-Topic-scripts-runtime)
 
-Legge l'impostazione di pausa dello script quando il gestore è disabilitato.
+Legge la regola di pausa alla disconnessione del proprietario dell'esecuzione C# corrente.
 
 
 <a id="api-uo-getstam"></a>
@@ -339,7 +339,7 @@ Abilita o disabilita la riconnessione automatica.
 
 [Script e runtime](IT-UO-Topic-scripts-runtime)
 
-Modifica la regola per la pausa degli script quando la connessione viene persa.
+Modifica la regola di pausa alla disconnessione del proprietario dell'esecuzione C# corrente.
 
 
 <a id="api-uo-stam"></a>

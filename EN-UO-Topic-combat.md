@@ -110,7 +110,7 @@ void - no value. Write UO.Attack(enemy) on a separate line, not var result=UO.At
 ### Behavior
 
 - The challenge itself does not drop dead, distant, self, allies, empty serial, or items. Check the selected target; preferably filtered mobile from GetMobiles/FindMan.
-- The standard GameActions is used.Attack: the question of a criminal attack with EnabledCriminalActionQuery is possible. In normal progress, LastAttack/NewTargetSystemSerial are updated and an attack request packet is sent.
+- A script request does not open the GUI criminal-action confirmation. It updates LastAttack/NewTargetSystemSerial and sends the attack request; the server decides acceptance and consequences. Manual GUI attacks retain their configured confirmation.
 - The command does not enable WarMode, does not double-click the mouse, does not plot a route, and does not start a repeated-attack loop. Combat mode and subsequent combat depend on the server.
 - A resolution error may occur for a string with an unknown object name. The Exists check proves the presence of the object, but not that it is mobile; GetMobiles is given by mobiles.
 
@@ -249,9 +249,9 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-2#helper-2a86e37d17bcb40f).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Attack`](EN-Runtime-Helpers-5#helper-518f157dcd908488): `bridge.Attack(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Attack`](EN-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeattack): `bridge.Attack(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -267,8 +267,8 @@ case "attack": bridge.Attack(Arg(0)); return InjectionValue.Unit;
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Attack`](EN-Runtime-Helpers-9#helper-92d9eb895bcff1af).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Attack`](EN-Runtime-Helpers-5#helper-518f157dcd908488): `bridge.Attack(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Attack`](EN-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoattack).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Attack`](EN-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeattack): `bridge.Attack(id)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -284,9 +284,9 @@ public void Attack(int id) => bridge.Attack(id);
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Attack`](EN-Runtime-Helpers-D#helper-d4ce478e011542e0).
-- [`InjectionScript.Runtime.InjectionApiUO.Attack`](EN-Runtime-Helpers-9#helper-92d9eb895bcff1af): `Attack(GetObject(id))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](EN-Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Attack`](EN-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoattack).
+- [`InjectionScript.Runtime.InjectionApiUO.Attack`](EN-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoattack): `Attack(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -560,8 +560,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](EN-Runtime-Helpers-E#helper-e61359b64229721f).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](EN-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](EN-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-attacknearest).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuocompactattacknearest): `CompactAttackNearest(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
 
@@ -579,8 +579,8 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](EN-Runtime-Helpers-E#helper-e61359b64229721f).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](EN-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](EN-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-attacknearest).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuocompactattacknearest): `CompactAttackNearest(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
 
@@ -598,8 +598,8 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](EN-Runtime-Helpers-E#helper-e61359b64229721f).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](EN-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](EN-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-attacknearest).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuocompactattacknearest): `CompactAttackNearest(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
 
@@ -617,8 +617,8 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](EN-Runtime-Helpers-E#helper-e61359b64229721f).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](EN-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](EN-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-attacknearest).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuocompactattacknearest): `CompactAttackNearest(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
 
@@ -636,8 +636,8 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](EN-Runtime-Helpers-E#helper-e61359b64229721f).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](EN-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](EN-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-attacknearest).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuocompactattacknearest): `CompactAttackNearest(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
 
@@ -655,8 +655,8 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](EN-Runtime-Helpers-E#helper-e61359b64229721f).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](EN-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](EN-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-attacknearest).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuocompactattacknearest): `CompactAttackNearest(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
 
@@ -674,8 +674,8 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](EN-Runtime-Helpers-E#helper-e61359b64229721f).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](EN-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](EN-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-attacknearest).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuocompactattacknearest): `CompactAttackNearest(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
 
@@ -693,8 +693,8 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](EN-Runtime-Helpers-E#helper-e61359b64229721f).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](EN-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](EN-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-attacknearest).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuocompactattacknearest): `CompactAttackNearest(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
 
@@ -712,8 +712,8 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](EN-Runtime-Helpers-E#helper-e61359b64229721f).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](EN-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](EN-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-attacknearest).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuocompactattacknearest): `CompactAttackNearest(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
 
@@ -858,11 +858,11 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.BandageSelf`](EN-Runtime-Helpers-2#helper-257a7a7130e3fa8e).
-- [`InjectionScript.Runtime.InjectionApiUO.FindType`](EN-Runtime-Helpers-8#helper-8060738c230a8785): `FindType(new InjectionValue(0x0e21), new InjectionValue(0), new InjectionValue("my"))`.
-- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetSelf`](EN-Runtime-Helpers-D#helper-d4c5fc651b84da08): `WaitTargetSelf()`.
-- [`InjectionScript.Runtime.InjectionApiUO.UseObject`](EN-Runtime-Helpers-6#helper-61f77dc98822ac2d): `UseObject(foundBandages)`.
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](EN-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("No bandages found.")`.
+- [`InjectionScript.Runtime.InjectionApiUO.BandageSelf`](EN-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuobandageself).
+- [`InjectionScript.Runtime.InjectionApiUO.FindType`](EN-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuofindtype): `FindType(new InjectionValue(0x0e21), new InjectionValue(0), new InjectionValue("my"))`.
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetSelf`](EN-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuowaittargetself): `WaitTargetSelf()`.
+- [`InjectionScript.Runtime.InjectionApiUO.UseObject`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuouseobject): `UseObject(foundBandages)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](EN-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosystemmessage): `SystemMessage("No bandages found.")`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -1046,8 +1046,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [ClearClassMask]`](EN-Runtime-Helpers-B#helper-b0630efda832f0ad).
-- [`InjectionScript.Runtime.InjectionApiUO.ClearClassMask`](EN-Runtime-Helpers-0#helper-05e4c63b67c51d20): `ClearClassMask(null)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [ClearClassMask]`](EN-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregisterclassmaskapi-clearclassmask).
+- [`InjectionScript.Runtime.InjectionApiUO.ClearClassMask`](EN-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoclearclassmask): `ClearClassMask(null)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
 
@@ -1065,9 +1065,9 @@ args => new InjectionValue(ClearClassMask(null))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [ClearClassMask]`](EN-Runtime-Helpers-4#helper-40c20bfd791b7655).
-- [`InjectionScript.Runtime.InjectionApiUO.ClearClassMask`](EN-Runtime-Helpers-0#helper-05e4c63b67c51d20): `ClearClassMask(ReadClassName(args[0]))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ReadClassName`](EN-Runtime-Helpers-F#helper-f745a2499208f808): `ReadClassName(args[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [ClearClassMask]`](EN-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoregisterclassmaskapi-clearclassmask).
+- [`InjectionScript.Runtime.InjectionApiUO.ClearClassMask`](EN-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoclearclassmask): `ClearClassMask(ReadClassName(args[0]))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ReadClassName`](EN-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoreadclassname): `ReadClassName(args[0])`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
 
@@ -1204,8 +1204,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetAbilityID`](EN-Runtime-Helpers-0#helper-0e5061fdd3cabbf7).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ResolveAbility`](EN-Runtime-Helpers-3#helper-3d375a1f8be97ca8): `bridge.ResolveAbility(abilityName)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetAbilityID`](EN-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuogetabilityid).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ResolveAbility`](EN-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgeresolveability): `bridge.ResolveAbility(abilityName)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -1348,8 +1348,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `string` / `String`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetAbilityName`](EN-Runtime-Helpers-9#helper-9002e05dbd940310).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetAbilityName`](EN-Runtime-Helpers-B#helper-b4d930f8bd468b22): `bridge.GetAbilityName(abilityId)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetAbilityName`](EN-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetabilityname).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetAbilityName`](EN-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetabilityname): `bridge.GetAbilityName(abilityId)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -1500,8 +1500,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `dynamic` / `Any`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-6#helper-6813cf6c5db7e5e1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetActiveAbility`](EN-Runtime-Helpers-5#helper-5f723db2a74adbab): `bridge.GetActiveAbility()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-8).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetActiveAbility`](EN-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgegetactiveability): `bridge.GetActiveAbility()`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -1646,8 +1646,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `dynamic` / `Any`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetWeaponAbilities`](EN-Runtime-Helpers-A#helper-a8c34f17abe1edec).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetWeaponAbilities`](EN-Runtime-Helpers-F#helper-f5a53279216a0ff4): `bridge.GetWeaponAbilities()`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetWeaponAbilities`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuogetweaponabilities).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetWeaponAbilities`](EN-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgegetweaponabilities): `bridge.GetWeaponAbilities()`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -1831,10 +1831,10 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-9#helper-9a336a317d3ff622).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsWarMode`](EN-Runtime-Helpers-8#helper-873267b0dfd86703): `bridge.IsWarMode(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.WarMode`](EN-Runtime-Helpers-2#helper-2663962ee080d5f2): `WarMode()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-11).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsWarMode`](EN-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgeiswarmode): `bridge.IsWarMode(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.WarMode`](EN-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuowarmode): `WarMode()`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -1980,8 +1980,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `dynamic` / `Any`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-1#helper-14f65942d7eb6682).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastAttack`](EN-Runtime-Helpers-5#helper-51dabedd8620f36b): `bridge.LastAttack`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-12).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastAttack`](EN-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgelastattack): `bridge.LastAttack`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2207,8 +2207,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [SetClassMask]`](EN-Runtime-Helpers-3#helper-301bc1ded0b9d173).
-- [`InjectionScript.Runtime.InjectionApiUO.SetClassMask`](EN-Runtime-Helpers-3#helper-3d406969f53fec95): `SetClassMask(args)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [SetClassMask]`](EN-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregisterclassmaskapi-setclassmask).
+- [`InjectionScript.Runtime.InjectionApiUO.SetClassMask`](EN-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuosetclassmask): `SetClassMask(args)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
 
@@ -2226,8 +2226,8 @@ args => new InjectionValue(SetClassMask(args))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [SetClassMask]`](EN-Runtime-Helpers-3#helper-301bc1ded0b9d173).
-- [`InjectionScript.Runtime.InjectionApiUO.SetClassMask`](EN-Runtime-Helpers-3#helper-3d406969f53fec95): `SetClassMask(args)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [SetClassMask]`](EN-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregisterclassmaskapi-setclassmask).
+- [`InjectionScript.Runtime.InjectionApiUO.SetClassMask`](EN-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuosetclassmask): `SetClassMask(args)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
 
@@ -2367,9 +2367,9 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-6#helper-6ecae46e8bf2dcf7).
-- [`InjectionScript.Runtime.InjectionApiUO.WarMode`](EN-Runtime-Helpers-5#helper-5d3d2d95f9f743bd): `WarMode(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-16).
+- [`InjectionScript.Runtime.InjectionApiUO.WarMode`](EN-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuowarmode): `WarMode(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2517,9 +2517,9 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-B#helper-b8c13070340c2688).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Step`](EN-Runtime-Helpers-C#helper-c70034395d6b6275): `bridge.Step(Arg(0) & 7, arguments.Length > 1 && Arg(1) != 0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](EN-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Step`](EN-Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgestep): `bridge.Step(Arg(0) & 7, arguments.Length > 1 && Arg(1) != 0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](EN-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliasarg): `Arg(0)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2535,9 +2535,9 @@ case "specmove": bridge.Step(Arg(0) & 7, arguments.Length > 1 && Arg(1) != 0); b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-B#helper-b8c13070340c2688).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Step`](EN-Runtime-Helpers-C#helper-c70034395d6b6275): `bridge.Step(Arg(0) & 7, arguments.Length > 1 && Arg(1) != 0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](EN-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Step`](EN-Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgestep): `bridge.Step(Arg(0) & 7, arguments.Length > 1 && Arg(1) != 0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](EN-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliasarg): `Arg(0)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2687,8 +2687,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.UseAbility`](EN-Runtime-Helpers-4#helper-44a32e59a82edc3f).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseAbility`](EN-Runtime-Helpers-6#helper-64cbbf3b72112897): `bridge.UseAbility(abilityId)`.
+- [`InjectionScript.Runtime.InjectionApiUO.UseAbility`](EN-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuouseability).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseAbility`](EN-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgeuseability): `bridge.UseAbility(abilityId)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2704,9 +2704,9 @@ public int UseAbility(int abilityId) => bridge.UseAbility(abilityId);
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.UseAbility`](EN-Runtime-Helpers-1#helper-1fe1ff4b641f859e).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ResolveAbility`](EN-Runtime-Helpers-3#helper-3d375a1f8be97ca8): `bridge.ResolveAbility(abilityName)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseAbility`](EN-Runtime-Helpers-6#helper-64cbbf3b72112897): `bridge.UseAbility(abilityId)`.
+- [`InjectionScript.Runtime.InjectionApiUO.UseAbility`](EN-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuouseability).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ResolveAbility`](EN-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgeresolveability): `bridge.ResolveAbility(abilityName)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseAbility`](EN-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgeuseability): `bridge.UseAbility(abilityId)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2850,8 +2850,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-4#helper-47b70857e0a94d46).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UsePrimaryAbility`](EN-Runtime-Helpers-3#helper-300738f8b2e1d3f3): `bridge.UsePrimaryAbility()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-17).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UsePrimaryAbility`](EN-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgeuseprimaryability): `bridge.UsePrimaryAbility()`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2987,8 +2987,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-6#helper-6861951d616d7bd1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseSecondaryAbility`](EN-Runtime-Helpers-4#helper-4686b5dd3eb62057): `bridge.UseSecondaryAbility()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-19).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseSecondaryAbility`](EN-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeusesecondaryability): `bridge.UseSecondaryAbility()`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -3127,8 +3127,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.WarMode`](EN-Runtime-Helpers-2#helper-2663962ee080d5f2).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WarMode`](EN-Runtime-Helpers-0#helper-082bc053fa3c8409): `bridge.WarMode()`.
+- [`InjectionScript.Runtime.InjectionApiUO.WarMode`](EN-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuowarmode).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WarMode`](EN-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgewarmode): `bridge.WarMode()`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -3144,8 +3144,8 @@ public int WarMode() => bridge.WarMode();
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.WarMode`](EN-Runtime-Helpers-5#helper-5d3d2d95f9f743bd).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WarMode`](EN-Runtime-Helpers-E#helper-e56382f78bba2379): `bridge.WarMode(mode)`.
+- [`InjectionScript.Runtime.InjectionApiUO.WarMode`](EN-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuowarmode).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WarMode`](EN-Runtime-Helpers-E#classicuogamemanagersclassicuoinjectionapibridgewarmode): `bridge.WarMode(mode)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -3291,8 +3291,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `dynamic` / `Any`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-2#helper-2c17583001bab319).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastAttack`](EN-Runtime-Helpers-5#helper-51dabedd8620f36b): `bridge.LastAttack`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-23).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastAttack`](EN-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgelastattack): `bridge.LastAttack`.
 
 Internal implementation code; this is not a standalone script.
 

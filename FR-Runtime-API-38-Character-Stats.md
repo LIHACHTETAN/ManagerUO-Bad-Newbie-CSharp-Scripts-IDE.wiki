@@ -171,7 +171,7 @@ Lit le compteur de statut de votre personnage : poids maximum en pierres.
 
 [Scripts et exécution](FR-UO-Topic-scripts-runtime)
 
-Lit le paramètre de pause du script lorsque le gestionnaire est désactivé.
+Lit la règle de pause à la déconnexion du propriétaire de l'exécution C# courante.
 
 
 <a id="api-uo-getstam"></a>
@@ -339,7 +339,7 @@ Active ou désactive la reconnexion automatique.
 
 [Scripts et exécution](FR-UO-Topic-scripts-runtime)
 
-Modifie la règle selon laquelle les scripts doivent s'arrêter lorsque la connexion est perdue.
+Modifie la règle de pause à la déconnexion du propriétaire de l'exécution C# courante.
 
 
 <a id="api-uo-stam"></a>

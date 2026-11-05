@@ -308,9 +308,9 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](RU-Runtime-Helpers-C#helper-caa7d4eeab0ee40d).
-- [`InjectionScript.Runtime.InjectionApiUO.CallSub`](RU-Runtime-Helpers-B#helper-b956df90f4c1f5ef).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Exec`](RU-Runtime-Helpers-6#helper-69fd37d20bf83ac7): `bridge.Exec(subrutineName)`.
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](RU-Runtime-Helpers-C#classicuocsharpcsharpcallbackstryinvoke).
+- [`InjectionScript.Runtime.InjectionApiUO.CallSub`](RU-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuocallsub).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Exec`](RU-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgeexec): `bridge.Exec(subrutineName)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -483,7 +483,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Date`](RU-Runtime-Helpers-7#helper-7f10b330acaf02c0).
+- [`InjectionScript.Runtime.InjectionApiUO.Date`](RU-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuodate).
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -680,15 +680,15 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](RU-Runtime-Helpers-2#helper-29a2deba6b49fe23).
-- [`InjectionScript.Runtime.InjectionRuntime.Exec`](RU-Runtime-Helpers-6#helper-6751cde95d7a6bca).
-- [`InjectionScript.Runtime.InjectionRuntime.Tokenize`](RU-Runtime-Helpers-5#helper-54572e913ee302db): `Tokenize(parameters)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Exec`](RU-Runtime-Helpers-6#helper-69fd37d20bf83ac7): `bridge.Exec(parts[1].Text)`.
-- [`InjectionScript.Runtime.InjectionRuntime.TryHandleLegacyConsoleCommand`](RU-Runtime-Helpers-4#helper-4f59834924636595): `TryHandleLegacyConsoleCommand(command, rawArguments)`.
-- [`InjectionScript.Runtime.InjectionRuntime.NormalizeConsoleAlias`](RU-Runtime-Helpers-C#helper-c203c9d1727f4137): `NormalizeConsoleAlias(command)`.
-- [`InjectionScript.Runtime.InjectionRuntime.IsRemainderTextCommand`](RU-Runtime-Helpers-0#helper-00d4e9f87cda2172): `IsRemainderTextCommand(command)`.
-- [`InjectionScript.Runtime.InjectionRuntime.ToConsoleValue`](RU-Runtime-Helpers-C#helper-c19541b157b986d7): `ToConsoleValue(token.Text)`.
-- [`InjectionScript.Runtime.InjectionRuntime.CallNativeSubrutine`](RU-Runtime-Helpers-6#helper-6deb2edd03db077c): `CallNativeSubrutine(command, args)`.
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](RU-Runtime-Helpers-2#classicuocsharpcsharpcallbackstryinvoke).
+- [`InjectionScript.Runtime.InjectionRuntime.Exec`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionruntimeexec).
+- [`InjectionScript.Runtime.InjectionRuntime.Tokenize`](RU-Runtime-Helpers-5#injectionscriptruntimeinjectionruntimetokenize): `Tokenize(parameters)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Exec`](RU-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgeexec): `bridge.Exec(parts[1].Text)`.
+- [`InjectionScript.Runtime.InjectionRuntime.TryHandleLegacyConsoleCommand`](RU-Runtime-Helpers-4#injectionscriptruntimeinjectionruntimetryhandlelegacyconsolecommand): `TryHandleLegacyConsoleCommand(command, rawArguments)`.
+- [`InjectionScript.Runtime.InjectionRuntime.NormalizeConsoleAlias`](RU-Runtime-Helpers-C#injectionscriptruntimeinjectionruntimenormalizeconsolealias): `NormalizeConsoleAlias(command)`.
+- [`InjectionScript.Runtime.InjectionRuntime.IsRemainderTextCommand`](RU-Runtime-Helpers-0#injectionscriptruntimeinjectionruntimeisremaindertextcommand): `IsRemainderTextCommand(command)`.
+- [`InjectionScript.Runtime.InjectionRuntime.ToConsoleValue`](RU-Runtime-Helpers-C#injectionscriptruntimeinjectionruntimetoconsolevalue): `ToConsoleValue(token.Text)`.
+- [`InjectionScript.Runtime.InjectionRuntime.CallNativeSubrutine`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionruntimecallnativesubrutine): `CallNativeSubrutine(command, args)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -927,9 +927,9 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](RU-Runtime-Helpers-7#helper-70d5a8bfb8058b88).
-- [`InjectionScript.Runtime.InjectionApiUO.FunRunning`](RU-Runtime-Helpers-E#helper-e59ef452343e10c2).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FunRunning`](RU-Runtime-Helpers-5#helper-5e623a5fe213fe14): `bridge.FunRunning(subrutineName)`.
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](RU-Runtime-Helpers-7#classicuocsharpcsharpcallbackstryinvoke).
+- [`InjectionScript.Runtime.InjectionApiUO.FunRunning`](RU-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuofunrunning).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FunRunning`](RU-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgefunrunning): `bridge.FunRunning(subrutineName)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -962,7 +962,7 @@ public int FunRunning(string subrutineName) => bridge.FunRunning(subrutineName) 
 dynamic UO.GetPauseScriptOnDisconnectStatus();
 ```
 
-Читает настройку паузы скриптов при отключении менеджера.
+Читает политику паузы при потере соединения для текущего C# выполнения (владельца).
 
 <a name="uo-getpausescriptondisconnectstatus-параметры"></a>
 ### Параметры
@@ -972,12 +972,14 @@ dynamic UO.GetPauseScriptOnDisconnectStatus();
 <a name="uo-getpausescriptondisconnectstatus-возвращает"></a>
 ### Возвращает
 
-int 1 — PauseScriptsOnDisconnect включён; 0 — выключен.
+
+1 — политика паузы текущего владельца включена; 0 — выключена.
 
 <a name="uo-getpausescriptondisconnectstatus-поведение"></a>
 ### Поведение
 
-- Читает флаг менеджера, не текущую паузу отдельного скрипта. Сам вызов не ставит и не снимает паузу.
+
+- Читает тот же локальный флаг, что и UO.YokoPauseScriptsOnDisconnect(). Это политика при разрыве соединения, а не текущее состояние паузы или GUI-флаг. Чтение не ставит и не снимает паузу.
 
 <a name="uo-getpausescriptondisconnectstatus-самостоятельные-c-скрипты"></a>
 ### Самостоятельные C#-скрипты
@@ -1001,7 +1003,7 @@ UO.Print(result is Array values ? "Count: " + values.Length : Convert.ToString(r
 
 **Параметры и ход выполнения:**
 
-- Значение описывает настройку менеджера.
+- Читает политику паузы при потере соединения для текущего C# выполнения (владельца).
 
 ```csharp
 var enabled = UO.GetPauseScriptOnDisconnectStatus();
@@ -1077,8 +1079,8 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-A#helper-ab4f4e8aec086a7e).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetPauseScriptOnDisconnectStatus`](RU-Runtime-Helpers-9#helper-91a6521675ace3d8): `bridge.GetPauseScriptOnDisconnectStatus()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-11).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetPauseScriptOnDisconnectStatus`](RU-Runtime-Helpers-9#classicuogamemanagersclassicuoinjectionapibridgegetpausescriptondisconnectstatus): `bridge.GetPauseScriptOnDisconnectStatus()`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1242,9 +1244,9 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `string` / `String`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-1#helper-1e01ecd282c95acb).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetScriptName`](RU-Runtime-Helpers-9#helper-979764bb197ce411): `bridge.GetScriptName(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetScriptName`](RU-Runtime-Helpers-9#classicuogamemanagersclassicuoinjectionapibridgegetscriptname): `bridge.GetScriptName(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1413,9 +1415,9 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `string` / `String`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-2#helper-21f819697225012f).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetScriptPath`](RU-Runtime-Helpers-6#helper-6f6c1fa4aa5de610): `bridge.GetScriptPath(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-11).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetScriptPath`](RU-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgegetscriptpath): `bridge.GetScriptPath(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1594,9 +1596,9 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-9#helper-9499adacc04b2f7f).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetScriptState`](RU-Runtime-Helpers-A#helper-ad680e5140d33730): `bridge.GetScriptState(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-8).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetScriptState`](RU-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgegetscriptstate): `bridge.GetScriptState(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1759,8 +1761,8 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-9#helper-9de90986fa11e19a).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetScriptsCount`](RU-Runtime-Helpers-D#helper-d51576b6e7175e89): `bridge.GetScriptsCount()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetScriptsCount`](RU-Runtime-Helpers-D#classicuogamemanagersclassicuoinjectionapibridgegetscriptscount): `bridge.GetScriptsCount()`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -1939,8 +1941,8 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `dynamic` / `Array`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-2#helper-29d518509a5bdef2).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetScriptsList`](RU-Runtime-Helpers-8#helper-81fff8c572040f2d): `bridge.GetScriptsList()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-12).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetScriptsList`](RU-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgegetscriptslist): `bridge.GetScriptsList()`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2090,8 +2092,8 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](RU-Runtime-Helpers-E#helper-e1a8f663e10dc80e).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](RU-Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](RU-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregister-launch).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](RU-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocompactlaunch): `CompactLaunch(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -2109,8 +2111,8 @@ values => new InjectionValue(CompactLaunch(values))
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](RU-Runtime-Helpers-E#helper-e1a8f663e10dc80e).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](RU-Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](RU-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregister-launch).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](RU-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocompactlaunch): `CompactLaunch(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -2128,8 +2130,8 @@ values => new InjectionValue(CompactLaunch(values))
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](RU-Runtime-Helpers-E#helper-e1a8f663e10dc80e).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](RU-Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](RU-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregister-launch).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](RU-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocompactlaunch): `CompactLaunch(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -2147,8 +2149,8 @@ values => new InjectionValue(CompactLaunch(values))
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](RU-Runtime-Helpers-E#helper-e1a8f663e10dc80e).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](RU-Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](RU-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregister-launch).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](RU-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocompactlaunch): `CompactLaunch(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
 
@@ -2353,9 +2355,9 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-E#helper-ee0180e0a4ce62fc).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PauseResumeScript`](RU-Runtime-Helpers-E#helper-eb45b6d1694177c2): `bridge.PauseResumeScript(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-24).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PauseResumeScript`](RU-Runtime-Helpers-E#classicuogamemanagersclassicuoinjectionapibridgepauseresumescript): `bridge.PauseResumeScript(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2591,9 +2593,9 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](RU-Runtime-Helpers-9#helper-9b4351c0ffc4b828).
-- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](RU-Runtime-Helpers-F#helper-f1e1a34fe9b9b2fe).
-- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](RU-Runtime-Helpers-B#helper-bdda263848663aa6): `SetEvent(name, stateValue, InjectionValue.True, new InjectionValue(string.Empty))`.
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](RU-Runtime-Helpers-9#classicuocsharpcsharpcallbackstryinvoke).
+- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](RU-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuosetevent).
+- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](RU-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosetevent): `SetEvent(name, stateValue, InjectionValue.True, new InjectionValue(string.Empty))`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2617,11 +2619,11 @@ public void SetEvent(InjectionValue name, InjectionValue stateValue)
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](RU-Runtime-Helpers-9#helper-9b4351c0ffc4b828).
-- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](RU-Runtime-Helpers-6#helper-6e981e93342a160d).
-- [`InjectionScript.Runtime.InjectionValue.ToString`](RU-Runtime-Helpers-6#helper-62aab63838058ca3): `repeatOrHandler.ToString()`.
-- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](RU-Runtime-Helpers-F#helper-f7c6a60c5d22cc91): `NumberConversions.TryStr2Int(raw, out _)`.
-- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](RU-Runtime-Helpers-B#helper-bdda263848663aa6): `SetEvent(name, stateValue, InjectionValue.True, repeatOrHandler)`.
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](RU-Runtime-Helpers-9#classicuocsharpcsharpcallbackstryinvoke).
+- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuosetevent).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `repeatOrHandler.ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](RU-Runtime-Helpers-F#injectionscriptruntimenumberconversionstrystr2int): `NumberConversions.TryStr2Int(raw, out _)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](RU-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosetevent): `SetEvent(name, stateValue, InjectionValue.True, repeatOrHandler)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2657,15 +2659,15 @@ public void SetEvent(InjectionValue name, InjectionValue stateValue, InjectionVa
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](RU-Runtime-Helpers-9#helper-9b4351c0ffc4b828).
-- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](RU-Runtime-Helpers-B#helper-bdda263848663aa6).
-- [`InjectionScript.Runtime.InjectionApiUO.NormalizeLegacyEventName`](RU-Runtime-Helpers-9#helper-9a7f589b32243acf): `NormalizeLegacyEventName(nameValue.ToString())`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](RU-Runtime-Helpers-6#helper-62aab63838058ca3): `nameValue.ToString()`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(stateValue)`.
-- [`InjectionScript.Runtime.InjectionApiUO.IsSupportedLegacyEventName`](RU-Runtime-Helpers-F#helper-faeff96fcf78e8f0): `IsSupportedLegacyEventName(name)`.
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](RU-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"SetEvent: unsupported event '{name}'. Supported: SeeNewPlayer, Death, ChangeHitPoints, ChangeMana, ChangeStamina.")`.
-- [`InjectionScript.Runtime.InjectionApiUO.NormalizeLegacyEventHandler`](RU-Runtime-Helpers-3#helper-32a7e0e316faee7b): `NormalizeLegacyEventHandler(subNameValue.ToString())`.
-- [`InjectionScript.Runtime.InjectionApiUO.CaptureLegacyEventSnapshot`](RU-Runtime-Helpers-D#helper-ddfeb819996655c4): `CaptureLegacyEventSnapshot(subscription)`.
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](RU-Runtime-Helpers-9#classicuocsharpcsharpcallbackstryinvoke).
+- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](RU-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosetevent).
+- [`InjectionScript.Runtime.InjectionApiUO.NormalizeLegacyEventName`](RU-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuonormalizelegacyeventname): `NormalizeLegacyEventName(nameValue.ToString())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `nameValue.ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](RU-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(stateValue)`.
+- [`InjectionScript.Runtime.InjectionApiUO.IsSupportedLegacyEventName`](RU-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoissupportedlegacyeventname): `IsSupportedLegacyEventName(name)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](RU-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosystemmessage): `SystemMessage($"SetEvent: unsupported event '{name}'. Supported: SeeNewPlayer, Death, ChangeHitPoints, ChangeMana, ChangeStamina.")`.
+- [`InjectionScript.Runtime.InjectionApiUO.NormalizeLegacyEventHandler`](RU-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuonormalizelegacyeventhandler): `NormalizeLegacyEventHandler(subNameValue.ToString())`.
+- [`InjectionScript.Runtime.InjectionApiUO.CaptureLegacyEventSnapshot`](RU-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuocapturelegacyeventsnapshot): `CaptureLegacyEventSnapshot(subscription)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -2963,11 +2965,11 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](RU-Runtime-Helpers-2#helper-224030bee2c1a030).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-4#helper-4467855f6896290e).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](RU-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(1)`.
-- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](RU-Runtime-Helpers-F#helper-f1e1a34fe9b9b2fe): `SetEvent(arguments[0], InjectionValue.False)`.
-- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](RU-Runtime-Helpers-B#helper-bdda263848663aa6): `SetEvent(arguments[0], InjectionValue.True, InjectionValue.True, arguments[1])`.
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](RU-Runtime-Helpers-2#classicuocsharpcsharpcallbackstryinvoke-1).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-16).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](RU-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuosetevent): `SetEvent(arguments[0], InjectionValue.False)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](RU-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosetevent): `SetEvent(arguments[0], InjectionValue.True, InjectionValue.True, arguments[1])`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -3013,7 +3015,7 @@ case "seteventproc":
 void UO.SetPauseScriptOnDisconnectStatus(object? value);
 ```
 
-Меняет правило паузы скриптов при потере соединения.
+Меняет политику паузы текущего C# владельца при потере соединения.
 
 <a name="uo-setpausescriptondisconnectstatus-параметры"></a>
 ### Параметры
@@ -3028,8 +3030,9 @@ void — значения нет. Вызывайте отдельной стро
 <a name="uo-setpausescriptondisconnectstatus-поведение"></a>
 ### Поведение
 
-- SetPauseScriptOnDisconnectStatus задаёт _manager.PauseScriptsOnDisconnect = enabled != 0. Уже запущенные скрипты не получают здесь команду PauseResumeScript.
-- Меняет настройку клиента. Значение не является результатом проверки соединения и не подтверждает обработку сервером.
+
+- Числовой совместимый псевдоним UO.YokoPauseScriptsOnDisconnect: 0 выключает политику, ненулевое целое включает её для текущего выполнения. GUI, настройки по умолчанию других запусков и другие владельцы не меняются.
+- Это политика при разрыве соединения, а не команда ручной паузы или возобновления. Соединение и текущее состояние паузы проверяются отдельно.
 
 <a name="uo-setpausescriptondisconnectstatus-самостоятельные-c-скрипты"></a>
 ### Самостоятельные C#-скрипты
@@ -3053,7 +3056,7 @@ UO.SetPauseScriptOnDisconnectStatus(1);
 
 **Параметры и ход выполнения:**
 
-- Меняет правило паузы скриптов при потере соединения.
+- Меняет политику паузы текущего C# владельца при потере соединения.
 
 ```csharp
 UO.SetPauseScriptOnDisconnectStatus(1);
@@ -3064,7 +3067,7 @@ UO.SetPauseScriptOnDisconnectStatus(1);
 
 **Параметры и ход выполнения:**
 
-- SetPauseScriptOnDisconnectStatus задаёт _manager.PauseScriptsOnDisconnect = enabled != 0. Уже запущенные скрипты не получают здесь команду PauseResumeScript.
+- Числовой совместимый псевдоним UO.YokoPauseScriptsOnDisconnect: 0 выключает политику, ненулевое целое включает её для текущего выполнения. GUI, настройки по умолчанию других запусков и другие владельцы не меняются.
 
 ```csharp
 return  RunScenario();
@@ -3080,7 +3083,7 @@ return  RunScenario();
 
 **Параметры и ход выполнения:**
 
-- Меняет настройку клиента. Значение не является результатом проверки соединения и не подтверждает обработку сервером.
+- Это политика при разрыве соединения, а не команда ручной паузы или возобновления. Соединение и текущее состояние паузы проверяются отдельно.
 
 ```csharp
 return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
@@ -3127,9 +3130,9 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-5#helper-5934c6f6cf0a52f5).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetPauseScriptOnDisconnectStatus`](RU-Runtime-Helpers-7#helper-7a9010838e65ce91): `bridge.SetPauseScriptOnDisconnectStatus(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-23).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetPauseScriptOnDisconnectStatus`](RU-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgesetpausescriptondisconnectstatus): `bridge.SetPauseScriptOnDisconnectStatus(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -3335,10 +3338,10 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-9#helper-9a2b91d921b5e9eb).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetScriptName`](RU-Runtime-Helpers-1#helper-1c5a38d2cc7b62ef): `bridge.SetScriptName(Arg(0), Text(1))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](RU-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-18).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetScriptName`](RU-Runtime-Helpers-1#classicuogamemanagersclassicuoinjectionapibridgesetscriptname): `bridge.SetScriptName(Arg(0), Text(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(1)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -3514,9 +3517,9 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-F#helper-f1b52d1eb691c526).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StartScript`](RU-Runtime-Helpers-6#helper-6daa5764082c0242): `bridge.StartScript(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](RU-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-27).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StartScript`](RU-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgestartscript): `bridge.StartScript(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -3662,8 +3665,8 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-8#helper-80a311c6a670e078).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StopAllScripts`](RU-Runtime-Helpers-2#helper-26c16927859ea765): `bridge.StopAllScripts()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-16).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StopAllScripts`](RU-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgestopallscripts): `bridge.StopAllScripts()`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -3866,9 +3869,9 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-D#helper-dda0275558da7740).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StopScript`](RU-Runtime-Helpers-0#helper-0f2495420db3eec3): `bridge.StopScript(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-13).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StopScript`](RU-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgestopscript): `bridge.StopScript(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -4106,9 +4109,9 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](RU-Runtime-Helpers-A#helper-ab1077c24570fa16).
-- [`InjectionScript.Runtime.InjectionApiUO.SubExists`](RU-Runtime-Helpers-9#helper-9b79b7dc9c0bb1f9).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SubExists`](RU-Runtime-Helpers-2#helper-2b08de49206f3314): `bridge.SubExists(subrutineName)`.
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](RU-Runtime-Helpers-A#classicuocsharpcsharpcallbackstryinvoke).
+- [`InjectionScript.Runtime.InjectionApiUO.SubExists`](RU-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuosubexists).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SubExists`](RU-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgesubexists): `bridge.SubExists(subrutineName)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -4268,8 +4271,8 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Terminate`](RU-Runtime-Helpers-6#helper-66fb45b9e4b6fdd2).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Terminate`](RU-Runtime-Helpers-9#helper-95d64ec97c642bfc): `bridge.Terminate(string.Empty)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Terminate`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoterminate).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Terminate`](RU-Runtime-Helpers-9#classicuogamemanagersclassicuoinjectionapibridgeterminate): `bridge.Terminate(string.Empty)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -4285,9 +4288,9 @@ public void Terminate() => bridge.Terminate(string.Empty);
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](RU-Runtime-Helpers-7#helper-7695f77f11e1d761).
-- [`InjectionScript.Runtime.InjectionApiUO.Terminate`](RU-Runtime-Helpers-6#helper-6205bb5821527188).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Terminate`](RU-Runtime-Helpers-9#helper-95d64ec97c642bfc): `bridge.Terminate(subrutineName)`.
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](RU-Runtime-Helpers-7#classicuocsharpcsharpcallbackstryinvoke-1).
+- [`InjectionScript.Runtime.InjectionApiUO.Terminate`](RU-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoterminate-1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Terminate`](RU-Runtime-Helpers-9#classicuogamemanagersclassicuoinjectionapibridgeterminate): `bridge.Terminate(subrutineName)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -4471,8 +4474,8 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.TerminateAll`](RU-Runtime-Helpers-0#helper-0673761e99013dfe).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Terminate`](RU-Runtime-Helpers-9#helper-95d64ec97c642bfc): `bridge.Terminate("all")`.
+- [`InjectionScript.Runtime.InjectionApiUO.TerminateAll`](RU-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoterminateall).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Terminate`](RU-Runtime-Helpers-9#classicuogamemanagersclassicuoinjectionapibridgeterminate): `bridge.Terminate("all")`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -4646,7 +4649,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Time`](RU-Runtime-Helpers-A#helper-ae980b23d1c98929).
+- [`InjectionScript.Runtime.InjectionApiUO.Time`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuotime).
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -4844,7 +4847,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Timer`](RU-Runtime-Helpers-D#helper-da88028ce0608a94).
+- [`InjectionScript.Runtime.InjectionApiUO.Timer`](RU-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotimer).
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -5023,10 +5026,10 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`ClassicUO.CSharp.CSharpScriptGlobals.WaitAsync`](RU-Runtime-Helpers-9#helper-9c101b0f584344bd).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-C#helper-cdc8797b38537800).
-- [`InjectionScript.Runtime.InjectionApiUO.WaitWithEvents`](RU-Runtime-Helpers-0#helper-0b888612bd2babbf): `WaitWithEvents(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.CSharp.CSharpScriptGlobals.WaitAsync`](RU-Runtime-Helpers-9#classicuocsharpcsharpscriptglobalswaitasync).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-21).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitWithEvents`](RU-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuowaitwithevents): `WaitWithEvents(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 
@@ -5199,8 +5202,8 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Waiting`](RU-Runtime-Helpers-E#helper-e1bada92fcb5c152).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetWaitTargetQueue`](RU-Runtime-Helpers-6#helper-645bfb722a27829f): `bridge.GetWaitTargetQueue()`.
+- [`InjectionScript.Runtime.InjectionApiUO.Waiting`](RU-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuowaiting).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetWaitTargetQueue`](RU-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgegetwaittargetqueue): `bridge.GetWaitTargetQueue()`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 

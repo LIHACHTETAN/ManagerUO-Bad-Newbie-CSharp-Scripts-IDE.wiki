@@ -171,7 +171,7 @@
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
-停用管理員時讀取腳本暫停設定。
+讀取目前 C# 執行擁有者的斷線暫停原則。
 
 
 <a id="api-uo-getstam"></a>
@@ -339,7 +339,7 @@
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
-更改腳本在連線遺失時暫停的規則。
+變更目前 C# 執行擁有者的斷線暫停原則。
 
 
 <a id="api-uo-stam"></a>

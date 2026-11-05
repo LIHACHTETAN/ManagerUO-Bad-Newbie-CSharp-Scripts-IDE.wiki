@@ -171,7 +171,7 @@ Reads your character's status counter: maximum weight in stones.
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
-Reads the script pause setting when the manager is disabled.
+Reads the disconnect-pause policy of the current C# execution owner.
 
 
 <a id="api-uo-getstam"></a>
@@ -339,7 +339,7 @@ Enables or disables automatic reconnection.
 
 [Scripts & Runtime](EN-UO-Topic-scripts-runtime)
 
-Changes the rule for scripts to pause when the connection is lost.
+Changes the current C# execution owner's disconnect-pause policy.
 
 
 <a id="api-uo-stam"></a>

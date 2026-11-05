@@ -171,7 +171,7 @@ Lee el contador de estado de tu personaje: peso máximo en piedras.
 
 [Scripts y tiempo de ejecución](ES-UO-Topic-scripts-runtime)
 
-Lee la configuración de pausa del script cuando el administrador está deshabilitado.
+Lee la política de pausa al desconectarse del propietario de la ejecución C# actual.
 
 
 <a id="api-uo-getstam"></a>
@@ -339,7 +339,7 @@ Activa o desactiva la reconexión automática.
 
 [Scripts y tiempo de ejecución](ES-UO-Topic-scripts-runtime)
 
-Cambia la regla para que los scripts se detengan cuando se pierde la conexión.
+Cambia la política de pausa al desconectarse del propietario de la ejecución C# actual.
 
 
 <a id="api-uo-stam"></a>
