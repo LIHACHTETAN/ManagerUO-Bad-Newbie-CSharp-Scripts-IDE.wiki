@@ -548,9 +548,59 @@ public int[] GetStaticArt(int objType, int hue) => Invoke(() =>
             ArtInfo artInfo = Client.UO.FileManager.Arts.GetArt(artIndex);
             if (artInfo.Pixels.IsEmpty || artInfo.Width <= 0 || artInfo.Height <= 0)
                 return Array.Empty<int>();
-// …
+
+            int width = artInfo.Width;
+            int height = artInfo.Height;
+            int rowStride = (width * 3 + 3) & ~3;
+            int pixelBytes = rowStride * height;
+            int fileSize = 14 + 40 + pixelBytes;
+            byte[] bmp = new byte[fileSize];
+
+            static void Write16(byte[] buffer, int offset, int value)
+            {
+                buffer[offset] = (byte)value;
+                buffer[offset + 1] = (byte)(value >> 8);
+            }
+            static void Write32(byte[] buffer, int offset, int value)
+            {
+                buffer[offset] = (byte)value;
+                buffer[offset + 1] = (byte)(value >> 8);
+                buffer[offset + 2] = (byte)(value >> 16);
+                buffer[offset + 3] = (byte)(value >> 24);
+            }
+
+            bmp[0] = (byte)'B';
+            bmp[1] = (byte)'M';
+            Write32(bmp, 2, fileSize);
+            Write32(bmp, 10, 54);
+            Write32(bmp, 14, 40);
+            Write32(bmp, 18, width);
+            Write32(bmp, 22, height);
+            Write16(bmp, 26, 1);
+            Write16(bmp, 28, 24);
+            Write32(bmp, 34, pixelBytes);
+
+            ushort appliedHue = unchecked((ushort)Math.Clamp(hue, 0, ushort.MaxValue));
+            bool partialHue = objType < Client.UO.FileManager.TileData.StaticData.Length
+                && Client.UO.FileManager.TileData.StaticData[objType].IsPartialHue;
+            int output = 54;
+            for (int y = height - 1; y >= 0; y--)
+            {
+                int rowStart = output;
+                for (int x = 0; x < width; x++)
+                {
+                    uint pixel = artInfo.Pixels[y * width + x];
                     if (pixel != 0 && appliedHue != 0)
-// …
+                    {
+                        ushort sourceColor = HuesHelper.Color32To16(pixel);
+                        pixel = partialHue
+                            ? Client.UO.FileManager.Hues.GetPartialHueColor(sourceColor, appliedHue)
+                            : Client.UO.FileManager.Hues.GetColor(sourceColor, appliedHue);
+                        pixel |= 0xFF_00_00_00;
+                    }
+
+                    var (b, g, r, _) = HuesHelper.GetBGRA(pixel);
+                    bmp[output++] = b;
                     bmp[output++] = g;
                     bmp[output++] = r;
                 }
@@ -638,33 +688,19 @@ private static bool Matches(string text, string[] patterns) => Matches(text, pat
 
 ```csharp INTERNALIMPLEMENTATION
 private void PrintClientMessage(ushort hue, string message) => Invoke(() =>
-
         {
-
-            using var journalContext = new JournalMessageContext("script");
-
+            using var journalContext = new JournalMessageContext("script", nextScript: _scriptKey);
             string text = FormatScriptPrintText(message);
 
-
-
             // Use ClassicUO's native message pipeline. A Regular message with no
-
             // parent is the same route used by the original working Injection
-
             // client message: SystemChatControl receives the lower-left viewport
-
             // line and GameScene records the same event in the journal.
-
             GameActions.Print(_world, text, hue, SCRIPT_PRINT_MESSAGE_TYPE, 3, true);
-
-            _manager.AppendIdeOutput(_scriptKey, "UO.Print: " + text);
-
-
+            _manager.AppendIdeOutput(_scriptKey, "UO.Print: " + text, alreadyInJournal: true);
 
             // UO.CharPrint remains the separate command for overhead text.
-
             ReportStatus("UO.Print dispatched through the native ClassicUO lower-left/journal message route");
-
         });
 ```
 

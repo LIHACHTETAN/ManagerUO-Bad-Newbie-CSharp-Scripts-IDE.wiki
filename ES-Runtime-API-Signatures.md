@@ -756,27 +756,27 @@
 ## Estado de ejecución y ajustes del juego
 
 - [UO.AutoloadFile](ES-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) — selección del archivo de inicio.
-- [UO.BackNewbieAutoBuyDelay](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) — retraso de las compras automáticas.
-- [UO.BackNewbieAutoBuyEnabled](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) — compra automática.
-- [UO.BackNewbieAutoBuyLists](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuylists) — listas de reglas de compra.
-- [UO.BackNewbieAutoBuyRules](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules) — reglas de compra.
-- [UO.BackNewbieAutoCloseDoorDelayMs](ES-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) — retraso del cierre de puertas.
-- [UO.BackNewbieAutoCloseDoors](ES-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) — cierre de puertas detrás del jugador.
-- [UO.BackNewbieAutoLootBagSerial](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootbagserial) — bolsa de destino del botín.
-- [UO.BackNewbieAutoLootDelay](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) — retraso de recogida del botín.
-- [UO.BackNewbieAutoLootEnabled](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) — recogida automática del botín.
-- [UO.BackNewbieAutoLootFromGround](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootfromground) — recogida desde el suelo.
-- [UO.BackNewbieAutoLootLists](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootlists) — listas de reglas de botín.
-- [UO.BackNewbieAutoLootRange](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrange) — radio de recogida.
-- [UO.BackNewbieAutoLootRules](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules) — reglas de botín.
-- [UO.BackNewbieAutoNavigateAroundObstacles](ES-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) — evasión de obstáculos para Step.
-- [UO.BackNewbieAutoSellDelay](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselldelay) — retraso de las ventas automáticas.
-- [UO.BackNewbieAutoSellEnabled](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellenabled) — venta automática.
-- [UO.BackNewbieAutoSellLists](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselllists) — listas de reglas de venta.
-- [UO.BackNewbieAutoSellRules](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellrules) — reglas de venta.
-- [UO.BackNewbieObstacleLookAhead](ES-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) — comprobación anticipada de la ruta.
-- [UO.BackNewbieObstacleScanDistance](ES-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) — presupuesto lateral de desvío.
-- [UO.BackNewbieViewRange](ES-UO-Topic-gameplay-settings#uobacknewbieviewrange) — alcance de visibilidad solicitado.
+- [UO.AutoBuyDelay](ES-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) — retraso de las compras automáticas.
+- [UO.AutoBuyEnabled](ES-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) — compra automática.
+- [UO.AutoBuyLists](ES-UO-Topic-gameplay-settings-Part-2#uoautobuylists) — listas de reglas de compra.
+- [UO.AutoBuyRules](ES-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) — reglas de compra.
+- [UO.AutoCloseDoorDelayMs](ES-UO-Topic-gameplay-settings#uoautoclosedoordelayms) — retraso del cierre de puertas.
+- [UO.AutoCloseDoors](ES-UO-Topic-gameplay-settings#uoautoclosedoors) — cierre de puertas detrás del jugador.
+- [UO.AutoLootBagSerial](ES-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) — bolsa de destino del botín.
+- [UO.AutoLootDelay](ES-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) — retraso de recogida del botín.
+- [UO.AutoLootEnabled](ES-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) — recogida automática del botín.
+- [UO.AutoLootFromGround](ES-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) — recogida desde el suelo.
+- [UO.AutoLootLists](ES-UO-Topic-gameplay-settings-Part-2#uoautolootlists) — listas de reglas de botín.
+- [UO.AutoLootRange](ES-UO-Topic-gameplay-settings-Part-2#uoautolootrange) — radio de recogida.
+- [UO.AutoLootRules](ES-UO-Topic-gameplay-settings-Part-2#uoautolootrules) — reglas de botín.
+- [UO.AutoNavigateAroundObstacles](ES-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) — evasión de obstáculos para Step.
+- [UO.AutoSellDelay](ES-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) — retraso de las ventas automáticas.
+- [UO.AutoSellEnabled](ES-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) — venta automática.
+- [UO.AutoSellLists](ES-UO-Topic-gameplay-settings-Part-2#uoautoselllists) — listas de reglas de venta.
+- [UO.AutoSellRules](ES-UO-Topic-gameplay-settings-Part-2#uoautosellrules) — reglas de venta.
+- [UO.ObstacleLookAhead](ES-UO-Topic-gameplay-settings#uoobstaclelookahead) — comprobación anticipada de la ruta.
+- [UO.ObstacleScanDistance](ES-UO-Topic-gameplay-settings#uoobstaclescandistance) — presupuesto lateral de desvío.
+- [UO.ViewRange](ES-UO-Topic-gameplay-settings#uoviewrange) — alcance de visibilidad solicitado.
 - [UO.IgnoreDistanceCheck](ES-UO-Topic-gameplay-settings#uoignoredistancecheck) — omisión del control local de distancia.
 - [UO.IgnoreStaminaCheck](ES-UO-Topic-gameplay-settings#uoignorestaminacheck) — omisión del umbral local de resistencia.
 - [UO.KeepGumpOpen](ES-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) — mantenimiento de una ventana de juego abierta.

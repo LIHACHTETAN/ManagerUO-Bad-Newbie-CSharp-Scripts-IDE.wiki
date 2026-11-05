@@ -615,8 +615,8 @@ GUI 편집기에 표시된 목록과 관계없이 활성화된 모든 목록(`En
 
 ```csharp
 UO.ClearShopList();
-UO.Print("Buy enabled: " + UO.BackNewbieAutoBuyEnabled());
-UO.Print("Sell enabled: " + UO.BackNewbieAutoSellEnabled());
+UO.Print("Buy enabled: " + UO.AutoBuyEnabled());
+UO.Print("Sell enabled: " + UO.AutoSellEnabled());
 ```
 
 ```csharp

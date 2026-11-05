@@ -760,27 +760,27 @@
 ## Стан виконання та ігрові налаштування
 
 - [UO.AutoloadFile](UO-Topic-gameplay-settings-Part-3#uoautoloadfile) — вибір стартового файлу.
-- [UO.BackNewbieAutoBuyDelay](UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) — затримка автоматичної купівлі.
-- [UO.BackNewbieAutoBuyEnabled](UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) — автоматична купівля.
-- [UO.BackNewbieAutoBuyLists](UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuylists) — списки правил купівлі.
-- [UO.BackNewbieAutoBuyRules](UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules) — правила купівлі.
-- [UO.BackNewbieAutoCloseDoorDelayMs](UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) — затримка закриття дверей.
-- [UO.BackNewbieAutoCloseDoors](UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) — закриття дверей позаду.
-- [UO.BackNewbieAutoLootBagSerial](UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootbagserial) — сумка для здобичі.
-- [UO.BackNewbieAutoLootDelay](UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) — затримка збирання здобичі.
-- [UO.BackNewbieAutoLootEnabled](UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) — автоматичне збирання здобичі.
-- [UO.BackNewbieAutoLootFromGround](UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootfromground) — збирання з землі.
-- [UO.BackNewbieAutoLootLists](UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootlists) — списки правил здобичі.
-- [UO.BackNewbieAutoLootRange](UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrange) — радіус збирання здобичі.
-- [UO.BackNewbieAutoLootRules](UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules) — правила здобичі.
-- [UO.BackNewbieAutoNavigateAroundObstacles](UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) — обхід перешкод у командах Step.
-- [UO.BackNewbieAutoSellDelay](UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselldelay) — затримка автоматичного продажу.
-- [UO.BackNewbieAutoSellEnabled](UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellenabled) — автоматичний продаж.
-- [UO.BackNewbieAutoSellLists](UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselllists) — списки правил продажу.
-- [UO.BackNewbieAutoSellRules](UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellrules) — правила продажу.
-- [UO.BackNewbieObstacleLookAhead](UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) — перевірка маршруту наперед.
-- [UO.BackNewbieObstacleScanDistance](UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) — бічний бюджет обходу.
-- [UO.BackNewbieViewRange](UO-Topic-gameplay-settings#uobacknewbieviewrange) — запитана дальність видимості.
+- [UO.AutoBuyDelay](UO-Topic-gameplay-settings-Part-2#uoautobuydelay) — затримка автоматичної купівлі.
+- [UO.AutoBuyEnabled](UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) — автоматична купівля.
+- [UO.AutoBuyLists](UO-Topic-gameplay-settings-Part-2#uoautobuylists) — списки правил купівлі.
+- [UO.AutoBuyRules](UO-Topic-gameplay-settings-Part-2#uoautobuyrules) — правила купівлі.
+- [UO.AutoCloseDoorDelayMs](UO-Topic-gameplay-settings#uoautoclosedoordelayms) — затримка закриття дверей.
+- [UO.AutoCloseDoors](UO-Topic-gameplay-settings#uoautoclosedoors) — закриття дверей позаду.
+- [UO.AutoLootBagSerial](UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) — сумка для здобичі.
+- [UO.AutoLootDelay](UO-Topic-gameplay-settings-Part-2#uoautolootdelay) — затримка збирання здобичі.
+- [UO.AutoLootEnabled](UO-Topic-gameplay-settings-Part-2#uoautolootenabled) — автоматичне збирання здобичі.
+- [UO.AutoLootFromGround](UO-Topic-gameplay-settings-Part-2#uoautolootfromground) — збирання з землі.
+- [UO.AutoLootLists](UO-Topic-gameplay-settings-Part-2#uoautolootlists) — списки правил здобичі.
+- [UO.AutoLootRange](UO-Topic-gameplay-settings-Part-2#uoautolootrange) — радіус збирання здобичі.
+- [UO.AutoLootRules](UO-Topic-gameplay-settings-Part-2#uoautolootrules) — правила здобичі.
+- [UO.AutoNavigateAroundObstacles](UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) — обхід перешкод у командах Step.
+- [UO.AutoSellDelay](UO-Topic-gameplay-settings-Part-2#uoautoselldelay) — затримка автоматичного продажу.
+- [UO.AutoSellEnabled](UO-Topic-gameplay-settings-Part-2#uoautosellenabled) — автоматичний продаж.
+- [UO.AutoSellLists](UO-Topic-gameplay-settings-Part-2#uoautoselllists) — списки правил продажу.
+- [UO.AutoSellRules](UO-Topic-gameplay-settings-Part-2#uoautosellrules) — правила продажу.
+- [UO.ObstacleLookAhead](UO-Topic-gameplay-settings#uoobstaclelookahead) — перевірка маршруту наперед.
+- [UO.ObstacleScanDistance](UO-Topic-gameplay-settings#uoobstaclescandistance) — бічний бюджет обходу.
+- [UO.ViewRange](UO-Topic-gameplay-settings#uoviewrange) — запитана дальність видимості.
 - [UO.IgnoreDistanceCheck](UO-Topic-gameplay-settings#uoignoredistancecheck) — пропуск локальної перевірки відстані.
 - [UO.IgnoreStaminaCheck](UO-Topic-gameplay-settings#uoignorestaminacheck) — пропуск локального порога витривалості.
 - [UO.KeepGumpOpen](UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) — утримання ігрового вікна відкритим.

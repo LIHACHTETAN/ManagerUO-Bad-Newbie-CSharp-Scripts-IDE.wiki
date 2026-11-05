@@ -543,7 +543,7 @@ Exécute les appels et les modifications d’état indiqués.
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
 ```csharp INTERNALIMPLEMENTATION
-public int GetAutoSellDelay() => Invoke(() => ProfileManager.CurrentProfile?.BackNewbieAutoSellDelay ?? 3);
+public int GetAutoSellDelay() => Invoke(() => GameplaySettings.BackNewbieAutoSellDelay);
 ```
 
 

@@ -543,7 +543,7 @@ public int FindTypes(int[] types, int[] colors, int[] containers, bool recursive
 內部實作程式碼，不能作為獨立腳本執行。
 
 ```csharp INTERNALIMPLEMENTATION
-public int GetAutoSellDelay() => Invoke(() => ProfileManager.CurrentProfile?.BackNewbieAutoSellDelay ?? 3);
+public int GetAutoSellDelay() => Invoke(() => GameplaySettings.BackNewbieAutoSellDelay);
 ```
 
 

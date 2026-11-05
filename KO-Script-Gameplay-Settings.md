@@ -29,27 +29,27 @@ GUI 편집기에 표시된 목록과 관계없이 활성화된 모든 목록(`En
 | UO | 목적 | 기본값 |
 | --- | --- | --- |
 | [UO.AutoloadFile](KO-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) | 시작 파일 선택 | `"autoload.csx"` |
-| [UO.BackNewbieAutoBuyDelay](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) | 자동 구매 지연 | `3` |
-| [UO.BackNewbieAutoBuyEnabled](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) | 자동 구매 | `false` |
-| [UO.BackNewbieAutoBuyLists](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuylists) | 구매 규칙 목록 | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.BackNewbieAutoBuyRules](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules) | 구매 규칙 | `[]` |
-| [UO.BackNewbieAutoCloseDoorDelayMs](KO-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) | 문 닫기 지연 | `0` |
-| [UO.BackNewbieAutoCloseDoors](KO-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) | 지나간 문 자동 닫기 | `false` |
-| [UO.BackNewbieAutoLootBagSerial](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootbagserial) | 전리품 대상 가방 | `0` |
-| [UO.BackNewbieAutoLootDelay](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) | 전리품 획득 지연 | `600` |
-| [UO.BackNewbieAutoLootEnabled](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) | 자동 전리품 획득 | `false` |
-| [UO.BackNewbieAutoLootFromGround](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootfromground) | 바닥 물건 획득 | `false` |
-| [UO.BackNewbieAutoLootLists](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootlists) | 전리품 규칙 목록 | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.BackNewbieAutoLootRange](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrange) | 획득 반경 | `2` |
-| [UO.BackNewbieAutoLootRules](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules) | 전리품 규칙 | `[]` |
-| [UO.BackNewbieAutoNavigateAroundObstacles](KO-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) | Step 명령의 장애물 회피 | `false` |
-| [UO.BackNewbieAutoSellDelay](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselldelay) | 자동 판매 지연 | `3` |
-| [UO.BackNewbieAutoSellEnabled](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellenabled) | 자동 판매 | `false` |
-| [UO.BackNewbieAutoSellLists](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselllists) | 판매 규칙 목록 | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.BackNewbieAutoSellRules](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellrules) | 판매 규칙 | `[]` |
-| [UO.BackNewbieObstacleLookAhead](KO-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) | 경로 앞부분 확인 | `3` |
-| [UO.BackNewbieObstacleScanDistance](KO-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) | 측면 우회 범위 | `2` |
-| [UO.BackNewbieViewRange](KO-UO-Topic-gameplay-settings#uobacknewbieviewrange) | 요청한 가시 거리 | `18` |
+| [UO.AutoBuyDelay](KO-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) | 자동 구매 지연 | `3` |
+| [UO.AutoBuyEnabled](KO-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) | 자동 구매 | `false` |
+| [UO.AutoBuyLists](KO-UO-Topic-gameplay-settings-Part-2#uoautobuylists) | 구매 규칙 목록 | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoBuyRules](KO-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) | 구매 규칙 | `[]` |
+| [UO.AutoCloseDoorDelayMs](KO-UO-Topic-gameplay-settings#uoautoclosedoordelayms) | 문 닫기 지연 | `0` |
+| [UO.AutoCloseDoors](KO-UO-Topic-gameplay-settings#uoautoclosedoors) | 지나간 문 자동 닫기 | `false` |
+| [UO.AutoLootBagSerial](KO-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) | 전리품 대상 가방 | `0` |
+| [UO.AutoLootDelay](KO-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) | 전리품 획득 지연 | `600` |
+| [UO.AutoLootEnabled](KO-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) | 자동 전리품 획득 | `false` |
+| [UO.AutoLootFromGround](KO-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) | 바닥 물건 획득 | `false` |
+| [UO.AutoLootLists](KO-UO-Topic-gameplay-settings-Part-2#uoautolootlists) | 전리품 규칙 목록 | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoLootRange](KO-UO-Topic-gameplay-settings-Part-2#uoautolootrange) | 획득 반경 | `2` |
+| [UO.AutoLootRules](KO-UO-Topic-gameplay-settings-Part-2#uoautolootrules) | 전리품 규칙 | `[]` |
+| [UO.AutoNavigateAroundObstacles](KO-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) | Step 명령의 장애물 회피 | `false` |
+| [UO.AutoSellDelay](KO-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) | 자동 판매 지연 | `3` |
+| [UO.AutoSellEnabled](KO-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) | 자동 판매 | `false` |
+| [UO.AutoSellLists](KO-UO-Topic-gameplay-settings-Part-2#uoautoselllists) | 판매 규칙 목록 | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoSellRules](KO-UO-Topic-gameplay-settings-Part-2#uoautosellrules) | 판매 규칙 | `[]` |
+| [UO.ObstacleLookAhead](KO-UO-Topic-gameplay-settings#uoobstaclelookahead) | 경로 앞부분 확인 | `3` |
+| [UO.ObstacleScanDistance](KO-UO-Topic-gameplay-settings#uoobstaclescandistance) | 측면 우회 범위 | `2` |
+| [UO.ViewRange](KO-UO-Topic-gameplay-settings#uoviewrange) | 요청한 가시 거리 | `18` |
 | [UO.IgnoreDistanceCheck](KO-UO-Topic-gameplay-settings#uoignoredistancecheck) | 로컬 거리 검사 건너뛰기 | `false` |
 | [UO.IgnoreStaminaCheck](KO-UO-Topic-gameplay-settings#uoignorestaminacheck) | 로컬 기력 기준 건너뛰기 | `true` |
 | [UO.KeepGumpOpen](KO-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) | 게임 창 열린 상태 유지 | `null` |

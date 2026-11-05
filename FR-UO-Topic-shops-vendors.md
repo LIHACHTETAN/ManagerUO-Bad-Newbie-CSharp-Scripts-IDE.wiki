@@ -615,8 +615,8 @@ Remplacez les identifiants et noms de démonstration avant l’exécution. Chaqu
 
 ```csharp
 UO.ClearShopList();
-UO.Print("Buy enabled: " + UO.BackNewbieAutoBuyEnabled());
-UO.Print("Sell enabled: " + UO.BackNewbieAutoSellEnabled());
+UO.Print("Buy enabled: " + UO.AutoBuyEnabled());
+UO.Print("Sell enabled: " + UO.AutoSellEnabled());
 ```
 
 ```csharp

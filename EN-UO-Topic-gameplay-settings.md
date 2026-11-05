@@ -6,12 +6,12 @@
 
 [1](EN-UO-Topic-gameplay-settings) · [2](EN-UO-Topic-gameplay-settings-Part-2) · [3](EN-UO-Topic-gameplay-settings-Part-3)
 
-- [UO.BackNewbieAutoCloseDoorDelayMs](#uobacknewbieautoclosedoordelayms) — door-close delay.
-- [UO.BackNewbieAutoCloseDoors](#uobacknewbieautoclosedoors) — closing doors behind the player.
-- [UO.BackNewbieAutoNavigateAroundObstacles](#uobacknewbieautonavigatearoundobstacles) — obstacle avoidance for Step commands.
-- [UO.BackNewbieObstacleLookAhead](#uobacknewbieobstaclelookahead) — route look-ahead.
-- [UO.BackNewbieObstacleScanDistance](#uobacknewbieobstaclescandistance) — lateral detour budget.
-- [UO.BackNewbieViewRange](#uobacknewbieviewrange) — requested visibility range.
+- [UO.AutoCloseDoorDelayMs](#uoautoclosedoordelayms) — door-close delay.
+- [UO.AutoCloseDoors](#uoautoclosedoors) — closing doors behind the player.
+- [UO.AutoNavigateAroundObstacles](#uoautonavigatearoundobstacles) — obstacle avoidance for Step commands.
+- [UO.ObstacleLookAhead](#uoobstaclelookahead) — route look-ahead.
+- [UO.ObstacleScanDistance](#uoobstaclescandistance) — lateral detour budget.
+- [UO.ViewRange](#uoviewrange) — requested visibility range.
 - [UO.IgnoreDistanceCheck](#uoignoredistancecheck) — skipping the local distance check.
 - [UO.IgnoreStaminaCheck](#uoignorestaminacheck) — skipping the local stamina threshold.
 - [UO.YokoPauseScriptsOnDisconnect](#uoyokopausescriptsondisconnect) — pause after connection loss.
@@ -20,25 +20,25 @@
 
 ---
 
-<a name="uo-backnewbieautoclosedoordelayms"></a>
-## UO.BackNewbieAutoCloseDoorDelayMs
+<a name="uo-autoclosedoordelayms"></a>
+## UO.AutoCloseDoorDelayMs
 
-[Українська](UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) · [English](EN-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) · [Русский](RU-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) · [Deutsch](DE-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) · [Français](FR-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) · [Italiano](IT-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) · [Español](ES-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) · [日本語](JA-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) · [한국어](KO-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms)
+[Українська](UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [English](EN-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [Русский](RU-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [Deutsch](DE-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [Français](FR-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [Italiano](IT-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [Español](ES-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [日本語](JA-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [한국어](KO-UO-Topic-gameplay-settings#uoautoclosedoordelayms)
 
-<a name="uo-backnewbieautoclosedoordelayms-signatures"></a>
+<a name="uo-autoclosedoordelayms-signatures"></a>
 ### C# signatures
 
 ```csharp
-int UO.BackNewbieAutoCloseDoorDelayMs();
-void UO.BackNewbieAutoCloseDoorDelayMs(int value);
+int UO.AutoCloseDoorDelayMs();
+void UO.AutoCloseDoorDelayMs(int value);
 ```
 
-<a name="uo-backnewbieautoclosedoordelayms-purpose"></a>
+<a name="uo-autoclosedoordelayms-purpose"></a>
 ### Purpose
 
 Read without arguments; change with one argument — door-close delay.
 
-<a name="uo-backnewbieautoclosedoordelayms-parameters"></a>
+<a name="uo-autoclosedoordelayms-parameters"></a>
 ### Parameters
 
 | Parameter | Type | Meaning |
@@ -47,14 +47,14 @@ Read without arguments; change with one argument — door-close delay.
 
 No parameters. → getter.
 
-<a name="uo-backnewbieautoclosedoordelayms-returns"></a>
+<a name="uo-autoclosedoordelayms-returns"></a>
 ### Return value
 
 `int` — The current value; reading does not start an action. The setter returns void.
 
 Default: `0`.
 
-<a name="uo-backnewbieautoclosedoordelayms-ownership"></a>
+<a name="uo-autoclosedoordelayms-ownership"></a>
 ### Ownership
 
 The setting belongs to this script execution. A new run copies the independent engine/chat defaults once, not the graphical Profile. A script setter changes neither the GUI nor other runs already executing. Named objects, types, equipment sets, Ignore lists and globals deliberately retain their documented shared scope.
@@ -63,65 +63,65 @@ A standalone chat command changes the lasting engine context: later commands rea
 
 See [execution state and gameplay settings](EN-Script-Gameplay-Settings).
 
-<a name="uo-backnewbieautoclosedoordelayms-behavior"></a>
+<a name="uo-autoclosedoordelayms-behavior"></a>
 ### Actual behavior
 
 The controller records a traversed door and its owner’s settings. Closing targets only an observed open door from a reachable position; Stop cancels pending actions. The delay does not change server rules.
 
 `InjectionRuntimeState.AutoCloseDoorDelayMs → PendingAutoCloseDoor owner → PlayerMobile.TryCloseTrackedDoor`.
 
-<a name="uo-backnewbieautoclosedoordelayms-examples"></a>
+<a name="uo-autoclosedoordelayms-examples"></a>
 ### Standalone examples
 
 Replace demonstration serials or names with your own before running. Each block is a complete, separate `.csx` without a hidden wrapper.
 
 ```csharp
-int current = UO.BackNewbieAutoCloseDoorDelayMs();
-UO.Print("BackNewbieAutoCloseDoorDelayMs: " + current);
+int current = UO.AutoCloseDoorDelayMs();
+UO.Print("AutoCloseDoorDelayMs: " + current);
 ```
 
 ```csharp
-UO.BackNewbieAutoCloseDoorDelayMs(7000);
-int applied = UO.BackNewbieAutoCloseDoorDelayMs();
+UO.AutoCloseDoorDelayMs(7000);
+int applied = UO.AutoCloseDoorDelayMs();
 UO.Print("Clamped delay: " + applied);
 ```
 
-<a name="uo-backnewbieautoclosedoordelayms-chat"></a>
+<a name="uo-autoclosedoordelayms-chat"></a>
 ### Through chat
 
 Use the current chat prefix (initially `,`). Separate arguments with spaces. A getter prints the current value; a setter returns no output. Bool values accept `true`/`false` or `1`/`0`. Quote strings containing spaces and quote the complete JSON argument. C# and chat use the same native registry.
 
 ```text
-,BackNewbieAutoCloseDoorDelayMs
-,BackNewbieAutoCloseDoorDelayMs 250
+,AutoCloseDoorDelayMs
+,AutoCloseDoorDelayMs 250
 ```
 
-<a name="uo-backnewbieautoclosedoordelayms-related"></a>
+<a name="uo-autoclosedoordelayms-related"></a>
 ### Related commands
 
-[Execution state and gameplay settings](EN-Script-Gameplay-Settings) · [UO.BackNewbieAutoCloseDoors](EN-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors)
+[Execution state and gameplay settings](EN-Script-Gameplay-Settings) · [UO.AutoCloseDoors](EN-UO-Topic-gameplay-settings#uoautoclosedoors)
 
 ---
 
-<a name="uo-backnewbieautoclosedoors"></a>
-## UO.BackNewbieAutoCloseDoors
+<a name="uo-autoclosedoors"></a>
+## UO.AutoCloseDoors
 
-[Українська](UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) · [English](EN-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) · [Русский](RU-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) · [Deutsch](DE-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) · [Français](FR-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) · [Italiano](IT-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) · [Español](ES-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) · [日本語](JA-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) · [한국어](KO-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors)
+[Українська](UO-Topic-gameplay-settings#uoautoclosedoors) · [English](EN-UO-Topic-gameplay-settings#uoautoclosedoors) · [Русский](RU-UO-Topic-gameplay-settings#uoautoclosedoors) · [Deutsch](DE-UO-Topic-gameplay-settings#uoautoclosedoors) · [Français](FR-UO-Topic-gameplay-settings#uoautoclosedoors) · [Italiano](IT-UO-Topic-gameplay-settings#uoautoclosedoors) · [Español](ES-UO-Topic-gameplay-settings#uoautoclosedoors) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoautoclosedoors) · [日本語](JA-UO-Topic-gameplay-settings#uoautoclosedoors) · [한국어](KO-UO-Topic-gameplay-settings#uoautoclosedoors)
 
-<a name="uo-backnewbieautoclosedoors-signatures"></a>
+<a name="uo-autoclosedoors-signatures"></a>
 ### C# signatures
 
 ```csharp
-bool UO.BackNewbieAutoCloseDoors();
-void UO.BackNewbieAutoCloseDoors(bool value);
+bool UO.AutoCloseDoors();
+void UO.AutoCloseDoors(bool value);
 ```
 
-<a name="uo-backnewbieautoclosedoors-purpose"></a>
+<a name="uo-autoclosedoors-purpose"></a>
 ### Purpose
 
 Read without arguments; change with one argument — closing doors behind the player.
 
-<a name="uo-backnewbieautoclosedoors-parameters"></a>
+<a name="uo-autoclosedoors-parameters"></a>
 ### Parameters
 
 | Parameter | Type | Meaning |
@@ -130,14 +130,14 @@ Read without arguments; change with one argument — closing doors behind the pl
 
 No parameters. → getter.
 
-<a name="uo-backnewbieautoclosedoors-returns"></a>
+<a name="uo-autoclosedoors-returns"></a>
 ### Return value
 
 `bool` — The current value; reading does not start an action. The setter returns void.
 
 Default: `false`.
 
-<a name="uo-backnewbieautoclosedoors-ownership"></a>
+<a name="uo-autoclosedoors-ownership"></a>
 ### Ownership
 
 The setting belongs to this script execution. A new run copies the independent engine/chat defaults once, not the graphical Profile. A script setter changes neither the GUI nor other runs already executing. Named objects, types, equipment sets, Ignore lists and globals deliberately retain their documented shared scope.
@@ -146,65 +146,65 @@ A standalone chat command changes the lasting engine context: later commands rea
 
 See [execution state and gameplay settings](EN-Script-Gameplay-Settings).
 
-<a name="uo-backnewbieautoclosedoors-behavior"></a>
+<a name="uo-autoclosedoors-behavior"></a>
 ### Actual behavior
 
 The controller records a traversed door and its owner’s settings. Closing targets only an observed open door from a reachable position; Stop cancels pending actions. The delay does not change server rules.
 
 `PlayerMobile.TrackDoorForAutoClose / UpdateTrackedDoorMovement / TryCloseTrackedDoor`.
 
-<a name="uo-backnewbieautoclosedoors-examples"></a>
+<a name="uo-autoclosedoors-examples"></a>
 ### Standalone examples
 
 Replace demonstration serials or names with your own before running. Each block is a complete, separate `.csx` without a hidden wrapper.
 
 ```csharp
-bool current = UO.BackNewbieAutoCloseDoors();
-UO.Print("BackNewbieAutoCloseDoors: " + current);
+bool current = UO.AutoCloseDoors();
+UO.Print("AutoCloseDoors: " + current);
 ```
 
 ```csharp
-UO.BackNewbieAutoCloseDoors(true);
-UO.BackNewbieAutoCloseDoorDelayMs(250);
-UO.Print("Doors close behind this script after " + UO.BackNewbieAutoCloseDoorDelayMs() + " ms.");
+UO.AutoCloseDoors(true);
+UO.AutoCloseDoorDelayMs(250);
+UO.Print("Doors close behind this script after " + UO.AutoCloseDoorDelayMs() + " ms.");
 ```
 
-<a name="uo-backnewbieautoclosedoors-chat"></a>
+<a name="uo-autoclosedoors-chat"></a>
 ### Through chat
 
 Use the current chat prefix (initially `,`). Separate arguments with spaces. A getter prints the current value; a setter returns no output. Bool values accept `true`/`false` or `1`/`0`. Quote strings containing spaces and quote the complete JSON argument. C# and chat use the same native registry.
 
 ```text
-,BackNewbieAutoCloseDoors
-,BackNewbieAutoCloseDoors true
+,AutoCloseDoors
+,AutoCloseDoors true
 ```
 
-<a name="uo-backnewbieautoclosedoors-related"></a>
+<a name="uo-autoclosedoors-related"></a>
 ### Related commands
 
-[Execution state and gameplay settings](EN-Script-Gameplay-Settings) · [UO.BackNewbieAutoCloseDoorDelayMs](EN-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms)
+[Execution state and gameplay settings](EN-Script-Gameplay-Settings) · [UO.AutoCloseDoorDelayMs](EN-UO-Topic-gameplay-settings#uoautoclosedoordelayms)
 
 ---
 
-<a name="uo-backnewbieautonavigatearoundobstacles"></a>
-## UO.BackNewbieAutoNavigateAroundObstacles
+<a name="uo-autonavigatearoundobstacles"></a>
+## UO.AutoNavigateAroundObstacles
 
-[Українська](UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) · [English](EN-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) · [Русский](RU-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) · [Deutsch](DE-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) · [Français](FR-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) · [Italiano](IT-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) · [Español](ES-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) · [日本語](JA-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) · [한국어](KO-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles)
+[Українська](UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [English](EN-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [Русский](RU-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [Deutsch](DE-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [Français](FR-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [Italiano](IT-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [Español](ES-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [日本語](JA-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [한국어](KO-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles)
 
-<a name="uo-backnewbieautonavigatearoundobstacles-signatures"></a>
+<a name="uo-autonavigatearoundobstacles-signatures"></a>
 ### C# signatures
 
 ```csharp
-bool UO.BackNewbieAutoNavigateAroundObstacles();
-void UO.BackNewbieAutoNavigateAroundObstacles(bool value);
+bool UO.AutoNavigateAroundObstacles();
+void UO.AutoNavigateAroundObstacles(bool value);
 ```
 
-<a name="uo-backnewbieautonavigatearoundobstacles-purpose"></a>
+<a name="uo-autonavigatearoundobstacles-purpose"></a>
 ### Purpose
 
 Read without arguments; change with one argument — obstacle avoidance for Step commands.
 
-<a name="uo-backnewbieautonavigatearoundobstacles-parameters"></a>
+<a name="uo-autonavigatearoundobstacles-parameters"></a>
 ### Parameters
 
 | Parameter | Type | Meaning |
@@ -213,14 +213,14 @@ Read without arguments; change with one argument — obstacle avoidance for Step
 
 No parameters. → getter.
 
-<a name="uo-backnewbieautonavigatearoundobstacles-returns"></a>
+<a name="uo-autonavigatearoundobstacles-returns"></a>
 ### Return value
 
 `bool` — The current value; reading does not start an action. The setter returns void.
 
 Default: `false`.
 
-<a name="uo-backnewbieautonavigatearoundobstacles-ownership"></a>
+<a name="uo-autonavigatearoundobstacles-ownership"></a>
 ### Ownership
 
 The setting belongs to this script execution. A new run copies the independent engine/chat defaults once, not the graphical Profile. A script setter changes neither the GUI nor other runs already executing. Named objects, types, equipment sets, Ignore lists and globals deliberately retain their documented shared scope.
@@ -229,66 +229,66 @@ A standalone chat command changes the lasting engine context: later commands rea
 
 See [execution state and gameplay settings](EN-Script-Gameplay-Settings).
 
-<a name="uo-backnewbieautonavigatearoundobstacles-behavior"></a>
+<a name="uo-autonavigatearoundobstacles-behavior"></a>
 ### Actual behavior
 
 Step commands use the local settings of the bounded obstacle planner. Searches run in small slices; budget 0 disables detour search. The next tile is checked even with look-ahead=0. Existing MoveTo routes have their own explicit parameters.
 
 `ClassicUOInjectionApiBridge.SelectScriptStep → BackNewbieObstaclePlanner.BeginAhead / Advance`.
 
-<a name="uo-backnewbieautonavigatearoundobstacles-examples"></a>
+<a name="uo-autonavigatearoundobstacles-examples"></a>
 ### Standalone examples
 
 Replace demonstration serials or names with your own before running. Each block is a complete, separate `.csx` without a hidden wrapper.
 
 ```csharp
-bool current = UO.BackNewbieAutoNavigateAroundObstacles();
-UO.Print("BackNewbieAutoNavigateAroundObstacles: " + current);
+bool current = UO.AutoNavigateAroundObstacles();
+UO.Print("AutoNavigateAroundObstacles: " + current);
 ```
 
 ```csharp
-UO.BackNewbieAutoNavigateAroundObstacles(true);
-UO.BackNewbieObstacleScanDistance(3);
-UO.BackNewbieObstacleLookAhead(4);
+UO.AutoNavigateAroundObstacles(true);
+UO.ObstacleScanDistance(3);
+UO.ObstacleLookAhead(4);
 UO.Print("Step result: " + UO.Step(0, false));
 ```
 
-<a name="uo-backnewbieautonavigatearoundobstacles-chat"></a>
+<a name="uo-autonavigatearoundobstacles-chat"></a>
 ### Through chat
 
 Use the current chat prefix (initially `,`). Separate arguments with spaces. A getter prints the current value; a setter returns no output. Bool values accept `true`/`false` or `1`/`0`. Quote strings containing spaces and quote the complete JSON argument. C# and chat use the same native registry.
 
 ```text
-,BackNewbieAutoNavigateAroundObstacles
-,BackNewbieAutoNavigateAroundObstacles true
+,AutoNavigateAroundObstacles
+,AutoNavigateAroundObstacles true
 ```
 
-<a name="uo-backnewbieautonavigatearoundobstacles-related"></a>
+<a name="uo-autonavigatearoundobstacles-related"></a>
 ### Related commands
 
-[Execution state and gameplay settings](EN-Script-Gameplay-Settings) · [UO.BackNewbieObstacleScanDistance](EN-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) · [UO.BackNewbieObstacleLookAhead](EN-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead)
+[Execution state and gameplay settings](EN-Script-Gameplay-Settings) · [UO.ObstacleScanDistance](EN-UO-Topic-gameplay-settings#uoobstaclescandistance) · [UO.ObstacleLookAhead](EN-UO-Topic-gameplay-settings#uoobstaclelookahead)
 
 ---
 
-<a name="uo-backnewbieobstaclelookahead"></a>
-## UO.BackNewbieObstacleLookAhead
+<a name="uo-obstaclelookahead"></a>
+## UO.ObstacleLookAhead
 
-[Українська](UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) · [English](EN-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) · [Русский](RU-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) · [Deutsch](DE-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) · [Français](FR-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) · [Italiano](IT-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) · [Español](ES-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) · [日本語](JA-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) · [한국어](KO-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead)
+[Українська](UO-Topic-gameplay-settings#uoobstaclelookahead) · [English](EN-UO-Topic-gameplay-settings#uoobstaclelookahead) · [Русский](RU-UO-Topic-gameplay-settings#uoobstaclelookahead) · [Deutsch](DE-UO-Topic-gameplay-settings#uoobstaclelookahead) · [Français](FR-UO-Topic-gameplay-settings#uoobstaclelookahead) · [Italiano](IT-UO-Topic-gameplay-settings#uoobstaclelookahead) · [Español](ES-UO-Topic-gameplay-settings#uoobstaclelookahead) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoobstaclelookahead) · [日本語](JA-UO-Topic-gameplay-settings#uoobstaclelookahead) · [한국어](KO-UO-Topic-gameplay-settings#uoobstaclelookahead)
 
-<a name="uo-backnewbieobstaclelookahead-signatures"></a>
+<a name="uo-obstaclelookahead-signatures"></a>
 ### C# signatures
 
 ```csharp
-int UO.BackNewbieObstacleLookAhead();
-void UO.BackNewbieObstacleLookAhead(int value);
+int UO.ObstacleLookAhead();
+void UO.ObstacleLookAhead(int value);
 ```
 
-<a name="uo-backnewbieobstaclelookahead-purpose"></a>
+<a name="uo-obstaclelookahead-purpose"></a>
 ### Purpose
 
 Read without arguments; change with one argument — route look-ahead.
 
-<a name="uo-backnewbieobstaclelookahead-parameters"></a>
+<a name="uo-obstaclelookahead-parameters"></a>
 ### Parameters
 
 | Parameter | Type | Meaning |
@@ -297,14 +297,14 @@ Read without arguments; change with one argument — route look-ahead.
 
 No parameters. → getter.
 
-<a name="uo-backnewbieobstaclelookahead-returns"></a>
+<a name="uo-obstaclelookahead-returns"></a>
 ### Return value
 
 `int` — The current value; reading does not start an action. The setter returns void.
 
 Default: `3`.
 
-<a name="uo-backnewbieobstaclelookahead-ownership"></a>
+<a name="uo-obstaclelookahead-ownership"></a>
 ### Ownership
 
 The setting belongs to this script execution. A new run copies the independent engine/chat defaults once, not the graphical Profile. A script setter changes neither the GUI nor other runs already executing. Named objects, types, equipment sets, Ignore lists and globals deliberately retain their documented shared scope.
@@ -313,66 +313,66 @@ A standalone chat command changes the lasting engine context: later commands rea
 
 See [execution state and gameplay settings](EN-Script-Gameplay-Settings).
 
-<a name="uo-backnewbieobstaclelookahead-behavior"></a>
+<a name="uo-obstaclelookahead-behavior"></a>
 ### Actual behavior
 
 Step commands use the local settings of the bounded obstacle planner. Searches run in small slices; budget 0 disables detour search. The next tile is checked even with look-ahead=0. Existing MoveTo routes have their own explicit parameters.
 
 `InjectionRuntimeState.ObstacleLookAhead → BackNewbieNavigationRoute.IsClearAhead`.
 
-<a name="uo-backnewbieobstaclelookahead-examples"></a>
+<a name="uo-obstaclelookahead-examples"></a>
 ### Standalone examples
 
 Replace demonstration serials or names with your own before running. Each block is a complete, separate `.csx` without a hidden wrapper.
 
 ```csharp
-int current = UO.BackNewbieObstacleLookAhead();
-UO.Print("BackNewbieObstacleLookAhead: " + current);
+int current = UO.ObstacleLookAhead();
+UO.Print("ObstacleLookAhead: " + current);
 ```
 
 ```csharp
-UO.BackNewbieAutoNavigateAroundObstacles(true);
-UO.BackNewbieObstacleLookAhead(5);
-UO.Print("Look-ahead: " + UO.BackNewbieObstacleLookAhead());
+UO.AutoNavigateAroundObstacles(true);
+UO.ObstacleLookAhead(5);
+UO.Print("Look-ahead: " + UO.ObstacleLookAhead());
 UO.Print("Step result: " + UO.Step(2, false));
 ```
 
-<a name="uo-backnewbieobstaclelookahead-chat"></a>
+<a name="uo-obstaclelookahead-chat"></a>
 ### Through chat
 
 Use the current chat prefix (initially `,`). Separate arguments with spaces. A getter prints the current value; a setter returns no output. Bool values accept `true`/`false` or `1`/`0`. Quote strings containing spaces and quote the complete JSON argument. C# and chat use the same native registry.
 
 ```text
-,BackNewbieObstacleLookAhead
-,BackNewbieObstacleLookAhead 5
+,ObstacleLookAhead
+,ObstacleLookAhead 5
 ```
 
-<a name="uo-backnewbieobstaclelookahead-related"></a>
+<a name="uo-obstaclelookahead-related"></a>
 ### Related commands
 
-[Execution state and gameplay settings](EN-Script-Gameplay-Settings) · [UO.BackNewbieAutoNavigateAroundObstacles](EN-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) · [UO.BackNewbieObstacleScanDistance](EN-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance)
+[Execution state and gameplay settings](EN-Script-Gameplay-Settings) · [UO.AutoNavigateAroundObstacles](EN-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [UO.ObstacleScanDistance](EN-UO-Topic-gameplay-settings#uoobstaclescandistance)
 
 ---
 
-<a name="uo-backnewbieobstaclescandistance"></a>
-## UO.BackNewbieObstacleScanDistance
+<a name="uo-obstaclescandistance"></a>
+## UO.ObstacleScanDistance
 
-[Українська](UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) · [English](EN-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) · [Русский](RU-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) · [Deutsch](DE-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) · [Français](FR-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) · [Italiano](IT-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) · [Español](ES-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) · [日本語](JA-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) · [한국어](KO-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance)
+[Українська](UO-Topic-gameplay-settings#uoobstaclescandistance) · [English](EN-UO-Topic-gameplay-settings#uoobstaclescandistance) · [Русский](RU-UO-Topic-gameplay-settings#uoobstaclescandistance) · [Deutsch](DE-UO-Topic-gameplay-settings#uoobstaclescandistance) · [Français](FR-UO-Topic-gameplay-settings#uoobstaclescandistance) · [Italiano](IT-UO-Topic-gameplay-settings#uoobstaclescandistance) · [Español](ES-UO-Topic-gameplay-settings#uoobstaclescandistance) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoobstaclescandistance) · [日本語](JA-UO-Topic-gameplay-settings#uoobstaclescandistance) · [한국어](KO-UO-Topic-gameplay-settings#uoobstaclescandistance)
 
-<a name="uo-backnewbieobstaclescandistance-signatures"></a>
+<a name="uo-obstaclescandistance-signatures"></a>
 ### C# signatures
 
 ```csharp
-int UO.BackNewbieObstacleScanDistance();
-void UO.BackNewbieObstacleScanDistance(int value);
+int UO.ObstacleScanDistance();
+void UO.ObstacleScanDistance(int value);
 ```
 
-<a name="uo-backnewbieobstaclescandistance-purpose"></a>
+<a name="uo-obstaclescandistance-purpose"></a>
 ### Purpose
 
 Read without arguments; change with one argument — lateral detour budget.
 
-<a name="uo-backnewbieobstaclescandistance-parameters"></a>
+<a name="uo-obstaclescandistance-parameters"></a>
 ### Parameters
 
 | Parameter | Type | Meaning |
@@ -381,14 +381,14 @@ Read without arguments; change with one argument — lateral detour budget.
 
 No parameters. → getter.
 
-<a name="uo-backnewbieobstaclescandistance-returns"></a>
+<a name="uo-obstaclescandistance-returns"></a>
 ### Return value
 
 `int` — The current value; reading does not start an action. The setter returns void.
 
 Default: `2`.
 
-<a name="uo-backnewbieobstaclescandistance-ownership"></a>
+<a name="uo-obstaclescandistance-ownership"></a>
 ### Ownership
 
 The setting belongs to this script execution. A new run copies the independent engine/chat defaults once, not the graphical Profile. A script setter changes neither the GUI nor other runs already executing. Named objects, types, equipment sets, Ignore lists and globals deliberately retain their documented shared scope.
@@ -397,67 +397,67 @@ A standalone chat command changes the lasting engine context: later commands rea
 
 See [execution state and gameplay settings](EN-Script-Gameplay-Settings).
 
-<a name="uo-backnewbieobstaclescandistance-behavior"></a>
+<a name="uo-obstaclescandistance-behavior"></a>
 ### Actual behavior
 
 Step commands use the local settings of the bounded obstacle planner. Searches run in small slices; budget 0 disables detour search. The next tile is checked even with look-ahead=0. Existing MoveTo routes have their own explicit parameters.
 
 `InjectionRuntimeState.ObstacleScanDistance → bounded Step detour planner`.
 
-<a name="uo-backnewbieobstaclescandistance-examples"></a>
+<a name="uo-obstaclescandistance-examples"></a>
 ### Standalone examples
 
 Replace demonstration serials or names with your own before running. Each block is a complete, separate `.csx` without a hidden wrapper.
 
 ```csharp
-int current = UO.BackNewbieObstacleScanDistance();
-UO.Print("BackNewbieObstacleScanDistance: " + current);
+int current = UO.ObstacleScanDistance();
+UO.Print("ObstacleScanDistance: " + current);
 ```
 
 ```csharp
-UO.BackNewbieAutoNavigateAroundObstacles(true);
-UO.BackNewbieObstacleScanDistance(0);
-UO.Print("No detour search: " + UO.BackNewbieObstacleScanDistance());
-UO.BackNewbieObstacleScanDistance(3);
-UO.Print("Lateral budget: " + UO.BackNewbieObstacleScanDistance());
+UO.AutoNavigateAroundObstacles(true);
+UO.ObstacleScanDistance(0);
+UO.Print("No detour search: " + UO.ObstacleScanDistance());
+UO.ObstacleScanDistance(3);
+UO.Print("Lateral budget: " + UO.ObstacleScanDistance());
 ```
 
-<a name="uo-backnewbieobstaclescandistance-chat"></a>
+<a name="uo-obstaclescandistance-chat"></a>
 ### Through chat
 
 Use the current chat prefix (initially `,`). Separate arguments with spaces. A getter prints the current value; a setter returns no output. Bool values accept `true`/`false` or `1`/`0`. Quote strings containing spaces and quote the complete JSON argument. C# and chat use the same native registry.
 
 ```text
-,BackNewbieObstacleScanDistance
-,BackNewbieObstacleScanDistance 3
+,ObstacleScanDistance
+,ObstacleScanDistance 3
 ```
 
-<a name="uo-backnewbieobstaclescandistance-related"></a>
+<a name="uo-obstaclescandistance-related"></a>
 ### Related commands
 
-[Execution state and gameplay settings](EN-Script-Gameplay-Settings) · [UO.BackNewbieAutoNavigateAroundObstacles](EN-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) · [UO.BackNewbieObstacleLookAhead](EN-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead)
+[Execution state and gameplay settings](EN-Script-Gameplay-Settings) · [UO.AutoNavigateAroundObstacles](EN-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [UO.ObstacleLookAhead](EN-UO-Topic-gameplay-settings#uoobstaclelookahead)
 
 ---
 
-<a name="uo-backnewbieviewrange"></a>
-## UO.BackNewbieViewRange
+<a name="uo-viewrange"></a>
+## UO.ViewRange
 
-[Українська](UO-Topic-gameplay-settings#uobacknewbieviewrange) · [English](EN-UO-Topic-gameplay-settings#uobacknewbieviewrange) · [Русский](RU-UO-Topic-gameplay-settings#uobacknewbieviewrange) · [Deutsch](DE-UO-Topic-gameplay-settings#uobacknewbieviewrange) · [Français](FR-UO-Topic-gameplay-settings#uobacknewbieviewrange) · [Italiano](IT-UO-Topic-gameplay-settings#uobacknewbieviewrange) · [Español](ES-UO-Topic-gameplay-settings#uobacknewbieviewrange) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uobacknewbieviewrange) · [日本語](JA-UO-Topic-gameplay-settings#uobacknewbieviewrange) · [한국어](KO-UO-Topic-gameplay-settings#uobacknewbieviewrange)
+[Українська](UO-Topic-gameplay-settings#uoviewrange) · [English](EN-UO-Topic-gameplay-settings#uoviewrange) · [Русский](RU-UO-Topic-gameplay-settings#uoviewrange) · [Deutsch](DE-UO-Topic-gameplay-settings#uoviewrange) · [Français](FR-UO-Topic-gameplay-settings#uoviewrange) · [Italiano](IT-UO-Topic-gameplay-settings#uoviewrange) · [Español](ES-UO-Topic-gameplay-settings#uoviewrange) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoviewrange) · [日本語](JA-UO-Topic-gameplay-settings#uoviewrange) · [한국어](KO-UO-Topic-gameplay-settings#uoviewrange)
 
-<a name="uo-backnewbieviewrange-signatures"></a>
+<a name="uo-viewrange-signatures"></a>
 ### C# signatures
 
 ```csharp
-int UO.BackNewbieViewRange();
-void UO.BackNewbieViewRange(int value);
+int UO.ViewRange();
+void UO.ViewRange(int value);
 ```
 
-<a name="uo-backnewbieviewrange-purpose"></a>
+<a name="uo-viewrange-purpose"></a>
 ### Purpose
 
 Read without arguments; change with one argument — requested visibility range.
 
-<a name="uo-backnewbieviewrange-parameters"></a>
+<a name="uo-viewrange-parameters"></a>
 ### Parameters
 
 | Parameter | Type | Meaning |
@@ -466,14 +466,14 @@ Read without arguments; change with one argument — requested visibility range.
 
 No parameters. → getter.
 
-<a name="uo-backnewbieviewrange-returns"></a>
+<a name="uo-viewrange-returns"></a>
 ### Return value
 
 `int` — The current value; reading does not start an action. The setter returns void.
 
 Default: `18`.
 
-<a name="uo-backnewbieviewrange-ownership"></a>
+<a name="uo-viewrange-ownership"></a>
 ### Ownership
 
 The setting belongs to this script execution. A new run copies the independent engine/chat defaults once, not the graphical Profile. A script setter changes neither the GUI nor other runs already executing. Named objects, types, equipment sets, Ignore lists and globals deliberately retain their documented shared scope.
@@ -482,42 +482,42 @@ A standalone chat command changes the lasting engine context: later commands rea
 
 See [execution state and gameplay settings](EN-Script-Gameplay-Settings).
 
-<a name="uo-backnewbieviewrange-behavior"></a>
+<a name="uo-viewrange-behavior"></a>
 ### Actual behavior
 
 The client sends a `0xC8` range request: the maximum of GUI range, active script ranges and explicitly configured chat range. Finishing an owner releases its request. The server ACK caps retained objects without rewriting GUI/script requests. `FindDistance` is separate.
 
 `YokoGameplayContexts.RefreshSessionViewRange → Send_ClientViewRange (0xC8) → World.EffectiveObjectViewRange`.
 
-<a name="uo-backnewbieviewrange-examples"></a>
+<a name="uo-viewrange-examples"></a>
 ### Standalone examples
 
 Replace demonstration serials or names with your own before running. Each block is a complete, separate `.csx` without a hidden wrapper.
 
 ```csharp
-int current = UO.BackNewbieViewRange();
-UO.Print("BackNewbieViewRange: " + current);
+int current = UO.ViewRange();
+UO.Print("ViewRange: " + current);
 ```
 
 ```csharp
 UO.FindDistance(7);
-UO.BackNewbieViewRange(22);
-UO.Print("Visibility: " + UO.BackNewbieViewRange());
+UO.ViewRange(22);
+UO.Print("Visibility: " + UO.ViewRange());
 UO.Print("Find distance is separate: " + UO.FindDistance());
 UO.Wait(2500);
 ```
 
-<a name="uo-backnewbieviewrange-chat"></a>
+<a name="uo-viewrange-chat"></a>
 ### Through chat
 
 Use the current chat prefix (initially `,`). Separate arguments with spaces. A getter prints the current value; a setter returns no output. Bool values accept `true`/`false` or `1`/`0`. Quote strings containing spaces and quote the complete JSON argument. C# and chat use the same native registry.
 
 ```text
-,BackNewbieViewRange
-,BackNewbieViewRange 22
+,ViewRange
+,ViewRange 22
 ```
 
-<a name="uo-backnewbieviewrange-related"></a>
+<a name="uo-viewrange-related"></a>
 ### Related commands
 
 [Execution state and gameplay settings](EN-Script-Gameplay-Settings)

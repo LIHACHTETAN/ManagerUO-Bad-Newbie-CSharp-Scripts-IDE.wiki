@@ -756,27 +756,27 @@
 ## Ausführungszustand und Spieleinstellungen
 
 - [UO.AutoloadFile](DE-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) — Auswahl der Startdatei.
-- [UO.BackNewbieAutoBuyDelay](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) — Verzögerung automatischer Käufe.
-- [UO.BackNewbieAutoBuyEnabled](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) — automatisches Kaufen.
-- [UO.BackNewbieAutoBuyLists](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuylists) — Listen mit Kaufregeln.
-- [UO.BackNewbieAutoBuyRules](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules) — Kaufregeln.
-- [UO.BackNewbieAutoCloseDoorDelayMs](DE-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) — Verzögerung beim Türschließen.
-- [UO.BackNewbieAutoCloseDoors](DE-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) — Türen hinter dem Spieler schließen.
-- [UO.BackNewbieAutoLootBagSerial](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootbagserial) — Zieltasche für Beute.
-- [UO.BackNewbieAutoLootDelay](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) — Verzögerung beim Beutesammeln.
-- [UO.BackNewbieAutoLootEnabled](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) — automatisches Beutesammeln.
-- [UO.BackNewbieAutoLootFromGround](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootfromground) — Beute vom Boden aufnehmen.
-- [UO.BackNewbieAutoLootLists](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootlists) — Listen mit Beuteregeln.
-- [UO.BackNewbieAutoLootRange](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrange) — Suchradius für Beute.
-- [UO.BackNewbieAutoLootRules](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules) — Beuteregeln.
-- [UO.BackNewbieAutoNavigateAroundObstacles](DE-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) — Hindernisse bei Step-Befehlen umgehen.
-- [UO.BackNewbieAutoSellDelay](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselldelay) — Verzögerung automatischer Verkäufe.
-- [UO.BackNewbieAutoSellEnabled](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellenabled) — automatisches Verkaufen.
-- [UO.BackNewbieAutoSellLists](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselllists) — Listen mit Verkaufsregeln.
-- [UO.BackNewbieAutoSellRules](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellrules) — Verkaufsregeln.
-- [UO.BackNewbieObstacleLookAhead](DE-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) — Vorausschau auf dem Weg.
-- [UO.BackNewbieObstacleScanDistance](DE-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) — seitliches Umgehungsbudget.
-- [UO.BackNewbieViewRange](DE-UO-Topic-gameplay-settings#uobacknewbieviewrange) — angeforderte Sichtweite.
+- [UO.AutoBuyDelay](DE-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) — Verzögerung automatischer Käufe.
+- [UO.AutoBuyEnabled](DE-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) — automatisches Kaufen.
+- [UO.AutoBuyLists](DE-UO-Topic-gameplay-settings-Part-2#uoautobuylists) — Listen mit Kaufregeln.
+- [UO.AutoBuyRules](DE-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) — Kaufregeln.
+- [UO.AutoCloseDoorDelayMs](DE-UO-Topic-gameplay-settings#uoautoclosedoordelayms) — Verzögerung beim Türschließen.
+- [UO.AutoCloseDoors](DE-UO-Topic-gameplay-settings#uoautoclosedoors) — Türen hinter dem Spieler schließen.
+- [UO.AutoLootBagSerial](DE-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) — Zieltasche für Beute.
+- [UO.AutoLootDelay](DE-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) — Verzögerung beim Beutesammeln.
+- [UO.AutoLootEnabled](DE-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) — automatisches Beutesammeln.
+- [UO.AutoLootFromGround](DE-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) — Beute vom Boden aufnehmen.
+- [UO.AutoLootLists](DE-UO-Topic-gameplay-settings-Part-2#uoautolootlists) — Listen mit Beuteregeln.
+- [UO.AutoLootRange](DE-UO-Topic-gameplay-settings-Part-2#uoautolootrange) — Suchradius für Beute.
+- [UO.AutoLootRules](DE-UO-Topic-gameplay-settings-Part-2#uoautolootrules) — Beuteregeln.
+- [UO.AutoNavigateAroundObstacles](DE-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) — Hindernisse bei Step-Befehlen umgehen.
+- [UO.AutoSellDelay](DE-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) — Verzögerung automatischer Verkäufe.
+- [UO.AutoSellEnabled](DE-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) — automatisches Verkaufen.
+- [UO.AutoSellLists](DE-UO-Topic-gameplay-settings-Part-2#uoautoselllists) — Listen mit Verkaufsregeln.
+- [UO.AutoSellRules](DE-UO-Topic-gameplay-settings-Part-2#uoautosellrules) — Verkaufsregeln.
+- [UO.ObstacleLookAhead](DE-UO-Topic-gameplay-settings#uoobstaclelookahead) — Vorausschau auf dem Weg.
+- [UO.ObstacleScanDistance](DE-UO-Topic-gameplay-settings#uoobstaclescandistance) — seitliches Umgehungsbudget.
+- [UO.ViewRange](DE-UO-Topic-gameplay-settings#uoviewrange) — angeforderte Sichtweite.
 - [UO.IgnoreDistanceCheck](DE-UO-Topic-gameplay-settings#uoignoredistancecheck) — lokale Entfernungsprüfung überspringen.
 - [UO.IgnoreStaminaCheck](DE-UO-Topic-gameplay-settings#uoignorestaminacheck) — lokale Ausdauerschwelle überspringen.
 - [UO.KeepGumpOpen](DE-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) — Spielfenster geöffnet halten.

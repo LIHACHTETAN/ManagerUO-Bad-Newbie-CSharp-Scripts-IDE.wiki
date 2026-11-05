@@ -16,3 +16,12 @@ UO.AddToSystemJournal("Script journal message");
 ```
 
 [Home](ES-Home) · [C#](ES-CSharp-Language-Manual) · [UO API](ES-UO-API-by-Topic)
+
+<a name="manager-bad-newbie-defaults"></a>
+## Panel Bad Newbie: opciones independientes
+
+El panel Bad Newbie está disponible en la barra lateral y el espacio de trabajo de Manager y puede separarse en otra ventana. El perfil elegido tiene 22 opciones independientes, incluidas ViewRange, AutoCloseDoors e IgnoreStaminaCheck. Se puede editar y guardar sin conexión o con el módulo desactivado.
+
+Son valores del motor para futuras ejecuciones, separados del Profile gráfico del cliente. Los scripts activos conservan sus valores. El estado indica si la aplicación es inmediata o queda guardada para después. Las revisiones y actualizaciones entre ventanas protegen los datos nuevos y los de otros perfiles.
+
+Archivo portátil: `Game Manager/Bad Newbie/<profileGuidN>.json`. Al iniciar, solo un archivo guardado existente sustituye los valores predeterminados; sin él se mantienen los del motor. Consulte las [opciones de ejecución](ES-Script-Gameplay-Settings).

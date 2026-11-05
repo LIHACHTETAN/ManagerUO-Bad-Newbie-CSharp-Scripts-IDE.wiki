@@ -16,3 +16,12 @@ UO.AddToSystemJournal("Script journal message");
 ```
 
 [Home](JA-Home) · [C#](JA-CSharp-Language-Manual) · [UO API](JA-UO-API-by-Topic)
+
+<a name="manager-bad-newbie-defaults"></a>
+## Bad Newbie パネル：独立した設定
+
+Bad Newbie パネルは Manager のサイドバーとワークスペースから開き、別ウィンドウにも移せます。選択したプロファイルには ViewRange、AutoCloseDoors、IgnoreStaminaCheck を含む 22 個の独立した設定があります。オフライン時やモジュール無効時も編集・保存できます。
+
+これらは次回以降の実行用のエンジン既定値で、クライアントの GUI Profile とは別です。実行中のスクリプトは自分の値を保ちます。状態表示は即時適用か次回用の保存かを示します。リビジョンとウィンドウ間更新で古い画面による新しいデータや別プロファイルの上書きを防ぎます。
+
+保存先は移動可能な `Game Manager/Bad Newbie/<profileGuidN>.json` です。起動時に保存済みファイルがある場合だけ既定値を上書きし、ない場合はエンジン自身の既定値を維持します。[実行設定](JA-Script-Gameplay-Settings)も参照してください。

@@ -615,8 +615,8 @@ Replace demonstration serials or names with your own before running. Each block 
 
 ```csharp
 UO.ClearShopList();
-UO.Print("Buy enabled: " + UO.BackNewbieAutoBuyEnabled());
-UO.Print("Sell enabled: " + UO.BackNewbieAutoSellEnabled());
+UO.Print("Buy enabled: " + UO.AutoBuyEnabled());
+UO.Print("Sell enabled: " + UO.AutoSellEnabled());
 ```
 
 ```csharp

@@ -29,27 +29,27 @@ Rules from every enabled list (`Enabled=true`) are processed, independently of w
 | UO | Purpose | Default |
 | --- | --- | --- |
 | [UO.AutoloadFile](EN-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) | startup-file selection | `"autoload.csx"` |
-| [UO.BackNewbieAutoBuyDelay](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) | automatic-buy delay | `3` |
-| [UO.BackNewbieAutoBuyEnabled](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) | automatic buying | `false` |
-| [UO.BackNewbieAutoBuyLists](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuylists) | buy-rule lists | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.BackNewbieAutoBuyRules](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules) | buy rules | `[]` |
-| [UO.BackNewbieAutoCloseDoorDelayMs](EN-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) | door-close delay | `0` |
-| [UO.BackNewbieAutoCloseDoors](EN-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) | closing doors behind the player | `false` |
-| [UO.BackNewbieAutoLootBagSerial](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootbagserial) | loot destination bag | `0` |
-| [UO.BackNewbieAutoLootDelay](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) | loot delay | `600` |
-| [UO.BackNewbieAutoLootEnabled](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) | automatic looting | `false` |
-| [UO.BackNewbieAutoLootFromGround](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootfromground) | looting from the ground | `false` |
-| [UO.BackNewbieAutoLootLists](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootlists) | loot-rule lists | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.BackNewbieAutoLootRange](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrange) | loot radius | `2` |
-| [UO.BackNewbieAutoLootRules](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules) | loot rules | `[]` |
-| [UO.BackNewbieAutoNavigateAroundObstacles](EN-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) | obstacle avoidance for Step commands | `false` |
-| [UO.BackNewbieAutoSellDelay](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselldelay) | automatic-sell delay | `3` |
-| [UO.BackNewbieAutoSellEnabled](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellenabled) | automatic selling | `false` |
-| [UO.BackNewbieAutoSellLists](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselllists) | sell-rule lists | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.BackNewbieAutoSellRules](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellrules) | sell rules | `[]` |
-| [UO.BackNewbieObstacleLookAhead](EN-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) | route look-ahead | `3` |
-| [UO.BackNewbieObstacleScanDistance](EN-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) | lateral detour budget | `2` |
-| [UO.BackNewbieViewRange](EN-UO-Topic-gameplay-settings#uobacknewbieviewrange) | requested visibility range | `18` |
+| [UO.AutoBuyDelay](EN-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) | automatic-buy delay | `3` |
+| [UO.AutoBuyEnabled](EN-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) | automatic buying | `false` |
+| [UO.AutoBuyLists](EN-UO-Topic-gameplay-settings-Part-2#uoautobuylists) | buy-rule lists | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoBuyRules](EN-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) | buy rules | `[]` |
+| [UO.AutoCloseDoorDelayMs](EN-UO-Topic-gameplay-settings#uoautoclosedoordelayms) | door-close delay | `0` |
+| [UO.AutoCloseDoors](EN-UO-Topic-gameplay-settings#uoautoclosedoors) | closing doors behind the player | `false` |
+| [UO.AutoLootBagSerial](EN-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) | loot destination bag | `0` |
+| [UO.AutoLootDelay](EN-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) | loot delay | `600` |
+| [UO.AutoLootEnabled](EN-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) | automatic looting | `false` |
+| [UO.AutoLootFromGround](EN-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) | looting from the ground | `false` |
+| [UO.AutoLootLists](EN-UO-Topic-gameplay-settings-Part-2#uoautolootlists) | loot-rule lists | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoLootRange](EN-UO-Topic-gameplay-settings-Part-2#uoautolootrange) | loot radius | `2` |
+| [UO.AutoLootRules](EN-UO-Topic-gameplay-settings-Part-2#uoautolootrules) | loot rules | `[]` |
+| [UO.AutoNavigateAroundObstacles](EN-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) | obstacle avoidance for Step commands | `false` |
+| [UO.AutoSellDelay](EN-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) | automatic-sell delay | `3` |
+| [UO.AutoSellEnabled](EN-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) | automatic selling | `false` |
+| [UO.AutoSellLists](EN-UO-Topic-gameplay-settings-Part-2#uoautoselllists) | sell-rule lists | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoSellRules](EN-UO-Topic-gameplay-settings-Part-2#uoautosellrules) | sell rules | `[]` |
+| [UO.ObstacleLookAhead](EN-UO-Topic-gameplay-settings#uoobstaclelookahead) | route look-ahead | `3` |
+| [UO.ObstacleScanDistance](EN-UO-Topic-gameplay-settings#uoobstaclescandistance) | lateral detour budget | `2` |
+| [UO.ViewRange](EN-UO-Topic-gameplay-settings#uoviewrange) | requested visibility range | `18` |
 | [UO.IgnoreDistanceCheck](EN-UO-Topic-gameplay-settings#uoignoredistancecheck) | skipping the local distance check | `false` |
 | [UO.IgnoreStaminaCheck](EN-UO-Topic-gameplay-settings#uoignorestaminacheck) | skipping the local stamina threshold | `true` |
 | [UO.KeepGumpOpen](EN-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) | keeping a game window open | `null` |

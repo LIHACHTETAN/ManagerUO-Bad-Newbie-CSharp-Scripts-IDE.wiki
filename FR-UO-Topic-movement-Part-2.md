@@ -2974,7 +2974,7 @@ int est la valeur actuellement stockée. Sans argument, il lit seulement ; avec
 - Le paramètre est stocké dans l'état d'exécution et est utilisé par les commandes correspondantes au démarrage ; la modification n'écrase pas automatiquement le chemin déjà construit.
 - Le retour de la valeur d'origine est affiché pour une exécution normale. Après un crash, les lignes de récupération suivantes ne sont pas exécutées.
 - La valeur par défaut est 0. En 1 les cellules de porte sont considérées comme praticables pendant A* ; une tentative d'ouverture d'une porte adjacente spécifique est effectuée avant l'étape. S'il n'y a aucun objet porte connu, la requête OpenDoor est utilisée.
-- Ce drapeau ne ferme pas la porte lui-même. Fermer une porte ouverte par un personnage est un paramètre client distinct ; une porte verrouillée ou une interdiction de serveur peut perturber l'itinéraire.
+- Ce drapeau ne ferme pas les portes à lui seul. `UO.AutoCloseDoors(true)` active leur fermeture automatique pendant les déplacements de cette exécution ; `UO.AutoCloseDoorDelayMs(...)` règle le délai. Ces paramètres du script sont indépendants de l’interface graphique. Une porte verrouillée ou un refus du serveur peut empêcher le trajet.
 - Ce paramètre appartient à l’exécution actuelle du script. Un nouveau lancement copie une fois les valeurs indépendantes du moteur/chat, jamais le Profile graphique. Le setter d’un script ne modifie ni l’interface ni les autres scripts en cours. Les objets nommés, types, ensembles d’équipement, listes Ignore et valeurs globales gardent volontairement leur portée partagée documentée. Une commande isolée du chat modifie le contexte durable du moteur. Les commandes suivantes lisent cette valeur et les nouveaux lancements la copient ; les scripts déjà actifs conservent leurs valeurs. L’automatisation du chat possède son propre contrôleur, actif après le retour de la commande. L’automatisation graphique a des paramètres distincts.
 
 <a name="uo-moveopendoor-scripts-c-autonomes"></a>
@@ -3061,6 +3061,18 @@ class ScriptScenario
         return null;
     }
 }
+```
+
+<a name="uo-moveopendoor-autoclose-example"></a>
+### Exemple : ouverture et fermeture automatique
+
+```csharp
+UO.moveOpenDoor(1);
+UO.AutoCloseDoors(true);
+UO.AutoCloseDoorDelayMs(250);
+var moved = UO.NewMoveXY(UO.GetX() + 2, UO.GetY(), true, 0, true, 0, 3000);
+UO.Wait(500);
+UO.Print("Movement result: " + Convert.ToString(moved));
 ```
 
 <!-- SOURCE-HELPER-DOCUMENTATION -->

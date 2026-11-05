@@ -2974,7 +2974,7 @@ int 是目前儲存的值。不帶參數僅讀取；帶參數傳回應用上述�
 - 此設定儲存在運行時狀態中，並在啟動時由相應命令使用；變更不會自動覆蓋已建置的路徑。
 - 傳回原始值顯示為正常完成。崩潰後，不會執行以下恢復行。
 - 預設為0。在1，門禁單元在 A* 期間被認為可以通過；在該步驟之前嘗試打開特定的相鄰門。如果沒有已知的門對象，則使用OpenDoor查詢。
-- 該標誌本身不會關閉門。關閉由角色打開的門是一個單獨的客戶端設定；鎖上的門或伺服器禁令可能會擾亂路線。
+- 此旗標本身不會關門。`UO.AutoCloseDoors(true)` 啟用本次執行移動時的自動關門；`UO.AutoCloseDoorDelayMs(...)` 設定延遲。這些腳本設定獨立於 GUI。鎖上的門或伺服器拒絕可能使路線無法完成。
 - 此設定屬於目前這次指令碼執行。新執行只複製一次獨立的引擎／聊天預設值，不會讀取圖形介面的 Profile。指令碼的設定方法不會修改 GUI 或其他已在執行的指令碼。具名物件、型別、裝備組、Ignore 清單及全域值刻意保留各自已記載的共用範圍。 單獨的聊天指令會修改持續存在的引擎環境。後續指令可讀取此值，新執行也會複製；已執行的指令碼維持原值。聊天自動化有自己的控制器，在指令返回後繼續運作；GUI 自動化使用另一份設定。
 
 <a name="uo-moveopendoor-獨立的-c-腳本"></a>
@@ -3061,6 +3061,18 @@ class ScriptScenario
         return null;
     }
 }
+```
+
+<a name="uo-moveopendoor-autoclose-example"></a>
+### 範例：開門與自動關門
+
+```csharp
+UO.moveOpenDoor(1);
+UO.AutoCloseDoors(true);
+UO.AutoCloseDoorDelayMs(250);
+var moved = UO.NewMoveXY(UO.GetX() + 2, UO.GetY(), true, 0, true, 0, 3000);
+UO.Wait(500);
+UO.Print("Movement result: " + Convert.ToString(moved));
 ```
 
 <!-- SOURCE-HELPER-DOCUMENTATION -->

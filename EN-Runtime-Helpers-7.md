@@ -861,8 +861,7 @@ Internal implementation code; this is not a standalone script.
 
 ```csharp INTERNALIMPLEMENTATION
 public void SetAutoBuyRule(int type, int color, int quantity, int maxPrice, string name) =>
-
-            Invoke(() => SetAutoShopRule(ProfileManager.CurrentProfile?.BackNewbieAutoBuyRules, true, type, color, quantity, maxPrice, name));
+            Invoke(() => SetAutoShopRule(GameplaySettings?.BackNewbieAutoBuyRules, true, type, color, quantity, maxPrice, name));
 ```
 
 
@@ -1194,7 +1193,10 @@ Performs the displayed calls and state updates.
 Internal implementation code; this is not a standalone script.
 
 ```csharp INTERNALIMPLEMENTATION
-public void UseObject(int id) => Invoke(() => GameActions.DoubleClick(_world, (uint)id));
+public void UseObject(int id) => Invoke(() => {
+            using var movement = CurrentPlayer?.Pathfinder?.BindScriptMovement(State);
+            GameActions.DoubleClick(_world, (uint)id);
+        });
 ```
 
 
@@ -1304,9 +1306,8 @@ Performs the displayed calls and state updates.
 Internal implementation code; this is not a standalone script.
 
 ```csharp INTERNALIMPLEMENTATION
-internal void AppendIdeOutput(string scriptKey, string text) =>
-
-            _ideToolBuffers.AppendOutput(scriptKey, text);
+internal void AppendIdeOutput(string scriptKey, string text, bool alreadyInJournal = false) =>
+            _ideToolBuffers.AppendOutput(scriptKey, text, alreadyInJournal);
 ```
 
 

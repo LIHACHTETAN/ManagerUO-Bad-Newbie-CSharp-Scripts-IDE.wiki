@@ -1108,76 +1108,40 @@ Exécute les appels et les modifications d’état indiqués.
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
 ```csharp INTERNALIMPLEMENTATION
-private static void SetAutoShopRule(List<BackNewbieItemRule> rules, bool buy, int type, int color,
-
+private void SetAutoShopRule(List<BackNewbieItemRule> rules, bool buy, int type, int color,
             int quantity, int maxPrice, string name)
-
         {
-
             if (rules == null || type < 0 || type > ushort.MaxValue)
-
                 return;
-
             bool anyHue = color < 0 || color == ushort.MaxValue;
-
             BackNewbieItemRule existing = rules.FirstOrDefault(rule => BackNewbieRuleLists.BelongsTo(rule, BackNewbieRuleLists.DefaultId)
-
                 && rule.Graphic == (ushort)type
-
                 && rule.AnyHue == anyHue && (anyHue || rule.Hue == (ushort)color));
-
             if (quantity <= 0)
-
             {
-
                 if (existing != null) rules.Remove(existing);
-
             }
-
             else
-
             {
-
                 existing ??= new BackNewbieItemRule();
-
                 if (!rules.Contains(existing)) rules.Add(existing);
-
                 existing.Name = string.IsNullOrWhiteSpace(name) ? $"Graphic 0x{type:X4}" : name.Trim();
-
                 existing.Graphic = (ushort)type;
-
                 existing.Hue = anyHue ? (ushort)0 : (ushort)color;
-
                 existing.AnyHue = anyHue;
-
                 existing.Amount = (ushort)Math.Min(ushort.MaxValue, quantity);
-
                 existing.MaxPrice = (uint)Math.Max(0, maxPrice);
-
                 existing.MatchName = name?.Trim() ?? string.Empty;
-
                 existing.Enabled = true;
-
             }
-
-            Profile profile = ProfileManager.CurrentProfile;
-
+            Profile profile = GameplaySettings;
             if (profile != null)
-
             {
-
                 if (buy) profile.BackNewbieAutoBuyEnabled = rules.Count > 0;
-
                 else profile.BackNewbieAutoSellEnabled = rules.Count > 0;
 
-                UIManager.GetGump<OptionsGump>()?.SetBackNewbieAutomationEnabled(
-
-                    buy ? BackNewbieAutomationType.AutoBuy : BackNewbieAutomationType.AutoSell, rules.Count > 0);
-
-                ProfileManager.SaveCurrentProfile();
-
+                PersistGameplaySettings();
             }
-
         }
 ```
 
@@ -1438,28 +1402,21 @@ Exécute les appels et les modifications d’état indiqués.
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
 ```csharp INTERNALIMPLEMENTATION
-internal void AddMenuHook(string caption, string item, bool persistent)
-
+internal void AddMenuHook(string caption, string item, bool persistent, MenuHookOwner owner = default)
         {
-
             lock (_menuHooksLock)
-
             {
-
+                // Cancellation can win while registration waits in the game-thread queue.
+                if (!owner.IsActive)
+                    return;
                 _menuHooks.Add(new YokoMenuHook
-
                 {
-
                     Caption = caption ?? string.Empty,
-
                     Item = item ?? string.Empty,
-
-                    Persistent = persistent
-
+                    Persistent = persistent,
+                    Owner = owner
                 });
-
             }
-
         }
 ```
 

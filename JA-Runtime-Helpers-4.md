@@ -74,6 +74,13 @@ public static void Print
             bool unicode = true
         )
         {
+            // A locally generated message remains local even when raised by a
+            // server callback. Only an explicit script producer keeps its owner.
+            bool isScriptMessage = JournalMessageContext.Source == "script";
+            using var journalOrigin = new JournalMessageContext(
+                isScriptMessage ? "script" : "local",
+                nextChannel: isScriptMessage ? JournalMessageContext.Channel : null,
+                nextScript: isScriptMessage ? JournalMessageContext.Script : null);
             NormalizeLocalDisplayFont(message, ref font, ref unicode);
 
             world.MessageManager.HandleMessage
@@ -179,27 +186,7 @@ public static void UseSkill(int index)
 内部実装のコードです。単独のスクリプトとして実行できません。
 
 ```csharp INTERNALIMPLEMENTATION
-public void AlwaysRun(int enabled) => Invoke(() =>
-
-        {
-
-            if (ProfileManager.CurrentProfile == null)
-
-            {
-
-                Error("UO.AlwaysRun: no active profile");
-
-                return;
-
-            }
-
-
-
-            ProfileManager.CurrentProfile.AlwaysRun = enabled != 0;
-
-            ProfileManager.SaveCurrentProfile();
-
-        });
+public void AlwaysRun(int enabled) => State.AlwaysRun = enabled != 0;
 ```
 
 
@@ -689,9 +676,55 @@ private string FormatObjectInfo(Entity entity)
                 + $"Hue/Colour=0x{entity.Hue:X4} ({entity.Hue})\n"
                 + $"Name={entity.Name ?? string.Empty}\n"
                 + $"X={entity.X} Y={entity.Y} Z={entity.Z}\n"
-// …
+                + $"PriorityZ={entity.PriorityZ}\n"
+                + $"Distance={entity.Distance}\n"
+                + $"AllowedToDraw={entity.AllowedToDraw}\n"
+                + $"AlphaHue={entity.AlphaHue}\n"
+                + $"Flags={entity.Flags}";
+            string details = entity switch
+            {
+                Item item => common
+                    + $"\nHP={item.Hits}/{item.HitsMax}"
+                    + $"\nQuantity/Amount={item.Amount}"
+                    + $"\nContainer=0x{item.Container:X8} ({item.Container})"
+                    + $"\nLayer={item.Layer}"
+                    + $"\nPrice={item.Price}"
+                    + $"\nDirection={item.Direction}"
+                    + $"\nIsCoins={item.IsCoin}"
+                    + $"\nIsMulti={item.IsMulti}"
+                    + $"\nMultiGraphic=0x{item.MultiGraphic:X4}"
+                    + $"\nMovable={((item.Flags & Flags.Movable) != 0)}",
+                Mobile mobile => common
+                    + $"\nTitle={mobile.Title ?? string.Empty}"
+                    + $"\nHP={mobile.Hits}/{mobile.HitsMax}"
+                    + $"\nMana={mobile.Mana}/{mobile.ManaMax}"
+                    + $"\nStamina={mobile.Stamina}/{mobile.StaminaMax}"
+                    + $"\nNotoriety={mobile.NotorietyFlag}"
+                    + $"\nSpeedMode={mobile.SpeedMode}"
+                    + $"\nRace={mobile.Race}"
+                    + $"\nDirection={mobile.Direction}"
+                    + $"\nIsRenamable={mobile.IsRenamable}"
+                    + $"\nIsDead={mobile.IsDead}"
+                    + $"\nIsHidden={mobile.IsHidden}"
+                    + $"\nIsDrivingBoat={mobile.IsDrivingBoat}"
+                    + $"\nIsMounted={mobile.IsMounted}",
+                _ => common
+            };
+            var extra = new StringBuilder(details);
+            extra.AppendLine().AppendLine("Map=" + _world.MapIndex);
+            extra.Append(FormatAvailableScalars("Object", entity));
             if (_world.OPL.TryGetNameAndData(entity.Serial, out string tooltipName, out string tooltipData))
-// …
+            {
+                extra.AppendLine("Tooltip.Name=" + tooltipName);
+                int index = 0;
+                foreach (string line in (tooltipData ?? string.Empty).Split('\n'))
+                    extra.AppendLine("Tooltip." + index++ + ".Text=" + line.TrimEnd('\r'));
+            }
+            else extra.AppendLine("Tooltip.Cached=False");
+            int child = 0;
+            foreach (Item contained in _world.Items.Values.Where(item => !item.IsDestroyed && item.Container == entity.Serial))
+            {
+                extra.AppendLine($"Child.{child}.Serial=0x{contained.Serial:X8}");
                 extra.AppendLine($"Child.{child}.Type=0x{contained.Graphic:X4}");
                 extra.AppendLine($"Child.{child}.Layer={contained.Layer}");
                 extra.AppendLine($"Child.{child}.Name={contained.Name ?? string.Empty}");
@@ -1255,17 +1288,15 @@ public int UseType(int type, int color)
 
 ```csharp INTERNALIMPLEMENTATION
 public void WaitMenu(params string[] parameters)
-
         {
-
             if (parameters == null)
-
                 return;
-
-            for (int i = 0; i + 1 < parameters.Length; i += 2)
-
-                _manager.AddMenuHook(parameters[i], parameters[i + 1], false);
-
+            var owner = CaptureMenuHookOwner();
+            Invoke(() =>
+            {
+                for (int i = 0; i + 1 < parameters.Length; i += 2)
+                    _manager.AddMenuHook(parameters[i], parameters[i + 1], false, owner);
+            });
         }
 ```
 

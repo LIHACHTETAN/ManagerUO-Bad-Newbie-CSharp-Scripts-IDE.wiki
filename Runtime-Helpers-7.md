@@ -861,8 +861,7 @@ public int SendGumpSelect(int gumpIndex, int triggerId) => Invoke(() =>
 
 ```csharp INTERNALIMPLEMENTATION
 public void SetAutoBuyRule(int type, int color, int quantity, int maxPrice, string name) =>
-
-            Invoke(() => SetAutoShopRule(ProfileManager.CurrentProfile?.BackNewbieAutoBuyRules, true, type, color, quantity, maxPrice, name));
+            Invoke(() => SetAutoShopRule(GameplaySettings?.BackNewbieAutoBuyRules, true, type, color, quantity, maxPrice, name));
 ```
 
 
@@ -1194,7 +1193,10 @@ public void UnsetReceivingContainer() => State.ReceivingContainer = 0;
 Внутрішній код реалізації, не самостійний скрипт.
 
 ```csharp INTERNALIMPLEMENTATION
-public void UseObject(int id) => Invoke(() => GameActions.DoubleClick(_world, (uint)id));
+public void UseObject(int id) => Invoke(() => {
+            using var movement = CurrentPlayer?.Pathfinder?.BindScriptMovement(State);
+            GameActions.DoubleClick(_world, (uint)id);
+        });
 ```
 
 
@@ -1304,9 +1306,8 @@ public static T GetGump<T>(uint? serial = null) where T : Control
 Внутрішній код реалізації, не самостійний скрипт.
 
 ```csharp INTERNALIMPLEMENTATION
-internal void AppendIdeOutput(string scriptKey, string text) =>
-
-            _ideToolBuffers.AppendOutput(scriptKey, text);
+internal void AppendIdeOutput(string scriptKey, string text, bool alreadyInJournal = false) =>
+            _ideToolBuffers.AppendOutput(scriptKey, text, alreadyInJournal);
 ```
 
 

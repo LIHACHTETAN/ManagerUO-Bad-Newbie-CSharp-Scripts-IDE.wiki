@@ -6,12 +6,12 @@
 
 [1](UO-Topic-gameplay-settings) · [2](UO-Topic-gameplay-settings-Part-2) · [3](UO-Topic-gameplay-settings-Part-3)
 
-- [UO.BackNewbieAutoCloseDoorDelayMs](#uobacknewbieautoclosedoordelayms) — затримка закриття дверей.
-- [UO.BackNewbieAutoCloseDoors](#uobacknewbieautoclosedoors) — закриття дверей позаду.
-- [UO.BackNewbieAutoNavigateAroundObstacles](#uobacknewbieautonavigatearoundobstacles) — обхід перешкод у командах Step.
-- [UO.BackNewbieObstacleLookAhead](#uobacknewbieobstaclelookahead) — перевірка маршруту наперед.
-- [UO.BackNewbieObstacleScanDistance](#uobacknewbieobstaclescandistance) — бічний бюджет обходу.
-- [UO.BackNewbieViewRange](#uobacknewbieviewrange) — запитана дальність видимості.
+- [UO.AutoCloseDoorDelayMs](#uoautoclosedoordelayms) — затримка закриття дверей.
+- [UO.AutoCloseDoors](#uoautoclosedoors) — закриття дверей позаду.
+- [UO.AutoNavigateAroundObstacles](#uoautonavigatearoundobstacles) — обхід перешкод у командах Step.
+- [UO.ObstacleLookAhead](#uoobstaclelookahead) — перевірка маршруту наперед.
+- [UO.ObstacleScanDistance](#uoobstaclescandistance) — бічний бюджет обходу.
+- [UO.ViewRange](#uoviewrange) — запитана дальність видимості.
 - [UO.IgnoreDistanceCheck](#uoignoredistancecheck) — пропуск локальної перевірки відстані.
 - [UO.IgnoreStaminaCheck](#uoignorestaminacheck) — пропуск локального порога витривалості.
 - [UO.YokoPauseScriptsOnDisconnect](#uoyokopausescriptsondisconnect) — пауза після втрати з’єднання.
@@ -20,25 +20,25 @@
 
 ---
 
-<a name="uo-backnewbieautoclosedoordelayms"></a>
-## UO.BackNewbieAutoCloseDoorDelayMs
+<a name="uo-autoclosedoordelayms"></a>
+## UO.AutoCloseDoorDelayMs
 
-[Українська](UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) · [English](EN-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) · [Русский](RU-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) · [Deutsch](DE-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) · [Français](FR-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) · [Italiano](IT-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) · [Español](ES-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) · [日本語](JA-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) · [한국어](KO-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms)
+[Українська](UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [English](EN-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [Русский](RU-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [Deutsch](DE-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [Français](FR-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [Italiano](IT-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [Español](ES-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [日本語](JA-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [한국어](KO-UO-Topic-gameplay-settings#uoautoclosedoordelayms)
 
-<a name="uo-backnewbieautoclosedoordelayms-signatures"></a>
+<a name="uo-autoclosedoordelayms-signatures"></a>
 ### C#-сигнатури
 
 ```csharp
-int UO.BackNewbieAutoCloseDoorDelayMs();
-void UO.BackNewbieAutoCloseDoorDelayMs(int value);
+int UO.AutoCloseDoorDelayMs();
+void UO.AutoCloseDoorDelayMs(int value);
 ```
 
-<a name="uo-backnewbieautoclosedoordelayms-purpose"></a>
+<a name="uo-autoclosedoordelayms-purpose"></a>
 ### Призначення
 
 Без параметрів читає; один параметр змінює — затримка закриття дверей.
 
-<a name="uo-backnewbieautoclosedoordelayms-parameters"></a>
+<a name="uo-autoclosedoordelayms-parameters"></a>
 ### Параметри
 
 | Параметр | Тип | Значення |
@@ -47,14 +47,14 @@ void UO.BackNewbieAutoCloseDoorDelayMs(int value);
 
 Немає параметрів. → getter.
 
-<a name="uo-backnewbieautoclosedoordelayms-returns"></a>
+<a name="uo-autoclosedoordelayms-returns"></a>
 ### Повернене значення
 
 `int` — Поточне значення; читання не запускає дію. Setter не повертає значення.
 
 Початкове значення: `0`.
 
-<a name="uo-backnewbieautoclosedoordelayms-ownership"></a>
+<a name="uo-autoclosedoordelayms-ownership"></a>
 ### Область дії
 
 Налаштування належить поточному виконанню скрипта. Новий запуск один раз копіює власні engine/chat defaults, а не графічний Profile. Setter скрипта не змінює GUI або інші вже запущені скрипти. Іменовані об’єкти, типи, набори спорядження, списки Ignore та globals навмисно залишаються спільними у своїй задокументованій області.
@@ -63,65 +63,65 @@ void UO.BackNewbieAutoCloseDoorDelayMs(int value);
 
 Докладніше: [стан виконання та ігрові налаштування](Script-Gameplay-Settings).
 
-<a name="uo-backnewbieautoclosedoordelayms-behavior"></a>
+<a name="uo-autoclosedoordelayms-behavior"></a>
 ### Реальна поведінка
 
 Контролер запам’ятовує двері, крізь які пройшов персонаж, та налаштування власника. Закриття виконується лише для спостережуваних відкритих дверей у досяжній позиції; Stop скасовує відкладені дії. Затримка не змінює серверні правила.
 
 `InjectionRuntimeState.AutoCloseDoorDelayMs → PendingAutoCloseDoor owner → PlayerMobile.TryCloseTrackedDoor`.
 
-<a name="uo-backnewbieautoclosedoordelayms-examples"></a>
+<a name="uo-autoclosedoordelayms-examples"></a>
 ### Самостійні приклади
 
 Перед запуском замініть демонстраційні serial або назви власними. Кожен блок — повний окремий `.csx` без прихованої обгортки.
 
 ```csharp
-int current = UO.BackNewbieAutoCloseDoorDelayMs();
-UO.Print("BackNewbieAutoCloseDoorDelayMs: " + current);
+int current = UO.AutoCloseDoorDelayMs();
+UO.Print("AutoCloseDoorDelayMs: " + current);
 ```
 
 ```csharp
-UO.BackNewbieAutoCloseDoorDelayMs(7000);
-int applied = UO.BackNewbieAutoCloseDoorDelayMs();
+UO.AutoCloseDoorDelayMs(7000);
+int applied = UO.AutoCloseDoorDelayMs();
 UO.Print("Clamped delay: " + applied);
 ```
 
-<a name="uo-backnewbieautoclosedoordelayms-chat"></a>
+<a name="uo-autoclosedoordelayms-chat"></a>
 ### Через чат
 
 Використовуйте чинний префікс чату (початково `,`). Параметри відокремлюються пробілами. Без аргументу друкується поточне значення; setter не друкує результату. `true`/`false` та `1`/`0` приймаються для bool. Рядок із пробілами або весь JSON беріть у лапки. C# та чат проходять через той самий native registry.
 
 ```text
-,BackNewbieAutoCloseDoorDelayMs
-,BackNewbieAutoCloseDoorDelayMs 250
+,AutoCloseDoorDelayMs
+,AutoCloseDoorDelayMs 250
 ```
 
-<a name="uo-backnewbieautoclosedoordelayms-related"></a>
+<a name="uo-autoclosedoordelayms-related"></a>
 ### Пов’язані команди
 
-[Стан виконання та ігрові налаштування](Script-Gameplay-Settings) · [UO.BackNewbieAutoCloseDoors](UO-Topic-gameplay-settings#uobacknewbieautoclosedoors)
+[Стан виконання та ігрові налаштування](Script-Gameplay-Settings) · [UO.AutoCloseDoors](UO-Topic-gameplay-settings#uoautoclosedoors)
 
 ---
 
-<a name="uo-backnewbieautoclosedoors"></a>
-## UO.BackNewbieAutoCloseDoors
+<a name="uo-autoclosedoors"></a>
+## UO.AutoCloseDoors
 
-[Українська](UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) · [English](EN-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) · [Русский](RU-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) · [Deutsch](DE-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) · [Français](FR-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) · [Italiano](IT-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) · [Español](ES-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) · [日本語](JA-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) · [한국어](KO-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors)
+[Українська](UO-Topic-gameplay-settings#uoautoclosedoors) · [English](EN-UO-Topic-gameplay-settings#uoautoclosedoors) · [Русский](RU-UO-Topic-gameplay-settings#uoautoclosedoors) · [Deutsch](DE-UO-Topic-gameplay-settings#uoautoclosedoors) · [Français](FR-UO-Topic-gameplay-settings#uoautoclosedoors) · [Italiano](IT-UO-Topic-gameplay-settings#uoautoclosedoors) · [Español](ES-UO-Topic-gameplay-settings#uoautoclosedoors) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoautoclosedoors) · [日本語](JA-UO-Topic-gameplay-settings#uoautoclosedoors) · [한국어](KO-UO-Topic-gameplay-settings#uoautoclosedoors)
 
-<a name="uo-backnewbieautoclosedoors-signatures"></a>
+<a name="uo-autoclosedoors-signatures"></a>
 ### C#-сигнатури
 
 ```csharp
-bool UO.BackNewbieAutoCloseDoors();
-void UO.BackNewbieAutoCloseDoors(bool value);
+bool UO.AutoCloseDoors();
+void UO.AutoCloseDoors(bool value);
 ```
 
-<a name="uo-backnewbieautoclosedoors-purpose"></a>
+<a name="uo-autoclosedoors-purpose"></a>
 ### Призначення
 
 Без параметрів читає; один параметр змінює — закриття дверей позаду.
 
-<a name="uo-backnewbieautoclosedoors-parameters"></a>
+<a name="uo-autoclosedoors-parameters"></a>
 ### Параметри
 
 | Параметр | Тип | Значення |
@@ -130,14 +130,14 @@ void UO.BackNewbieAutoCloseDoors(bool value);
 
 Немає параметрів. → getter.
 
-<a name="uo-backnewbieautoclosedoors-returns"></a>
+<a name="uo-autoclosedoors-returns"></a>
 ### Повернене значення
 
 `bool` — Поточне значення; читання не запускає дію. Setter не повертає значення.
 
 Початкове значення: `false`.
 
-<a name="uo-backnewbieautoclosedoors-ownership"></a>
+<a name="uo-autoclosedoors-ownership"></a>
 ### Область дії
 
 Налаштування належить поточному виконанню скрипта. Новий запуск один раз копіює власні engine/chat defaults, а не графічний Profile. Setter скрипта не змінює GUI або інші вже запущені скрипти. Іменовані об’єкти, типи, набори спорядження, списки Ignore та globals навмисно залишаються спільними у своїй задокументованій області.
@@ -146,65 +146,65 @@ void UO.BackNewbieAutoCloseDoors(bool value);
 
 Докладніше: [стан виконання та ігрові налаштування](Script-Gameplay-Settings).
 
-<a name="uo-backnewbieautoclosedoors-behavior"></a>
+<a name="uo-autoclosedoors-behavior"></a>
 ### Реальна поведінка
 
 Контролер запам’ятовує двері, крізь які пройшов персонаж, та налаштування власника. Закриття виконується лише для спостережуваних відкритих дверей у досяжній позиції; Stop скасовує відкладені дії. Затримка не змінює серверні правила.
 
 `PlayerMobile.TrackDoorForAutoClose / UpdateTrackedDoorMovement / TryCloseTrackedDoor`.
 
-<a name="uo-backnewbieautoclosedoors-examples"></a>
+<a name="uo-autoclosedoors-examples"></a>
 ### Самостійні приклади
 
 Перед запуском замініть демонстраційні serial або назви власними. Кожен блок — повний окремий `.csx` без прихованої обгортки.
 
 ```csharp
-bool current = UO.BackNewbieAutoCloseDoors();
-UO.Print("BackNewbieAutoCloseDoors: " + current);
+bool current = UO.AutoCloseDoors();
+UO.Print("AutoCloseDoors: " + current);
 ```
 
 ```csharp
-UO.BackNewbieAutoCloseDoors(true);
-UO.BackNewbieAutoCloseDoorDelayMs(250);
-UO.Print("Doors close behind this script after " + UO.BackNewbieAutoCloseDoorDelayMs() + " ms.");
+UO.AutoCloseDoors(true);
+UO.AutoCloseDoorDelayMs(250);
+UO.Print("Doors close behind this script after " + UO.AutoCloseDoorDelayMs() + " ms.");
 ```
 
-<a name="uo-backnewbieautoclosedoors-chat"></a>
+<a name="uo-autoclosedoors-chat"></a>
 ### Через чат
 
 Використовуйте чинний префікс чату (початково `,`). Параметри відокремлюються пробілами. Без аргументу друкується поточне значення; setter не друкує результату. `true`/`false` та `1`/`0` приймаються для bool. Рядок із пробілами або весь JSON беріть у лапки. C# та чат проходять через той самий native registry.
 
 ```text
-,BackNewbieAutoCloseDoors
-,BackNewbieAutoCloseDoors true
+,AutoCloseDoors
+,AutoCloseDoors true
 ```
 
-<a name="uo-backnewbieautoclosedoors-related"></a>
+<a name="uo-autoclosedoors-related"></a>
 ### Пов’язані команди
 
-[Стан виконання та ігрові налаштування](Script-Gameplay-Settings) · [UO.BackNewbieAutoCloseDoorDelayMs](UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms)
+[Стан виконання та ігрові налаштування](Script-Gameplay-Settings) · [UO.AutoCloseDoorDelayMs](UO-Topic-gameplay-settings#uoautoclosedoordelayms)
 
 ---
 
-<a name="uo-backnewbieautonavigatearoundobstacles"></a>
-## UO.BackNewbieAutoNavigateAroundObstacles
+<a name="uo-autonavigatearoundobstacles"></a>
+## UO.AutoNavigateAroundObstacles
 
-[Українська](UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) · [English](EN-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) · [Русский](RU-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) · [Deutsch](DE-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) · [Français](FR-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) · [Italiano](IT-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) · [Español](ES-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) · [日本語](JA-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) · [한국어](KO-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles)
+[Українська](UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [English](EN-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [Русский](RU-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [Deutsch](DE-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [Français](FR-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [Italiano](IT-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [Español](ES-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [日本語](JA-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [한국어](KO-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles)
 
-<a name="uo-backnewbieautonavigatearoundobstacles-signatures"></a>
+<a name="uo-autonavigatearoundobstacles-signatures"></a>
 ### C#-сигнатури
 
 ```csharp
-bool UO.BackNewbieAutoNavigateAroundObstacles();
-void UO.BackNewbieAutoNavigateAroundObstacles(bool value);
+bool UO.AutoNavigateAroundObstacles();
+void UO.AutoNavigateAroundObstacles(bool value);
 ```
 
-<a name="uo-backnewbieautonavigatearoundobstacles-purpose"></a>
+<a name="uo-autonavigatearoundobstacles-purpose"></a>
 ### Призначення
 
 Без параметрів читає; один параметр змінює — обхід перешкод у командах Step.
 
-<a name="uo-backnewbieautonavigatearoundobstacles-parameters"></a>
+<a name="uo-autonavigatearoundobstacles-parameters"></a>
 ### Параметри
 
 | Параметр | Тип | Значення |
@@ -213,14 +213,14 @@ void UO.BackNewbieAutoNavigateAroundObstacles(bool value);
 
 Немає параметрів. → getter.
 
-<a name="uo-backnewbieautonavigatearoundobstacles-returns"></a>
+<a name="uo-autonavigatearoundobstacles-returns"></a>
 ### Повернене значення
 
 `bool` — Поточне значення; читання не запускає дію. Setter не повертає значення.
 
 Початкове значення: `false`.
 
-<a name="uo-backnewbieautonavigatearoundobstacles-ownership"></a>
+<a name="uo-autonavigatearoundobstacles-ownership"></a>
 ### Область дії
 
 Налаштування належить поточному виконанню скрипта. Новий запуск один раз копіює власні engine/chat defaults, а не графічний Profile. Setter скрипта не змінює GUI або інші вже запущені скрипти. Іменовані об’єкти, типи, набори спорядження, списки Ignore та globals навмисно залишаються спільними у своїй задокументованій області.
@@ -229,66 +229,66 @@ void UO.BackNewbieAutoNavigateAroundObstacles(bool value);
 
 Докладніше: [стан виконання та ігрові налаштування](Script-Gameplay-Settings).
 
-<a name="uo-backnewbieautonavigatearoundobstacles-behavior"></a>
+<a name="uo-autonavigatearoundobstacles-behavior"></a>
 ### Реальна поведінка
 
 Команди Step використовують локальні параметри обмеженого планувальника обходу. Пошук виконується малими порціями; бюджет 0 не шукає обхід. Навіть при look-ahead=0 наступна клітина перевіряється. Готові маршрути MoveTo мають власні явні параметри.
 
 `ClassicUOInjectionApiBridge.SelectScriptStep → BackNewbieObstaclePlanner.BeginAhead / Advance`.
 
-<a name="uo-backnewbieautonavigatearoundobstacles-examples"></a>
+<a name="uo-autonavigatearoundobstacles-examples"></a>
 ### Самостійні приклади
 
 Перед запуском замініть демонстраційні serial або назви власними. Кожен блок — повний окремий `.csx` без прихованої обгортки.
 
 ```csharp
-bool current = UO.BackNewbieAutoNavigateAroundObstacles();
-UO.Print("BackNewbieAutoNavigateAroundObstacles: " + current);
+bool current = UO.AutoNavigateAroundObstacles();
+UO.Print("AutoNavigateAroundObstacles: " + current);
 ```
 
 ```csharp
-UO.BackNewbieAutoNavigateAroundObstacles(true);
-UO.BackNewbieObstacleScanDistance(3);
-UO.BackNewbieObstacleLookAhead(4);
+UO.AutoNavigateAroundObstacles(true);
+UO.ObstacleScanDistance(3);
+UO.ObstacleLookAhead(4);
 UO.Print("Step result: " + UO.Step(0, false));
 ```
 
-<a name="uo-backnewbieautonavigatearoundobstacles-chat"></a>
+<a name="uo-autonavigatearoundobstacles-chat"></a>
 ### Через чат
 
 Використовуйте чинний префікс чату (початково `,`). Параметри відокремлюються пробілами. Без аргументу друкується поточне значення; setter не друкує результату. `true`/`false` та `1`/`0` приймаються для bool. Рядок із пробілами або весь JSON беріть у лапки. C# та чат проходять через той самий native registry.
 
 ```text
-,BackNewbieAutoNavigateAroundObstacles
-,BackNewbieAutoNavigateAroundObstacles true
+,AutoNavigateAroundObstacles
+,AutoNavigateAroundObstacles true
 ```
 
-<a name="uo-backnewbieautonavigatearoundobstacles-related"></a>
+<a name="uo-autonavigatearoundobstacles-related"></a>
 ### Пов’язані команди
 
-[Стан виконання та ігрові налаштування](Script-Gameplay-Settings) · [UO.BackNewbieObstacleScanDistance](UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) · [UO.BackNewbieObstacleLookAhead](UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead)
+[Стан виконання та ігрові налаштування](Script-Gameplay-Settings) · [UO.ObstacleScanDistance](UO-Topic-gameplay-settings#uoobstaclescandistance) · [UO.ObstacleLookAhead](UO-Topic-gameplay-settings#uoobstaclelookahead)
 
 ---
 
-<a name="uo-backnewbieobstaclelookahead"></a>
-## UO.BackNewbieObstacleLookAhead
+<a name="uo-obstaclelookahead"></a>
+## UO.ObstacleLookAhead
 
-[Українська](UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) · [English](EN-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) · [Русский](RU-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) · [Deutsch](DE-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) · [Français](FR-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) · [Italiano](IT-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) · [Español](ES-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) · [日本語](JA-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) · [한국어](KO-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead)
+[Українська](UO-Topic-gameplay-settings#uoobstaclelookahead) · [English](EN-UO-Topic-gameplay-settings#uoobstaclelookahead) · [Русский](RU-UO-Topic-gameplay-settings#uoobstaclelookahead) · [Deutsch](DE-UO-Topic-gameplay-settings#uoobstaclelookahead) · [Français](FR-UO-Topic-gameplay-settings#uoobstaclelookahead) · [Italiano](IT-UO-Topic-gameplay-settings#uoobstaclelookahead) · [Español](ES-UO-Topic-gameplay-settings#uoobstaclelookahead) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoobstaclelookahead) · [日本語](JA-UO-Topic-gameplay-settings#uoobstaclelookahead) · [한국어](KO-UO-Topic-gameplay-settings#uoobstaclelookahead)
 
-<a name="uo-backnewbieobstaclelookahead-signatures"></a>
+<a name="uo-obstaclelookahead-signatures"></a>
 ### C#-сигнатури
 
 ```csharp
-int UO.BackNewbieObstacleLookAhead();
-void UO.BackNewbieObstacleLookAhead(int value);
+int UO.ObstacleLookAhead();
+void UO.ObstacleLookAhead(int value);
 ```
 
-<a name="uo-backnewbieobstaclelookahead-purpose"></a>
+<a name="uo-obstaclelookahead-purpose"></a>
 ### Призначення
 
 Без параметрів читає; один параметр змінює — перевірка маршруту наперед.
 
-<a name="uo-backnewbieobstaclelookahead-parameters"></a>
+<a name="uo-obstaclelookahead-parameters"></a>
 ### Параметри
 
 | Параметр | Тип | Значення |
@@ -297,14 +297,14 @@ void UO.BackNewbieObstacleLookAhead(int value);
 
 Немає параметрів. → getter.
 
-<a name="uo-backnewbieobstaclelookahead-returns"></a>
+<a name="uo-obstaclelookahead-returns"></a>
 ### Повернене значення
 
 `int` — Поточне значення; читання не запускає дію. Setter не повертає значення.
 
 Початкове значення: `3`.
 
-<a name="uo-backnewbieobstaclelookahead-ownership"></a>
+<a name="uo-obstaclelookahead-ownership"></a>
 ### Область дії
 
 Налаштування належить поточному виконанню скрипта. Новий запуск один раз копіює власні engine/chat defaults, а не графічний Profile. Setter скрипта не змінює GUI або інші вже запущені скрипти. Іменовані об’єкти, типи, набори спорядження, списки Ignore та globals навмисно залишаються спільними у своїй задокументованій області.
@@ -313,66 +313,66 @@ void UO.BackNewbieObstacleLookAhead(int value);
 
 Докладніше: [стан виконання та ігрові налаштування](Script-Gameplay-Settings).
 
-<a name="uo-backnewbieobstaclelookahead-behavior"></a>
+<a name="uo-obstaclelookahead-behavior"></a>
 ### Реальна поведінка
 
 Команди Step використовують локальні параметри обмеженого планувальника обходу. Пошук виконується малими порціями; бюджет 0 не шукає обхід. Навіть при look-ahead=0 наступна клітина перевіряється. Готові маршрути MoveTo мають власні явні параметри.
 
 `InjectionRuntimeState.ObstacleLookAhead → BackNewbieNavigationRoute.IsClearAhead`.
 
-<a name="uo-backnewbieobstaclelookahead-examples"></a>
+<a name="uo-obstaclelookahead-examples"></a>
 ### Самостійні приклади
 
 Перед запуском замініть демонстраційні serial або назви власними. Кожен блок — повний окремий `.csx` без прихованої обгортки.
 
 ```csharp
-int current = UO.BackNewbieObstacleLookAhead();
-UO.Print("BackNewbieObstacleLookAhead: " + current);
+int current = UO.ObstacleLookAhead();
+UO.Print("ObstacleLookAhead: " + current);
 ```
 
 ```csharp
-UO.BackNewbieAutoNavigateAroundObstacles(true);
-UO.BackNewbieObstacleLookAhead(5);
-UO.Print("Look-ahead: " + UO.BackNewbieObstacleLookAhead());
+UO.AutoNavigateAroundObstacles(true);
+UO.ObstacleLookAhead(5);
+UO.Print("Look-ahead: " + UO.ObstacleLookAhead());
 UO.Print("Step result: " + UO.Step(2, false));
 ```
 
-<a name="uo-backnewbieobstaclelookahead-chat"></a>
+<a name="uo-obstaclelookahead-chat"></a>
 ### Через чат
 
 Використовуйте чинний префікс чату (початково `,`). Параметри відокремлюються пробілами. Без аргументу друкується поточне значення; setter не друкує результату. `true`/`false` та `1`/`0` приймаються для bool. Рядок із пробілами або весь JSON беріть у лапки. C# та чат проходять через той самий native registry.
 
 ```text
-,BackNewbieObstacleLookAhead
-,BackNewbieObstacleLookAhead 5
+,ObstacleLookAhead
+,ObstacleLookAhead 5
 ```
 
-<a name="uo-backnewbieobstaclelookahead-related"></a>
+<a name="uo-obstaclelookahead-related"></a>
 ### Пов’язані команди
 
-[Стан виконання та ігрові налаштування](Script-Gameplay-Settings) · [UO.BackNewbieAutoNavigateAroundObstacles](UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) · [UO.BackNewbieObstacleScanDistance](UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance)
+[Стан виконання та ігрові налаштування](Script-Gameplay-Settings) · [UO.AutoNavigateAroundObstacles](UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [UO.ObstacleScanDistance](UO-Topic-gameplay-settings#uoobstaclescandistance)
 
 ---
 
-<a name="uo-backnewbieobstaclescandistance"></a>
-## UO.BackNewbieObstacleScanDistance
+<a name="uo-obstaclescandistance"></a>
+## UO.ObstacleScanDistance
 
-[Українська](UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) · [English](EN-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) · [Русский](RU-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) · [Deutsch](DE-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) · [Français](FR-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) · [Italiano](IT-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) · [Español](ES-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) · [日本語](JA-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) · [한국어](KO-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance)
+[Українська](UO-Topic-gameplay-settings#uoobstaclescandistance) · [English](EN-UO-Topic-gameplay-settings#uoobstaclescandistance) · [Русский](RU-UO-Topic-gameplay-settings#uoobstaclescandistance) · [Deutsch](DE-UO-Topic-gameplay-settings#uoobstaclescandistance) · [Français](FR-UO-Topic-gameplay-settings#uoobstaclescandistance) · [Italiano](IT-UO-Topic-gameplay-settings#uoobstaclescandistance) · [Español](ES-UO-Topic-gameplay-settings#uoobstaclescandistance) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoobstaclescandistance) · [日本語](JA-UO-Topic-gameplay-settings#uoobstaclescandistance) · [한국어](KO-UO-Topic-gameplay-settings#uoobstaclescandistance)
 
-<a name="uo-backnewbieobstaclescandistance-signatures"></a>
+<a name="uo-obstaclescandistance-signatures"></a>
 ### C#-сигнатури
 
 ```csharp
-int UO.BackNewbieObstacleScanDistance();
-void UO.BackNewbieObstacleScanDistance(int value);
+int UO.ObstacleScanDistance();
+void UO.ObstacleScanDistance(int value);
 ```
 
-<a name="uo-backnewbieobstaclescandistance-purpose"></a>
+<a name="uo-obstaclescandistance-purpose"></a>
 ### Призначення
 
 Без параметрів читає; один параметр змінює — бічний бюджет обходу.
 
-<a name="uo-backnewbieobstaclescandistance-parameters"></a>
+<a name="uo-obstaclescandistance-parameters"></a>
 ### Параметри
 
 | Параметр | Тип | Значення |
@@ -381,14 +381,14 @@ void UO.BackNewbieObstacleScanDistance(int value);
 
 Немає параметрів. → getter.
 
-<a name="uo-backnewbieobstaclescandistance-returns"></a>
+<a name="uo-obstaclescandistance-returns"></a>
 ### Повернене значення
 
 `int` — Поточне значення; читання не запускає дію. Setter не повертає значення.
 
 Початкове значення: `2`.
 
-<a name="uo-backnewbieobstaclescandistance-ownership"></a>
+<a name="uo-obstaclescandistance-ownership"></a>
 ### Область дії
 
 Налаштування належить поточному виконанню скрипта. Новий запуск один раз копіює власні engine/chat defaults, а не графічний Profile. Setter скрипта не змінює GUI або інші вже запущені скрипти. Іменовані об’єкти, типи, набори спорядження, списки Ignore та globals навмисно залишаються спільними у своїй задокументованій області.
@@ -397,67 +397,67 @@ void UO.BackNewbieObstacleScanDistance(int value);
 
 Докладніше: [стан виконання та ігрові налаштування](Script-Gameplay-Settings).
 
-<a name="uo-backnewbieobstaclescandistance-behavior"></a>
+<a name="uo-obstaclescandistance-behavior"></a>
 ### Реальна поведінка
 
 Команди Step використовують локальні параметри обмеженого планувальника обходу. Пошук виконується малими порціями; бюджет 0 не шукає обхід. Навіть при look-ahead=0 наступна клітина перевіряється. Готові маршрути MoveTo мають власні явні параметри.
 
 `InjectionRuntimeState.ObstacleScanDistance → bounded Step detour planner`.
 
-<a name="uo-backnewbieobstaclescandistance-examples"></a>
+<a name="uo-obstaclescandistance-examples"></a>
 ### Самостійні приклади
 
 Перед запуском замініть демонстраційні serial або назви власними. Кожен блок — повний окремий `.csx` без прихованої обгортки.
 
 ```csharp
-int current = UO.BackNewbieObstacleScanDistance();
-UO.Print("BackNewbieObstacleScanDistance: " + current);
+int current = UO.ObstacleScanDistance();
+UO.Print("ObstacleScanDistance: " + current);
 ```
 
 ```csharp
-UO.BackNewbieAutoNavigateAroundObstacles(true);
-UO.BackNewbieObstacleScanDistance(0);
-UO.Print("No detour search: " + UO.BackNewbieObstacleScanDistance());
-UO.BackNewbieObstacleScanDistance(3);
-UO.Print("Lateral budget: " + UO.BackNewbieObstacleScanDistance());
+UO.AutoNavigateAroundObstacles(true);
+UO.ObstacleScanDistance(0);
+UO.Print("No detour search: " + UO.ObstacleScanDistance());
+UO.ObstacleScanDistance(3);
+UO.Print("Lateral budget: " + UO.ObstacleScanDistance());
 ```
 
-<a name="uo-backnewbieobstaclescandistance-chat"></a>
+<a name="uo-obstaclescandistance-chat"></a>
 ### Через чат
 
 Використовуйте чинний префікс чату (початково `,`). Параметри відокремлюються пробілами. Без аргументу друкується поточне значення; setter не друкує результату. `true`/`false` та `1`/`0` приймаються для bool. Рядок із пробілами або весь JSON беріть у лапки. C# та чат проходять через той самий native registry.
 
 ```text
-,BackNewbieObstacleScanDistance
-,BackNewbieObstacleScanDistance 3
+,ObstacleScanDistance
+,ObstacleScanDistance 3
 ```
 
-<a name="uo-backnewbieobstaclescandistance-related"></a>
+<a name="uo-obstaclescandistance-related"></a>
 ### Пов’язані команди
 
-[Стан виконання та ігрові налаштування](Script-Gameplay-Settings) · [UO.BackNewbieAutoNavigateAroundObstacles](UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) · [UO.BackNewbieObstacleLookAhead](UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead)
+[Стан виконання та ігрові налаштування](Script-Gameplay-Settings) · [UO.AutoNavigateAroundObstacles](UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [UO.ObstacleLookAhead](UO-Topic-gameplay-settings#uoobstaclelookahead)
 
 ---
 
-<a name="uo-backnewbieviewrange"></a>
-## UO.BackNewbieViewRange
+<a name="uo-viewrange"></a>
+## UO.ViewRange
 
-[Українська](UO-Topic-gameplay-settings#uobacknewbieviewrange) · [English](EN-UO-Topic-gameplay-settings#uobacknewbieviewrange) · [Русский](RU-UO-Topic-gameplay-settings#uobacknewbieviewrange) · [Deutsch](DE-UO-Topic-gameplay-settings#uobacknewbieviewrange) · [Français](FR-UO-Topic-gameplay-settings#uobacknewbieviewrange) · [Italiano](IT-UO-Topic-gameplay-settings#uobacknewbieviewrange) · [Español](ES-UO-Topic-gameplay-settings#uobacknewbieviewrange) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uobacknewbieviewrange) · [日本語](JA-UO-Topic-gameplay-settings#uobacknewbieviewrange) · [한국어](KO-UO-Topic-gameplay-settings#uobacknewbieviewrange)
+[Українська](UO-Topic-gameplay-settings#uoviewrange) · [English](EN-UO-Topic-gameplay-settings#uoviewrange) · [Русский](RU-UO-Topic-gameplay-settings#uoviewrange) · [Deutsch](DE-UO-Topic-gameplay-settings#uoviewrange) · [Français](FR-UO-Topic-gameplay-settings#uoviewrange) · [Italiano](IT-UO-Topic-gameplay-settings#uoviewrange) · [Español](ES-UO-Topic-gameplay-settings#uoviewrange) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoviewrange) · [日本語](JA-UO-Topic-gameplay-settings#uoviewrange) · [한국어](KO-UO-Topic-gameplay-settings#uoviewrange)
 
-<a name="uo-backnewbieviewrange-signatures"></a>
+<a name="uo-viewrange-signatures"></a>
 ### C#-сигнатури
 
 ```csharp
-int UO.BackNewbieViewRange();
-void UO.BackNewbieViewRange(int value);
+int UO.ViewRange();
+void UO.ViewRange(int value);
 ```
 
-<a name="uo-backnewbieviewrange-purpose"></a>
+<a name="uo-viewrange-purpose"></a>
 ### Призначення
 
 Без параметрів читає; один параметр змінює — запитана дальність видимості.
 
-<a name="uo-backnewbieviewrange-parameters"></a>
+<a name="uo-viewrange-parameters"></a>
 ### Параметри
 
 | Параметр | Тип | Значення |
@@ -466,14 +466,14 @@ void UO.BackNewbieViewRange(int value);
 
 Немає параметрів. → getter.
 
-<a name="uo-backnewbieviewrange-returns"></a>
+<a name="uo-viewrange-returns"></a>
 ### Повернене значення
 
 `int` — Поточне значення; читання не запускає дію. Setter не повертає значення.
 
 Початкове значення: `18`.
 
-<a name="uo-backnewbieviewrange-ownership"></a>
+<a name="uo-viewrange-ownership"></a>
 ### Область дії
 
 Налаштування належить поточному виконанню скрипта. Новий запуск один раз копіює власні engine/chat defaults, а не графічний Profile. Setter скрипта не змінює GUI або інші вже запущені скрипти. Іменовані об’єкти, типи, набори спорядження, списки Ignore та globals навмисно залишаються спільними у своїй задокументованій області.
@@ -482,42 +482,42 @@ void UO.BackNewbieViewRange(int value);
 
 Докладніше: [стан виконання та ігрові налаштування](Script-Gameplay-Settings).
 
-<a name="uo-backnewbieviewrange-behavior"></a>
+<a name="uo-viewrange-behavior"></a>
 ### Реальна поведінка
 
 Надсилається запит дальності `0xC8`: максимум GUI-дальності, активних скриптів та явно заданої дальності чату. Завершення власника звільняє його запит. Відповідь сервера обмежує збереження об’єктів, не переписуючи запити GUI/скрипта. `FindDistance` — окрема настройка.
 
 `YokoGameplayContexts.RefreshSessionViewRange → Send_ClientViewRange (0xC8) → World.EffectiveObjectViewRange`.
 
-<a name="uo-backnewbieviewrange-examples"></a>
+<a name="uo-viewrange-examples"></a>
 ### Самостійні приклади
 
 Перед запуском замініть демонстраційні serial або назви власними. Кожен блок — повний окремий `.csx` без прихованої обгортки.
 
 ```csharp
-int current = UO.BackNewbieViewRange();
-UO.Print("BackNewbieViewRange: " + current);
+int current = UO.ViewRange();
+UO.Print("ViewRange: " + current);
 ```
 
 ```csharp
 UO.FindDistance(7);
-UO.BackNewbieViewRange(22);
-UO.Print("Visibility: " + UO.BackNewbieViewRange());
+UO.ViewRange(22);
+UO.Print("Visibility: " + UO.ViewRange());
 UO.Print("Find distance is separate: " + UO.FindDistance());
 UO.Wait(2500);
 ```
 
-<a name="uo-backnewbieviewrange-chat"></a>
+<a name="uo-viewrange-chat"></a>
 ### Через чат
 
 Використовуйте чинний префікс чату (початково `,`). Параметри відокремлюються пробілами. Без аргументу друкується поточне значення; setter не друкує результату. `true`/`false` та `1`/`0` приймаються для bool. Рядок із пробілами або весь JSON беріть у лапки. C# та чат проходять через той самий native registry.
 
 ```text
-,BackNewbieViewRange
-,BackNewbieViewRange 22
+,ViewRange
+,ViewRange 22
 ```
 
-<a name="uo-backnewbieviewrange-related"></a>
+<a name="uo-viewrange-related"></a>
 ### Пов’язані команди
 
 [Стан виконання та ігрові налаштування](Script-Gameplay-Settings)

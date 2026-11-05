@@ -29,27 +29,27 @@
 | UO | Назначение | Начальное значение |
 | --- | --- | --- |
 | [UO.AutoloadFile](RU-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) | выбор стартового файла | `"autoload.csx"` |
-| [UO.BackNewbieAutoBuyDelay](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) | задержка автоматической покупки | `3` |
-| [UO.BackNewbieAutoBuyEnabled](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) | автоматическая покупка | `false` |
-| [UO.BackNewbieAutoBuyLists](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuylists) | списки правил покупки | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.BackNewbieAutoBuyRules](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules) | правила покупки | `[]` |
-| [UO.BackNewbieAutoCloseDoorDelayMs](RU-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) | задержка закрытия двери | `0` |
-| [UO.BackNewbieAutoCloseDoors](RU-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) | закрытие дверей позади игрока | `false` |
-| [UO.BackNewbieAutoLootBagSerial](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootbagserial) | сумка для добычи | `0` |
-| [UO.BackNewbieAutoLootDelay](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) | задержка сбора добычи | `600` |
-| [UO.BackNewbieAutoLootEnabled](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) | автоматический сбор добычи | `false` |
-| [UO.BackNewbieAutoLootFromGround](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootfromground) | сбор с земли | `false` |
-| [UO.BackNewbieAutoLootLists](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootlists) | списки правил добычи | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.BackNewbieAutoLootRange](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrange) | радиус сбора добычи | `2` |
-| [UO.BackNewbieAutoLootRules](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules) | правила добычи | `[]` |
-| [UO.BackNewbieAutoNavigateAroundObstacles](RU-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) | обход препятствий в командах Step | `false` |
-| [UO.BackNewbieAutoSellDelay](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselldelay) | задержка автоматической продажи | `3` |
-| [UO.BackNewbieAutoSellEnabled](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellenabled) | автоматическая продажа | `false` |
-| [UO.BackNewbieAutoSellLists](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselllists) | списки правил продажи | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.BackNewbieAutoSellRules](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellrules) | правила продажи | `[]` |
-| [UO.BackNewbieObstacleLookAhead](RU-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) | проверка маршрута вперёд | `3` |
-| [UO.BackNewbieObstacleScanDistance](RU-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) | боковой бюджет обхода | `2` |
-| [UO.BackNewbieViewRange](RU-UO-Topic-gameplay-settings#uobacknewbieviewrange) | запрошенная дальность видимости | `18` |
+| [UO.AutoBuyDelay](RU-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) | задержка автоматической покупки | `3` |
+| [UO.AutoBuyEnabled](RU-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) | автоматическая покупка | `false` |
+| [UO.AutoBuyLists](RU-UO-Topic-gameplay-settings-Part-2#uoautobuylists) | списки правил покупки | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoBuyRules](RU-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) | правила покупки | `[]` |
+| [UO.AutoCloseDoorDelayMs](RU-UO-Topic-gameplay-settings#uoautoclosedoordelayms) | задержка закрытия двери | `0` |
+| [UO.AutoCloseDoors](RU-UO-Topic-gameplay-settings#uoautoclosedoors) | закрытие дверей позади игрока | `false` |
+| [UO.AutoLootBagSerial](RU-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) | сумка для добычи | `0` |
+| [UO.AutoLootDelay](RU-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) | задержка сбора добычи | `600` |
+| [UO.AutoLootEnabled](RU-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) | автоматический сбор добычи | `false` |
+| [UO.AutoLootFromGround](RU-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) | сбор с земли | `false` |
+| [UO.AutoLootLists](RU-UO-Topic-gameplay-settings-Part-2#uoautolootlists) | списки правил добычи | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoLootRange](RU-UO-Topic-gameplay-settings-Part-2#uoautolootrange) | радиус сбора добычи | `2` |
+| [UO.AutoLootRules](RU-UO-Topic-gameplay-settings-Part-2#uoautolootrules) | правила добычи | `[]` |
+| [UO.AutoNavigateAroundObstacles](RU-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) | обход препятствий в командах Step | `false` |
+| [UO.AutoSellDelay](RU-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) | задержка автоматической продажи | `3` |
+| [UO.AutoSellEnabled](RU-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) | автоматическая продажа | `false` |
+| [UO.AutoSellLists](RU-UO-Topic-gameplay-settings-Part-2#uoautoselllists) | списки правил продажи | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoSellRules](RU-UO-Topic-gameplay-settings-Part-2#uoautosellrules) | правила продажи | `[]` |
+| [UO.ObstacleLookAhead](RU-UO-Topic-gameplay-settings#uoobstaclelookahead) | проверка маршрута вперёд | `3` |
+| [UO.ObstacleScanDistance](RU-UO-Topic-gameplay-settings#uoobstaclescandistance) | боковой бюджет обхода | `2` |
+| [UO.ViewRange](RU-UO-Topic-gameplay-settings#uoviewrange) | запрошенная дальность видимости | `18` |
 | [UO.IgnoreDistanceCheck](RU-UO-Topic-gameplay-settings#uoignoredistancecheck) | пропуск локальной проверки расстояния | `false` |
 | [UO.IgnoreStaminaCheck](RU-UO-Topic-gameplay-settings#uoignorestaminacheck) | пропуск локального порога выносливости | `true` |
 | [UO.KeepGumpOpen](RU-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) | удержание игрового окна открытым | `null` |

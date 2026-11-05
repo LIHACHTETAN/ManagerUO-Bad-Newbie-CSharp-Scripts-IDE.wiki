@@ -2974,7 +2974,7 @@ int ist der aktuell gespeicherte Wert. Ohne Argument liest nur; mit einem Argume
 - Die Einstellung wird im Laufzeitzustand gespeichert und beim Start von den entsprechenden Befehlen verwendet; Die Änderung überschreibt nicht automatisch den bereits erstellten Pfad.
 - Für den normalen Abschluss wird die Rückgabe des Originalwerts angezeigt. Nach einem Absturz werden die folgenden Wiederherstellungszeilen nicht ausgeführt.
 - Der Standardwert ist 0. Bei 1 gelten die Türzellen während A* als passierbar; vor dem Schritt wird versucht, eine bestimmte Nachbartür zu öffnen. Ist kein Türobjekt bekannt, wird die OpenDoor-Abfrage verwendet.
-- Dieses Flag schließt die Tür selbst nicht. Das Schließen einer von einem Charakter geöffneten Tür ist eine separate Client-Einstellung; Eine verschlossene Tür oder ein Serververbot können die Route stören.
+- Dieses Flag schließt Türen nicht selbst. `UO.AutoCloseDoors(true)` aktiviert das automatische Schließen bei Bewegungen dieser Ausführung; `UO.AutoCloseDoorDelayMs(...)` setzt die Verzögerung. Diese Skripteinstellungen sind von der GUI unabhängig. Eine verschlossene Tür oder eine Serverablehnung kann die Route verhindern.
 - Die Einstellung gehört zur aktuellen Skriptausführung. Ein neuer Lauf kopiert einmal die unabhängigen Engine-/Chat-Standardwerte, nicht das grafische Profile. Ein Skript-Setter ändert weder die GUI noch bereits laufende Skripte. Benannte Objekte, Typen, Ausrüstungssets, Ignore-Listen und globale Werte behalten bewusst ihren dokumentierten gemeinsamen Gültigkeitsbereich. Ein einzelner Chatbefehl ändert den dauerhaften Engine-Kontext. Spätere Befehle lesen diesen Wert, neue Läufe kopieren ihn; vorhandene Läufe behalten ihre Werte. Die Chat-Automatisierung hat einen eigenen Controller, der nach der Rückkehr des Befehls weiterarbeitet. GUI-Automatisierung verwendet getrennte Einstellungen.
 
 <a name="uo-moveopendoor-eigenständige-c-skripte"></a>
@@ -3061,6 +3061,18 @@ class ScriptScenario
         return null;
     }
 }
+```
+
+<a name="uo-moveopendoor-autoclose-example"></a>
+### Beispiel: Öffnen und automatisches Schließen
+
+```csharp
+UO.moveOpenDoor(1);
+UO.AutoCloseDoors(true);
+UO.AutoCloseDoorDelayMs(250);
+var moved = UO.NewMoveXY(UO.GetX() + 2, UO.GetY(), true, 0, true, 0, 3000);
+UO.Wait(500);
+UO.Print("Movement result: " + Convert.ToString(moved));
 ```
 
 <!-- SOURCE-HELPER-DOCUMENTATION -->

@@ -119,6 +119,7 @@ public static void DoubleClick(World world, uint serial)
             else
             {   
                 Socket.Send_DoubleClick(serial);
+                world.BadNewbieCastBars.ObserveItemUse(clickedItem);
             }
 
             if (SerialHelper.IsItem(serial) || (SerialHelper.IsMobile(serial) && (world.Mobiles.Get(serial)?.IsHuman ?? false)))
@@ -1275,9 +1276,11 @@ Esegue le chiamate e le modifiche di stato mostrate.
 Codice interno di implementazione; non è uno script autonomo.
 
 ```csharp INTERNALIMPLEMENTATION
-public void SetMovementTimers(int runMount, int runUnmount, int walkMount, int walkUnmount) => Invoke(() =>
-
-            MovementSpeed.ConfigureYokoMovementTimers(runMount, runUnmount, walkMount, walkUnmount));
+public void SetMovementTimers(int runMount, int runUnmount, int walkMount, int walkUnmount)
+        {
+            State.RunMountTimer = runMount; State.RunUnmountTimer = runUnmount;
+            State.WalkMountTimer = walkMount; State.WalkUnmountTimer = walkUnmount;
+        }
 ```
 
 
@@ -1513,29 +1516,17 @@ Codice interno di implementazione; non è uno script autonomo.
 
 ```csharp INTERNALIMPLEMENTATION
 private int TryEquipItem(int layer, int id)
-
         {
-
             Item item = _world.Items.Get((uint)id);
-
             if (_world.InGame && NetClient.Socket.IsConnected && ReferenceEquals(Client.UO?.World, _world)
-
                 && item != null && !item.IsDestroyed && layer > 0 && layer <= (int)Layer.Bank
-
                 && item.ItemData.IsWearable && item.ItemData.Layer == layer
-
-                && GameActions.PickUp(_world, item.Serial, 0, 0, item.Amount))
-
+                && GameActions.PickUp(_world, item.Serial, 0, 0, item.Amount, ignoreDistanceCheck: State.IgnoreDistanceCheck))
             {
-
                 GameActions.Equip(_world);
-
                 return _world.ItemHold.Dropped ? 1 : 0;
-
             }
-
             return 0;
-
         }
 ```
 

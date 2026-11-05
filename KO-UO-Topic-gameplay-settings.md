@@ -6,12 +6,12 @@
 
 [1](KO-UO-Topic-gameplay-settings) · [2](KO-UO-Topic-gameplay-settings-Part-2) · [3](KO-UO-Topic-gameplay-settings-Part-3)
 
-- [UO.BackNewbieAutoCloseDoorDelayMs](#uobacknewbieautoclosedoordelayms) — 문 닫기 지연.
-- [UO.BackNewbieAutoCloseDoors](#uobacknewbieautoclosedoors) — 지나간 문 자동 닫기.
-- [UO.BackNewbieAutoNavigateAroundObstacles](#uobacknewbieautonavigatearoundobstacles) — Step 명령의 장애물 회피.
-- [UO.BackNewbieObstacleLookAhead](#uobacknewbieobstaclelookahead) — 경로 앞부분 확인.
-- [UO.BackNewbieObstacleScanDistance](#uobacknewbieobstaclescandistance) — 측면 우회 범위.
-- [UO.BackNewbieViewRange](#uobacknewbieviewrange) — 요청한 가시 거리.
+- [UO.AutoCloseDoorDelayMs](#uoautoclosedoordelayms) — 문 닫기 지연.
+- [UO.AutoCloseDoors](#uoautoclosedoors) — 지나간 문 자동 닫기.
+- [UO.AutoNavigateAroundObstacles](#uoautonavigatearoundobstacles) — Step 명령의 장애물 회피.
+- [UO.ObstacleLookAhead](#uoobstaclelookahead) — 경로 앞부분 확인.
+- [UO.ObstacleScanDistance](#uoobstaclescandistance) — 측면 우회 범위.
+- [UO.ViewRange](#uoviewrange) — 요청한 가시 거리.
 - [UO.IgnoreDistanceCheck](#uoignoredistancecheck) — 로컬 거리 검사 건너뛰기.
 - [UO.IgnoreStaminaCheck](#uoignorestaminacheck) — 로컬 기력 기준 건너뛰기.
 - [UO.YokoPauseScriptsOnDisconnect](#uoyokopausescriptsondisconnect) — 연결 끊김 후 일시 중지.
@@ -20,25 +20,25 @@
 
 ---
 
-<a name="uo-backnewbieautoclosedoordelayms"></a>
-## UO.BackNewbieAutoCloseDoorDelayMs
+<a name="uo-autoclosedoordelayms"></a>
+## UO.AutoCloseDoorDelayMs
 
-[Українська](UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) · [English](EN-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) · [Русский](RU-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) · [Deutsch](DE-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) · [Français](FR-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) · [Italiano](IT-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) · [Español](ES-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) · [日本語](JA-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) · [한국어](KO-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms)
+[Українська](UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [English](EN-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [Русский](RU-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [Deutsch](DE-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [Français](FR-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [Italiano](IT-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [Español](ES-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [日本語](JA-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [한국어](KO-UO-Topic-gameplay-settings#uoautoclosedoordelayms)
 
-<a name="uo-backnewbieautoclosedoordelayms-signatures"></a>
+<a name="uo-autoclosedoordelayms-signatures"></a>
 ### C# 시그니처
 
 ```csharp
-int UO.BackNewbieAutoCloseDoorDelayMs();
-void UO.BackNewbieAutoCloseDoorDelayMs(int value);
+int UO.AutoCloseDoorDelayMs();
+void UO.AutoCloseDoorDelayMs(int value);
 ```
 
-<a name="uo-backnewbieautoclosedoordelayms-purpose"></a>
+<a name="uo-autoclosedoordelayms-purpose"></a>
 ### 목적
 
 인수가 없으면 읽고 인수 하나로 변경 — 문 닫기 지연.
 
-<a name="uo-backnewbieautoclosedoordelayms-parameters"></a>
+<a name="uo-autoclosedoordelayms-parameters"></a>
 ### 매개변수
 
 | 매개변수 | 형식 | 의미 |
@@ -47,14 +47,14 @@ void UO.BackNewbieAutoCloseDoorDelayMs(int value);
 
 매개변수가 없습니다. → getter.
 
-<a name="uo-backnewbieautoclosedoordelayms-returns"></a>
+<a name="uo-autoclosedoordelayms-returns"></a>
 ### 반환값
 
 `int` — 현재 값입니다. 읽기는 동작을 시작하지 않습니다. 설정 메서드는 값을 반환하지 않습니다.
 
 기본값: `0`.
 
-<a name="uo-backnewbieautoclosedoordelayms-ownership"></a>
+<a name="uo-autoclosedoordelayms-ownership"></a>
 ### 적용 범위
 
 이 설정은 현재 스크립트 실행에 속합니다. 새 실행은 독립된 엔진/채팅 기본값을 한 번 복사하며 GUI의 Profile을 읽지 않습니다. 스크립트 설정 메서드는 GUI나 이미 실행 중인 다른 스크립트를 변경하지 않습니다. 이름 있는 객체, 형식, 장비 세트, Ignore 목록과 전역 값은 문서에 명시된 공유 범위를 의도적으로 유지합니다.
@@ -63,65 +63,65 @@ void UO.BackNewbieAutoCloseDoorDelayMs(int value);
 
 [실행 상태와 게임 설정](KO-Script-Gameplay-Settings)도 참고하세요.
 
-<a name="uo-backnewbieautoclosedoordelayms-behavior"></a>
+<a name="uo-autoclosedoordelayms-behavior"></a>
 ### 실제 동작
 
 컨트롤러는 지나간 문과 소유자 설정을 기록합니다. 도달 가능한 위치에서 열린 것으로 확인된 문만 닫습니다. Stop은 대기 동작을 취소하며, 지연은 서버 규칙을 바꾸지 않습니다.
 
 `InjectionRuntimeState.AutoCloseDoorDelayMs → PendingAutoCloseDoor owner → PlayerMobile.TryCloseTrackedDoor`.
 
-<a name="uo-backnewbieautoclosedoordelayms-examples"></a>
+<a name="uo-autoclosedoordelayms-examples"></a>
 ### 독립 실행 예제
 
 실행 전에 예제 serial이나 이름을 자신의 값으로 바꾸세요. 각 블록은 숨겨진 래퍼가 없는 완전한 독립 `.csx`입니다.
 
 ```csharp
-int current = UO.BackNewbieAutoCloseDoorDelayMs();
-UO.Print("BackNewbieAutoCloseDoorDelayMs: " + current);
+int current = UO.AutoCloseDoorDelayMs();
+UO.Print("AutoCloseDoorDelayMs: " + current);
 ```
 
 ```csharp
-UO.BackNewbieAutoCloseDoorDelayMs(7000);
-int applied = UO.BackNewbieAutoCloseDoorDelayMs();
+UO.AutoCloseDoorDelayMs(7000);
+int applied = UO.AutoCloseDoorDelayMs();
 UO.Print("Clamped delay: " + applied);
 ```
 
-<a name="uo-backnewbieautoclosedoordelayms-chat"></a>
+<a name="uo-autoclosedoordelayms-chat"></a>
 ### 채팅에서 실행
 
 현재 채팅 접두사를 사용합니다. 초기값은 `,`입니다. 인수는 공백으로 구분합니다. 읽기는 현재 값을 출력하며 설정은 결과를 출력하지 않습니다. Bool은 `true`/`false` 또는 `1`/`0`을 받습니다. 공백이 포함된 문자열과 전체 JSON 인수는 따옴표로 묶으세요. C#과 채팅은 같은 네이티브 명령 등록을 사용합니다.
 
 ```text
-,BackNewbieAutoCloseDoorDelayMs
-,BackNewbieAutoCloseDoorDelayMs 250
+,AutoCloseDoorDelayMs
+,AutoCloseDoorDelayMs 250
 ```
 
-<a name="uo-backnewbieautoclosedoordelayms-related"></a>
+<a name="uo-autoclosedoordelayms-related"></a>
 ### 관련 명령
 
-[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.BackNewbieAutoCloseDoors](KO-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors)
+[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoCloseDoors](KO-UO-Topic-gameplay-settings#uoautoclosedoors)
 
 ---
 
-<a name="uo-backnewbieautoclosedoors"></a>
-## UO.BackNewbieAutoCloseDoors
+<a name="uo-autoclosedoors"></a>
+## UO.AutoCloseDoors
 
-[Українська](UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) · [English](EN-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) · [Русский](RU-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) · [Deutsch](DE-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) · [Français](FR-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) · [Italiano](IT-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) · [Español](ES-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) · [日本語](JA-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) · [한국어](KO-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors)
+[Українська](UO-Topic-gameplay-settings#uoautoclosedoors) · [English](EN-UO-Topic-gameplay-settings#uoautoclosedoors) · [Русский](RU-UO-Topic-gameplay-settings#uoautoclosedoors) · [Deutsch](DE-UO-Topic-gameplay-settings#uoautoclosedoors) · [Français](FR-UO-Topic-gameplay-settings#uoautoclosedoors) · [Italiano](IT-UO-Topic-gameplay-settings#uoautoclosedoors) · [Español](ES-UO-Topic-gameplay-settings#uoautoclosedoors) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoautoclosedoors) · [日本語](JA-UO-Topic-gameplay-settings#uoautoclosedoors) · [한국어](KO-UO-Topic-gameplay-settings#uoautoclosedoors)
 
-<a name="uo-backnewbieautoclosedoors-signatures"></a>
+<a name="uo-autoclosedoors-signatures"></a>
 ### C# 시그니처
 
 ```csharp
-bool UO.BackNewbieAutoCloseDoors();
-void UO.BackNewbieAutoCloseDoors(bool value);
+bool UO.AutoCloseDoors();
+void UO.AutoCloseDoors(bool value);
 ```
 
-<a name="uo-backnewbieautoclosedoors-purpose"></a>
+<a name="uo-autoclosedoors-purpose"></a>
 ### 목적
 
 인수가 없으면 읽고 인수 하나로 변경 — 지나간 문 자동 닫기.
 
-<a name="uo-backnewbieautoclosedoors-parameters"></a>
+<a name="uo-autoclosedoors-parameters"></a>
 ### 매개변수
 
 | 매개변수 | 형식 | 의미 |
@@ -130,14 +130,14 @@ void UO.BackNewbieAutoCloseDoors(bool value);
 
 매개변수가 없습니다. → getter.
 
-<a name="uo-backnewbieautoclosedoors-returns"></a>
+<a name="uo-autoclosedoors-returns"></a>
 ### 반환값
 
 `bool` — 현재 값입니다. 읽기는 동작을 시작하지 않습니다. 설정 메서드는 값을 반환하지 않습니다.
 
 기본값: `false`.
 
-<a name="uo-backnewbieautoclosedoors-ownership"></a>
+<a name="uo-autoclosedoors-ownership"></a>
 ### 적용 범위
 
 이 설정은 현재 스크립트 실행에 속합니다. 새 실행은 독립된 엔진/채팅 기본값을 한 번 복사하며 GUI의 Profile을 읽지 않습니다. 스크립트 설정 메서드는 GUI나 이미 실행 중인 다른 스크립트를 변경하지 않습니다. 이름 있는 객체, 형식, 장비 세트, Ignore 목록과 전역 값은 문서에 명시된 공유 범위를 의도적으로 유지합니다.
@@ -146,65 +146,65 @@ void UO.BackNewbieAutoCloseDoors(bool value);
 
 [실행 상태와 게임 설정](KO-Script-Gameplay-Settings)도 참고하세요.
 
-<a name="uo-backnewbieautoclosedoors-behavior"></a>
+<a name="uo-autoclosedoors-behavior"></a>
 ### 실제 동작
 
 컨트롤러는 지나간 문과 소유자 설정을 기록합니다. 도달 가능한 위치에서 열린 것으로 확인된 문만 닫습니다. Stop은 대기 동작을 취소하며, 지연은 서버 규칙을 바꾸지 않습니다.
 
 `PlayerMobile.TrackDoorForAutoClose / UpdateTrackedDoorMovement / TryCloseTrackedDoor`.
 
-<a name="uo-backnewbieautoclosedoors-examples"></a>
+<a name="uo-autoclosedoors-examples"></a>
 ### 독립 실행 예제
 
 실행 전에 예제 serial이나 이름을 자신의 값으로 바꾸세요. 각 블록은 숨겨진 래퍼가 없는 완전한 독립 `.csx`입니다.
 
 ```csharp
-bool current = UO.BackNewbieAutoCloseDoors();
-UO.Print("BackNewbieAutoCloseDoors: " + current);
+bool current = UO.AutoCloseDoors();
+UO.Print("AutoCloseDoors: " + current);
 ```
 
 ```csharp
-UO.BackNewbieAutoCloseDoors(true);
-UO.BackNewbieAutoCloseDoorDelayMs(250);
-UO.Print("Doors close behind this script after " + UO.BackNewbieAutoCloseDoorDelayMs() + " ms.");
+UO.AutoCloseDoors(true);
+UO.AutoCloseDoorDelayMs(250);
+UO.Print("Doors close behind this script after " + UO.AutoCloseDoorDelayMs() + " ms.");
 ```
 
-<a name="uo-backnewbieautoclosedoors-chat"></a>
+<a name="uo-autoclosedoors-chat"></a>
 ### 채팅에서 실행
 
 현재 채팅 접두사를 사용합니다. 초기값은 `,`입니다. 인수는 공백으로 구분합니다. 읽기는 현재 값을 출력하며 설정은 결과를 출력하지 않습니다. Bool은 `true`/`false` 또는 `1`/`0`을 받습니다. 공백이 포함된 문자열과 전체 JSON 인수는 따옴표로 묶으세요. C#과 채팅은 같은 네이티브 명령 등록을 사용합니다.
 
 ```text
-,BackNewbieAutoCloseDoors
-,BackNewbieAutoCloseDoors true
+,AutoCloseDoors
+,AutoCloseDoors true
 ```
 
-<a name="uo-backnewbieautoclosedoors-related"></a>
+<a name="uo-autoclosedoors-related"></a>
 ### 관련 명령
 
-[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.BackNewbieAutoCloseDoorDelayMs](KO-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms)
+[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoCloseDoorDelayMs](KO-UO-Topic-gameplay-settings#uoautoclosedoordelayms)
 
 ---
 
-<a name="uo-backnewbieautonavigatearoundobstacles"></a>
-## UO.BackNewbieAutoNavigateAroundObstacles
+<a name="uo-autonavigatearoundobstacles"></a>
+## UO.AutoNavigateAroundObstacles
 
-[Українська](UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) · [English](EN-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) · [Русский](RU-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) · [Deutsch](DE-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) · [Français](FR-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) · [Italiano](IT-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) · [Español](ES-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) · [日本語](JA-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) · [한국어](KO-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles)
+[Українська](UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [English](EN-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [Русский](RU-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [Deutsch](DE-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [Français](FR-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [Italiano](IT-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [Español](ES-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [日本語](JA-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [한국어](KO-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles)
 
-<a name="uo-backnewbieautonavigatearoundobstacles-signatures"></a>
+<a name="uo-autonavigatearoundobstacles-signatures"></a>
 ### C# 시그니처
 
 ```csharp
-bool UO.BackNewbieAutoNavigateAroundObstacles();
-void UO.BackNewbieAutoNavigateAroundObstacles(bool value);
+bool UO.AutoNavigateAroundObstacles();
+void UO.AutoNavigateAroundObstacles(bool value);
 ```
 
-<a name="uo-backnewbieautonavigatearoundobstacles-purpose"></a>
+<a name="uo-autonavigatearoundobstacles-purpose"></a>
 ### 목적
 
 인수가 없으면 읽고 인수 하나로 변경 — Step 명령의 장애물 회피.
 
-<a name="uo-backnewbieautonavigatearoundobstacles-parameters"></a>
+<a name="uo-autonavigatearoundobstacles-parameters"></a>
 ### 매개변수
 
 | 매개변수 | 형식 | 의미 |
@@ -213,14 +213,14 @@ void UO.BackNewbieAutoNavigateAroundObstacles(bool value);
 
 매개변수가 없습니다. → getter.
 
-<a name="uo-backnewbieautonavigatearoundobstacles-returns"></a>
+<a name="uo-autonavigatearoundobstacles-returns"></a>
 ### 반환값
 
 `bool` — 현재 값입니다. 읽기는 동작을 시작하지 않습니다. 설정 메서드는 값을 반환하지 않습니다.
 
 기본값: `false`.
 
-<a name="uo-backnewbieautonavigatearoundobstacles-ownership"></a>
+<a name="uo-autonavigatearoundobstacles-ownership"></a>
 ### 적용 범위
 
 이 설정은 현재 스크립트 실행에 속합니다. 새 실행은 독립된 엔진/채팅 기본값을 한 번 복사하며 GUI의 Profile을 읽지 않습니다. 스크립트 설정 메서드는 GUI나 이미 실행 중인 다른 스크립트를 변경하지 않습니다. 이름 있는 객체, 형식, 장비 세트, Ignore 목록과 전역 값은 문서에 명시된 공유 범위를 의도적으로 유지합니다.
@@ -229,66 +229,66 @@ void UO.BackNewbieAutoNavigateAroundObstacles(bool value);
 
 [실행 상태와 게임 설정](KO-Script-Gameplay-Settings)도 참고하세요.
 
-<a name="uo-backnewbieautonavigatearoundobstacles-behavior"></a>
+<a name="uo-autonavigatearoundobstacles-behavior"></a>
 ### 실제 동작
 
 Step은 실행별 제한된 장애물 회피 계획기를 사용합니다. 검색은 작은 단위로 나누어 수행하고 예산 0은 우회 검색을 끕니다. 앞부분 확인이 0이어도 다음 타일은 검사합니다. MoveTo 경로에는 별도의 명시적 인수가 있습니다.
 
 `ClassicUOInjectionApiBridge.SelectScriptStep → BackNewbieObstaclePlanner.BeginAhead / Advance`.
 
-<a name="uo-backnewbieautonavigatearoundobstacles-examples"></a>
+<a name="uo-autonavigatearoundobstacles-examples"></a>
 ### 독립 실행 예제
 
 실행 전에 예제 serial이나 이름을 자신의 값으로 바꾸세요. 각 블록은 숨겨진 래퍼가 없는 완전한 독립 `.csx`입니다.
 
 ```csharp
-bool current = UO.BackNewbieAutoNavigateAroundObstacles();
-UO.Print("BackNewbieAutoNavigateAroundObstacles: " + current);
+bool current = UO.AutoNavigateAroundObstacles();
+UO.Print("AutoNavigateAroundObstacles: " + current);
 ```
 
 ```csharp
-UO.BackNewbieAutoNavigateAroundObstacles(true);
-UO.BackNewbieObstacleScanDistance(3);
-UO.BackNewbieObstacleLookAhead(4);
+UO.AutoNavigateAroundObstacles(true);
+UO.ObstacleScanDistance(3);
+UO.ObstacleLookAhead(4);
 UO.Print("Step result: " + UO.Step(0, false));
 ```
 
-<a name="uo-backnewbieautonavigatearoundobstacles-chat"></a>
+<a name="uo-autonavigatearoundobstacles-chat"></a>
 ### 채팅에서 실행
 
 현재 채팅 접두사를 사용합니다. 초기값은 `,`입니다. 인수는 공백으로 구분합니다. 읽기는 현재 값을 출력하며 설정은 결과를 출력하지 않습니다. Bool은 `true`/`false` 또는 `1`/`0`을 받습니다. 공백이 포함된 문자열과 전체 JSON 인수는 따옴표로 묶으세요. C#과 채팅은 같은 네이티브 명령 등록을 사용합니다.
 
 ```text
-,BackNewbieAutoNavigateAroundObstacles
-,BackNewbieAutoNavigateAroundObstacles true
+,AutoNavigateAroundObstacles
+,AutoNavigateAroundObstacles true
 ```
 
-<a name="uo-backnewbieautonavigatearoundobstacles-related"></a>
+<a name="uo-autonavigatearoundobstacles-related"></a>
 ### 관련 명령
 
-[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.BackNewbieObstacleScanDistance](KO-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) · [UO.BackNewbieObstacleLookAhead](KO-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead)
+[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.ObstacleScanDistance](KO-UO-Topic-gameplay-settings#uoobstaclescandistance) · [UO.ObstacleLookAhead](KO-UO-Topic-gameplay-settings#uoobstaclelookahead)
 
 ---
 
-<a name="uo-backnewbieobstaclelookahead"></a>
-## UO.BackNewbieObstacleLookAhead
+<a name="uo-obstaclelookahead"></a>
+## UO.ObstacleLookAhead
 
-[Українська](UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) · [English](EN-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) · [Русский](RU-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) · [Deutsch](DE-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) · [Français](FR-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) · [Italiano](IT-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) · [Español](ES-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) · [日本語](JA-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) · [한국어](KO-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead)
+[Українська](UO-Topic-gameplay-settings#uoobstaclelookahead) · [English](EN-UO-Topic-gameplay-settings#uoobstaclelookahead) · [Русский](RU-UO-Topic-gameplay-settings#uoobstaclelookahead) · [Deutsch](DE-UO-Topic-gameplay-settings#uoobstaclelookahead) · [Français](FR-UO-Topic-gameplay-settings#uoobstaclelookahead) · [Italiano](IT-UO-Topic-gameplay-settings#uoobstaclelookahead) · [Español](ES-UO-Topic-gameplay-settings#uoobstaclelookahead) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoobstaclelookahead) · [日本語](JA-UO-Topic-gameplay-settings#uoobstaclelookahead) · [한국어](KO-UO-Topic-gameplay-settings#uoobstaclelookahead)
 
-<a name="uo-backnewbieobstaclelookahead-signatures"></a>
+<a name="uo-obstaclelookahead-signatures"></a>
 ### C# 시그니처
 
 ```csharp
-int UO.BackNewbieObstacleLookAhead();
-void UO.BackNewbieObstacleLookAhead(int value);
+int UO.ObstacleLookAhead();
+void UO.ObstacleLookAhead(int value);
 ```
 
-<a name="uo-backnewbieobstaclelookahead-purpose"></a>
+<a name="uo-obstaclelookahead-purpose"></a>
 ### 목적
 
 인수가 없으면 읽고 인수 하나로 변경 — 경로 앞부분 확인.
 
-<a name="uo-backnewbieobstaclelookahead-parameters"></a>
+<a name="uo-obstaclelookahead-parameters"></a>
 ### 매개변수
 
 | 매개변수 | 형식 | 의미 |
@@ -297,14 +297,14 @@ void UO.BackNewbieObstacleLookAhead(int value);
 
 매개변수가 없습니다. → getter.
 
-<a name="uo-backnewbieobstaclelookahead-returns"></a>
+<a name="uo-obstaclelookahead-returns"></a>
 ### 반환값
 
 `int` — 현재 값입니다. 읽기는 동작을 시작하지 않습니다. 설정 메서드는 값을 반환하지 않습니다.
 
 기본값: `3`.
 
-<a name="uo-backnewbieobstaclelookahead-ownership"></a>
+<a name="uo-obstaclelookahead-ownership"></a>
 ### 적용 범위
 
 이 설정은 현재 스크립트 실행에 속합니다. 새 실행은 독립된 엔진/채팅 기본값을 한 번 복사하며 GUI의 Profile을 읽지 않습니다. 스크립트 설정 메서드는 GUI나 이미 실행 중인 다른 스크립트를 변경하지 않습니다. 이름 있는 객체, 형식, 장비 세트, Ignore 목록과 전역 값은 문서에 명시된 공유 범위를 의도적으로 유지합니다.
@@ -313,66 +313,66 @@ void UO.BackNewbieObstacleLookAhead(int value);
 
 [실행 상태와 게임 설정](KO-Script-Gameplay-Settings)도 참고하세요.
 
-<a name="uo-backnewbieobstaclelookahead-behavior"></a>
+<a name="uo-obstaclelookahead-behavior"></a>
 ### 실제 동작
 
 Step은 실행별 제한된 장애물 회피 계획기를 사용합니다. 검색은 작은 단위로 나누어 수행하고 예산 0은 우회 검색을 끕니다. 앞부분 확인이 0이어도 다음 타일은 검사합니다. MoveTo 경로에는 별도의 명시적 인수가 있습니다.
 
 `InjectionRuntimeState.ObstacleLookAhead → BackNewbieNavigationRoute.IsClearAhead`.
 
-<a name="uo-backnewbieobstaclelookahead-examples"></a>
+<a name="uo-obstaclelookahead-examples"></a>
 ### 독립 실행 예제
 
 실행 전에 예제 serial이나 이름을 자신의 값으로 바꾸세요. 각 블록은 숨겨진 래퍼가 없는 완전한 독립 `.csx`입니다.
 
 ```csharp
-int current = UO.BackNewbieObstacleLookAhead();
-UO.Print("BackNewbieObstacleLookAhead: " + current);
+int current = UO.ObstacleLookAhead();
+UO.Print("ObstacleLookAhead: " + current);
 ```
 
 ```csharp
-UO.BackNewbieAutoNavigateAroundObstacles(true);
-UO.BackNewbieObstacleLookAhead(5);
-UO.Print("Look-ahead: " + UO.BackNewbieObstacleLookAhead());
+UO.AutoNavigateAroundObstacles(true);
+UO.ObstacleLookAhead(5);
+UO.Print("Look-ahead: " + UO.ObstacleLookAhead());
 UO.Print("Step result: " + UO.Step(2, false));
 ```
 
-<a name="uo-backnewbieobstaclelookahead-chat"></a>
+<a name="uo-obstaclelookahead-chat"></a>
 ### 채팅에서 실행
 
 현재 채팅 접두사를 사용합니다. 초기값은 `,`입니다. 인수는 공백으로 구분합니다. 읽기는 현재 값을 출력하며 설정은 결과를 출력하지 않습니다. Bool은 `true`/`false` 또는 `1`/`0`을 받습니다. 공백이 포함된 문자열과 전체 JSON 인수는 따옴표로 묶으세요. C#과 채팅은 같은 네이티브 명령 등록을 사용합니다.
 
 ```text
-,BackNewbieObstacleLookAhead
-,BackNewbieObstacleLookAhead 5
+,ObstacleLookAhead
+,ObstacleLookAhead 5
 ```
 
-<a name="uo-backnewbieobstaclelookahead-related"></a>
+<a name="uo-obstaclelookahead-related"></a>
 ### 관련 명령
 
-[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.BackNewbieAutoNavigateAroundObstacles](KO-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) · [UO.BackNewbieObstacleScanDistance](KO-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance)
+[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoNavigateAroundObstacles](KO-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [UO.ObstacleScanDistance](KO-UO-Topic-gameplay-settings#uoobstaclescandistance)
 
 ---
 
-<a name="uo-backnewbieobstaclescandistance"></a>
-## UO.BackNewbieObstacleScanDistance
+<a name="uo-obstaclescandistance"></a>
+## UO.ObstacleScanDistance
 
-[Українська](UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) · [English](EN-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) · [Русский](RU-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) · [Deutsch](DE-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) · [Français](FR-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) · [Italiano](IT-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) · [Español](ES-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) · [日本語](JA-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) · [한국어](KO-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance)
+[Українська](UO-Topic-gameplay-settings#uoobstaclescandistance) · [English](EN-UO-Topic-gameplay-settings#uoobstaclescandistance) · [Русский](RU-UO-Topic-gameplay-settings#uoobstaclescandistance) · [Deutsch](DE-UO-Topic-gameplay-settings#uoobstaclescandistance) · [Français](FR-UO-Topic-gameplay-settings#uoobstaclescandistance) · [Italiano](IT-UO-Topic-gameplay-settings#uoobstaclescandistance) · [Español](ES-UO-Topic-gameplay-settings#uoobstaclescandistance) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoobstaclescandistance) · [日本語](JA-UO-Topic-gameplay-settings#uoobstaclescandistance) · [한국어](KO-UO-Topic-gameplay-settings#uoobstaclescandistance)
 
-<a name="uo-backnewbieobstaclescandistance-signatures"></a>
+<a name="uo-obstaclescandistance-signatures"></a>
 ### C# 시그니처
 
 ```csharp
-int UO.BackNewbieObstacleScanDistance();
-void UO.BackNewbieObstacleScanDistance(int value);
+int UO.ObstacleScanDistance();
+void UO.ObstacleScanDistance(int value);
 ```
 
-<a name="uo-backnewbieobstaclescandistance-purpose"></a>
+<a name="uo-obstaclescandistance-purpose"></a>
 ### 목적
 
 인수가 없으면 읽고 인수 하나로 변경 — 측면 우회 범위.
 
-<a name="uo-backnewbieobstaclescandistance-parameters"></a>
+<a name="uo-obstaclescandistance-parameters"></a>
 ### 매개변수
 
 | 매개변수 | 형식 | 의미 |
@@ -381,14 +381,14 @@ void UO.BackNewbieObstacleScanDistance(int value);
 
 매개변수가 없습니다. → getter.
 
-<a name="uo-backnewbieobstaclescandistance-returns"></a>
+<a name="uo-obstaclescandistance-returns"></a>
 ### 반환값
 
 `int` — 현재 값입니다. 읽기는 동작을 시작하지 않습니다. 설정 메서드는 값을 반환하지 않습니다.
 
 기본값: `2`.
 
-<a name="uo-backnewbieobstaclescandistance-ownership"></a>
+<a name="uo-obstaclescandistance-ownership"></a>
 ### 적용 범위
 
 이 설정은 현재 스크립트 실행에 속합니다. 새 실행은 독립된 엔진/채팅 기본값을 한 번 복사하며 GUI의 Profile을 읽지 않습니다. 스크립트 설정 메서드는 GUI나 이미 실행 중인 다른 스크립트를 변경하지 않습니다. 이름 있는 객체, 형식, 장비 세트, Ignore 목록과 전역 값은 문서에 명시된 공유 범위를 의도적으로 유지합니다.
@@ -397,67 +397,67 @@ void UO.BackNewbieObstacleScanDistance(int value);
 
 [실행 상태와 게임 설정](KO-Script-Gameplay-Settings)도 참고하세요.
 
-<a name="uo-backnewbieobstaclescandistance-behavior"></a>
+<a name="uo-obstaclescandistance-behavior"></a>
 ### 실제 동작
 
 Step은 실행별 제한된 장애물 회피 계획기를 사용합니다. 검색은 작은 단위로 나누어 수행하고 예산 0은 우회 검색을 끕니다. 앞부분 확인이 0이어도 다음 타일은 검사합니다. MoveTo 경로에는 별도의 명시적 인수가 있습니다.
 
 `InjectionRuntimeState.ObstacleScanDistance → bounded Step detour planner`.
 
-<a name="uo-backnewbieobstaclescandistance-examples"></a>
+<a name="uo-obstaclescandistance-examples"></a>
 ### 독립 실행 예제
 
 실행 전에 예제 serial이나 이름을 자신의 값으로 바꾸세요. 각 블록은 숨겨진 래퍼가 없는 완전한 독립 `.csx`입니다.
 
 ```csharp
-int current = UO.BackNewbieObstacleScanDistance();
-UO.Print("BackNewbieObstacleScanDistance: " + current);
+int current = UO.ObstacleScanDistance();
+UO.Print("ObstacleScanDistance: " + current);
 ```
 
 ```csharp
-UO.BackNewbieAutoNavigateAroundObstacles(true);
-UO.BackNewbieObstacleScanDistance(0);
-UO.Print("No detour search: " + UO.BackNewbieObstacleScanDistance());
-UO.BackNewbieObstacleScanDistance(3);
-UO.Print("Lateral budget: " + UO.BackNewbieObstacleScanDistance());
+UO.AutoNavigateAroundObstacles(true);
+UO.ObstacleScanDistance(0);
+UO.Print("No detour search: " + UO.ObstacleScanDistance());
+UO.ObstacleScanDistance(3);
+UO.Print("Lateral budget: " + UO.ObstacleScanDistance());
 ```
 
-<a name="uo-backnewbieobstaclescandistance-chat"></a>
+<a name="uo-obstaclescandistance-chat"></a>
 ### 채팅에서 실행
 
 현재 채팅 접두사를 사용합니다. 초기값은 `,`입니다. 인수는 공백으로 구분합니다. 읽기는 현재 값을 출력하며 설정은 결과를 출력하지 않습니다. Bool은 `true`/`false` 또는 `1`/`0`을 받습니다. 공백이 포함된 문자열과 전체 JSON 인수는 따옴표로 묶으세요. C#과 채팅은 같은 네이티브 명령 등록을 사용합니다.
 
 ```text
-,BackNewbieObstacleScanDistance
-,BackNewbieObstacleScanDistance 3
+,ObstacleScanDistance
+,ObstacleScanDistance 3
 ```
 
-<a name="uo-backnewbieobstaclescandistance-related"></a>
+<a name="uo-obstaclescandistance-related"></a>
 ### 관련 명령
 
-[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.BackNewbieAutoNavigateAroundObstacles](KO-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) · [UO.BackNewbieObstacleLookAhead](KO-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead)
+[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoNavigateAroundObstacles](KO-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [UO.ObstacleLookAhead](KO-UO-Topic-gameplay-settings#uoobstaclelookahead)
 
 ---
 
-<a name="uo-backnewbieviewrange"></a>
-## UO.BackNewbieViewRange
+<a name="uo-viewrange"></a>
+## UO.ViewRange
 
-[Українська](UO-Topic-gameplay-settings#uobacknewbieviewrange) · [English](EN-UO-Topic-gameplay-settings#uobacknewbieviewrange) · [Русский](RU-UO-Topic-gameplay-settings#uobacknewbieviewrange) · [Deutsch](DE-UO-Topic-gameplay-settings#uobacknewbieviewrange) · [Français](FR-UO-Topic-gameplay-settings#uobacknewbieviewrange) · [Italiano](IT-UO-Topic-gameplay-settings#uobacknewbieviewrange) · [Español](ES-UO-Topic-gameplay-settings#uobacknewbieviewrange) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uobacknewbieviewrange) · [日本語](JA-UO-Topic-gameplay-settings#uobacknewbieviewrange) · [한국어](KO-UO-Topic-gameplay-settings#uobacknewbieviewrange)
+[Українська](UO-Topic-gameplay-settings#uoviewrange) · [English](EN-UO-Topic-gameplay-settings#uoviewrange) · [Русский](RU-UO-Topic-gameplay-settings#uoviewrange) · [Deutsch](DE-UO-Topic-gameplay-settings#uoviewrange) · [Français](FR-UO-Topic-gameplay-settings#uoviewrange) · [Italiano](IT-UO-Topic-gameplay-settings#uoviewrange) · [Español](ES-UO-Topic-gameplay-settings#uoviewrange) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoviewrange) · [日本語](JA-UO-Topic-gameplay-settings#uoviewrange) · [한국어](KO-UO-Topic-gameplay-settings#uoviewrange)
 
-<a name="uo-backnewbieviewrange-signatures"></a>
+<a name="uo-viewrange-signatures"></a>
 ### C# 시그니처
 
 ```csharp
-int UO.BackNewbieViewRange();
-void UO.BackNewbieViewRange(int value);
+int UO.ViewRange();
+void UO.ViewRange(int value);
 ```
 
-<a name="uo-backnewbieviewrange-purpose"></a>
+<a name="uo-viewrange-purpose"></a>
 ### 목적
 
 인수가 없으면 읽고 인수 하나로 변경 — 요청한 가시 거리.
 
-<a name="uo-backnewbieviewrange-parameters"></a>
+<a name="uo-viewrange-parameters"></a>
 ### 매개변수
 
 | 매개변수 | 형식 | 의미 |
@@ -466,14 +466,14 @@ void UO.BackNewbieViewRange(int value);
 
 매개변수가 없습니다. → getter.
 
-<a name="uo-backnewbieviewrange-returns"></a>
+<a name="uo-viewrange-returns"></a>
 ### 반환값
 
 `int` — 현재 값입니다. 읽기는 동작을 시작하지 않습니다. 설정 메서드는 값을 반환하지 않습니다.
 
 기본값: `18`.
 
-<a name="uo-backnewbieviewrange-ownership"></a>
+<a name="uo-viewrange-ownership"></a>
 ### 적용 범위
 
 이 설정은 현재 스크립트 실행에 속합니다. 새 실행은 독립된 엔진/채팅 기본값을 한 번 복사하며 GUI의 Profile을 읽지 않습니다. 스크립트 설정 메서드는 GUI나 이미 실행 중인 다른 스크립트를 변경하지 않습니다. 이름 있는 객체, 형식, 장비 세트, Ignore 목록과 전역 값은 문서에 명시된 공유 범위를 의도적으로 유지합니다.
@@ -482,42 +482,42 @@ void UO.BackNewbieViewRange(int value);
 
 [실행 상태와 게임 설정](KO-Script-Gameplay-Settings)도 참고하세요.
 
-<a name="uo-backnewbieviewrange-behavior"></a>
+<a name="uo-viewrange-behavior"></a>
 ### 실제 동작
 
 클라이언트는 GUI, 실행 중인 스크립트, 명시한 채팅 거리의 최댓값을 `0xC8`로 요청합니다. 소유자가 종료되면 해당 요청을 해제합니다. 서버 응답은 객체 보존 범위를 제한하지만 GUI/스크립트 요청값을 덮어쓰지 않습니다. `FindDistance`는 별도 설정입니다.
 
 `YokoGameplayContexts.RefreshSessionViewRange → Send_ClientViewRange (0xC8) → World.EffectiveObjectViewRange`.
 
-<a name="uo-backnewbieviewrange-examples"></a>
+<a name="uo-viewrange-examples"></a>
 ### 독립 실행 예제
 
 실행 전에 예제 serial이나 이름을 자신의 값으로 바꾸세요. 각 블록은 숨겨진 래퍼가 없는 완전한 독립 `.csx`입니다.
 
 ```csharp
-int current = UO.BackNewbieViewRange();
-UO.Print("BackNewbieViewRange: " + current);
+int current = UO.ViewRange();
+UO.Print("ViewRange: " + current);
 ```
 
 ```csharp
 UO.FindDistance(7);
-UO.BackNewbieViewRange(22);
-UO.Print("Visibility: " + UO.BackNewbieViewRange());
+UO.ViewRange(22);
+UO.Print("Visibility: " + UO.ViewRange());
 UO.Print("Find distance is separate: " + UO.FindDistance());
 UO.Wait(2500);
 ```
 
-<a name="uo-backnewbieviewrange-chat"></a>
+<a name="uo-viewrange-chat"></a>
 ### 채팅에서 실행
 
 현재 채팅 접두사를 사용합니다. 초기값은 `,`입니다. 인수는 공백으로 구분합니다. 읽기는 현재 값을 출력하며 설정은 결과를 출력하지 않습니다. Bool은 `true`/`false` 또는 `1`/`0`을 받습니다. 공백이 포함된 문자열과 전체 JSON 인수는 따옴표로 묶으세요. C#과 채팅은 같은 네이티브 명령 등록을 사용합니다.
 
 ```text
-,BackNewbieViewRange
-,BackNewbieViewRange 22
+,ViewRange
+,ViewRange 22
 ```
 
-<a name="uo-backnewbieviewrange-related"></a>
+<a name="uo-viewrange-related"></a>
 ### 관련 명령
 
 [실행 상태와 게임 설정](KO-Script-Gameplay-Settings)

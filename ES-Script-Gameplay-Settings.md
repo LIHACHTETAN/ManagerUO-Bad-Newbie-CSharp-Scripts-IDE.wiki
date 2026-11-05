@@ -29,27 +29,27 @@ Se procesan las reglas de todas las listas activadas (`Enabled=true`), con indep
 | UO | Finalidad | Valor inicial |
 | --- | --- | --- |
 | [UO.AutoloadFile](ES-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) | selección del archivo de inicio | `"autoload.csx"` |
-| [UO.BackNewbieAutoBuyDelay](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) | retraso de las compras automáticas | `3` |
-| [UO.BackNewbieAutoBuyEnabled](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) | compra automática | `false` |
-| [UO.BackNewbieAutoBuyLists](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuylists) | listas de reglas de compra | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.BackNewbieAutoBuyRules](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules) | reglas de compra | `[]` |
-| [UO.BackNewbieAutoCloseDoorDelayMs](ES-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) | retraso del cierre de puertas | `0` |
-| [UO.BackNewbieAutoCloseDoors](ES-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) | cierre de puertas detrás del jugador | `false` |
-| [UO.BackNewbieAutoLootBagSerial](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootbagserial) | bolsa de destino del botín | `0` |
-| [UO.BackNewbieAutoLootDelay](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) | retraso de recogida del botín | `600` |
-| [UO.BackNewbieAutoLootEnabled](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) | recogida automática del botín | `false` |
-| [UO.BackNewbieAutoLootFromGround](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootfromground) | recogida desde el suelo | `false` |
-| [UO.BackNewbieAutoLootLists](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootlists) | listas de reglas de botín | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.BackNewbieAutoLootRange](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrange) | radio de recogida | `2` |
-| [UO.BackNewbieAutoLootRules](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules) | reglas de botín | `[]` |
-| [UO.BackNewbieAutoNavigateAroundObstacles](ES-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) | evasión de obstáculos para Step | `false` |
-| [UO.BackNewbieAutoSellDelay](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselldelay) | retraso de las ventas automáticas | `3` |
-| [UO.BackNewbieAutoSellEnabled](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellenabled) | venta automática | `false` |
-| [UO.BackNewbieAutoSellLists](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselllists) | listas de reglas de venta | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.BackNewbieAutoSellRules](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellrules) | reglas de venta | `[]` |
-| [UO.BackNewbieObstacleLookAhead](ES-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) | comprobación anticipada de la ruta | `3` |
-| [UO.BackNewbieObstacleScanDistance](ES-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) | presupuesto lateral de desvío | `2` |
-| [UO.BackNewbieViewRange](ES-UO-Topic-gameplay-settings#uobacknewbieviewrange) | alcance de visibilidad solicitado | `18` |
+| [UO.AutoBuyDelay](ES-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) | retraso de las compras automáticas | `3` |
+| [UO.AutoBuyEnabled](ES-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) | compra automática | `false` |
+| [UO.AutoBuyLists](ES-UO-Topic-gameplay-settings-Part-2#uoautobuylists) | listas de reglas de compra | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoBuyRules](ES-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) | reglas de compra | `[]` |
+| [UO.AutoCloseDoorDelayMs](ES-UO-Topic-gameplay-settings#uoautoclosedoordelayms) | retraso del cierre de puertas | `0` |
+| [UO.AutoCloseDoors](ES-UO-Topic-gameplay-settings#uoautoclosedoors) | cierre de puertas detrás del jugador | `false` |
+| [UO.AutoLootBagSerial](ES-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) | bolsa de destino del botín | `0` |
+| [UO.AutoLootDelay](ES-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) | retraso de recogida del botín | `600` |
+| [UO.AutoLootEnabled](ES-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) | recogida automática del botín | `false` |
+| [UO.AutoLootFromGround](ES-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) | recogida desde el suelo | `false` |
+| [UO.AutoLootLists](ES-UO-Topic-gameplay-settings-Part-2#uoautolootlists) | listas de reglas de botín | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoLootRange](ES-UO-Topic-gameplay-settings-Part-2#uoautolootrange) | radio de recogida | `2` |
+| [UO.AutoLootRules](ES-UO-Topic-gameplay-settings-Part-2#uoautolootrules) | reglas de botín | `[]` |
+| [UO.AutoNavigateAroundObstacles](ES-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) | evasión de obstáculos para Step | `false` |
+| [UO.AutoSellDelay](ES-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) | retraso de las ventas automáticas | `3` |
+| [UO.AutoSellEnabled](ES-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) | venta automática | `false` |
+| [UO.AutoSellLists](ES-UO-Topic-gameplay-settings-Part-2#uoautoselllists) | listas de reglas de venta | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoSellRules](ES-UO-Topic-gameplay-settings-Part-2#uoautosellrules) | reglas de venta | `[]` |
+| [UO.ObstacleLookAhead](ES-UO-Topic-gameplay-settings#uoobstaclelookahead) | comprobación anticipada de la ruta | `3` |
+| [UO.ObstacleScanDistance](ES-UO-Topic-gameplay-settings#uoobstaclescandistance) | presupuesto lateral de desvío | `2` |
+| [UO.ViewRange](ES-UO-Topic-gameplay-settings#uoviewrange) | alcance de visibilidad solicitado | `18` |
 | [UO.IgnoreDistanceCheck](ES-UO-Topic-gameplay-settings#uoignoredistancecheck) | omisión del control local de distancia | `false` |
 | [UO.IgnoreStaminaCheck](ES-UO-Topic-gameplay-settings#uoignorestaminacheck) | omisión del umbral local de resistencia | `true` |
 | [UO.KeepGumpOpen](ES-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) | mantenimiento de una ventana de juego abierta | `null` |

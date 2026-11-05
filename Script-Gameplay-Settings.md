@@ -29,27 +29,27 @@ C# використовує типізований масив; getter повер
 | UO | Призначення | Початкове значення |
 | --- | --- | --- |
 | [UO.AutoloadFile](UO-Topic-gameplay-settings-Part-3#uoautoloadfile) | вибір стартового файлу | `"autoload.csx"` |
-| [UO.BackNewbieAutoBuyDelay](UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) | затримка автоматичної купівлі | `3` |
-| [UO.BackNewbieAutoBuyEnabled](UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) | автоматична купівля | `false` |
-| [UO.BackNewbieAutoBuyLists](UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuylists) | списки правил купівлі | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.BackNewbieAutoBuyRules](UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules) | правила купівлі | `[]` |
-| [UO.BackNewbieAutoCloseDoorDelayMs](UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) | затримка закриття дверей | `0` |
-| [UO.BackNewbieAutoCloseDoors](UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) | закриття дверей позаду | `false` |
-| [UO.BackNewbieAutoLootBagSerial](UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootbagserial) | сумка для здобичі | `0` |
-| [UO.BackNewbieAutoLootDelay](UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) | затримка збирання здобичі | `600` |
-| [UO.BackNewbieAutoLootEnabled](UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) | автоматичне збирання здобичі | `false` |
-| [UO.BackNewbieAutoLootFromGround](UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootfromground) | збирання з землі | `false` |
-| [UO.BackNewbieAutoLootLists](UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootlists) | списки правил здобичі | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.BackNewbieAutoLootRange](UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrange) | радіус збирання здобичі | `2` |
-| [UO.BackNewbieAutoLootRules](UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules) | правила здобичі | `[]` |
-| [UO.BackNewbieAutoNavigateAroundObstacles](UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) | обхід перешкод у командах Step | `false` |
-| [UO.BackNewbieAutoSellDelay](UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselldelay) | затримка автоматичного продажу | `3` |
-| [UO.BackNewbieAutoSellEnabled](UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellenabled) | автоматичний продаж | `false` |
-| [UO.BackNewbieAutoSellLists](UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselllists) | списки правил продажу | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.BackNewbieAutoSellRules](UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellrules) | правила продажу | `[]` |
-| [UO.BackNewbieObstacleLookAhead](UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) | перевірка маршруту наперед | `3` |
-| [UO.BackNewbieObstacleScanDistance](UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) | бічний бюджет обходу | `2` |
-| [UO.BackNewbieViewRange](UO-Topic-gameplay-settings#uobacknewbieviewrange) | запитана дальність видимості | `18` |
+| [UO.AutoBuyDelay](UO-Topic-gameplay-settings-Part-2#uoautobuydelay) | затримка автоматичної купівлі | `3` |
+| [UO.AutoBuyEnabled](UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) | автоматична купівля | `false` |
+| [UO.AutoBuyLists](UO-Topic-gameplay-settings-Part-2#uoautobuylists) | списки правил купівлі | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoBuyRules](UO-Topic-gameplay-settings-Part-2#uoautobuyrules) | правила купівлі | `[]` |
+| [UO.AutoCloseDoorDelayMs](UO-Topic-gameplay-settings#uoautoclosedoordelayms) | затримка закриття дверей | `0` |
+| [UO.AutoCloseDoors](UO-Topic-gameplay-settings#uoautoclosedoors) | закриття дверей позаду | `false` |
+| [UO.AutoLootBagSerial](UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) | сумка для здобичі | `0` |
+| [UO.AutoLootDelay](UO-Topic-gameplay-settings-Part-2#uoautolootdelay) | затримка збирання здобичі | `600` |
+| [UO.AutoLootEnabled](UO-Topic-gameplay-settings-Part-2#uoautolootenabled) | автоматичне збирання здобичі | `false` |
+| [UO.AutoLootFromGround](UO-Topic-gameplay-settings-Part-2#uoautolootfromground) | збирання з землі | `false` |
+| [UO.AutoLootLists](UO-Topic-gameplay-settings-Part-2#uoautolootlists) | списки правил здобичі | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoLootRange](UO-Topic-gameplay-settings-Part-2#uoautolootrange) | радіус збирання здобичі | `2` |
+| [UO.AutoLootRules](UO-Topic-gameplay-settings-Part-2#uoautolootrules) | правила здобичі | `[]` |
+| [UO.AutoNavigateAroundObstacles](UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) | обхід перешкод у командах Step | `false` |
+| [UO.AutoSellDelay](UO-Topic-gameplay-settings-Part-2#uoautoselldelay) | затримка автоматичного продажу | `3` |
+| [UO.AutoSellEnabled](UO-Topic-gameplay-settings-Part-2#uoautosellenabled) | автоматичний продаж | `false` |
+| [UO.AutoSellLists](UO-Topic-gameplay-settings-Part-2#uoautoselllists) | списки правил продажу | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoSellRules](UO-Topic-gameplay-settings-Part-2#uoautosellrules) | правила продажу | `[]` |
+| [UO.ObstacleLookAhead](UO-Topic-gameplay-settings#uoobstaclelookahead) | перевірка маршруту наперед | `3` |
+| [UO.ObstacleScanDistance](UO-Topic-gameplay-settings#uoobstaclescandistance) | бічний бюджет обходу | `2` |
+| [UO.ViewRange](UO-Topic-gameplay-settings#uoviewrange) | запитана дальність видимості | `18` |
 | [UO.IgnoreDistanceCheck](UO-Topic-gameplay-settings#uoignoredistancecheck) | пропуск локальної перевірки відстані | `false` |
 | [UO.IgnoreStaminaCheck](UO-Topic-gameplay-settings#uoignorestaminacheck) | пропуск локального порога витривалості | `true` |
 | [UO.KeepGumpOpen](UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) | утримання ігрового вікна відкритим | `null` |

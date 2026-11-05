@@ -16,3 +16,12 @@ UO.AddToSystemJournal("Script journal message");
 ```
 
 [Home](KO-Home) · [C#](KO-CSharp-Language-Manual) · [UO API](KO-UO-API-by-Topic)
+
+<a name="manager-bad-newbie-defaults"></a>
+## Bad Newbie 패널: 독립 설정
+
+Bad Newbie 패널은 Manager 사이드바와 작업 영역에서 열고 별도 창으로 분리할 수 있습니다. 선택한 프로필에는 ViewRange, AutoCloseDoors, IgnoreStaminaCheck를 포함한 22개 독립 설정이 있습니다. 오프라인이나 모듈 비활성 상태에서도 편집하고 저장할 수 있습니다.
+
+이는 이후 실행을 위한 엔진 기본값이며 클라이언트의 GUI Profile과 별개입니다. 실행 중인 스크립트는 자기 값을 유지합니다. 상태는 즉시 적용 가능한지 다음 실행을 위해 저장되는지 표시합니다. 리비전과 창 간 갱신으로 오래된 창이 새 데이터나 다른 프로필 데이터를 덮어쓰지 못합니다.
+
+이동 가능한 파일은 `Game Manager/Bad Newbie/<profileGuidN>.json`입니다. 시작할 때 저장 파일이 있을 때만 기본값을 바꾸며, 없으면 엔진 자체 기본값을 유지합니다. [실행 설정](KO-Script-Gameplay-Settings)을 참조하세요。

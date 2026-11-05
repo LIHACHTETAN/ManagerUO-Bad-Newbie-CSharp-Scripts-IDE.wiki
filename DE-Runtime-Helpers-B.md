@@ -494,33 +494,19 @@ Interner Implementierungscode; kein eigenständiges Skript.
 
 ```csharp INTERNALIMPLEMENTATION
 public void CharPrintEx(int id, int color, int font, string msg) => Invoke(() =>
-
         {
-
-            using var journalContext = new JournalMessageContext("script");
-
+            using var journalContext = new JournalMessageContext("script", nextScript: _scriptKey);
             Entity target = _world.Get(unchecked((uint)id));
-
             if (target == null || target.IsDestroyed || string.IsNullOrEmpty(msg))
-
             {
-
                 ReportStatus($"UO.ClientPrintEx target is unavailable: 0x{(uint)id:X8}");
-
                 return;
-
             }
 
-
-
             byte selectedFont = (byte)Math.Clamp(font, byte.MinValue, byte.MaxValue);
-
             GameActions.Print(_world, target, msg, unchecked((ushort)color),
-
                 GameActions.LOCAL_OVERHEAD_MESSAGE_TYPE, selectedFont, true);
-
             ReportStatus($"UO.ClientPrintEx delivered over 0x{(uint)id:X8} with font {selectedFont}");
-
         });
 ```
 
@@ -1608,15 +1594,11 @@ Interner Implementierungscode; kein eigenständiges Skript.
 
 ```csharp INTERNALIMPLEMENTATION
 public int TryOpenDoorForStep(int direction) => Invoke(() =>
-
         {
-
             if (_world.Player == null || direction < 0 || direction > 7)
-
                 return 0;
-
+            using var movement = _world.Player.Pathfinder.BindScriptMovement(State);
             return _world.Player.TryOpenDoor((Direction)direction, true) ? 1 : 0;
-
         });
 ```
 
@@ -2083,51 +2065,26 @@ Interner Implementierungscode; kein eigenständiges Skript.
 
 ```csharp INTERNALIMPLEMENTATION
 internal int StartScript(string scriptPath)
-
         {
-
-            if (string.IsNullOrWhiteSpace(scriptPath))
-
-                return 0xFFFF;
-
-
-
+            if (string.IsNullOrWhiteSpace(scriptPath)) return 0xFFFF;
             string fullPath;
-
-            string content;
-
-            try
-
-            {
-
-                fullPath = Path.IsPathRooted(scriptPath)
-
-                    ? Path.GetFullPath(scriptPath)
-
-                    : Path.GetFullPath(Path.Combine(AutoloadPath, scriptPath));
-
-                if (!File.Exists(fullPath)) return 0xFFFF;
-
-                content = ReadScriptContent(fullPath);
-
-            }
-
+            try { fullPath = Path.GetFullPath(Path.IsPathRooted(scriptPath)
+                ? scriptPath : Path.Combine(AutoloadPath, scriptPath)); }
             catch { return 0xFFFF; }
 
-
-
-            YokoProcedureInfo procedure = SelectFileEntryPoint(
-
-                DiscoverProcedures(content, fullPath, Path.GetFileName(fullPath)), fullPath);
-
-            if (procedure == null || !RunProcedure(procedure, Array.Empty<string>()))
-
-                return 0xFFFF;
-
-
-
-            return GetScriptsCount();
-
+            var launch = BeginLaunchRequest(Path.GetRelativePath(AutoloadPath, fullPath) + "::Main", filePath: fullPath);
+            try
+            {
+                if (!File.Exists(fullPath) || !IsLaunchRequestActive(launch)) return 0xFFFF;
+                string content = ReadScriptContent(fullPath);
+                var procedures = DiscoverProcedures(content, fullPath, Path.GetFileName(fullPath));
+                PublishLaunchValidationProblems(launch, procedures);
+                YokoProcedureInfo procedure = SelectFileEntryPoint(procedures, fullPath);
+                if (procedure == null || !RunProcedure(procedure, Array.Empty<string>(), request: launch)) return 0xFFFF;
+                return GetScriptsCount();
+            }
+            catch { return 0xFFFF; }
+            finally { EndLaunchRequest(launch); }
         }
 ```
 

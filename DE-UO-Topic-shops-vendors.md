@@ -615,8 +615,8 @@ Beispiel-Serials und Namen vor dem Ausführen ersetzen. Jeder Block ist eine vol
 
 ```csharp
 UO.ClearShopList();
-UO.Print("Buy enabled: " + UO.BackNewbieAutoBuyEnabled());
-UO.Print("Sell enabled: " + UO.BackNewbieAutoSellEnabled());
+UO.Print("Buy enabled: " + UO.AutoBuyEnabled());
+UO.Print("Sell enabled: " + UO.AutoSellEnabled());
 ```
 
 ```csharp

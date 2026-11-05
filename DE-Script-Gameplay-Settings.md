@@ -29,27 +29,27 @@ Regeln aller aktivierten Listen (`Enabled=true`) werden verarbeitet, unabhängig
 | UO | Zweck | Standardwert |
 | --- | --- | --- |
 | [UO.AutoloadFile](DE-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) | Auswahl der Startdatei | `"autoload.csx"` |
-| [UO.BackNewbieAutoBuyDelay](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) | Verzögerung automatischer Käufe | `3` |
-| [UO.BackNewbieAutoBuyEnabled](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) | automatisches Kaufen | `false` |
-| [UO.BackNewbieAutoBuyLists](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuylists) | Listen mit Kaufregeln | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.BackNewbieAutoBuyRules](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules) | Kaufregeln | `[]` |
-| [UO.BackNewbieAutoCloseDoorDelayMs](DE-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) | Verzögerung beim Türschließen | `0` |
-| [UO.BackNewbieAutoCloseDoors](DE-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) | Türen hinter dem Spieler schließen | `false` |
-| [UO.BackNewbieAutoLootBagSerial](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootbagserial) | Zieltasche für Beute | `0` |
-| [UO.BackNewbieAutoLootDelay](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) | Verzögerung beim Beutesammeln | `600` |
-| [UO.BackNewbieAutoLootEnabled](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) | automatisches Beutesammeln | `false` |
-| [UO.BackNewbieAutoLootFromGround](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootfromground) | Beute vom Boden aufnehmen | `false` |
-| [UO.BackNewbieAutoLootLists](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootlists) | Listen mit Beuteregeln | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.BackNewbieAutoLootRange](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrange) | Suchradius für Beute | `2` |
-| [UO.BackNewbieAutoLootRules](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules) | Beuteregeln | `[]` |
-| [UO.BackNewbieAutoNavigateAroundObstacles](DE-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) | Hindernisse bei Step-Befehlen umgehen | `false` |
-| [UO.BackNewbieAutoSellDelay](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselldelay) | Verzögerung automatischer Verkäufe | `3` |
-| [UO.BackNewbieAutoSellEnabled](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellenabled) | automatisches Verkaufen | `false` |
-| [UO.BackNewbieAutoSellLists](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselllists) | Listen mit Verkaufsregeln | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.BackNewbieAutoSellRules](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellrules) | Verkaufsregeln | `[]` |
-| [UO.BackNewbieObstacleLookAhead](DE-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) | Vorausschau auf dem Weg | `3` |
-| [UO.BackNewbieObstacleScanDistance](DE-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) | seitliches Umgehungsbudget | `2` |
-| [UO.BackNewbieViewRange](DE-UO-Topic-gameplay-settings#uobacknewbieviewrange) | angeforderte Sichtweite | `18` |
+| [UO.AutoBuyDelay](DE-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) | Verzögerung automatischer Käufe | `3` |
+| [UO.AutoBuyEnabled](DE-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) | automatisches Kaufen | `false` |
+| [UO.AutoBuyLists](DE-UO-Topic-gameplay-settings-Part-2#uoautobuylists) | Listen mit Kaufregeln | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoBuyRules](DE-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) | Kaufregeln | `[]` |
+| [UO.AutoCloseDoorDelayMs](DE-UO-Topic-gameplay-settings#uoautoclosedoordelayms) | Verzögerung beim Türschließen | `0` |
+| [UO.AutoCloseDoors](DE-UO-Topic-gameplay-settings#uoautoclosedoors) | Türen hinter dem Spieler schließen | `false` |
+| [UO.AutoLootBagSerial](DE-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) | Zieltasche für Beute | `0` |
+| [UO.AutoLootDelay](DE-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) | Verzögerung beim Beutesammeln | `600` |
+| [UO.AutoLootEnabled](DE-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) | automatisches Beutesammeln | `false` |
+| [UO.AutoLootFromGround](DE-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) | Beute vom Boden aufnehmen | `false` |
+| [UO.AutoLootLists](DE-UO-Topic-gameplay-settings-Part-2#uoautolootlists) | Listen mit Beuteregeln | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoLootRange](DE-UO-Topic-gameplay-settings-Part-2#uoautolootrange) | Suchradius für Beute | `2` |
+| [UO.AutoLootRules](DE-UO-Topic-gameplay-settings-Part-2#uoautolootrules) | Beuteregeln | `[]` |
+| [UO.AutoNavigateAroundObstacles](DE-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) | Hindernisse bei Step-Befehlen umgehen | `false` |
+| [UO.AutoSellDelay](DE-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) | Verzögerung automatischer Verkäufe | `3` |
+| [UO.AutoSellEnabled](DE-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) | automatisches Verkaufen | `false` |
+| [UO.AutoSellLists](DE-UO-Topic-gameplay-settings-Part-2#uoautoselllists) | Listen mit Verkaufsregeln | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoSellRules](DE-UO-Topic-gameplay-settings-Part-2#uoautosellrules) | Verkaufsregeln | `[]` |
+| [UO.ObstacleLookAhead](DE-UO-Topic-gameplay-settings#uoobstaclelookahead) | Vorausschau auf dem Weg | `3` |
+| [UO.ObstacleScanDistance](DE-UO-Topic-gameplay-settings#uoobstaclescandistance) | seitliches Umgehungsbudget | `2` |
+| [UO.ViewRange](DE-UO-Topic-gameplay-settings#uoviewrange) | angeforderte Sichtweite | `18` |
 | [UO.IgnoreDistanceCheck](DE-UO-Topic-gameplay-settings#uoignoredistancecheck) | lokale Entfernungsprüfung überspringen | `false` |
 | [UO.IgnoreStaminaCheck](DE-UO-Topic-gameplay-settings#uoignorestaminacheck) | lokale Ausdauerschwelle überspringen | `true` |
 | [UO.KeepGumpOpen](DE-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) | Spielfenster geöffnet halten | `null` |

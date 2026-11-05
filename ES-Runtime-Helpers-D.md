@@ -1404,8 +1404,7 @@ Código interno de implementación; no es un script independiente.
 
 ```csharp INTERNALIMPLEMENTATION
 public void SetAutoSellRule(int type, int color, int quantity) =>
-
-            Invoke(() => SetAutoShopRule(ProfileManager.CurrentProfile?.BackNewbieAutoSellRules, false, type, color, quantity, 0, string.Empty));
+            Invoke(() => SetAutoShopRule(GameplaySettings?.BackNewbieAutoSellRules, false, type, color, quantity, 0, string.Empty));
 ```
 
 
@@ -1614,35 +1613,17 @@ Código interno de implementación; no es un script independiente.
 
 ```csharp INTERNALIMPLEMENTATION
 private void ApplyDisconnectPauseState(bool paused)
-
         {
-
-            int desired = paused ? 1 : 0;
-
-            if (Interlocked.Exchange(ref _appliedDisconnectPause, desired) == desired)
-
-                return;
-
-
-
+            bool disconnected = _disconnectTransitionPending || !_world.InGame;
             bool changedRunningState = false;
-
             foreach (YokoRunningScript script in _running.Values)
-
             {
-
-                script.SetDisconnectPause(paused);
-
-                changedRunningState = true;
-
+                bool desired = script.ExecutionState?.PauseScriptsOnDisconnect == true && disconnected;
+                bool before = script.DisconnectPaused;
+                script.SetDisconnectPause(desired);
+                changedRunningState |= before != script.DisconnectPaused;
             }
-
-
-
-            if (changedRunningState)
-
-                MarkRuntimeStateChanged();
-
+            if (changedRunningState) MarkRuntimeStateChanged();
         }
 ```
 
@@ -1761,22 +1742,58 @@ internal YokoProcedureInfo FindProcedure(string key)
 
             string lookup = key.Trim();
             if (lookup.StartsWith("exec ", StringComparison.OrdinalIgnoreCase))
-// …
+            {
+                lookup = lookup.Substring(5).Trim();
+            }
+
             if (lookup.EndsWith("()", StringComparison.Ordinal))
-// …
+            {
+                lookup = lookup.Substring(0, lookup.Length - 2).Trim();
+            }
+
+            int subIndex = lookup.IndexOf("sub ", StringComparison.OrdinalIgnoreCase);
             if (subIndex >= 0)
-// …
+            {
+                int nameStart = subIndex + 4;
+                while (nameStart < lookup.Length && char.IsWhiteSpace(lookup[nameStart]))
+                {
+                    nameStart++;
+                }
+
+                int nameEnd = nameStart;
+                while (nameEnd < lookup.Length
+                    && (char.IsLetterOrDigit(lookup[nameEnd]) || lookup[nameEnd] == '_'))
+                {
+                    nameEnd++;
+                }
+
                 if (nameEnd > nameStart)
-// …
+                {
+                    lookup = lookup.Substring(nameStart, nameEnd - nameStart);
+                }
+            }
+
+            lock (_proceduresLock)
+            {
                 if (_proceduresByKey.TryGetValue(lookup, out YokoProcedureInfo indexed))
                     return indexed;
-// …
+
+                YokoProcedureInfo exact = _procedures.FirstOrDefault(p => p.Key.Equals(lookup, StringComparison.OrdinalIgnoreCase));
                 if (exact != null)
-// …
+                {
                     return exact;
-// …
+                }
+
+                YokoProcedureInfo[] byName = _procedures
+                    .Where(p => p.Name.Equals(lookup, StringComparison.OrdinalIgnoreCase))
+                    .ToArray();
+
                 if (byName.Length != 0) return byName.Length == 1 ? byName[0] : null;
-// …
+            }
+
+            // Selected-file loading can finish before the directory catalogue.
+            // Its immutable declarations still describe live keys and validation
+            // states. Existing editor definitions above keep their precedence.
             if (TryGetSelectedAutoloadActionProcedures(RequestedAutoloadPath(), out var selected))
             {
                 var exact = selected.FirstOrDefault(p => p.Key.Equals(lookup, StringComparison.OrdinalIgnoreCase));

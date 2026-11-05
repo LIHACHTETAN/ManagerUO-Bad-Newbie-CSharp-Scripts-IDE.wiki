@@ -33,8 +33,8 @@ C# 使用具型別陣列：讀取傳回獨立副本，設定則取代整個陣�
 ### 購買規則
 
 ```csharp
-UO.BackNewbieAutoBuyRules(Array.Empty<global::ClassicUO.CSharp.GameplayItemRule>());
-UO.BackNewbieAutoBuyLists(new[] { new global::ClassicUO.CSharp.GameplayRuleList { Id = "default", Name = "Default", Enabled = true } });
+UO.AutoBuyRules(Array.Empty<global::ClassicUO.CSharp.GameplayItemRule>());
+UO.AutoBuyLists(new[] { new global::ClassicUO.CSharp.GameplayRuleList { Id = "default", Name = "Default", Enabled = true } });
 UO.Buy(0x0E21, -1, 10, 4, "");
 UO.Wait(5000);
 ```
@@ -42,8 +42,8 @@ UO.Wait(5000);
 ### 出售規則
 
 ```csharp
-UO.BackNewbieAutoSellRules(Array.Empty<global::ClassicUO.CSharp.GameplayItemRule>());
-UO.BackNewbieAutoSellLists(new[] { new global::ClassicUO.CSharp.GameplayRuleList { Id = "default", Name = "Default", Enabled = true } });
+UO.AutoSellRules(Array.Empty<global::ClassicUO.CSharp.GameplayItemRule>());
+UO.AutoSellLists(new[] { new global::ClassicUO.CSharp.GameplayRuleList { Id = "default", Name = "Default", Enabled = true } });
 UO.Sell(0x0F51, -1, 3);
 UO.Wait(5000);
 ```

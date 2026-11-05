@@ -615,8 +615,8 @@ GUI エディターで表示中のリストに関係なく、有効なすべて�
 
 ```csharp
 UO.ClearShopList();
-UO.Print("Buy enabled: " + UO.BackNewbieAutoBuyEnabled());
-UO.Print("Sell enabled: " + UO.BackNewbieAutoSellEnabled());
+UO.Print("Buy enabled: " + UO.AutoBuyEnabled());
+UO.Print("Sell enabled: " + UO.AutoSellEnabled());
 ```
 
 ```csharp

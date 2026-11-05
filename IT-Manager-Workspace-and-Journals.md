@@ -16,3 +16,12 @@ UO.AddToSystemJournal("Script journal message");
 ```
 
 [Home](IT-Home) · [C#](IT-CSharp-Language-Manual) · [UO API](IT-UO-API-by-Topic)
+
+<a name="manager-bad-newbie-defaults"></a>
+## Pannello Bad Newbie: impostazioni indipendenti
+
+Il pannello Bad Newbie è disponibile nella barra laterale e nell’area di lavoro di Manager e può essere separato in una finestra. Il profilo selezionato dispone di 22 impostazioni indipendenti, tra cui ViewRange, AutoCloseDoors e IgnoreStaminaCheck. Modifica e salvataggio funzionano anche offline o con il modulo disattivato.
+
+Sono valori predefiniti del motore per le esecuzioni future, separati dal Profile grafico del client. Gli script già attivi mantengono i propri valori. Lo stato indica l’applicazione immediata o differita. Revisioni e aggiornamenti tra finestre proteggono i dati più recenti e quelli di altri profili.
+
+File portabile: `Game Manager/Bad Newbie/<profileGuidN>.json`. All’avvio solo un file salvato esistente sostituisce i valori predefiniti; senza file restano quelli del motore. Vedere le [impostazioni di esecuzione](IT-Script-Gameplay-Settings).

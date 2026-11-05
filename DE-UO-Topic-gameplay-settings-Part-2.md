@@ -6,43 +6,43 @@
 
 [1](DE-UO-Topic-gameplay-settings) · [2](DE-UO-Topic-gameplay-settings-Part-2) · [3](DE-UO-Topic-gameplay-settings-Part-3)
 
-- [UO.BackNewbieAutoBuyDelay](#uobacknewbieautobuydelay) — Verzögerung automatischer Käufe.
-- [UO.BackNewbieAutoBuyEnabled](#uobacknewbieautobuyenabled) — automatisches Kaufen.
-- [UO.BackNewbieAutoBuyLists](#uobacknewbieautobuylists) — Listen mit Kaufregeln.
-- [UO.BackNewbieAutoBuyRules](#uobacknewbieautobuyrules) — Kaufregeln.
-- [UO.BackNewbieAutoLootBagSerial](#uobacknewbieautolootbagserial) — Zieltasche für Beute.
-- [UO.BackNewbieAutoLootDelay](#uobacknewbieautolootdelay) — Verzögerung beim Beutesammeln.
-- [UO.BackNewbieAutoLootEnabled](#uobacknewbieautolootenabled) — automatisches Beutesammeln.
-- [UO.BackNewbieAutoLootFromGround](#uobacknewbieautolootfromground) — Beute vom Boden aufnehmen.
-- [UO.BackNewbieAutoLootLists](#uobacknewbieautolootlists) — Listen mit Beuteregeln.
-- [UO.BackNewbieAutoLootRange](#uobacknewbieautolootrange) — Suchradius für Beute.
-- [UO.BackNewbieAutoLootRules](#uobacknewbieautolootrules) — Beuteregeln.
-- [UO.BackNewbieAutoSellDelay](#uobacknewbieautoselldelay) — Verzögerung automatischer Verkäufe.
-- [UO.BackNewbieAutoSellEnabled](#uobacknewbieautosellenabled) — automatisches Verkaufen.
-- [UO.BackNewbieAutoSellLists](#uobacknewbieautoselllists) — Listen mit Verkaufsregeln.
-- [UO.BackNewbieAutoSellRules](#uobacknewbieautosellrules) — Verkaufsregeln.
+- [UO.AutoBuyDelay](#uoautobuydelay) — Verzögerung automatischer Käufe.
+- [UO.AutoBuyEnabled](#uoautobuyenabled) — automatisches Kaufen.
+- [UO.AutoBuyLists](#uoautobuylists) — Listen mit Kaufregeln.
+- [UO.AutoBuyRules](#uoautobuyrules) — Kaufregeln.
+- [UO.AutoLootBagSerial](#uoautolootbagserial) — Zieltasche für Beute.
+- [UO.AutoLootDelay](#uoautolootdelay) — Verzögerung beim Beutesammeln.
+- [UO.AutoLootEnabled](#uoautolootenabled) — automatisches Beutesammeln.
+- [UO.AutoLootFromGround](#uoautolootfromground) — Beute vom Boden aufnehmen.
+- [UO.AutoLootLists](#uoautolootlists) — Listen mit Beuteregeln.
+- [UO.AutoLootRange](#uoautolootrange) — Suchradius für Beute.
+- [UO.AutoLootRules](#uoautolootrules) — Beuteregeln.
+- [UO.AutoSellDelay](#uoautoselldelay) — Verzögerung automatischer Verkäufe.
+- [UO.AutoSellEnabled](#uoautosellenabled) — automatisches Verkaufen.
+- [UO.AutoSellLists](#uoautoselllists) — Listen mit Verkaufsregeln.
+- [UO.AutoSellRules](#uoautosellrules) — Verkaufsregeln.
 
 ---
 
-<a name="uo-backnewbieautobuydelay"></a>
-## UO.BackNewbieAutoBuyDelay
+<a name="uo-autobuydelay"></a>
+## UO.AutoBuyDelay
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) · [English](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay)
+[Українська](UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautobuydelay)
 
-<a name="uo-backnewbieautobuydelay-signatures"></a>
+<a name="uo-autobuydelay-signatures"></a>
 ### C#-Signaturen
 
 ```csharp
-int UO.BackNewbieAutoBuyDelay();
-void UO.BackNewbieAutoBuyDelay(int value);
+int UO.AutoBuyDelay();
+void UO.AutoBuyDelay(int value);
 ```
 
-<a name="uo-backnewbieautobuydelay-purpose"></a>
+<a name="uo-autobuydelay-purpose"></a>
 ### Zweck
 
 Ohne Argument lesen; mit einem Argument ändern — Verzögerung automatischer Käufe.
 
-<a name="uo-backnewbieautobuydelay-parameters"></a>
+<a name="uo-autobuydelay-parameters"></a>
 ### Parameter
 
 | Parameter | Typ | Bedeutung |
@@ -51,14 +51,14 @@ Ohne Argument lesen; mit einem Argument ändern — Verzögerung automatischer K
 
 Keine Parameter. → getter.
 
-<a name="uo-backnewbieautobuydelay-returns"></a>
+<a name="uo-autobuydelay-returns"></a>
 ### Rückgabewert
 
 `int` — Der aktuelle Wert; Lesen startet keine Aktion. Der Setter gibt nichts zurück.
 
 Standardwert: `3`.
 
-<a name="uo-backnewbieautobuydelay-ownership"></a>
+<a name="uo-autobuydelay-ownership"></a>
 ### Gültigkeitsbereich
 
 Die Einstellung gehört zur aktuellen Skriptausführung. Ein neuer Lauf kopiert einmal die unabhängigen Engine-/Chat-Standardwerte, nicht das grafische Profile. Ein Skript-Setter ändert weder die GUI noch bereits laufende Skripte. Benannte Objekte, Typen, Ausrüstungssets, Ignore-Listen und globale Werte behalten bewusst ihren dokumentierten gemeinsamen Gültigkeitsbereich.
@@ -67,64 +67,64 @@ Ein einzelner Chatbefehl ändert den dauerhaften Engine-Kontext. Spätere Befehl
 
 Siehe [Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings).
 
-<a name="uo-backnewbieautobuydelay-behavior"></a>
+<a name="uo-autobuydelay-behavior"></a>
 ### Tatsächliches Verhalten
 
 Der Controller verarbeitet ein tatsächlich vom Server empfangenes Händlerangebot, begrenzt Menge/Preis und sendet Kauf-/Verkaufsanfragen. Lesen öffnet keinen Handel. Die Verzögerung wird nach der Anfrage geplant, ist kein Wait und verschiebt keinen bestehenden Termin. Die Skriptautomatik endet bei Abschluss der Ausführung oder Stop. Halten Sie die Ausführung für die gewünschten Aktionen aktiv; ein Skript, das nur Regeln setzt und zurückkehrt, hinterlässt keinen Hintergrundcontroller.
 
 `BackNewbieAutomationManager → per-owner next-operation deadline`.
 
-<a name="uo-backnewbieautobuydelay-examples"></a>
+<a name="uo-autobuydelay-examples"></a>
 ### Eigenständige Beispiele
 
 Beispiel-Serials und Namen vor dem Ausführen ersetzen. Jeder Block ist eine vollständige eigene `.csx` ohne versteckte Hülle.
 
 ```csharp
-int current = UO.BackNewbieAutoBuyDelay();
-UO.Print("BackNewbieAutoBuyDelay: " + current);
+int current = UO.AutoBuyDelay();
+UO.Print("AutoBuyDelay: " + current);
 ```
 
 ```csharp
-UO.BackNewbieAutoBuyDelay(70000);
+UO.AutoBuyDelay(70000);
 UO.Print("Effective buy delay: " + UO.GetAutoBuyDelay());
 ```
 
-<a name="uo-backnewbieautobuydelay-chat"></a>
+<a name="uo-autobuydelay-chat"></a>
 ### Im Chat
 
 Das aktuelle Chatpräfix verwenden, anfangs `,`. Argumente mit Leerzeichen trennen. Lesen gibt den Wert aus; Setzen erzeugt keine Ausgabe. Bool akzeptiert `true`/`false` oder `1`/`0`. Zeichenfolgen mit Leerzeichen und das gesamte JSON-Argument in Anführungszeichen setzen. C# und Chat verwenden dieselbe native Registrierung.
 
 ```text
-,BackNewbieAutoBuyDelay
-,BackNewbieAutoBuyDelay 250
+,AutoBuyDelay
+,AutoBuyDelay 250
 ```
 
-<a name="uo-backnewbieautobuydelay-related"></a>
+<a name="uo-autobuydelay-related"></a>
 ### Verwandte Befehle
 
-[Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings) · [UO.BackNewbieAutoBuyEnabled](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) · [UO.BackNewbieAutoBuyRules](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules) · [UO.BackNewbieAutoBuyLists](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuylists)
+[Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](DE-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [UO.AutoBuyRules](DE-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) · [UO.AutoBuyLists](DE-UO-Topic-gameplay-settings-Part-2#uoautobuylists)
 
 ---
 
-<a name="uo-backnewbieautobuyenabled"></a>
-## UO.BackNewbieAutoBuyEnabled
+<a name="uo-autobuyenabled"></a>
+## UO.AutoBuyEnabled
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) · [English](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled)
+[Українська](UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled)
 
-<a name="uo-backnewbieautobuyenabled-signatures"></a>
+<a name="uo-autobuyenabled-signatures"></a>
 ### C#-Signaturen
 
 ```csharp
-bool UO.BackNewbieAutoBuyEnabled();
-void UO.BackNewbieAutoBuyEnabled(bool value);
+bool UO.AutoBuyEnabled();
+void UO.AutoBuyEnabled(bool value);
 ```
 
-<a name="uo-backnewbieautobuyenabled-purpose"></a>
+<a name="uo-autobuyenabled-purpose"></a>
 ### Zweck
 
 Ohne Argument lesen; mit einem Argument ändern — automatisches Kaufen.
 
-<a name="uo-backnewbieautobuyenabled-parameters"></a>
+<a name="uo-autobuyenabled-parameters"></a>
 ### Parameter
 
 | Parameter | Typ | Bedeutung |
@@ -133,14 +133,14 @@ Ohne Argument lesen; mit einem Argument ändern — automatisches Kaufen.
 
 Keine Parameter. → getter.
 
-<a name="uo-backnewbieautobuyenabled-returns"></a>
+<a name="uo-autobuyenabled-returns"></a>
 ### Rückgabewert
 
 `bool` — Der aktuelle Wert; Lesen startet keine Aktion. Der Setter gibt nichts zurück.
 
 Standardwert: `false`.
 
-<a name="uo-backnewbieautobuyenabled-ownership"></a>
+<a name="uo-autobuyenabled-ownership"></a>
 ### Gültigkeitsbereich
 
 Die Einstellung gehört zur aktuellen Skriptausführung. Ein neuer Lauf kopiert einmal die unabhängigen Engine-/Chat-Standardwerte, nicht das grafische Profile. Ein Skript-Setter ändert weder die GUI noch bereits laufende Skripte. Benannte Objekte, Typen, Ausrüstungssets, Ignore-Listen und globale Werte behalten bewusst ihren dokumentierten gemeinsamen Gültigkeitsbereich.
@@ -149,66 +149,66 @@ Ein einzelner Chatbefehl ändert den dauerhaften Engine-Kontext. Spätere Befehl
 
 Siehe [Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings).
 
-<a name="uo-backnewbieautobuyenabled-behavior"></a>
+<a name="uo-autobuyenabled-behavior"></a>
 ### Tatsächliches Verhalten
 
 Der Controller verarbeitet ein tatsächlich vom Server empfangenes Händlerangebot, begrenzt Menge/Preis und sendet Kauf-/Verkaufsanfragen. Lesen öffnet keinen Handel. Die Verzögerung wird nach der Anfrage geplant, ist kein Wait und verschiebt keinen bestehenden Termin. Die Skriptautomatik endet bei Abschluss der Ausführung oder Stop. Halten Sie die Ausführung für die gewünschten Aktionen aktiv; ein Skript, das nur Regeln setzt und zurückkehrt, hinterlässt keinen Hintergrundcontroller.
 
 `YokoGameplayContexts → BackNewbieAutomationManager.TryAutoBuy`.
 
-<a name="uo-backnewbieautobuyenabled-examples"></a>
+<a name="uo-autobuyenabled-examples"></a>
 ### Eigenständige Beispiele
 
 Beispiel-Serials und Namen vor dem Ausführen ersetzen. Jeder Block ist eine vollständige eigene `.csx` ohne versteckte Hülle.
 
 ```csharp
-bool current = UO.BackNewbieAutoBuyEnabled();
-UO.Print("BackNewbieAutoBuyEnabled: " + current);
+bool current = UO.AutoBuyEnabled();
+UO.Print("AutoBuyEnabled: " + current);
 ```
 
 ```csharp
-UO.BackNewbieAutoBuyRules(new[] { new global::ClassicUO.CSharp.GameplayItemRule { Name = "Bandages", Graphic = 0x0E21, AnyHue = true, Amount = 10, MaxPrice = 4 } });
-UO.BackNewbieAutoBuyEnabled(true);
+UO.AutoBuyRules(new[] { new global::ClassicUO.CSharp.GameplayItemRule { Name = "Bandages", Graphic = 0x0E21, AnyHue = true, Amount = 10, MaxPrice = 4 } });
+UO.AutoBuyEnabled(true);
 UO.Print("Buy automation is active for this run.");
 UO.Wait(5000);
 ```
 
-<a name="uo-backnewbieautobuyenabled-chat"></a>
+<a name="uo-autobuyenabled-chat"></a>
 ### Im Chat
 
 Das aktuelle Chatpräfix verwenden, anfangs `,`. Argumente mit Leerzeichen trennen. Lesen gibt den Wert aus; Setzen erzeugt keine Ausgabe. Bool akzeptiert `true`/`false` oder `1`/`0`. Zeichenfolgen mit Leerzeichen und das gesamte JSON-Argument in Anführungszeichen setzen. C# und Chat verwenden dieselbe native Registrierung.
 
 ```text
-,BackNewbieAutoBuyEnabled
-,BackNewbieAutoBuyEnabled true
+,AutoBuyEnabled
+,AutoBuyEnabled true
 ```
 
-<a name="uo-backnewbieautobuyenabled-related"></a>
+<a name="uo-autobuyenabled-related"></a>
 ### Verwandte Befehle
 
-[Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings) · [UO.BackNewbieAutoBuyDelay](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) · [UO.BackNewbieAutoBuyRules](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules) · [UO.BackNewbieAutoBuyLists](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuylists)
+[Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings) · [UO.AutoBuyDelay](DE-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [UO.AutoBuyRules](DE-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) · [UO.AutoBuyLists](DE-UO-Topic-gameplay-settings-Part-2#uoautobuylists)
 
 ---
 
-<a name="uo-backnewbieautobuylists"></a>
-## UO.BackNewbieAutoBuyLists
+<a name="uo-autobuylists"></a>
+## UO.AutoBuyLists
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuylists) · [English](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuylists) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuylists) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuylists) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuylists) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuylists) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuylists) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuylists) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuylists) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuylists)
+[Українська](UO-Topic-gameplay-settings-Part-2#uoautobuylists) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautobuylists) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautobuylists) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautobuylists) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautobuylists) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautobuylists) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautobuylists) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautobuylists) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautobuylists) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautobuylists)
 
-<a name="uo-backnewbieautobuylists-signatures"></a>
+<a name="uo-autobuylists-signatures"></a>
 ### C#-Signaturen
 
 ```csharp
-ClassicUO.CSharp.GameplayRuleList[] UO.BackNewbieAutoBuyLists();
-void UO.BackNewbieAutoBuyLists(ClassicUO.CSharp.GameplayRuleList[] value);
+ClassicUO.CSharp.GameplayRuleList[] UO.AutoBuyLists();
+void UO.AutoBuyLists(ClassicUO.CSharp.GameplayRuleList[] value);
 ```
 
-<a name="uo-backnewbieautobuylists-purpose"></a>
+<a name="uo-autobuylists-purpose"></a>
 ### Zweck
 
 Ohne Argument lesen; mit einem Argument ändern — Listen mit Kaufregeln.
 
-<a name="uo-backnewbieautobuylists-parameters"></a>
+<a name="uo-autobuylists-parameters"></a>
 ### Parameter
 
 | Parameter | Typ | Bedeutung |
@@ -217,14 +217,14 @@ Ohne Argument lesen; mit einem Argument ändern — Listen mit Kaufregeln.
 
 Keine Parameter. → getter.
 
-<a name="uo-backnewbieautobuylists-returns"></a>
+<a name="uo-autobuylists-returns"></a>
 ### Rückgabewert
 
 `GameplayRuleList[]` — C# verwendet ein typisiertes Array. Lesen liefert eine eigene Kopie, Setzen ersetzt das gesamte Array. Das Ändern eines zurückgegebenen Objekts allein ändert die Automatisierung nicht. Im Chat wird JSON mit Feldnamen in snake_case übergeben.
 
 Standardwert: `[{"Id":"default","Name":"Default","Enabled":true}]`.
 
-<a name="uo-backnewbieautobuylists-ownership"></a>
+<a name="uo-autobuylists-ownership"></a>
 ### Gültigkeitsbereich
 
 Die Einstellung gehört zur aktuellen Skriptausführung. Ein neuer Lauf kopiert einmal die unabhängigen Engine-/Chat-Standardwerte, nicht das grafische Profile. Ein Skript-Setter ändert weder die GUI noch bereits laufende Skripte. Benannte Objekte, Typen, Ausrüstungssets, Ignore-Listen und globale Werte behalten bewusst ihren dokumentierten gemeinsamen Gültigkeitsbereich.
@@ -233,7 +233,7 @@ Ein einzelner Chatbefehl ändert den dauerhaften Engine-Kontext. Spätere Befehl
 
 Siehe [Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings).
 
-<a name="uo-backnewbieautobuylists-behavior"></a>
+<a name="uo-autobuylists-behavior"></a>
 ### Tatsächliches Verhalten
 
 Der Controller verarbeitet ein tatsächlich vom Server empfangenes Händlerangebot, begrenzt Menge/Preis und sendet Kauf-/Verkaufsanfragen. Lesen öffnet keinen Handel. Die Verzögerung wird nach der Anfrage geplant, ist kein Wait und verschiebt keinen bestehenden Termin. Die Skriptautomatik endet bei Abschluss der Ausführung oder Stop. Halten Sie die Ausführung für die gewünschten Aktionen aktiv; ein Skript, das nur Regeln setzt und zurückkehrt, hinterlässt keinen Hintergrundcontroller.
@@ -242,7 +242,7 @@ Der Controller verarbeitet ein tatsächlich vom Server empfangenes Händlerangeb
 
 Regeln aller aktivierten Listen (`Enabled=true`) werden verarbeitet, unabhängig von der im GUI-Editor angezeigten Liste. Die Liste `default` bleibt erhalten; verwaiste Verweise werden als deaktivierte Listen wiederhergestellt.
 
-<a name="uo-backnewbieautobuylists-fields"></a>
+<a name="uo-autobuylists-fields"></a>
 ### Felder eines Elements
 
 | C# / JSON | Typ | Bedeutung |
@@ -252,61 +252,61 @@ Regeln aller aktivierten Listen (`Enabled=true`) werden verarbeitet, unabhängig
 | `Enabled` / `enabled` | `bool` | `true` aktiviert die genannte Richtlinie; `false` deaktiviert sie. |
 
 
-<a name="uo-backnewbieautobuylists-examples"></a>
+<a name="uo-autobuylists-examples"></a>
 ### Eigenständige Beispiele
 
 Beispiel-Serials und Namen vor dem Ausführen ersetzen. Jeder Block ist eine vollständige eigene `.csx` ohne versteckte Hülle.
 
 ```csharp
-foreach (var list in UO.BackNewbieAutoBuyLists())
+foreach (var list in UO.AutoBuyLists())
     UO.Print(list.Id + ": " + list.Name + " enabled=" + list.Enabled);
 ```
 
 ```csharp
-UO.BackNewbieAutoBuyLists(new[]
+UO.AutoBuyLists(new[]
 {
     new global::ClassicUO.CSharp.GameplayRuleList { Id = "default", Name = "Default", Enabled = true },
     new global::ClassicUO.CSharp.GameplayRuleList { Id = "supplies", Name = "Supplies", Enabled = false }
 });
-UO.Print("Lists: " + UO.BackNewbieAutoBuyLists().Length);
+UO.Print("Lists: " + UO.AutoBuyLists().Length);
 ```
 
-<a name="uo-backnewbieautobuylists-chat"></a>
+<a name="uo-autobuylists-chat"></a>
 ### Im Chat
 
 Das aktuelle Chatpräfix verwenden, anfangs `,`. Argumente mit Leerzeichen trennen. Lesen gibt den Wert aus; Setzen erzeugt keine Ausgabe. Bool akzeptiert `true`/`false` oder `1`/`0`. Zeichenfolgen mit Leerzeichen und das gesamte JSON-Argument in Anführungszeichen setzen. C# und Chat verwenden dieselbe native Registrierung.
 
 ```text
-,BackNewbieAutoBuyLists
-,BackNewbieAutoBuyLists '[{"id":"default","name":"Default","enabled":true}]'
+,AutoBuyLists
+,AutoBuyLists '[{"id":"default","name":"Default","enabled":true}]'
 ```
 
-<a name="uo-backnewbieautobuylists-related"></a>
+<a name="uo-autobuylists-related"></a>
 ### Verwandte Befehle
 
-[Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings) · [UO.BackNewbieAutoBuyEnabled](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) · [UO.BackNewbieAutoBuyDelay](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) · [UO.BackNewbieAutoBuyRules](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules)
+[Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](DE-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [UO.AutoBuyDelay](DE-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [UO.AutoBuyRules](DE-UO-Topic-gameplay-settings-Part-2#uoautobuyrules)
 
 ---
 
-<a name="uo-backnewbieautobuyrules"></a>
-## UO.BackNewbieAutoBuyRules
+<a name="uo-autobuyrules"></a>
+## UO.AutoBuyRules
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules) · [English](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules)
+[Українська](UO-Topic-gameplay-settings-Part-2#uoautobuyrules) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautobuyrules)
 
-<a name="uo-backnewbieautobuyrules-signatures"></a>
+<a name="uo-autobuyrules-signatures"></a>
 ### C#-Signaturen
 
 ```csharp
-ClassicUO.CSharp.GameplayItemRule[] UO.BackNewbieAutoBuyRules();
-void UO.BackNewbieAutoBuyRules(ClassicUO.CSharp.GameplayItemRule[] value);
+ClassicUO.CSharp.GameplayItemRule[] UO.AutoBuyRules();
+void UO.AutoBuyRules(ClassicUO.CSharp.GameplayItemRule[] value);
 ```
 
-<a name="uo-backnewbieautobuyrules-purpose"></a>
+<a name="uo-autobuyrules-purpose"></a>
 ### Zweck
 
 Ohne Argument lesen; mit einem Argument ändern — Kaufregeln.
 
-<a name="uo-backnewbieautobuyrules-parameters"></a>
+<a name="uo-autobuyrules-parameters"></a>
 ### Parameter
 
 | Parameter | Typ | Bedeutung |
@@ -315,14 +315,14 @@ Ohne Argument lesen; mit einem Argument ändern — Kaufregeln.
 
 Keine Parameter. → getter.
 
-<a name="uo-backnewbieautobuyrules-returns"></a>
+<a name="uo-autobuyrules-returns"></a>
 ### Rückgabewert
 
 `GameplayItemRule[]` — C# verwendet ein typisiertes Array. Lesen liefert eine eigene Kopie, Setzen ersetzt das gesamte Array. Das Ändern eines zurückgegebenen Objekts allein ändert die Automatisierung nicht. Im Chat wird JSON mit Feldnamen in snake_case übergeben.
 
 Standardwert: `[]`.
 
-<a name="uo-backnewbieautobuyrules-ownership"></a>
+<a name="uo-autobuyrules-ownership"></a>
 ### Gültigkeitsbereich
 
 Die Einstellung gehört zur aktuellen Skriptausführung. Ein neuer Lauf kopiert einmal die unabhängigen Engine-/Chat-Standardwerte, nicht das grafische Profile. Ein Skript-Setter ändert weder die GUI noch bereits laufende Skripte. Benannte Objekte, Typen, Ausrüstungssets, Ignore-Listen und globale Werte behalten bewusst ihren dokumentierten gemeinsamen Gültigkeitsbereich.
@@ -331,7 +331,7 @@ Ein einzelner Chatbefehl ändert den dauerhaften Engine-Kontext. Spätere Befehl
 
 Siehe [Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings).
 
-<a name="uo-backnewbieautobuyrules-behavior"></a>
+<a name="uo-autobuyrules-behavior"></a>
 ### Tatsächliches Verhalten
 
 Der Controller verarbeitet ein tatsächlich vom Server empfangenes Händlerangebot, begrenzt Menge/Preis und sendet Kauf-/Verkaufsanfragen. Lesen öffnet keinen Handel. Die Verzögerung wird nach der Anfrage geplant, ist kein Wait und verschiebt keinen bestehenden Termin. Die Skriptautomatik endet bei Abschluss der Ausführung oder Stop. Halten Sie die Ausführung für die gewünschten Aktionen aktiv; ein Skript, das nur Regeln setzt und zurückkehrt, hinterlässt keinen Hintergrundcontroller.
@@ -340,7 +340,7 @@ Der Controller verarbeitet ein tatsächlich vom Server empfangenes Händlerangeb
 
 Regeln aller aktivierten Listen (`Enabled=true`) werden verarbeitet, unabhängig von der im GUI-Editor angezeigten Liste. Die Liste `default` bleibt erhalten; verwaiste Verweise werden als deaktivierte Listen wiederhergestellt.
 
-<a name="uo-backnewbieautobuyrules-fields"></a>
+<a name="uo-autobuyrules-fields"></a>
 ### Felder eines Elements
 
 | C# / JSON | Typ | Bedeutung |
@@ -356,61 +356,61 @@ Regeln aller aktivierten Listen (`Enabled=true`) werden verarbeitet, unabhängig
 | `Enabled` / `enabled` | `bool` | Die Regel gilt nur bei true und wenn ihre Liste ebenfalls Enabled=true hat. |
 
 
-<a name="uo-backnewbieautobuyrules-examples"></a>
+<a name="uo-autobuyrules-examples"></a>
 ### Eigenständige Beispiele
 
 Beispiel-Serials und Namen vor dem Ausführen ersetzen. Jeder Block ist eine vollständige eigene `.csx` ohne versteckte Hülle.
 
 ```csharp
-global::ClassicUO.CSharp.GameplayItemRule[] rules = UO.BackNewbieAutoBuyRules();
+global::ClassicUO.CSharp.GameplayItemRule[] rules = UO.AutoBuyRules();
 foreach (var rule in rules)
     UO.Print(rule.Name + " type=0x" + rule.Graphic.ToString("X4") + " enabled=" + rule.Enabled);
 ```
 
 ```csharp
-UO.BackNewbieAutoBuyRules(new[]
+UO.AutoBuyRules(new[]
 {
     new global::ClassicUO.CSharp.GameplayItemRule { Name = "Bandages", Graphic = 0x0E21, AnyHue = true, Amount = 10, MaxPrice = 4 }
 });
-UO.Print("Rules: " + UO.BackNewbieAutoBuyRules().Length);
+UO.Print("Rules: " + UO.AutoBuyRules().Length);
 ```
 
-<a name="uo-backnewbieautobuyrules-chat"></a>
+<a name="uo-autobuyrules-chat"></a>
 ### Im Chat
 
 Das aktuelle Chatpräfix verwenden, anfangs `,`. Argumente mit Leerzeichen trennen. Lesen gibt den Wert aus; Setzen erzeugt keine Ausgabe. Bool akzeptiert `true`/`false` oder `1`/`0`. Zeichenfolgen mit Leerzeichen und das gesamte JSON-Argument in Anführungszeichen setzen. C# und Chat verwenden dieselbe native Registrierung.
 
 ```text
-,BackNewbieAutoBuyRules
-,BackNewbieAutoBuyRules '[{"list_id":"default","name":"Bandages","graphic":3617,"hue":0,"any_hue":true,"amount":10,"max_price":4,"match_name":"","enabled":true}]'
+,AutoBuyRules
+,AutoBuyRules '[{"list_id":"default","name":"Bandages","graphic":3617,"hue":0,"any_hue":true,"amount":10,"max_price":4,"match_name":"","enabled":true}]'
 ```
 
-<a name="uo-backnewbieautobuyrules-related"></a>
+<a name="uo-autobuyrules-related"></a>
 ### Verwandte Befehle
 
-[Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings) · [UO.BackNewbieAutoBuyEnabled](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) · [UO.BackNewbieAutoBuyDelay](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) · [UO.BackNewbieAutoBuyLists](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuylists)
+[Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](DE-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [UO.AutoBuyDelay](DE-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [UO.AutoBuyLists](DE-UO-Topic-gameplay-settings-Part-2#uoautobuylists)
 
 ---
 
-<a name="uo-backnewbieautolootbagserial"></a>
-## UO.BackNewbieAutoLootBagSerial
+<a name="uo-autolootbagserial"></a>
+## UO.AutoLootBagSerial
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootbagserial) · [English](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootbagserial) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootbagserial) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootbagserial) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootbagserial) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootbagserial) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootbagserial) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootbagserial) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootbagserial) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootbagserial)
+[Українська](UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial)
 
-<a name="uo-backnewbieautolootbagserial-signatures"></a>
+<a name="uo-autolootbagserial-signatures"></a>
 ### C#-Signaturen
 
 ```csharp
-uint UO.BackNewbieAutoLootBagSerial();
-void UO.BackNewbieAutoLootBagSerial(uint value);
+uint UO.AutoLootBagSerial();
+void UO.AutoLootBagSerial(uint value);
 ```
 
-<a name="uo-backnewbieautolootbagserial-purpose"></a>
+<a name="uo-autolootbagserial-purpose"></a>
 ### Zweck
 
 Ohne Argument lesen; mit einem Argument ändern — Zieltasche für Beute.
 
-<a name="uo-backnewbieautolootbagserial-parameters"></a>
+<a name="uo-autolootbagserial-parameters"></a>
 ### Parameter
 
 | Parameter | Typ | Bedeutung |
@@ -419,14 +419,14 @@ Ohne Argument lesen; mit einem Argument ändern — Zieltasche für Beute.
 
 Keine Parameter. → getter.
 
-<a name="uo-backnewbieautolootbagserial-returns"></a>
+<a name="uo-autolootbagserial-returns"></a>
 ### Rückgabewert
 
 `uint` — Der aktuelle Wert; Lesen startet keine Aktion. Der Setter gibt nichts zurück.
 
 Standardwert: `0`.
 
-<a name="uo-backnewbieautolootbagserial-ownership"></a>
+<a name="uo-autolootbagserial-ownership"></a>
 ### Gültigkeitsbereich
 
 Die Einstellung gehört zur aktuellen Skriptausführung. Ein neuer Lauf kopiert einmal die unabhängigen Engine-/Chat-Standardwerte, nicht das grafische Profile. Ein Skript-Setter ändert weder die GUI noch bereits laufende Skripte. Benannte Objekte, Typen, Ausrüstungssets, Ignore-Listen und globale Werte behalten bewusst ihren dokumentierten gemeinsamen Gültigkeitsbereich.
@@ -435,65 +435,65 @@ Ein einzelner Chatbefehl ändert den dauerhaften Engine-Kontext. Spätere Befehl
 
 Siehe [Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings).
 
-<a name="uo-backnewbieautolootbagserial-behavior"></a>
+<a name="uo-autolootbagserial-behavior"></a>
 ### Tatsächliches Verhalten
 
 Ein eigener Sitzungscontroller prüft bereits geladene Gegenstände und aktivierte Regeln. Er benötigt zugängliche Behälter/Leichen oder erlaubte Bodenbeute und einen geeigneten Rucksack. Lesen lädt keinen verborgenen Inhalt; der Server bestätigt das Verschieben. Die Skriptautomatik endet bei Abschluss der Ausführung oder Stop. Halten Sie die Ausführung für die gewünschten Aktionen aktiv; ein Skript, das nur Regeln setzt und zurückkehrt, hinterlässt keinen Hintergrundcontroller.
 
 `BackNewbieAutomationManager.ResolveLootBag → script pickup/drop request`.
 
-<a name="uo-backnewbieautolootbagserial-examples"></a>
+<a name="uo-autolootbagserial-examples"></a>
 ### Eigenständige Beispiele
 
 Beispiel-Serials und Namen vor dem Ausführen ersetzen. Jeder Block ist eine vollständige eigene `.csx` ohne versteckte Hülle.
 
 ```csharp
-uint current = UO.BackNewbieAutoLootBagSerial();
-UO.Print("BackNewbieAutoLootBagSerial: " + current);
+uint current = UO.AutoLootBagSerial();
+UO.Print("AutoLootBagSerial: " + current);
 ```
 
 ```csharp
-UO.BackNewbieAutoLootBagSerial(0u);
-uint configuredBag = UO.BackNewbieAutoLootBagSerial();
+UO.AutoLootBagSerial(0u);
+uint configuredBag = UO.AutoLootBagSerial();
 UO.Print(configuredBag == 0 ? "Destination: current backpack" : "Bag: 0x" + configuredBag.ToString("X8"));
 ```
 
-<a name="uo-backnewbieautolootbagserial-chat"></a>
+<a name="uo-autolootbagserial-chat"></a>
 ### Im Chat
 
 Das aktuelle Chatpräfix verwenden, anfangs `,`. Argumente mit Leerzeichen trennen. Lesen gibt den Wert aus; Setzen erzeugt keine Ausgabe. Bool akzeptiert `true`/`false` oder `1`/`0`. Zeichenfolgen mit Leerzeichen und das gesamte JSON-Argument in Anführungszeichen setzen. C# und Chat verwenden dieselbe native Registrierung.
 
 ```text
-,BackNewbieAutoLootBagSerial
-,BackNewbieAutoLootBagSerial 0u
+,AutoLootBagSerial
+,AutoLootBagSerial 0u
 ```
 
-<a name="uo-backnewbieautolootbagserial-related"></a>
+<a name="uo-autolootbagserial-related"></a>
 ### Verwandte Befehle
 
-[Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings) · [UO.BackNewbieAutoLootEnabled](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) · [UO.BackNewbieAutoLootDelay](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) · [UO.BackNewbieAutoLootRules](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules)
+[Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings) · [UO.AutoLootEnabled](DE-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [UO.AutoLootDelay](DE-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [UO.AutoLootRules](DE-UO-Topic-gameplay-settings-Part-2#uoautolootrules)
 
 ---
 
-<a name="uo-backnewbieautolootdelay"></a>
-## UO.BackNewbieAutoLootDelay
+<a name="uo-autolootdelay"></a>
+## UO.AutoLootDelay
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) · [English](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay)
+[Українська](UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautolootdelay)
 
-<a name="uo-backnewbieautolootdelay-signatures"></a>
+<a name="uo-autolootdelay-signatures"></a>
 ### C#-Signaturen
 
 ```csharp
-int UO.BackNewbieAutoLootDelay();
-void UO.BackNewbieAutoLootDelay(int value);
+int UO.AutoLootDelay();
+void UO.AutoLootDelay(int value);
 ```
 
-<a name="uo-backnewbieautolootdelay-purpose"></a>
+<a name="uo-autolootdelay-purpose"></a>
 ### Zweck
 
 Ohne Argument lesen; mit einem Argument ändern — Verzögerung beim Beutesammeln.
 
-<a name="uo-backnewbieautolootdelay-parameters"></a>
+<a name="uo-autolootdelay-parameters"></a>
 ### Parameter
 
 | Parameter | Typ | Bedeutung |
@@ -502,14 +502,14 @@ Ohne Argument lesen; mit einem Argument ändern — Verzögerung beim Beutesamme
 
 Keine Parameter. → getter.
 
-<a name="uo-backnewbieautolootdelay-returns"></a>
+<a name="uo-autolootdelay-returns"></a>
 ### Rückgabewert
 
 `int` — Der aktuelle Wert; Lesen startet keine Aktion. Der Setter gibt nichts zurück.
 
 Standardwert: `600`.
 
-<a name="uo-backnewbieautolootdelay-ownership"></a>
+<a name="uo-autolootdelay-ownership"></a>
 ### Gültigkeitsbereich
 
 Die Einstellung gehört zur aktuellen Skriptausführung. Ein neuer Lauf kopiert einmal die unabhängigen Engine-/Chat-Standardwerte, nicht das grafische Profile. Ein Skript-Setter ändert weder die GUI noch bereits laufende Skripte. Benannte Objekte, Typen, Ausrüstungssets, Ignore-Listen und globale Werte behalten bewusst ihren dokumentierten gemeinsamen Gültigkeitsbereich.
@@ -518,64 +518,64 @@ Ein einzelner Chatbefehl ändert den dauerhaften Engine-Kontext. Spätere Befehl
 
 Siehe [Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings).
 
-<a name="uo-backnewbieautolootdelay-behavior"></a>
+<a name="uo-autolootdelay-behavior"></a>
 ### Tatsächliches Verhalten
 
 Ein eigener Sitzungscontroller prüft bereits geladene Gegenstände und aktivierte Regeln. Er benötigt zugängliche Behälter/Leichen oder erlaubte Bodenbeute und einen geeigneten Rucksack. Lesen lädt keinen verborgenen Inhalt; der Server bestätigt das Verschieben. Die Skriptautomatik endet bei Abschluss der Ausführung oder Stop. Halten Sie die Ausführung für die gewünschten Aktionen aktiv; ein Skript, das nur Regeln setzt und zurückkehrt, hinterlässt keinen Hintergrundcontroller.
 
 `BackNewbieAutomationManager → per-owner next-operation deadline`.
 
-<a name="uo-backnewbieautolootdelay-examples"></a>
+<a name="uo-autolootdelay-examples"></a>
 ### Eigenständige Beispiele
 
 Beispiel-Serials und Namen vor dem Ausführen ersetzen. Jeder Block ist eine vollständige eigene `.csx` ohne versteckte Hülle.
 
 ```csharp
-int current = UO.BackNewbieAutoLootDelay();
-UO.Print("BackNewbieAutoLootDelay: " + current);
+int current = UO.AutoLootDelay();
+UO.Print("AutoLootDelay: " + current);
 ```
 
 ```csharp
-UO.BackNewbieAutoLootDelay(750);
-UO.Print("Applied: " + UO.BackNewbieAutoLootDelay());
+UO.AutoLootDelay(750);
+UO.Print("Applied: " + UO.AutoLootDelay());
 ```
 
-<a name="uo-backnewbieautolootdelay-chat"></a>
+<a name="uo-autolootdelay-chat"></a>
 ### Im Chat
 
 Das aktuelle Chatpräfix verwenden, anfangs `,`. Argumente mit Leerzeichen trennen. Lesen gibt den Wert aus; Setzen erzeugt keine Ausgabe. Bool akzeptiert `true`/`false` oder `1`/`0`. Zeichenfolgen mit Leerzeichen und das gesamte JSON-Argument in Anführungszeichen setzen. C# und Chat verwenden dieselbe native Registrierung.
 
 ```text
-,BackNewbieAutoLootDelay
-,BackNewbieAutoLootDelay 750
+,AutoLootDelay
+,AutoLootDelay 750
 ```
 
-<a name="uo-backnewbieautolootdelay-related"></a>
+<a name="uo-autolootdelay-related"></a>
 ### Verwandte Befehle
 
-[Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings) · [UO.BackNewbieAutoLootEnabled](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) · [UO.BackNewbieAutoLootRules](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules) · [UO.BackNewbieAutoLootLists](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootlists)
+[Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings) · [UO.AutoLootEnabled](DE-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [UO.AutoLootRules](DE-UO-Topic-gameplay-settings-Part-2#uoautolootrules) · [UO.AutoLootLists](DE-UO-Topic-gameplay-settings-Part-2#uoautolootlists)
 
 ---
 
-<a name="uo-backnewbieautolootenabled"></a>
-## UO.BackNewbieAutoLootEnabled
+<a name="uo-autolootenabled"></a>
+## UO.AutoLootEnabled
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) · [English](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled)
+[Українська](UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautolootenabled)
 
-<a name="uo-backnewbieautolootenabled-signatures"></a>
+<a name="uo-autolootenabled-signatures"></a>
 ### C#-Signaturen
 
 ```csharp
-bool UO.BackNewbieAutoLootEnabled();
-void UO.BackNewbieAutoLootEnabled(bool value);
+bool UO.AutoLootEnabled();
+void UO.AutoLootEnabled(bool value);
 ```
 
-<a name="uo-backnewbieautolootenabled-purpose"></a>
+<a name="uo-autolootenabled-purpose"></a>
 ### Zweck
 
 Ohne Argument lesen; mit einem Argument ändern — automatisches Beutesammeln.
 
-<a name="uo-backnewbieautolootenabled-parameters"></a>
+<a name="uo-autolootenabled-parameters"></a>
 ### Parameter
 
 | Parameter | Typ | Bedeutung |
@@ -584,14 +584,14 @@ Ohne Argument lesen; mit einem Argument ändern — automatisches Beutesammeln.
 
 Keine Parameter. → getter.
 
-<a name="uo-backnewbieautolootenabled-returns"></a>
+<a name="uo-autolootenabled-returns"></a>
 ### Rückgabewert
 
 `bool` — Der aktuelle Wert; Lesen startet keine Aktion. Der Setter gibt nichts zurück.
 
 Standardwert: `false`.
 
-<a name="uo-backnewbieautolootenabled-ownership"></a>
+<a name="uo-autolootenabled-ownership"></a>
 ### Gültigkeitsbereich
 
 Die Einstellung gehört zur aktuellen Skriptausführung. Ein neuer Lauf kopiert einmal die unabhängigen Engine-/Chat-Standardwerte, nicht das grafische Profile. Ein Skript-Setter ändert weder die GUI noch bereits laufende Skripte. Benannte Objekte, Typen, Ausrüstungssets, Ignore-Listen und globale Werte behalten bewusst ihren dokumentierten gemeinsamen Gültigkeitsbereich.
@@ -600,66 +600,66 @@ Ein einzelner Chatbefehl ändert den dauerhaften Engine-Kontext. Spätere Befehl
 
 Siehe [Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings).
 
-<a name="uo-backnewbieautolootenabled-behavior"></a>
+<a name="uo-autolootenabled-behavior"></a>
 ### Tatsächliches Verhalten
 
 Ein eigener Sitzungscontroller prüft bereits geladene Gegenstände und aktivierte Regeln. Er benötigt zugängliche Behälter/Leichen oder erlaubte Bodenbeute und einen geeigneten Rucksack. Lesen lädt keinen verborgenen Inhalt; der Server bestätigt das Verschieben. Die Skriptautomatik endet bei Abschluss der Ausführung oder Stop. Halten Sie die Ausführung für die gewünschten Aktionen aktiv; ein Skript, das nur Regeln setzt und zurückkehrt, hinterlässt keinen Hintergrundcontroller.
 
 `YokoGameplayContexts → BackNewbieAutomationManager.Update`.
 
-<a name="uo-backnewbieautolootenabled-examples"></a>
+<a name="uo-autolootenabled-examples"></a>
 ### Eigenständige Beispiele
 
 Beispiel-Serials und Namen vor dem Ausführen ersetzen. Jeder Block ist eine vollständige eigene `.csx` ohne versteckte Hülle.
 
 ```csharp
-bool current = UO.BackNewbieAutoLootEnabled();
-UO.Print("BackNewbieAutoLootEnabled: " + current);
+bool current = UO.AutoLootEnabled();
+UO.Print("AutoLootEnabled: " + current);
 ```
 
 ```csharp
-UO.BackNewbieAutoLootRules(new[] { new global::ClassicUO.CSharp.GameplayItemRule { Name = "Gold", Graphic = 0x0EED, AnyHue = true, Amount = 0 } });
-UO.BackNewbieAutoLootEnabled(true);
+UO.AutoLootRules(new[] { new global::ClassicUO.CSharp.GameplayItemRule { Name = "Gold", Graphic = 0x0EED, AnyHue = true, Amount = 0 } });
+UO.AutoLootEnabled(true);
 UO.Print("Loot automation is active for this run.");
 UO.Wait(5000);
 ```
 
-<a name="uo-backnewbieautolootenabled-chat"></a>
+<a name="uo-autolootenabled-chat"></a>
 ### Im Chat
 
 Das aktuelle Chatpräfix verwenden, anfangs `,`. Argumente mit Leerzeichen trennen. Lesen gibt den Wert aus; Setzen erzeugt keine Ausgabe. Bool akzeptiert `true`/`false` oder `1`/`0`. Zeichenfolgen mit Leerzeichen und das gesamte JSON-Argument in Anführungszeichen setzen. C# und Chat verwenden dieselbe native Registrierung.
 
 ```text
-,BackNewbieAutoLootEnabled
-,BackNewbieAutoLootEnabled true
+,AutoLootEnabled
+,AutoLootEnabled true
 ```
 
-<a name="uo-backnewbieautolootenabled-related"></a>
+<a name="uo-autolootenabled-related"></a>
 ### Verwandte Befehle
 
-[Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings) · [UO.BackNewbieAutoLootDelay](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) · [UO.BackNewbieAutoLootRules](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules) · [UO.BackNewbieAutoLootLists](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootlists)
+[Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings) · [UO.AutoLootDelay](DE-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [UO.AutoLootRules](DE-UO-Topic-gameplay-settings-Part-2#uoautolootrules) · [UO.AutoLootLists](DE-UO-Topic-gameplay-settings-Part-2#uoautolootlists)
 
 ---
 
-<a name="uo-backnewbieautolootfromground"></a>
-## UO.BackNewbieAutoLootFromGround
+<a name="uo-autolootfromground"></a>
+## UO.AutoLootFromGround
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootfromground) · [English](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootfromground) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootfromground) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootfromground) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootfromground) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootfromground) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootfromground) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootfromground) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootfromground) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootfromground)
+[Українська](UO-Topic-gameplay-settings-Part-2#uoautolootfromground) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautolootfromground)
 
-<a name="uo-backnewbieautolootfromground-signatures"></a>
+<a name="uo-autolootfromground-signatures"></a>
 ### C#-Signaturen
 
 ```csharp
-bool UO.BackNewbieAutoLootFromGround();
-void UO.BackNewbieAutoLootFromGround(bool value);
+bool UO.AutoLootFromGround();
+void UO.AutoLootFromGround(bool value);
 ```
 
-<a name="uo-backnewbieautolootfromground-purpose"></a>
+<a name="uo-autolootfromground-purpose"></a>
 ### Zweck
 
 Ohne Argument lesen; mit einem Argument ändern — Beute vom Boden aufnehmen.
 
-<a name="uo-backnewbieautolootfromground-parameters"></a>
+<a name="uo-autolootfromground-parameters"></a>
 ### Parameter
 
 | Parameter | Typ | Bedeutung |
@@ -668,14 +668,14 @@ Ohne Argument lesen; mit einem Argument ändern — Beute vom Boden aufnehmen.
 
 Keine Parameter. → getter.
 
-<a name="uo-backnewbieautolootfromground-returns"></a>
+<a name="uo-autolootfromground-returns"></a>
 ### Rückgabewert
 
 `bool` — Der aktuelle Wert; Lesen startet keine Aktion. Der Setter gibt nichts zurück.
 
 Standardwert: `false`.
 
-<a name="uo-backnewbieautolootfromground-ownership"></a>
+<a name="uo-autolootfromground-ownership"></a>
 ### Gültigkeitsbereich
 
 Die Einstellung gehört zur aktuellen Skriptausführung. Ein neuer Lauf kopiert einmal die unabhängigen Engine-/Chat-Standardwerte, nicht das grafische Profile. Ein Skript-Setter ändert weder die GUI noch bereits laufende Skripte. Benannte Objekte, Typen, Ausrüstungssets, Ignore-Listen und globale Werte behalten bewusst ihren dokumentierten gemeinsamen Gültigkeitsbereich.
@@ -684,65 +684,65 @@ Ein einzelner Chatbefehl ändert den dauerhaften Engine-Kontext. Spätere Befehl
 
 Siehe [Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings).
 
-<a name="uo-backnewbieautolootfromground-behavior"></a>
+<a name="uo-autolootfromground-behavior"></a>
 ### Tatsächliches Verhalten
 
 Ein eigener Sitzungscontroller prüft bereits geladene Gegenstände und aktivierte Regeln. Er benötigt zugängliche Behälter/Leichen oder erlaubte Bodenbeute und einen geeigneten Rucksack. Lesen lädt keinen verborgenen Inhalt; der Server bestätigt das Verschieben. Die Skriptautomatik endet bei Abschluss der Ausführung oder Stop. Halten Sie die Ausführung für die gewünschten Aktionen aktiv; ein Skript, das nur Regeln setzt und zurückkehrt, hinterlässt keinen Hintergrundcontroller.
 
 `BackNewbieAutomationManager.IsLootSourceAllowed`.
 
-<a name="uo-backnewbieautolootfromground-examples"></a>
+<a name="uo-autolootfromground-examples"></a>
 ### Eigenständige Beispiele
 
 Beispiel-Serials und Namen vor dem Ausführen ersetzen. Jeder Block ist eine vollständige eigene `.csx` ohne versteckte Hülle.
 
 ```csharp
-bool current = UO.BackNewbieAutoLootFromGround();
-UO.Print("BackNewbieAutoLootFromGround: " + current);
+bool current = UO.AutoLootFromGround();
+UO.Print("AutoLootFromGround: " + current);
 ```
 
 ```csharp
-UO.BackNewbieAutoLootFromGround(true);
-UO.BackNewbieAutoLootRange(2);
-UO.Print("Ground sources: " + UO.BackNewbieAutoLootFromGround());
+UO.AutoLootFromGround(true);
+UO.AutoLootRange(2);
+UO.Print("Ground sources: " + UO.AutoLootFromGround());
 ```
 
-<a name="uo-backnewbieautolootfromground-chat"></a>
+<a name="uo-autolootfromground-chat"></a>
 ### Im Chat
 
 Das aktuelle Chatpräfix verwenden, anfangs `,`. Argumente mit Leerzeichen trennen. Lesen gibt den Wert aus; Setzen erzeugt keine Ausgabe. Bool akzeptiert `true`/`false` oder `1`/`0`. Zeichenfolgen mit Leerzeichen und das gesamte JSON-Argument in Anführungszeichen setzen. C# und Chat verwenden dieselbe native Registrierung.
 
 ```text
-,BackNewbieAutoLootFromGround
-,BackNewbieAutoLootFromGround true
+,AutoLootFromGround
+,AutoLootFromGround true
 ```
 
-<a name="uo-backnewbieautolootfromground-related"></a>
+<a name="uo-autolootfromground-related"></a>
 ### Verwandte Befehle
 
-[Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings) · [UO.BackNewbieAutoLootEnabled](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) · [UO.BackNewbieAutoLootDelay](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) · [UO.BackNewbieAutoLootRules](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules)
+[Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings) · [UO.AutoLootEnabled](DE-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [UO.AutoLootDelay](DE-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [UO.AutoLootRules](DE-UO-Topic-gameplay-settings-Part-2#uoautolootrules)
 
 ---
 
-<a name="uo-backnewbieautolootlists"></a>
-## UO.BackNewbieAutoLootLists
+<a name="uo-autolootlists"></a>
+## UO.AutoLootLists
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootlists) · [English](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootlists) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootlists) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootlists) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootlists) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootlists) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootlists) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootlists) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootlists) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootlists)
+[Українська](UO-Topic-gameplay-settings-Part-2#uoautolootlists) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautolootlists) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautolootlists) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautolootlists) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautolootlists) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautolootlists) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautolootlists) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautolootlists) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautolootlists) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautolootlists)
 
-<a name="uo-backnewbieautolootlists-signatures"></a>
+<a name="uo-autolootlists-signatures"></a>
 ### C#-Signaturen
 
 ```csharp
-ClassicUO.CSharp.GameplayRuleList[] UO.BackNewbieAutoLootLists();
-void UO.BackNewbieAutoLootLists(ClassicUO.CSharp.GameplayRuleList[] value);
+ClassicUO.CSharp.GameplayRuleList[] UO.AutoLootLists();
+void UO.AutoLootLists(ClassicUO.CSharp.GameplayRuleList[] value);
 ```
 
-<a name="uo-backnewbieautolootlists-purpose"></a>
+<a name="uo-autolootlists-purpose"></a>
 ### Zweck
 
 Ohne Argument lesen; mit einem Argument ändern — Listen mit Beuteregeln.
 
-<a name="uo-backnewbieautolootlists-parameters"></a>
+<a name="uo-autolootlists-parameters"></a>
 ### Parameter
 
 | Parameter | Typ | Bedeutung |
@@ -751,14 +751,14 @@ Ohne Argument lesen; mit einem Argument ändern — Listen mit Beuteregeln.
 
 Keine Parameter. → getter.
 
-<a name="uo-backnewbieautolootlists-returns"></a>
+<a name="uo-autolootlists-returns"></a>
 ### Rückgabewert
 
 `GameplayRuleList[]` — C# verwendet ein typisiertes Array. Lesen liefert eine eigene Kopie, Setzen ersetzt das gesamte Array. Das Ändern eines zurückgegebenen Objekts allein ändert die Automatisierung nicht. Im Chat wird JSON mit Feldnamen in snake_case übergeben.
 
 Standardwert: `[{"Id":"default","Name":"Default","Enabled":true}]`.
 
-<a name="uo-backnewbieautolootlists-ownership"></a>
+<a name="uo-autolootlists-ownership"></a>
 ### Gültigkeitsbereich
 
 Die Einstellung gehört zur aktuellen Skriptausführung. Ein neuer Lauf kopiert einmal die unabhängigen Engine-/Chat-Standardwerte, nicht das grafische Profile. Ein Skript-Setter ändert weder die GUI noch bereits laufende Skripte. Benannte Objekte, Typen, Ausrüstungssets, Ignore-Listen und globale Werte behalten bewusst ihren dokumentierten gemeinsamen Gültigkeitsbereich.
@@ -767,7 +767,7 @@ Ein einzelner Chatbefehl ändert den dauerhaften Engine-Kontext. Spätere Befehl
 
 Siehe [Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings).
 
-<a name="uo-backnewbieautolootlists-behavior"></a>
+<a name="uo-autolootlists-behavior"></a>
 ### Tatsächliches Verhalten
 
 Ein eigener Sitzungscontroller prüft bereits geladene Gegenstände und aktivierte Regeln. Er benötigt zugängliche Behälter/Leichen oder erlaubte Bodenbeute und einen geeigneten Rucksack. Lesen lädt keinen verborgenen Inhalt; der Server bestätigt das Verschieben. Die Skriptautomatik endet bei Abschluss der Ausführung oder Stop. Halten Sie die Ausführung für die gewünschten Aktionen aktiv; ein Skript, das nur Regeln setzt und zurückkehrt, hinterlässt keinen Hintergrundcontroller.
@@ -776,7 +776,7 @@ Ein eigener Sitzungscontroller prüft bereits geladene Gegenstände und aktivier
 
 Regeln aller aktivierten Listen (`Enabled=true`) werden verarbeitet, unabhängig von der im GUI-Editor angezeigten Liste. Die Liste `default` bleibt erhalten; verwaiste Verweise werden als deaktivierte Listen wiederhergestellt.
 
-<a name="uo-backnewbieautolootlists-fields"></a>
+<a name="uo-autolootlists-fields"></a>
 ### Felder eines Elements
 
 | C# / JSON | Typ | Bedeutung |
@@ -786,61 +786,61 @@ Regeln aller aktivierten Listen (`Enabled=true`) werden verarbeitet, unabhängig
 | `Enabled` / `enabled` | `bool` | `true` aktiviert die genannte Richtlinie; `false` deaktiviert sie. |
 
 
-<a name="uo-backnewbieautolootlists-examples"></a>
+<a name="uo-autolootlists-examples"></a>
 ### Eigenständige Beispiele
 
 Beispiel-Serials und Namen vor dem Ausführen ersetzen. Jeder Block ist eine vollständige eigene `.csx` ohne versteckte Hülle.
 
 ```csharp
-foreach (var list in UO.BackNewbieAutoLootLists())
+foreach (var list in UO.AutoLootLists())
     UO.Print(list.Id + ": " + list.Name + " enabled=" + list.Enabled);
 ```
 
 ```csharp
-UO.BackNewbieAutoLootLists(new[]
+UO.AutoLootLists(new[]
 {
     new global::ClassicUO.CSharp.GameplayRuleList { Id = "default", Name = "Default", Enabled = true },
     new global::ClassicUO.CSharp.GameplayRuleList { Id = "supplies", Name = "Supplies", Enabled = false }
 });
-UO.Print("Lists: " + UO.BackNewbieAutoLootLists().Length);
+UO.Print("Lists: " + UO.AutoLootLists().Length);
 ```
 
-<a name="uo-backnewbieautolootlists-chat"></a>
+<a name="uo-autolootlists-chat"></a>
 ### Im Chat
 
 Das aktuelle Chatpräfix verwenden, anfangs `,`. Argumente mit Leerzeichen trennen. Lesen gibt den Wert aus; Setzen erzeugt keine Ausgabe. Bool akzeptiert `true`/`false` oder `1`/`0`. Zeichenfolgen mit Leerzeichen und das gesamte JSON-Argument in Anführungszeichen setzen. C# und Chat verwenden dieselbe native Registrierung.
 
 ```text
-,BackNewbieAutoLootLists
-,BackNewbieAutoLootLists '[{"id":"default","name":"Default","enabled":true}]'
+,AutoLootLists
+,AutoLootLists '[{"id":"default","name":"Default","enabled":true}]'
 ```
 
-<a name="uo-backnewbieautolootlists-related"></a>
+<a name="uo-autolootlists-related"></a>
 ### Verwandte Befehle
 
-[Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings) · [UO.BackNewbieAutoLootEnabled](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) · [UO.BackNewbieAutoLootDelay](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) · [UO.BackNewbieAutoLootRules](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules)
+[Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings) · [UO.AutoLootEnabled](DE-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [UO.AutoLootDelay](DE-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [UO.AutoLootRules](DE-UO-Topic-gameplay-settings-Part-2#uoautolootrules)
 
 ---
 
-<a name="uo-backnewbieautolootrange"></a>
-## UO.BackNewbieAutoLootRange
+<a name="uo-autolootrange"></a>
+## UO.AutoLootRange
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrange) · [English](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrange) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrange) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrange) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrange) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrange) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrange) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrange) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrange) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrange)
+[Українська](UO-Topic-gameplay-settings-Part-2#uoautolootrange) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautolootrange) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautolootrange) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautolootrange) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautolootrange) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautolootrange) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautolootrange) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautolootrange) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautolootrange) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautolootrange)
 
-<a name="uo-backnewbieautolootrange-signatures"></a>
+<a name="uo-autolootrange-signatures"></a>
 ### C#-Signaturen
 
 ```csharp
-int UO.BackNewbieAutoLootRange();
-void UO.BackNewbieAutoLootRange(int value);
+int UO.AutoLootRange();
+void UO.AutoLootRange(int value);
 ```
 
-<a name="uo-backnewbieautolootrange-purpose"></a>
+<a name="uo-autolootrange-purpose"></a>
 ### Zweck
 
 Ohne Argument lesen; mit einem Argument ändern — Suchradius für Beute.
 
-<a name="uo-backnewbieautolootrange-parameters"></a>
+<a name="uo-autolootrange-parameters"></a>
 ### Parameter
 
 | Parameter | Typ | Bedeutung |
@@ -849,14 +849,14 @@ Ohne Argument lesen; mit einem Argument ändern — Suchradius für Beute.
 
 Keine Parameter. → getter.
 
-<a name="uo-backnewbieautolootrange-returns"></a>
+<a name="uo-autolootrange-returns"></a>
 ### Rückgabewert
 
 `int` — Der aktuelle Wert; Lesen startet keine Aktion. Der Setter gibt nichts zurück.
 
 Standardwert: `2`.
 
-<a name="uo-backnewbieautolootrange-ownership"></a>
+<a name="uo-autolootrange-ownership"></a>
 ### Gültigkeitsbereich
 
 Die Einstellung gehört zur aktuellen Skriptausführung. Ein neuer Lauf kopiert einmal die unabhängigen Engine-/Chat-Standardwerte, nicht das grafische Profile. Ein Skript-Setter ändert weder die GUI noch bereits laufende Skripte. Benannte Objekte, Typen, Ausrüstungssets, Ignore-Listen und globale Werte behalten bewusst ihren dokumentierten gemeinsamen Gültigkeitsbereich.
@@ -865,64 +865,64 @@ Ein einzelner Chatbefehl ändert den dauerhaften Engine-Kontext. Spätere Befehl
 
 Siehe [Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings).
 
-<a name="uo-backnewbieautolootrange-behavior"></a>
+<a name="uo-autolootrange-behavior"></a>
 ### Tatsächliches Verhalten
 
 Ein eigener Sitzungscontroller prüft bereits geladene Gegenstände und aktivierte Regeln. Er benötigt zugängliche Behälter/Leichen oder erlaubte Bodenbeute und einen geeigneten Rucksack. Lesen lädt keinen verborgenen Inhalt; der Server bestätigt das Verschieben. Die Skriptautomatik endet bei Abschluss der Ausführung oder Stop. Halten Sie die Ausführung für die gewünschten Aktionen aktiv; ein Skript, das nur Regeln setzt und zurückkehrt, hinterlässt keinen Hintergrundcontroller.
 
 `BackNewbieAutomationManager.IsLootSourceAllowed`.
 
-<a name="uo-backnewbieautolootrange-examples"></a>
+<a name="uo-autolootrange-examples"></a>
 ### Eigenständige Beispiele
 
 Beispiel-Serials und Namen vor dem Ausführen ersetzen. Jeder Block ist eine vollständige eigene `.csx` ohne versteckte Hülle.
 
 ```csharp
-int current = UO.BackNewbieAutoLootRange();
-UO.Print("BackNewbieAutoLootRange: " + current);
+int current = UO.AutoLootRange();
+UO.Print("AutoLootRange: " + current);
 ```
 
 ```csharp
-UO.BackNewbieAutoLootRange(3);
-UO.Print("Applied: " + UO.BackNewbieAutoLootRange());
+UO.AutoLootRange(3);
+UO.Print("Applied: " + UO.AutoLootRange());
 ```
 
-<a name="uo-backnewbieautolootrange-chat"></a>
+<a name="uo-autolootrange-chat"></a>
 ### Im Chat
 
 Das aktuelle Chatpräfix verwenden, anfangs `,`. Argumente mit Leerzeichen trennen. Lesen gibt den Wert aus; Setzen erzeugt keine Ausgabe. Bool akzeptiert `true`/`false` oder `1`/`0`. Zeichenfolgen mit Leerzeichen und das gesamte JSON-Argument in Anführungszeichen setzen. C# und Chat verwenden dieselbe native Registrierung.
 
 ```text
-,BackNewbieAutoLootRange
-,BackNewbieAutoLootRange 3
+,AutoLootRange
+,AutoLootRange 3
 ```
 
-<a name="uo-backnewbieautolootrange-related"></a>
+<a name="uo-autolootrange-related"></a>
 ### Verwandte Befehle
 
-[Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings) · [UO.BackNewbieAutoLootEnabled](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) · [UO.BackNewbieAutoLootDelay](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) · [UO.BackNewbieAutoLootRules](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules)
+[Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings) · [UO.AutoLootEnabled](DE-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [UO.AutoLootDelay](DE-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [UO.AutoLootRules](DE-UO-Topic-gameplay-settings-Part-2#uoautolootrules)
 
 ---
 
-<a name="uo-backnewbieautolootrules"></a>
-## UO.BackNewbieAutoLootRules
+<a name="uo-autolootrules"></a>
+## UO.AutoLootRules
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules) · [English](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules)
+[Українська](UO-Topic-gameplay-settings-Part-2#uoautolootrules) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautolootrules) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautolootrules) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautolootrules) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautolootrules) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautolootrules) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautolootrules) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautolootrules) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautolootrules) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautolootrules)
 
-<a name="uo-backnewbieautolootrules-signatures"></a>
+<a name="uo-autolootrules-signatures"></a>
 ### C#-Signaturen
 
 ```csharp
-ClassicUO.CSharp.GameplayItemRule[] UO.BackNewbieAutoLootRules();
-void UO.BackNewbieAutoLootRules(ClassicUO.CSharp.GameplayItemRule[] value);
+ClassicUO.CSharp.GameplayItemRule[] UO.AutoLootRules();
+void UO.AutoLootRules(ClassicUO.CSharp.GameplayItemRule[] value);
 ```
 
-<a name="uo-backnewbieautolootrules-purpose"></a>
+<a name="uo-autolootrules-purpose"></a>
 ### Zweck
 
 Ohne Argument lesen; mit einem Argument ändern — Beuteregeln.
 
-<a name="uo-backnewbieautolootrules-parameters"></a>
+<a name="uo-autolootrules-parameters"></a>
 ### Parameter
 
 | Parameter | Typ | Bedeutung |
@@ -931,14 +931,14 @@ Ohne Argument lesen; mit einem Argument ändern — Beuteregeln.
 
 Keine Parameter. → getter.
 
-<a name="uo-backnewbieautolootrules-returns"></a>
+<a name="uo-autolootrules-returns"></a>
 ### Rückgabewert
 
 `GameplayItemRule[]` — C# verwendet ein typisiertes Array. Lesen liefert eine eigene Kopie, Setzen ersetzt das gesamte Array. Das Ändern eines zurückgegebenen Objekts allein ändert die Automatisierung nicht. Im Chat wird JSON mit Feldnamen in snake_case übergeben.
 
 Standardwert: `[]`.
 
-<a name="uo-backnewbieautolootrules-ownership"></a>
+<a name="uo-autolootrules-ownership"></a>
 ### Gültigkeitsbereich
 
 Die Einstellung gehört zur aktuellen Skriptausführung. Ein neuer Lauf kopiert einmal die unabhängigen Engine-/Chat-Standardwerte, nicht das grafische Profile. Ein Skript-Setter ändert weder die GUI noch bereits laufende Skripte. Benannte Objekte, Typen, Ausrüstungssets, Ignore-Listen und globale Werte behalten bewusst ihren dokumentierten gemeinsamen Gültigkeitsbereich.
@@ -947,7 +947,7 @@ Ein einzelner Chatbefehl ändert den dauerhaften Engine-Kontext. Spätere Befehl
 
 Siehe [Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings).
 
-<a name="uo-backnewbieautolootrules-behavior"></a>
+<a name="uo-autolootrules-behavior"></a>
 ### Tatsächliches Verhalten
 
 Ein eigener Sitzungscontroller prüft bereits geladene Gegenstände und aktivierte Regeln. Er benötigt zugängliche Behälter/Leichen oder erlaubte Bodenbeute und einen geeigneten Rucksack. Lesen lädt keinen verborgenen Inhalt; der Server bestätigt das Verschieben. Die Skriptautomatik endet bei Abschluss der Ausführung oder Stop. Halten Sie die Ausführung für die gewünschten Aktionen aktiv; ein Skript, das nur Regeln setzt und zurückkehrt, hinterlässt keinen Hintergrundcontroller.
@@ -956,7 +956,7 @@ Ein eigener Sitzungscontroller prüft bereits geladene Gegenstände und aktivier
 
 Regeln aller aktivierten Listen (`Enabled=true`) werden verarbeitet, unabhängig von der im GUI-Editor angezeigten Liste. Die Liste `default` bleibt erhalten; verwaiste Verweise werden als deaktivierte Listen wiederhergestellt.
 
-<a name="uo-backnewbieautolootrules-fields"></a>
+<a name="uo-autolootrules-fields"></a>
 ### Felder eines Elements
 
 | C# / JSON | Typ | Bedeutung |
@@ -972,61 +972,61 @@ Regeln aller aktivierten Listen (`Enabled=true`) werden verarbeitet, unabhängig
 | `Enabled` / `enabled` | `bool` | Die Regel gilt nur bei true und wenn ihre Liste ebenfalls Enabled=true hat. |
 
 
-<a name="uo-backnewbieautolootrules-examples"></a>
+<a name="uo-autolootrules-examples"></a>
 ### Eigenständige Beispiele
 
 Beispiel-Serials und Namen vor dem Ausführen ersetzen. Jeder Block ist eine vollständige eigene `.csx` ohne versteckte Hülle.
 
 ```csharp
-global::ClassicUO.CSharp.GameplayItemRule[] rules = UO.BackNewbieAutoLootRules();
+global::ClassicUO.CSharp.GameplayItemRule[] rules = UO.AutoLootRules();
 foreach (var rule in rules)
     UO.Print(rule.Name + " type=0x" + rule.Graphic.ToString("X4") + " enabled=" + rule.Enabled);
 ```
 
 ```csharp
-UO.BackNewbieAutoLootRules(new[]
+UO.AutoLootRules(new[]
 {
     new global::ClassicUO.CSharp.GameplayItemRule { Name = "Gold", Graphic = 0x0EED, AnyHue = true, Amount = 0 }
 });
-UO.Print("Rules: " + UO.BackNewbieAutoLootRules().Length);
+UO.Print("Rules: " + UO.AutoLootRules().Length);
 ```
 
-<a name="uo-backnewbieautolootrules-chat"></a>
+<a name="uo-autolootrules-chat"></a>
 ### Im Chat
 
 Das aktuelle Chatpräfix verwenden, anfangs `,`. Argumente mit Leerzeichen trennen. Lesen gibt den Wert aus; Setzen erzeugt keine Ausgabe. Bool akzeptiert `true`/`false` oder `1`/`0`. Zeichenfolgen mit Leerzeichen und das gesamte JSON-Argument in Anführungszeichen setzen. C# und Chat verwenden dieselbe native Registrierung.
 
 ```text
-,BackNewbieAutoLootRules
-,BackNewbieAutoLootRules '[{"list_id":"default","name":"Gold","graphic":3821,"hue":0,"any_hue":true,"amount":0,"max_price":0,"match_name":"","enabled":true}]'
+,AutoLootRules
+,AutoLootRules '[{"list_id":"default","name":"Gold","graphic":3821,"hue":0,"any_hue":true,"amount":0,"max_price":0,"match_name":"","enabled":true}]'
 ```
 
-<a name="uo-backnewbieautolootrules-related"></a>
+<a name="uo-autolootrules-related"></a>
 ### Verwandte Befehle
 
-[Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings) · [UO.BackNewbieAutoLootEnabled](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) · [UO.BackNewbieAutoLootDelay](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) · [UO.BackNewbieAutoLootLists](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootlists)
+[Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings) · [UO.AutoLootEnabled](DE-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [UO.AutoLootDelay](DE-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [UO.AutoLootLists](DE-UO-Topic-gameplay-settings-Part-2#uoautolootlists)
 
 ---
 
-<a name="uo-backnewbieautoselldelay"></a>
-## UO.BackNewbieAutoSellDelay
+<a name="uo-autoselldelay"></a>
+## UO.AutoSellDelay
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselldelay) · [English](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselldelay) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselldelay) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselldelay) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselldelay) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselldelay) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselldelay) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselldelay) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselldelay) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselldelay)
+[Українська](UO-Topic-gameplay-settings-Part-2#uoautoselldelay) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautoselldelay)
 
-<a name="uo-backnewbieautoselldelay-signatures"></a>
+<a name="uo-autoselldelay-signatures"></a>
 ### C#-Signaturen
 
 ```csharp
-int UO.BackNewbieAutoSellDelay();
-void UO.BackNewbieAutoSellDelay(int value);
+int UO.AutoSellDelay();
+void UO.AutoSellDelay(int value);
 ```
 
-<a name="uo-backnewbieautoselldelay-purpose"></a>
+<a name="uo-autoselldelay-purpose"></a>
 ### Zweck
 
 Ohne Argument lesen; mit einem Argument ändern — Verzögerung automatischer Verkäufe.
 
-<a name="uo-backnewbieautoselldelay-parameters"></a>
+<a name="uo-autoselldelay-parameters"></a>
 ### Parameter
 
 | Parameter | Typ | Bedeutung |
@@ -1035,14 +1035,14 @@ Ohne Argument lesen; mit einem Argument ändern — Verzögerung automatischer V
 
 Keine Parameter. → getter.
 
-<a name="uo-backnewbieautoselldelay-returns"></a>
+<a name="uo-autoselldelay-returns"></a>
 ### Rückgabewert
 
 `int` — Der aktuelle Wert; Lesen startet keine Aktion. Der Setter gibt nichts zurück.
 
 Standardwert: `3`.
 
-<a name="uo-backnewbieautoselldelay-ownership"></a>
+<a name="uo-autoselldelay-ownership"></a>
 ### Gültigkeitsbereich
 
 Die Einstellung gehört zur aktuellen Skriptausführung. Ein neuer Lauf kopiert einmal die unabhängigen Engine-/Chat-Standardwerte, nicht das grafische Profile. Ein Skript-Setter ändert weder die GUI noch bereits laufende Skripte. Benannte Objekte, Typen, Ausrüstungssets, Ignore-Listen und globale Werte behalten bewusst ihren dokumentierten gemeinsamen Gültigkeitsbereich.
@@ -1051,64 +1051,64 @@ Ein einzelner Chatbefehl ändert den dauerhaften Engine-Kontext. Spätere Befehl
 
 Siehe [Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings).
 
-<a name="uo-backnewbieautoselldelay-behavior"></a>
+<a name="uo-autoselldelay-behavior"></a>
 ### Tatsächliches Verhalten
 
 Der Controller verarbeitet ein tatsächlich vom Server empfangenes Händlerangebot, begrenzt Menge/Preis und sendet Kauf-/Verkaufsanfragen. Lesen öffnet keinen Handel. Die Verzögerung wird nach der Anfrage geplant, ist kein Wait und verschiebt keinen bestehenden Termin. Die Skriptautomatik endet bei Abschluss der Ausführung oder Stop. Halten Sie die Ausführung für die gewünschten Aktionen aktiv; ein Skript, das nur Regeln setzt und zurückkehrt, hinterlässt keinen Hintergrundcontroller.
 
 `BackNewbieAutomationManager → per-owner next-operation deadline`.
 
-<a name="uo-backnewbieautoselldelay-examples"></a>
+<a name="uo-autoselldelay-examples"></a>
 ### Eigenständige Beispiele
 
 Beispiel-Serials und Namen vor dem Ausführen ersetzen. Jeder Block ist eine vollständige eigene `.csx` ohne versteckte Hülle.
 
 ```csharp
-int current = UO.BackNewbieAutoSellDelay();
-UO.Print("BackNewbieAutoSellDelay: " + current);
+int current = UO.AutoSellDelay();
+UO.Print("AutoSellDelay: " + current);
 ```
 
 ```csharp
-UO.BackNewbieAutoSellDelay(0);
+UO.AutoSellDelay(0);
 UO.Print("No additional sell delay: " + UO.GetAutoSellDelay());
 ```
 
-<a name="uo-backnewbieautoselldelay-chat"></a>
+<a name="uo-autoselldelay-chat"></a>
 ### Im Chat
 
 Das aktuelle Chatpräfix verwenden, anfangs `,`. Argumente mit Leerzeichen trennen. Lesen gibt den Wert aus; Setzen erzeugt keine Ausgabe. Bool akzeptiert `true`/`false` oder `1`/`0`. Zeichenfolgen mit Leerzeichen und das gesamte JSON-Argument in Anführungszeichen setzen. C# und Chat verwenden dieselbe native Registrierung.
 
 ```text
-,BackNewbieAutoSellDelay
-,BackNewbieAutoSellDelay 250
+,AutoSellDelay
+,AutoSellDelay 250
 ```
 
-<a name="uo-backnewbieautoselldelay-related"></a>
+<a name="uo-autoselldelay-related"></a>
 ### Verwandte Befehle
 
-[Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings) · [UO.BackNewbieAutoBuyEnabled](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) · [UO.BackNewbieAutoBuyDelay](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) · [UO.BackNewbieAutoBuyRules](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules)
+[Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](DE-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [UO.AutoBuyDelay](DE-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [UO.AutoBuyRules](DE-UO-Topic-gameplay-settings-Part-2#uoautobuyrules)
 
 ---
 
-<a name="uo-backnewbieautosellenabled"></a>
-## UO.BackNewbieAutoSellEnabled
+<a name="uo-autosellenabled"></a>
+## UO.AutoSellEnabled
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellenabled) · [English](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellenabled) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellenabled) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellenabled) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellenabled) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellenabled) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellenabled) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellenabled) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellenabled) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellenabled)
+[Українська](UO-Topic-gameplay-settings-Part-2#uoautosellenabled) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautosellenabled)
 
-<a name="uo-backnewbieautosellenabled-signatures"></a>
+<a name="uo-autosellenabled-signatures"></a>
 ### C#-Signaturen
 
 ```csharp
-bool UO.BackNewbieAutoSellEnabled();
-void UO.BackNewbieAutoSellEnabled(bool value);
+bool UO.AutoSellEnabled();
+void UO.AutoSellEnabled(bool value);
 ```
 
-<a name="uo-backnewbieautosellenabled-purpose"></a>
+<a name="uo-autosellenabled-purpose"></a>
 ### Zweck
 
 Ohne Argument lesen; mit einem Argument ändern — automatisches Verkaufen.
 
-<a name="uo-backnewbieautosellenabled-parameters"></a>
+<a name="uo-autosellenabled-parameters"></a>
 ### Parameter
 
 | Parameter | Typ | Bedeutung |
@@ -1117,14 +1117,14 @@ Ohne Argument lesen; mit einem Argument ändern — automatisches Verkaufen.
 
 Keine Parameter. → getter.
 
-<a name="uo-backnewbieautosellenabled-returns"></a>
+<a name="uo-autosellenabled-returns"></a>
 ### Rückgabewert
 
 `bool` — Der aktuelle Wert; Lesen startet keine Aktion. Der Setter gibt nichts zurück.
 
 Standardwert: `false`.
 
-<a name="uo-backnewbieautosellenabled-ownership"></a>
+<a name="uo-autosellenabled-ownership"></a>
 ### Gültigkeitsbereich
 
 Die Einstellung gehört zur aktuellen Skriptausführung. Ein neuer Lauf kopiert einmal die unabhängigen Engine-/Chat-Standardwerte, nicht das grafische Profile. Ein Skript-Setter ändert weder die GUI noch bereits laufende Skripte. Benannte Objekte, Typen, Ausrüstungssets, Ignore-Listen und globale Werte behalten bewusst ihren dokumentierten gemeinsamen Gültigkeitsbereich.
@@ -1133,66 +1133,66 @@ Ein einzelner Chatbefehl ändert den dauerhaften Engine-Kontext. Spätere Befehl
 
 Siehe [Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings).
 
-<a name="uo-backnewbieautosellenabled-behavior"></a>
+<a name="uo-autosellenabled-behavior"></a>
 ### Tatsächliches Verhalten
 
 Der Controller verarbeitet ein tatsächlich vom Server empfangenes Händlerangebot, begrenzt Menge/Preis und sendet Kauf-/Verkaufsanfragen. Lesen öffnet keinen Handel. Die Verzögerung wird nach der Anfrage geplant, ist kein Wait und verschiebt keinen bestehenden Termin. Die Skriptautomatik endet bei Abschluss der Ausführung oder Stop. Halten Sie die Ausführung für die gewünschten Aktionen aktiv; ein Skript, das nur Regeln setzt und zurückkehrt, hinterlässt keinen Hintergrundcontroller.
 
 `YokoGameplayContexts → BackNewbieAutomationManager.TryAutoSell`.
 
-<a name="uo-backnewbieautosellenabled-examples"></a>
+<a name="uo-autosellenabled-examples"></a>
 ### Eigenständige Beispiele
 
 Beispiel-Serials und Namen vor dem Ausführen ersetzen. Jeder Block ist eine vollständige eigene `.csx` ohne versteckte Hülle.
 
 ```csharp
-bool current = UO.BackNewbieAutoSellEnabled();
-UO.Print("BackNewbieAutoSellEnabled: " + current);
+bool current = UO.AutoSellEnabled();
+UO.Print("AutoSellEnabled: " + current);
 ```
 
 ```csharp
-UO.BackNewbieAutoSellRules(new[] { new global::ClassicUO.CSharp.GameplayItemRule { Name = "Bandages", Graphic = 0x0E21, AnyHue = true, Amount = 10 } });
-UO.BackNewbieAutoSellEnabled(true);
+UO.AutoSellRules(new[] { new global::ClassicUO.CSharp.GameplayItemRule { Name = "Bandages", Graphic = 0x0E21, AnyHue = true, Amount = 10 } });
+UO.AutoSellEnabled(true);
 UO.Print("Sell automation is active for this run.");
 UO.Wait(5000);
 ```
 
-<a name="uo-backnewbieautosellenabled-chat"></a>
+<a name="uo-autosellenabled-chat"></a>
 ### Im Chat
 
 Das aktuelle Chatpräfix verwenden, anfangs `,`. Argumente mit Leerzeichen trennen. Lesen gibt den Wert aus; Setzen erzeugt keine Ausgabe. Bool akzeptiert `true`/`false` oder `1`/`0`. Zeichenfolgen mit Leerzeichen und das gesamte JSON-Argument in Anführungszeichen setzen. C# und Chat verwenden dieselbe native Registrierung.
 
 ```text
-,BackNewbieAutoSellEnabled
-,BackNewbieAutoSellEnabled true
+,AutoSellEnabled
+,AutoSellEnabled true
 ```
 
-<a name="uo-backnewbieautosellenabled-related"></a>
+<a name="uo-autosellenabled-related"></a>
 ### Verwandte Befehle
 
-[Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings) · [UO.BackNewbieAutoBuyEnabled](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) · [UO.BackNewbieAutoBuyDelay](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) · [UO.BackNewbieAutoBuyRules](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules)
+[Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](DE-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [UO.AutoBuyDelay](DE-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [UO.AutoBuyRules](DE-UO-Topic-gameplay-settings-Part-2#uoautobuyrules)
 
 ---
 
-<a name="uo-backnewbieautoselllists"></a>
-## UO.BackNewbieAutoSellLists
+<a name="uo-autoselllists"></a>
+## UO.AutoSellLists
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselllists) · [English](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselllists) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselllists) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselllists) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselllists) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselllists) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselllists) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselllists) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselllists) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselllists)
+[Українська](UO-Topic-gameplay-settings-Part-2#uoautoselllists) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautoselllists) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautoselllists) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautoselllists) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautoselllists) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautoselllists) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautoselllists) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautoselllists) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautoselllists) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautoselllists)
 
-<a name="uo-backnewbieautoselllists-signatures"></a>
+<a name="uo-autoselllists-signatures"></a>
 ### C#-Signaturen
 
 ```csharp
-ClassicUO.CSharp.GameplayRuleList[] UO.BackNewbieAutoSellLists();
-void UO.BackNewbieAutoSellLists(ClassicUO.CSharp.GameplayRuleList[] value);
+ClassicUO.CSharp.GameplayRuleList[] UO.AutoSellLists();
+void UO.AutoSellLists(ClassicUO.CSharp.GameplayRuleList[] value);
 ```
 
-<a name="uo-backnewbieautoselllists-purpose"></a>
+<a name="uo-autoselllists-purpose"></a>
 ### Zweck
 
 Ohne Argument lesen; mit einem Argument ändern — Listen mit Verkaufsregeln.
 
-<a name="uo-backnewbieautoselllists-parameters"></a>
+<a name="uo-autoselllists-parameters"></a>
 ### Parameter
 
 | Parameter | Typ | Bedeutung |
@@ -1201,14 +1201,14 @@ Ohne Argument lesen; mit einem Argument ändern — Listen mit Verkaufsregeln.
 
 Keine Parameter. → getter.
 
-<a name="uo-backnewbieautoselllists-returns"></a>
+<a name="uo-autoselllists-returns"></a>
 ### Rückgabewert
 
 `GameplayRuleList[]` — C# verwendet ein typisiertes Array. Lesen liefert eine eigene Kopie, Setzen ersetzt das gesamte Array. Das Ändern eines zurückgegebenen Objekts allein ändert die Automatisierung nicht. Im Chat wird JSON mit Feldnamen in snake_case übergeben.
 
 Standardwert: `[{"Id":"default","Name":"Default","Enabled":true}]`.
 
-<a name="uo-backnewbieautoselllists-ownership"></a>
+<a name="uo-autoselllists-ownership"></a>
 ### Gültigkeitsbereich
 
 Die Einstellung gehört zur aktuellen Skriptausführung. Ein neuer Lauf kopiert einmal die unabhängigen Engine-/Chat-Standardwerte, nicht das grafische Profile. Ein Skript-Setter ändert weder die GUI noch bereits laufende Skripte. Benannte Objekte, Typen, Ausrüstungssets, Ignore-Listen und globale Werte behalten bewusst ihren dokumentierten gemeinsamen Gültigkeitsbereich.
@@ -1217,7 +1217,7 @@ Ein einzelner Chatbefehl ändert den dauerhaften Engine-Kontext. Spätere Befehl
 
 Siehe [Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings).
 
-<a name="uo-backnewbieautoselllists-behavior"></a>
+<a name="uo-autoselllists-behavior"></a>
 ### Tatsächliches Verhalten
 
 Der Controller verarbeitet ein tatsächlich vom Server empfangenes Händlerangebot, begrenzt Menge/Preis und sendet Kauf-/Verkaufsanfragen. Lesen öffnet keinen Handel. Die Verzögerung wird nach der Anfrage geplant, ist kein Wait und verschiebt keinen bestehenden Termin. Die Skriptautomatik endet bei Abschluss der Ausführung oder Stop. Halten Sie die Ausführung für die gewünschten Aktionen aktiv; ein Skript, das nur Regeln setzt und zurückkehrt, hinterlässt keinen Hintergrundcontroller.
@@ -1226,7 +1226,7 @@ Der Controller verarbeitet ein tatsächlich vom Server empfangenes Händlerangeb
 
 Regeln aller aktivierten Listen (`Enabled=true`) werden verarbeitet, unabhängig von der im GUI-Editor angezeigten Liste. Die Liste `default` bleibt erhalten; verwaiste Verweise werden als deaktivierte Listen wiederhergestellt.
 
-<a name="uo-backnewbieautoselllists-fields"></a>
+<a name="uo-autoselllists-fields"></a>
 ### Felder eines Elements
 
 | C# / JSON | Typ | Bedeutung |
@@ -1236,61 +1236,61 @@ Regeln aller aktivierten Listen (`Enabled=true`) werden verarbeitet, unabhängig
 | `Enabled` / `enabled` | `bool` | `true` aktiviert die genannte Richtlinie; `false` deaktiviert sie. |
 
 
-<a name="uo-backnewbieautoselllists-examples"></a>
+<a name="uo-autoselllists-examples"></a>
 ### Eigenständige Beispiele
 
 Beispiel-Serials und Namen vor dem Ausführen ersetzen. Jeder Block ist eine vollständige eigene `.csx` ohne versteckte Hülle.
 
 ```csharp
-foreach (var list in UO.BackNewbieAutoSellLists())
+foreach (var list in UO.AutoSellLists())
     UO.Print(list.Id + ": " + list.Name + " enabled=" + list.Enabled);
 ```
 
 ```csharp
-UO.BackNewbieAutoSellLists(new[]
+UO.AutoSellLists(new[]
 {
     new global::ClassicUO.CSharp.GameplayRuleList { Id = "default", Name = "Default", Enabled = true },
     new global::ClassicUO.CSharp.GameplayRuleList { Id = "supplies", Name = "Supplies", Enabled = false }
 });
-UO.Print("Lists: " + UO.BackNewbieAutoSellLists().Length);
+UO.Print("Lists: " + UO.AutoSellLists().Length);
 ```
 
-<a name="uo-backnewbieautoselllists-chat"></a>
+<a name="uo-autoselllists-chat"></a>
 ### Im Chat
 
 Das aktuelle Chatpräfix verwenden, anfangs `,`. Argumente mit Leerzeichen trennen. Lesen gibt den Wert aus; Setzen erzeugt keine Ausgabe. Bool akzeptiert `true`/`false` oder `1`/`0`. Zeichenfolgen mit Leerzeichen und das gesamte JSON-Argument in Anführungszeichen setzen. C# und Chat verwenden dieselbe native Registrierung.
 
 ```text
-,BackNewbieAutoSellLists
-,BackNewbieAutoSellLists '[{"id":"default","name":"Default","enabled":true}]'
+,AutoSellLists
+,AutoSellLists '[{"id":"default","name":"Default","enabled":true}]'
 ```
 
-<a name="uo-backnewbieautoselllists-related"></a>
+<a name="uo-autoselllists-related"></a>
 ### Verwandte Befehle
 
-[Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings) · [UO.BackNewbieAutoBuyEnabled](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) · [UO.BackNewbieAutoBuyDelay](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) · [UO.BackNewbieAutoBuyRules](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules)
+[Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](DE-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [UO.AutoBuyDelay](DE-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [UO.AutoBuyRules](DE-UO-Topic-gameplay-settings-Part-2#uoautobuyrules)
 
 ---
 
-<a name="uo-backnewbieautosellrules"></a>
-## UO.BackNewbieAutoSellRules
+<a name="uo-autosellrules"></a>
+## UO.AutoSellRules
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellrules) · [English](EN-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellrules) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellrules) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellrules) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellrules) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellrules) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellrules) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellrules) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellrules) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellrules)
+[Українська](UO-Topic-gameplay-settings-Part-2#uoautosellrules) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautosellrules) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautosellrules) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautosellrules) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautosellrules) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautosellrules) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautosellrules) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautosellrules) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautosellrules) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautosellrules)
 
-<a name="uo-backnewbieautosellrules-signatures"></a>
+<a name="uo-autosellrules-signatures"></a>
 ### C#-Signaturen
 
 ```csharp
-ClassicUO.CSharp.GameplayItemRule[] UO.BackNewbieAutoSellRules();
-void UO.BackNewbieAutoSellRules(ClassicUO.CSharp.GameplayItemRule[] value);
+ClassicUO.CSharp.GameplayItemRule[] UO.AutoSellRules();
+void UO.AutoSellRules(ClassicUO.CSharp.GameplayItemRule[] value);
 ```
 
-<a name="uo-backnewbieautosellrules-purpose"></a>
+<a name="uo-autosellrules-purpose"></a>
 ### Zweck
 
 Ohne Argument lesen; mit einem Argument ändern — Verkaufsregeln.
 
-<a name="uo-backnewbieautosellrules-parameters"></a>
+<a name="uo-autosellrules-parameters"></a>
 ### Parameter
 
 | Parameter | Typ | Bedeutung |
@@ -1299,14 +1299,14 @@ Ohne Argument lesen; mit einem Argument ändern — Verkaufsregeln.
 
 Keine Parameter. → getter.
 
-<a name="uo-backnewbieautosellrules-returns"></a>
+<a name="uo-autosellrules-returns"></a>
 ### Rückgabewert
 
 `GameplayItemRule[]` — C# verwendet ein typisiertes Array. Lesen liefert eine eigene Kopie, Setzen ersetzt das gesamte Array. Das Ändern eines zurückgegebenen Objekts allein ändert die Automatisierung nicht. Im Chat wird JSON mit Feldnamen in snake_case übergeben.
 
 Standardwert: `[]`.
 
-<a name="uo-backnewbieautosellrules-ownership"></a>
+<a name="uo-autosellrules-ownership"></a>
 ### Gültigkeitsbereich
 
 Die Einstellung gehört zur aktuellen Skriptausführung. Ein neuer Lauf kopiert einmal die unabhängigen Engine-/Chat-Standardwerte, nicht das grafische Profile. Ein Skript-Setter ändert weder die GUI noch bereits laufende Skripte. Benannte Objekte, Typen, Ausrüstungssets, Ignore-Listen und globale Werte behalten bewusst ihren dokumentierten gemeinsamen Gültigkeitsbereich.
@@ -1315,7 +1315,7 @@ Ein einzelner Chatbefehl ändert den dauerhaften Engine-Kontext. Spätere Befehl
 
 Siehe [Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings).
 
-<a name="uo-backnewbieautosellrules-behavior"></a>
+<a name="uo-autosellrules-behavior"></a>
 ### Tatsächliches Verhalten
 
 Der Controller verarbeitet ein tatsächlich vom Server empfangenes Händlerangebot, begrenzt Menge/Preis und sendet Kauf-/Verkaufsanfragen. Lesen öffnet keinen Handel. Die Verzögerung wird nach der Anfrage geplant, ist kein Wait und verschiebt keinen bestehenden Termin. Die Skriptautomatik endet bei Abschluss der Ausführung oder Stop. Halten Sie die Ausführung für die gewünschten Aktionen aktiv; ein Skript, das nur Regeln setzt und zurückkehrt, hinterlässt keinen Hintergrundcontroller.
@@ -1324,7 +1324,7 @@ Der Controller verarbeitet ein tatsächlich vom Server empfangenes Händlerangeb
 
 Regeln aller aktivierten Listen (`Enabled=true`) werden verarbeitet, unabhängig von der im GUI-Editor angezeigten Liste. Die Liste `default` bleibt erhalten; verwaiste Verweise werden als deaktivierte Listen wiederhergestellt.
 
-<a name="uo-backnewbieautosellrules-fields"></a>
+<a name="uo-autosellrules-fields"></a>
 ### Felder eines Elements
 
 | C# / JSON | Typ | Bedeutung |
@@ -1340,36 +1340,36 @@ Regeln aller aktivierten Listen (`Enabled=true`) werden verarbeitet, unabhängig
 | `Enabled` / `enabled` | `bool` | Die Regel gilt nur bei true und wenn ihre Liste ebenfalls Enabled=true hat. |
 
 
-<a name="uo-backnewbieautosellrules-examples"></a>
+<a name="uo-autosellrules-examples"></a>
 ### Eigenständige Beispiele
 
 Beispiel-Serials und Namen vor dem Ausführen ersetzen. Jeder Block ist eine vollständige eigene `.csx` ohne versteckte Hülle.
 
 ```csharp
-global::ClassicUO.CSharp.GameplayItemRule[] rules = UO.BackNewbieAutoSellRules();
+global::ClassicUO.CSharp.GameplayItemRule[] rules = UO.AutoSellRules();
 foreach (var rule in rules)
     UO.Print(rule.Name + " type=0x" + rule.Graphic.ToString("X4") + " enabled=" + rule.Enabled);
 ```
 
 ```csharp
-UO.BackNewbieAutoSellRules(new[]
+UO.AutoSellRules(new[]
 {
     new global::ClassicUO.CSharp.GameplayItemRule { Name = "Bandages", Graphic = 0x0E21, AnyHue = true, Amount = 10 }
 });
-UO.Print("Rules: " + UO.BackNewbieAutoSellRules().Length);
+UO.Print("Rules: " + UO.AutoSellRules().Length);
 ```
 
-<a name="uo-backnewbieautosellrules-chat"></a>
+<a name="uo-autosellrules-chat"></a>
 ### Im Chat
 
 Das aktuelle Chatpräfix verwenden, anfangs `,`. Argumente mit Leerzeichen trennen. Lesen gibt den Wert aus; Setzen erzeugt keine Ausgabe. Bool akzeptiert `true`/`false` oder `1`/`0`. Zeichenfolgen mit Leerzeichen und das gesamte JSON-Argument in Anführungszeichen setzen. C# und Chat verwenden dieselbe native Registrierung.
 
 ```text
-,BackNewbieAutoSellRules
-,BackNewbieAutoSellRules '[{"list_id":"default","name":"Bandages","graphic":3617,"hue":0,"any_hue":true,"amount":10,"max_price":0,"match_name":"","enabled":true}]'
+,AutoSellRules
+,AutoSellRules '[{"list_id":"default","name":"Bandages","graphic":3617,"hue":0,"any_hue":true,"amount":10,"max_price":0,"match_name":"","enabled":true}]'
 ```
 
-<a name="uo-backnewbieautosellrules-related"></a>
+<a name="uo-autosellrules-related"></a>
 ### Verwandte Befehle
 
-[Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings) · [UO.BackNewbieAutoBuyEnabled](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) · [UO.BackNewbieAutoBuyDelay](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) · [UO.BackNewbieAutoBuyRules](DE-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules)
+[Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](DE-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [UO.AutoBuyDelay](DE-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [UO.AutoBuyRules](DE-UO-Topic-gameplay-settings-Part-2#uoautobuyrules)

@@ -2974,7 +2974,7 @@ int is the current stored value. Without argument only reads; with an argument r
 - The setting is stored in the runtime state and is used by the corresponding commands at startup; the change does not automatically overwrite the already built path.
 - Returning the original value is shown for normal completion. After a crash, the following recovery lines are not executed.
 - Default is 0. At 1 the door cells are considered passable during A*; an attempt to open a specific adjacent door is made before the step. If there is no known door object, the OpenDoor query is used.
-- This flag does not close the door itself. Closing a door opened by a character is a separate client setting; a locked door or server ban can disrupt the route.
+- This flag does not close doors by itself. `UO.AutoCloseDoors(true)` enables automatic closing while this execution moves; `UO.AutoCloseDoorDelayMs(...)` sets its delay. These script settings are independent of the GUI. A locked door or a server denial can prevent the route.
 - The setting belongs to this script execution. A new run copies the independent engine/chat defaults once, not the graphical Profile. A script setter changes neither the GUI nor other runs already executing. Named objects, types, equipment sets, Ignore lists and globals deliberately retain their documented shared scope. A standalone chat command changes the lasting engine context: later commands read that value and new runs copy it. Existing runs keep their own values. Chat automation has its own controller and keeps operating after the command returns; GUI automation uses separate settings.
 
 <a name="uo-moveopendoor-standalone-c-scripts"></a>
@@ -3061,6 +3061,18 @@ class ScriptScenario
         return null;
     }
 }
+```
+
+<a name="uo-moveopendoor-autoclose-example"></a>
+### Example: opening and automatic closing
+
+```csharp
+UO.moveOpenDoor(1);
+UO.AutoCloseDoors(true);
+UO.AutoCloseDoorDelayMs(250);
+var moved = UO.NewMoveXY(UO.GetX() + 2, UO.GetY(), true, 0, true, 0, 3000);
+UO.Wait(500);
+UO.Print("Movement result: " + Convert.ToString(moved));
 ```
 
 <!-- SOURCE-HELPER-DOCUMENTATION -->

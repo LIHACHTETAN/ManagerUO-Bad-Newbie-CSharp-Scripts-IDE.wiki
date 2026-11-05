@@ -29,27 +29,27 @@ Les règles de toutes les listes activées (`Enabled=true`) sont appliquées, qu
 | UO | Rôle | Valeur initiale |
 | --- | --- | --- |
 | [UO.AutoloadFile](FR-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) | sélection du fichier de démarrage | `"autoload.csx"` |
-| [UO.BackNewbieAutoBuyDelay](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuydelay) | délai des achats automatiques | `3` |
-| [UO.BackNewbieAutoBuyEnabled](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyenabled) | achat automatique | `false` |
-| [UO.BackNewbieAutoBuyLists](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuylists) | listes de règles d’achat | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.BackNewbieAutoBuyRules](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautobuyrules) | règles d’achat | `[]` |
-| [UO.BackNewbieAutoCloseDoorDelayMs](FR-UO-Topic-gameplay-settings#uobacknewbieautoclosedoordelayms) | délai de fermeture des portes | `0` |
-| [UO.BackNewbieAutoCloseDoors](FR-UO-Topic-gameplay-settings#uobacknewbieautoclosedoors) | fermeture des portes derrière le joueur | `false` |
-| [UO.BackNewbieAutoLootBagSerial](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootbagserial) | sac de destination du butin | `0` |
-| [UO.BackNewbieAutoLootDelay](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootdelay) | délai de ramassage du butin | `600` |
-| [UO.BackNewbieAutoLootEnabled](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootenabled) | ramassage automatique du butin | `false` |
-| [UO.BackNewbieAutoLootFromGround](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootfromground) | ramassage au sol | `false` |
-| [UO.BackNewbieAutoLootLists](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootlists) | listes de règles de butin | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.BackNewbieAutoLootRange](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrange) | rayon de ramassage | `2` |
-| [UO.BackNewbieAutoLootRules](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautolootrules) | règles de butin | `[]` |
-| [UO.BackNewbieAutoNavigateAroundObstacles](FR-UO-Topic-gameplay-settings#uobacknewbieautonavigatearoundobstacles) | évitement des obstacles pour Step | `false` |
-| [UO.BackNewbieAutoSellDelay](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselldelay) | délai des ventes automatiques | `3` |
-| [UO.BackNewbieAutoSellEnabled](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellenabled) | vente automatique | `false` |
-| [UO.BackNewbieAutoSellLists](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautoselllists) | listes de règles de vente | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.BackNewbieAutoSellRules](FR-UO-Topic-gameplay-settings-Part-2#uobacknewbieautosellrules) | règles de vente | `[]` |
-| [UO.BackNewbieObstacleLookAhead](FR-UO-Topic-gameplay-settings#uobacknewbieobstaclelookahead) | anticipation du trajet | `3` |
-| [UO.BackNewbieObstacleScanDistance](FR-UO-Topic-gameplay-settings#uobacknewbieobstaclescandistance) | budget latéral de contournement | `2` |
-| [UO.BackNewbieViewRange](FR-UO-Topic-gameplay-settings#uobacknewbieviewrange) | portée de visibilité demandée | `18` |
+| [UO.AutoBuyDelay](FR-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) | délai des achats automatiques | `3` |
+| [UO.AutoBuyEnabled](FR-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) | achat automatique | `false` |
+| [UO.AutoBuyLists](FR-UO-Topic-gameplay-settings-Part-2#uoautobuylists) | listes de règles d’achat | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoBuyRules](FR-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) | règles d’achat | `[]` |
+| [UO.AutoCloseDoorDelayMs](FR-UO-Topic-gameplay-settings#uoautoclosedoordelayms) | délai de fermeture des portes | `0` |
+| [UO.AutoCloseDoors](FR-UO-Topic-gameplay-settings#uoautoclosedoors) | fermeture des portes derrière le joueur | `false` |
+| [UO.AutoLootBagSerial](FR-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) | sac de destination du butin | `0` |
+| [UO.AutoLootDelay](FR-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) | délai de ramassage du butin | `600` |
+| [UO.AutoLootEnabled](FR-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) | ramassage automatique du butin | `false` |
+| [UO.AutoLootFromGround](FR-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) | ramassage au sol | `false` |
+| [UO.AutoLootLists](FR-UO-Topic-gameplay-settings-Part-2#uoautolootlists) | listes de règles de butin | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoLootRange](FR-UO-Topic-gameplay-settings-Part-2#uoautolootrange) | rayon de ramassage | `2` |
+| [UO.AutoLootRules](FR-UO-Topic-gameplay-settings-Part-2#uoautolootrules) | règles de butin | `[]` |
+| [UO.AutoNavigateAroundObstacles](FR-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) | évitement des obstacles pour Step | `false` |
+| [UO.AutoSellDelay](FR-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) | délai des ventes automatiques | `3` |
+| [UO.AutoSellEnabled](FR-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) | vente automatique | `false` |
+| [UO.AutoSellLists](FR-UO-Topic-gameplay-settings-Part-2#uoautoselllists) | listes de règles de vente | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoSellRules](FR-UO-Topic-gameplay-settings-Part-2#uoautosellrules) | règles de vente | `[]` |
+| [UO.ObstacleLookAhead](FR-UO-Topic-gameplay-settings#uoobstaclelookahead) | anticipation du trajet | `3` |
+| [UO.ObstacleScanDistance](FR-UO-Topic-gameplay-settings#uoobstaclescandistance) | budget latéral de contournement | `2` |
+| [UO.ViewRange](FR-UO-Topic-gameplay-settings#uoviewrange) | portée de visibilité demandée | `18` |
 | [UO.IgnoreDistanceCheck](FR-UO-Topic-gameplay-settings#uoignoredistancecheck) | désactivation de la vérification locale de distance | `false` |
 | [UO.IgnoreStaminaCheck](FR-UO-Topic-gameplay-settings#uoignorestaminacheck) | désactivation du seuil local d’endurance | `true` |
 | [UO.KeepGumpOpen](FR-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) | maintien d’une fenêtre de jeu ouverte | `null` |

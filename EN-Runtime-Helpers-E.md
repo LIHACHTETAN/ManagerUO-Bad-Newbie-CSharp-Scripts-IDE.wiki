@@ -839,59 +839,34 @@ Internal implementation code; this is not a standalone script.
 
 ```csharp INTERNALIMPLEMENTATION
 private (int Result, int ConfirmGeneration, int DenyGeneration, WalkerManager Walker) QueueStep(int direction, bool running, bool forcePacket) => Invoke(() =>
-
         {
-
             PlayerMobile player = _world.Player;
-
             if (player == null || !_world.InGame || !NetClient.Socket.IsConnected || direction < 0 || direction > 7)
-
                 return (STEP_QUEUE_GENERAL_ERROR, 0, 0, (WalkerManager)null);
-
-
 
             _manager.StopFollowing();
 
-
-
             WalkerManager walker = player.Walker;
-
             if (walker.StepsCount >= Constants.MAX_STEP_COUNT)
-
                 return (STEP_QUEUE_OVERFLOW, 0, 0, walker);
-
             if (walker.WalkingFailed || walker.LastStepRequestTime > Time.Ticks
-
                 || Client.UO.Version >= ClientVersion.CV_60142 && player.IsParalyzed)
-
                 return (STEP_QUEUE_GENERAL_ERROR, 0, 0, walker);
 
-
-
+            using var movement = player.Pathfinder.BindScriptMovement(State);
             int beforeSteps = walker.StepsCount;
-
             byte requestSequence = walker.WalkSequence;
-
             int confirmGeneration = walker.GetConfirmGeneration(requestSequence);
-
             int denyGeneration = walker.GetDenyGeneration(requestSequence);
 
-
-
-            if (!player.Walk((Direction)direction, running, forcePacket))
-
+            if (!SelectScriptStep(player, direction, out Direction chosen) || !player.Walk(chosen, running, forcePacket))
                 return (STEP_QUEUE_CLIENT_BLOCKED, confirmGeneration, denyGeneration, walker);
 
-
-
+            ObserveScriptStep(player);
             if (walker.StepsCount <= beforeSteps)
-
                 return (STEP_QUEUE_TURN_ONLY, confirmGeneration, denyGeneration, walker);
 
-
-
             return ((int)walker.StepInfos[beforeSteps].Sequence, confirmGeneration, denyGeneration, walker);
-
         });
 ```
 

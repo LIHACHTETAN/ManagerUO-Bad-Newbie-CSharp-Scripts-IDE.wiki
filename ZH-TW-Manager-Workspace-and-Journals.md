@@ -16,3 +16,12 @@ UO.AddToSystemJournal("Script journal message");
 ```
 
 [Home](ZH-TW-Home) · [C#](ZH-TW-CSharp-Language-Manual) · [UO API](ZH-TW-UO-API-by-Topic)
+
+<a name="manager-bad-newbie-defaults"></a>
+## Bad Newbie 面板：獨立設定
+
+Bad Newbie 面板可從 Manager 側邊欄與工作區開啟，也可移至獨立視窗。所選設定檔有 22 項獨立設定，包括 ViewRange、AutoCloseDoors 和 IgnoreStaminaCheck。離線或模組停用時仍可編輯與儲存。
+
+這些是後續執行使用的引擎預設值，與客戶端圖形 Profile 分開。已執行中的腳本保留自己的值。狀態會顯示可立即套用或留待下次啟動。版本修訂與跨視窗更新可避免舊視窗覆寫新資料或其他設定檔的資料。
+
+可攜式檔案：`Game Manager/Bad Newbie/<profileGuidN>.json`。啟動時只有現存的儲存檔會覆寫預設值；沒有檔案時保留引擎本身的預設值。參閱[執行設定](ZH-TW-Script-Gameplay-Settings)。

@@ -16,3 +16,12 @@ UO.AddToSystemJournal("Script journal message");
 ```
 
 [Home](DE-Home) · [C#](DE-CSharp-Language-Manual) · [UO API](DE-UO-API-by-Topic)
+
+<a name="manager-bad-newbie-defaults"></a>
+## Bad-Newbie-Bereich: unabhängige Einstellungen
+
+Der Bad-Newbie-Bereich ist in Seitenleiste und Arbeitsbereich des Managers verfügbar und lässt sich in ein eigenes Fenster verschieben. Das gewählte Profil hat 22 unabhängige Einstellungen, darunter ViewRange, AutoCloseDoors und IgnoreStaminaCheck. Bearbeiten und Speichern funktionieren auch offline oder bei deaktiviertem Modul.
+
+Dies sind Engine-Standardwerte für künftige Ausführungen, getrennt vom grafischen Client-Profile. Laufende Skripte behalten ihre Werte. Der Status zeigt sofortige oder spätere Anwendung an. Revisionen und Fensteraktualisierungen schützen neuere Daten sowie Daten anderer Profile vor veralteten Fenstern.
+
+Portable Datei: `Game Manager/Bad Newbie/<profileGuidN>.json`. Beim Start überschreibt nur eine vorhandene gespeicherte Datei die Standardwerte; ohne Datei bleiben die eigenen Engine-Standardwerte. Siehe [Ausführungseinstellungen](DE-Script-Gameplay-Settings).
