@@ -4,6 +4,8 @@
 
 [Главная](RU-Home) · [C#](RU-CSharp-Language-Manual) · [IDE](RU-CSharp-IDE) · [UO API](RU-UO-API-by-Topic) · [A–Z](RU-Runtime-API-Alphabetical-Index) · [Примеры](RU-Examples-and-Recipes) · [Языки](RU-Languages)
 
+Подробные страницы команд: [UO.LastContainer](RU-API-UO-LastContainer)
+
 Чтение содержимого, открытие и выбор контейнера назначения. Закрытый или ещё не загруженный контейнер не даёт клиенту полного списка предметов.
 
 ## Разделы
@@ -1459,7 +1461,7 @@ class ScriptScenario
         var before = UO.LastContainer();
         UO.Wait(500);
         var after = UO.LastContainer();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

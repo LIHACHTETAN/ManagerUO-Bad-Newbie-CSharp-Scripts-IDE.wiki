@@ -4,6 +4,8 @@
 
 [家](JA-Home) · [C#](JA-CSharp-Language-Manual) · [IDE](JA-CSharp-IDE) · [UO API](JA-UO-API-by-Topic) · [A–Z](JA-Runtime-API-Alphabetical-Index) · [例](JA-Examples-and-Recipes) · [Languages](JA-Languages)
 
+コマンドの詳細ページ: [UO.TicksSkill](JA-API-UO-TicksSkill)
+
 スキルの適用、値の読み取り、スキルロックの管理。スキルの名前とアクションの可用性は、クライアント/サーバーがサポートするデータによって異なります。
 
 ## スキル: 正確な名前と番号
@@ -1681,7 +1683,7 @@ class ScriptScenario
         var before = UO.TicksSkill();
         UO.Wait(250);
         var after = UO.TicksSkill();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

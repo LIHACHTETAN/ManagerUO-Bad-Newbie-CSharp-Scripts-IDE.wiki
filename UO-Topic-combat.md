@@ -4,6 +4,8 @@
 
 [Головна](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [Команди UO](UO-API-by-Topic) · [За абеткою](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Мови](Languages)
 
+Докладні сторінки команд: [UO.LastAttack](API-UO-LastAttack) · [UO.WarTargetID](API-UO-WarTargetID)
+
 Атака, бойовий режим, здібності зброї та лікування бинтами. Надсилання команди означає запит на дію; її виконання залежить від стану персонажа й відповіді сервера.
 
 ## Розділи
@@ -1960,7 +1962,7 @@ class ScriptScenario
         var before = UO.LastAttack();
         UO.Wait(500);
         var after = UO.LastAttack();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }
@@ -3271,7 +3273,7 @@ class ScriptScenario
         var before = UO.WarTargetID();
         UO.Wait(500);
         var after = UO.WarTargetID();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

@@ -4,6 +4,8 @@
 
 [Inicio](ES-Home) · [C#](ES-CSharp-Language-Manual) · [IDE](ES-CSharp-IDE) · [UO API](ES-UO-API-by-Topic) · [A–Z](ES-Runtime-API-Alphabetical-Index) · [Ejemplos](ES-Examples-and-Recipes) · [Idiomas](ES-Languages)
 
+Páginas detalladas de comandos: [UO.TicksUse](ES-API-UO-TicksUse)
+
 ## Partes de la referencia
 
 [1](ES-UO-Topic-items) · [2](ES-UO-Topic-items-Part-2)
@@ -1159,7 +1161,7 @@ class ScriptScenario
         var before = UO.TicksUse();
         UO.Wait(250);
         var after = UO.TicksUse();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

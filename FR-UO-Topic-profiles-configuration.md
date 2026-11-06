@@ -4,6 +4,8 @@
 
 [Accueil](FR-Home) · [C#](FR-CSharp-Language-Manual) · [IDE](FR-CSharp-IDE) · [UO API](FR-UO-API-by-Topic) · [A–Z](FR-Runtime-API-Alphabetical-Index) · [Exemples](FR-Examples-and-Recipes) · [Langues](FR-Languages)
 
+Pages détaillées des commandes: [UO.ProfileName](FR-API-UO-ProfileName) · [UO.ProfileShardName](FR-API-UO-ProfileShardName)
+
 Profils, paramètres d'enregistrement, valeurs globales et raccourcis clavier. La valeur d'exécution globale et la variable de procédure locale ont des durées de vie différentes.
 
 ## Sections
@@ -2574,7 +2576,7 @@ class ScriptScenario
         var before = UO.ProfileName();
         UO.Wait(500);
         var after = UO.ProfileName();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }
@@ -2720,7 +2722,7 @@ class ScriptScenario
         var before = UO.ProfileShardName();
         UO.Wait(500);
         var after = UO.ProfileShardName();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

@@ -4,6 +4,8 @@
 
 [Home](DE-Home) · [C#](DE-CSharp-Language-Manual) · [IDE](DE-CSharp-IDE) · [UO API](DE-UO-API-by-Topic) · [A–Z](DE-Runtime-API-Alphabetical-Index) · [Beispiele](DE-Examples-and-Recipes) · [Sprachen](DE-Languages)
 
+Ausführliche Befehlsseiten: [UO.LastAttack](DE-API-UO-LastAttack) · [UO.WarTargetID](DE-API-UO-WarTargetID)
+
 Angriff, Kampfmodus, Waffenfähigkeiten und Verbandsheilung. Die Anfrage des Clients und die vom Server ausgeführte Aktion sind unterschiedlich.
 
 ## Abschnitte
@@ -1960,7 +1962,7 @@ class ScriptScenario
         var before = UO.LastAttack();
         UO.Wait(500);
         var after = UO.LastAttack();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }
@@ -3271,7 +3273,7 @@ class ScriptScenario
         var before = UO.WarTargetID();
         UO.Wait(500);
         var after = UO.WarTargetID();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

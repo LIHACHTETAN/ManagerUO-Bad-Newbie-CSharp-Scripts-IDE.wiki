@@ -4,6 +4,8 @@
 
 [Accueil](FR-Home) · [C#](FR-CSharp-Language-Manual) · [IDE](FR-CSharp-IDE) · [UO API](FR-UO-API-by-Topic) · [A–Z](FR-Runtime-API-Alphabetical-Index) · [Exemples](FR-Examples-and-Recipes) · [Langues](FR-Languages)
 
+Pages détaillées des commandes: [UO.TicksSpell](FR-API-UO-TicksSpell)
+
 Sorts, capacités et mouvements avec magie. Pour une action ciblée, fixez l’objectif à l’avance et vérifiez les conditions d’application.
 
 ## Sorts : tous les noms et numéros
@@ -1255,7 +1257,7 @@ class ScriptScenario
         var before = UO.TicksSpell();
         UO.Wait(250);
         var after = UO.TicksSpell();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

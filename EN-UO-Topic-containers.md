@@ -4,6 +4,8 @@
 
 [Home](EN-Home) · [C#](EN-CSharp-Language-Manual) · [IDE](EN-CSharp-IDE) · [UO API](EN-UO-API-by-Topic) · [A–Z](EN-Runtime-API-Alphabetical-Index) · [Examples](EN-Examples-and-Recipes) · [Languages](EN-Languages)
 
+Detailed command pages: [UO.LastContainer](EN-API-UO-LastContainer)
+
 Read content, open and select destination container. A closed or not yet loaded container does not provide the client with a complete list of items.
 
 ## Sections
@@ -1459,7 +1461,7 @@ class ScriptScenario
         var before = UO.LastContainer();
         UO.Wait(500);
         var after = UO.LastContainer();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

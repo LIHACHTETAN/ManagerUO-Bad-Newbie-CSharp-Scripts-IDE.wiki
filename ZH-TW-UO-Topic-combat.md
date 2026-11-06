@@ -4,6 +4,8 @@
 
 [家](ZH-TW-Home) · [C#](ZH-TW-CSharp-Language-Manual) · [IDE](ZH-TW-CSharp-IDE) · [UO API](ZH-TW-UO-API-by-Topic) · [A–Z](ZH-TW-Runtime-API-Alphabetical-Index) · [範例](ZH-TW-Examples-and-Recipes) · [Languages](ZH-TW-Languages)
 
+詳細命令頁面: [UO.LastAttack](ZH-TW-API-UO-LastAttack) · [UO.WarTargetID](ZH-TW-API-UO-WarTargetID)
+
 攻擊、戰鬥模式、武器能力和繃帶治療。客戶端的請求和伺服器採取的操作是不同的。
 
 ## 部分
@@ -1960,7 +1962,7 @@ class ScriptScenario
         var before = UO.LastAttack();
         UO.Wait(500);
         var after = UO.LastAttack();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }
@@ -3271,7 +3273,7 @@ class ScriptScenario
         var before = UO.WarTargetID();
         UO.Wait(500);
         var after = UO.WarTargetID();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

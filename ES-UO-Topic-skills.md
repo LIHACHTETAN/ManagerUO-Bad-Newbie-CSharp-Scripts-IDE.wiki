@@ -4,6 +4,8 @@
 
 [Inicio](ES-Home) · [C#](ES-CSharp-Language-Manual) · [IDE](ES-CSharp-IDE) · [UO API](ES-UO-API-by-Topic) · [A–Z](ES-Runtime-API-Alphabetical-Index) · [Ejemplos](ES-Examples-and-Recipes) · [Idiomas](ES-Languages)
 
+Páginas detalladas de comandos: [UO.TicksSkill](ES-API-UO-TicksSkill)
+
 Aplicar habilidades, leer valores y gestionar bloqueos de habilidades. El nombre de la habilidad y la disponibilidad de la acción dependen de los datos soportados por el cliente/servidor.
 
 ## Habilidades: nombres y números exactos.
@@ -1681,7 +1683,7 @@ class ScriptScenario
         var before = UO.TicksSkill();
         UO.Wait(250);
         var after = UO.TicksSkill();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

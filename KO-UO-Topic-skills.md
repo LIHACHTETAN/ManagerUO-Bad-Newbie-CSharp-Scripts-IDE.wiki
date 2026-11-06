@@ -4,6 +4,8 @@
 
 [홈](KO-Home) · [C#](KO-CSharp-Language-Manual) · [IDE](KO-CSharp-IDE) · [UO API](KO-UO-API-by-Topic) · [A–Z](KO-Runtime-API-Alphabetical-Index) · [예](KO-Examples-and-Recipes) · [언어](KO-Languages)
 
+자세한 명령 페이지: [UO.TicksSkill](KO-API-UO-TicksSkill)
+
 스킬 적용, 값 읽기 및 스킬 잠금 관리. 스킬의 이름과 작업의 가용성은 클라이언트/서버에서 지원하는 데이터에 따라 다릅니다.
 
 ## 기술: 정확한 이름과 숫자
@@ -1681,7 +1683,7 @@ class ScriptScenario
         var before = UO.TicksSkill();
         UO.Wait(250);
         var after = UO.TicksSkill();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

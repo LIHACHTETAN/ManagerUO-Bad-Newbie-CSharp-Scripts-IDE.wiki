@@ -4,6 +4,8 @@
 
 [Accueil](FR-Home) · [C#](FR-CSharp-Language-Manual) · [IDE](FR-CSharp-IDE) · [UO API](FR-UO-API-by-Topic) · [A–Z](FR-Runtime-API-Alphabetical-Index) · [Exemples](FR-Examples-and-Recipes) · [Langues](FR-Languages)
 
+Pages détaillées des commandes: [UO.TicksSkill](FR-API-UO-TicksSkill)
+
 Appliquer les compétences, lire les valeurs et gérer les verrous de compétences. Le nom de la compétence et la disponibilité de l'action dépendent des données supportées par le client/serveur.
 
 ## Compétences : noms et numéros exacts
@@ -1681,7 +1683,7 @@ class ScriptScenario
         var before = UO.TicksSkill();
         UO.Wait(250);
         var after = UO.TicksSkill();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

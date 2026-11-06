@@ -4,6 +4,8 @@
 
 [Главная](RU-Home) · [C#](RU-CSharp-Language-Manual) · [IDE](RU-CSharp-IDE) · [UO API](RU-UO-API-by-Topic) · [A–Z](RU-Runtime-API-Alphabetical-Index) · [Примеры](RU-Examples-and-Recipes) · [Языки](RU-Languages)
 
+Подробные страницы команд: [UO.ShardName](RU-API-UO-ShardName) · [UO.ShardPath](RU-API-UO-ShardPath)
+
 Соединение, состояние входа в мир, задержка, адрес сервера и список персонажей.
 
 ## Разделы
@@ -2437,7 +2439,7 @@ class ScriptScenario
         var before = UO.ShardName();
         UO.Wait(500);
         var after = UO.ShardName();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }
@@ -2585,7 +2587,7 @@ class ScriptScenario
         var before = UO.ShardPath();
         UO.Wait(500);
         var after = UO.ShardPath();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

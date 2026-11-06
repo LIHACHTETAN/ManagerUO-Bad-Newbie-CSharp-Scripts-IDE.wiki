@@ -4,6 +4,8 @@
 
 [家](JA-Home) · [C#](JA-CSharp-Language-Manual) · [IDE](JA-CSharp-IDE) · [UO API](JA-UO-API-by-Topic) · [A–Z](JA-Runtime-API-Alphabetical-Index) · [例](JA-Examples-and-Recipes) · [Languages](JA-Languages)
 
+コマンドの詳細ページ: [UO.LastObject](JA-API-UO-LastObject)
+
 オブジェクトのプロパティ、使用、譲渡。シリアルは特定のアイテムを選択します。 type/graphic はビューを選択します。スタックユニットの転送と転送されるアイテムの数には異なるパラメータがあります。
 
 ## セクション
@@ -5837,7 +5839,7 @@ class ScriptScenario
         var before = UO.LastObject();
         UO.Wait(500);
         var after = UO.LastObject();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

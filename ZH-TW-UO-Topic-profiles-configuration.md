@@ -4,6 +4,8 @@
 
 [家](ZH-TW-Home) · [C#](ZH-TW-CSharp-Language-Manual) · [IDE](ZH-TW-CSharp-IDE) · [UO API](ZH-TW-UO-API-by-Topic) · [A–Z](ZH-TW-Runtime-API-Alphabetical-Index) · [範例](ZH-TW-Examples-and-Recipes) · [Languages](ZH-TW-Languages)
 
+詳細命令頁面: [UO.ProfileName](ZH-TW-API-UO-ProfileName) · [UO.ProfileShardName](ZH-TW-API-UO-ProfileShardName)
+
 設定檔、儲存設定、全域值和熱鍵。全域運行時值和局部製程變數具有不同的生存期。
 
 ## 部分
@@ -2574,7 +2576,7 @@ class ScriptScenario
         var before = UO.ProfileName();
         UO.Wait(500);
         var after = UO.ProfileName();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }
@@ -2720,7 +2722,7 @@ class ScriptScenario
         var before = UO.ProfileShardName();
         UO.Wait(500);
         var after = UO.ProfileShardName();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

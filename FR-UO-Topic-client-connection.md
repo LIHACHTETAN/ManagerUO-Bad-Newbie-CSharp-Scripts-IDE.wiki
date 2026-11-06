@@ -4,6 +4,8 @@
 
 [Accueil](FR-Home) · [C#](FR-CSharp-Language-Manual) · [IDE](FR-CSharp-IDE) · [UO API](FR-UO-API-by-Topic) · [A–Z](FR-Runtime-API-Alphabetical-Index) · [Exemples](FR-Examples-and-Recipes) · [Langues](FR-Languages)
 
+Pages détaillées des commandes: [UO.ShardName](FR-API-UO-ShardName) · [UO.ShardPath](FR-API-UO-ShardPath)
+
 Connexion, statut d'entrée dans le monde, latence, adresse du serveur et liste des personnages.
 
 ## Sections
@@ -2437,7 +2439,7 @@ class ScriptScenario
         var before = UO.ShardName();
         UO.Wait(500);
         var after = UO.ShardName();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }
@@ -2585,7 +2587,7 @@ class ScriptScenario
         var before = UO.ShardPath();
         UO.Wait(500);
         var after = UO.ShardPath();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

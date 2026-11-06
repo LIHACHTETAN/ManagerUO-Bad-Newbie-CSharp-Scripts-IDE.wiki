@@ -4,6 +4,8 @@
 
 [Головна](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [Команди UO](UO-API-by-Topic) · [За абеткою](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Мови](Languages)
 
+Докладні сторінки команд: [UO.LastContainer](API-UO-LastContainer)
+
 Відкриття сумки, банку й інших контейнерів, читання їхнього вмісту та вибір контейнера для перенесення предметів. Якщо вміст ще не отримано від сервера, клієнт може не бачити всіх предметів.
 
 ## Розділи
@@ -1459,7 +1461,7 @@ class ScriptScenario
         var before = UO.LastContainer();
         UO.Wait(500);
         var after = UO.LastContainer();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

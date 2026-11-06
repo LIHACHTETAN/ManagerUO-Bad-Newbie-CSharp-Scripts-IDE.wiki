@@ -4,6 +4,8 @@
 
 [홈](KO-Home) · [C#](KO-CSharp-Language-Manual) · [IDE](KO-CSharp-IDE) · [UO API](KO-UO-API-by-Topic) · [A–Z](KO-Runtime-API-Alphabetical-Index) · [예](KO-Examples-and-Recipes) · [언어](KO-Languages)
 
+자세한 명령 페이지: [UO.TicksAnim](KO-API-UO-TicksAnim)
+
 소리, 조명, 계절 및 클라이언트 날씨 효과.
 
 ## 섹션
@@ -1052,7 +1054,7 @@ class ScriptScenario
         var before = UO.TicksAnim();
         UO.Wait(250);
         var after = UO.TicksAnim();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

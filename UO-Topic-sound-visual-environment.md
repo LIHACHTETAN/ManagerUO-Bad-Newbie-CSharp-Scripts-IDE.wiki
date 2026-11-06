@@ -4,6 +4,8 @@
 
 [Головна](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [Команди UO](UO-API-by-Topic) · [За абеткою](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Мови](Languages)
 
+Докладні сторінки команд: [UO.TicksAnim](API-UO-TicksAnim)
+
 Звуки клієнта, відтворення звукових файлів, освітлення, сезон і погодні ефекти.
 
 ## Розділи
@@ -1052,7 +1054,7 @@ class ScriptScenario
         var before = UO.TicksAnim();
         UO.Wait(250);
         var after = UO.TicksAnim();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

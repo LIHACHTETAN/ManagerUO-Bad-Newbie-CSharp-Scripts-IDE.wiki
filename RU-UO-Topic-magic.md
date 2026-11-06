@@ -4,6 +4,8 @@
 
 [Главная](RU-Home) · [C#](RU-CSharp-Language-Manual) · [IDE](RU-CSharp-IDE) · [UO API](RU-UO-API-by-Topic) · [A–Z](RU-Runtime-API-Alphabetical-Index) · [Примеры](RU-Examples-and-Recipes) · [Языки](RU-Languages)
 
+Подробные страницы команд: [UO.TicksSpell](RU-API-UO-TicksSpell)
+
 Заклинания, способности и перемещение магией. Для направленного действия заранее настройте цель и проверьте условия применения.
 
 ## Заклинания: все названия и номера
@@ -1255,7 +1257,7 @@ class ScriptScenario
         var before = UO.TicksSpell();
         UO.Wait(250);
         var after = UO.TicksSpell();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

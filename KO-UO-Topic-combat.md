@@ -4,6 +4,8 @@
 
 [홈](KO-Home) · [C#](KO-CSharp-Language-Manual) · [IDE](KO-CSharp-IDE) · [UO API](KO-UO-API-by-Topic) · [A–Z](KO-Runtime-API-Alphabetical-Index) · [예](KO-Examples-and-Recipes) · [언어](KO-Languages)
 
+자세한 명령 페이지: [UO.LastAttack](KO-API-UO-LastAttack) · [UO.WarTargetID](KO-API-UO-WarTargetID)
+
 공격, 전투 모드, 무기 능력 및 붕대 치유. 클라이언트의 요청과 서버가 취하는 조치는 다릅니다.
 
 ## 섹션
@@ -1960,7 +1962,7 @@ class ScriptScenario
         var before = UO.LastAttack();
         UO.Wait(500);
         var after = UO.LastAttack();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }
@@ -3271,7 +3273,7 @@ class ScriptScenario
         var before = UO.WarTargetID();
         UO.Wait(500);
         var after = UO.WarTargetID();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

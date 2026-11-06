@@ -4,6 +4,8 @@
 
 [Accueil](FR-Home) · [C#](FR-CSharp-Language-Manual) · [IDE](FR-CSharp-IDE) · [UO API](FR-UO-API-by-Topic) · [A–Z](FR-Runtime-API-Alphabetical-Index) · [Exemples](FR-Examples-and-Recipes) · [Langues](FR-Languages)
 
+Pages détaillées des commandes: [UO.TicksAnim](FR-API-UO-TicksAnim)
+
 Sons, éclairage, effets de saison et météo client.
 
 ## Sections
@@ -1052,7 +1054,7 @@ class ScriptScenario
         var before = UO.TicksAnim();
         UO.Wait(250);
         var after = UO.TicksAnim();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

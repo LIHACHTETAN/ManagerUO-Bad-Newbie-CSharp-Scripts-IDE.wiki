@@ -4,6 +4,8 @@
 
 [Home](IT-Home) · [C#](IT-CSharp-Language-Manual) · [IDE](IT-CSharp-IDE) · [UO API](IT-UO-API-by-Topic) · [A–Z](IT-Runtime-API-Alphabetical-Index) · [Esempi](IT-Examples-and-Recipes) · [Lingue](IT-Languages)
 
+Pagine dettagliate dei comandi: [UO.TicksSpell](IT-API-UO-TicksSpell)
+
 Incantesimi, abilità e movimento con la magia. Per un'azione mirata, fissare in anticipo l'obiettivo e verificare le condizioni di applicazione.
 
 ## Incantesimi: tutti i nomi e i numeri
@@ -1255,7 +1257,7 @@ class ScriptScenario
         var before = UO.TicksSpell();
         UO.Wait(250);
         var after = UO.TicksSpell();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

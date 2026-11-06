@@ -4,6 +4,8 @@
 
 [Inicio](ES-Home) · [C#](ES-CSharp-Language-Manual) · [IDE](ES-CSharp-IDE) · [UO API](ES-UO-API-by-Topic) · [A–Z](ES-Runtime-API-Alphabetical-Index) · [Ejemplos](ES-Examples-and-Recipes) · [Idiomas](ES-Languages)
 
+Páginas detalladas de comandos: [UO.LastContainer](ES-API-UO-LastContainer)
+
 Lea el contenido, abra y seleccione el contenedor de destino. Un contenedor cerrado o aún no cargado no proporciona al cliente una lista completa de artículos.
 
 ## Secciones
@@ -1459,7 +1461,7 @@ class ScriptScenario
         var before = UO.LastContainer();
         UO.Wait(500);
         var after = UO.LastContainer();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

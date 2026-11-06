@@ -4,6 +4,8 @@
 
 [家](JA-Home) · [C#](JA-CSharp-Language-Manual) · [IDE](JA-CSharp-IDE) · [UO API](JA-UO-API-by-Topic) · [A–Z](JA-Runtime-API-Alphabetical-Index) · [例](JA-Examples-and-Recipes) · [Languages](JA-Languages)
 
+コマンドの詳細ページ: [UO.ShardName](JA-API-UO-ShardName) · [UO.ShardPath](JA-API-UO-ShardPath)
+
 接続、ワールドエントリーステータス、レイテンシー、サーバーアドレス、キャラクターリスト。
 
 ## セクション
@@ -2437,7 +2439,7 @@ class ScriptScenario
         var before = UO.ShardName();
         UO.Wait(500);
         var after = UO.ShardName();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }
@@ -2585,7 +2587,7 @@ class ScriptScenario
         var before = UO.ShardPath();
         UO.Wait(500);
         var after = UO.ShardPath();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

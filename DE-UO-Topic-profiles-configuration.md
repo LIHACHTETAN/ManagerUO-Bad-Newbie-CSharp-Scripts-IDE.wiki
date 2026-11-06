@@ -4,6 +4,8 @@
 
 [Home](DE-Home) · [C#](DE-CSharp-Language-Manual) · [IDE](DE-CSharp-IDE) · [UO API](DE-UO-API-by-Topic) · [A–Z](DE-Runtime-API-Alphabetical-Index) · [Beispiele](DE-Examples-and-Recipes) · [Sprachen](DE-Languages)
 
+Ausführliche Befehlsseiten: [UO.ProfileName](DE-API-UO-ProfileName) · [UO.ProfileShardName](DE-API-UO-ProfileShardName)
+
 Profile, Speichereinstellungen, globale Werte und Hotkeys. Der globale Laufzeitwert und die lokale Prozedurvariable haben unterschiedliche Lebensdauern.
 
 ## Abschnitte
@@ -2574,7 +2576,7 @@ class ScriptScenario
         var before = UO.ProfileName();
         UO.Wait(500);
         var after = UO.ProfileName();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }
@@ -2720,7 +2722,7 @@ class ScriptScenario
         var before = UO.ProfileShardName();
         UO.Wait(500);
         var after = UO.ProfileShardName();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

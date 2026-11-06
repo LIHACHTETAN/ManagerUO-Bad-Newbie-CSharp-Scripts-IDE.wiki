@@ -4,6 +4,8 @@
 
 [Головна](Home) · [C#](CSharp-Language-Manual) · [IDE](CSharp-IDE) · [Команди UO](UO-API-by-Topic) · [За абеткою](Runtime-API-Alphabetical-Index) · [Приклади](Examples-and-Recipes) · [Мови](Languages)
 
+Докладні сторінки команд: [UO.ProfileName](API-UO-ProfileName) · [UO.ProfileShardName](API-UO-ProfileShardName)
+
 Вибір профілю, збереження налаштувань, гарячі клавіші та спільні значення. Профіль зберігає налаштування персонажа; спільне значення середовища скриптів і локальна змінна у функції мають різний час життя.
 
 ## Розділи
@@ -2574,7 +2576,7 @@ class ScriptScenario
         var before = UO.ProfileName();
         UO.Wait(500);
         var after = UO.ProfileName();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }
@@ -2720,7 +2722,7 @@ class ScriptScenario
         var before = UO.ProfileShardName();
         UO.Wait(500);
         var after = UO.ProfileShardName();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

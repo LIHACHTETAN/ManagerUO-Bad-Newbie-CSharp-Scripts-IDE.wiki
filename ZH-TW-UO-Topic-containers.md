@@ -4,6 +4,8 @@
 
 [家](ZH-TW-Home) · [C#](ZH-TW-CSharp-Language-Manual) · [IDE](ZH-TW-CSharp-IDE) · [UO API](ZH-TW-UO-API-by-Topic) · [A–Z](ZH-TW-Runtime-API-Alphabetical-Index) · [範例](ZH-TW-Examples-and-Recipes) · [Languages](ZH-TW-Languages)
 
+詳細命令頁面: [UO.LastContainer](ZH-TW-API-UO-LastContainer)
+
 閱讀內容，打開並選擇目標容器。關閉或尚未裝載的貨櫃不會向客戶提供完整的物品清單。
 
 ## 部分
@@ -1459,7 +1461,7 @@ class ScriptScenario
         var before = UO.LastContainer();
         UO.Wait(500);
         var after = UO.LastContainer();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

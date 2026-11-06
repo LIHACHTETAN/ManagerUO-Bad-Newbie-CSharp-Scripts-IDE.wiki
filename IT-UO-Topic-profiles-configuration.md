@@ -4,6 +4,8 @@
 
 [Home](IT-Home) · [C#](IT-CSharp-Language-Manual) · [IDE](IT-CSharp-IDE) · [UO API](IT-UO-API-by-Topic) · [A–Z](IT-Runtime-API-Alphabetical-Index) · [Esempi](IT-Examples-and-Recipes) · [Lingue](IT-Languages)
 
+Pagine dettagliate dei comandi: [UO.ProfileName](IT-API-UO-ProfileName) · [UO.ProfileShardName](IT-API-UO-ProfileShardName)
+
 Profili, salvataggio delle impostazioni, valori globali e tasti di scelta rapida. Il valore di runtime globale e la variabile di procedura locale hanno durate diverse.
 
 ## Sezioni
@@ -2574,7 +2576,7 @@ class ScriptScenario
         var before = UO.ProfileName();
         UO.Wait(500);
         var after = UO.ProfileName();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }
@@ -2720,7 +2722,7 @@ class ScriptScenario
         var before = UO.ProfileShardName();
         UO.Wait(500);
         var after = UO.ProfileShardName();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

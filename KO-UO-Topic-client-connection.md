@@ -4,6 +4,8 @@
 
 [홈](KO-Home) · [C#](KO-CSharp-Language-Manual) · [IDE](KO-CSharp-IDE) · [UO API](KO-UO-API-by-Topic) · [A–Z](KO-Runtime-API-Alphabetical-Index) · [예](KO-Examples-and-Recipes) · [언어](KO-Languages)
 
+자세한 명령 페이지: [UO.ShardName](KO-API-UO-ShardName) · [UO.ShardPath](KO-API-UO-ShardPath)
+
 연결, 월드 입장 상태, 대기 시간, 서버 주소 및 캐릭터 목록입니다.
 
 ## 섹션
@@ -2437,7 +2439,7 @@ class ScriptScenario
         var before = UO.ShardName();
         UO.Wait(500);
         var after = UO.ShardName();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }
@@ -2585,7 +2587,7 @@ class ScriptScenario
         var before = UO.ShardPath();
         UO.Wait(500);
         var after = UO.ShardPath();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

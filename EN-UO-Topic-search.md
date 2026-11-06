@@ -1237,7 +1237,7 @@ Performs a search and summarizes the units of found items.
 ### Parameters
 
 - `type` — Graphic/type of item (for example 0x0EED), not serial. -1 or 0xFFFF - any type.
-- `color` — Hue of the item; -1 or 0xFFFF - any color. In Count(type) and CountGround(type) the default is 1.
+- `color` — Hue of the item; -1 or 0xFFFF - any color. In Count(type) and CountGround(type) the default is -1.
 - `container` - In Count(type,color,container): my or numeric -1 - all items whose root owner is self (including equipment and nested bags); backpack/serial — the contents of the specified container are recursive; UO.Ground(), explicit 0/"0", ground or 1 - items and Mobile on the ground. In CountEx the numeric -1 and 0xFFFFFFFF also mean ground, but the concrete serial only means direct content. CountEx takes backpack and names AddObject; unknown name causes script error. Check the resulting serial before calling: an explicit null selects the ground rather than the missing container.
 
 <a name="uo-count-return-value"></a>
@@ -1506,7 +1506,7 @@ Performs a search and summarizes the units of found items.
 ### Parameters
 
 - `type` — Graphic/type of item (for example 0x0EED), not serial. -1 or 0xFFFF - any type.
-- `color` — Hue of the item; -1 or 0xFFFF - any color. In Count(type) and CountGround(type) the default is 1.
+- `color` — Hue of the item; -1 or 0xFFFF - any color. In Count(type) and CountGround(type) the default is -1.
 
 <a name="uo-countground-return-value"></a>
 ### Return value

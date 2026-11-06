@@ -4,6 +4,8 @@
 
 [家](ZH-TW-Home) · [C#](ZH-TW-CSharp-Language-Manual) · [IDE](ZH-TW-CSharp-IDE) · [UO API](ZH-TW-UO-API-by-Topic) · [A–Z](ZH-TW-Runtime-API-Alphabetical-Index) · [範例](ZH-TW-Examples-and-Recipes) · [Languages](ZH-TW-Languages)
 
+詳細命令頁面: [UO.TicksSpell](ZH-TW-API-UO-TicksSpell)
+
 法術、能力和魔法移動。對於有針對性的行動，請提前設定目標並檢查應用條件。
 
 ## 拼字：所有名稱和數字
@@ -1255,7 +1257,7 @@ class ScriptScenario
         var before = UO.TicksSpell();
         UO.Wait(250);
         var after = UO.TicksSpell();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

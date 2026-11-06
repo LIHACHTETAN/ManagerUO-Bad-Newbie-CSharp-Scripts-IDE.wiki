@@ -4,6 +4,8 @@
 
 [Accueil](FR-Home) · [C#](FR-CSharp-Language-Manual) · [IDE](FR-CSharp-IDE) · [UO API](FR-UO-API-by-Topic) · [A–Z](FR-Runtime-API-Alphabetical-Index) · [Exemples](FR-Examples-and-Recipes) · [Langues](FR-Languages)
 
+Pages détaillées des commandes: [UO.LastObject](FR-API-UO-LastObject)
+
 Propriétés, utilisation et transfert des objets. Serial sélectionne un élément spécifique ; type/graphic sélectionne la vue. Le transfert d'unités de pile et le nombre d'éléments transférés ont des paramètres différents.
 
 ## Sections
@@ -5837,7 +5839,7 @@ class ScriptScenario
         var before = UO.LastObject();
         UO.Wait(500);
         var after = UO.LastObject();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

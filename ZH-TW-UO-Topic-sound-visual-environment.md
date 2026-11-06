@@ -4,6 +4,8 @@
 
 [家](ZH-TW-Home) · [C#](ZH-TW-CSharp-Language-Manual) · [IDE](ZH-TW-CSharp-IDE) · [UO API](ZH-TW-UO-API-by-Topic) · [A–Z](ZH-TW-Runtime-API-Alphabetical-Index) · [範例](ZH-TW-Examples-and-Recipes) · [Languages](ZH-TW-Languages)
 
+詳細命令頁面: [UO.TicksAnim](ZH-TW-API-UO-TicksAnim)
+
 聲音、燈光、季節和客戶天氣效果。
 
 ## 部分
@@ -1052,7 +1054,7 @@ class ScriptScenario
         var before = UO.TicksAnim();
         UO.Wait(250);
         var after = UO.TicksAnim();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

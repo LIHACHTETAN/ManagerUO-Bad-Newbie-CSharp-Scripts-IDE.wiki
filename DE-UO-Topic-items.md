@@ -4,6 +4,8 @@
 
 [Home](DE-Home) · [C#](DE-CSharp-Language-Manual) · [IDE](DE-CSharp-IDE) · [UO API](DE-UO-API-by-Topic) · [A–Z](DE-Runtime-API-Alphabetical-Index) · [Beispiele](DE-Examples-and-Recipes) · [Sprachen](DE-Languages)
 
+Ausführliche Befehlsseiten: [UO.LastObject](DE-API-UO-LastObject)
+
 Eigenschaften, Nutzung und Überlassung von Gegenständen. Serial wählt einen bestimmten Artikel aus; type/graphic wählt die Ansicht aus. Die Übergabe der Stapeleinheiten und die Anzahl der überführten Artikel haben unterschiedliche Parameter.
 
 ## Abschnitte
@@ -5837,7 +5839,7 @@ class ScriptScenario
         var before = UO.LastObject();
         UO.Wait(500);
         var after = UO.LastObject();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

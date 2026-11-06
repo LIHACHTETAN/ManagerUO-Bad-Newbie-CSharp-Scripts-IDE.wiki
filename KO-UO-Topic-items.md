@@ -4,6 +4,8 @@
 
 [홈](KO-Home) · [C#](KO-CSharp-Language-Manual) · [IDE](KO-CSharp-IDE) · [UO API](KO-UO-API-by-Topic) · [A–Z](KO-Runtime-API-Alphabetical-Index) · [예](KO-Examples-and-Recipes) · [언어](KO-Languages)
 
+자세한 명령 페이지: [UO.LastObject](KO-API-UO-LastObject)
+
 객체의 속성, 사용 및 전송. 시리얼은 특정 항목을 선택합니다. type/graphic 보기를 선택합니다. 스택 단위의 전송과 전송된 항목 수는 서로 다른 매개변수를 갖습니다.
 
 ## 섹션
@@ -5837,7 +5839,7 @@ class ScriptScenario
         var before = UO.LastObject();
         UO.Wait(500);
         var after = UO.LastObject();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }

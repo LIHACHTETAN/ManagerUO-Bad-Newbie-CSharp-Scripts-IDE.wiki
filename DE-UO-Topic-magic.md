@@ -4,6 +4,8 @@
 
 [Home](DE-Home) · [C#](DE-CSharp-Language-Manual) · [IDE](DE-CSharp-IDE) · [UO API](DE-UO-API-by-Topic) · [A–Z](DE-Runtime-API-Alphabetical-Index) · [Beispiele](DE-Examples-and-Recipes) · [Sprachen](DE-Languages)
 
+Ausführliche Befehlsseiten: [UO.TicksSpell](DE-API-UO-TicksSpell)
+
 Zauber, Fähigkeiten und Bewegung mit Magie. Für gezieltes Handeln legen Sie vorab das Ziel fest und prüfen Sie die Einsatzbedingungen.
 
 ## Zaubersprüche: alle Namen und Zahlen
@@ -1255,7 +1257,7 @@ class ScriptScenario
         var before = UO.TicksSpell();
         UO.Wait(250);
         var after = UO.TicksSpell();
-        UO.Print(before = after);
+        UO.Print(before == after);
         return null;
     }
 }
