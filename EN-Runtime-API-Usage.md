@@ -64,9 +64,7 @@
 - [UO.ViewRange](EN-UO-Topic-gameplay-settings#uoviewrange) — requested visibility range.
 - [UO.IgnoreDistanceCheck](EN-UO-Topic-gameplay-settings#uoignoredistancecheck) — skipping the local distance check.
 - [UO.IgnoreStaminaCheck](EN-UO-Topic-gameplay-settings#uoignorestaminacheck) — skipping the local stamina threshold.
-- [UO.KeepGumpOpen](EN-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) — keeping a game window open.
-- [UO.YokoAutoloadFile](EN-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) — startup-file selection.
-- [UO.YokoCommandPrefix](EN-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) — chat-command prefix.
-- [UO.YokoPauseScriptsOnDisconnect](EN-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) — pause after connection loss.
-- [UO.YokoSingleProcedureExecution](EN-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) — single-procedure admission.
-- [UO.YokoSingleProcedurePerFile](EN-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) — serial procedures from one file.
+- [UO.KeepGumpOpen](EN-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) — keeping a game window open.- [UO.CommandPrefix](EN-UO-Topic-gameplay-settings-Part-3#uocommandprefix) — chat-command prefix.
+- [UO.PauseScriptsOnDisconnect](EN-UO-Topic-gameplay-settings#uopausescriptsondisconnect) — pause after connection loss.
+- [UO.SingleProcedureExecution](EN-UO-Topic-gameplay-settings#uosingleprocedureexecution) — single-procedure admission.
+- [UO.SingleProcedurePerFile](EN-UO-Topic-gameplay-settings#uosingleprocedureperfile) — serial procedures from one file.

@@ -14,9 +14,9 @@
 - [UO.ViewRange](#uoviewrange) — запитана дальність видимості.
 - [UO.IgnoreDistanceCheck](#uoignoredistancecheck) — пропуск локальної перевірки відстані.
 - [UO.IgnoreStaminaCheck](#uoignorestaminacheck) — пропуск локального порога витривалості.
-- [UO.YokoPauseScriptsOnDisconnect](#uoyokopausescriptsondisconnect) — пауза після втрати з’єднання.
-- [UO.YokoSingleProcedureExecution](#uoyokosingleprocedureexecution) — допуск однієї процедури.
-- [UO.YokoSingleProcedurePerFile](#uoyokosingleprocedureperfile) — послідовні процедури одного файлу.
+- [UO.PauseScriptsOnDisconnect](#uopausescriptsondisconnect) — пауза після втрати з’єднання.
+- [UO.SingleProcedureExecution](#uosingleprocedureexecution) — допуск однієї процедури.
+- [UO.SingleProcedurePerFile](#uosingleprocedureperfile) — послідовні процедури одного файлу.
 
 ---
 
@@ -692,25 +692,25 @@ UO.Print("NPC threshold: " + UO.moveThroughNPC());
 
 ---
 
-<a name="uo-yokopausescriptsondisconnect"></a>
-## UO.YokoPauseScriptsOnDisconnect
+<a name="uo-pausescriptsondisconnect"></a>
+## UO.PauseScriptsOnDisconnect
 
-[Українська](UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) · [English](EN-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) · [Русский](RU-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) · [Deutsch](DE-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) · [Français](FR-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) · [Italiano](IT-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) · [Español](ES-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) · [日本語](JA-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) · [한국어](KO-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect)
+[Українська](UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [English](EN-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [Русский](RU-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [Deutsch](DE-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [Français](FR-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [Italiano](IT-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [Español](ES-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [日本語](JA-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [한국어](KO-UO-Topic-gameplay-settings#uopausescriptsondisconnect)
 
-<a name="uo-yokopausescriptsondisconnect-signatures"></a>
+<a name="uo-pausescriptsondisconnect-signatures"></a>
 ### C#-сигнатури
 
 ```csharp
-bool UO.YokoPauseScriptsOnDisconnect();
-void UO.YokoPauseScriptsOnDisconnect(bool value);
+bool UO.PauseScriptsOnDisconnect();
+void UO.PauseScriptsOnDisconnect(bool value);
 ```
 
-<a name="uo-yokopausescriptsondisconnect-purpose"></a>
+<a name="uo-pausescriptsondisconnect-purpose"></a>
 ### Призначення
 
 Без параметрів читає; один параметр змінює — пауза після втрати з’єднання.
 
-<a name="uo-yokopausescriptsondisconnect-parameters"></a>
+<a name="uo-pausescriptsondisconnect-parameters"></a>
 ### Параметри
 
 | Параметр | Тип | Значення |
@@ -719,14 +719,14 @@ void UO.YokoPauseScriptsOnDisconnect(bool value);
 
 Немає параметрів. → getter.
 
-<a name="uo-yokopausescriptsondisconnect-returns"></a>
+<a name="uo-pausescriptsondisconnect-returns"></a>
 ### Повернене значення
 
 `bool` — Поточне значення; читання не запускає дію. Setter не повертає значення.
 
 Початкове значення: `false`.
 
-<a name="uo-yokopausescriptsondisconnect-ownership"></a>
+<a name="uo-pausescriptsondisconnect-ownership"></a>
 ### Область дії
 
 Налаштування належить поточному виконанню скрипта. Новий запуск один раз копіює власні engine/chat defaults, а не графічний Profile. Setter скрипта не змінює GUI або інші вже запущені скрипти. Іменовані об’єкти, типи, набори спорядження, списки Ignore та globals навмисно залишаються спільними у своїй задокументованій області.
@@ -735,65 +735,65 @@ void UO.YokoPauseScriptsOnDisconnect(bool value);
 
 Докладніше: [стан виконання та ігрові налаштування](Script-Gameplay-Settings).
 
-<a name="uo-yokopausescriptsondisconnect-behavior"></a>
+<a name="uo-pausescriptsondisconnect-behavior"></a>
 ### Реальна поведінка
 
 Після втрати з’єднання контрольні точки призупиняють це виконання лише при true. Початково false дозволяє автономні команди підключення. Власник явного Disconnect може дійти до наступного Connect.
 
 `YokoRunningScript.ExecutionState → ApplyDisconnectPauseState → cooperative checkpoints`.
 
-<a name="uo-yokopausescriptsondisconnect-examples"></a>
+<a name="uo-pausescriptsondisconnect-examples"></a>
 ### Самостійні приклади
 
 Перед запуском замініть демонстраційні serial або назви власними. Кожен блок — повний окремий `.csx` без прихованої обгортки.
 
 ```csharp
-bool current = UO.YokoPauseScriptsOnDisconnect();
-UO.Print("YokoPauseScriptsOnDisconnect: " + current);
+bool current = UO.PauseScriptsOnDisconnect();
+UO.Print("PauseScriptsOnDisconnect: " + current);
 ```
 
 ```csharp
-UO.YokoPauseScriptsOnDisconnect(false);
+UO.PauseScriptsOnDisconnect(false);
 UO.Print("This run may issue connection commands while offline.");
-UO.Print("Pause policy: " + UO.YokoPauseScriptsOnDisconnect());
+UO.Print("Pause policy: " + UO.PauseScriptsOnDisconnect());
 ```
 
-<a name="uo-yokopausescriptsondisconnect-chat"></a>
+<a name="uo-pausescriptsondisconnect-chat"></a>
 ### Через чат
 
 Використовуйте чинний префікс чату (початково `,`). Параметри відокремлюються пробілами. Без аргументу друкується поточне значення; setter не друкує результату. `true`/`false` та `1`/`0` приймаються для bool. Рядок із пробілами або весь JSON беріть у лапки. C# та чат проходять через той самий native registry.
 
 ```text
-,YokoPauseScriptsOnDisconnect
-,YokoPauseScriptsOnDisconnect false
+,PauseScriptsOnDisconnect
+,PauseScriptsOnDisconnect false
 ```
 
-<a name="uo-yokopausescriptsondisconnect-related"></a>
+<a name="uo-pausescriptsondisconnect-related"></a>
 ### Пов’язані команди
 
 [Стан виконання та ігрові налаштування](Script-Gameplay-Settings)
 
 ---
 
-<a name="uo-yokosingleprocedureexecution"></a>
-## UO.YokoSingleProcedureExecution
+<a name="uo-singleprocedureexecution"></a>
+## UO.SingleProcedureExecution
 
-[Українська](UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) · [English](EN-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) · [Русский](RU-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) · [Deutsch](DE-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) · [Français](FR-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) · [Italiano](IT-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) · [Español](ES-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) · [日本語](JA-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) · [한국어](KO-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution)
+[Українська](UO-Topic-gameplay-settings#uosingleprocedureexecution) · [English](EN-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [Русский](RU-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [Deutsch](DE-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [Français](FR-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [Italiano](IT-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [Español](ES-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [日本語](JA-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [한국어](KO-UO-Topic-gameplay-settings#uosingleprocedureexecution)
 
-<a name="uo-yokosingleprocedureexecution-signatures"></a>
+<a name="uo-singleprocedureexecution-signatures"></a>
 ### C#-сигнатури
 
 ```csharp
-bool UO.YokoSingleProcedureExecution();
-void UO.YokoSingleProcedureExecution(bool value);
+bool UO.SingleProcedureExecution();
+void UO.SingleProcedureExecution(bool value);
 ```
 
-<a name="uo-yokosingleprocedureexecution-purpose"></a>
+<a name="uo-singleprocedureexecution-purpose"></a>
 ### Призначення
 
 Без параметрів читає; один параметр змінює — допуск однієї процедури.
 
-<a name="uo-yokosingleprocedureexecution-parameters"></a>
+<a name="uo-singleprocedureexecution-parameters"></a>
 ### Параметри
 
 | Параметр | Тип | Значення |
@@ -802,14 +802,14 @@ void UO.YokoSingleProcedureExecution(bool value);
 
 Немає параметрів. → getter.
 
-<a name="uo-yokosingleprocedureexecution-returns"></a>
+<a name="uo-singleprocedureexecution-returns"></a>
 ### Повернене значення
 
 `bool` — Поточне значення; читання не запускає дію. Setter не повертає значення.
 
 Початкове значення: `false`.
 
-<a name="uo-yokosingleprocedureexecution-ownership"></a>
+<a name="uo-singleprocedureexecution-ownership"></a>
 ### Область дії
 
 Налаштування належить поточному виконанню скрипта. Новий запуск один раз копіює власні engine/chat defaults, а не графічний Profile. Setter скрипта не змінює GUI або інші вже запущені скрипти. Іменовані об’єкти, типи, набори спорядження, списки Ignore та globals навмисно залишаються спільними у своїй задокументованій області.
@@ -818,66 +818,66 @@ void UO.YokoSingleProcedureExecution(bool value);
 
 Докладніше: [стан виконання та ігрові налаштування](Script-Gameplay-Settings).
 
-<a name="uo-yokosingleprocedureexecution-behavior"></a>
+<a name="uo-singleprocedureexecution-behavior"></a>
 ### Реальна поведінка
 
 Політика менеджера перевіряє допуск нових запитів процедур. true відхиляє новий допуск, коли інша процедура працює, призупинена або зупиняється; поточні виконання не завершує.
 
 `ProcedureLaunchRequest.ExecutionState → RejectOverlappingProcedure / TryAddRunning`.
 
-<a name="uo-yokosingleprocedureexecution-examples"></a>
+<a name="uo-singleprocedureexecution-examples"></a>
 ### Самостійні приклади
 
 Перед запуском замініть демонстраційні serial або назви власними. Кожен блок — повний окремий `.csx` без прихованої обгортки.
 
 ```csharp
-bool current = UO.YokoSingleProcedureExecution();
-UO.Print("YokoSingleProcedureExecution: " + current);
+bool current = UO.SingleProcedureExecution();
+UO.Print("SingleProcedureExecution: " + current);
 ```
 
 ```csharp
-UO.YokoSingleProcedureExecution(true);
+UO.SingleProcedureExecution(true);
 int Square(int value) => value * value;
 UO.Print("Ordinary C# call: " + Square(7));
-UO.Print("Launch policy: " + UO.YokoSingleProcedureExecution());
+UO.Print("Launch policy: " + UO.SingleProcedureExecution());
 ```
 
-<a name="uo-yokosingleprocedureexecution-chat"></a>
+<a name="uo-singleprocedureexecution-chat"></a>
 ### Через чат
 
 Використовуйте чинний префікс чату (початково `,`). Параметри відокремлюються пробілами. Без аргументу друкується поточне значення; setter не друкує результату. `true`/`false` та `1`/`0` приймаються для bool. Рядок із пробілами або весь JSON беріть у лапки. C# та чат проходять через той самий native registry.
 
 ```text
-,YokoSingleProcedureExecution
-,YokoSingleProcedureExecution true
+,SingleProcedureExecution
+,SingleProcedureExecution true
 ```
 
-<a name="uo-yokosingleprocedureexecution-related"></a>
+<a name="uo-singleprocedureexecution-related"></a>
 ### Пов’язані команди
 
 [Стан виконання та ігрові налаштування](Script-Gameplay-Settings)
 
 ---
 
-<a name="uo-yokosingleprocedureperfile"></a>
-## UO.YokoSingleProcedurePerFile
+<a name="uo-singleprocedureperfile"></a>
+## UO.SingleProcedurePerFile
 
-[Українська](UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) · [English](EN-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) · [Русский](RU-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) · [Deutsch](DE-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) · [Français](FR-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) · [Italiano](IT-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) · [Español](ES-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) · [日本語](JA-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) · [한국어](KO-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile)
+[Українська](UO-Topic-gameplay-settings#uosingleprocedureperfile) · [English](EN-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [Русский](RU-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [Deutsch](DE-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [Français](FR-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [Italiano](IT-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [Español](ES-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [日本語](JA-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [한국어](KO-UO-Topic-gameplay-settings#uosingleprocedureperfile)
 
-<a name="uo-yokosingleprocedureperfile-signatures"></a>
+<a name="uo-singleprocedureperfile-signatures"></a>
 ### C#-сигнатури
 
 ```csharp
-bool UO.YokoSingleProcedurePerFile();
-void UO.YokoSingleProcedurePerFile(bool value);
+bool UO.SingleProcedurePerFile();
+void UO.SingleProcedurePerFile(bool value);
 ```
 
-<a name="uo-yokosingleprocedureperfile-purpose"></a>
+<a name="uo-singleprocedureperfile-purpose"></a>
 ### Призначення
 
 Без параметрів читає; один параметр змінює — послідовні процедури одного файлу.
 
-<a name="uo-yokosingleprocedureperfile-parameters"></a>
+<a name="uo-singleprocedureperfile-parameters"></a>
 ### Параметри
 
 | Параметр | Тип | Значення |
@@ -886,14 +886,14 @@ void UO.YokoSingleProcedurePerFile(bool value);
 
 Немає параметрів. → getter.
 
-<a name="uo-yokosingleprocedureperfile-returns"></a>
+<a name="uo-singleprocedureperfile-returns"></a>
 ### Повернене значення
 
 `bool` — Поточне значення; читання не запускає дію. Setter не повертає значення.
 
 Початкове значення: `false`.
 
-<a name="uo-yokosingleprocedureperfile-ownership"></a>
+<a name="uo-singleprocedureperfile-ownership"></a>
 ### Область дії
 
 Налаштування належить поточному виконанню скрипта. Новий запуск один раз копіює власні engine/chat defaults, а не графічний Profile. Setter скрипта не змінює GUI або інші вже запущені скрипти. Іменовані об’єкти, типи, набори спорядження, списки Ignore та globals навмисно залишаються спільними у своїй задокументованій області.
@@ -902,40 +902,40 @@ void UO.YokoSingleProcedurePerFile(bool value);
 
 Докладніше: [стан виконання та ігрові налаштування](Script-Gameplay-Settings).
 
-<a name="uo-yokosingleprocedureperfile-behavior"></a>
+<a name="uo-singleprocedureperfile-behavior"></a>
 ### Реальна поведінка
 
 Керовані процедури одного файлу використовують скасовану токеном чергу допуску. Очікування не блокує ігровий потік. Звичайні прямі виклики C#-методів залишаються звичайними викликами.
 
 `ClassicUOInjectionApiBridge.AcquireProcedureAsync → CSharpProcedureGate`.
 
-<a name="uo-yokosingleprocedureperfile-examples"></a>
+<a name="uo-singleprocedureperfile-examples"></a>
 ### Самостійні приклади
 
 Перед запуском замініть демонстраційні serial або назви власними. Кожен блок — повний окремий `.csx` без прихованої обгортки.
 
 ```csharp
-bool current = UO.YokoSingleProcedurePerFile();
-UO.Print("YokoSingleProcedurePerFile: " + current);
+bool current = UO.SingleProcedurePerFile();
+UO.Print("SingleProcedurePerFile: " + current);
 ```
 
 ```csharp
-UO.YokoSingleProcedurePerFile(true);
-bool serialWorkers = UO.YokoSingleProcedurePerFile();
+UO.SingleProcedurePerFile(true);
+bool serialWorkers = UO.SingleProcedurePerFile();
 UO.Print("Managed file procedures are serial: " + serialWorkers);
 ```
 
-<a name="uo-yokosingleprocedureperfile-chat"></a>
+<a name="uo-singleprocedureperfile-chat"></a>
 ### Через чат
 
 Використовуйте чинний префікс чату (початково `,`). Параметри відокремлюються пробілами. Без аргументу друкується поточне значення; setter не друкує результату. `true`/`false` та `1`/`0` приймаються для bool. Рядок із пробілами або весь JSON беріть у лапки. C# та чат проходять через той самий native registry.
 
 ```text
-,YokoSingleProcedurePerFile
-,YokoSingleProcedurePerFile true
+,SingleProcedurePerFile
+,SingleProcedurePerFile true
 ```
 
-<a name="uo-yokosingleprocedureperfile-related"></a>
+<a name="uo-singleprocedureperfile-related"></a>
 ### Пов’язані команди
 
 [Стан виконання та ігрові налаштування](Script-Gameplay-Settings)

@@ -7,9 +7,7 @@
 [1](IT-UO-Topic-gameplay-settings) · [2](IT-UO-Topic-gameplay-settings-Part-2) · [3](IT-UO-Topic-gameplay-settings-Part-3)
 
 - [UO.AutoloadFile](#uoautoloadfile) — selezione del file iniziale.
-- [UO.KeepGumpOpen](#uokeepgumpopen) — mantenimento di una finestra di gioco aperta.
-- [UO.YokoAutoloadFile](#uoyokoautoloadfile) — selezione del file iniziale.
-- [UO.YokoCommandPrefix](#uoyokocommandprefix) — prefisso dei comandi in chat.
+- [UO.KeepGumpOpen](#uokeepgumpopen) — mantenimento di una finestra di gioco aperta.- [UO.CommandPrefix](#uocommandprefix) — prefisso dei comandi in chat.
 
 ---
 
@@ -93,7 +91,7 @@ Usare il prefisso corrente della chat, inizialmente `,`. Separare gli argomenti 
 <a name="uo-autoloadfile-related"></a>
 ### Comandi correlati
 
-[Stato di esecuzione e impostazioni di gioco](IT-Script-Gameplay-Settings) · [UO.YokoAutoloadFile](IT-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile)
+[Stato di esecuzione e impostazioni di gioco](IT-Script-Gameplay-Settings) · [UO.AutoloadFile](IT-UO-Topic-gameplay-settings-Part-3#uoautoloadfile)
 
 ---
 
@@ -182,109 +180,25 @@ Usare il prefisso corrente della chat, inizialmente `,`. Separare gli argomenti 
 
 ---
 
-<a name="uo-yokoautoloadfile"></a>
-## UO.YokoAutoloadFile
+<a name="uo-commandprefix"></a>
+## UO.CommandPrefix
 
-[Українська](UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) · [English](EN-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) · [Русский](RU-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) · [Français](FR-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) · [Italiano](IT-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) · [Español](ES-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) · [日本語](JA-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) · [한국어](KO-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile)
+[Українська](UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [English](EN-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [Русский](RU-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [Français](FR-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [Italiano](IT-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [Español](ES-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [日本語](JA-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [한국어](KO-UO-Topic-gameplay-settings-Part-3#uocommandprefix)
 
-<a name="uo-yokoautoloadfile-signatures"></a>
+<a name="uo-commandprefix-signatures"></a>
 ### Firme C#
 
 ```csharp
-string UO.YokoAutoloadFile();
-void UO.YokoAutoloadFile(string path);
+string UO.CommandPrefix();
+void UO.CommandPrefix(string value);
 ```
 
-<a name="uo-yokoautoloadfile-purpose"></a>
-### Scopo
-
-Leggere senza argomenti; modificare con un argomento — selezione del file iniziale.
-
-<a name="uo-yokoautoloadfile-parameters"></a>
-### Parametri
-
-| Parametro | Tipo | Significato |
-| --- | --- | --- |
-| `path` | `string` | Nome di un file esistente e supportato nella cartella Autoload della sessione. Il selettore del gestore convalida e salva la scelta senza eseguire o riavviare il file. |
-
-Nessun parametro. → getter.
-
-<a name="uo-yokoautoloadfile-returns"></a>
-### Valore restituito
-
-`string` — Il valore corrente; la lettura non avvia azioni. Il setter non restituisce un valore.
-
-Valore iniziale: `"autoload.csx"`.
-
-<a name="uo-yokoautoloadfile-ownership"></a>
-### Ambito
-
-Questa è un’impostazione condivisa dell’host per il personaggio o la sessione corrente, un’eccezione esplicita alle impostazioni locali di esecuzione. Script e chat modificano la stessa configurazione convalidata.
-
-Vedere [stato di esecuzione e impostazioni di gioco](IT-Script-Gameplay-Settings).
-
-<a name="uo-yokoautoloadfile-behavior"></a>
-### Comportamento reale
-
-Sono supportati file esistenti `.csx`, `.cs`, `.csproj`, `.cse`, `.dll`, `.exe` nello spazio Autoload del gestore. La selezione salva la scelta iniziale senza riavviare script attivi. Un file assente genera un errore.
-
-`YokoInjectionManager.SelectAutoloadFileName → SetSelectedAutoloadFile`.
-
-<a name="uo-yokoautoloadfile-examples"></a>
-### Esempi autonomi
-
-Sostituire serial e nomi dimostrativi prima dell’esecuzione. Ogni blocco è un file `.csx` completo e autonomo, senza involucri nascosti.
-
-```csharp
-string selected = UO.YokoAutoloadFile();
-UO.Print(string.IsNullOrEmpty(selected) ? "No available startup file is selected." : selected);
-```
-
-```csharp
-string existing = UO.YokoAutoloadFile();
-if (!string.IsNullOrEmpty(existing))
-{
-    UO.YokoAutoloadFile(existing);
-    UO.Print("Selection saved without running: " + UO.YokoAutoloadFile());
-}
-```
-
-<a name="uo-yokoautoloadfile-chat"></a>
-### Nella chat
-
-Usare il prefisso corrente della chat, inizialmente `,`. Separare gli argomenti con spazi. La lettura stampa il valore; la scrittura non stampa un risultato. Bool accetta `true`/`false` o `1`/`0`. Racchiudere tra virgolette le stringhe con spazi e l’intero argomento JSON. C# e chat usano lo stesso registro nativo.
-
-```text
-,YokoAutoloadFile
-,YokoAutoloadFile "Autoload.csx"
-```
-
-<a name="uo-yokoautoloadfile-related"></a>
-### Comandi correlati
-
-[Stato di esecuzione e impostazioni di gioco](IT-Script-Gameplay-Settings) · [UO.AutoloadFile](IT-UO-Topic-gameplay-settings-Part-3#uoautoloadfile)
-
----
-
-<a name="uo-yokocommandprefix"></a>
-## UO.YokoCommandPrefix
-
-[Українська](UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) · [English](EN-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) · [Русский](RU-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) · [Français](FR-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) · [Italiano](IT-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) · [Español](ES-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) · [日本語](JA-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) · [한국어](KO-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix)
-
-<a name="uo-yokocommandprefix-signatures"></a>
-### Firme C#
-
-```csharp
-string UO.YokoCommandPrefix();
-void UO.YokoCommandPrefix(string value);
-```
-
-<a name="uo-yokocommandprefix-purpose"></a>
+<a name="uo-commandprefix-purpose"></a>
 ### Scopo
 
 Leggere senza argomenti; modificare con un argomento — prefisso dei comandi in chat.
 
-<a name="uo-yokocommandprefix-parameters"></a>
+<a name="uo-commandprefix-parameters"></a>
 ### Parametri
 
 | Parametro | Tipo | Significato |
@@ -293,61 +207,61 @@ Leggere senza argomenti; modificare con un argomento — prefisso dei comandi in
 
 Nessun parametro. → getter.
 
-<a name="uo-yokocommandprefix-returns"></a>
+<a name="uo-commandprefix-returns"></a>
 ### Valore restituito
 
 `string` — Il valore corrente; la lettura non avvia azioni. Il setter non restituisce un valore.
 
 Valore iniziale: `","`.
 
-<a name="uo-yokocommandprefix-ownership"></a>
+<a name="uo-commandprefix-ownership"></a>
 ### Ambito
 
 Questa è un’impostazione condivisa dell’host per il personaggio o la sessione corrente, un’eccezione esplicita alle impostazioni locali di esecuzione. Script e chat modificano la stessa configurazione convalidata.
 
 Vedere [stato di esecuzione e impostazioni di gioco](IT-Script-Gameplay-Settings).
 
-<a name="uo-yokocommandprefix-behavior"></a>
+<a name="uo-commandprefix-behavior"></a>
 ### Comportamento reale
 
 Il prefisso seleziona il parser esistente della chat. La modifica non invia discorsi al server e non trasforma testo normale in codice C#.
 
-`Profile.YokoCommandPrefix → YokoInjectionManager.TryGetPrefixedCommand / ParseChatCommand`.
+`Profile.CommandPrefix → YokoInjectionManager.TryGetPrefixedCommand / ParseChatCommand`.
 
-<a name="uo-yokocommandprefix-examples"></a>
+<a name="uo-commandprefix-examples"></a>
 ### Esempi autonomi
 
 Sostituire serial e nomi dimostrativi prima dell’esecuzione. Ogni blocco è un file `.csx` completo e autonomo, senza involucri nascosti.
 
 ```csharp
-string prefix = UO.YokoCommandPrefix();
+string prefix = UO.CommandPrefix();
 UO.Print("Current chat prefix: " + prefix);
 ```
 
 ```csharp
-string previous = UO.YokoCommandPrefix();
+string previous = UO.CommandPrefix();
 try
 {
-    UO.YokoCommandPrefix("!");
-    UO.Print("Temporary host prefix: " + UO.YokoCommandPrefix());
+    UO.CommandPrefix("!");
+    UO.Print("Temporary host prefix: " + UO.CommandPrefix());
 }
 finally
 {
-    UO.YokoCommandPrefix(previous);
+    UO.CommandPrefix(previous);
 }
 ```
 
-<a name="uo-yokocommandprefix-chat"></a>
+<a name="uo-commandprefix-chat"></a>
 ### Nella chat
 
 Usare il prefisso corrente della chat, inizialmente `,`. Separare gli argomenti con spazi. La lettura stampa il valore; la scrittura non stampa un risultato. Bool accetta `true`/`false` o `1`/`0`. Racchiudere tra virgolette le stringhe con spazi e l’intero argomento JSON. C# e chat usano lo stesso registro nativo.
 
 ```text
-,YokoCommandPrefix
-,YokoCommandPrefix "!"
+,CommandPrefix
+,CommandPrefix "!"
 ```
 
-<a name="uo-yokocommandprefix-related"></a>
+<a name="uo-commandprefix-related"></a>
 ### Comandi correlati
 
 [Stato di esecuzione e impostazioni di gioco](IT-Script-Gameplay-Settings)

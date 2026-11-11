@@ -2,6 +2,8 @@
 
 # Jeu API UO : index alphabétique
 
+[Événements du client de jeu](FR-CSharp-Events#uo-client-events)
+
 
 
 [Accueil](FR-Home) · [C#](FR-CSharp-Language-Manual) · [IDE](FR-CSharp-IDE) · [UO API](FR-UO-API-by-Topic) · [A–Z](FR-Runtime-API-Alphabetical-Index) · [Exemples](FR-Examples-and-Recipes) · [Langues](FR-Languages)
@@ -783,9 +785,7 @@ Tous les noms C# enregistrés sont présentés sur des cartes séparées. La cas
 - [UO.ViewRange](FR-UO-Topic-gameplay-settings#uoviewrange) — portée de visibilité demandée.
 - [UO.IgnoreDistanceCheck](FR-UO-Topic-gameplay-settings#uoignoredistancecheck) — désactivation de la vérification locale de distance.
 - [UO.IgnoreStaminaCheck](FR-UO-Topic-gameplay-settings#uoignorestaminacheck) — désactivation du seuil local d’endurance.
-- [UO.KeepGumpOpen](FR-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) — maintien d’une fenêtre de jeu ouverte.
-- [UO.YokoAutoloadFile](FR-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) — sélection du fichier de démarrage.
-- [UO.YokoCommandPrefix](FR-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) — préfixe des commandes du chat.
-- [UO.YokoPauseScriptsOnDisconnect](FR-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) — pause après une perte de connexion.
-- [UO.YokoSingleProcedureExecution](FR-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) — admission d’une seule procédure.
-- [UO.YokoSingleProcedurePerFile](FR-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) — exécution séquentielle des procédures d’un fichier.
+- [UO.KeepGumpOpen](FR-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) — maintien d’une fenêtre de jeu ouverte.- [UO.CommandPrefix](FR-UO-Topic-gameplay-settings-Part-3#uocommandprefix) — préfixe des commandes du chat.
+- [UO.PauseScriptsOnDisconnect](FR-UO-Topic-gameplay-settings#uopausescriptsondisconnect) — pause après une perte de connexion.
+- [UO.SingleProcedureExecution](FR-UO-Topic-gameplay-settings#uosingleprocedureexecution) — admission d’une seule procédure.
+- [UO.SingleProcedurePerFile](FR-UO-Topic-gameplay-settings#uosingleprocedureperfile) — exécution séquentielle des procédures d’un fichier.

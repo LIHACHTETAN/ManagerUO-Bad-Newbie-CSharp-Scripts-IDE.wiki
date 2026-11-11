@@ -979,7 +979,7 @@ Es gibt keine Parameter.
 ### Verhalten
 
 
-- Liest dasselbe lokale Ausführungsflag wie UO.YokoPauseScriptsOnDisconnect(). Es beschreibt das Verhalten bei Verbindungsabbruch, nicht den aktuellen Pausenzustand oder ein GUI-Flag. Das Lesen pausiert oder startet nichts.
+- Liest dasselbe lokale Ausführungsflag wie UO.PauseScriptsOnDisconnect(). Es beschreibt das Verhalten bei Verbindungsabbruch, nicht den aktuellen Pausenzustand oder ein GUI-Flag. Das Lesen pausiert oder startet nichts.
 
 <a name="uo-getpausescriptondisconnectstatus-eigenständige-c-skripte"></a>
 ### Eigenständige C#-Skripte
@@ -3031,7 +3031,7 @@ void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt
 ### Verhalten
 
 
-- Numerischer Kompatibilitätsalias von UO.YokoPauseScriptsOnDisconnect: 0 deaktiviert die Richtlinie, eine ganze Zahl ungleich 0 aktiviert sie für diese Ausführung. GUI-Einstellungen, Standardwerte anderer Läufe und andere Eigentümer bleiben unverändert.
+- Numerischer Kompatibilitätsalias von UO.PauseScriptsOnDisconnect: 0 deaktiviert die Richtlinie, eine ganze Zahl ungleich 0 aktiviert sie für diese Ausführung. GUI-Einstellungen, Standardwerte anderer Läufe und andere Eigentümer bleiben unverändert.
 - Dies steuert das Verhalten bei Verbindungsabbruch und ist kein manueller Pause/Fortsetzen-Befehl. Verbindungsstatus und aktuellen Pausenzustand getrennt abfragen.
 
 <a name="uo-setpausescriptondisconnectstatus-eigenständige-c-skripte"></a>
@@ -3067,7 +3067,7 @@ UO.SetPauseScriptOnDisconnectStatus(1);
 
 **Parameter und Ablauf:**
 
-- Numerischer Kompatibilitätsalias von UO.YokoPauseScriptsOnDisconnect: 0 deaktiviert die Richtlinie, eine ganze Zahl ungleich 0 aktiviert sie für diese Ausführung. GUI-Einstellungen, Standardwerte anderer Läufe und andere Eigentümer bleiben unverändert.
+- Numerischer Kompatibilitätsalias von UO.PauseScriptsOnDisconnect: 0 deaktiviert die Richtlinie, eine ganze Zahl ungleich 0 aktiviert sie für diese Ausführung. GUI-Einstellungen, Standardwerte anderer Läufe und andere Eigentümer bleiben unverändert.
 
 ```csharp
 return  RunScenario();

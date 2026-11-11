@@ -454,7 +454,7 @@ public int GetLastObject() => Invoke(() => (int)_world.LastObject);
 <a id="helper-91a6521675ace3d8"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetPauseScriptOnDisconnectStatus`
 
-Читает тот же локальный флаг, что и UO.YokoPauseScriptsOnDisconnect(). Это политика при разрыве соединения, а не текущее состояние паузы или GUI-флаг. Чтение не ставит и не снимает паузу.
+Читает тот же локальный флаг, что и UO.PauseScriptsOnDisconnect(). Это политика при разрыве соединения, а не текущее состояние паузы или GUI-флаг. Чтение не ставит и не снимает паузу.
 
 **Параметры:** `Параметров нет.`
 

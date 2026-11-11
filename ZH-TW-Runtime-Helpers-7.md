@@ -895,7 +895,7 @@ public int SetMapFigure(int figureId, int kind, int coord, int x1, int y1, int x
 <a id="helper-7a9010838e65ce91"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetPauseScriptOnDisconnectStatus`
 
-UO.YokoPauseScriptsOnDisconnect 的數值相容別名：0 停用原則，非零整數為目前執行啟用原則。GUI 偏好、其他執行的預設值與其他擁有者皆不變。 此原則控制斷線時的行為，不是手動暫停或恢復指令。請分別查詢連線與目前暫停狀態。
+UO.PauseScriptsOnDisconnect 的數值相容別名：0 停用原則，非零整數為目前執行啟用原則。GUI 偏好、其他執行的預設值與其他擁有者皆不變。 此原則控制斷線時的行為，不是手動暫停或恢復指令。請分別查詢連線與目前暫停狀態。
 
 **參數:** `int enabled`
 

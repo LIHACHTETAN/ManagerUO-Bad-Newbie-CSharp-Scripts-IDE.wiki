@@ -979,7 +979,7 @@ No hay parámetros.
 ### Comportamiento
 
 
-- Lee el mismo indicador local de ejecución que UO.YokoPauseScriptsOnDisconnect(). Es una política de desconexión, no el estado de pausa actual ni un indicador de la interfaz. Leerlo no pausa ni reanuda la ejecución.
+- Lee el mismo indicador local de ejecución que UO.PauseScriptsOnDisconnect(). Es una política de desconexión, no el estado de pausa actual ni un indicador de la interfaz. Leerlo no pausa ni reanuda la ejecución.
 
 <a name="uo-getpausescriptondisconnectstatus-scripts-independientes-de-c"></a>
 ### Scripts independientes de C#
@@ -3031,7 +3031,7 @@ void - sin valor. Llame en una línea separada; la finalización no confirma la 
 ### Comportamiento
 
 
-- Alias numérico compatible de UO.YokoPauseScriptsOnDisconnect: 0 desactiva la política y un entero distinto de cero la activa para esta ejecución. Las preferencias de la interfaz, los valores predeterminados de otras ejecuciones y los demás propietarios no cambian.
+- Alias numérico compatible de UO.PauseScriptsOnDisconnect: 0 desactiva la política y un entero distinto de cero la activa para esta ejecución. Las preferencias de la interfaz, los valores predeterminados de otras ejecuciones y los demás propietarios no cambian.
 - Esta política controla la pérdida de conexión; no es un comando manual de Pausa/Reanudar. Consulte por separado la conexión y el estado de pausa actual.
 
 <a name="uo-setpausescriptondisconnectstatus-scripts-independientes-de-c"></a>
@@ -3067,7 +3067,7 @@ UO.SetPauseScriptOnDisconnectStatus(1);
 
 **Parámetros y flujo de ejecución:**
 
-- Alias numérico compatible de UO.YokoPauseScriptsOnDisconnect: 0 desactiva la política y un entero distinto de cero la activa para esta ejecución. Las preferencias de la interfaz, los valores predeterminados de otras ejecuciones y los demás propietarios no cambian.
+- Alias numérico compatible de UO.PauseScriptsOnDisconnect: 0 desactiva la política y un entero distinto de cero la activa para esta ejecución. Las preferencias de la interfaz, los valores predeterminados de otras ejecuciones y los demás propietarios no cambian.
 
 ```csharp
 return  RunScenario();

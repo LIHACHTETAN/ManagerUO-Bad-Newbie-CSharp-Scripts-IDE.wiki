@@ -7,9 +7,7 @@
 [1](KO-UO-Topic-gameplay-settings) · [2](KO-UO-Topic-gameplay-settings-Part-2) · [3](KO-UO-Topic-gameplay-settings-Part-3)
 
 - [UO.AutoloadFile](#uoautoloadfile) — 시작 파일 선택.
-- [UO.KeepGumpOpen](#uokeepgumpopen) — 게임 창 열린 상태 유지.
-- [UO.YokoAutoloadFile](#uoyokoautoloadfile) — 시작 파일 선택.
-- [UO.YokoCommandPrefix](#uoyokocommandprefix) — 채팅 명령 접두사.
+- [UO.KeepGumpOpen](#uokeepgumpopen) — 게임 창 열린 상태 유지.- [UO.CommandPrefix](#uocommandprefix) — 채팅 명령 접두사.
 
 ---
 
@@ -93,7 +91,7 @@ if (!string.IsNullOrEmpty(existing))
 <a name="uo-autoloadfile-related"></a>
 ### 관련 명령
 
-[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.YokoAutoloadFile](KO-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile)
+[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoloadFile](KO-UO-Topic-gameplay-settings-Part-3#uoautoloadfile)
 
 ---
 
@@ -182,109 +180,25 @@ UO.Print("Normal local distance auto-close is restored.");
 
 ---
 
-<a name="uo-yokoautoloadfile"></a>
-## UO.YokoAutoloadFile
+<a name="uo-commandprefix"></a>
+## UO.CommandPrefix
 
-[Українська](UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) · [English](EN-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) · [Русский](RU-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) · [Français](FR-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) · [Italiano](IT-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) · [Español](ES-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) · [日本語](JA-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) · [한국어](KO-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile)
+[Українська](UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [English](EN-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [Русский](RU-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [Français](FR-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [Italiano](IT-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [Español](ES-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [日本語](JA-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [한국어](KO-UO-Topic-gameplay-settings-Part-3#uocommandprefix)
 
-<a name="uo-yokoautoloadfile-signatures"></a>
+<a name="uo-commandprefix-signatures"></a>
 ### C# 시그니처
 
 ```csharp
-string UO.YokoAutoloadFile();
-void UO.YokoAutoloadFile(string path);
+string UO.CommandPrefix();
+void UO.CommandPrefix(string value);
 ```
 
-<a name="uo-yokoautoloadfile-purpose"></a>
-### 목적
-
-인수가 없으면 읽고 인수 하나로 변경 — 시작 파일 선택.
-
-<a name="uo-yokoautoloadfile-parameters"></a>
-### 매개변수
-
-| 매개변수 | 형식 | 의미 |
-| --- | --- | --- |
-| `path` | `string` | 현재 세션의 Autoload 디렉터리에 존재하는 지원 파일 이름입니다. 기존 관리자 선택 기능으로 검증하고 저장합니다. 선택만으로 파일을 실행하거나 다시 시작하지 않습니다. |
-
-매개변수가 없습니다. → getter.
-
-<a name="uo-yokoautoloadfile-returns"></a>
-### 반환값
-
-`string` — 현재 값입니다. 읽기는 동작을 시작하지 않습니다. 설정 메서드는 값을 반환하지 않습니다.
-
-기본값: `"autoload.csx"`.
-
-<a name="uo-yokoautoloadfile-ownership"></a>
-### 적용 범위
-
-현재 캐릭터/세션에서 공유하는 호스트 설정입니다. 실행별 설정의 명시적 예외이며, 스크립트와 채팅은 동일하게 검증된 호스트 구성을 변경합니다.
-
-[실행 상태와 게임 설정](KO-Script-Gameplay-Settings)도 참고하세요.
-
-<a name="uo-yokoautoloadfile-behavior"></a>
-### 실제 동작
-
-관리자 Autoload 이름 공간에 존재하는 `.csx`, `.cs`, `.csproj`, `.cse`, `.dll`, `.exe`를 지원합니다. 선택은 시작 설정만 저장하며 현재 실행을 다시 시작하지 않습니다. 파일이 없으면 오류입니다.
-
-`YokoInjectionManager.SelectAutoloadFileName → SetSelectedAutoloadFile`.
-
-<a name="uo-yokoautoloadfile-examples"></a>
-### 독립 실행 예제
-
-실행 전에 예제 serial이나 이름을 자신의 값으로 바꾸세요. 각 블록은 숨겨진 래퍼가 없는 완전한 독립 `.csx`입니다.
-
-```csharp
-string selected = UO.YokoAutoloadFile();
-UO.Print(string.IsNullOrEmpty(selected) ? "No available startup file is selected." : selected);
-```
-
-```csharp
-string existing = UO.YokoAutoloadFile();
-if (!string.IsNullOrEmpty(existing))
-{
-    UO.YokoAutoloadFile(existing);
-    UO.Print("Selection saved without running: " + UO.YokoAutoloadFile());
-}
-```
-
-<a name="uo-yokoautoloadfile-chat"></a>
-### 채팅에서 실행
-
-현재 채팅 접두사를 사용합니다. 초기값은 `,`입니다. 인수는 공백으로 구분합니다. 읽기는 현재 값을 출력하며 설정은 결과를 출력하지 않습니다. Bool은 `true`/`false` 또는 `1`/`0`을 받습니다. 공백이 포함된 문자열과 전체 JSON 인수는 따옴표로 묶으세요. C#과 채팅은 같은 네이티브 명령 등록을 사용합니다.
-
-```text
-,YokoAutoloadFile
-,YokoAutoloadFile "Autoload.csx"
-```
-
-<a name="uo-yokoautoloadfile-related"></a>
-### 관련 명령
-
-[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoloadFile](KO-UO-Topic-gameplay-settings-Part-3#uoautoloadfile)
-
----
-
-<a name="uo-yokocommandprefix"></a>
-## UO.YokoCommandPrefix
-
-[Українська](UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) · [English](EN-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) · [Русский](RU-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) · [Français](FR-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) · [Italiano](IT-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) · [Español](ES-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) · [日本語](JA-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) · [한국어](KO-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix)
-
-<a name="uo-yokocommandprefix-signatures"></a>
-### C# 시그니처
-
-```csharp
-string UO.YokoCommandPrefix();
-void UO.YokoCommandPrefix(string value);
-```
-
-<a name="uo-yokocommandprefix-purpose"></a>
+<a name="uo-commandprefix-purpose"></a>
 ### 목적
 
 인수가 없으면 읽고 인수 하나로 변경 — 채팅 명령 접두사.
 
-<a name="uo-yokocommandprefix-parameters"></a>
+<a name="uo-commandprefix-parameters"></a>
 ### 매개변수
 
 | 매개변수 | 형식 | 의미 |
@@ -293,61 +207,61 @@ void UO.YokoCommandPrefix(string value);
 
 매개변수가 없습니다. → getter.
 
-<a name="uo-yokocommandprefix-returns"></a>
+<a name="uo-commandprefix-returns"></a>
 ### 반환값
 
 `string` — 현재 값입니다. 읽기는 동작을 시작하지 않습니다. 설정 메서드는 값을 반환하지 않습니다.
 
 기본값: `","`.
 
-<a name="uo-yokocommandprefix-ownership"></a>
+<a name="uo-commandprefix-ownership"></a>
 ### 적용 범위
 
 현재 캐릭터/세션에서 공유하는 호스트 설정입니다. 실행별 설정의 명시적 예외이며, 스크립트와 채팅은 동일하게 검증된 호스트 구성을 변경합니다.
 
 [실행 상태와 게임 설정](KO-Script-Gameplay-Settings)도 참고하세요.
 
-<a name="uo-yokocommandprefix-behavior"></a>
+<a name="uo-commandprefix-behavior"></a>
 ### 실제 동작
 
 접두사는 기존 채팅 명령 해석기를 선택합니다. 바꾸더라도 서버에 발언을 보내거나 일반 문장을 C# 코드로 바꾸지 않습니다.
 
-`Profile.YokoCommandPrefix → YokoInjectionManager.TryGetPrefixedCommand / ParseChatCommand`.
+`Profile.CommandPrefix → YokoInjectionManager.TryGetPrefixedCommand / ParseChatCommand`.
 
-<a name="uo-yokocommandprefix-examples"></a>
+<a name="uo-commandprefix-examples"></a>
 ### 독립 실행 예제
 
 실행 전에 예제 serial이나 이름을 자신의 값으로 바꾸세요. 각 블록은 숨겨진 래퍼가 없는 완전한 독립 `.csx`입니다.
 
 ```csharp
-string prefix = UO.YokoCommandPrefix();
+string prefix = UO.CommandPrefix();
 UO.Print("Current chat prefix: " + prefix);
 ```
 
 ```csharp
-string previous = UO.YokoCommandPrefix();
+string previous = UO.CommandPrefix();
 try
 {
-    UO.YokoCommandPrefix("!");
-    UO.Print("Temporary host prefix: " + UO.YokoCommandPrefix());
+    UO.CommandPrefix("!");
+    UO.Print("Temporary host prefix: " + UO.CommandPrefix());
 }
 finally
 {
-    UO.YokoCommandPrefix(previous);
+    UO.CommandPrefix(previous);
 }
 ```
 
-<a name="uo-yokocommandprefix-chat"></a>
+<a name="uo-commandprefix-chat"></a>
 ### 채팅에서 실행
 
 현재 채팅 접두사를 사용합니다. 초기값은 `,`입니다. 인수는 공백으로 구분합니다. 읽기는 현재 값을 출력하며 설정은 결과를 출력하지 않습니다. Bool은 `true`/`false` 또는 `1`/`0`을 받습니다. 공백이 포함된 문자열과 전체 JSON 인수는 따옴표로 묶으세요. C#과 채팅은 같은 네이티브 명령 등록을 사용합니다.
 
 ```text
-,YokoCommandPrefix
-,YokoCommandPrefix "!"
+,CommandPrefix
+,CommandPrefix "!"
 ```
 
-<a name="uo-yokocommandprefix-related"></a>
+<a name="uo-commandprefix-related"></a>
 ### 관련 명령
 
 [실행 상태와 게임 설정](KO-Script-Gameplay-Settings)

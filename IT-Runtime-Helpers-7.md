@@ -895,7 +895,7 @@ public int SetMapFigure(int figureId, int kind, int coord, int x1, int y1, int x
 <a id="helper-7a9010838e65ce91"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetPauseScriptOnDisconnectStatus`
 
-Alias numerico compatibile di UO.YokoPauseScriptsOnDisconnect: 0 disattiva la regola e un intero diverso da zero la attiva per questa esecuzione. Preferenze dell'interfaccia, valori predefiniti delle altre esecuzioni e altri proprietari restano invariati. La regola controlla la perdita di connessione; non è un comando manuale Pausa/Riprendi. Verificare separatamente connessione e stato di pausa corrente.
+Alias numerico compatibile di UO.PauseScriptsOnDisconnect: 0 disattiva la regola e un intero diverso da zero la attiva per questa esecuzione. Preferenze dell'interfaccia, valori predefiniti delle altre esecuzioni e altri proprietari restano invariati. La regola controlla la perdita di connessione; non è un comando manuale Pausa/Riprendi. Verificare separatamente connessione e stato di pausa corrente.
 
 **Parametri:** `int enabled`
 

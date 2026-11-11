@@ -979,7 +979,7 @@ Il n'y a pas de paramètres.
 ### Comportement
 
 
-- Lit le même indicateur local à l'exécution que UO.YokoPauseScriptsOnDisconnect(). Il s'agit d'une règle de déconnexion, pas de l'état de pause actuel ni d'un indicateur de l'interface. La lecture ne suspend ni ne reprend l'exécution.
+- Lit le même indicateur local à l'exécution que UO.PauseScriptsOnDisconnect(). Il s'agit d'une règle de déconnexion, pas de l'état de pause actuel ni d'un indicateur de l'interface. La lecture ne suspend ni ne reprend l'exécution.
 
 <a name="uo-getpausescriptondisconnectstatus-scripts-c-autonomes"></a>
 ### Scripts C# autonomes
@@ -3031,7 +3031,7 @@ void - aucune valeur. Appelez sur une ligne séparée ; l'achèvement ne confir
 ### Comportement
 
 
-- Alias numérique compatible de UO.YokoPauseScriptsOnDisconnect : 0 désactive la règle et un entier non nul l'active pour cette exécution. Les préférences de l'interface, les valeurs par défaut des autres exécutions et les autres propriétaires restent inchangés.
+- Alias numérique compatible de UO.PauseScriptsOnDisconnect : 0 désactive la règle et un entier non nul l'active pour cette exécution. Les préférences de l'interface, les valeurs par défaut des autres exécutions et les autres propriétaires restent inchangés.
 - Cette règle contrôle la perte de connexion ; ce n'est pas une commande manuelle Pause/Reprendre. Vérifiez séparément la connexion et l'état de pause actuel.
 
 <a name="uo-setpausescriptondisconnectstatus-scripts-c-autonomes"></a>
@@ -3067,7 +3067,7 @@ UO.SetPauseScriptOnDisconnectStatus(1);
 
 **Paramètres et déroulement de l’exécution :**
 
-- Alias numérique compatible de UO.YokoPauseScriptsOnDisconnect : 0 désactive la règle et un entier non nul l'active pour cette exécution. Les préférences de l'interface, les valeurs par défaut des autres exécutions et les autres propriétaires restent inchangés.
+- Alias numérique compatible de UO.PauseScriptsOnDisconnect : 0 désactive la règle et un entier non nul l'active pour cette exécution. Les préférences de l'interface, les valeurs par défaut des autres exécutions et les autres propriétaires restent inchangés.
 
 ```csharp
 return  RunScenario();

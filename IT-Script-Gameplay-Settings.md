@@ -52,12 +52,10 @@ Si applicano le regole di tutti gli elenchi abilitati (`Enabled=true`), indipend
 | [UO.ViewRange](IT-UO-Topic-gameplay-settings#uoviewrange) | distanza di visibilità richiesta | `18` |
 | [UO.IgnoreDistanceCheck](IT-UO-Topic-gameplay-settings#uoignoredistancecheck) | esclusione del controllo locale della distanza | `false` |
 | [UO.IgnoreStaminaCheck](IT-UO-Topic-gameplay-settings#uoignorestaminacheck) | esclusione della soglia locale di resistenza | `true` |
-| [UO.KeepGumpOpen](IT-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) | mantenimento di una finestra di gioco aperta | `null` |
-| [UO.YokoAutoloadFile](IT-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) | selezione del file iniziale | `"autoload.csx"` |
-| [UO.YokoCommandPrefix](IT-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) | prefisso dei comandi in chat | `","` |
-| [UO.YokoPauseScriptsOnDisconnect](IT-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) | pausa dopo la perdita di connessione | `false` |
-| [UO.YokoSingleProcedureExecution](IT-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) | ammissione di una sola procedura | `false` |
-| [UO.YokoSingleProcedurePerFile](IT-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) | esecuzione sequenziale delle procedure di un file | `false` |
+| [UO.KeepGumpOpen](IT-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) | mantenimento di una finestra di gioco aperta | `null` || [UO.CommandPrefix](IT-UO-Topic-gameplay-settings-Part-3#uocommandprefix) | prefisso dei comandi in chat | `","` |
+| [UO.PauseScriptsOnDisconnect](IT-UO-Topic-gameplay-settings#uopausescriptsondisconnect) | pausa dopo la perdita di connessione | `false` |
+| [UO.SingleProcedureExecution](IT-UO-Topic-gameplay-settings#uosingleprocedureexecution) | ammissione di una sola procedura | `false` |
+| [UO.SingleProcedurePerFile](IT-UO-Topic-gameplay-settings#uosingleprocedureperfile) | esecuzione sequenziale delle procedure di un file | `false` |
 
 ## Comportamento reale
 

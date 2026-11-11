@@ -6,6 +6,10 @@
 
 `event` позволяет подписывать обработчики через `+=` и удалять через `-=`. Вызов события выполняет объявивший его тип. Обработчик с внешним владельцем удерживает подписчика, поэтому подписку нужно завершать, когда она больше не нужна.
 
+[События игрового клиента](RU-CSharp-Events#uo-client-events)
+
+
+
 
 
 
@@ -61,3 +65,52 @@ signal.Raise();
 Эти примеры описывают события собственных C#-классов. Игровые события предоставляются отдельно API хоста; их имена, аргументы и жизненный цикл должны соответствовать документации конкретного события.
 
 Официальная документация: [События и обработчики — Microsoft Learn](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/events/).
+
+<a name="uo-client-events"></a>
+## События игрового клиента
+
+Подпишитесь через `SubscribeEvent`. Обработчик получает массив аргументов в указанном порядке.
+
+```csharp
+IDisposable SubscribeEvent(string name, Action<object?[]> handler);
+IDisposable SubscribeEvent(string name, Func<object?[], Task> handler);
+```
+
+<a name="uo-journalentry"></a>
+### UO.JournalEntry
+
+`string text, int serial, string name, int hue`. Новая запись игрового журнала. serial содержит 32 бита серийного номера говорящего, hue — цвет текста.
+
+<a name="uo-hitpointschanged"></a>
+### UO.HitPointsChanged
+
+`int current, int previous`. Изменились очки здоровья текущего персонажа.
+
+<a name="uo-manachanged"></a>
+### UO.ManaChanged
+
+`int current, int previous`. Изменилась мана текущего персонажа.
+
+<a name="uo-staminachanged"></a>
+### UO.StaminaChanged
+
+`int current, int previous`. Изменилась выносливость текущего персонажа.
+
+<a name="uo-connectionchanged"></a>
+### UO.ConnectionChanged
+
+`int online`. Персонаж вошёл в игровой мир или вышел из него. 1 — в игре, 0 — вне игры.
+
+Подписка получает новые события. Начальные значения и старые записи журнала не воспроизводятся. После смены персонажа его показатели становятся новой точкой отсчёта. `using` снимает подписку при выходе из блока.
+
+### Пример подписки на изменение здоровья
+
+```csharp
+using var subscription = SubscribeEvent("UO.HitPointsChanged", args =>
+{
+    int current = (int)args[0]!;
+    int previous = (int)args[1]!;
+    UO.Print($"HP: {previous} -> {current}");
+});
+await WaitAsync(10_000);
+```

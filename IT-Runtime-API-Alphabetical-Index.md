@@ -2,6 +2,8 @@
 
 # Gioco API UO: indice alfabetico
 
+[Eventi del client di gioco](IT-CSharp-Events#uo-client-events)
+
 
 
 [Home](IT-Home) · [C#](IT-CSharp-Language-Manual) · [IDE](IT-CSharp-IDE) · [UO API](IT-UO-API-by-Topic) · [A–Z](IT-Runtime-API-Alphabetical-Index) · [Esempi](IT-Examples-and-Recipes) · [Lingue](IT-Languages)
@@ -783,9 +785,7 @@ Tutti i nomi C# registrati sono presentati su schede separate. Il caso del nome 
 - [UO.ViewRange](IT-UO-Topic-gameplay-settings#uoviewrange) — distanza di visibilità richiesta.
 - [UO.IgnoreDistanceCheck](IT-UO-Topic-gameplay-settings#uoignoredistancecheck) — esclusione del controllo locale della distanza.
 - [UO.IgnoreStaminaCheck](IT-UO-Topic-gameplay-settings#uoignorestaminacheck) — esclusione della soglia locale di resistenza.
-- [UO.KeepGumpOpen](IT-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) — mantenimento di una finestra di gioco aperta.
-- [UO.YokoAutoloadFile](IT-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) — selezione del file iniziale.
-- [UO.YokoCommandPrefix](IT-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) — prefisso dei comandi in chat.
-- [UO.YokoPauseScriptsOnDisconnect](IT-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) — pausa dopo la perdita di connessione.
-- [UO.YokoSingleProcedureExecution](IT-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) — ammissione di una sola procedura.
-- [UO.YokoSingleProcedurePerFile](IT-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) — esecuzione sequenziale delle procedure di un file.
+- [UO.KeepGumpOpen](IT-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) — mantenimento di una finestra di gioco aperta.- [UO.CommandPrefix](IT-UO-Topic-gameplay-settings-Part-3#uocommandprefix) — prefisso dei comandi in chat.
+- [UO.PauseScriptsOnDisconnect](IT-UO-Topic-gameplay-settings#uopausescriptsondisconnect) — pausa dopo la perdita di connessione.
+- [UO.SingleProcedureExecution](IT-UO-Topic-gameplay-settings#uosingleprocedureexecution) — ammissione di una sola procedura.
+- [UO.SingleProcedurePerFile](IT-UO-Topic-gameplay-settings#uosingleprocedureperfile) — esecuzione sequenziale delle procedure di un file.

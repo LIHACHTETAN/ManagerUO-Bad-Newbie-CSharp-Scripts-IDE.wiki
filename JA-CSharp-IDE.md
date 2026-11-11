@@ -133,8 +133,8 @@ GUI の C# IDE チェックボックスはエディターを制御し、エン�
 実行前に例の serial や名前を自分の値に置き換えてください。各ブロックは隠れたラッパーを持たない、完全に独立した `.csx` です。
 
 ~~~csharp
-UO.YokoSingleProcedureExecution(false);
-UO.YokoSingleProcedurePerFile(true);
+UO.SingleProcedureExecution(false);
+UO.SingleProcedurePerFile(true);
 {
     using var healing = Callbacks.Register("Healing", async _ => { UO.Print("healing-start"); await WaitAsync(200); UO.Print("healing-end"); });
     using var weapon = Callbacks.Register("Weapon", _ => { UO.Print("weapon"); return System.Threading.Tasks.Task.CompletedTask; });

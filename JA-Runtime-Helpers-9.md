@@ -454,7 +454,7 @@ public int GetLastObject() => Invoke(() => (int)_world.LastObject);
 <a id="helper-91a6521675ace3d8"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetPauseScriptOnDisconnectStatus`
 
-UO.YokoPauseScriptsOnDisconnect() と同じ実行ローカルのフラグを読み取ります。これは切断時の方針であり、現在の一時停止状態や GUI フラグではありません。読み取りで実行を一時停止または再開しません。
+UO.PauseScriptsOnDisconnect() と同じ実行ローカルのフラグを読み取ります。これは切断時の方針であり、現在の一時停止状態や GUI フラグではありません。読み取りで実行を一時停止または再開しません。
 
 **引数:** `引数はありません。`
 

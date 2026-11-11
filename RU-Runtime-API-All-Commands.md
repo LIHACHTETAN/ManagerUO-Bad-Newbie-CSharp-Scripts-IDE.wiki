@@ -2,6 +2,8 @@
 
 # Игровой API C# — все команды
 
+[События игрового клиента](RU-CSharp-Events#uo-client-events)
+
 [Главная](RU-Home) · [C#](RU-CSharp-Language-Manual) · [IDE](RU-CSharp-IDE) · [API](RU-Runtime-API-Alphabetical-Index) · [Примеры](RU-Examples-and-Recipes)
 
 Каталог создан из C#-оболочки: **750 имён**, **1161 перегрузок**.
@@ -781,9 +783,7 @@
 - [UO.ViewRange](RU-UO-Topic-gameplay-settings#uoviewrange) — запрошенная дальность видимости.
 - [UO.IgnoreDistanceCheck](RU-UO-Topic-gameplay-settings#uoignoredistancecheck) — пропуск локальной проверки расстояния.
 - [UO.IgnoreStaminaCheck](RU-UO-Topic-gameplay-settings#uoignorestaminacheck) — пропуск локального порога выносливости.
-- [UO.KeepGumpOpen](RU-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) — удержание игрового окна открытым.
-- [UO.YokoAutoloadFile](RU-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) — выбор стартового файла.
-- [UO.YokoCommandPrefix](RU-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) — префикс команд чата.
-- [UO.YokoPauseScriptsOnDisconnect](RU-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) — пауза после потери соединения.
-- [UO.YokoSingleProcedureExecution](RU-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) — допуск одной процедуры.
-- [UO.YokoSingleProcedurePerFile](RU-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) — последовательные процедуры одного файла.
+- [UO.KeepGumpOpen](RU-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) — удержание игрового окна открытым.- [UO.CommandPrefix](RU-UO-Topic-gameplay-settings-Part-3#uocommandprefix) — префикс команд чата.
+- [UO.PauseScriptsOnDisconnect](RU-UO-Topic-gameplay-settings#uopausescriptsondisconnect) — пауза после потери соединения.
+- [UO.SingleProcedureExecution](RU-UO-Topic-gameplay-settings#uosingleprocedureexecution) — допуск одной процедуры.
+- [UO.SingleProcedurePerFile](RU-UO-Topic-gameplay-settings#uosingleprocedureperfile) — последовательные процедуры одного файла.

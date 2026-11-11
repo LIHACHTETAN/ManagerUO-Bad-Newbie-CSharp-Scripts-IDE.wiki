@@ -979,7 +979,7 @@ dynamic UO.GetPauseScriptOnDisconnectStatus();
 ### 動作
 
 
-- UO.YokoPauseScriptsOnDisconnect() と同じ実行ローカルのフラグを読み取ります。これは切断時の方針であり、現在の一時停止状態や GUI フラグではありません。読み取りで実行を一時停止または再開しません。
+- UO.PauseScriptsOnDisconnect() と同じ実行ローカルのフラグを読み取ります。これは切断時の方針であり、現在の一時停止状態や GUI フラグではありません。読み取りで実行を一時停止または再開しません。
 
 <a name="uo-getpausescriptondisconnectstatus-単独で実行できる-c-スクリプト"></a>
 ### 単独で実行できる C# スクリプト
@@ -3031,7 +3031,7 @@ void - 値がありません。別の回線で電話してください。完了�
 ### 動作
 
 
-- UO.YokoPauseScriptsOnDisconnect の数値互換別名です。0 で無効、0 以外の整数でこの実行について有効にします。GUI 設定、他の実行の既定値、他の所有者は変更しません。
+- UO.PauseScriptsOnDisconnect の数値互換別名です。0 で無効、0 以外の整数でこの実行について有効にします。GUI 設定、他の実行の既定値、他の所有者は変更しません。
 - これは接続切断時の方針であり、手動の一時停止・再開コマンドではありません。接続状態と現在の一時停止状態は別々に確認してください。
 
 <a name="uo-setpausescriptondisconnectstatus-単独で実行できる-c-スクリプト"></a>
@@ -3067,7 +3067,7 @@ UO.SetPauseScriptOnDisconnectStatus(1);
 
 **引数と実行の流れ：**
 
-- UO.YokoPauseScriptsOnDisconnect の数値互換別名です。0 で無効、0 以外の整数でこの実行について有効にします。GUI 設定、他の実行の既定値、他の所有者は変更しません。
+- UO.PauseScriptsOnDisconnect の数値互換別名です。0 で無効、0 以外の整数でこの実行について有効にします。GUI 設定、他の実行の既定値、他の所有者は変更しません。
 
 ```csharp
 return  RunScenario();

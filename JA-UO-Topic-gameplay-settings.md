@@ -14,9 +14,9 @@
 - [UO.ViewRange](#uoviewrange) — 要求する可視距離.
 - [UO.IgnoreDistanceCheck](#uoignoredistancecheck) — ローカル距離確認の省略.
 - [UO.IgnoreStaminaCheck](#uoignorestaminacheck) — ローカルスタミナ閾値の省略.
-- [UO.YokoPauseScriptsOnDisconnect](#uoyokopausescriptsondisconnect) — 切断後の一時停止.
-- [UO.YokoSingleProcedureExecution](#uoyokosingleprocedureexecution) — 単一プロシージャの受付.
-- [UO.YokoSingleProcedurePerFile](#uoyokosingleprocedureperfile) — 同じファイルのプロシージャの直列実行.
+- [UO.PauseScriptsOnDisconnect](#uopausescriptsondisconnect) — 切断後の一時停止.
+- [UO.SingleProcedureExecution](#uosingleprocedureexecution) — 単一プロシージャの受付.
+- [UO.SingleProcedurePerFile](#uosingleprocedureperfile) — 同じファイルのプロシージャの直列実行.
 
 ---
 
@@ -692,25 +692,25 @@ UO.Print("NPC threshold: " + UO.moveThroughNPC());
 
 ---
 
-<a name="uo-yokopausescriptsondisconnect"></a>
-## UO.YokoPauseScriptsOnDisconnect
+<a name="uo-pausescriptsondisconnect"></a>
+## UO.PauseScriptsOnDisconnect
 
-[Українська](UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) · [English](EN-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) · [Русский](RU-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) · [Deutsch](DE-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) · [Français](FR-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) · [Italiano](IT-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) · [Español](ES-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) · [日本語](JA-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) · [한국어](KO-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect)
+[Українська](UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [English](EN-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [Русский](RU-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [Deutsch](DE-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [Français](FR-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [Italiano](IT-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [Español](ES-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [日本語](JA-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [한국어](KO-UO-Topic-gameplay-settings#uopausescriptsondisconnect)
 
-<a name="uo-yokopausescriptsondisconnect-signatures"></a>
+<a name="uo-pausescriptsondisconnect-signatures"></a>
 ### C# シグネチャ
 
 ```csharp
-bool UO.YokoPauseScriptsOnDisconnect();
-void UO.YokoPauseScriptsOnDisconnect(bool value);
+bool UO.PauseScriptsOnDisconnect();
+void UO.PauseScriptsOnDisconnect(bool value);
 ```
 
-<a name="uo-yokopausescriptsondisconnect-purpose"></a>
+<a name="uo-pausescriptsondisconnect-purpose"></a>
 ### 用途
 
 引数なしで読み取り、引数を1つ指定して変更 — 切断後の一時停止.
 
-<a name="uo-yokopausescriptsondisconnect-parameters"></a>
+<a name="uo-pausescriptsondisconnect-parameters"></a>
 ### パラメーター
 
 | パラメーター | 型 | 意味 |
@@ -719,14 +719,14 @@ void UO.YokoPauseScriptsOnDisconnect(bool value);
 
 パラメーターはありません。 → getter.
 
-<a name="uo-yokopausescriptsondisconnect-returns"></a>
+<a name="uo-pausescriptsondisconnect-returns"></a>
 ### 戻り値
 
 `bool` — 現在の値を返します。読み取りでは操作を開始しません。設定メソッドの戻り値は void です。
 
 初期値: `false`.
 
-<a name="uo-yokopausescriptsondisconnect-ownership"></a>
+<a name="uo-pausescriptsondisconnect-ownership"></a>
 ### 有効範囲
 
 この設定は現在のスクリプト実行に属します。新しい実行は独立したエンジン／チャットの既定値を一度だけコピーし、GUI の Profile は読みません。スクリプトの設定メソッドは GUI や実行中の他のスクリプトを変更しません。名前付きオブジェクト、型、装備セット、Ignore リスト、グローバル値は、記載された共有範囲を意図的に維持します。
@@ -735,65 +735,65 @@ void UO.YokoPauseScriptsOnDisconnect(bool value);
 
 [実行状態とゲーム設定](JA-Script-Gameplay-Settings)も参照してください。
 
-<a name="uo-yokopausescriptsondisconnect-behavior"></a>
+<a name="uo-pausescriptsondisconnect-behavior"></a>
 ### 実際の動作
 
 接続喪失後、チェックポイントは true の場合だけこの実行を一時停止します。初期値 false では独立した接続コマンドを実行できます。明示的な Disconnect の所有者は後続の Connect に到達できます。
 
 `YokoRunningScript.ExecutionState → ApplyDisconnectPauseState → cooperative checkpoints`.
 
-<a name="uo-yokopausescriptsondisconnect-examples"></a>
+<a name="uo-pausescriptsondisconnect-examples"></a>
 ### 単独で実行できる例
 
 実行前に例の serial や名前を自分の値に置き換えてください。各ブロックは隠れたラッパーを持たない、完全に独立した `.csx` です。
 
 ```csharp
-bool current = UO.YokoPauseScriptsOnDisconnect();
-UO.Print("YokoPauseScriptsOnDisconnect: " + current);
+bool current = UO.PauseScriptsOnDisconnect();
+UO.Print("PauseScriptsOnDisconnect: " + current);
 ```
 
 ```csharp
-UO.YokoPauseScriptsOnDisconnect(false);
+UO.PauseScriptsOnDisconnect(false);
 UO.Print("This run may issue connection commands while offline.");
-UO.Print("Pause policy: " + UO.YokoPauseScriptsOnDisconnect());
+UO.Print("Pause policy: " + UO.PauseScriptsOnDisconnect());
 ```
 
-<a name="uo-yokopausescriptsondisconnect-chat"></a>
+<a name="uo-pausescriptsondisconnect-chat"></a>
 ### チャットから実行
 
 現在のチャット接頭辞を使います。初期値は `,` です。引数は空白で区切ります。読み取りは現在値を表示し、設定は結果を表示しません。Bool には `true`／`false` または `1`／`0` を使えます。空白を含む文字列と JSON 引数全体は引用符で囲んでください。C# とチャットは同じネイティブ登録を使います。
 
 ```text
-,YokoPauseScriptsOnDisconnect
-,YokoPauseScriptsOnDisconnect false
+,PauseScriptsOnDisconnect
+,PauseScriptsOnDisconnect false
 ```
 
-<a name="uo-yokopausescriptsondisconnect-related"></a>
+<a name="uo-pausescriptsondisconnect-related"></a>
 ### 関連コマンド
 
 [実行状態とゲーム設定](JA-Script-Gameplay-Settings)
 
 ---
 
-<a name="uo-yokosingleprocedureexecution"></a>
-## UO.YokoSingleProcedureExecution
+<a name="uo-singleprocedureexecution"></a>
+## UO.SingleProcedureExecution
 
-[Українська](UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) · [English](EN-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) · [Русский](RU-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) · [Deutsch](DE-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) · [Français](FR-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) · [Italiano](IT-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) · [Español](ES-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) · [日本語](JA-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) · [한국어](KO-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution)
+[Українська](UO-Topic-gameplay-settings#uosingleprocedureexecution) · [English](EN-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [Русский](RU-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [Deutsch](DE-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [Français](FR-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [Italiano](IT-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [Español](ES-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [日本語](JA-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [한국어](KO-UO-Topic-gameplay-settings#uosingleprocedureexecution)
 
-<a name="uo-yokosingleprocedureexecution-signatures"></a>
+<a name="uo-singleprocedureexecution-signatures"></a>
 ### C# シグネチャ
 
 ```csharp
-bool UO.YokoSingleProcedureExecution();
-void UO.YokoSingleProcedureExecution(bool value);
+bool UO.SingleProcedureExecution();
+void UO.SingleProcedureExecution(bool value);
 ```
 
-<a name="uo-yokosingleprocedureexecution-purpose"></a>
+<a name="uo-singleprocedureexecution-purpose"></a>
 ### 用途
 
 引数なしで読み取り、引数を1つ指定して変更 — 単一プロシージャの受付.
 
-<a name="uo-yokosingleprocedureexecution-parameters"></a>
+<a name="uo-singleprocedureexecution-parameters"></a>
 ### パラメーター
 
 | パラメーター | 型 | 意味 |
@@ -802,14 +802,14 @@ void UO.YokoSingleProcedureExecution(bool value);
 
 パラメーターはありません。 → getter.
 
-<a name="uo-yokosingleprocedureexecution-returns"></a>
+<a name="uo-singleprocedureexecution-returns"></a>
 ### 戻り値
 
 `bool` — 現在の値を返します。読み取りでは操作を開始しません。設定メソッドの戻り値は void です。
 
 初期値: `false`.
 
-<a name="uo-yokosingleprocedureexecution-ownership"></a>
+<a name="uo-singleprocedureexecution-ownership"></a>
 ### 有効範囲
 
 この設定は現在のスクリプト実行に属します。新しい実行は独立したエンジン／チャットの既定値を一度だけコピーし、GUI の Profile は読みません。スクリプトの設定メソッドは GUI や実行中の他のスクリプトを変更しません。名前付きオブジェクト、型、装備セット、Ignore リスト、グローバル値は、記載された共有範囲を意図的に維持します。
@@ -818,66 +818,66 @@ void UO.YokoSingleProcedureExecution(bool value);
 
 [実行状態とゲーム設定](JA-Script-Gameplay-Settings)も参照してください。
 
-<a name="uo-yokosingleprocedureexecution-behavior"></a>
+<a name="uo-singleprocedureexecution-behavior"></a>
 ### 実際の動作
 
 管理機能が新しいプロシージャの受付を確認します。true では他のプロシージャが実行中、一時停止中、停止処理中の場合に受付を拒否します。既存の実行は終了させません。
 
 `ProcedureLaunchRequest.ExecutionState → RejectOverlappingProcedure / TryAddRunning`.
 
-<a name="uo-yokosingleprocedureexecution-examples"></a>
+<a name="uo-singleprocedureexecution-examples"></a>
 ### 単独で実行できる例
 
 実行前に例の serial や名前を自分の値に置き換えてください。各ブロックは隠れたラッパーを持たない、完全に独立した `.csx` です。
 
 ```csharp
-bool current = UO.YokoSingleProcedureExecution();
-UO.Print("YokoSingleProcedureExecution: " + current);
+bool current = UO.SingleProcedureExecution();
+UO.Print("SingleProcedureExecution: " + current);
 ```
 
 ```csharp
-UO.YokoSingleProcedureExecution(true);
+UO.SingleProcedureExecution(true);
 int Square(int value) => value * value;
 UO.Print("Ordinary C# call: " + Square(7));
-UO.Print("Launch policy: " + UO.YokoSingleProcedureExecution());
+UO.Print("Launch policy: " + UO.SingleProcedureExecution());
 ```
 
-<a name="uo-yokosingleprocedureexecution-chat"></a>
+<a name="uo-singleprocedureexecution-chat"></a>
 ### チャットから実行
 
 現在のチャット接頭辞を使います。初期値は `,` です。引数は空白で区切ります。読み取りは現在値を表示し、設定は結果を表示しません。Bool には `true`／`false` または `1`／`0` を使えます。空白を含む文字列と JSON 引数全体は引用符で囲んでください。C# とチャットは同じネイティブ登録を使います。
 
 ```text
-,YokoSingleProcedureExecution
-,YokoSingleProcedureExecution true
+,SingleProcedureExecution
+,SingleProcedureExecution true
 ```
 
-<a name="uo-yokosingleprocedureexecution-related"></a>
+<a name="uo-singleprocedureexecution-related"></a>
 ### 関連コマンド
 
 [実行状態とゲーム設定](JA-Script-Gameplay-Settings)
 
 ---
 
-<a name="uo-yokosingleprocedureperfile"></a>
-## UO.YokoSingleProcedurePerFile
+<a name="uo-singleprocedureperfile"></a>
+## UO.SingleProcedurePerFile
 
-[Українська](UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) · [English](EN-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) · [Русский](RU-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) · [Deutsch](DE-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) · [Français](FR-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) · [Italiano](IT-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) · [Español](ES-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) · [日本語](JA-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) · [한국어](KO-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile)
+[Українська](UO-Topic-gameplay-settings#uosingleprocedureperfile) · [English](EN-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [Русский](RU-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [Deutsch](DE-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [Français](FR-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [Italiano](IT-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [Español](ES-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [日本語](JA-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [한국어](KO-UO-Topic-gameplay-settings#uosingleprocedureperfile)
 
-<a name="uo-yokosingleprocedureperfile-signatures"></a>
+<a name="uo-singleprocedureperfile-signatures"></a>
 ### C# シグネチャ
 
 ```csharp
-bool UO.YokoSingleProcedurePerFile();
-void UO.YokoSingleProcedurePerFile(bool value);
+bool UO.SingleProcedurePerFile();
+void UO.SingleProcedurePerFile(bool value);
 ```
 
-<a name="uo-yokosingleprocedureperfile-purpose"></a>
+<a name="uo-singleprocedureperfile-purpose"></a>
 ### 用途
 
 引数なしで読み取り、引数を1つ指定して変更 — 同じファイルのプロシージャの直列実行.
 
-<a name="uo-yokosingleprocedureperfile-parameters"></a>
+<a name="uo-singleprocedureperfile-parameters"></a>
 ### パラメーター
 
 | パラメーター | 型 | 意味 |
@@ -886,14 +886,14 @@ void UO.YokoSingleProcedurePerFile(bool value);
 
 パラメーターはありません。 → getter.
 
-<a name="uo-yokosingleprocedureperfile-returns"></a>
+<a name="uo-singleprocedureperfile-returns"></a>
 ### 戻り値
 
 `bool` — 現在の値を返します。読み取りでは操作を開始しません。設定メソッドの戻り値は void です。
 
 初期値: `false`.
 
-<a name="uo-yokosingleprocedureperfile-ownership"></a>
+<a name="uo-singleprocedureperfile-ownership"></a>
 ### 有効範囲
 
 この設定は現在のスクリプト実行に属します。新しい実行は独立したエンジン／チャットの既定値を一度だけコピーし、GUI の Profile は読みません。スクリプトの設定メソッドは GUI や実行中の他のスクリプトを変更しません。名前付きオブジェクト、型、装備セット、Ignore リスト、グローバル値は、記載された共有範囲を意図的に維持します。
@@ -902,40 +902,40 @@ void UO.YokoSingleProcedurePerFile(bool value);
 
 [実行状態とゲーム設定](JA-Script-Gameplay-Settings)も参照してください。
 
-<a name="uo-yokosingleprocedureperfile-behavior"></a>
+<a name="uo-singleprocedureperfile-behavior"></a>
 ### 実際の動作
 
 同じファイルの管理対象プロシージャは取り消し可能な受付キューを使います。待機はゲームスレッドを止めません。通常の直接 C# メソッド呼び出しの意味は変わりません。
 
 `ClassicUOInjectionApiBridge.AcquireProcedureAsync → CSharpProcedureGate`.
 
-<a name="uo-yokosingleprocedureperfile-examples"></a>
+<a name="uo-singleprocedureperfile-examples"></a>
 ### 単独で実行できる例
 
 実行前に例の serial や名前を自分の値に置き換えてください。各ブロックは隠れたラッパーを持たない、完全に独立した `.csx` です。
 
 ```csharp
-bool current = UO.YokoSingleProcedurePerFile();
-UO.Print("YokoSingleProcedurePerFile: " + current);
+bool current = UO.SingleProcedurePerFile();
+UO.Print("SingleProcedurePerFile: " + current);
 ```
 
 ```csharp
-UO.YokoSingleProcedurePerFile(true);
-bool serialWorkers = UO.YokoSingleProcedurePerFile();
+UO.SingleProcedurePerFile(true);
+bool serialWorkers = UO.SingleProcedurePerFile();
 UO.Print("Managed file procedures are serial: " + serialWorkers);
 ```
 
-<a name="uo-yokosingleprocedureperfile-chat"></a>
+<a name="uo-singleprocedureperfile-chat"></a>
 ### チャットから実行
 
 現在のチャット接頭辞を使います。初期値は `,` です。引数は空白で区切ります。読み取りは現在値を表示し、設定は結果を表示しません。Bool には `true`／`false` または `1`／`0` を使えます。空白を含む文字列と JSON 引数全体は引用符で囲んでください。C# とチャットは同じネイティブ登録を使います。
 
 ```text
-,YokoSingleProcedurePerFile
-,YokoSingleProcedurePerFile true
+,SingleProcedurePerFile
+,SingleProcedurePerFile true
 ```
 
-<a name="uo-yokosingleprocedureperfile-related"></a>
+<a name="uo-singleprocedureperfile-related"></a>
 ### 関連コマンド
 
 [実行状態とゲーム設定](JA-Script-Gameplay-Settings)

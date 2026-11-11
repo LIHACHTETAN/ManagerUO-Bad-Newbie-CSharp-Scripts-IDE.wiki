@@ -52,12 +52,10 @@ C# 使用具型別陣列：讀取傳回獨立副本，設定則取代整個陣�
 | [UO.ViewRange](ZH-TW-UO-Topic-gameplay-settings#uoviewrange) | 請求的可視距離 | `18` |
 | [UO.IgnoreDistanceCheck](ZH-TW-UO-Topic-gameplay-settings#uoignoredistancecheck) | 略過本機距離檢查 | `false` |
 | [UO.IgnoreStaminaCheck](ZH-TW-UO-Topic-gameplay-settings#uoignorestaminacheck) | 略過本機體力門檻 | `true` |
-| [UO.KeepGumpOpen](ZH-TW-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) | 保持遊戲視窗開啟 | `null` |
-| [UO.YokoAutoloadFile](ZH-TW-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) | 啟動檔選擇 | `"autoload.csx"` |
-| [UO.YokoCommandPrefix](ZH-TW-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) | 聊天指令前綴 | `","` |
-| [UO.YokoPauseScriptsOnDisconnect](ZH-TW-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) | 斷線後暫停 | `false` |
-| [UO.YokoSingleProcedureExecution](ZH-TW-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) | 單一程序准入 | `false` |
-| [UO.YokoSingleProcedurePerFile](ZH-TW-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) | 同一檔案程序依序執行 | `false` |
+| [UO.KeepGumpOpen](ZH-TW-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) | 保持遊戲視窗開啟 | `null` || [UO.CommandPrefix](ZH-TW-UO-Topic-gameplay-settings-Part-3#uocommandprefix) | 聊天指令前綴 | `","` |
+| [UO.PauseScriptsOnDisconnect](ZH-TW-UO-Topic-gameplay-settings#uopausescriptsondisconnect) | 斷線後暫停 | `false` |
+| [UO.SingleProcedureExecution](ZH-TW-UO-Topic-gameplay-settings#uosingleprocedureexecution) | 單一程序准入 | `false` |
+| [UO.SingleProcedurePerFile](ZH-TW-UO-Topic-gameplay-settings#uosingleprocedureperfile) | 同一檔案程序依序執行 | `false` |
 
 ## 實際行為
 

@@ -133,8 +133,8 @@ GUI의 C# IDE 체크 상자는 편집기만 제어하며 엔진 실행은 제어
 실행 전에 예제 serial이나 이름을 자신의 값으로 바꾸세요. 각 블록은 숨겨진 래퍼가 없는 완전한 독립 `.csx`입니다.
 
 ~~~csharp
-UO.YokoSingleProcedureExecution(false);
-UO.YokoSingleProcedurePerFile(true);
+UO.SingleProcedureExecution(false);
+UO.SingleProcedurePerFile(true);
 {
     using var healing = Callbacks.Register("Healing", async _ => { UO.Print("healing-start"); await WaitAsync(200); UO.Print("healing-end"); });
     using var weapon = Callbacks.Register("Weapon", _ => { UO.Print("weapon"); return System.Threading.Tasks.Task.CompletedTask; });

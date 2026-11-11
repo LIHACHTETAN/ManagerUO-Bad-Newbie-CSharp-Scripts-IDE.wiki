@@ -2,6 +2,8 @@
 
 # Spiel API C# – alle Teams
 
+[Ereignisse des Spielclients](DE-CSharp-Events#uo-client-events)
+
 [Home](DE-Home) · [C#](DE-CSharp-Language-Manual) · [IDE](DE-CSharp-IDE) · [API](DE-Runtime-API-Alphabetical-Index) · [Beispiele](DE-Examples-and-Recipes)
 
 Das Verzeichnis wird aus einem C#-Wrapper erstellt: **750-Namen**, **1161-Überladungen**.
@@ -781,9 +783,7 @@ Das Verzeichnis wird aus einem C#-Wrapper erstellt: **750-Namen**, **1161-Überl
 - [UO.ViewRange](DE-UO-Topic-gameplay-settings#uoviewrange) — angeforderte Sichtweite.
 - [UO.IgnoreDistanceCheck](DE-UO-Topic-gameplay-settings#uoignoredistancecheck) — lokale Entfernungsprüfung überspringen.
 - [UO.IgnoreStaminaCheck](DE-UO-Topic-gameplay-settings#uoignorestaminacheck) — lokale Ausdauerschwelle überspringen.
-- [UO.KeepGumpOpen](DE-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) — Spielfenster geöffnet halten.
-- [UO.YokoAutoloadFile](DE-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) — Auswahl der Startdatei.
-- [UO.YokoCommandPrefix](DE-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) — Präfix für Chatbefehle.
-- [UO.YokoPauseScriptsOnDisconnect](DE-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) — Pause bei Verbindungsverlust.
-- [UO.YokoSingleProcedureExecution](DE-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) — Zulassung einer einzigen Prozedur.
-- [UO.YokoSingleProcedurePerFile](DE-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) — Prozeduren derselben Datei nacheinander ausführen.
+- [UO.KeepGumpOpen](DE-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) — Spielfenster geöffnet halten.- [UO.CommandPrefix](DE-UO-Topic-gameplay-settings-Part-3#uocommandprefix) — Präfix für Chatbefehle.
+- [UO.PauseScriptsOnDisconnect](DE-UO-Topic-gameplay-settings#uopausescriptsondisconnect) — Pause bei Verbindungsverlust.
+- [UO.SingleProcedureExecution](DE-UO-Topic-gameplay-settings#uosingleprocedureexecution) — Zulassung einer einzigen Prozedur.
+- [UO.SingleProcedurePerFile](DE-UO-Topic-gameplay-settings#uosingleprocedureperfile) — Prozeduren derselben Datei nacheinander ausführen.

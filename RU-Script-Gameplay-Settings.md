@@ -52,12 +52,10 @@
 | [UO.ViewRange](RU-UO-Topic-gameplay-settings#uoviewrange) | запрошенная дальность видимости | `18` |
 | [UO.IgnoreDistanceCheck](RU-UO-Topic-gameplay-settings#uoignoredistancecheck) | пропуск локальной проверки расстояния | `false` |
 | [UO.IgnoreStaminaCheck](RU-UO-Topic-gameplay-settings#uoignorestaminacheck) | пропуск локального порога выносливости | `true` |
-| [UO.KeepGumpOpen](RU-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) | удержание игрового окна открытым | `null` |
-| [UO.YokoAutoloadFile](RU-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) | выбор стартового файла | `"autoload.csx"` |
-| [UO.YokoCommandPrefix](RU-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) | префикс команд чата | `","` |
-| [UO.YokoPauseScriptsOnDisconnect](RU-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) | пауза после потери соединения | `false` |
-| [UO.YokoSingleProcedureExecution](RU-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) | допуск одной процедуры | `false` |
-| [UO.YokoSingleProcedurePerFile](RU-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) | последовательные процедуры одного файла | `false` |
+| [UO.KeepGumpOpen](RU-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) | удержание игрового окна открытым | `null` || [UO.CommandPrefix](RU-UO-Topic-gameplay-settings-Part-3#uocommandprefix) | префикс команд чата | `","` |
+| [UO.PauseScriptsOnDisconnect](RU-UO-Topic-gameplay-settings#uopausescriptsondisconnect) | пауза после потери соединения | `false` |
+| [UO.SingleProcedureExecution](RU-UO-Topic-gameplay-settings#uosingleprocedureexecution) | допуск одной процедуры | `false` |
+| [UO.SingleProcedurePerFile](RU-UO-Topic-gameplay-settings#uosingleprocedureperfile) | последовательные процедуры одного файла | `false` |
 
 ## Реальное поведение
 

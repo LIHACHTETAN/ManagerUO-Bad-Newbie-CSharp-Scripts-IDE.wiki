@@ -979,7 +979,7 @@ dynamic UO.GetPauseScriptOnDisconnectStatus();
 ### 行為
 
 
-- 讀取與 UO.YokoPauseScriptsOnDisconnect() 相同的執行本機旗標。這是斷線原則，不是目前暫停狀態或 GUI 旗標。讀取本身不會暫停或恢復執行。
+- 讀取與 UO.PauseScriptsOnDisconnect() 相同的執行本機旗標。這是斷線原則，不是目前暫停狀態或 GUI 旗標。讀取本身不會暫停或恢復執行。
 
 <a name="uo-getpausescriptondisconnectstatus-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -3031,7 +3031,7 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 ### 行為
 
 
-- UO.YokoPauseScriptsOnDisconnect 的數值相容別名：0 停用原則，非零整數為目前執行啟用原則。GUI 偏好、其他執行的預設值與其他擁有者皆不變。
+- UO.PauseScriptsOnDisconnect 的數值相容別名：0 停用原則，非零整數為目前執行啟用原則。GUI 偏好、其他執行的預設值與其他擁有者皆不變。
 - 此原則控制斷線時的行為，不是手動暫停或恢復指令。請分別查詢連線與目前暫停狀態。
 
 <a name="uo-setpausescriptondisconnectstatus-獨立的-c-腳本"></a>
@@ -3067,7 +3067,7 @@ UO.SetPauseScriptOnDisconnectStatus(1);
 
 **參數與執行流程：**
 
-- UO.YokoPauseScriptsOnDisconnect 的數值相容別名：0 停用原則，非零整數為目前執行啟用原則。GUI 偏好、其他執行的預設值與其他擁有者皆不變。
+- UO.PauseScriptsOnDisconnect 的數值相容別名：0 停用原則，非零整數為目前執行啟用原則。GUI 偏好、其他執行的預設值與其他擁有者皆不變。
 
 ```csharp
 return  RunScenario();

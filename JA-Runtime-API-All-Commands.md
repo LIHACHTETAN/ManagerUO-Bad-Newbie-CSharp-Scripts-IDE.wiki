@@ -2,6 +2,8 @@
 
 # ゲーム API C# – すべてのコマンド
 
+[ゲームクライアントのイベント](JA-CSharp-Events#uo-client-events)
+
 [ホーム](JA-Home) · [C#](JA-CSharp-Language-Manual) ​​· [IDE](JA-CSharp-IDE) · [API](JA-Runtime-API-Alphabetical-Index) · [例](JA-Examples-and-Recipes)
 
 ディレクトリは、C# ラッパー: **750 名**、**1161 オーバーロード** から作成されます。
@@ -781,9 +783,7 @@
 - [UO.ViewRange](JA-UO-Topic-gameplay-settings#uoviewrange) — 要求する可視距離.
 - [UO.IgnoreDistanceCheck](JA-UO-Topic-gameplay-settings#uoignoredistancecheck) — ローカル距離確認の省略.
 - [UO.IgnoreStaminaCheck](JA-UO-Topic-gameplay-settings#uoignorestaminacheck) — ローカルスタミナ閾値の省略.
-- [UO.KeepGumpOpen](JA-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) — ゲームウィンドウの表示維持.
-- [UO.YokoAutoloadFile](JA-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) — 起動ファイルの選択.
-- [UO.YokoCommandPrefix](JA-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) — チャットコマンドの接頭辞.
-- [UO.YokoPauseScriptsOnDisconnect](JA-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) — 切断後の一時停止.
-- [UO.YokoSingleProcedureExecution](JA-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) — 単一プロシージャの受付.
-- [UO.YokoSingleProcedurePerFile](JA-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) — 同じファイルのプロシージャの直列実行.
+- [UO.KeepGumpOpen](JA-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) — ゲームウィンドウの表示維持.- [UO.CommandPrefix](JA-UO-Topic-gameplay-settings-Part-3#uocommandprefix) — チャットコマンドの接頭辞.
+- [UO.PauseScriptsOnDisconnect](JA-UO-Topic-gameplay-settings#uopausescriptsondisconnect) — 切断後の一時停止.
+- [UO.SingleProcedureExecution](JA-UO-Topic-gameplay-settings#uosingleprocedureexecution) — 単一プロシージャの受付.
+- [UO.SingleProcedurePerFile](JA-UO-Topic-gameplay-settings#uosingleprocedureperfile) — 同じファイルのプロシージャの直列実行.

@@ -454,7 +454,7 @@ public int GetLastObject() => Invoke(() => (int)_world.LastObject);
 <a id="helper-91a6521675ace3d8"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetPauseScriptOnDisconnectStatus`
 
-UO.YokoPauseScriptsOnDisconnect()와 같은 실행 로컬 플래그를 읽습니다. 현재 일시 중지 상태나 GUI 플래그가 아니라 연결 해제 정책입니다. 읽기 자체는 실행을 멈추거나 다시 시작하지 않습니다.
+UO.PauseScriptsOnDisconnect()와 같은 실행 로컬 플래그를 읽습니다. 현재 일시 중지 상태나 GUI 플래그가 아니라 연결 해제 정책입니다. 읽기 자체는 실행을 멈추거나 다시 시작하지 않습니다.
 
 **매개변수:** `매개변수가 없습니다.`
 

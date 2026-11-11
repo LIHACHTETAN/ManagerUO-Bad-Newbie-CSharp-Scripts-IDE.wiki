@@ -133,8 +133,8 @@ La case C# IDE graphique commande l’éditeur et non l’exécution du moteur. 
 Remplacez les identifiants et noms de démonstration avant l’exécution. Chaque bloc est un fichier `.csx` autonome complet, sans enveloppe cachée.
 
 ~~~csharp
-UO.YokoSingleProcedureExecution(false);
-UO.YokoSingleProcedurePerFile(true);
+UO.SingleProcedureExecution(false);
+UO.SingleProcedurePerFile(true);
 {
     using var healing = Callbacks.Register("Healing", async _ => { UO.Print("healing-start"); await WaitAsync(200); UO.Print("healing-end"); });
     using var weapon = Callbacks.Register("Weapon", _ => { UO.Print("weapon"); return System.Threading.Tasks.Task.CompletedTask; });

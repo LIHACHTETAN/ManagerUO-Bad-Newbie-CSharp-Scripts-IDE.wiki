@@ -14,9 +14,9 @@
 - [UO.ViewRange](#uoviewrange) — requested visibility range.
 - [UO.IgnoreDistanceCheck](#uoignoredistancecheck) — skipping the local distance check.
 - [UO.IgnoreStaminaCheck](#uoignorestaminacheck) — skipping the local stamina threshold.
-- [UO.YokoPauseScriptsOnDisconnect](#uoyokopausescriptsondisconnect) — pause after connection loss.
-- [UO.YokoSingleProcedureExecution](#uoyokosingleprocedureexecution) — single-procedure admission.
-- [UO.YokoSingleProcedurePerFile](#uoyokosingleprocedureperfile) — serial procedures from one file.
+- [UO.PauseScriptsOnDisconnect](#uopausescriptsondisconnect) — pause after connection loss.
+- [UO.SingleProcedureExecution](#uosingleprocedureexecution) — single-procedure admission.
+- [UO.SingleProcedurePerFile](#uosingleprocedureperfile) — serial procedures from one file.
 
 ---
 
@@ -692,25 +692,25 @@ Use the current chat prefix (initially `,`). Separate arguments with spaces. A g
 
 ---
 
-<a name="uo-yokopausescriptsondisconnect"></a>
-## UO.YokoPauseScriptsOnDisconnect
+<a name="uo-pausescriptsondisconnect"></a>
+## UO.PauseScriptsOnDisconnect
 
-[Українська](UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) · [English](EN-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) · [Русский](RU-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) · [Deutsch](DE-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) · [Français](FR-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) · [Italiano](IT-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) · [Español](ES-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) · [日本語](JA-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) · [한국어](KO-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect)
+[Українська](UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [English](EN-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [Русский](RU-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [Deutsch](DE-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [Français](FR-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [Italiano](IT-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [Español](ES-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [日本語](JA-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [한국어](KO-UO-Topic-gameplay-settings#uopausescriptsondisconnect)
 
-<a name="uo-yokopausescriptsondisconnect-signatures"></a>
+<a name="uo-pausescriptsondisconnect-signatures"></a>
 ### C# signatures
 
 ```csharp
-bool UO.YokoPauseScriptsOnDisconnect();
-void UO.YokoPauseScriptsOnDisconnect(bool value);
+bool UO.PauseScriptsOnDisconnect();
+void UO.PauseScriptsOnDisconnect(bool value);
 ```
 
-<a name="uo-yokopausescriptsondisconnect-purpose"></a>
+<a name="uo-pausescriptsondisconnect-purpose"></a>
 ### Purpose
 
 Read without arguments; change with one argument — pause after connection loss.
 
-<a name="uo-yokopausescriptsondisconnect-parameters"></a>
+<a name="uo-pausescriptsondisconnect-parameters"></a>
 ### Parameters
 
 | Parameter | Type | Meaning |
@@ -719,14 +719,14 @@ Read without arguments; change with one argument — pause after connection loss
 
 No parameters. → getter.
 
-<a name="uo-yokopausescriptsondisconnect-returns"></a>
+<a name="uo-pausescriptsondisconnect-returns"></a>
 ### Return value
 
 `bool` — The current value; reading does not start an action. The setter returns void.
 
 Default: `false`.
 
-<a name="uo-yokopausescriptsondisconnect-ownership"></a>
+<a name="uo-pausescriptsondisconnect-ownership"></a>
 ### Ownership
 
 The setting belongs to this script execution. A new run copies the independent engine/chat defaults once, not the graphical Profile. A script setter changes neither the GUI nor other runs already executing. Named objects, types, equipment sets, Ignore lists and globals deliberately retain their documented shared scope.
@@ -735,65 +735,65 @@ A standalone chat command changes the lasting engine context: later commands rea
 
 See [execution state and gameplay settings](EN-Script-Gameplay-Settings).
 
-<a name="uo-yokopausescriptsondisconnect-behavior"></a>
+<a name="uo-pausescriptsondisconnect-behavior"></a>
 ### Actual behavior
 
 After connection loss, checkpoints pause this run only when true. The default false allows independent connection commands. The owner of an explicit Disconnect can reach its following Connect.
 
 `YokoRunningScript.ExecutionState → ApplyDisconnectPauseState → cooperative checkpoints`.
 
-<a name="uo-yokopausescriptsondisconnect-examples"></a>
+<a name="uo-pausescriptsondisconnect-examples"></a>
 ### Standalone examples
 
 Replace demonstration serials or names with your own before running. Each block is a complete, separate `.csx` without a hidden wrapper.
 
 ```csharp
-bool current = UO.YokoPauseScriptsOnDisconnect();
-UO.Print("YokoPauseScriptsOnDisconnect: " + current);
+bool current = UO.PauseScriptsOnDisconnect();
+UO.Print("PauseScriptsOnDisconnect: " + current);
 ```
 
 ```csharp
-UO.YokoPauseScriptsOnDisconnect(false);
+UO.PauseScriptsOnDisconnect(false);
 UO.Print("This run may issue connection commands while offline.");
-UO.Print("Pause policy: " + UO.YokoPauseScriptsOnDisconnect());
+UO.Print("Pause policy: " + UO.PauseScriptsOnDisconnect());
 ```
 
-<a name="uo-yokopausescriptsondisconnect-chat"></a>
+<a name="uo-pausescriptsondisconnect-chat"></a>
 ### Through chat
 
 Use the current chat prefix (initially `,`). Separate arguments with spaces. A getter prints the current value; a setter returns no output. Bool values accept `true`/`false` or `1`/`0`. Quote strings containing spaces and quote the complete JSON argument. C# and chat use the same native registry.
 
 ```text
-,YokoPauseScriptsOnDisconnect
-,YokoPauseScriptsOnDisconnect false
+,PauseScriptsOnDisconnect
+,PauseScriptsOnDisconnect false
 ```
 
-<a name="uo-yokopausescriptsondisconnect-related"></a>
+<a name="uo-pausescriptsondisconnect-related"></a>
 ### Related commands
 
 [Execution state and gameplay settings](EN-Script-Gameplay-Settings)
 
 ---
 
-<a name="uo-yokosingleprocedureexecution"></a>
-## UO.YokoSingleProcedureExecution
+<a name="uo-singleprocedureexecution"></a>
+## UO.SingleProcedureExecution
 
-[Українська](UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) · [English](EN-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) · [Русский](RU-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) · [Deutsch](DE-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) · [Français](FR-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) · [Italiano](IT-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) · [Español](ES-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) · [日本語](JA-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) · [한국어](KO-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution)
+[Українська](UO-Topic-gameplay-settings#uosingleprocedureexecution) · [English](EN-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [Русский](RU-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [Deutsch](DE-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [Français](FR-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [Italiano](IT-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [Español](ES-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [日本語](JA-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [한국어](KO-UO-Topic-gameplay-settings#uosingleprocedureexecution)
 
-<a name="uo-yokosingleprocedureexecution-signatures"></a>
+<a name="uo-singleprocedureexecution-signatures"></a>
 ### C# signatures
 
 ```csharp
-bool UO.YokoSingleProcedureExecution();
-void UO.YokoSingleProcedureExecution(bool value);
+bool UO.SingleProcedureExecution();
+void UO.SingleProcedureExecution(bool value);
 ```
 
-<a name="uo-yokosingleprocedureexecution-purpose"></a>
+<a name="uo-singleprocedureexecution-purpose"></a>
 ### Purpose
 
 Read without arguments; change with one argument — single-procedure admission.
 
-<a name="uo-yokosingleprocedureexecution-parameters"></a>
+<a name="uo-singleprocedureexecution-parameters"></a>
 ### Parameters
 
 | Parameter | Type | Meaning |
@@ -802,14 +802,14 @@ Read without arguments; change with one argument — single-procedure admission.
 
 No parameters. → getter.
 
-<a name="uo-yokosingleprocedureexecution-returns"></a>
+<a name="uo-singleprocedureexecution-returns"></a>
 ### Return value
 
 `bool` — The current value; reading does not start an action. The setter returns void.
 
 Default: `false`.
 
-<a name="uo-yokosingleprocedureexecution-ownership"></a>
+<a name="uo-singleprocedureexecution-ownership"></a>
 ### Ownership
 
 The setting belongs to this script execution. A new run copies the independent engine/chat defaults once, not the graphical Profile. A script setter changes neither the GUI nor other runs already executing. Named objects, types, equipment sets, Ignore lists and globals deliberately retain their documented shared scope.
@@ -818,66 +818,66 @@ A standalone chat command changes the lasting engine context: later commands rea
 
 See [execution state and gameplay settings](EN-Script-Gameplay-Settings).
 
-<a name="uo-yokosingleprocedureexecution-behavior"></a>
+<a name="uo-singleprocedureexecution-behavior"></a>
 ### Actual behavior
 
 The manager checks admission of new procedure requests. true rejects admission while another procedure is running, paused or stopping; it does not terminate existing runs.
 
 `ProcedureLaunchRequest.ExecutionState → RejectOverlappingProcedure / TryAddRunning`.
 
-<a name="uo-yokosingleprocedureexecution-examples"></a>
+<a name="uo-singleprocedureexecution-examples"></a>
 ### Standalone examples
 
 Replace demonstration serials or names with your own before running. Each block is a complete, separate `.csx` without a hidden wrapper.
 
 ```csharp
-bool current = UO.YokoSingleProcedureExecution();
-UO.Print("YokoSingleProcedureExecution: " + current);
+bool current = UO.SingleProcedureExecution();
+UO.Print("SingleProcedureExecution: " + current);
 ```
 
 ```csharp
-UO.YokoSingleProcedureExecution(true);
+UO.SingleProcedureExecution(true);
 int Square(int value) => value * value;
 UO.Print("Ordinary C# call: " + Square(7));
-UO.Print("Launch policy: " + UO.YokoSingleProcedureExecution());
+UO.Print("Launch policy: " + UO.SingleProcedureExecution());
 ```
 
-<a name="uo-yokosingleprocedureexecution-chat"></a>
+<a name="uo-singleprocedureexecution-chat"></a>
 ### Through chat
 
 Use the current chat prefix (initially `,`). Separate arguments with spaces. A getter prints the current value; a setter returns no output. Bool values accept `true`/`false` or `1`/`0`. Quote strings containing spaces and quote the complete JSON argument. C# and chat use the same native registry.
 
 ```text
-,YokoSingleProcedureExecution
-,YokoSingleProcedureExecution true
+,SingleProcedureExecution
+,SingleProcedureExecution true
 ```
 
-<a name="uo-yokosingleprocedureexecution-related"></a>
+<a name="uo-singleprocedureexecution-related"></a>
 ### Related commands
 
 [Execution state and gameplay settings](EN-Script-Gameplay-Settings)
 
 ---
 
-<a name="uo-yokosingleprocedureperfile"></a>
-## UO.YokoSingleProcedurePerFile
+<a name="uo-singleprocedureperfile"></a>
+## UO.SingleProcedurePerFile
 
-[Українська](UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) · [English](EN-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) · [Русский](RU-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) · [Deutsch](DE-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) · [Français](FR-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) · [Italiano](IT-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) · [Español](ES-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) · [日本語](JA-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) · [한국어](KO-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile)
+[Українська](UO-Topic-gameplay-settings#uosingleprocedureperfile) · [English](EN-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [Русский](RU-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [Deutsch](DE-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [Français](FR-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [Italiano](IT-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [Español](ES-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [日本語](JA-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [한국어](KO-UO-Topic-gameplay-settings#uosingleprocedureperfile)
 
-<a name="uo-yokosingleprocedureperfile-signatures"></a>
+<a name="uo-singleprocedureperfile-signatures"></a>
 ### C# signatures
 
 ```csharp
-bool UO.YokoSingleProcedurePerFile();
-void UO.YokoSingleProcedurePerFile(bool value);
+bool UO.SingleProcedurePerFile();
+void UO.SingleProcedurePerFile(bool value);
 ```
 
-<a name="uo-yokosingleprocedureperfile-purpose"></a>
+<a name="uo-singleprocedureperfile-purpose"></a>
 ### Purpose
 
 Read without arguments; change with one argument — serial procedures from one file.
 
-<a name="uo-yokosingleprocedureperfile-parameters"></a>
+<a name="uo-singleprocedureperfile-parameters"></a>
 ### Parameters
 
 | Parameter | Type | Meaning |
@@ -886,14 +886,14 @@ Read without arguments; change with one argument — serial procedures from one 
 
 No parameters. → getter.
 
-<a name="uo-yokosingleprocedureperfile-returns"></a>
+<a name="uo-singleprocedureperfile-returns"></a>
 ### Return value
 
 `bool` — The current value; reading does not start an action. The setter returns void.
 
 Default: `false`.
 
-<a name="uo-yokosingleprocedureperfile-ownership"></a>
+<a name="uo-singleprocedureperfile-ownership"></a>
 ### Ownership
 
 The setting belongs to this script execution. A new run copies the independent engine/chat defaults once, not the graphical Profile. A script setter changes neither the GUI nor other runs already executing. Named objects, types, equipment sets, Ignore lists and globals deliberately retain their documented shared scope.
@@ -902,40 +902,40 @@ A standalone chat command changes the lasting engine context: later commands rea
 
 See [execution state and gameplay settings](EN-Script-Gameplay-Settings).
 
-<a name="uo-yokosingleprocedureperfile-behavior"></a>
+<a name="uo-singleprocedureperfile-behavior"></a>
 ### Actual behavior
 
 Managed procedures from one file use a cancellable admission queue. Waiting does not block the game thread. Ordinary direct C# method calls keep their normal semantics.
 
 `ClassicUOInjectionApiBridge.AcquireProcedureAsync → CSharpProcedureGate`.
 
-<a name="uo-yokosingleprocedureperfile-examples"></a>
+<a name="uo-singleprocedureperfile-examples"></a>
 ### Standalone examples
 
 Replace demonstration serials or names with your own before running. Each block is a complete, separate `.csx` without a hidden wrapper.
 
 ```csharp
-bool current = UO.YokoSingleProcedurePerFile();
-UO.Print("YokoSingleProcedurePerFile: " + current);
+bool current = UO.SingleProcedurePerFile();
+UO.Print("SingleProcedurePerFile: " + current);
 ```
 
 ```csharp
-UO.YokoSingleProcedurePerFile(true);
-bool serialWorkers = UO.YokoSingleProcedurePerFile();
+UO.SingleProcedurePerFile(true);
+bool serialWorkers = UO.SingleProcedurePerFile();
 UO.Print("Managed file procedures are serial: " + serialWorkers);
 ```
 
-<a name="uo-yokosingleprocedureperfile-chat"></a>
+<a name="uo-singleprocedureperfile-chat"></a>
 ### Through chat
 
 Use the current chat prefix (initially `,`). Separate arguments with spaces. A getter prints the current value; a setter returns no output. Bool values accept `true`/`false` or `1`/`0`. Quote strings containing spaces and quote the complete JSON argument. C# and chat use the same native registry.
 
 ```text
-,YokoSingleProcedurePerFile
-,YokoSingleProcedurePerFile true
+,SingleProcedurePerFile
+,SingleProcedurePerFile true
 ```
 
-<a name="uo-yokosingleprocedureperfile-related"></a>
+<a name="uo-singleprocedureperfile-related"></a>
 ### Related commands
 
 [Execution state and gameplay settings](EN-Script-Gameplay-Settings)

@@ -454,7 +454,7 @@ public int GetLastObject() => Invoke(() => (int)_world.LastObject);
 <a id="helper-91a6521675ace3d8"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetPauseScriptOnDisconnectStatus`
 
-Reads the same execution-local flag as UO.YokoPauseScriptsOnDisconnect(). This is a disconnect policy, not the current paused state or a GUI flag. Reading it does not pause or resume execution.
+Reads the same execution-local flag as UO.PauseScriptsOnDisconnect(). This is a disconnect policy, not the current paused state or a GUI flag. Reading it does not pause or resume execution.
 
 **Parameters:** `No parameters.`
 

@@ -979,7 +979,7 @@ Non ci sono parametri.
 ### Comportamento
 
 
-- Legge lo stesso flag locale all'esecuzione di UO.YokoPauseScriptsOnDisconnect(). È una regola di disconnessione, non lo stato di pausa corrente o un flag dell'interfaccia. La lettura non sospende né riprende l'esecuzione.
+- Legge lo stesso flag locale all'esecuzione di UO.PauseScriptsOnDisconnect(). È una regola di disconnessione, non lo stato di pausa corrente o un flag dell'interfaccia. La lettura non sospende né riprende l'esecuzione.
 
 <a name="uo-getpausescriptondisconnectstatus-script-c-autonomi"></a>
 ### Script C# autonomi
@@ -3031,7 +3031,7 @@ void - nessun valore. Chiama su una linea separata; il completamento non conferm
 ### Comportamento
 
 
-- Alias numerico compatibile di UO.YokoPauseScriptsOnDisconnect: 0 disattiva la regola e un intero diverso da zero la attiva per questa esecuzione. Preferenze dell'interfaccia, valori predefiniti delle altre esecuzioni e altri proprietari restano invariati.
+- Alias numerico compatibile di UO.PauseScriptsOnDisconnect: 0 disattiva la regola e un intero diverso da zero la attiva per questa esecuzione. Preferenze dell'interfaccia, valori predefiniti delle altre esecuzioni e altri proprietari restano invariati.
 - La regola controlla la perdita di connessione; non è un comando manuale Pausa/Riprendi. Verificare separatamente connessione e stato di pausa corrente.
 
 <a name="uo-setpausescriptondisconnectstatus-script-c-autonomi"></a>
@@ -3067,7 +3067,7 @@ UO.SetPauseScriptOnDisconnectStatus(1);
 
 **Parametri e flusso di esecuzione:**
 
-- Alias numerico compatibile di UO.YokoPauseScriptsOnDisconnect: 0 disattiva la regola e un intero diverso da zero la attiva per questa esecuzione. Preferenze dell'interfaccia, valori predefiniti delle altre esecuzioni e altri proprietari restano invariati.
+- Alias numerico compatibile di UO.PauseScriptsOnDisconnect: 0 disattiva la regola e un intero diverso da zero la attiva per questa esecuzione. Preferenze dell'interfaccia, valori predefiniti delle altre esecuzioni e altri proprietari restano invariati.
 
 ```csharp
 return  RunScenario();

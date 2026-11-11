@@ -64,9 +64,7 @@
 - [UO.ViewRange](UO-Topic-gameplay-settings#uoviewrange) — запитана дальність видимості.
 - [UO.IgnoreDistanceCheck](UO-Topic-gameplay-settings#uoignoredistancecheck) — пропуск локальної перевірки відстані.
 - [UO.IgnoreStaminaCheck](UO-Topic-gameplay-settings#uoignorestaminacheck) — пропуск локального порога витривалості.
-- [UO.KeepGumpOpen](UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) — утримання ігрового вікна відкритим.
-- [UO.YokoAutoloadFile](UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) — вибір стартового файлу.
-- [UO.YokoCommandPrefix](UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) — префікс команд чату.
-- [UO.YokoPauseScriptsOnDisconnect](UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) — пауза після втрати з’єднання.
-- [UO.YokoSingleProcedureExecution](UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) — допуск однієї процедури.
-- [UO.YokoSingleProcedurePerFile](UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) — послідовні процедури одного файлу.
+- [UO.KeepGumpOpen](UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) — утримання ігрового вікна відкритим.- [UO.CommandPrefix](UO-Topic-gameplay-settings-Part-3#uocommandprefix) — префікс команд чату.
+- [UO.PauseScriptsOnDisconnect](UO-Topic-gameplay-settings#uopausescriptsondisconnect) — пауза після втрати з’єднання.
+- [UO.SingleProcedureExecution](UO-Topic-gameplay-settings#uosingleprocedureexecution) — допуск однієї процедури.
+- [UO.SingleProcedurePerFile](UO-Topic-gameplay-settings#uosingleprocedureperfile) — послідовні процедури одного файлу.

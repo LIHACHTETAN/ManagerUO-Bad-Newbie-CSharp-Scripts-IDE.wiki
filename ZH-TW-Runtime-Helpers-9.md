@@ -454,7 +454,7 @@ public int GetLastObject() => Invoke(() => (int)_world.LastObject);
 <a id="helper-91a6521675ace3d8"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetPauseScriptOnDisconnectStatus`
 
-讀取與 UO.YokoPauseScriptsOnDisconnect() 相同的執行本機旗標。這是斷線原則，不是目前暫停狀態或 GUI 旗標。讀取本身不會暫停或恢復執行。
+讀取與 UO.PauseScriptsOnDisconnect() 相同的執行本機旗標。這是斷線原則，不是目前暫停狀態或 GUI 旗標。讀取本身不會暫停或恢復執行。
 
 **參數:** `沒有參數。`
 

@@ -979,7 +979,7 @@ dynamic UO.GetPauseScriptOnDisconnectStatus();
 ### 동작
 
 
-- UO.YokoPauseScriptsOnDisconnect()와 같은 실행 로컬 플래그를 읽습니다. 현재 일시 중지 상태나 GUI 플래그가 아니라 연결 해제 정책입니다. 읽기 자체는 실행을 멈추거나 다시 시작하지 않습니다.
+- UO.PauseScriptsOnDisconnect()와 같은 실행 로컬 플래그를 읽습니다. 현재 일시 중지 상태나 GUI 플래그가 아니라 연결 해제 정책입니다. 읽기 자체는 실행을 멈추거나 다시 시작하지 않습니다.
 
 <a name="uo-getpausescriptondisconnectstatus-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트
@@ -3031,7 +3031,7 @@ void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 �
 ### 동작
 
 
-- UO.YokoPauseScriptsOnDisconnect의 숫자 호환 별칭입니다. 0은 정책을 끄고 0이 아닌 정수는 이 실행에서 켭니다. GUI 환경 설정, 다른 실행의 기본값과 다른 소유자는 바꾸지 않습니다.
+- UO.PauseScriptsOnDisconnect의 숫자 호환 별칭입니다. 0은 정책을 끄고 0이 아닌 정수는 이 실행에서 켭니다. GUI 환경 설정, 다른 실행의 기본값과 다른 소유자는 바꾸지 않습니다.
 - 연결 해제 시 동작을 정하는 정책이며 수동 일시 중지·재개 명령이 아닙니다. 연결 상태와 현재 일시 중지 상태는 따로 확인하십시오.
 
 <a name="uo-setpausescriptondisconnectstatus-독립-실행-c-스크립트"></a>
@@ -3067,7 +3067,7 @@ UO.SetPauseScriptOnDisconnectStatus(1);
 
 **매개변수와 실행 흐름:**
 
-- UO.YokoPauseScriptsOnDisconnect의 숫자 호환 별칭입니다. 0은 정책을 끄고 0이 아닌 정수는 이 실행에서 켭니다. GUI 환경 설정, 다른 실행의 기본값과 다른 소유자는 바꾸지 않습니다.
+- UO.PauseScriptsOnDisconnect의 숫자 호환 별칭입니다. 0은 정책을 끄고 0이 아닌 정수는 이 실행에서 켭니다. GUI 환경 설정, 다른 실행의 기본값과 다른 소유자는 바꾸지 않습니다.
 
 ```csharp
 return  RunScenario();

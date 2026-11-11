@@ -2,6 +2,8 @@
 
 # 遊戲 API C# – 所有指令
 
+[遊戲客戶端事件](ZH-TW-CSharp-Events#uo-client-events)
+
 [家](ZH-TW-Home) · [C#](ZH-TW-CSharp-Language-Manual) · [IDE](ZH-TW-CSharp-IDE) · [API](ZH-TW-Runtime-API-Alphabetical-Index) · [範例](ZH-TW-Examples-and-Recipes)
 
 目錄是從 C# 包裝器建立的：**750 名稱**、**1161 重載**。
@@ -781,9 +783,7 @@
 - [UO.ViewRange](ZH-TW-UO-Topic-gameplay-settings#uoviewrange) — 請求的可視距離.
 - [UO.IgnoreDistanceCheck](ZH-TW-UO-Topic-gameplay-settings#uoignoredistancecheck) — 略過本機距離檢查.
 - [UO.IgnoreStaminaCheck](ZH-TW-UO-Topic-gameplay-settings#uoignorestaminacheck) — 略過本機體力門檻.
-- [UO.KeepGumpOpen](ZH-TW-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) — 保持遊戲視窗開啟.
-- [UO.YokoAutoloadFile](ZH-TW-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) — 啟動檔選擇.
-- [UO.YokoCommandPrefix](ZH-TW-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) — 聊天指令前綴.
-- [UO.YokoPauseScriptsOnDisconnect](ZH-TW-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) — 斷線後暫停.
-- [UO.YokoSingleProcedureExecution](ZH-TW-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) — 單一程序准入.
-- [UO.YokoSingleProcedurePerFile](ZH-TW-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) — 同一檔案程序依序執行.
+- [UO.KeepGumpOpen](ZH-TW-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) — 保持遊戲視窗開啟.- [UO.CommandPrefix](ZH-TW-UO-Topic-gameplay-settings-Part-3#uocommandprefix) — 聊天指令前綴.
+- [UO.PauseScriptsOnDisconnect](ZH-TW-UO-Topic-gameplay-settings#uopausescriptsondisconnect) — 斷線後暫停.
+- [UO.SingleProcedureExecution](ZH-TW-UO-Topic-gameplay-settings#uosingleprocedureexecution) — 單一程序准入.
+- [UO.SingleProcedurePerFile](ZH-TW-UO-Topic-gameplay-settings#uosingleprocedureperfile) — 同一檔案程序依序執行.

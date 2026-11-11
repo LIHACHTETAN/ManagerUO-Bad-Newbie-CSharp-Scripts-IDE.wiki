@@ -979,7 +979,7 @@ There are no parameters.
 ### Behavior
 
 
-- Reads the same execution-local flag as UO.YokoPauseScriptsOnDisconnect(). This is a disconnect policy, not the current paused state or a GUI flag. Reading it does not pause or resume execution.
+- Reads the same execution-local flag as UO.PauseScriptsOnDisconnect(). This is a disconnect policy, not the current paused state or a GUI flag. Reading it does not pause or resume execution.
 
 <a name="uo-getpausescriptondisconnectstatus-standalone-c-scripts"></a>
 ### Standalone C# scripts
@@ -3031,7 +3031,7 @@ void - no value. Call on a separate line; completion does not confirm the server
 ### Behavior
 
 
-- Numeric compatibility alias of UO.YokoPauseScriptsOnDisconnect: 0 disables the policy and a nonzero integer enables it for this execution. It leaves GUI preferences, defaults for other runs and other owners unchanged.
+- Numeric compatibility alias of UO.PauseScriptsOnDisconnect: 0 disables the policy and a nonzero integer enables it for this execution. It leaves GUI preferences, defaults for other runs and other owners unchanged.
 - This controls behavior on connection loss; it is not a manual Pause/Resume command. Read connection state and the current paused state separately.
 
 <a name="uo-setpausescriptondisconnectstatus-standalone-c-scripts"></a>
@@ -3067,7 +3067,7 @@ UO.SetPauseScriptOnDisconnectStatus(1);
 
 **Parameters and execution flow:**
 
-- Numeric compatibility alias of UO.YokoPauseScriptsOnDisconnect: 0 disables the policy and a nonzero integer enables it for this execution. It leaves GUI preferences, defaults for other runs and other owners unchanged.
+- Numeric compatibility alias of UO.PauseScriptsOnDisconnect: 0 disables the policy and a nonzero integer enables it for this execution. It leaves GUI preferences, defaults for other runs and other owners unchanged.
 
 ```csharp
 return  RunScenario();

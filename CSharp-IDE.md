@@ -133,8 +133,8 @@ UO.Print(CalculateTotal());
 Перед запуском замініть демонстраційні serial або назви власними. Кожен блок — повний окремий `.csx` без прихованої обгортки.
 
 ~~~csharp
-UO.YokoSingleProcedureExecution(false);
-UO.YokoSingleProcedurePerFile(true);
+UO.SingleProcedureExecution(false);
+UO.SingleProcedurePerFile(true);
 {
     using var healing = Callbacks.Register("Healing", async _ => { UO.Print("healing-start"); await WaitAsync(200); UO.Print("healing-end"); });
     using var weapon = Callbacks.Register("Weapon", _ => { UO.Print("weapon"); return System.Threading.Tasks.Task.CompletedTask; });

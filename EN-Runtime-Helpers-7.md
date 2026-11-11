@@ -895,7 +895,7 @@ public int SetMapFigure(int figureId, int kind, int coord, int x1, int y1, int x
 <a id="helper-7a9010838e65ce91"></a>
 ## `ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetPauseScriptOnDisconnectStatus`
 
-Numeric compatibility alias of UO.YokoPauseScriptsOnDisconnect: 0 disables the policy and a nonzero integer enables it for this execution. It leaves GUI preferences, defaults for other runs and other owners unchanged. This controls behavior on connection loss; it is not a manual Pause/Resume command. Read connection state and the current paused state separately.
+Numeric compatibility alias of UO.PauseScriptsOnDisconnect: 0 disables the policy and a nonzero integer enables it for this execution. It leaves GUI preferences, defaults for other runs and other owners unchanged. This controls behavior on connection loss; it is not a manual Pause/Resume command. Read connection state and the current paused state separately.
 
 **Parameters:** `int enabled`
 

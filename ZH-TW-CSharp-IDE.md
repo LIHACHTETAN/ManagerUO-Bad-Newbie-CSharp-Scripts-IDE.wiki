@@ -133,8 +133,8 @@ GUI 的 C# IDE 核取方塊只控制編輯器，不控制引擎執行。Manager 
 執行前請將範例 serial 或名稱替換成自己的值。每個區塊都是完整且獨立的 `.csx`，沒有隱藏包裝。
 
 ~~~csharp
-UO.YokoSingleProcedureExecution(false);
-UO.YokoSingleProcedurePerFile(true);
+UO.SingleProcedureExecution(false);
+UO.SingleProcedurePerFile(true);
 {
     using var healing = Callbacks.Register("Healing", async _ => { UO.Print("healing-start"); await WaitAsync(200); UO.Print("healing-end"); });
     using var weapon = Callbacks.Register("Weapon", _ => { UO.Print("weapon"); return System.Threading.Tasks.Task.CompletedTask; });

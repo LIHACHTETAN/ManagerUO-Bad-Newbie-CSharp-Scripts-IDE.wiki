@@ -779,9 +779,7 @@
 - [UO.ViewRange](ES-UO-Topic-gameplay-settings#uoviewrange) — alcance de visibilidad solicitado.
 - [UO.IgnoreDistanceCheck](ES-UO-Topic-gameplay-settings#uoignoredistancecheck) — omisión del control local de distancia.
 - [UO.IgnoreStaminaCheck](ES-UO-Topic-gameplay-settings#uoignorestaminacheck) — omisión del umbral local de resistencia.
-- [UO.KeepGumpOpen](ES-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) — mantenimiento de una ventana de juego abierta.
-- [UO.YokoAutoloadFile](ES-UO-Topic-gameplay-settings-Part-3#uoyokoautoloadfile) — selección del archivo de inicio.
-- [UO.YokoCommandPrefix](ES-UO-Topic-gameplay-settings-Part-3#uoyokocommandprefix) — prefijo de órdenes del chat.
-- [UO.YokoPauseScriptsOnDisconnect](ES-UO-Topic-gameplay-settings#uoyokopausescriptsondisconnect) — pausa tras perder la conexión.
-- [UO.YokoSingleProcedureExecution](ES-UO-Topic-gameplay-settings#uoyokosingleprocedureexecution) — admisión de un solo procedimiento.
-- [UO.YokoSingleProcedurePerFile](ES-UO-Topic-gameplay-settings#uoyokosingleprocedureperfile) — ejecución secuencial de procedimientos de un archivo.
+- [UO.KeepGumpOpen](ES-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) — mantenimiento de una ventana de juego abierta.- [UO.CommandPrefix](ES-UO-Topic-gameplay-settings-Part-3#uocommandprefix) — prefijo de órdenes del chat.
+- [UO.PauseScriptsOnDisconnect](ES-UO-Topic-gameplay-settings#uopausescriptsondisconnect) — pausa tras perder la conexión.
+- [UO.SingleProcedureExecution](ES-UO-Topic-gameplay-settings#uosingleprocedureexecution) — admisión de un solo procedimiento.
+- [UO.SingleProcedurePerFile](ES-UO-Topic-gameplay-settings#uosingleprocedureperfile) — ejecución secuencial de procedimientos de un archivo.
