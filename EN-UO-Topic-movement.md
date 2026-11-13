@@ -1174,7 +1174,13 @@ Enables background tracking of the loaded character/NPC or movement to point X, 
 - `stopConditions` — Optional array of stopping conditions: fourth argument for character, sixth for coordinates. Each element is an array of exactly three values ​​[field, comparison, threshold]. field and comparison are strings, threshold is int/double; true/false (1/0) are suitable for flags. Triggering of ANY condition is terminated by Follow (OR). An empty array does not add conditions. The number of elements is not limited to fixed 3/5/10 items, but is limited by memory; Large lists are checked in chunks. Allowed fields and units are listed below; an unknown field, operator, or invalid array form causes an error before the former Follow is replaced.
 - `x` - Only forms with 5/6 arguments: integer world coordinates on the current map, 0..65535 and inside loaded map boundaries. These are not window/gump coordinates and not serial. There is no transfer to another card.
 - `y` - Only forms with 5/6 arguments: integer world coordinates on the current map, 0..65535 and inside loaded map boundaries. These are not window/gump coordinates and not serial. There is no transfer to another card.
-- `z` — Only forms with 5/6 arguments: integer world height -128..127. This height is required for completion, so specify the Z of the available surface of the desired floor. There are no separate “any Z” values ​​or automatic height selection.
+- `z` — Pass `"all"` as `z` to let the pathfinder accept any reachable elevation within the requested distance of X and Y. A numeric Z targets a specific elevation. The optional `height` tolerance applies to numeric Z only.
+
+### Automatic elevation
+
+```csharp
+var accepted = UO.Follow(1430, 1660, "all", 0, true);
+```
 
 <a name="uo-follow-return-value"></a>
 ### Return value

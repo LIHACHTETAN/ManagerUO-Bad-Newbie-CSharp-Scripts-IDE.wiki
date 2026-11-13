@@ -1174,7 +1174,13 @@ Habilita el seguimiento en segundo plano del carácter cargado/NPC o el movimien
 - `stopConditions` — Matriz opcional de condiciones de detención: cuarto argumento para carácter, sexto para coordenadas. Cada elemento es una matriz de exactamente tres valores [campo, comparación, umbral]. el campo y la comparación son cadenas, el umbral es int/double; para banderas true/false (1/0) son adecuadas. La activación de CUALQUIER condición finaliza Follow (OR). Una matriz vacía no agrega condiciones. El número de elementos no se limita a elementos fijos 3/5/10, sino que está limitado por la memoria; Las listas grandes se revisan en partes. Los campos y unidades permitidos se enumeran a continuación; un campo desconocido, un operador o un formulario de matriz no válido provoca un error antes de que se reemplace el antiguo Follow.
 - `x`: solo formularios con argumentos 5/6: coordenadas mundiales enteras en el mapa actual, 0..65535 y dentro de los límites del mapa cargado. Estas no son coordenadas de ventana/gump o serial. No hay transferencia a otra tarjeta.
 - `y`: solo formularios con argumentos 5/6: coordenadas mundiales enteras en el mapa actual, 0..65535 y dentro de los límites del mapa cargado. Estas no son coordenadas de ventana/gump o serial. No hay transferencia a otra tarjeta.
-- `z`: solo formularios con argumentos 5/6: altura mundial entera -128..127. Esta altura es necesaria para la finalización, así que especifique la Z de la superficie disponible del piso deseado. No hay valores separados de "cualquier Z" ni selección automática de altura.
+- `z` — Pasa `"all"` como `z` para aceptar cualquier altura alcanzable dentro de la distancia indicada de X e Y. Un Z numérico fija la altura de destino. La tolerancia `height` solo se aplica a un Z numérico.
+
+### Altura automática
+
+```csharp
+var accepted = UO.Follow(1430, 1660, "all", 0, true);
+```
 
 <a name="uo-follow-valor-devuelto"></a>
 ### Valor devuelto
