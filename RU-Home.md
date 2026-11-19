@@ -3,6 +3,12 @@
 # ClassicUO — Bad Newbie & C# Scripts IDE
 
 
+## Иллюстрированные руководства
+
+- [Manager — группы, профили, сервер и рабочие панели](RU-Manager-User-Guide)
+- [Full Client — игровые окна, карта, автоматизация и C# IDE](RU-Full-Client-User-Guide)
+- [Full Client — все вкладки Options](RU-Full-Client-Options)
+
 ## Начало работы
 
 - [Установка и состав](RU-Installation)
