@@ -139,7 +139,7 @@ Trasferisce tutti gli oggetti idonei direttamente da un contenitore all'altro o 
 
 [Movimento](IT-UO-Topic-movement)
 
-Disabilita i passaggi chiave PMove compatibili.
+Disabilita il movimento tramite i passi da tastiera dell’API.
 
 
 <a id="api-uo-moveon"></a>
@@ -147,7 +147,7 @@ Disabilita i passaggi chiave PMove compatibili.
 
 [Movimento](IT-UO-Topic-movement)
 
-Abilita i passaggi chiave PMove compatibili.
+Abilita il movimento tramite i passi da tastiera dell’API.
 
 
 <a id="api-uo-moverstop"></a>
@@ -180,14 +180,6 @@ Sposta il carattere su X/Y con cinque parametri richiesti e attende il risultato
 [Movimento](IT-UO-Topic-movement)
 
 Sposta il personaggio in un punto del mondo con tolleranze orizzontali e verticali separate.
-
-
-<a id="api-uo-pmove"></a>
-### [UO.PMove](IT-UO-Topic-movement-Part-2#uopmove)
-
-[Movimento](IT-UO-Topic-movement)
-
-Comando di spostamento compatibile su X/Y tramite passaggi chiave separati con un limite di 30 secondi.
 
 
 <a id="api-uo-predicteddirection"></a>

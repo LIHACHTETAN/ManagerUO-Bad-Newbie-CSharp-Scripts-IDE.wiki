@@ -3600,44 +3600,6 @@ public void OpenIDE() => bridge.OpenIDE(string.Empty);
 ```
 
 
-<a id="helper-b8fb8f0fb20060e6"></a>
-## `InjectionScript.Runtime.InjectionApiUO.PMove`
-
-執行所示呼叫及狀態更新。
-
-**參數:** `int targetX, int targetY`
-
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3640`.
-
-`public void PMove(int targetX, int targetY)`
-
-**結果:** `void`.
-
-**條件:**
-
-- `MoveToCanonical(targetX, targetY, bridge.GetZ(bridge.Self), 0, false) == 0`
-
-**呼叫:**
-
-- `MoveToCanonical`
-- `bridge.GetZ`
-- `SystemMessage`
-
-內部實作程式碼，不能作為獨立腳本執行。
-
-```csharp INTERNALIMPLEMENTATION
-public void PMove(int targetX, int targetY)
-
-        {
-
-            if (MoveToCanonical(targetX, targetY, bridge.GetZ(bridge.Self), 0, false) == 0)
-
-                SystemMessage("PMove stopped: destination is unreachable or exceeds UO.LimitMove().");
-
-        }
-```
-
-
 <a id="helper-b7d1434bbe1d3ee1"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.ResolveType`
 

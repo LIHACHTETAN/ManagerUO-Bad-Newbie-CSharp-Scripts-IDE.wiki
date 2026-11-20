@@ -11,7 +11,7 @@ UO.LimitMove() 傳回到目的地的最大格數。UO.LimitMove(distance) 設定
 
 距離計算為 max(abs(targetX-startX), abs(targetY-startY))，是指定目的地的距離，不是繞行路線的長度。明確指定的 maxDistance、maxSteps 與 timeout 仍然有效。
 
-適用於 MoveXY、NewMoveXY、MoveXYZ、PMove、Follow、GetPathArray/GetPathArray3D 與 Manager 地圖移動。無論遊戲視窗是否開啟，都會載入地圖資料；移動需要有效遊戲連線。不限制距離不代表可以穿牆或跨越地圖。
+適用於 MoveXY、MoveXYZ、Follow、GetPathArray/GetPathArray3D 與 Manager 地圖移動。無論遊戲視窗是否開啟，都會載入地圖資料；移動需要有效遊戲連線。不限制距離不代表可以穿牆或跨越地圖。
 
 此設定屬於目前這次指令碼執行。新執行只複製一次獨立的引擎／聊天預設值，不會讀取圖形介面的 Profile。指令碼的設定方法不會修改 GUI 或其他已在執行的指令碼。具名物件、型別、裝備組、Ignore 清單及全域值刻意保留各自已記載的共用範圍。
 
@@ -27,13 +27,6 @@ UO.LimitMove(2000);
 UO.Print(UO.LimitMove().ToString());
 ```
 
-```csharp
-UO.LimitMove(0);
-int destinationX = 5000;
-int destinationY = 1500;
-int arrived = UO.NewMoveXY(destinationX, destinationY, true, 1, true);
-UO.Print(arrived.ToString());
-```
 
 ```csharp
 int previousLimit = UO.LimitMove();

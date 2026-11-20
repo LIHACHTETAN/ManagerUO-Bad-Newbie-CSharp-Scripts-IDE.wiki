@@ -17,14 +17,12 @@
 | Move | [UO.Move](JA-UO-Topic-movement#uomove) |
 | MoveXY | [UO.MoveXY](JA-UO-Topic-movement#uomovexy) |
 | MoveXYZ | [UO.MoveXYZ](JA-UO-Topic-movement#uomovexyz) |
-| NewMoveXY | [UO.NewMoveXY](JA-UO-Topic-movement-Part-2#uonewmovexy) |
 | Step | [UO.Step](JA-UO-Topic-movement-Part-2#uostep) |
 | StepQ | [UO.StepQ](JA-UO-Topic-movement-Part-2#uostepq) |
-| PMove | [UO.PMove](JA-UO-Topic-movement-Part-2#uopmove) |
 | Direction | [UO.Direction](JA-UO-Topic-movement#uodirection) |
 | CalcDir | [UO.CalcDir](JA-UO-Topic-movement#uocalcdir) |
 | AlwaysRun | [UO.AlwaysRun](JA-UO-Topic-movement#uoalwaysrun) |
-|パスファインディング | [UO.GetPathArray](JA-UO-Topic-movement#uogetpatharray) · [UO.GetPathArray3D](JA-UO-Topic-movement#uogetpatharray3d-1) ​​· [UO.NewMoveXY](JA-UO-Topic-movement-Part-2#uonewmovexy) |
+|パスファインディング | [UO.GetPathArray](JA-UO-Topic-movement#uogetpatharray) · [UO.GetPathArray3D](JA-UO-Topic-movement#uogetpatharray3d-1) ​​ |
 | GetPathArray | [UO.GetPathArray](JA-UO-Topic-movement#uogetpatharray) |
 | GetPathArray3D | [UO.GetPathArray3D](JA-UO-Topic-movement#uogetpatharray3d-1) |
 | ClientPath | [UO.ClientPath](JA-UO-Topic-profiles-configuration#uoclientpath) - ゲームルートではなく、クライアントフォルダーへのパス。 「プロファイルと設定」を参照してください。 |
@@ -67,26 +65,6 @@
 ## このトピックに関する例
 
 各コマンド カードには、直接コード、関数、クラスなどのいくつかの独立したシナリオがあります。以下は厳選された短いシナリオです。制限と完全な分析がカードに含まれています。
-
-### UO.NewMoveXY
-
-[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-movement-Part-2#uonewmovexy)
-
-```csharp
-var x = UO.GetX() + 3;
-var y = UO.GetY();
-var ok = UO.NewMoveXY(x, y, true, 0, false);
-if (Truth(ok))
-{
-    UO.Print("Destination reached");
-}
-else
-{
-    UO.Print("Destination not reached");
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
 
 ### UO.GetPathArray3D
 
@@ -2254,7 +2232,7 @@ dynamic UO.GetPathArray(object? xdst, object? ydst, object? optimized, object? a
 <a name="uo-getpatharray-動作"></a>
 ### 動作
 
-- チームはルートを計算するだけです。動き始めたり、ドアが開いたりすることはありません。実行するには、NewMoveXY/MoveXYZ を使用し、自身の結果を確認します。
+- チームはルートを計算するだけです。動き始めたり、ドアが開いたりすることはありません。実行するには、MoveXYZ を使用し、自身の結果を確認します。
 - 探索では、隣接する移動が等しいコストであるとみなして障害物を回避します。一定のマップ上で、ステップ数が最小のパスが検索されます。クライアントの対角線の高さと制限を含め、各肋骨の実際の開通性がチェックされます。
 - UO.LimitMove は目的地の距離を制限します。初期値 2000、0 は無制限です。4096 ステップ／ノード、10000 ノードの隠れた上限はありません。処理は分割され停止できます。GetPathArray は moveThroughNPC のスタミナ閾値と moveOpenDoor を使います。
 - クライアントでは、計算は最大 32 ノードの部分に分割され、ノード間で約 1 ミリ秒のバジェット チェックが行われます。キャンセルはサービングの間にチェックされます。カードの読み取りはゲーム スレッドに残ります。個々のディスクの固定読み取り時間を保証するものではありません。
@@ -2331,52 +2309,6 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 ```
 
-<a name="uo-getpatharray-3個々の移動コマンドの前にパスを確認する---スクリプト-クラス"></a>
-#### 3。個々の移動コマンドの前にパスを確認する - スクリプト クラス
-
-**引数と実行の流れ：**
-
-- 最初のチームはパスのみをカウントします。 2 つ目は、動作を再度確認/実行します (コールバック=0、タイムアウト=5000)。
-- 単に行く必要がある場合、予備の GetPathArray はオプションであり、作業が追加されます。
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        var x = UO.GetX() + 3;
-        var y = UO.GetY();
-        var path = UO.GetPathArray(x, y, true, 0);
-        if (Truth(ArrayLength(path) > 0))
-        {
-            var ok = UO.NewMoveXY(x, y, true, 0, false, 0, 5000);
-            UO.Print("Movement result: " + Convert.ToString(ok));
-        }
-
-        return null;
-    }
-
-    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-getpatharray-コマンドの実装"></a>
 ### コマンドの実装
 
@@ -2462,7 +2394,7 @@ dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object
 <a name="uo-getpatharray3d-動作"></a>
 ### 動作
 
-- チームはルートを計算するだけです。動き始めたり、ドアが開いたりすることはありません。実行するには、NewMoveXY/MoveXYZ を使用し、自身の結果を確認します。
+- チームはルートを計算するだけです。動き始めたり、ドアが開いたりすることはありません。実行するには、MoveXYZ を使用し、自身の結果を確認します。
 - 探索では、隣接する移動が等しいコストであるとみなして障害物を回避します。一定のマップ上で、ステップ数が最小のパスが検索されます。クライアントの対角線の高さと制限を含め、各肋骨の実際の開通性がチェックされます。
 - UO.LimitMove は目的地の距離を制限します。初期値 2000、0 は無制限です。4096 ステップ／ノード、10000 ノードの隠れた上限はありません。処理は分割され停止できます。GetPathArray は moveThroughNPC のスタミナ閾値と moveOpenDoor を使います。
 - クライアントでは、計算は最大 32 ノードの部分に分割され、ノード間で約 1 ミリ秒のバジェット チェックが行われます。キャンセルはサービングの間にチェックされます。カードの読み取りはゲーム スレッドに残ります。個々のディスクの固定読み取り時間を保証するものではありません。
@@ -4195,7 +4127,7 @@ public int Move()
 void UO.MoveOff();
 ```
 
-互換性のある PMove キー ステップを無効にします。
+API のキー入力による移動を無効にします。
 
 <a name="uo-moveoff-引数"></a>
 ### 引数
@@ -4210,7 +4142,7 @@ void - 戻り値はありません。別の回線で電話してください。 
 <a name="uo-moveoff-動作"></a>
 ### 動作
 
-- 実行時状態で MoveEnabled フラグを変更します。これはユニバーサル文字ロックではありません。NewMoveXY、MoveXYZ、Step、マウスはこのフラグによって制御されません。
+- 実行時状態で MoveEnabled フラグを変更します。これはユニバーサル文字ロックではありません。MoveXYZ、Step、マウスはこのフラグによって制御されません。
 - MoveOff は、すでに実行中のパスファインダーを停止しません。 MoverStop が必要です。
 - この設定は現在のスクリプト実行に属します。新しい実行は独立したエンジン／チャットの既定値を一度だけコピーし、GUI の Profile は読みません。スクリプトの設定メソッドは GUI や実行中の他のスクリプトを変更しません。名前付きオブジェクト、型、装備セット、Ignore リスト、グローバル値は、記載された共有範囲を意図的に維持します。 単独のチャットコマンドは持続するエンジン環境を変更します。後続のコマンドはその値を読み、新しい実行はコピーします。実行中のスクリプトの値は変わりません。チャットの自動処理には専用のコントローラーがあり、コマンド終了後も動作します。GUI の自動処理は別の設定を使います。
 
@@ -4237,29 +4169,10 @@ UO.MoveOff();
 **引数と実行の流れ：**
 
 - 議論はありません。
-- PMove フラグは変更されますが、戻り値はありません。
+- MoveEnabled フラグを変更します。戻り値はありません。
 
 ```csharp
 UO.MoveOff();
-```
-
-<a name="uo-moveoff-2次の-pmove-を明示的に許可する---スクリプト関数"></a>
-#### 2。次の PMove を明示的に許可する - スクリプト関数
-
-**引数と実行の流れ：**
-
-- MoveOn は、PMove の前の主要なステップを有効にします。 MoveOff は正常に完了するとオフになります。
-- これらは連続したコマンドです。無効フラグは、すべての手順の緊急停止を意味するものではありません。
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.MoveOn();
-    UO.PMove(UO.GetX() + 1, UO.GetY());
-    UO.MoveOff();
-    return null;
-}
 ```
 
 <a name="uo-moveoff-3ステップをオフにして自動ルートを個別に削除する---スクリプト-クラス"></a>
@@ -4337,7 +4250,7 @@ public void MoveOff() => bridge.EnableMove(false);
 void UO.MoveOn();
 ```
 
-互換性のある PMove キー ステップを有効にします。
+API のキー入力による移動を有効にします。
 
 <a name="uo-moveon-引数"></a>
 ### 引数
@@ -4352,7 +4265,7 @@ void - 戻り値はありません。別の回線で電話してください。 
 <a name="uo-moveon-動作"></a>
 ### 動作
 
-- 実行時状態で MoveEnabled フラグを変更します。これはユニバーサル文字ロックではありません。NewMoveXY、MoveXYZ、Step、マウスはこのフラグによって制御されません。
+- 実行時状態で MoveEnabled フラグを変更します。これはユニバーサル文字ロックではありません。MoveXYZ、Step、マウスはこのフラグによって制御されません。
 - MoveOff は、すでに実行中のパスファインダーを停止しません。 MoverStop が必要です。
 - この設定は現在のスクリプト実行に属します。新しい実行は独立したエンジン／チャットの既定値を一度だけコピーし、GUI の Profile は読みません。スクリプトの設定メソッドは GUI や実行中の他のスクリプトを変更しません。名前付きオブジェクト、型、装備セット、Ignore リスト、グローバル値は、記載された共有範囲を意図的に維持します。 単独のチャットコマンドは持続するエンジン環境を変更します。後続のコマンドはその値を読み、新しい実行はコピーします。実行中のスクリプトの値は変わりません。チャットの自動処理には専用のコントローラーがあり、コマンド終了後も動作します。GUI の自動処理は別の設定を使います。
 
@@ -4379,69 +4292,12 @@ UO.MoveOn();
 **引数と実行の流れ：**
 
 - 議論はありません。
-- PMove フラグは変更されますが、戻り値はありません。
+- MoveEnabled フラグを変更します。戻り値はありません。
 
 ```csharp
 UO.MoveOn();
 ```
 
-<a name="uo-moveon-2次の-pmove-を明示的に許可する---スクリプト関数"></a>
-#### 2。次の PMove を明示的に許可する - スクリプト関数
-
-**引数と実行の流れ：**
-
-- MoveOn は、PMove の前の主要なステップを有効にします。 MoveOff は正常に完了するとオフになります。
-- これらは連続したコマンドです。無効フラグは、すべての手順の緊急停止を意味するものではありません。
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.MoveOn();
-    UO.PMove(UO.GetX() + 1, UO.GetY());
-    UO.MoveOff();
-    return null;
-}
-```
-
-<a name="uo-moveon-3-pmove-の前にキーの移動を復元---スクリプト-クラス"></a>
-#### 3。 PMove の前にキーの移動を復元 - スクリプト クラス
-
-**引数と実行の流れ：**
-
-- MoveOn は、互換性のある PMove キー ステップを有効にし、値を返しません。移動の結果は座標によってチェックされます。 MoveOn はすべての動作モードを制御するわけではありません。
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        UO.MoveOn();
-        int destinationX = UO.GetX() + 1;
-        int destinationY = UO.GetY();
-        UO.PMove(destinationX, destinationY);
-        UO.Print($"Reached requested tile: {UO.GetX() == destinationX && UO.GetY() == destinationY}");
-        return null;
-    }
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-moveon-コマンドの実装"></a>
 ### コマンドの実装
 
@@ -4510,7 +4366,7 @@ int 1 - チェックの最後に、キャラクターは、チャレンジ前に
 - 結果にはクライアントのローカル位置が考慮されます。その後のサーバー修正はまだ可能です。異なるルーチンから競合する移動コマンドを実行すると、キャラクターの全体的なルートが変更されます。
 - 設定 moveCheckStamina、moveExitOnDisconnect、moveOpenDoor、moveThroughCorner、moveThroughNPC、moveHeuristicMult、moveTurnCost、moveBetweenTwoCorners はパフォーマンスに影響します。明示的な avoidMobiles/openDoors は、この呼び出しに対応する値をオーバーライドします。
 - 結果 0 は正確な原因を示していません。座標、接続、スタミナ、ログを確認します。 UO.Wait と試行回数制限なしで動きを際限なく繰り返さないでください。
-- ターゲット Z は呼び出されたときに取得されます (許容値 Z=255)。追加の制限については、NewMoveXY を使用します。高さを選択するには - MoveXYZ。
+- ターゲット Z は呼び出されたときに取得されます (許容値 Z=255)。 目的地の高さを指定するには MoveXYZ を使用します。
 - メイン ブリッジは、リクエスト番号、プレーヤー/パスファインダー/マップ インスタンス、およびマップ インデックスを記録します。新しいリクエスト、コンテキストの変更、または最終的な拒否では、0 が与えられます。座標と最後のコールバックを読み取った後、チェックが繰り返されます。タイムアウト、maxSteps、およびコールバック=0 は、保存されたリクエストを停止するだけであり、新しい外部ルートは停止しません。一時的にブロックされても、回復がまだアクティブである間は所有権を失うことはなく、待機は継続されます。 IApiMovementOwnershipBridge のない外部レガシー ブリッジの場合、以前の互換性のあるメカニズムが保持されます。
 - 一般的なパスファインダーは、対応するアクティブなリクエストの移動が拒否された場合に限り、2000 ミリ秒間の方向遷移 X/Y/Z の一時的な禁止を最大 8 まで保存します。ローテーション、未知のシーケンス、再同期、および古い/外部リクエストでは、そのような禁止は発生しません。新しい外部リクエストとマップ/プレイヤー コンテキストの損失により、それらはクリアされます。ロードされたジオメトリ検索は遷移をバイパスしようとします。サーバーの障害をすべて知っているわけではありません。プレーヤーの X/Y/Z を変更せずに、少なくとも 40 ミリ秒の一時停止を伴って、最大 8 の内部再計算が許可されます。完全なパスが存在しないか、この予算が使い果たされているため、ルートは終了します。調整タスクは、送信されたステップを処理した後に完了します。 mobile-Follow は遅延に基づいて再試行する場合があります。
 
@@ -4695,7 +4551,7 @@ int 1 - チェックの最後に、キャラクターは、チャレンジ前に
 - ステップ 4: ステップが失敗した場合、または新たな障害物が発生した場合、クライアントは現在位置からルートを再計算できます。試みには限界があります。タイムアウトが発生したり、目標を超えて観察可能な移動の限界に達した場合、移動は0で停止します。
 - ステップ 5: 移動終了後、クライアントの実際の X/Y/Z をターゲットと比較します。 abs(X-x)<=accuracyXY、abs(Y-y)<=accuracyXY、および abs(Z-z)<=accuracyZ の両方が必要です。たとえば、ターゲット 1279/540/20 に許容誤差 1 および 2 X=1278..1280、Y=539..541 が適しています。 Z=18..22。
 - 最小形式には 6 つの引数 UO.MoveXYZ(1279,540,20,1,2,true) が含まれます。追加の引数は、タイムアウト、maxSteps、avoidMobiles、openDoors の順序で右側に追加されます。 openDoors を指定するには、前の位置も渡す必要があります。カンマ間の空白はサポートされていません。
-- NewMoveXY との違い: MoveXYZ は 3 番目の引数としてターゲットの高さを受け取ります。 NewMoveXY の 3 番目の引数は Optimized です。そこで高度を移動することはできません。このランタイムでは、MoveXYZ にはコールバックがありません。
+- MoveXYZ は 3 番目の引数としてターゲットの高さを受け取ります。 このランタイムでは、MoveXYZ にはコールバックがありません。
 - ルートは、それを開始したプロシージャに属します。その緊急停止により、残りの自動パスがキャンセルされます。別の実行またはユーザーがすでにルートを置き換えている場合、前の所有者をキャンセルしても新しいルートには影響しません。すでに送信されたステップは呼び出されません。
 - SetBadLocation と SetBadObject は、ルートの開始時に現在のランタイムの禁止事項のスナップショットとして使用されます。これらは内部の再計算中に保存されます。リストを変更またはクリアすると、すでに進行中のルートが上書きされるのではなく、次のルートに影響します。
 - UO.LimitMove は目的地の距離を制限します。初期値 2000、0 は無制限です。4096 ステップ／ノード、10000 ノードの隠れた上限はありません。処理は分割され停止できます。GetPathArray は moveThroughNPC のスタミナ閾値と moveOpenDoor を使います。

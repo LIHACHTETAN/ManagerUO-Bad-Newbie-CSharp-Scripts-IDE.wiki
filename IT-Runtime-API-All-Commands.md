@@ -523,7 +523,6 @@ La directory viene creata da un wrapper C#: **750 nomi**, **1161 sovraccarichi**
 - [UO.Moving](IT-UO-Topic-movement#uomoving) — 1
 - [UO.Msg](IT-UO-Topic-speech-chat#uomsg) — 1
 - [UO.Name](IT-UO-Topic-items-Part-2#uoname) — 1
-- [UO.NewMoveXY](IT-UO-Topic-movement-Part-2#uonewmovexy) — 9
 - [UO.Notoriety](IT-UO-Topic-mobiles#uonotoriety) — 1
 - [UO.NumGumpButton](IT-UO-Topic-gumps#uonumgumpbutton) — 1
 - [UO.NumGumpCheckBox](IT-UO-Topic-gumps#uonumgumpcheckbox) — 1
@@ -549,7 +548,6 @@ La directory viene creata da un wrapper C#: **750 nomi**, **1161 sovraccarichi**
 - [UO.PhysicalResist](IT-UO-Topic-character-Part-4#uophysicalresist) — 1
 - [UO.Picking](IT-UO-Topic-items-Part-2#uopicking) — 1
 - [UO.PlayWav](IT-UO-Topic-sound-visual-environment#uoplaywav-1) — 1
-- [UO.PMove](IT-UO-Topic-movement-Part-2#uopmove) — 2
 - [UO.Poison](IT-UO-Topic-character-Part-4#uopoison) — 2
 - [UO.Poisoned](IT-UO-Topic-character-Part-4#uopoisoned) — 2
 - [UO.PoisonResist](IT-UO-Topic-character-Part-4#uopoisonresist) — 1

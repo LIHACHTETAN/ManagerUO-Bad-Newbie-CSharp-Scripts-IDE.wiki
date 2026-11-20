@@ -523,7 +523,6 @@ El directorio se crea a partir de un contenedor C#: **750 nombres**, **1161 sobr
 - [UO.Moving](ES-UO-Topic-movement#uomoving) — 1
 - [UO.Msg](ES-UO-Topic-speech-chat#uomsg) — 1
 - [UO.Name](ES-UO-Topic-items-Part-2#uoname) — 1
-- [UO.NewMoveXY](ES-UO-Topic-movement-Part-2#uonewmovexy) — 9
 - [UO.Notoriety](ES-UO-Topic-mobiles#uonotoriety) — 1
 - [UO.NumGumpButton](ES-UO-Topic-gumps#uonumgumpbutton) — 1
 - [UO.NumGumpCheckBox](ES-UO-Topic-gumps#uonumgumpcheckbox) — 1
@@ -549,7 +548,6 @@ El directorio se crea a partir de un contenedor C#: **750 nombres**, **1161 sobr
 - [UO.PhysicalResist](ES-UO-Topic-character-Part-4#uophysicalresist) — 1
 - [UO.Picking](ES-UO-Topic-items-Part-2#uopicking) — 1
 - [UO.PlayWav](ES-UO-Topic-sound-visual-environment#uoplaywav-1) — 1
-- [UO.PMove](ES-UO-Topic-movement-Part-2#uopmove) — 2
 - [UO.Poison](ES-UO-Topic-character-Part-4#uopoison) — 2
 - [UO.Poisoned](ES-UO-Topic-character-Part-4#uopoisoned) — 2
 - [UO.PoisonResist](ES-UO-Topic-character-Part-4#uopoisonresist) — 1

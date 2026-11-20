@@ -997,7 +997,7 @@ int - max(abs(x2-x1), abs(y2-y1)): Horizontal, vertikal und diagonal zu einer be
 
 - Die Einzelobjektform verwendet das aktuelle World.RangeSize-Bereichszentrum und die letzte Position in der Schrittwarteschlange des sich bewegenden Mobs. Während der Bewegung kann das Ergebnis von der Berechnung über GetX/GetY abweichen.
 - Koordinatenformulare funktionieren mit übergebenen Zahlen. Verwenden Sie für Spielkoordinaten den Bereich 0..65535; Extremwerte von int und Differenzüberlauf sind keine unterstützten Koordinaten.
-- Das Team verspricht nicht, dass das Ziel erreichbar sein wird. Zum Bewegen benötigen Sie MoveXY/NewMoveXY und die Überprüfung des Ergebnisses; Wände können den eigentlichen Weg verlängern.
+- Das Team verspricht nicht, dass das Ziel erreichbar sein wird. Zum Bewegen benötigen Sie MoveXY und die Überprüfung des Ergebnisses; Wände können den eigentlichen Weg verlängern.
 
 <a name="uo-getdistance-eigenständige-c-skripte"></a>
 ### Eigenständige C#-Skripte

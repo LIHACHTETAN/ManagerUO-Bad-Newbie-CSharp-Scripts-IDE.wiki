@@ -12,391 +12,6 @@
 
 ---
 
-<a name="uo-newmovexy"></a>
-## UO.NewMoveXY
-
-[Українська](UO-Topic-movement-Part-2#uonewmovexy) · [Русский](RU-UO-Topic-movement-Part-2#uonewmovexy) · [English](EN-UO-Topic-movement-Part-2#uonewmovexy) · [Deutsch](DE-UO-Topic-movement-Part-2#uonewmovexy) · [Français](FR-UO-Topic-movement-Part-2#uonewmovexy) · [Italiano](IT-UO-Topic-movement-Part-2#uonewmovexy) · [Español](ES-UO-Topic-movement-Part-2#uonewmovexy) · [繁體中文](ZH-TW-UO-Topic-movement-Part-2#uonewmovexy) · [日本語](JA-UO-Topic-movement-Part-2#uonewmovexy) · [한국어](KO-UO-Topic-movement-Part-2#uonewmovexy)
-
-<a name="uo-newmovexy-c-signaturen"></a>
-### C#-Signaturen
-
-```csharp
-int UO.NewMoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running);
-int UO.NewMoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback);
-int UO.NewMoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout);
-int UO.NewMoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout, object? maxSteps);
-int UO.NewMoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout, object? maxSteps, object? maxDistance);
-int UO.NewMoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout, object? maxSteps, object? maxDistance, object? accuracyZ);
-int UO.NewMoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout, object? maxSteps, object? maxDistance, object? accuracyZ, object? avoidMobiles);
-int UO.NewMoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout, object? maxSteps, object? maxDistance, object? accuracyZ, object? avoidMobiles, object? openDoors);
-int UO.NewMoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout, object? maxSteps, object? maxDistance, object? accuracyZ, object? avoidMobiles, object? openDoors, object? stopOnStuck);
-```
-
-Bewegt die Figur nach X/Y, wartet auf das Ende und prüft die Zielerreichung; unterstützt zusätzliche Einschränkungen und Rückrufe.
-
-<a name="uo-newmovexy-parameter"></a>
-### Parameter
-
-- `xdst` – Weltkoordinate X des Ziels, 0..65535. Dies ist nicht serial oder eine Position innerhalb eines Gumps.
-- `ydst` – Welt-Y-Koordinate des Ziels, 0..65535.
-- `optimized` - true – normaler Such- und Überprüfungsmodus für den Weg vorwärts; false – reduzierte Heuristik und Überprüfung des nächsten Schritts. false deaktiviert die Hindernisvermeidung nicht.
-- `accuracy` – Toleranz für X und Y in Zellen: Beide Abweichungen müssen hineinpassen. Der Wert ist auf den Bereich 0..20 begrenzt; 0 erfordert präzises X/Y.
-- `running` – true/1 – Anforderung ausführen, false/0 – Schritt. Es bestehen weiterhin Verzögerungen bei der Serverbewegung. Es ist kein Geschwindigkeitsmultiplikator.
-- `timeout` – Optionales Wartelimit in Millisekunden; ein fehlendes Argument, 0 und ein negativer Wert weisen auf das Fehlen dieser zusätzlichen Grenze hin.
-- `maxSteps` – Optionaler Grenzwert der beobachteten Positionsänderungen, nicht der Netzwerkpakete. 0/negativ/abwesend – ohne diese Begrenzung. Zwischen den Umfragen können mehrere Schritte liegen, daher handelt es sich hierbei nicht um einen genauen Zellenzähler.
-- `maxDistance` – Optionale Begrenzung der anfänglichen Entfernung max(abs(dx),abs(dy)) zum Ziel. 0/Abwesenheit deaktiviert es. Dies ist nicht die erlaubte Abweichung während der Durchquerung und nicht die Länge des gefundenen Pfades.
-- `accuracyZ` – Höhentoleranz: abs (tatsächliches Z – erforderliches Z), begrenzt durch 0..255. Null erfordert eine genaue Höhe; 255 deaktiviert im Wesentlichen die Z-Grenze. Für NewMoveXY ist das Ziel-Z gleich dem Z des Charakters, wenn es beschworen wird; Die Standardtoleranz ist 255.
-- `avoidMobiles` – Optionales Flag: true verhindert die Weitergabe der berücksichtigten Zeichen; false erlaubt den Versuch. Ohne Argument wird moveThroughNPC verwendet. Der Server verweigert möglicherweise weiterhin den Zugriff.
-- `openDoors` – Optionale Flagge zum Öffnen von Türen unterwegs. Ohne Argument wird moveOpenDoor verwendet; true bietet keinen Zugang zu verschlossenen Türen.
-- `stopOnStuck` - true schließt die Bewegung mit 0 ab, wenn sich nach der Planung ca. 1000 ms X/Y/Z nicht geändert haben. Aktive Such- und Neuberechnungsabschnitte setzen diesen Timer zurück; das separate Timeout läuft weiter. Der Standardwert ist false.
-
-<a name="uo-newmovexy-rückgabewert"></a>
-### Rückgabewert
-
-int 1 – am Ende der Prüfung befindet sich der Charakter in der vorgegebenen Toleranz X/Y/Z, auch wenn er bereits vor der Herausforderung dort war. int 0 – ungültige Koordinaten, Startfehler, nicht erreichter Punkt oder ausgelöste Stoppbedingung. Es kommt nicht auf die Anzahl der Schritte oder serial an; Im Falle einer Notfallstornierung wird der Vorgang abgebrochen, anstatt normal zurückzukehren 0.
-
-Das Ergebnis des Befehls ist ein numerisches Flag: 1 bedeutet eine erfüllte Bedingung, 0 bedeutet eine nicht erfüllte Bedingung. Nach var result = command(...) prüfen, ob (result != 0) oder if (result == 0). Speichern Sie das Ergebnis eines Aufrufs: Ein wiederholter Aufruf kann die Aktion erneut ausführen oder den Status lesen, der sich bereits geändert hat.
-
-<a name="uo-newmovexy-verhalten"></a>
-### Verhalten
-
-- Die vollständige A*-Route wird vor dem ersten Schritt in kurzen Abschnitten zwischen Client-Updates erstellt. Bei Optimized=true werden die nächsten 4 Zellen des Pfades überprüft; wenn false der nächste Schritt ist. Hierbei handelt es sich um eine Überprüfung des bereits berechneten Pfades und nicht der Entfernung der gesamten Route und nicht der Umleitungsregler beim Bewegen der Maus.
-- Serverausfall DenyWalk oder ein neues Hindernis erfordert eine Neuberechnung von der aktuellen Position nach Abschluss der Schrittwarteschlange. Die Anzahl der Wiederholungen und die Häufigkeit der Neuberechnung sind begrenzt; Kein Weg darf die Bewegung mit 0 beenden.
-- Die Route gehört zu der Prozedur, die sie gestartet hat: Ihr Notstopp bricht den verbleibenden automatischen Pfad ab. Wenn die Route bereits durch einen anderen Lauf oder Benutzer ersetzt wurde, hat die Stornierung des vorherigen Eigentümers keine Auswirkungen auf die neue Route. Bereits gesendete Schritte werden nicht zurückgerufen.
-- SetBadLocation und SetBadObject werden beim Start der Route als Momentaufnahme der Verbote der aktuellen Laufzeit verwendet. Sie werden bei der internen Neuberechnung gespeichert. Das Ändern oder Löschen von Listen wirkt sich auf die nächste Route aus, anstatt eine bereits laufende Route zu überschreiben.
-- UO.LimitMove begrenzt die Zielentfernung: Standard 2000, Null unbegrenzt. Versteckte Grenzen von 4096 Schritten/Knoten oder 10000 Knoten entfallen. Die Arbeit erfolgt in abbrechbaren Abschnitten. GetPathArray berücksichtigt moveThroughNPC als Ausdauerschwelle sowie moveOpenDoor.
-- Die Zeitüberschreitung wird gezählt, nachdem die Anfrage angenommen wurde, und umfasst nachfolgende Teile der Suche und Neuberechnung. stopOnStuck betrachtet eine laufende Suche nicht als steckengebliebenes Zeichen; Nach Abschluss der Planung werden keine Positionsänderungen mehr berücksichtigt. Das abschließende 1/0 überprüft die tatsächlichen Koordinaten, nicht nur die Bereitschaft des Pfades.
-- Das Ergebnis berücksichtigt die lokale Position des Kunden; Eine nachträgliche Serverkorrektur ist weiterhin möglich. Das Ausführen konkurrierender Bewegungsbefehle aus verschiedenen Routinen verändert die Gesamtroute des Charakters.
-- Die Einstellungen moveCheckStamina, moveExitOnDisconnect, moveOpenDoor, moveThroughCorner, moveThroughNPC, moveHeuristicMult, moveTurnCost und moveBetweenTwoCorners wirken sich auf die Leistung aus. Explizites avoidMobiles/openDoors überschreibt die entsprechenden Werte für diesen Aufruf.
-- Das Ergebnis 0 gibt keinen Aufschluss über die genaue Ursache. Überprüfen Sie Koordinaten, Verbindung, Ausdauer und Protokoll. Wiederholen Sie die Bewegung nicht endlos ohne UO.Wait und eine Begrenzung der Versuche.
-- Die Hauptbrücke zeichnet die Anfragenummer, Spieler-/Pathfinder-/Karteninstanzen und den Kartenindex auf. Eine neue Anfrage, Kontextänderung oder endgültige Ablehnung ergibt 0; Die Prüfung wird nach dem Auslesen der Koordinaten und dem letzten Rückruf wiederholt. Timeout, maxSteps und Callback=0 stoppen nur die gespeicherte Anfrage, keine neue fremde Route. Vorübergehend gesperrt, während die Wiederherstellung noch aktiv ist, der Ballbesitz nicht verloren geht: Das Warten geht weiter. Für externe Legacy-Bridges ohne IApiMovementOwnershipBridge bleibt der bisherige kompatible Mechanismus erhalten.
-- Der allgemeine Pathfinder speichert bis zu 8 temporäre X/Y/Z-Richtungsverbote für 2000 ms, nur bei abgelehnter Bewegung der entsprechenden aktiven Anfrage. Rotation, unbekannte Reihenfolge, Resynchronisation und Alt-/Fremdanfrage begründen kein solches Verbot. Durch eine neue externe Anfrage und den Verlust des Karten-/Spielerkontexts werden sie gelöscht. Die Suche nach geladener Geometrie versucht, den Übergang zu umgehen; Es geht darum, nicht alle Serverhindernisse zu kennen. Ohne die X/Y/Z des Spielers zu ändern, sind bis zu 8 interne Neuberechnungen mit einer Pause von mindestens 40 ms zulässig. Es gibt keinen vollständigen Weg oder dieses Budget ist erschöpft – die Route endet. Die Koordinatenaufgabe wird dann abgeschlossen, nachdem die übermittelten Schritte verarbeitet wurden. mobile-Follow versucht es aufgrund der Verzögerung möglicherweise erneut.
-
-Der Schritt-Callback in C# wird explizit über RegisterStepCallback(Name, Func<int,int,int,bool>) oder Func<int,int,int,int> registriert. Die x/y/z-Koordinaten werden als int übertragen; false/0 stoppt die Route, true/Zahl ungleich Null fährt fort. Die Registrierung ist in der aktuellen Ausführung gültig und wird damit freigegeben.
-
-<a name="uo-newmovexy-eigenständige-c-skripte"></a>
-### Eigenständige C#-Skripte
-
-Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.
-
-<a name="uo-newmovexy-einfaches-beispiel"></a>
-#### Einfaches Beispiel
-
-Führe diesen Code als eigene `.csx`-Datei aus. Die Argumente stehen direkt im Aufruf; ersetze Beispielnamen, Serials und Adressen durch eigene Werte.
-
-Das Ergebnis eines Aufrufs wird im Journal ausgegeben. Zahlen werden nicht in `bool` umgewandelt; bei Arrays wird die Anzahl der Elemente angezeigt.
-
-```csharp
-var result = UO.NewMoveXY((UO.GetX() + 3), UO.GetY(), true, 0, false);
-UO.Print("NewMoveXY: " + Convert.ToString(result));
-```
-
-<a name="uo-newmovexy-1-erreichen-sie-den-nächsten-punkt-und-überprüfen-sie-das-ergebnis--direktes-skript"></a>
-#### 1. Erreichen Sie den nächsten Punkt und überprüfen Sie das Ergebnis – direktes Skript
-
-**Parameter und Ablauf:**
-
-- x/y – Weltziel; Optimized=true, Accuracy=0 erfordern präzises X/Y, Running=false spezifiziert Gehen.
-- ok – int 1 oder 0, nicht die Anzahl der übergebenen Zellen. Das Ziel muss auf der aktuellen Karte verfügbar sein.
-
-```csharp
-var x = UO.GetX() + 3;
-var y = UO.GetY();
-var ok = UO.NewMoveXY(x, y, true, 0, false);
-if (Truth(ok))
-{
-    UO.Print("Destination reached");
-}
-else
-{
-    UO.Print("Destination not reached");
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<a name="uo-newmovexy-2-laufen-mit-zeit--und-distanzlimit--skriptfunktion"></a>
-#### 2. Laufen mit Zeit- und Distanzlimit – Skriptfunktion
-
-**Parameter und Ablauf:**
-
-- 1445/1690 – Beispiel eines Ziels; Genauigkeit=1 ermöglicht das Parken in der Nähe. Laufen=true. StepCallback=0 deaktiviert den Rückruf.
-- timeout=5000 ms; maxSteps=100 beobachtete Bewegungen; maxDistance=30 wird vom Ursprung aus überprüft.
-- AccuracyZ=255 erfordert keinen Boden; avoidMobiles=true, openDoors=true, stopOnStuck=true umfassen diese Bedingungen.
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    var ok = UO.NewMoveXY(1445, 1690, true, 1, true, 0, 5000, 100, 30, 255, true, true, true);
-    UO.Print("Move result: " + Convert.ToString(ok));
-    return null;
-}
-```
-
-<a name="uo-newmovexy-3-testen-sie-die-ausdauer-im-rückruf--skriptklasse"></a>
-#### 3. Testen Sie die Ausdauer im Rückruf – Skriptklasse
-
-**Parameter und Ablauf:**
-
-- StepCallback="AfterStep" erhält drei Koordinaten. Die RegisterStepCallback-Registrierung ordnet den Namen dem bool-Delegierten zu. Wenn Stamina <= 10, kehrt es zu false zurück und stoppt die Bewegung; true setzt die Route fort.
-- timeout=5000 ms begrenzt die Wartezeit. Der Rückruf wird aufgerufen, nachdem eine Änderung festgestellt wurde, und ist nicht für jeden Netzwerkschritt garantiert. Machen Sie keine lange Wartezeit oder eine neue Route.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        var stepRegistration = RegisterStepCallback("AfterStep", AfterStep);
-        var ok = UO.NewMoveXY(UO.GetX() + 5, UO.GetY(), true, 0, false, "AfterStep", 5000);
-        UO.Print("Move result: " + Convert.ToString(ok));
-        return null;
-    }
-
-    bool AfterStep(int x, int y, int z)
-    {
-        UO.Print("Position: " + Convert.ToString(x) + "," + Convert.ToString(y) + "," + Convert.ToString(z));
-        return UO.Stamina() > 10;
-    }
-
-    private IDisposable RegisterStepCallback(string name, Func<int, int, int, bool> handler) => global::ClassicUO.CSharp.CSharpScriptContext.Current.RegisterStepCallback(name, handler);
-    private IDisposable RegisterStepCallback(string name, Func<int, int, int, int> handler) => global::ClassicUO.CSharp.CSharpScriptContext.Current.RegisterStepCallback(name, handler);
-}
-```
-
-<a name="uo-newmovexy-4-gotopoint-vollständiger-hilfsfunktionscode-und-haupt-direktskript"></a>
-#### 4. GoToPoint: vollständiger Hilfsfunktionscode und Haupt-Direktskript
-
-**Parameter und Ablauf:**
-
-- GoToPoint ist nur für dieses Beispiel eine Hilfsfunktion. Seine vier Parameter x/y/accuracy/running werden oberhalb der Funktionsdeklaration beschrieben; Der gesamte Funktionskörper befindet sich im selben kopierten Block.
-- Main wertet das Ziel aus und ruft GoToPoint auf. Es fügt Optimized=true, Callback=0, Timeout=8000 und maxSteps=100 hinzu, ruft NewMoveXY einmal auf und übergibt das zurückgegebene int zurück an Main.
-- NewMoveXY ist ein integrierter Client-Befehl. Seine A*-Suche, die Durchgängigkeitsprüfung und die Verarbeitung von Serverschritten werden im Client implementiert und nicht in zusätzlichen versteckten Prozeduren dieses Skripts.
-- In diesem Beispiel ist der Rückruf deaktiviert. Wenn ein anderes Beispiel einen Callback-Namen angibt oder eine zusätzliche Skriptfunktion aufruft, muss auch deren Definition vollständig angegeben werden.
-- In C# prüfen, ob (erreicht != 0); Ein numerisches Ergebnis von 0 weist auf einen Fehler hin. Ein direkter Vergleich von int mit bool ist nicht akzeptabel. Bei einem Notfallabbruch wird die Ausführung unterbrochen und es ist nicht erforderlich, false zurückzugeben.
-
-```csharp
-var x = UO.GetX() + 3;
-var y = UO.GetY();
-var reached = GoToPoint(x, y, 0, true);
-if (Truth(Truth(reached) == true))
-{
-    UO.Print("Destination reached");
-}
-else
-{
-    UO.Print("Destination not reached");
-}
-
-dynamic GoToPoint(dynamic x, dynamic y, dynamic accuracy, dynamic running)
-{
-    dynamic optimized = true;
-    var callback = 0;
-    var timeout = 8000;
-    var maxSteps = 100;
-    var reached = UO.NewMoveXY(x, y, optimized, accuracy, running, callback, timeout, maxSteps);
-    return reached;
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
-<a name="uo-newmovexy-implementierung-des-befehls"></a>
-### Implementierung des Befehls
-
-C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen. Numerische Flags mit 0 vergleichen; bool nur bei Rückgabetyp bool verwenden.
-
-<a name="uo-newmovexy-uonewmovexyxdst-ydst-optimized-accuracy-running--uonewmovexyanyanyanyanyany"></a>
-#### `UO.NewMoveXY(xdst, ydst, optimized, accuracy, running)` — `UO.NewMoveXY(Any,Any,Any,Any,Any)`
-
-**Parameter:** `xdst` (Any), `ydst` (Any), `optimized` (Any), `accuracy` (Any), `running` (Any)
-
-**Ergebnis:** `int` / `Integer`.
-
-**Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [NewMoveXY]`](DE-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoregister-newmovexy).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`](DE-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuocompactnewmovexy): `CompactNewMoveXY(values)`.
-
-Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
-
-Interner Implementierungscode; kein eigenständiges Skript.
-
-```csharp INTERNALIMPLEMENTATION
-values => new InjectionValue(CompactNewMoveXY(values))
-```
-
-<a name="uo-newmovexy-uonewmovexyxdst-ydst-optimized-accuracy-running-stepcallback--uonewmovexyanyanyanyanyanyany"></a>
-#### `UO.NewMoveXY(xdst, ydst, optimized, accuracy, running, stepCallback)` — `UO.NewMoveXY(Any,Any,Any,Any,Any,Any)`
-
-**Parameter:** `xdst` (Any), `ydst` (Any), `optimized` (Any), `accuracy` (Any), `running` (Any), `stepCallback` (Any)
-
-**Ergebnis:** `int` / `Integer`.
-
-**Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [NewMoveXY]`](DE-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoregister-newmovexy).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`](DE-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuocompactnewmovexy): `CompactNewMoveXY(values)`.
-
-Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
-
-Interner Implementierungscode; kein eigenständiges Skript.
-
-```csharp INTERNALIMPLEMENTATION
-values => new InjectionValue(CompactNewMoveXY(values))
-```
-
-<a name="uo-newmovexy-uonewmovexyxdst-ydst-optimized-accuracy-running-stepcallback-timeout--uonewmovexyanyanyanyanyanyanyany"></a>
-#### `UO.NewMoveXY(xdst, ydst, optimized, accuracy, running, stepCallback, timeout)` — `UO.NewMoveXY(Any,Any,Any,Any,Any,Any,Any)`
-
-**Parameter:** `xdst` (Any), `ydst` (Any), `optimized` (Any), `accuracy` (Any), `running` (Any), `stepCallback` (Any), `timeout` (Any)
-
-**Ergebnis:** `int` / `Integer`.
-
-**Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [NewMoveXY]`](DE-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoregister-newmovexy).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`](DE-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuocompactnewmovexy): `CompactNewMoveXY(values)`.
-
-Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
-
-Interner Implementierungscode; kein eigenständiges Skript.
-
-```csharp INTERNALIMPLEMENTATION
-values => new InjectionValue(CompactNewMoveXY(values))
-```
-
-<a name="uo-newmovexy-uonewmovexyxdst-ydst-optimized-accuracy-running-stepcallback-timeout-maxsteps--uonewmovexyanyanyanyanyanyanyanyany"></a>
-#### `UO.NewMoveXY(xdst, ydst, optimized, accuracy, running, stepCallback, timeout, maxSteps)` — `UO.NewMoveXY(Any,Any,Any,Any,Any,Any,Any,Any)`
-
-**Parameter:** `xdst` (Any), `ydst` (Any), `optimized` (Any), `accuracy` (Any), `running` (Any), `stepCallback` (Any), `timeout` (Any), `maxSteps` (Any)
-
-**Ergebnis:** `int` / `Integer`.
-
-**Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [NewMoveXY]`](DE-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoregister-newmovexy).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`](DE-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuocompactnewmovexy): `CompactNewMoveXY(values)`.
-
-Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
-
-Interner Implementierungscode; kein eigenständiges Skript.
-
-```csharp INTERNALIMPLEMENTATION
-values => new InjectionValue(CompactNewMoveXY(values))
-```
-
-<a name="uo-newmovexy-uonewmovexyxdst-ydst-optimized-accuracy-running-stepcallback-timeout-maxsteps-maxdistance--uonewmovexyanyanyanyanyanyanyanyanyany"></a>
-#### `UO.NewMoveXY(xdst, ydst, optimized, accuracy, running, stepCallback, timeout, maxSteps, maxDistance)` — `UO.NewMoveXY(Any,Any,Any,Any,Any,Any,Any,Any,Any)`
-
-**Parameter:** `xdst` (Any), `ydst` (Any), `optimized` (Any), `accuracy` (Any), `running` (Any), `stepCallback` (Any), `timeout` (Any), `maxSteps` (Any), `maxDistance` (Any)
-
-**Ergebnis:** `int` / `Integer`.
-
-**Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [NewMoveXY]`](DE-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoregister-newmovexy).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`](DE-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuocompactnewmovexy): `CompactNewMoveXY(values)`.
-
-Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
-
-Interner Implementierungscode; kein eigenständiges Skript.
-
-```csharp INTERNALIMPLEMENTATION
-values => new InjectionValue(CompactNewMoveXY(values))
-```
-
-<a name="uo-newmovexy-uonewmovexyxdst-ydst-optimized-accuracy-running-stepcallback-timeout-maxsteps-maxdistance-accuracyz--uonewmovexyanyanyanyanyanyanyanyanyanyany"></a>
-#### `UO.NewMoveXY(xdst, ydst, optimized, accuracy, running, stepCallback, timeout, maxSteps, maxDistance, accuracyZ)` — `UO.NewMoveXY(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
-
-**Parameter:** `xdst` (Any), `ydst` (Any), `optimized` (Any), `accuracy` (Any), `running` (Any), `stepCallback` (Any), `timeout` (Any), `maxSteps` (Any), `maxDistance` (Any), `accuracyZ` (Any)
-
-**Ergebnis:** `int` / `Integer`.
-
-**Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [NewMoveXY]`](DE-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoregister-newmovexy).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`](DE-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuocompactnewmovexy): `CompactNewMoveXY(values)`.
-
-Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
-
-Interner Implementierungscode; kein eigenständiges Skript.
-
-```csharp INTERNALIMPLEMENTATION
-values => new InjectionValue(CompactNewMoveXY(values))
-```
-
-<a name="uo-newmovexy-uonewmovexyxdst-ydst-optimized-accuracy-running-stepcallback-timeout-maxsteps-maxdistance-accuracyz-avoidmobiles--uonewmovexyanyanyanyanyanyanyanyanyanyanyany"></a>
-#### `UO.NewMoveXY(xdst, ydst, optimized, accuracy, running, stepCallback, timeout, maxSteps, maxDistance, accuracyZ, avoidMobiles)` — `UO.NewMoveXY(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
-
-**Parameter:** `xdst` (Any), `ydst` (Any), `optimized` (Any), `accuracy` (Any), `running` (Any), `stepCallback` (Any), `timeout` (Any), `maxSteps` (Any), `maxDistance` (Any), `accuracyZ` (Any), `avoidMobiles` (Any)
-
-**Ergebnis:** `int` / `Integer`.
-
-**Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [NewMoveXY]`](DE-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoregister-newmovexy).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`](DE-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuocompactnewmovexy): `CompactNewMoveXY(values)`.
-
-Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
-
-Interner Implementierungscode; kein eigenständiges Skript.
-
-```csharp INTERNALIMPLEMENTATION
-values => new InjectionValue(CompactNewMoveXY(values))
-```
-
-<a name="uo-newmovexy-uonewmovexyxdst-ydst-optimized-accuracy-running-stepcallback-timeout-maxsteps-maxdistance-accuracyz-avoidmobiles-opendoors--uonewmovexyanyanyanyanyanyanyanyanyanyanyanyany"></a>
-#### `UO.NewMoveXY(xdst, ydst, optimized, accuracy, running, stepCallback, timeout, maxSteps, maxDistance, accuracyZ, avoidMobiles, openDoors)` — `UO.NewMoveXY(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
-
-**Parameter:** `xdst` (Any), `ydst` (Any), `optimized` (Any), `accuracy` (Any), `running` (Any), `stepCallback` (Any), `timeout` (Any), `maxSteps` (Any), `maxDistance` (Any), `accuracyZ` (Any), `avoidMobiles` (Any), `openDoors` (Any)
-
-**Ergebnis:** `int` / `Integer`.
-
-**Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [NewMoveXY]`](DE-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoregister-newmovexy).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`](DE-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuocompactnewmovexy): `CompactNewMoveXY(values)`.
-
-Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
-
-Interner Implementierungscode; kein eigenständiges Skript.
-
-```csharp INTERNALIMPLEMENTATION
-values => new InjectionValue(CompactNewMoveXY(values))
-```
-
-<a name="uo-newmovexy-uonewmovexyxdst-ydst-optimized-accuracy-running-stepcallback-timeout-maxsteps-maxdistance-accuracyz-avoidmobiles-opendoors-stoponstuck--uonewmovexyanyanyanyanyanyanyanyanyanyanyanyanyany"></a>
-#### `UO.NewMoveXY(xdst, ydst, optimized, accuracy, running, stepCallback, timeout, maxSteps, maxDistance, accuracyZ, avoidMobiles, openDoors, stopOnStuck)` — `UO.NewMoveXY(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
-
-**Parameter:** `xdst` (Any), `ydst` (Any), `optimized` (Any), `accuracy` (Any), `running` (Any), `stepCallback` (Any), `timeout` (Any), `maxSteps` (Any), `maxDistance` (Any), `accuracyZ` (Any), `avoidMobiles` (Any), `openDoors` (Any), `stopOnStuck` (Any)
-
-**Ergebnis:** `int` / `Integer`.
-
-**Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [NewMoveXY]`](DE-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoregister-newmovexy).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`](DE-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuocompactnewmovexy): `CompactNewMoveXY(values)`.
-
-Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
-
-Interner Implementierungscode; kein eigenständiges Skript.
-
-```csharp INTERNALIMPLEMENTATION
-values => new InjectionValue(CompactNewMoveXY(values))
-```
-
-<!-- END-SOURCE-HELPER-DOCUMENTATION -->
-
----
-
 <a name="uo-opendoor"></a>
 ## UO.OpenDoor
 
@@ -538,13 +153,6 @@ case "opendoor": bridge.OpenDoor(); break;
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
 ---
-
-<a name="uo-pmove"></a>
-## UO.PMove
-
-PMove wartet auf Wegsuche und Bewegung. XY verlangt genaue XY-Koordinaten, XYZ zusätzlich die angegebene Höhe. Rückgabe: void; prüfen Sie die tatsächlichen Koordinaten. NewMoveXY und MoveXYZ liefern ein numerisches Ergebnis. Keine implizite Grenze von 30 Sekunden.
-
-[UO.PMove](DE-API-UO-PMove)
 
 <a name="uo-predicteddirection"></a>
 ## UO.PredictedDirection
@@ -2439,45 +2047,6 @@ return  RunScenario();
 }
 ```
 
-<a name="uo-movebetweentwocorners-3-auf-einen-abschnitt-des-skripts-anwenden--skriptklasse"></a>
-#### 3. Auf einen Abschnitt des Skripts anwenden – Skriptklasse
-
-**Parameter und Ablauf:**
-
-- previous speichert die Anfangseinstellung; NewMoveXY ist auf 3000 ms begrenzt.
-- Der letzte Befehl stellt die Einstellung nach der Rückkehr zur normalen Bewegung wieder her.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        var previous = UO.moveBetweenTwoCorners();
-        UO.moveBetweenTwoCorners(0);
-        var ok = UO.NewMoveXY(UO.GetX() + 2, UO.GetY(), true, 0, false, 0, 3000);
-        UO.moveBetweenTwoCorners(previous);
-        UO.Print(Convert.ToString(ok));
-        return null;
-    }
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-movebetweentwocorners-implementierung-des-befehls"></a>
 ### Implementierung des Befehls
 
@@ -2675,45 +2244,6 @@ return  RunScenario();
 }
 ```
 
-<a name="uo-moveexitondisconnect-3-auf-einen-abschnitt-des-skripts-anwenden--skriptklasse"></a>
-#### 3. Auf einen Abschnitt des Skripts anwenden – Skriptklasse
-
-**Parameter und Ablauf:**
-
-- previous speichert die Anfangseinstellung; NewMoveXY ist auf 3000 ms begrenzt.
-- Der letzte Befehl stellt die Einstellung nach der Rückkehr zur normalen Bewegung wieder her.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        var previous = UO.moveExitOnDisconnect();
-        UO.moveExitOnDisconnect(1);
-        var ok = UO.NewMoveXY(UO.GetX() + 2, UO.GetY(), true, 0, false, 0, 3000);
-        UO.moveExitOnDisconnect(previous);
-        UO.Print(Convert.ToString(ok));
-        return null;
-    }
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-moveexitondisconnect-implementierung-des-befehls"></a>
 ### Implementierung des Befehls
 
@@ -2861,45 +2391,6 @@ return  RunScenario();
 }
 ```
 
-<a name="uo-moveheuristicmult-3-auf-einen-abschnitt-des-skripts-anwenden--skriptklasse"></a>
-#### 3. Auf einen Abschnitt des Skripts anwenden – Skriptklasse
-
-**Parameter und Ablauf:**
-
-- previous speichert die Anfangseinstellung; NewMoveXY ist auf 3000 ms begrenzt.
-- Der letzte Befehl stellt die Einstellung nach der Rückkehr zur normalen Bewegung wieder her.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        var previous = UO.moveHeuristicMult();
-        UO.moveHeuristicMult(100);
-        var ok = UO.NewMoveXY(UO.GetX() + 2, UO.GetY(), true, 0, false, 0, 3000);
-        UO.moveHeuristicMult(previous);
-        UO.Print(Convert.ToString(ok));
-        return null;
-    }
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-moveheuristicmult-implementierung-des-befehls"></a>
 ### Implementierung des Befehls
 
@@ -2961,7 +2452,7 @@ Versuche, Türen in Fahrtrichtung zu öffnen.
 <a name="uo-moveopendoor-parameter"></a>
 ### Parameter
 
-- `value` – Optionaler neuer Wert. 0 wird ausgeschaltet, ein Wert ungleich Null wird zu 1. Ein explizites openDoors in NewMoveXY/MoveXYZ ersetzt dieses Flag für die Dauer des Anrufs.
+- `value` – Optionaler neuer Wert. 0 wird ausgeschaltet, ein Wert ungleich Null wird zu 1. Ein explizites openDoors in MoveXYZ ersetzt dieses Flag für die Dauer des Anrufs.
 
 <a name="uo-moveopendoor-rückgabewert"></a>
 ### Rückgabewert
@@ -3012,7 +2503,7 @@ UO.Print(Convert.ToString(value));
 
 **Parameter und Ablauf:**
 
-- Wert=1. 0 wird ausgeschaltet, ein Wert ungleich Null wird zu 1. Ein explizites openDoors in NewMoveXY/MoveXYZ ersetzt dieses Flag für die Dauer des Anrufs.
+- Wert=1. 0 wird ausgeschaltet, ein Wert ungleich Null wird zu 1. Ein explizites openDoors in MoveXYZ ersetzt dieses Flag für die Dauer des Anrufs.
 - Angewendet zeigt den eingesparten Wert an, nicht die erfolgreiche Zielerreichung.
 
 ```csharp
@@ -3025,57 +2516,6 @@ return  RunScenario();
 }
 ```
 
-<a name="uo-moveopendoor-3-auf-einen-abschnitt-des-skripts-anwenden--skriptklasse"></a>
-#### 3. Auf einen Abschnitt des Skripts anwenden – Skriptklasse
-
-**Parameter und Ablauf:**
-
-- previous speichert die Anfangseinstellung; NewMoveXY ist auf 3000 ms begrenzt.
-- Der letzte Befehl stellt die Einstellung nach der Rückkehr zur normalen Bewegung wieder her.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        var previous = UO.moveOpenDoor();
-        UO.moveOpenDoor(1);
-        var ok = UO.NewMoveXY(UO.GetX() + 2, UO.GetY(), true, 0, false, 0, 3000);
-        UO.moveOpenDoor(previous);
-        UO.Print(Convert.ToString(ok));
-        return null;
-    }
-}
-```
-
-<a name="uo-moveopendoor-autoclose-example"></a>
-### Beispiel: Öffnen und automatisches Schließen
-
-```csharp
-UO.moveOpenDoor(1);
-UO.AutoCloseDoors(true);
-UO.AutoCloseDoorDelayMs(250);
-var moved = UO.NewMoveXY(UO.GetX() + 2, UO.GetY(), true, 0, true, 0, 3000);
-UO.Wait(500);
-UO.Print("Movement result: " + Convert.ToString(moved));
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-moveopendoor-implementierung-des-befehls"></a>
 ### Implementierung des Befehls
 
@@ -3199,45 +2639,6 @@ return  RunScenario();
 }
 ```
 
-<a name="uo-movethroughcorner-3-auf-einen-abschnitt-des-skripts-anwenden--skriptklasse"></a>
-#### 3. Auf einen Abschnitt des Skripts anwenden – Skriptklasse
-
-**Parameter und Ablauf:**
-
-- previous speichert die Anfangseinstellung; NewMoveXY ist auf 3000 ms begrenzt.
-- Der letzte Befehl stellt die Einstellung nach der Rückkehr zur normalen Bewegung wieder her.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        var previous = UO.moveThroughCorner();
-        UO.moveThroughCorner(0);
-        var ok = UO.NewMoveXY(UO.GetX() + 2, UO.GetY(), true, 0, false, 0, 3000);
-        UO.moveThroughCorner(previous);
-        UO.Print(Convert.ToString(ok));
-        return null;
-    }
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-movethroughcorner-implementierung-des-befehls"></a>
 ### Implementierung des Befehls
 
@@ -3362,45 +2763,6 @@ return  RunScenario();
 }
 ```
 
-<a name="uo-movethroughnpc-3-auf-einen-abschnitt-des-skripts-anwenden--skriptklasse"></a>
-#### 3. Auf einen Abschnitt des Skripts anwenden – Skriptklasse
-
-**Parameter und Ablauf:**
-
-- previous speichert die Anfangseinstellung; NewMoveXY ist auf 3000 ms begrenzt.
-- Der letzte Befehl stellt die Einstellung nach der Rückkehr zur normalen Bewegung wieder her.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        var previous = UO.moveThroughNPC();
-        UO.moveThroughNPC(0);
-        var ok = UO.NewMoveXY(UO.GetX() + 2, UO.GetY(), true, 0, false, 0, 3000);
-        UO.moveThroughNPC(previous);
-        UO.Print(Convert.ToString(ok));
-        return null;
-    }
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-movethroughnpc-implementierung-des-befehls"></a>
 ### Implementierung des Befehls
 
@@ -3524,45 +2886,6 @@ return  RunScenario();
 }
 ```
 
-<a name="uo-moveturncost-3-auf-einen-abschnitt-des-skripts-anwenden--skriptklasse"></a>
-#### 3. Auf einen Abschnitt des Skripts anwenden – Skriptklasse
-
-**Parameter und Ablauf:**
-
-- previous speichert die Anfangseinstellung; NewMoveXY ist auf 3000 ms begrenzt.
-- Der letzte Befehl stellt die Einstellung nach der Rückkehr zur normalen Bewegung wieder her.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        var previous = UO.moveTurnCost();
-        UO.moveTurnCost(14);
-        var ok = UO.NewMoveXY(UO.GetX() + 2, UO.GetY(), true, 0, false, 0, 3000);
-        UO.moveTurnCost(previous);
-        UO.Print(Convert.ToString(ok));
-        return null;
-    }
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-moveturncost-implementierung-des-befehls"></a>
 ### Implementierung des Befehls
 

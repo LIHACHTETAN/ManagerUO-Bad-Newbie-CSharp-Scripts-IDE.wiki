@@ -3479,32 +3479,6 @@ Internal implementation code; this is not a standalone script.
 serial => bridge.Poisoned(serial)
 ```
 
-<a id="helper-dccedb2ab265720d"></a>
-## `InjectionScript.Runtime.InjectionApiUO.Register [NewMoveXY]`
-
-The call executes the stored handler delegate. The registration method creates this delegate while building the API.
-
-**Parameters:** No parameters.
-
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:841`.
-
-`values`
-
-**Result:** `values`.
-
-**Result:** `new InjectionValue(CompactNewMoveXY(values))`.
-
-**Calls:** `CompactNewMoveXY`.
-
-**Calls:**
-- [`InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuocompactnewmovexy): `CompactNewMoveXY(values)`.
-
-Internal implementation code; this is not a standalone script.
-
-```csharp INTERNALIMPLEMENTATION
-values => new InjectionValue(CompactNewMoveXY(values))
-```
-
 <a id="helper-d35b2334249500dc"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`
 

@@ -14,14 +14,6 @@
 Читает путь исходного файла активного запуска.
 
 
-<a id="api-uo-newmovexy"></a>
-### [UO.NewMoveXY](RU-UO-Topic-movement-Part-2#uonewmovexy)
-
-[Движение](RU-UO-Topic-movement)
-
-Перемещает персонажа к X/Y, ожидает окончание и проверяет достижение цели; поддерживает дополнительные ограничения и callback.
-
-
 <a id="api-uo-setmulpath"></a>
 ### [UO.SetMulPath](RU-UO-Topic-profiles-configuration#uosetmulpath)
 

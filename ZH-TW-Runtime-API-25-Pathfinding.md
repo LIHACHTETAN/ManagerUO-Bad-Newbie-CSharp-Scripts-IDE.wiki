@@ -14,14 +14,6 @@
 讀取活動啟動來源檔案路徑。
 
 
-<a id="api-uo-newmovexy"></a>
-### [UO.NewMoveXY](ZH-TW-UO-Topic-movement-Part-2#uonewmovexy)
-
-[運動](ZH-TW-UO-Topic-movement)
-
-將角色移到X/Y，等待結束並檢查目標達成；支援額外的限制和回調。
-
-
 <a id="api-uo-setmulpath"></a>
 ### [UO.SetMulPath](ZH-TW-UO-Topic-profiles-configuration#uosetmulpath)
 

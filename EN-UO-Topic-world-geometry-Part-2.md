@@ -711,7 +711,7 @@ Array of two int: [0] - passability, 1 (condition met), 0 (condition not met); [
 ### Behavior
 
 - No movement, doors opening, crosshairs or network packets. The existing local geometry is read; the server may later reject the step. Two requests may see different states.
-- The adjacent cell is accepted (the X/Y difference is no more than 1). A more distant target, going beyond the map, absence of a character/card and IsDestroyed give a refusal before calculation. For a complete route, use GetPathArray or NewMoveXY.
+- The adjacent cell is accepted (the X/Y difference is no more than 1). A more distant target, going beyond the map, absence of a character/card and IsDestroyed give a refusal before calculation. For a complete route, use GetPathArray.
 - The same valid X/Y gives [1, CurrZ] without collision checking: no step needed. This is not a test of the ability to escape from the cage. The character's condition and current Pathfinder rules affect the adjacent step; without loaded geometry it may be rejected.
 
 <a name="uo-isworldcellpassable-standalone-c-scripts"></a>

@@ -3479,32 +3479,6 @@ public void WaitTargetSelf() => WaitTargetObject("self");
 serial => bridge.Poisoned(serial)
 ```
 
-<a id="helper-dccedb2ab265720d"></a>
-## `InjectionScript.Runtime.InjectionApiUO.Register [NewMoveXY]`
-
-호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
-
-**매개변수:** 매개변수가 없습니다.
-
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:841`.
-
-`values`
-
-**결과:** `values`.
-
-**결과:** `new InjectionValue(CompactNewMoveXY(values))`.
-
-**호출:** `CompactNewMoveXY`.
-
-**호출:**
-- [`InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`](KO-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuocompactnewmovexy): `CompactNewMoveXY(values)`.
-
-내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
-
-```csharp INTERNALIMPLEMENTATION
-values => new InjectionValue(CompactNewMoveXY(values))
-```
-
 <a id="helper-d35b2334249500dc"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`
 

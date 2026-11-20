@@ -14,14 +14,6 @@ Each team opens a card with C#-signatures, parameters and several independent ex
 Reads the path of the active startup source file.
 
 
-<a id="api-uo-newmovexy"></a>
-### [UO.NewMoveXY](EN-UO-Topic-movement-Part-2#uonewmovexy)
-
-[Movement](EN-UO-Topic-movement)
-
-Moves the character to X/Y, waits for the end and checks the achievement of the goal; supports additional restrictions and callbacks.
-
-
 <a id="api-uo-setmulpath"></a>
 ### [UO.SetMulPath](EN-UO-Topic-profiles-configuration#uosetmulpath)
 

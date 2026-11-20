@@ -1223,7 +1223,7 @@ serial로 캐릭터의 상태를 요청합니다.
 
 [검색](KO-UO-Topic-search)
 
-다음 경로 MoveXY, NewMoveXY, MoveXYZ, PMove에 대한 금지 셀 목록에 X/Y를 추가하고 GetPathArray/GetPathArray3D를 요청합니다.
+다음 경로 MoveXY, MoveXYZ에 대한 금지 셀 목록에 X/Y를 추가하고 GetPathArray/GetPathArray3D를 요청합니다.
 
 
 <a id="api-uo-setcatchbag"></a>

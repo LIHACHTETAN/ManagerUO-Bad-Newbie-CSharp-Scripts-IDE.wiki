@@ -3479,32 +3479,6 @@ public void WaitTargetSelf() => WaitTargetObject("self");
 serial => bridge.Poisoned(serial)
 ```
 
-<a id="helper-dccedb2ab265720d"></a>
-## `InjectionScript.Runtime.InjectionApiUO.Register [NewMoveXY]`
-
-Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
-
-**Параметры:** Параметров нет.
-
-**Источник:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:841`.
-
-`values`
-
-**Результат:** `values`.
-
-**Результат:** `new InjectionValue(CompactNewMoveXY(values))`.
-
-**Вызовы:** `CompactNewMoveXY`.
-
-**Вызовы:**
-- [`InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`](RU-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuocompactnewmovexy): `CompactNewMoveXY(values)`.
-
-Внутренний код реализации, не самостоятельный скрипт.
-
-```csharp INTERNALIMPLEMENTATION
-values => new InjectionValue(CompactNewMoveXY(values))
-```
-
 <a id="helper-d35b2334249500dc"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`
 

@@ -17,14 +17,12 @@
 | Move | [UO.Move](ZH-TW-UO-Topic-movement#uomove) |
 | MoveXY | [UO.MoveXY](ZH-TW-UO-Topic-movement#uomovexy) |
 | MoveXYZ | [UO.MoveXYZ](ZH-TW-UO-Topic-movement#uomovexyz) |
-| NewMoveXY | [UO.NewMoveXY](ZH-TW-UO-Topic-movement-Part-2#uonewmovexy) |
 | Step | [UO.Step](ZH-TW-UO-Topic-movement-Part-2#uostep) |
 | StepQ | [UO.StepQ](ZH-TW-UO-Topic-movement-Part-2#uostepq) |
-| PMove | [UO.PMove](ZH-TW-UO-Topic-movement-Part-2#uopmove) |
 | Direction | [UO.Direction](ZH-TW-UO-Topic-movement#uodirection) |
 | CalcDir | [UO.CalcDir](ZH-TW-UO-Topic-movement#uocalcdir) |
 | AlwaysRun | [UO.AlwaysRun](ZH-TW-UO-Topic-movement#uoalwaysrun) |
-|尋路| [UO.GetPathArray](ZH-TW-UO-Topic-movement#uogetpatharray) · [UO.GetPathArray3D](ZH-TW-UO-Topic-movement#uogetpatharray3d-1) ​​· [UO.NewMoveXY](ZH-TW-UO-Topic-movement-Part-2#uonewmovexy) |
+|尋路| [UO.GetPathArray](ZH-TW-UO-Topic-movement#uogetpatharray) · [UO.GetPathArray3D](ZH-TW-UO-Topic-movement#uogetpatharray3d-1) ​​ |
 | GetPathArray | [UO.GetPathArray](ZH-TW-UO-Topic-movement#uogetpatharray) |
 | GetPathArray3D | [UO.GetPathArray3D](ZH-TW-UO-Topic-movement#uogetpatharray3d-1) |
 | ClientPath | [UO.ClientPath](ZH-TW-UO-Topic-profiles-configuration#uoclientpath) - 客戶端資料夾路徑，不是遊戲路徑；請參閱設定檔和設定。 |
@@ -67,26 +65,6 @@
 ## 關於該主題的範例
 
 每個命令卡都有幾個獨立的場景：直接程式碼、函數和類別。以下是精選的簡短場景；限制和全面分析是有可能的。
-
-### UO.NewMoveXY
-
-[參數、結果及所有場景](ZH-TW-UO-Topic-movement-Part-2#uonewmovexy)
-
-```csharp
-var x = UO.GetX() + 3;
-var y = UO.GetY();
-var ok = UO.NewMoveXY(x, y, true, 0, false);
-if (Truth(ok))
-{
-    UO.Print("Destination reached");
-}
-else
-{
-    UO.Print("Destination not reached");
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
 
 ### UO.GetPathArray3D
 
@@ -2254,7 +2232,7 @@ dynamic UO.GetPathArray(object? xdst, object? ydst, object? optimized, object? a
 <a name="uo-getpatharray-行為"></a>
 ### 行為
 
-- 團隊只計算路線；它不會開始移動或打開門。要執行，請使用NewMoveXY/MoveXYZ 並檢查它們自己的結果。
+- 團隊只計算路線；它不會開始移動或打開門。要執行，請使用MoveXYZ 並檢查它們自己的結果。
 - 搜尋透過考慮相鄰移動具有相同的成本來避免障礙；在恆定地圖上，尋找步數最少的路徑。檢查每根肋骨的實際通暢情況，包括客戶對角線的高度和限制。
 - UO.LimitMove 控制目的地距離：預設 2000，0 無限制。沒有隱藏的 4096 步／節點或 10000 節點上限。工作分批執行並可停止。GetPathArray 會套用 moveThroughNPC 的體力門檻與 moveOpenDoor。
 - 在客戶端中，計算分為最多 32 個節點的部分，節點之間的預算檢查約為 1 毫秒。兩次服務之間會檢查取消情況。讀取卡片仍保留在遊戲線程中；它不承諾固定的單一磁碟讀取時間。
@@ -2331,52 +2309,6 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 ```
 
-<a name="uo-getpatharray-3在單一移動命令之前檢查路徑---腳本類"></a>
-#### 3。在單一移動命令之前檢查路徑 - 腳本類
-
-**參數與執行流程：**
-
-- 第一隊只計算路徑。第二個再檢查/執行動作，回呼=0，超時=5000。
-- 如果你只是需要走，初步的GetPathArray是可選的，並且增加了工作量。
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        var x = UO.GetX() + 3;
-        var y = UO.GetY();
-        var path = UO.GetPathArray(x, y, true, 0);
-        if (Truth(ArrayLength(path) > 0))
-        {
-            var ok = UO.NewMoveXY(x, y, true, 0, false, 0, 5000);
-            UO.Print("Movement result: " + Convert.ToString(ok));
-        }
-
-        return null;
-    }
-
-    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-getpatharray-命令實作"></a>
 ### 命令實作
 
@@ -2462,7 +2394,7 @@ dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object
 <a name="uo-getpatharray3d-行為"></a>
 ### 行為
 
-- 團隊只計算路線；它不會開始移動或打開門。要執行，請使用NewMoveXY/MoveXYZ 並檢查它們自己的結果。
+- 團隊只計算路線；它不會開始移動或打開門。要執行，請使用MoveXYZ 並檢查它們自己的結果。
 - 搜尋透過考慮相鄰移動具有相同的成本來避免障礙；在恆定地圖上，尋找步數最少的路徑。檢查每根肋骨的實際通暢情況，包括客戶對角線的高度和限制。
 - UO.LimitMove 控制目的地距離：預設 2000，0 無限制。沒有隱藏的 4096 步／節點或 10000 節點上限。工作分批執行並可停止。GetPathArray 會套用 moveThroughNPC 的體力門檻與 moveOpenDoor。
 - 在客戶端中，計算分為最多 32 個節點的部分，節點之間的預算檢查約為 1 毫秒。兩次服務之間會檢查取消情況。讀取卡片仍保留在遊戲線程中；它不承諾固定的單一磁碟讀取時間。
@@ -4195,7 +4127,7 @@ public int Move()
 void UO.MoveOff();
 ```
 
-停用相容的 PMove 關鍵步驟。
+停用透過 API 按鍵步進移動。
 
 <a name="uo-moveoff-參數"></a>
 ### 參數
@@ -4210,7 +4142,7 @@ void - 無回傳值。使用單獨的線路撥打電話；它不是 true/false �
 <a name="uo-moveoff-行為"></a>
 ### 行為
 
-- 更改運行時狀態中的MoveEnabled標誌。這不是通用字元鎖定：NewMoveXY、MoveXYZ、Step 和滑鼠不受此標誌控制。
+- 更改運行時狀態中的MoveEnabled標誌。這不是通用字元鎖定：MoveXYZ、Step 和滑鼠不受此標誌控制。
 - MoveOff 不會停止已經運作的探路者；它需要MoverStop。
 - 此設定屬於目前這次指令碼執行。新執行只複製一次獨立的引擎／聊天預設值，不會讀取圖形介面的 Profile。指令碼的設定方法不會修改 GUI 或其他已在執行的指令碼。具名物件、型別、裝備組、Ignore 清單及全域值刻意保留各自已記載的共用範圍。 單獨的聊天指令會修改持續存在的引擎環境。後續指令可讀取此值，新執行也會複製；已執行的指令碼維持原值。聊天自動化有自己的控制器，在指令返回後繼續運作；GUI 自動化使用另一份設定。
 
@@ -4237,29 +4169,10 @@ UO.MoveOff();
 **參數與執行流程：**
 
 - 沒有爭論。
-- PMove 標誌已更改，沒有傳回值。
+- 變更 MoveEnabled 旗標，沒有回傳值。
 
 ```csharp
 UO.MoveOff();
-```
-
-<a name="uo-moveoff-2明確允許下一個-pmove---腳本函數"></a>
-#### 2。明確允許下一個 PMove - 腳本函數
-
-**參數與執行流程：**
-
-- MoveOn包含PMove之前的關鍵步驟； MoveOff正常完成後關閉。
-- 這些是順序命令；禁用標誌並不意味著所有程式都緊急停止。
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.MoveOn();
-    UO.PMove(UO.GetX() + 1, UO.GetY());
-    UO.MoveOff();
-    return null;
-}
 ```
 
 <a name="uo-moveoff-3單獨關閉步驟並移除自動路線-腳本類"></a>
@@ -4337,7 +4250,7 @@ public void MoveOff() => bridge.EnableMove(false);
 void UO.MoveOn();
 ```
 
-啟用相容的 PMove 關鍵步驟。
+啟用透過 API 按鍵步進移動。
 
 <a name="uo-moveon-參數"></a>
 ### 參數
@@ -4352,7 +4265,7 @@ void - 無回傳值。使用單獨的線路撥打電話；它不是 true/false �
 <a name="uo-moveon-行為"></a>
 ### 行為
 
-- 更改運行時狀態中的MoveEnabled標誌。這不是通用字元鎖定：NewMoveXY、MoveXYZ、Step 和滑鼠不受此標誌控制。
+- 更改運行時狀態中的MoveEnabled標誌。這不是通用字元鎖定：MoveXYZ、Step 和滑鼠不受此標誌控制。
 - MoveOff 不會停止已經運作的探路者；它需要MoverStop。
 - 此設定屬於目前這次指令碼執行。新執行只複製一次獨立的引擎／聊天預設值，不會讀取圖形介面的 Profile。指令碼的設定方法不會修改 GUI 或其他已在執行的指令碼。具名物件、型別、裝備組、Ignore 清單及全域值刻意保留各自已記載的共用範圍。 單獨的聊天指令會修改持續存在的引擎環境。後續指令可讀取此值，新執行也會複製；已執行的指令碼維持原值。聊天自動化有自己的控制器，在指令返回後繼續運作；GUI 自動化使用另一份設定。
 
@@ -4379,69 +4292,12 @@ UO.MoveOn();
 **參數與執行流程：**
 
 - 沒有爭論。
-- PMove 標誌已更改，沒有傳回值。
+- 變更 MoveEnabled 旗標，沒有回傳值。
 
 ```csharp
 UO.MoveOn();
 ```
 
-<a name="uo-moveon-2明確允許下一個-pmove---腳本函數"></a>
-#### 2。明確允許下一個 PMove - 腳本函數
-
-**參數與執行流程：**
-
-- MoveOn包含PMove之前的關鍵步驟； MoveOff正常完成後關閉。
-- 這些是順序命令；禁用標誌並不意味著所有程式都緊急停止。
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.MoveOn();
-    UO.PMove(UO.GetX() + 1, UO.GetY());
-    UO.MoveOff();
-    return null;
-}
-```
-
-<a name="uo-moveon-3恢復-pmove-之前的關鍵移動---腳本類"></a>
-#### 3。恢復 PMove 之前的關鍵移動 - 腳本類
-
-**參數與執行流程：**
-
-- MoveOn 啟用相容的 PMove 關鍵步驟，且不傳回值。透過座標檢查運動結果； MoveOn 不控制所有運動模式。
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        UO.MoveOn();
-        int destinationX = UO.GetX() + 1;
-        int destinationY = UO.GetY();
-        UO.PMove(destinationX, destinationY);
-        UO.Print($"Reached requested tile: {UO.GetX() == destinationX && UO.GetY() == destinationY}");
-        return null;
-    }
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-moveon-命令實作"></a>
 ### 命令實作
 
@@ -4510,7 +4366,7 @@ int 1 - 在檢查結束時，角色處於給定容差 X/Y/Z 內，包括當他�
 - 結果考慮了客戶的本地位置；後續伺服器修正仍然是可能的。從不同的例程運行競爭的運動命令會改變角色的整體路線。
 - 設定moveCheckStamina、moveExitOnDisconnect、moveOpenDoor、moveThroughCorner、moveThroughNPC、moveHeuristicMult、moveTurnCost 和 moveBetweenTwoCorners 會影響性能。顯式的avoidMobiles/openDoors會覆寫本次呼叫的對應值。
 - 結果0並不能顯示確切的原因。檢查座標、連結、體力和日誌；不要在沒有 UO.Wait 和嘗試次數限制的情況下無休止地重複該動作。
-- 呼叫時取目標Z，公差Z=255。其他限制，請使用NewMoveXY；選擇高度 - MoveXYZ。
+- 呼叫時取目標Z，公差Z=255。 如需明確指定目標高度，請使用 MoveXYZ。
 - 主橋記錄請求編號、玩家/探路者/地圖實例和地圖索引。新請求、上下文變更或最終拒絕都會給予 0；在讀取座標和最後一次回調後重複檢查。超時、maxSteps和callback=0僅停止已儲存的請求，而不是新的外部路由。臨時封鎖，雖然恢復仍然有效，但不會失去控球權：等待繼續。對於沒有IApiMovementOwnershipBridge的外部legacy-bridge，保留先前的相容機制。
 - 僅當相應活動請求被拒絕時，通用探路者最多可儲存 8 2000 毫秒的暫時 X/Y/Z 方向禁止。輪換、未知順序、重新同步和舊/外來請求不會產生此類禁止。新的外部請求和地圖/玩家上下文的遺失會清除它們。載入的幾何搜尋嘗試繞過過渡；它不知道所有伺服器障礙。在不更改玩家 X/Y/Z 的情況下，允許最多 8 內部重新計算，並暫停至少 40 毫秒。沒有完整的路徑或預算已用完 - 路線結束。處理完提交的步驟後，協調任務完成； mobile-Follow 可能會因延遲而重試。
 
@@ -4695,7 +4551,7 @@ int 1 - 在檢查結束時，角色處於給定容差 X/Y/Z 內，包括當他�
 - 步驟4：如果步驟失敗或出現新的障礙物，客戶端可以從目前位置重新計算路線。嘗試是有限的。當發生超時或達到超出目標的可觀察運動限制時，運動將停止並出現 0。
 - 步驟5：運動結束後，將客戶的實際X/Y/Z與目標進行比較。需要有abs(X-x)<=accuracyXY、abs(Y-y)<=accuracyXY和abs(Z-z)<=accuracyZ。例如，對於1279/540/20，公差為1和2X=1278..1280是適當的， Y=539..541，Z=18..22。
 - 最小形式包含六個參數：UO.MoveXYZ(1279,540,20,1,2,true)。其他參數依超時順序加到右側，maxSteps、avoidMobiles、openDoors。要指定openDoors，先前的位置也必須通過；不支援逗號之間的空格。
-- 與NewMoveXY的區別：MoveXYZ將目標高度作為第三個參數。 NewMoveXY 有第三個參數 Optimized；你不能在那裡轉移高度。此運行時中沒有MoveXYZ的回呼。
+- MoveXYZ將目標高度作為第三個參數。 此運行時中沒有MoveXYZ的回呼。
 - 路線屬於啟動它的程序：其緊急停止會取消剩餘的自動路徑。如果另一個跑步或用戶已經替換了該路線，則取消前所有者不會影響新路線。已發送的步驟不會被撤銷。
 - SetBadLocation和SetBadObject用作路徑啟動時當前運行時間禁止的快照。它們在內部重新計算期間被保存。更改或清除清單會影響下一條路線，而不是覆蓋已經在進行中的路線。
 - UO.LimitMove 控制目的地距離：預設 2000，0 無限制。沒有隱藏的 4096 步／節點或 10000 節點上限。工作分批執行並可停止。GetPathArray 會套用 moveThroughNPC 的體力門檻與 moveOpenDoor。

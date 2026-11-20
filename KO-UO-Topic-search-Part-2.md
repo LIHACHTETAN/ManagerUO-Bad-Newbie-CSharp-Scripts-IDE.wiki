@@ -4022,7 +4022,7 @@ case "selectignorelist": state.SelectedIgnoreList = Text(0).Trim(); break;
 void UO.SetBadLocation(object? x, object? y);
 ```
 
-다음 경로 MoveXY, NewMoveXY, MoveXYZ, PMove에 대한 금지 셀 목록에 X/Y를 추가하고 GetPathArray/GetPathArray3D를 요청합니다.
+다음 경로 MoveXY, MoveXYZ에 대한 금지 셀 목록에 X/Y를 추가하고 GetPathArray/GetPathArray3D를 요청합니다.
 
 <a name="uo-setbadlocation-매개변수"></a>
 ### 매개변수
@@ -4203,7 +4203,7 @@ void - 반환 값이 없습니다. 별도의 회선으로 전화하세요. true/
 - 매개변수는 필수입니다. 범위가 적절하지 않으면 숫자가 자동으로 잘리지 않고 스크립트 오류가 발생합니다.
 - 규칙은 현재 런타임에 누적됩니다. 일치 규칙이 결합됩니다. 가장 큰 반경이 하나의 항목에 적용됩니다. ClearBadObjectList는 이러한 모든 규칙을 제거합니다.
 - 클라이언트가 접근할 수 있는 문을 포함하여 컨테이너=0로 로드된 동적 항목이 고려됩니다. 컨테이너 내부의 항목, NPC 및 지도 통계는 이 필터에 의해 선택되지 않습니다. 문자의 경우 avoidMobiles를 사용하고, 개별 셀의 경우 SetBadLocation를 사용합니다.
-- MoveXY/NewMoveXY/MoveXYZ/PMove 또는 GetPathArray/GetPathArray3D를 시작하면 항목의 규칙과 위치에 대한 스냅샷이 생성됩니다. 세계와 목록을 추가로 변경해도 이 스냅샷은 변경되지 않습니다. 새로운 출시는 새로운 데이터를 받습니다.
+- MoveXY/MoveXYZ/GetPathArray/GetPathArray3D를 시작하면 항목의 규칙과 위치에 대한 스냅샷이 생성됩니다. 세계와 목록을 추가로 변경해도 이 스냅샷은 변경되지 않습니다. 새로운 출시는 새로운 데이터를 받습니다.
 - 필터는 서버에 아무 것도 보내지 않으며 닫힌 컨테이너에 콘텐츠를 강제로 로드하지 않으며 수동 이동을 변경하지 않습니다. X/Y 규칙에는 별도의 Z 제한이 없습니다.
 - 이 설정은 현재 스크립트 실행에 속합니다. 새 실행은 독립된 엔진/채팅 기본값을 한 번 복사하며 GUI의 Profile을 읽지 않습니다. 스크립트 설정 메서드는 GUI나 이미 실행 중인 다른 스크립트를 변경하지 않습니다. 이름 있는 객체, 형식, 장비 세트, Ignore 목록과 전역 값은 문서에 명시된 공유 범위를 의도적으로 유지합니다. 독립된 채팅 명령은 지속되는 엔진 컨텍스트를 변경합니다. 다음 명령은 그 값을 읽고 새 실행은 복사하지만, 이미 실행 중인 스크립트의 값은 유지됩니다. 채팅 자동화에는 명령이 반환된 뒤에도 작동하는 별도 컨트롤러가 있습니다. GUI 자동화는 별도 설정을 사용합니다.
 
@@ -4222,20 +4222,6 @@ void - 반환 값이 없습니다. 별도의 회선으로 전화하세요. true/
 ```csharp
 UO.Print("Calling UO.SetBadObject");
 UO.SetBadObject(0x398C, 0xFFFF, 1);
-```
-
-<a name="uo-setbadobject-1-특정-유형의-객체-우회---직접-스크립트"></a>
-#### 1. 특정 유형의 객체 우회 - 직접 스크립트
-
-**매개변수와 실행 흐름:**
-
-- ObjType=0x398C - 예 graphic: 서버에 있는 장애물 유형으로 바꿉니다. Color=0xFFFF는 원하는 색상을 선택합니다. Radius=1는 일치하는 각 항목 주위의 3×3 사각형을 제거합니다.
-- NewMoveXY는 정확히 X/Y로 동쪽으로 5개 셀로 이동하며 도보로 콜백 없이 시간 제한=5000 ms로 이동합니다. ok=1는 목표 달성을 의미합니다. 0는 우회를 확인하지 않습니다.
-
-```csharp
-UO.SetBadObject(0x398C, 0xFFFF, 1);
-var ok = UO.NewMoveXY(UO.GetX() + 5, UO.GetY(), true, 0, false, 0, 5000);
-UO.Print(Convert.ToString(ok));
 ```
 
 <a name="uo-setbadobject-2-움직임-없이-정확한-색상으로-경로-확인---스크립트-기능"></a>

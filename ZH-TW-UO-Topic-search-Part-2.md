@@ -4022,7 +4022,7 @@ case "selectignorelist": state.SelectedIgnoreList = Text(0).Trim(); break;
 void UO.SetBadLocation(object? x, object? y);
 ```
 
-將 X/Y 加入以下路線 MoveXY、NewMoveXY、MoveXYZ、PMove 和請求 GetPathArray/GetPathArray3D 的禁止單元格清單中。
+將 X/Y 加入以下路線 MoveXY、MoveXYZ 和請求 GetPathArray/GetPathArray3D 的禁止單元格清單中。
 
 <a name="uo-setbadlocation-參數"></a>
 ### 參數
@@ -4203,7 +4203,7 @@ void - 無回傳值。使用單獨的線路撥打電話；它不是 true/false �
 - 需要參數。不適當的範圍會導致腳本錯誤，而不是靜默數字截斷。
 - 規則在目前運行時累積。組合匹配規則：最大半徑應用於一項。 ClearBadObjectList 刪除了所有這些規則。
 - 考慮使用 Container=0 載入的動態項目，包括用戶端可存取的門。此過濾器不會選擇容器內的項目、NPC 和地圖靜態資料。對於字元使用avoidMobiles，對於單一單元格使用SetBadLocation。
-- 當您啟動 MoveXY/NewMoveXY/MoveXYZ/PMove 或 GetPathArray/GetPathArray3D 時，將建立專案的規則和位置的快照。世界和清單的進一步改變不會改變這個快照；新的發射會收到新的資料。
+- 當您啟動 MoveXY/MoveXYZ/GetPathArray/GetPathArray3D 時，將建立專案的規則和位置的快照。世界和清單的進一步改變不會改變這個快照；新的發射會收到新的資料。
 - 過濾器不會向伺服器發送任何內容，不會強制關閉的容器載入內容，也不會更改手動移動。 X/Y 規則沒有單獨的 Z 限制。
 - 此設定屬於目前這次指令碼執行。新執行只複製一次獨立的引擎／聊天預設值，不會讀取圖形介面的 Profile。指令碼的設定方法不會修改 GUI 或其他已在執行的指令碼。具名物件、型別、裝備組、Ignore 清單及全域值刻意保留各自已記載的共用範圍。 單獨的聊天指令會修改持續存在的引擎環境。後續指令可讀取此值，新執行也會複製；已執行的指令碼維持原值。聊天自動化有自己的控制器，在指令返回後繼續運作；GUI 自動化使用另一份設定。
 
@@ -4222,20 +4222,6 @@ void - 無回傳值。使用單獨的線路撥打電話；它不是 true/false �
 ```csharp
 UO.Print("Calling UO.SetBadObject");
 UO.SetBadObject(0x398C, 0xFFFF, 1);
-```
-
-<a name="uo-setbadobject-1繞過某種類型的物件---直接腳本"></a>
-#### 1。繞過某種類型的物件 - 直接腳本
-
-**參數與執行流程：**
-
-- ObjType=0x398C - 範例graphic：替換為伺服器上的障礙物類型。 Color=0xFFFF選擇任意顏色； Radius=1 消除每個匹配項周圍的 3×3 正方形。
-- NewMoveXY 向東移動 5 個單元格，X/Y 精確，步行，無回調，超時=5000 毫秒。 ok=1表示達到目標； 0 不確認繞過。
-
-```csharp
-UO.SetBadObject(0x398C, 0xFFFF, 1);
-var ok = UO.NewMoveXY(UO.GetX() + 5, UO.GetY(), true, 0, false, 0, 5000);
-UO.Print(Convert.ToString(ok));
 ```
 
 <a name="uo-setbadobject-2檢查路徑的顏色準確無需移動---腳本功能"></a>

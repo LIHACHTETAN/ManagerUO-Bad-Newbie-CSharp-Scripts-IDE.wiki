@@ -11,7 +11,7 @@ UO.LimitMove()는 목적지까지의 최대 타일 거리를 반환합니다. UO
 
 거리는 max(abs(targetX-startX), abs(targetY-startY))로 계산합니다. 우회 경로의 길이가 아니라 지정한 목적지까지의 거리입니다. 명시한 maxDistance, maxSteps, timeout은 계속 적용됩니다.
 
-MoveXY, NewMoveXY, MoveXYZ, PMove, Follow, GetPathArray/GetPathArray3D 및 Manager 지도 이동에 적용됩니다. 게임 창 유무와 관계없이 지도 데이터를 읽습니다. 이동에는 활성 게임 세션이 필요하며 벽이나 지도 경계를 무시하지 않습니다.
+MoveXY, MoveXYZ, Follow, GetPathArray/GetPathArray3D 및 Manager 지도 이동에 적용됩니다. 게임 창 유무와 관계없이 지도 데이터를 읽습니다. 이동에는 활성 게임 세션이 필요하며 벽이나 지도 경계를 무시하지 않습니다.
 
 이 설정은 현재 스크립트 실행에 속합니다. 새 실행은 독립된 엔진/채팅 기본값을 한 번 복사하며 GUI의 Profile을 읽지 않습니다. 스크립트 설정 메서드는 GUI나 이미 실행 중인 다른 스크립트를 변경하지 않습니다. 이름 있는 객체, 형식, 장비 세트, Ignore 목록과 전역 값은 문서에 명시된 공유 범위를 의도적으로 유지합니다.
 
@@ -27,13 +27,6 @@ UO.LimitMove(2000);
 UO.Print(UO.LimitMove().ToString());
 ```
 
-```csharp
-UO.LimitMove(0);
-int destinationX = 5000;
-int destinationY = 1500;
-int arrived = UO.NewMoveXY(destinationX, destinationY, true, 1, true);
-UO.Print(arrived.ToString());
-```
 
 ```csharp
 int previousLimit = UO.LimitMove();

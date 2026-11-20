@@ -3600,44 +3600,6 @@ public void OpenIDE() => bridge.OpenIDE(string.Empty);
 ```
 
 
-<a id="helper-b8fb8f0fb20060e6"></a>
-## `InjectionScript.Runtime.InjectionApiUO.PMove`
-
-Führt die gezeigten Aufrufe und Zustandsänderungen aus.
-
-**Parameter:** `int targetX, int targetY`
-
-**Quelle:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3640`.
-
-`public void PMove(int targetX, int targetY)`
-
-**Ergebnis:** `void`.
-
-**Bedingungen:**
-
-- `MoveToCanonical(targetX, targetY, bridge.GetZ(bridge.Self), 0, false) == 0`
-
-**Aufrufe:**
-
-- `MoveToCanonical`
-- `bridge.GetZ`
-- `SystemMessage`
-
-Interner Implementierungscode; kein eigenständiges Skript.
-
-```csharp INTERNALIMPLEMENTATION
-public void PMove(int targetX, int targetY)
-
-        {
-
-            if (MoveToCanonical(targetX, targetY, bridge.GetZ(bridge.Self), 0, false) == 0)
-
-                SystemMessage("PMove stopped: destination is unreachable or exceeds UO.LimitMove().");
-
-        }
-```
-
-
 <a id="helper-b7d1434bbe1d3ee1"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.ResolveType`
 

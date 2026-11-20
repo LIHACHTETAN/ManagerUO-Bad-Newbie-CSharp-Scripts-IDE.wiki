@@ -523,7 +523,6 @@ Le répertoire est créé à partir d'un C#-wrapper : **750 noms**, **1161 surc
 - [UO.Moving](FR-UO-Topic-movement#uomoving) — 1
 - [UO.Msg](FR-UO-Topic-speech-chat#uomsg) — 1
 - [UO.Name](FR-UO-Topic-items-Part-2#uoname) — 1
-- [UO.NewMoveXY](FR-UO-Topic-movement-Part-2#uonewmovexy) — 9
 - [UO.Notoriety](FR-UO-Topic-mobiles#uonotoriety) — 1
 - [UO.NumGumpButton](FR-UO-Topic-gumps#uonumgumpbutton) — 1
 - [UO.NumGumpCheckBox](FR-UO-Topic-gumps#uonumgumpcheckbox) — 1
@@ -549,7 +548,6 @@ Le répertoire est créé à partir d'un C#-wrapper : **750 noms**, **1161 surc
 - [UO.PhysicalResist](FR-UO-Topic-character-Part-4#uophysicalresist) — 1
 - [UO.Picking](FR-UO-Topic-items-Part-2#uopicking) — 1
 - [UO.PlayWav](FR-UO-Topic-sound-visual-environment#uoplaywav-1) — 1
-- [UO.PMove](FR-UO-Topic-movement-Part-2#uopmove) — 2
 - [UO.Poison](FR-UO-Topic-character-Part-4#uopoison) — 2
 - [UO.Poisoned](FR-UO-Topic-character-Part-4#uopoisoned) — 2
 - [UO.PoisonResist](FR-UO-Topic-character-Part-4#uopoisonresist) — 1

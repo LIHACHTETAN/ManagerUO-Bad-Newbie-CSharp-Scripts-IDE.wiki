@@ -11,7 +11,7 @@ UO.LimitMove() は目的地までの最大タイル数を返します。UO.Limit
 
 距離は max(abs(targetX-startX), abs(targetY-startY)) です。指定した目的地までの距離であり、迂回経路の長さではありません。明示した maxDistance、maxSteps、timeout は引き続き適用されます。
 
-MoveXY、NewMoveXY、MoveXYZ、PMove、Follow、GetPathArray/GetPathArray3D、Manager のマップ移動に適用されます。ゲームウィンドウの有無にかかわらずマップを読み込みます。移動には有効なゲームセッションが必要で、壁や別マップへの移動を無視できません。
+MoveXY、MoveXYZ、Follow、GetPathArray/GetPathArray3D、Manager のマップ移動に適用されます。ゲームウィンドウの有無にかかわらずマップを読み込みます。移動には有効なゲームセッションが必要で、壁や別マップへの移動を無視できません。
 
 この設定は現在のスクリプト実行に属します。新しい実行は独立したエンジン／チャットの既定値を一度だけコピーし、GUI の Profile は読みません。スクリプトの設定メソッドは GUI や実行中の他のスクリプトを変更しません。名前付きオブジェクト、型、装備セット、Ignore リスト、グローバル値は、記載された共有範囲を意図的に維持します。
 
@@ -27,13 +27,6 @@ UO.LimitMove(2000);
 UO.Print(UO.LimitMove().ToString());
 ```
 
-```csharp
-UO.LimitMove(0);
-int destinationX = 5000;
-int destinationY = 1500;
-int arrived = UO.NewMoveXY(destinationX, destinationY, true, 1, true);
-UO.Print(arrived.ToString());
-```
 
 ```csharp
 int previousLimit = UO.LimitMove();

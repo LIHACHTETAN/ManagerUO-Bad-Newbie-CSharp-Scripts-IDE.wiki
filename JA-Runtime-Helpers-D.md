@@ -3479,32 +3479,6 @@ public void WaitTargetSelf() => WaitTargetObject("self");
 serial => bridge.Poisoned(serial)
 ```
 
-<a id="helper-dccedb2ab265720d"></a>
-## `InjectionScript.Runtime.InjectionApiUO.Register [NewMoveXY]`
-
-呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
-
-**引数:** 引数はありません。
-
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:841`.
-
-`values`
-
-**結果:** `values`.
-
-**結果:** `new InjectionValue(CompactNewMoveXY(values))`.
-
-**呼び出し:** `CompactNewMoveXY`.
-
-**呼び出し:**
-- [`InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuocompactnewmovexy): `CompactNewMoveXY(values)`.
-
-内部実装のコードです。単独のスクリプトとして実行できません。
-
-```csharp INTERNALIMPLEMENTATION
-values => new InjectionValue(CompactNewMoveXY(values))
-```
-
 <a id="helper-d35b2334249500dc"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`
 

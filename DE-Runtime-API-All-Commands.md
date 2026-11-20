@@ -523,7 +523,6 @@ Das Verzeichnis wird aus einem C#-Wrapper erstellt: **750-Namen**, **1161-Überl
 - [UO.Moving](DE-UO-Topic-movement#uomoving) — 1
 - [UO.Msg](DE-UO-Topic-speech-chat#uomsg) — 1
 - [UO.Name](DE-UO-Topic-items-Part-2#uoname) — 1
-- [UO.NewMoveXY](DE-UO-Topic-movement-Part-2#uonewmovexy) — 9
 - [UO.Notoriety](DE-UO-Topic-mobiles#uonotoriety) — 1
 - [UO.NumGumpButton](DE-UO-Topic-gumps#uonumgumpbutton) — 1
 - [UO.NumGumpCheckBox](DE-UO-Topic-gumps#uonumgumpcheckbox) — 1
@@ -549,7 +548,6 @@ Das Verzeichnis wird aus einem C#-Wrapper erstellt: **750-Namen**, **1161-Überl
 - [UO.PhysicalResist](DE-UO-Topic-character-Part-4#uophysicalresist) — 1
 - [UO.Picking](DE-UO-Topic-items-Part-2#uopicking) — 1
 - [UO.PlayWav](DE-UO-Topic-sound-visual-environment#uoplaywav-1) — 1
-- [UO.PMove](DE-UO-Topic-movement-Part-2#uopmove) — 2
 - [UO.Poison](DE-UO-Topic-character-Part-4#uopoison) — 2
 - [UO.Poisoned](DE-UO-Topic-character-Part-4#uopoisoned) — 2
 - [UO.PoisonResist](DE-UO-Topic-character-Part-4#uopoisonresist) — 1

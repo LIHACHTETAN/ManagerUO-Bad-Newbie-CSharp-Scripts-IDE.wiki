@@ -14,14 +14,6 @@ Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusie
 Lit le chemin du fichier source de démarrage actif.
 
 
-<a id="api-uo-newmovexy"></a>
-### [UO.NewMoveXY](FR-UO-Topic-movement-Part-2#uonewmovexy)
-
-[Mouvement](FR-UO-Topic-movement)
-
-Déplace le personnage vers X/Y, attend la fin et vérifie l'atteinte de l'objectif ; prend en charge des restrictions et des rappels supplémentaires.
-
-
 <a id="api-uo-setmulpath"></a>
 ### [UO.SetMulPath](FR-UO-Topic-profiles-configuration#uosetmulpath)
 

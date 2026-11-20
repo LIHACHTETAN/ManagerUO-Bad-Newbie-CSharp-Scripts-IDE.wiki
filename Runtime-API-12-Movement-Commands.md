@@ -139,7 +139,7 @@
 
 [Рух](UO-Topic-movement)
 
-Забороняє сумісні кроки PMove.
+Вимикає переміщення клавішними кроками з API.
 
 
 <a id="api-uo-moveon"></a>
@@ -147,7 +147,7 @@
 
 [Рух](UO-Topic-movement)
 
-Дозволяє сумісні клавіші PMove.
+Вмикає переміщення клавішними кроками з API.
 
 
 <a id="api-uo-moverstop"></a>
@@ -180,14 +180,6 @@
 [Рух](UO-Topic-movement)
 
 Переміщає персонажа до точки світу з окремими допусками по горизонталі та висоті.
-
-
-<a id="api-uo-pmove"></a>
-### [UO.PMove](UO-Topic-movement-Part-2#uopmove)
-
-[Рух](UO-Topic-movement)
-
-Сумісна команда руху до X/Y через окремі клавішні кроки з межею 30 секунд.
 
 
 <a id="api-uo-predicteddirection"></a>

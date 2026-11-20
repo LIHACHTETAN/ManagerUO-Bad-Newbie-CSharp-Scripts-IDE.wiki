@@ -1223,7 +1223,7 @@ Imposta il ritardo della vendita automatica e salva il profilo corrente.
 
 [Cerca](IT-UO-Topic-search)
 
-Aggiunge X/Y all'elenco delle celle proibite per i seguenti percorsi MoveXY, NewMoveXY, MoveXYZ, PMove e richiede GetPathArray/GetPathArray3D.
+Aggiunge X/Y all'elenco delle celle proibite per i seguenti percorsi MoveXY, MoveXYZ e richiede GetPathArray/GetPathArray3D.
 
 
 <a id="api-uo-setcatchbag"></a>

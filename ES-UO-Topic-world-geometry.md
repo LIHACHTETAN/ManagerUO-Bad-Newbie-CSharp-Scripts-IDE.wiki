@@ -997,7 +997,7 @@ int - max(abs(x2-x1), abs(y2-y1)): horizontal, vertical y diagonal a una celda a
 
 - La forma de un solo objeto utiliza el centro de rango actual World.RangeSize y la última posición en la cola de pasos de la mafia en movimiento. Durante el movimiento, el resultado puede diferir del cálculo realizado mediante GetX/GetY.
 - Los formularios de coordenadas funcionan con números pasados. Para las coordenadas del juego, use el rango 0..65535; Los valores int extremos y el desbordamiento de diferencia no son coordenadas admitidas.
-- El equipo no promete que el objetivo sea alcanzable. Para moverse, necesita MoveXY/NewMoveXY y verificar su resultado; Las paredes pueden hacer que el camino sea más largo.
+- El equipo no promete que el objetivo sea alcanzable. Para moverse, necesita MoveXY y verificar su resultado; Las paredes pueden hacer que el camino sea más largo.
 
 <a name="uo-getdistance-scripts-independientes-de-c"></a>
 ### Scripts independientes de C#

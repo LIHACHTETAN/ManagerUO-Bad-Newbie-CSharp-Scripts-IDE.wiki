@@ -997,7 +997,7 @@ int - max(abs(x2-x1), abs(y2-y1)): orizzontale, verticale e diagonale rispetto a
 
 - La forma a oggetto singolo utilizza l'attuale centro del raggio World.RangeSize e l'ultima posizione nella coda dei passi del mob in movimento. Durante il movimento, il risultato può differire dal calcolo tramite GetX/GetY.
 - I moduli delle coordinate funzionano con i numeri passati. Per le coordinate del gioco, utilizzare l'intervallo 0..65535; i valori int estremi e l'overflow della differenza non sono coordinate supportate.
-- La squadra non promette che l'obiettivo sarà raggiungibile. Per muoverti, hai bisogno di MoveXY/NewMoveXY e controllarne il risultato; i muri possono allungare il percorso vero e proprio.
+- La squadra non promette che l'obiettivo sarà raggiungibile. Per muoverti, hai bisogno di MoveXY e controllarne il risultato; i muri possono allungare il percorso vero e proprio.
 
 <a name="uo-getdistance-script-c-autonomi"></a>
 ### Script C# autonomi

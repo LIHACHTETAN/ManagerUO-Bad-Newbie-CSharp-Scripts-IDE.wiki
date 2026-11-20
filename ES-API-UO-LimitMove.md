@@ -11,7 +11,7 @@ UO.LimitMove() devuelve la distancia máxima al destino en casillas. UO.LimitMov
 
 La distancia es max(abs(targetX-startX), abs(targetY-startY)). Mide el destino indicado, no la longitud de un desvío. Los argumentos explícitos maxDistance, maxSteps y timeout siguen vigentes.
 
-El límite cubre MoveXY, NewMoveXY, MoveXYZ, PMove, Follow, GetPathArray/GetPathArray3D y los desplazamientos desde el mapa de Manager. Los datos del mapa se cargan con o sin ventana del juego. Hace falta una sesión activa; las paredes y los límites del mapa siguen vigentes.
+El límite cubre MoveXY, MoveXYZ, Follow, GetPathArray/GetPathArray3D y los desplazamientos desde el mapa de Manager. Los datos del mapa se cargan con o sin ventana del juego. Hace falta una sesión activa; las paredes y los límites del mapa siguen vigentes.
 
 El ajuste pertenece a la ejecución actual del script. Cada nuevo inicio copia una vez los valores independientes del motor/chat, no el Profile gráfico. Un setter del script no cambia la interfaz ni otros scripts que ya se ejecutan. Los objetos con nombre, tipos, conjuntos de equipo, listas Ignore y valores globales conservan deliberadamente su ámbito compartido documentado.
 
@@ -27,13 +27,6 @@ UO.LimitMove(2000);
 UO.Print(UO.LimitMove().ToString());
 ```
 
-```csharp
-UO.LimitMove(0);
-int destinationX = 5000;
-int destinationY = 1500;
-int arrived = UO.NewMoveXY(destinationX, destinationY, true, 1, true);
-UO.Print(arrived.ToString());
-```
 
 ```csharp
 int previousLimit = UO.LimitMove();

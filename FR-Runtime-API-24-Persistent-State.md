@@ -1223,7 +1223,7 @@ Définit le délai de vente automatique et enregistre le profil actuel.
 
 [Rechercher](FR-UO-Topic-search)
 
-Ajoute X/Y à la liste des cellules interdites pour les itinéraires suivants MoveXY, NewMoveXY, MoveXYZ, PMove et requêtes GetPathArray/GetPathArray3D.
+Ajoute X/Y à la liste des cellules interdites pour les itinéraires suivants MoveXY, MoveXYZ et requêtes GetPathArray/GetPathArray3D.
 
 
 <a id="api-uo-setcatchbag"></a>

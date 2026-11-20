@@ -139,7 +139,7 @@ Transfère tous les éléments appropriés directement d’un conteneur à un au
 
 [Mouvement](FR-UO-Topic-movement)
 
-Désactive les étapes clés PMove compatibles.
+Désactive le déplacement par les pas clavier de l’API.
 
 
 <a id="api-uo-moveon"></a>
@@ -147,7 +147,7 @@ Désactive les étapes clés PMove compatibles.
 
 [Mouvement](FR-UO-Topic-movement)
 
-Active les étapes clés PMove compatibles.
+Active le déplacement par les pas clavier de l’API.
 
 
 <a id="api-uo-moverstop"></a>
@@ -180,14 +180,6 @@ Déplace le personnage vers X/Y avec cinq paramètres requis et attend le résul
 [Mouvement](FR-UO-Topic-movement)
 
 Déplace le personnage vers un point du monde avec des tolérances horizontales et verticales distinctes.
-
-
-<a id="api-uo-pmove"></a>
-### [UO.PMove](FR-UO-Topic-movement-Part-2#uopmove)
-
-[Mouvement](FR-UO-Topic-movement)
-
-Commande de déplacement compatible vers X/Y via des étapes clés distinctes avec une limite de 30 secondes.
 
 
 <a id="api-uo-predicteddirection"></a>

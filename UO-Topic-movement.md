@@ -17,14 +17,12 @@
 | Рух до точки | [UO.Move](UO-Topic-movement#uomove) |
 | Рух за координатами X і Y | [UO.MoveXY](UO-Topic-movement#uomovexy) |
 | Рух за координатами X, Y і Z | [UO.MoveXYZ](UO-Topic-movement#uomovexyz) |
-| Рух за X і Y з параметрами | [UO.NewMoveXY](UO-Topic-movement-Part-2#uonewmovexy) |
 | Крок | [UO.Step](UO-Topic-movement-Part-2#uostep) |
 | Крок без очікування | [UO.StepQ](UO-Topic-movement-Part-2#uostepq) |
-| Рух із параметрами | [UO.PMove](UO-Topic-movement-Part-2#uopmove) |
 | Напрямок | [UO.Direction](UO-Topic-movement#uodirection) |
 | Обчислення напрямку | [UO.CalcDir](UO-Topic-movement#uocalcdir) |
 | Постійний біг | [UO.AlwaysRun](UO-Topic-movement#uoalwaysrun) |
-| Пошук шляху | [UO.GetPathArray](UO-Topic-movement#uogetpatharray) · [UO.GetPathArray3D](UO-Topic-movement#uogetpatharray3d-1) · [UO.NewMoveXY](UO-Topic-movement-Part-2#uonewmovexy) |
+| Пошук шляху | [UO.GetPathArray](UO-Topic-movement#uogetpatharray) · [UO.GetPathArray3D](UO-Topic-movement#uogetpatharray3d-1) |
 | Маршрут на площині | [UO.GetPathArray](UO-Topic-movement#uogetpatharray) |
 | Маршрут з урахуванням висоти | [UO.GetPathArray3D](UO-Topic-movement#uogetpatharray3d-1) |
 | Маршрут клієнта | [UO.ClientPath](UO-Topic-profiles-configuration#uoclientpath) - шлях до папки клієнта, не ігровий маршрут; див. Profiles & Configuration. |
@@ -67,26 +65,6 @@
 ## Приклади на тему
 
 Нижче наведено короткі приклади. У повному описі кожної команди є параметри, результат, обмеження та кілька самостійних скриптів: прямий код, варіант із функцією та варіант із класом.
-
-### UO.NewMoveXY
-
-[Параметри, результат та всі сценарії](UO-Topic-movement-Part-2#uonewmovexy)
-
-```csharp
-var x = UO.GetX() + 3;
-var y = UO.GetY();
-var ok = UO.NewMoveXY(x, y, true, 0, false);
-if (Truth(ok))
-{
-    UO.Print("Destination reached");
-}
-else
-{
-    UO.Print("Destination not reached");
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
 
 ### UO.GetPathArray3D
 
@@ -2254,7 +2232,7 @@ Array із записів `[x,y,z]`, кожне поле - int. `[0]` зовні
 <a name="uo-getpatharray-поведінка"></a>
 ### Поведінка
 
-- Команда лише розраховує маршрут; вона не запускає рух і не відчиняє двері. Для виконання використовуйте NewMoveXY/MoveXYZ та перевіряйте їх власний результат.
+- Команда лише розраховує маршрут; вона не запускає рух і не відчиняє двері. Для виконання використовуйте MoveXYZ та перевіряйте їх власний результат.
 - Пошук оминає перешкоди, вважаючи сусідні переміщення однаковими за вартістю; на постійній карті шукається шлях із найменшим числом кроків. Перевіряється реальна прохідність кожного ребра, включаючи висоту та обмеження діагоналей клієнта.
 - Для дальності використовується UO.LimitMove: 2000 за промовчанням, 0 — без межі. Прихованих меж 4096 кроків/вузлів та 10000 вузлів немає. Робота розбита на порції з можливістю Stop. GetPathArray враховує числовий поріг moveThroughNPC і налаштування moveOpenDoor.
 - У клієнті розрахунок розбивається на порції до 32 вузлів з перевіркою бюджету близько 1 мс між вузлами. Скасування перевіряється між порціями. Читання картки залишається на ігровому потоці; це не обіцянка фіксованого часу окремого читання диска.
@@ -2331,52 +2309,6 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 ```
 
-<a name="uo-getpatharray-3-перевірити-шлях-перед-окремою-командою-руху--клас-сценарію"></a>
-#### 3. Перевірити шлях перед окремою командою руху – клас сценарію
-
-**Параметри та порядок виконання:**
-
-- Перша команда тільки рахує шлях. Друга знову перевіряє/виконує рух, callback=0, timeout=5000.
-- Якщо потрібно просто йти, попередній GetPathArray не обов'язковий та додає роботу.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        var x = UO.GetX() + 3;
-        var y = UO.GetY();
-        var path = UO.GetPathArray(x, y, true, 0);
-        if (Truth(ArrayLength(path) > 0))
-        {
-            var ok = UO.NewMoveXY(x, y, true, 0, false, 0, 5000);
-            UO.Print("Movement result: " + Convert.ToString(ok));
-        }
-
-        return null;
-    }
-
-    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-getpatharray-реалізація-команди"></a>
 ### Реалізація команди
 
@@ -2462,7 +2394,7 @@ Array із записів `[x,y,z]`, кожне поле - int. `[0]` зовні
 <a name="uo-getpatharray3d-поведінка"></a>
 ### Поведінка
 
-- Команда лише розраховує маршрут; вона не запускає рух і не відчиняє двері. Для виконання використовуйте NewMoveXY/MoveXYZ та перевіряйте їх власний результат.
+- Команда лише розраховує маршрут; вона не запускає рух і не відчиняє двері. Для виконання використовуйте MoveXYZ та перевіряйте їх власний результат.
 - Пошук оминає перешкоди, вважаючи сусідні переміщення однаковими за вартістю; на постійній карті шукається шлях із найменшим числом кроків. Перевіряється реальна прохідність кожного ребра, включаючи висоту та обмеження діагоналей клієнта.
 - Для дальності використовується UO.LimitMove: 2000 за промовчанням, 0 — без межі. Прихованих меж 4096 кроків/вузлів та 10000 вузлів немає. Робота розбита на порції з можливістю Stop. GetPathArray враховує числовий поріг moveThroughNPC і налаштування moveOpenDoor.
 - У клієнті розрахунок розбивається на порції до 32 вузлів з перевіркою бюджету близько 1 мс між вузлами. Скасування перевіряється між порціями. Читання картки залишається на ігровому потоці; це не обіцянка фіксованого часу окремого читання диска.
@@ -4195,7 +4127,7 @@ public int Move()
 void UO.MoveOff();
 ```
 
-Забороняє сумісні кроки PMove.
+Вимикає переміщення клавішними кроками з API.
 
 <a name="uo-moveoff-параметри"></a>
 ### Параметри
@@ -4210,7 +4142,7 @@ void - значення, що повертається немає. Виклик�
 <a name="uo-moveoff-поведінка"></a>
 ### Поведінка
 
-- Змінює прапор MoveEnabled у стані runtime. Це не універсальне блокування персонажа: NewMoveXY, MoveXYZ, Step і миша не керуються цим прапором.
+- Змінює прапор MoveEnabled у стані runtime. Це не універсальне блокування персонажа: MoveXYZ, Step і миша не керуються цим прапором.
 - MoveOff не зупиняє вже працюючий Pathfinder; йому потрібна MoverStop.
 - Налаштування належить поточному виконанню скрипта. Новий запуск один раз копіює власні engine/chat defaults, а не графічний Profile. Setter скрипта не змінює GUI або інші вже запущені скрипти. Іменовані об’єкти, типи, набори спорядження, списки Ignore та globals навмисно залишаються спільними у своїй задокументованій області. Окрема команда чату змінює постійний контекст рушія: значення доступне наступним командам і копіюється новим запускам. Уже запущені скрипти зберігають свої значення. Автоматизація чату має власний контролер і продовжує працювати після повернення команди; GUI-автоматизація має окремі налаштування.
 
@@ -4237,29 +4169,10 @@ UO.MoveOff();
 **Параметри та порядок виконання:**
 
 - Аргументів немає.
-- Змінюється прапор PMove, без значення, що повертається.
+- Змінює прапорець MoveEnabled і не повертає значення.
 
 ```csharp
 UO.MoveOff();
-```
-
-<a name="uo-moveoff-2-очевидно-дозволити-наступний-pmove---функція-сценарію"></a>
-#### 2. Очевидно дозволити наступний PMove - функція сценарію
-
-**Параметри та порядок виконання:**
-
-- MoveOn включає клавішні кроки перед PMove; MoveOff вимикає після його звичайного завершення.
-- Це послідовні команди; вимкнений прапор не є аварійною зупинкою всіх процедур.
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.MoveOn();
-    UO.PMove(UO.GetX() + 1, UO.GetY());
-    UO.MoveOff();
-    return null;
-}
 ```
 
 <a name="uo-moveoff-3-вимкнути-кроки-та-окремо-зняти-автоматичний-маршрут--клас-сценарію"></a>
@@ -4337,7 +4250,7 @@ public void MoveOff() => bridge.EnableMove(false);
 void UO.MoveOn();
 ```
 
-Дозволяє сумісні клавіші PMove.
+Вмикає переміщення клавішними кроками з API.
 
 <a name="uo-moveon-параметри"></a>
 ### Параметри
@@ -4352,7 +4265,7 @@ void - значення, що повертається немає. Виклик�
 <a name="uo-moveon-поведінка"></a>
 ### Поведінка
 
-- Змінює прапор MoveEnabled у стані runtime. Це не універсальне блокування персонажа: NewMoveXY, MoveXYZ, Step і миша не керуються цим прапором.
+- Змінює прапор MoveEnabled у стані runtime. Це не універсальне блокування персонажа: MoveXYZ, Step і миша не керуються цим прапором.
 - MoveOff не зупиняє вже працюючий Pathfinder; йому потрібна MoverStop.
 - Налаштування належить поточному виконанню скрипта. Новий запуск один раз копіює власні engine/chat defaults, а не графічний Profile. Setter скрипта не змінює GUI або інші вже запущені скрипти. Іменовані об’єкти, типи, набори спорядження, списки Ignore та globals навмисно залишаються спільними у своїй задокументованій області. Окрема команда чату змінює постійний контекст рушія: значення доступне наступним командам і копіюється новим запускам. Уже запущені скрипти зберігають свої значення. Автоматизація чату має власний контролер і продовжує працювати після повернення команди; GUI-автоматизація має окремі налаштування.
 
@@ -4379,69 +4292,12 @@ UO.MoveOn();
 **Параметри та порядок виконання:**
 
 - Аргументів немає.
-- Змінюється прапор PMove, без значення, що повертається.
+- Змінює прапорець MoveEnabled і не повертає значення.
 
 ```csharp
 UO.MoveOn();
 ```
 
-<a name="uo-moveon-2-очевидно-дозволити-наступний-pmove---функція-сценарію"></a>
-#### 2. Очевидно дозволити наступний PMove - функція сценарію
-
-**Параметри та порядок виконання:**
-
-- MoveOn включає клавішні кроки перед PMove; MoveOff вимикає після його звичайного завершення.
-- Це послідовні команди; вимкнений прапор не є аварійною зупинкою всіх процедур.
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.MoveOn();
-    UO.PMove(UO.GetX() + 1, UO.GetY());
-    UO.MoveOff();
-    return null;
-}
-```
-
-<a name="uo-moveon-3-відновити-клавішний-рух-перед-pmove--клас-сценарію"></a>
-#### 3. Відновити клавішний рух перед PMove – клас сценарію
-
-**Параметри та порядок виконання:**
-
-- MoveOn дозволяє сумісні клавіші PMove і не повертає значення. Результат переміщення перевіряється за координатами; MoveOn не керує всіма способами руху.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        UO.MoveOn();
-        int destinationX = UO.GetX() + 1;
-        int destinationY = UO.GetY();
-        UO.PMove(destinationX, destinationY);
-        UO.Print($"Reached requested tile: {UO.GetX() == destinationX && UO.GetY() == destinationY}");
-        return null;
-    }
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-moveon-реалізація-команди"></a>
 ### Реалізація команди
 
@@ -4510,7 +4366,7 @@ int 1 — наприкінці перевірки персонаж перебу�
 - Результат враховує локальну позицію клієнта; наступна серверна корекція все ще можлива. Запуск конкуруючих команд руху із різних процедур змінює загальний маршрут персонажа.
 - Налаштування moveCheckStamina, moveExitOnDisconnect, moveOpenDoor, moveThroughCorner, moveThroughNPC, moveHeuristicMult, moveTurnCost і moveBetweenTwoCorners впливають на виконання. Явні avoidMobiles/openDoors замінюють відповідні значення для цього дзвінка.
 - Результат 0 не повідомляє точну причину. Перевіряйте координати, з'єднання, витривалість та журнал; не повторюйте рух нескінченно без UO.Wait та ліміту спроб.
-- Цільовий Z береться під час виклику, допуск Z=255. Для додаткових обмежень використовуйте NewMoveXY; для вибору висоти - MoveXYZ.
+- Цільовий Z береться під час виклику, допуск Z=255. Щоб явно задати висоту, використовуйте MoveXYZ.
 - Основний bridge фіксує номер запиту, екземпляри гравця/Pathfinder/карти та індекс картки. Новий запит, зміна контексту або остаточна відмова дають 0; Перевірка повторюється після читання координат та останнього callback. Timeout, maxSteps та callback=0 зупиняють лише збережений запит, не новий чужий маршрут. Тимчасовий Blocked при ще активному відновленні не втрачає володіння: очікування продовжується. Для зовнішнього legacy-bridge без IApiMovementOwnershipBridge збережено колишній сумісний механізм.
 - Загальний Pathfinder зберігає до 8 тимчасових заборон спрямованості X/Y/Z на 2000 мс, лише якщо відхилений рух відповідного активного запиту. Ротація, невідома послідовність, повторна синхронізація та старий/чужий запит не створюють такої заборони. Новий зовнішній запит і втрата контексту карти/програвача очищає їх. Пошук завантаженої геометрії намагається обійти перехід; це не знання всіх перешкод на сервері. Без зміни X/Y/Z гравця дозволено внутрішні перерахунки до 8 з паузою щонайменше 40 мс. Немає повного шляху або цей бюджет вичерпано – маршрут закінчується. Потім завдання координат завершується після обробки поданих кроків; mobile-Follow може повторити спробу через затримку.
 
@@ -4695,7 +4551,7 @@ int 1 — наприкінці перевірки персонаж перебу�
 - Крок 4: у разі відмови кроку або нової перешкоди клієнт може перерахувати маршрут від поточного положення. Спроби обмежені. При тайм-ауті або досягненні ліміту переміщень, що спостерігаються, за межами мети рух зупиняється з 0.
 - Крок 5: після закінчення руху порівнює фактичні X/Y/Z клієнта з метою. Потрібні одночасно abs(X-x)<=accuracyXY, abs(Y-y)<=accuracyXY и abs(Z-z)<=accuracyZ. Наприклад, для мети 1279/540/20 з допусками 1 і 2 підходять X =1278..1280, Y=539..541, Z=18..22.
 - Мінімальна форма містить шість аргументів: UO.MoveXYZ(1279,540,20,1,2,true). Додаткові аргументи додаються праворуч у порядку timeout, maxSteps, avoidMobiles, openDoors. Щоб вказати openDoors, потрібно передати попередні позиції; порожні місця між комами не підтримуються.
-- На відміну від NewMoveXY: MoveXYZ отримує цільову висоту третім аргументом. У NewMoveXY третій аргумент - Optimized; передавати туди висоту не можна. Callback у MoveXYZ цього runtime відсутня.
+- MoveXYZ отримує цільову висоту третім аргументом. Callback у MoveXYZ цього runtime відсутня.
 - Маршрут належить процедурі, що запустила: її аварійна зупинка скасовує автоматичний шлях, що залишився. Якщо інший запуск або користувач замінив маршрут, скасування колишнього власника новий маршрут не торкається. Вже надіслані кроки не відгукуються.
 - SetBadLocation та SetBadObject застосовуються як знімок заборон поточного runtime при запуску маршруту. Вони зберігаються за його внутрішньому перерахунку. Зміна чи очищення списків впливає на наступний маршрут, а не переписує той, що вже виконується.
 - Для дальності використовується UO.LimitMove: 2000 за промовчанням, 0 — без межі. Прихованих меж 4096 кроків/вузлів та 10000 вузлів немає. Робота розбита на порції з можливістю Stop. GetPathArray враховує числовий поріг moveThroughNPC і налаштування moveOpenDoor.

@@ -14,14 +14,6 @@ Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhä
 Liest den Pfad der aktiven Startquelldatei.
 
 
-<a id="api-uo-newmovexy"></a>
-### [UO.NewMoveXY](DE-UO-Topic-movement-Part-2#uonewmovexy)
-
-[Bewegung](DE-UO-Topic-movement)
-
-Bewegt die Figur nach X/Y, wartet auf das Ende und prüft die Zielerreichung; unterstützt zusätzliche Einschränkungen und Rückrufe.
-
-
 <a id="api-uo-setmulpath"></a>
 ### [UO.SetMulPath](DE-UO-Topic-profiles-configuration#uosetmulpath)
 

@@ -2647,43 +2647,6 @@ public void OpenContainer(InjectionValue id) => bridge.OpenContainer(GetObject(i
 ```
 
 
-<a id="helper-1c25310a89145870"></a>
-## `InjectionScript.Runtime.InjectionApiUO.PMove`
-
-표시된 호출 및 상태 변경을 수행합니다.
-
-**매개변수:** `int x, int y, int z`
-
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3635`.
-
-`public void PMove(int x, int y, int z)`
-
-**결과:** `void`.
-
-**조건:**
-
-- `MoveToCanonical(x, y, z, 0, false, 0) == 0`
-
-**호출:**
-
-- `MoveToCanonical`
-- `SystemMessage`
-
-내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
-
-```csharp INTERNALIMPLEMENTATION
-public void PMove(int x, int y, int z)
-
-        {
-
-            if (MoveToCanonical(x, y, z, 0, false, 0) == 0)
-
-                SystemMessage("PMove stopped: destination is unreachable or exceeds UO.LimitMove().");
-
-        }
-```
-
-
 <a id="helper-13660913ea1708f6"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.ReceiveObjectName`
 

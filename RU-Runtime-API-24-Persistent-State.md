@@ -1223,7 +1223,7 @@
 
 [Поиск](RU-UO-Topic-search)
 
-Добавляет X/Y в список запрещённых клеток для следующих маршрутов MoveXY, NewMoveXY, MoveXYZ, PMove и запросов GetPathArray/GetPathArray3D.
+Добавляет X/Y в список запрещённых клеток для следующих маршрутов MoveXY, MoveXYZ и запросов GetPathArray/GetPathArray3D.
 
 
 <a id="api-uo-setcatchbag"></a>

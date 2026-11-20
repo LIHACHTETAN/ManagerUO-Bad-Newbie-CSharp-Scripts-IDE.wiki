@@ -1223,7 +1223,7 @@ Establece el retraso de la venta automática y guarda el perfil actual.
 
 [Buscar](ES-UO-Topic-search)
 
-Agrega X/Y a la lista de celdas prohibidas para las siguientes rutas MoveXY, NewMoveXY, MoveXYZ, PMove y solicita GetPathArray/GetPathArray3D.
+Agrega X/Y a la lista de celdas prohibidas para las siguientes rutas MoveXY, MoveXYZ y solicita GetPathArray/GetPathArray3D.
 
 
 <a id="api-uo-setcatchbag"></a>

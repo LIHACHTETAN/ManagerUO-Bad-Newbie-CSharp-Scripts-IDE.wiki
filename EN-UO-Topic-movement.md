@@ -17,14 +17,12 @@ Character movement, path building, doors, obstacles and step delays. Commands fo
 | Move | [UO.Move](EN-UO-Topic-movement#uomove) |
 | MoveXY | [UO.MoveXY](EN-UO-Topic-movement#uomovexy) |
 | MoveXYZ | [UO.MoveXYZ](EN-UO-Topic-movement#uomovexyz) |
-| NewMoveXY | [UO.NewMoveXY](EN-UO-Topic-movement-Part-2#uonewmovexy) |
 | Step | [UO.Step](EN-UO-Topic-movement-Part-2#uostep) |
 | StepQ | [UO.StepQ](EN-UO-Topic-movement-Part-2#uostepq) |
-| PMove | [UO.PMove](EN-UO-Topic-movement-Part-2#uopmove) |
 | Direction | [UO.Direction](EN-UO-Topic-movement#uodirection) |
 | CalcDir | [UO.CalcDir](EN-UO-Topic-movement#uocalcdir) |
 | AlwaysRun | [UO.AlwaysRun](EN-UO-Topic-movement#uoalwaysrun) |
-| Pathfinding | [UO.GetPathArray](EN-UO-Topic-movement#uogetpatharray) · [UO.GetPathArray3D](EN-UO-Topic-movement#uogetpatharray3d-1) · [UO.NewMoveXY](EN-UO-Topic-movement-Part-2#uonewmovexy) |
+| Pathfinding | [UO.GetPathArray](EN-UO-Topic-movement#uogetpatharray) · [UO.GetPathArray3D](EN-UO-Topic-movement#uogetpatharray3d-1) |
 | GetPathArray | [UO.GetPathArray](EN-UO-Topic-movement#uogetpatharray) |
 | GetPathArray3D | [UO.GetPathArray3D](EN-UO-Topic-movement#uogetpatharray3d-1) |
 | ClientPath | [UO.ClientPath](EN-UO-Topic-profiles-configuration#uoclientpath) - path to the client folder, not the game route; see Profiles & Configuration. |
@@ -67,26 +65,6 @@ Character movement, path building, doors, obstacles and step delays. Commands fo
 ## Examples on the topic
 
 Each command card has several independent scenarios: direct code, functions and classes. Below are selected short scenarios; restrictions and full analysis are in the cards.
-
-### UO.NewMoveXY
-
-[Parameters, result and all scenarios](EN-UO-Topic-movement-Part-2#uonewmovexy)
-
-```csharp
-var x = UO.GetX() + 3;
-var y = UO.GetY();
-var ok = UO.NewMoveXY(x, y, true, 0, false);
-if (Truth(ok))
-{
-    UO.Print("Destination reached");
-}
-else
-{
-    UO.Print("Destination not reached");
-}
-
-bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-```
 
 ### UO.GetPathArray3D
 
@@ -2254,7 +2232,7 @@ Array of `[x,y,z]` records, each field is an int. `[0]` of the outer array is th
 <a name="uo-getpatharray-behavior"></a>
 ### Behavior
 
-- The team only calculates the route; it does not start movement or open doors. To execute, use NewMoveXY/MoveXYZ and check their own result.
+- The team only calculates the route; it does not start movement or open doors. To execute, use MoveXYZ and check their own result.
 - The search avoids obstacles by considering adjacent moves to be of equal cost; on a constant map, the path with the least number of steps is sought. The actual patency of each rib is checked, including the height and limitations of the client’s diagonals.
 - UO.LimitMove controls destination distance: default 2000, zero unlimited. There are no hidden 4096-step/node or 10000-node caps. Work is sliced and can be stopped. GetPathArray respects the numeric moveThroughNPC stamina threshold and moveOpenDoor.
 - In the client, the calculation is divided into portions of up to 32 nodes with a budget check of about 1 ms between nodes. Cancellation is checked between servings. Reading the card remains on the game thread; it is not a promise of a fixed individual disk read time.
@@ -2331,52 +2309,6 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 ```
 
-<a name="uo-getpatharray-3-check-path-before-individual-move-command---script-class"></a>
-#### 3. Check Path Before Individual Move Command - Script Class
-
-**Parameters and execution flow:**
-
-- The first team only counts the path. The second one checks/executes the movement again, callback=0, timeout=5000.
-- If you just need to go, the preliminary GetPathArray is optional and adds work.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        var x = UO.GetX() + 3;
-        var y = UO.GetY();
-        var path = UO.GetPathArray(x, y, true, 0);
-        if (Truth(ArrayLength(path) > 0))
-        {
-            var ok = UO.NewMoveXY(x, y, true, 0, false, 0, 5000);
-            UO.Print("Movement result: " + Convert.ToString(ok));
-        }
-
-        return null;
-    }
-
-    int ArrayLength(object? value) => value is System.Array array ? array.Length : 0;
-    bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-getpatharray-command-implementation"></a>
 ### Command implementation
 
@@ -2462,7 +2394,7 @@ Array of `[x,y,z]` records, each field is an int. `[0]` of the outer array is th
 <a name="uo-getpatharray3d-behavior"></a>
 ### Behavior
 
-- The team only calculates the route; it does not start movement or open doors. To execute, use NewMoveXY/MoveXYZ and check their own result.
+- The team only calculates the route; it does not start movement or open doors. To execute, use MoveXYZ and check their own result.
 - The search avoids obstacles by considering adjacent moves to be of equal cost; on a constant map, the path with the least number of steps is sought. The actual patency of each rib is checked, including the height and limitations of the client’s diagonals.
 - UO.LimitMove controls destination distance: default 2000, zero unlimited. There are no hidden 4096-step/node or 10000-node caps. Work is sliced and can be stopped. GetPathArray respects the numeric moveThroughNPC stamina threshold and moveOpenDoor.
 - In the client, the calculation is divided into portions of up to 32 nodes with a budget check of about 1 ms between nodes. Cancellation is checked between servings. Reading the card remains on the game thread; it is not a promise of a fixed individual disk read time.
@@ -4195,7 +4127,7 @@ public int Move()
 void UO.MoveOff();
 ```
 
-Disables compatible PMove key steps.
+Disables movement through API key steps.
 
 <a name="uo-moveoff-parameters"></a>
 ### Parameters
@@ -4210,7 +4142,7 @@ void - no return value. Call on a separate line; it's not true/false or number o
 <a name="uo-moveoff-behavior"></a>
 ### Behavior
 
-- Changes the MoveEnabled flag in the runtime state. This is not a universal character lock: NewMoveXY, MoveXYZ, Step and mouse are not controlled by this flag.
+- Changes the MoveEnabled flag in the runtime state. This is not a universal character lock: MoveXYZ, Step and mouse are not controlled by this flag.
 - MoveOff does not stop an already running Pathfinder; it requires MoverStop.
 - The setting belongs to this script execution. A new run copies the independent engine/chat defaults once, not the graphical Profile. A script setter changes neither the GUI nor other runs already executing. Named objects, types, equipment sets, Ignore lists and globals deliberately retain their documented shared scope. A standalone chat command changes the lasting engine context: later commands read that value and new runs copy it. Existing runs keep their own values. Chat automation has its own controller and keeps operating after the command returns; GUI automation uses separate settings.
 
@@ -4237,29 +4169,10 @@ UO.MoveOff();
 **Parameters and execution flow:**
 
 - There are no arguments.
-- The PMove flag is changed, with no return value.
+- Changes the MoveEnabled flag and returns no value.
 
 ```csharp
 UO.MoveOff();
-```
-
-<a name="uo-moveoff-2-explicitly-allow-next-pmove---script-function"></a>
-#### 2. Explicitly allow next PMove - script function
-
-**Parameters and execution flow:**
-
-- MoveOn enables key steps before PMove; MoveOff turns off after its normal completion.
-- These are sequential commands; a disabled flag does not mean an emergency stop for all procedures.
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.MoveOn();
-    UO.PMove(UO.GetX() + 1, UO.GetY());
-    UO.MoveOff();
-    return null;
-}
 ```
 
 <a name="uo-moveoff-3-turn-off-steps-and-remove-automatic-route-separately---script-class"></a>
@@ -4337,7 +4250,7 @@ public void MoveOff() => bridge.EnableMove(false);
 void UO.MoveOn();
 ```
 
-Enables compatible PMove key steps.
+Enables movement through API key steps.
 
 <a name="uo-moveon-parameters"></a>
 ### Parameters
@@ -4352,7 +4265,7 @@ void - no return value. Call on a separate line; it's not true/false or number o
 <a name="uo-moveon-behavior"></a>
 ### Behavior
 
-- Changes the MoveEnabled flag in the runtime state. This is not a universal character lock: NewMoveXY, MoveXYZ, Step and mouse are not controlled by this flag.
+- Changes the MoveEnabled flag in the runtime state. This is not a universal character lock: MoveXYZ, Step and mouse are not controlled by this flag.
 - MoveOff does not stop an already running Pathfinder; it requires MoverStop.
 - The setting belongs to this script execution. A new run copies the independent engine/chat defaults once, not the graphical Profile. A script setter changes neither the GUI nor other runs already executing. Named objects, types, equipment sets, Ignore lists and globals deliberately retain their documented shared scope. A standalone chat command changes the lasting engine context: later commands read that value and new runs copy it. Existing runs keep their own values. Chat automation has its own controller and keeps operating after the command returns; GUI automation uses separate settings.
 
@@ -4379,69 +4292,12 @@ UO.MoveOn();
 **Parameters and execution flow:**
 
 - There are no arguments.
-- The PMove flag is changed, with no return value.
+- Changes the MoveEnabled flag and returns no value.
 
 ```csharp
 UO.MoveOn();
 ```
 
-<a name="uo-moveon-2-explicitly-allow-next-pmove---script-function"></a>
-#### 2. Explicitly allow next PMove - script function
-
-**Parameters and execution flow:**
-
-- MoveOn enables key steps before PMove; MoveOff turns off after its normal completion.
-- These are sequential commands; a disabled flag does not mean an emergency stop for all procedures.
-
-```csharp
-return  RunScenario();
- object? RunScenario()
-{
-    UO.MoveOn();
-    UO.PMove(UO.GetX() + 1, UO.GetY());
-    UO.MoveOff();
-    return null;
-}
-```
-
-<a name="uo-moveon-3-restore-key-move-before-pmove---script-class"></a>
-#### 3. Restore Key Move Before PMove - Script Class
-
-**Parameters and execution flow:**
-
-- MoveOn enables compatible PMove key steps and does not return a value. The result of the movement is checked by coordinates; MoveOn does not control all modes of movement.
-
-```csharp
-return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
-class ScriptScenario
-{
-    private readonly global::ClassicUO.CSharp.CSharpGameApi UO;
-    private readonly Func<int, Task> WaitAsync;
-    private readonly string[] Args;
-    private readonly CancellationToken Cancellation;
-    private readonly Action Checkpoint;
-    public ScriptScenario(global::ClassicUO.CSharp.CSharpGameApi api, Func<int, Task> wait, string[] args, CancellationToken cancellation, Action checkpoint)
-    {
-        UO = api;
-        WaitAsync = wait;
-        Args = args;
-        Cancellation = cancellation;
-        Checkpoint = checkpoint;
-    }
-
-     public object? RunScenario()
-    {
-        UO.MoveOn();
-        int destinationX = UO.GetX() + 1;
-        int destinationY = UO.GetY();
-        UO.PMove(destinationX, destinationY);
-        UO.Print($"Reached requested tile: {UO.GetX() == destinationX && UO.GetY() == destinationY}");
-        return null;
-    }
-}
-```
-
-<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-moveon-command-implementation"></a>
 ### Command implementation
 
@@ -4510,7 +4366,7 @@ The result of the command is a numeric flag: 1 means a fulfilled condition, 0 me
 - The result takes into account the local position of the client; subsequent server correction is still possible. Running competing movement commands from different routines changes the character's overall route.
 - The settings moveCheckStamina, moveExitOnDisconnect, moveOpenDoor, moveThroughCorner, moveThroughNPC, moveHeuristicMult, moveTurnCost and moveBetweenTwoCorners affect the performance. Explicit avoidMobiles/openDoors override the corresponding values ​​for this call.
 - Result 0 does not indicate the exact cause. Check coordinates, connection, stamina and log; do not repeat the movement endlessly without UO.Wait and a limit of attempts.
-- The target Z is taken when called, tolerance Z=255. For additional restrictions, use NewMoveXY; to select the height - MoveXYZ.
+- The target Z is taken when called, tolerance Z=255. Use MoveXYZ to specify the target height explicitly.
 - The main bridge records the request number, player/Pathfinder/map instances, and map index. A new request, context change, or final refusal gives 0; the check is repeated after reading the coordinates and the last callback. Timeout, maxSteps and callback=0 only stop the saved request, not a new foreign route. Temporary Blocked, while recovery is still active, does not lose possession: the wait continues. For external legacy-bridge without IApiMovementOwnershipBridge, the previous compatible mechanism is retained.
 - The general Pathfinder stores up to 8 temporary X/Y/Z directional prohibitions for 2000 ms, only on rejected movement of the corresponding active request. Rotation, unknown sequence, resynchronization and old/foreign request do not create such a prohibition. A new external request and loss of map/player context clears them. Loaded geometry search attempts to bypass the transition; it's not knowing all the server obstacles. Without changing the player's X/Y/Z, up to 8 internal recalculations are allowed with a pause of at least 40 ms. There is no complete path or this budget has been exhausted - the route ends. The coordinate task then completes after processing the submitted steps; mobile-Follow may try again due to its delay.
 
@@ -4695,7 +4551,7 @@ The result of the command is a numeric flag: 1 means a fulfilled condition, 0 me
 - Step 4: If a step fails or a new obstacle occurs, the client can recalculate the route from the current position. Attempts are limited. When a timeout occurs or the limit of observable movements beyond the target is reached, the movement stops with 0.
 - Step 5: After the movement ends, compares the client's actual X/Y/Z with the target. Both abs(X-x)<=accuracyXY, abs(Y-y)<=accuracyXY and abs(Z-z)<=accuracyZ are required. For example, for the target 1279/540/20 with tolerances 1 and 2 X=1278..1280, Y=539..541 are suitable, Z=18..22.
 - The minimal form contains six arguments: UO.MoveXYZ(1279,540,20,1,2,true). Additional arguments are added to the right in the order timeout, maxSteps, avoidMobiles, openDoors. To specify openDoors, the previous positions must also be passed; blank spaces between commas are not supported.
-- Difference from NewMoveXY: MoveXYZ takes the target height as the third argument. NewMoveXY has a third argument of Optimized; You can't transfer altitude there. MoveXYZ does not have callback in this runtime.
+- MoveXYZ takes the target height as the third argument. MoveXYZ does not have callback in this runtime.
 - The route belongs to the procedure that started it: its emergency stop cancels the remaining automatic path. If another run or user has already replaced the route, canceling the previous owner does not affect the new route. Steps already sent are not recalled.
 - SetBadLocation and SetBadObject are used as a snapshot of the current runtime's prohibitions when the route is started. They are saved during its internal recalculation. Changing or clearing lists affects the next route, rather than overwriting one already in progress.
 - UO.LimitMove controls destination distance: default 2000, zero unlimited. There are no hidden 4096-step/node or 10000-node caps. Work is sliced and can be stopped. GetPathArray respects the numeric moveThroughNPC stamina threshold and moveOpenDoor.

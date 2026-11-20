@@ -711,7 +711,7 @@ dynamic UO.IsWorldCellPassable(object? currX, object? currY, object? currZ, obje
 ### 行為
 
 - 無移動、門開啟、十字準線或網路資料包。讀取現有的局部幾何圖形；伺服器稍後可能會拒絕該步驟。兩個請求可能會看到不同的狀態。
-- 相鄰單元格被接受（X/Y 差異不再 1）。一個更遙遠的目標，離開地圖，缺乏角色/地圖和 IsDestroyed 結算前拒絕。如需完整行程，請使用 GetPathArray 或者 NewMoveXY.
+- 相鄰單元格被接受（X/Y 差異不再 1）。一個更遙遠的目標，離開地圖，缺乏角色/地圖和 IsDestroyed 結算前拒絕。如需完整行程，請使用 GetPathArray.
 - 相同的有效 X/Y 給出 [1, CurrZ]，無需碰撞檢查：無需步驟。這並不是考驗逃出牢籠的能力。角色的狀況和目前的探路者規則會影響相鄰的步驟；如果沒有載入幾何體，它可能會被拒絕。
 
 <a name="uo-isworldcellpassable-獨立的-c-腳本"></a>

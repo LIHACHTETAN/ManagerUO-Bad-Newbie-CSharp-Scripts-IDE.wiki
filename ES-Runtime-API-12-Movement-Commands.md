@@ -139,7 +139,7 @@ Transfiere todos los artículos adecuados directamente de un contenedor a otro o
 
 [Movimiento](ES-UO-Topic-movement)
 
-Desactiva los pasos clave compatibles con PMove.
+Desactiva el movimiento mediante pasos de teclado de la API.
 
 
 <a id="api-uo-moveon"></a>
@@ -147,7 +147,7 @@ Desactiva los pasos clave compatibles con PMove.
 
 [Movimiento](ES-UO-Topic-movement)
 
-Habilita pasos clave PMove compatibles.
+Activa el movimiento mediante pasos de teclado de la API.
 
 
 <a id="api-uo-moverstop"></a>
@@ -180,14 +180,6 @@ Mueve el personaje a X/Y con cinco parámetros requeridos y espera el resultado.
 [Movimiento](ES-UO-Topic-movement)
 
 Mueve el personaje a un punto del mundo con tolerancias horizontales y verticales separadas.
-
-
-<a id="api-uo-pmove"></a>
-### [UO.PMove](ES-UO-Topic-movement-Part-2#uopmove)
-
-[Movimiento](ES-UO-Topic-movement)
-
-Comando de movimiento compatible a X/Y mediante pasos clave separados con un límite de 30 segundos.
 
 
 <a id="api-uo-predicteddirection"></a>

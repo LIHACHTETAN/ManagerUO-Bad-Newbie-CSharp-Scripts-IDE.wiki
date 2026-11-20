@@ -139,7 +139,7 @@ Transfers all suitable items directly from one container to another or to the gr
 
 [Movement](EN-UO-Topic-movement)
 
-Disables compatible PMove key steps.
+Disables movement through API key steps.
 
 
 <a id="api-uo-moveon"></a>
@@ -147,7 +147,7 @@ Disables compatible PMove key steps.
 
 [Movement](EN-UO-Topic-movement)
 
-Enables compatible PMove key steps.
+Enables movement through API key steps.
 
 
 <a id="api-uo-moverstop"></a>
@@ -180,14 +180,6 @@ Moves the character to X/Y with five required parameters and waits for the resul
 [Movement](EN-UO-Topic-movement)
 
 Moves the character to a point in the world with separate horizontal and vertical tolerances.
-
-
-<a id="api-uo-pmove"></a>
-### [UO.PMove](EN-UO-Topic-movement-Part-2#uopmove)
-
-[Movement](EN-UO-Topic-movement)
-
-Compatible move command to X/Y via separate key steps with a limit of 30 seconds.
 
 
 <a id="api-uo-predicteddirection"></a>

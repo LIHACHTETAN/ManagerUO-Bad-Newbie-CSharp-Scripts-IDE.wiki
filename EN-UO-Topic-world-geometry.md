@@ -997,7 +997,7 @@ int - max(abs(x2-x1), abs(y2-y1)): horizontal, vertical and diagonal to an adjac
 
 - The single-object form uses the current World.RangeSize range center and the last position in the moving mob's step queue. During movement, the result may differ from the calculation via GetX/GetY.
 - Coordinate forms work with passed numbers. For game coordinates, use the range 0..65535; extreme int values ​​and difference overflow are not supported coordinates.
-- The team does not promise that the goal will be achievable. To move, you need MoveXY/NewMoveXY and checking its result; walls can make the actual path longer.
+- The team does not promise that the goal will be achievable. To move, you need MoveXY and checking its result; walls can make the actual path longer.
 
 <a name="uo-getdistance-standalone-c-scripts"></a>
 ### Standalone C# scripts

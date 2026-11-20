@@ -139,7 +139,7 @@ serial によって特定のアイテム/スタックを 1 つ輸送します。
 
 [移動](JA-UO-Topic-movement)
 
-互換性のある PMove キー ステップを無効にします。
+API のキー入力による移動を無効にします。
 
 
 <a id="api-uo-moveon"></a>
@@ -147,7 +147,7 @@ serial によって特定のアイテム/スタックを 1 つ輸送します。
 
 [移動](JA-UO-Topic-movement)
 
-互換性のある PMove キー ステップを有効にします。
+API のキー入力による移動を有効にします。
 
 
 <a id="api-uo-moverstop"></a>
@@ -180,14 +180,6 @@ serial によって特定のアイテム/スタックを 1 つ輸送します。
 [移動](JA-UO-Topic-movement)
 
 別々の水平許容値と垂直許容値を使用して、キャラクターをワールド内の点に移動します。
-
-
-<a id="api-uo-pmove"></a>
-### [UO.PMove](JA-UO-Topic-movement-Part-2#uopmove)
-
-[移動](JA-UO-Topic-movement)
-
-30 秒の制限付きで、個別のキーステップを介した X/Y への互換性のある移動コマンド。
 
 
 <a id="api-uo-predicteddirection"></a>

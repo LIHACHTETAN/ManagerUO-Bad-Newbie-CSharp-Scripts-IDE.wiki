@@ -2647,43 +2647,6 @@ public void OpenContainer(InjectionValue id) => bridge.OpenContainer(GetObject(i
 ```
 
 
-<a id="helper-1c25310a89145870"></a>
-## `InjectionScript.Runtime.InjectionApiUO.PMove`
-
-示された呼び出しと状態更新を実行します。
-
-**引数:** `int x, int y, int z`
-
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3635`.
-
-`public void PMove(int x, int y, int z)`
-
-**結果:** `void`.
-
-**条件:**
-
-- `MoveToCanonical(x, y, z, 0, false, 0) == 0`
-
-**呼び出し:**
-
-- `MoveToCanonical`
-- `SystemMessage`
-
-内部実装のコードです。単独のスクリプトとして実行できません。
-
-```csharp INTERNALIMPLEMENTATION
-public void PMove(int x, int y, int z)
-
-        {
-
-            if (MoveToCanonical(x, y, z, 0, false, 0) == 0)
-
-                SystemMessage("PMove stopped: destination is unreachable or exceeds UO.LimitMove().");
-
-        }
-```
-
-
 <a id="helper-13660913ea1708f6"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.ReceiveObjectName`
 

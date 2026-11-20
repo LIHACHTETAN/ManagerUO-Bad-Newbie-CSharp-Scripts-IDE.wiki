@@ -3479,32 +3479,6 @@ public void WaitTargetSelf() => WaitTargetObject("self");
 serial => bridge.Poisoned(serial)
 ```
 
-<a id="helper-dccedb2ab265720d"></a>
-## `InjectionScript.Runtime.InjectionApiUO.Register [NewMoveXY]`
-
-呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
-
-**參數:** 沒有參數。
-
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:841`.
-
-`values`
-
-**結果:** `values`.
-
-**結果:** `new InjectionValue(CompactNewMoveXY(values))`.
-
-**呼叫:** `CompactNewMoveXY`.
-
-**呼叫:**
-- [`InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuocompactnewmovexy): `CompactNewMoveXY(values)`.
-
-內部實作程式碼，不能作為獨立腳本執行。
-
-```csharp INTERNALIMPLEMENTATION
-values => new InjectionValue(CompactNewMoveXY(values))
-```
-
 <a id="helper-d35b2334249500dc"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`
 

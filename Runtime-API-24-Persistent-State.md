@@ -1223,7 +1223,7 @@
 
 [Пошук](UO-Topic-search)
 
-Додає X/Y до списку заборонених клітин для наступних маршрутів MoveXY, NewMoveXY, MoveXYZ, PMove та запитів GetPathArray/GetPathArray3D.
+Додає X/Y до списку заборонених клітин для наступних маршрутів MoveXY, MoveXYZ та запитів GetPathArray/GetPathArray3D.
 
 
 <a id="api-uo-setcatchbag"></a>

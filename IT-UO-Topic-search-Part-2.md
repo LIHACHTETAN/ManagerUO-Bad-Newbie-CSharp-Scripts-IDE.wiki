@@ -4022,7 +4022,7 @@ case "selectignorelist": state.SelectedIgnoreList = Text(0).Trim(); break;
 void UO.SetBadLocation(object? x, object? y);
 ```
 
-Aggiunge X/Y all'elenco delle celle proibite per i seguenti percorsi MoveXY, NewMoveXY, MoveXYZ, PMove e richiede GetPathArray/GetPathArray3D.
+Aggiunge X/Y all'elenco delle celle proibite per i seguenti percorsi MoveXY, MoveXYZ e richiede GetPathArray/GetPathArray3D.
 
 <a name="uo-setbadlocation-parametri"></a>
 ### Parametri
@@ -4203,7 +4203,7 @@ void - nessun valore restituito. Chiama su una linea separata; non è true/false
 - I parametri sono obbligatori. Un intervallo inappropriato provoca un errore di script anziché il troncamento silenzioso del numero.
 - Le regole vengono accumulate nel runtime corrente. Le regole di corrispondenza vengono combinate: il raggio più grande viene applicato a un elemento. ClearBadObjectList rimuove tutte queste regole.
 - Vengono presi in considerazione gli elementi dinamici caricati con Container=0, comprese le porte accessibili al client. Gli elementi all'interno dei contenitori, NPC e le statistiche della mappa non vengono selezionati da questo filtro. Per i caratteri utilizzare avoidMobiles, per le singole celle utilizzare SetBadLocation.
-- Quando avvii MoveXY/NewMoveXY/MoveXYZ/PMove o GetPathArray/GetPathArray3D, viene creata un'istantanea delle regole e delle posizioni degli elementi. Ulteriori modifiche al mondo e all'elenco non modificano questa istantanea; un nuovo lancio riceve nuovi dati.
+- Quando avvii MoveXY/MoveXYZ/GetPathArray/GetPathArray3D, viene creata un'istantanea delle regole e delle posizioni degli elementi. Ulteriori modifiche al mondo e all'elenco non modificano questa istantanea; un nuovo lancio riceve nuovi dati.
 - Il filtro non invia nulla al server, non forza il caricamento del contenuto nel contenitore chiuso e non modifica lo spostamento manuale. Le regole X/Y non hanno un limite Z separato.
 - L’impostazione appartiene all’esecuzione corrente dello script. Ogni nuovo avvio copia una volta i valori indipendenti del motore/chat, non il Profile grafico. Il setter dello script non cambia la GUI o gli altri script già avviati. Oggetti con nome, tipi, gruppi di equipaggiamento, elenchi Ignore e valori globali mantengono intenzionalmente il proprio ambito condiviso documentato. Un comando isolato della chat modifica il contesto persistente del motore. I comandi successivi leggono quel valore e le nuove esecuzioni lo copiano; quelle già attive mantengono i propri valori. L’automazione della chat ha un controller autonomo che continua dopo il ritorno del comando. L’automazione della GUI usa impostazioni separate.
 
@@ -4222,20 +4222,6 @@ Il comando è un’istruzione separata. Il messaggio precedente indica l’inizi
 ```csharp
 UO.Print("Calling UO.SetBadObject");
 UO.SetBadObject(0x398C, 0xFFFF, 1);
-```
-
-<a name="uo-setbadobject-1-ignora-oggetti-di-un-certo-tipo-script-diretto"></a>
-#### 1. Ignora oggetti di un certo tipo: script diretto
-
-**Parametri e flusso di esecuzione:**
-
-- ObjType=0x398C - esempio graphic: sostituisci con il tipo di ostacolo presente sul tuo server. Color=0xFFFF seleziona qualsiasi colore; Raggio=1 elimina un quadrato 3×3 attorno a ciascun oggetto corrispondente.
-- NewMoveXY va cinque celle verso est, con X/Y esatto, a piedi, senza richiamata e con timeout=5000 ms. ok=1 significa raggiungere l'obiettivo; 0 non conferma il bypass.
-
-```csharp
-UO.SetBadObject(0x398C, 0xFFFF, 1);
-var ok = UO.NewMoveXY(UO.GetX() + 5, UO.GetY(), true, 0, false, 0, 5000);
-UO.Print(Convert.ToString(ok));
 ```
 
 <a name="uo-setbadobject-2-controlla-il-percorso-con-il-colore-esatto-senza-movimento---funzione-script"></a>

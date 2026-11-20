@@ -14,14 +14,6 @@
 アクティブな起動ソース ファイルのパスを読み取ります。
 
 
-<a id="api-uo-newmovexy"></a>
-### [UO.NewMoveXY](JA-UO-Topic-movement-Part-2#uonewmovexy)
-
-[移動](JA-UO-Topic-movement)
-
-キャラクターを X/Y に移動し、終了を待って目標の達成を確認します。追加の制限とコールバックをサポートします。
-
-
 <a id="api-uo-setmulpath"></a>
 ### [UO.SetMulPath](JA-UO-Topic-profiles-configuration#uosetmulpath)
 

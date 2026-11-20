@@ -1223,7 +1223,7 @@
 
 [搜尋](ZH-TW-UO-Topic-search)
 
-將 X/Y 加入以下路線 MoveXY、NewMoveXY、MoveXYZ、PMove 和請求 GetPathArray/GetPathArray3D 的禁止單元格清單中。
+將 X/Y 加入以下路線 MoveXY、MoveXYZ 和請求 GetPathArray/GetPathArray3D 的禁止單元格清單中。
 
 
 <a id="api-uo-setcatchbag"></a>

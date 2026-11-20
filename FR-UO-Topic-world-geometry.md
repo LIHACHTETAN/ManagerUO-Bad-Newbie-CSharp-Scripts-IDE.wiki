@@ -997,7 +997,7 @@ int - max(abs(x2-x1), abs(y2-y1)) : horizontale, verticale et diagonale par rapp
 
 - La forme d'objet unique utilise le centre de portée World.RangeSize actuel et la dernière position dans la file d'attente des pas de la foule en mouvement. Lors du déplacement, le résultat peut différer du calcul via GetX/GetY.
 - Les formulaires de coordonnées fonctionnent avec les numéros transmis. Pour les coordonnées du jeu, utilisez la plage 0..65535 ; les valeurs int extrêmes et le dépassement de différence ne sont pas des coordonnées prises en charge.
-- L'équipe ne promet pas que l'objectif sera réalisable. Pour vous déplacer, vous avez besoin de MoveXY/NewMoveXY et de vérifier son résultat ; les murs peuvent allonger le chemin réel.
+- L'équipe ne promet pas que l'objectif sera réalisable. Pour vous déplacer, vous avez besoin de MoveXY et de vérifier son résultat ; les murs peuvent allonger le chemin réel.
 
 <a name="uo-getdistance-scripts-c-autonomes"></a>
 ### Scripts C# autonomes

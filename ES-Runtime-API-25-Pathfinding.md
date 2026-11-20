@@ -14,14 +14,6 @@ Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos indepe
 Lee la ruta del archivo fuente de inicio activo.
 
 
-<a id="api-uo-newmovexy"></a>
-### [UO.NewMoveXY](ES-UO-Topic-movement-Part-2#uonewmovexy)
-
-[Movimiento](ES-UO-Topic-movement)
-
-Mueve el personaje a X/Y, espera el final y comprueba el logro del objetivo; admite restricciones adicionales y devoluciones de llamadas.
-
-
 <a id="api-uo-setmulpath"></a>
 ### [UO.SetMulPath](ES-UO-Topic-profiles-configuration#uosetmulpath)
 

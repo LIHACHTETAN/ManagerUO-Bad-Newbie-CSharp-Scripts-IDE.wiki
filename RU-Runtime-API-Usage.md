@@ -21,7 +21,6 @@
 - [UO.InfoGump](RU-UO-Topic-diagnostics-introspection#uoinfogump-1)
 - [UO.InfoGumps](RU-UO-Topic-diagnostics-introspection#uoinfogumps)
 - [UO.Move](RU-UO-Topic-movement#uomove)
-- [UO.NewMoveXY](RU-UO-Topic-movement-Part-2#uonewmovexy)
 - [UO.Print](RU-UO-Topic-client-ui#uoprint-1)
 - [UO.SetMulPath](RU-UO-Topic-profiles-configuration#uosetmulpath)
 - [UO.SetShowZ](RU-UO-Topic-client-ui#uosetshowz)

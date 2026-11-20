@@ -139,7 +139,7 @@ Transportiert einen bestimmten Gegenstand/Stapel durch serial: gefangen und in e
 
 [Bewegung](DE-UO-Topic-movement)
 
-Deaktiviert kompatible PMove-Schlüsselschritte.
+Deaktiviert Tastaturschritte über die API.
 
 
 <a id="api-uo-moveon"></a>
@@ -147,7 +147,7 @@ Deaktiviert kompatible PMove-Schlüsselschritte.
 
 [Bewegung](DE-UO-Topic-movement)
 
-Ermöglicht kompatible PMove-Schlüsselschritte.
+Aktiviert Tastaturschritte über die API.
 
 
 <a id="api-uo-moverstop"></a>
@@ -180,14 +180,6 @@ Verschiebt das Zeichen mit fünf erforderlichen Parametern nach X/Y und wartet a
 [Bewegung](DE-UO-Topic-movement)
 
 Verschiebt den Charakter an einen Punkt in der Welt mit separaten horizontalen und vertikalen Toleranzen.
-
-
-<a id="api-uo-pmove"></a>
-### [UO.PMove](DE-UO-Topic-movement-Part-2#uopmove)
-
-[Bewegung](DE-UO-Topic-movement)
-
-Kompatibler Bewegungsbefehl nach X/Y über separate Tastenschritte mit einer Begrenzung von 30 Sekunden.
 
 
 <a id="api-uo-predicteddirection"></a>

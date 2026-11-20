@@ -711,7 +711,7 @@ Array aus zwei int: [0] – Passierbarkeit, 1 (Bedingung erfüllt), 0 (Bedingung
 ### Verhalten
 
 - Keine Bewegung, keine Türöffnung, kein Fadenkreuz oder keine Netzwerkpakete. Die vorhandene lokale Geometrie wird gelesen; Der Server kann den Schritt später ablehnen. Bei zwei Anfragen können unterschiedliche Zustände angezeigt werden.
-- Die angrenzende Zelle wird akzeptiert (der X/Y-Unterschied beträgt nicht mehr als 1). Ein weiter entferntes Ziel, das über die Karte hinausgeht, das Fehlen eines Charakters/einer Karte und IsDestroyed führen zu einer Ablehnung vor der Berechnung. Für eine vollständige Route verwenden Sie GetPathArray oder NewMoveXY.
+- Die angrenzende Zelle wird akzeptiert (der X/Y-Unterschied beträgt nicht mehr als 1). Ein weiter entferntes Ziel, das über die Karte hinausgeht, das Fehlen eines Charakters/einer Karte und IsDestroyed führen zu einer Ablehnung vor der Berechnung. Für eine vollständige Route verwenden Sie GetPathArray.
 - Das gleiche gültige X/Y ergibt [1, CurrZ] ohne Kollisionsprüfung: kein Schritt erforderlich. Dies ist kein Test der Fähigkeit, aus dem Käfig zu entkommen. Der Zustand des Charakters und die aktuellen Pathfinder-Regeln wirken sich auf den nächsten Schritt aus; Ohne geladene Geometrie kann es abgelehnt werden.
 
 <a name="uo-isworldcellpassable-eigenständige-c-skripte"></a>

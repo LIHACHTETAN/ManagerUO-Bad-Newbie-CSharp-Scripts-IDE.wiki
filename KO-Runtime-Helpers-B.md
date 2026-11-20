@@ -3600,44 +3600,6 @@ public void OpenIDE() => bridge.OpenIDE(string.Empty);
 ```
 
 
-<a id="helper-b8fb8f0fb20060e6"></a>
-## `InjectionScript.Runtime.InjectionApiUO.PMove`
-
-표시된 호출 및 상태 변경을 수행합니다.
-
-**매개변수:** `int targetX, int targetY`
-
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3640`.
-
-`public void PMove(int targetX, int targetY)`
-
-**결과:** `void`.
-
-**조건:**
-
-- `MoveToCanonical(targetX, targetY, bridge.GetZ(bridge.Self), 0, false) == 0`
-
-**호출:**
-
-- `MoveToCanonical`
-- `bridge.GetZ`
-- `SystemMessage`
-
-내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
-
-```csharp INTERNALIMPLEMENTATION
-public void PMove(int targetX, int targetY)
-
-        {
-
-            if (MoveToCanonical(targetX, targetY, bridge.GetZ(bridge.Self), 0, false) == 0)
-
-                SystemMessage("PMove stopped: destination is unreachable or exceeds UO.LimitMove().");
-
-        }
-```
-
-
 <a id="helper-b7d1434bbe1d3ee1"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.ResolveType`
 

@@ -2647,43 +2647,6 @@ public void OpenContainer(InjectionValue id) => bridge.OpenContainer(GetObject(i
 ```
 
 
-<a id="helper-1c25310a89145870"></a>
-## `InjectionScript.Runtime.InjectionApiUO.PMove`
-
-Виконує показані виклики та оновлення стану.
-
-**Параметри:** `int x, int y, int z`
-
-**Джерело:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3635`.
-
-`public void PMove(int x, int y, int z)`
-
-**Результат:** `void`.
-
-**Умови:**
-
-- `MoveToCanonical(x, y, z, 0, false, 0) == 0`
-
-**Виклики:**
-
-- `MoveToCanonical`
-- `SystemMessage`
-
-Внутрішній код реалізації, не самостійний скрипт.
-
-```csharp INTERNALIMPLEMENTATION
-public void PMove(int x, int y, int z)
-
-        {
-
-            if (MoveToCanonical(x, y, z, 0, false, 0) == 0)
-
-                SystemMessage("PMove stopped: destination is unreachable or exceeds UO.LimitMove().");
-
-        }
-```
-
-
 <a id="helper-13660913ea1708f6"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.ReceiveObjectName`
 

@@ -1223,7 +1223,7 @@ Sets the automatic sale delay and saves the current profile.
 
 [Search](EN-UO-Topic-search)
 
-Adds X/Y to the list of prohibited cells for the following routes MoveXY, NewMoveXY, MoveXYZ, PMove and requests GetPathArray/GetPathArray3D.
+Adds X/Y to the list of prohibited cells for the following routes MoveXY, MoveXYZ and requests GetPathArray/GetPathArray3D.
 
 
 <a id="api-uo-setcatchbag"></a>

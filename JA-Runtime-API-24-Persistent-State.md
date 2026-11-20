@@ -1223,7 +1223,7 @@ serialでキャラクターのステータスをリクエストします。
 
 [検索](JA-UO-Topic-search)
 
-次のルート MoveXY、NewMoveXY、MoveXYZ、PMove の禁止セルのリストに X/Y を追加し、GetPathArray/GetPathArray3D を要求します。
+次のルート MoveXY、MoveXYZ の禁止セルのリストに X/Y を追加し、GetPathArray/GetPathArray3D を要求します。
 
 
 <a id="api-uo-setcatchbag"></a>

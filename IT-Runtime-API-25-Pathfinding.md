@@ -14,14 +14,6 @@ Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendent
 Legge il percorso del file di origine di avvio attivo.
 
 
-<a id="api-uo-newmovexy"></a>
-### [UO.NewMoveXY](IT-UO-Topic-movement-Part-2#uonewmovexy)
-
-[Movimento](IT-UO-Topic-movement)
-
-Muove il personaggio su X/Y, attende la fine e controlla il raggiungimento dell'obiettivo; supporta ulteriori restrizioni e richiamate.
-
-
 <a id="api-uo-setmulpath"></a>
 ### [UO.SetMulPath](IT-UO-Topic-profiles-configuration#uosetmulpath)
 

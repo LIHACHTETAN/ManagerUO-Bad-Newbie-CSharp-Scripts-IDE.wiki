@@ -523,7 +523,6 @@ The directory is created from a C#-wrapper: **750 names**, **1161 overloads**.
 - [UO.Moving](EN-UO-Topic-movement#uomoving) — 1
 - [UO.Msg](EN-UO-Topic-speech-chat#uomsg) — 1
 - [UO.Name](EN-UO-Topic-items-Part-2#uoname) — 1
-- [UO.NewMoveXY](EN-UO-Topic-movement-Part-2#uonewmovexy) — 9
 - [UO.Notoriety](EN-UO-Topic-mobiles#uonotoriety) — 1
 - [UO.NumGumpButton](EN-UO-Topic-gumps#uonumgumpbutton) — 1
 - [UO.NumGumpCheckBox](EN-UO-Topic-gumps#uonumgumpcheckbox) — 1
@@ -549,7 +548,6 @@ The directory is created from a C#-wrapper: **750 names**, **1161 overloads**.
 - [UO.PhysicalResist](EN-UO-Topic-character-Part-4#uophysicalresist) — 1
 - [UO.Picking](EN-UO-Topic-items-Part-2#uopicking) — 1
 - [UO.PlayWav](EN-UO-Topic-sound-visual-environment#uoplaywav-1) — 1
-- [UO.PMove](EN-UO-Topic-movement-Part-2#uopmove) — 2
 - [UO.Poison](EN-UO-Topic-character-Part-4#uopoison) — 2
 - [UO.Poisoned](EN-UO-Topic-character-Part-4#uopoisoned) — 2
 - [UO.PoisonResist](EN-UO-Topic-character-Part-4#uopoisonresist) — 1

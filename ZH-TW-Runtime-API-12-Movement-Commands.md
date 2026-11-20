@@ -139,7 +139,7 @@
 
 [運動](ZH-TW-UO-Topic-movement)
 
-停用相容的 PMove 關鍵步驟。
+停用透過 API 按鍵步進移動。
 
 
 <a id="api-uo-moveon"></a>
@@ -147,7 +147,7 @@
 
 [運動](ZH-TW-UO-Topic-movement)
 
-啟用相容的 PMove 關鍵步驟。
+啟用透過 API 按鍵步進移動。
 
 
 <a id="api-uo-moverstop"></a>
@@ -180,14 +180,6 @@
 [運動](ZH-TW-UO-Topic-movement)
 
 將角色移動到世界上具有單獨水平和垂直容差的點。
-
-
-<a id="api-uo-pmove"></a>
-### [UO.PMove](ZH-TW-UO-Topic-movement-Part-2#uopmove)
-
-[運動](ZH-TW-UO-Topic-movement)
-
-透過單獨的關鍵步驟相容於 X/Y 移動命令，限制為 30 秒。
 
 
 <a id="api-uo-predicteddirection"></a>

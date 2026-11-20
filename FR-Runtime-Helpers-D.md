@@ -3479,32 +3479,6 @@ Code interne de l’implémentation ; ce n’est pas un script autonome.
 serial => bridge.Poisoned(serial)
 ```
 
-<a id="helper-dccedb2ab265720d"></a>
-## `InjectionScript.Runtime.InjectionApiUO.Register [NewMoveXY]`
-
-L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
-
-**Paramètres:** Aucun paramètre.
-
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:841`.
-
-`values`
-
-**Résultat:** `values`.
-
-**Résultat:** `new InjectionValue(CompactNewMoveXY(values))`.
-
-**Appels:** `CompactNewMoveXY`.
-
-**Appels:**
-- [`InjectionScript.Runtime.InjectionApiUO.CompactNewMoveXY`](FR-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuocompactnewmovexy): `CompactNewMoveXY(values)`.
-
-Code interne de l’implémentation ; ce n’est pas un script autonome.
-
-```csharp INTERNALIMPLEMENTATION
-values => new InjectionValue(CompactNewMoveXY(values))
-```
-
 <a id="helper-d35b2334249500dc"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`
 

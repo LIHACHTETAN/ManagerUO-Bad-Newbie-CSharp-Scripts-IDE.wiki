@@ -14,14 +14,6 @@
 활성 시작 소스 파일의 경로를 읽습니다.
 
 
-<a id="api-uo-newmovexy"></a>
-### [UO.NewMoveXY](KO-UO-Topic-movement-Part-2#uonewmovexy)
-
-[이동](KO-UO-Topic-movement)
-
-캐릭터를 X/Y로 이동시킨 후 종료를 기다리며 목표 달성 여부를 확인합니다. 추가 제한 사항 및 콜백을 지원합니다.
-
-
 <a id="api-uo-setmulpath"></a>
 ### [UO.SetMulPath](KO-UO-Topic-profiles-configuration#uosetmulpath)
 

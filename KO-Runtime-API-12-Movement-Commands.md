@@ -139,7 +139,7 @@ serial로 하나의 특정 아이템/스택을 운반합니다. 포획하여 컨
 
 [이동](KO-UO-Topic-movement)
 
-호환되는 PMove 키 단계를 비활성화합니다.
+API 키 입력을 통한 이동을 비활성화합니다.
 
 
 <a id="api-uo-moveon"></a>
@@ -147,7 +147,7 @@ serial로 하나의 특정 아이템/스택을 운반합니다. 포획하여 컨
 
 [이동](KO-UO-Topic-movement)
 
-호환 가능한 PMove 주요 단계를 활성화합니다.
+API 키 입력을 통한 이동을 활성화합니다.
 
 
 <a id="api-uo-moverstop"></a>
@@ -180,14 +180,6 @@ Pathfinder의 자동 경로를 중지합니다.
 [이동](KO-UO-Topic-movement)
 
 별도의 수평 및 수직 허용 오차가 있는 세계의 한 지점으로 캐릭터를 이동합니다.
-
-
-<a id="api-uo-pmove"></a>
-### [UO.PMove](KO-UO-Topic-movement-Part-2#uopmove)
-
-[이동](KO-UO-Topic-movement)
-
-30초 제한으로 별도의 주요 단계를 통해 X/Y로 이동 명령이 호환됩니다.
 
 
 <a id="api-uo-predicteddirection"></a>

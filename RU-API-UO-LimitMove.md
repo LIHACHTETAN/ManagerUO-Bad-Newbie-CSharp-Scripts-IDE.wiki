@@ -11,7 +11,7 @@ UO.LimitMove() возвращает максимальное расстояни�
 
 Расстояние вычисляется как max(abs(targetX-startX), abs(targetY-startY)). Это расстояние до указанной цели, а не длина пути с обходом препятствий. Дополнительные явно заданные maxDistance, maxSteps и timeout продолжают действовать.
 
-Предел применяется к MoveXY, NewMoveXY, MoveXYZ, PMove, Follow и GetPathArray/GetPathArray3D, а также к движению через карту Manager. Поиск читает карту независимо от графического окна; без активной игровой сессии персонаж не двигается. Снятый предел не разрешает проходить стены или переходить на другую карту.
+Предел применяется к MoveXY, MoveXYZ, Follow и GetPathArray/GetPathArray3D, а также к движению через карту Manager. Поиск читает карту независимо от графического окна; без активной игровой сессии персонаж не двигается. Снятый предел не разрешает проходить стены или переходить на другую карту.
 
 Настройка принадлежит текущему выполнению скрипта. Новый запуск один раз копирует независимые engine/chat defaults, а не графический Profile. Setter скрипта не меняет GUI или другие уже запущенные скрипты. Именованные объекты, типы, наборы экипировки, списки Ignore и globals намеренно сохраняют свою документированную общую область.
 
@@ -27,13 +27,6 @@ UO.LimitMove(2000);
 UO.Print(UO.LimitMove().ToString());
 ```
 
-```csharp
-UO.LimitMove(0);
-int destinationX = 5000;
-int destinationY = 1500;
-int arrived = UO.NewMoveXY(destinationX, destinationY, true, 1, true);
-UO.Print(arrived.ToString());
-```
 
 ```csharp
 int previousLimit = UO.LimitMove();

@@ -1223,7 +1223,7 @@ Legt die automatische Verkaufsverzögerung fest und speichert das aktuelle Profi
 
 [Suchen](DE-UO-Topic-search)
 
-Fügt X/Y zur Liste der verbotenen Zellen für die folgenden Routen MoveXY, NewMoveXY, MoveXYZ, PMove hinzu und fordert GetPathArray/GetPathArray3D an.
+Fügt X/Y zur Liste der verbotenen Zellen für die folgenden Routen MoveXY, MoveXYZ hinzu und fordert GetPathArray/GetPathArray3D an.
 
 
 <a id="api-uo-setcatchbag"></a>
