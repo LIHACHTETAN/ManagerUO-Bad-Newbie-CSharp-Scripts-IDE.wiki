@@ -120,6 +120,8 @@ Un file in una sottocartella caricato esplicitamente conserva la voce Main esegu
 
 ## Due impostazioni indipendenti per le procedure
 
+Queste opzioni API appartengono al contesto di esecuzione dello script. Le tre caselle dell’interfaccia seguono [regole di avvio di AutoLoad](IT-AutoLoad-and-Macros#autoload-launch-rules) separate.
+
 Il gestore controlla le nuove richieste di procedure. true rifiuta l’ammissione mentre un’altra procedura è attiva, in pausa o in arresto; le esecuzioni già presenti non vengono terminate.
 
 Le procedure gestite di un file usano una coda di ammissione annullabile. L’attesa non blocca il thread del gioco. Le normali chiamate dirette di metodi C# restano normali chiamate.

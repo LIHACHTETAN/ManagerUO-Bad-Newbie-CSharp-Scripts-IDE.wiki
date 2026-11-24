@@ -818,6 +818,8 @@ Une commande isolée du chat modifie le contexte durable du moteur. Les commande
 
 Voir [état d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings).
 
+Ces options d’API appartiennent au contexte d’exécution du script. Les trois cases de l’interface suivent des [règles de lancement AutoLoad](FR-AutoLoad-and-Macros#autoload-launch-rules) distinctes.
+
 <a name="uo-singleprocedureexecution-behavior"></a>
 ### Comportement réel
 
@@ -901,6 +903,8 @@ Ce paramètre appartient à l’exécution actuelle du script. Un nouveau lancem
 Une commande isolée du chat modifie le contexte durable du moteur. Les commandes suivantes lisent cette valeur et les nouveaux lancements la copient ; les scripts déjà actifs conservent leurs valeurs. L’automatisation du chat possède son propre contrôleur, actif après le retour de la commande. L’automatisation graphique a des paramètres distincts.
 
 Voir [état d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings).
+
+Ces options d’API appartiennent au contexte d’exécution du script. Les trois cases de l’interface suivent des [règles de lancement AutoLoad](FR-AutoLoad-and-Macros#autoload-launch-rules) distinctes.
 
 <a name="uo-singleprocedureperfile-behavior"></a>
 ### Comportement réel

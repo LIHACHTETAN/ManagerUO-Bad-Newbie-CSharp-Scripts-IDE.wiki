@@ -17,6 +17,17 @@ Nel client completo autonomo, il AutoLoad selezionato viene salvato nel profilo 
 
 Lo script viene eseguito nella sessione a cui appartiene il profilo. Chiudendo la visualizzazione del gioco o IDE non dovresti confondere lo stato dei diversi personaggi.
 
+<a name="autoload-launch-rules"></a>
+## Regole di avvio di AutoLoad
+
+Le tre caselle nel profilo di Manager e nelle opzioni di C# Scripts IDE del client Full controllano gli avvii di AutoLoad per il personaggio selezionato. Gli avvii ordinari dal pannello degli script o dal pulsante Run dell’editor usano le proprie impostazioni di esecuzione.
+
+- **Una sola procedura AutoLoad alla volta.** Durante la preparazione, l’esecuzione, la pausa o l’arresto di una procedura AutoLoad del personaggio, i nuovi avvii di AutoLoad vengono ignorati.
+- **Una sola procedura AutoLoad denominata per file.** Durante la preparazione, l’esecuzione, la pausa o l’arresto di una procedura con nome, un altro avvio AutoLoad con nome dallo stesso file viene ignorato. Se la prima casella è deselezionata, le procedure di file diversi possono essere eseguite insieme.
+- **Ignora i nuovi avvii della stessa procedura.** La casella è selezionata per impostazione predefinita. Durante la preparazione vengono ignorate le richieste ripetute per lo stesso file e la stessa procedura. Un secondo avvio contemporaneo di una procedura in esecuzione, in pausa o in arresto viene ignorato in entrambi gli stati della casella.
+
+Con le prime due caselle deselezionate, procedure con nome diverse nello stesso file possono essere eseguite insieme. Una richiesta ignorata viene scartata subito. Premi di nuovo il tasto o il pulsante quando la procedura o il file è libero. Per arrestare una procedura, usa Stop o [`UO.Terminate`](IT-UO-Topic-scripts-runtime#uoterminate).
+
 ## Esempio AutoLoad
 
 ```csharp

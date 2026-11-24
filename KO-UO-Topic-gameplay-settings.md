@@ -818,6 +818,8 @@ void UO.SingleProcedureExecution(bool value);
 
 [실행 상태와 게임 설정](KO-Script-Gameplay-Settings)도 참고하세요.
 
+이 API 옵션은 스크립트 실행 컨텍스트에 속합니다. 화면의 확인란 세 개에는 별도의 [AutoLoad 시작 규칙](KO-AutoLoad-and-Macros#autoload-launch-rules)이 적용됩니다.
+
 <a name="uo-singleprocedureexecution-behavior"></a>
 ### 실제 동작
 
@@ -901,6 +903,8 @@ void UO.SingleProcedurePerFile(bool value);
 독립된 채팅 명령은 지속되는 엔진 컨텍스트를 변경합니다. 다음 명령은 그 값을 읽고 새 실행은 복사하지만, 이미 실행 중인 스크립트의 값은 유지됩니다. 채팅 자동화에는 명령이 반환된 뒤에도 작동하는 별도 컨트롤러가 있습니다. GUI 자동화는 별도 설정을 사용합니다.
 
 [실행 상태와 게임 설정](KO-Script-Gameplay-Settings)도 참고하세요.
+
+이 API 옵션은 스크립트 실행 컨텍스트에 속합니다. 화면의 확인란 세 개에는 별도의 [AutoLoad 시작 규칙](KO-AutoLoad-and-Macros#autoload-launch-rules)이 적용됩니다.
 
 <a name="uo-singleprocedureperfile-behavior"></a>
 ### 실제 동작

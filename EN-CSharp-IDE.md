@@ -120,6 +120,8 @@ An explicitly loaded nested file retains its runnable Main entry after catalogue
 
 ## Two independent procedure settings
 
+These API options belong to the script execution context. The three interface checkboxes have separate [AutoLoad launch rules](EN-AutoLoad-and-Macros#autoload-launch-rules).
+
 The manager checks admission of new procedure requests. true rejects admission while another procedure is running, paused or stopping; it does not terminate existing runs.
 
 Managed procedures from one file use a cancellable admission queue. Waiting does not block the game thread. Ordinary direct C# method calls keep their normal semantics.

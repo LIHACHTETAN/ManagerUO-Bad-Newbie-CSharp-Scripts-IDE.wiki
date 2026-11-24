@@ -17,6 +17,17 @@ In the standalone Full client, the selected AutoLoad is saved in the character p
 
 The script is executed in the session to which the profile belongs. Closing the game view or IDE should not mix up the state of different characters.
 
+<a name="autoload-launch-rules"></a>
+## AutoLoad launch rules
+
+The three checkboxes in the Manager profile and the Full client's C# Scripts IDE options control AutoLoad starts for the selected character. Regular starts from the Scripts panel and the editor's Run button use their own execution settings.
+
+- **Run only one AutoLoad procedure at a time.** While an AutoLoad procedure for the character is preparing, running, paused or stopping, new AutoLoad starts are skipped.
+- **Run only one named AutoLoad procedure per file.** While a named procedure from a file is preparing, running, paused or stopping, another named AutoLoad start from that file is skipped. Procedures from different files can run together when the first checkbox is off.
+- **Skip repeat starts of the same procedure.** This is on by default. It skips repeat requests for the same file and procedure during preparation. A second concurrent start of a procedure that is already running, paused or stopping is skipped in either position of this checkbox.
+
+When the first two checkboxes are off, different named procedures in the same file can run together. A skipped request is discarded immediately. Press the shortcut or button again after the procedure or file is free. To explicitly stop a procedure, use Stop or [`UO.Terminate`](EN-UO-Topic-scripts-runtime#uoterminate).
+
 ## Example AutoLoad
 
 ```csharp

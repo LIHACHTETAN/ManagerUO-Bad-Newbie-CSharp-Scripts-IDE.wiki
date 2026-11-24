@@ -818,6 +818,8 @@ void UO.SingleProcedureExecution(bool value);
 
 另請參閱[執行狀態與遊戲設定](ZH-TW-Script-Gameplay-Settings)。
 
+這些 API 選項屬於腳本的執行內容。介面上的三個核取方塊有獨立的 [AutoLoad 啟動規則](ZH-TW-AutoLoad-and-Macros#autoload-launch-rules)。
+
 <a name="uo-singleprocedureexecution-behavior"></a>
 ### 實際行為
 
@@ -901,6 +903,8 @@ void UO.SingleProcedurePerFile(bool value);
 單獨的聊天指令會修改持續存在的引擎環境。後續指令可讀取此值，新執行也會複製；已執行的指令碼維持原值。聊天自動化有自己的控制器，在指令返回後繼續運作；GUI 自動化使用另一份設定。
 
 另請參閱[執行狀態與遊戲設定](ZH-TW-Script-Gameplay-Settings)。
+
+這些 API 選項屬於腳本的執行內容。介面上的三個核取方塊有獨立的 [AutoLoad 啟動規則](ZH-TW-AutoLoad-and-Macros#autoload-launch-rules)。
 
 <a name="uo-singleprocedureperfile-behavior"></a>
 ### 實際行為

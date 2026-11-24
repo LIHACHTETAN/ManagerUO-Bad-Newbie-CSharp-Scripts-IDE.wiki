@@ -818,6 +818,8 @@ Un comando isolato della chat modifica il contesto persistente del motore. I com
 
 Vedere [stato di esecuzione e impostazioni di gioco](IT-Script-Gameplay-Settings).
 
+Queste opzioni API appartengono al contesto di esecuzione dello script. Le tre caselle dell’interfaccia seguono [regole di avvio di AutoLoad](IT-AutoLoad-and-Macros#autoload-launch-rules) separate.
+
 <a name="uo-singleprocedureexecution-behavior"></a>
 ### Comportamento reale
 
@@ -901,6 +903,8 @@ L’impostazione appartiene all’esecuzione corrente dello script. Ogni nuovo a
 Un comando isolato della chat modifica il contesto persistente del motore. I comandi successivi leggono quel valore e le nuove esecuzioni lo copiano; quelle già attive mantengono i propri valori. L’automazione della chat ha un controller autonomo che continua dopo il ritorno del comando. L’automazione della GUI usa impostazioni separate.
 
 Vedere [stato di esecuzione e impostazioni di gioco](IT-Script-Gameplay-Settings).
+
+Queste opzioni API appartengono al contesto di esecuzione dello script. Le tre caselle dell’interfaccia seguono [regole di avvio di AutoLoad](IT-AutoLoad-and-Macros#autoload-launch-rules) separate.
 
 <a name="uo-singleprocedureperfile-behavior"></a>
 ### Comportamento reale

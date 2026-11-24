@@ -17,6 +17,17 @@ Im Standalone-Full-Client wird der ausgewählte AutoLoad im Charakterprofil gesp
 
 Das Skript wird in der Sitzung ausgeführt, zu der das Profil gehört. Das Schließen der Spielansicht oder IDE sollte den Status verschiedener Charaktere nicht verwechseln.
 
+<a name="autoload-launch-rules"></a>
+## Startregeln für AutoLoad
+
+Die drei Kontrollkästchen im Manager-Profil und in den Optionen von C# Scripts IDE des Full-Clients steuern AutoLoad-Starts für den ausgewählten Charakter. Reguläre Starts im Bereich „Skripte“ oder über Run im Editor verwenden ihre eigenen Ausführungseinstellungen.
+
+- **Nur eine AutoLoad-Prozedur gleichzeitig.** Während eine AutoLoad-Prozedur des Charakters vorbereitet wird, läuft, pausiert oder beendet wird, werden neue AutoLoad-Starts übersprungen.
+- **Nur eine benannte AutoLoad-Prozedur pro Datei.** Während eine benannte Prozedur einer Datei vorbereitet wird, läuft, pausiert oder beendet wird, wird ein weiterer benannter AutoLoad-Start aus dieser Datei übersprungen. Bei ausgeschaltetem ersten Kontrollkästchen können Prozeduren aus verschiedenen Dateien gleichzeitig laufen.
+- **Wiederholte Starts derselben Prozedur überspringen.** Diese Option ist standardmäßig aktiviert. Während der Vorbereitung werden erneute Anfragen für dieselbe Datei und Prozedur übersprungen. Ein paralleler erneuter Start einer laufenden, pausierten oder gerade beendeten Prozedur wird bei jeder Einstellung dieses Kontrollkästchens übersprungen.
+
+Sind die ersten beiden Kontrollkästchen ausgeschaltet, können verschiedene benannte Prozeduren derselben Datei gleichzeitig laufen. Übersprungene Anfragen werden sofort verworfen. Drücken Sie die Taste oder Schaltfläche erneut, sobald die Prozedur oder Datei frei ist. Zum gezielten Beenden verwenden Sie Stop oder [`UO.Terminate`](DE-UO-Topic-scripts-runtime#uoterminate).
+
 ## Beispiel AutoLoad
 
 ```csharp

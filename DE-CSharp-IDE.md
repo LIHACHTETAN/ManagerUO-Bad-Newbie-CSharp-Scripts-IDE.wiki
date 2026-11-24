@@ -120,6 +120,8 @@ Eine ausdrücklich geladene Datei in einem Unterordner behält ihren ausführbar
 
 ## Zwei unabhängige Prozeduroptionen
 
+Diese API-Optionen gehören zum Ausführungskontext des Skripts. Für die drei Kontrollkästchen der Oberfläche gelten eigene [Startregeln für AutoLoad](DE-AutoLoad-and-Macros#autoload-launch-rules).
+
 Der Manager prüft neue Prozeduranfragen. true lehnt die Zulassung ab, solange eine andere Prozedur läuft, pausiert oder stoppt; vorhandene Läufe werden nicht beendet.
 
 Verwaltete Prozeduren derselben Datei nutzen eine abbrechbare Zulassungswarteschlange. Das Warten blockiert den Spielthread nicht. Gewöhnliche direkte C#-Methodenaufrufe bleiben unverändert.

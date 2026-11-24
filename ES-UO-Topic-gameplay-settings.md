@@ -818,6 +818,8 @@ Una orden aislada del chat cambia el contexto persistente del motor. Las órdene
 
 Consulte [estado de ejecución y ajustes del juego](ES-Script-Gameplay-Settings).
 
+Estas opciones de la API pertenecen al contexto de ejecución del script. Las tres casillas de la interfaz tienen sus propias [reglas de inicio de AutoLoad](ES-AutoLoad-and-Macros#autoload-launch-rules).
+
 <a name="uo-singleprocedureexecution-behavior"></a>
 ### Comportamiento real
 
@@ -901,6 +903,8 @@ El ajuste pertenece a la ejecución actual del script. Cada nuevo inicio copia u
 Una orden aislada del chat cambia el contexto persistente del motor. Las órdenes posteriores leen ese valor y las nuevas ejecuciones lo copian; las ya iniciadas conservan sus valores. La automatización del chat tiene un controlador propio que continúa después de volver de la orden. La automatización gráfica usa ajustes separados.
 
 Consulte [estado de ejecución y ajustes del juego](ES-Script-Gameplay-Settings).
+
+Estas opciones de la API pertenecen al contexto de ejecución del script. Las tres casillas de la interfaz tienen sus propias [reglas de inicio de AutoLoad](ES-AutoLoad-and-Macros#autoload-launch-rules).
 
 <a name="uo-singleprocedureperfile-behavior"></a>
 ### Comportamiento real

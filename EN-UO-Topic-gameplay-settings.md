@@ -818,6 +818,8 @@ A standalone chat command changes the lasting engine context: later commands rea
 
 See [execution state and gameplay settings](EN-Script-Gameplay-Settings).
 
+These API options belong to the script execution context. The three interface checkboxes have separate [AutoLoad launch rules](EN-AutoLoad-and-Macros#autoload-launch-rules).
+
 <a name="uo-singleprocedureexecution-behavior"></a>
 ### Actual behavior
 
@@ -901,6 +903,8 @@ The setting belongs to this script execution. A new run copies the independent e
 A standalone chat command changes the lasting engine context: later commands read that value and new runs copy it. Existing runs keep their own values. Chat automation has its own controller and keeps operating after the command returns; GUI automation uses separate settings.
 
 See [execution state and gameplay settings](EN-Script-Gameplay-Settings).
+
+These API options belong to the script execution context. The three interface checkboxes have separate [AutoLoad launch rules](EN-AutoLoad-and-Macros#autoload-launch-rules).
 
 <a name="uo-singleprocedureperfile-behavior"></a>
 ### Actual behavior

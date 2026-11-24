@@ -818,6 +818,8 @@ void UO.SingleProcedureExecution(bool value);
 
 Подробнее: [состояние выполнения и игровые настройки](RU-Script-Gameplay-Settings).
 
+Эти параметры API относятся к контексту выполнения скрипта. У трёх флажков интерфейса отдельные [правила запуска AutoLoad](RU-AutoLoad-and-Macros#autoload-launch-rules).
+
 <a name="uo-singleprocedureexecution-behavior"></a>
 ### Реальное поведение
 
@@ -901,6 +903,8 @@ void UO.SingleProcedurePerFile(bool value);
 Отдельная команда чата меняет постоянный контекст движка: значение читают следующие команды и копируют новые запуски. Уже работающие скрипты сохраняют свои значения. У автоматизации чата свой контроллер, продолжающий работать после возврата команды; настройки GUI-автоматизации отдельные.
 
 Подробнее: [состояние выполнения и игровые настройки](RU-Script-Gameplay-Settings).
+
+Эти параметры API относятся к контексту выполнения скрипта. У трёх флажков интерфейса отдельные [правила запуска AutoLoad](RU-AutoLoad-and-Macros#autoload-launch-rules).
 
 <a name="uo-singleprocedureperfile-behavior"></a>
 ### Реальное поведение

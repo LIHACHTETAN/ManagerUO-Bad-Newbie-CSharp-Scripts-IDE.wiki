@@ -818,6 +818,8 @@ void UO.SingleProcedureExecution(bool value);
 
 [実行状態とゲーム設定](JA-Script-Gameplay-Settings)も参照してください。
 
+これらの API オプションはスクリプトの実行コンテキストに属します。画面の 3 つのチェックボックスには別の [AutoLoad の起動ルール](JA-AutoLoad-and-Macros#autoload-launch-rules) が適用されます。
+
 <a name="uo-singleprocedureexecution-behavior"></a>
 ### 実際の動作
 
@@ -901,6 +903,8 @@ void UO.SingleProcedurePerFile(bool value);
 単独のチャットコマンドは持続するエンジン環境を変更します。後続のコマンドはその値を読み、新しい実行はコピーします。実行中のスクリプトの値は変わりません。チャットの自動処理には専用のコントローラーがあり、コマンド終了後も動作します。GUI の自動処理は別の設定を使います。
 
 [実行状態とゲーム設定](JA-Script-Gameplay-Settings)も参照してください。
+
+これらの API オプションはスクリプトの実行コンテキストに属します。画面の 3 つのチェックボックスには別の [AutoLoad の起動ルール](JA-AutoLoad-and-Macros#autoload-launch-rules) が適用されます。
 
 <a name="uo-singleprocedureperfile-behavior"></a>
 ### 実際の動作

@@ -17,6 +17,17 @@ En el cliente completo independiente, el AutoLoad seleccionado se guarda en el p
 
 El script se ejecuta en la sesión a la que pertenece el perfil. Cerrar la vista del juego o IDE no debería mezclar el estado de los diferentes personajes.
 
+<a name="autoload-launch-rules"></a>
+## Reglas de inicio de AutoLoad
+
+Las tres casillas del perfil de Manager y de las opciones de C# Scripts IDE del cliente Full controlan los inicios de AutoLoad para el personaje seleccionado. Los inicios normales del panel de scripts y del botón Run del editor usan su propia configuración de ejecución.
+
+- **Una sola función de AutoLoad a la vez.** Mientras una función de AutoLoad del personaje se prepara, se ejecuta, está en pausa o se detiene, se omiten los nuevos inicios de AutoLoad.
+- **Una sola función de AutoLoad con nombre por archivo.** Mientras una función con nombre de un archivo se prepara, se ejecuta, está en pausa o se detiene, se omite otro inicio de AutoLoad con nombre de ese archivo. Las funciones de archivos distintos pueden ejecutarse a la vez si la primera casilla está desactivada.
+- **Omitir los inicios repetidos del mismo procedimiento.** Esta casilla está activada de forma predeterminada. Omite solicitudes repetidas del mismo archivo y función durante la preparación. Un segundo inicio simultáneo de una función que se ejecuta, está en pausa o se detiene se omite en ambos estados de esta casilla.
+
+Con las dos primeras casillas desactivadas, distintas funciones con nombre del mismo archivo pueden ejecutarse a la vez. Las solicitudes omitidas se descartan al instante. Vuelve a pulsar la tecla o el botón cuando la función o el archivo quede libre. Para detener una función, usa Stop o [`UO.Terminate`](ES-UO-Topic-scripts-runtime#uoterminate).
+
 ## Ejemplo AutoLoad
 
 ```csharp

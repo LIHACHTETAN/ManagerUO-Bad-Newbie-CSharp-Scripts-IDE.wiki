@@ -818,6 +818,8 @@ Ein einzelner Chatbefehl ändert den dauerhaften Engine-Kontext. Spätere Befehl
 
 Siehe [Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings).
 
+Diese API-Optionen gehören zum Ausführungskontext des Skripts. Für die drei Kontrollkästchen der Oberfläche gelten eigene [Startregeln für AutoLoad](DE-AutoLoad-and-Macros#autoload-launch-rules).
+
 <a name="uo-singleprocedureexecution-behavior"></a>
 ### Tatsächliches Verhalten
 
@@ -901,6 +903,8 @@ Die Einstellung gehört zur aktuellen Skriptausführung. Ein neuer Lauf kopiert 
 Ein einzelner Chatbefehl ändert den dauerhaften Engine-Kontext. Spätere Befehle lesen diesen Wert, neue Läufe kopieren ihn; vorhandene Läufe behalten ihre Werte. Die Chat-Automatisierung hat einen eigenen Controller, der nach der Rückkehr des Befehls weiterarbeitet. GUI-Automatisierung verwendet getrennte Einstellungen.
 
 Siehe [Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings).
+
+Diese API-Optionen gehören zum Ausführungskontext des Skripts. Für die drei Kontrollkästchen der Oberfläche gelten eigene [Startregeln für AutoLoad](DE-AutoLoad-and-Macros#autoload-launch-rules).
 
 <a name="uo-singleprocedureperfile-behavior"></a>
 ### Tatsächliches Verhalten
