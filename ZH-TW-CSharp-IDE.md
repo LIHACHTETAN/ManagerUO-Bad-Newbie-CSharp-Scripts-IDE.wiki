@@ -201,3 +201,5 @@ Stop 之後，UO 遊戲指令仍受阻擋。CLR cleanup 可以完成資源釋放
 GUI 的 C# IDE 核取方塊只控制編輯器，不控制引擎執行。Manager 中明確的工作階段模組權限為另一項控制。
 
 [執行狀態與遊戲設定](ZH-TW-Script-Gameplay-Settings)
+
+[遊戲工作階段與重新連線](ZH-TW-Sessions-and-Reconnect) · [錯誤編號與解決方式](ZH-TW-Errors)

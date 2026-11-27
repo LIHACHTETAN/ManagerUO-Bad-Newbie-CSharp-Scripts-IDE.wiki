@@ -13,6 +13,6 @@
 | `Project_Full` | Исходники полной редакции |
 | `Project_Client` | Исходники обычной редакции |
 
-Обычный .NET включается в переносимую поставку клиентов. Для веб-интерфейсов менеджера и IDE требуется Microsoft Edge WebView2 Runtime.
+Переносимые программы используют установленный .NET 10 Desktop Runtime x64. Manager нужен Microsoft Edge WebView2 Runtime, а C# IDE также использует Node.js. Полный установщик Manager UO содержит отдельные установщики этих компонентов и Visual C++ Redistributable x64.
 
 Запуск менеджера: `Manager/ClassicUO.Manager.exe`. Автономный запуск: `Full_Client/ClassicUO.exe` или `Client/ClassicUO.exe`.

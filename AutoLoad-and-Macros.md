@@ -48,3 +48,5 @@ Reload зупиняє попередні виконання лише обран�
 ```csharp
 await Task.Delay(100, Cancellation);
 ```
+
+[Ігрова сесія та повторне підключення](Sessions-and-Reconnect)

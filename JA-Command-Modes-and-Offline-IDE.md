@@ -27,3 +27,5 @@ UO.Print(gumpReport);
 ```
 
 [UO.Resend()](JA-API-UO-Resend)
+
+[ゲームセッションと再接続](JA-Sessions-and-Reconnect)

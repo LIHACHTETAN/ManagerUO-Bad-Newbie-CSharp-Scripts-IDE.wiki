@@ -16,3 +16,8 @@
 - [Manager](RU-Manager-User-Guide)
 - [Full Client](RU-Full-Client-User-Guide)
 - [Настройки Full Client](RU-Full-Client-Options)
+
+## Manager UO V65.0.3
+
+- [Ігрова сесія та повторне підключення](Sessions-and-Reconnect)
+- [Помилки / Errors](Errors)

@@ -13,6 +13,6 @@
 | `Project_Full` |完全版のソース |
 | `Project_Client` |通常版の出典 |
 
-通常の .NET はお客様の繰越配送に含まれます。マネージャーと IDE Web インターフェイスには、Microsoft Edge WebView2 ランタイムが必要です。
+ポータブル版は、インストール済みの .NET 10 Desktop Runtime x64 を使います。Manager には Microsoft Edge WebView2 Runtime が必要で、C# IDE は Node.js も使用します。フル版セットアップには、これらのコンポーネントと Visual C++ Redistributable x64 の個別インストーラーが含まれます。
 
 マネージャーの起動: `Manager/ClassicUO.Manager.exe`。自律起動: `Full_Client/ClassicUO.exe` または `Client/ClassicUO.exe`。

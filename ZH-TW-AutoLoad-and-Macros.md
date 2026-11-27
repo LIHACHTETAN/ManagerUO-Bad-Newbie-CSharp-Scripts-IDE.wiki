@@ -48,3 +48,5 @@ Reload 只停止所選 AutoLoad 的先前執行，並等待清理完成；遊戲
 ```csharp
 await Task.Delay(100, Cancellation);
 ```
+
+[遊戲工作階段與重新連線](ZH-TW-Sessions-and-Reconnect)

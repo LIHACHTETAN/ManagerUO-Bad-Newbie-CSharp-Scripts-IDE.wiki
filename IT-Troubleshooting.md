@@ -2,13 +2,15 @@
 
 # Risoluzione dei problemi
 
+[Sessioni di gioco e riconnessione](IT-Sessions-and-Reconnect) · [Numeri degli errori e risoluzione dei problemi](IT-Errors)
+
 ## Il file non verrà eseguito
 
 Salvalo come `.csx`, esegui Validate e correggi la diagnostica Roslyn. Il codice va dall'alto verso il basso; la classe `Program` non è necessaria.
 
 ## Nessun suggerimento
 
-Utilizza C# Scripts IDE della sessione completa connessa. Verifica che il file sia riconosciuto come script C#. I suggerimenti provengono da Roslyn tramite il bridge di sessione.
+Apri il file come script C# in C# Scripts IDE. Roslyn offre suggerimenti e convalida anche nell’editor offline di Manager.
 
 ## Smettere di attendere il completamento dell'operazione
 

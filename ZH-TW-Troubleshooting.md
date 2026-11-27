@@ -2,13 +2,15 @@
 
 # 故障排除
 
+[遊戲工作階段與重新連線](ZH-TW-Sessions-and-Reconnect) · [錯誤編號與解決方式](ZH-TW-Errors)
+
 ## 該文件不會運行
 
 將其儲存為 `.csx`，運行驗證並修復 Roslyn 診斷。程式碼從上到下運行；不需要類別`Program`。
 
 ## 無提示
 
-使用连接的完整会话的C# Scripts IDE。檢查該檔案是否被識別為 C# 腳本。提示通过会话桥来自Roslyn。
+在 C# Scripts IDE 將檔案開啟為 C# 指令碼。即使在 Manager 的離線編輯器中，Roslyn 也會提供自動完成與驗證。
 
 ## 停止等待操作完成
 

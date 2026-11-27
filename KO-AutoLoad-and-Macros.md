@@ -48,3 +48,5 @@ Reload는 선택한 AutoLoad의 이전 실행만 중지하고 정리가 끝날 �
 ```csharp
 await Task.Delay(100, Cancellation);
 ```
+
+[게임 세션과 재연결](KO-Sessions-and-Reconnect)

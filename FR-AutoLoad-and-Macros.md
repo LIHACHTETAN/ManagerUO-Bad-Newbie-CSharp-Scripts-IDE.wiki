@@ -48,3 +48,5 @@ Si le code précédent ne se termine pas en 15 secondes, une erreur remplace Loa
 ```csharp
 await Task.Delay(100, Cancellation);
 ```
+
+[Sessions de jeu et reconnexion](FR-Sessions-and-Reconnect)

@@ -2,6 +2,8 @@
 
 # ClassicUO — Bad Newbie & C# Scripts IDE
 
+[ゲームセッションと再接続](JA-Sessions-and-Reconnect) · [エラー番号と対処方法](JA-Errors)
+
 
 ## はじめる
 

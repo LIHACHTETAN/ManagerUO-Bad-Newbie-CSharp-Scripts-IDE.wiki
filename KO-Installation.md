@@ -13,6 +13,6 @@
 | `Project_Full` | 정식 버전의 소스 |
 | `Project_Client` | 정규판의 출처 |
 
-일반 .NET은 고객의 이월 배송에 포함됩니다. 관리자 및 IDE 웹 인터페이스에는 Microsoft Edge WebView2 런타임이 필요합니다.
+포터블 프로그램은 설치된 .NET 10 Desktop Runtime x64를 사용합니다. Manager에는 Microsoft Edge WebView2 Runtime이 필요하고, C# IDE는 Node.js도 사용합니다. 전체 설치 프로그램에는 이러한 구성 요소와 Visual C++ Redistributable x64의 개별 설치 프로그램이 포함됩니다.
 
 관리자 실행: `Manager/ClassicUO.Manager.exe`. 자율 시작: `Full_Client/ClassicUO.exe` 또는 `Client/ClassicUO.exe`.

@@ -2,6 +2,8 @@
 
 # ClassicUO — Bad Newbie & C# Scripts IDE
 
+[遊戲工作階段與重新連線](ZH-TW-Sessions-and-Reconnect) · [錯誤編號與解決方式](ZH-TW-Errors)
+
 
 ## 入門
 

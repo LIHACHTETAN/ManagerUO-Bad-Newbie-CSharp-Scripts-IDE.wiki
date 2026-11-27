@@ -2,6 +2,8 @@
 
 # ClassicUO — Bad Newbie & C# Scripts IDE
 
+[Spielsitzung und Wiederverbindung](DE-Sessions-and-Reconnect) · [Fehlernummern und Fehlerbehebung](DE-Errors)
+
 
 ## Erste Schritte
 

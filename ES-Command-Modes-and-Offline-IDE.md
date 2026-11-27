@@ -27,3 +27,5 @@ UO.Print(gumpReport);
 ```
 
 [UO.Resend()](ES-API-UO-Resend)
+
+[Sesiones de juego y reconexión](ES-Sessions-and-Reconnect)

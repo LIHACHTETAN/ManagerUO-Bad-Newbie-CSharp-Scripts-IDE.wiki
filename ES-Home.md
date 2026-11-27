@@ -2,6 +2,8 @@
 
 # ClassicUO — Bad Newbie & C# Scripts IDE
 
+[Sesiones de juego y reconexión](ES-Sessions-and-Reconnect) · [Códigos de error y solución de problemas](ES-Errors)
+
 
 ## Empezando
 

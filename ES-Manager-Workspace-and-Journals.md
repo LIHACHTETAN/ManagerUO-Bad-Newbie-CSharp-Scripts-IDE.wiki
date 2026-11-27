@@ -2,7 +2,7 @@
 
 # Manager: ventanas, registros y mapa
 
-Manager, Full_Client y Client comparten una sesión de juego. Cerrar la ventana del juego no la termina. Las ventanas, paneles seleccionados, filtros y borradores se guardan en Game Manager. Restaurar un borrador nunca lo envía automáticamente.
+Manager, Full_Client y Client usan la sesión de juego activa del perfil seleccionado. Cerrar la ventana del juego no la termina. Las ventanas, paneles seleccionados, filtros y borradores se guardan en Game Manager. Restaurar un borrador nunca lo envía automáticamente.
 
 El chat del juego contiene mensajes del servidor, habla, gritos, grupo, gremio y alianza, con casillas por categoría. El registro de scripts reúne salida, depuración y errores de ejecución, incluidos UO.Print, UO.AddToSystemJournal y UO.AddToSystemJournalEx. Los diagnósticos del código incompleto durante la edición permanecen en IDE Problems.
 
@@ -25,3 +25,5 @@ El panel Bad Newbie está disponible en la barra lateral y el espacio de trabajo
 Son valores del motor para futuras ejecuciones, separados del Profile gráfico del cliente. Los scripts activos conservan sus valores. El estado indica si la aplicación es inmediata o queda guardada para después. Las revisiones y actualizaciones entre ventanas protegen los datos nuevos y los de otros perfiles.
 
 Archivo portátil: `Game Manager/Bad Newbie/<profileGuidN>.json`. Al iniciar, solo un archivo guardado existente sustituye los valores predeterminados; sin él se mantienen los del motor. Consulte las [opciones de ejecución](ES-Script-Gameplay-Settings).
+
+[Sesiones de juego y reconexión](ES-Sessions-and-Reconnect)

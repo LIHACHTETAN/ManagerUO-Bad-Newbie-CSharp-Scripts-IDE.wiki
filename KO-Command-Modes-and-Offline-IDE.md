@@ -27,3 +27,5 @@ UO.Print(gumpReport);
 ```
 
 [UO.Resend()](KO-API-UO-Resend)
+
+[게임 세션과 재연결](KO-Sessions-and-Reconnect)

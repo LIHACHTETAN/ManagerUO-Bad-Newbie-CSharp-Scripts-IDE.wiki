@@ -2,6 +2,8 @@
 
 # ClassicUO — Bad Newbie & C# Scripts IDE
 
+[Game sessions and reconnection](EN-Sessions-and-Reconnect) · [Error numbers and troubleshooting](EN-Errors)
+
 
 ## Getting started
 

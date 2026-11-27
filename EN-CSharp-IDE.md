@@ -201,3 +201,5 @@ A standalone chat command changes the lasting engine context: later commands rea
 The graphical C# IDE checkbox controls the editor, not engine execution. Explicit session-module permission in Manager is a separate control.
 
 [Execution state and gameplay settings](EN-Script-Gameplay-Settings)
+
+[Game sessions and reconnection](EN-Sessions-and-Reconnect) · [Error numbers and troubleshooting](EN-Errors)

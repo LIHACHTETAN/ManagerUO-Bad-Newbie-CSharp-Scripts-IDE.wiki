@@ -13,6 +13,6 @@
 | `Project_Full` |完整版來源|
 | `Project_Client` |普通版來源|
 
-常規.NET包含在客戶的結轉交貨中。管理器和 IDE Web 介面需要 Microsoft Edge WebView2 執行時間。
+可攜式程式使用已安裝的 .NET 10 Desktop Runtime x64。Manager 需要 Microsoft Edge WebView2 Runtime，而 C# IDE 也使用 Node.js。完整的 Manager UO 安裝程式內含這些元件和 Visual C++ Redistributable x64 的獨立安裝程式。
 
 經理啟動：`Manager/ClassicUO.Manager.exe`。自主啟動：`Full_Client/ClassicUO.exe`或`Client/ClassicUO.exe`。

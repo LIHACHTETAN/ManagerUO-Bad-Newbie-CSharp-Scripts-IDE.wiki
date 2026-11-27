@@ -201,3 +201,5 @@ Stop 後も UO ゲームコマンドはブロックされます。CLR cleanup �
 GUI の C# IDE チェックボックスはエディターを制御し、エンジン実行は制御しません。Manager による明示的なセッションモジュール許可は別の制御です。
 
 [実行状態とゲーム設定](JA-Script-Gameplay-Settings)
+
+[ゲームセッションと再接続](JA-Sessions-and-Reconnect) · [エラー番号と対処方法](JA-Errors)

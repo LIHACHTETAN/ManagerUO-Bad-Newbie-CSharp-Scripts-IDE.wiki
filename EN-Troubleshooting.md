@@ -2,13 +2,15 @@
 
 # Troubleshooting
 
+[Game sessions and reconnection](EN-Sessions-and-Reconnect) · [Error numbers and troubleshooting](EN-Errors)
+
 ## The file won't run
 
 Save it as `.csx`, run Validate and fix the Roslyn diagnostic. The code runs from top to bottom; class `Program` is not needed.
 
 ## No hints
 
-Use C# Scripts IDE of the connected full session. Check that the file is recognized as a C# script. Hints come from Roslyn via the session bridge.
+Open the file as a C# script in C# Scripts IDE. Roslyn supplies completions and validation in Manager’s offline editor as well.
 
 ## Stop waiting for the operation to complete
 

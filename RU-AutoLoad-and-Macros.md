@@ -48,3 +48,5 @@ Reload останавливает предыдущие выполнения то
 ```csharp
 await Task.Delay(100, Cancellation);
 ```
+
+[Игровой сеанс и переподключение](RU-Sessions-and-Reconnect)

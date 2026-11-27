@@ -2,13 +2,15 @@
 
 # Fehlerbehebung
 
+[Spielsitzung und Wiederverbindung](DE-Sessions-and-Reconnect) · [Fehlernummern und Fehlerbehebung](DE-Errors)
+
 ## Die Datei wird nicht ausgeführt
 
 Speichern Sie es als `.csx`, führen Sie „Validieren“ aus und beheben Sie die Roslyn-Diagnose. Der Code läuft von oben nach unten; Klasse `Program` wird nicht benötigt.
 
 ## Keine Hinweise
 
-Verwenden Sie C# Scripts IDE der verbundenen vollständigen Sitzung. Überprüfen Sie, ob die Datei als C#-Skript erkannt wird. Hinweise kommen von Roslyn über die Session Bridge.
+Öffnen Sie die Datei in C# Scripts IDE als C#-Skript. Roslyn bietet Vorschläge und Validierung auch im Offline-Editor von Manager.
 
 ## Hören Sie auf, auf den Abschluss des Vorgangs zu warten
 

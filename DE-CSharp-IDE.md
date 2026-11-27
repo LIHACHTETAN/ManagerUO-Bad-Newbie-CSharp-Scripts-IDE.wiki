@@ -201,3 +201,5 @@ Ein einzelner Chatbefehl ändert den dauerhaften Engine-Kontext. Spätere Befehl
 Das grafische Kontrollkästchen C# IDE steuert den Editor und nicht die Engine-Ausführung. Die ausdrückliche Modulfreigabe einer Manager-Sitzung ist davon getrennt.
 
 [Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings)
+
+[Spielsitzung und Wiederverbindung](DE-Sessions-and-Reconnect) · [Fehlernummern und Fehlerbehebung](DE-Errors)

@@ -2,13 +2,15 @@
 
 # Solución de problemas
 
+[Sesiones de juego y reconexión](ES-Sessions-and-Reconnect) · [Códigos de error y solución de problemas](ES-Errors)
+
 ## El archivo no se ejecutará
 
 Guárdelo como `.csx`, ejecute Validar y corrija el diagnóstico de Roslyn. El código va de arriba a abajo; la clase `Program` no es necesaria.
 
 ## Sin pistas
 
-Utilice C# Scripts IDE de la sesión completa conectada. Compruebe que el archivo se reconozca como un script C#. Las sugerencias provienen de Roslyn a través del puente de sesión.
+Abre el archivo como script de C# en C# Scripts IDE. Roslyn ofrece sugerencias y validación también en el editor sin conexión de Manager.
 
 ## Deja de esperar a que se complete la operación.
 

@@ -48,3 +48,5 @@ If the previous code has not finished after 15 seconds, an error replaces indefi
 ```csharp
 await Task.Delay(100, Cancellation);
 ```
+
+[Game sessions and reconnection](EN-Sessions-and-Reconnect)

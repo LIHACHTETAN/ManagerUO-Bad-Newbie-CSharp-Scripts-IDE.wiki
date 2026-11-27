@@ -48,3 +48,5 @@ Se il codice precedente non termina entro 15 secondi, un errore sostituisce Load
 ```csharp
 await Task.Delay(100, Cancellation);
 ```
+
+[Sessioni di gioco e riconnessione](IT-Sessions-and-Reconnect)

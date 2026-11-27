@@ -48,3 +48,5 @@ Reload は選択した AutoLoad の以前の実行だけを停止し、後処理
 ```csharp
 await Task.Delay(100, Cancellation);
 ```
+
+[ゲームセッションと再接続](JA-Sessions-and-Reconnect)

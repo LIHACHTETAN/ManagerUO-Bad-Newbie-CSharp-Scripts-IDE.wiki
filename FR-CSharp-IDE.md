@@ -201,3 +201,5 @@ Une commande isolée du chat modifie le contexte durable du moteur. Les commande
 La case C# IDE graphique commande l’éditeur et non l’exécution du moteur. L’autorisation explicite du module d’une session dans Manager est un contrôle distinct.
 
 [État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings)
+
+[Sessions de jeu et reconnexion](FR-Sessions-and-Reconnect) · [Numéros d’erreur et dépannage](FR-Errors)

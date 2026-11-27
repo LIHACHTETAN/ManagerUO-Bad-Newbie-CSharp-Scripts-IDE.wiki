@@ -201,3 +201,5 @@ Una orden aislada del chat cambia el contexto persistente del motor. Las órdene
 La casilla gráfica C# IDE controla el editor, no la ejecución del motor. El permiso explícito del módulo de sesión en Manager es un control separado.
 
 [Estado de ejecución y ajustes del juego](ES-Script-Gameplay-Settings)
+
+[Sesiones de juego y reconexión](ES-Sessions-and-Reconnect) · [Códigos de error y solución de problemas](ES-Errors)

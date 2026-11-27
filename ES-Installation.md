@@ -13,6 +13,6 @@ Plataforma de destino: Windows x64. Desempaquete todo el paquete en un directori
 | `Project_Full` | Fuentes de la edición completa |
 | `Project_Client` | Fuentes de la edición regular |
 
-El .NET normal está incluido en la entrega remanente de los clientes. El administrador y las interfaces web IDE requieren Microsoft Edge WebView2 Runtime.
+Los programas portátiles usan .NET 10 Desktop Runtime x64 instalado. Manager requiere Microsoft Edge WebView2 Runtime y el IDE de C# también utiliza Node.js. El instalador completo de Manager UO incluye instaladores separados para estos componentes y Visual C++ Redistributable x64.
 
 Lanzamiento del administrador: `Manager/ClassicUO.Manager.exe`. Arranque autónomo: `Full_Client/ClassicUO.exe` o `Client/ClassicUO.exe`.

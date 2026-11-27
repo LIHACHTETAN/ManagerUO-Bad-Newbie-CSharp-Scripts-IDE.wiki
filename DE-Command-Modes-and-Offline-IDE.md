@@ -27,3 +27,5 @@ UO.Print(gumpReport);
 ```
 
 [UO.Resend()](DE-API-UO-Resend)
+
+[Spielsitzung und Wiederverbindung](DE-Sessions-and-Reconnect)

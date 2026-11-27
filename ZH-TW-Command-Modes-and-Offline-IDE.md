@@ -27,3 +27,5 @@ UO.Print(gumpReport);
 ```
 
 [UO.Resend()](ZH-TW-API-UO-Resend)
+
+[遊戲工作階段與重新連線](ZH-TW-Sessions-and-Reconnect)

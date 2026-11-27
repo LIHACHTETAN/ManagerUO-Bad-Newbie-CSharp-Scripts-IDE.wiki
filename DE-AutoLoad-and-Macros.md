@@ -48,3 +48,5 @@ Ist der vorherige Code nach 15 Sekunden nicht beendet, erscheint statt dauerhaft
 ```csharp
 await Task.Delay(100, Cancellation);
 ```
+
+[Spielsitzung und Wiederverbindung](DE-Sessions-and-Reconnect)

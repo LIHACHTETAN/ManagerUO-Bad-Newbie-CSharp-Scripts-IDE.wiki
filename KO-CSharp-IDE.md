@@ -201,3 +201,5 @@ Stop 이후에도 UO 게임 명령은 차단됩니다. CLR cleanup은 리소스 
 GUI의 C# IDE 체크 상자는 편집기만 제어하며 엔진 실행은 제어하지 않습니다. Manager의 명시적인 세션 모듈 권한은 별도 제어입니다.
 
 [실행 상태와 게임 설정](KO-Script-Gameplay-Settings)
+
+[게임 세션과 재연결](KO-Sessions-and-Reconnect) · [오류 번호와 해결 방법](KO-Errors)
