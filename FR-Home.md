@@ -1,4 +1,4 @@
-[Українська](Home) · [Русский](RU-Home) · [English](EN-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Italiano](IT-Home) · [Español](ES-Home) · [繁體中文](ZH-TW-Home) · [日本語](JA-Home) · [한국어](KO-Home)
+[Українська](Home) · [English](EN-Home) · [Русский](RU-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Italiano](IT-Home) · [Español](ES-Home) · [繁體中文](ZH-TW-Home) · [日本語](JA-Home) · [한국어](KO-Home)
 
 # ClassicUO — BadNewbie & C# Scripts IDE
 
@@ -6,6 +6,23 @@
 
 [Sessions de jeu et reconnexion](FR-Sessions-and-Reconnect) · [Numéros d’erreur et dépannage](FR-Errors)
 
+## Manager UO
+
+Manager UO gère les profils et les sessions de jeu. Le profil indique le serveur, le personnage et l’exécutable de Full Client. Manager permet de connecter les profils, de consulter la carte et le journal, de lancer ou d’arrêter les scripts et d’ouvrir la fenêtre de jeu du profil sélectionné.
+
+[Profils et paramètres](FR-Settings-and-Profiles) · [Espace de travail, carte et journal](FR-Manager-Workspace-and-Journals) · [AutoLoad et macros](FR-AutoLoad-and-Macros)
+
+## Full Client
+
+Full Client est le client graphique Ultima Online basé sur ClassicUO avec BadNewbie. Il comprend les fenêtres de jeu, la carte, les options, les raccourcis et l’automatisation. Lorsque Manager l’ouvre, fermer la fenêtre graphique conserve la session et les scripts en cours. Full Client peut aussi fonctionner seul.
+
+[BadNewbie et interface de jeu](FR-Bad-Newbie-Features) · [Installation et démarrage](FR-Installation)
+
+## C# Scripts IDE
+
+C# Scripts IDE permet de créer, modifier, vérifier et exécuter des scripts C#. L’éditeur est accessible depuis Manager et Full Client. AutoLoad se configure pour le profil sélectionné.
+
+[Utiliser C# Scripts IDE](FR-CSharp-IDE)
 
 ## Commencer
 

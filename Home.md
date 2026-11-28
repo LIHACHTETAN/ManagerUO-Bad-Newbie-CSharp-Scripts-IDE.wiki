@@ -1,16 +1,29 @@
-[Українська](Home) · [Русский](RU-Home) · [English](EN-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Italiano](IT-Home) · [Español](ES-Home) · [繁體中文](ZH-TW-Home) · [日本語](JA-Home) · [한국어](KO-Home)
+[Українська](Home) · [English](EN-Home) · [Русский](RU-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Italiano](IT-Home) · [Español](ES-Home) · [繁體中文](ZH-TW-Home) · [日本語](JA-Home) · [한국어](KO-Home)
 
 # ClassicUO — BadNewbie & C# Scripts IDE
 
 [V65.0.3 Rev9](https://github.com/LIHACHTETAN/ClassicUO-Bad-Newbie-CSharp-Scripts-IDE/releases/tag/v65.0.3-rev9) · Повна довідка API доступна в папці API Manual архівів Manager і Full Client.
 
 [Ігрова сесія та повторне підключення](Sessions-and-Reconnect) · [Номери помилок і способи усунення](Errors)
-- [Manager — групи, профілі, сервер і робочі панелі](RU-Manager-User-Guide) (російською)
-- [Full Client — ігрові вікна, налаштування та автоматизація](RU-Full-Client-User-Guide) (російською)
 
-Це клієнт Ultima Online з помічником BadNewbie та редактором ігрових скриптів C#. Скрипт може читати стан персонажа, працювати з предметами й журналом та виконувати доступні ігрові команди.
 
-До комплекту входять **Manager** і **Full_Client**. Manager керує профілями та ігровими сесіями. Full_Client містить клієнт із BadNewbie та C# Scripts IDE. Full_Client можна також запускати окремо.
+## Manager UO
+
+Manager UO керує ігровими профілями та сеансами. У профілі задаються сервер, персонаж і шлях до Full Client. У Manager можна підключати профілі, переглядати мапу й журнал, запускати та зупиняти скрипти й відкривати ігрове вікно вибраного профілю.
+
+[Профілі та налаштування](Settings-and-Profiles) · [Робочі панелі, мапа й журнал](Manager-Workspace-and-Journals) · [AutoLoad і макроси](AutoLoad-and-Macros)
+
+## Full Client
+
+Full Client — графічний клієнт Ultima Online на базі ClassicUO з BadNewbie. У ньому є ігрові вікна, мапа, Options, гарячі клавіші й автоматизація. Якщо Full Client відкрито з Manager, закриття графічного вікна зберігає сеанс і запущені скрипти. Full Client також працює окремо.
+
+[BadNewbie та ігровий інтерфейс](Bad-Newbie-Features) · [Установлення й запуск](Installation)
+
+## C# Scripts IDE
+
+У C# Scripts IDE можна створювати, редагувати, перевіряти й запускати C#-скрипти. IDE доступна з Manager та Full Client. AutoLoad налаштовується для вибраного профілю.
+
+[Робота в C# Scripts IDE](CSharp-IDE)
 
 ## З чого почати
 

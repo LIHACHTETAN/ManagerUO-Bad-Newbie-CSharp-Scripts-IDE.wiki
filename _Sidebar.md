@@ -1,8 +1,8 @@
 # ClassicUO — Bad Newbie & C# Scripts IDE
 
 - [Українська](Home)
-- [Русский](RU-Home)
 - [English](EN-Home)
+- [Русский](RU-Home)
 - [Deutsch](DE-Home)
 - [Français](FR-Home)
 - [Italiano](IT-Home)
@@ -11,11 +11,11 @@
 - [日本語](JA-Home)
 - [한국어](KO-Home)
 
-## Руководства пользователя
+## Посібники / Guides
 
-- [Manager](RU-Manager-User-Guide)
-- [Full Client](RU-Full-Client-User-Guide)
-- [Настройки Full Client](RU-Full-Client-Options)
+- [Manager UO](Home#manager-uo)
+- [Full Client](Home#full-client)
+- [C# Scripts IDE](Home#c-scripts-ide)
 
 ## Manager UO V65.0.3
 

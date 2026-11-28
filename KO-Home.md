@@ -1,4 +1,4 @@
-[Українська](Home) · [Русский](RU-Home) · [English](EN-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Italiano](IT-Home) · [Español](ES-Home) · [繁體中文](ZH-TW-Home) · [日本語](JA-Home) · [한국어](KO-Home)
+[Українська](Home) · [English](EN-Home) · [Русский](RU-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Italiano](IT-Home) · [Español](ES-Home) · [繁體中文](ZH-TW-Home) · [日本語](JA-Home) · [한국어](KO-Home)
 
 # ClassicUO — BadNewbie & C# Scripts IDE
 
@@ -6,6 +6,23 @@
 
 [게임 세션과 재연결](KO-Sessions-and-Reconnect) · [오류 번호와 해결 방법](KO-Errors)
 
+## Manager UO
+
+Manager UO는 게임 프로필과 세션을 관리합니다. 프로필에서 서버, 캐릭터, Full Client 실행 파일을 설정합니다. Manager에서 프로필을 연결하고 지도와 저널을 보며 스크립트를 시작하거나 중지하고 선택한 프로필의 게임 창을 열 수 있습니다.
+
+[프로필과 설정](KO-Settings-and-Profiles) · [작업 공간, 지도, 저널](KO-Manager-Workspace-and-Journals) · [AutoLoad와 매크로](KO-AutoLoad-and-Macros)
+
+## Full Client
+
+Full Client는 ClassicUO 기반의 BadNewbie가 포함된 Ultima Online 그래픽 클라이언트입니다. 게임 창, 지도, 옵션, 단축키, 자동화 기능을 제공합니다. Manager에서 실행했을 때 그래픽 창을 닫아도 게임 세션과 실행 중인 스크립트는 유지됩니다. Full Client를 단독으로 실행할 수도 있습니다.
+
+[BadNewbie 및 게임 인터페이스](KO-Bad-Newbie-Features) · [설치와 실행](KO-Installation)
+
+## C# Scripts IDE
+
+C# Scripts IDE에서 C# 스크립트를 만들고 편집하고 검사하고 실행할 수 있습니다. Manager와 Full Client에서 IDE를 열 수 있습니다. AutoLoad는 선택한 프로필에 맞춰 설정합니다.
+
+[C# Scripts IDE 사용 방법](KO-CSharp-IDE)
 
 ## 시작하기
 
