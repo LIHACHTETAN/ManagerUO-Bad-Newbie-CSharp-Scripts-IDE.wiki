@@ -74,5 +74,5 @@ CSharpGameApi.InfoColor
 ```
 
 ```text
-ClassicUOInjectionApiBridge -> YokoInfoReport -> YokoInfoGump
+ClassicUOInjectionApiBridge -> BadNewbieInfoReport -> BadNewbieInfoGump
 ```

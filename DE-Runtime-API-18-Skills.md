@@ -7,7 +7,7 @@
 Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhängigen Beispielen.
 
 <a id="api-uo-getskillcap"></a>
-### [UO.GetSkillCap](DE-UO-Topic-skills#uogetskillcap)
+### [UO.GetSkillCap](DE-UO-Topic-skills#uo-getskillcap)
 
 [Fähigkeiten](DE-UO-Topic-skills)
 
@@ -15,7 +15,7 @@ Liest das vom Server empfangene Skill-Limit.
 
 
 <a id="api-uo-getskillcurrentvalue"></a>
-### [UO.GetSkillCurrentValue](DE-UO-Topic-skills#uogetskillcurrentvalue)
+### [UO.GetSkillCurrentValue](DE-UO-Topic-skills#uo-getskillcurrentvalue)
 
 [Fähigkeiten](DE-UO-Topic-skills)
 
@@ -23,7 +23,7 @@ Liest den effektiven Wert der Fertigkeit mit Modifikatoren.
 
 
 <a id="api-uo-getskilllockstate"></a>
-### [UO.GetSkillLockState](DE-UO-Topic-skills#uogetskilllockstate)
+### [UO.GetSkillLockState](DE-UO-Topic-skills#uo-getskilllockstate)
 
 [Fähigkeiten](DE-UO-Topic-skills)
 
@@ -31,7 +31,7 @@ Liest den lokalen Skill-Änderungsmodus.
 
 
 <a id="api-uo-getskillvalue"></a>
-### [UO.GetSkillValue](DE-UO-Topic-skills#uogetskillvalue-1)
+### [UO.GetSkillValue](DE-UO-Topic-skills#uo-getskillvalue)
 
 [Fähigkeiten](DE-UO-Topic-skills)
 
@@ -39,7 +39,7 @@ Liest den Basiswert der Fertigkeit ohne Modifikatoren.
 
 
 <a id="api-uo-setskilllockstate"></a>
-### [UO.SetSkillLockState](DE-UO-Topic-skills#uosetskilllockstate)
+### [UO.SetSkillLockState](DE-UO-Topic-skills#uo-setskilllockstate)
 
 [Fähigkeiten](DE-UO-Topic-skills)
 
@@ -47,7 +47,7 @@ Fordert eine Änderung des Skill-Modus an.
 
 
 <a id="api-uo-skilllockstate"></a>
-### [UO.SkillLockState](DE-UO-Topic-skills#uoskilllockstate)
+### [UO.SkillLockState](DE-UO-Topic-skills#uo-skilllockstate)
 
 [Fähigkeiten](DE-UO-Topic-skills)
 
@@ -55,7 +55,7 @@ Fordert eine Änderung des Skill-Modus an.
 
 
 <a id="api-uo-skillval"></a>
-### [UO.SkillVal](DE-UO-Topic-skills#uoskillval)
+### [UO.SkillVal](DE-UO-Topic-skills#uo-skillval)
 
 [Fähigkeiten](DE-UO-Topic-skills)
 
@@ -63,7 +63,7 @@ Liest den Legacy-Wert einer Fertigkeit oder ihren Modus/Wachstum.
 
 
 <a id="api-uo-ticksskill"></a>
-### [UO.TicksSkill](DE-UO-Topic-skills#uoticksskill)
+### [UO.TicksSkill](DE-UO-Topic-skills#uo-ticksskill)
 
 [Fähigkeiten](DE-UO-Topic-skills)
 
@@ -71,7 +71,7 @@ Liest die gespeicherte Marke TicksSkill.
 
 
 <a id="api-uo-useskill"></a>
-### [UO.UseSkill](DE-UO-Topic-skills#uouseskill-1)
+### [UO.UseSkill](DE-UO-Topic-skills#uo-useskill)
 
 [Fähigkeiten](DE-UO-Topic-skills)
 

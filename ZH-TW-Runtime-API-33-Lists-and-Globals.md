@@ -5,7 +5,7 @@
 ## 共用持久全域變數
 
 
-`UO.SetGlobal` 與 `UO.GetGlobal` 的兩種形式都使用同一個跨程序持久儲存區。所有 Manager、Full_Client 與 Client 設定檔中的指令碼、C# 巨集和聊天命令都會看到相同值。
+`UO.SetGlobal` 與 `UO.GetGlobal` 的兩種形式都使用同一個跨程序持久儲存區。所有 Manager 與 Full_Client 設定檔中的指令碼、C# 巨集和聊天命令都會看到相同值。
 
 Manager 儲存在 `Manager/Game Manager/CSharp/globals.json`。獨立客戶端會在存在時使用相鄰的 `Manager` 資料夾，否則使用 `<客戶端資料夾>/Game Manager/CSharp/globals.json`。寫入具原子性，每次讀取都取得最新資料。
 
@@ -17,7 +17,7 @@ Manager 儲存在 `Manager/Game Manager/CSharp/globals.json`。獨立客戶端�
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-clearbadlocationlist"></a>
-### [UO.ClearBadLocationList](ZH-TW-UO-Topic-search#uoclearbadlocationlist)
+### [UO.ClearBadLocationList](ZH-TW-UO-Topic-search#uo-clearbadlocationlist)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
@@ -25,7 +25,7 @@ Manager 儲存在 `Manager/Game Manager/CSharp/globals.json`。獨立客戶端�
 
 
 <a id="api-uo-clearbadobjectlist"></a>
-### [UO.ClearBadObjectList](ZH-TW-UO-Topic-search#uoclearbadobjectlist)
+### [UO.ClearBadObjectList](ZH-TW-UO-Topic-search#uo-clearbadobjectlist)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
@@ -33,14 +33,14 @@ Manager 儲存在 `Manager/Game Manager/CSharp/globals.json`。獨立客戶端�
 
 
 <a id="api-uo-getglobal"></a>
-### [UO.GetGlobal](ZH-TW-UO-Topic-profiles-configuration#uogetglobal-1)
+### [UO.GetGlobal](ZH-TW-UO-Topic-profiles-configuration#uo-getglobal)
 
 [簡介&配置](ZH-TW-UO-Topic-profiles-configuration)
 
 從指定的 GlobalRegion 傳回全域變數 VarName 的值。
 
 <a id="api-uo-glistclear"></a>
-### [UO.GListClear](ZH-TW-UO-Topic-profiles-configuration#uoglistclear)
+### [UO.GListClear](ZH-TW-UO-Topic-profiles-configuration#uo-glistclear)
 
 [簡介&配置](ZH-TW-UO-Topic-profiles-configuration)
 
@@ -48,7 +48,7 @@ Manager 儲存在 `Manager/Game Manager/CSharp/globals.json`。獨立客戶端�
 
 
 <a id="api-uo-glistget"></a>
-### [UO.GListGet](ZH-TW-UO-Topic-profiles-configuration#uoglistget)
+### [UO.GListGet](ZH-TW-UO-Topic-profiles-configuration#uo-glistget)
 
 [簡介&配置](ZH-TW-UO-Topic-profiles-configuration)
 
@@ -56,7 +56,7 @@ Manager 儲存在 `Manager/Game Manager/CSharp/globals.json`。獨立客戶端�
 
 
 <a id="api-uo-glistposname"></a>
-### [UO.GListPosName](ZH-TW-UO-Topic-profiles-configuration#uoglistposname)
+### [UO.GListPosName](ZH-TW-UO-Topic-profiles-configuration#uo-glistposname)
 
 [簡介&配置](ZH-TW-UO-Topic-profiles-configuration)
 
@@ -64,7 +64,7 @@ Manager 儲存在 `Manager/Game Manager/CSharp/globals.json`。獨立客戶端�
 
 
 <a id="api-uo-glistposvalue"></a>
-### [UO.GListPosValue](ZH-TW-UO-Topic-profiles-configuration#uoglistposvalue)
+### [UO.GListPosValue](ZH-TW-UO-Topic-profiles-configuration#uo-glistposvalue)
 
 [簡介&配置](ZH-TW-UO-Topic-profiles-configuration)
 
@@ -72,7 +72,7 @@ Manager 儲存在 `Manager/Game Manager/CSharp/globals.json`。獨立客戶端�
 
 
 <a id="api-uo-glistset"></a>
-### [UO.GListSet](ZH-TW-UO-Topic-profiles-configuration#uoglistset)
+### [UO.GListSet](ZH-TW-UO-Topic-profiles-configuration#uo-glistset)
 
 [簡介&配置](ZH-TW-UO-Topic-profiles-configuration)
 
@@ -80,7 +80,7 @@ Manager 儲存在 `Manager/Game Manager/CSharp/globals.json`。獨立客戶端�
 
 
 <a id="api-uo-glistsize"></a>
-### [UO.GListSize](ZH-TW-UO-Topic-profiles-configuration#uoglistsize)
+### [UO.GListSize](ZH-TW-UO-Topic-profiles-configuration#uo-glistsize)
 
 [簡介&配置](ZH-TW-UO-Topic-profiles-configuration)
 
@@ -88,7 +88,7 @@ Manager 儲存在 `Manager/Game Manager/CSharp/globals.json`。獨立客戶端�
 
 
 <a id="api-uo-partymemberslist"></a>
-### [UO.PartyMembersList](ZH-TW-UO-Topic-party#uopartymemberslist-1)
+### [UO.PartyMembersList](ZH-TW-UO-Topic-party#uo-partymemberslist)
 
 [隊伍](ZH-TW-UO-Topic-party)
 
@@ -96,7 +96,7 @@ Bridge 過濾掉非空 Party.Members 條目並按列表順序儲存它們 serial
 
 
 <a id="api-uo-setglobal"></a>
-### [UO.SetGlobal](ZH-TW-UO-Topic-profiles-configuration#uosetglobal-1)
+### [UO.SetGlobal](ZH-TW-UO-Topic-profiles-configuration#uo-setglobal)
 
 [簡介&配置](ZH-TW-UO-Topic-profiles-configuration)
 

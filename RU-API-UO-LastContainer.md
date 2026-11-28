@@ -122,8 +122,8 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-19).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLastContainer`](RU-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgegetlastcontainer): `bridge.GetLastContainer()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-0#helper-02bd12984c988caf).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLastContainer`](RU-Runtime-Helpers-8#helper-812b8fce4650610a): `bridge.GetLastContainer()`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 

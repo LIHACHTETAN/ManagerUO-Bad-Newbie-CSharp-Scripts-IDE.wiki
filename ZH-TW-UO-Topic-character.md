@@ -10,59 +10,59 @@
 
 |主題 |命令與解釋 |
 | --- | --- |
-| Identity | [UO.Self](ZH-TW-UO-Topic-character-Part-4#uoself) · [UO.GetSerial](ZH-TW-UO-Topic-items#uogetserial) · [UO.GetName](ZH-TW-UO-Topic-items#uogetname) · [UO.GetTitle](ZH-TW-UO-Topic-character-Part-3#uogettitle) · [UO.GetSex](ZH-TW-UO-Topic-character-Part-3#uogetsex) · [UO.GetRace](ZH-TW-UO-Topic-character-Part-2#uogetrace) |
-| Stats | [UO.HP](ZH-TW-UO-Topic-character-Part-3#uohp) · [UO.MaxHP](ZH-TW-UO-Topic-character-Part-3#uomaxhp) · [UO.Mana](ZH-TW-UO-Topic-character-Part-3#uomana) · [UO.MaxMana](ZH-TW-UO-Topic-character-Part-3#uomaxmana) · [UO.Stamina](ZH-TW-UO-Topic-character-Part-4#uostamina) · [UO.MaxStamina](ZH-TW-UO-Topic-character-Part-4#uomaxstamina) · [UO.Str](ZH-TW-UO-Topic-character-Part-4#uostr) · [UO.Dex](ZH-TW-UO-Topic-character#uodex) · [UO.Int](ZH-TW-UO-Topic-character-Part-3#uoint) · [UO.Weight](ZH-TW-UO-Topic-character-Part-5#uoweight) · [UO.MaxWeight](ZH-TW-UO-Topic-character-Part-4#uomaxweight) · [UO.Luck](ZH-TW-UO-Topic-character-Part-3#uoluck) · [UO.GetStatLockState](ZH-TW-UO-Topic-character-Part-3#uogetstatlockstate) · [UO.SetStatLockState](ZH-TW-UO-Topic-character-Part-4#uosetstatlockstate) |
-| Status | [UO.Alive](ZH-TW-UO-Topic-character#uoalive) · [UO.Dead](ZH-TW-UO-Topic-character#uodead) · [UO.Hidden](ZH-TW-UO-Topic-character-Part-3#uohidden) · [UO.Poisoned](ZH-TW-UO-Topic-character-Part-4#uopoisoned) · [UO.Frozen](ZH-TW-UO-Topic-character#uofrozen) · [UO.Paralyzed](ZH-TW-UO-Topic-character-Part-4#uoparalyzed) · [UO.Flying](ZH-TW-UO-Topic-character#uoflying) · [UO.WarMode](ZH-TW-UO-Topic-combat#uowarmode) · [UO.IsYellowHits](ZH-TW-UO-Topic-character-Part-3#uoisyellowhits) |
-| Resists | [UO.PhysicalResist](ZH-TW-UO-Topic-character-Part-4#uophysicalresist) · [UO.GetPhysicalResist](ZH-TW-UO-Topic-character-Part-2#uogetphysicalresist) · [UO.ResistPhysical](ZH-TW-UO-Topic-character-Part-4#uoresistphysical) · [UO.GetResistPhysical](ZH-TW-UO-Topic-character-Part-2#uogetresistphysical) · [UO.FireResist](ZH-TW-UO-Topic-character#uofireresist) · [UO.GetFireResist](ZH-TW-UO-Topic-character-Part-2#uogetfireresist) · [UO.ResistFire](ZH-TW-UO-Topic-character-Part-4#uoresistfire) · [UO.GetResistFire](ZH-TW-UO-Topic-character-Part-2#uogetresistfire) · [UO.ColdResist](ZH-TW-UO-Topic-character#uocoldresist) · [UO.GetColdResist](ZH-TW-UO-Topic-character#uogetcoldresist) · [UO.ResistCold](ZH-TW-UO-Topic-character-Part-4#uoresistcold) · [UO.GetResistCold](ZH-TW-UO-Topic-character-Part-2#uogetresistcold) · [UO.PoisonResist](ZH-TW-UO-Topic-character-Part-4#uopoisonresist) · [UO.GetPoisonResist](ZH-TW-UO-Topic-character-Part-2#uogetpoisonresist) · [UO.ResistPoison](ZH-TW-UO-Topic-character-Part-4#uoresistpoison) · [UO.GetResistPoison](ZH-TW-UO-Topic-character-Part-2#uogetresistpoison) · [UO.EnergyResist](ZH-TW-UO-Topic-character#uoenergyresist) · [UO.GetEnergyResist](ZH-TW-UO-Topic-character#uogetenergyresist) · [UO.ResistEnergy](ZH-TW-UO-Topic-character-Part-4#uoresistenergy) · [UO.GetResistEnergy](ZH-TW-UO-Topic-character-Part-2#uogetresistenergy) · [UO.GetResist](ZH-TW-UO-Topic-character-Part-2#uogetresist) |
-| 字元層 | [UO.ObjAtLayer](ZH-TW-UO-Topic-character-Part-4#uoobjatlayer) · [UO.ObjAtLayerEx](ZH-TW-UO-Topic-character-Part-4#uoobjatlayerex) · [UO.GetLayer](ZH-TW-UO-Topic-items#uogetlayer) · [UO.GetEquipment](ZH-TW-UO-Topic-character-Part-2#uogetequipment) |
-| Equipment | [UO.GetEquipment](ZH-TW-UO-Topic-character-Part-2#uogetequipment) · [UO.EquipItems](ZH-TW-UO-Topic-character#uoequipitems) · [UO.UnequipItems](ZH-TW-UO-Topic-character-Part-5#uounequipitems) · [UO.WearItem](ZH-TW-UO-Topic-character-Part-5#uowearitem) |
-| Dress / Undress | [UO.SetDress](ZH-TW-UO-Topic-character-Part-4#uosetdress) · [UO.Dress](ZH-TW-UO-Topic-character#uodress) · [UO.Undress](ZH-TW-UO-Topic-character-Part-5#uoundress) · [UO.DressSavedSet](ZH-TW-UO-Topic-character#uodresssavedset) |
-| Arm / Disarm | [UO.SetArm](ZH-TW-UO-Topic-character-Part-4#uosetarm) · [UO.Arm](ZH-TW-UO-Topic-character#uoarm) · [UO.Disarm](ZH-TW-UO-Topic-character#uodisarm) |
-| Mount / Dismount | [UO.Mount](ZH-TW-UO-Topic-character-Part-4#uomount) · [UO.Dismount](ZH-TW-UO-Topic-character#uodismount) |
-| Paperdoll | [UO.UseSelfPaperdollScroll](ZH-TW-UO-Topic-character-Part-5#uouseselfpaperdollscroll) · [UO.UseOtherPaperdollScroll](ZH-TW-UO-Topic-character-Part-5#uouseotherpaperdollscroll) |
+| Identity | [UO.Self](ZH-TW-UO-Topic-character-Part-4#uo-self) · [UO.GetSerial](ZH-TW-UO-Topic-items#uo-getserial) · [UO.GetName](ZH-TW-UO-Topic-items#uo-getname) · [UO.GetTitle](ZH-TW-UO-Topic-character-Part-3#uo-gettitle) · [UO.GetSex](ZH-TW-UO-Topic-character-Part-3#uo-getsex) · [UO.GetRace](ZH-TW-UO-Topic-character-Part-2#uo-getrace) |
+| Stats | [UO.HP](ZH-TW-UO-Topic-character-Part-3#uo-hp) · [UO.MaxHP](ZH-TW-UO-Topic-character-Part-3#uo-maxhp) · [UO.Mana](ZH-TW-UO-Topic-character-Part-3#uo-mana) · [UO.MaxMana](ZH-TW-UO-Topic-character-Part-3#uo-maxmana) · [UO.Stamina](ZH-TW-UO-Topic-character-Part-4#uo-stamina) · [UO.MaxStamina](ZH-TW-UO-Topic-character-Part-4#uo-maxstamina) · [UO.Str](ZH-TW-UO-Topic-character-Part-4#uo-str) · [UO.Dex](ZH-TW-UO-Topic-character#uo-dex) · [UO.Int](ZH-TW-UO-Topic-character-Part-3#uo-int) · [UO.Weight](ZH-TW-UO-Topic-character-Part-5#uo-weight) · [UO.MaxWeight](ZH-TW-UO-Topic-character-Part-4#uo-maxweight) · [UO.Luck](ZH-TW-UO-Topic-character-Part-3#uo-luck) · [UO.GetStatLockState](ZH-TW-UO-Topic-character-Part-3#uo-getstatlockstate) · [UO.SetStatLockState](ZH-TW-UO-Topic-character-Part-4#uo-setstatlockstate) |
+| Status | [UO.Alive](ZH-TW-UO-Topic-character#uo-alive) · [UO.Dead](ZH-TW-UO-Topic-character#uo-dead) · [UO.Hidden](ZH-TW-UO-Topic-character-Part-3#uo-hidden) · [UO.Poisoned](ZH-TW-UO-Topic-character-Part-4#uo-poisoned) · [UO.Frozen](ZH-TW-UO-Topic-character#uo-frozen) · [UO.Paralyzed](ZH-TW-UO-Topic-character-Part-4#uo-paralyzed) · [UO.Flying](ZH-TW-UO-Topic-character#uo-flying) · [UO.WarMode](ZH-TW-UO-Topic-combat#uo-warmode) · [UO.IsYellowHits](ZH-TW-UO-Topic-character-Part-3#uo-isyellowhits) |
+| Resists | [UO.PhysicalResist](ZH-TW-UO-Topic-character-Part-4#uo-physicalresist) · [UO.GetPhysicalResist](ZH-TW-UO-Topic-character-Part-2#uo-getphysicalresist) · [UO.ResistPhysical](ZH-TW-UO-Topic-character-Part-4#uo-resistphysical) · [UO.GetResistPhysical](ZH-TW-UO-Topic-character-Part-2#uo-getresistphysical) · [UO.FireResist](ZH-TW-UO-Topic-character#uo-fireresist) · [UO.GetFireResist](ZH-TW-UO-Topic-character-Part-2#uo-getfireresist) · [UO.ResistFire](ZH-TW-UO-Topic-character-Part-4#uo-resistfire) · [UO.GetResistFire](ZH-TW-UO-Topic-character-Part-2#uo-getresistfire) · [UO.ColdResist](ZH-TW-UO-Topic-character#uo-coldresist) · [UO.GetColdResist](ZH-TW-UO-Topic-character#uo-getcoldresist) · [UO.ResistCold](ZH-TW-UO-Topic-character-Part-4#uo-resistcold) · [UO.GetResistCold](ZH-TW-UO-Topic-character-Part-2#uo-getresistcold) · [UO.PoisonResist](ZH-TW-UO-Topic-character-Part-4#uo-poisonresist) · [UO.GetPoisonResist](ZH-TW-UO-Topic-character-Part-2#uo-getpoisonresist) · [UO.ResistPoison](ZH-TW-UO-Topic-character-Part-4#uo-resistpoison) · [UO.GetResistPoison](ZH-TW-UO-Topic-character-Part-2#uo-getresistpoison) · [UO.EnergyResist](ZH-TW-UO-Topic-character#uo-energyresist) · [UO.GetEnergyResist](ZH-TW-UO-Topic-character#uo-getenergyresist) · [UO.ResistEnergy](ZH-TW-UO-Topic-character-Part-4#uo-resistenergy) · [UO.GetResistEnergy](ZH-TW-UO-Topic-character-Part-2#uo-getresistenergy) · [UO.GetResist](ZH-TW-UO-Topic-character-Part-2#uo-getresist) |
+| 字元層 | [UO.ObjAtLayer](ZH-TW-UO-Topic-character-Part-4#uo-objatlayer) · [UO.ObjAtLayerEx](ZH-TW-UO-Topic-character-Part-4#uo-objatlayerex) · [UO.GetLayer](ZH-TW-UO-Topic-items#uo-getlayer) · [UO.GetEquipment](ZH-TW-UO-Topic-character-Part-2#uo-getequipment) |
+| Equipment | [UO.GetEquipment](ZH-TW-UO-Topic-character-Part-2#uo-getequipment) · [UO.EquipItems](ZH-TW-UO-Topic-character#uo-equipitems) · [UO.UnequipItems](ZH-TW-UO-Topic-character-Part-5#uo-unequipitems) · [UO.WearItem](ZH-TW-UO-Topic-character-Part-5#uo-wearitem) |
+| Dress / Undress | [UO.SetDress](ZH-TW-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](ZH-TW-UO-Topic-character#uo-dress) · [UO.Undress](ZH-TW-UO-Topic-character-Part-5#uo-undress) · [UO.DressSavedSet](ZH-TW-UO-Topic-character#uo-dresssavedset) |
+| Arm / Disarm | [UO.SetArm](ZH-TW-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](ZH-TW-UO-Topic-character#uo-arm) · [UO.Disarm](ZH-TW-UO-Topic-character#uo-disarm) |
+| Mount / Dismount | [UO.Mount](ZH-TW-UO-Topic-character-Part-4#uo-mount) · [UO.Dismount](ZH-TW-UO-Topic-character#uo-dismount) |
+| Paperdoll | [UO.UseSelfPaperdollScroll](ZH-TW-UO-Topic-character-Part-5#uo-useselfpaperdollscroll) · [UO.UseOtherPaperdollScroll](ZH-TW-UO-Topic-character-Part-5#uo-useotherpaperdollscroll) |
 
 <a id="все-команды-темы"></a>
 ## 所有主題命令
 
 ### 身分
 
-[UO.Self](ZH-TW-UO-Topic-character-Part-4#uoself) · [UO.CharacterTitle](ZH-TW-UO-Topic-character#uocharactertitle) · [UO.CharName](ZH-TW-UO-Topic-character#uocharname) · [UO.CharTitle](ZH-TW-UO-Topic-character#uochartitle) · [UO.GetRace](ZH-TW-UO-Topic-character-Part-2#uogetrace) · [UO.GetSex](ZH-TW-UO-Topic-character-Part-3#uogetsex) · [UO.Race](ZH-TW-UO-Topic-character-Part-4#uorace) · [UO.Sex](ZH-TW-UO-Topic-character-Part-4#uosex) · [UO.IsFemale](ZH-TW-UO-Topic-character-Part-3#uoisfemale) · [UO.GetTitle](ZH-TW-UO-Topic-character-Part-3#uogettitle)
+[UO.Self](ZH-TW-UO-Topic-character-Part-4#uo-self) · [UO.CharacterTitle](ZH-TW-UO-Topic-character#uo-charactertitle) · [UO.CharName](ZH-TW-UO-Topic-character#uo-charname) · [UO.CharTitle](ZH-TW-UO-Topic-character#uo-chartitle) · [UO.GetRace](ZH-TW-UO-Topic-character-Part-2#uo-getrace) · [UO.GetSex](ZH-TW-UO-Topic-character-Part-3#uo-getsex) · [UO.Race](ZH-TW-UO-Topic-character-Part-4#uo-race) · [UO.Sex](ZH-TW-UO-Topic-character-Part-4#uo-sex) · [UO.IsFemale](ZH-TW-UO-Topic-character-Part-3#uo-isfemale) · [UO.GetTitle](ZH-TW-UO-Topic-character-Part-3#uo-gettitle)
 
 ### 統計數據
 
-[UO.Armor](ZH-TW-UO-Topic-character#uoarmor) · [UO.GetArmor](ZH-TW-UO-Topic-character#uogetarmor) · [UO.HP](ZH-TW-UO-Topic-character-Part-3#uohp) · [UO.GetHP](ZH-TW-UO-Topic-character-Part-2#uogethp) · [UO.Life](ZH-TW-UO-Topic-character-Part-3#uolife) · [UO.GetLife](ZH-TW-UO-Topic-character-Part-2#uogetlife) · [UO.MaxHP](ZH-TW-UO-Topic-character-Part-3#uomaxhp) · [UO.GetMaxHP](ZH-TW-UO-Topic-character-Part-2#uogetmaxhp) · [UO.MaxLife](ZH-TW-UO-Topic-character-Part-3#uomaxlife) · [UO.GetMaxLife](ZH-TW-UO-Topic-character-Part-2#uogetmaxlife) · [UO.Mana](ZH-TW-UO-Topic-character-Part-3#uomana) · [UO.GetMana](ZH-TW-UO-Topic-character-Part-2#uogetmana) · [UO.MaxMana](ZH-TW-UO-Topic-character-Part-3#uomaxmana) · [UO.GetMaxMana](ZH-TW-UO-Topic-character-Part-2#uogetmaxmana) · [UO.Stam](ZH-TW-UO-Topic-character-Part-4#uostam) · [UO.GetStam](ZH-TW-UO-Topic-character-Part-3#uogetstam) · [UO.Stamina](ZH-TW-UO-Topic-character-Part-4#uostamina) · [UO.GetStamina](ZH-TW-UO-Topic-character-Part-3#uogetstamina) · [UO.MaxStam](ZH-TW-UO-Topic-character-Part-3#uomaxstam) · [UO.GetMaxStam](ZH-TW-UO-Topic-character-Part-2#uogetmaxstam) · [UO.MaxStamina](ZH-TW-UO-Topic-character-Part-4#uomaxstamina) · [UO.GetMaxStamina](ZH-TW-UO-Topic-character-Part-2#uogetmaxstamina) · [UO.Str](ZH-TW-UO-Topic-character-Part-4#uostr) · [UO.GetStr](ZH-TW-UO-Topic-character-Part-3#uogetstr) · [UO.Strength](ZH-TW-UO-Topic-character-Part-4#uostrength) · [UO.GetStrength](ZH-TW-UO-Topic-character-Part-3#uogetstrength) · [UO.Dex](ZH-TW-UO-Topic-character#uodex) · [UO.GetDex](ZH-TW-UO-Topic-character#uogetdex) · [UO.Dexterity](ZH-TW-UO-Topic-character#uodexterity) · [UO.GetDexterity](ZH-TW-UO-Topic-character#uogetdexterity) · [UO.Int](ZH-TW-UO-Topic-character-Part-3#uoint) · [UO.GetInt](ZH-TW-UO-Topic-character-Part-2#uogetint) · [UO.Intelligence](ZH-TW-UO-Topic-character-Part-3#uointelligence) · [UO.GetIntelligence](ZH-TW-UO-Topic-character-Part-2#uogetintelligence) · [UO.Weight](ZH-TW-UO-Topic-character-Part-5#uoweight) · [UO.GetWeight](ZH-TW-UO-Topic-character-Part-3#uogetweight) · [UO.MaxWeight](ZH-TW-UO-Topic-character-Part-4#uomaxweight) · [UO.GetMaxWeight](ZH-TW-UO-Topic-character-Part-2#uogetmaxweight) · [UO.Luck](ZH-TW-UO-Topic-character-Part-3#uoluck) · [UO.GetLuck](ZH-TW-UO-Topic-character-Part-2#uogetluck) · [UO.Gold](ZH-TW-UO-Topic-character-Part-3#uogold) · [UO.GetGold](ZH-TW-UO-Topic-character-Part-2#uogetgold) · [UO.GetStatLockState](ZH-TW-UO-Topic-character-Part-3#uogetstatlockstate) · [UO.SetStatLockState](ZH-TW-UO-Topic-character-Part-4#uosetstatlockstate) · [UO.SetStatState](ZH-TW-UO-Topic-character-Part-4#uosetstatstate) · [UO.RequestStats](ZH-TW-UO-Topic-character-Part-4#uorequeststats) · [UO.GetStatus](ZH-TW-UO-Topic-character-Part-3#uogetstatus) · [UO.GetPlayerStatusText](ZH-TW-UO-Topic-character-Part-2#uogetplayerstatustext) · [UO.LastStatus](ZH-TW-UO-Topic-character-Part-3#uolaststatus) · [UO.LastStatusX](ZH-TW-UO-Topic-character-Part-3#uolaststatusx) · [UO.LastStatusY](ZH-TW-UO-Topic-character-Part-3#uolaststatusy) · [UO.GetARStatus](ZH-TW-UO-Topic-character#uogetarstatus) · [UO.SetARStatus](ZH-TW-UO-Topic-character-Part-4#uosetarstatus) · [UO.SetARExtParams](ZH-TW-UO-Topic-character-Part-4#uosetarextparams)
+[UO.Armor](ZH-TW-UO-Topic-character#uo-armor) · [UO.GetArmor](ZH-TW-UO-Topic-character#uo-getarmor) · [UO.HP](ZH-TW-UO-Topic-character-Part-3#uo-hp) · [UO.GetHP](ZH-TW-UO-Topic-character-Part-2#uo-gethp) · [UO.Life](ZH-TW-UO-Topic-character-Part-3#uo-life) · [UO.GetLife](ZH-TW-UO-Topic-character-Part-2#uo-getlife) · [UO.MaxHP](ZH-TW-UO-Topic-character-Part-3#uo-maxhp) · [UO.GetMaxHP](ZH-TW-UO-Topic-character-Part-2#uo-getmaxhp) · [UO.MaxLife](ZH-TW-UO-Topic-character-Part-3#uo-maxlife) · [UO.GetMaxLife](ZH-TW-UO-Topic-character-Part-2#uo-getmaxlife) · [UO.Mana](ZH-TW-UO-Topic-character-Part-3#uo-mana) · [UO.GetMana](ZH-TW-UO-Topic-character-Part-2#uo-getmana) · [UO.MaxMana](ZH-TW-UO-Topic-character-Part-3#uo-maxmana) · [UO.GetMaxMana](ZH-TW-UO-Topic-character-Part-2#uo-getmaxmana) · [UO.Stam](ZH-TW-UO-Topic-character-Part-4#uo-stam) · [UO.GetStam](ZH-TW-UO-Topic-character-Part-3#uo-getstam) · [UO.Stamina](ZH-TW-UO-Topic-character-Part-4#uo-stamina) · [UO.GetStamina](ZH-TW-UO-Topic-character-Part-3#uo-getstamina) · [UO.MaxStam](ZH-TW-UO-Topic-character-Part-3#uo-maxstam) · [UO.GetMaxStam](ZH-TW-UO-Topic-character-Part-2#uo-getmaxstam) · [UO.MaxStamina](ZH-TW-UO-Topic-character-Part-4#uo-maxstamina) · [UO.GetMaxStamina](ZH-TW-UO-Topic-character-Part-2#uo-getmaxstamina) · [UO.Str](ZH-TW-UO-Topic-character-Part-4#uo-str) · [UO.GetStr](ZH-TW-UO-Topic-character-Part-3#uo-getstr) · [UO.Strength](ZH-TW-UO-Topic-character-Part-4#uo-strength) · [UO.GetStrength](ZH-TW-UO-Topic-character-Part-3#uo-getstrength) · [UO.Dex](ZH-TW-UO-Topic-character#uo-dex) · [UO.GetDex](ZH-TW-UO-Topic-character#uo-getdex) · [UO.Dexterity](ZH-TW-UO-Topic-character#uo-dexterity) · [UO.GetDexterity](ZH-TW-UO-Topic-character#uo-getdexterity) · [UO.Int](ZH-TW-UO-Topic-character-Part-3#uo-int) · [UO.GetInt](ZH-TW-UO-Topic-character-Part-2#uo-getint) · [UO.Intelligence](ZH-TW-UO-Topic-character-Part-3#uo-intelligence) · [UO.GetIntelligence](ZH-TW-UO-Topic-character-Part-2#uo-getintelligence) · [UO.Weight](ZH-TW-UO-Topic-character-Part-5#uo-weight) · [UO.GetWeight](ZH-TW-UO-Topic-character-Part-3#uo-getweight) · [UO.MaxWeight](ZH-TW-UO-Topic-character-Part-4#uo-maxweight) · [UO.GetMaxWeight](ZH-TW-UO-Topic-character-Part-2#uo-getmaxweight) · [UO.Luck](ZH-TW-UO-Topic-character-Part-3#uo-luck) · [UO.GetLuck](ZH-TW-UO-Topic-character-Part-2#uo-getluck) · [UO.Gold](ZH-TW-UO-Topic-character-Part-3#uo-gold) · [UO.GetGold](ZH-TW-UO-Topic-character-Part-2#uo-getgold) · [UO.GetStatLockState](ZH-TW-UO-Topic-character-Part-3#uo-getstatlockstate) · [UO.SetStatLockState](ZH-TW-UO-Topic-character-Part-4#uo-setstatlockstate) · [UO.SetStatState](ZH-TW-UO-Topic-character-Part-4#uo-setstatstate) · [UO.RequestStats](ZH-TW-UO-Topic-character-Part-4#uo-requeststats) · [UO.GetStatus](ZH-TW-UO-Topic-character-Part-3#uo-getstatus) · [UO.GetPlayerStatusText](ZH-TW-UO-Topic-character-Part-2#uo-getplayerstatustext) · [UO.LastStatus](ZH-TW-UO-Topic-character-Part-3#uo-laststatus) · [UO.LastStatusX](ZH-TW-UO-Topic-character-Part-3#uo-laststatusx) · [UO.LastStatusY](ZH-TW-UO-Topic-character-Part-3#uo-laststatusy) · [UO.GetARStatus](ZH-TW-UO-Topic-character#uo-getarstatus) · [UO.SetARStatus](ZH-TW-UO-Topic-character-Part-4#uo-setarstatus) · [UO.SetARExtParams](ZH-TW-UO-Topic-character-Part-4#uo-setarextparams)
 
 ### 地位
 
-[UO.Alive](ZH-TW-UO-Topic-character#uoalive) · [UO.GetAlive](ZH-TW-UO-Topic-character#uogetalive) · [UO.IsAlive](ZH-TW-UO-Topic-character-Part-3#uoisalive) · [UO.Dead](ZH-TW-UO-Topic-character#uodead) · [UO.GetDead](ZH-TW-UO-Topic-character#uogetdead) · [UO.IsDead](ZH-TW-UO-Topic-character-Part-3#uoisdead) · [UO.Hidden](ZH-TW-UO-Topic-character-Part-3#uohidden) · [UO.GetHidden](ZH-TW-UO-Topic-character-Part-2#uogethidden) · [UO.IsHidden](ZH-TW-UO-Topic-character-Part-3#uoishidden) · [UO.Poison](ZH-TW-UO-Topic-character-Part-4#uopoison) · [UO.Poisoned](ZH-TW-UO-Topic-character-Part-4#uopoisoned) · [UO.GetPoisoned](ZH-TW-UO-Topic-character-Part-2#uogetpoisoned) · [UO.IsPoisoned](ZH-TW-UO-Topic-character-Part-3#uoispoisoned) · [UO.Frozen](ZH-TW-UO-Topic-character#uofrozen) · [UO.GetFrozen](ZH-TW-UO-Topic-character-Part-2#uogetfrozen) · [UO.IsFrozen](ZH-TW-UO-Topic-character-Part-3#uoisfrozen) · [UO.Paralyzed](ZH-TW-UO-Topic-character-Part-4#uoparalyzed) · [UO.GetParalisa](ZH-TW-UO-Topic-character-Part-2#uogetparalisa) · [UO.GetParalysed](ZH-TW-UO-Topic-character-Part-2#uogetparalysed) · [UO.GetParalyzed](ZH-TW-UO-Topic-character-Part-2#uogetparalyzed) · [UO.IsParalysed](ZH-TW-UO-Topic-character-Part-3#uoisparalysed) · [UO.IsParalyzed](ZH-TW-UO-Topic-character-Part-3#uoisparalyzed) · [UO.Flying](ZH-TW-UO-Topic-character#uoflying) · [UO.GetFlying](ZH-TW-UO-Topic-character-Part-2#uogetflying) · [UO.IsFlying](ZH-TW-UO-Topic-character-Part-3#uoisflying) · [UO.ToggleFly](ZH-TW-UO-Topic-character-Part-4#uotogglefly) · [UO.GetYellowBar](ZH-TW-UO-Topic-character-Part-3#uogetyellowbar) · [UO.IsYellowHits](ZH-TW-UO-Topic-character-Part-3#uoisyellowhits) · [UO.TicksDead](ZH-TW-UO-Topic-character-Part-4#uoticksdead)
+[UO.Alive](ZH-TW-UO-Topic-character#uo-alive) · [UO.GetAlive](ZH-TW-UO-Topic-character#uo-getalive) · [UO.IsAlive](ZH-TW-UO-Topic-character-Part-3#uo-isalive) · [UO.Dead](ZH-TW-UO-Topic-character#uo-dead) · [UO.GetDead](ZH-TW-UO-Topic-character#uo-getdead) · [UO.IsDead](ZH-TW-UO-Topic-character-Part-3#uo-isdead) · [UO.Hidden](ZH-TW-UO-Topic-character-Part-3#uo-hidden) · [UO.GetHidden](ZH-TW-UO-Topic-character-Part-2#uo-gethidden) · [UO.IsHidden](ZH-TW-UO-Topic-character-Part-3#uo-ishidden) · [UO.Poison](ZH-TW-UO-Topic-character-Part-4#uo-poison) · [UO.Poisoned](ZH-TW-UO-Topic-character-Part-4#uo-poisoned) · [UO.GetPoisoned](ZH-TW-UO-Topic-character-Part-2#uo-getpoisoned) · [UO.IsPoisoned](ZH-TW-UO-Topic-character-Part-3#uo-ispoisoned) · [UO.Frozen](ZH-TW-UO-Topic-character#uo-frozen) · [UO.GetFrozen](ZH-TW-UO-Topic-character-Part-2#uo-getfrozen) · [UO.IsFrozen](ZH-TW-UO-Topic-character-Part-3#uo-isfrozen) · [UO.Paralyzed](ZH-TW-UO-Topic-character-Part-4#uo-paralyzed) · [UO.GetParalisa](ZH-TW-UO-Topic-character-Part-2#uo-getparalisa) · [UO.GetParalysed](ZH-TW-UO-Topic-character-Part-2#uo-getparalysed) · [UO.GetParalyzed](ZH-TW-UO-Topic-character-Part-2#uo-getparalyzed) · [UO.IsParalysed](ZH-TW-UO-Topic-character-Part-3#uo-isparalysed) · [UO.IsParalyzed](ZH-TW-UO-Topic-character-Part-3#uo-isparalyzed) · [UO.Flying](ZH-TW-UO-Topic-character#uo-flying) · [UO.GetFlying](ZH-TW-UO-Topic-character-Part-2#uo-getflying) · [UO.IsFlying](ZH-TW-UO-Topic-character-Part-3#uo-isflying) · [UO.ToggleFly](ZH-TW-UO-Topic-character-Part-4#uo-togglefly) · [UO.GetYellowBar](ZH-TW-UO-Topic-character-Part-3#uo-getyellowbar) · [UO.IsYellowHits](ZH-TW-UO-Topic-character-Part-3#uo-isyellowhits) · [UO.TicksDead](ZH-TW-UO-Topic-character-Part-4#uo-ticksdead)
 
 ### 抵抗
 
-[UO.PhysicalResist](ZH-TW-UO-Topic-character-Part-4#uophysicalresist) · [UO.GetPhysicalResist](ZH-TW-UO-Topic-character-Part-2#uogetphysicalresist) · [UO.ResistPhysical](ZH-TW-UO-Topic-character-Part-4#uoresistphysical) · [UO.GetResistPhysical](ZH-TW-UO-Topic-character-Part-2#uogetresistphysical) · [UO.FireResist](ZH-TW-UO-Topic-character#uofireresist) · [UO.GetFireResist](ZH-TW-UO-Topic-character-Part-2#uogetfireresist) · [UO.ResistFire](ZH-TW-UO-Topic-character-Part-4#uoresistfire) · [UO.GetResistFire](ZH-TW-UO-Topic-character-Part-2#uogetresistfire) · [UO.ColdResist](ZH-TW-UO-Topic-character#uocoldresist) · [UO.GetColdResist](ZH-TW-UO-Topic-character#uogetcoldresist) · [UO.ResistCold](ZH-TW-UO-Topic-character-Part-4#uoresistcold) · [UO.GetResistCold](ZH-TW-UO-Topic-character-Part-2#uogetresistcold) · [UO.PoisonResist](ZH-TW-UO-Topic-character-Part-4#uopoisonresist) · [UO.GetPoisonResist](ZH-TW-UO-Topic-character-Part-2#uogetpoisonresist) · [UO.ResistPoison](ZH-TW-UO-Topic-character-Part-4#uoresistpoison) · [UO.GetResistPoison](ZH-TW-UO-Topic-character-Part-2#uogetresistpoison) · [UO.EnergyResist](ZH-TW-UO-Topic-character#uoenergyresist) · [UO.GetEnergyResist](ZH-TW-UO-Topic-character#uogetenergyresist) · [UO.ResistEnergy](ZH-TW-UO-Topic-character-Part-4#uoresistenergy) · [UO.GetResistEnergy](ZH-TW-UO-Topic-character-Part-2#uogetresistenergy) · [UO.GetResist](ZH-TW-UO-Topic-character-Part-2#uogetresist)
+[UO.PhysicalResist](ZH-TW-UO-Topic-character-Part-4#uo-physicalresist) · [UO.GetPhysicalResist](ZH-TW-UO-Topic-character-Part-2#uo-getphysicalresist) · [UO.ResistPhysical](ZH-TW-UO-Topic-character-Part-4#uo-resistphysical) · [UO.GetResistPhysical](ZH-TW-UO-Topic-character-Part-2#uo-getresistphysical) · [UO.FireResist](ZH-TW-UO-Topic-character#uo-fireresist) · [UO.GetFireResist](ZH-TW-UO-Topic-character-Part-2#uo-getfireresist) · [UO.ResistFire](ZH-TW-UO-Topic-character-Part-4#uo-resistfire) · [UO.GetResistFire](ZH-TW-UO-Topic-character-Part-2#uo-getresistfire) · [UO.ColdResist](ZH-TW-UO-Topic-character#uo-coldresist) · [UO.GetColdResist](ZH-TW-UO-Topic-character#uo-getcoldresist) · [UO.ResistCold](ZH-TW-UO-Topic-character-Part-4#uo-resistcold) · [UO.GetResistCold](ZH-TW-UO-Topic-character-Part-2#uo-getresistcold) · [UO.PoisonResist](ZH-TW-UO-Topic-character-Part-4#uo-poisonresist) · [UO.GetPoisonResist](ZH-TW-UO-Topic-character-Part-2#uo-getpoisonresist) · [UO.ResistPoison](ZH-TW-UO-Topic-character-Part-4#uo-resistpoison) · [UO.GetResistPoison](ZH-TW-UO-Topic-character-Part-2#uo-getresistpoison) · [UO.EnergyResist](ZH-TW-UO-Topic-character#uo-energyresist) · [UO.GetEnergyResist](ZH-TW-UO-Topic-character#uo-getenergyresist) · [UO.ResistEnergy](ZH-TW-UO-Topic-character-Part-4#uo-resistenergy) · [UO.GetResistEnergy](ZH-TW-UO-Topic-character-Part-2#uo-getresistenergy) · [UO.GetResist](ZH-TW-UO-Topic-character-Part-2#uo-getresist)
 
 ### 裝置
 
-[UO.GetEquipment](ZH-TW-UO-Topic-character-Part-2#uogetequipment) · [UO.ObjAtLayer](ZH-TW-UO-Topic-character-Part-4#uoobjatlayer) · [UO.ObjAtLayerEx](ZH-TW-UO-Topic-character-Part-4#uoobjatlayerex) · [UO.Equip](ZH-TW-UO-Topic-character#uoequip) · [UO.EquipT](ZH-TW-UO-Topic-character#uoequipt) · [UO.EquipItems](ZH-TW-UO-Topic-character#uoequipitems) · [UO.Unequip](ZH-TW-UO-Topic-character-Part-5#uounequip) · [UO.UnequipItems](ZH-TW-UO-Topic-character-Part-5#uounequipitems) · [UO.WearItem](ZH-TW-UO-Topic-character-Part-5#uowearitem) · [UO.EquipLastWeapon](ZH-TW-UO-Topic-character#uoequiplastweapon) · [UO.RemoveEarrings](ZH-TW-UO-Topic-character-Part-4#uoremoveearrings) · [UO.RemoveHat](ZH-TW-UO-Topic-character-Part-4#uoremovehat) · [UO.RemoveNeckless](ZH-TW-UO-Topic-character-Part-4#uoremoveneckless) · [UO.RemoveRing](ZH-TW-UO-Topic-character-Part-4#uoremovering)
+[UO.GetEquipment](ZH-TW-UO-Topic-character-Part-2#uo-getequipment) · [UO.ObjAtLayer](ZH-TW-UO-Topic-character-Part-4#uo-objatlayer) · [UO.ObjAtLayerEx](ZH-TW-UO-Topic-character-Part-4#uo-objatlayerex) · [UO.Equip](ZH-TW-UO-Topic-character#uo-equip) · [UO.EquipT](ZH-TW-UO-Topic-character#uo-equipt) · [UO.EquipItems](ZH-TW-UO-Topic-character#uo-equipitems) · [UO.Unequip](ZH-TW-UO-Topic-character-Part-5#uo-unequip) · [UO.UnequipItems](ZH-TW-UO-Topic-character-Part-5#uo-unequipitems) · [UO.WearItem](ZH-TW-UO-Topic-character-Part-5#uo-wearitem) · [UO.EquipLastWeapon](ZH-TW-UO-Topic-character#uo-equiplastweapon) · [UO.RemoveEarrings](ZH-TW-UO-Topic-character-Part-4#uo-removeearrings) · [UO.RemoveHat](ZH-TW-UO-Topic-character-Part-4#uo-removehat) · [UO.RemoveNeckless](ZH-TW-UO-Topic-character-Part-4#uo-removeneckless) · [UO.RemoveRing](ZH-TW-UO-Topic-character-Part-4#uo-removering)
 
 ### Dress / Undress
 
-[UO.Dress](ZH-TW-UO-Topic-character#uodress) · [UO.Undress](ZH-TW-UO-Topic-character-Part-5#uoundress) · [UO.SetDress](ZH-TW-UO-Topic-character-Part-4#uosetdress) · [UO.UnsetDress](ZH-TW-UO-Topic-character-Part-5#uounsetdress) · [UO.DressSavedSet](ZH-TW-UO-Topic-character#uodresssavedset) · [UO.EquipDressSet](ZH-TW-UO-Topic-character#uoequipdressset) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uodressspeed) · [UO.SetDressSpeed](ZH-TW-UO-Topic-character-Part-4#uosetdressspeed)
+[UO.Dress](ZH-TW-UO-Topic-character#uo-dress) · [UO.Undress](ZH-TW-UO-Topic-character-Part-5#uo-undress) · [UO.SetDress](ZH-TW-UO-Topic-character-Part-4#uo-setdress) · [UO.UnsetDress](ZH-TW-UO-Topic-character-Part-5#uo-unsetdress) · [UO.DressSavedSet](ZH-TW-UO-Topic-character#uo-dresssavedset) · [UO.EquipDressSet](ZH-TW-UO-Topic-character#uo-equipdressset) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uo-dressspeed) · [UO.SetDressSpeed](ZH-TW-UO-Topic-character-Part-4#uo-setdressspeed)
 
 ### Arm / Disarm
 
-[UO.Arm](ZH-TW-UO-Topic-character#uoarm) · [UO.Disarm](ZH-TW-UO-Topic-character#uodisarm) · [UO.SetArm](ZH-TW-UO-Topic-character-Part-4#uosetarm) · [UO.UnsetArm](ZH-TW-UO-Topic-character-Part-5#uounsetarm)
+[UO.Arm](ZH-TW-UO-Topic-character#uo-arm) · [UO.Disarm](ZH-TW-UO-Topic-character#uo-disarm) · [UO.SetArm](ZH-TW-UO-Topic-character-Part-4#uo-setarm) · [UO.UnsetArm](ZH-TW-UO-Topic-character-Part-5#uo-unsetarm)
 
 ### Mount / Dismount
 
-[UO.Mount](ZH-TW-UO-Topic-character-Part-4#uomount) · [UO.Dismount](ZH-TW-UO-Topic-character#uodismount)
+[UO.Mount](ZH-TW-UO-Topic-character-Part-4#uo-mount) · [UO.Dismount](ZH-TW-UO-Topic-character#uo-dismount)
 
 ### 紙娃娃
 
-[UO.UseSelfPaperdollScroll](ZH-TW-UO-Topic-character-Part-5#uouseselfpaperdollscroll) · [UO.UseOtherPaperdollScroll](ZH-TW-UO-Topic-character-Part-5#uouseotherpaperdollscroll)
+[UO.UseSelfPaperdollScroll](ZH-TW-UO-Topic-character-Part-5#uo-useselfpaperdollscroll) · [UO.UseOtherPaperdollScroll](ZH-TW-UO-Topic-character-Part-5#uo-useotherpaperdollscroll)
 
 ### 字元層
 
-[所有層：目的、意義和範例](ZH-TW-UO-Topic-character-Part-4#uoobjatlayer)。裝備的層數serial和graphic是不同的值。
+[所有層：目的、意義和範例](ZH-TW-UO-Topic-character-Part-4#uo-objatlayer)。裝備的層數serial和graphic是不同的值。
 
 ## 關於該主題的範例
 
@@ -70,7 +70,7 @@
 
 ### UO.HP
 
-[參數、結果及所有場景](ZH-TW-UO-Topic-character-Part-3#uohp)
+[參數、結果及所有場景](ZH-TW-UO-Topic-character-Part-3#uo-hp)
 
 ```csharp
 var value = UO.HP();
@@ -79,7 +79,7 @@ UO.Print("HP: " + Convert.ToString(value));
 
 ### UO.ObjAtLayer
 
-[參數、結果及所有場景](ZH-TW-UO-Topic-character-Part-4#uoobjatlayer)
+[參數、結果及所有場景](ZH-TW-UO-Topic-character-Part-4#uo-objatlayer)
 
 ```csharp
 object? hand = UO.ObjAtLayer("Rhand");
@@ -106,7 +106,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 <a name="uo-alive"></a>
 ## UO.Alive
 
-[Українська](UO-Topic-character#uoalive) · [Русский](RU-UO-Topic-character#uoalive) · [English](EN-UO-Topic-character#uoalive) · [Deutsch](DE-UO-Topic-character#uoalive) · [Français](FR-UO-Topic-character#uoalive) · [Italiano](IT-UO-Topic-character#uoalive) · [Español](ES-UO-Topic-character#uoalive) · [繁體中文](ZH-TW-UO-Topic-character#uoalive) · [日本語](JA-UO-Topic-character#uoalive) · [한국어](KO-UO-Topic-character#uoalive)
+[Українська](UO-Topic-character#uo-alive) · [Русский](RU-UO-Topic-character#uo-alive) · [English](EN-UO-Topic-character#uo-alive) · [Deutsch](DE-UO-Topic-character#uo-alive) · [Français](FR-UO-Topic-character#uo-alive) · [Italiano](IT-UO-Topic-character#uo-alive) · [Español](ES-UO-Topic-character#uo-alive) · [繁體中文](ZH-TW-UO-Topic-character#uo-alive) · [日本語](JA-UO-Topic-character#uo-alive) · [한국어](KO-UO-Topic-character#uo-alive)
 
 <a name="uo-alive-c-簽章"></a>
 ### C# 簽章
@@ -259,7 +259,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Alive]`](ZH-TW-Runtime-Helpers-A#helper-a8acc412a4772961).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Alive]`](Runtime-Helpers-A.md#helper-a8acc412a4772961).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](ZH-TW-Runtime-Helpers-7#helper-792afe6d25ddc95a).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Exists`](ZH-TW-Runtime-Helpers-5#helper-55a39ddd7420e4b6): `bridge.Exists(serial)`.
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::IsDeadState`](ZH-TW-Runtime-Helpers-D#helper-dd3b909aab902f33): `IsDeadState(serial)`.
@@ -290,7 +290,7 @@ serial => serial > 0 && bridge.Exists(serial) != 0 && IsDeadState(serial) == 0 ?
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Alive]`](ZH-TW-Runtime-Helpers-A#helper-a8acc412a4772961).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Alive]`](Runtime-Helpers-A.md#helper-a8acc412a4772961).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](ZH-TW-Runtime-Helpers-F#helper-fdd5f51c4afe19ee).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Exists`](ZH-TW-Runtime-Helpers-5#helper-55a39ddd7420e4b6): `bridge.Exists(serial)`.
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::IsDeadState`](ZH-TW-Runtime-Helpers-D#helper-dd3b909aab902f33): `IsDeadState(serial)`.
@@ -320,7 +320,7 @@ value => getter(GetObject(value))
 <a name="uo-arm"></a>
 ## UO.Arm
 
-[Українська](UO-Topic-character#uoarm) · [Русский](RU-UO-Topic-character#uoarm) · [English](EN-UO-Topic-character#uoarm) · [Deutsch](DE-UO-Topic-character#uoarm) · [Français](FR-UO-Topic-character#uoarm) · [Italiano](IT-UO-Topic-character#uoarm) · [Español](ES-UO-Topic-character#uoarm) · [繁體中文](ZH-TW-UO-Topic-character#uoarm) · [日本語](JA-UO-Topic-character#uoarm) · [한국어](KO-UO-Topic-character#uoarm)
+[Українська](UO-Topic-character#uo-arm) · [Русский](RU-UO-Topic-character#uo-arm) · [English](EN-UO-Topic-character#uo-arm) · [Deutsch](DE-UO-Topic-character#uo-arm) · [Français](FR-UO-Topic-character#uo-arm) · [Italiano](IT-UO-Topic-character#uo-arm) · [Español](ES-UO-Topic-character#uo-arm) · [繁體中文](ZH-TW-UO-Topic-character#uo-arm) · [日本語](JA-UO-Topic-character#uo-arm) · [한국어](KO-UO-Topic-character#uo-arm)
 
 <a name="uo-arm-c-簽章"></a>
 ### C# 簽章
@@ -350,7 +350,7 @@ void - 无值。使用單獨的線路撥打電話；不要分配結果或將其�
 - 目前和已儲存的 ID 之間的精確匹配將被跳過，而不會再次使用/引發。遺失的物品不會被類似的 type 取代。一項操作的失敗並不影響成功的操作，也不影響其他操作的嘗試；沒有自動回滾。需要連接和載入的東西。拆下後，就使用了真正的背包。
 - UO.Set("equipfordress", 0)選擇使用該物品的請求（初始模式）；非零值 - 拾取/裝備。在兩種模式下都會檢查所需的耐磨層。已經穿戴過的物品無法透過重複使用來更換。 DressSpeed在接受請求後有效，提款另外尊重DropDelay。
 - 即使失敗，Dress 和 Arm 也會傳回 void。請求已被接受的訊息並不表示伺服器已確認。對於依賴穿著的連續性，請以有限的期望檢查實際層數。
-- [UO.SetDress](ZH-TW-UO-Topic-character-Part-4#uosetdress) · [UO.Dress](ZH-TW-UO-Topic-character#uodress) · [UO.DressSavedSet](ZH-TW-UO-Topic-character#uodresssavedset) · [UO.SetArm](ZH-TW-UO-Topic-character-Part-4#uosetarm) · [UO.Arm](ZH-TW-UO-Topic-character#uoarm) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uodressspeed)
+- [UO.SetDress](ZH-TW-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](ZH-TW-UO-Topic-character#uo-dress) · [UO.DressSavedSet](ZH-TW-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](ZH-TW-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](ZH-TW-UO-Topic-character#uo-arm) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uo-dressspeed)
 
 <a name="uo-arm-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -495,7 +495,7 @@ public void Arm(string name)
 <a name="uo-armor"></a>
 ## UO.Armor
 
-[Українська](UO-Topic-character#uoarmor) · [Русский](RU-UO-Topic-character#uoarmor) · [English](EN-UO-Topic-character#uoarmor) · [Deutsch](DE-UO-Topic-character#uoarmor) · [Français](FR-UO-Topic-character#uoarmor) · [Italiano](IT-UO-Topic-character#uoarmor) · [Español](ES-UO-Topic-character#uoarmor) · [繁體中文](ZH-TW-UO-Topic-character#uoarmor) · [日本語](JA-UO-Topic-character#uoarmor) · [한국어](KO-UO-Topic-character#uoarmor)
+[Українська](UO-Topic-character#uo-armor) · [Русский](RU-UO-Topic-character#uo-armor) · [English](EN-UO-Topic-character#uo-armor) · [Deutsch](DE-UO-Topic-character#uo-armor) · [Français](FR-UO-Topic-character#uo-armor) · [Italiano](IT-UO-Topic-character#uo-armor) · [Español](ES-UO-Topic-character#uo-armor) · [繁體中文](ZH-TW-UO-Topic-character#uo-armor) · [日本語](JA-UO-Topic-character#uo-armor) · [한국어](KO-UO-Topic-character#uo-armor)
 
 <a name="uo-armor-c-簽章"></a>
 ### C# 簽章
@@ -661,7 +661,7 @@ case "armor": return new InjectionValue(bridge.Armor);
 <a name="uo-charname"></a>
 ## UO.CharName
 
-[Українська](UO-Topic-character#uocharname) · [Русский](RU-UO-Topic-character#uocharname) · [English](EN-UO-Topic-character#uocharname) · [Deutsch](DE-UO-Topic-character#uocharname) · [Français](FR-UO-Topic-character#uocharname) · [Italiano](IT-UO-Topic-character#uocharname) · [Español](ES-UO-Topic-character#uocharname) · [繁體中文](ZH-TW-UO-Topic-character#uocharname) · [日本語](JA-UO-Topic-character#uocharname) · [한국어](KO-UO-Topic-character#uocharname)
+[Українська](UO-Topic-character#uo-charname) · [Русский](RU-UO-Topic-character#uo-charname) · [English](EN-UO-Topic-character#uo-charname) · [Deutsch](DE-UO-Topic-character#uo-charname) · [Français](FR-UO-Topic-character#uo-charname) · [Italiano](IT-UO-Topic-character#uo-charname) · [Español](ES-UO-Topic-character#uo-charname) · [繁體中文](ZH-TW-UO-Topic-character#uo-charname) · [日本語](JA-UO-Topic-character#uo-charname) · [한국어](KO-UO-Topic-character#uo-charname)
 
 <a name="uo-charname-c-簽章"></a>
 ### C# 簽章
@@ -823,7 +823,7 @@ case "getname":
 <a name="uo-chartitle"></a>
 ## UO.CharTitle
 
-[Українська](UO-Topic-character#uochartitle) · [Русский](RU-UO-Topic-character#uochartitle) · [English](EN-UO-Topic-character#uochartitle) · [Deutsch](DE-UO-Topic-character#uochartitle) · [Français](FR-UO-Topic-character#uochartitle) · [Italiano](IT-UO-Topic-character#uochartitle) · [Español](ES-UO-Topic-character#uochartitle) · [繁體中文](ZH-TW-UO-Topic-character#uochartitle) · [日本語](JA-UO-Topic-character#uochartitle) · [한국어](KO-UO-Topic-character#uochartitle)
+[Українська](UO-Topic-character#uo-chartitle) · [Русский](RU-UO-Topic-character#uo-chartitle) · [English](EN-UO-Topic-character#uo-chartitle) · [Deutsch](DE-UO-Topic-character#uo-chartitle) · [Français](FR-UO-Topic-character#uo-chartitle) · [Italiano](IT-UO-Topic-character#uo-chartitle) · [Español](ES-UO-Topic-character#uo-chartitle) · [繁體中文](ZH-TW-UO-Topic-character#uo-chartitle) · [日本語](JA-UO-Topic-character#uo-chartitle) · [한국어](KO-UO-Topic-character#uo-chartitle)
 
 <a name="uo-chartitle-c-簽章"></a>
 ### C# 簽章
@@ -981,7 +981,7 @@ case "chartitle": return new InjectionValue(bridge.CharacterTitle);
 <a name="uo-charactertitle"></a>
 ## UO.CharacterTitle
 
-[Українська](UO-Topic-character#uocharactertitle) · [Русский](RU-UO-Topic-character#uocharactertitle) · [English](EN-UO-Topic-character#uocharactertitle) · [Deutsch](DE-UO-Topic-character#uocharactertitle) · [Français](FR-UO-Topic-character#uocharactertitle) · [Italiano](IT-UO-Topic-character#uocharactertitle) · [Español](ES-UO-Topic-character#uocharactertitle) · [繁體中文](ZH-TW-UO-Topic-character#uocharactertitle) · [日本語](JA-UO-Topic-character#uocharactertitle) · [한국어](KO-UO-Topic-character#uocharactertitle)
+[Українська](UO-Topic-character#uo-charactertitle) · [Русский](RU-UO-Topic-character#uo-charactertitle) · [English](EN-UO-Topic-character#uo-charactertitle) · [Deutsch](DE-UO-Topic-character#uo-charactertitle) · [Français](FR-UO-Topic-character#uo-charactertitle) · [Italiano](IT-UO-Topic-character#uo-charactertitle) · [Español](ES-UO-Topic-character#uo-charactertitle) · [繁體中文](ZH-TW-UO-Topic-character#uo-charactertitle) · [日本語](JA-UO-Topic-character#uo-charactertitle) · [한국어](KO-UO-Topic-character#uo-charactertitle)
 
 <a name="uo-charactertitle-c-簽章"></a>
 ### C# 簽章
@@ -1123,7 +1123,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [CharacterTitle]`](ZH-TW-Runtime-Helpers-2#helper-25f1a82d3cec42ab).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [CharacterTitle]`](Runtime-Helpers-2.md#helper-25f1a82d3cec42ab).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CharacterTitle`](ZH-TW-Runtime-Helpers-A#helper-a99463f681371ae4): `bridge.CharacterTitle`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -1144,7 +1144,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 <a name="uo-coldresist"></a>
 ## UO.ColdResist
 
-[Українська](UO-Topic-character#uocoldresist) · [Русский](RU-UO-Topic-character#uocoldresist) · [English](EN-UO-Topic-character#uocoldresist) · [Deutsch](DE-UO-Topic-character#uocoldresist) · [Français](FR-UO-Topic-character#uocoldresist) · [Italiano](IT-UO-Topic-character#uocoldresist) · [Español](ES-UO-Topic-character#uocoldresist) · [繁體中文](ZH-TW-UO-Topic-character#uocoldresist) · [日本語](JA-UO-Topic-character#uocoldresist) · [한국어](KO-UO-Topic-character#uocoldresist)
+[Українська](UO-Topic-character#uo-coldresist) · [Русский](RU-UO-Topic-character#uo-coldresist) · [English](EN-UO-Topic-character#uo-coldresist) · [Deutsch](DE-UO-Topic-character#uo-coldresist) · [Français](FR-UO-Topic-character#uo-coldresist) · [Italiano](IT-UO-Topic-character#uo-coldresist) · [Español](ES-UO-Topic-character#uo-coldresist) · [繁體中文](ZH-TW-UO-Topic-character#uo-coldresist) · [日本語](JA-UO-Topic-character#uo-coldresist) · [한국어](KO-UO-Topic-character#uo-coldresist)
 
 <a name="uo-coldresist-c-簽章"></a>
 ### C# 簽章
@@ -1310,7 +1310,7 @@ case "coldresist": return new InjectionValue(bridge.ColdResistance);
 <a name="uo-dead"></a>
 ## UO.Dead
 
-[Українська](UO-Topic-character#uodead) · [Русский](RU-UO-Topic-character#uodead) · [English](EN-UO-Topic-character#uodead) · [Deutsch](DE-UO-Topic-character#uodead) · [Français](FR-UO-Topic-character#uodead) · [Italiano](IT-UO-Topic-character#uodead) · [Español](ES-UO-Topic-character#uodead) · [繁體中文](ZH-TW-UO-Topic-character#uodead) · [日本語](JA-UO-Topic-character#uodead) · [한국어](KO-UO-Topic-character#uodead)
+[Українська](UO-Topic-character#uo-dead) · [Русский](RU-UO-Topic-character#uo-dead) · [English](EN-UO-Topic-character#uo-dead) · [Deutsch](DE-UO-Topic-character#uo-dead) · [Français](FR-UO-Topic-character#uo-dead) · [Italiano](IT-UO-Topic-character#uo-dead) · [Español](ES-UO-Topic-character#uo-dead) · [繁體中文](ZH-TW-UO-Topic-character#uo-dead) · [日本語](JA-UO-Topic-character#uo-dead) · [한국어](KO-UO-Topic-character#uo-dead)
 
 <a name="uo-dead-c-簽章"></a>
 ### C# 簽章
@@ -1511,7 +1511,7 @@ public int Dead(InjectionValue id)
 <a name="uo-dex"></a>
 ## UO.Dex
 
-[Українська](UO-Topic-character#uodex) · [Русский](RU-UO-Topic-character#uodex) · [English](EN-UO-Topic-character#uodex) · [Deutsch](DE-UO-Topic-character#uodex) · [Français](FR-UO-Topic-character#uodex) · [Italiano](IT-UO-Topic-character#uodex) · [Español](ES-UO-Topic-character#uodex) · [繁體中文](ZH-TW-UO-Topic-character#uodex) · [日本語](JA-UO-Topic-character#uodex) · [한국어](KO-UO-Topic-character#uodex)
+[Українська](UO-Topic-character#uo-dex) · [Русский](RU-UO-Topic-character#uo-dex) · [English](EN-UO-Topic-character#uo-dex) · [Deutsch](DE-UO-Topic-character#uo-dex) · [Français](FR-UO-Topic-character#uo-dex) · [Italiano](IT-UO-Topic-character#uo-dex) · [Español](ES-UO-Topic-character#uo-dex) · [繁體中文](ZH-TW-UO-Topic-character#uo-dex) · [日本語](JA-UO-Topic-character#uo-dex) · [한국어](KO-UO-Topic-character#uo-dex)
 
 <a name="uo-dex-c-簽章"></a>
 ### C# 簽章
@@ -1677,7 +1677,7 @@ case "dex": return new InjectionValue(bridge.Dexterity);
 <a name="uo-dexterity"></a>
 ## UO.Dexterity
 
-[Українська](UO-Topic-character#uodexterity) · [Русский](RU-UO-Topic-character#uodexterity) · [English](EN-UO-Topic-character#uodexterity) · [Deutsch](DE-UO-Topic-character#uodexterity) · [Français](FR-UO-Topic-character#uodexterity) · [Italiano](IT-UO-Topic-character#uodexterity) · [Español](ES-UO-Topic-character#uodexterity) · [繁體中文](ZH-TW-UO-Topic-character#uodexterity) · [日本語](JA-UO-Topic-character#uodexterity) · [한국어](KO-UO-Topic-character#uodexterity)
+[Українська](UO-Topic-character#uo-dexterity) · [Русский](RU-UO-Topic-character#uo-dexterity) · [English](EN-UO-Topic-character#uo-dexterity) · [Deutsch](DE-UO-Topic-character#uo-dexterity) · [Français](FR-UO-Topic-character#uo-dexterity) · [Italiano](IT-UO-Topic-character#uo-dexterity) · [Español](ES-UO-Topic-character#uo-dexterity) · [繁體中文](ZH-TW-UO-Topic-character#uo-dexterity) · [日本語](JA-UO-Topic-character#uo-dexterity) · [한국어](KO-UO-Topic-character#uo-dexterity)
 
 <a name="uo-dexterity-c-簽章"></a>
 ### C# 簽章
@@ -1827,7 +1827,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Dexterity]`](ZH-TW-Runtime-Helpers-1#helper-15de8bcbcf0cc470).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Dexterity]`](Runtime-Helpers-1.md#helper-15de8bcbcf0cc470).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Dexterity`](ZH-TW-Runtime-Helpers-F#helper-f76f5f03e7989549): `bridge.Dexterity`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -1848,7 +1848,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 <a name="uo-disarm"></a>
 ## UO.Disarm
 
-[Українська](UO-Topic-character#uodisarm) · [Русский](RU-UO-Topic-character#uodisarm) · [English](EN-UO-Topic-character#uodisarm) · [Deutsch](DE-UO-Topic-character#uodisarm) · [Français](FR-UO-Topic-character#uodisarm) · [Italiano](IT-UO-Topic-character#uodisarm) · [Español](ES-UO-Topic-character#uodisarm) · [繁體中文](ZH-TW-UO-Topic-character#uodisarm) · [日本語](JA-UO-Topic-character#uodisarm) · [한국어](KO-UO-Topic-character#uodisarm)
+[Українська](UO-Topic-character#uo-disarm) · [Русский](RU-UO-Topic-character#uo-disarm) · [English](EN-UO-Topic-character#uo-disarm) · [Deutsch](DE-UO-Topic-character#uo-disarm) · [Français](FR-UO-Topic-character#uo-disarm) · [Italiano](IT-UO-Topic-character#uo-disarm) · [Español](ES-UO-Topic-character#uo-disarm) · [繁體中文](ZH-TW-UO-Topic-character#uo-disarm) · [日本語](JA-UO-Topic-character#uo-disarm) · [한국어](KO-UO-Topic-character#uo-disarm)
 
 <a name="uo-disarm-c-簽章"></a>
 ### C# 簽章
@@ -1878,7 +1878,7 @@ int UO.Disarm();
 - EquipItems/UnequipItems 在接受操作之後、下一個元素之前應用DressSpeed； Disarm/Undress - 在每個佔用層之後。當提款被接受時，提款仍遵守DropDelay。其他運行時的相同設定不變；加速不會超越伺服器限制。
 - 不正確的呼叫形式、未知的圖層名稱或不可轉換為數字的值可能會導致腳本錯誤，而不是0。設備快照僅包含已經載入的資料。在助手中，ChangeAndConfirm層=1是右手：對於另一件事，通過它的真實層。
 - 對於數組，1表示接受所有列出的操作；如果拒絕，0將被退回。剩餘的元素仍然被處理，沒有回滾。空數組會產生 1 且不執行任何操作。當所需層已為空時，Disarm/Undress也給出1；部分失敗給出0。
-- [UO.EquipItems](ZH-TW-UO-Topic-character#uoequipitems) · [UO.UnequipItems](ZH-TW-UO-Topic-character-Part-5#uounequipitems) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uodressspeed) · [UO.DropDelay](ZH-TW-UO-Topic-items#uodropdelay) · [UO.ObjAtLayerEx](ZH-TW-UO-Topic-character-Part-4#uoobjatlayerex)
+- [UO.EquipItems](ZH-TW-UO-Topic-character#uo-equipitems) · [UO.UnequipItems](ZH-TW-UO-Topic-character-Part-5#uo-unequipitems) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uo-dressspeed) · [UO.DropDelay](ZH-TW-UO-Topic-items#uo-dropdelay) · [UO.ObjAtLayerEx](ZH-TW-UO-Topic-character-Part-4#uo-objatlayerex)
 
 <a name="uo-disarm-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -2134,7 +2134,7 @@ ClassicUOInjectionApiBridge -> NativeMountController.Request
 <a name="uo-dress"></a>
 ## UO.Dress
 
-[Українська](UO-Topic-character#uodress) · [Русский](RU-UO-Topic-character#uodress) · [English](EN-UO-Topic-character#uodress) · [Deutsch](DE-UO-Topic-character#uodress) · [Français](FR-UO-Topic-character#uodress) · [Italiano](IT-UO-Topic-character#uodress) · [Español](ES-UO-Topic-character#uodress) · [繁體中文](ZH-TW-UO-Topic-character#uodress) · [日本語](JA-UO-Topic-character#uodress) · [한국어](KO-UO-Topic-character#uodress)
+[Українська](UO-Topic-character#uo-dress) · [Русский](RU-UO-Topic-character#uo-dress) · [English](EN-UO-Topic-character#uo-dress) · [Deutsch](DE-UO-Topic-character#uo-dress) · [Français](FR-UO-Topic-character#uo-dress) · [Italiano](IT-UO-Topic-character#uo-dress) · [Español](ES-UO-Topic-character#uo-dress) · [繁體中文](ZH-TW-UO-Topic-character#uo-dress) · [日本語](JA-UO-Topic-character#uo-dress) · [한국어](KO-UO-Topic-character#uo-dress)
 
 <a name="uo-dress-c-簽章"></a>
 ### C# 簽章
@@ -2164,7 +2164,7 @@ void - 无值。使用單獨的線路撥打電話；不要分配結果或將其�
 - 目前和已儲存的 ID 之間的精確匹配將被跳過，而不會再次使用/引發。遺失的物品不會被類似的 type 取代。一項操作的失敗並不影響成功的操作，也不影響其他操作的嘗試；沒有自動回滾。需要連接和載入的東西。拆下後，就使用了真正的背包。
 - UO.Set("equipfordress", 0)選擇使用該物品的請求（初始模式）；非零值 - 拾取/裝備。在兩種模式下都會檢查所需的耐磨層。已經穿戴過的物品無法透過重複使用來更換。 DressSpeed在接受請求後有效，提款另外尊重DropDelay。
 - 即使失敗，Dress 和 Arm 也會傳回 void。請求已被接受的訊息並不表示伺服器已確認。對於依賴穿著的連續性，請以有限的期望檢查實際層數。
-- [UO.SetDress](ZH-TW-UO-Topic-character-Part-4#uosetdress) · [UO.Dress](ZH-TW-UO-Topic-character#uodress) · [UO.DressSavedSet](ZH-TW-UO-Topic-character#uodresssavedset) · [UO.SetArm](ZH-TW-UO-Topic-character-Part-4#uosetarm) · [UO.Arm](ZH-TW-UO-Topic-character#uoarm) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uodressspeed)
+- [UO.SetDress](ZH-TW-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](ZH-TW-UO-Topic-character#uo-dress) · [UO.DressSavedSet](ZH-TW-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](ZH-TW-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](ZH-TW-UO-Topic-character#uo-arm) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uo-dressspeed)
 
 <a name="uo-dress-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -2309,7 +2309,7 @@ public void Dress(string name)
 <a name="uo-dresssavedset"></a>
 ## UO.DressSavedSet
 
-[Українська](UO-Topic-character#uodresssavedset) · [Русский](RU-UO-Topic-character#uodresssavedset) · [English](EN-UO-Topic-character#uodresssavedset) · [Deutsch](DE-UO-Topic-character#uodresssavedset) · [Français](FR-UO-Topic-character#uodresssavedset) · [Italiano](IT-UO-Topic-character#uodresssavedset) · [Español](ES-UO-Topic-character#uodresssavedset) · [繁體中文](ZH-TW-UO-Topic-character#uodresssavedset) · [日本語](JA-UO-Topic-character#uodresssavedset) · [한국어](KO-UO-Topic-character#uodresssavedset)
+[Українська](UO-Topic-character#uo-dresssavedset) · [Русский](RU-UO-Topic-character#uo-dresssavedset) · [English](EN-UO-Topic-character#uo-dresssavedset) · [Deutsch](DE-UO-Topic-character#uo-dresssavedset) · [Français](FR-UO-Topic-character#uo-dresssavedset) · [Italiano](IT-UO-Topic-character#uo-dresssavedset) · [Español](ES-UO-Topic-character#uo-dresssavedset) · [繁體中文](ZH-TW-UO-Topic-character#uo-dresssavedset) · [日本語](JA-UO-Topic-character#uo-dresssavedset) · [한국어](KO-UO-Topic-character#uo-dresssavedset)
 
 <a name="uo-dresssavedset-c-簽章"></a>
 ### C# 簽章
@@ -2341,7 +2341,7 @@ dynamic UO.DressSavedSet();
 - 目前和已儲存的 ID 之間的精確匹配將被跳過，而不會再次使用/引發。遺失的物品不會被類似的 type 取代。一項操作的失敗並不影響成功的操作，也不影響其他操作的嘗試；沒有自動回滾。需要連接和載入的東西。拆下後，就使用了真正的背包。
 - UO.Set("equipfordress", 0)選擇使用該物品的請求（初始模式）；非零值 - 拾取/裝備。在兩種模式下都會檢查所需的耐磨層。已經穿戴過的物品無法透過重複使用來更換。 DressSpeed在接受請求後有效，提款另外尊重DropDelay。
 - 即使失敗，Dress 和 Arm 也會傳回 null。請求已被接受的訊息並不表示伺服器已確認。對於依賴穿著的連續性，請以有限的期望檢查實際層數。
-- [UO.SetDress](ZH-TW-UO-Topic-character-Part-4#uosetdress) · [UO.Dress](ZH-TW-UO-Topic-character#uodress) · [UO.DressSavedSet](ZH-TW-UO-Topic-character#uodresssavedset) · [UO.SetArm](ZH-TW-UO-Topic-character-Part-4#uosetarm) · [UO.Arm](ZH-TW-UO-Topic-character#uoarm) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uodressspeed)
+- [UO.SetDress](ZH-TW-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](ZH-TW-UO-Topic-character#uo-dress) · [UO.DressSavedSet](ZH-TW-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](ZH-TW-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](ZH-TW-UO-Topic-character#uo-arm) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uo-dressspeed)
 
 <a name="uo-dresssavedset-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -2490,7 +2490,7 @@ case "dresssavedset":
 <a name="uo-dressspeed"></a>
 ## UO.DressSpeed
 
-[Українська](UO-Topic-character#uodressspeed) · [Русский](RU-UO-Topic-character#uodressspeed) · [English](EN-UO-Topic-character#uodressspeed) · [Deutsch](DE-UO-Topic-character#uodressspeed) · [Français](FR-UO-Topic-character#uodressspeed) · [Italiano](IT-UO-Topic-character#uodressspeed) · [Español](ES-UO-Topic-character#uodressspeed) · [繁體中文](ZH-TW-UO-Topic-character#uodressspeed) · [日本語](JA-UO-Topic-character#uodressspeed) · [한국어](KO-UO-Topic-character#uodressspeed)
+[Українська](UO-Topic-character#uo-dressspeed) · [Русский](RU-UO-Topic-character#uo-dressspeed) · [English](EN-UO-Topic-character#uo-dressspeed) · [Deutsch](DE-UO-Topic-character#uo-dressspeed) · [Français](FR-UO-Topic-character#uo-dressspeed) · [Italiano](IT-UO-Topic-character#uo-dressspeed) · [Español](ES-UO-Topic-character#uo-dressspeed) · [繁體中文](ZH-TW-UO-Topic-character#uo-dressspeed) · [日本語](JA-UO-Topic-character#uo-dressspeed) · [한국어](KO-UO-Topic-character#uo-dressspeed)
 
 <a name="uo-dressspeed-c-簽章"></a>
 ### C# 簽章
@@ -2516,7 +2516,7 @@ dynamic UO.DressSpeed(object? value);
 ### 行為
 
 - EquipItems/UnequipItems 在接受操作之後、下一個元素之前應用DressSpeed； Disarm/Undress - 在每個佔用層之後。當提款被接受時，提款仍遵守DropDelay。其他運行時的相同設定不變；加速不會超越伺服器限制。
-- [UO.EquipItems](ZH-TW-UO-Topic-character#uoequipitems) · [UO.UnequipItems](ZH-TW-UO-Topic-character-Part-5#uounequipitems) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uodressspeed) · [UO.DropDelay](ZH-TW-UO-Topic-items#uodropdelay) · [UO.ObjAtLayerEx](ZH-TW-UO-Topic-character-Part-4#uoobjatlayerex)
+- [UO.EquipItems](ZH-TW-UO-Topic-character#uo-equipitems) · [UO.UnequipItems](ZH-TW-UO-Topic-character-Part-5#uo-unequipitems) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uo-dressspeed) · [UO.DropDelay](ZH-TW-UO-Topic-items#uo-dropdelay) · [UO.ObjAtLayerEx](ZH-TW-UO-Topic-character-Part-4#uo-objatlayerex)
 
 <a name="uo-dressspeed-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -2666,7 +2666,7 @@ case "dressspeed":
 <a name="uo-energyresist"></a>
 ## UO.EnergyResist
 
-[Українська](UO-Topic-character#uoenergyresist) · [Русский](RU-UO-Topic-character#uoenergyresist) · [English](EN-UO-Topic-character#uoenergyresist) · [Deutsch](DE-UO-Topic-character#uoenergyresist) · [Français](FR-UO-Topic-character#uoenergyresist) · [Italiano](IT-UO-Topic-character#uoenergyresist) · [Español](ES-UO-Topic-character#uoenergyresist) · [繁體中文](ZH-TW-UO-Topic-character#uoenergyresist) · [日本語](JA-UO-Topic-character#uoenergyresist) · [한국어](KO-UO-Topic-character#uoenergyresist)
+[Українська](UO-Topic-character#uo-energyresist) · [Русский](RU-UO-Topic-character#uo-energyresist) · [English](EN-UO-Topic-character#uo-energyresist) · [Deutsch](DE-UO-Topic-character#uo-energyresist) · [Français](FR-UO-Topic-character#uo-energyresist) · [Italiano](IT-UO-Topic-character#uo-energyresist) · [Español](ES-UO-Topic-character#uo-energyresist) · [繁體中文](ZH-TW-UO-Topic-character#uo-energyresist) · [日本語](JA-UO-Topic-character#uo-energyresist) · [한국어](KO-UO-Topic-character#uo-energyresist)
 
 <a name="uo-energyresist-c-簽章"></a>
 ### C# 簽章
@@ -2832,7 +2832,7 @@ case "energyresist": return new InjectionValue(bridge.EnergyResistance);
 <a name="uo-equip"></a>
 ## UO.Equip
 
-[Українська](UO-Topic-character#uoequip) · [Русский](RU-UO-Topic-character#uoequip) · [English](EN-UO-Topic-character#uoequip) · [Deutsch](DE-UO-Topic-character#uoequip) · [Français](FR-UO-Topic-character#uoequip) · [Italiano](IT-UO-Topic-character#uoequip) · [Español](ES-UO-Topic-character#uoequip) · [繁體中文](ZH-TW-UO-Topic-character#uoequip) · [日本語](JA-UO-Topic-character#uoequip) · [한국어](KO-UO-Topic-character#uoequip)
+[Українська](UO-Topic-character#uo-equip) · [Русский](RU-UO-Topic-character#uo-equip) · [English](EN-UO-Topic-character#uo-equip) · [Deutsch](DE-UO-Topic-character#uo-equip) · [Français](FR-UO-Topic-character#uo-equip) · [Italiano](IT-UO-Topic-character#uo-equip) · [Español](ES-UO-Topic-character#uo-equip) · [繁體中文](ZH-TW-UO-Topic-character#uo-equip) · [日本語](JA-UO-Topic-character#uo-equip) · [한국어](KO-UO-Topic-character#uo-equip)
 
 <a name="uo-equip-c-簽章"></a>
 ### C# 簽章
@@ -2863,7 +2863,7 @@ int UO.Equip(object? layer, object? id);
 - 需要裝載物品並徒手拖曳。取下后，需要实际背包self：不使用备用背包GrabBag。未知、損壞和不合適的物品將被拒絕。其他人的物品無法透過UnequipItems移除。集合不是原子事務。
 - EquipItems/UnequipItems 在接受操作之後、下一個元素之前應用DressSpeed； Disarm/Undress - 在每個佔用層之後。當提款被接受時，提款仍遵守DropDelay。其他運行時的相同設定不變；加速不會超越伺服器限制。
 - 不正確的呼叫形式、未知的圖層名稱或不可轉換為數字的值可能會導致腳本錯誤，而不是0。設備快照僅包含已經載入的資料。在助手中，ChangeAndConfirm層=1是右手：對於另一件事，通過它的真實層。
-- [UO.EquipItems](ZH-TW-UO-Topic-character#uoequipitems) · [UO.UnequipItems](ZH-TW-UO-Topic-character-Part-5#uounequipitems) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uodressspeed) · [UO.DropDelay](ZH-TW-UO-Topic-items#uodropdelay) · [UO.ObjAtLayerEx](ZH-TW-UO-Topic-character-Part-4#uoobjatlayerex)
+- [UO.EquipItems](ZH-TW-UO-Topic-character#uo-equipitems) · [UO.UnequipItems](ZH-TW-UO-Topic-character-Part-5#uo-unequipitems) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uo-dressspeed) · [UO.DropDelay](ZH-TW-UO-Topic-items#uo-dropdelay) · [UO.ObjAtLayerEx](ZH-TW-UO-Topic-character-Part-4#uo-objatlayerex)
 
 <a name="uo-equip-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -3082,7 +3082,7 @@ public int Equip(string layer, string id) => Equip(layer, GetObject(id));
 <a name="uo-equipdressset"></a>
 ## UO.EquipDressSet
 
-[Українська](UO-Topic-character#uoequipdressset) · [Русский](RU-UO-Topic-character#uoequipdressset) · [English](EN-UO-Topic-character#uoequipdressset) · [Deutsch](DE-UO-Topic-character#uoequipdressset) · [Français](FR-UO-Topic-character#uoequipdressset) · [Italiano](IT-UO-Topic-character#uoequipdressset) · [Español](ES-UO-Topic-character#uoequipdressset) · [繁體中文](ZH-TW-UO-Topic-character#uoequipdressset) · [日本語](JA-UO-Topic-character#uoequipdressset) · [한국어](KO-UO-Topic-character#uoequipdressset)
+[Українська](UO-Topic-character#uo-equipdressset) · [Русский](RU-UO-Topic-character#uo-equipdressset) · [English](EN-UO-Topic-character#uo-equipdressset) · [Deutsch](DE-UO-Topic-character#uo-equipdressset) · [Français](FR-UO-Topic-character#uo-equipdressset) · [Italiano](IT-UO-Topic-character#uo-equipdressset) · [Español](ES-UO-Topic-character#uo-equipdressset) · [繁體中文](ZH-TW-UO-Topic-character#uo-equipdressset) · [日本語](JA-UO-Topic-character#uo-equipdressset) · [한국어](KO-UO-Topic-character#uo-equipdressset)
 
 <a name="uo-equipdressset-c-簽章"></a>
 ### C# 簽章
@@ -3114,7 +3114,7 @@ dynamic UO.EquipDressSet();
 - 目前和已儲存的 ID 之間的精確匹配將被跳過，而不會再次使用/引發。遺失的物品不會被類似的 type 取代。一項操作的失敗並不影響成功的操作，也不影響其他操作的嘗試；沒有自動回滾。需要連接和載入的東西。拆下後，就使用了真正的背包。
 - UO.Set("equipfordress", 0)選擇使用該物品的請求（初始模式）；非零值 - 拾取/裝備。在兩種模式下都會檢查所需的耐磨層。已經穿戴過的物品無法透過重複使用來更換。 DressSpeed在接受請求後有效，提款另外尊重DropDelay。
 - 即使失敗，Dress 和 Arm 也會傳回 null。請求已被接受的訊息並不表示伺服器已確認。對於依賴穿著的連續性，請以有限的期望檢查實際層數。
-- [UO.SetDress](ZH-TW-UO-Topic-character-Part-4#uosetdress) · [UO.Dress](ZH-TW-UO-Topic-character#uodress) · [UO.DressSavedSet](ZH-TW-UO-Topic-character#uodresssavedset) · [UO.SetArm](ZH-TW-UO-Topic-character-Part-4#uosetarm) · [UO.Arm](ZH-TW-UO-Topic-character#uoarm) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uodressspeed)
+- [UO.SetDress](ZH-TW-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](ZH-TW-UO-Topic-character#uo-dress) · [UO.DressSavedSet](ZH-TW-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](ZH-TW-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](ZH-TW-UO-Topic-character#uo-arm) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uo-dressspeed)
 
 <a name="uo-equipdressset-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -3263,7 +3263,7 @@ case "dresssavedset":
 <a name="uo-equipitems"></a>
 ## UO.EquipItems
 
-[Українська](UO-Topic-character#uoequipitems) · [Русский](RU-UO-Topic-character#uoequipitems) · [English](EN-UO-Topic-character#uoequipitems) · [Deutsch](DE-UO-Topic-character#uoequipitems) · [Français](FR-UO-Topic-character#uoequipitems) · [Italiano](IT-UO-Topic-character#uoequipitems) · [Español](ES-UO-Topic-character#uoequipitems) · [繁體中文](ZH-TW-UO-Topic-character#uoequipitems) · [日本語](JA-UO-Topic-character#uoequipitems) · [한국어](KO-UO-Topic-character#uoequipitems)
+[Українська](UO-Topic-character#uo-equipitems) · [Русский](RU-UO-Topic-character#uo-equipitems) · [English](EN-UO-Topic-character#uo-equipitems) · [Deutsch](DE-UO-Topic-character#uo-equipitems) · [Français](FR-UO-Topic-character#uo-equipitems) · [Italiano](IT-UO-Topic-character#uo-equipitems) · [Español](ES-UO-Topic-character#uo-equipitems) · [繁體中文](ZH-TW-UO-Topic-character#uo-equipitems) · [日本語](JA-UO-Topic-character#uo-equipitems) · [한국어](KO-UO-Topic-character#uo-equipitems)
 
 <a name="uo-equipitems-c-簽章"></a>
 ### C# 簽章
@@ -3293,7 +3293,7 @@ dynamic UO.EquipItems(object? items);
 - EquipItems/UnequipItems 在接受操作之後、下一個元素之前應用DressSpeed； Disarm/Undress - 在每個佔用層之後。當提款被接受時，提款仍遵守DropDelay。其他運行時的相同設定不變；加速不會超越伺服器限制。
 - 不正確的呼叫形式、未知的圖層名稱或不可轉換為數字的值可能會導致腳本錯誤，而不是0。設備快照僅包含已經載入的資料。在助手中，ChangeAndConfirm層=1是右手：對於另一件事，通過它的真實層。
 - 對於數組，1表示接受所有列出的操作；如果拒絕，0將被退回。剩餘的元素仍然被處理，沒有回滾。空數組會產生 1 且不執行任何操作。當所需層已為空時，Disarm/Undress也給出1；部分失敗給出0。
-- [UO.EquipItems](ZH-TW-UO-Topic-character#uoequipitems) · [UO.UnequipItems](ZH-TW-UO-Topic-character-Part-5#uounequipitems) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uodressspeed) · [UO.DropDelay](ZH-TW-UO-Topic-items#uodropdelay) · [UO.ObjAtLayerEx](ZH-TW-UO-Topic-character-Part-4#uoobjatlayerex)
+- [UO.EquipItems](ZH-TW-UO-Topic-character#uo-equipitems) · [UO.UnequipItems](ZH-TW-UO-Topic-character-Part-5#uo-unequipitems) · [UO.DressSpeed](ZH-TW-UO-Topic-character#uo-dressspeed) · [UO.DropDelay](ZH-TW-UO-Topic-items#uo-dropdelay) · [UO.ObjAtLayerEx](ZH-TW-UO-Topic-character-Part-4#uo-objatlayerex)
 
 <a name="uo-equipitems-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -3476,7 +3476,7 @@ case "equipitems":
 <a name="uo-equiplastweapon"></a>
 ## UO.EquipLastWeapon
 
-[Українська](UO-Topic-character#uoequiplastweapon) · [Русский](RU-UO-Topic-character#uoequiplastweapon) · [English](EN-UO-Topic-character#uoequiplastweapon) · [Deutsch](DE-UO-Topic-character#uoequiplastweapon) · [Français](FR-UO-Topic-character#uoequiplastweapon) · [Italiano](IT-UO-Topic-character#uoequiplastweapon) · [Español](ES-UO-Topic-character#uoequiplastweapon) · [繁體中文](ZH-TW-UO-Topic-character#uoequiplastweapon) · [日本語](JA-UO-Topic-character#uoequiplastweapon) · [한국어](KO-UO-Topic-character#uoequiplastweapon)
+[Українська](UO-Topic-character#uo-equiplastweapon) · [Русский](RU-UO-Topic-character#uo-equiplastweapon) · [English](EN-UO-Topic-character#uo-equiplastweapon) · [Deutsch](DE-UO-Topic-character#uo-equiplastweapon) · [Français](FR-UO-Topic-character#uo-equiplastweapon) · [Italiano](IT-UO-Topic-character#uo-equiplastweapon) · [Español](ES-UO-Topic-character#uo-equiplastweapon) · [繁體中文](ZH-TW-UO-Topic-character#uo-equiplastweapon) · [日本語](JA-UO-Topic-character#uo-equiplastweapon) · [한국어](KO-UO-Topic-character#uo-equiplastweapon)
 
 <a name="uo-equiplastweapon-c-簽章"></a>
 ### C# 簽章
@@ -3620,7 +3620,7 @@ case "equiplastweapon": bridge.EquipLastWeapon(); return InjectionValue.Unit;
 <a name="uo-equipt"></a>
 ## UO.EquipT
 
-[Українська](UO-Topic-character#uoequipt) · [Русский](RU-UO-Topic-character#uoequipt) · [English](EN-UO-Topic-character#uoequipt) · [Deutsch](DE-UO-Topic-character#uoequipt) · [Français](FR-UO-Topic-character#uoequipt) · [Italiano](IT-UO-Topic-character#uoequipt) · [Español](ES-UO-Topic-character#uoequipt) · [繁體中文](ZH-TW-UO-Topic-character#uoequipt) · [日本語](JA-UO-Topic-character#uoequipt) · [한국어](KO-UO-Topic-character#uoequipt)
+[Українська](UO-Topic-character#uo-equipt) · [Русский](RU-UO-Topic-character#uo-equipt) · [English](EN-UO-Topic-character#uo-equipt) · [Deutsch](DE-UO-Topic-character#uo-equipt) · [Français](FR-UO-Topic-character#uo-equipt) · [Italiano](IT-UO-Topic-character#uo-equipt) · [Español](ES-UO-Topic-character#uo-equipt) · [繁體中文](ZH-TW-UO-Topic-character#uo-equipt) · [日本語](JA-UO-Topic-character#uo-equipt) · [한국어](KO-UO-Topic-character#uo-equipt)
 
 <a name="uo-equipt-c-簽章"></a>
 ### C# 簽章
@@ -3645,7 +3645,7 @@ void：此C#形式不傳回值。不要將其呼叫分配給變量，也不要�
 
 - 兩個參數都是必需的。首先FindType尋找背包中的物品，然後Equip檢查其是否合適。搜尋更新整體結果FindItem/FindCount/GetFoundItems。如果有多個符合項，則選擇第一個適合搜尋的項目；品質、hue 或名稱沒有單獨的選擇。
 - 客戶端檢查可穿戴標誌、物品的實際層（1..29）以及提起它的能力。必須加載該項目。伺服器另外決定是否允許佩戴；接受的本地請求並不證明成功。
-- 如果缺少某個項目，void 表單將顯示訊息「未找到項目」；數字形式回傳0。若您需要依顏色/serial選擇特定項目，請單獨使用FindType和Equip。 [UO.Equip](ZH-TW-UO-Topic-character#uoequip) 取得找到的項目的 ID。
+- 如果缺少某個項目，void 表單將顯示訊息「未找到項目」；數字形式回傳0。若您需要依顏色/serial選擇特定項目，請單獨使用FindType和Equip。 [UO.Equip](ZH-TW-UO-Topic-character#uo-equip) 取得找到的項目的 ID。
 - 在等待回應時，請勿同時開始另一個項目傳輸。檢查圖層變化而不是無休止地重複操作。
 
 <a name="uo-equipt-獨立的-c-腳本"></a>
@@ -3833,7 +3833,7 @@ public void EquipT(InjectionValue layer, InjectionValue type)
 <a name="uo-equipt-integer"></a>
 ## UO.Equipt
 
-[Українська](UO-Topic-character#uoequipt-1) · [Русский](RU-UO-Topic-character#uoequipt-1) · [English](EN-UO-Topic-character#uoequipt-1) · [Deutsch](DE-UO-Topic-character#uoequipt-1) · [Français](FR-UO-Topic-character#uoequipt-1) · [Italiano](IT-UO-Topic-character#uoequipt-1) · [Español](ES-UO-Topic-character#uoequipt-1) · [繁體中文](ZH-TW-UO-Topic-character#uoequipt-1) · [日本語](JA-UO-Topic-character#uoequipt-1) · [한국어](KO-UO-Topic-character#uoequipt-1)
+[Українська](UO-Topic-character#uo-equipt-integer) · [Русский](RU-UO-Topic-character#uo-equipt-integer) · [English](EN-UO-Topic-character#uo-equipt-integer) · [Deutsch](DE-UO-Topic-character#uo-equipt-integer) · [Français](FR-UO-Topic-character#uo-equipt-integer) · [Italiano](IT-UO-Topic-character#uo-equipt-integer) · [Español](ES-UO-Topic-character#uo-equipt-integer) · [繁體中文](ZH-TW-UO-Topic-character#uo-equipt-integer) · [日本語](JA-UO-Topic-character#uo-equipt-integer) · [한국어](KO-UO-Topic-character#uo-equipt-integer)
 
 <a name="uo-equipt-integer-c-簽章"></a>
 ### C# 簽章
@@ -3851,14 +3851,14 @@ int UO.Equipt(object? layer, object? @type);
 <a name="uo-equipt-integer-傳回值"></a>
 ### 傳回值
 
-如果客戶接受服裝請求，則此C#表格返回int：1，否則返回0。傳遞兩個整數（層數和graphic）；字串值選擇不同的運行時合約，不適合這種形式。呼叫不會等待伺服器確認。對於字串圖層名稱，請使用 [UO.EquipT](ZH-TW-UO-Topic-character#uoequipt)，它傳回 void。
+如果客戶接受服裝請求，則此C#表格返回int：1，否則返回0。傳遞兩個整數（層數和graphic）；字串值選擇不同的運行時合約，不適合這種形式。呼叫不會等待伺服器確認。對於字串圖層名稱，請使用 [UO.EquipT](ZH-TW-UO-Topic-character#uo-equipt)，它傳回 void。
 
 <a name="uo-equipt-integer-行為"></a>
 ### 行為
 
 - 兩個參數都是必需的。首先FindType尋找背包中的物品，然後Equip檢查其是否合適。搜尋更新整體結果FindItem/FindCount/GetFoundItems。如果有多個符合項，則選擇第一個適合搜尋的項目；品質、hue 或名稱沒有單獨的選擇。
 - 客戶端檢查可穿戴標誌、物品的實際層（1..29）以及提起它的能力。必須加載該項目。伺服器另外決定是否允許佩戴；接受的本地請求並不證明成功。
-- 如果缺少某個項目，null 表單將顯示訊息「未找到項目」；數字形式回傳0。若您需要依顏色/serial選擇特定項目，請單獨使用FindType和Equip。 [UO.Equip](ZH-TW-UO-Topic-character#uoequip) 取得找到的項目的 ID。
+- 如果缺少某個項目，null 表單將顯示訊息「未找到項目」；數字形式回傳0。若您需要依顏色/serial選擇特定項目，請單獨使用FindType和Equip。 [UO.Equip](ZH-TW-UO-Topic-character#uo-equip) 取得找到的項目的 ID。
 - 在等待回應時，請勿同時開始另一個項目傳輸。檢查圖層變化而不是無休止地重複操作。
 
 <a name="uo-equipt-integer-獨立的-c-腳本"></a>
@@ -4002,7 +4002,7 @@ public int Equipt(int layer, int type)
 <a name="uo-fireresist"></a>
 ## UO.FireResist
 
-[Українська](UO-Topic-character#uofireresist) · [Русский](RU-UO-Topic-character#uofireresist) · [English](EN-UO-Topic-character#uofireresist) · [Deutsch](DE-UO-Topic-character#uofireresist) · [Français](FR-UO-Topic-character#uofireresist) · [Italiano](IT-UO-Topic-character#uofireresist) · [Español](ES-UO-Topic-character#uofireresist) · [繁體中文](ZH-TW-UO-Topic-character#uofireresist) · [日本語](JA-UO-Topic-character#uofireresist) · [한국어](KO-UO-Topic-character#uofireresist)
+[Українська](UO-Topic-character#uo-fireresist) · [Русский](RU-UO-Topic-character#uo-fireresist) · [English](EN-UO-Topic-character#uo-fireresist) · [Deutsch](DE-UO-Topic-character#uo-fireresist) · [Français](FR-UO-Topic-character#uo-fireresist) · [Italiano](IT-UO-Topic-character#uo-fireresist) · [Español](ES-UO-Topic-character#uo-fireresist) · [繁體中文](ZH-TW-UO-Topic-character#uo-fireresist) · [日本語](JA-UO-Topic-character#uo-fireresist) · [한국어](KO-UO-Topic-character#uo-fireresist)
 
 <a name="uo-fireresist-c-簽章"></a>
 ### C# 簽章
@@ -4168,7 +4168,7 @@ case "fireresist": return new InjectionValue(bridge.FireResistance);
 <a name="uo-flying"></a>
 ## UO.Flying
 
-[Українська](UO-Topic-character#uoflying) · [Русский](RU-UO-Topic-character#uoflying) · [English](EN-UO-Topic-character#uoflying) · [Deutsch](DE-UO-Topic-character#uoflying) · [Français](FR-UO-Topic-character#uoflying) · [Italiano](IT-UO-Topic-character#uoflying) · [Español](ES-UO-Topic-character#uoflying) · [繁體中文](ZH-TW-UO-Topic-character#uoflying) · [日本語](JA-UO-Topic-character#uoflying) · [한국어](KO-UO-Topic-character#uoflying)
+[Українська](UO-Topic-character#uo-flying) · [Русский](RU-UO-Topic-character#uo-flying) · [English](EN-UO-Topic-character#uo-flying) · [Deutsch](DE-UO-Topic-character#uo-flying) · [Français](FR-UO-Topic-character#uo-flying) · [Italiano](IT-UO-Topic-character#uo-flying) · [Español](ES-UO-Topic-character#uo-flying) · [繁體中文](ZH-TW-UO-Topic-character#uo-flying) · [日本語](JA-UO-Topic-character#uo-flying) · [한국어](KO-UO-Topic-character#uo-flying)
 
 <a name="uo-flying-c-簽章"></a>
 ### C# 簽章
@@ -4408,7 +4408,7 @@ public int Flying(InjectionValue id) => bridge.Flying(GetObject(id));
 <a name="uo-frozen"></a>
 ## UO.Frozen
 
-[Українська](UO-Topic-character#uofrozen) · [Русский](RU-UO-Topic-character#uofrozen) · [English](EN-UO-Topic-character#uofrozen) · [Deutsch](DE-UO-Topic-character#uofrozen) · [Français](FR-UO-Topic-character#uofrozen) · [Italiano](IT-UO-Topic-character#uofrozen) · [Español](ES-UO-Topic-character#uofrozen) · [繁體中文](ZH-TW-UO-Topic-character#uofrozen) · [日本語](JA-UO-Topic-character#uofrozen) · [한국어](KO-UO-Topic-character#uofrozen)
+[Українська](UO-Topic-character#uo-frozen) · [Русский](RU-UO-Topic-character#uo-frozen) · [English](EN-UO-Topic-character#uo-frozen) · [Deutsch](DE-UO-Topic-character#uo-frozen) · [Français](FR-UO-Topic-character#uo-frozen) · [Italiano](IT-UO-Topic-character#uo-frozen) · [Español](ES-UO-Topic-character#uo-frozen) · [繁體中文](ZH-TW-UO-Topic-character#uo-frozen) · [日本語](JA-UO-Topic-character#uo-frozen) · [한국어](KO-UO-Topic-character#uo-frozen)
 
 <a name="uo-frozen-c-簽章"></a>
 ### C# 簽章
@@ -4578,7 +4578,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Frozen]`](ZH-TW-Runtime-Helpers-4#helper-431cdec450491481).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Frozen]`](Runtime-Helpers-4.md#helper-431cdec450491481).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](ZH-TW-Runtime-Helpers-0#helper-045fc96bd5074114).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](ZH-TW-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
@@ -4608,7 +4608,7 @@ serial => bridge.GetLocked(serial)
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Frozen]`](ZH-TW-Runtime-Helpers-4#helper-431cdec450491481).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Frozen]`](Runtime-Helpers-4.md#helper-431cdec450491481).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](ZH-TW-Runtime-Helpers-A#helper-a062bbe7c25d344e).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](ZH-TW-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
@@ -4637,7 +4637,7 @@ value => getter(GetObject(value))
 <a name="uo-getarstatus"></a>
 ## UO.GetARStatus
 
-[Українська](UO-Topic-character#uogetarstatus) · [Русский](RU-UO-Topic-character#uogetarstatus) · [English](EN-UO-Topic-character#uogetarstatus) · [Deutsch](DE-UO-Topic-character#uogetarstatus) · [Français](FR-UO-Topic-character#uogetarstatus) · [Italiano](IT-UO-Topic-character#uogetarstatus) · [Español](ES-UO-Topic-character#uogetarstatus) · [繁體中文](ZH-TW-UO-Topic-character#uogetarstatus) · [日本語](JA-UO-Topic-character#uogetarstatus) · [한국어](KO-UO-Topic-character#uogetarstatus)
+[Українська](UO-Topic-character#uo-getarstatus) · [Русский](RU-UO-Topic-character#uo-getarstatus) · [English](EN-UO-Topic-character#uo-getarstatus) · [Deutsch](DE-UO-Topic-character#uo-getarstatus) · [Français](FR-UO-Topic-character#uo-getarstatus) · [Italiano](IT-UO-Topic-character#uo-getarstatus) · [Español](ES-UO-Topic-character#uo-getarstatus) · [繁體中文](ZH-TW-UO-Topic-character#uo-getarstatus) · [日本語](JA-UO-Topic-character#uo-getarstatus) · [한국어](KO-UO-Topic-character#uo-getarstatus)
 
 <a name="uo-getarstatus-c-簽章"></a>
 ### C# 簽章
@@ -4779,7 +4779,7 @@ case "getarstatus": return new InjectionValue(bridge.GetAutoReconnect());
 <a name="uo-getalive"></a>
 ## UO.GetAlive
 
-[Українська](UO-Topic-character#uogetalive) · [Русский](RU-UO-Topic-character#uogetalive) · [English](EN-UO-Topic-character#uogetalive) · [Deutsch](DE-UO-Topic-character#uogetalive) · [Français](FR-UO-Topic-character#uogetalive) · [Italiano](IT-UO-Topic-character#uogetalive) · [Español](ES-UO-Topic-character#uogetalive) · [繁體中文](ZH-TW-UO-Topic-character#uogetalive) · [日本語](JA-UO-Topic-character#uogetalive) · [한국어](KO-UO-Topic-character#uogetalive)
+[Українська](UO-Topic-character#uo-getalive) · [Русский](RU-UO-Topic-character#uo-getalive) · [English](EN-UO-Topic-character#uo-getalive) · [Deutsch](DE-UO-Topic-character#uo-getalive) · [Français](FR-UO-Topic-character#uo-getalive) · [Italiano](IT-UO-Topic-character#uo-getalive) · [Español](ES-UO-Topic-character#uo-getalive) · [繁體中文](ZH-TW-UO-Topic-character#uo-getalive) · [日本語](JA-UO-Topic-character#uo-getalive) · [한국어](KO-UO-Topic-character#uo-getalive)
 
 <a name="uo-getalive-c-簽章"></a>
 ### C# 簽章
@@ -4932,7 +4932,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetAlive]`](ZH-TW-Runtime-Helpers-F#helper-f89966cadf85464b).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetAlive]`](Runtime-Helpers-F.md#helper-f89966cadf85464b).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](ZH-TW-Runtime-Helpers-8#helper-8da1f65e2c8e3fd4).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Exists`](ZH-TW-Runtime-Helpers-5#helper-55a39ddd7420e4b6): `bridge.Exists(serial)`.
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::IsDeadState`](ZH-TW-Runtime-Helpers-D#helper-dd3b909aab902f33): `IsDeadState(serial)`.
@@ -4963,7 +4963,7 @@ serial => serial > 0 && bridge.Exists(serial) != 0 && IsDeadState(serial) == 0 ?
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetAlive]`](ZH-TW-Runtime-Helpers-F#helper-f89966cadf85464b).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetAlive]`](Runtime-Helpers-F.md#helper-f89966cadf85464b).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](ZH-TW-Runtime-Helpers-5#helper-5c52139ed5d02e16).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Exists`](ZH-TW-Runtime-Helpers-5#helper-55a39ddd7420e4b6): `bridge.Exists(serial)`.
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::IsDeadState`](ZH-TW-Runtime-Helpers-D#helper-dd3b909aab902f33): `IsDeadState(serial)`.
@@ -4993,7 +4993,7 @@ value => getter(GetObject(value))
 <a name="uo-getarmor"></a>
 ## UO.GetArmor
 
-[Українська](UO-Topic-character#uogetarmor) · [Русский](RU-UO-Topic-character#uogetarmor) · [English](EN-UO-Topic-character#uogetarmor) · [Deutsch](DE-UO-Topic-character#uogetarmor) · [Français](FR-UO-Topic-character#uogetarmor) · [Italiano](IT-UO-Topic-character#uogetarmor) · [Español](ES-UO-Topic-character#uogetarmor) · [繁體中文](ZH-TW-UO-Topic-character#uogetarmor) · [日本語](JA-UO-Topic-character#uogetarmor) · [한국어](KO-UO-Topic-character#uogetarmor)
+[Українська](UO-Topic-character#uo-getarmor) · [Русский](RU-UO-Topic-character#uo-getarmor) · [English](EN-UO-Topic-character#uo-getarmor) · [Deutsch](DE-UO-Topic-character#uo-getarmor) · [Français](FR-UO-Topic-character#uo-getarmor) · [Italiano](IT-UO-Topic-character#uo-getarmor) · [Español](ES-UO-Topic-character#uo-getarmor) · [繁體中文](ZH-TW-UO-Topic-character#uo-getarmor) · [日本語](JA-UO-Topic-character#uo-getarmor) · [한국어](KO-UO-Topic-character#uo-getarmor)
 
 <a name="uo-getarmor-c-簽章"></a>
 ### C# 簽章
@@ -5143,7 +5143,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetArmor]`](ZH-TW-Runtime-Helpers-C#helper-c5e273cf908a5395).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetArmor]`](Runtime-Helpers-C.md#helper-c5e273cf908a5395).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Armor`](ZH-TW-Runtime-Helpers-0#helper-0594a655f2413d4d): `bridge.Armor`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -5164,7 +5164,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 <a name="uo-getcoldresist"></a>
 ## UO.GetColdResist
 
-[Українська](UO-Topic-character#uogetcoldresist) · [Русский](RU-UO-Topic-character#uogetcoldresist) · [English](EN-UO-Topic-character#uogetcoldresist) · [Deutsch](DE-UO-Topic-character#uogetcoldresist) · [Français](FR-UO-Topic-character#uogetcoldresist) · [Italiano](IT-UO-Topic-character#uogetcoldresist) · [Español](ES-UO-Topic-character#uogetcoldresist) · [繁體中文](ZH-TW-UO-Topic-character#uogetcoldresist) · [日本語](JA-UO-Topic-character#uogetcoldresist) · [한국어](KO-UO-Topic-character#uogetcoldresist)
+[Українська](UO-Topic-character#uo-getcoldresist) · [Русский](RU-UO-Topic-character#uo-getcoldresist) · [English](EN-UO-Topic-character#uo-getcoldresist) · [Deutsch](DE-UO-Topic-character#uo-getcoldresist) · [Français](FR-UO-Topic-character#uo-getcoldresist) · [Italiano](IT-UO-Topic-character#uo-getcoldresist) · [Español](ES-UO-Topic-character#uo-getcoldresist) · [繁體中文](ZH-TW-UO-Topic-character#uo-getcoldresist) · [日本語](JA-UO-Topic-character#uo-getcoldresist) · [한국어](KO-UO-Topic-character#uo-getcoldresist)
 
 <a name="uo-getcoldresist-c-簽章"></a>
 ### C# 簽章
@@ -5314,7 +5314,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetColdResist]`](ZH-TW-Runtime-Helpers-3#helper-382e3a79cf31bede).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetColdResist]`](Runtime-Helpers-3.md#helper-382e3a79cf31bede).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ColdResistance`](ZH-TW-Runtime-Helpers-7#helper-7be00ad6a37ef491): `bridge.ColdResistance`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -5335,7 +5335,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 <a name="uo-getdead"></a>
 ## UO.GetDead
 
-[Українська](UO-Topic-character#uogetdead) · [Русский](RU-UO-Topic-character#uogetdead) · [English](EN-UO-Topic-character#uogetdead) · [Deutsch](DE-UO-Topic-character#uogetdead) · [Français](FR-UO-Topic-character#uogetdead) · [Italiano](IT-UO-Topic-character#uogetdead) · [Español](ES-UO-Topic-character#uogetdead) · [繁體中文](ZH-TW-UO-Topic-character#uogetdead) · [日本語](JA-UO-Topic-character#uogetdead) · [한국어](KO-UO-Topic-character#uogetdead)
+[Українська](UO-Topic-character#uo-getdead) · [Русский](RU-UO-Topic-character#uo-getdead) · [English](EN-UO-Topic-character#uo-getdead) · [Deutsch](DE-UO-Topic-character#uo-getdead) · [Français](FR-UO-Topic-character#uo-getdead) · [Italiano](IT-UO-Topic-character#uo-getdead) · [Español](ES-UO-Topic-character#uo-getdead) · [繁體中文](ZH-TW-UO-Topic-character#uo-getdead) · [日本語](JA-UO-Topic-character#uo-getdead) · [한국어](KO-UO-Topic-character#uo-getdead)
 
 <a name="uo-getdead-c-簽章"></a>
 ### C# 簽章
@@ -5488,7 +5488,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDead]`](ZH-TW-Runtime-Helpers-1#helper-121f7cf3eb269d76).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDead]`](Runtime-Helpers-1.md#helper-121f7cf3eb269d76).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](ZH-TW-Runtime-Helpers-2#helper-25b0ad81b2febc54).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
@@ -5517,7 +5517,7 @@ IsDeadState
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDead]`](ZH-TW-Runtime-Helpers-1#helper-121f7cf3eb269d76).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDead]`](Runtime-Helpers-1.md#helper-121f7cf3eb269d76).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](ZH-TW-Runtime-Helpers-8#helper-8711857b1baa1674).
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
 
@@ -5545,7 +5545,7 @@ value => getter(GetObject(value))
 <a name="uo-getdex"></a>
 ## UO.GetDex
 
-[Українська](UO-Topic-character#uogetdex) · [Русский](RU-UO-Topic-character#uogetdex) · [English](EN-UO-Topic-character#uogetdex) · [Deutsch](DE-UO-Topic-character#uogetdex) · [Français](FR-UO-Topic-character#uogetdex) · [Italiano](IT-UO-Topic-character#uogetdex) · [Español](ES-UO-Topic-character#uogetdex) · [繁體中文](ZH-TW-UO-Topic-character#uogetdex) · [日本語](JA-UO-Topic-character#uogetdex) · [한국어](KO-UO-Topic-character#uogetdex)
+[Українська](UO-Topic-character#uo-getdex) · [Русский](RU-UO-Topic-character#uo-getdex) · [English](EN-UO-Topic-character#uo-getdex) · [Deutsch](DE-UO-Topic-character#uo-getdex) · [Français](FR-UO-Topic-character#uo-getdex) · [Italiano](IT-UO-Topic-character#uo-getdex) · [Español](ES-UO-Topic-character#uo-getdex) · [繁體中文](ZH-TW-UO-Topic-character#uo-getdex) · [日本語](JA-UO-Topic-character#uo-getdex) · [한국어](KO-UO-Topic-character#uo-getdex)
 
 <a name="uo-getdex-c-簽章"></a>
 ### C# 簽章
@@ -5717,7 +5717,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDex]`](ZH-TW-Runtime-Helpers-A#helper-ab10d4cba05146e0).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDex]`](Runtime-Helpers-A.md#helper-ab10d4cba05146e0).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Dexterity`](ZH-TW-Runtime-Helpers-F#helper-f76f5f03e7989549): `bridge.Dexterity`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -5757,7 +5757,7 @@ case "getdex": return new InjectionValue(arguments.Length > 0 ? bridge.GetDexter
 <a name="uo-getdexterity"></a>
 ## UO.GetDexterity
 
-[Українська](UO-Topic-character#uogetdexterity) · [Русский](RU-UO-Topic-character#uogetdexterity) · [English](EN-UO-Topic-character#uogetdexterity) · [Deutsch](DE-UO-Topic-character#uogetdexterity) · [Français](FR-UO-Topic-character#uogetdexterity) · [Italiano](IT-UO-Topic-character#uogetdexterity) · [Español](ES-UO-Topic-character#uogetdexterity) · [繁體中文](ZH-TW-UO-Topic-character#uogetdexterity) · [日本語](JA-UO-Topic-character#uogetdexterity) · [한국어](KO-UO-Topic-character#uogetdexterity)
+[Українська](UO-Topic-character#uo-getdexterity) · [Русский](RU-UO-Topic-character#uo-getdexterity) · [English](EN-UO-Topic-character#uo-getdexterity) · [Deutsch](DE-UO-Topic-character#uo-getdexterity) · [Français](FR-UO-Topic-character#uo-getdexterity) · [Italiano](IT-UO-Topic-character#uo-getdexterity) · [Español](ES-UO-Topic-character#uo-getdexterity) · [繁體中文](ZH-TW-UO-Topic-character#uo-getdexterity) · [日本語](JA-UO-Topic-character#uo-getdexterity) · [한국어](KO-UO-Topic-character#uo-getdexterity)
 
 <a name="uo-getdexterity-c-簽章"></a>
 ### C# 簽章
@@ -5907,7 +5907,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDexterity]`](ZH-TW-Runtime-Helpers-8#helper-8cb3f404e4bef89a).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDexterity]`](Runtime-Helpers-8.md#helper-8cb3f404e4bef89a).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Dexterity`](ZH-TW-Runtime-Helpers-F#helper-f76f5f03e7989549): `bridge.Dexterity`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -5928,7 +5928,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 <a name="uo-getenergyresist"></a>
 ## UO.GetEnergyResist
 
-[Українська](UO-Topic-character#uogetenergyresist) · [Русский](RU-UO-Topic-character#uogetenergyresist) · [English](EN-UO-Topic-character#uogetenergyresist) · [Deutsch](DE-UO-Topic-character#uogetenergyresist) · [Français](FR-UO-Topic-character#uogetenergyresist) · [Italiano](IT-UO-Topic-character#uogetenergyresist) · [Español](ES-UO-Topic-character#uogetenergyresist) · [繁體中文](ZH-TW-UO-Topic-character#uogetenergyresist) · [日本語](JA-UO-Topic-character#uogetenergyresist) · [한국어](KO-UO-Topic-character#uogetenergyresist)
+[Українська](UO-Topic-character#uo-getenergyresist) · [Русский](RU-UO-Topic-character#uo-getenergyresist) · [English](EN-UO-Topic-character#uo-getenergyresist) · [Deutsch](DE-UO-Topic-character#uo-getenergyresist) · [Français](FR-UO-Topic-character#uo-getenergyresist) · [Italiano](IT-UO-Topic-character#uo-getenergyresist) · [Español](ES-UO-Topic-character#uo-getenergyresist) · [繁體中文](ZH-TW-UO-Topic-character#uo-getenergyresist) · [日本語](JA-UO-Topic-character#uo-getenergyresist) · [한국어](KO-UO-Topic-character#uo-getenergyresist)
 
 <a name="uo-getenergyresist-c-簽章"></a>
 ### C# 簽章
@@ -6078,7 +6078,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetEnergyResist]`](ZH-TW-Runtime-Helpers-0#helper-09d7118f6bce9dfb).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetEnergyResist]`](Runtime-Helpers-0.md#helper-09d7118f6bce9dfb).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnergyResistance`](ZH-TW-Runtime-Helpers-E#helper-e183783d59183dc5): `bridge.EnergyResistance`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。

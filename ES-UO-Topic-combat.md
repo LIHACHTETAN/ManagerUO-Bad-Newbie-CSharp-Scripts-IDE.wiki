@@ -4,43 +4,41 @@
 
 [Inicio](ES-Home) · [C#](ES-CSharp-Language-Manual) · [IDE](ES-CSharp-IDE) · [UO API](ES-UO-API-by-Topic) · [A–Z](ES-Runtime-API-Alphabetical-Index) · [Ejemplos](ES-Examples-and-Recipes) · [Idiomas](ES-Languages)
 
-Páginas detalladas de comandos: [UO.LastAttack](ES-API-UO-LastAttack) · [UO.WarTargetID](ES-API-UO-WarTargetID)
-
 Ataque, modo de combate, habilidades con armas y curación con vendajes. La solicitud del cliente y la acción realizada por el servidor son diferentes.
 
 ## Secciones
 
 | Tema | Comandos y explicaciones |
 | --- | --- |
-| Attack | [UO.Attack](ES-UO-Topic-combat#uoattack-1) |
-| AttackNearest | [UO.AttackNearest](ES-UO-Topic-combat#uoattacknearest) |
-| LastAttack | [UO.LastAttack](ES-UO-Topic-combat#uolastattack) |
-| WarMode | [UO.WarMode](ES-UO-Topic-combat#uowarmode) |
-| WarTarget | [UO.WarTargetID](ES-UO-Topic-combat#uowartargetid) |
-| Habilidades de armas | [UO.GetWeaponAbilities](ES-UO-Topic-combat#uogetweaponabilities-1) · [UO.GetAbilityID](ES-UO-Topic-combat#uogetabilityid) · [UO.GetAbilityName](ES-UO-Topic-combat#uogetabilityname) · [UO.GetActiveAbility](ES-UO-Topic-combat#uogetactiveability) |
-| Primary Ability | [UO.UsePrimaryAbility](ES-UO-Topic-combat#uouseprimaryability) |
-| Secondary Ability | [UO.UseSecondaryAbility](ES-UO-Topic-combat#uousesecondaryability) |
-| Special Moves | [UO.Specmove](ES-UO-Topic-combat#uospecmove) |
-| BandageSelf | [UO.BandageSelf](ES-UO-Topic-combat#uobandageself) |
+| Attack | [UO.Attack](ES-UO-Topic-combat#uo-attack) |
+| AttackNearest | [UO.AttackNearest](ES-UO-Topic-combat#uo-attacknearest) |
+| LastAttack | [UO.LastAttack](ES-UO-Topic-combat#uo-lastattack) |
+| WarMode | [UO.WarMode](ES-UO-Topic-combat#uo-warmode) |
+| WarTarget | [UO.WarTargetID](ES-UO-Topic-combat#uo-wartargetid) |
+| Habilidades de armas | [UO.GetWeaponAbilities](ES-UO-Topic-combat#uo-getweaponabilities) · [UO.GetAbilityID](ES-UO-Topic-combat#uo-getabilityid) · [UO.GetAbilityName](ES-UO-Topic-combat#uo-getabilityname) · [UO.GetActiveAbility](ES-UO-Topic-combat#uo-getactiveability) |
+| Primary Ability | [UO.UsePrimaryAbility](ES-UO-Topic-combat#uo-useprimaryability) |
+| Secondary Ability | [UO.UseSecondaryAbility](ES-UO-Topic-combat#uo-usesecondaryability) |
+| Special Moves | [UO.Specmove](ES-UO-Topic-combat#uo-specmove) |
+| BandageSelf | [UO.BandageSelf](ES-UO-Topic-combat#uo-bandageself) |
 
 <a id="все-команды-темы"></a>
 ## Todos los comandos del tema
 
 ### Attack
 
-[UO.Attack](ES-UO-Topic-combat#uoattack-1) · [UO.AttackNearest](ES-UO-Topic-combat#uoattacknearest) · [UO.LastAttack](ES-UO-Topic-combat#uolastattack) · [UO.WarMode](ES-UO-Topic-combat#uowarmode) · [UO.IsWarMode](ES-UO-Topic-combat#uoiswarmode) · [UO.SetWarMode](ES-UO-Topic-combat#uosetwarmode) · [UO.WarTargetID](ES-UO-Topic-combat#uowartargetid)
+[UO.Attack](ES-UO-Topic-combat#uo-attack) · [UO.AttackNearest](ES-UO-Topic-combat#uo-attacknearest) · [UO.LastAttack](ES-UO-Topic-combat#uo-lastattack) · [UO.WarMode](ES-UO-Topic-combat#uo-warmode) · [UO.IsWarMode](ES-UO-Topic-combat#uo-iswarmode) · [UO.SetWarMode](ES-UO-Topic-combat#uo-setwarmode) · [UO.WarTargetID](ES-UO-Topic-combat#uo-wartargetid)
 
 ### Habilidades de armas
 
-[UO.GetWeaponAbilities](ES-UO-Topic-combat#uogetweaponabilities-1) · [UO.GetAbilityID](ES-UO-Topic-combat#uogetabilityid) · [UO.GetAbilityName](ES-UO-Topic-combat#uogetabilityname) · [UO.GetActiveAbility](ES-UO-Topic-combat#uogetactiveability) · [UO.UseAbility](ES-UO-Topic-combat#uouseability) · [UO.UsePrimaryAbility](ES-UO-Topic-combat#uouseprimaryability) · [UO.UseSecondaryAbility](ES-UO-Topic-combat#uousesecondaryability) · [UO.Specmove](ES-UO-Topic-combat#uospecmove)
+[UO.GetWeaponAbilities](ES-UO-Topic-combat#uo-getweaponabilities) · [UO.GetAbilityID](ES-UO-Topic-combat#uo-getabilityid) · [UO.GetAbilityName](ES-UO-Topic-combat#uo-getabilityname) · [UO.GetActiveAbility](ES-UO-Topic-combat#uo-getactiveability) · [UO.UseAbility](ES-UO-Topic-combat#uo-useability) · [UO.UsePrimaryAbility](ES-UO-Topic-combat#uo-useprimaryability) · [UO.UseSecondaryAbility](ES-UO-Topic-combat#uo-usesecondaryability) · [UO.Specmove](ES-UO-Topic-combat#uo-specmove)
 
 ### BandageSelf
 
-[UO.BandageSelf](ES-UO-Topic-combat#uobandageself)
+[UO.BandageSelf](ES-UO-Topic-combat#uo-bandageself)
 
 ## Clases de equipos personalizados
 
-[UO.SetClassMask](ES-UO-Topic-combat#uosetclassmask) · [UO.ClearClassMask](ES-UO-Topic-combat#uoclearclassmask) · [UO.AttackNearest](ES-UO-Topic-combat#uoattacknearest)
+[UO.SetClassMask](ES-UO-Topic-combat#uo-setclassmask) · [UO.ClearClassMask](ES-UO-Topic-combat#uo-clearclassmask) · [UO.AttackNearest](ES-UO-Topic-combat#uo-attacknearest)
 
 Los nombres de los grupos y los tipos de prendas que se usan están especificados en el guión; el orden de los nombres hasta `|` especifica la prioridad.
 
@@ -50,7 +48,7 @@ Cada tarjeta de comando tiene varios escenarios independientes: código directo,
 
 ### UO.Attack
 
-[Parámetros, resultado y todos los escenarios](ES-UO-Topic-combat#uoattack-1)
+[Parámetros, resultado y todos los escenarios](ES-UO-Topic-combat#uo-attack)
 
 ```csharp
 var selected = UO.LastTarget();
@@ -73,7 +71,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 
 ### UO.GetWeaponAbilities
 
-[Parámetros, resultado y todos los escenarios](ES-UO-Topic-combat#uogetweaponabilities-1)
+[Parámetros, resultado y todos los escenarios](ES-UO-Topic-combat#uo-getweaponabilities)
 
 ```csharp
 var abilities = UO.GetWeaponAbilities();
@@ -87,7 +85,7 @@ UO.Print(UO.GetArrayLength(abilities));
 <a name="uo-attack"></a>
 ## UO.Attack
 
-[Українська](UO-Topic-combat#uoattack-1) · [Русский](RU-UO-Topic-combat#uoattack-1) · [English](EN-UO-Topic-combat#uoattack-1) · [Deutsch](DE-UO-Topic-combat#uoattack-1) · [Français](FR-UO-Topic-combat#uoattack-1) · [Italiano](IT-UO-Topic-combat#uoattack-1) · [Español](ES-UO-Topic-combat#uoattack-1) · [繁體中文](ZH-TW-UO-Topic-combat#uoattack-1) · [日本語](JA-UO-Topic-combat#uoattack-1) · [한국어](KO-UO-Topic-combat#uoattack-1)
+[Українська](UO-Topic-combat#uo-attack) · [Русский](RU-UO-Topic-combat#uo-attack) · [English](EN-UO-Topic-combat#uo-attack) · [Deutsch](DE-UO-Topic-combat#uo-attack) · [Français](FR-UO-Topic-combat#uo-attack) · [Italiano](IT-UO-Topic-combat#uo-attack) · [Español](ES-UO-Topic-combat#uo-attack) · [繁體中文](ZH-TW-UO-Topic-combat#uo-attack) · [日本語](JA-UO-Topic-combat#uo-attack) · [한국어](KO-UO-Topic-combat#uo-attack)
 
 <a name="uo-attack-firmas-de-c"></a>
 ### Firmas de C#
@@ -251,9 +249,9 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Attack`](ES-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeattack): `bridge.Attack(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ES-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-2#helper-2a86e37d17bcb40f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Attack`](ES-Runtime-Helpers-5#helper-518f157dcd908488): `bridge.Attack(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ES-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -269,8 +267,8 @@ case "attack": bridge.Attack(Arg(0)); return InjectionValue.Unit;
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Attack`](ES-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoattack).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Attack`](ES-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeattack): `bridge.Attack(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Attack`](ES-Runtime-Helpers-9#helper-92d9eb895bcff1af).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Attack`](ES-Runtime-Helpers-5#helper-518f157dcd908488): `bridge.Attack(id)`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -286,9 +284,9 @@ public void Attack(int id) => bridge.Attack(id);
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Attack`](ES-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoattack).
-- [`InjectionScript.Runtime.InjectionApiUO.Attack`](ES-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoattack): `Attack(GetObject(id))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Attack`](ES-Runtime-Helpers-D#helper-d4ce478e011542e0).
+- [`InjectionScript.Runtime.InjectionApiUO.Attack`](ES-Runtime-Helpers-9#helper-92d9eb895bcff1af): `Attack(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ES-Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -303,7 +301,7 @@ public void Attack(string id) => Attack(GetObject(id));
 <a name="uo-attacknearest"></a>
 ## UO.AttackNearest
 
-[Українська](UO-Topic-combat#uoattacknearest) · [Русский](RU-UO-Topic-combat#uoattacknearest) · [English](EN-UO-Topic-combat#uoattacknearest) · [Deutsch](DE-UO-Topic-combat#uoattacknearest) · [Français](FR-UO-Topic-combat#uoattacknearest) · [Italiano](IT-UO-Topic-combat#uoattacknearest) · [Español](ES-UO-Topic-combat#uoattacknearest) · [繁體中文](ZH-TW-UO-Topic-combat#uoattacknearest) · [日本語](JA-UO-Topic-combat#uoattacknearest) · [한국어](KO-UO-Topic-combat#uoattacknearest)
+[Українська](UO-Topic-combat#uo-attacknearest) · [Русский](RU-UO-Topic-combat#uo-attacknearest) · [English](EN-UO-Topic-combat#uo-attacknearest) · [Deutsch](DE-UO-Topic-combat#uo-attacknearest) · [Français](FR-UO-Topic-combat#uo-attacknearest) · [Italiano](IT-UO-Topic-combat#uo-attacknearest) · [Español](ES-UO-Topic-combat#uo-attacknearest) · [繁體中文](ZH-TW-UO-Topic-combat#uo-attacknearest) · [日本語](JA-UO-Topic-combat#uo-attacknearest) · [한국어](KO-UO-Topic-combat#uo-attacknearest)
 
 <a name="uo-attacknearest-firmas-de-c"></a>
 ### Firmas de C#
@@ -562,8 +560,8 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](ES-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-attacknearest).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuocompactattacknearest): `CompactAttackNearest(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ES-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
 
@@ -581,8 +579,8 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](ES-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-attacknearest).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuocompactattacknearest): `CompactAttackNearest(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ES-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
 
@@ -600,8 +598,8 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](ES-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-attacknearest).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuocompactattacknearest): `CompactAttackNearest(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ES-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
 
@@ -619,8 +617,8 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](ES-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-attacknearest).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuocompactattacknearest): `CompactAttackNearest(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ES-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
 
@@ -638,8 +636,8 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](ES-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-attacknearest).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuocompactattacknearest): `CompactAttackNearest(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ES-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
 
@@ -657,8 +655,8 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](ES-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-attacknearest).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuocompactattacknearest): `CompactAttackNearest(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ES-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
 
@@ -676,8 +674,8 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](ES-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-attacknearest).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuocompactattacknearest): `CompactAttackNearest(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ES-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
 
@@ -695,8 +693,8 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](ES-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-attacknearest).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuocompactattacknearest): `CompactAttackNearest(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ES-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
 
@@ -714,8 +712,8 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](ES-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-attacknearest).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuocompactattacknearest): `CompactAttackNearest(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ES-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
 
@@ -732,7 +730,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 <a name="uo-bandageself"></a>
 ## UO.BandageSelf
 
-[Українська](UO-Topic-combat#uobandageself) · [Русский](RU-UO-Topic-combat#uobandageself) · [English](EN-UO-Topic-combat#uobandageself) · [Deutsch](DE-UO-Topic-combat#uobandageself) · [Français](FR-UO-Topic-combat#uobandageself) · [Italiano](IT-UO-Topic-combat#uobandageself) · [Español](ES-UO-Topic-combat#uobandageself) · [繁體中文](ZH-TW-UO-Topic-combat#uobandageself) · [日本語](JA-UO-Topic-combat#uobandageself) · [한국어](KO-UO-Topic-combat#uobandageself)
+[Українська](UO-Topic-combat#uo-bandageself) · [Русский](RU-UO-Topic-combat#uo-bandageself) · [English](EN-UO-Topic-combat#uo-bandageself) · [Deutsch](DE-UO-Topic-combat#uo-bandageself) · [Français](FR-UO-Topic-combat#uo-bandageself) · [Italiano](IT-UO-Topic-combat#uo-bandageself) · [Español](ES-UO-Topic-combat#uo-bandageself) · [繁體中文](ZH-TW-UO-Topic-combat#uo-bandageself) · [日本語](JA-UO-Topic-combat#uo-bandageself) · [한국어](KO-UO-Topic-combat#uo-bandageself)
 
 <a name="uo-bandageself-firmas-de-c"></a>
 ### Firmas de C#
@@ -860,11 +858,11 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.BandageSelf`](ES-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuobandageself).
-- [`InjectionScript.Runtime.InjectionApiUO.FindType`](ES-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuofindtype): `FindType(new InjectionValue(0x0e21), new InjectionValue(0), new InjectionValue("my"))`.
-- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetSelf`](ES-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuowaittargetself): `WaitTargetSelf()`.
-- [`InjectionScript.Runtime.InjectionApiUO.UseObject`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuouseobject): `UseObject(foundBandages)`.
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](ES-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosystemmessage): `SystemMessage("No bandages found.")`.
+- [`InjectionScript.Runtime.InjectionApiUO.BandageSelf`](ES-Runtime-Helpers-2#helper-257a7a7130e3fa8e).
+- [`InjectionScript.Runtime.InjectionApiUO.FindType`](ES-Runtime-Helpers-8#helper-8060738c230a8785): `FindType(new InjectionValue(0x0e21), new InjectionValue(0), new InjectionValue("my"))`.
+- [`InjectionScript.Runtime.InjectionApiUO.WaitTargetSelf`](ES-Runtime-Helpers-D#helper-d4c5fc651b84da08): `WaitTargetSelf()`.
+- [`InjectionScript.Runtime.InjectionApiUO.UseObject`](ES-Runtime-Helpers-6#helper-61f77dc98822ac2d): `UseObject(foundBandages)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](ES-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("No bandages found.")`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -899,7 +897,7 @@ public void BandageSelf()
 <a name="uo-clearclassmask"></a>
 ## UO.ClearClassMask
 
-[Українська](UO-Topic-combat#uoclearclassmask) · [Русский](RU-UO-Topic-combat#uoclearclassmask) · [English](EN-UO-Topic-combat#uoclearclassmask) · [Deutsch](DE-UO-Topic-combat#uoclearclassmask) · [Français](FR-UO-Topic-combat#uoclearclassmask) · [Italiano](IT-UO-Topic-combat#uoclearclassmask) · [Español](ES-UO-Topic-combat#uoclearclassmask) · [繁體中文](ZH-TW-UO-Topic-combat#uoclearclassmask) · [日本語](JA-UO-Topic-combat#uoclearclassmask) · [한국어](KO-UO-Topic-combat#uoclearclassmask)
+[Українська](UO-Topic-combat#uo-clearclassmask) · [Русский](RU-UO-Topic-combat#uo-clearclassmask) · [English](EN-UO-Topic-combat#uo-clearclassmask) · [Deutsch](DE-UO-Topic-combat#uo-clearclassmask) · [Français](FR-UO-Topic-combat#uo-clearclassmask) · [Italiano](IT-UO-Topic-combat#uo-clearclassmask) · [Español](ES-UO-Topic-combat#uo-clearclassmask) · [繁體中文](ZH-TW-UO-Topic-combat#uo-clearclassmask) · [日本語](JA-UO-Topic-combat#uo-clearclassmask) · [한국어](KO-UO-Topic-combat#uo-clearclassmask)
 
 <a name="uo-clearclassmask-firmas-de-c"></a>
 ### Firmas de C#
@@ -1048,8 +1046,8 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [ClearClassMask]`](ES-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregisterclassmaskapi-clearclassmask).
-- [`InjectionScript.Runtime.InjectionApiUO.ClearClassMask`](ES-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoclearclassmask): `ClearClassMask(null)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [ClearClassMask]`](Runtime-Helpers-B.md#helper-b0630efda832f0ad).
+- [`InjectionScript.Runtime.InjectionApiUO.ClearClassMask`](ES-Runtime-Helpers-0#helper-05e4c63b67c51d20): `ClearClassMask(null)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
 
@@ -1067,9 +1065,9 @@ args => new InjectionValue(ClearClassMask(null))
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [ClearClassMask]`](ES-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoregisterclassmaskapi-clearclassmask).
-- [`InjectionScript.Runtime.InjectionApiUO.ClearClassMask`](ES-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoclearclassmask): `ClearClassMask(ReadClassName(args[0]))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ReadClassName`](ES-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoreadclassname): `ReadClassName(args[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [ClearClassMask]`](Runtime-Helpers-4.md#helper-40c20bfd791b7655).
+- [`InjectionScript.Runtime.InjectionApiUO.ClearClassMask`](ES-Runtime-Helpers-0#helper-05e4c63b67c51d20): `ClearClassMask(ReadClassName(args[0]))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ReadClassName`](ES-Runtime-Helpers-F#helper-f745a2499208f808): `ReadClassName(args[0])`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
 
@@ -1086,7 +1084,7 @@ args => new InjectionValue(ClearClassMask(ReadClassName(args[0])))
 <a name="uo-getabilityid"></a>
 ## UO.GetAbilityID
 
-[Українська](UO-Topic-combat#uogetabilityid) · [Русский](RU-UO-Topic-combat#uogetabilityid) · [English](EN-UO-Topic-combat#uogetabilityid) · [Deutsch](DE-UO-Topic-combat#uogetabilityid) · [Français](FR-UO-Topic-combat#uogetabilityid) · [Italiano](IT-UO-Topic-combat#uogetabilityid) · [Español](ES-UO-Topic-combat#uogetabilityid) · [繁體中文](ZH-TW-UO-Topic-combat#uogetabilityid) · [日本語](JA-UO-Topic-combat#uogetabilityid) · [한국어](KO-UO-Topic-combat#uogetabilityid)
+[Українська](UO-Topic-combat#uo-getabilityid) · [Русский](RU-UO-Topic-combat#uo-getabilityid) · [English](EN-UO-Topic-combat#uo-getabilityid) · [Deutsch](DE-UO-Topic-combat#uo-getabilityid) · [Français](FR-UO-Topic-combat#uo-getabilityid) · [Italiano](IT-UO-Topic-combat#uo-getabilityid) · [Español](ES-UO-Topic-combat#uo-getabilityid) · [繁體中文](ZH-TW-UO-Topic-combat#uo-getabilityid) · [日本語](JA-UO-Topic-combat#uo-getabilityid) · [한국어](KO-UO-Topic-combat#uo-getabilityid)
 
 <a name="uo-getabilityid-firmas-de-c"></a>
 ### Firmas de C#
@@ -1206,8 +1204,8 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetAbilityID`](ES-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuogetabilityid).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ResolveAbility`](ES-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgeresolveability): `bridge.ResolveAbility(abilityName)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetAbilityID`](ES-Runtime-Helpers-0#helper-0e5061fdd3cabbf7).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ResolveAbility`](ES-Runtime-Helpers-3#helper-3d375a1f8be97ca8): `bridge.ResolveAbility(abilityName)`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -1222,7 +1220,7 @@ public int GetAbilityID(string abilityName) => bridge.ResolveAbility(abilityName
 <a name="uo-getabilityname"></a>
 ## UO.GetAbilityName
 
-[Українська](UO-Topic-combat#uogetabilityname) · [Русский](RU-UO-Topic-combat#uogetabilityname) · [English](EN-UO-Topic-combat#uogetabilityname) · [Deutsch](DE-UO-Topic-combat#uogetabilityname) · [Français](FR-UO-Topic-combat#uogetabilityname) · [Italiano](IT-UO-Topic-combat#uogetabilityname) · [Español](ES-UO-Topic-combat#uogetabilityname) · [繁體中文](ZH-TW-UO-Topic-combat#uogetabilityname) · [日本語](JA-UO-Topic-combat#uogetabilityname) · [한국어](KO-UO-Topic-combat#uogetabilityname)
+[Українська](UO-Topic-combat#uo-getabilityname) · [Русский](RU-UO-Topic-combat#uo-getabilityname) · [English](EN-UO-Topic-combat#uo-getabilityname) · [Deutsch](DE-UO-Topic-combat#uo-getabilityname) · [Français](FR-UO-Topic-combat#uo-getabilityname) · [Italiano](IT-UO-Topic-combat#uo-getabilityname) · [Español](ES-UO-Topic-combat#uo-getabilityname) · [繁體中文](ZH-TW-UO-Topic-combat#uo-getabilityname) · [日本語](JA-UO-Topic-combat#uo-getabilityname) · [한국어](KO-UO-Topic-combat#uo-getabilityname)
 
 <a name="uo-getabilityname-firmas-de-c"></a>
 ### Firmas de C#
@@ -1350,8 +1348,8 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `string` / `String`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetAbilityName`](ES-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetabilityname).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetAbilityName`](ES-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetabilityname): `bridge.GetAbilityName(abilityId)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetAbilityName`](ES-Runtime-Helpers-9#helper-9002e05dbd940310).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetAbilityName`](ES-Runtime-Helpers-B#helper-b4d930f8bd468b22): `bridge.GetAbilityName(abilityId)`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -1366,7 +1364,7 @@ public string GetAbilityName(int abilityId) => bridge.GetAbilityName(abilityId);
 <a name="uo-getactiveability"></a>
 ## UO.GetActiveAbility
 
-[Українська](UO-Topic-combat#uogetactiveability) · [Русский](RU-UO-Topic-combat#uogetactiveability) · [English](EN-UO-Topic-combat#uogetactiveability) · [Deutsch](DE-UO-Topic-combat#uogetactiveability) · [Français](FR-UO-Topic-combat#uogetactiveability) · [Italiano](IT-UO-Topic-combat#uogetactiveability) · [Español](ES-UO-Topic-combat#uogetactiveability) · [繁體中文](ZH-TW-UO-Topic-combat#uogetactiveability) · [日本語](JA-UO-Topic-combat#uogetactiveability) · [한국어](KO-UO-Topic-combat#uogetactiveability)
+[Українська](UO-Topic-combat#uo-getactiveability) · [Русский](RU-UO-Topic-combat#uo-getactiveability) · [English](EN-UO-Topic-combat#uo-getactiveability) · [Deutsch](DE-UO-Topic-combat#uo-getactiveability) · [Français](FR-UO-Topic-combat#uo-getactiveability) · [Italiano](IT-UO-Topic-combat#uo-getactiveability) · [Español](ES-UO-Topic-combat#uo-getactiveability) · [繁體中文](ZH-TW-UO-Topic-combat#uo-getactiveability) · [日本語](JA-UO-Topic-combat#uo-getactiveability) · [한국어](KO-UO-Topic-combat#uo-getactiveability)
 
 <a name="uo-getactiveability-firmas-de-c"></a>
 ### Firmas de C#
@@ -1502,8 +1500,8 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `dynamic` / `Any`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-8).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetActiveAbility`](ES-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgegetactiveability): `bridge.GetActiveAbility()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-6#helper-6813cf6c5db7e5e1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetActiveAbility`](ES-Runtime-Helpers-5#helper-5f723db2a74adbab): `bridge.GetActiveAbility()`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -1518,7 +1516,7 @@ case "getactiveability": return new InjectionValue(bridge.GetActiveAbility());
 <a name="uo-getweaponabilities"></a>
 ## UO.GetWeaponAbilities
 
-[Українська](UO-Topic-combat#uogetweaponabilities-1) · [Русский](RU-UO-Topic-combat#uogetweaponabilities-1) · [English](EN-UO-Topic-combat#uogetweaponabilities-1) · [Deutsch](DE-UO-Topic-combat#uogetweaponabilities-1) · [Français](FR-UO-Topic-combat#uogetweaponabilities-1) · [Italiano](IT-UO-Topic-combat#uogetweaponabilities-1) · [Español](ES-UO-Topic-combat#uogetweaponabilities-1) · [繁體中文](ZH-TW-UO-Topic-combat#uogetweaponabilities-1) · [日本語](JA-UO-Topic-combat#uogetweaponabilities-1) · [한국어](KO-UO-Topic-combat#uogetweaponabilities-1)
+[Українська](UO-Topic-combat#uo-getweaponabilities) · [Русский](RU-UO-Topic-combat#uo-getweaponabilities) · [English](EN-UO-Topic-combat#uo-getweaponabilities) · [Deutsch](DE-UO-Topic-combat#uo-getweaponabilities) · [Français](FR-UO-Topic-combat#uo-getweaponabilities) · [Italiano](IT-UO-Topic-combat#uo-getweaponabilities) · [Español](ES-UO-Topic-combat#uo-getweaponabilities) · [繁體中文](ZH-TW-UO-Topic-combat#uo-getweaponabilities) · [日本語](JA-UO-Topic-combat#uo-getweaponabilities) · [한국어](KO-UO-Topic-combat#uo-getweaponabilities)
 
 <a name="uo-getweaponabilities-firmas-de-c"></a>
 ### Firmas de C#
@@ -1648,8 +1646,8 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `dynamic` / `Any`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetWeaponAbilities`](ES-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuogetweaponabilities).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetWeaponAbilities`](ES-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgegetweaponabilities): `bridge.GetWeaponAbilities()`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetWeaponAbilities`](ES-Runtime-Helpers-A#helper-a8c34f17abe1edec).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetWeaponAbilities`](ES-Runtime-Helpers-F#helper-f5a53279216a0ff4): `bridge.GetWeaponAbilities()`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -1666,7 +1664,7 @@ public InjectionValue GetWeaponAbilities() => new InjectionValue(
 <a name="uo-iswarmode"></a>
 ## UO.IsWarMode
 
-[Українська](UO-Topic-combat#uoiswarmode) · [Русский](RU-UO-Topic-combat#uoiswarmode) · [English](EN-UO-Topic-combat#uoiswarmode) · [Deutsch](DE-UO-Topic-combat#uoiswarmode) · [Français](FR-UO-Topic-combat#uoiswarmode) · [Italiano](IT-UO-Topic-combat#uoiswarmode) · [Español](ES-UO-Topic-combat#uoiswarmode) · [繁體中文](ZH-TW-UO-Topic-combat#uoiswarmode) · [日本語](JA-UO-Topic-combat#uoiswarmode) · [한국어](KO-UO-Topic-combat#uoiswarmode)
+[Українська](UO-Topic-combat#uo-iswarmode) · [Русский](RU-UO-Topic-combat#uo-iswarmode) · [English](EN-UO-Topic-combat#uo-iswarmode) · [Deutsch](DE-UO-Topic-combat#uo-iswarmode) · [Français](FR-UO-Topic-combat#uo-iswarmode) · [Italiano](IT-UO-Topic-combat#uo-iswarmode) · [Español](ES-UO-Topic-combat#uo-iswarmode) · [繁體中文](ZH-TW-UO-Topic-combat#uo-iswarmode) · [日本語](JA-UO-Topic-combat#uo-iswarmode) · [한국어](KO-UO-Topic-combat#uo-iswarmode)
 
 <a name="uo-iswarmode-firmas-de-c"></a>
 ### Firmas de C#
@@ -1833,10 +1831,10 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-11).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsWarMode`](ES-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgeiswarmode): `bridge.IsWarMode(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ES-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.WarMode`](ES-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuowarmode): `WarMode()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-9#helper-9a336a317d3ff622).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsWarMode`](ES-Runtime-Helpers-8#helper-873267b0dfd86703): `bridge.IsWarMode(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ES-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.WarMode`](ES-Runtime-Helpers-2#helper-2663962ee080d5f2): `WarMode()`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -1851,7 +1849,7 @@ case "iswarmode": return new InjectionValue(arguments.Length > 0 ? bridge.IsWarM
 <a name="uo-lastattack"></a>
 ## UO.LastAttack
 
-[Українська](UO-Topic-combat#uolastattack) · [Русский](RU-UO-Topic-combat#uolastattack) · [English](EN-UO-Topic-combat#uolastattack) · [Deutsch](DE-UO-Topic-combat#uolastattack) · [Français](FR-UO-Topic-combat#uolastattack) · [Italiano](IT-UO-Topic-combat#uolastattack) · [Español](ES-UO-Topic-combat#uolastattack) · [繁體中文](ZH-TW-UO-Topic-combat#uolastattack) · [日本語](JA-UO-Topic-combat#uolastattack) · [한국어](KO-UO-Topic-combat#uolastattack)
+[Українська](UO-Topic-combat#uo-lastattack) · [Русский](RU-UO-Topic-combat#uo-lastattack) · [English](EN-UO-Topic-combat#uo-lastattack) · [Deutsch](DE-UO-Topic-combat#uo-lastattack) · [Français](FR-UO-Topic-combat#uo-lastattack) · [Italiano](IT-UO-Topic-combat#uo-lastattack) · [Español](ES-UO-Topic-combat#uo-lastattack) · [繁體中文](ZH-TW-UO-Topic-combat#uo-lastattack) · [日本語](JA-UO-Topic-combat#uo-lastattack) · [한국어](KO-UO-Topic-combat#uo-lastattack)
 
 <a name="uo-lastattack-firmas-de-c"></a>
 ### Firmas de C#
@@ -1982,8 +1980,8 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `dynamic` / `Any`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-12).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastAttack`](ES-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgelastattack): `bridge.LastAttack`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-1#helper-14f65942d7eb6682).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastAttack`](ES-Runtime-Helpers-5#helper-51dabedd8620f36b): `bridge.LastAttack`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -2000,7 +1998,7 @@ case "lastattack":
 <a name="uo-setclassmask"></a>
 ## UO.SetClassMask
 
-[Українська](UO-Topic-combat#uosetclassmask) · [Русский](RU-UO-Topic-combat#uosetclassmask) · [English](EN-UO-Topic-combat#uosetclassmask) · [Deutsch](DE-UO-Topic-combat#uosetclassmask) · [Français](FR-UO-Topic-combat#uosetclassmask) · [Italiano](IT-UO-Topic-combat#uosetclassmask) · [Español](ES-UO-Topic-combat#uosetclassmask) · [繁體中文](ZH-TW-UO-Topic-combat#uosetclassmask) · [日本語](JA-UO-Topic-combat#uosetclassmask) · [한국어](KO-UO-Topic-combat#uosetclassmask)
+[Українська](UO-Topic-combat#uo-setclassmask) · [Русский](RU-UO-Topic-combat#uo-setclassmask) · [English](EN-UO-Topic-combat#uo-setclassmask) · [Deutsch](DE-UO-Topic-combat#uo-setclassmask) · [Français](FR-UO-Topic-combat#uo-setclassmask) · [Italiano](IT-UO-Topic-combat#uo-setclassmask) · [Español](ES-UO-Topic-combat#uo-setclassmask) · [繁體中文](ZH-TW-UO-Topic-combat#uo-setclassmask) · [日本語](JA-UO-Topic-combat#uo-setclassmask) · [한국어](KO-UO-Topic-combat#uo-setclassmask)
 
 <a name="uo-setclassmask-firmas-de-c"></a>
 ### Firmas de C#
@@ -2209,8 +2207,8 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [SetClassMask]`](ES-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregisterclassmaskapi-setclassmask).
-- [`InjectionScript.Runtime.InjectionApiUO.SetClassMask`](ES-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuosetclassmask): `SetClassMask(args)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [SetClassMask]`](Runtime-Helpers-3.md#helper-301bc1ded0b9d173).
+- [`InjectionScript.Runtime.InjectionApiUO.SetClassMask`](ES-Runtime-Helpers-3#helper-3d406969f53fec95): `SetClassMask(args)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
 
@@ -2228,8 +2226,8 @@ args => new InjectionValue(SetClassMask(args))
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [SetClassMask]`](ES-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregisterclassmaskapi-setclassmask).
-- [`InjectionScript.Runtime.InjectionApiUO.SetClassMask`](ES-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuosetclassmask): `SetClassMask(args)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [SetClassMask]`](Runtime-Helpers-3.md#helper-301bc1ded0b9d173).
+- [`InjectionScript.Runtime.InjectionApiUO.SetClassMask`](ES-Runtime-Helpers-3#helper-3d406969f53fec95): `SetClassMask(args)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
 
@@ -2246,7 +2244,7 @@ args => new InjectionValue(SetClassMask(args))
 <a name="uo-setwarmode"></a>
 ## UO.SetWarMode
 
-[Українська](UO-Topic-combat#uosetwarmode) · [Русский](RU-UO-Topic-combat#uosetwarmode) · [English](EN-UO-Topic-combat#uosetwarmode) · [Deutsch](DE-UO-Topic-combat#uosetwarmode) · [Français](FR-UO-Topic-combat#uosetwarmode) · [Italiano](IT-UO-Topic-combat#uosetwarmode) · [Español](ES-UO-Topic-combat#uosetwarmode) · [繁體中文](ZH-TW-UO-Topic-combat#uosetwarmode) · [日本語](JA-UO-Topic-combat#uosetwarmode) · [한국어](KO-UO-Topic-combat#uosetwarmode)
+[Українська](UO-Topic-combat#uo-setwarmode) · [Русский](RU-UO-Topic-combat#uo-setwarmode) · [English](EN-UO-Topic-combat#uo-setwarmode) · [Deutsch](DE-UO-Topic-combat#uo-setwarmode) · [Français](FR-UO-Topic-combat#uo-setwarmode) · [Italiano](IT-UO-Topic-combat#uo-setwarmode) · [Español](ES-UO-Topic-combat#uo-setwarmode) · [繁體中文](ZH-TW-UO-Topic-combat#uo-setwarmode) · [日本語](JA-UO-Topic-combat#uo-setwarmode) · [한국어](KO-UO-Topic-combat#uo-setwarmode)
 
 <a name="uo-setwarmode-firmas-de-c"></a>
 ### Firmas de C#
@@ -2369,9 +2367,9 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-16).
-- [`InjectionScript.Runtime.InjectionApiUO.WarMode`](ES-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuowarmode): `WarMode(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ES-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-6#helper-6ecae46e8bf2dcf7).
+- [`InjectionScript.Runtime.InjectionApiUO.WarMode`](ES-Runtime-Helpers-5#helper-5d3d2d95f9f743bd): `WarMode(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ES-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -2386,7 +2384,7 @@ case "setwarmode": WarMode(Arg(0)); return InjectionValue.Unit;
 <a name="uo-specmove"></a>
 ## UO.Specmove
 
-[Українська](UO-Topic-combat#uospecmove) · [Русский](RU-UO-Topic-combat#uospecmove) · [English](EN-UO-Topic-combat#uospecmove) · [Deutsch](DE-UO-Topic-combat#uospecmove) · [Français](FR-UO-Topic-combat#uospecmove) · [Italiano](IT-UO-Topic-combat#uospecmove) · [Español](ES-UO-Topic-combat#uospecmove) · [繁體中文](ZH-TW-UO-Topic-combat#uospecmove) · [日本語](JA-UO-Topic-combat#uospecmove) · [한국어](KO-UO-Topic-combat#uospecmove)
+[Українська](UO-Topic-combat#uo-specmove) · [Русский](RU-UO-Topic-combat#uo-specmove) · [English](EN-UO-Topic-combat#uo-specmove) · [Deutsch](DE-UO-Topic-combat#uo-specmove) · [Français](FR-UO-Topic-combat#uo-specmove) · [Italiano](IT-UO-Topic-combat#uo-specmove) · [Español](ES-UO-Topic-combat#uo-specmove) · [繁體中文](ZH-TW-UO-Topic-combat#uo-specmove) · [日本語](JA-UO-Topic-combat#uo-specmove) · [한국어](KO-UO-Topic-combat#uo-specmove)
 
 <a name="uo-specmove-firmas-de-c"></a>
 ### Firmas de C#
@@ -2519,9 +2517,9 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ES-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-4).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Step`](ES-Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgestep): `bridge.Step(Arg(0) & 7, arguments.Length > 1 && Arg(1) != 0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ES-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliasarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ES-Runtime-Helpers-B#helper-b8c13070340c2688).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Step`](ES-Runtime-Helpers-C#helper-c70034395d6b6275): `bridge.Step(Arg(0) & 7, arguments.Length > 1 && Arg(1) != 0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ES-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -2537,9 +2535,9 @@ case "specmove": bridge.Step(Arg(0) & 7, arguments.Length > 1 && Arg(1) != 0); b
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ES-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-4).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Step`](ES-Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgestep): `bridge.Step(Arg(0) & 7, arguments.Length > 1 && Arg(1) != 0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ES-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliasarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ES-Runtime-Helpers-B#helper-b8c13070340c2688).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Step`](ES-Runtime-Helpers-C#helper-c70034395d6b6275): `bridge.Step(Arg(0) & 7, arguments.Length > 1 && Arg(1) != 0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](ES-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -2554,7 +2552,7 @@ case "specmove": bridge.Step(Arg(0) & 7, arguments.Length > 1 && Arg(1) != 0); b
 <a name="uo-useability"></a>
 ## UO.UseAbility
 
-[Українська](UO-Topic-combat#uouseability) · [Русский](RU-UO-Topic-combat#uouseability) · [English](EN-UO-Topic-combat#uouseability) · [Deutsch](DE-UO-Topic-combat#uouseability) · [Français](FR-UO-Topic-combat#uouseability) · [Italiano](IT-UO-Topic-combat#uouseability) · [Español](ES-UO-Topic-combat#uouseability) · [繁體中文](ZH-TW-UO-Topic-combat#uouseability) · [日本語](JA-UO-Topic-combat#uouseability) · [한국어](KO-UO-Topic-combat#uouseability)
+[Українська](UO-Topic-combat#uo-useability) · [Русский](RU-UO-Topic-combat#uo-useability) · [English](EN-UO-Topic-combat#uo-useability) · [Deutsch](DE-UO-Topic-combat#uo-useability) · [Français](FR-UO-Topic-combat#uo-useability) · [Italiano](IT-UO-Topic-combat#uo-useability) · [Español](ES-UO-Topic-combat#uo-useability) · [繁體中文](ZH-TW-UO-Topic-combat#uo-useability) · [日本語](JA-UO-Topic-combat#uo-useability) · [한국어](KO-UO-Topic-combat#uo-useability)
 
 <a name="uo-useability-firmas-de-c"></a>
 ### Firmas de C#
@@ -2689,8 +2687,8 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.UseAbility`](ES-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuouseability).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseAbility`](ES-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgeuseability): `bridge.UseAbility(abilityId)`.
+- [`InjectionScript.Runtime.InjectionApiUO.UseAbility`](ES-Runtime-Helpers-4#helper-44a32e59a82edc3f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseAbility`](ES-Runtime-Helpers-6#helper-64cbbf3b72112897): `bridge.UseAbility(abilityId)`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -2706,9 +2704,9 @@ public int UseAbility(int abilityId) => bridge.UseAbility(abilityId);
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.UseAbility`](ES-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuouseability).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ResolveAbility`](ES-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgeresolveability): `bridge.ResolveAbility(abilityName)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseAbility`](ES-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgeuseability): `bridge.UseAbility(abilityId)`.
+- [`InjectionScript.Runtime.InjectionApiUO.UseAbility`](ES-Runtime-Helpers-1#helper-1fe1ff4b641f859e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ResolveAbility`](ES-Runtime-Helpers-3#helper-3d375a1f8be97ca8): `bridge.ResolveAbility(abilityName)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseAbility`](ES-Runtime-Helpers-6#helper-64cbbf3b72112897): `bridge.UseAbility(abilityId)`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -2731,7 +2729,7 @@ public int UseAbility(string abilityName)
 <a name="uo-useprimaryability"></a>
 ## UO.UsePrimaryAbility
 
-[Українська](UO-Topic-combat#uouseprimaryability) · [Русский](RU-UO-Topic-combat#uouseprimaryability) · [English](EN-UO-Topic-combat#uouseprimaryability) · [Deutsch](DE-UO-Topic-combat#uouseprimaryability) · [Français](FR-UO-Topic-combat#uouseprimaryability) · [Italiano](IT-UO-Topic-combat#uouseprimaryability) · [Español](ES-UO-Topic-combat#uouseprimaryability) · [繁體中文](ZH-TW-UO-Topic-combat#uouseprimaryability) · [日本語](JA-UO-Topic-combat#uouseprimaryability) · [한국어](KO-UO-Topic-combat#uouseprimaryability)
+[Українська](UO-Topic-combat#uo-useprimaryability) · [Русский](RU-UO-Topic-combat#uo-useprimaryability) · [English](EN-UO-Topic-combat#uo-useprimaryability) · [Deutsch](DE-UO-Topic-combat#uo-useprimaryability) · [Français](FR-UO-Topic-combat#uo-useprimaryability) · [Italiano](IT-UO-Topic-combat#uo-useprimaryability) · [Español](ES-UO-Topic-combat#uo-useprimaryability) · [繁體中文](ZH-TW-UO-Topic-combat#uo-useprimaryability) · [日本語](JA-UO-Topic-combat#uo-useprimaryability) · [한국어](KO-UO-Topic-combat#uo-useprimaryability)
 
 <a name="uo-useprimaryability-firmas-de-c"></a>
 ### Firmas de C#
@@ -2852,8 +2850,8 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-17).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UsePrimaryAbility`](ES-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgeuseprimaryability): `bridge.UsePrimaryAbility()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-4#helper-47b70857e0a94d46).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UsePrimaryAbility`](ES-Runtime-Helpers-3#helper-300738f8b2e1d3f3): `bridge.UsePrimaryAbility()`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -2868,7 +2866,7 @@ case "useprimaryability": bridge.UsePrimaryAbility(); return InjectionValue.Unit
 <a name="uo-usesecondaryability"></a>
 ## UO.UseSecondaryAbility
 
-[Українська](UO-Topic-combat#uousesecondaryability) · [Русский](RU-UO-Topic-combat#uousesecondaryability) · [English](EN-UO-Topic-combat#uousesecondaryability) · [Deutsch](DE-UO-Topic-combat#uousesecondaryability) · [Français](FR-UO-Topic-combat#uousesecondaryability) · [Italiano](IT-UO-Topic-combat#uousesecondaryability) · [Español](ES-UO-Topic-combat#uousesecondaryability) · [繁體中文](ZH-TW-UO-Topic-combat#uousesecondaryability) · [日本語](JA-UO-Topic-combat#uousesecondaryability) · [한국어](KO-UO-Topic-combat#uousesecondaryability)
+[Українська](UO-Topic-combat#uo-usesecondaryability) · [Русский](RU-UO-Topic-combat#uo-usesecondaryability) · [English](EN-UO-Topic-combat#uo-usesecondaryability) · [Deutsch](DE-UO-Topic-combat#uo-usesecondaryability) · [Français](FR-UO-Topic-combat#uo-usesecondaryability) · [Italiano](IT-UO-Topic-combat#uo-usesecondaryability) · [Español](ES-UO-Topic-combat#uo-usesecondaryability) · [繁體中文](ZH-TW-UO-Topic-combat#uo-usesecondaryability) · [日本語](JA-UO-Topic-combat#uo-usesecondaryability) · [한국어](KO-UO-Topic-combat#uo-usesecondaryability)
 
 <a name="uo-usesecondaryability-firmas-de-c"></a>
 ### Firmas de C#
@@ -2989,8 +2987,8 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-19).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseSecondaryAbility`](ES-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeusesecondaryability): `bridge.UseSecondaryAbility()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-6#helper-6861951d616d7bd1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseSecondaryAbility`](ES-Runtime-Helpers-4#helper-4686b5dd3eb62057): `bridge.UseSecondaryAbility()`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -3005,7 +3003,7 @@ case "usesecondaryability": bridge.UseSecondaryAbility(); return InjectionValue.
 <a name="uo-warmode"></a>
 ## UO.WarMode
 
-[Українська](UO-Topic-combat#uowarmode) · [Русский](RU-UO-Topic-combat#uowarmode) · [English](EN-UO-Topic-combat#uowarmode) · [Deutsch](DE-UO-Topic-combat#uowarmode) · [Français](FR-UO-Topic-combat#uowarmode) · [Italiano](IT-UO-Topic-combat#uowarmode) · [Español](ES-UO-Topic-combat#uowarmode) · [繁體中文](ZH-TW-UO-Topic-combat#uowarmode) · [日本語](JA-UO-Topic-combat#uowarmode) · [한국어](KO-UO-Topic-combat#uowarmode)
+[Українська](UO-Topic-combat#uo-warmode) · [Русский](RU-UO-Topic-combat#uo-warmode) · [English](EN-UO-Topic-combat#uo-warmode) · [Deutsch](DE-UO-Topic-combat#uo-warmode) · [Français](FR-UO-Topic-combat#uo-warmode) · [Italiano](IT-UO-Topic-combat#uo-warmode) · [Español](ES-UO-Topic-combat#uo-warmode) · [繁體中文](ZH-TW-UO-Topic-combat#uo-warmode) · [日本語](JA-UO-Topic-combat#uo-warmode) · [한국어](KO-UO-Topic-combat#uo-warmode)
 
 <a name="uo-warmode-firmas-de-c"></a>
 ### Firmas de C#
@@ -3129,8 +3127,8 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.WarMode`](ES-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuowarmode).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WarMode`](ES-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgewarmode): `bridge.WarMode()`.
+- [`InjectionScript.Runtime.InjectionApiUO.WarMode`](ES-Runtime-Helpers-2#helper-2663962ee080d5f2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WarMode`](ES-Runtime-Helpers-0#helper-082bc053fa3c8409): `bridge.WarMode()`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -3146,8 +3144,8 @@ public int WarMode() => bridge.WarMode();
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.WarMode`](ES-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuowarmode).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WarMode`](ES-Runtime-Helpers-E#classicuogamemanagersclassicuoinjectionapibridgewarmode): `bridge.WarMode(mode)`.
+- [`InjectionScript.Runtime.InjectionApiUO.WarMode`](ES-Runtime-Helpers-5#helper-5d3d2d95f9f743bd).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WarMode`](ES-Runtime-Helpers-E#helper-e56382f78bba2379): `bridge.WarMode(mode)`.
 
 Código interno de implementación; no es un script independiente.
 
@@ -3162,7 +3160,7 @@ public void WarMode(int mode) => bridge.WarMode(mode);
 <a name="uo-wartargetid"></a>
 ## UO.WarTargetID
 
-[Українська](UO-Topic-combat#uowartargetid) · [Русский](RU-UO-Topic-combat#uowartargetid) · [English](EN-UO-Topic-combat#uowartargetid) · [Deutsch](DE-UO-Topic-combat#uowartargetid) · [Français](FR-UO-Topic-combat#uowartargetid) · [Italiano](IT-UO-Topic-combat#uowartargetid) · [Español](ES-UO-Topic-combat#uowartargetid) · [繁體中文](ZH-TW-UO-Topic-combat#uowartargetid) · [日本語](JA-UO-Topic-combat#uowartargetid) · [한국어](KO-UO-Topic-combat#uowartargetid)
+[Українська](UO-Topic-combat#uo-wartargetid) · [Русский](RU-UO-Topic-combat#uo-wartargetid) · [English](EN-UO-Topic-combat#uo-wartargetid) · [Deutsch](DE-UO-Topic-combat#uo-wartargetid) · [Français](FR-UO-Topic-combat#uo-wartargetid) · [Italiano](IT-UO-Topic-combat#uo-wartargetid) · [Español](ES-UO-Topic-combat#uo-wartargetid) · [繁體中文](ZH-TW-UO-Topic-combat#uo-wartargetid) · [日本語](JA-UO-Topic-combat#uo-wartargetid) · [한국어](KO-UO-Topic-combat#uo-wartargetid)
 
 <a name="uo-wartargetid-firmas-de-c"></a>
 ### Firmas de C#
@@ -3293,8 +3291,8 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `dynamic` / `Any`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-23).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastAttack`](ES-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgelastattack): `bridge.LastAttack`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ES-Runtime-Helpers-2#helper-2c17583001bab319).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastAttack`](ES-Runtime-Helpers-5#helper-51dabedd8620f36b): `bridge.LastAttack`.
 
 Código interno de implementación; no es un script independiente.
 

@@ -7,7 +7,7 @@
 Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhängigen Beispielen.
 
 <a id="api-uo-coldresist"></a>
-### [UO.ColdResist](DE-UO-Topic-character#uocoldresist)
+### [UO.ColdResist](DE-UO-Topic-character#uo-coldresist)
 
 [Charakter](DE-UO-Topic-character)
 
@@ -15,7 +15,7 @@ Liest das Widerstandsfeld des aktuellen Charakters: kalt.
 
 
 <a id="api-uo-energyresist"></a>
-### [UO.EnergyResist](DE-UO-Topic-character#uoenergyresist)
+### [UO.EnergyResist](DE-UO-Topic-character#uo-energyresist)
 
 [Charakter](DE-UO-Topic-character)
 
@@ -23,7 +23,7 @@ Liest das Widerstandsfeld des aktuellen Charakters: Energie.
 
 
 <a id="api-uo-fireresist"></a>
-### [UO.FireResist](DE-UO-Topic-character#uofireresist)
+### [UO.FireResist](DE-UO-Topic-character#uo-fireresist)
 
 [Charakter](DE-UO-Topic-character)
 
@@ -31,7 +31,7 @@ Liest das Widerstandsfeld des aktuellen Charakters: Feuer.
 
 
 <a id="api-uo-getcoldresist"></a>
-### [UO.GetColdResist](DE-UO-Topic-character#uogetcoldresist)
+### [UO.GetColdResist](DE-UO-Topic-character#uo-getcoldresist)
 
 [Charakter](DE-UO-Topic-character)
 
@@ -39,7 +39,7 @@ Liest das Widerstandsfeld des aktuellen Charakters: kalt.
 
 
 <a id="api-uo-getenergyresist"></a>
-### [UO.GetEnergyResist](DE-UO-Topic-character#uogetenergyresist)
+### [UO.GetEnergyResist](DE-UO-Topic-character#uo-getenergyresist)
 
 [Charakter](DE-UO-Topic-character)
 
@@ -47,7 +47,7 @@ Liest das Widerstandsfeld des aktuellen Charakters: Energie.
 
 
 <a id="api-uo-getfireresist"></a>
-### [UO.GetFireResist](DE-UO-Topic-character-Part-2#uogetfireresist)
+### [UO.GetFireResist](DE-UO-Topic-character-Part-2#uo-getfireresist)
 
 [Charakter](DE-UO-Topic-character)
 
@@ -55,7 +55,7 @@ Liest das Widerstandsfeld des aktuellen Charakters: Feuer.
 
 
 <a id="api-uo-getphysicalresist"></a>
-### [UO.GetPhysicalResist](DE-UO-Topic-character-Part-2#uogetphysicalresist)
+### [UO.GetPhysicalResist](DE-UO-Topic-character-Part-2#uo-getphysicalresist)
 
 [Charakter](DE-UO-Topic-character)
 
@@ -63,7 +63,7 @@ Liest das Widerstandsfeld des aktuellen Charakters: physische Rüstung/Widerstan
 
 
 <a id="api-uo-getpoisonresist"></a>
-### [UO.GetPoisonResist](DE-UO-Topic-character-Part-2#uogetpoisonresist)
+### [UO.GetPoisonResist](DE-UO-Topic-character-Part-2#uo-getpoisonresist)
 
 [Charakter](DE-UO-Topic-character)
 
@@ -71,7 +71,7 @@ Liest das Widerstandsfeld des aktuellen Charakters: Gift.
 
 
 <a id="api-uo-getresistcold"></a>
-### [UO.GetResistCold](DE-UO-Topic-character-Part-2#uogetresistcold)
+### [UO.GetResistCold](DE-UO-Topic-character-Part-2#uo-getresistcold)
 
 [Charakter](DE-UO-Topic-character)
 
@@ -79,7 +79,7 @@ Liest das Widerstandsfeld des aktuellen Charakters: kalt.
 
 
 <a id="api-uo-getresistenergy"></a>
-### [UO.GetResistEnergy](DE-UO-Topic-character-Part-2#uogetresistenergy)
+### [UO.GetResistEnergy](DE-UO-Topic-character-Part-2#uo-getresistenergy)
 
 [Charakter](DE-UO-Topic-character)
 
@@ -87,7 +87,7 @@ Liest das Widerstandsfeld des aktuellen Charakters: Energie.
 
 
 <a id="api-uo-getresistfire"></a>
-### [UO.GetResistFire](DE-UO-Topic-character-Part-2#uogetresistfire)
+### [UO.GetResistFire](DE-UO-Topic-character-Part-2#uo-getresistfire)
 
 [Charakter](DE-UO-Topic-character)
 
@@ -95,7 +95,7 @@ Liest das Widerstandsfeld des aktuellen Charakters: Feuer.
 
 
 <a id="api-uo-getresistphysical"></a>
-### [UO.GetResistPhysical](DE-UO-Topic-character-Part-2#uogetresistphysical)
+### [UO.GetResistPhysical](DE-UO-Topic-character-Part-2#uo-getresistphysical)
 
 [Charakter](DE-UO-Topic-character)
 
@@ -103,7 +103,7 @@ Liest das Widerstandsfeld des aktuellen Charakters: physische Rüstung/Widerstan
 
 
 <a id="api-uo-getresistpoison"></a>
-### [UO.GetResistPoison](DE-UO-Topic-character-Part-2#uogetresistpoison)
+### [UO.GetResistPoison](DE-UO-Topic-character-Part-2#uo-getresistpoison)
 
 [Charakter](DE-UO-Topic-character)
 
@@ -111,7 +111,7 @@ Liest das Widerstandsfeld des aktuellen Charakters: Gift.
 
 
 <a id="api-uo-physicalresist"></a>
-### [UO.PhysicalResist](DE-UO-Topic-character-Part-4#uophysicalresist)
+### [UO.PhysicalResist](DE-UO-Topic-character-Part-4#uo-physicalresist)
 
 [Charakter](DE-UO-Topic-character)
 
@@ -119,7 +119,7 @@ Liest das Widerstandsfeld des aktuellen Charakters: physische Rüstung/Widerstan
 
 
 <a id="api-uo-poisonresist"></a>
-### [UO.PoisonResist](DE-UO-Topic-character-Part-4#uopoisonresist)
+### [UO.PoisonResist](DE-UO-Topic-character-Part-4#uo-poisonresist)
 
 [Charakter](DE-UO-Topic-character)
 
@@ -127,7 +127,7 @@ Liest das Widerstandsfeld des aktuellen Charakters: Gift.
 
 
 <a id="api-uo-resistcold"></a>
-### [UO.ResistCold](DE-UO-Topic-character-Part-4#uoresistcold)
+### [UO.ResistCold](DE-UO-Topic-character-Part-4#uo-resistcold)
 
 [Charakter](DE-UO-Topic-character)
 
@@ -135,7 +135,7 @@ Liest das Widerstandsfeld des aktuellen Charakters: kalt.
 
 
 <a id="api-uo-resistenergy"></a>
-### [UO.ResistEnergy](DE-UO-Topic-character-Part-4#uoresistenergy)
+### [UO.ResistEnergy](DE-UO-Topic-character-Part-4#uo-resistenergy)
 
 [Charakter](DE-UO-Topic-character)
 
@@ -143,7 +143,7 @@ Liest das Widerstandsfeld des aktuellen Charakters: Energie.
 
 
 <a id="api-uo-resistfire"></a>
-### [UO.ResistFire](DE-UO-Topic-character-Part-4#uoresistfire)
+### [UO.ResistFire](DE-UO-Topic-character-Part-4#uo-resistfire)
 
 [Charakter](DE-UO-Topic-character)
 
@@ -151,7 +151,7 @@ Liest das Widerstandsfeld des aktuellen Charakters: Feuer.
 
 
 <a id="api-uo-resistphysical"></a>
-### [UO.ResistPhysical](DE-UO-Topic-character-Part-4#uoresistphysical)
+### [UO.ResistPhysical](DE-UO-Topic-character-Part-4#uo-resistphysical)
 
 [Charakter](DE-UO-Topic-character)
 
@@ -159,7 +159,7 @@ Liest das Widerstandsfeld des aktuellen Charakters: physische Rüstung/Widerstan
 
 
 <a id="api-uo-resistpoison"></a>
-### [UO.ResistPoison](DE-UO-Topic-character-Part-4#uoresistpoison)
+### [UO.ResistPoison](DE-UO-Topic-character-Part-4#uo-resistpoison)
 
 [Charakter](DE-UO-Topic-character)
 

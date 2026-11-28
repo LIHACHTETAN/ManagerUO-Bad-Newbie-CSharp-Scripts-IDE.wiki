@@ -6,15 +6,15 @@
 
 [1](UO-Topic-gameplay-settings) · [2](UO-Topic-gameplay-settings-Part-2) · [3](UO-Topic-gameplay-settings-Part-3)
 
-- [UO.AutoloadFile](#uoautoloadfile) — вибір стартового файлу.
-- [UO.KeepGumpOpen](#uokeepgumpopen) — утримання ігрового вікна відкритим.- [UO.CommandPrefix](#uocommandprefix) — префікс команд чату.
+- [UO.AutoloadFile](#uo-autoloadfile) — вибір стартового файлу.
+- [UO.KeepGumpOpen](#uo-keepgumpopen) — утримання ігрового вікна відкритим.- [UO.CommandPrefix](#uo-commandprefix) — префікс команд чату.
 
 ---
 
 <a name="uo-autoloadfile"></a>
 ## UO.AutoloadFile
 
-[Українська](UO-Topic-gameplay-settings-Part-3#uoautoloadfile) · [English](EN-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) · [Русский](RU-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) · [Français](FR-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) · [Italiano](IT-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) · [Español](ES-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) · [日本語](JA-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) · [한국어](KO-UO-Topic-gameplay-settings-Part-3#uoautoloadfile)
+[Українська](UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) · [English](EN-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) · [Русский](RU-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) · [Français](FR-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) · [Italiano](IT-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) · [Español](ES-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) · [日本語](JA-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) · [한국어](KO-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile)
 
 <a name="uo-autoloadfile-signatures"></a>
 ### C#-сигнатури
@@ -57,7 +57,7 @@ void UO.AutoloadFile(string path);
 
 Дозволені наявні файли `.csx`, `.cs`, `.csproj`, `.cse`, `.dll`, `.exe` у просторі Autoload менеджера. Вибір зберігає стартову конфігурацію; поточні виконання не перезапускаються. Відсутній файл спричиняє помилку.
 
-`YokoInjectionManager.SelectAutoloadFileName → SetSelectedAutoloadFile`.
+`BadNewbieInjectionManager.SelectAutoloadFileName → SetSelectedAutoloadFile`.
 
 <a name="uo-autoloadfile-examples"></a>
 ### Самостійні приклади
@@ -91,14 +91,14 @@ if (!string.IsNullOrEmpty(existing))
 <a name="uo-autoloadfile-related"></a>
 ### Пов’язані команди
 
-[Стан виконання та ігрові налаштування](Script-Gameplay-Settings) · [UO.AutoloadFile](UO-Topic-gameplay-settings-Part-3#uoautoloadfile)
+[Стан виконання та ігрові налаштування](Script-Gameplay-Settings) · [UO.AutoloadFile](UO-Topic-gameplay-settings-Part-3#uo-autoloadfile)
 
 ---
 
 <a name="uo-keepgumpopen"></a>
 ## UO.KeepGumpOpen
 
-[Українська](UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) · [English](EN-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) · [Русский](RU-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) · [Français](FR-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) · [Italiano](IT-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) · [Español](ES-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) · [日本語](JA-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) · [한국어](KO-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen)
+[Українська](UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) · [English](EN-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) · [Русский](RU-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) · [Français](FR-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) · [Italiano](IT-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) · [Español](ES-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) · [日本語](JA-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) · [한국어](KO-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen)
 
 <a name="uo-keepgumpopen-signatures"></a>
 ### C#-сигнатури
@@ -183,7 +183,7 @@ UO.Print("Normal local distance auto-close is restored.");
 <a name="uo-commandprefix"></a>
 ## UO.CommandPrefix
 
-[Українська](UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [English](EN-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [Русский](RU-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [Français](FR-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [Italiano](IT-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [Español](ES-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [日本語](JA-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [한국어](KO-UO-Topic-gameplay-settings-Part-3#uocommandprefix)
+[Українська](UO-Topic-gameplay-settings-Part-3#uo-commandprefix) · [English](EN-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) · [Русский](RU-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) · [Français](FR-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) · [Italiano](IT-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) · [Español](ES-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) · [日本語](JA-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) · [한국어](KO-UO-Topic-gameplay-settings-Part-3#uo-commandprefix)
 
 <a name="uo-commandprefix-signatures"></a>
 ### C#-сигнатури
@@ -226,7 +226,7 @@ void UO.CommandPrefix(string value);
 
 Префікс вибирає існуючий розбір команд чату. Зміна не надсилає текст на ігровий сервер і не перетворює звичайний текст на C#-код.
 
-`Profile.CommandPrefix → YokoInjectionManager.TryGetPrefixedCommand / ParseChatCommand`.
+`Profile.CommandPrefix → BadNewbieInjectionManager.TryGetPrefixedCommand / ParseChatCommand`.
 
 <a name="uo-commandprefix-examples"></a>
 ### Самостійні приклади

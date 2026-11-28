@@ -28,34 +28,34 @@ Rules from every enabled list (`Enabled=true`) are processed, independently of w
 
 | UO | Purpose | Default |
 | --- | --- | --- |
-| [UO.AutoloadFile](EN-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) | startup-file selection | `"autoload.csx"` |
-| [UO.AutoBuyDelay](EN-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) | automatic-buy delay | `3` |
-| [UO.AutoBuyEnabled](EN-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) | automatic buying | `false` |
-| [UO.AutoBuyLists](EN-UO-Topic-gameplay-settings-Part-2#uoautobuylists) | buy-rule lists | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.AutoBuyRules](EN-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) | buy rules | `[]` |
-| [UO.AutoCloseDoorDelayMs](EN-UO-Topic-gameplay-settings#uoautoclosedoordelayms) | door-close delay | `0` |
-| [UO.AutoCloseDoors](EN-UO-Topic-gameplay-settings#uoautoclosedoors) | closing doors behind the player | `false` |
-| [UO.AutoLootBagSerial](EN-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) | loot destination bag | `0` |
-| [UO.AutoLootDelay](EN-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) | loot delay | `600` |
-| [UO.AutoLootEnabled](EN-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) | automatic looting | `false` |
-| [UO.AutoLootFromGround](EN-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) | looting from the ground | `false` |
-| [UO.AutoLootLists](EN-UO-Topic-gameplay-settings-Part-2#uoautolootlists) | loot-rule lists | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.AutoLootRange](EN-UO-Topic-gameplay-settings-Part-2#uoautolootrange) | loot radius | `2` |
-| [UO.AutoLootRules](EN-UO-Topic-gameplay-settings-Part-2#uoautolootrules) | loot rules | `[]` |
-| [UO.AutoNavigateAroundObstacles](EN-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) | obstacle avoidance for Step commands | `false` |
-| [UO.AutoSellDelay](EN-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) | automatic-sell delay | `3` |
-| [UO.AutoSellEnabled](EN-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) | automatic selling | `false` |
-| [UO.AutoSellLists](EN-UO-Topic-gameplay-settings-Part-2#uoautoselllists) | sell-rule lists | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.AutoSellRules](EN-UO-Topic-gameplay-settings-Part-2#uoautosellrules) | sell rules | `[]` |
-| [UO.ObstacleLookAhead](EN-UO-Topic-gameplay-settings#uoobstaclelookahead) | route look-ahead | `3` |
-| [UO.ObstacleScanDistance](EN-UO-Topic-gameplay-settings#uoobstaclescandistance) | lateral detour budget | `2` |
-| [UO.ViewRange](EN-UO-Topic-gameplay-settings#uoviewrange) | requested visibility range | `18` |
-| [UO.IgnoreDistanceCheck](EN-UO-Topic-gameplay-settings#uoignoredistancecheck) | skipping the local distance check | `false` |
-| [UO.IgnoreStaminaCheck](EN-UO-Topic-gameplay-settings#uoignorestaminacheck) | skipping the local stamina threshold | `true` |
-| [UO.KeepGumpOpen](EN-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) | keeping a game window open | `null` || [UO.CommandPrefix](EN-UO-Topic-gameplay-settings-Part-3#uocommandprefix) | chat-command prefix | `","` |
-| [UO.PauseScriptsOnDisconnect](EN-UO-Topic-gameplay-settings#uopausescriptsondisconnect) | pause after connection loss | `false` |
-| [UO.SingleProcedureExecution](EN-UO-Topic-gameplay-settings#uosingleprocedureexecution) | single-procedure admission | `false` |
-| [UO.SingleProcedurePerFile](EN-UO-Topic-gameplay-settings#uosingleprocedureperfile) | serial procedures from one file | `false` |
+| [UO.AutoloadFile](EN-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) | startup-file selection | `"autoload.csx"` |
+| [UO.AutoBuyDelay](EN-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) | automatic-buy delay | `3` |
+| [UO.AutoBuyEnabled](EN-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) | automatic buying | `false` |
+| [UO.AutoBuyLists](EN-UO-Topic-gameplay-settings-Part-2#uo-autobuylists) | buy-rule lists | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoBuyRules](EN-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) | buy rules | `[]` |
+| [UO.AutoCloseDoorDelayMs](EN-UO-Topic-gameplay-settings#uo-autoclosedoordelayms) | door-close delay | `0` |
+| [UO.AutoCloseDoors](EN-UO-Topic-gameplay-settings#uo-autoclosedoors) | closing doors behind the player | `false` |
+| [UO.AutoLootBagSerial](EN-UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) | loot destination bag | `0` |
+| [UO.AutoLootDelay](EN-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) | loot delay | `600` |
+| [UO.AutoLootEnabled](EN-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) | automatic looting | `false` |
+| [UO.AutoLootFromGround](EN-UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) | looting from the ground | `false` |
+| [UO.AutoLootLists](EN-UO-Topic-gameplay-settings-Part-2#uo-autolootlists) | loot-rule lists | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoLootRange](EN-UO-Topic-gameplay-settings-Part-2#uo-autolootrange) | loot radius | `2` |
+| [UO.AutoLootRules](EN-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) | loot rules | `[]` |
+| [UO.AutoNavigateAroundObstacles](EN-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) | obstacle avoidance for Step commands | `false` |
+| [UO.AutoSellDelay](EN-UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) | automatic-sell delay | `3` |
+| [UO.AutoSellEnabled](EN-UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) | automatic selling | `false` |
+| [UO.AutoSellLists](EN-UO-Topic-gameplay-settings-Part-2#uo-autoselllists) | sell-rule lists | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoSellRules](EN-UO-Topic-gameplay-settings-Part-2#uo-autosellrules) | sell rules | `[]` |
+| [UO.ObstacleLookAhead](EN-UO-Topic-gameplay-settings#uo-obstaclelookahead) | route look-ahead | `3` |
+| [UO.ObstacleScanDistance](EN-UO-Topic-gameplay-settings#uo-obstaclescandistance) | lateral detour budget | `2` |
+| [UO.ViewRange](EN-UO-Topic-gameplay-settings#uo-viewrange) | requested visibility range | `18` |
+| [UO.IgnoreDistanceCheck](EN-UO-Topic-gameplay-settings#uo-ignoredistancecheck) | skipping the local distance check | `false` |
+| [UO.IgnoreStaminaCheck](EN-UO-Topic-gameplay-settings#uo-ignorestaminacheck) | skipping the local stamina threshold | `true` |
+| [UO.KeepGumpOpen](EN-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) | keeping a game window open | `null` || [UO.CommandPrefix](EN-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) | chat-command prefix | `","` |
+| [UO.PauseScriptsOnDisconnect](EN-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) | pause after connection loss | `false` |
+| [UO.SingleProcedureExecution](EN-UO-Topic-gameplay-settings#uo-singleprocedureexecution) | single-procedure admission | `false` |
+| [UO.SingleProcedurePerFile](EN-UO-Topic-gameplay-settings#uo-singleprocedureperfile) | serial procedures from one file | `false` |
 
 ## Actual behavior
 

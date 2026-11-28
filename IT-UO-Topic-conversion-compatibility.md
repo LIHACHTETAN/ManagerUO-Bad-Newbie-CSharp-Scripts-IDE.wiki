@@ -10,9 +10,9 @@ Converte numeri, serial e formati di script legacy. Un nome compatibile può ave
 
 | Argomento | Comandi e spiegazioni |
 | --- | --- |
-| Hex / int | [UO.Hex2Int](IT-UO-Topic-conversion-compatibility#uohex2int) · [UO.Int2Hex](IT-UO-Topic-conversion-compatibility#uoint2hex-1) |
-| EUO ↔ Injection | [UO.EUO2ID](IT-UO-Topic-conversion-compatibility#uoeuo2id-1) · [UO.EUO2Type](IT-UO-Topic-conversion-compatibility#uoeuo2type) · [UO.EUO2Inj](IT-UO-Topic-conversion-compatibility#uoeuo2inj) · [UO.Inj2EUO](IT-UO-Topic-conversion-compatibility#uoinj2euo) |
-| EasyUO | [UO.GetEasyUO](IT-UO-Topic-profiles-configuration#uogeteasyuo) · [UO.SetEasyUO](IT-UO-Topic-profiles-configuration#uoseteasyuo) |
+| Hex / int | [UO.Hex2Int](IT-UO-Topic-conversion-compatibility#uo-hex2int) · [UO.Int2Hex](IT-UO-Topic-conversion-compatibility#uo-int2hex) |
+| EUO ↔ Injection | [UO.EUO2ID](IT-UO-Topic-conversion-compatibility#uo-euo2id) · [UO.EUO2Type](IT-UO-Topic-conversion-compatibility#uo-euo2type) · [UO.EUO2Inj](IT-UO-Topic-conversion-compatibility#uo-euo2inj) · [UO.Inj2EUO](IT-UO-Topic-conversion-compatibility#uo-inj2euo) |
+| EasyUO | [UO.GetEasyUO](IT-UO-Topic-profiles-configuration#uo-geteasyuo) · [UO.SetEasyUO](IT-UO-Topic-profiles-configuration#uo-seteasyuo) |
 | Conversione di tipo | [C# e libreria standard](IT-CSharp-Language-Manual) [C# e libreria standard](IT-CSharp-Language-Manual) [C# e libreria standard](IT-CSharp-Language-Manual) [C# e libreria standard](IT-CSharp-Language-Manual) [C# e libreria standard](IT-CSharp-Language-Manual) · [C# e libreria standard](IT-CSharp-Language-Manual) |
 
 <a id="все-команды-темы"></a>
@@ -20,7 +20,7 @@ Converte numeri, serial e formati di script legacy. Un nome compatibile può ave
 
 ### Conversione
 
-[UO.Hex2Int](IT-UO-Topic-conversion-compatibility#uohex2int) · [UO.Int2Hex](IT-UO-Topic-conversion-compatibility#uoint2hex-1) · [UO.ScanInt](IT-UO-Topic-conversion-compatibility#uoscanint) · [UO.EUO2ID](IT-UO-Topic-conversion-compatibility#uoeuo2id-1) · [UO.EUO2Inj](IT-UO-Topic-conversion-compatibility#uoeuo2inj) · [UO.EUO2Type](IT-UO-Topic-conversion-compatibility#uoeuo2type) · [UO.Inj2EUO](IT-UO-Topic-conversion-compatibility#uoinj2euo)
+[UO.Hex2Int](IT-UO-Topic-conversion-compatibility#uo-hex2int) · [UO.Int2Hex](IT-UO-Topic-conversion-compatibility#uo-int2hex) · [UO.ScanInt](IT-UO-Topic-conversion-compatibility#uo-scanint) · [UO.EUO2ID](IT-UO-Topic-conversion-compatibility#uo-euo2id) · [UO.EUO2Inj](IT-UO-Topic-conversion-compatibility#uo-euo2inj) · [UO.EUO2Type](IT-UO-Topic-conversion-compatibility#uo-euo2type) · [UO.Inj2EUO](IT-UO-Topic-conversion-compatibility#uo-inj2euo)
 
 ### Limiti di compatibilità
 
@@ -31,7 +31,7 @@ Ogni carta comando ha diversi scenari indipendenti: codice diretto, funzioni e c
 
 ### UO.Int2Hex
 
-[Parametri, risultato e tutti gli scenari](IT-UO-Topic-conversion-compatibility#uoint2hex-1)
+[Parametri, risultato e tutti gli scenari](IT-UO-Topic-conversion-compatibility#uo-int2hex)
 
 ```csharp
 UO.Print(UO.Int2Hex(1073746484));
@@ -39,7 +39,7 @@ UO.Print(UO.Int2Hex(1073746484));
 
 ### UO.EUO2ID
 
-[Parametri, risultato e tutti gli scenari](IT-UO-Topic-conversion-compatibility#uoeuo2id-1)
+[Parametri, risultato e tutti gli scenari](IT-UO-Topic-conversion-compatibility#uo-euo2id)
 
 ```csharp
 var value = UO.EUO2ID("B");
@@ -53,7 +53,7 @@ UO.Print(Convert.ToString(value));
 <a name="uo-euo2id"></a>
 ## UO.EUO2ID
 
-[Українська](UO-Topic-conversion-compatibility#uoeuo2id-1) · [Русский](RU-UO-Topic-conversion-compatibility#uoeuo2id-1) · [English](EN-UO-Topic-conversion-compatibility#uoeuo2id-1) · [Deutsch](DE-UO-Topic-conversion-compatibility#uoeuo2id-1) · [Français](FR-UO-Topic-conversion-compatibility#uoeuo2id-1) · [Italiano](IT-UO-Topic-conversion-compatibility#uoeuo2id-1) · [Español](ES-UO-Topic-conversion-compatibility#uoeuo2id-1) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uoeuo2id-1) · [日本語](JA-UO-Topic-conversion-compatibility#uoeuo2id-1) · [한국어](KO-UO-Topic-conversion-compatibility#uoeuo2id-1)
+[Українська](UO-Topic-conversion-compatibility#uo-euo2id) · [Русский](RU-UO-Topic-conversion-compatibility#uo-euo2id) · [English](EN-UO-Topic-conversion-compatibility#uo-euo2id) · [Deutsch](DE-UO-Topic-conversion-compatibility#uo-euo2id) · [Français](FR-UO-Topic-conversion-compatibility#uo-euo2id) · [Italiano](IT-UO-Topic-conversion-compatibility#uo-euo2id) · [Español](ES-UO-Topic-conversion-compatibility#uo-euo2id) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uo-euo2id) · [日本語](JA-UO-Topic-conversion-compatibility#uo-euo2id) · [한국어](KO-UO-Topic-conversion-compatibility#uo-euo2id)
 
 <a name="uo-euo2id-firme-c"></a>
 ### Firme C#
@@ -173,9 +173,9 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `dynamic` / `Any`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-4).
-- [`InjectionScript.Runtime.InjectionApiUO.DecodeEasyUoId`](IT-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuodecodeeasyuoid): `DecodeEasyUoId(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](IT-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-B#helper-b32bf6513d81c2d9).
+- [`InjectionScript.Runtime.InjectionApiUO.DecodeEasyUoId`](IT-Runtime-Helpers-7#helper-7e2f3bcc3adc75c3): `DecodeEasyUoId(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](IT-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -192,7 +192,7 @@ case "euo2id":
 <a name="uo-euo2inj"></a>
 ## UO.EUO2Inj
 
-[Українська](UO-Topic-conversion-compatibility#uoeuo2inj) · [Русский](RU-UO-Topic-conversion-compatibility#uoeuo2inj) · [English](EN-UO-Topic-conversion-compatibility#uoeuo2inj) · [Deutsch](DE-UO-Topic-conversion-compatibility#uoeuo2inj) · [Français](FR-UO-Topic-conversion-compatibility#uoeuo2inj) · [Italiano](IT-UO-Topic-conversion-compatibility#uoeuo2inj) · [Español](ES-UO-Topic-conversion-compatibility#uoeuo2inj) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uoeuo2inj) · [日本語](JA-UO-Topic-conversion-compatibility#uoeuo2inj) · [한국어](KO-UO-Topic-conversion-compatibility#uoeuo2inj)
+[Українська](UO-Topic-conversion-compatibility#uo-euo2inj) · [Русский](RU-UO-Topic-conversion-compatibility#uo-euo2inj) · [English](EN-UO-Topic-conversion-compatibility#uo-euo2inj) · [Deutsch](DE-UO-Topic-conversion-compatibility#uo-euo2inj) · [Français](FR-UO-Topic-conversion-compatibility#uo-euo2inj) · [Italiano](IT-UO-Topic-conversion-compatibility#uo-euo2inj) · [Español](ES-UO-Topic-conversion-compatibility#uo-euo2inj) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uo-euo2inj) · [日本語](JA-UO-Topic-conversion-compatibility#uo-euo2inj) · [한국어](KO-UO-Topic-conversion-compatibility#uo-euo2inj)
 
 <a name="uo-euo2inj-firme-c"></a>
 ### Firme C#
@@ -312,9 +312,9 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `string` / `String`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.EUO2Inj`](IT-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoeuo2inj).
-- [`InjectionScript.Runtime.InjectionValue.ToString`](IT-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `easyValue.ToString()`.
-- [`InjectionScript.Runtime.NumberConversions.ToHex`](IT-Runtime-Helpers-C#injectionscriptruntimenumberconversionstohex): `NumberConversions.ToHex(unchecked((int)value))`.
+- [`InjectionScript.Runtime.InjectionApiUO.EUO2Inj`](IT-Runtime-Helpers-7#helper-799f5b754d15a611).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](IT-Runtime-Helpers-6#helper-62aab63838058ca3): `easyValue.ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToHex`](IT-Runtime-Helpers-C#helper-ca6d04a4be1afbf0): `NumberConversions.ToHex(unchecked((int)value))`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -349,7 +349,7 @@ public string EUO2Inj(InjectionValue easyValue)
 <a name="uo-euo2type"></a>
 ## UO.EUO2Type
 
-[Українська](UO-Topic-conversion-compatibility#uoeuo2type) · [Русский](RU-UO-Topic-conversion-compatibility#uoeuo2type) · [English](EN-UO-Topic-conversion-compatibility#uoeuo2type) · [Deutsch](DE-UO-Topic-conversion-compatibility#uoeuo2type) · [Français](FR-UO-Topic-conversion-compatibility#uoeuo2type) · [Italiano](IT-UO-Topic-conversion-compatibility#uoeuo2type) · [Español](ES-UO-Topic-conversion-compatibility#uoeuo2type) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uoeuo2type) · [日本語](JA-UO-Topic-conversion-compatibility#uoeuo2type) · [한국어](KO-UO-Topic-conversion-compatibility#uoeuo2type)
+[Українська](UO-Topic-conversion-compatibility#uo-euo2type) · [Русский](RU-UO-Topic-conversion-compatibility#uo-euo2type) · [English](EN-UO-Topic-conversion-compatibility#uo-euo2type) · [Deutsch](DE-UO-Topic-conversion-compatibility#uo-euo2type) · [Français](FR-UO-Topic-conversion-compatibility#uo-euo2type) · [Italiano](IT-UO-Topic-conversion-compatibility#uo-euo2type) · [Español](ES-UO-Topic-conversion-compatibility#uo-euo2type) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uo-euo2type) · [日本語](JA-UO-Topic-conversion-compatibility#uo-euo2type) · [한국어](KO-UO-Topic-conversion-compatibility#uo-euo2type)
 
 <a name="uo-euo2type-firme-c"></a>
 ### Firme C#
@@ -469,9 +469,9 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `dynamic` / `Any`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-5).
-- [`InjectionScript.Runtime.InjectionApiUO.DecodeEasyUoId`](IT-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuodecodeeasyuoid): `DecodeEasyUoId(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](IT-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-C#helper-ce33b78a55472106).
+- [`InjectionScript.Runtime.InjectionApiUO.DecodeEasyUoId`](IT-Runtime-Helpers-7#helper-7e2f3bcc3adc75c3): `DecodeEasyUoId(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](IT-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -488,7 +488,7 @@ case "euo2id":
 <a name="uo-hex2int"></a>
 ## UO.Hex2Int
 
-[Українська](UO-Topic-conversion-compatibility#uohex2int) · [Русский](RU-UO-Topic-conversion-compatibility#uohex2int) · [English](EN-UO-Topic-conversion-compatibility#uohex2int) · [Deutsch](DE-UO-Topic-conversion-compatibility#uohex2int) · [Français](FR-UO-Topic-conversion-compatibility#uohex2int) · [Italiano](IT-UO-Topic-conversion-compatibility#uohex2int) · [Español](ES-UO-Topic-conversion-compatibility#uohex2int) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uohex2int) · [日本語](JA-UO-Topic-conversion-compatibility#uohex2int) · [한국어](KO-UO-Topic-conversion-compatibility#uohex2int)
+[Українська](UO-Topic-conversion-compatibility#uo-hex2int) · [Русский](RU-UO-Topic-conversion-compatibility#uo-hex2int) · [English](EN-UO-Topic-conversion-compatibility#uo-hex2int) · [Deutsch](DE-UO-Topic-conversion-compatibility#uo-hex2int) · [Français](FR-UO-Topic-conversion-compatibility#uo-hex2int) · [Italiano](IT-UO-Topic-conversion-compatibility#uo-hex2int) · [Español](ES-UO-Topic-conversion-compatibility#uo-hex2int) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uo-hex2int) · [日本語](JA-UO-Topic-conversion-compatibility#uo-hex2int) · [한국어](KO-UO-Topic-conversion-compatibility#uo-hex2int)
 
 <a name="uo-hex2int-firme-c"></a>
 ### Firme C#
@@ -608,8 +608,8 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.Hex2Int`](IT-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuohex2int).
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(value)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Hex2Int`](IT-Runtime-Helpers-A#helper-a02791b3a003926a).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(value)`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -624,7 +624,7 @@ public int Hex2Int(InjectionValue value) => NumberConversions.ToInt(value);
 <a name="uo-inj2euo"></a>
 ## UO.Inj2EUO
 
-[Українська](UO-Topic-conversion-compatibility#uoinj2euo) · [Русский](RU-UO-Topic-conversion-compatibility#uoinj2euo) · [English](EN-UO-Topic-conversion-compatibility#uoinj2euo) · [Deutsch](DE-UO-Topic-conversion-compatibility#uoinj2euo) · [Français](FR-UO-Topic-conversion-compatibility#uoinj2euo) · [Italiano](IT-UO-Topic-conversion-compatibility#uoinj2euo) · [Español](ES-UO-Topic-conversion-compatibility#uoinj2euo) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uoinj2euo) · [日本語](JA-UO-Topic-conversion-compatibility#uoinj2euo) · [한국어](KO-UO-Topic-conversion-compatibility#uoinj2euo)
+[Українська](UO-Topic-conversion-compatibility#uo-inj2euo) · [Русский](RU-UO-Topic-conversion-compatibility#uo-inj2euo) · [English](EN-UO-Topic-conversion-compatibility#uo-inj2euo) · [Deutsch](DE-UO-Topic-conversion-compatibility#uo-inj2euo) · [Français](FR-UO-Topic-conversion-compatibility#uo-inj2euo) · [Italiano](IT-UO-Topic-conversion-compatibility#uo-inj2euo) · [Español](ES-UO-Topic-conversion-compatibility#uo-inj2euo) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uo-inj2euo) · [日本語](JA-UO-Topic-conversion-compatibility#uo-inj2euo) · [한국어](KO-UO-Topic-conversion-compatibility#uo-inj2euo)
 
 <a name="uo-inj2euo-firme-c"></a>
 ### Firme C#
@@ -746,8 +746,8 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `string` / `String`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.Inj2EUO`](IT-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoinj2euo).
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(serialValue)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Inj2EUO`](IT-Runtime-Helpers-7#helper-747d9022e3296b9e).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(serialValue)`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -786,7 +786,7 @@ public string Inj2EUO(InjectionValue serialValue)
 <a name="uo-int2hex"></a>
 ## UO.Int2Hex
 
-[Українська](UO-Topic-conversion-compatibility#uoint2hex-1) · [Русский](RU-UO-Topic-conversion-compatibility#uoint2hex-1) · [English](EN-UO-Topic-conversion-compatibility#uoint2hex-1) · [Deutsch](DE-UO-Topic-conversion-compatibility#uoint2hex-1) · [Français](FR-UO-Topic-conversion-compatibility#uoint2hex-1) · [Italiano](IT-UO-Topic-conversion-compatibility#uoint2hex-1) · [Español](ES-UO-Topic-conversion-compatibility#uoint2hex-1) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uoint2hex-1) · [日本語](JA-UO-Topic-conversion-compatibility#uoint2hex-1) · [한국어](KO-UO-Topic-conversion-compatibility#uoint2hex-1)
+[Українська](UO-Topic-conversion-compatibility#uo-int2hex) · [Русский](RU-UO-Topic-conversion-compatibility#uo-int2hex) · [English](EN-UO-Topic-conversion-compatibility#uo-int2hex) · [Deutsch](DE-UO-Topic-conversion-compatibility#uo-int2hex) · [Français](FR-UO-Topic-conversion-compatibility#uo-int2hex) · [Italiano](IT-UO-Topic-conversion-compatibility#uo-int2hex) · [Español](ES-UO-Topic-conversion-compatibility#uo-int2hex) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uo-int2hex) · [日本語](JA-UO-Topic-conversion-compatibility#uo-int2hex) · [한국어](KO-UO-Topic-conversion-compatibility#uo-int2hex)
 
 <a name="uo-int2hex-firme-c"></a>
 ### Firme C#
@@ -906,9 +906,9 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `string` / `String`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.Int2Hex`](IT-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoint2hex).
-- [`InjectionScript.Runtime.NumberConversions.ToHex`](IT-Runtime-Helpers-C#injectionscriptruntimenumberconversionstohex): `NumberConversions.ToHex(NumberConversions.ToInt(value))`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(value)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Int2Hex`](IT-Runtime-Helpers-1#helper-19f8a4eace7437b6).
+- [`InjectionScript.Runtime.NumberConversions.ToHex`](IT-Runtime-Helpers-C#helper-ca6d04a4be1afbf0): `NumberConversions.ToHex(NumberConversions.ToInt(value))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(value)`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -923,7 +923,7 @@ public string Int2Hex(InjectionValue value) => NumberConversions.ToHex(NumberCon
 <a name="uo-scanint"></a>
 ## UO.ScanInt
 
-[Українська](UO-Topic-conversion-compatibility#uoscanint) · [Русский](RU-UO-Topic-conversion-compatibility#uoscanint) · [English](EN-UO-Topic-conversion-compatibility#uoscanint) · [Deutsch](DE-UO-Topic-conversion-compatibility#uoscanint) · [Français](FR-UO-Topic-conversion-compatibility#uoscanint) · [Italiano](IT-UO-Topic-conversion-compatibility#uoscanint) · [Español](ES-UO-Topic-conversion-compatibility#uoscanint) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uoscanint) · [日本語](JA-UO-Topic-conversion-compatibility#uoscanint) · [한국어](KO-UO-Topic-conversion-compatibility#uoscanint)
+[Українська](UO-Topic-conversion-compatibility#uo-scanint) · [Русский](RU-UO-Topic-conversion-compatibility#uo-scanint) · [English](EN-UO-Topic-conversion-compatibility#uo-scanint) · [Deutsch](DE-UO-Topic-conversion-compatibility#uo-scanint) · [Français](FR-UO-Topic-conversion-compatibility#uo-scanint) · [Italiano](IT-UO-Topic-conversion-compatibility#uo-scanint) · [Español](ES-UO-Topic-conversion-compatibility#uo-scanint) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uo-scanint) · [日本語](JA-UO-Topic-conversion-compatibility#uo-scanint) · [한국어](KO-UO-Topic-conversion-compatibility#uo-scanint)
 
 <a name="uo-scanint-firme-c"></a>
 ### Firme C#
@@ -1044,10 +1044,10 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ScanInt`](IT-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoscanint).
-- [`InjectionScript.Runtime.InjectionValue.ToString`](IT-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `textValue.ToString()`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(startValue)`.
-- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](IT-Runtime-Helpers-F#injectionscriptruntimenumberconversionstrystr2int): `NumberConversions.TryStr2Int(match.Value, out int value)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ScanInt`](IT-Runtime-Helpers-9#helper-93aa1a3abe2b81ca).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](IT-Runtime-Helpers-6#helper-62aab63838058ca3): `textValue.ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(startValue)`.
+- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](IT-Runtime-Helpers-F#helper-f7c6a60c5d22cc91): `NumberConversions.TryStr2Int(match.Value, out int value)`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -1074,7 +1074,7 @@ public int ScanInt(InjectionValue textValue, InjectionValue startValue)
 <a name="uo-shutdownwindows"></a>
 ## UO.ShutdownWindows
 
-[Українська](UO-Topic-conversion-compatibility#uoshutdownwindows) · [Русский](RU-UO-Topic-conversion-compatibility#uoshutdownwindows) · [English](EN-UO-Topic-conversion-compatibility#uoshutdownwindows) · [Deutsch](DE-UO-Topic-conversion-compatibility#uoshutdownwindows) · [Français](FR-UO-Topic-conversion-compatibility#uoshutdownwindows) · [Italiano](IT-UO-Topic-conversion-compatibility#uoshutdownwindows) · [Español](ES-UO-Topic-conversion-compatibility#uoshutdownwindows) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uoshutdownwindows) · [日本語](JA-UO-Topic-conversion-compatibility#uoshutdownwindows) · [한국어](KO-UO-Topic-conversion-compatibility#uoshutdownwindows)
+[Українська](UO-Topic-conversion-compatibility#uo-shutdownwindows) · [Русский](RU-UO-Topic-conversion-compatibility#uo-shutdownwindows) · [English](EN-UO-Topic-conversion-compatibility#uo-shutdownwindows) · [Deutsch](DE-UO-Topic-conversion-compatibility#uo-shutdownwindows) · [Français](FR-UO-Topic-conversion-compatibility#uo-shutdownwindows) · [Italiano](IT-UO-Topic-conversion-compatibility#uo-shutdownwindows) · [Español](ES-UO-Topic-conversion-compatibility#uo-shutdownwindows) · [繁體中文](ZH-TW-UO-Topic-conversion-compatibility#uo-shutdownwindows) · [日本語](JA-UO-Topic-conversion-compatibility#uo-shutdownwindows) · [한국어](KO-UO-Topic-conversion-compatibility#uo-shutdownwindows)
 
 <a name="uo-shutdownwindows-firme-c"></a>
 ### Firme C#
@@ -1191,7 +1191,7 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `void` / `Unit`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-5).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-1#helper-1a75130fcbd459ed).
 
 Codice interno di implementazione; non è uno script autonomo.
 

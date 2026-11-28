@@ -111,7 +111,7 @@ internal static bool ResetCurrentProfileToDefault()
 
 
 <a id="helper-1c1bad9e4453edef"></a>
-## `ClassicUO.Game.Data.MovementSpeed.ConfigureYokoMovementTimers`
+## `ClassicUO.Game.Data.MovementSpeed.ConfigureBadNewbieMovementTimers`
 
 Виконує показані виклики та оновлення стану.
 
@@ -119,7 +119,7 @@ internal static bool ResetCurrentProfileToDefault()
 
 **Джерело:** `Project_Full/src/ClassicUO.Client/Game/Data/MovementSpeed.cs:32`.
 
-`internal static void ConfigureYokoMovementTimers(
+`internal static void ConfigureBadNewbieMovementTimers(
             int runMount, int runUnmount, int walkMount, int walkUnmount)`
 
 **Результат:** `void`.
@@ -129,7 +129,7 @@ internal static bool ResetCurrentProfileToDefault()
 Внутрішній код реалізації, не самостійний скрипт.
 
 ```csharp INTERNALIMPLEMENTATION
-internal static void ConfigureYokoMovementTimers(
+internal static void ConfigureBadNewbieMovementTimers(
             int runMount, int runUnmount, int walkMount, int walkUnmount)
         {
             // Script settings may slow movement down, never exceed the client's
@@ -209,12 +209,12 @@ internal static void ConfigureYokoMovementTimers(
 **Виклики:**
 
 - `Invoke`
-- `JournalManager.AddYokoIgnoredText`
+- `JournalManager.AddBadNewbieIgnoredText`
 
 Внутрішній код реалізації, не самостійний скрипт.
 
 ```csharp INTERNALIMPLEMENTATION
-public void AddJournalIgnore(string text) => Invoke(() => JournalManager.AddYokoIgnoredText(text));
+public void AddJournalIgnore(string text) => Invoke(() => JournalManager.AddBadNewbieIgnoredText(text));
 ```
 
 
@@ -1081,7 +1081,7 @@ public int Strength => Invoke(() => _world.Player is { IsDestroyed: false } play
 **Виклики:**
 
 - `Invoke`
-- `YokoTextWindowGump.Show`
+- `BadNewbieTextWindowGump.Show`
 - `ReportStatus`
 
 Внутрішній код реалізації, не самостійний скрипт.
@@ -1097,7 +1097,7 @@ public void TextOpen()
 
             {
 
-                YokoTextWindowGump.Show(_world, _textWindow);
+                BadNewbieTextWindowGump.Show(_world, _textWindow);
 
                 ReportStatus("UO.TextOpen: text window is visible");
 
@@ -1162,13 +1162,13 @@ public void Wait(int ms)
 
 
 <a id="helper-142772e6d71400c7"></a>
-## `ClassicUO.Game.Managers.YokoInjectionManager.SetContextMenuHook`
+## `ClassicUO.Game.Managers.BadNewbieInjectionManager.SetContextMenuHook`
 
 Виконує показані виклики та оновлення стану.
 
 **Параметри:** `uint serial, int entry`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs:975`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:975`.
 
 `internal void SetContextMenuHook(uint serial, int entry)`
 
@@ -1194,13 +1194,13 @@ internal void SetContextMenuHook(uint serial, int entry)
 
 
 <a id="helper-17c871c6a619c00c"></a>
-## `ClassicUO.Game.Managers.YokoInjectionManager.SetWeatherFilter`
+## `ClassicUO.Game.Managers.BadNewbieInjectionManager.SetWeatherFilter`
 
 Виконує показані виклики та оновлення стану.
 
 **Параметри:** `bool enabled`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs:727`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:727`.
 
 `internal void SetWeatherFilter(bool enabled)`
 
@@ -1230,13 +1230,13 @@ internal void SetWeatherFilter(bool enabled)
 
 
 <a id="helper-1383297b29b6b892"></a>
-## `ClassicUO.Game.Managers.YokoInjectionManager.StopAll`
+## `ClassicUO.Game.Managers.BadNewbieInjectionManager.StopAll`
 
 Виконує показані виклики та оновлення стану.
 
 **Параметри:** `Немає параметрів.`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs:3154`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:3154`.
 
 `public void StopAll()`
 
@@ -1260,13 +1260,13 @@ public void StopAll()
 
 
 <a id="helper-1595c06522e71b22"></a>
-## `ClassicUO.Game.Managers.YokoInjectionManager.StopFollowing`
+## `ClassicUO.Game.Managers.BadNewbieInjectionManager.StopFollowing`
 
 Виконує показані виклики та оновлення стану.
 
 **Параметри:** `Немає параметрів.`
 
-**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs:290`.
+**Джерело:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:290`.
 
 `internal void StopFollowing()`
 

@@ -122,8 +122,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-21).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLastObject`](ZH-TW-Runtime-Helpers-9#classicuogamemanagersclassicuoinjectionapibridgegetlastobject): `bridge.GetLastObject()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-E#helper-e28fdf8994b49265).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLastObject`](ZH-TW-Runtime-Helpers-9#helper-90260f15826fa88b): `bridge.GetLastObject()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 

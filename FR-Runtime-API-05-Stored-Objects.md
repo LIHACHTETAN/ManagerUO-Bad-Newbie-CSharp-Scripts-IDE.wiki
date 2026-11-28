@@ -7,7 +7,7 @@
 Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
 
 <a id="api-uo-addobject"></a>
-### [UO.AddObject](FR-UO-Topic-items#uoaddobject)
+### [UO.AddObject](FR-UO-Topic-items#uo-addobject)
 
 [Objets](FR-UO-Topic-items)
 
@@ -15,7 +15,7 @@ Stocke un objet nommé serial pour une utilisation ultérieure par les scripts. 
 
 
 <a id="api-uo-easyobject"></a>
-### [UO.EasyObject](FR-UO-Topic-items#uoeasyobject)
+### [UO.EasyObject](FR-UO-Topic-items#uo-easyobject)
 
 [Objets](FR-UO-Topic-items)
 
@@ -23,7 +23,7 @@ Stocke le nom de l'objet sans requête cible interactive.
 
 
 <a id="api-uo-userobject"></a>
-### [UO.UserObject](FR-UO-Topic-items-Part-2#uouserobject)
+### [UO.UserObject](FR-UO-Topic-items-Part-2#uo-userobject)
 
 [Objets](FR-UO-Topic-items)
 

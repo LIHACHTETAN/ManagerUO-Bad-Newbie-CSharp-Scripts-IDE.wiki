@@ -10,34 +10,34 @@
 
 | 주제 | 명령 및 설명 |
 | --- | --- |
-| Print | [UO.Print](KO-UO-Topic-client-ui#uoprint-1) |
-| ClientPrint | [UO.ClientPrint](KO-UO-Topic-client-ui#uoclientprint) |
-| Info Window | [UO.FillInfoWindow](KO-UO-Topic-client-ui#uofillinfowindow-1) · [UO.ClearInfoWindow](KO-UO-Topic-client-ui#uoclearinfowindow) · [UO.FillNewWindow](KO-UO-Topic-client-ui#uofillnewwindow) |
-| Text Window | [UO.TextOpen](KO-UO-Topic-client-ui#uotextopen) · [UO.TextPrint](KO-UO-Topic-client-ui#uotextprint) · [UO.TextClear](KO-UO-Topic-client-ui#uotextclear) · [UO.TextClose](KO-UO-Topic-client-ui#uotextclose) |
-| 단순검프 | [UO.CloseSimpleGump](KO-UO-Topic-client-ui#uoclosesimplegump) |
-| Close UI Window | [UO.CloseClientUIWindow](KO-UO-Topic-client-ui#uocloseclientuiwindow) |
-| Circle Transparency | [UO.CircleTrans](KO-UO-Topic-client-ui#uocircletrans) |
-| Show Z | [UO.SetShowZ](KO-UO-Topic-client-ui#uosetshowz) |
-| Open IDE | [UO.OpenIDE](KO-UO-Topic-client-ui#uoopenide) |
+| Print | [UO.Print](KO-UO-Topic-client-ui#uo-print) |
+| ClientPrint | [UO.ClientPrint](KO-UO-Topic-client-ui#uo-clientprint) |
+| Info Window | [UO.FillInfoWindow](KO-UO-Topic-client-ui#uo-fillinfowindow) · [UO.ClearInfoWindow](KO-UO-Topic-client-ui#uo-clearinfowindow) · [UO.FillNewWindow](KO-UO-Topic-client-ui#uo-fillnewwindow) |
+| Text Window | [UO.TextOpen](KO-UO-Topic-client-ui#uo-textopen) · [UO.TextPrint](KO-UO-Topic-client-ui#uo-textprint) · [UO.TextClear](KO-UO-Topic-client-ui#uo-textclear) · [UO.TextClose](KO-UO-Topic-client-ui#uo-textclose) |
+| 단순검프 | [UO.CloseSimpleGump](KO-UO-Topic-client-ui#uo-closesimplegump) |
+| Close UI Window | [UO.CloseClientUIWindow](KO-UO-Topic-client-ui#uo-closeclientuiwindow) |
+| Circle Transparency | [UO.CircleTrans](KO-UO-Topic-client-ui#uo-circletrans) |
+| Show Z | [UO.SetShowZ](KO-UO-Topic-client-ui#uo-setshowz) |
+| Open IDE | [UO.OpenIDE](KO-UO-Topic-client-ui#uo-openide) |
 
 <a id="все-команды-темы"></a>
 ## 모든 테마 명령
 
 ### 메시지
 
-[UO.Print](KO-UO-Topic-client-ui#uoprint-1) · [UO.ClientPrint](KO-UO-Topic-client-ui#uoclientprint) · [UO.ClientPrintEx](KO-UO-Topic-client-ui#uoclientprintex) · [UO.CharPrint](KO-UO-Topic-client-ui#uocharprint) · [UO.ColorPrint](KO-UO-Topic-client-ui#uocolorprint) · [UO.ConsolePrint](KO-UO-Topic-client-ui#uoconsoleprint) · [UO.ServerPrint](KO-UO-Topic-client-ui#uoserverprint) · [UO.SetSilentMode](KO-UO-Topic-client-ui#uosetsilentmode) · [UO.ConColor](KO-UO-Topic-client-ui#uoconcolor) · [UO.FontColor](KO-UO-Topic-client-ui#uofontcolor)
+[UO.Print](KO-UO-Topic-client-ui#uo-print) · [UO.ClientPrint](KO-UO-Topic-client-ui#uo-clientprint) · [UO.ClientPrintEx](KO-UO-Topic-client-ui#uo-clientprintex) · [UO.CharPrint](KO-UO-Topic-client-ui#uo-charprint) · [UO.ColorPrint](KO-UO-Topic-client-ui#uo-colorprint) · [UO.ConsolePrint](KO-UO-Topic-client-ui#uo-consoleprint) · [UO.ServerPrint](KO-UO-Topic-client-ui#uo-serverprint) · [UO.SetSilentMode](KO-UO-Topic-client-ui#uo-setsilentmode) · [UO.ConColor](KO-UO-Topic-client-ui#uo-concolor) · [UO.FontColor](KO-UO-Topic-client-ui#uo-fontcolor)
 
 ### 윈도우
 
-[UO.ClearInfoWindow](KO-UO-Topic-client-ui#uoclearinfowindow) · [UO.FillInfoWindow](KO-UO-Topic-client-ui#uofillinfowindow-1) · [UO.FillNewWindow](KO-UO-Topic-client-ui#uofillnewwindow) · [UO.TextOpen](KO-UO-Topic-client-ui#uotextopen) · [UO.TextClear](KO-UO-Topic-client-ui#uotextclear) · [UO.TextClose](KO-UO-Topic-client-ui#uotextclose) · [UO.TextPrint](KO-UO-Topic-client-ui#uotextprint) · [UO.CloseSimpleGump](KO-UO-Topic-client-ui#uoclosesimplegump) · [UO.CloseClientUIWindow](KO-UO-Topic-client-ui#uocloseclientuiwindow) · [UO.ShowJournal](KO-UO-Topic-client-ui#uoshowjournal) · [UO.OpenIDE](KO-UO-Topic-client-ui#uoopenide) · [UO.HelpRequest](KO-UO-Topic-client-ui#uohelprequest) · [UO.ActivateHandle](KO-UO-Topic-client-ui#uoactivatehandle) · [UO.CloseHandle](KO-UO-Topic-client-ui#uoclosehandle) · [UO.Snap](KO-UO-Topic-client-ui#uosnap)
+[UO.ClearInfoWindow](KO-UO-Topic-client-ui#uo-clearinfowindow) · [UO.FillInfoWindow](KO-UO-Topic-client-ui#uo-fillinfowindow) · [UO.FillNewWindow](KO-UO-Topic-client-ui#uo-fillnewwindow) · [UO.TextOpen](KO-UO-Topic-client-ui#uo-textopen) · [UO.TextClear](KO-UO-Topic-client-ui#uo-textclear) · [UO.TextClose](KO-UO-Topic-client-ui#uo-textclose) · [UO.TextPrint](KO-UO-Topic-client-ui#uo-textprint) · [UO.CloseSimpleGump](KO-UO-Topic-client-ui#uo-closesimplegump) · [UO.CloseClientUIWindow](KO-UO-Topic-client-ui#uo-closeclientuiwindow) · [UO.ShowJournal](KO-UO-Topic-client-ui#uo-showjournal) · [UO.OpenIDE](KO-UO-Topic-client-ui#uo-openide) · [UO.HelpRequest](KO-UO-Topic-client-ui#uo-helprequest) · [UO.ActivateHandle](KO-UO-Topic-client-ui#uo-activatehandle) · [UO.CloseHandle](KO-UO-Topic-client-ui#uo-closehandle) · [UO.Snap](KO-UO-Topic-client-ui#uo-snap)
 
 ### 객체 표시
 
-[UO.Hide](KO-UO-Topic-client-ui#uohide) · [UO.ClientHide](KO-UO-Topic-client-ui#uoclienthide) · [UO.ClientMarkChar](KO-UO-Topic-client-ui#uoclientmarkchar) · [UO.CircleTrans](KO-UO-Topic-client-ui#uocircletrans) · [UO.SetShowZ](KO-UO-Topic-client-ui#uosetshowz) · [UO.Morph](KO-UO-Topic-client-ui#uomorph)
+[UO.Hide](KO-UO-Topic-client-ui#uo-hide) · [UO.ClientHide](KO-UO-Topic-client-ui#uo-clienthide) · [UO.ClientMarkChar](KO-UO-Topic-client-ui#uo-clientmarkchar) · [UO.CircleTrans](KO-UO-Topic-client-ui#uo-circletrans) · [UO.SetShowZ](KO-UO-Topic-client-ui#uo-setshowz) · [UO.Morph](KO-UO-Topic-client-ui#uo-morph)
 
 ### 피규어
 
-[UO.AddFigure](KO-UO-Topic-client-ui#uoaddfigure) · [UO.UpdateFigure](KO-UO-Topic-client-ui#uoupdatefigure) · [UO.RemoveFigure](KO-UO-Topic-client-ui#uoremovefigure) · [UO.ClearFigures](KO-UO-Topic-client-ui#uoclearfigures)
+[UO.AddFigure](KO-UO-Topic-client-ui#uo-addfigure) · [UO.UpdateFigure](KO-UO-Topic-client-ui#uo-updatefigure) · [UO.RemoveFigure](KO-UO-Topic-client-ui#uo-removefigure) · [UO.ClearFigures](KO-UO-Topic-client-ui#uo-clearfigures)
 
 ## 주제에 대한 예
 
@@ -45,7 +45,7 @@
 
 ### UO.Print
 
-[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-client-ui#uoprint-1)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-client-ui#uo-print)
 
 ```csharp
 var processed = 12;
@@ -54,7 +54,7 @@ UO.Print("Processed item entries: " + Convert.ToString(processed), 0x0044);
 
 ### UO.FillInfoWindow
 
-[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-client-ui#uofillinfowindow-1)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-client-ui#uo-fillinfowindow)
 
 ```csharp
 UO.FillInfoWindow("Status ready");
@@ -67,7 +67,7 @@ UO.FillInfoWindow("Status ready");
 <a name="uo-activatehandle"></a>
 ## UO.ActivateHandle
 
-[Українська](UO-Topic-client-ui#uoactivatehandle) · [Русский](RU-UO-Topic-client-ui#uoactivatehandle) · [English](EN-UO-Topic-client-ui#uoactivatehandle) · [Deutsch](DE-UO-Topic-client-ui#uoactivatehandle) · [Français](FR-UO-Topic-client-ui#uoactivatehandle) · [Italiano](IT-UO-Topic-client-ui#uoactivatehandle) · [Español](ES-UO-Topic-client-ui#uoactivatehandle) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoactivatehandle) · [日本語](JA-UO-Topic-client-ui#uoactivatehandle) · [한국어](KO-UO-Topic-client-ui#uoactivatehandle)
+[Українська](UO-Topic-client-ui#uo-activatehandle) · [Русский](RU-UO-Topic-client-ui#uo-activatehandle) · [English](EN-UO-Topic-client-ui#uo-activatehandle) · [Deutsch](DE-UO-Topic-client-ui#uo-activatehandle) · [Français](FR-UO-Topic-client-ui#uo-activatehandle) · [Italiano](IT-UO-Topic-client-ui#uo-activatehandle) · [Español](ES-UO-Topic-client-ui#uo-activatehandle) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-activatehandle) · [日本語](JA-UO-Topic-client-ui#uo-activatehandle) · [한국어](KO-UO-Topic-client-ui#uo-activatehandle)
 
 <a name="uo-activatehandle-c-시그니처"></a>
 ### C# 시그니처
@@ -197,8 +197,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ActivateHandle`](KO-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoactivatehandle).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ActivateHandle`](KO-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgeactivatehandle): `bridge.ActivateHandle()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ActivateHandle`](KO-Runtime-Helpers-2#helper-29cd54cec880ce23).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ActivateHandle`](KO-Runtime-Helpers-6#helper-6051ff22f14bcce9): `bridge.ActivateHandle()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -213,7 +213,7 @@ public void ActivateHandle() => bridge.ActivateHandle();
 <a name="uo-addfigure"></a>
 ## UO.AddFigure
 
-[Українська](UO-Topic-client-ui#uoaddfigure) · [Русский](RU-UO-Topic-client-ui#uoaddfigure) · [English](EN-UO-Topic-client-ui#uoaddfigure) · [Deutsch](DE-UO-Topic-client-ui#uoaddfigure) · [Français](FR-UO-Topic-client-ui#uoaddfigure) · [Italiano](IT-UO-Topic-client-ui#uoaddfigure) · [Español](ES-UO-Topic-client-ui#uoaddfigure) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoaddfigure) · [日本語](JA-UO-Topic-client-ui#uoaddfigure) · [한국어](KO-UO-Topic-client-ui#uoaddfigure)
+[Українська](UO-Topic-client-ui#uo-addfigure) · [Русский](RU-UO-Topic-client-ui#uo-addfigure) · [English](EN-UO-Topic-client-ui#uo-addfigure) · [Deutsch](DE-UO-Topic-client-ui#uo-addfigure) · [Français](FR-UO-Topic-client-ui#uo-addfigure) · [Italiano](IT-UO-Topic-client-ui#uo-addfigure) · [Español](ES-UO-Topic-client-ui#uo-addfigure) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-addfigure) · [日本語](JA-UO-Topic-client-ui#uo-addfigure) · [한국어](KO-UO-Topic-client-ui#uo-addfigure)
 
 <a name="uo-addfigure-c-시그니처"></a>
 ### C# 시그니처
@@ -240,7 +240,7 @@ ClassicUO 세계 지도에 지역 그림을 추가하고 해당 ID를 반환합�
 배열 형식: `[kind, coord, x1, y1, x2, y2, brushColor, brushStyle, color, worldNum, text]`. `kind`: `0` 선, `1` 타원, `2` 직사각형, `3` 방향 화살표, `4` 텍스트. `coord`: `0` world, `1` 화면. `color`는 Delphi `TColor`(`0x00BBGGRR`) 바이트 순서를 사용합니다. 세계 좌표와 `x2=0,y2=0`가 있는 화살표의 경우 시작점은 현재 문자입니다. 호환성을 위해 기존 `brushColor` 및 `brushStyle`가 채택되었습니다. 시각적 음영은 Delphi와의 완전한 일치를 보장하지 않습니다.
 
 그림은 삭제/제거되거나 프로세스가 종료될 때까지 클라이언트 컬렉션에 남아 있습니다. 패싯을 변경하면 다른 패싯에 속한 수치만 숨겨집니다.
-- 최소 9 필드가 허용됩니다. worldNum가 없으면 현재 카드가 사용됩니다. 텍스트가 없으면 빈 문자열이 사용됩니다. 종류는 0..4, coord - 0..1로 제한됩니다. 다른 의미는 0을 제공합니다. 음수 worldNum는 모든 패싯에 표시할 수 있습니다. ID 카운터는 SetYokoMapFigure가 확인되기 전에 증가하므로 거부된 부분이 ID에 공백을 남길 수 있습니다. 수집 WorldMapGump 정적 진행 중; 한 관리자의 일반 스크립트는 공통 영구 런타임 상태를 사용합니다.
+- 최소 9 필드가 허용됩니다. worldNum가 없으면 현재 카드가 사용됩니다. 텍스트가 없으면 빈 문자열이 사용됩니다. 종류는 0..4, coord - 0..1로 제한됩니다. 다른 의미는 0을 제공합니다. 음수 worldNum는 모든 패싯에 표시할 수 있습니다. ID 카운터는 SetBadNewbieMapFigure가 확인되기 전에 증가하므로 거부된 부분이 ID에 공백을 남길 수 있습니다. 수집 WorldMapGump 정적 진행 중; 한 관리자의 일반 스크립트는 공통 영구 런타임 상태를 사용합니다.
 - brushColor 및 brushStyle는 항목에 저장되지만 현재 렌더러에서는 이를 사용하지 않습니다. 선과 직사각형은 윤곽선으로 그려집니다. 타원은 32 세그먼트로 구성됩니다. 텍스트 서명은 kind=4;에 대해서만 그려집니다. 다른 종류는 출력하지 않습니다. 색상은 COLORREF 0x00BBGGRR 형식으로 윤곽선을 지정합니다.
 
 <a name="uo-addfigure-독립-실행-c-스크립트"></a>
@@ -370,10 +370,10 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::TryMapFigureArg`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytrymapfigurearg): `TryMapFigureArg(0, out int[] figure, out string figureText)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetMapFigure`](KO-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgesetmapfigure): `bridge.SetMapFigure(id, figure[0], figure[1], figure[2], figure[3], figure[4], figure[5], figure[6], figure[7], figure[8], figure[9], figureText)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::SerializeMapFigure`](KO-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityserializemapfigure): `SerializeMapFigure(figure, figureText)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-9#helper-94fcaa9dd57afb0a).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::TryMapFigureArg`](KO-Runtime-Helpers-3#helper-35cf24539e81de11): `TryMapFigureArg(0, out int[] figure, out string figureText)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetMapFigure`](KO-Runtime-Helpers-7#helper-75867d3798246055): `bridge.SetMapFigure(id, figure[0], figure[1], figure[2], figure[3], figure[4], figure[5], figure[6], figure[7], figure[8], figure[9], figureText)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::SerializeMapFigure`](KO-Runtime-Helpers-8#helper-82885928c6e118ce): `SerializeMapFigure(figure, figureText)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -406,7 +406,7 @@ case "addfigure":
 <a name="uo-charprint"></a>
 ## UO.CharPrint
 
-[Українська](UO-Topic-client-ui#uocharprint) · [Русский](RU-UO-Topic-client-ui#uocharprint) · [English](EN-UO-Topic-client-ui#uocharprint) · [Deutsch](DE-UO-Topic-client-ui#uocharprint) · [Français](FR-UO-Topic-client-ui#uocharprint) · [Italiano](IT-UO-Topic-client-ui#uocharprint) · [Español](ES-UO-Topic-client-ui#uocharprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uocharprint) · [日本語](JA-UO-Topic-client-ui#uocharprint) · [한국어](KO-UO-Topic-client-ui#uocharprint)
+[Українська](UO-Topic-client-ui#uo-charprint) · [Русский](RU-UO-Topic-client-ui#uo-charprint) · [English](EN-UO-Topic-client-ui#uo-charprint) · [Deutsch](DE-UO-Topic-client-ui#uo-charprint) · [Français](FR-UO-Topic-client-ui#uo-charprint) · [Italiano](IT-UO-Topic-client-ui#uo-charprint) · [Español](ES-UO-Topic-client-ui#uo-charprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-charprint) · [日本語](JA-UO-Topic-client-ui#uo-charprint) · [한국어](KO-UO-Topic-client-ui#uo-charprint)
 
 <a name="uo-charprint-c-시그니처"></a>
 ### C# 시그니처
@@ -436,7 +436,7 @@ void UO.CharPrint(object? id, object? color, object? msg);
 - UO.CharPrint(color, msg)는 자신의 캐릭터를 선택합니다. UO.CharPrint(id, color, msg)는 지정된 개체를 선택합니다. 두 형식 모두 3 글꼴을 사용합니다. UO.ClientPrintEx에는 SenderID, Color, Font, Text 순서로 네 가지 인수가 모두 필요합니다.
 - 글꼴 번호는 포인트 크기나 Windows 글꼴 이름이 아닌 UO입니다. 숫자는 0..255 범위로 제한됩니다. 특정 글꼴의 사용 가능 여부는 게임 파일에 따라 다릅니다. 예에서 3는 일반 글꼴 번호입니다.
 - GetSerial는 16진수 문자열을 반환합니다. Hex2Int는 숫자 0와 비교하기 전에 int로 바꿉니다. 문자열 "0x00000000"은 숫자 0로 확인할 수 없습니다.
-- [UO.Print](KO-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](KO-UO-Topic-client-ui#uocharprint) · [UO.ClientPrintEx](KO-UO-Topic-client-ui#uoclientprintex) · [UO.AddToSystemJournalEx](KO-UO-Topic-journal#uoaddtosystemjournalex)
+- [UO.Print](KO-UO-Topic-client-ui#uo-print) · [UO.CharPrint](KO-UO-Topic-client-ui#uo-charprint) · [UO.ClientPrintEx](KO-UO-Topic-client-ui#uo-clientprintex) · [UO.AddToSystemJournalEx](KO-UO-Topic-journal#uo-addtosystemjournalex)
 
 <a name="uo-charprint-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트
@@ -549,9 +549,9 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](KO-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuocharprint).
-- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](KO-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuocharprint): `CharPrint(bridge.Self, color, msg)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](KO-Runtime-Helpers-4#helper-4166d51365284e2d).
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](KO-Runtime-Helpers-C#helper-c6b2d2eeab816add): `CharPrint(bridge.Self, color, msg)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -567,10 +567,10 @@ public void CharPrint(int color, string msg) => CharPrint(bridge.Self, color, ms
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](KO-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuocharprint).
-- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](KO-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuocharprint): `CharPrint(bridge.Self, NumberConversions.ToInt(color), msg)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-9#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(color)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](KO-Runtime-Helpers-E#helper-e6466a2cd818449b).
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](KO-Runtime-Helpers-C#helper-c6b2d2eeab816add): `CharPrint(bridge.Self, NumberConversions.ToInt(color), msg)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-9#helper-9b3e2faa64b683f5): `NumberConversions.ToInt(color)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -586,10 +586,10 @@ public void CharPrint(string color, string msg) => CharPrint(bridge.Self, Number
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](KO-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuocharprint).
-- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](KO-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuocharprint): `CharPrint(GetObject(id), NumberConversions.ToInt(color), (string)msg)`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(color)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](KO-Runtime-Helpers-2#helper-23b284b581d4eff4).
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](KO-Runtime-Helpers-C#helper-c6b2d2eeab816add): `CharPrint(GetObject(id), NumberConversions.ToInt(color), (string)msg)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -607,8 +607,8 @@ public void CharPrint(InjectionValue id, InjectionValue color, InjectionValue ms
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](KO-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuocharprint).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CharPrint`](KO-Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgecharprint): `bridge.CharPrint(id, color, msg)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](KO-Runtime-Helpers-C#helper-c6b2d2eeab816add).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CharPrint`](KO-Runtime-Helpers-C#helper-cc35463a1ff678fd): `bridge.CharPrint(id, color, msg)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -623,7 +623,7 @@ public void CharPrint(int id, int color, string msg) => bridge.CharPrint(id, col
 <a name="uo-circletrans"></a>
 ## UO.CircleTrans
 
-[Українська](UO-Topic-client-ui#uocircletrans) · [Русский](RU-UO-Topic-client-ui#uocircletrans) · [English](EN-UO-Topic-client-ui#uocircletrans) · [Deutsch](DE-UO-Topic-client-ui#uocircletrans) · [Français](FR-UO-Topic-client-ui#uocircletrans) · [Italiano](IT-UO-Topic-client-ui#uocircletrans) · [Español](ES-UO-Topic-client-ui#uocircletrans) · [繁體中文](ZH-TW-UO-Topic-client-ui#uocircletrans) · [日本語](JA-UO-Topic-client-ui#uocircletrans) · [한국어](KO-UO-Topic-client-ui#uocircletrans)
+[Українська](UO-Topic-client-ui#uo-circletrans) · [Русский](RU-UO-Topic-client-ui#uo-circletrans) · [English](EN-UO-Topic-client-ui#uo-circletrans) · [Deutsch](DE-UO-Topic-client-ui#uo-circletrans) · [Français](FR-UO-Topic-client-ui#uo-circletrans) · [Italiano](IT-UO-Topic-client-ui#uo-circletrans) · [Español](ES-UO-Topic-client-ui#uo-circletrans) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-circletrans) · [日本語](JA-UO-Topic-client-ui#uo-circletrans) · [한국어](KO-UO-Topic-client-ui#uo-circletrans)
 
 <a name="uo-circletrans-c-시그니처"></a>
 ### C# 시그니처
@@ -744,8 +744,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.CircleTrans`](KO-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuocircletrans).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CircleTrans`](KO-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgecircletrans): `bridge.CircleTrans()`.
+- [`InjectionScript.Runtime.InjectionApiUO.CircleTrans`](KO-Runtime-Helpers-E#helper-e00f11bc787f52de).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CircleTrans`](KO-Runtime-Helpers-F#helper-f82f7b8c0202ae8a): `bridge.CircleTrans()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -761,8 +761,8 @@ public int CircleTrans() => bridge.CircleTrans();
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.CircleTrans`](KO-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuocircletrans).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CircleTrans`](KO-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgecircletrans): `bridge.CircleTrans(enabled)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CircleTrans`](KO-Runtime-Helpers-D#helper-d60653e1e790917d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CircleTrans`](KO-Runtime-Helpers-5#helper-5f9c3819d88f5ee7): `bridge.CircleTrans(enabled)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -777,7 +777,7 @@ public void CircleTrans(int enabled) => bridge.CircleTrans(enabled);
 <a name="uo-clearfigures"></a>
 ## UO.ClearFigures
 
-[Українська](UO-Topic-client-ui#uoclearfigures) · [Русский](RU-UO-Topic-client-ui#uoclearfigures) · [English](EN-UO-Topic-client-ui#uoclearfigures) · [Deutsch](DE-UO-Topic-client-ui#uoclearfigures) · [Français](FR-UO-Topic-client-ui#uoclearfigures) · [Italiano](IT-UO-Topic-client-ui#uoclearfigures) · [Español](ES-UO-Topic-client-ui#uoclearfigures) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoclearfigures) · [日本語](JA-UO-Topic-client-ui#uoclearfigures) · [한국어](KO-UO-Topic-client-ui#uoclearfigures)
+[Українська](UO-Topic-client-ui#uo-clearfigures) · [Русский](RU-UO-Topic-client-ui#uo-clearfigures) · [English](EN-UO-Topic-client-ui#uo-clearfigures) · [Deutsch](DE-UO-Topic-client-ui#uo-clearfigures) · [Français](FR-UO-Topic-client-ui#uo-clearfigures) · [Italiano](IT-UO-Topic-client-ui#uo-clearfigures) · [Español](ES-UO-Topic-client-ui#uo-clearfigures) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-clearfigures) · [日本語](JA-UO-Topic-client-ui#uo-clearfigures) · [한국어](KO-UO-Topic-client-ui#uo-clearfigures)
 
 <a name="uo-clearfigures-c-시그니처"></a>
 ### C# 시그니처
@@ -801,8 +801,8 @@ void - 반환 값이 없습니다.
 <a name="uo-clearfigures-동작"></a>
 ### 동작
 
-- WorldMapGump.ClearYokoMapFigures 및 상태.MapFigures를 지웁니다. 기본 지도와 UserStatics는 변경되지 않습니다.
-- ClearYokoMapFigures는 진행 중인 WorldMapGump의 정적 수집을 지운 다음, 명령은 MapFigures의 런타임 상태를 지웁니다. 이 정리 범위는 호출 스크립트의 이름뿐만 아니라 전체 클라이언트 컬렉션에 의해 결정됩니다.
+- WorldMapGump.ClearBadNewbieMapFigures 및 상태.MapFigures를 지웁니다. 기본 지도와 UserStatics는 변경되지 않습니다.
+- ClearBadNewbieMapFigures는 진행 중인 WorldMapGump의 정적 수집을 지운 다음, 명령은 MapFigures의 런타임 상태를 지웁니다. 이 정리 범위는 호출 스크립트의 이름뿐만 아니라 전체 클라이언트 컬렉션에 의해 결정됩니다.
 - 일반 맞춤 지도 라벨(userMarkers.usr)은 유지됩니다.
 
 <a name="uo-clearfigures-독립-실행-c-스크립트"></a>
@@ -909,8 +909,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearMapFigures`](KO-Runtime-Helpers-D#classicuogamemanagersclassicuoinjectionapibridgeclearmapfigures): `bridge.ClearMapFigures()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-C#helper-c03cec55412ccfa2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearMapFigures`](KO-Runtime-Helpers-D#helper-d8671edf399a1709): `bridge.ClearMapFigures()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -931,7 +931,7 @@ case "clearfigures":
 <a name="uo-clearinfowindow"></a>
 ## UO.ClearInfoWindow
 
-[Українська](UO-Topic-client-ui#uoclearinfowindow) · [Русский](RU-UO-Topic-client-ui#uoclearinfowindow) · [English](EN-UO-Topic-client-ui#uoclearinfowindow) · [Deutsch](DE-UO-Topic-client-ui#uoclearinfowindow) · [Français](FR-UO-Topic-client-ui#uoclearinfowindow) · [Italiano](IT-UO-Topic-client-ui#uoclearinfowindow) · [Español](ES-UO-Topic-client-ui#uoclearinfowindow) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoclearinfowindow) · [日本語](JA-UO-Topic-client-ui#uoclearinfowindow) · [한국어](KO-UO-Topic-client-ui#uoclearinfowindow)
+[Українська](UO-Topic-client-ui#uo-clearinfowindow) · [Русский](RU-UO-Topic-client-ui#uo-clearinfowindow) · [English](EN-UO-Topic-client-ui#uo-clearinfowindow) · [Deutsch](DE-UO-Topic-client-ui#uo-clearinfowindow) · [Français](FR-UO-Topic-client-ui#uo-clearinfowindow) · [Italiano](IT-UO-Topic-client-ui#uo-clearinfowindow) · [Español](ES-UO-Topic-client-ui#uo-clearinfowindow) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-clearinfowindow) · [日本語](JA-UO-Topic-client-ui#uo-clearinfowindow) · [한국어](KO-UO-Topic-client-ui#uo-clearinfowindow)
 
 <a name="uo-clearinfowindow-c-시그니처"></a>
 ### C# 시그니처
@@ -1050,8 +1050,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClear`](KO-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgetextclear): `bridge.TextClear()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-7#helper-7b60ca5d159440b4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClear`](KO-Runtime-Helpers-4#helper-488d2e1c9f8a315a): `bridge.TextClear()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1066,7 +1066,7 @@ case "clearinfowindow": bridge.TextClear(); return InjectionValue.Unit;
 <a name="uo-clienthide"></a>
 ## UO.ClientHide
 
-[Українська](UO-Topic-client-ui#uoclienthide) · [Русский](RU-UO-Topic-client-ui#uoclienthide) · [English](EN-UO-Topic-client-ui#uoclienthide) · [Deutsch](DE-UO-Topic-client-ui#uoclienthide) · [Français](FR-UO-Topic-client-ui#uoclienthide) · [Italiano](IT-UO-Topic-client-ui#uoclienthide) · [Español](ES-UO-Topic-client-ui#uoclienthide) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoclienthide) · [日本語](JA-UO-Topic-client-ui#uoclienthide) · [한국어](KO-UO-Topic-client-ui#uoclienthide)
+[Українська](UO-Topic-client-ui#uo-clienthide) · [Русский](RU-UO-Topic-client-ui#uo-clienthide) · [English](EN-UO-Topic-client-ui#uo-clienthide) · [Deutsch](DE-UO-Topic-client-ui#uo-clienthide) · [Français](FR-UO-Topic-client-ui#uo-clienthide) · [Italiano](IT-UO-Topic-client-ui#uo-clienthide) · [Español](ES-UO-Topic-client-ui#uo-clienthide) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-clienthide) · [日本語](JA-UO-Topic-client-ui#uo-clienthide) · [한국어](KO-UO-Topic-client-ui#uo-clienthide)
 
 <a name="uo-clienthide-c-시그니처"></a>
 ### C# 시그니처
@@ -1210,9 +1210,9 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-2).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientHide`](KO-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgeclienthide): `bridge.ClientHide(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-7#helper-7c38c5d10758ead5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientHide`](KO-Runtime-Helpers-2#helper-207c56325672a43e): `bridge.ClientHide(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1227,7 +1227,7 @@ case "clienthide": bridge.ClientHide(Arg(0)); return InjectionValue.True;
 <a name="uo-clientmarkchar"></a>
 ## UO.ClientMarkChar
 
-[Українська](UO-Topic-client-ui#uoclientmarkchar) · [Русский](RU-UO-Topic-client-ui#uoclientmarkchar) · [English](EN-UO-Topic-client-ui#uoclientmarkchar) · [Deutsch](DE-UO-Topic-client-ui#uoclientmarkchar) · [Français](FR-UO-Topic-client-ui#uoclientmarkchar) · [Italiano](IT-UO-Topic-client-ui#uoclientmarkchar) · [Español](ES-UO-Topic-client-ui#uoclientmarkchar) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoclientmarkchar) · [日本語](JA-UO-Topic-client-ui#uoclientmarkchar) · [한국어](KO-UO-Topic-client-ui#uoclientmarkchar)
+[Українська](UO-Topic-client-ui#uo-clientmarkchar) · [Русский](RU-UO-Topic-client-ui#uo-clientmarkchar) · [English](EN-UO-Topic-client-ui#uo-clientmarkchar) · [Deutsch](DE-UO-Topic-client-ui#uo-clientmarkchar) · [Français](FR-UO-Topic-client-ui#uo-clientmarkchar) · [Italiano](IT-UO-Topic-client-ui#uo-clientmarkchar) · [Español](ES-UO-Topic-client-ui#uo-clientmarkchar) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-clientmarkchar) · [日本語](JA-UO-Topic-client-ui#uo-clientmarkchar) · [한국어](KO-UO-Topic-client-ui#uo-clientmarkchar)
 
 <a name="uo-clientmarkchar-c-시그니처"></a>
 ### C# 시그니처
@@ -1352,10 +1352,10 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ClientMarkChar`](KO-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoclientmarkchar).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientMarkChar`](KO-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgeclientmarkchar): `bridge.ClientMarkChar(NumberConversions.ToInt(actionIndex), GetObject(id))`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(actionIndex)`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ClientMarkChar`](KO-Runtime-Helpers-C#helper-c93867236dc9ea37).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientMarkChar`](KO-Runtime-Helpers-3#helper-385eb9360b147d46): `bridge.ClientMarkChar(NumberConversions.ToInt(actionIndex), GetObject(id))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(actionIndex)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1372,7 +1372,7 @@ public void ClientMarkChar(InjectionValue actionIndex, InjectionValue id)
 <a name="uo-clientprint"></a>
 ## UO.ClientPrint
 
-[Українська](UO-Topic-client-ui#uoclientprint) · [Русский](RU-UO-Topic-client-ui#uoclientprint) · [English](EN-UO-Topic-client-ui#uoclientprint) · [Deutsch](DE-UO-Topic-client-ui#uoclientprint) · [Français](FR-UO-Topic-client-ui#uoclientprint) · [Italiano](IT-UO-Topic-client-ui#uoclientprint) · [Español](ES-UO-Topic-client-ui#uoclientprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoclientprint) · [日本語](JA-UO-Topic-client-ui#uoclientprint) · [한국어](KO-UO-Topic-client-ui#uoclientprint)
+[Українська](UO-Topic-client-ui#uo-clientprint) · [Русский](RU-UO-Topic-client-ui#uo-clientprint) · [English](EN-UO-Topic-client-ui#uo-clientprint) · [Deutsch](DE-UO-Topic-client-ui#uo-clientprint) · [Français](FR-UO-Topic-client-ui#uo-clientprint) · [Italiano](IT-UO-Topic-client-ui#uo-clientprint) · [Español](ES-UO-Topic-client-ui#uo-clientprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-clientprint) · [日本語](JA-UO-Topic-client-ui#uo-clientprint) · [한국어](KO-UO-Topic-client-ui#uo-clientprint)
 
 <a name="uo-clientprint-c-시그니처"></a>
 ### C# 시그니처
@@ -1397,7 +1397,7 @@ void UO.ClientPrint(object? text);
 - 메시지는 게임창 좌측하단과 로컬로그로 이동합니다. 출력 IDE에서 사본을 사용할 수 있습니다. 관리자의 일반 로그에서 스크립트 메시지 필터를 활성화하면 게임 창 없이 항목을 사용할 수 있습니다. 서버 시스템 메시지 필터는 그러한 레코드를 선택하지 않습니다. 네트워크 음성 패킷이 전송되지 않습니다. 머리 위의 비문에는 UO.CharPrint이 있습니다.
 - `UO.Print`는 게임 메시지 로그에 새 항목을 추가합니다. 먼저 원하는 검색 문자열/결과를 읽거나 저장한 다음 진단 메시지를 기록합니다. 빠른 루프에서는 모든 반복이 아닌 변경 사항이 발생할 때 메시지를 기록합니다.
 - 이 스크립트 런타임의 시스템 메시지 색상이 사용됩니다. 처음에는 0x0440, 변경됨 UO.ConColor. 이것은 로컬 항목입니다. 명령 이름은 서버로 보내는 것을 의미하지 않습니다.
-- [UO.Print](KO-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](KO-UO-Topic-client-ui#uocharprint) · [UO.Say](KO-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](KO-UO-Topic-client-ui#uoconcolor)
+- [UO.Print](KO-UO-Topic-client-ui#uo-print) · [UO.CharPrint](KO-UO-Topic-client-ui#uo-charprint) · [UO.Say](KO-UO-Topic-speech-chat#uo-say) · [UO.ConColor](KO-UO-Topic-client-ui#uo-concolor)
 
 <a name="uo-clientprint-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트
@@ -1513,9 +1513,9 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-4).
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](KO-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosystemmessage): `SystemMessage(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-F#helper-fb3378221a657d3f).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](KO-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1536,7 +1536,7 @@ case "addtojournal":
 <a name="uo-clientprintex"></a>
 ## UO.ClientPrintEx
 
-[Українська](UO-Topic-client-ui#uoclientprintex) · [Русский](RU-UO-Topic-client-ui#uoclientprintex) · [English](EN-UO-Topic-client-ui#uoclientprintex) · [Deutsch](DE-UO-Topic-client-ui#uoclientprintex) · [Français](FR-UO-Topic-client-ui#uoclientprintex) · [Italiano](IT-UO-Topic-client-ui#uoclientprintex) · [Español](ES-UO-Topic-client-ui#uoclientprintex) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoclientprintex) · [日本語](JA-UO-Topic-client-ui#uoclientprintex) · [한국어](KO-UO-Topic-client-ui#uoclientprintex)
+[Українська](UO-Topic-client-ui#uo-clientprintex) · [Русский](RU-UO-Topic-client-ui#uo-clientprintex) · [English](EN-UO-Topic-client-ui#uo-clientprintex) · [Deutsch](DE-UO-Topic-client-ui#uo-clientprintex) · [Français](FR-UO-Topic-client-ui#uo-clientprintex) · [Italiano](IT-UO-Topic-client-ui#uo-clientprintex) · [Español](ES-UO-Topic-client-ui#uo-clientprintex) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-clientprintex) · [日本語](JA-UO-Topic-client-ui#uo-clientprintex) · [한국어](KO-UO-Topic-client-ui#uo-clientprintex)
 
 <a name="uo-clientprintex-c-시그니처"></a>
 ### C# 시그니처
@@ -1566,7 +1566,7 @@ void UO.ClientPrintEx(object? senderID, object? color, object? font, object? tex
 - UO.CharPrint(color, msg)는 자신의 캐릭터를 선택합니다. UO.CharPrint(id, color, msg)는 지정된 개체를 선택합니다. 두 형식 모두 3 글꼴을 사용합니다. UO.ClientPrintEx에는 SenderID, Color, Font, Text 순서로 네 가지 인수가 모두 필요합니다.
 - 글꼴 번호는 포인트 크기나 Windows 글꼴 이름이 아닌 UO입니다. 숫자는 0..255 범위로 제한됩니다. 특정 글꼴의 사용 가능 여부는 게임 파일에 따라 다릅니다. 예에서 3는 일반 글꼴 번호입니다.
 - GetSerial는 16진수 문자열을 반환합니다. Hex2Int는 숫자 0와 비교하기 전에 int로 바꿉니다. 문자열 "0x00000000"은 숫자 0로 확인할 수 없습니다.
-- [UO.Print](KO-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](KO-UO-Topic-client-ui#uocharprint) · [UO.ClientPrintEx](KO-UO-Topic-client-ui#uoclientprintex) · [UO.AddToSystemJournalEx](KO-UO-Topic-journal#uoaddtosystemjournalex)
+- [UO.Print](KO-UO-Topic-client-ui#uo-print) · [UO.CharPrint](KO-UO-Topic-client-ui#uo-charprint) · [UO.ClientPrintEx](KO-UO-Topic-client-ui#uo-clientprintex) · [UO.AddToSystemJournalEx](KO-UO-Topic-journal#uo-addtosystemjournalex)
 
 <a name="uo-clientprintex-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트
@@ -1679,10 +1679,10 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-3).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CharPrintEx`](KO-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgecharprintex): `bridge.CharPrintEx(Arg(0), Arg(1), Arg(2), Text(3))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(3)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-7#helper-70cefee220f133ae).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CharPrintEx`](KO-Runtime-Helpers-B#helper-bbd923faacaec229): `bridge.CharPrintEx(Arg(0), Arg(1), Arg(2), Text(3))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(3)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1699,7 +1699,7 @@ case "clientprintex":
 <a name="uo-closeclientuiwindow"></a>
 ## UO.CloseClientUIWindow
 
-[Українська](UO-Topic-client-ui#uocloseclientuiwindow) · [Русский](RU-UO-Topic-client-ui#uocloseclientuiwindow) · [English](EN-UO-Topic-client-ui#uocloseclientuiwindow) · [Deutsch](DE-UO-Topic-client-ui#uocloseclientuiwindow) · [Français](FR-UO-Topic-client-ui#uocloseclientuiwindow) · [Italiano](IT-UO-Topic-client-ui#uocloseclientuiwindow) · [Español](ES-UO-Topic-client-ui#uocloseclientuiwindow) · [繁體中文](ZH-TW-UO-Topic-client-ui#uocloseclientuiwindow) · [日本語](JA-UO-Topic-client-ui#uocloseclientuiwindow) · [한국어](KO-UO-Topic-client-ui#uocloseclientuiwindow)
+[Українська](UO-Topic-client-ui#uo-closeclientuiwindow) · [Русский](RU-UO-Topic-client-ui#uo-closeclientuiwindow) · [English](EN-UO-Topic-client-ui#uo-closeclientuiwindow) · [Deutsch](DE-UO-Topic-client-ui#uo-closeclientuiwindow) · [Français](FR-UO-Topic-client-ui#uo-closeclientuiwindow) · [Italiano](IT-UO-Topic-client-ui#uo-closeclientuiwindow) · [Español](ES-UO-Topic-client-ui#uo-closeclientuiwindow) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-closeclientuiwindow) · [日本語](JA-UO-Topic-client-ui#uo-closeclientuiwindow) · [한국어](KO-UO-Topic-client-ui#uo-closeclientuiwindow)
 
 <a name="uo-closeclientuiwindow-c-시그니처"></a>
 ### C# 시그니처
@@ -1727,7 +1727,7 @@ void - 값이 없습니다. 호출은 var result = 및 if UO.CloseClientUIWindow
 - 두 매개변수가 모두 필요합니다. 창 클래스와 LocalSerial가 모두 비교됩니다. (3, self)로 콜하는 것은 배낭을 의미하지 않습니다. 배낭에는 backpack가 필요합니다.
 - 우회는 이 유형/serial의 열려 있지만 아직 파괴되지 않은 창에 영향을 미칩니다. 일치하는 모든 창은 게임 스레드에서 닫힙니다. 나머지 창은 열려 있습니다.
 - 인터페이스가 닫히고 항목이 컨테이너에서 제거되지 않으며 캐릭터가 세계에서 사라지지 않습니다. 반복하는 것이 안전합니다. 창이 이미 닫혀 있으면 일치하는 항목이 없습니다.
-- 서버 측 대화 상자의 경우 [UO.CloseSimpleGump](KO-UO-Topic-client-ui#uoclosesimplegump) 및 [UO.NumGumpButton](KO-UO-Topic-gumps#uonumgumpbutton)을 연구하세요. 이 명령의 코드 0..3는 여기에 적용되지 않습니다.
+- 서버 측 대화 상자의 경우 [UO.CloseSimpleGump](KO-UO-Topic-client-ui#uo-closesimplegump) 및 [UO.NumGumpButton](KO-UO-Topic-gumps#uo-numgumpbutton)을 연구하세요. 이 명령의 코드 0..3는 여기에 적용되지 않습니다.
 
 <a name="uo-closeclientuiwindow-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트
@@ -1848,9 +1848,9 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-2).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseClientWindow`](KO-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgecloseclientwindow): `bridge.CloseClientWindow(Arg(0), Arg(1))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-9#helper-90ee0776a55f40f1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseClientWindow`](KO-Runtime-Helpers-6#helper-6b064fd7a70d83c1): `bridge.CloseClientWindow(Arg(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1865,7 +1865,7 @@ case "closeclientuiwindow": bridge.CloseClientWindow(Arg(0), Arg(1)); return Inj
 <a name="uo-closehandle"></a>
 ## UO.CloseHandle
 
-[Українська](UO-Topic-client-ui#uoclosehandle) · [Русский](RU-UO-Topic-client-ui#uoclosehandle) · [English](EN-UO-Topic-client-ui#uoclosehandle) · [Deutsch](DE-UO-Topic-client-ui#uoclosehandle) · [Français](FR-UO-Topic-client-ui#uoclosehandle) · [Italiano](IT-UO-Topic-client-ui#uoclosehandle) · [Español](ES-UO-Topic-client-ui#uoclosehandle) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoclosehandle) · [日本語](JA-UO-Topic-client-ui#uoclosehandle) · [한국어](KO-UO-Topic-client-ui#uoclosehandle)
+[Українська](UO-Topic-client-ui#uo-closehandle) · [Русский](RU-UO-Topic-client-ui#uo-closehandle) · [English](EN-UO-Topic-client-ui#uo-closehandle) · [Deutsch](DE-UO-Topic-client-ui#uo-closehandle) · [Français](FR-UO-Topic-client-ui#uo-closehandle) · [Italiano](IT-UO-Topic-client-ui#uo-closehandle) · [Español](ES-UO-Topic-client-ui#uo-closehandle) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-closehandle) · [日本語](JA-UO-Topic-client-ui#uo-closehandle) · [한국어](KO-UO-Topic-client-ui#uo-closehandle)
 
 <a name="uo-closehandle-c-시그니처"></a>
 ### C# 시그니처
@@ -1999,8 +1999,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.CloseHandle`](KO-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoclosehandle).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseHandle`](KO-Runtime-Helpers-E#classicuogamemanagersclassicuoinjectionapibridgeclosehandle): `bridge.CloseHandle()`.
+- [`InjectionScript.Runtime.InjectionApiUO.CloseHandle`](KO-Runtime-Helpers-C#helper-cd31cbfe4370e6c4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseHandle`](KO-Runtime-Helpers-E#helper-ec566364e3fede18): `bridge.CloseHandle()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2015,7 +2015,7 @@ public void CloseHandle() => bridge.CloseHandle();
 <a name="uo-closesimplegump"></a>
 ## UO.CloseSimpleGump
 
-[Українська](UO-Topic-client-ui#uoclosesimplegump) · [Русский](RU-UO-Topic-client-ui#uoclosesimplegump) · [English](EN-UO-Topic-client-ui#uoclosesimplegump) · [Deutsch](DE-UO-Topic-client-ui#uoclosesimplegump) · [Français](FR-UO-Topic-client-ui#uoclosesimplegump) · [Italiano](IT-UO-Topic-client-ui#uoclosesimplegump) · [Español](ES-UO-Topic-client-ui#uoclosesimplegump) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoclosesimplegump) · [日本語](JA-UO-Topic-client-ui#uoclosesimplegump) · [한국어](KO-UO-Topic-client-ui#uoclosesimplegump)
+[Українська](UO-Topic-client-ui#uo-closesimplegump) · [Русский](RU-UO-Topic-client-ui#uo-closesimplegump) · [English](EN-UO-Topic-client-ui#uo-closesimplegump) · [Deutsch](DE-UO-Topic-client-ui#uo-closesimplegump) · [Français](FR-UO-Topic-client-ui#uo-closesimplegump) · [Italiano](IT-UO-Topic-client-ui#uo-closesimplegump) · [Español](ES-UO-Topic-client-ui#uo-closesimplegump) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-closesimplegump) · [日本語](JA-UO-Topic-client-ui#uo-closesimplegump) · [한국어](KO-UO-Topic-client-ui#uo-closesimplegump)
 
 <a name="uo-closesimplegump-c-시그니처"></a>
 ### C# 시그니처
@@ -2152,9 +2152,9 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-3).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseSimpleGump`](KO-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeclosesimplegump): `bridge.CloseSimpleGump(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-3#helper-306d12871cfc2393).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseSimpleGump`](KO-Runtime-Helpers-5#helper-54e26b70a29761a4): `bridge.CloseSimpleGump(Arg(0))`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2175,7 +2175,7 @@ case "closesimplegump":
 <a name="uo-colorprint"></a>
 ## UO.ColorPrint
 
-[Українська](UO-Topic-client-ui#uocolorprint) · [Русский](RU-UO-Topic-client-ui#uocolorprint) · [English](EN-UO-Topic-client-ui#uocolorprint) · [Deutsch](DE-UO-Topic-client-ui#uocolorprint) · [Français](FR-UO-Topic-client-ui#uocolorprint) · [Italiano](IT-UO-Topic-client-ui#uocolorprint) · [Español](ES-UO-Topic-client-ui#uocolorprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uocolorprint) · [日本語](JA-UO-Topic-client-ui#uocolorprint) · [한국어](KO-UO-Topic-client-ui#uocolorprint)
+[Українська](UO-Topic-client-ui#uo-colorprint) · [Русский](RU-UO-Topic-client-ui#uo-colorprint) · [English](EN-UO-Topic-client-ui#uo-colorprint) · [Deutsch](DE-UO-Topic-client-ui#uo-colorprint) · [Français](FR-UO-Topic-client-ui#uo-colorprint) · [Italiano](IT-UO-Topic-client-ui#uo-colorprint) · [Español](ES-UO-Topic-client-ui#uo-colorprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-colorprint) · [日本語](JA-UO-Topic-client-ui#uo-colorprint) · [한국어](KO-UO-Topic-client-ui#uo-colorprint)
 
 <a name="uo-colorprint-c-시그니처"></a>
 ### C# 시그니처
@@ -2202,7 +2202,7 @@ void UO.ColorPrint(object? color, object? msg);
 - 메시지는 게임창 좌측하단과 로컬로그로 이동합니다. 출력 IDE에서 사본을 사용할 수 있습니다. 관리자의 일반 로그에서 스크립트 메시지 필터를 활성화하면 게임 창 없이 항목을 사용할 수 있습니다. 서버 시스템 메시지 필터는 그러한 레코드를 선택하지 않습니다. 네트워크 음성 패킷이 전송되지 않습니다. 머리 위의 비문에는 UO.CharPrint이 있습니다.
 - `UO.Print`는 게임 메시지 로그에 새 항목을 추가합니다. 먼저 원하는 검색 문자열/결과를 읽거나 저장한 다음 진단 메시지를 기록합니다. 빠른 루프에서는 모든 반복이 아닌 변경 사항이 발생할 때 메시지를 기록합니다.
 - 색상이 없으면 hue 0x03B2가 사용됩니다. UO.Print(text, color)는 텍스트를 먼저 받아들입니다. UO.ColorPrint(color, text) – 색상 우선.
-- [UO.Print](KO-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](KO-UO-Topic-client-ui#uocharprint) · [UO.Say](KO-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](KO-UO-Topic-client-ui#uoconcolor)
+- [UO.Print](KO-UO-Topic-client-ui#uo-print) · [UO.CharPrint](KO-UO-Topic-client-ui#uo-charprint) · [UO.Say](KO-UO-Topic-speech-chat#uo-say) · [UO.ConColor](KO-UO-Topic-client-ui#uo-concolor)
 
 <a name="uo-colorprint-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트
@@ -2318,10 +2318,10 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ColorPrint`](KO-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocolorprint).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](KO-Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgeprint): `bridge.Print(NumberConversions.ToInt(color), msg.ToString())`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(color)`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `msg.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ColorPrint`](KO-Runtime-Helpers-5#helper-5728cbe63315896a).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](KO-Runtime-Helpers-C#helper-c717484eee38f833): `bridge.Print(NumberConversions.ToInt(color), msg.ToString())`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#helper-62aab63838058ca3): `msg.ToString()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2336,7 +2336,7 @@ public void ColorPrint(InjectionValue color, InjectionValue msg) => bridge.Print
 <a name="uo-concolor"></a>
 ## UO.ConColor
 
-[Українська](UO-Topic-client-ui#uoconcolor) · [Русский](RU-UO-Topic-client-ui#uoconcolor) · [English](EN-UO-Topic-client-ui#uoconcolor) · [Deutsch](DE-UO-Topic-client-ui#uoconcolor) · [Français](FR-UO-Topic-client-ui#uoconcolor) · [Italiano](IT-UO-Topic-client-ui#uoconcolor) · [Español](ES-UO-Topic-client-ui#uoconcolor) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoconcolor) · [日本語](JA-UO-Topic-client-ui#uoconcolor) · [한국어](KO-UO-Topic-client-ui#uoconcolor)
+[Українська](UO-Topic-client-ui#uo-concolor) · [Русский](RU-UO-Topic-client-ui#uo-concolor) · [English](EN-UO-Topic-client-ui#uo-concolor) · [Deutsch](DE-UO-Topic-client-ui#uo-concolor) · [Français](FR-UO-Topic-client-ui#uo-concolor) · [Italiano](IT-UO-Topic-client-ui#uo-concolor) · [Español](ES-UO-Topic-client-ui#uo-concolor) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-concolor) · [日本語](JA-UO-Topic-client-ui#uo-concolor) · [한국어](KO-UO-Topic-client-ui#uo-concolor)
 
 <a name="uo-concolor-c-시그니처"></a>
 ### C# 시그니처
@@ -2361,7 +2361,7 @@ void UO.ConColor(object? color);
 ### 동작
 
 - 후속 UO.ClientPrint, UO.AddToJournal 및 UO.AddToSystemJournal에 영향을 미칩니다. 이전 줄을 다시 칠하지 않고, SpeechHue 프로필을 변경하지 않으며, 색상 인수 없이 UO.Print의 색상을 변경하지 않습니다. 이전 색상 getter는 여기에 없습니다. 선택한 일반 hue를 해당 변수에 저장하세요.
-- [UO.Print](KO-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](KO-UO-Topic-client-ui#uocharprint) · [UO.Say](KO-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](KO-UO-Topic-client-ui#uoconcolor)
+- [UO.Print](KO-UO-Topic-client-ui#uo-print) · [UO.CharPrint](KO-UO-Topic-client-ui#uo-charprint) · [UO.Say](KO-UO-Topic-speech-chat#uo-say) · [UO.ConColor](KO-UO-Topic-client-ui#uo-concolor)
 
 <a name="uo-concolor-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트
@@ -2469,8 +2469,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ConColor`](KO-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoconcolor).
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(color)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ConColor`](KO-Runtime-Helpers-8#helper-893dcbb12d3c5ddf).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2491,7 +2491,7 @@ public void ConColor(InjectionValue color)
 <a name="uo-consoleprint"></a>
 ## UO.ConsolePrint
 
-[Українська](UO-Topic-client-ui#uoconsoleprint) · [Русский](RU-UO-Topic-client-ui#uoconsoleprint) · [English](EN-UO-Topic-client-ui#uoconsoleprint) · [Deutsch](DE-UO-Topic-client-ui#uoconsoleprint) · [Français](FR-UO-Topic-client-ui#uoconsoleprint) · [Italiano](IT-UO-Topic-client-ui#uoconsoleprint) · [Español](ES-UO-Topic-client-ui#uoconsoleprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoconsoleprint) · [日本語](JA-UO-Topic-client-ui#uoconsoleprint) · [한국어](KO-UO-Topic-client-ui#uoconsoleprint)
+[Українська](UO-Topic-client-ui#uo-consoleprint) · [Русский](RU-UO-Topic-client-ui#uo-consoleprint) · [English](EN-UO-Topic-client-ui#uo-consoleprint) · [Deutsch](DE-UO-Topic-client-ui#uo-consoleprint) · [Français](FR-UO-Topic-client-ui#uo-consoleprint) · [Italiano](IT-UO-Topic-client-ui#uo-consoleprint) · [Español](ES-UO-Topic-client-ui#uo-consoleprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-consoleprint) · [日本語](JA-UO-Topic-client-ui#uo-consoleprint) · [한국어](KO-UO-Topic-client-ui#uo-consoleprint)
 
 <a name="uo-consoleprint-c-시그니처"></a>
 ### C# 시그니처
@@ -2517,7 +2517,7 @@ void UO.ConsolePrint(object? msg);
 - `UO.Print`는 게임 메시지 로그에 새 항목을 추가합니다. 먼저 원하는 검색 문자열/결과를 읽거나 저장한 다음 진단 메시지를 기록합니다. 빠른 루프에서는 모든 반복이 아닌 변경 사항이 발생할 때 메시지를 기록합니다.
 - 색상이 없으면 hue 0x03B2가 사용됩니다. UO.Print(text, color)는 텍스트를 먼저 받아들입니다. UO.ColorPrint(color, text) – 색상 우선.
 - 이름에 콘솔이 있음에도 불구하고 이는 별도의 Windows 터미널이 아닌 동일한 로컬 게임 출력입니다.
-- [UO.Print](KO-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](KO-UO-Topic-client-ui#uocharprint) · [UO.Say](KO-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](KO-UO-Topic-client-ui#uoconcolor)
+- [UO.Print](KO-UO-Topic-client-ui#uo-print) · [UO.CharPrint](KO-UO-Topic-client-ui#uo-charprint) · [UO.Say](KO-UO-Topic-speech-chat#uo-say) · [UO.ConColor](KO-UO-Topic-client-ui#uo-concolor)
 
 <a name="uo-consoleprint-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트
@@ -2633,9 +2633,9 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ConsolePrint`](KO-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoconsoleprint).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](KO-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeprint): `bridge.Print(msg.ToString())`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `msg.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ConsolePrint`](KO-Runtime-Helpers-2#helper-22d94c2148dcd0f6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](KO-Runtime-Helpers-4#helper-41a6467268a37a5e): `bridge.Print(msg.ToString())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#helper-62aab63838058ca3): `msg.ToString()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2650,7 +2650,7 @@ public void ConsolePrint(InjectionValue msg) => bridge.Print(msg.ToString());
 <a name="uo-fillinfowindow"></a>
 ## UO.FillInfoWindow
 
-[Українська](UO-Topic-client-ui#uofillinfowindow-1) · [Русский](RU-UO-Topic-client-ui#uofillinfowindow-1) · [English](EN-UO-Topic-client-ui#uofillinfowindow-1) · [Deutsch](DE-UO-Topic-client-ui#uofillinfowindow-1) · [Français](FR-UO-Topic-client-ui#uofillinfowindow-1) · [Italiano](IT-UO-Topic-client-ui#uofillinfowindow-1) · [Español](ES-UO-Topic-client-ui#uofillinfowindow-1) · [繁體中文](ZH-TW-UO-Topic-client-ui#uofillinfowindow-1) · [日本語](JA-UO-Topic-client-ui#uofillinfowindow-1) · [한국어](KO-UO-Topic-client-ui#uofillinfowindow-1)
+[Українська](UO-Topic-client-ui#uo-fillinfowindow) · [Русский](RU-UO-Topic-client-ui#uo-fillinfowindow) · [English](EN-UO-Topic-client-ui#uo-fillinfowindow) · [Deutsch](DE-UO-Topic-client-ui#uo-fillinfowindow) · [Français](FR-UO-Topic-client-ui#uo-fillinfowindow) · [Italiano](IT-UO-Topic-client-ui#uo-fillinfowindow) · [Español](ES-UO-Topic-client-ui#uo-fillinfowindow) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-fillinfowindow) · [日本語](JA-UO-Topic-client-ui#uo-fillinfowindow) · [한국어](KO-UO-Topic-client-ui#uo-fillinfowindow)
 
 <a name="uo-fillinfowindow-c-시그니처"></a>
 ### C# 시그니처
@@ -2675,7 +2675,7 @@ void - 반환 값이 없습니다.
 ### 동작
 
 - 이전에 누적된 행은 MaxTextWindowLines 한도까지 유지됩니다.
-- TextPrint는 한 줄을 추가하고 YokoTextWindowGump 자체를 표시합니다. TextOpen는 열린 상태를 확보합니다. 버퍼가 오버플로되면 가장 오래된 줄이 삭제됩니다. 이것은 서버 검프도 아니고 UO.GetInfo도 아닌 별도의 텍스트 창입니다.
+- TextPrint는 한 줄을 추가하고 BadNewbieTextWindowGump 자체를 표시합니다. TextOpen는 열린 상태를 확보합니다. 버퍼가 오버플로되면 가장 오래된 줄이 삭제됩니다. 이것은 서버 검프도 아니고 UO.GetInfo도 아닌 별도의 텍스트 창입니다.
 
 <a name="uo-fillinfowindow-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트
@@ -2770,10 +2770,10 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-6).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextPrint`](KO-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgetextprint): `bridge.TextPrint(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextOpen`](KO-Runtime-Helpers-1#classicuogamemanagersclassicuoinjectionapibridgetextopen): `bridge.TextOpen()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-8#helper-80c5f9c3300a8c95).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextPrint`](KO-Runtime-Helpers-7#helper-7ea4efb7a9a3052c): `bridge.TextPrint(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextOpen`](KO-Runtime-Helpers-1#helper-1a586c0558acf8ce): `bridge.TextOpen()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2794,7 +2794,7 @@ case "fillinfowindow":
 <a name="uo-fillnewwindow"></a>
 ## UO.FillNewWindow
 
-[Українська](UO-Topic-client-ui#uofillnewwindow) · [Русский](RU-UO-Topic-client-ui#uofillnewwindow) · [English](EN-UO-Topic-client-ui#uofillnewwindow) · [Deutsch](DE-UO-Topic-client-ui#uofillnewwindow) · [Français](FR-UO-Topic-client-ui#uofillnewwindow) · [Italiano](IT-UO-Topic-client-ui#uofillnewwindow) · [Español](ES-UO-Topic-client-ui#uofillnewwindow) · [繁體中文](ZH-TW-UO-Topic-client-ui#uofillnewwindow) · [日本語](JA-UO-Topic-client-ui#uofillnewwindow) · [한국어](KO-UO-Topic-client-ui#uofillnewwindow)
+[Українська](UO-Topic-client-ui#uo-fillnewwindow) · [Русский](RU-UO-Topic-client-ui#uo-fillnewwindow) · [English](EN-UO-Topic-client-ui#uo-fillnewwindow) · [Deutsch](DE-UO-Topic-client-ui#uo-fillnewwindow) · [Français](FR-UO-Topic-client-ui#uo-fillnewwindow) · [Italiano](IT-UO-Topic-client-ui#uo-fillnewwindow) · [Español](ES-UO-Topic-client-ui#uo-fillnewwindow) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-fillnewwindow) · [日本語](JA-UO-Topic-client-ui#uo-fillnewwindow) · [한국어](KO-UO-Topic-client-ui#uo-fillnewwindow)
 
 <a name="uo-fillnewwindow-c-시그니처"></a>
 ### C# 시그니처
@@ -2819,7 +2819,7 @@ void - 반환 값이 없습니다.
 ### 동작
 
 - TextPrint 이전에는 TextClear이 실행됩니다. 이전에 누적된 행이 삭제됩니다.
-- TextPrint는 한 줄을 추가하고 YokoTextWindowGump 자체를 표시합니다. TextOpen는 열린 상태를 확보합니다. 버퍼가 오버플로되면 가장 오래된 줄이 삭제됩니다. 이것은 서버 검프도 아니고 UO.GetInfo도 아닌 별도의 텍스트 창입니다.
+- TextPrint는 한 줄을 추가하고 BadNewbieTextWindowGump 자체를 표시합니다. TextOpen는 열린 상태를 확보합니다. 버퍼가 오버플로되면 가장 오래된 줄이 삭제됩니다. 이것은 서버 검프도 아니고 UO.GetInfo도 아닌 별도의 텍스트 창입니다.
 
 <a name="uo-fillnewwindow-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트
@@ -2914,11 +2914,11 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-5).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClear`](KO-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgetextclear): `bridge.TextClear()`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextPrint`](KO-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgetextprint): `bridge.TextPrint(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextOpen`](KO-Runtime-Helpers-1#classicuogamemanagersclassicuoinjectionapibridgetextopen): `bridge.TextOpen()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-A#helper-a1d9f645af88ef54).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClear`](KO-Runtime-Helpers-4#helper-488d2e1c9f8a315a): `bridge.TextClear()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextPrint`](KO-Runtime-Helpers-7#helper-7ea4efb7a9a3052c): `bridge.TextPrint(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextOpen`](KO-Runtime-Helpers-1#helper-1a586c0558acf8ce): `bridge.TextOpen()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2933,7 +2933,7 @@ case "fillnewwindow": bridge.TextClear(); bridge.TextPrint(Text(0)); bridge.Text
 <a name="uo-fontcolor"></a>
 ## UO.FontColor
 
-[Українська](UO-Topic-client-ui#uofontcolor) · [Русский](RU-UO-Topic-client-ui#uofontcolor) · [English](EN-UO-Topic-client-ui#uofontcolor) · [Deutsch](DE-UO-Topic-client-ui#uofontcolor) · [Français](FR-UO-Topic-client-ui#uofontcolor) · [Italiano](IT-UO-Topic-client-ui#uofontcolor) · [Español](ES-UO-Topic-client-ui#uofontcolor) · [繁體中文](ZH-TW-UO-Topic-client-ui#uofontcolor) · [日本語](JA-UO-Topic-client-ui#uofontcolor) · [한국어](KO-UO-Topic-client-ui#uofontcolor)
+[Українська](UO-Topic-client-ui#uo-fontcolor) · [Русский](RU-UO-Topic-client-ui#uo-fontcolor) · [English](EN-UO-Topic-client-ui#uo-fontcolor) · [Deutsch](DE-UO-Topic-client-ui#uo-fontcolor) · [Français](FR-UO-Topic-client-ui#uo-fontcolor) · [Italiano](IT-UO-Topic-client-ui#uo-fontcolor) · [Español](ES-UO-Topic-client-ui#uo-fontcolor) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-fontcolor) · [日本語](JA-UO-Topic-client-ui#uo-fontcolor) · [한국어](KO-UO-Topic-client-ui#uo-fontcolor)
 
 <a name="uo-fontcolor-c-시그니처"></a>
 ### C# 시그니처
@@ -3081,8 +3081,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-1).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](KO-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliasarg): `Arg(0, state.FontColor)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-8#helper-89671fd2258300b2).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](KO-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, state.FontColor)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3097,7 +3097,7 @@ case "fontcolor": state.FontColor = Arg(0, state.FontColor); break;
 <a name="uo-helprequest"></a>
 ## UO.HelpRequest
 
-[Українська](UO-Topic-client-ui#uohelprequest) · [Русский](RU-UO-Topic-client-ui#uohelprequest) · [English](EN-UO-Topic-client-ui#uohelprequest) · [Deutsch](DE-UO-Topic-client-ui#uohelprequest) · [Français](FR-UO-Topic-client-ui#uohelprequest) · [Italiano](IT-UO-Topic-client-ui#uohelprequest) · [Español](ES-UO-Topic-client-ui#uohelprequest) · [繁體中文](ZH-TW-UO-Topic-client-ui#uohelprequest) · [日本語](JA-UO-Topic-client-ui#uohelprequest) · [한국어](KO-UO-Topic-client-ui#uohelprequest)
+[Українська](UO-Topic-client-ui#uo-helprequest) · [Русский](RU-UO-Topic-client-ui#uo-helprequest) · [English](EN-UO-Topic-client-ui#uo-helprequest) · [Deutsch](DE-UO-Topic-client-ui#uo-helprequest) · [Français](FR-UO-Topic-client-ui#uo-helprequest) · [Italiano](IT-UO-Topic-client-ui#uo-helprequest) · [Español](ES-UO-Topic-client-ui#uo-helprequest) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-helprequest) · [日本語](JA-UO-Topic-client-ui#uo-helprequest) · [한국어](KO-UO-Topic-client-ui#uo-helprequest)
 
 <a name="uo-helprequest-c-시그니처"></a>
 ### C# 시그니처
@@ -3228,8 +3228,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-8).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.HelpRequest`](KO-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgehelprequest): `bridge.HelpRequest()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-4#helper-4f826a5e374c9f15).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.HelpRequest`](KO-Runtime-Helpers-F#helper-fd3c134a852fbffb): `bridge.HelpRequest()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3346,7 +3346,7 @@ ClassicUOInjectionApiBridge -> target / serial / type-position selection
 <a name="uo-morph"></a>
 ## UO.Morph
 
-[Українська](UO-Topic-client-ui#uomorph) · [Русский](RU-UO-Topic-client-ui#uomorph) · [English](EN-UO-Topic-client-ui#uomorph) · [Deutsch](DE-UO-Topic-client-ui#uomorph) · [Français](FR-UO-Topic-client-ui#uomorph) · [Italiano](IT-UO-Topic-client-ui#uomorph) · [Español](ES-UO-Topic-client-ui#uomorph) · [繁體中文](ZH-TW-UO-Topic-client-ui#uomorph) · [日本語](JA-UO-Topic-client-ui#uomorph) · [한국어](KO-UO-Topic-client-ui#uomorph)
+[Українська](UO-Topic-client-ui#uo-morph) · [Русский](RU-UO-Topic-client-ui#uo-morph) · [English](EN-UO-Topic-client-ui#uo-morph) · [Deutsch](DE-UO-Topic-client-ui#uo-morph) · [Français](FR-UO-Topic-client-ui#uo-morph) · [Italiano](IT-UO-Topic-client-ui#uo-morph) · [Español](ES-UO-Topic-client-ui#uo-morph) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-morph) · [日本語](JA-UO-Topic-client-ui#uo-morph) · [한국어](KO-UO-Topic-client-ui#uo-morph)
 
 <a name="uo-morph-c-시그니처"></a>
 ### C# 시그니처
@@ -3466,9 +3466,9 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Morph`](KO-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuomorph).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Morph`](KO-Runtime-Helpers-1#classicuogamemanagersclassicuoinjectionapibridgemorph): `bridge.Morph(type)`.
-- [`InjectionScript.Runtime.InjectionApiUO.Timer`](KO-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotimer): `Timer()`.
+- [`InjectionScript.Runtime.InjectionApiUO.Morph`](KO-Runtime-Helpers-6#helper-602327d3972ac4dc).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Morph`](KO-Runtime-Helpers-1#helper-1cd0af3bc01b64c1): `bridge.Morph(type)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Timer`](KO-Runtime-Helpers-D#helper-da88028ce0608a94): `Timer()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3492,9 +3492,9 @@ public void Morph(int type)
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Morph`](KO-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuomorph).
-- [`InjectionScript.Runtime.InjectionApiUO.Morph`](KO-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuomorph): `Morph(ResolveType(type))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](KO-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(type)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Morph`](KO-Runtime-Helpers-5#helper-5a9beab88b0c9f6f).
+- [`InjectionScript.Runtime.InjectionApiUO.Morph`](KO-Runtime-Helpers-6#helper-602327d3972ac4dc): `Morph(ResolveType(type))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](KO-Runtime-Helpers-B#helper-b7d1434bbe1d3ee1): `ResolveType(type)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3509,7 +3509,7 @@ public void Morph(string type) => Morph(ResolveType(type));
 <a name="uo-openide"></a>
 ## UO.OpenIDE
 
-[Українська](UO-Topic-client-ui#uoopenide) · [Русский](RU-UO-Topic-client-ui#uoopenide) · [English](EN-UO-Topic-client-ui#uoopenide) · [Deutsch](DE-UO-Topic-client-ui#uoopenide) · [Français](FR-UO-Topic-client-ui#uoopenide) · [Italiano](IT-UO-Topic-client-ui#uoopenide) · [Español](ES-UO-Topic-client-ui#uoopenide) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoopenide) · [日本語](JA-UO-Topic-client-ui#uoopenide) · [한국어](KO-UO-Topic-client-ui#uoopenide)
+[Українська](UO-Topic-client-ui#uo-openide) · [Русский](RU-UO-Topic-client-ui#uo-openide) · [English](EN-UO-Topic-client-ui#uo-openide) · [Deutsch](DE-UO-Topic-client-ui#uo-openide) · [Français](FR-UO-Topic-client-ui#uo-openide) · [Italiano](IT-UO-Topic-client-ui#uo-openide) · [Español](ES-UO-Topic-client-ui#uo-openide) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-openide) · [日本語](JA-UO-Topic-client-ui#uo-openide) · [한국어](KO-UO-Topic-client-ui#uo-openide)
 
 <a name="uo-openide-c-시그니처"></a>
 ### C# 시그니처
@@ -3532,7 +3532,7 @@ void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 �
 <a name="uo-openide-동작"></a>
 ### 동작
 
-- Bridge.OpenIDE는 요청된 경로를 준비한 다음 Invoke 호출 YokoScriptEditorGump.Open(_world,requested)을 호출합니다. 파일의 스크립트는 OpenIDE 명령으로 실행되지 않습니다.
+- Bridge.OpenIDE는 요청된 경로를 준비한 다음 Invoke 호출 BadNewbieScriptEditorGump.Open(_world,requested)을 호출합니다. 파일의 스크립트는 OpenIDE 명령으로 실행되지 않습니다.
 - 편집기는 외부 Launch 애플리케이션이 아닌 그래픽 창입니다. 파일 읽기/표시는 경로 및 편집기 논리의 존재 여부에 따라 달라집니다.
 
 <a name="uo-openide-독립-실행-c-스크립트"></a>
@@ -3568,7 +3568,7 @@ UO.OpenIDE();
 
 **매개변수와 실행 흐름:**
 
-- Bridge.OpenIDE는 요청된 경로를 준비한 다음 Invoke 호출 YokoScriptEditorGump.Open(_world,requested)을 호출합니다. 파일의 스크립트는 OpenIDE 명령으로 실행되지 않습니다.
+- Bridge.OpenIDE는 요청된 경로를 준비한 다음 Invoke 호출 BadNewbieScriptEditorGump.Open(_world,requested)을 호출합니다. 파일의 스크립트는 OpenIDE 명령으로 실행되지 않습니다.
 
 ```csharp
 return  RunScenario();
@@ -3627,8 +3627,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.OpenIDE`](KO-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoopenide).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenIDE`](KO-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgeopenide): `bridge.OpenIDE(string.Empty)`.
+- [`InjectionScript.Runtime.InjectionApiUO.OpenIDE`](KO-Runtime-Helpers-B#helper-b5e0620052939f11).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenIDE`](KO-Runtime-Helpers-3#helper-36856a299c9b6306): `bridge.OpenIDE(string.Empty)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3644,9 +3644,9 @@ public void OpenIDE() => bridge.OpenIDE(string.Empty);
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.OpenIDE`](KO-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoopenide).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenIDE`](KO-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgeopenide): `bridge.OpenIDE(filePath.ToString())`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `filePath.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.OpenIDE`](KO-Runtime-Helpers-5#helper-5cf2a477abae6eea).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenIDE`](KO-Runtime-Helpers-3#helper-36856a299c9b6306): `bridge.OpenIDE(filePath.ToString())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#helper-62aab63838058ca3): `filePath.ToString()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3661,7 +3661,7 @@ public void OpenIDE(InjectionValue filePath) => bridge.OpenIDE(filePath.ToString
 <a name="uo-print"></a>
 ## UO.Print
 
-[Українська](UO-Topic-client-ui#uoprint-1) · [Русский](RU-UO-Topic-client-ui#uoprint-1) · [English](EN-UO-Topic-client-ui#uoprint-1) · [Deutsch](DE-UO-Topic-client-ui#uoprint-1) · [Français](FR-UO-Topic-client-ui#uoprint-1) · [Italiano](IT-UO-Topic-client-ui#uoprint-1) · [Español](ES-UO-Topic-client-ui#uoprint-1) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoprint-1) · [日本語](JA-UO-Topic-client-ui#uoprint-1) · [한국어](KO-UO-Topic-client-ui#uoprint-1)
+[Українська](UO-Topic-client-ui#uo-print) · [Русский](RU-UO-Topic-client-ui#uo-print) · [English](EN-UO-Topic-client-ui#uo-print) · [Deutsch](DE-UO-Topic-client-ui#uo-print) · [Français](FR-UO-Topic-client-ui#uo-print) · [Italiano](IT-UO-Topic-client-ui#uo-print) · [Español](ES-UO-Topic-client-ui#uo-print) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-print) · [日本語](JA-UO-Topic-client-ui#uo-print) · [한국어](KO-UO-Topic-client-ui#uo-print)
 
 <a name="uo-print-c-시그니처"></a>
 ### C# 시그니처
@@ -3689,7 +3689,7 @@ void UO.Print(object? msg, object? color);
 - 메시지는 게임창 좌측하단과 로컬로그로 이동합니다. 출력 IDE에서 사본을 사용할 수 있습니다. 관리자의 일반 로그에서 스크립트 메시지 필터를 활성화하면 게임 창 없이 항목을 사용할 수 있습니다. 서버 시스템 메시지 필터는 그러한 레코드를 선택하지 않습니다. 네트워크 음성 패킷이 전송되지 않습니다. 머리 위의 비문에는 UO.CharPrint이 있습니다.
 - `UO.Print`는 게임 메시지 로그에 새 항목을 추가합니다. 먼저 원하는 검색 문자열/결과를 읽거나 저장한 다음 진단 메시지를 기록합니다. 빠른 루프에서는 모든 반복이 아닌 변경 사항이 발생할 때 메시지를 기록합니다.
 - 색상이 없으면 hue 0x03B2가 사용됩니다. UO.Print(text, color)는 텍스트를 먼저 받아들입니다. UO.ColorPrint(color, text) – 색상 우선.
-- [UO.Print](KO-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](KO-UO-Topic-client-ui#uocharprint) · [UO.Say](KO-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](KO-UO-Topic-client-ui#uoconcolor)
+- [UO.Print](KO-UO-Topic-client-ui#uo-print) · [UO.CharPrint](KO-UO-Topic-client-ui#uo-charprint) · [UO.Say](KO-UO-Topic-speech-chat#uo-say) · [UO.ConColor](KO-UO-Topic-client-ui#uo-concolor)
 
 <a name="uo-print-예시-csx"></a>
 ### 예시 .csx
@@ -3813,9 +3813,9 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Print`](KO-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoprint).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](KO-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeprint): `bridge.Print(msg.ToString())`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `msg.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.Print`](KO-Runtime-Helpers-4#helper-4c2c34ebac4ab5a7).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](KO-Runtime-Helpers-4#helper-41a6467268a37a5e): `bridge.Print(msg.ToString())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#helper-62aab63838058ca3): `msg.ToString()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3837,10 +3837,10 @@ public void Print(InjectionValue msg)
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Print`](KO-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoprint).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](KO-Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgeprint): `bridge.Print(NumberConversions.ToInt(color), msg.ToString())`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(color)`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `msg.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.Print`](KO-Runtime-Helpers-5#helper-53434bcf4a88ec2d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](KO-Runtime-Helpers-C#helper-c717484eee38f833): `bridge.Print(NumberConversions.ToInt(color), msg.ToString())`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#helper-62aab63838058ca3): `msg.ToString()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3861,7 +3861,7 @@ public void Print(InjectionValue msg, InjectionValue color)
 <a name="uo-removefigure"></a>
 ## UO.RemoveFigure
 
-[Українська](UO-Topic-client-ui#uoremovefigure) · [Русский](RU-UO-Topic-client-ui#uoremovefigure) · [English](EN-UO-Topic-client-ui#uoremovefigure) · [Deutsch](DE-UO-Topic-client-ui#uoremovefigure) · [Français](FR-UO-Topic-client-ui#uoremovefigure) · [Italiano](IT-UO-Topic-client-ui#uoremovefigure) · [Español](ES-UO-Topic-client-ui#uoremovefigure) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoremovefigure) · [日本語](JA-UO-Topic-client-ui#uoremovefigure) · [한국어](KO-UO-Topic-client-ui#uoremovefigure)
+[Українська](UO-Topic-client-ui#uo-removefigure) · [Русский](RU-UO-Topic-client-ui#uo-removefigure) · [English](EN-UO-Topic-client-ui#uo-removefigure) · [Deutsch](DE-UO-Topic-client-ui#uo-removefigure) · [Français](FR-UO-Topic-client-ui#uo-removefigure) · [Italiano](IT-UO-Topic-client-ui#uo-removefigure) · [Español](ES-UO-Topic-client-ui#uo-removefigure) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-removefigure) · [日本語](JA-UO-Topic-client-ui#uo-removefigure) · [한국어](KO-UO-Topic-client-ui#uo-removefigure)
 
 <a name="uo-removefigure-c-시그니처"></a>
 ### C# 시그니처
@@ -4000,9 +4000,9 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-19).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RemoveMapFigure`](KO-Runtime-Helpers-9#classicuogamemanagersclassicuoinjectionapibridgeremovemapfigure): `bridge.RemoveMapFigure(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-3#helper-375a2e2749cb27c5).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RemoveMapFigure`](KO-Runtime-Helpers-9#helper-9ea2278d07741555): `bridge.RemoveMapFigure(id)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -4029,7 +4029,7 @@ case "removefigure":
 <a name="uo-serverprint"></a>
 ## UO.ServerPrint
 
-[Українська](UO-Topic-client-ui#uoserverprint) · [Русский](RU-UO-Topic-client-ui#uoserverprint) · [English](EN-UO-Topic-client-ui#uoserverprint) · [Deutsch](DE-UO-Topic-client-ui#uoserverprint) · [Français](FR-UO-Topic-client-ui#uoserverprint) · [Italiano](IT-UO-Topic-client-ui#uoserverprint) · [Español](ES-UO-Topic-client-ui#uoserverprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoserverprint) · [日本語](JA-UO-Topic-client-ui#uoserverprint) · [한국어](KO-UO-Topic-client-ui#uoserverprint)
+[Українська](UO-Topic-client-ui#uo-serverprint) · [Русский](RU-UO-Topic-client-ui#uo-serverprint) · [English](EN-UO-Topic-client-ui#uo-serverprint) · [Deutsch](DE-UO-Topic-client-ui#uo-serverprint) · [Français](FR-UO-Topic-client-ui#uo-serverprint) · [Italiano](IT-UO-Topic-client-ui#uo-serverprint) · [Español](ES-UO-Topic-client-ui#uo-serverprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-serverprint) · [日本語](JA-UO-Topic-client-ui#uo-serverprint) · [한국어](KO-UO-Topic-client-ui#uo-serverprint)
 
 <a name="uo-serverprint-c-시그니처"></a>
 ### C# 시그니처
@@ -4055,7 +4055,7 @@ void UO.ServerPrint(object? message);
 - `UO.Print`는 게임 메시지 로그에 새 항목을 추가합니다. 먼저 원하는 검색 문자열/결과를 읽거나 저장한 다음 진단 메시지를 기록합니다. 빠른 루프에서는 모든 반복이 아닌 변경 사항이 발생할 때 메시지를 기록합니다.
 - 색상이 없으면 hue 0x03B2가 사용됩니다. UO.Print(text, color)는 텍스트를 먼저 받아들입니다. UO.ColorPrint(color, text) – 색상 우선.
 - 서버 이름이나 네트워크 메시지와의 유사성에도 불구하고 이 명령은 로컬 텍스트만 인쇄합니다. 전 세계와 대화하려면 UO.Say를 사용하세요.
-- [UO.Print](KO-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](KO-UO-Topic-client-ui#uocharprint) · [UO.Say](KO-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](KO-UO-Topic-client-ui#uoconcolor)
+- [UO.Print](KO-UO-Topic-client-ui#uo-print) · [UO.CharPrint](KO-UO-Topic-client-ui#uo-charprint) · [UO.Say](KO-UO-Topic-speech-chat#uo-say) · [UO.ConColor](KO-UO-Topic-client-ui#uo-concolor)
 
 <a name="uo-serverprint-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트
@@ -4171,8 +4171,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ServerPrint`](KO-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoserverprint).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ServerPrint`](KO-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgeserverprint): `bridge.ServerPrint(message)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ServerPrint`](KO-Runtime-Helpers-4#helper-4c8b1074e87c7147).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ServerPrint`](KO-Runtime-Helpers-A#helper-a346bde8beea23df): `bridge.ServerPrint(message)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -4187,7 +4187,7 @@ public void ServerPrint(string message) => bridge.ServerPrint(message);
 <a name="uo-setshowz"></a>
 ## UO.SetShowZ
 
-[Українська](UO-Topic-client-ui#uosetshowz) · [Русский](RU-UO-Topic-client-ui#uosetshowz) · [English](EN-UO-Topic-client-ui#uosetshowz) · [Deutsch](DE-UO-Topic-client-ui#uosetshowz) · [Français](FR-UO-Topic-client-ui#uosetshowz) · [Italiano](IT-UO-Topic-client-ui#uosetshowz) · [Español](ES-UO-Topic-client-ui#uosetshowz) · [繁體中文](ZH-TW-UO-Topic-client-ui#uosetshowz) · [日本語](JA-UO-Topic-client-ui#uosetshowz) · [한국어](KO-UO-Topic-client-ui#uosetshowz)
+[Українська](UO-Topic-client-ui#uo-setshowz) · [Русский](RU-UO-Topic-client-ui#uo-setshowz) · [English](EN-UO-Topic-client-ui#uo-setshowz) · [Deutsch](DE-UO-Topic-client-ui#uo-setshowz) · [Français](FR-UO-Topic-client-ui#uo-setshowz) · [Italiano](IT-UO-Topic-client-ui#uo-setshowz) · [Español](ES-UO-Topic-client-ui#uo-setshowz) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-setshowz) · [日本語](JA-UO-Topic-client-ui#uo-setshowz) · [한국어](KO-UO-Topic-client-ui#uo-setshowz)
 
 <a name="uo-setshowz-c-시그니처"></a>
 ### C# 시그니처
@@ -4310,8 +4310,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.SetShowZ`](KO-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuosetshowz).
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(stateValue)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SetShowZ`](KO-Runtime-Helpers-0#helper-0001c359ff180853).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(stateValue)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -4326,7 +4326,7 @@ public void SetShowZ(InjectionValue stateValue) => showZ = NumberConversions.ToI
 <a name="uo-setsilentmode"></a>
 ## UO.SetSilentMode
 
-[Українська](UO-Topic-client-ui#uosetsilentmode) · [Русский](RU-UO-Topic-client-ui#uosetsilentmode) · [English](EN-UO-Topic-client-ui#uosetsilentmode) · [Deutsch](DE-UO-Topic-client-ui#uosetsilentmode) · [Français](FR-UO-Topic-client-ui#uosetsilentmode) · [Italiano](IT-UO-Topic-client-ui#uosetsilentmode) · [Español](ES-UO-Topic-client-ui#uosetsilentmode) · [繁體中文](ZH-TW-UO-Topic-client-ui#uosetsilentmode) · [日本語](JA-UO-Topic-client-ui#uosetsilentmode) · [한국어](KO-UO-Topic-client-ui#uosetsilentmode)
+[Українська](UO-Topic-client-ui#uo-setsilentmode) · [Русский](RU-UO-Topic-client-ui#uo-setsilentmode) · [English](EN-UO-Topic-client-ui#uo-setsilentmode) · [Deutsch](DE-UO-Topic-client-ui#uo-setsilentmode) · [Français](FR-UO-Topic-client-ui#uo-setsilentmode) · [Italiano](IT-UO-Topic-client-ui#uo-setsilentmode) · [Español](ES-UO-Topic-client-ui#uo-setsilentmode) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-setsilentmode) · [日本語](JA-UO-Topic-client-ui#uo-setsilentmode) · [한국어](KO-UO-Topic-client-ui#uo-setsilentmode)
 
 <a name="uo-setsilentmode-c-시그니처"></a>
 ### C# 시그니처
@@ -4449,8 +4449,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-15).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-6#helper-647432a633a9e16d).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -4465,7 +4465,7 @@ case "setsilentmode": state.SilentMode = Arg(0) != 0 ? 1 : 0; return InjectionVa
 <a name="uo-showjournal"></a>
 ## UO.ShowJournal
 
-[Українська](UO-Topic-client-ui#uoshowjournal) · [Русский](RU-UO-Topic-client-ui#uoshowjournal) · [English](EN-UO-Topic-client-ui#uoshowjournal) · [Deutsch](DE-UO-Topic-client-ui#uoshowjournal) · [Français](FR-UO-Topic-client-ui#uoshowjournal) · [Italiano](IT-UO-Topic-client-ui#uoshowjournal) · [Español](ES-UO-Topic-client-ui#uoshowjournal) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoshowjournal) · [日本語](JA-UO-Topic-client-ui#uoshowjournal) · [한국어](KO-UO-Topic-client-ui#uoshowjournal)
+[Українська](UO-Topic-client-ui#uo-showjournal) · [Русский](RU-UO-Topic-client-ui#uo-showjournal) · [English](EN-UO-Topic-client-ui#uo-showjournal) · [Deutsch](DE-UO-Topic-client-ui#uo-showjournal) · [Français](FR-UO-Topic-client-ui#uo-showjournal) · [Italiano](IT-UO-Topic-client-ui#uo-showjournal) · [Español](ES-UO-Topic-client-ui#uo-showjournal) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-showjournal) · [日本語](JA-UO-Topic-client-ui#uo-showjournal) · [한국어](KO-UO-Topic-client-ui#uo-showjournal)
 
 <a name="uo-showjournal-c-시그니처"></a>
 ### C# 시그니처
@@ -4585,8 +4585,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-4).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShowJournal`](KO-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgeshowjournal): `bridge.ShowJournal()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-1#helper-1eba0520ab4ebf71).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShowJournal`](KO-Runtime-Helpers-B#helper-b1efd5ddca8003bd): `bridge.ShowJournal()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -4601,7 +4601,7 @@ case "showjournal": bridge.ShowJournal(); break;
 <a name="uo-snap"></a>
 ## UO.Snap
 
-[Українська](UO-Topic-client-ui#uosnap) · [Русский](RU-UO-Topic-client-ui#uosnap) · [English](EN-UO-Topic-client-ui#uosnap) · [Deutsch](DE-UO-Topic-client-ui#uosnap) · [Français](FR-UO-Topic-client-ui#uosnap) · [Italiano](IT-UO-Topic-client-ui#uosnap) · [Español](ES-UO-Topic-client-ui#uosnap) · [繁體中文](ZH-TW-UO-Topic-client-ui#uosnap) · [日本語](JA-UO-Topic-client-ui#uosnap) · [한국어](KO-UO-Topic-client-ui#uosnap)
+[Українська](UO-Topic-client-ui#uo-snap) · [Русский](RU-UO-Topic-client-ui#uo-snap) · [English](EN-UO-Topic-client-ui#uo-snap) · [Deutsch](DE-UO-Topic-client-ui#uo-snap) · [Français](FR-UO-Topic-client-ui#uo-snap) · [Italiano](IT-UO-Topic-client-ui#uo-snap) · [Español](ES-UO-Topic-client-ui#uo-snap) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-snap) · [日本語](JA-UO-Topic-client-ui#uo-snap) · [한국어](KO-UO-Topic-client-ui#uo-snap)
 
 <a name="uo-snap-c-시그니처"></a>
 ### C# 시그니처
@@ -4725,8 +4725,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Snap`](KO-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuosnap).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Snap`](KO-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgesnap): `bridge.Snap(null, 100, true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Snap`](KO-Runtime-Helpers-D#helper-dc807891033dd955).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Snap`](KO-Runtime-Helpers-2#helper-2a14269a99e31840): `bridge.Snap(null, 100, true)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -4742,8 +4742,8 @@ public int Snap() => bridge.Snap(null, 100, true);
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Snap`](KO-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuosnap-1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Snap`](KO-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgesnap): `bridge.Snap(name, 100, true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Snap`](KO-Runtime-Helpers-D#helper-df92ca5d6a13eed2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Snap`](KO-Runtime-Helpers-2#helper-2a14269a99e31840): `bridge.Snap(name, 100, true)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -4759,8 +4759,8 @@ public int Snap(string name) => bridge.Snap(name, 100, true);
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Snap`](KO-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuosnap).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Snap`](KO-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgesnap): `bridge.Snap(name, Math.Max(1, Math.Min(100, quality)), true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Snap`](KO-Runtime-Helpers-7#helper-73e809a5f83cd494).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Snap`](KO-Runtime-Helpers-2#helper-2a14269a99e31840): `bridge.Snap(name, Math.Max(1, Math.Min(100, quality)), true)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -4776,11 +4776,11 @@ public int Snap(string name, int quality) => bridge.Snap(name, Math.Max(1, Math.
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Snap]`](KO-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-snap).
-- [`InjectionScript.Runtime.InjectionApiUO.Snap`](KO-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuosnap-1): `Snap(values[0].ToString(), NumberConversions.ToInt(values[1]), ToBoolean(values[2]))`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `values[0].ToString()`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](KO-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotoboolean): `ToBoolean(values[2])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Snap]`](Runtime-Helpers-B.md#helper-bd5c7087ebd39f47).
+- [`InjectionScript.Runtime.InjectionApiUO.Snap`](KO-Runtime-Helpers-7#helper-7a14a2c9e3eca7f4): `Snap(values[0].ToString(), NumberConversions.ToInt(values[1]), ToBoolean(values[2]))`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#helper-62aab63838058ca3): `values[0].ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](KO-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[2])`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -4797,7 +4797,7 @@ values => new InjectionValue(Snap(values[0].ToString(), NumberConversions.ToInt(
 <a name="uo-textclear"></a>
 ## UO.TextClear
 
-[Українська](UO-Topic-client-ui#uotextclear) · [Русский](RU-UO-Topic-client-ui#uotextclear) · [English](EN-UO-Topic-client-ui#uotextclear) · [Deutsch](DE-UO-Topic-client-ui#uotextclear) · [Français](FR-UO-Topic-client-ui#uotextclear) · [Italiano](IT-UO-Topic-client-ui#uotextclear) · [Español](ES-UO-Topic-client-ui#uotextclear) · [繁體中文](ZH-TW-UO-Topic-client-ui#uotextclear) · [日本語](JA-UO-Topic-client-ui#uotextclear) · [한국어](KO-UO-Topic-client-ui#uotextclear)
+[Українська](UO-Topic-client-ui#uo-textclear) · [Русский](RU-UO-Topic-client-ui#uo-textclear) · [English](EN-UO-Topic-client-ui#uo-textclear) · [Deutsch](DE-UO-Topic-client-ui#uo-textclear) · [Français](FR-UO-Topic-client-ui#uo-textclear) · [Italiano](IT-UO-Topic-client-ui#uo-textclear) · [Español](ES-UO-Topic-client-ui#uo-textclear) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-textclear) · [日本語](JA-UO-Topic-client-ui#uo-textclear) · [한국어](KO-UO-Topic-client-ui#uo-textclear)
 
 <a name="uo-textclear-c-시그니처"></a>
 ### C# 시그니처
@@ -4918,8 +4918,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.TextClear`](KO-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuotextclear).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClear`](KO-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgetextclear): `bridge.TextClear()`.
+- [`InjectionScript.Runtime.InjectionApiUO.TextClear`](KO-Runtime-Helpers-0#helper-009cc8c5e186a5b0).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClear`](KO-Runtime-Helpers-4#helper-488d2e1c9f8a315a): `bridge.TextClear()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -4934,7 +4934,7 @@ public void TextClear() => bridge.TextClear();
 <a name="uo-textclose"></a>
 ## UO.TextClose
 
-[Українська](UO-Topic-client-ui#uotextclose) · [Русский](RU-UO-Topic-client-ui#uotextclose) · [English](EN-UO-Topic-client-ui#uotextclose) · [Deutsch](DE-UO-Topic-client-ui#uotextclose) · [Français](FR-UO-Topic-client-ui#uotextclose) · [Italiano](IT-UO-Topic-client-ui#uotextclose) · [Español](ES-UO-Topic-client-ui#uotextclose) · [繁體中文](ZH-TW-UO-Topic-client-ui#uotextclose) · [日本語](JA-UO-Topic-client-ui#uotextclose) · [한국어](KO-UO-Topic-client-ui#uotextclose)
+[Українська](UO-Topic-client-ui#uo-textclose) · [Русский](RU-UO-Topic-client-ui#uo-textclose) · [English](EN-UO-Topic-client-ui#uo-textclose) · [Deutsch](DE-UO-Topic-client-ui#uo-textclose) · [Français](FR-UO-Topic-client-ui#uo-textclose) · [Italiano](IT-UO-Topic-client-ui#uo-textclose) · [Español](ES-UO-Topic-client-ui#uo-textclose) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-textclose) · [日本語](JA-UO-Topic-client-ui#uo-textclose) · [한국어](KO-UO-Topic-client-ui#uo-textclose)
 
 <a name="uo-textclose-c-시그니처"></a>
 ### C# 시그니처
@@ -4958,7 +4958,7 @@ void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 �
 <a name="uo-textclose-동작"></a>
 ### 동작
 
-- _textWindowOpen=false를 설정하고 기존 YokoTextWindowGump를 삭제합니다. _textWindow 목록은 지워지지 않습니다. TextOpen는 해당 행을 다시 표시합니다.
+- _textWindowOpen=false를 설정하고 기존 BadNewbieTextWindowGump를 삭제합니다. _textWindow 목록은 지워지지 않습니다. TextOpen는 해당 행을 다시 표시합니다.
 - 작업은 로컬 인터페이스/버퍼입니다. 네트워크 메시지나 서버 확인이 없습니다.
 
 <a name="uo-textclose-독립-실행-c-스크립트"></a>
@@ -4994,7 +4994,7 @@ UO.TextClose();
 
 **매개변수와 실행 흐름:**
 
-- _textWindowOpen=false를 설정하고 기존 YokoTextWindowGump를 삭제합니다. _textWindow 목록은 지워지지 않습니다. TextOpen는 해당 행을 다시 표시합니다.
+- _textWindowOpen=false를 설정하고 기존 BadNewbieTextWindowGump를 삭제합니다. _textWindow 목록은 지워지지 않습니다. TextOpen는 해당 행을 다시 표시합니다.
 
 ```csharp
 return  RunScenario();
@@ -5056,8 +5056,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.TextClose`](KO-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuotextclose).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClose`](KO-Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgetextclose): `bridge.TextClose()`.
+- [`InjectionScript.Runtime.InjectionApiUO.TextClose`](KO-Runtime-Helpers-9#helper-943f68a281f99c3d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClose`](KO-Runtime-Helpers-C#helper-ca59d5df4fb0f279): `bridge.TextClose()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -5072,7 +5072,7 @@ public void TextClose() => bridge.TextClose();
 <a name="uo-textopen"></a>
 ## UO.TextOpen
 
-[Українська](UO-Topic-client-ui#uotextopen) · [Русский](RU-UO-Topic-client-ui#uotextopen) · [English](EN-UO-Topic-client-ui#uotextopen) · [Deutsch](DE-UO-Topic-client-ui#uotextopen) · [Français](FR-UO-Topic-client-ui#uotextopen) · [Italiano](IT-UO-Topic-client-ui#uotextopen) · [Español](ES-UO-Topic-client-ui#uotextopen) · [繁體中文](ZH-TW-UO-Topic-client-ui#uotextopen) · [日本語](JA-UO-Topic-client-ui#uotextopen) · [한국어](KO-UO-Topic-client-ui#uotextopen)
+[Українська](UO-Topic-client-ui#uo-textopen) · [Русский](RU-UO-Topic-client-ui#uo-textopen) · [English](EN-UO-Topic-client-ui#uo-textopen) · [Deutsch](DE-UO-Topic-client-ui#uo-textopen) · [Français](FR-UO-Topic-client-ui#uo-textopen) · [Italiano](IT-UO-Topic-client-ui#uo-textopen) · [Español](ES-UO-Topic-client-ui#uo-textopen) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-textopen) · [日本語](JA-UO-Topic-client-ui#uo-textopen) · [한국어](KO-UO-Topic-client-ui#uo-textopen)
 
 <a name="uo-textopen-c-시그니처"></a>
 ### C# 시그니처
@@ -5096,7 +5096,7 @@ void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 �
 <a name="uo-textopen-동작"></a>
 ### 동작
 
-- _textWindowOpen=true을 저장하고 YokoTextWindowGump를 호출합니다.현재 _textWindow로 표시합니다. 버퍼는 지워지지 않습니다. 다시 열면 누적된 행이 표시됩니다.
+- _textWindowOpen=true을 저장하고 BadNewbieTextWindowGump를 호출합니다.현재 _textWindow로 표시합니다. 버퍼는 지워지지 않습니다. 다시 열면 누적된 행이 표시됩니다.
 - 작업은 로컬 인터페이스/버퍼입니다. 네트워크 메시지나 서버 확인이 없습니다.
 
 <a name="uo-textopen-독립-실행-c-스크립트"></a>
@@ -5132,7 +5132,7 @@ UO.TextOpen();
 
 **매개변수와 실행 흐름:**
 
-- _textWindowOpen=true을 저장하고 YokoTextWindowGump를 호출합니다.현재 _textWindow로 표시합니다. 버퍼는 지워지지 않습니다. 다시 열면 누적된 행이 표시됩니다.
+- _textWindowOpen=true을 저장하고 BadNewbieTextWindowGump를 호출합니다.현재 _textWindow로 표시합니다. 버퍼는 지워지지 않습니다. 다시 열면 누적된 행이 표시됩니다.
 
 ```csharp
 return  RunScenario();
@@ -5193,8 +5193,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.TextOpen`](KO-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuotextopen).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextOpen`](KO-Runtime-Helpers-1#classicuogamemanagersclassicuoinjectionapibridgetextopen): `bridge.TextOpen()`.
+- [`InjectionScript.Runtime.InjectionApiUO.TextOpen`](KO-Runtime-Helpers-6#helper-68926b02930238ec).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextOpen`](KO-Runtime-Helpers-1#helper-1a586c0558acf8ce): `bridge.TextOpen()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -5209,7 +5209,7 @@ public void TextOpen() => bridge.TextOpen();
 <a name="uo-textprint"></a>
 ## UO.TextPrint
 
-[Українська](UO-Topic-client-ui#uotextprint) · [Русский](RU-UO-Topic-client-ui#uotextprint) · [English](EN-UO-Topic-client-ui#uotextprint) · [Deutsch](DE-UO-Topic-client-ui#uotextprint) · [Français](FR-UO-Topic-client-ui#uotextprint) · [Italiano](IT-UO-Topic-client-ui#uotextprint) · [Español](ES-UO-Topic-client-ui#uotextprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uotextprint) · [日本語](JA-UO-Topic-client-ui#uotextprint) · [한국어](KO-UO-Topic-client-ui#uotextprint)
+[Українська](UO-Topic-client-ui#uo-textprint) · [Русский](RU-UO-Topic-client-ui#uo-textprint) · [English](EN-UO-Topic-client-ui#uo-textprint) · [Deutsch](DE-UO-Topic-client-ui#uo-textprint) · [Français](FR-UO-Topic-client-ui#uo-textprint) · [Italiano](IT-UO-Topic-client-ui#uo-textprint) · [Español](ES-UO-Topic-client-ui#uo-textprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-textprint) · [日本語](JA-UO-Topic-client-ui#uo-textprint) · [한국어](KO-UO-Topic-client-ui#uo-textprint)
 
 <a name="uo-textprint-c-시그니처"></a>
 ### C# 시그니처
@@ -5331,8 +5331,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.TextPrint`](KO-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuotextprint).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextPrint`](KO-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgetextprint): `bridge.TextPrint(text)`.
+- [`InjectionScript.Runtime.InjectionApiUO.TextPrint`](KO-Runtime-Helpers-C#helper-c869807c1683b0ea).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextPrint`](KO-Runtime-Helpers-7#helper-7ea4efb7a9a3052c): `bridge.TextPrint(text)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -5347,7 +5347,7 @@ public void TextPrint(string text) => bridge.TextPrint(text);
 <a name="uo-updatefigure"></a>
 ## UO.UpdateFigure
 
-[Українська](UO-Topic-client-ui#uoupdatefigure) · [Русский](RU-UO-Topic-client-ui#uoupdatefigure) · [English](EN-UO-Topic-client-ui#uoupdatefigure) · [Deutsch](DE-UO-Topic-client-ui#uoupdatefigure) · [Français](FR-UO-Topic-client-ui#uoupdatefigure) · [Italiano](IT-UO-Topic-client-ui#uoupdatefigure) · [Español](ES-UO-Topic-client-ui#uoupdatefigure) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoupdatefigure) · [日本語](JA-UO-Topic-client-ui#uoupdatefigure) · [한국어](KO-UO-Topic-client-ui#uoupdatefigure)
+[Українська](UO-Topic-client-ui#uo-updatefigure) · [Русский](RU-UO-Topic-client-ui#uo-updatefigure) · [English](EN-UO-Topic-client-ui#uo-updatefigure) · [Deutsch](DE-UO-Topic-client-ui#uo-updatefigure) · [Français](FR-UO-Topic-client-ui#uo-updatefigure) · [Italiano](IT-UO-Topic-client-ui#uo-updatefigure) · [Español](ES-UO-Topic-client-ui#uo-updatefigure) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-updatefigure) · [日本語](JA-UO-Topic-client-ui#uo-updatefigure) · [한국어](KO-UO-Topic-client-ui#uo-updatefigure)
 
 <a name="uo-updatefigure-c-시그니처"></a>
 ### C# 시그니처
@@ -5363,8 +5363,8 @@ dynamic UO.UpdateFigure(object? figureID, object? figure);
 
 - `figureID` - int ID 상태입니다. MapFigures가 AddFigure에서 수신되었습니다. 알 수 없음 ID는 0를 제공합니다.
 - `figure` — [kind,coord,x1,y1,x2,y2,brushColor,brushStyle,color,worldNum,text]가 포함된 배열 또는 문자열 | 최소 첫 번째 9 숫자 필드; worldNum는 기본적으로 현재 지도이고, 기본적으로 텍스트는 비어 있습니다.
-- `figure[0] (kind)` - 종류는 0..4, coord - 0..1, FigureID - 양수여야 합니다. WorldMapGump.SetYokoMapFigure는 이러한 경계를 위반하면 0를 반환합니다.
-- `figure[1] (coord)` - 종류는 0..4, coord - 0..1, FigureID - 양수여야 합니다. WorldMapGump.SetYokoMapFigure는 이러한 경계를 위반하면 0를 반환합니다.
+- `figure[0] (kind)` - 종류는 0..4, coord - 0..1, FigureID - 양수여야 합니다. WorldMapGump.SetBadNewbieMapFigure는 이러한 경계를 위반하면 0를 반환합니다.
+- `figure[1] (coord)` - 종류는 0..4, coord - 0..1, FigureID - 양수여야 합니다. WorldMapGump.SetBadNewbieMapFigure는 이러한 경계를 위반하면 0를 반환합니다.
 
 <a name="uo-updatefigure-반환값"></a>
 ### 반환값
@@ -5501,11 +5501,11 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-18).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::TryMapFigureArg`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytrymapfigurearg): `TryMapFigureArg(1, out int[] figure, out string figureText)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetMapFigure`](KO-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgesetmapfigure): `bridge.SetMapFigure(id, figure[0], figure[1], figure[2], figure[3], figure[4], figure[5], figure[6], figure[7], figure[8], figure[9], figureText)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::SerializeMapFigure`](KO-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityserializemapfigure): `SerializeMapFigure(figure, figureText)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-8#helper-8bc5c88d4cb43eac).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::TryMapFigureArg`](KO-Runtime-Helpers-3#helper-35cf24539e81de11): `TryMapFigureArg(1, out int[] figure, out string figureText)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetMapFigure`](KO-Runtime-Helpers-7#helper-75867d3798246055): `bridge.SetMapFigure(id, figure[0], figure[1], figure[2], figure[3], figure[4], figure[5], figure[6], figure[7], figure[8], figure[9], figureText)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::SerializeMapFigure`](KO-Runtime-Helpers-8#helper-82885928c6e118ce): `SerializeMapFigure(figure, figureText)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 

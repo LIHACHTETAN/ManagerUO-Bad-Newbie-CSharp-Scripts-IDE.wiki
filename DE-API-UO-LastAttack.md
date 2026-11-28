@@ -122,8 +122,8 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `dynamic` / `Any`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-12).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastAttack`](DE-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgelastattack): `bridge.LastAttack`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-1#helper-14f65942d7eb6682).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastAttack`](DE-Runtime-Helpers-5#helper-51dabedd8620f36b): `bridge.LastAttack`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 

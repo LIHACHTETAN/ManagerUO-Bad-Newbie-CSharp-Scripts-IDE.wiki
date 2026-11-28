@@ -7,7 +7,7 @@
 Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
 
 <a id="api-uo-getx"></a>
-### [UO.GetX](UO-Topic-world-geometry#uogetx)
+### [UO.GetX](UO-Topic-world-geometry#uo-getx)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-gety"></a>
-### [UO.GetY](UO-Topic-world-geometry#uogety)
+### [UO.GetY](UO-Topic-world-geometry#uo-gety)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-getyellowbar"></a>
-### [UO.GetYellowBar](UO-Topic-character-Part-3#uogetyellowbar)
+### [UO.GetYellowBar](UO-Topic-character-Part-3#uo-getyellowbar)
 
 [Персонаж](UO-Topic-character)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-getz"></a>
-### [UO.GetZ](UO-Topic-world-geometry-Part-2#uogetz)
+### [UO.GetZ](UO-Topic-world-geometry-Part-2#uo-getz)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-lasttargetx"></a>
-### [UO.LastTargetX](UO-Topic-targeting#uolasttargetx)
+### [UO.LastTargetX](UO-Topic-targeting#uo-lasttargetx)
 
 [Targeting](UO-Topic-targeting)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-lasttargety"></a>
-### [UO.LastTargetY](UO-Topic-targeting#uolasttargety)
+### [UO.LastTargetY](UO-Topic-targeting#uo-lasttargety)
 
 [Targeting](UO-Topic-targeting)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-waittargetxyz"></a>
-### [UO.WaitTargetXYZ](UO-Topic-targeting#uowaittargetxyz)
+### [UO.WaitTargetXYZ](UO-Topic-targeting#uo-waittargetxyz)
 
 [Targeting](UO-Topic-targeting)
 

@@ -6,15 +6,15 @@
 
 [1](ES-UO-Topic-gameplay-settings) · [2](ES-UO-Topic-gameplay-settings-Part-2) · [3](ES-UO-Topic-gameplay-settings-Part-3)
 
-- [UO.AutoloadFile](#uoautoloadfile) — selección del archivo de inicio.
-- [UO.KeepGumpOpen](#uokeepgumpopen) — mantenimiento de una ventana de juego abierta.- [UO.CommandPrefix](#uocommandprefix) — prefijo de órdenes del chat.
+- [UO.AutoloadFile](#uo-autoloadfile) — selección del archivo de inicio.
+- [UO.KeepGumpOpen](#uo-keepgumpopen) — mantenimiento de una ventana de juego abierta.- [UO.CommandPrefix](#uo-commandprefix) — prefijo de órdenes del chat.
 
 ---
 
 <a name="uo-autoloadfile"></a>
 ## UO.AutoloadFile
 
-[Українська](UO-Topic-gameplay-settings-Part-3#uoautoloadfile) · [English](EN-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) · [Русский](RU-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) · [Français](FR-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) · [Italiano](IT-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) · [Español](ES-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) · [日本語](JA-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) · [한국어](KO-UO-Topic-gameplay-settings-Part-3#uoautoloadfile)
+[Українська](UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) · [English](EN-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) · [Русский](RU-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) · [Français](FR-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) · [Italiano](IT-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) · [Español](ES-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) · [日本語](JA-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) · [한국어](KO-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile)
 
 <a name="uo-autoloadfile-signatures"></a>
 ### Firmas de C#
@@ -57,7 +57,7 @@ Consulte [estado de ejecución y ajustes del juego](ES-Script-Gameplay-Settings)
 
 Se aceptan archivos existentes `.csx`, `.cs`, `.csproj`, `.cse`, `.dll`, `.exe` del espacio Autoload del gestor. La selección guarda la elección de inicio sin reiniciar scripts activos. Un archivo ausente produce un error.
 
-`YokoInjectionManager.SelectAutoloadFileName → SetSelectedAutoloadFile`.
+`BadNewbieInjectionManager.SelectAutoloadFileName → SetSelectedAutoloadFile`.
 
 <a name="uo-autoloadfile-examples"></a>
 ### Ejemplos independientes
@@ -91,14 +91,14 @@ Use el prefijo actual del chat, inicialmente `,`. Separe los argumentos con espa
 <a name="uo-autoloadfile-related"></a>
 ### Órdenes relacionadas
 
-[Estado de ejecución y ajustes del juego](ES-Script-Gameplay-Settings) · [UO.AutoloadFile](ES-UO-Topic-gameplay-settings-Part-3#uoautoloadfile)
+[Estado de ejecución y ajustes del juego](ES-Script-Gameplay-Settings) · [UO.AutoloadFile](ES-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile)
 
 ---
 
 <a name="uo-keepgumpopen"></a>
 ## UO.KeepGumpOpen
 
-[Українська](UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) · [English](EN-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) · [Русский](RU-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) · [Français](FR-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) · [Italiano](IT-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) · [Español](ES-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) · [日本語](JA-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) · [한국어](KO-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen)
+[Українська](UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) · [English](EN-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) · [Русский](RU-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) · [Français](FR-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) · [Italiano](IT-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) · [Español](ES-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) · [日本語](JA-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) · [한국어](KO-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen)
 
 <a name="uo-keepgumpopen-signatures"></a>
 ### Firmas de C#
@@ -183,7 +183,7 @@ Use el prefijo actual del chat, inicialmente `,`. Separe los argumentos con espa
 <a name="uo-commandprefix"></a>
 ## UO.CommandPrefix
 
-[Українська](UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [English](EN-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [Русский](RU-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [Français](FR-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [Italiano](IT-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [Español](ES-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [日本語](JA-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [한국어](KO-UO-Topic-gameplay-settings-Part-3#uocommandprefix)
+[Українська](UO-Topic-gameplay-settings-Part-3#uo-commandprefix) · [English](EN-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) · [Русский](RU-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) · [Français](FR-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) · [Italiano](IT-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) · [Español](ES-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) · [日本語](JA-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) · [한국어](KO-UO-Topic-gameplay-settings-Part-3#uo-commandprefix)
 
 <a name="uo-commandprefix-signatures"></a>
 ### Firmas de C#
@@ -226,7 +226,7 @@ Consulte [estado de ejecución y ajustes del juego](ES-Script-Gameplay-Settings)
 
 El prefijo elige el analizador existente del chat. Cambiarlo no envía palabras al servidor ni convierte texto corriente en código C#.
 
-`Profile.CommandPrefix → YokoInjectionManager.TryGetPrefixedCommand / ParseChatCommand`.
+`Profile.CommandPrefix → BadNewbieInjectionManager.TryGetPrefixedCommand / ParseChatCommand`.
 
 <a name="uo-commandprefix-examples"></a>
 ### Ejemplos independientes

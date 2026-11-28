@@ -6,8 +6,16 @@
 
 Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos independientes.
 
+<a id="api-uo-movexy"></a>
+### [UO.MoveXY](ES-UO-Topic-movement#uo-movexy)
+
+[Movimiento](ES-UO-Topic-movement)
+
+Mueve el personaje a X/Y con cinco parámetros requeridos y espera el resultado. Después de los cinco argumentos obligatorios se pueden pasar hasta ocho argumentos opcionales en el orden indicado.
+
+
 <a id="api-uo-getscriptpath"></a>
-### [UO.GetScriptPath](ES-UO-Topic-scripts-runtime#uogetscriptpath)
+### [UO.GetScriptPath](ES-UO-Topic-scripts-runtime#uo-getscriptpath)
 
 [Scripts y tiempo de ejecución](ES-UO-Topic-scripts-runtime)
 
@@ -15,7 +23,7 @@ Lee la ruta del archivo fuente de inicio activo.
 
 
 <a id="api-uo-setmulpath"></a>
-### [UO.SetMulPath](ES-UO-Topic-profiles-configuration#uosetmulpath)
+### [UO.SetMulPath](ES-UO-Topic-profiles-configuration#uo-setmulpath)
 
 [Perfiles y configuración](ES-UO-Topic-profiles-configuration)
 
@@ -23,7 +31,7 @@ Guarda la cadena de ruta mulPath en tiempo de ejecución.
 
 
 <a id="api-uo-shardpath"></a>
-### [UO.ShardPath](ES-UO-Topic-client-connection#uoshardpath)
+### [UO.ShardPath](ES-UO-Topic-client-connection#uo-shardpath)
 
 [Cliente y conexión](ES-UO-Topic-client-connection)
 
@@ -31,7 +39,7 @@ Lee la ruta del perfil actual.
 
 
 <a id="api-uo-stealthpath"></a>
-### [UO.ClientPath](ES-UO-Topic-profiles-configuration#uoclientpath)
+### [UO.ClientPath](ES-UO-Topic-profiles-configuration#uo-clientpath)
 
 [Perfiles y configuración](ES-UO-Topic-profiles-configuration)
 
@@ -39,7 +47,7 @@ Devuelve el directorio de instalación/ejecutable del cliente.
 
 
 <a id="api-uo-stealthprofilepath"></a>
-### [UO.ClientProfilePath](ES-UO-Topic-profiles-configuration#uoclientprofilepath)
+### [UO.ClientProfilePath](ES-UO-Topic-profiles-configuration#uo-clientprofilepath)
 
 [Perfiles y configuración](ES-UO-Topic-profiles-configuration)
 
@@ -47,7 +55,7 @@ Devuelve el directorio del perfil del cliente actual.
 
 
 <a id="api-uo-track"></a>
-### [UO.Track](ES-UO-Topic-skills#uotrack)
+### [UO.Track](ES-UO-Topic-skills#uo-track)
 
 [Habilidades](ES-UO-Topic-skills)
 

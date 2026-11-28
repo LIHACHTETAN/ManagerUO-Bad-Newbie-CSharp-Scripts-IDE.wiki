@@ -15,7 +15,7 @@
 <a name="uo-getequipment"></a>
 ## UO.GetEquipment
 
-[Українська](UO-Topic-character-Part-2#uogetequipment) · [Русский](RU-UO-Topic-character-Part-2#uogetequipment) · [English](EN-UO-Topic-character-Part-2#uogetequipment) · [Deutsch](DE-UO-Topic-character-Part-2#uogetequipment) · [Français](FR-UO-Topic-character-Part-2#uogetequipment) · [Italiano](IT-UO-Topic-character-Part-2#uogetequipment) · [Español](ES-UO-Topic-character-Part-2#uogetequipment) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetequipment) · [日本語](JA-UO-Topic-character-Part-2#uogetequipment) · [한국어](KO-UO-Topic-character-Part-2#uogetequipment)
+[Українська](UO-Topic-character-Part-2#uo-getequipment) · [Русский](RU-UO-Topic-character-Part-2#uo-getequipment) · [English](EN-UO-Topic-character-Part-2#uo-getequipment) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getequipment) · [Français](FR-UO-Topic-character-Part-2#uo-getequipment) · [Italiano](IT-UO-Topic-character-Part-2#uo-getequipment) · [Español](ES-UO-Topic-character-Part-2#uo-getequipment) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getequipment) · [日本語](JA-UO-Topic-character-Part-2#uo-getequipment) · [한국어](KO-UO-Topic-character-Part-2#uo-getequipment)
 
 <a name="uo-getequipment-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -248,7 +248,7 @@ case "getcontent":
 <a name="uo-getfireresist"></a>
 ## UO.GetFireResist
 
-[Українська](UO-Topic-character-Part-2#uogetfireresist) · [Русский](RU-UO-Topic-character-Part-2#uogetfireresist) · [English](EN-UO-Topic-character-Part-2#uogetfireresist) · [Deutsch](DE-UO-Topic-character-Part-2#uogetfireresist) · [Français](FR-UO-Topic-character-Part-2#uogetfireresist) · [Italiano](IT-UO-Topic-character-Part-2#uogetfireresist) · [Español](ES-UO-Topic-character-Part-2#uogetfireresist) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetfireresist) · [日本語](JA-UO-Topic-character-Part-2#uogetfireresist) · [한국어](KO-UO-Topic-character-Part-2#uogetfireresist)
+[Українська](UO-Topic-character-Part-2#uo-getfireresist) · [Русский](RU-UO-Topic-character-Part-2#uo-getfireresist) · [English](EN-UO-Topic-character-Part-2#uo-getfireresist) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getfireresist) · [Français](FR-UO-Topic-character-Part-2#uo-getfireresist) · [Italiano](IT-UO-Topic-character-Part-2#uo-getfireresist) · [Español](ES-UO-Topic-character-Part-2#uo-getfireresist) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getfireresist) · [日本語](JA-UO-Topic-character-Part-2#uo-getfireresist) · [한국어](KO-UO-Topic-character-Part-2#uo-getfireresist)
 
 <a name="uo-getfireresist-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -398,7 +398,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetFireResist]`](RU-Runtime-Helpers-B#helper-bb89b2640c01fb68).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetFireResist]`](Runtime-Helpers-B.md#helper-bb89b2640c01fb68).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FireResistance`](RU-Runtime-Helpers-5#helper-5f7dd6e1f7fb49cb): `bridge.FireResistance`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -419,7 +419,7 @@ C# учитывает регистр. Используйте точное имя
 <a name="uo-getflying"></a>
 ## UO.GetFlying
 
-[Українська](UO-Topic-character-Part-2#uogetflying) · [Русский](RU-UO-Topic-character-Part-2#uogetflying) · [English](EN-UO-Topic-character-Part-2#uogetflying) · [Deutsch](DE-UO-Topic-character-Part-2#uogetflying) · [Français](FR-UO-Topic-character-Part-2#uogetflying) · [Italiano](IT-UO-Topic-character-Part-2#uogetflying) · [Español](ES-UO-Topic-character-Part-2#uogetflying) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetflying) · [日本語](JA-UO-Topic-character-Part-2#uogetflying) · [한국어](KO-UO-Topic-character-Part-2#uogetflying)
+[Українська](UO-Topic-character-Part-2#uo-getflying) · [Русский](RU-UO-Topic-character-Part-2#uo-getflying) · [English](EN-UO-Topic-character-Part-2#uo-getflying) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getflying) · [Français](FR-UO-Topic-character-Part-2#uo-getflying) · [Italiano](IT-UO-Topic-character-Part-2#uo-getflying) · [Español](ES-UO-Topic-character-Part-2#uo-getflying) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getflying) · [日本語](JA-UO-Topic-character-Part-2#uo-getflying) · [한국어](KO-UO-Topic-character-Part-2#uo-getflying)
 
 <a name="uo-getflying-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -624,7 +624,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetFlying]`](RU-Runtime-Helpers-7#helper-7f5e154982b75158).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetFlying]`](Runtime-Helpers-7.md#helper-7f5e154982b75158).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](RU-Runtime-Helpers-8#helper-8994a76aa8e65e79).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Flying`](RU-Runtime-Helpers-E#helper-eb9172be848e2db4): `bridge.Flying(serial)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](RU-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
@@ -654,7 +654,7 @@ serial => bridge.Flying(serial)
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetFlying]`](RU-Runtime-Helpers-7#helper-7f5e154982b75158).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetFlying]`](Runtime-Helpers-7.md#helper-7f5e154982b75158).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](RU-Runtime-Helpers-A#helper-a38e6e48f17ea8cb).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Flying`](RU-Runtime-Helpers-E#helper-eb9172be848e2db4): `bridge.Flying(serial)`.
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](RU-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
@@ -683,7 +683,7 @@ value => getter(GetObject(value))
 <a name="uo-getfrozen"></a>
 ## UO.GetFrozen
 
-[Українська](UO-Topic-character-Part-2#uogetfrozen) · [Русский](RU-UO-Topic-character-Part-2#uogetfrozen) · [English](EN-UO-Topic-character-Part-2#uogetfrozen) · [Deutsch](DE-UO-Topic-character-Part-2#uogetfrozen) · [Français](FR-UO-Topic-character-Part-2#uogetfrozen) · [Italiano](IT-UO-Topic-character-Part-2#uogetfrozen) · [Español](ES-UO-Topic-character-Part-2#uogetfrozen) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetfrozen) · [日本語](JA-UO-Topic-character-Part-2#uogetfrozen) · [한국어](KO-UO-Topic-character-Part-2#uogetfrozen)
+[Українська](UO-Topic-character-Part-2#uo-getfrozen) · [Русский](RU-UO-Topic-character-Part-2#uo-getfrozen) · [English](EN-UO-Topic-character-Part-2#uo-getfrozen) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getfrozen) · [Français](FR-UO-Topic-character-Part-2#uo-getfrozen) · [Italiano](IT-UO-Topic-character-Part-2#uo-getfrozen) · [Español](ES-UO-Topic-character-Part-2#uo-getfrozen) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getfrozen) · [日本語](JA-UO-Topic-character-Part-2#uo-getfrozen) · [한국어](KO-UO-Topic-character-Part-2#uo-getfrozen)
 
 <a name="uo-getfrozen-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -853,7 +853,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetFrozen]`](RU-Runtime-Helpers-9#helper-99e1fb1ecc35c432).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetFrozen]`](Runtime-Helpers-9.md#helper-99e1fb1ecc35c432).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](RU-Runtime-Helpers-D#helper-d35b2334249500dc).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](RU-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](RU-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
@@ -883,7 +883,7 @@ serial => bridge.GetLocked(serial)
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetFrozen]`](RU-Runtime-Helpers-9#helper-99e1fb1ecc35c432).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetFrozen]`](Runtime-Helpers-9.md#helper-99e1fb1ecc35c432).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](RU-Runtime-Helpers-6#helper-6b3c18c5dc157f6b).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](RU-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](RU-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
@@ -912,7 +912,7 @@ value => getter(GetObject(value))
 <a name="uo-getgold"></a>
 ## UO.GetGold
 
-[Українська](UO-Topic-character-Part-2#uogetgold) · [Русский](RU-UO-Topic-character-Part-2#uogetgold) · [English](EN-UO-Topic-character-Part-2#uogetgold) · [Deutsch](DE-UO-Topic-character-Part-2#uogetgold) · [Français](FR-UO-Topic-character-Part-2#uogetgold) · [Italiano](IT-UO-Topic-character-Part-2#uogetgold) · [Español](ES-UO-Topic-character-Part-2#uogetgold) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetgold) · [日本語](JA-UO-Topic-character-Part-2#uogetgold) · [한국어](KO-UO-Topic-character-Part-2#uogetgold)
+[Українська](UO-Topic-character-Part-2#uo-getgold) · [Русский](RU-UO-Topic-character-Part-2#uo-getgold) · [English](EN-UO-Topic-character-Part-2#uo-getgold) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getgold) · [Français](FR-UO-Topic-character-Part-2#uo-getgold) · [Italiano](IT-UO-Topic-character-Part-2#uo-getgold) · [Español](ES-UO-Topic-character-Part-2#uo-getgold) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getgold) · [日本語](JA-UO-Topic-character-Part-2#uo-getgold) · [한국어](KO-UO-Topic-character-Part-2#uo-getgold)
 
 <a name="uo-getgold-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -1092,7 +1092,7 @@ private InjectionValue ReadGoldValue()
 <a name="uo-gethp"></a>
 ## UO.GetHP
 
-[Українська](UO-Topic-character-Part-2#uogethp) · [Русский](RU-UO-Topic-character-Part-2#uogethp) · [English](EN-UO-Topic-character-Part-2#uogethp) · [Deutsch](DE-UO-Topic-character-Part-2#uogethp) · [Français](FR-UO-Topic-character-Part-2#uogethp) · [Italiano](IT-UO-Topic-character-Part-2#uogethp) · [Español](ES-UO-Topic-character-Part-2#uogethp) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogethp) · [日本語](JA-UO-Topic-character-Part-2#uogethp) · [한국어](KO-UO-Topic-character-Part-2#uogethp)
+[Українська](UO-Topic-character-Part-2#uo-gethp) · [Русский](RU-UO-Topic-character-Part-2#uo-gethp) · [English](EN-UO-Topic-character-Part-2#uo-gethp) · [Deutsch](DE-UO-Topic-character-Part-2#uo-gethp) · [Français](FR-UO-Topic-character-Part-2#uo-gethp) · [Italiano](IT-UO-Topic-character-Part-2#uo-gethp) · [Español](ES-UO-Topic-character-Part-2#uo-gethp) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-gethp) · [日本語](JA-UO-Topic-character-Part-2#uo-gethp) · [한국어](KO-UO-Topic-character-Part-2#uo-gethp)
 
 <a name="uo-gethp-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -1312,7 +1312,7 @@ public int GetHP(string id) => GetHP(GetObject(id));
 <a name="uo-gethidden"></a>
 ## UO.GetHidden
 
-[Українська](UO-Topic-character-Part-2#uogethidden) · [Русский](RU-UO-Topic-character-Part-2#uogethidden) · [English](EN-UO-Topic-character-Part-2#uogethidden) · [Deutsch](DE-UO-Topic-character-Part-2#uogethidden) · [Français](FR-UO-Topic-character-Part-2#uogethidden) · [Italiano](IT-UO-Topic-character-Part-2#uogethidden) · [Español](ES-UO-Topic-character-Part-2#uogethidden) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogethidden) · [日本語](JA-UO-Topic-character-Part-2#uogethidden) · [한국어](KO-UO-Topic-character-Part-2#uogethidden)
+[Українська](UO-Topic-character-Part-2#uo-gethidden) · [Русский](RU-UO-Topic-character-Part-2#uo-gethidden) · [English](EN-UO-Topic-character-Part-2#uo-gethidden) · [Deutsch](DE-UO-Topic-character-Part-2#uo-gethidden) · [Français](FR-UO-Topic-character-Part-2#uo-gethidden) · [Italiano](IT-UO-Topic-character-Part-2#uo-gethidden) · [Español](ES-UO-Topic-character-Part-2#uo-gethidden) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-gethidden) · [日本語](JA-UO-Topic-character-Part-2#uo-gethidden) · [한국어](KO-UO-Topic-character-Part-2#uo-gethidden)
 
 <a name="uo-gethidden-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -1465,7 +1465,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetHidden]`](RU-Runtime-Helpers-F#helper-fb415a648c9de4cd).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetHidden]`](Runtime-Helpers-F.md#helper-fb415a648c9de4cd).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](RU-Runtime-Helpers-D#helper-d11307f8bb1ac9c9).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Hidden`](RU-Runtime-Helpers-4#helper-4279efbf302dcf28): `bridge.Hidden(serial)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](RU-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
@@ -1495,7 +1495,7 @@ serial => bridge.Hidden(serial)
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetHidden]`](RU-Runtime-Helpers-F#helper-fb415a648c9de4cd).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetHidden]`](Runtime-Helpers-F.md#helper-fb415a648c9de4cd).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](RU-Runtime-Helpers-6#helper-6b134ee3752c3ee2).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Hidden`](RU-Runtime-Helpers-4#helper-4279efbf302dcf28): `bridge.Hidden(serial)`.
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](RU-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
@@ -1524,7 +1524,7 @@ value => getter(GetObject(value))
 <a name="uo-getint"></a>
 ## UO.GetInt
 
-[Українська](UO-Topic-character-Part-2#uogetint) · [Русский](RU-UO-Topic-character-Part-2#uogetint) · [English](EN-UO-Topic-character-Part-2#uogetint) · [Deutsch](DE-UO-Topic-character-Part-2#uogetint) · [Français](FR-UO-Topic-character-Part-2#uogetint) · [Italiano](IT-UO-Topic-character-Part-2#uogetint) · [Español](ES-UO-Topic-character-Part-2#uogetint) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetint) · [日本語](JA-UO-Topic-character-Part-2#uogetint) · [한국어](KO-UO-Topic-character-Part-2#uogetint)
+[Українська](UO-Topic-character-Part-2#uo-getint) · [Русский](RU-UO-Topic-character-Part-2#uo-getint) · [English](EN-UO-Topic-character-Part-2#uo-getint) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getint) · [Français](FR-UO-Topic-character-Part-2#uo-getint) · [Italiano](IT-UO-Topic-character-Part-2#uo-getint) · [Español](ES-UO-Topic-character-Part-2#uo-getint) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getint) · [日本語](JA-UO-Topic-character-Part-2#uo-getint) · [한국어](KO-UO-Topic-character-Part-2#uo-getint)
 
 <a name="uo-getint-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -1696,7 +1696,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetInt]`](RU-Runtime-Helpers-3#helper-32d7aea6182bd4ef).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetInt]`](Runtime-Helpers-3.md#helper-32d7aea6182bd4ef).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Intelligence`](RU-Runtime-Helpers-0#helper-0a24187e0c144474): `bridge.Intelligence`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -1736,7 +1736,7 @@ case "getint": return new InjectionValue(arguments.Length > 0 ? bridge.GetIntell
 <a name="uo-getintelligence"></a>
 ## UO.GetIntelligence
 
-[Українська](UO-Topic-character-Part-2#uogetintelligence) · [Русский](RU-UO-Topic-character-Part-2#uogetintelligence) · [English](EN-UO-Topic-character-Part-2#uogetintelligence) · [Deutsch](DE-UO-Topic-character-Part-2#uogetintelligence) · [Français](FR-UO-Topic-character-Part-2#uogetintelligence) · [Italiano](IT-UO-Topic-character-Part-2#uogetintelligence) · [Español](ES-UO-Topic-character-Part-2#uogetintelligence) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetintelligence) · [日本語](JA-UO-Topic-character-Part-2#uogetintelligence) · [한국어](KO-UO-Topic-character-Part-2#uogetintelligence)
+[Українська](UO-Topic-character-Part-2#uo-getintelligence) · [Русский](RU-UO-Topic-character-Part-2#uo-getintelligence) · [English](EN-UO-Topic-character-Part-2#uo-getintelligence) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getintelligence) · [Français](FR-UO-Topic-character-Part-2#uo-getintelligence) · [Italiano](IT-UO-Topic-character-Part-2#uo-getintelligence) · [Español](ES-UO-Topic-character-Part-2#uo-getintelligence) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getintelligence) · [日本語](JA-UO-Topic-character-Part-2#uo-getintelligence) · [한국어](KO-UO-Topic-character-Part-2#uo-getintelligence)
 
 <a name="uo-getintelligence-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -1886,7 +1886,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetIntelligence]`](RU-Runtime-Helpers-6#helper-6b9b014aeeb20658).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetIntelligence]`](Runtime-Helpers-6.md#helper-6b9b014aeeb20658).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Intelligence`](RU-Runtime-Helpers-0#helper-0a24187e0c144474): `bridge.Intelligence`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -1907,7 +1907,7 @@ C# учитывает регистр. Используйте точное имя
 <a name="uo-getlife"></a>
 ## UO.GetLife
 
-[Українська](UO-Topic-character-Part-2#uogetlife) · [Русский](RU-UO-Topic-character-Part-2#uogetlife) · [English](EN-UO-Topic-character-Part-2#uogetlife) · [Deutsch](DE-UO-Topic-character-Part-2#uogetlife) · [Français](FR-UO-Topic-character-Part-2#uogetlife) · [Italiano](IT-UO-Topic-character-Part-2#uogetlife) · [Español](ES-UO-Topic-character-Part-2#uogetlife) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetlife) · [日本語](JA-UO-Topic-character-Part-2#uogetlife) · [한국어](KO-UO-Topic-character-Part-2#uogetlife)
+[Українська](UO-Topic-character-Part-2#uo-getlife) · [Русский](RU-UO-Topic-character-Part-2#uo-getlife) · [English](EN-UO-Topic-character-Part-2#uo-getlife) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getlife) · [Français](FR-UO-Topic-character-Part-2#uo-getlife) · [Italiano](IT-UO-Topic-character-Part-2#uo-getlife) · [Español](ES-UO-Topic-character-Part-2#uo-getlife) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getlife) · [日本語](JA-UO-Topic-character-Part-2#uo-getlife) · [한국어](KO-UO-Topic-character-Part-2#uo-getlife)
 
 <a name="uo-getlife-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -2046,7 +2046,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetLife]`](RU-Runtime-Helpers-1#helper-12c2c25ce65e439f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetLife]`](Runtime-Helpers-1.md#helper-12c2c25ce65e439f).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetHP`](RU-Runtime-Helpers-7#helper-7b13f416bc6d88d7): `bridge.GetHP(bridge.Self)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](RU-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
@@ -2068,7 +2068,7 @@ C# учитывает регистр. Используйте точное имя
 <a name="uo-getluck"></a>
 ## UO.GetLuck
 
-[Українська](UO-Topic-character-Part-2#uogetluck) · [Русский](RU-UO-Topic-character-Part-2#uogetluck) · [English](EN-UO-Topic-character-Part-2#uogetluck) · [Deutsch](DE-UO-Topic-character-Part-2#uogetluck) · [Français](FR-UO-Topic-character-Part-2#uogetluck) · [Italiano](IT-UO-Topic-character-Part-2#uogetluck) · [Español](ES-UO-Topic-character-Part-2#uogetluck) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetluck) · [日本語](JA-UO-Topic-character-Part-2#uogetluck) · [한국어](KO-UO-Topic-character-Part-2#uogetluck)
+[Українська](UO-Topic-character-Part-2#uo-getluck) · [Русский](RU-UO-Topic-character-Part-2#uo-getluck) · [English](EN-UO-Topic-character-Part-2#uo-getluck) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getluck) · [Français](FR-UO-Topic-character-Part-2#uo-getluck) · [Italiano](IT-UO-Topic-character-Part-2#uo-getluck) · [Español](ES-UO-Topic-character-Part-2#uo-getluck) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getluck) · [日本語](JA-UO-Topic-character-Part-2#uo-getluck) · [한국어](KO-UO-Topic-character-Part-2#uo-getluck)
 
 <a name="uo-getluck-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -2218,7 +2218,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetLuck]`](RU-Runtime-Helpers-A#helper-ab80724025fec0e7).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetLuck]`](Runtime-Helpers-A.md#helper-ab80724025fec0e7).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Luck`](RU-Runtime-Helpers-E#helper-e85e223d751ec801): `bridge.Luck`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -2239,7 +2239,7 @@ C# учитывает регистр. Используйте точное имя
 <a name="uo-getmana"></a>
 ## UO.GetMana
 
-[Українська](UO-Topic-character-Part-2#uogetmana) · [Русский](RU-UO-Topic-character-Part-2#uogetmana) · [English](EN-UO-Topic-character-Part-2#uogetmana) · [Deutsch](DE-UO-Topic-character-Part-2#uogetmana) · [Français](FR-UO-Topic-character-Part-2#uogetmana) · [Italiano](IT-UO-Topic-character-Part-2#uogetmana) · [Español](ES-UO-Topic-character-Part-2#uogetmana) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetmana) · [日本語](JA-UO-Topic-character-Part-2#uogetmana) · [한국어](KO-UO-Topic-character-Part-2#uogetmana)
+[Українська](UO-Topic-character-Part-2#uo-getmana) · [Русский](RU-UO-Topic-character-Part-2#uo-getmana) · [English](EN-UO-Topic-character-Part-2#uo-getmana) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getmana) · [Français](FR-UO-Topic-character-Part-2#uo-getmana) · [Italiano](IT-UO-Topic-character-Part-2#uo-getmana) · [Español](ES-UO-Topic-character-Part-2#uo-getmana) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getmana) · [日本語](JA-UO-Topic-character-Part-2#uo-getmana) · [한국어](KO-UO-Topic-character-Part-2#uo-getmana)
 
 <a name="uo-getmana-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -2380,7 +2380,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetMana]`](RU-Runtime-Helpers-9#helper-99588d78f0b610ed).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetMana]`](Runtime-Helpers-9.md#helper-99588d78f0b610ed).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Mana`](RU-Runtime-Helpers-3#helper-3233fd8bd13bf59f): `bridge.Mana`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -2420,7 +2420,7 @@ case "getmana": return new InjectionValue(arguments.Length > 0 ? bridge.GetMana(
 <a name="uo-getmaxhp"></a>
 ## UO.GetMaxHP
 
-[Українська](UO-Topic-character-Part-2#uogetmaxhp) · [Русский](RU-UO-Topic-character-Part-2#uogetmaxhp) · [English](EN-UO-Topic-character-Part-2#uogetmaxhp) · [Deutsch](DE-UO-Topic-character-Part-2#uogetmaxhp) · [Français](FR-UO-Topic-character-Part-2#uogetmaxhp) · [Italiano](IT-UO-Topic-character-Part-2#uogetmaxhp) · [Español](ES-UO-Topic-character-Part-2#uogetmaxhp) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetmaxhp) · [日本語](JA-UO-Topic-character-Part-2#uogetmaxhp) · [한국어](KO-UO-Topic-character-Part-2#uogetmaxhp)
+[Українська](UO-Topic-character-Part-2#uo-getmaxhp) · [Русский](RU-UO-Topic-character-Part-2#uo-getmaxhp) · [English](EN-UO-Topic-character-Part-2#uo-getmaxhp) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getmaxhp) · [Français](FR-UO-Topic-character-Part-2#uo-getmaxhp) · [Italiano](IT-UO-Topic-character-Part-2#uo-getmaxhp) · [Español](ES-UO-Topic-character-Part-2#uo-getmaxhp) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getmaxhp) · [日本語](JA-UO-Topic-character-Part-2#uo-getmaxhp) · [한국어](KO-UO-Topic-character-Part-2#uo-getmaxhp)
 
 <a name="uo-getmaxhp-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -2635,7 +2635,7 @@ public int GetMaxHP(string id) => GetMaxHP(GetObject(id));
 <a name="uo-getmaxlife"></a>
 ## UO.GetMaxLife
 
-[Українська](UO-Topic-character-Part-2#uogetmaxlife) · [Русский](RU-UO-Topic-character-Part-2#uogetmaxlife) · [English](EN-UO-Topic-character-Part-2#uogetmaxlife) · [Deutsch](DE-UO-Topic-character-Part-2#uogetmaxlife) · [Français](FR-UO-Topic-character-Part-2#uogetmaxlife) · [Italiano](IT-UO-Topic-character-Part-2#uogetmaxlife) · [Español](ES-UO-Topic-character-Part-2#uogetmaxlife) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetmaxlife) · [日本語](JA-UO-Topic-character-Part-2#uogetmaxlife) · [한국어](KO-UO-Topic-character-Part-2#uogetmaxlife)
+[Українська](UO-Topic-character-Part-2#uo-getmaxlife) · [Русский](RU-UO-Topic-character-Part-2#uo-getmaxlife) · [English](EN-UO-Topic-character-Part-2#uo-getmaxlife) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getmaxlife) · [Français](FR-UO-Topic-character-Part-2#uo-getmaxlife) · [Italiano](IT-UO-Topic-character-Part-2#uo-getmaxlife) · [Español](ES-UO-Topic-character-Part-2#uo-getmaxlife) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getmaxlife) · [日本語](JA-UO-Topic-character-Part-2#uo-getmaxlife) · [한국어](KO-UO-Topic-character-Part-2#uo-getmaxlife)
 
 <a name="uo-getmaxlife-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -2777,7 +2777,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetMaxLife]`](RU-Runtime-Helpers-2#helper-2f88967e5a13c513).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetMaxLife]`](Runtime-Helpers-2.md#helper-2f88967e5a13c513).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMaxHP`](RU-Runtime-Helpers-D#helper-d074ec26f30ffa73): `bridge.GetMaxHP(bridge.Self)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](RU-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
@@ -2799,7 +2799,7 @@ C# учитывает регистр. Используйте точное имя
 <a name="uo-getmaxmana"></a>
 ## UO.GetMaxMana
 
-[Українська](UO-Topic-character-Part-2#uogetmaxmana) · [Русский](RU-UO-Topic-character-Part-2#uogetmaxmana) · [English](EN-UO-Topic-character-Part-2#uogetmaxmana) · [Deutsch](DE-UO-Topic-character-Part-2#uogetmaxmana) · [Français](FR-UO-Topic-character-Part-2#uogetmaxmana) · [Italiano](IT-UO-Topic-character-Part-2#uogetmaxmana) · [Español](ES-UO-Topic-character-Part-2#uogetmaxmana) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetmaxmana) · [日本語](JA-UO-Topic-character-Part-2#uogetmaxmana) · [한국어](KO-UO-Topic-character-Part-2#uogetmaxmana)
+[Українська](UO-Topic-character-Part-2#uo-getmaxmana) · [Русский](RU-UO-Topic-character-Part-2#uo-getmaxmana) · [English](EN-UO-Topic-character-Part-2#uo-getmaxmana) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getmaxmana) · [Français](FR-UO-Topic-character-Part-2#uo-getmaxmana) · [Italiano](IT-UO-Topic-character-Part-2#uo-getmaxmana) · [Español](ES-UO-Topic-character-Part-2#uo-getmaxmana) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getmaxmana) · [日本語](JA-UO-Topic-character-Part-2#uo-getmaxmana) · [한국어](KO-UO-Topic-character-Part-2#uo-getmaxmana)
 
 <a name="uo-getmaxmana-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -2940,7 +2940,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetMaxMana]`](RU-Runtime-Helpers-0#helper-0d404dcbaea10516).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetMaxMana]`](Runtime-Helpers-0.md#helper-0d404dcbaea10516).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MaxMana`](RU-Runtime-Helpers-7#helper-761d2d1a6c5d63f8): `bridge.MaxMana`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -2980,7 +2980,7 @@ case "getmaxmana": return new InjectionValue(bridge.GetMaxMana(Arg(0, bridge.Sel
 <a name="uo-getmaxstam"></a>
 ## UO.GetMaxStam
 
-[Українська](UO-Topic-character-Part-2#uogetmaxstam) · [Русский](RU-UO-Topic-character-Part-2#uogetmaxstam) · [English](EN-UO-Topic-character-Part-2#uogetmaxstam) · [Deutsch](DE-UO-Topic-character-Part-2#uogetmaxstam) · [Français](FR-UO-Topic-character-Part-2#uogetmaxstam) · [Italiano](IT-UO-Topic-character-Part-2#uogetmaxstam) · [Español](ES-UO-Topic-character-Part-2#uogetmaxstam) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetmaxstam) · [日本語](JA-UO-Topic-character-Part-2#uogetmaxstam) · [한국어](KO-UO-Topic-character-Part-2#uogetmaxstam)
+[Українська](UO-Topic-character-Part-2#uo-getmaxstam) · [Русский](RU-UO-Topic-character-Part-2#uo-getmaxstam) · [English](EN-UO-Topic-character-Part-2#uo-getmaxstam) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getmaxstam) · [Français](FR-UO-Topic-character-Part-2#uo-getmaxstam) · [Italiano](IT-UO-Topic-character-Part-2#uo-getmaxstam) · [Español](ES-UO-Topic-character-Part-2#uo-getmaxstam) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getmaxstam) · [日本語](JA-UO-Topic-character-Part-2#uo-getmaxstam) · [한국어](KO-UO-Topic-character-Part-2#uo-getmaxstam)
 
 <a name="uo-getmaxstam-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -3121,7 +3121,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetMaxStam]`](RU-Runtime-Helpers-5#helper-58123b27b6ce1d07).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetMaxStam]`](Runtime-Helpers-5.md#helper-58123b27b6ce1d07).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MaxStamina`](RU-Runtime-Helpers-A#helper-a792123dee121e06): `bridge.MaxStamina`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -3161,7 +3161,7 @@ case "getmaxstam": return new InjectionValue(bridge.GetMaxStamina(Arg(0, bridge.
 <a name="uo-getmaxstamina"></a>
 ## UO.GetMaxStamina
 
-[Українська](UO-Topic-character-Part-2#uogetmaxstamina) · [Русский](RU-UO-Topic-character-Part-2#uogetmaxstamina) · [English](EN-UO-Topic-character-Part-2#uogetmaxstamina) · [Deutsch](DE-UO-Topic-character-Part-2#uogetmaxstamina) · [Français](FR-UO-Topic-character-Part-2#uogetmaxstamina) · [Italiano](IT-UO-Topic-character-Part-2#uogetmaxstamina) · [Español](ES-UO-Topic-character-Part-2#uogetmaxstamina) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetmaxstamina) · [日本語](JA-UO-Topic-character-Part-2#uogetmaxstamina) · [한국어](KO-UO-Topic-character-Part-2#uogetmaxstamina)
+[Українська](UO-Topic-character-Part-2#uo-getmaxstamina) · [Русский](RU-UO-Topic-character-Part-2#uo-getmaxstamina) · [English](EN-UO-Topic-character-Part-2#uo-getmaxstamina) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getmaxstamina) · [Français](FR-UO-Topic-character-Part-2#uo-getmaxstamina) · [Italiano](IT-UO-Topic-character-Part-2#uo-getmaxstamina) · [Español](ES-UO-Topic-character-Part-2#uo-getmaxstamina) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getmaxstamina) · [日本語](JA-UO-Topic-character-Part-2#uo-getmaxstamina) · [한국어](KO-UO-Topic-character-Part-2#uo-getmaxstamina)
 
 <a name="uo-getmaxstamina-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -3299,7 +3299,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetMaxStamina]`](RU-Runtime-Helpers-F#helper-fee04bd9e5187916).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetMaxStamina]`](Runtime-Helpers-F.md#helper-fee04bd9e5187916).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MaxStamina`](RU-Runtime-Helpers-A#helper-a792123dee121e06): `bridge.MaxStamina`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -3320,7 +3320,7 @@ C# учитывает регистр. Используйте точное имя
 <a name="uo-getmaxweight"></a>
 ## UO.GetMaxWeight
 
-[Українська](UO-Topic-character-Part-2#uogetmaxweight) · [Русский](RU-UO-Topic-character-Part-2#uogetmaxweight) · [English](EN-UO-Topic-character-Part-2#uogetmaxweight) · [Deutsch](DE-UO-Topic-character-Part-2#uogetmaxweight) · [Français](FR-UO-Topic-character-Part-2#uogetmaxweight) · [Italiano](IT-UO-Topic-character-Part-2#uogetmaxweight) · [Español](ES-UO-Topic-character-Part-2#uogetmaxweight) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetmaxweight) · [日本語](JA-UO-Topic-character-Part-2#uogetmaxweight) · [한국어](KO-UO-Topic-character-Part-2#uogetmaxweight)
+[Українська](UO-Topic-character-Part-2#uo-getmaxweight) · [Русский](RU-UO-Topic-character-Part-2#uo-getmaxweight) · [English](EN-UO-Topic-character-Part-2#uo-getmaxweight) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getmaxweight) · [Français](FR-UO-Topic-character-Part-2#uo-getmaxweight) · [Italiano](IT-UO-Topic-character-Part-2#uo-getmaxweight) · [Español](ES-UO-Topic-character-Part-2#uo-getmaxweight) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getmaxweight) · [日本語](JA-UO-Topic-character-Part-2#uo-getmaxweight) · [한국어](KO-UO-Topic-character-Part-2#uo-getmaxweight)
 
 <a name="uo-getmaxweight-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -3476,7 +3476,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetMaxWeight]`](RU-Runtime-Helpers-7#helper-71dd229996974103).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetMaxWeight]`](Runtime-Helpers-7.md#helper-71dd229996974103).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MaxWeight`](RU-Runtime-Helpers-3#helper-3b0194126ceaafa7): `bridge.MaxWeight`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -3497,7 +3497,7 @@ C# учитывает регистр. Используйте точное имя
 <a name="uo-getparalisa"></a>
 ## UO.GetParalisa
 
-[Українська](UO-Topic-character-Part-2#uogetparalisa) · [Русский](RU-UO-Topic-character-Part-2#uogetparalisa) · [English](EN-UO-Topic-character-Part-2#uogetparalisa) · [Deutsch](DE-UO-Topic-character-Part-2#uogetparalisa) · [Français](FR-UO-Topic-character-Part-2#uogetparalisa) · [Italiano](IT-UO-Topic-character-Part-2#uogetparalisa) · [Español](ES-UO-Topic-character-Part-2#uogetparalisa) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetparalisa) · [日本語](JA-UO-Topic-character-Part-2#uogetparalisa) · [한국어](KO-UO-Topic-character-Part-2#uogetparalisa)
+[Українська](UO-Topic-character-Part-2#uo-getparalisa) · [Русский](RU-UO-Topic-character-Part-2#uo-getparalisa) · [English](EN-UO-Topic-character-Part-2#uo-getparalisa) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getparalisa) · [Français](FR-UO-Topic-character-Part-2#uo-getparalisa) · [Italiano](IT-UO-Topic-character-Part-2#uo-getparalisa) · [Español](ES-UO-Topic-character-Part-2#uo-getparalisa) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getparalisa) · [日本語](JA-UO-Topic-character-Part-2#uo-getparalisa) · [한국어](KO-UO-Topic-character-Part-2#uo-getparalisa)
 
 <a name="uo-getparalisa-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -3667,7 +3667,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetParalisa]`](RU-Runtime-Helpers-5#helper-5137dcb9f66364db).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetParalisa]`](Runtime-Helpers-5.md#helper-5137dcb9f66364db).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](RU-Runtime-Helpers-D#helper-d7ecc654c635a9e4).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](RU-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](RU-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
@@ -3697,7 +3697,7 @@ serial => bridge.GetLocked(serial)
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetParalisa]`](RU-Runtime-Helpers-5#helper-5137dcb9f66364db).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetParalisa]`](Runtime-Helpers-5.md#helper-5137dcb9f66364db).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](RU-Runtime-Helpers-3#helper-38bcdd043d862343).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](RU-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](RU-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
@@ -3726,7 +3726,7 @@ value => getter(GetObject(value))
 <a name="uo-getparalysed"></a>
 ## UO.GetParalysed
 
-[Українська](UO-Topic-character-Part-2#uogetparalysed) · [Русский](RU-UO-Topic-character-Part-2#uogetparalysed) · [English](EN-UO-Topic-character-Part-2#uogetparalysed) · [Deutsch](DE-UO-Topic-character-Part-2#uogetparalysed) · [Français](FR-UO-Topic-character-Part-2#uogetparalysed) · [Italiano](IT-UO-Topic-character-Part-2#uogetparalysed) · [Español](ES-UO-Topic-character-Part-2#uogetparalysed) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetparalysed) · [日本語](JA-UO-Topic-character-Part-2#uogetparalysed) · [한국어](KO-UO-Topic-character-Part-2#uogetparalysed)
+[Українська](UO-Topic-character-Part-2#uo-getparalysed) · [Русский](RU-UO-Topic-character-Part-2#uo-getparalysed) · [English](EN-UO-Topic-character-Part-2#uo-getparalysed) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getparalysed) · [Français](FR-UO-Topic-character-Part-2#uo-getparalysed) · [Italiano](IT-UO-Topic-character-Part-2#uo-getparalysed) · [Español](ES-UO-Topic-character-Part-2#uo-getparalysed) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getparalysed) · [日本語](JA-UO-Topic-character-Part-2#uo-getparalysed) · [한국어](KO-UO-Topic-character-Part-2#uo-getparalysed)
 
 <a name="uo-getparalysed-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -3896,7 +3896,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetParalysed]`](RU-Runtime-Helpers-3#helper-32bc987b795fa389).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetParalysed]`](Runtime-Helpers-3.md#helper-32bc987b795fa389).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](RU-Runtime-Helpers-F#helper-f64d4e0e7c936176).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](RU-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](RU-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
@@ -3926,7 +3926,7 @@ serial => bridge.GetLocked(serial)
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetParalysed]`](RU-Runtime-Helpers-3#helper-32bc987b795fa389).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetParalysed]`](Runtime-Helpers-3.md#helper-32bc987b795fa389).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](RU-Runtime-Helpers-C#helper-c7460e4e98ab99f7).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](RU-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](RU-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
@@ -3955,7 +3955,7 @@ value => getter(GetObject(value))
 <a name="uo-getparalyzed"></a>
 ## UO.GetParalyzed
 
-[Українська](UO-Topic-character-Part-2#uogetparalyzed) · [Русский](RU-UO-Topic-character-Part-2#uogetparalyzed) · [English](EN-UO-Topic-character-Part-2#uogetparalyzed) · [Deutsch](DE-UO-Topic-character-Part-2#uogetparalyzed) · [Français](FR-UO-Topic-character-Part-2#uogetparalyzed) · [Italiano](IT-UO-Topic-character-Part-2#uogetparalyzed) · [Español](ES-UO-Topic-character-Part-2#uogetparalyzed) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetparalyzed) · [日本語](JA-UO-Topic-character-Part-2#uogetparalyzed) · [한국어](KO-UO-Topic-character-Part-2#uogetparalyzed)
+[Українська](UO-Topic-character-Part-2#uo-getparalyzed) · [Русский](RU-UO-Topic-character-Part-2#uo-getparalyzed) · [English](EN-UO-Topic-character-Part-2#uo-getparalyzed) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getparalyzed) · [Français](FR-UO-Topic-character-Part-2#uo-getparalyzed) · [Italiano](IT-UO-Topic-character-Part-2#uo-getparalyzed) · [Español](ES-UO-Topic-character-Part-2#uo-getparalyzed) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getparalyzed) · [日本語](JA-UO-Topic-character-Part-2#uo-getparalyzed) · [한국어](KO-UO-Topic-character-Part-2#uo-getparalyzed)
 
 <a name="uo-getparalyzed-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -4125,7 +4125,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetParalyzed]`](RU-Runtime-Helpers-4#helper-4dfec3eef4a41a42).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetParalyzed]`](Runtime-Helpers-4.md#helper-4dfec3eef4a41a42).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](RU-Runtime-Helpers-A#helper-aa28816391286f39).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](RU-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](RU-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
@@ -4155,7 +4155,7 @@ serial => bridge.GetLocked(serial)
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetParalyzed]`](RU-Runtime-Helpers-4#helper-4dfec3eef4a41a42).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetParalyzed]`](Runtime-Helpers-4.md#helper-4dfec3eef4a41a42).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](RU-Runtime-Helpers-5#helper-5f691f2bc8284b4e).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](RU-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](RU-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
@@ -4184,7 +4184,7 @@ value => getter(GetObject(value))
 <a name="uo-getphysicalresist"></a>
 ## UO.GetPhysicalResist
 
-[Українська](UO-Topic-character-Part-2#uogetphysicalresist) · [Русский](RU-UO-Topic-character-Part-2#uogetphysicalresist) · [English](EN-UO-Topic-character-Part-2#uogetphysicalresist) · [Deutsch](DE-UO-Topic-character-Part-2#uogetphysicalresist) · [Français](FR-UO-Topic-character-Part-2#uogetphysicalresist) · [Italiano](IT-UO-Topic-character-Part-2#uogetphysicalresist) · [Español](ES-UO-Topic-character-Part-2#uogetphysicalresist) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetphysicalresist) · [日本語](JA-UO-Topic-character-Part-2#uogetphysicalresist) · [한국어](KO-UO-Topic-character-Part-2#uogetphysicalresist)
+[Українська](UO-Topic-character-Part-2#uo-getphysicalresist) · [Русский](RU-UO-Topic-character-Part-2#uo-getphysicalresist) · [English](EN-UO-Topic-character-Part-2#uo-getphysicalresist) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getphysicalresist) · [Français](FR-UO-Topic-character-Part-2#uo-getphysicalresist) · [Italiano](IT-UO-Topic-character-Part-2#uo-getphysicalresist) · [Español](ES-UO-Topic-character-Part-2#uo-getphysicalresist) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getphysicalresist) · [日本語](JA-UO-Topic-character-Part-2#uo-getphysicalresist) · [한국어](KO-UO-Topic-character-Part-2#uo-getphysicalresist)
 
 <a name="uo-getphysicalresist-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -4334,7 +4334,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetPhysicalResist]`](RU-Runtime-Helpers-B#helper-be8376b48fd93853).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetPhysicalResist]`](Runtime-Helpers-B.md#helper-be8376b48fd93853).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Armor`](RU-Runtime-Helpers-0#helper-0594a655f2413d4d): `bridge.Armor`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -4355,7 +4355,7 @@ C# учитывает регистр. Используйте точное имя
 <a name="uo-getplayerstatustext"></a>
 ## UO.GetPlayerStatusText
 
-[Українська](UO-Topic-character-Part-2#uogetplayerstatustext) · [Русский](RU-UO-Topic-character-Part-2#uogetplayerstatustext) · [English](EN-UO-Topic-character-Part-2#uogetplayerstatustext) · [Deutsch](DE-UO-Topic-character-Part-2#uogetplayerstatustext) · [Français](FR-UO-Topic-character-Part-2#uogetplayerstatustext) · [Italiano](IT-UO-Topic-character-Part-2#uogetplayerstatustext) · [Español](ES-UO-Topic-character-Part-2#uogetplayerstatustext) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetplayerstatustext) · [日本語](JA-UO-Topic-character-Part-2#uogetplayerstatustext) · [한국어](KO-UO-Topic-character-Part-2#uogetplayerstatustext)
+[Українська](UO-Topic-character-Part-2#uo-getplayerstatustext) · [Русский](RU-UO-Topic-character-Part-2#uo-getplayerstatustext) · [English](EN-UO-Topic-character-Part-2#uo-getplayerstatustext) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getplayerstatustext) · [Français](FR-UO-Topic-character-Part-2#uo-getplayerstatustext) · [Italiano](IT-UO-Topic-character-Part-2#uo-getplayerstatustext) · [Español](ES-UO-Topic-character-Part-2#uo-getplayerstatustext) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getplayerstatustext) · [日本語](JA-UO-Topic-character-Part-2#uo-getplayerstatustext) · [한국어](KO-UO-Topic-character-Part-2#uo-getplayerstatustext)
 
 <a name="uo-getplayerstatustext-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -4511,7 +4511,7 @@ case "getplayerstatustext": return new InjectionValue(bridge.GetName(Arg(0)) + "
 <a name="uo-getpoisonresist"></a>
 ## UO.GetPoisonResist
 
-[Українська](UO-Topic-character-Part-2#uogetpoisonresist) · [Русский](RU-UO-Topic-character-Part-2#uogetpoisonresist) · [English](EN-UO-Topic-character-Part-2#uogetpoisonresist) · [Deutsch](DE-UO-Topic-character-Part-2#uogetpoisonresist) · [Français](FR-UO-Topic-character-Part-2#uogetpoisonresist) · [Italiano](IT-UO-Topic-character-Part-2#uogetpoisonresist) · [Español](ES-UO-Topic-character-Part-2#uogetpoisonresist) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetpoisonresist) · [日本語](JA-UO-Topic-character-Part-2#uogetpoisonresist) · [한국어](KO-UO-Topic-character-Part-2#uogetpoisonresist)
+[Українська](UO-Topic-character-Part-2#uo-getpoisonresist) · [Русский](RU-UO-Topic-character-Part-2#uo-getpoisonresist) · [English](EN-UO-Topic-character-Part-2#uo-getpoisonresist) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getpoisonresist) · [Français](FR-UO-Topic-character-Part-2#uo-getpoisonresist) · [Italiano](IT-UO-Topic-character-Part-2#uo-getpoisonresist) · [Español](ES-UO-Topic-character-Part-2#uo-getpoisonresist) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getpoisonresist) · [日本語](JA-UO-Topic-character-Part-2#uo-getpoisonresist) · [한국어](KO-UO-Topic-character-Part-2#uo-getpoisonresist)
 
 <a name="uo-getpoisonresist-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -4661,7 +4661,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetPoisonResist]`](RU-Runtime-Helpers-4#helper-4d4178d005117dde).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetPoisonResist]`](Runtime-Helpers-4.md#helper-4d4178d005117dde).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PoisonResistance`](RU-Runtime-Helpers-C#helper-c53f0f7e6b12691c): `bridge.PoisonResistance`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -4682,7 +4682,7 @@ C# учитывает регистр. Используйте точное имя
 <a name="uo-getpoisoned"></a>
 ## UO.GetPoisoned
 
-[Українська](UO-Topic-character-Part-2#uogetpoisoned) · [Русский](RU-UO-Topic-character-Part-2#uogetpoisoned) · [English](EN-UO-Topic-character-Part-2#uogetpoisoned) · [Deutsch](DE-UO-Topic-character-Part-2#uogetpoisoned) · [Français](FR-UO-Topic-character-Part-2#uogetpoisoned) · [Italiano](IT-UO-Topic-character-Part-2#uogetpoisoned) · [Español](ES-UO-Topic-character-Part-2#uogetpoisoned) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetpoisoned) · [日本語](JA-UO-Topic-character-Part-2#uogetpoisoned) · [한국어](KO-UO-Topic-character-Part-2#uogetpoisoned)
+[Українська](UO-Topic-character-Part-2#uo-getpoisoned) · [Русский](RU-UO-Topic-character-Part-2#uo-getpoisoned) · [English](EN-UO-Topic-character-Part-2#uo-getpoisoned) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getpoisoned) · [Français](FR-UO-Topic-character-Part-2#uo-getpoisoned) · [Italiano](IT-UO-Topic-character-Part-2#uo-getpoisoned) · [Español](ES-UO-Topic-character-Part-2#uo-getpoisoned) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getpoisoned) · [日本語](JA-UO-Topic-character-Part-2#uo-getpoisoned) · [한국어](KO-UO-Topic-character-Part-2#uo-getpoisoned)
 
 <a name="uo-getpoisoned-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -4836,7 +4836,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetPoisoned]`](RU-Runtime-Helpers-D#helper-d5cdfc18df78e077).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetPoisoned]`](Runtime-Helpers-D.md#helper-d5cdfc18df78e077).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](RU-Runtime-Helpers-5#helper-5da24316ddecfc1e).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Poisoned`](RU-Runtime-Helpers-0#helper-09f03662cd669bce): `bridge.Poisoned(serial)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](RU-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
@@ -4866,7 +4866,7 @@ serial => bridge.Poisoned(serial)
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetPoisoned]`](RU-Runtime-Helpers-D#helper-d5cdfc18df78e077).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetPoisoned]`](Runtime-Helpers-D.md#helper-d5cdfc18df78e077).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](RU-Runtime-Helpers-2#helper-2d0fa617d0df9666).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Poisoned`](RU-Runtime-Helpers-0#helper-09f03662cd669bce): `bridge.Poisoned(serial)`.
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](RU-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
@@ -4895,7 +4895,7 @@ value => getter(GetObject(value))
 <a name="uo-getrace"></a>
 ## UO.GetRace
 
-[Українська](UO-Topic-character-Part-2#uogetrace) · [Русский](RU-UO-Topic-character-Part-2#uogetrace) · [English](EN-UO-Topic-character-Part-2#uogetrace) · [Deutsch](DE-UO-Topic-character-Part-2#uogetrace) · [Français](FR-UO-Topic-character-Part-2#uogetrace) · [Italiano](IT-UO-Topic-character-Part-2#uogetrace) · [Español](ES-UO-Topic-character-Part-2#uogetrace) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetrace) · [日本語](JA-UO-Topic-character-Part-2#uogetrace) · [한국어](KO-UO-Topic-character-Part-2#uogetrace)
+[Українська](UO-Topic-character-Part-2#uo-getrace) · [Русский](RU-UO-Topic-character-Part-2#uo-getrace) · [English](EN-UO-Topic-character-Part-2#uo-getrace) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getrace) · [Français](FR-UO-Topic-character-Part-2#uo-getrace) · [Italiano](IT-UO-Topic-character-Part-2#uo-getrace) · [Español](ES-UO-Topic-character-Part-2#uo-getrace) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getrace) · [日本語](JA-UO-Topic-character-Part-2#uo-getrace) · [한국어](KO-UO-Topic-character-Part-2#uo-getrace)
 
 <a name="uo-getrace-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -5034,7 +5034,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetRace]`](RU-Runtime-Helpers-0#helper-022aa6993b293706).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetRace]`](Runtime-Helpers-0.md#helper-022aa6993b293706).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Race`](RU-Runtime-Helpers-7#helper-7b5a3501085f9747): `bridge.Race`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -5055,7 +5055,7 @@ C# учитывает регистр. Используйте точное имя
 <a name="uo-getresist"></a>
 ## UO.GetResist
 
-[Українська](UO-Topic-character-Part-2#uogetresist) · [Русский](RU-UO-Topic-character-Part-2#uogetresist) · [English](EN-UO-Topic-character-Part-2#uogetresist) · [Deutsch](DE-UO-Topic-character-Part-2#uogetresist) · [Français](FR-UO-Topic-character-Part-2#uogetresist) · [Italiano](IT-UO-Topic-character-Part-2#uogetresist) · [Español](ES-UO-Topic-character-Part-2#uogetresist) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetresist) · [日本語](JA-UO-Topic-character-Part-2#uogetresist) · [한국어](KO-UO-Topic-character-Part-2#uogetresist)
+[Українська](UO-Topic-character-Part-2#uo-getresist) · [Русский](RU-UO-Topic-character-Part-2#uo-getresist) · [English](EN-UO-Topic-character-Part-2#uo-getresist) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getresist) · [Français](FR-UO-Topic-character-Part-2#uo-getresist) · [Italiano](IT-UO-Topic-character-Part-2#uo-getresist) · [Español](ES-UO-Topic-character-Part-2#uo-getresist) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getresist) · [日本語](JA-UO-Topic-character-Part-2#uo-getresist) · [한국어](KO-UO-Topic-character-Part-2#uo-getresist)
 
 <a name="uo-getresist-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -5286,7 +5286,7 @@ private int GetResistance(InjectionValue resistance)
 <a name="uo-getresistcold"></a>
 ## UO.GetResistCold
 
-[Українська](UO-Topic-character-Part-2#uogetresistcold) · [Русский](RU-UO-Topic-character-Part-2#uogetresistcold) · [English](EN-UO-Topic-character-Part-2#uogetresistcold) · [Deutsch](DE-UO-Topic-character-Part-2#uogetresistcold) · [Français](FR-UO-Topic-character-Part-2#uogetresistcold) · [Italiano](IT-UO-Topic-character-Part-2#uogetresistcold) · [Español](ES-UO-Topic-character-Part-2#uogetresistcold) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetresistcold) · [日本語](JA-UO-Topic-character-Part-2#uogetresistcold) · [한국어](KO-UO-Topic-character-Part-2#uogetresistcold)
+[Українська](UO-Topic-character-Part-2#uo-getresistcold) · [Русский](RU-UO-Topic-character-Part-2#uo-getresistcold) · [English](EN-UO-Topic-character-Part-2#uo-getresistcold) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getresistcold) · [Français](FR-UO-Topic-character-Part-2#uo-getresistcold) · [Italiano](IT-UO-Topic-character-Part-2#uo-getresistcold) · [Español](ES-UO-Topic-character-Part-2#uo-getresistcold) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getresistcold) · [日本語](JA-UO-Topic-character-Part-2#uo-getresistcold) · [한국어](KO-UO-Topic-character-Part-2#uo-getresistcold)
 
 <a name="uo-getresistcold-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -5436,7 +5436,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetResistCold]`](RU-Runtime-Helpers-5#helper-58f32763fb5d5e3d).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetResistCold]`](Runtime-Helpers-5.md#helper-58f32763fb5d5e3d).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ColdResistance`](RU-Runtime-Helpers-7#helper-7be00ad6a37ef491): `bridge.ColdResistance`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -5457,7 +5457,7 @@ C# учитывает регистр. Используйте точное имя
 <a name="uo-getresistenergy"></a>
 ## UO.GetResistEnergy
 
-[Українська](UO-Topic-character-Part-2#uogetresistenergy) · [Русский](RU-UO-Topic-character-Part-2#uogetresistenergy) · [English](EN-UO-Topic-character-Part-2#uogetresistenergy) · [Deutsch](DE-UO-Topic-character-Part-2#uogetresistenergy) · [Français](FR-UO-Topic-character-Part-2#uogetresistenergy) · [Italiano](IT-UO-Topic-character-Part-2#uogetresistenergy) · [Español](ES-UO-Topic-character-Part-2#uogetresistenergy) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetresistenergy) · [日本語](JA-UO-Topic-character-Part-2#uogetresistenergy) · [한국어](KO-UO-Topic-character-Part-2#uogetresistenergy)
+[Українська](UO-Topic-character-Part-2#uo-getresistenergy) · [Русский](RU-UO-Topic-character-Part-2#uo-getresistenergy) · [English](EN-UO-Topic-character-Part-2#uo-getresistenergy) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getresistenergy) · [Français](FR-UO-Topic-character-Part-2#uo-getresistenergy) · [Italiano](IT-UO-Topic-character-Part-2#uo-getresistenergy) · [Español](ES-UO-Topic-character-Part-2#uo-getresistenergy) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getresistenergy) · [日本語](JA-UO-Topic-character-Part-2#uo-getresistenergy) · [한국어](KO-UO-Topic-character-Part-2#uo-getresistenergy)
 
 <a name="uo-getresistenergy-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -5607,7 +5607,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetResistEnergy]`](RU-Runtime-Helpers-C#helper-cf70a7a4f293c135).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetResistEnergy]`](Runtime-Helpers-C.md#helper-cf70a7a4f293c135).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnergyResistance`](RU-Runtime-Helpers-E#helper-e183783d59183dc5): `bridge.EnergyResistance`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -5628,7 +5628,7 @@ C# учитывает регистр. Используйте точное имя
 <a name="uo-getresistfire"></a>
 ## UO.GetResistFire
 
-[Українська](UO-Topic-character-Part-2#uogetresistfire) · [Русский](RU-UO-Topic-character-Part-2#uogetresistfire) · [English](EN-UO-Topic-character-Part-2#uogetresistfire) · [Deutsch](DE-UO-Topic-character-Part-2#uogetresistfire) · [Français](FR-UO-Topic-character-Part-2#uogetresistfire) · [Italiano](IT-UO-Topic-character-Part-2#uogetresistfire) · [Español](ES-UO-Topic-character-Part-2#uogetresistfire) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetresistfire) · [日本語](JA-UO-Topic-character-Part-2#uogetresistfire) · [한국어](KO-UO-Topic-character-Part-2#uogetresistfire)
+[Українська](UO-Topic-character-Part-2#uo-getresistfire) · [Русский](RU-UO-Topic-character-Part-2#uo-getresistfire) · [English](EN-UO-Topic-character-Part-2#uo-getresistfire) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getresistfire) · [Français](FR-UO-Topic-character-Part-2#uo-getresistfire) · [Italiano](IT-UO-Topic-character-Part-2#uo-getresistfire) · [Español](ES-UO-Topic-character-Part-2#uo-getresistfire) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getresistfire) · [日本語](JA-UO-Topic-character-Part-2#uo-getresistfire) · [한국어](KO-UO-Topic-character-Part-2#uo-getresistfire)
 
 <a name="uo-getresistfire-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -5778,7 +5778,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetResistFire]`](RU-Runtime-Helpers-E#helper-ee45721d127728a9).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetResistFire]`](Runtime-Helpers-E.md#helper-ee45721d127728a9).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FireResistance`](RU-Runtime-Helpers-5#helper-5f7dd6e1f7fb49cb): `bridge.FireResistance`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -5799,7 +5799,7 @@ C# учитывает регистр. Используйте точное имя
 <a name="uo-getresistphysical"></a>
 ## UO.GetResistPhysical
 
-[Українська](UO-Topic-character-Part-2#uogetresistphysical) · [Русский](RU-UO-Topic-character-Part-2#uogetresistphysical) · [English](EN-UO-Topic-character-Part-2#uogetresistphysical) · [Deutsch](DE-UO-Topic-character-Part-2#uogetresistphysical) · [Français](FR-UO-Topic-character-Part-2#uogetresistphysical) · [Italiano](IT-UO-Topic-character-Part-2#uogetresistphysical) · [Español](ES-UO-Topic-character-Part-2#uogetresistphysical) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetresistphysical) · [日本語](JA-UO-Topic-character-Part-2#uogetresistphysical) · [한국어](KO-UO-Topic-character-Part-2#uogetresistphysical)
+[Українська](UO-Topic-character-Part-2#uo-getresistphysical) · [Русский](RU-UO-Topic-character-Part-2#uo-getresistphysical) · [English](EN-UO-Topic-character-Part-2#uo-getresistphysical) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getresistphysical) · [Français](FR-UO-Topic-character-Part-2#uo-getresistphysical) · [Italiano](IT-UO-Topic-character-Part-2#uo-getresistphysical) · [Español](ES-UO-Topic-character-Part-2#uo-getresistphysical) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getresistphysical) · [日本語](JA-UO-Topic-character-Part-2#uo-getresistphysical) · [한국어](KO-UO-Topic-character-Part-2#uo-getresistphysical)
 
 <a name="uo-getresistphysical-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -5949,7 +5949,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetResistPhysical]`](RU-Runtime-Helpers-2#helper-251466beab753bf2).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetResistPhysical]`](Runtime-Helpers-2.md#helper-251466beab753bf2).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Armor`](RU-Runtime-Helpers-0#helper-0594a655f2413d4d): `bridge.Armor`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -5970,7 +5970,7 @@ C# учитывает регистр. Используйте точное имя
 <a name="uo-getresistpoison"></a>
 ## UO.GetResistPoison
 
-[Українська](UO-Topic-character-Part-2#uogetresistpoison) · [Русский](RU-UO-Topic-character-Part-2#uogetresistpoison) · [English](EN-UO-Topic-character-Part-2#uogetresistpoison) · [Deutsch](DE-UO-Topic-character-Part-2#uogetresistpoison) · [Français](FR-UO-Topic-character-Part-2#uogetresistpoison) · [Italiano](IT-UO-Topic-character-Part-2#uogetresistpoison) · [Español](ES-UO-Topic-character-Part-2#uogetresistpoison) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uogetresistpoison) · [日本語](JA-UO-Topic-character-Part-2#uogetresistpoison) · [한국어](KO-UO-Topic-character-Part-2#uogetresistpoison)
+[Українська](UO-Topic-character-Part-2#uo-getresistpoison) · [Русский](RU-UO-Topic-character-Part-2#uo-getresistpoison) · [English](EN-UO-Topic-character-Part-2#uo-getresistpoison) · [Deutsch](DE-UO-Topic-character-Part-2#uo-getresistpoison) · [Français](FR-UO-Topic-character-Part-2#uo-getresistpoison) · [Italiano](IT-UO-Topic-character-Part-2#uo-getresistpoison) · [Español](ES-UO-Topic-character-Part-2#uo-getresistpoison) · [繁體中文](ZH-TW-UO-Topic-character-Part-2#uo-getresistpoison) · [日本語](JA-UO-Topic-character-Part-2#uo-getresistpoison) · [한국어](KO-UO-Topic-character-Part-2#uo-getresistpoison)
 
 <a name="uo-getresistpoison-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -6120,7 +6120,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetResistPoison]`](RU-Runtime-Helpers-E#helper-ea5977adf2a186ea).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetResistPoison]`](Runtime-Helpers-E.md#helper-ea5977adf2a186ea).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PoisonResistance`](RU-Runtime-Helpers-C#helper-c53f0f7e6b12691c): `bridge.PoisonResistance`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.

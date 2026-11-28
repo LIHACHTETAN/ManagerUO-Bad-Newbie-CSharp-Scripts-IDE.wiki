@@ -1,11 +1,11 @@
 [Українська](Bad-Newbie-Features) · [Русский](RU-Bad-Newbie-Features) · [English](EN-Bad-Newbie-Features) · [Deutsch](DE-Bad-Newbie-Features) · [Français](FR-Bad-Newbie-Features) · [Italiano](IT-Bad-Newbie-Features) · [Español](ES-Bad-Newbie-Features) · [繁體中文](ZH-TW-Bad-Newbie-Features) · [日本語](JA-Bad-Newbie-Features) · [한국어](KO-Bad-Newbie-Features)
 
-# Bad Newbie: panoramica delle funzionalità
+# BadNewbie: panoramica delle funzionalità
 
 
 
 
-La sezione **Opzioni → Bad Newbie** combina le impostazioni avanzate per l'interfaccia, la visualizzazione del mondo, il movimento e l'automazione. Le modifiche vengono applicate tramite **Applica** e salvate nel profilo.
+La sezione **Opzioni → BadNewbie** combina le impostazioni avanzate per l'interfaccia, la visualizzazione del mondo, il movimento e l'automazione. Le modifiche vengono applicate tramite **Applica** e salvate nel profilo.
 
 ## Movimento e visibilità
 
@@ -60,9 +60,9 @@ Maggiori dettagli:
 
 ## Indicatori di bende e pozioni
 
-Apri Options → Bad Newbie → Indicatori di bende e pozioni per attivazione, colori e durate. La posizione comune si imposta sopra in Indicatori di lancio → Posizione del mio indicatore: sinistra, destra, sopra o sotto. La lunghezza 0 nasconde tutte le barre. Barre attive e didascalie rimangono separate.
+Apri Options → BadNewbie → Indicatori di bende e pozioni per attivazione, colori e durate. La posizione comune si imposta sopra in Indicatori di lancio → Posizione del mio indicatore: sinistra, destra, sopra o sotto. La lunghezza 0 nasconde tutte le barre. Barre attive e didascalie rimangono separate.
 
-La benda avvia la stima del tempo di cura dopo la scelta del paziente. La pozione mostra l’uso per la durata impostata. Entrambe funzionano senza un incantesimo attivo. Manager salva gli stessi parametri Bad Newbie nel profilo selezionato.
+La benda avvia la stima del tempo di cura dopo la scelta del paziente. La pozione mostra l’uso per la durata impostata. Entrambe funzionano senza un incantesimo attivo. Manager salva gli stessi parametri BadNewbie nel profilo selezionato.
 
 ## Case dei giocatori sulla mappa
 

@@ -1,11 +1,11 @@
 [Українська](Bad-Newbie-Features) · [Русский](RU-Bad-Newbie-Features) · [English](EN-Bad-Newbie-Features) · [Deutsch](DE-Bad-Newbie-Features) · [Français](FR-Bad-Newbie-Features) · [Italiano](IT-Bad-Newbie-Features) · [Español](ES-Bad-Newbie-Features) · [繁體中文](ZH-TW-Bad-Newbie-Features) · [日本語](JA-Bad-Newbie-Features) · [한국어](KO-Bad-Newbie-Features)
 
-# Bad Newbie: descripción general de funciones
+# BadNewbie: descripción general de funciones
 
 
 
 
-La sección **Opciones → Bad Newbie** combina configuraciones avanzadas para la interfaz, visualización mundial, movimiento y automatización. Los cambios se aplican a través de **Aplicar** y se guardan en el perfil.
+La sección **Opciones → BadNewbie** combina configuraciones avanzadas para la interfaz, visualización mundial, movimiento y automatización. Los cambios se aplican a través de **Aplicar** y se guardan en el perfil.
 
 ## Movimiento y visibilidad
 
@@ -60,9 +60,9 @@ Más detalles:
 
 ## Indicadores de vendas y pociones
 
-Abre Options → Bad Newbie → Indicadores de vendas y pociones para activarlos y elegir colores y duraciones. La posición común se configura arriba en Indicadores de lanzamiento → Posición de mi indicador: izquierda, derecha, arriba o abajo. La longitud 0 oculta todas las barras. Las barras activas y sus etiquetas quedan separadas.
+Abre Options → BadNewbie → Indicadores de vendas y pociones para activarlos y elegir colores y duraciones. La posición común se configura arriba en Indicadores de lanzamiento → Posición de mi indicador: izquierda, derecha, arriba o abajo. La longitud 0 oculta todas las barras. Las barras activas y sus etiquetas quedan separadas.
 
-La venda inicia la estimación de curación tras seleccionar al paciente. La poción muestra el uso durante el tiempo configurado. Ambas funcionan sin un hechizo activo. Manager guarda los mismos ajustes Bad Newbie para el perfil seleccionado.
+La venda inicia la estimación de curación tras seleccionar al paciente. La poción muestra el uso durante el tiempo configurado. Ambas funcionan sin un hechizo activo. Manager guarda los mismos ajustes BadNewbie para el perfil seleccionado.
 
 ## Casas de jugadores en el mapa
 

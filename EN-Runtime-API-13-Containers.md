@@ -7,7 +7,7 @@
 Each team opens a card with C#-signatures, parameters and several independent examples.
 
 <a id="api-uo-containerof"></a>
-### [UO.ContainerOf](EN-UO-Topic-containers#uocontainerof)
+### [UO.ContainerOf](EN-UO-Topic-containers#uo-containerof)
 
 [Containers](EN-UO-Topic-containers)
 
@@ -15,7 +15,7 @@ Reads the item's immediate parent.
 
 
 <a id="api-uo-containeroff"></a>
-### [UO.ContainerOff](EN-UO-Topic-containers#uocontaineroff)
+### [UO.ContainerOff](EN-UO-Topic-containers#uo-containeroff)
 
 [Containers](EN-UO-Topic-containers)
 
@@ -23,7 +23,7 @@ Resets the designated receiving runtime container.
 
 
 <a id="api-uo-emptycontainer"></a>
-### [UO.EmptyContainer](EN-UO-Topic-items#uoemptycontainer)
+### [UO.EmptyContainer](EN-UO-Topic-items#uo-emptycontainer)
 
 [Items](EN-UO-Topic-items)
 
@@ -31,7 +31,7 @@ Transfers all direct contents of a chest, bag, or corpse to the specified contai
 
 
 <a id="api-uo-iscontainer"></a>
-### [UO.IsContainer](EN-UO-Topic-containers#uoiscontainer)
+### [UO.IsContainer](EN-UO-Topic-containers#uo-iscontainer)
 
 [Containers](EN-UO-Topic-containers)
 
@@ -39,7 +39,7 @@ Checks the Container flag in the tiledata of the graphic type of the loaded item
 
 
 <a id="api-uo-lastcontainer"></a>
-### [UO.LastContainer](EN-UO-Topic-containers#uolastcontainer)
+### [UO.LastContainer](EN-UO-Topic-containers#uo-lastcontainer)
 
 [Containers](EN-UO-Topic-containers)
 
@@ -47,7 +47,7 @@ Reads serial of the last container.
 
 
 <a id="api-uo-opencontainer"></a>
-### [UO.OpenContainer](EN-UO-Topic-containers#uoopencontainer-1)
+### [UO.OpenContainer](EN-UO-Topic-containers#uo-opencontainer)
 
 [Containers](EN-UO-Topic-containers)
 
@@ -55,7 +55,7 @@ Requests to open a container.
 
 
 <a id="api-uo-setreceivingcontainer"></a>
-### [UO.SetReceivingContainer](EN-UO-Topic-containers#uosetreceivingcontainer)
+### [UO.SetReceivingContainer](EN-UO-Topic-containers#uo-setreceivingcontainer)
 
 [Containers](EN-UO-Topic-containers)
 
@@ -63,7 +63,7 @@ Sets the receiving container for the future Grab.
 
 
 <a id="api-uo-unsetreceivingcontainer"></a>
-### [UO.UnsetReceivingContainer](EN-UO-Topic-containers#uounsetreceivingcontainer)
+### [UO.UnsetReceivingContainer](EN-UO-Topic-containers#uo-unsetreceivingcontainer)
 
 [Containers](EN-UO-Topic-containers)
 

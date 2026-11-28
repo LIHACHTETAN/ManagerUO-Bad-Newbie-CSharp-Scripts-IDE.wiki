@@ -119,7 +119,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.TicksSpell`](RU-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoticksspell).
+- [`InjectionScript.Runtime.InjectionApiUO.TicksSpell`](RU-Runtime-Helpers-0#helper-0f7ee75cbf4705e0).
 
 Внутренний код реализации, не самостоятельный скрипт.
 

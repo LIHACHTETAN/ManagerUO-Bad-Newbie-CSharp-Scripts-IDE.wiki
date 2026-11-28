@@ -7,14 +7,14 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-activatehandle"></a>
-### [UO.ActivateHandle](JA-UO-Topic-client-ui#uoactivatehandle)
+### [UO.ActivateHandle](JA-UO-Topic-client-ui#uo-activatehandle)
 
 [Client UI](JA-UO-Topic-client-ui)
 
 Windows/SDL に現在のクライアント ウィンドウを最前面に表示するよう要求します。引数や結果はありません。これはウィンドウ コマンドであり、アイテム、スキル、ターゲット アプリケーションではありません。実際のフォーカスはウィンドウ システムによって異なります。
 
 <a id="api-uo-getmultiallparts"></a>
-### [UO.GetMultiAllParts](JA-UO-Topic-multis-houses#uogetmultiallparts-1)
+### [UO.GetMultiAllParts](JA-UO-Topic-multis-houses#uo-getmultiallparts)
 
 [マルチ＆ハウス](JA-UO-Topic-multis-houses)
 
@@ -22,7 +22,7 @@ Windows/SDL に現在のクライアント ウィンドウを最前面に表示�
 
 
 <a id="api-uo-getmultipartsatposition"></a>
-### [UO.GetMultiPartsAtPosition](JA-UO-Topic-multis-houses#uogetmultipartsatposition)
+### [UO.GetMultiPartsAtPosition](JA-UO-Topic-multis-houses#uo-getmultipartsatposition)
 
 [マルチ＆ハウス](JA-UO-Topic-multis-houses)
 
@@ -30,7 +30,7 @@ Windows/SDL に現在のクライアント ウィンドウを最前面に表示�
 
 
 <a id="api-uo-getmultis"></a>
-### [UO.GetMultis](JA-UO-Topic-multis-houses#uogetmultis-1)
+### [UO.GetMultis](JA-UO-Topic-multis-houses#uo-getmultis)
 
 [マルチ＆ハウス](JA-UO-Topic-multis-houses)
 
@@ -38,7 +38,7 @@ Windows/SDL に現在のクライアント ウィンドウを最前面に表示�
 
 
 <a id="api-uo-getworldcell"></a>
-### [UO.GetWorldCell](JA-UO-Topic-world-geometry#uogetworldcell)
+### [UO.GetWorldCell](JA-UO-Topic-world-geometry#uo-getworldcell)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -46,7 +46,7 @@ Windows/SDL に現在のクライアント ウィンドウを最前面に表示�
 
 
 <a id="api-uo-getworlditems"></a>
-### [UO.GetWorldItems](JA-UO-Topic-search-Part-2#uogetworlditems)
+### [UO.GetWorldItems](JA-UO-Topic-search-Part-2#uo-getworlditems)
 
 [検索](JA-UO-Topic-search)
 
@@ -54,7 +54,7 @@ Windows/SDL に現在のクライアント ウィンドウを最前面に表示�
 
 
 <a id="api-uo-isworldcellpassable"></a>
-### [UO.IsWorldCellPassable](JA-UO-Topic-world-geometry-Part-2#uoisworldcellpassable)
+### [UO.IsWorldCellPassable](JA-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -62,7 +62,7 @@ Windows/SDL に現在のクライアント ウィンドウを最前面に表示�
 
 
 <a id="api-uo-useworldobject"></a>
-### [UO.UseWorldObject](JA-UO-Topic-items-Part-2#uouseworldobject)
+### [UO.UseWorldObject](JA-UO-Topic-items-Part-2#uo-useworldobject)
 
 [アイテム](JA-UO-Topic-items)
 

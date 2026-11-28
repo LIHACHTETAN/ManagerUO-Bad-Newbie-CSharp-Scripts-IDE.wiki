@@ -7,7 +7,7 @@
 Each team opens a card with C#-signatures, parameters and several independent examples.
 
 <a id="api-uo-useitemonmobile"></a>
-### [UO.UseItemOnMobile](EN-UO-Topic-items-Part-2#uouseitemonmobile)
+### [UO.UseItemOnMobile](EN-UO-Topic-items-Part-2#uo-useitemonmobile)
 
 [Items](EN-UO-Topic-items)
 
@@ -15,7 +15,7 @@ Prepares the character's target and uses the item.
 
 
 <a id="api-uo-useobject"></a>
-### [UO.UseObject](EN-UO-Topic-items-Part-2#uouseobject)
+### [UO.UseObject](EN-UO-Topic-items-Part-2#uo-useobject)
 
 [Items](EN-UO-Topic-items)
 
@@ -23,7 +23,7 @@ Requests the use of an object by serial. Bridge calls GameActions.DoubleClick; T
 
 
 <a id="api-uo-usetype"></a>
-### [UO.UseType](EN-UO-Topic-items-Part-2#uousetype)
+### [UO.UseType](EN-UO-Topic-items-Part-2#uo-usetype)
 
 [Items](EN-UO-Topic-items)
 

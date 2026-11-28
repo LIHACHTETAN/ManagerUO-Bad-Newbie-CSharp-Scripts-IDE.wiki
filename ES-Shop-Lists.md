@@ -55,4 +55,4 @@ foreach (string row in UO.GetShopList())
     UO.Print(row);
 ```
 
-[UO.AutoBuy](ES-UO-Topic-shops-vendors#uoautobuy) · [UO.AutoBuyEx](ES-UO-Topic-shops-vendors#uoautobuyex) · [UO.AutoSell](ES-UO-Topic-shops-vendors#uoautosell) · [UO.Buy](ES-UO-Topic-shops-vendors#uobuy) · [UO.Sell](ES-UO-Topic-shops-vendors#uosell) · [UO.ClearShopList](ES-UO-Topic-shops-vendors#uoclearshoplist) · [UO.GetShopList](ES-UO-Topic-shops-vendors#uogetshoplist) · [UO.SendShopReply](ES-UO-Topic-shops-vendors#uosendshopreply)
+[UO.AutoBuy](ES-UO-Topic-shops-vendors#uo-autobuy) · [UO.AutoBuyEx](ES-UO-Topic-shops-vendors#uo-autobuyex) · [UO.AutoSell](ES-UO-Topic-shops-vendors#uo-autosell) · [UO.Buy](ES-UO-Topic-shops-vendors#uo-buy) · [UO.Sell](ES-UO-Topic-shops-vendors#uo-sell) · [UO.ClearShopList](ES-UO-Topic-shops-vendors#uo-clearshoplist) · [UO.GetShopList](ES-UO-Topic-shops-vendors#uo-getshoplist) · [UO.SendShopReply](ES-UO-Topic-shops-vendors#uo-sendshopreply)

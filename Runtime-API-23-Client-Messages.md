@@ -7,7 +7,7 @@
 Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
 
 <a id="api-uo-bookcleartext"></a>
-### [UO.BookClearText](UO-Topic-books#uobookcleartext)
+### [UO.BookClearText](UO-Topic-books#uo-bookcleartext)
 
 [Книги](UO-Topic-books)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-bookgetpagetext"></a>
-### [UO.BookGetPageText](UO-Topic-books#uobookgetpagetext-1)
+### [UO.BookGetPageText](UO-Topic-books#uo-bookgetpagetext)
 
 [Книги](UO-Topic-books)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-booksetpagetext"></a>
-### [UO.BookSetPageText](UO-Topic-books#uobooksetpagetext-1)
+### [UO.BookSetPageText](UO-Topic-books#uo-booksetpagetext)
 
 [Книги](UO-Topic-books)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-booksettext"></a>
-### [UO.BookSetText](UO-Topic-books#uobooksettext)
+### [UO.BookSetText](UO-Topic-books#uo-booksettext)
 
 [Книги](UO-Topic-books)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-clearcontextmenu"></a>
-### [UO.ClearContextMenu](UO-Topic-menus-context-menus#uoclearcontextmenu)
+### [UO.ClearContextMenu](UO-Topic-menus-context-menus#uo-clearcontextmenu)
 
 [Меню та контекстні меню](UO-Topic-menus-context-menus)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-clientprintex"></a>
-### [UO.ClientPrintEx](UO-Topic-client-ui#uoclientprintex)
+### [UO.ClientPrintEx](UO-Topic-client-ui#uo-clientprintex)
 
 [Client UI](UO-Topic-client-ui)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-getcontextmenu"></a>
-### [UO.GetContextMenu](UO-Topic-menus-context-menus#uogetcontextmenu)
+### [UO.GetContextMenu](UO-Topic-menus-context-menus#uo-getcontextmenu)
 
 [Меню та контекстні меню](UO-Topic-menus-context-menus)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-getfoundedtext"></a>
-### [UO.GetFoundedText](UO-Topic-journal#uogetfoundedtext)
+### [UO.GetFoundedText](UO-Topic-journal#uo-getfoundedtext)
 
 [Journal](UO-Topic-journal)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-getfoundedtextcolor"></a>
-### [UO.GetFoundedTextColor](UO-Topic-journal#uogetfoundedtextcolor)
+### [UO.GetFoundedTextColor](UO-Topic-journal#uo-getfoundedtextcolor)
 
 [Journal](UO-Topic-journal)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-getfoundedtextid"></a>
-### [UO.GetFoundedTextID](UO-Topic-journal#uogetfoundedtextid)
+### [UO.GetFoundedTextID](UO-Topic-journal#uo-getfoundedtextid)
 
 [Journal](UO-Topic-journal)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-getfoundedtextindex"></a>
-### [UO.GetFoundedTextIndex](UO-Topic-journal#uogetfoundedtextindex)
+### [UO.GetFoundedTextIndex](UO-Topic-journal#uo-getfoundedtextindex)
 
 [Journal](UO-Topic-journal)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-getfoundedtextserial"></a>
-### [UO.GetFoundedTextSerial](UO-Topic-journal#uogetfoundedtextserial)
+### [UO.GetFoundedTextSerial](UO-Topic-journal#uo-getfoundedtextserial)
 
 [Journal](UO-Topic-journal)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-getfoundedtexttimer"></a>
-### [UO.GetFoundedTextTimer](UO-Topic-journal#uogetfoundedtexttimer)
+### [UO.GetFoundedTextTimer](UO-Topic-journal#uo-getfoundedtexttimer)
 
 [Journal](UO-Topic-journal)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-gumpautotextentry"></a>
-### [UO.GumpAutoTextEntry](UO-Topic-gumps#uogumpautotextentry)
+### [UO.GumpAutoTextEntry](UO-Topic-gumps#uo-gumpautotextentry)
 
 [Вікна Gump](UO-Topic-gumps)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-numgumptextentry"></a>
-### [UO.NumGumpTextEntry](UO-Topic-gumps#uonumgumptextentry)
+### [UO.NumGumpTextEntry](UO-Topic-gumps#uo-numgumptextentry)
 
 [Вікна Gump](UO-Topic-gumps)
 
@@ -127,7 +127,7 @@
 
 
 <a id="api-uo-requestcontextmenu"></a>
-### [UO.RequestContextMenu](UO-Topic-menus-context-menus#uorequestcontextmenu-1)
+### [UO.RequestContextMenu](UO-Topic-menus-context-menus#uo-requestcontextmenu)
 
 [Меню та контекстні меню](UO-Topic-menus-context-menus)
 
@@ -135,7 +135,7 @@
 
 
 <a id="api-uo-setcontextmenuhook"></a>
-### [UO.SetContextMenuHook](UO-Topic-menus-context-menus#uosetcontextmenuhook)
+### [UO.SetContextMenuHook](UO-Topic-menus-context-menus#uo-setcontextmenuhook)
 
 [Меню та контекстні меню](UO-Topic-menus-context-menus)
 
@@ -143,7 +143,7 @@
 
 
 <a id="api-uo-textclear"></a>
-### [UO.TextClear](UO-Topic-client-ui#uotextclear)
+### [UO.TextClear](UO-Topic-client-ui#uo-textclear)
 
 [Client UI](UO-Topic-client-ui)
 
@@ -151,7 +151,7 @@
 
 
 <a id="api-uo-textclose"></a>
-### [UO.TextClose](UO-Topic-client-ui#uotextclose)
+### [UO.TextClose](UO-Topic-client-ui#uo-textclose)
 
 [Client UI](UO-Topic-client-ui)
 
@@ -159,7 +159,7 @@
 
 
 <a id="api-uo-textopen"></a>
-### [UO.TextOpen](UO-Topic-client-ui#uotextopen)
+### [UO.TextOpen](UO-Topic-client-ui#uo-textopen)
 
 [Client UI](UO-Topic-client-ui)
 
@@ -167,7 +167,7 @@
 
 
 <a id="api-uo-waittextentry"></a>
-### [UO.WaitTextEntry](UO-Topic-menus-context-menus#uowaittextentry)
+### [UO.WaitTextEntry](UO-Topic-menus-context-menus#uo-waittextentry)
 
 [Меню та контекстні меню](UO-Topic-menus-context-menus)
 

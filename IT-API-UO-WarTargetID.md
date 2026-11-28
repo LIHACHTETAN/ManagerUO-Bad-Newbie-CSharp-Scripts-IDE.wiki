@@ -122,8 +122,8 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `dynamic` / `Any`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-23).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastAttack`](IT-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgelastattack): `bridge.LastAttack`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-2#helper-2c17583001bab319).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastAttack`](IT-Runtime-Helpers-5#helper-51dabedd8620f36b): `bridge.LastAttack`.
 
 Codice interno di implementazione; non è uno script autonomo.
 

@@ -15,7 +15,7 @@
 <a name="uo-getz"></a>
 ## UO.GetZ
 
-[Українська](UO-Topic-world-geometry-Part-2#uogetz) · [Русский](RU-UO-Topic-world-geometry-Part-2#uogetz) · [English](EN-UO-Topic-world-geometry-Part-2#uogetz) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uogetz) · [Français](FR-UO-Topic-world-geometry-Part-2#uogetz) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uogetz) · [Español](ES-UO-Topic-world-geometry-Part-2#uogetz) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uogetz) · [日本語](JA-UO-Topic-world-geometry-Part-2#uogetz) · [한국어](KO-UO-Topic-world-geometry-Part-2#uogetz)
+[Українська](UO-Topic-world-geometry-Part-2#uo-getz) · [Русский](RU-UO-Topic-world-geometry-Part-2#uo-getz) · [English](EN-UO-Topic-world-geometry-Part-2#uo-getz) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uo-getz) · [Français](FR-UO-Topic-world-geometry-Part-2#uo-getz) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uo-getz) · [Español](ES-UO-Topic-world-geometry-Part-2#uo-getz) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uo-getz) · [日本語](JA-UO-Topic-world-geometry-Part-2#uo-getz) · [한국어](KO-UO-Topic-world-geometry-Part-2#uo-getz)
 
 <a name="uo-getz-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -166,8 +166,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetZ`](JA-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuogetz).
-- [`InjectionScript.Runtime.InjectionApiUO.GetZ`](JA-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuogetz): `GetZ("self")`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetZ`](JA-Runtime-Helpers-7#helper-7c2c437d03dd3523).
+- [`InjectionScript.Runtime.InjectionApiUO.GetZ`](JA-Runtime-Helpers-F#helper-fec2024fe8a09d3d): `GetZ("self")`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -183,10 +183,10 @@ public int GetZ() => GetZ("self");
 **結果:** `int` / `Any`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-6).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](JA-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgegetz): `bridge.GetZ(Arg(0, bridge.Self))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0, bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-7#helper-7d4fbd6a2829aca8).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](JA-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(Arg(0, bridge.Self))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0, bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -202,8 +202,8 @@ case "getz": return new InjectionValue(bridge.GetZ(Arg(0, bridge.Self)));
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetZ`](JA-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuogetz-1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](JA-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgegetz): `bridge.GetZ(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetZ`](JA-Runtime-Helpers-7#helper-752272810a7d883a).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](JA-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(id)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -219,9 +219,9 @@ public int GetZ(int id) => bridge.GetZ(id);
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetZ`](JA-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuogetz).
-- [`InjectionScript.Runtime.InjectionApiUO.GetZ`](JA-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuogetz-1): `GetZ(GetObject(id))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetZ`](JA-Runtime-Helpers-F#helper-fec2024fe8a09d3d).
+- [`InjectionScript.Runtime.InjectionApiUO.GetZ`](JA-Runtime-Helpers-7#helper-752272810a7d883a): `GetZ(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -236,7 +236,7 @@ public int GetZ(string id) => GetZ(GetObject(id));
 <a name="uo-isminetile"></a>
 ## UO.IsMineTile
 
-[Українська](UO-Topic-world-geometry-Part-2#uoisminetile) · [Русский](RU-UO-Topic-world-geometry-Part-2#uoisminetile) · [English](EN-UO-Topic-world-geometry-Part-2#uoisminetile) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uoisminetile) · [Français](FR-UO-Topic-world-geometry-Part-2#uoisminetile) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uoisminetile) · [Español](ES-UO-Topic-world-geometry-Part-2#uoisminetile) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uoisminetile) · [日本語](JA-UO-Topic-world-geometry-Part-2#uoisminetile) · [한국어](KO-UO-Topic-world-geometry-Part-2#uoisminetile)
+[Українська](UO-Topic-world-geometry-Part-2#uo-isminetile) · [Русский](RU-UO-Topic-world-geometry-Part-2#uo-isminetile) · [English](EN-UO-Topic-world-geometry-Part-2#uo-isminetile) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uo-isminetile) · [Français](FR-UO-Topic-world-geometry-Part-2#uo-isminetile) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uo-isminetile) · [Español](ES-UO-Topic-world-geometry-Part-2#uo-isminetile) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uo-isminetile) · [日本語](JA-UO-Topic-world-geometry-Part-2#uo-isminetile) · [한국어](KO-UO-Topic-world-geometry-Part-2#uo-isminetile)
 
 <a name="uo-isminetile-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -367,9 +367,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.IsMineTile`](JA-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoisminetile).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMineTile`](JA-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeisminetile): `bridge.IsMineTile(NumberConversions.ToInt(x), NumberConversions.ToInt(y))`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(x)`.
+- [`InjectionScript.Runtime.InjectionApiUO.IsMineTile`](JA-Runtime-Helpers-3#helper-3488b2e2badf1f09).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMineTile`](JA-Runtime-Helpers-5#helper-51970045b9265b56): `bridge.IsMineTile(NumberConversions.ToInt(x), NumberConversions.ToInt(y))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(x)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -384,7 +384,7 @@ public int IsMineTile(InjectionValue x, InjectionValue y) => bridge.IsMineTile(N
 <a name="uo-istreetile"></a>
 ## UO.IsTreeTile
 
-[Українська](UO-Topic-world-geometry-Part-2#uoistreetile) · [Русский](RU-UO-Topic-world-geometry-Part-2#uoistreetile) · [English](EN-UO-Topic-world-geometry-Part-2#uoistreetile) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uoistreetile) · [Français](FR-UO-Topic-world-geometry-Part-2#uoistreetile) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uoistreetile) · [Español](ES-UO-Topic-world-geometry-Part-2#uoistreetile) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uoistreetile) · [日本語](JA-UO-Topic-world-geometry-Part-2#uoistreetile) · [한국어](KO-UO-Topic-world-geometry-Part-2#uoistreetile)
+[Українська](UO-Topic-world-geometry-Part-2#uo-istreetile) · [Русский](RU-UO-Topic-world-geometry-Part-2#uo-istreetile) · [English](EN-UO-Topic-world-geometry-Part-2#uo-istreetile) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uo-istreetile) · [Français](FR-UO-Topic-world-geometry-Part-2#uo-istreetile) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uo-istreetile) · [Español](ES-UO-Topic-world-geometry-Part-2#uo-istreetile) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uo-istreetile) · [日本語](JA-UO-Topic-world-geometry-Part-2#uo-istreetile) · [한국어](KO-UO-Topic-world-geometry-Part-2#uo-istreetile)
 
 <a name="uo-istreetile-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -515,9 +515,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.IsTreeTile`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoistreetile).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsTreeTile`](JA-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgeistreetile): `bridge.IsTreeTile(NumberConversions.ToInt(x), NumberConversions.ToInt(y))`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(x)`.
+- [`InjectionScript.Runtime.InjectionApiUO.IsTreeTile`](JA-Runtime-Helpers-6#helper-6dcd41d0b81b99cc).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsTreeTile`](JA-Runtime-Helpers-8#helper-8578db0117182c4c): `bridge.IsTreeTile(NumberConversions.ToInt(x), NumberConversions.ToInt(y))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(x)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -532,7 +532,7 @@ public int IsTreeTile(InjectionValue x, InjectionValue y) => bridge.IsTreeTile(N
 <a name="uo-iswatertile"></a>
 ## UO.IsWaterTile
 
-[Українська](UO-Topic-world-geometry-Part-2#uoiswatertile) · [Русский](RU-UO-Topic-world-geometry-Part-2#uoiswatertile) · [English](EN-UO-Topic-world-geometry-Part-2#uoiswatertile) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uoiswatertile) · [Français](FR-UO-Topic-world-geometry-Part-2#uoiswatertile) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uoiswatertile) · [Español](ES-UO-Topic-world-geometry-Part-2#uoiswatertile) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uoiswatertile) · [日本語](JA-UO-Topic-world-geometry-Part-2#uoiswatertile) · [한국어](KO-UO-Topic-world-geometry-Part-2#uoiswatertile)
+[Українська](UO-Topic-world-geometry-Part-2#uo-iswatertile) · [Русский](RU-UO-Topic-world-geometry-Part-2#uo-iswatertile) · [English](EN-UO-Topic-world-geometry-Part-2#uo-iswatertile) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uo-iswatertile) · [Français](FR-UO-Topic-world-geometry-Part-2#uo-iswatertile) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uo-iswatertile) · [Español](ES-UO-Topic-world-geometry-Part-2#uo-iswatertile) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uo-iswatertile) · [日本語](JA-UO-Topic-world-geometry-Part-2#uo-iswatertile) · [한국어](KO-UO-Topic-world-geometry-Part-2#uo-iswatertile)
 
 <a name="uo-iswatertile-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -663,9 +663,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.IsWaterTile`](JA-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoiswatertile).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsWaterTile`](JA-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgeiswatertile): `bridge.IsWaterTile(NumberConversions.ToInt(x), NumberConversions.ToInt(y))`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(x)`.
+- [`InjectionScript.Runtime.InjectionApiUO.IsWaterTile`](JA-Runtime-Helpers-1#helper-174e3f1711c255a3).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsWaterTile`](JA-Runtime-Helpers-7#helper-7c40fe2ad071ff48): `bridge.IsWaterTile(NumberConversions.ToInt(x), NumberConversions.ToInt(y))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(x)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -680,7 +680,7 @@ public int IsWaterTile(InjectionValue x, InjectionValue y) => bridge.IsWaterTile
 <a name="uo-isworldcellpassable"></a>
 ## UO.IsWorldCellPassable
 
-[Українська](UO-Topic-world-geometry-Part-2#uoisworldcellpassable) · [Русский](RU-UO-Topic-world-geometry-Part-2#uoisworldcellpassable) · [English](EN-UO-Topic-world-geometry-Part-2#uoisworldcellpassable) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uoisworldcellpassable) · [Français](FR-UO-Topic-world-geometry-Part-2#uoisworldcellpassable) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uoisworldcellpassable) · [Español](ES-UO-Topic-world-geometry-Part-2#uoisworldcellpassable) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uoisworldcellpassable) · [日本語](JA-UO-Topic-world-geometry-Part-2#uoisworldcellpassable) · [한국어](KO-UO-Topic-world-geometry-Part-2#uoisworldcellpassable)
+[Українська](UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [Русский](RU-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [English](EN-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [Français](FR-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [Español](ES-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [日本語](JA-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [한국어](KO-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable)
 
 <a name="uo-isworldcellpassable-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -851,9 +851,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `dynamic` / `Array`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-21).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(5)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CheckWorldStep`](JA-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgecheckworldstep): `bridge.CheckWorldStep(Arg(0), Arg(1), Arg(2), Arg(3), Arg(4), Arg(6))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-A#helper-a658a6365e8b74ee).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(5)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CheckWorldStep`](JA-Runtime-Helpers-3#helper-3c55a22e7586f433): `bridge.CheckWorldStep(Arg(0), Arg(1), Arg(2), Arg(3), Arg(4), Arg(6))`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -882,7 +882,7 @@ case "isworldcellpassable":
 <a name="uo-losoptions"></a>
 ## UO.LOSOptions
 
-[Українська](UO-Topic-world-geometry-Part-2#uolosoptions) · [Русский](RU-UO-Topic-world-geometry-Part-2#uolosoptions) · [English](EN-UO-Topic-world-geometry-Part-2#uolosoptions) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uolosoptions) · [Français](FR-UO-Topic-world-geometry-Part-2#uolosoptions) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uolosoptions) · [Español](ES-UO-Topic-world-geometry-Part-2#uolosoptions) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uolosoptions) · [日本語](JA-UO-Topic-world-geometry-Part-2#uolosoptions) · [한국어](KO-UO-Topic-world-geometry-Part-2#uolosoptions)
+[Українська](UO-Topic-world-geometry-Part-2#uo-losoptions) · [Русский](RU-UO-Topic-world-geometry-Part-2#uo-losoptions) · [English](EN-UO-Topic-world-geometry-Part-2#uo-losoptions) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uo-losoptions) · [Français](FR-UO-Topic-world-geometry-Part-2#uo-losoptions) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uo-losoptions) · [Español](ES-UO-Topic-world-geometry-Part-2#uo-losoptions) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uo-losoptions) · [日本語](JA-UO-Topic-world-geometry-Part-2#uo-losoptions) · [한국어](KO-UO-Topic-world-geometry-Part-2#uo-losoptions)
 
 <a name="uo-losoptions-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1009,8 +1009,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `dynamic` / `Any`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-20).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-E#helper-e5ca073e2ccb7f25).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1026,8 +1026,8 @@ case "losoptions": if (arguments.Length > 0) state.LosOptions = Arg(0); return n
 **結果:** `dynamic` / `Any`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-20).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-E#helper-e5ca073e2ccb7f25).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1042,7 +1042,7 @@ case "losoptions": if (arguments.Length > 0) state.LosOptions = Arg(0); return n
 <a name="uo-privategettile"></a>
 ## UO.PrivateGetTile
 
-[Українська](UO-Topic-world-geometry-Part-2#uoprivategettile) · [Русский](RU-UO-Topic-world-geometry-Part-2#uoprivategettile) · [English](EN-UO-Topic-world-geometry-Part-2#uoprivategettile) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uoprivategettile) · [Français](FR-UO-Topic-world-geometry-Part-2#uoprivategettile) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uoprivategettile) · [Español](ES-UO-Topic-world-geometry-Part-2#uoprivategettile) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uoprivategettile) · [日本語](JA-UO-Topic-world-geometry-Part-2#uoprivategettile) · [한국어](KO-UO-Topic-world-geometry-Part-2#uoprivategettile)
+[Українська](UO-Topic-world-geometry-Part-2#uo-privategettile) · [Русский](RU-UO-Topic-world-geometry-Part-2#uo-privategettile) · [English](EN-UO-Topic-world-geometry-Part-2#uo-privategettile) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uo-privategettile) · [Français](FR-UO-Topic-world-geometry-Part-2#uo-privategettile) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uo-privategettile) · [Español](ES-UO-Topic-world-geometry-Part-2#uo-privategettile) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uo-privategettile) · [日本語](JA-UO-Topic-world-geometry-Part-2#uo-privategettile) · [한국어](KO-UO-Topic-world-geometry-Part-2#uo-privategettile)
 
 <a name="uo-privategettile-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1171,8 +1171,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `string` / `String`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.PrivateGetTile`](JA-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoprivategettile).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PrivateGetTile`](JA-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeprivategettile): `bridge.PrivateGetTile(x, y, unknown, minTile, maxTile)`.
+- [`InjectionScript.Runtime.InjectionApiUO.PrivateGetTile`](JA-Runtime-Helpers-5#helper-570ab35c8ec26b8b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PrivateGetTile`](JA-Runtime-Helpers-F#helper-f125a59b04870f35): `bridge.PrivateGetTile(x, y, unknown, minTile, maxTile)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1189,7 +1189,7 @@ public string PrivateGetTile(int x, int y, int unknown, int minTile, int maxTile
 <a name="uo-readstaticsxy"></a>
 ## UO.ReadStaticsXY
 
-[Українська](UO-Topic-world-geometry-Part-2#uoreadstaticsxy) · [Русский](RU-UO-Topic-world-geometry-Part-2#uoreadstaticsxy) · [English](EN-UO-Topic-world-geometry-Part-2#uoreadstaticsxy) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uoreadstaticsxy) · [Français](FR-UO-Topic-world-geometry-Part-2#uoreadstaticsxy) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uoreadstaticsxy) · [Español](ES-UO-Topic-world-geometry-Part-2#uoreadstaticsxy) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uoreadstaticsxy) · [日本語](JA-UO-Topic-world-geometry-Part-2#uoreadstaticsxy) · [한국어](KO-UO-Topic-world-geometry-Part-2#uoreadstaticsxy)
+[Українська](UO-Topic-world-geometry-Part-2#uo-readstaticsxy) · [Русский](RU-UO-Topic-world-geometry-Part-2#uo-readstaticsxy) · [English](EN-UO-Topic-world-geometry-Part-2#uo-readstaticsxy) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uo-readstaticsxy) · [Français](FR-UO-Topic-world-geometry-Part-2#uo-readstaticsxy) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uo-readstaticsxy) · [Español](ES-UO-Topic-world-geometry-Part-2#uo-readstaticsxy) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uo-readstaticsxy) · [日本語](JA-UO-Topic-world-geometry-Part-2#uo-readstaticsxy) · [한국어](KO-UO-Topic-world-geometry-Part-2#uo-readstaticsxy)
 
 <a name="uo-readstaticsxy-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1329,9 +1329,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `dynamic` / `Any`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-15).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetStaticTiles`](JA-Runtime-Helpers-D#classicuogamemanagersclassicuoinjectionapibridgegetstatictiles): `bridge.GetStaticTiles(Arg(0), Arg(1), Arg(2))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-1#helper-1da96ec3e607319a).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetStaticTiles`](JA-Runtime-Helpers-D#helper-dd71c8c75041b3cd): `bridge.GetStaticTiles(Arg(0), Arg(1), Arg(2))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1348,7 +1348,7 @@ case "readstaticsxy":
 <a name="uo-removeuserstatic"></a>
 ## UO.RemoveUserStatic
 
-[Українська](UO-Topic-world-geometry-Part-2#uoremoveuserstatic) · [Русский](RU-UO-Topic-world-geometry-Part-2#uoremoveuserstatic) · [English](EN-UO-Topic-world-geometry-Part-2#uoremoveuserstatic) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uoremoveuserstatic) · [Français](FR-UO-Topic-world-geometry-Part-2#uoremoveuserstatic) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uoremoveuserstatic) · [Español](ES-UO-Topic-world-geometry-Part-2#uoremoveuserstatic) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uoremoveuserstatic) · [日本語](JA-UO-Topic-world-geometry-Part-2#uoremoveuserstatic) · [한국어](KO-UO-Topic-world-geometry-Part-2#uoremoveuserstatic)
+[Українська](UO-Topic-world-geometry-Part-2#uo-removeuserstatic) · [Русский](RU-UO-Topic-world-geometry-Part-2#uo-removeuserstatic) · [English](EN-UO-Topic-world-geometry-Part-2#uo-removeuserstatic) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uo-removeuserstatic) · [Français](FR-UO-Topic-world-geometry-Part-2#uo-removeuserstatic) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uo-removeuserstatic) · [Español](ES-UO-Topic-world-geometry-Part-2#uo-removeuserstatic) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uo-removeuserstatic) · [日本語](JA-UO-Topic-world-geometry-Part-2#uo-removeuserstatic) · [한국어](KO-UO-Topic-world-geometry-Part-2#uo-removeuserstatic)
 
 <a name="uo-removeuserstatic-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1482,9 +1482,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `dynamic` / `Any`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-14).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RemoveUserStatic`](JA-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgeremoveuserstatic): `bridge.RemoveUserStatic(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-4#helper-4fdf839bc9bfac86).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RemoveUserStatic`](JA-Runtime-Helpers-3#helper-317327557b75a109): `bridge.RemoveUserStatic(id)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1511,7 +1511,7 @@ case "removeuserstatic":
 <a name="uo-userstaticexists"></a>
 ## UO.UserStaticExists
 
-[Українська](UO-Topic-world-geometry-Part-2#uouserstaticexists) · [Русский](RU-UO-Topic-world-geometry-Part-2#uouserstaticexists) · [English](EN-UO-Topic-world-geometry-Part-2#uouserstaticexists) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uouserstaticexists) · [Français](FR-UO-Topic-world-geometry-Part-2#uouserstaticexists) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uouserstaticexists) · [Español](ES-UO-Topic-world-geometry-Part-2#uouserstaticexists) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uouserstaticexists) · [日本語](JA-UO-Topic-world-geometry-Part-2#uouserstaticexists) · [한국어](KO-UO-Topic-world-geometry-Part-2#uouserstaticexists)
+[Українська](UO-Topic-world-geometry-Part-2#uo-userstaticexists) · [Русский](RU-UO-Topic-world-geometry-Part-2#uo-userstaticexists) · [English](EN-UO-Topic-world-geometry-Part-2#uo-userstaticexists) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uo-userstaticexists) · [Français](FR-UO-Topic-world-geometry-Part-2#uo-userstaticexists) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uo-userstaticexists) · [Español](ES-UO-Topic-world-geometry-Part-2#uo-userstaticexists) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uo-userstaticexists) · [日本語](JA-UO-Topic-world-geometry-Part-2#uo-userstaticexists) · [한국어](KO-UO-Topic-world-geometry-Part-2#uo-userstaticexists)
 
 <a name="uo-userstaticexists-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1643,8 +1643,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.UserStaticExists`](JA-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuouserstaticexists).
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.UserStaticExists`](JA-Runtime-Helpers-E#helper-ea378349ef2393b3).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(id)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1661,7 +1661,7 @@ public int UserStaticExists(InjectionValue id)
 <a name="uo-worldnum"></a>
 ## UO.WorldNum
 
-[Українська](UO-Topic-world-geometry-Part-2#uoworldnum) · [Русский](RU-UO-Topic-world-geometry-Part-2#uoworldnum) · [English](EN-UO-Topic-world-geometry-Part-2#uoworldnum) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uoworldnum) · [Français](FR-UO-Topic-world-geometry-Part-2#uoworldnum) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uoworldnum) · [Español](ES-UO-Topic-world-geometry-Part-2#uoworldnum) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uoworldnum) · [日本語](JA-UO-Topic-world-geometry-Part-2#uoworldnum) · [한국어](KO-UO-Topic-world-geometry-Part-2#uoworldnum)
+[Українська](UO-Topic-world-geometry-Part-2#uo-worldnum) · [Русский](RU-UO-Topic-world-geometry-Part-2#uo-worldnum) · [English](EN-UO-Topic-world-geometry-Part-2#uo-worldnum) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uo-worldnum) · [Français](FR-UO-Topic-world-geometry-Part-2#uo-worldnum) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uo-worldnum) · [Español](ES-UO-Topic-world-geometry-Part-2#uo-worldnum) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uo-worldnum) · [日本語](JA-UO-Topic-world-geometry-Part-2#uo-worldnum) · [한국어](KO-UO-Topic-world-geometry-Part-2#uo-worldnum)
 
 <a name="uo-worldnum-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1797,8 +1797,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `dynamic` / `Any`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-23).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](JA-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeworldnumber): `bridge.WorldNumber`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-9#helper-9e8aa075762c2ad0).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](JA-Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1813,7 +1813,7 @@ case "worldnum": return new InjectionValue(bridge.WorldNumber);
 <a name="uo-x"></a>
 ## UO.X
 
-[Українська](UO-Topic-world-geometry-Part-2#uox) · [Русский](RU-UO-Topic-world-geometry-Part-2#uox) · [English](EN-UO-Topic-world-geometry-Part-2#uox) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uox) · [Français](FR-UO-Topic-world-geometry-Part-2#uox) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uox) · [Español](ES-UO-Topic-world-geometry-Part-2#uox) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uox) · [日本語](JA-UO-Topic-world-geometry-Part-2#uox) · [한국어](KO-UO-Topic-world-geometry-Part-2#uox)
+[Українська](UO-Topic-world-geometry-Part-2#uo-x) · [Русский](RU-UO-Topic-world-geometry-Part-2#uo-x) · [English](EN-UO-Topic-world-geometry-Part-2#uo-x) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uo-x) · [Français](FR-UO-Topic-world-geometry-Part-2#uo-x) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uo-x) · [Español](ES-UO-Topic-world-geometry-Part-2#uo-x) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uo-x) · [日本語](JA-UO-Topic-world-geometry-Part-2#uo-x) · [한국어](KO-UO-Topic-world-geometry-Part-2#uo-x)
 
 <a name="uo-x-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1946,9 +1946,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [X]`](JA-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-x).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](JA-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgegetx): `bridge.GetX(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [X]`](Runtime-Helpers-2.md#helper-2bb7984554dd8617).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](JA-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
 
@@ -1959,7 +1959,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 ```
 
 **API の作成:** これらの関数は API を登録します。コマンドを呼ぶたびに実行されるものではありません。
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](JA-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](JA-Runtime-Helpers-1#helper-1127a889e367028d).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
@@ -1968,7 +1968,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 <a name="uo-y"></a>
 ## UO.Y
 
-[Українська](UO-Topic-world-geometry-Part-2#uoy) · [Русский](RU-UO-Topic-world-geometry-Part-2#uoy) · [English](EN-UO-Topic-world-geometry-Part-2#uoy) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uoy) · [Français](FR-UO-Topic-world-geometry-Part-2#uoy) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uoy) · [Español](ES-UO-Topic-world-geometry-Part-2#uoy) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uoy) · [日本語](JA-UO-Topic-world-geometry-Part-2#uoy) · [한국어](KO-UO-Topic-world-geometry-Part-2#uoy)
+[Українська](UO-Topic-world-geometry-Part-2#uo-y) · [Русский](RU-UO-Topic-world-geometry-Part-2#uo-y) · [English](EN-UO-Topic-world-geometry-Part-2#uo-y) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uo-y) · [Français](FR-UO-Topic-world-geometry-Part-2#uo-y) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uo-y) · [Español](ES-UO-Topic-world-geometry-Part-2#uo-y) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uo-y) · [日本語](JA-UO-Topic-world-geometry-Part-2#uo-y) · [한국어](KO-UO-Topic-world-geometry-Part-2#uo-y)
 
 <a name="uo-y-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2101,9 +2101,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Y]`](JA-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-y).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](JA-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgegety): `bridge.GetY(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Y]`](Runtime-Helpers-2.md#helper-257d48171c4454ff).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](JA-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
 
@@ -2114,7 +2114,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 ```
 
 **API の作成:** これらの関数は API を登録します。コマンドを呼ぶたびに実行されるものではありません。
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](JA-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](JA-Runtime-Helpers-1#helper-1127a889e367028d).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
@@ -2123,7 +2123,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 <a name="uo-z"></a>
 ## UO.Z
 
-[Українська](UO-Topic-world-geometry-Part-2#uoz) · [Русский](RU-UO-Topic-world-geometry-Part-2#uoz) · [English](EN-UO-Topic-world-geometry-Part-2#uoz) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uoz) · [Français](FR-UO-Topic-world-geometry-Part-2#uoz) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uoz) · [Español](ES-UO-Topic-world-geometry-Part-2#uoz) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uoz) · [日本語](JA-UO-Topic-world-geometry-Part-2#uoz) · [한국어](KO-UO-Topic-world-geometry-Part-2#uoz)
+[Українська](UO-Topic-world-geometry-Part-2#uo-z) · [Русский](RU-UO-Topic-world-geometry-Part-2#uo-z) · [English](EN-UO-Topic-world-geometry-Part-2#uo-z) · [Deutsch](DE-UO-Topic-world-geometry-Part-2#uo-z) · [Français](FR-UO-Topic-world-geometry-Part-2#uo-z) · [Italiano](IT-UO-Topic-world-geometry-Part-2#uo-z) · [Español](ES-UO-Topic-world-geometry-Part-2#uo-z) · [繁體中文](ZH-TW-UO-Topic-world-geometry-Part-2#uo-z) · [日本語](JA-UO-Topic-world-geometry-Part-2#uo-z) · [한국어](KO-UO-Topic-world-geometry-Part-2#uo-z)
 
 <a name="uo-z-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2264,9 +2264,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Z]`](JA-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-z).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](JA-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgegetz): `bridge.GetZ(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Z]`](Runtime-Helpers-4.md#helper-459ab911d199795e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](JA-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
 
@@ -2277,6 +2277,6 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 ```
 
 **API の作成:** これらの関数は API を登録します。コマンドを呼ぶたびに実行されるものではありません。
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](JA-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](JA-Runtime-Helpers-1#helper-1127a889e367028d).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->

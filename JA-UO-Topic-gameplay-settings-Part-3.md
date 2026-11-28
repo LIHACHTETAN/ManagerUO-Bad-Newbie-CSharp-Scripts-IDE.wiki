@@ -6,15 +6,15 @@
 
 [1](JA-UO-Topic-gameplay-settings) · [2](JA-UO-Topic-gameplay-settings-Part-2) · [3](JA-UO-Topic-gameplay-settings-Part-3)
 
-- [UO.AutoloadFile](#uoautoloadfile) — 起動ファイルの選択.
-- [UO.KeepGumpOpen](#uokeepgumpopen) — ゲームウィンドウの表示維持.- [UO.CommandPrefix](#uocommandprefix) — チャットコマンドの接頭辞.
+- [UO.AutoloadFile](#uo-autoloadfile) — 起動ファイルの選択.
+- [UO.KeepGumpOpen](#uo-keepgumpopen) — ゲームウィンドウの表示維持.- [UO.CommandPrefix](#uo-commandprefix) — チャットコマンドの接頭辞.
 
 ---
 
 <a name="uo-autoloadfile"></a>
 ## UO.AutoloadFile
 
-[Українська](UO-Topic-gameplay-settings-Part-3#uoautoloadfile) · [English](EN-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) · [Русский](RU-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) · [Français](FR-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) · [Italiano](IT-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) · [Español](ES-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) · [日本語](JA-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) · [한국어](KO-UO-Topic-gameplay-settings-Part-3#uoautoloadfile)
+[Українська](UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) · [English](EN-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) · [Русский](RU-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) · [Français](FR-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) · [Italiano](IT-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) · [Español](ES-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) · [日本語](JA-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) · [한국어](KO-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile)
 
 <a name="uo-autoloadfile-signatures"></a>
 ### C# シグネチャ
@@ -57,7 +57,7 @@ void UO.AutoloadFile(string path);
 
 管理機能の Autoload 名前空間に存在する `.csx`、`.cs`、`.csproj`、`.cse`、`.dll`、`.exe` に対応します。選択は起動設定を保存するだけで実行中のスクリプトは再起動しません。ファイルがなければエラーです。
 
-`YokoInjectionManager.SelectAutoloadFileName → SetSelectedAutoloadFile`.
+`BadNewbieInjectionManager.SelectAutoloadFileName → SetSelectedAutoloadFile`.
 
 <a name="uo-autoloadfile-examples"></a>
 ### 単独で実行できる例
@@ -91,14 +91,14 @@ if (!string.IsNullOrEmpty(existing))
 <a name="uo-autoloadfile-related"></a>
 ### 関連コマンド
 
-[実行状態とゲーム設定](JA-Script-Gameplay-Settings) · [UO.AutoloadFile](JA-UO-Topic-gameplay-settings-Part-3#uoautoloadfile)
+[実行状態とゲーム設定](JA-Script-Gameplay-Settings) · [UO.AutoloadFile](JA-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile)
 
 ---
 
 <a name="uo-keepgumpopen"></a>
 ## UO.KeepGumpOpen
 
-[Українська](UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) · [English](EN-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) · [Русский](RU-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) · [Français](FR-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) · [Italiano](IT-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) · [Español](ES-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) · [日本語](JA-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) · [한국어](KO-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen)
+[Українська](UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) · [English](EN-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) · [Русский](RU-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) · [Français](FR-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) · [Italiano](IT-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) · [Español](ES-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) · [日本語](JA-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) · [한국어](KO-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen)
 
 <a name="uo-keepgumpopen-signatures"></a>
 ### C# シグネチャ
@@ -183,7 +183,7 @@ UO.Print("Normal local distance auto-close is restored.");
 <a name="uo-commandprefix"></a>
 ## UO.CommandPrefix
 
-[Українська](UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [English](EN-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [Русский](RU-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [Français](FR-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [Italiano](IT-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [Español](ES-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [日本語](JA-UO-Topic-gameplay-settings-Part-3#uocommandprefix) · [한국어](KO-UO-Topic-gameplay-settings-Part-3#uocommandprefix)
+[Українська](UO-Topic-gameplay-settings-Part-3#uo-commandprefix) · [English](EN-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) · [Русский](RU-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) · [Français](FR-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) · [Italiano](IT-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) · [Español](ES-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) · [日本語](JA-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) · [한국어](KO-UO-Topic-gameplay-settings-Part-3#uo-commandprefix)
 
 <a name="uo-commandprefix-signatures"></a>
 ### C# シグネチャ
@@ -226,7 +226,7 @@ void UO.CommandPrefix(string value);
 
 接頭辞は既存のチャットコマンド解析を選びます。変更してもサーバーへ発言せず、通常の文章を C# コードに変換しません。
 
-`Profile.CommandPrefix → YokoInjectionManager.TryGetPrefixedCommand / ParseChatCommand`.
+`Profile.CommandPrefix → BadNewbieInjectionManager.TryGetPrefixedCommand / ParseChatCommand`.
 
 <a name="uo-commandprefix-examples"></a>
 ### 単独で実行できる例

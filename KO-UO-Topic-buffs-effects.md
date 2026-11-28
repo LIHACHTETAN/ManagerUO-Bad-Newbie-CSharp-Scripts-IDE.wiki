@@ -10,19 +10,19 @@
 
 | 주제 | 명령 및 설명 |
 | --- | --- |
-| Buff Bar | [UO.GetBuffBarInfo](KO-UO-Topic-buffs-effects#uogetbuffbarinfo-1) |
-| Poison | [UO.Poisoned](KO-UO-Topic-character-Part-4#uopoisoned) |
-| Paralyze | [UO.Paralyzed](KO-UO-Topic-character-Part-4#uoparalyzed) |
-| Frozen | [UO.Frozen](KO-UO-Topic-character#uofrozen) |
-| Flying | [UO.Flying](KO-UO-Topic-character#uoflying) |
-| 저항 | [UO.GetResist](KO-UO-Topic-character-Part-2#uogetresist) · [UO.GetPhysicalResist](KO-UO-Topic-character-Part-2#uogetphysicalresist) · [UO.GetFireResist](KO-UO-Topic-character-Part-2#uogetfireresist) · [UO.GetColdResist](KO-UO-Topic-character#uogetcoldresist) · [UO.GetPoisonResist](KO-UO-Topic-character-Part-2#uogetpoisonresist) · [UO.GetEnergyResist](KO-UO-Topic-character#uogetenergyresist) |
+| Buff Bar | [UO.GetBuffBarInfo](KO-UO-Topic-buffs-effects#uo-getbuffbarinfo) |
+| Poison | [UO.Poisoned](KO-UO-Topic-character-Part-4#uo-poisoned) |
+| Paralyze | [UO.Paralyzed](KO-UO-Topic-character-Part-4#uo-paralyzed) |
+| Frozen | [UO.Frozen](KO-UO-Topic-character#uo-frozen) |
+| Flying | [UO.Flying](KO-UO-Topic-character#uo-flying) |
+| 저항 | [UO.GetResist](KO-UO-Topic-character-Part-2#uo-getresist) · [UO.GetPhysicalResist](KO-UO-Topic-character-Part-2#uo-getphysicalresist) · [UO.GetFireResist](KO-UO-Topic-character-Part-2#uo-getfireresist) · [UO.GetColdResist](KO-UO-Topic-character#uo-getcoldresist) · [UO.GetPoisonResist](KO-UO-Topic-character-Part-2#uo-getpoisonresist) · [UO.GetEnergyResist](KO-UO-Topic-character#uo-getenergyresist) |
 
 <a id="все-команды-темы"></a>
 ## 모든 테마 명령
 
 ### 버프 바
 
-[UO.GetBuffBarInfo](KO-UO-Topic-buffs-effects#uogetbuffbarinfo-1)
+[UO.GetBuffBarInfo](KO-UO-Topic-buffs-effects#uo-getbuffbarinfo)
 
 ## 주제에 대한 예
 
@@ -30,7 +30,7 @@
 
 ### UO.GetBuffBarInfo
 
-[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-buffs-effects#uogetbuffbarinfo-1)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-buffs-effects#uo-getbuffbarinfo)
 
 ```csharp
 var buffs = UO.GetBuffBarInfo();
@@ -44,7 +44,7 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 
 ### UO.Paralyzed
 
-[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-character-Part-4#uoparalyzed)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-character-Part-4#uo-paralyzed)
 
 ```csharp
 var state = UO.Paralyzed();
@@ -67,7 +67,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 <a name="uo-getbuffbarinfo"></a>
 ## UO.GetBuffBarInfo
 
-[Українська](UO-Topic-buffs-effects#uogetbuffbarinfo-1) · [Русский](RU-UO-Topic-buffs-effects#uogetbuffbarinfo-1) · [English](EN-UO-Topic-buffs-effects#uogetbuffbarinfo-1) · [Deutsch](DE-UO-Topic-buffs-effects#uogetbuffbarinfo-1) · [Français](FR-UO-Topic-buffs-effects#uogetbuffbarinfo-1) · [Italiano](IT-UO-Topic-buffs-effects#uogetbuffbarinfo-1) · [Español](ES-UO-Topic-buffs-effects#uogetbuffbarinfo-1) · [繁體中文](ZH-TW-UO-Topic-buffs-effects#uogetbuffbarinfo-1) · [日本語](JA-UO-Topic-buffs-effects#uogetbuffbarinfo-1) · [한국어](KO-UO-Topic-buffs-effects#uogetbuffbarinfo-1)
+[Українська](UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Русский](RU-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [English](EN-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Deutsch](DE-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Français](FR-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Italiano](IT-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Español](ES-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [繁體中文](ZH-TW-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [日本語](JA-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [한국어](KO-UO-Topic-buffs-effects#uo-getbuffbarinfo)
 
 <a name="uo-getbuffbarinfo-c-시그니처"></a>
 ### C# 시그니처

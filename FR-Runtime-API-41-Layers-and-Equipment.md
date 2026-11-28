@@ -7,15 +7,15 @@
 Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
 
 <a id="api-uo-mount"></a>
-### [UO.Mount](FR-UO-Topic-character-Part-4#uomount)
+### [UO.Mount](FR-UO-Topic-character-Part-4#uo-mount)
 
 [Personnage](FR-UO-Topic-character)
 
 Propose de monter le cheval en précisant la "selle" réalisée par l'équipe Dismount.
 
 <a id="api-uo-sell"></a>
-### [UO.Sell](FR-UO-Topic-shops-vendors#uosell)
+### [UO.Sell](FR-UO-Topic-shops-vendors#uo-sell)
 
 [Magasins et vendeurs](FR-UO-Topic-shops-vendors)
 
-Crée, met à jour ou supprime une règle de vente automatique dans la liste principale par défaut du profil Bad Newbie actuel. La commande configure le traitement futur de l'offre du vendeur NPC ; ne dit pas acheter/vendre, n'ouvre pas de magasin et ne confirme pas la transaction. Procédure complète : [listes des magasins](FR-Shop-Lists).
+Crée, met à jour ou supprime une règle de vente automatique dans la liste principale par défaut du profil BadNewbie actuel. La commande configure le traitement futur de l'offre du vendeur NPC ; ne dit pas acheter/vendre, n'ouvre pas de magasin et ne confirme pas la transaction. Procédure complète : [listes des magasins](FR-Shop-Lists).

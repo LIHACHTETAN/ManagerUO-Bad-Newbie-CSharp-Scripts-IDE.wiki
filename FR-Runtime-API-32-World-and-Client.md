@@ -7,14 +7,14 @@
 Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
 
 <a id="api-uo-activatehandle"></a>
-### [UO.ActivateHandle](FR-UO-Topic-client-ui#uoactivatehandle)
+### [UO.ActivateHandle](FR-UO-Topic-client-ui#uo-activatehandle)
 
 [Client UI](FR-UO-Topic-client-ui)
 
 Demande à Windows/SDL d'amener la fenêtre client actuelle au premier plan. Il n’y a ni arguments ni résultats. Il s'agit d'une commande de fenêtre, et non d'un élément, d'une compétence ou d'une application cible ; la mise au point réelle dépend du système de fenêtres.
 
 <a id="api-uo-getmultiallparts"></a>
-### [UO.GetMultiAllParts](FR-UO-Topic-multis-houses#uogetmultiallparts-1)
+### [UO.GetMultiAllParts](FR-UO-Topic-multis-houses#uo-getmultiallparts)
 
 [Multis & Maisons](FR-UO-Topic-multis-houses)
 
@@ -22,7 +22,7 @@ Lit les enregistrements d'un composant d'une maison.
 
 
 <a id="api-uo-getmultipartsatposition"></a>
-### [UO.GetMultiPartsAtPosition](FR-UO-Topic-multis-houses#uogetmultipartsatposition)
+### [UO.GetMultiPartsAtPosition](FR-UO-Topic-multis-houses#uo-getmultipartsatposition)
 
 [Multis & Maisons](FR-UO-Topic-multis-houses)
 
@@ -30,7 +30,7 @@ Lit les composants des maisons dans la cellule mondiale spécifiée.
 
 
 <a id="api-uo-getmultis"></a>
-### [UO.GetMultis](FR-UO-Topic-multis-houses#uogetmultis-1)
+### [UO.GetMultis](FR-UO-Topic-multis-houses#uo-getmultis)
 
 [Multis & Maisons](FR-UO-Topic-multis-houses)
 
@@ -38,7 +38,7 @@ Liste des objets chargés reconnus par le client comme home/multi.
 
 
 <a id="api-uo-getworldcell"></a>
-### [UO.GetWorldCell](FR-UO-Topic-world-geometry#uogetworldcell)
+### [UO.GetWorldCell](FR-UO-Topic-world-geometry#uo-getworldcell)
 
 [Monde et géométrie](FR-UO-Topic-world-geometry)
 
@@ -46,7 +46,7 @@ Lit les enregistrements au sol étendus, les enregistrements en surface et les �
 
 
 <a id="api-uo-getworlditems"></a>
-### [UO.GetWorldItems](FR-UO-Topic-search-Part-2#uogetworlditems)
+### [UO.GetWorldItems](FR-UO-Topic-search-Part-2#uo-getworlditems)
 
 [Rechercher](FR-UO-Topic-search)
 
@@ -54,7 +54,7 @@ Renvoie un tableau ID d'éléments du monde ou du conteneur sélectionné.
 
 
 <a id="api-uo-isworldcellpassable"></a>
-### [UO.IsWorldCellPassable](FR-UO-Topic-world-geometry-Part-2#uoisworldcellpassable)
+### [UO.IsWorldCellPassable](FR-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable)
 
 [Monde et géométrie](FR-UO-Topic-world-geometry)
 
@@ -62,7 +62,7 @@ Vérifie une transition vers une cellule mondiale adjacente et renvoie le drapea
 
 
 <a id="api-uo-useworldobject"></a>
-### [UO.UseWorldObject](FR-UO-Topic-items-Part-2#uouseworldobject)
+### [UO.UseWorldObject](FR-UO-Topic-items-Part-2#uo-useworldobject)
 
 [Objets](FR-UO-Topic-items)
 

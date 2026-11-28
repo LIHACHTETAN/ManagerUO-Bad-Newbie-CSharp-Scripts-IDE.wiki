@@ -75,7 +75,7 @@ Les espaces `92` pour Fumed et `97` pour Holy ne sont pas comblés.
 
 Pour créer `Piano Parts`, un `Piano Scheme` spécial est requis. Il est vendu par le magasin NPC en **Grande-Bretagne** pour `50 000 gp`. Nom NPC, coordonnées exactes du bâtiment et des tuiles non fournies.
 
-![Magasin NPC de Piano Scheme en Grande-Bretagne](images/aop/npc/npc-piano-scheme-britain.png)
+![Magasin NPC de Piano Scheme en Grande-Bretagne](../images/aop/npc/npc-piano-scheme-britain.png)
 
 La capture d'écran montre le magasin, l'emplacement de NPC sur la carte locale et la ligne `piano scheme at 50000gp`.
 

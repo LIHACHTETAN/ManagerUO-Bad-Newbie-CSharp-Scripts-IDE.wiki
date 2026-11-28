@@ -84,5 +84,5 @@ CSharpGameApi.InfoTile
 ```
 
 ```text
-ClassicUOInjectionApiBridge -> YokoInfoReport -> YokoInfoGump
+ClassicUOInjectionApiBridge -> BadNewbieInfoReport -> BadNewbieInfoGump
 ```

@@ -2,7 +2,7 @@
 
 # EnhancedMap: server, participants and shared map
 
-The built-in maps in Manager, Full_Client and Client connect to compatible EnhancedMap servers. The three programs share server profiles and map data. Select a character in Manager: its game session owns the map connection and continues running with the game window closed.
+The built-in maps in Manager and Full_Client connect to compatible EnhancedMap servers. Both programs share server profiles and map data. Select a character in Manager: its game session owns the map connection and continues running with the game window closed.
 
 ## Connect
 
@@ -67,7 +67,7 @@ var characterY = UO.GetY("self");
 UO.Print($"X={characterX}; Y={characterY}");
 ```
 
-[UO.GetX](EN-UO-Topic-world-geometry#uogetx) · [UO.GetY](EN-UO-Topic-world-geometry#uogety) · [C# Scripts IDE](EN-CSharp-IDE)
+UO.GetX · UO.GetY · [C# Scripts IDE](EN-CSharp-IDE)
 
 ## Manager map controls
 
@@ -77,7 +77,7 @@ Buttons, options, connections, markers, coordinates and distances are grouped ab
 <!-- ENHANCEDMAP-CONTEXT-ENTRY -->
 ## Opening EnhancedMap in the graphical client
 
-In Client or Full_Client, right-click inside the map and select **EnhancedMap server** in the middle part of its context menu. This opens the existing connections, participants, chat, labels and commands window; choosing it again raises the existing window. The separate button over the map has been removed. Manager’s top map controls continue to work as before.
+In Full_Client, right-click inside the map and select **EnhancedMap server** in the middle part of its context menu. This opens the existing connections, participants, chat, labels and commands window; choosing it again raises the existing window. The separate button over the map has been removed. Manager’s top map controls continue to work as before.
 
 <!-- OPTIONS-PAGE-HELP -->
 In Options, Default resets the selected page, Apply commits changes while keeping that page open, and Cancel discards changes that have not been applied. Long content scrolls inside its page and controls fit its bounds. After resizing the game window while Options is already open, close and reopen Options if the layout needs refreshing.

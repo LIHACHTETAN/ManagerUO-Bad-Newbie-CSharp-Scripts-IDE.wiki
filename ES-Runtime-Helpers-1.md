@@ -111,7 +111,7 @@ internal static bool ResetCurrentProfileToDefault()
 
 
 <a id="helper-1c1bad9e4453edef"></a>
-## `ClassicUO.Game.Data.MovementSpeed.ConfigureYokoMovementTimers`
+## `ClassicUO.Game.Data.MovementSpeed.ConfigureBadNewbieMovementTimers`
 
 Ejecuta las llamadas y actualizaciones de estado indicadas.
 
@@ -119,7 +119,7 @@ Ejecuta las llamadas y actualizaciones de estado indicadas.
 
 **Origen:** `Project_Full/src/ClassicUO.Client/Game/Data/MovementSpeed.cs:32`.
 
-`internal static void ConfigureYokoMovementTimers(
+`internal static void ConfigureBadNewbieMovementTimers(
             int runMount, int runUnmount, int walkMount, int walkUnmount)`
 
 **Resultado:** `void`.
@@ -129,7 +129,7 @@ Ejecuta las llamadas y actualizaciones de estado indicadas.
 Código interno de implementación; no es un script independiente.
 
 ```csharp INTERNALIMPLEMENTATION
-internal static void ConfigureYokoMovementTimers(
+internal static void ConfigureBadNewbieMovementTimers(
             int runMount, int runUnmount, int walkMount, int walkUnmount)
         {
             // Script settings may slow movement down, never exceed the client's
@@ -209,12 +209,12 @@ Ejecuta las llamadas y actualizaciones de estado indicadas.
 **Llamadas:**
 
 - `Invoke`
-- `JournalManager.AddYokoIgnoredText`
+- `JournalManager.AddBadNewbieIgnoredText`
 
 Código interno de implementación; no es un script independiente.
 
 ```csharp INTERNALIMPLEMENTATION
-public void AddJournalIgnore(string text) => Invoke(() => JournalManager.AddYokoIgnoredText(text));
+public void AddJournalIgnore(string text) => Invoke(() => JournalManager.AddBadNewbieIgnoredText(text));
 ```
 
 
@@ -1081,7 +1081,7 @@ Ejecuta las llamadas y actualizaciones de estado indicadas.
 **Llamadas:**
 
 - `Invoke`
-- `YokoTextWindowGump.Show`
+- `BadNewbieTextWindowGump.Show`
 - `ReportStatus`
 
 Código interno de implementación; no es un script independiente.
@@ -1097,7 +1097,7 @@ public void TextOpen()
 
             {
 
-                YokoTextWindowGump.Show(_world, _textWindow);
+                BadNewbieTextWindowGump.Show(_world, _textWindow);
 
                 ReportStatus("UO.TextOpen: text window is visible");
 
@@ -1162,13 +1162,13 @@ public void Wait(int ms)
 
 
 <a id="helper-142772e6d71400c7"></a>
-## `ClassicUO.Game.Managers.YokoInjectionManager.SetContextMenuHook`
+## `ClassicUO.Game.Managers.BadNewbieInjectionManager.SetContextMenuHook`
 
 Ejecuta las llamadas y actualizaciones de estado indicadas.
 
 **Parámetros:** `uint serial, int entry`
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs:975`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:975`.
 
 `internal void SetContextMenuHook(uint serial, int entry)`
 
@@ -1194,13 +1194,13 @@ internal void SetContextMenuHook(uint serial, int entry)
 
 
 <a id="helper-17c871c6a619c00c"></a>
-## `ClassicUO.Game.Managers.YokoInjectionManager.SetWeatherFilter`
+## `ClassicUO.Game.Managers.BadNewbieInjectionManager.SetWeatherFilter`
 
 Ejecuta las llamadas y actualizaciones de estado indicadas.
 
 **Parámetros:** `bool enabled`
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs:727`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:727`.
 
 `internal void SetWeatherFilter(bool enabled)`
 
@@ -1230,13 +1230,13 @@ internal void SetWeatherFilter(bool enabled)
 
 
 <a id="helper-1383297b29b6b892"></a>
-## `ClassicUO.Game.Managers.YokoInjectionManager.StopAll`
+## `ClassicUO.Game.Managers.BadNewbieInjectionManager.StopAll`
 
 Ejecuta las llamadas y actualizaciones de estado indicadas.
 
 **Parámetros:** `Sin parámetros.`
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs:3154`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:3154`.
 
 `public void StopAll()`
 
@@ -1260,13 +1260,13 @@ public void StopAll()
 
 
 <a id="helper-1595c06522e71b22"></a>
-## `ClassicUO.Game.Managers.YokoInjectionManager.StopFollowing`
+## `ClassicUO.Game.Managers.BadNewbieInjectionManager.StopFollowing`
 
 Ejecuta las llamadas y actualizaciones de estado indicadas.
 
 **Parámetros:** `Sin parámetros.`
 
-**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs:290`.
+**Origen:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:290`.
 
 `internal void StopFollowing()`
 

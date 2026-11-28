@@ -6,28 +6,28 @@
 
 [1](KO-UO-Topic-gameplay-settings) · [2](KO-UO-Topic-gameplay-settings-Part-2) · [3](KO-UO-Topic-gameplay-settings-Part-3)
 
-- [UO.AutoBuyDelay](#uoautobuydelay) — 자동 구매 지연.
-- [UO.AutoBuyEnabled](#uoautobuyenabled) — 자동 구매.
-- [UO.AutoBuyLists](#uoautobuylists) — 구매 규칙 목록.
-- [UO.AutoBuyRules](#uoautobuyrules) — 구매 규칙.
-- [UO.AutoLootBagSerial](#uoautolootbagserial) — 전리품 대상 가방.
-- [UO.AutoLootDelay](#uoautolootdelay) — 전리품 획득 지연.
-- [UO.AutoLootEnabled](#uoautolootenabled) — 자동 전리품 획득.
-- [UO.AutoLootFromGround](#uoautolootfromground) — 바닥 물건 획득.
-- [UO.AutoLootLists](#uoautolootlists) — 전리품 규칙 목록.
-- [UO.AutoLootRange](#uoautolootrange) — 획득 반경.
-- [UO.AutoLootRules](#uoautolootrules) — 전리품 규칙.
-- [UO.AutoSellDelay](#uoautoselldelay) — 자동 판매 지연.
-- [UO.AutoSellEnabled](#uoautosellenabled) — 자동 판매.
-- [UO.AutoSellLists](#uoautoselllists) — 판매 규칙 목록.
-- [UO.AutoSellRules](#uoautosellrules) — 판매 규칙.
+- [UO.AutoBuyDelay](#uo-autobuydelay) — 자동 구매 지연.
+- [UO.AutoBuyEnabled](#uo-autobuyenabled) — 자동 구매.
+- [UO.AutoBuyLists](#uo-autobuylists) — 구매 규칙 목록.
+- [UO.AutoBuyRules](#uo-autobuyrules) — 구매 규칙.
+- [UO.AutoLootBagSerial](#uo-autolootbagserial) — 전리품 대상 가방.
+- [UO.AutoLootDelay](#uo-autolootdelay) — 전리품 획득 지연.
+- [UO.AutoLootEnabled](#uo-autolootenabled) — 자동 전리품 획득.
+- [UO.AutoLootFromGround](#uo-autolootfromground) — 바닥 물건 획득.
+- [UO.AutoLootLists](#uo-autolootlists) — 전리품 규칙 목록.
+- [UO.AutoLootRange](#uo-autolootrange) — 획득 반경.
+- [UO.AutoLootRules](#uo-autolootrules) — 전리품 규칙.
+- [UO.AutoSellDelay](#uo-autoselldelay) — 자동 판매 지연.
+- [UO.AutoSellEnabled](#uo-autosellenabled) — 자동 판매.
+- [UO.AutoSellLists](#uo-autoselllists) — 판매 규칙 목록.
+- [UO.AutoSellRules](#uo-autosellrules) — 판매 규칙.
 
 ---
 
 <a name="uo-autobuydelay"></a>
 ## UO.AutoBuyDelay
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautobuydelay)
+[Українська](UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) · [English](EN-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay)
 
 <a name="uo-autobuydelay-signatures"></a>
 ### C# 시그니처
@@ -102,14 +102,14 @@ UO.Print("Effective buy delay: " + UO.GetAutoBuyDelay());
 <a name="uo-autobuydelay-related"></a>
 ### 관련 명령
 
-[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](KO-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [UO.AutoBuyRules](KO-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) · [UO.AutoBuyLists](KO-UO-Topic-gameplay-settings-Part-2#uoautobuylists)
+[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) · [UO.AutoBuyRules](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) · [UO.AutoBuyLists](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuylists)
 
 ---
 
 <a name="uo-autobuyenabled"></a>
 ## UO.AutoBuyEnabled
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled)
+[Українська](UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) · [English](EN-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled)
 
 <a name="uo-autobuyenabled-signatures"></a>
 ### C# 시그니처
@@ -154,7 +154,7 @@ void UO.AutoBuyEnabled(bool value);
 
 컨트롤러는 서버에서 실제 받은 상인 제안에 수량/가격 제한을 적용하고 구매/판매 요청을 보냅니다. 읽기만으로 거래를 열지 않습니다. 지연은 요청 뒤에 예약하며 Wait가 아니고 기존 마감 시간을 다시 정하지 않습니다. 스크립트 자동화는 실행 완료 또는 Stop 시 종료됩니다. 원하는 작업 동안 실행을 활성 상태로 유지하세요. 규칙만 설정하고 반환하는 스크립트는 백그라운드 컨트롤러를 남기지 않습니다.
 
-`YokoGameplayContexts → BackNewbieAutomationManager.TryAutoBuy`.
+`BadNewbieGameplayContexts → BackNewbieAutomationManager.TryAutoBuy`.
 
 <a name="uo-autobuyenabled-examples"></a>
 ### 독립 실행 예제
@@ -186,14 +186,14 @@ UO.Wait(5000);
 <a name="uo-autobuyenabled-related"></a>
 ### 관련 명령
 
-[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoBuyDelay](KO-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [UO.AutoBuyRules](KO-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) · [UO.AutoBuyLists](KO-UO-Topic-gameplay-settings-Part-2#uoautobuylists)
+[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoBuyDelay](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) · [UO.AutoBuyRules](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) · [UO.AutoBuyLists](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuylists)
 
 ---
 
 <a name="uo-autobuylists"></a>
 ## UO.AutoBuyLists
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uoautobuylists) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautobuylists) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautobuylists) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautobuylists) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautobuylists) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautobuylists) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautobuylists) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautobuylists) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautobuylists) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautobuylists)
+[Українська](UO-Topic-gameplay-settings-Part-2#uo-autobuylists) · [English](EN-UO-Topic-gameplay-settings-Part-2#uo-autobuylists) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uo-autobuylists) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uo-autobuylists) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuylists) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uo-autobuylists) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uo-autobuylists) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autobuylists) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uo-autobuylists) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuylists)
 
 <a name="uo-autobuylists-signatures"></a>
 ### C# 시그니처
@@ -284,14 +284,14 @@ UO.Print("Lists: " + UO.AutoBuyLists().Length);
 <a name="uo-autobuylists-related"></a>
 ### 관련 명령
 
-[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](KO-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [UO.AutoBuyDelay](KO-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [UO.AutoBuyRules](KO-UO-Topic-gameplay-settings-Part-2#uoautobuyrules)
+[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) · [UO.AutoBuyDelay](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) · [UO.AutoBuyRules](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules)
 
 ---
 
 <a name="uo-autobuyrules"></a>
 ## UO.AutoBuyRules
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uoautobuyrules) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautobuyrules)
+[Українська](UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) · [English](EN-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules)
 
 <a name="uo-autobuyrules-signatures"></a>
 ### C# 시그니처
@@ -388,14 +388,14 @@ UO.Print("Rules: " + UO.AutoBuyRules().Length);
 <a name="uo-autobuyrules-related"></a>
 ### 관련 명령
 
-[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](KO-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [UO.AutoBuyDelay](KO-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [UO.AutoBuyLists](KO-UO-Topic-gameplay-settings-Part-2#uoautobuylists)
+[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) · [UO.AutoBuyDelay](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) · [UO.AutoBuyLists](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuylists)
 
 ---
 
 <a name="uo-autolootbagserial"></a>
 ## UO.AutoLootBagSerial
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial)
+[Українська](UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) · [English](EN-UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial)
 
 <a name="uo-autolootbagserial-signatures"></a>
 ### C# 시그니처
@@ -471,14 +471,14 @@ UO.Print(configuredBag == 0 ? "Destination: current backpack" : "Bag: 0x" + conf
 <a name="uo-autolootbagserial-related"></a>
 ### 관련 명령
 
-[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoLootEnabled](KO-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [UO.AutoLootDelay](KO-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [UO.AutoLootRules](KO-UO-Topic-gameplay-settings-Part-2#uoautolootrules)
+[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoLootEnabled](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) · [UO.AutoLootDelay](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) · [UO.AutoLootRules](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootrules)
 
 ---
 
 <a name="uo-autolootdelay"></a>
 ## UO.AutoLootDelay
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautolootdelay)
+[Українська](UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) · [English](EN-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay)
 
 <a name="uo-autolootdelay-signatures"></a>
 ### C# 시그니처
@@ -553,14 +553,14 @@ UO.Print("Applied: " + UO.AutoLootDelay());
 <a name="uo-autolootdelay-related"></a>
 ### 관련 명령
 
-[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoLootEnabled](KO-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [UO.AutoLootRules](KO-UO-Topic-gameplay-settings-Part-2#uoautolootrules) · [UO.AutoLootLists](KO-UO-Topic-gameplay-settings-Part-2#uoautolootlists)
+[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoLootEnabled](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) · [UO.AutoLootRules](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) · [UO.AutoLootLists](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootlists)
 
 ---
 
 <a name="uo-autolootenabled"></a>
 ## UO.AutoLootEnabled
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautolootenabled)
+[Українська](UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) · [English](EN-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled)
 
 <a name="uo-autolootenabled-signatures"></a>
 ### C# 시그니처
@@ -605,7 +605,7 @@ void UO.AutoLootEnabled(bool value);
 
 별도 세션 컨트롤러가 이미 로드된 물건과 활성 규칙을 검사합니다. 접근 가능한 컨테이너/시체 또는 허용한 바닥 획득과 적합한 배낭이 필요합니다. 읽기는 숨긴 내용을 가져오지 않으며 이동 결과는 서버가 확정합니다. 스크립트 자동화는 실행 완료 또는 Stop 시 종료됩니다. 원하는 작업 동안 실행을 활성 상태로 유지하세요. 규칙만 설정하고 반환하는 스크립트는 백그라운드 컨트롤러를 남기지 않습니다.
 
-`YokoGameplayContexts → BackNewbieAutomationManager.Update`.
+`BadNewbieGameplayContexts → BackNewbieAutomationManager.Update`.
 
 <a name="uo-autolootenabled-examples"></a>
 ### 독립 실행 예제
@@ -637,14 +637,14 @@ UO.Wait(5000);
 <a name="uo-autolootenabled-related"></a>
 ### 관련 명령
 
-[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoLootDelay](KO-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [UO.AutoLootRules](KO-UO-Topic-gameplay-settings-Part-2#uoautolootrules) · [UO.AutoLootLists](KO-UO-Topic-gameplay-settings-Part-2#uoautolootlists)
+[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoLootDelay](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) · [UO.AutoLootRules](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) · [UO.AutoLootLists](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootlists)
 
 ---
 
 <a name="uo-autolootfromground"></a>
 ## UO.AutoLootFromGround
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uoautolootfromground) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautolootfromground)
+[Українська](UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) · [English](EN-UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootfromground)
 
 <a name="uo-autolootfromground-signatures"></a>
 ### C# 시그니처
@@ -720,14 +720,14 @@ UO.Print("Ground sources: " + UO.AutoLootFromGround());
 <a name="uo-autolootfromground-related"></a>
 ### 관련 명령
 
-[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoLootEnabled](KO-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [UO.AutoLootDelay](KO-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [UO.AutoLootRules](KO-UO-Topic-gameplay-settings-Part-2#uoautolootrules)
+[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoLootEnabled](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) · [UO.AutoLootDelay](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) · [UO.AutoLootRules](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootrules)
 
 ---
 
 <a name="uo-autolootlists"></a>
 ## UO.AutoLootLists
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uoautolootlists) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautolootlists) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautolootlists) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautolootlists) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautolootlists) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautolootlists) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautolootlists) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautolootlists) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautolootlists) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautolootlists)
+[Українська](UO-Topic-gameplay-settings-Part-2#uo-autolootlists) · [English](EN-UO-Topic-gameplay-settings-Part-2#uo-autolootlists) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uo-autolootlists) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uo-autolootlists) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootlists) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uo-autolootlists) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uo-autolootlists) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autolootlists) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uo-autolootlists) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootlists)
 
 <a name="uo-autolootlists-signatures"></a>
 ### C# 시그니처
@@ -818,14 +818,14 @@ UO.Print("Lists: " + UO.AutoLootLists().Length);
 <a name="uo-autolootlists-related"></a>
 ### 관련 명령
 
-[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoLootEnabled](KO-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [UO.AutoLootDelay](KO-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [UO.AutoLootRules](KO-UO-Topic-gameplay-settings-Part-2#uoautolootrules)
+[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoLootEnabled](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) · [UO.AutoLootDelay](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) · [UO.AutoLootRules](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootrules)
 
 ---
 
 <a name="uo-autolootrange"></a>
 ## UO.AutoLootRange
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uoautolootrange) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautolootrange) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautolootrange) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautolootrange) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautolootrange) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautolootrange) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautolootrange) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautolootrange) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautolootrange) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautolootrange)
+[Українська](UO-Topic-gameplay-settings-Part-2#uo-autolootrange) · [English](EN-UO-Topic-gameplay-settings-Part-2#uo-autolootrange) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uo-autolootrange) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uo-autolootrange) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootrange) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uo-autolootrange) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uo-autolootrange) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autolootrange) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uo-autolootrange) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootrange)
 
 <a name="uo-autolootrange-signatures"></a>
 ### C# 시그니처
@@ -900,14 +900,14 @@ UO.Print("Applied: " + UO.AutoLootRange());
 <a name="uo-autolootrange-related"></a>
 ### 관련 명령
 
-[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoLootEnabled](KO-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [UO.AutoLootDelay](KO-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [UO.AutoLootRules](KO-UO-Topic-gameplay-settings-Part-2#uoautolootrules)
+[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoLootEnabled](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) · [UO.AutoLootDelay](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) · [UO.AutoLootRules](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootrules)
 
 ---
 
 <a name="uo-autolootrules"></a>
 ## UO.AutoLootRules
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uoautolootrules) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautolootrules) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautolootrules) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautolootrules) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautolootrules) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautolootrules) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautolootrules) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautolootrules) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautolootrules) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautolootrules)
+[Українська](UO-Topic-gameplay-settings-Part-2#uo-autolootrules) · [English](EN-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootrules)
 
 <a name="uo-autolootrules-signatures"></a>
 ### C# 시그니처
@@ -1004,14 +1004,14 @@ UO.Print("Rules: " + UO.AutoLootRules().Length);
 <a name="uo-autolootrules-related"></a>
 ### 관련 명령
 
-[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoLootEnabled](KO-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [UO.AutoLootDelay](KO-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [UO.AutoLootLists](KO-UO-Topic-gameplay-settings-Part-2#uoautolootlists)
+[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoLootEnabled](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) · [UO.AutoLootDelay](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) · [UO.AutoLootLists](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootlists)
 
 ---
 
 <a name="uo-autoselldelay"></a>
 ## UO.AutoSellDelay
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uoautoselldelay) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautoselldelay)
+[Українська](UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) · [English](EN-UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uo-autoselldelay)
 
 <a name="uo-autoselldelay-signatures"></a>
 ### C# 시그니처
@@ -1086,14 +1086,14 @@ UO.Print("No additional sell delay: " + UO.GetAutoSellDelay());
 <a name="uo-autoselldelay-related"></a>
 ### 관련 명령
 
-[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](KO-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [UO.AutoBuyDelay](KO-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [UO.AutoBuyRules](KO-UO-Topic-gameplay-settings-Part-2#uoautobuyrules)
+[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) · [UO.AutoBuyDelay](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) · [UO.AutoBuyRules](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules)
 
 ---
 
 <a name="uo-autosellenabled"></a>
 ## UO.AutoSellEnabled
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uoautosellenabled) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautosellenabled)
+[Українська](UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) · [English](EN-UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uo-autosellenabled)
 
 <a name="uo-autosellenabled-signatures"></a>
 ### C# 시그니처
@@ -1138,7 +1138,7 @@ void UO.AutoSellEnabled(bool value);
 
 컨트롤러는 서버에서 실제 받은 상인 제안에 수량/가격 제한을 적용하고 구매/판매 요청을 보냅니다. 읽기만으로 거래를 열지 않습니다. 지연은 요청 뒤에 예약하며 Wait가 아니고 기존 마감 시간을 다시 정하지 않습니다. 스크립트 자동화는 실행 완료 또는 Stop 시 종료됩니다. 원하는 작업 동안 실행을 활성 상태로 유지하세요. 규칙만 설정하고 반환하는 스크립트는 백그라운드 컨트롤러를 남기지 않습니다.
 
-`YokoGameplayContexts → BackNewbieAutomationManager.TryAutoSell`.
+`BadNewbieGameplayContexts → BackNewbieAutomationManager.TryAutoSell`.
 
 <a name="uo-autosellenabled-examples"></a>
 ### 독립 실행 예제
@@ -1170,14 +1170,14 @@ UO.Wait(5000);
 <a name="uo-autosellenabled-related"></a>
 ### 관련 명령
 
-[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](KO-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [UO.AutoBuyDelay](KO-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [UO.AutoBuyRules](KO-UO-Topic-gameplay-settings-Part-2#uoautobuyrules)
+[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) · [UO.AutoBuyDelay](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) · [UO.AutoBuyRules](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules)
 
 ---
 
 <a name="uo-autoselllists"></a>
 ## UO.AutoSellLists
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uoautoselllists) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautoselllists) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautoselllists) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautoselllists) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautoselllists) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautoselllists) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautoselllists) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautoselllists) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautoselllists) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautoselllists)
+[Українська](UO-Topic-gameplay-settings-Part-2#uo-autoselllists) · [English](EN-UO-Topic-gameplay-settings-Part-2#uo-autoselllists) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uo-autoselllists) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uo-autoselllists) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uo-autoselllists) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uo-autoselllists) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uo-autoselllists) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autoselllists) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uo-autoselllists) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uo-autoselllists)
 
 <a name="uo-autoselllists-signatures"></a>
 ### C# 시그니처
@@ -1268,14 +1268,14 @@ UO.Print("Lists: " + UO.AutoSellLists().Length);
 <a name="uo-autoselllists-related"></a>
 ### 관련 명령
 
-[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](KO-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [UO.AutoBuyDelay](KO-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [UO.AutoBuyRules](KO-UO-Topic-gameplay-settings-Part-2#uoautobuyrules)
+[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) · [UO.AutoBuyDelay](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) · [UO.AutoBuyRules](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules)
 
 ---
 
 <a name="uo-autosellrules"></a>
 ## UO.AutoSellRules
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uoautosellrules) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautosellrules) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautosellrules) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautosellrules) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautosellrules) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautosellrules) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautosellrules) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautosellrules) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautosellrules) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautosellrules)
+[Українська](UO-Topic-gameplay-settings-Part-2#uo-autosellrules) · [English](EN-UO-Topic-gameplay-settings-Part-2#uo-autosellrules) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uo-autosellrules) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uo-autosellrules) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uo-autosellrules) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uo-autosellrules) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uo-autosellrules) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autosellrules) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uo-autosellrules) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uo-autosellrules)
 
 <a name="uo-autosellrules-signatures"></a>
 ### C# 시그니처
@@ -1372,4 +1372,4 @@ UO.Print("Rules: " + UO.AutoSellRules().Length);
 <a name="uo-autosellrules-related"></a>
 ### 관련 명령
 
-[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](KO-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [UO.AutoBuyDelay](KO-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [UO.AutoBuyRules](KO-UO-Topic-gameplay-settings-Part-2#uoautobuyrules)
+[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) · [UO.AutoBuyDelay](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) · [UO.AutoBuyRules](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules)

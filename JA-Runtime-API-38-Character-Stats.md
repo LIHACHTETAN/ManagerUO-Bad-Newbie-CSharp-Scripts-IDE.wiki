@@ -7,7 +7,7 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-armor"></a>
-### [UO.Armor](JA-UO-Topic-character#uoarmor)
+### [UO.Armor](JA-UO-Topic-character#uo-armor)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-charprint"></a>
-### [UO.CharPrint](JA-UO-Topic-client-ui#uocharprint)
+### [UO.CharPrint](JA-UO-Topic-client-ui#uo-charprint)
 
 [Client UI](JA-UO-Topic-client-ui)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-clientmarkchar"></a>
-### [UO.ClientMarkChar](JA-UO-Topic-client-ui#uoclientmarkchar)
+### [UO.ClientMarkChar](JA-UO-Topic-client-ui#uo-clientmarkchar)
 
 [Client UI](JA-UO-Topic-client-ui)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-dex"></a>
-### [UO.Dex](JA-UO-Topic-character#uodex)
+### [UO.Dex](JA-UO-Topic-character#uo-dex)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-dexterity"></a>
-### [UO.Dexterity](JA-UO-Topic-character#uodexterity)
+### [UO.Dexterity](JA-UO-Topic-character#uo-dexterity)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-getarmor"></a>
-### [UO.GetArmor](JA-UO-Topic-character#uogetarmor)
+### [UO.GetArmor](JA-UO-Topic-character#uo-getarmor)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-getarstatus"></a>
-### [UO.GetARStatus](JA-UO-Topic-character#uogetarstatus)
+### [UO.GetARStatus](JA-UO-Topic-character#uo-getarstatus)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-getcharslistforshard"></a>
-### [UO.GetCharsListForShard](JA-UO-Topic-client-connection#uogetcharslistforshard)
+### [UO.GetCharsListForShard](JA-UO-Topic-client-connection#uo-getcharslistforshard)
 
 [クライアントと接続](JA-UO-Topic-client-connection)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-getdexterity"></a>
-### [UO.GetDexterity](JA-UO-Topic-character#uogetdexterity)
+### [UO.GetDexterity](JA-UO-Topic-character#uo-getdexterity)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-gethp"></a>
-### [UO.GetHP](JA-UO-Topic-character-Part-2#uogethp)
+### [UO.GetHP](JA-UO-Topic-character-Part-2#uo-gethp)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-getintelligence"></a>
-### [UO.GetIntelligence](JA-UO-Topic-character-Part-2#uogetintelligence)
+### [UO.GetIntelligence](JA-UO-Topic-character-Part-2#uo-getintelligence)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-getlife"></a>
-### [UO.GetLife](JA-UO-Topic-character-Part-2#uogetlife)
+### [UO.GetLife](JA-UO-Topic-character-Part-2#uo-getlife)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-getluck"></a>
-### [UO.GetLuck](JA-UO-Topic-character-Part-2#uogetluck)
+### [UO.GetLuck](JA-UO-Topic-character-Part-2#uo-getluck)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-getmana"></a>
-### [UO.GetMana](JA-UO-Topic-character-Part-2#uogetmana)
+### [UO.GetMana](JA-UO-Topic-character-Part-2#uo-getmana)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-getmaxhp"></a>
-### [UO.GetMaxHP](JA-UO-Topic-character-Part-2#uogetmaxhp)
+### [UO.GetMaxHP](JA-UO-Topic-character-Part-2#uo-getmaxhp)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -127,7 +127,7 @@
 
 
 <a id="api-uo-getmaxlife"></a>
-### [UO.GetMaxLife](JA-UO-Topic-character-Part-2#uogetmaxlife)
+### [UO.GetMaxLife](JA-UO-Topic-character-Part-2#uo-getmaxlife)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -135,7 +135,7 @@
 
 
 <a id="api-uo-getmaxmana"></a>
-### [UO.GetMaxMana](JA-UO-Topic-character-Part-2#uogetmaxmana)
+### [UO.GetMaxMana](JA-UO-Topic-character-Part-2#uo-getmaxmana)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -143,7 +143,7 @@
 
 
 <a id="api-uo-getmaxstam"></a>
-### [UO.GetMaxStam](JA-UO-Topic-character-Part-2#uogetmaxstam)
+### [UO.GetMaxStam](JA-UO-Topic-character-Part-2#uo-getmaxstam)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -151,7 +151,7 @@
 
 
 <a id="api-uo-getmaxstamina"></a>
-### [UO.GetMaxStamina](JA-UO-Topic-character-Part-2#uogetmaxstamina)
+### [UO.GetMaxStamina](JA-UO-Topic-character-Part-2#uo-getmaxstamina)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -159,7 +159,7 @@
 
 
 <a id="api-uo-getmaxweight"></a>
-### [UO.GetMaxWeight](JA-UO-Topic-character-Part-2#uogetmaxweight)
+### [UO.GetMaxWeight](JA-UO-Topic-character-Part-2#uo-getmaxweight)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -167,7 +167,7 @@
 
 
 <a id="api-uo-getpausescriptondisconnectstatus"></a>
-### [UO.GetPauseScriptOnDisconnectStatus](JA-UO-Topic-scripts-runtime#uogetpausescriptondisconnectstatus)
+### [UO.GetPauseScriptOnDisconnectStatus](JA-UO-Topic-scripts-runtime#uo-getpausescriptondisconnectstatus)
 
 [スクリプトとランタイム](JA-UO-Topic-scripts-runtime)
 
@@ -175,7 +175,7 @@
 
 
 <a id="api-uo-getstam"></a>
-### [UO.GetStam](JA-UO-Topic-character-Part-3#uogetstam)
+### [UO.GetStam](JA-UO-Topic-character-Part-3#uo-getstam)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -183,7 +183,7 @@
 
 
 <a id="api-uo-getstamina"></a>
-### [UO.GetStamina](JA-UO-Topic-character-Part-3#uogetstamina)
+### [UO.GetStamina](JA-UO-Topic-character-Part-3#uo-getstamina)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -191,7 +191,7 @@
 
 
 <a id="api-uo-getstatus"></a>
-### [UO.GetStatus](JA-UO-Topic-character-Part-3#uogetstatus)
+### [UO.GetStatus](JA-UO-Topic-character-Part-3#uo-getstatus)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -199,7 +199,7 @@
 
 
 <a id="api-uo-getstrength"></a>
-### [UO.GetStrength](JA-UO-Topic-character-Part-3#uogetstrength)
+### [UO.GetStrength](JA-UO-Topic-character-Part-3#uo-getstrength)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -207,7 +207,7 @@
 
 
 <a id="api-uo-getweight"></a>
-### [UO.GetWeight](JA-UO-Topic-character-Part-3#uogetweight)
+### [UO.GetWeight](JA-UO-Topic-character-Part-3#uo-getweight)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -215,7 +215,7 @@
 
 
 <a id="api-uo-hp"></a>
-### [UO.HP](JA-UO-Topic-character-Part-3#uohp)
+### [UO.HP](JA-UO-Topic-character-Part-3#uo-hp)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -223,7 +223,7 @@
 
 
 <a id="api-uo-intelligence"></a>
-### [UO.Intelligence](JA-UO-Topic-character-Part-3#uointelligence)
+### [UO.Intelligence](JA-UO-Topic-character-Part-3#uo-intelligence)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -231,7 +231,7 @@
 
 
 <a id="api-uo-isnpc"></a>
-### [UO.IsNpc](JA-UO-Topic-mobiles#uoisnpc-1)
+### [UO.IsNpc](JA-UO-Topic-mobiles#uo-isnpc)
 
 [キャラクターと生物](JA-UO-Topic-mobiles)
 
@@ -239,7 +239,7 @@
 
 
 <a id="api-uo-laststatusx"></a>
-### [UO.LastStatusX](JA-UO-Topic-character-Part-3#uolaststatusx)
+### [UO.LastStatusX](JA-UO-Topic-character-Part-3#uo-laststatusx)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -247,7 +247,7 @@
 
 
 <a id="api-uo-laststatusy"></a>
-### [UO.LastStatusY](JA-UO-Topic-character-Part-3#uolaststatusy)
+### [UO.LastStatusY](JA-UO-Topic-character-Part-3#uo-laststatusy)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -255,7 +255,7 @@
 
 
 <a id="api-uo-life"></a>
-### [UO.Life](JA-UO-Topic-character-Part-3#uolife)
+### [UO.Life](JA-UO-Topic-character-Part-3#uo-life)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -263,7 +263,7 @@
 
 
 <a id="api-uo-luck"></a>
-### [UO.Luck](JA-UO-Topic-character-Part-3#uoluck)
+### [UO.Luck](JA-UO-Topic-character-Part-3#uo-luck)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -271,7 +271,7 @@
 
 
 <a id="api-uo-mana"></a>
-### [UO.Mana](JA-UO-Topic-character-Part-3#uomana)
+### [UO.Mana](JA-UO-Topic-character-Part-3#uo-mana)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -279,7 +279,7 @@
 
 
 <a id="api-uo-maxhp"></a>
-### [UO.MaxHP](JA-UO-Topic-character-Part-3#uomaxhp)
+### [UO.MaxHP](JA-UO-Topic-character-Part-3#uo-maxhp)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -287,7 +287,7 @@
 
 
 <a id="api-uo-maxlife"></a>
-### [UO.MaxLife](JA-UO-Topic-character-Part-3#uomaxlife)
+### [UO.MaxLife](JA-UO-Topic-character-Part-3#uo-maxlife)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -295,7 +295,7 @@
 
 
 <a id="api-uo-maxmana"></a>
-### [UO.MaxMana](JA-UO-Topic-character-Part-3#uomaxmana)
+### [UO.MaxMana](JA-UO-Topic-character-Part-3#uo-maxmana)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -303,7 +303,7 @@
 
 
 <a id="api-uo-maxstam"></a>
-### [UO.MaxStam](JA-UO-Topic-character-Part-3#uomaxstam)
+### [UO.MaxStam](JA-UO-Topic-character-Part-3#uo-maxstam)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -311,7 +311,7 @@
 
 
 <a id="api-uo-maxstamina"></a>
-### [UO.MaxStamina](JA-UO-Topic-character-Part-4#uomaxstamina)
+### [UO.MaxStamina](JA-UO-Topic-character-Part-4#uo-maxstamina)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -319,7 +319,7 @@
 
 
 <a id="api-uo-maxweight"></a>
-### [UO.MaxWeight](JA-UO-Topic-character-Part-4#uomaxweight)
+### [UO.MaxWeight](JA-UO-Topic-character-Part-4#uo-maxweight)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -327,7 +327,7 @@
 
 
 <a id="api-uo-setarstatus"></a>
-### [UO.SetARStatus](JA-UO-Topic-character-Part-4#uosetarstatus)
+### [UO.SetARStatus](JA-UO-Topic-character-Part-4#uo-setarstatus)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -335,7 +335,7 @@
 
 
 <a id="api-uo-setpausescriptondisconnectstatus"></a>
-### [UO.SetPauseScriptOnDisconnectStatus](JA-UO-Topic-scripts-runtime#uosetpausescriptondisconnectstatus)
+### [UO.SetPauseScriptOnDisconnectStatus](JA-UO-Topic-scripts-runtime#uo-setpausescriptondisconnectstatus)
 
 [スクリプトとランタイム](JA-UO-Topic-scripts-runtime)
 
@@ -343,7 +343,7 @@
 
 
 <a id="api-uo-stam"></a>
-### [UO.Stam](JA-UO-Topic-character-Part-4#uostam)
+### [UO.Stam](JA-UO-Topic-character-Part-4#uo-stam)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -351,7 +351,7 @@
 
 
 <a id="api-uo-stamina"></a>
-### [UO.Stamina](JA-UO-Topic-character-Part-4#uostamina)
+### [UO.Stamina](JA-UO-Topic-character-Part-4#uo-stamina)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -359,7 +359,7 @@
 
 
 <a id="api-uo-strength"></a>
-### [UO.Strength](JA-UO-Topic-character-Part-4#uostrength)
+### [UO.Strength](JA-UO-Topic-character-Part-4#uo-strength)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -367,7 +367,7 @@
 
 
 <a id="api-uo-weight"></a>
-### [UO.Weight](JA-UO-Topic-character-Part-5#uoweight)
+### [UO.Weight](JA-UO-Topic-character-Part-5#uo-weight)
 
 [キャラクター](JA-UO-Topic-character)
 

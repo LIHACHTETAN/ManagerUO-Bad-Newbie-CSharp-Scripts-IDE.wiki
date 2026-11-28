@@ -15,7 +15,7 @@
 <a name="uo-findman"></a>
 ## UO.FindMan
 
-[Українська](UO-Topic-search-Part-2#uofindman) · [Русский](RU-UO-Topic-search-Part-2#uofindman) · [English](EN-UO-Topic-search-Part-2#uofindman) · [Deutsch](DE-UO-Topic-search-Part-2#uofindman) · [Français](FR-UO-Topic-search-Part-2#uofindman) · [Italiano](IT-UO-Topic-search-Part-2#uofindman) · [Español](ES-UO-Topic-search-Part-2#uofindman) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uofindman) · [日本語](JA-UO-Topic-search-Part-2#uofindman) · [한국어](KO-UO-Topic-search-Part-2#uofindman)
+[Українська](UO-Topic-search-Part-2#uo-findman) · [Русский](RU-UO-Topic-search-Part-2#uo-findman) · [English](EN-UO-Topic-search-Part-2#uo-findman) · [Deutsch](DE-UO-Topic-search-Part-2#uo-findman) · [Français](FR-UO-Topic-search-Part-2#uo-findman) · [Italiano](IT-UO-Topic-search-Part-2#uo-findman) · [Español](ES-UO-Topic-search-Part-2#uo-findman) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-findman) · [日本語](JA-UO-Topic-search-Part-2#uo-findman) · [한국어](KO-UO-Topic-search-Part-2#uo-findman)
 
 <a name="uo-findman-c-簽章"></a>
 ### C# 簽章
@@ -184,10 +184,10 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-3).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMobiles`](ZH-TW-Runtime-Helpers-D#classicuogamemanagersclassicuoinjectionapibridgegetmobiles): `bridge.GetMobiles()`.
-- [`InjectionScript.Runtime.State.RuntimeDictionary.Set`](ZH-TW-Runtime-Helpers-7#injectionscriptruntimestateruntimedictionaryset): `state.Objects.Set(arguments.Length > 0 ? Text(0) : "findman", mobile)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](ZH-TW-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliastext): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-9#helper-97e5d5bf7186fd53).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMobiles`](ZH-TW-Runtime-Helpers-D#helper-df514fc24611d9e9): `bridge.GetMobiles()`.
+- [`InjectionScript.Runtime.State.RuntimeDictionary.Set`](ZH-TW-Runtime-Helpers-7#helper-7a1287893d4f497e): `state.Objects.Set(arguments.Length > 0 ? Text(0) : "findman", mobile)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](ZH-TW-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -213,8 +213,8 @@ case "findman":
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findman).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](ZH-TW-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocompactfindman): `CompactFindMan(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](Runtime-Helpers-6.md#helper-63f844a063d41b62).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](ZH-TW-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -232,8 +232,8 @@ values => new InjectionValue(CompactFindMan(values))
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findman).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](ZH-TW-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocompactfindman): `CompactFindMan(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](Runtime-Helpers-6.md#helper-63f844a063d41b62).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](ZH-TW-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -251,8 +251,8 @@ values => new InjectionValue(CompactFindMan(values))
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findman).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](ZH-TW-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocompactfindman): `CompactFindMan(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](Runtime-Helpers-6.md#helper-63f844a063d41b62).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](ZH-TW-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -270,8 +270,8 @@ values => new InjectionValue(CompactFindMan(values))
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findman).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](ZH-TW-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocompactfindman): `CompactFindMan(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](Runtime-Helpers-6.md#helper-63f844a063d41b62).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](ZH-TW-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -289,8 +289,8 @@ values => new InjectionValue(CompactFindMan(values))
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findman).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](ZH-TW-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocompactfindman): `CompactFindMan(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](Runtime-Helpers-6.md#helper-63f844a063d41b62).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](ZH-TW-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -308,8 +308,8 @@ values => new InjectionValue(CompactFindMan(values))
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findman).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](ZH-TW-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocompactfindman): `CompactFindMan(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](Runtime-Helpers-6.md#helper-63f844a063d41b62).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](ZH-TW-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -327,8 +327,8 @@ values => new InjectionValue(CompactFindMan(values))
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findman).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](ZH-TW-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocompactfindman): `CompactFindMan(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](Runtime-Helpers-6.md#helper-63f844a063d41b62).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](ZH-TW-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -345,7 +345,7 @@ values => new InjectionValue(CompactFindMan(values))
 <a name="uo-findmobile"></a>
 ## UO.FindMobile
 
-[Українська](UO-Topic-search-Part-2#uofindmobile) · [Русский](RU-UO-Topic-search-Part-2#uofindmobile) · [English](EN-UO-Topic-search-Part-2#uofindmobile) · [Deutsch](DE-UO-Topic-search-Part-2#uofindmobile) · [Français](FR-UO-Topic-search-Part-2#uofindmobile) · [Italiano](IT-UO-Topic-search-Part-2#uofindmobile) · [Español](ES-UO-Topic-search-Part-2#uofindmobile) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uofindmobile) · [日本語](JA-UO-Topic-search-Part-2#uofindmobile) · [한국어](KO-UO-Topic-search-Part-2#uofindmobile)
+[Українська](UO-Topic-search-Part-2#uo-findmobile) · [Русский](RU-UO-Topic-search-Part-2#uo-findmobile) · [English](EN-UO-Topic-search-Part-2#uo-findmobile) · [Deutsch](DE-UO-Topic-search-Part-2#uo-findmobile) · [Français](FR-UO-Topic-search-Part-2#uo-findmobile) · [Italiano](IT-UO-Topic-search-Part-2#uo-findmobile) · [Español](ES-UO-Topic-search-Part-2#uo-findmobile) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-findmobile) · [日本語](JA-UO-Topic-search-Part-2#uo-findmobile) · [한국어](KO-UO-Topic-search-Part-2#uo-findmobile)
 
 <a name="uo-findmobile-c-簽章"></a>
 ### C# 簽章
@@ -552,8 +552,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](ZH-TW-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuofindmobile).
-- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuofindmobile): `FindMobile(new InjectionValue("all"), new InjectionValue("all"), new InjectionValue("all"), new InjectionValue("all"))`.
+- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](ZH-TW-Runtime-Helpers-8#helper-82c664293d06153a).
+- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](ZH-TW-Runtime-Helpers-3#helper-37310f1df27789e1): `FindMobile(new InjectionValue("all"), new InjectionValue("all"), new InjectionValue("all"), new InjectionValue("all"))`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -571,8 +571,8 @@ public int FindMobile() => FindMobile(new InjectionValue("all"), new InjectionVa
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](ZH-TW-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuofindmobile).
-- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuofindmobile): `FindMobile(stateFilter, new InjectionValue("all"), new InjectionValue("all"), new InjectionValue("all"))`.
+- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](ZH-TW-Runtime-Helpers-D#helper-d9141fe30e2b7e6a).
+- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](ZH-TW-Runtime-Helpers-3#helper-37310f1df27789e1): `FindMobile(stateFilter, new InjectionValue("all"), new InjectionValue("all"), new InjectionValue("all"))`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -590,8 +590,8 @@ public int FindMobile(InjectionValue stateFilter) => FindMobile(stateFilter, new
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](ZH-TW-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuofindmobile).
-- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuofindmobile): `FindMobile(stateFilter, rangeFilter, new InjectionValue("all"), new InjectionValue("all"))`.
+- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](ZH-TW-Runtime-Helpers-C#helper-c40cf04bc1df54c0).
+- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](ZH-TW-Runtime-Helpers-3#helper-37310f1df27789e1): `FindMobile(stateFilter, rangeFilter, new InjectionValue("all"), new InjectionValue("all"))`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -609,8 +609,8 @@ public int FindMobile(InjectionValue stateFilter, InjectionValue rangeFilter) =>
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuofindmobile).
-- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuofindmobile): `FindMobile(stateFilter, rangeFilter, verticalFilter, new InjectionValue("all"))`.
+- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](ZH-TW-Runtime-Helpers-A#helper-ab6c551967ac809e).
+- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](ZH-TW-Runtime-Helpers-3#helper-37310f1df27789e1): `FindMobile(stateFilter, rangeFilter, verticalFilter, new InjectionValue("all"))`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -628,8 +628,8 @@ public int FindMobile(InjectionValue stateFilter, InjectionValue rangeFilter, In
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindMobile]`](ZH-TW-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoregister-findmobile).
-- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuofindmobile): `FindMobile(values[0], values[1], values[2], values[3])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindMobile]`](Runtime-Helpers-C.md#helper-c5537f2d211ea9d1).
+- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](ZH-TW-Runtime-Helpers-3#helper-37310f1df27789e1): `FindMobile(values[0], values[1], values[2], values[3])`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -649,8 +649,8 @@ values => new InjectionValue(
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindMobile]`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-findmobile).
-- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](ZH-TW-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuofindmobile): `FindMobile(values[0], values[1], values[2], values[3], values[4])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindMobile]`](Runtime-Helpers-3.md#helper-3b33ff494f4be826).
+- [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](ZH-TW-Runtime-Helpers-5#helper-54ae6763c6d5807d): `FindMobile(values[0], values[1], values[2], values[3], values[4])`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -669,7 +669,7 @@ values => new InjectionValue(
 <a name="uo-findnotoriety"></a>
 ## UO.FindNotoriety
 
-[Українська](UO-Topic-search-Part-2#uofindnotoriety) · [Русский](RU-UO-Topic-search-Part-2#uofindnotoriety) · [English](EN-UO-Topic-search-Part-2#uofindnotoriety) · [Deutsch](DE-UO-Topic-search-Part-2#uofindnotoriety) · [Français](FR-UO-Topic-search-Part-2#uofindnotoriety) · [Italiano](IT-UO-Topic-search-Part-2#uofindnotoriety) · [Español](ES-UO-Topic-search-Part-2#uofindnotoriety) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uofindnotoriety) · [日本語](JA-UO-Topic-search-Part-2#uofindnotoriety) · [한국어](KO-UO-Topic-search-Part-2#uofindnotoriety)
+[Українська](UO-Topic-search-Part-2#uo-findnotoriety) · [Русский](RU-UO-Topic-search-Part-2#uo-findnotoriety) · [English](EN-UO-Topic-search-Part-2#uo-findnotoriety) · [Deutsch](DE-UO-Topic-search-Part-2#uo-findnotoriety) · [Français](FR-UO-Topic-search-Part-2#uo-findnotoriety) · [Italiano](IT-UO-Topic-search-Part-2#uo-findnotoriety) · [Español](ES-UO-Topic-search-Part-2#uo-findnotoriety) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-findnotoriety) · [日本語](JA-UO-Topic-search-Part-2#uo-findnotoriety) · [한국어](KO-UO-Topic-search-Part-2#uo-findnotoriety)
 
 <a name="uo-findnotoriety-c-簽章"></a>
 ### C# 簽章
@@ -827,8 +827,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findnotoriety).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactfindnotoriety): `CompactFindNotoriety(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](Runtime-Helpers-3.md#helper-349450745b0ef0ed).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](ZH-TW-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -846,8 +846,8 @@ values => new InjectionValue(CompactFindNotoriety(values))
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findnotoriety).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactfindnotoriety): `CompactFindNotoriety(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](Runtime-Helpers-3.md#helper-349450745b0ef0ed).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](ZH-TW-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -865,8 +865,8 @@ values => new InjectionValue(CompactFindNotoriety(values))
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findnotoriety).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactfindnotoriety): `CompactFindNotoriety(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](Runtime-Helpers-3.md#helper-349450745b0ef0ed).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](ZH-TW-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -884,8 +884,8 @@ values => new InjectionValue(CompactFindNotoriety(values))
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findnotoriety).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactfindnotoriety): `CompactFindNotoriety(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](Runtime-Helpers-3.md#helper-349450745b0ef0ed).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](ZH-TW-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -903,8 +903,8 @@ values => new InjectionValue(CompactFindNotoriety(values))
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findnotoriety).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactfindnotoriety): `CompactFindNotoriety(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](Runtime-Helpers-3.md#helper-349450745b0ef0ed).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](ZH-TW-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -922,8 +922,8 @@ values => new InjectionValue(CompactFindNotoriety(values))
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-findnotoriety).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactfindnotoriety): `CompactFindNotoriety(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](Runtime-Helpers-3.md#helper-349450745b0ef0ed).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](ZH-TW-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -940,7 +940,7 @@ values => new InjectionValue(CompactFindNotoriety(values))
 <a name="uo-findquantity"></a>
 ## UO.FindQuantity
 
-[Українська](UO-Topic-search-Part-2#uofindquantity) · [Русский](RU-UO-Topic-search-Part-2#uofindquantity) · [English](EN-UO-Topic-search-Part-2#uofindquantity) · [Deutsch](DE-UO-Topic-search-Part-2#uofindquantity) · [Français](FR-UO-Topic-search-Part-2#uofindquantity) · [Italiano](IT-UO-Topic-search-Part-2#uofindquantity) · [Español](ES-UO-Topic-search-Part-2#uofindquantity) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uofindquantity) · [日本語](JA-UO-Topic-search-Part-2#uofindquantity) · [한국어](KO-UO-Topic-search-Part-2#uofindquantity)
+[Українська](UO-Topic-search-Part-2#uo-findquantity) · [Русский](RU-UO-Topic-search-Part-2#uo-findquantity) · [English](EN-UO-Topic-search-Part-2#uo-findquantity) · [Deutsch](DE-UO-Topic-search-Part-2#uo-findquantity) · [Français](FR-UO-Topic-search-Part-2#uo-findquantity) · [Italiano](IT-UO-Topic-search-Part-2#uo-findquantity) · [Español](ES-UO-Topic-search-Part-2#uo-findquantity) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-findquantity) · [日本語](JA-UO-Topic-search-Part-2#uo-findquantity) · [한국어](KO-UO-Topic-search-Part-2#uo-findquantity)
 
 <a name="uo-findquantity-c-簽章"></a>
 ### C# 簽章
@@ -1074,8 +1074,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-2).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindQuantity`](ZH-TW-Runtime-Helpers-D#classicuogamemanagersclassicuoinjectionapibridgefindquantity): `bridge.FindQuantity()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-4#helper-496cd933fe013ff9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindQuantity`](ZH-TW-Runtime-Helpers-D#helper-d1fd026ba4599c59): `bridge.FindQuantity()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1090,7 +1090,7 @@ case "findquantity": return new InjectionValue(bridge.FindQuantity());
 <a name="uo-findtype"></a>
 ## UO.FindType
 
-[Українська](UO-Topic-search-Part-2#uofindtype) · [Русский](RU-UO-Topic-search-Part-2#uofindtype) · [English](EN-UO-Topic-search-Part-2#uofindtype) · [Deutsch](DE-UO-Topic-search-Part-2#uofindtype) · [Français](FR-UO-Topic-search-Part-2#uofindtype) · [Italiano](IT-UO-Topic-search-Part-2#uofindtype) · [Español](ES-UO-Topic-search-Part-2#uofindtype) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uofindtype) · [日本語](JA-UO-Topic-search-Part-2#uofindtype) · [한국어](KO-UO-Topic-search-Part-2#uofindtype)
+[Українська](UO-Topic-search-Part-2#uo-findtype) · [Русский](RU-UO-Topic-search-Part-2#uo-findtype) · [English](EN-UO-Topic-search-Part-2#uo-findtype) · [Deutsch](DE-UO-Topic-search-Part-2#uo-findtype) · [Français](FR-UO-Topic-search-Part-2#uo-findtype) · [Italiano](IT-UO-Topic-search-Part-2#uo-findtype) · [Español](ES-UO-Topic-search-Part-2#uo-findtype) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-findtype) · [日本語](JA-UO-Topic-search-Part-2#uo-findtype) · [한국어](KO-UO-Topic-search-Part-2#uo-findtype)
 
 <a name="uo-findtype-c-簽章"></a>
 ### C# 簽章
@@ -1366,9 +1366,9 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.FindType`](ZH-TW-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuofindtype).
-- [`InjectionScript.Runtime.InjectionApiUO.FindType`](ZH-TW-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuofindtype-1): `FindType(ResolveType(type))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(type)`.
+- [`InjectionScript.Runtime.InjectionApiUO.FindType`](ZH-TW-Runtime-Helpers-0#helper-0bcf4904598b7439).
+- [`InjectionScript.Runtime.InjectionApiUO.FindType`](ZH-TW-Runtime-Helpers-8#helper-8df9db3f1df05390): `FindType(ResolveType(type))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(type)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1386,11 +1386,11 @@ public string FindType(InjectionValue type)
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.FindType`](ZH-TW-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuofindtype).
-- [`InjectionScript.Runtime.InjectionApiUO.FindType`](ZH-TW-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuofindtype): `FindType(ResolveType(type), -1, ConvertContainer(color), -1, color.String.Equals("my", StringComparison.OrdinalIgnoreCase))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(type)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ConvertContainer`](ZH-TW-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoconvertcontainer): `ConvertContainer(color)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(color)`.
+- [`InjectionScript.Runtime.InjectionApiUO.FindType`](ZH-TW-Runtime-Helpers-7#helper-7de8216d2a645787).
+- [`InjectionScript.Runtime.InjectionApiUO.FindType`](ZH-TW-Runtime-Helpers-4#helper-4c39f6d71e8788ef): `FindType(ResolveType(type), -1, ConvertContainer(color), -1, color.String.Equals("my", StringComparison.OrdinalIgnoreCase))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(type)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ConvertContainer`](ZH-TW-Runtime-Helpers-E#helper-e8f71ea40db7e56e): `ConvertContainer(color)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1428,8 +1428,8 @@ public string FindType(InjectionValue type, InjectionValue color)
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.FindType`](ZH-TW-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuofindtype).
-- [`InjectionScript.Runtime.InjectionApiUO.FindType`](ZH-TW-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuofindtype): `FindType(type, color, container, new InjectionValue(-1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.FindType`](ZH-TW-Runtime-Helpers-8#helper-8060738c230a8785).
+- [`InjectionScript.Runtime.InjectionApiUO.FindType`](ZH-TW-Runtime-Helpers-2#helper-2ab81841a345092b): `FindType(type, color, container, new InjectionValue(-1))`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1447,11 +1447,11 @@ public string FindType(InjectionValue type, InjectionValue color, InjectionValue
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.FindType`](ZH-TW-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuofindtype).
-- [`InjectionScript.Runtime.InjectionApiUO.FindType`](ZH-TW-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuofindtype): `FindType(ResolveType(type), NumberConversions.ToInt(color), ConvertContainer(container), NumberConversions.ToInt(range), true)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(type)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(color)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ConvertContainer`](ZH-TW-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoconvertcontainer): `ConvertContainer(container)`.
+- [`InjectionScript.Runtime.InjectionApiUO.FindType`](ZH-TW-Runtime-Helpers-2#helper-2ab81841a345092b).
+- [`InjectionScript.Runtime.InjectionApiUO.FindType`](ZH-TW-Runtime-Helpers-4#helper-4c39f6d71e8788ef): `FindType(ResolveType(type), NumberConversions.ToInt(color), ConvertContainer(container), NumberConversions.ToInt(range), true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(type)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ConvertContainer`](ZH-TW-Runtime-Helpers-E#helper-e8f71ea40db7e56e): `ConvertContainer(container)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1479,8 +1479,8 @@ public string FindType(InjectionValue type, InjectionValue color, InjectionValue
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](ZH-TW-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-findtype).
-- [`InjectionScript.Runtime.InjectionApiUO.FindType`](ZH-TW-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuofindtype): `FindType(values[0], values[1], values[2], values[3], values[4])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-B.md#helper-b1b92b1fab6922d0).
+- [`InjectionScript.Runtime.InjectionApiUO.FindType`](ZH-TW-Runtime-Helpers-5#helper-5bf18893f49e3e3e): `FindType(values[0], values[1], values[2], values[3], values[4])`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -1500,8 +1500,8 @@ values =>
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](ZH-TW-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoregister-findtype).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindType`](ZH-TW-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuocompactfindtype): `CompactFindType(values[0], values[1], values[2], values[3], values[4], values[5])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-7.md#helper-79ad20afd9049d96).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindType`](ZH-TW-Runtime-Helpers-D#helper-d2dcfa8f8037ede2): `CompactFindType(values[0], values[1], values[2], values[3], values[4], values[5])`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -1521,8 +1521,8 @@ values =>
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](ZH-TW-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoregister-findtype).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](ZH-TW-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuocompactfindtypeextended): `CompactFindTypeExtended(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-4.md#helper-4bfb8e5a4900a6cd).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](ZH-TW-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -1540,8 +1540,8 @@ values => CompactFindTypeExtended(values)
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](ZH-TW-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoregister-findtype).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](ZH-TW-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuocompactfindtypeextended): `CompactFindTypeExtended(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-4.md#helper-4bfb8e5a4900a6cd).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](ZH-TW-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -1559,8 +1559,8 @@ values => CompactFindTypeExtended(values)
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](ZH-TW-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoregister-findtype).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](ZH-TW-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuocompactfindtypeextended): `CompactFindTypeExtended(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-4.md#helper-4bfb8e5a4900a6cd).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](ZH-TW-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -1578,8 +1578,8 @@ values => CompactFindTypeExtended(values)
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](ZH-TW-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoregister-findtype).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](ZH-TW-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuocompactfindtypeextended): `CompactFindTypeExtended(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-4.md#helper-4bfb8e5a4900a6cd).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](ZH-TW-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -1597,8 +1597,8 @@ values => CompactFindTypeExtended(values)
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](ZH-TW-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoregister-findtype).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](ZH-TW-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuocompactfindtypeextended): `CompactFindTypeExtended(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-4.md#helper-4bfb8e5a4900a6cd).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](ZH-TW-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -1616,8 +1616,8 @@ values => CompactFindTypeExtended(values)
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](ZH-TW-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoregister-findtype).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](ZH-TW-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuocompactfindtypeextended): `CompactFindTypeExtended(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-4.md#helper-4bfb8e5a4900a6cd).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](ZH-TW-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -1635,8 +1635,8 @@ values => CompactFindTypeExtended(values)
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](ZH-TW-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoregister-findtype).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](ZH-TW-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuocompactfindtypeextended): `CompactFindTypeExtended(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-4.md#helper-4bfb8e5a4900a6cd).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](ZH-TW-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -1654,8 +1654,8 @@ values => CompactFindTypeExtended(values)
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](ZH-TW-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoregister-findtype).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](ZH-TW-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuocompactfindtypeextended): `CompactFindTypeExtended(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-4.md#helper-4bfb8e5a4900a6cd).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](ZH-TW-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -1672,7 +1672,7 @@ values => CompactFindTypeExtended(values)
 <a name="uo-findtypeex"></a>
 ## UO.FindTypeEx
 
-[Українська](UO-Topic-search-Part-2#uofindtypeex) · [Русский](RU-UO-Topic-search-Part-2#uofindtypeex) · [English](EN-UO-Topic-search-Part-2#uofindtypeex) · [Deutsch](DE-UO-Topic-search-Part-2#uofindtypeex) · [Français](FR-UO-Topic-search-Part-2#uofindtypeex) · [Italiano](IT-UO-Topic-search-Part-2#uofindtypeex) · [Español](ES-UO-Topic-search-Part-2#uofindtypeex) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uofindtypeex) · [日本語](JA-UO-Topic-search-Part-2#uofindtypeex) · [한국어](KO-UO-Topic-search-Part-2#uofindtypeex)
+[Українська](UO-Topic-search-Part-2#uo-findtypeex) · [Русский](RU-UO-Topic-search-Part-2#uo-findtypeex) · [English](EN-UO-Topic-search-Part-2#uo-findtypeex) · [Deutsch](DE-UO-Topic-search-Part-2#uo-findtypeex) · [Français](FR-UO-Topic-search-Part-2#uo-findtypeex) · [Italiano](IT-UO-Topic-search-Part-2#uo-findtypeex) · [Español](ES-UO-Topic-search-Part-2#uo-findtypeex) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-findtypeex) · [日本語](JA-UO-Topic-search-Part-2#uo-findtypeex) · [한국어](KO-UO-Topic-search-Part-2#uo-findtypeex)
 
 <a name="uo-findtypeex-c-簽章"></a>
 ### C# 簽章
@@ -1848,11 +1848,11 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-7).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindType`](ZH-TW-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgefindtype): `bridge.FindType(ResolveType(arguments[0]), Arg(1), StealthContainer(2), -1, Arg(3) != 0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(arguments[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(1)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::StealthContainer`](ZH-TW-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitystealthcontainer): `StealthContainer(2)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-6#helper-69f8cd050831ea82).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindType`](ZH-TW-Runtime-Helpers-0#helper-045e1b40d9b8d484): `bridge.FindType(ResolveType(arguments[0]), Arg(1), StealthContainer(2), -1, Arg(3) != 0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::StealthContainer`](ZH-TW-Runtime-Helpers-0#helper-09b9a361f969b594): `StealthContainer(2)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1867,7 +1867,7 @@ case "findtypeex": return new InjectionValue(bridge.FindType(ResolveType(argumen
 <a name="uo-findtypesarrayex"></a>
 ## UO.FindTypesArrayEx
 
-[Українська](UO-Topic-search-Part-2#uofindtypesarrayex) · [Русский](RU-UO-Topic-search-Part-2#uofindtypesarrayex) · [English](EN-UO-Topic-search-Part-2#uofindtypesarrayex) · [Deutsch](DE-UO-Topic-search-Part-2#uofindtypesarrayex) · [Français](FR-UO-Topic-search-Part-2#uofindtypesarrayex) · [Italiano](IT-UO-Topic-search-Part-2#uofindtypesarrayex) · [Español](ES-UO-Topic-search-Part-2#uofindtypesarrayex) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uofindtypesarrayex) · [日本語](JA-UO-Topic-search-Part-2#uofindtypesarrayex) · [한국어](KO-UO-Topic-search-Part-2#uofindtypesarrayex)
+[Українська](UO-Topic-search-Part-2#uo-findtypesarrayex) · [Русский](RU-UO-Topic-search-Part-2#uo-findtypesarrayex) · [English](EN-UO-Topic-search-Part-2#uo-findtypesarrayex) · [Deutsch](DE-UO-Topic-search-Part-2#uo-findtypesarrayex) · [Français](FR-UO-Topic-search-Part-2#uo-findtypesarrayex) · [Italiano](IT-UO-Topic-search-Part-2#uo-findtypesarrayex) · [Español](ES-UO-Topic-search-Part-2#uo-findtypesarrayex) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-findtypesarrayex) · [日本語](JA-UO-Topic-search-Part-2#uo-findtypesarrayex) · [한국어](KO-UO-Topic-search-Part-2#uo-findtypesarrayex)
 
 <a name="uo-findtypesarrayex-c-簽章"></a>
 ### C# 簽章
@@ -2038,11 +2038,11 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-6).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindTypes`](ZH-TW-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgefindtypes): `bridge.FindTypes(arguments[0].Kind == InjectionValueKind.Array ? arguments[0].Array.Select(ResolveType).ToArray() : new[] { ResolveType(arguments[0]) }, ArrayArg(1), searchContainers.Select(ConvertClientSearchContainer).ToArray(), Arg(3) != 0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(arguments[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::ArrayArg`](ZH-TW-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarrayarg): `ArrayArg(1)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(3)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-5#helper-5cc810478c26d940).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindTypes`](ZH-TW-Runtime-Helpers-3#helper-3e7af55ca025133f): `bridge.FindTypes(arguments[0].Kind == InjectionValueKind.Array ? arguments[0].Array.Select(ResolveType).ToArray() : new[] { ResolveType(arguments[0]) }, ArrayArg(1), searchContainers.Select(ConvertClientSearchContainer).ToArray(), Arg(3) != 0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::ArrayArg`](ZH-TW-Runtime-Helpers-E#helper-e16b7932322fcc42): `ArrayArg(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(3)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2067,7 +2067,7 @@ case "findtypesarrayex":
 <a name="uo-findvertical"></a>
 ## UO.FindVertical
 
-[Українська](UO-Topic-search-Part-2#uofindvertical) · [Русский](RU-UO-Topic-search-Part-2#uofindvertical) · [English](EN-UO-Topic-search-Part-2#uofindvertical) · [Deutsch](DE-UO-Topic-search-Part-2#uofindvertical) · [Français](FR-UO-Topic-search-Part-2#uofindvertical) · [Italiano](IT-UO-Topic-search-Part-2#uofindvertical) · [Español](ES-UO-Topic-search-Part-2#uofindvertical) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uofindvertical) · [日本語](JA-UO-Topic-search-Part-2#uofindvertical) · [한국어](KO-UO-Topic-search-Part-2#uofindvertical)
+[Українська](UO-Topic-search-Part-2#uo-findvertical) · [Русский](RU-UO-Topic-search-Part-2#uo-findvertical) · [English](EN-UO-Topic-search-Part-2#uo-findvertical) · [Deutsch](DE-UO-Topic-search-Part-2#uo-findvertical) · [Français](FR-UO-Topic-search-Part-2#uo-findvertical) · [Italiano](IT-UO-Topic-search-Part-2#uo-findvertical) · [Español](ES-UO-Topic-search-Part-2#uo-findvertical) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-findvertical) · [日本語](JA-UO-Topic-search-Part-2#uo-findvertical) · [한국어](KO-UO-Topic-search-Part-2#uo-findvertical)
 
 <a name="uo-findvertical-c-簽章"></a>
 ### C# 簽章
@@ -2239,10 +2239,10 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-6).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetFindVertical`](ZH-TW-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgesetfindvertical): `bridge.SetFindVertical(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](ZH-TW-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgegetfindvertical): `bridge.GetFindVertical()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-C#helper-c8671ba0e30df4a1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetFindVertical`](ZH-TW-Runtime-Helpers-8#helper-8a6e36f69d4d46ac): `bridge.SetFindVertical(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](ZH-TW-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2262,10 +2262,10 @@ case "findvertical":
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-6).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetFindVertical`](ZH-TW-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgesetfindvertical): `bridge.SetFindVertical(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](ZH-TW-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgegetfindvertical): `bridge.GetFindVertical()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-C#helper-c8671ba0e30df4a1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetFindVertical`](ZH-TW-Runtime-Helpers-8#helper-8a6e36f69d4d46ac): `bridge.SetFindVertical(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFindVertical`](ZH-TW-Runtime-Helpers-4#helper-47e84a41a8f0c276): `bridge.GetFindVertical()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2284,7 +2284,7 @@ case "findvertical":
 <a name="uo-getfindedlist"></a>
 ## UO.GetFindedList
 
-[Українська](UO-Topic-search-Part-2#uogetfindedlist) · [Русский](RU-UO-Topic-search-Part-2#uogetfindedlist) · [English](EN-UO-Topic-search-Part-2#uogetfindedlist) · [Deutsch](DE-UO-Topic-search-Part-2#uogetfindedlist) · [Français](FR-UO-Topic-search-Part-2#uogetfindedlist) · [Italiano](IT-UO-Topic-search-Part-2#uogetfindedlist) · [Español](ES-UO-Topic-search-Part-2#uogetfindedlist) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uogetfindedlist) · [日本語](JA-UO-Topic-search-Part-2#uogetfindedlist) · [한국어](KO-UO-Topic-search-Part-2#uogetfindedlist)
+[Українська](UO-Topic-search-Part-2#uo-getfindedlist) · [Русский](RU-UO-Topic-search-Part-2#uo-getfindedlist) · [English](EN-UO-Topic-search-Part-2#uo-getfindedlist) · [Deutsch](DE-UO-Topic-search-Part-2#uo-getfindedlist) · [Français](FR-UO-Topic-search-Part-2#uo-getfindedlist) · [Italiano](IT-UO-Topic-search-Part-2#uo-getfindedlist) · [Español](ES-UO-Topic-search-Part-2#uo-getfindedlist) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-getfindedlist) · [日本語](JA-UO-Topic-search-Part-2#uo-getfindedlist) · [한국어](KO-UO-Topic-search-Part-2#uo-getfindedlist)
 
 <a name="uo-getfindedlist-c-簽章"></a>
 ### C# 簽章
@@ -2441,8 +2441,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-7).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFoundItems`](ZH-TW-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgegetfounditems): `bridge.GetFoundItems()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-3#helper-32658dbfd60faba1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFoundItems`](ZH-TW-Runtime-Helpers-5#helper-5b5b73bb7c444dbf): `bridge.GetFoundItems()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2459,7 +2459,7 @@ case "getfindedlist":
 <a name="uo-getfounditems"></a>
 ## UO.GetFoundItems
 
-[Українська](UO-Topic-search-Part-2#uogetfounditems) · [Русский](RU-UO-Topic-search-Part-2#uogetfounditems) · [English](EN-UO-Topic-search-Part-2#uogetfounditems) · [Deutsch](DE-UO-Topic-search-Part-2#uogetfounditems) · [Français](FR-UO-Topic-search-Part-2#uogetfounditems) · [Italiano](IT-UO-Topic-search-Part-2#uogetfounditems) · [Español](ES-UO-Topic-search-Part-2#uogetfounditems) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uogetfounditems) · [日本語](JA-UO-Topic-search-Part-2#uogetfounditems) · [한국어](KO-UO-Topic-search-Part-2#uogetfounditems)
+[Українська](UO-Topic-search-Part-2#uo-getfounditems) · [Русский](RU-UO-Topic-search-Part-2#uo-getfounditems) · [English](EN-UO-Topic-search-Part-2#uo-getfounditems) · [Deutsch](DE-UO-Topic-search-Part-2#uo-getfounditems) · [Français](FR-UO-Topic-search-Part-2#uo-getfounditems) · [Italiano](IT-UO-Topic-search-Part-2#uo-getfounditems) · [Español](ES-UO-Topic-search-Part-2#uo-getfounditems) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-getfounditems) · [日本語](JA-UO-Topic-search-Part-2#uo-getfounditems) · [한국어](KO-UO-Topic-search-Part-2#uo-getfounditems)
 
 <a name="uo-getfounditems-c-簽章"></a>
 ### C# 簽章
@@ -2616,8 +2616,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-6).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFoundItems`](ZH-TW-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgegetfounditems): `bridge.GetFoundItems()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-2#helper-298d95c7a9af2f69).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFoundItems`](ZH-TW-Runtime-Helpers-5#helper-5b5b73bb7c444dbf): `bridge.GetFoundItems()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2634,7 +2634,7 @@ case "getfounditems":
 <a name="uo-getignorelist"></a>
 ## UO.GetIgnoreList
 
-[Українська](UO-Topic-search-Part-2#uogetignorelist) · [Русский](RU-UO-Topic-search-Part-2#uogetignorelist) · [English](EN-UO-Topic-search-Part-2#uogetignorelist) · [Deutsch](DE-UO-Topic-search-Part-2#uogetignorelist) · [Français](FR-UO-Topic-search-Part-2#uogetignorelist) · [Italiano](IT-UO-Topic-search-Part-2#uogetignorelist) · [Español](ES-UO-Topic-search-Part-2#uogetignorelist) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uogetignorelist) · [日本語](JA-UO-Topic-search-Part-2#uogetignorelist) · [한국어](KO-UO-Topic-search-Part-2#uogetignorelist)
+[Українська](UO-Topic-search-Part-2#uo-getignorelist) · [Русский](RU-UO-Topic-search-Part-2#uo-getignorelist) · [English](EN-UO-Topic-search-Part-2#uo-getignorelist) · [Deutsch](DE-UO-Topic-search-Part-2#uo-getignorelist) · [Français](FR-UO-Topic-search-Part-2#uo-getignorelist) · [Italiano](IT-UO-Topic-search-Part-2#uo-getignorelist) · [Español](ES-UO-Topic-search-Part-2#uo-getignorelist) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-getignorelist) · [日本語](JA-UO-Topic-search-Part-2#uo-getignorelist) · [한국어](KO-UO-Topic-search-Part-2#uo-getignorelist)
 
 <a name="uo-getignorelist-c-簽章"></a>
 ### C# 簽章
@@ -2786,8 +2786,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-3).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetIgnoreList`](ZH-TW-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgegetignorelist): `bridge.GetIgnoreList()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-4#helper-4b08700f5a626ef4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetIgnoreList`](ZH-TW-Runtime-Helpers-F#helper-f63415c959555d7e): `bridge.GetIgnoreList()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2804,7 +2804,7 @@ case "getignorelist":
 <a name="uo-getworlditems"></a>
 ## UO.GetWorldItems
 
-[Українська](UO-Topic-search-Part-2#uogetworlditems) · [Русский](RU-UO-Topic-search-Part-2#uogetworlditems) · [English](EN-UO-Topic-search-Part-2#uogetworlditems) · [Deutsch](DE-UO-Topic-search-Part-2#uogetworlditems) · [Français](FR-UO-Topic-search-Part-2#uogetworlditems) · [Italiano](IT-UO-Topic-search-Part-2#uogetworlditems) · [Español](ES-UO-Topic-search-Part-2#uogetworlditems) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uogetworlditems) · [日本語](JA-UO-Topic-search-Part-2#uogetworlditems) · [한국어](KO-UO-Topic-search-Part-2#uogetworlditems)
+[Українська](UO-Topic-search-Part-2#uo-getworlditems) · [Русский](RU-UO-Topic-search-Part-2#uo-getworlditems) · [English](EN-UO-Topic-search-Part-2#uo-getworlditems) · [Deutsch](DE-UO-Topic-search-Part-2#uo-getworlditems) · [Français](FR-UO-Topic-search-Part-2#uo-getworlditems) · [Italiano](IT-UO-Topic-search-Part-2#uo-getworlditems) · [Español](ES-UO-Topic-search-Part-2#uo-getworlditems) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-getworlditems) · [日本語](JA-UO-Topic-search-Part-2#uo-getworlditems) · [한국어](KO-UO-Topic-search-Part-2#uo-getworlditems)
 
 <a name="uo-getworlditems-c-簽章"></a>
 ### C# 簽章
@@ -2957,8 +2957,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-12).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetWorldItems`](ZH-TW-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgegetworlditems): `bridge.GetWorldItems()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-3#helper-3ee46aa96884a1b4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetWorldItems`](ZH-TW-Runtime-Helpers-2#helper-23d42981a758d0ff): `bridge.GetWorldItems()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2976,8 +2976,8 @@ case "getworlditems":
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-getworlditems).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](ZH-TW-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuocompactgetworlditems): `CompactGetWorldItems(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](Runtime-Helpers-A.md#helper-a64048af6a052cfa).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](ZH-TW-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -2995,8 +2995,8 @@ values => CompactGetWorldItems(values)
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-getworlditems).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](ZH-TW-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuocompactgetworlditems): `CompactGetWorldItems(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](Runtime-Helpers-A.md#helper-a64048af6a052cfa).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](ZH-TW-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -3014,8 +3014,8 @@ values => CompactGetWorldItems(values)
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-getworlditems).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](ZH-TW-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuocompactgetworlditems): `CompactGetWorldItems(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](Runtime-Helpers-A.md#helper-a64048af6a052cfa).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](ZH-TW-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -3033,8 +3033,8 @@ values => CompactGetWorldItems(values)
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-getworlditems).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](ZH-TW-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuocompactgetworlditems): `CompactGetWorldItems(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](Runtime-Helpers-A.md#helper-a64048af6a052cfa).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](ZH-TW-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -3052,8 +3052,8 @@ values => CompactGetWorldItems(values)
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-getworlditems).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](ZH-TW-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuocompactgetworlditems): `CompactGetWorldItems(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](Runtime-Helpers-A.md#helper-a64048af6a052cfa).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](ZH-TW-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -3071,8 +3071,8 @@ values => CompactGetWorldItems(values)
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoregistercompactsearchapi-getworlditems).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](ZH-TW-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuocompactgetworlditems): `CompactGetWorldItems(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](Runtime-Helpers-A.md#helper-a64048af6a052cfa).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](ZH-TW-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -3089,7 +3089,7 @@ values => CompactGetWorldItems(values)
 <a name="uo-ignore"></a>
 ## UO.Ignore
 
-[Українська](UO-Topic-search-Part-2#uoignore) · [Русский](RU-UO-Topic-search-Part-2#uoignore) · [English](EN-UO-Topic-search-Part-2#uoignore) · [Deutsch](DE-UO-Topic-search-Part-2#uoignore) · [Français](FR-UO-Topic-search-Part-2#uoignore) · [Italiano](IT-UO-Topic-search-Part-2#uoignore) · [Español](ES-UO-Topic-search-Part-2#uoignore) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uoignore) · [日本語](JA-UO-Topic-search-Part-2#uoignore) · [한국어](KO-UO-Topic-search-Part-2#uoignore)
+[Українська](UO-Topic-search-Part-2#uo-ignore) · [Русский](RU-UO-Topic-search-Part-2#uo-ignore) · [English](EN-UO-Topic-search-Part-2#uo-ignore) · [Deutsch](DE-UO-Topic-search-Part-2#uo-ignore) · [Français](FR-UO-Topic-search-Part-2#uo-ignore) · [Italiano](IT-UO-Topic-search-Part-2#uo-ignore) · [Español](ES-UO-Topic-search-Part-2#uo-ignore) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-ignore) · [日本語](JA-UO-Topic-search-Part-2#uo-ignore) · [한국어](KO-UO-Topic-search-Part-2#uo-ignore)
 
 <a name="uo-ignore-c-簽章"></a>
 ### C# 簽章
@@ -3220,9 +3220,9 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-8).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Ignore`](ZH-TW-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeignore): `bridge.Ignore(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-7#helper-7548cbe7e24542d9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Ignore`](ZH-TW-Runtime-Helpers-5#helper-5126554ba770d524): `bridge.Ignore(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3238,8 +3238,8 @@ case "ignore": bridge.Ignore(Arg(0)); return InjectionValue.Unit;
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Ignore`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoignore).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Ignore`](ZH-TW-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeignore): `bridge.Ignore(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Ignore`](ZH-TW-Runtime-Helpers-6#helper-648ab5d0b9c490ae).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Ignore`](ZH-TW-Runtime-Helpers-5#helper-5126554ba770d524): `bridge.Ignore(id)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3255,9 +3255,9 @@ public void Ignore(int id) => bridge.Ignore(id);
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Ignore`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoignore).
-- [`InjectionScript.Runtime.InjectionApiUO.Ignore`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoignore): `Ignore(GetObject(id))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Ignore`](ZH-TW-Runtime-Helpers-F#helper-f539198b3c3c5dc6).
+- [`InjectionScript.Runtime.InjectionApiUO.Ignore`](ZH-TW-Runtime-Helpers-6#helper-648ab5d0b9c490ae): `Ignore(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3273,11 +3273,11 @@ public void Ignore(string id) => Ignore(GetObject(id));
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Ignore`](ZH-TW-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoignore).
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(stateValue)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Ignore`](ZH-TW-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeignore): `bridge.Ignore(serial)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Unignore`](ZH-TW-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgeunignore): `bridge.Unignore(serial)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Ignore`](ZH-TW-Runtime-Helpers-C#helper-c16646f8f796896c).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(stateValue)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Ignore`](ZH-TW-Runtime-Helpers-5#helper-5126554ba770d524): `bridge.Ignore(serial)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Unignore`](ZH-TW-Runtime-Helpers-A#helper-a8c1df64624a4cf0): `bridge.Unignore(serial)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3318,7 +3318,7 @@ public void Ignore(InjectionValue id, InjectionValue stateValue)
 <a name="uo-ignoreoff"></a>
 ## UO.IgnoreOff
 
-[Українська](UO-Topic-search-Part-2#uoignoreoff) · [Русский](RU-UO-Topic-search-Part-2#uoignoreoff) · [English](EN-UO-Topic-search-Part-2#uoignoreoff) · [Deutsch](DE-UO-Topic-search-Part-2#uoignoreoff) · [Français](FR-UO-Topic-search-Part-2#uoignoreoff) · [Italiano](IT-UO-Topic-search-Part-2#uoignoreoff) · [Español](ES-UO-Topic-search-Part-2#uoignoreoff) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uoignoreoff) · [日本語](JA-UO-Topic-search-Part-2#uoignoreoff) · [한국어](KO-UO-Topic-search-Part-2#uoignoreoff)
+[Українська](UO-Topic-search-Part-2#uo-ignoreoff) · [Русский](RU-UO-Topic-search-Part-2#uo-ignoreoff) · [English](EN-UO-Topic-search-Part-2#uo-ignoreoff) · [Deutsch](DE-UO-Topic-search-Part-2#uo-ignoreoff) · [Français](FR-UO-Topic-search-Part-2#uo-ignoreoff) · [Italiano](IT-UO-Topic-search-Part-2#uo-ignoreoff) · [Español](ES-UO-Topic-search-Part-2#uo-ignoreoff) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-ignoreoff) · [日本語](JA-UO-Topic-search-Part-2#uo-ignoreoff) · [한국어](KO-UO-Topic-search-Part-2#uo-ignoreoff)
 
 <a name="uo-ignoreoff-c-簽章"></a>
 ### C# 簽章
@@ -3460,9 +3460,9 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-7).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Unignore`](ZH-TW-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgeunignore): `bridge.Unignore(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-7#helper-773dbe2e8f23effc).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Unignore`](ZH-TW-Runtime-Helpers-A#helper-a8c1df64624a4cf0): `bridge.Unignore(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3477,7 +3477,7 @@ case "ignoreoff": bridge.Unignore(Arg(0)); return InjectionValue.Unit;
 <a name="uo-ignorereset"></a>
 ## UO.IgnoreReset
 
-[Українська](UO-Topic-search-Part-2#uoignorereset) · [Русский](RU-UO-Topic-search-Part-2#uoignorereset) · [English](EN-UO-Topic-search-Part-2#uoignorereset) · [Deutsch](DE-UO-Topic-search-Part-2#uoignorereset) · [Français](FR-UO-Topic-search-Part-2#uoignorereset) · [Italiano](IT-UO-Topic-search-Part-2#uoignorereset) · [Español](ES-UO-Topic-search-Part-2#uoignorereset) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uoignorereset) · [日本語](JA-UO-Topic-search-Part-2#uoignorereset) · [한국어](KO-UO-Topic-search-Part-2#uoignorereset)
+[Українська](UO-Topic-search-Part-2#uo-ignorereset) · [Русский](RU-UO-Topic-search-Part-2#uo-ignorereset) · [English](EN-UO-Topic-search-Part-2#uo-ignorereset) · [Deutsch](DE-UO-Topic-search-Part-2#uo-ignorereset) · [Français](FR-UO-Topic-search-Part-2#uo-ignorereset) · [Italiano](IT-UO-Topic-search-Part-2#uo-ignorereset) · [Español](ES-UO-Topic-search-Part-2#uo-ignorereset) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-ignorereset) · [日本語](JA-UO-Topic-search-Part-2#uo-ignorereset) · [한국어](KO-UO-Topic-search-Part-2#uo-ignorereset)
 
 <a name="uo-ignorereset-c-簽章"></a>
 ### C# 簽章
@@ -3599,8 +3599,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.IgnoreReset`](ZH-TW-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoignorereset).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IgnoreReset`](ZH-TW-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgeignorereset): `bridge.IgnoreReset()`.
+- [`InjectionScript.Runtime.InjectionApiUO.IgnoreReset`](ZH-TW-Runtime-Helpers-5#helper-54efd6ebcecd42b1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IgnoreReset`](ZH-TW-Runtime-Helpers-B#helper-be6aa4f1671a990d): `bridge.IgnoreReset()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3687,7 +3687,7 @@ CSharpGameApi.InfoFindList
 ```
 
 ```text
-ClassicUOInjectionApiBridge -> YokoInfoReport -> YokoInfoGump
+ClassicUOInjectionApiBridge -> BadNewbieInfoReport -> BadNewbieInfoGump
 ```
 
 <a name="uo-infofindlist-c-簽章"></a>
@@ -3707,7 +3707,7 @@ ClassicUOInjectionApiBridge -> YokoInfoReport -> YokoInfoGump
 <a name="uo-mfgi"></a>
 ## UO.MFGI
 
-[Українська](UO-Topic-search-Part-2#uomfgi) · [Русский](RU-UO-Topic-search-Part-2#uomfgi) · [English](EN-UO-Topic-search-Part-2#uomfgi) · [Deutsch](DE-UO-Topic-search-Part-2#uomfgi) · [Français](FR-UO-Topic-search-Part-2#uomfgi) · [Italiano](IT-UO-Topic-search-Part-2#uomfgi) · [Español](ES-UO-Topic-search-Part-2#uomfgi) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uomfgi) · [日本語](JA-UO-Topic-search-Part-2#uomfgi) · [한국어](KO-UO-Topic-search-Part-2#uomfgi)
+[Українська](UO-Topic-search-Part-2#uo-mfgi) · [Русский](RU-UO-Topic-search-Part-2#uo-mfgi) · [English](EN-UO-Topic-search-Part-2#uo-mfgi) · [Deutsch](DE-UO-Topic-search-Part-2#uo-mfgi) · [Français](FR-UO-Topic-search-Part-2#uo-mfgi) · [Italiano](IT-UO-Topic-search-Part-2#uo-mfgi) · [Español](ES-UO-Topic-search-Part-2#uo-mfgi) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-mfgi) · [日本語](JA-UO-Topic-search-Part-2#uo-mfgi) · [한국어](KO-UO-Topic-search-Part-2#uo-mfgi)
 
 <a name="uo-mfgi-c-簽章"></a>
 ### C# 簽章
@@ -3827,9 +3827,9 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-3).
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](ZH-TW-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosystemmessage): `SystemMessage(string.Join(" | ", bridge.GetFoundItems().Select(id => $"0x{id:X8}")))`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFoundItems`](ZH-TW-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgegetfounditems): `bridge.GetFoundItems()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-5#helper-545117d72a8959d0).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](ZH-TW-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(string.Join(" | ", bridge.GetFoundItems().Select(id => $"0x{id:X8}")))`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetFoundItems`](ZH-TW-Runtime-Helpers-5#helper-5b5b73bb7c444dbf): `bridge.GetFoundItems()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3848,7 +3848,7 @@ case "mfgi":
 <a name="uo-selectignorelist"></a>
 ## UO.SelectIgnoreList
 
-[Українська](UO-Topic-search-Part-2#uoselectignorelist) · [Русский](RU-UO-Topic-search-Part-2#uoselectignorelist) · [English](EN-UO-Topic-search-Part-2#uoselectignorelist) · [Deutsch](DE-UO-Topic-search-Part-2#uoselectignorelist) · [Français](FR-UO-Topic-search-Part-2#uoselectignorelist) · [Italiano](IT-UO-Topic-search-Part-2#uoselectignorelist) · [Español](ES-UO-Topic-search-Part-2#uoselectignorelist) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uoselectignorelist) · [日本語](JA-UO-Topic-search-Part-2#uoselectignorelist) · [한국어](KO-UO-Topic-search-Part-2#uoselectignorelist)
+[Українська](UO-Topic-search-Part-2#uo-selectignorelist) · [Русский](RU-UO-Topic-search-Part-2#uo-selectignorelist) · [English](EN-UO-Topic-search-Part-2#uo-selectignorelist) · [Deutsch](DE-UO-Topic-search-Part-2#uo-selectignorelist) · [Français](FR-UO-Topic-search-Part-2#uo-selectignorelist) · [Italiano](IT-UO-Topic-search-Part-2#uo-selectignorelist) · [Español](ES-UO-Topic-search-Part-2#uo-selectignorelist) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-selectignorelist) · [日本語](JA-UO-Topic-search-Part-2#uo-selectignorelist) · [한국어](KO-UO-Topic-search-Part-2#uo-selectignorelist)
 
 <a name="uo-selectignorelist-c-簽章"></a>
 ### C# 簽章
@@ -3997,8 +3997,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-3).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](ZH-TW-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliastext): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-7#helper-7c2cd0ef9771fda9).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](ZH-TW-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -4013,7 +4013,7 @@ case "selectignorelist": state.SelectedIgnoreList = Text(0).Trim(); break;
 <a name="uo-setbadlocation"></a>
 ## UO.SetBadLocation
 
-[Українська](UO-Topic-search-Part-2#uosetbadlocation) · [Русский](RU-UO-Topic-search-Part-2#uosetbadlocation) · [English](EN-UO-Topic-search-Part-2#uosetbadlocation) · [Deutsch](DE-UO-Topic-search-Part-2#uosetbadlocation) · [Français](FR-UO-Topic-search-Part-2#uosetbadlocation) · [Italiano](IT-UO-Topic-search-Part-2#uosetbadlocation) · [Español](ES-UO-Topic-search-Part-2#uosetbadlocation) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uosetbadlocation) · [日本語](JA-UO-Topic-search-Part-2#uosetbadlocation) · [한국어](KO-UO-Topic-search-Part-2#uosetbadlocation)
+[Українська](UO-Topic-search-Part-2#uo-setbadlocation) · [Русский](RU-UO-Topic-search-Part-2#uo-setbadlocation) · [English](EN-UO-Topic-search-Part-2#uo-setbadlocation) · [Deutsch](DE-UO-Topic-search-Part-2#uo-setbadlocation) · [Français](FR-UO-Topic-search-Part-2#uo-setbadlocation) · [Italiano](IT-UO-Topic-search-Part-2#uo-setbadlocation) · [Español](ES-UO-Topic-search-Part-2#uo-setbadlocation) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-setbadlocation) · [日本語](JA-UO-Topic-search-Part-2#uo-setbadlocation) · [한국어](KO-UO-Topic-search-Part-2#uo-setbadlocation)
 
 <a name="uo-setbadlocation-c-簽章"></a>
 ### C# 簽章
@@ -4144,8 +4144,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-16).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-1#helper-1f983c64867d67ed).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -4174,7 +4174,7 @@ case "setbadlocation":
 <a name="uo-setbadobject"></a>
 ## UO.SetBadObject
 
-[Українська](UO-Topic-search-Part-2#uosetbadobject) · [Русский](RU-UO-Topic-search-Part-2#uosetbadobject) · [English](EN-UO-Topic-search-Part-2#uosetbadobject) · [Deutsch](DE-UO-Topic-search-Part-2#uosetbadobject) · [Français](FR-UO-Topic-search-Part-2#uosetbadobject) · [Italiano](IT-UO-Topic-search-Part-2#uosetbadobject) · [Español](ES-UO-Topic-search-Part-2#uosetbadobject) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uosetbadobject) · [日本語](JA-UO-Topic-search-Part-2#uosetbadobject) · [한국어](KO-UO-Topic-search-Part-2#uosetbadobject)
+[Українська](UO-Topic-search-Part-2#uo-setbadobject) · [Русский](RU-UO-Topic-search-Part-2#uo-setbadobject) · [English](EN-UO-Topic-search-Part-2#uo-setbadobject) · [Deutsch](DE-UO-Topic-search-Part-2#uo-setbadobject) · [Français](FR-UO-Topic-search-Part-2#uo-setbadobject) · [Italiano](IT-UO-Topic-search-Part-2#uo-setbadobject) · [Español](ES-UO-Topic-search-Part-2#uo-setbadobject) · [繁體中文](ZH-TW-UO-Topic-search-Part-2#uo-setbadobject) · [日本語](JA-UO-Topic-search-Part-2#uo-setbadobject) · [한국어](KO-UO-Topic-search-Part-2#uo-setbadobject)
 
 <a name="uo-setbadobject-c-簽章"></a>
 ### C# 簽章
@@ -4203,7 +4203,7 @@ void - 無回傳值。使用單獨的線路撥打電話；它不是 true/false �
 - 需要參數。不適當的範圍會導致腳本錯誤，而不是靜默數字截斷。
 - 規則在目前運行時累積。組合匹配規則：最大半徑應用於一項。 ClearBadObjectList 刪除了所有這些規則。
 - 考慮使用 Container=0 載入的動態項目，包括用戶端可存取的門。此過濾器不會選擇容器內的項目、NPC 和地圖靜態資料。對於字元使用avoidMobiles，對於單一單元格使用SetBadLocation。
-- 當您啟動 MoveXY/MoveXYZ/GetPathArray/GetPathArray3D 時，將建立專案的規則和位置的快照。世界和清單的進一步改變不會改變這個快照；新的發射會收到新的資料。
+- 當您啟動 MoveXY/MoveXYZ 或 GetPathArray/GetPathArray3D 時，將建立專案的規則和位置的快照。世界和清單的進一步改變不會改變這個快照；新的發射會收到新的資料。
 - 過濾器不會向伺服器發送任何內容，不會強制關閉的容器載入內容，也不會更改手動移動。 X/Y 規則沒有單獨的 Z 限制。
 - 此設定屬於目前這次指令碼執行。新執行只複製一次獨立的引擎／聊天預設值，不會讀取圖形介面的 Profile。指令碼的設定方法不會修改 GUI 或其他已在執行的指令碼。具名物件、型別、裝備組、Ignore 清單及全域值刻意保留各自已記載的共用範圍。 單獨的聊天指令會修改持續存在的引擎環境。後續指令可讀取此值，新執行也會複製；已執行的指令碼維持原值。聊天自動化有自己的控制器，在指令返回後繼續運作；GUI 自動化使用另一份設定。
 
@@ -4223,6 +4223,14 @@ void - 無回傳值。使用單獨的線路撥打電話；它不是 true/false �
 UO.Print("Calling UO.SetBadObject");
 UO.SetBadObject(0x398C, 0xFFFF, 1);
 ```
+
+<a name="uo-setbadobject-1繞過某種類型的物件---直接腳本"></a>
+#### 1。繞過某種類型的物件 - 直接腳本
+
+**參數與執行流程：**
+
+- ObjType=0x398C - 範例graphic：替換為伺服器上的障礙物類型。 Color=0xFFFF選擇任意顏色； Radius=1 消除每個匹配項周圍的 3×3 正方形。
+
 
 <a name="uo-setbadobject-2檢查路徑的顏色準確無需移動---腳本功能"></a>
 #### 2。檢查路徑的顏色準確，無需移動 - 腳本功能
@@ -4299,9 +4307,9 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-15).
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(arguments[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-C#helper-c95131d0d6e60f0d).
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](ZH-TW-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 

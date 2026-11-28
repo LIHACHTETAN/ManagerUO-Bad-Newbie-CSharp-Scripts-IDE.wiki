@@ -4,5 +4,5 @@
 
 [홈](KO-Home) · [C#](KO-CSharp-Language-Manual) · [IDE](KO-CSharp-IDE) · [API](KO-Runtime-API-Alphabetical-Index) · [예](KO-Examples-and-Recipes)
 
-- [UO.HTTP_Get](KO-UO-Topic-http#uohttp_get-1)
-- [UO.Print](KO-UO-Topic-client-ui#uoprint-1)
+- [UO.HTTP_Get](KO-UO-Topic-http#uo-http_get)
+- [UO.Print](KO-UO-Topic-client-ui#uo-print)

@@ -62,7 +62,7 @@ The world colour, depth and stencil buffers are cleared before each frame. This 
 
 ## Offline scripts and the saved startup set
 
-Before connecting, you can load and unload files in the Manager list. This is an offline selection, not execution: game-world commands require a connected session. The selection is stored per profile in Game Manager/ScriptWorkspaces and restored after restarting Manager, including an explicitly empty list.
+Manager keeps each profile’s working script list in `Game Manager/ScriptWorkspaces`, including an empty list. Loading adds the file to the list. Press Start to run the prepared script. Working with a Manager session
 
 Save set explicitly saves the current list, order and autostart flags for the next login. Loading or unloading a file alone neither changes that saved set nor deletes the disk file. Saving code does not restart an active script: the next start or Reload reads the saved file.
 

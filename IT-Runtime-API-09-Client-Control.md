@@ -7,7 +7,7 @@
 Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendenti.
 
 <a id="api-uo-click"></a>
-### [UO.Click](IT-UO-Topic-mouse-keyboard#uoclick)
+### [UO.Click](IT-UO-Topic-mouse-keyboard#uo-click)
 
 [Mouse e tastiera](IT-UO-Topic-mouse-keyboard)
 
@@ -15,7 +15,7 @@ Invia un singolo clic su un oggetto tramite GameActions.SingleClick.
 
 
 <a id="api-uo-clickonobject"></a>
-### [UO.ClickOnObject](IT-UO-Topic-items#uoclickonobject)
+### [UO.ClickOnObject](IT-UO-Topic-items#uo-clickonobject)
 
 [Oggetti](IT-UO-Topic-items)
 
@@ -23,7 +23,7 @@ Invia un singolo clic su un oggetto tramite GameActions.SingleClick.
 
 
 <a id="api-uo-clienthide"></a>
-### [UO.ClientHide](IT-UO-Topic-client-ui#uoclienthide)
+### [UO.ClientHide](IT-UO-Topic-client-ui#uo-clienthide)
 
 [Client UI](IT-UO-Topic-client-ui)
 
@@ -31,14 +31,14 @@ Nasconde serial un oggetto caricato o un altro personaggio solo nella visualizza
 
 
 <a id="api-uo-hide"></a>
-### [UO.Hide](IT-UO-Topic-client-ui#uohide)
+### [UO.Hide](IT-UO-Topic-client-ui#uo-hide)
 
 [Client UI](IT-UO-Topic-client-ui)
 
 Senza argomento, consente a un mirino di nascondere localmente un oggetto o un personaggio. Hide(serial) nasconde l'oggetto caricato specificato sul lato client. Non puoi nasconderti. L'oggetto server non viene eliminato, la capacità Nascondiglio non viene applicata; gli aggiornamenti del server potrebbero rendere nuovamente visibile l'oggetto.
 
 <a id="api-uo-lclick"></a>
-### [UO.LClick](IT-UO-Topic-mouse-keyboard#uolclick-1)
+### [UO.LClick](IT-UO-Topic-mouse-keyboard#uo-lclick)
 
 [Mouse e tastiera](IT-UO-Topic-mouse-keyboard)
 
@@ -46,7 +46,7 @@ Sintetizza un singolo clic del mouse: pulsante sinistro.
 
 
 <a id="api-uo-ldblclick"></a>
-### [UO.LDblClick](IT-UO-Topic-mouse-keyboard#uoldblclick)
+### [UO.LDblClick](IT-UO-Topic-mouse-keyboard#uo-ldblclick)
 
 [Mouse e tastiera](IT-UO-Topic-mouse-keyboard)
 
@@ -54,7 +54,7 @@ Sintetizza un doppio clic del mouse: pulsante sinistro.
 
 
 <a id="api-uo-rclick"></a>
-### [UO.RClick](IT-UO-Topic-mouse-keyboard#uorclick)
+### [UO.RClick](IT-UO-Topic-mouse-keyboard#uo-rclick)
 
 [Mouse e tastiera](IT-UO-Topic-mouse-keyboard)
 
@@ -62,7 +62,7 @@ Sintetizza un singolo clic del mouse: pulsante destro.
 
 
 <a id="api-uo-rdblclick"></a>
-### [UO.RDblClick](IT-UO-Topic-mouse-keyboard#uordblclick)
+### [UO.RDblClick](IT-UO-Topic-mouse-keyboard#uo-rdblclick)
 
 [Mouse e tastiera](IT-UO-Topic-mouse-keyboard)
 

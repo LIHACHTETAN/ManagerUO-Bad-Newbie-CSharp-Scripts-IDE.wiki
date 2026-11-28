@@ -7,7 +7,7 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-drop"></a>
-### [UO.Drop](KO-UO-Topic-items#uodrop)
+### [UO.Drop](KO-UO-Topic-items#uo-drop)
 
 [아이템](KO-UO-Topic-items)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-dropcheckcoord"></a>
-### [UO.DropCheckCoord](KO-UO-Topic-items#uodropcheckcoord)
+### [UO.DropCheckCoord](KO-UO-Topic-items#uo-dropcheckcoord)
 
 [아이템](KO-UO-Topic-items)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-dropdelay"></a>
-### [UO.DropDelay](KO-UO-Topic-items#uodropdelay)
+### [UO.DropDelay](KO-UO-Topic-items#uo-dropdelay)
 
 [아이템](KO-UO-Topic-items)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-drophere"></a>
-### [UO.DropHere](KO-UO-Topic-items#uodrophere)
+### [UO.DropHere](KO-UO-Topic-items#uo-drophere)
 
 [아이템](KO-UO-Topic-items)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-dropitem"></a>
-### [UO.DropItem](KO-UO-Topic-items#uodropitem)
+### [UO.DropItem](KO-UO-Topic-items#uo-dropitem)
 
 [아이템](KO-UO-Topic-items)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-grab"></a>
-### [UO.Grab](KO-UO-Topic-items#uograb)
+### [UO.Grab](KO-UO-Topic-items#uo-grab)
 
 [아이템](KO-UO-Topic-items)
 

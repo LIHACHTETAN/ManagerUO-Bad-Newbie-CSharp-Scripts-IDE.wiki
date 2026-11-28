@@ -15,7 +15,7 @@
 <a name="uo-undress"></a>
 ## UO.Undress
 
-[Українська](UO-Topic-character-Part-5#uoundress) · [Русский](RU-UO-Topic-character-Part-5#uoundress) · [English](EN-UO-Topic-character-Part-5#uoundress) · [Deutsch](DE-UO-Topic-character-Part-5#uoundress) · [Français](FR-UO-Topic-character-Part-5#uoundress) · [Italiano](IT-UO-Topic-character-Part-5#uoundress) · [Español](ES-UO-Topic-character-Part-5#uoundress) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uoundress) · [日本語](JA-UO-Topic-character-Part-5#uoundress) · [한국어](KO-UO-Topic-character-Part-5#uoundress)
+[Українська](UO-Topic-character-Part-5#uo-undress) · [Русский](RU-UO-Topic-character-Part-5#uo-undress) · [English](EN-UO-Topic-character-Part-5#uo-undress) · [Deutsch](DE-UO-Topic-character-Part-5#uo-undress) · [Français](FR-UO-Topic-character-Part-5#uo-undress) · [Italiano](IT-UO-Topic-character-Part-5#uo-undress) · [Español](ES-UO-Topic-character-Part-5#uo-undress) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uo-undress) · [日本語](JA-UO-Topic-character-Part-5#uo-undress) · [한국어](KO-UO-Topic-character-Part-5#uo-undress)
 
 <a name="uo-undress-c-сигнатури"></a>
 ### C#-сигнатури
@@ -45,7 +45,7 @@ int UO.Undress();
 - EquipItems/UnequipItems застосовують DressSpeed після прийнятої операції перед наступним елементом; Disarm/Undress – після кожного зайнятого шару. Зняття додатково дотримується DropDelay при прийнятому перенесенні. Однойменні налаштування інших runtime не змінюються; прискорення не скасовує обмеження сервера.
 - Невірна форма виклику, невідоме ім'я шару або значення, що не переводиться в число, можуть викликати помилку скрипту замість 0. Знімок екіпірування містить лише завантажені дані. У помічнику ChangeAndConfirm layer=1 — права рука: для іншої речі передайте її реальний шар.
 - Для масиву 1 означає, що прийнято всі перелічені операції; при будь-якій відмові повертається 0. Інші елементи все одно обробляються, відкату немає. Порожній масив дає 1 без дій. Disarm/Undress дають 1 також при вже порожніх потрібних шарах; часткова відмова дає 0.
-- [UO.EquipItems](UO-Topic-character#uoequipitems) · [UO.UnequipItems](UO-Topic-character-Part-5#uounequipitems) · [UO.DressSpeed](UO-Topic-character#uodressspeed) · [UO.DropDelay](UO-Topic-items#uodropdelay) · [UO.ObjAtLayerEx](UO-Topic-character-Part-4#uoobjatlayerex)
+- [UO.EquipItems](UO-Topic-character#uo-equipitems) · [UO.UnequipItems](UO-Topic-character-Part-5#uo-unequipitems) · [UO.DressSpeed](UO-Topic-character#uo-dressspeed) · [UO.DropDelay](UO-Topic-items#uo-dropdelay) · [UO.ObjAtLayerEx](UO-Topic-character-Part-4#uo-objatlayerex)
 
 <a name="uo-undress-самостійні-c-скрипти"></a>
 ### Самостійні C#-скрипти
@@ -199,8 +199,8 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Undress`](Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoundress).
-- [`InjectionScript.Runtime.InjectionApiUO.Unequip`](Runtime-Helpers-6#injectionscriptruntimeinjectionapiuounequip): `Unequip(dressLayers, "Clothing removed.")`.
+- [`InjectionScript.Runtime.InjectionApiUO.Undress`](Runtime-Helpers-F#helper-f0d77fe7952b4f1e).
+- [`InjectionScript.Runtime.InjectionApiUO.Unequip`](Runtime-Helpers-6#helper-656f4979bb61a402): `Unequip(dressLayers, "Clothing removed.")`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -217,7 +217,7 @@ public int Undress()
 <a name="uo-unequip"></a>
 ## UO.Unequip
 
-[Українська](UO-Topic-character-Part-5#uounequip) · [Русский](RU-UO-Topic-character-Part-5#uounequip) · [English](EN-UO-Topic-character-Part-5#uounequip) · [Deutsch](DE-UO-Topic-character-Part-5#uounequip) · [Français](FR-UO-Topic-character-Part-5#uounequip) · [Italiano](IT-UO-Topic-character-Part-5#uounequip) · [Español](ES-UO-Topic-character-Part-5#uounequip) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uounequip) · [日本語](JA-UO-Topic-character-Part-5#uounequip) · [한국어](KO-UO-Topic-character-Part-5#uounequip)
+[Українська](UO-Topic-character-Part-5#uo-unequip) · [Русский](RU-UO-Topic-character-Part-5#uo-unequip) · [English](EN-UO-Topic-character-Part-5#uo-unequip) · [Deutsch](DE-UO-Topic-character-Part-5#uo-unequip) · [Français](FR-UO-Topic-character-Part-5#uo-unequip) · [Italiano](IT-UO-Topic-character-Part-5#uo-unequip) · [Español](ES-UO-Topic-character-Part-5#uo-unequip) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uo-unequip) · [日本語](JA-UO-Topic-character-Part-5#uo-unequip) · [한국어](KO-UO-Topic-character-Part-5#uo-unequip)
 
 <a name="uo-unequip-c-сигнатури"></a>
 ### C#-сигнатури
@@ -246,7 +246,7 @@ int UO.Unequip(object? layer);
 - Потрібні завантажені предмети та вільна рука перетягування. При знятті потрібен справжній наплічник self: запасний GrabBag не використовується. Невідомі, знищені та невідповідні речі дають відмову. Чужі предмети не можна зняти через UnequipItems. Набір не є атомарною транзакцією.
 - EquipItems/UnequipItems застосовують DressSpeed після прийнятої операції перед наступним елементом; Disarm/Undress – після кожного зайнятого шару. Зняття додатково дотримується DropDelay при прийнятому перенесенні. Однойменні налаштування інших runtime не змінюються; прискорення не скасовує обмеження сервера.
 - Невірна форма виклику, невідоме ім'я шару або значення, що не переводиться в число, можуть викликати помилку скрипту замість 0. Знімок екіпірування містить лише завантажені дані. У помічнику ChangeAndConfirm layer=1 — права рука: для іншої речі передайте її реальний шар.
-- [UO.EquipItems](UO-Topic-character#uoequipitems) · [UO.UnequipItems](UO-Topic-character-Part-5#uounequipitems) · [UO.DressSpeed](UO-Topic-character#uodressspeed) · [UO.DropDelay](UO-Topic-items#uodropdelay) · [UO.ObjAtLayerEx](UO-Topic-character-Part-4#uoobjatlayerex)
+- [UO.EquipItems](UO-Topic-character#uo-equipitems) · [UO.UnequipItems](UO-Topic-character-Part-5#uo-unequipitems) · [UO.DressSpeed](UO-Topic-character#uo-dressspeed) · [UO.DropDelay](UO-Topic-items#uo-dropdelay) · [UO.ObjAtLayerEx](UO-Topic-character-Part-4#uo-objatlayerex)
 
 <a name="uo-unequip-самостійні-c-скрипти"></a>
 ### Самостійні C#-скрипти
@@ -385,11 +385,11 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `int` / `Any`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-25).
-- [`InjectionScript.Runtime.InjectionApiUO.Unequip`](Runtime-Helpers-A#injectionscriptruntimeinjectionapiuounequip): `Unequip(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Unequip`](Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeunequip): `bridge.Unequip(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-5#helper-5d39f42d4dfb3cb8).
+- [`InjectionScript.Runtime.InjectionApiUO.Unequip`](Runtime-Helpers-A#helper-a5cd17d603d3b216): `Unequip(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Unequip`](Runtime-Helpers-F#helper-f94cf662ee168973): `bridge.Unequip(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -407,9 +407,9 @@ case "unequip":
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Unequip`](Runtime-Helpers-A#injectionscriptruntimeinjectionapiuounequip).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Unequip`](Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeunequip): `bridge.Unequip(ConvertLayer(layer))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ConvertLayer`](Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoconvertlayer): `ConvertLayer(layer)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Unequip`](Runtime-Helpers-A#helper-a5cd17d603d3b216).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Unequip`](Runtime-Helpers-F#helper-f94cf662ee168973): `bridge.Unequip(ConvertLayer(layer))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ConvertLayer`](Runtime-Helpers-6#helper-690790caec713dac): `ConvertLayer(layer)`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -424,7 +424,7 @@ public int Unequip(string layer) => bridge.Unequip(ConvertLayer(layer));
 <a name="uo-unequipitems"></a>
 ## UO.UnequipItems
 
-[Українська](UO-Topic-character-Part-5#uounequipitems) · [Русский](RU-UO-Topic-character-Part-5#uounequipitems) · [English](EN-UO-Topic-character-Part-5#uounequipitems) · [Deutsch](DE-UO-Topic-character-Part-5#uounequipitems) · [Français](FR-UO-Topic-character-Part-5#uounequipitems) · [Italiano](IT-UO-Topic-character-Part-5#uounequipitems) · [Español](ES-UO-Topic-character-Part-5#uounequipitems) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uounequipitems) · [日本語](JA-UO-Topic-character-Part-5#uounequipitems) · [한국어](KO-UO-Topic-character-Part-5#uounequipitems)
+[Українська](UO-Topic-character-Part-5#uo-unequipitems) · [Русский](RU-UO-Topic-character-Part-5#uo-unequipitems) · [English](EN-UO-Topic-character-Part-5#uo-unequipitems) · [Deutsch](DE-UO-Topic-character-Part-5#uo-unequipitems) · [Français](FR-UO-Topic-character-Part-5#uo-unequipitems) · [Italiano](IT-UO-Topic-character-Part-5#uo-unequipitems) · [Español](ES-UO-Topic-character-Part-5#uo-unequipitems) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uo-unequipitems) · [日本語](JA-UO-Topic-character-Part-5#uo-unequipitems) · [한국어](KO-UO-Topic-character-Part-5#uo-unequipitems)
 
 <a name="uo-unequipitems-c-сигнатури"></a>
 ### C#-сигнатури
@@ -454,7 +454,7 @@ dynamic UO.UnequipItems(object? items);
 - EquipItems/UnequipItems застосовують DressSpeed після прийнятої операції перед наступним елементом; Disarm/Undress – після кожного зайнятого шару. Зняття додатково дотримується DropDelay при прийнятому перенесенні. Однойменні налаштування інших runtime не змінюються; прискорення не скасовує обмеження сервера.
 - Невірна форма виклику, невідоме ім'я шару або значення, що не переводиться в число, можуть викликати помилку скрипту замість 0. Знімок екіпірування містить лише завантажені дані. У помічнику ChangeAndConfirm layer=1 — права рука: для іншої речі передайте її реальний шар.
 - Для масиву 1 означає, що прийнято всі перелічені операції; при будь-якій відмові повертається 0. Інші елементи все одно обробляються, відкату немає. Порожній масив дає 1 без дій. Disarm/Undress дають 1 також при вже порожніх потрібних шарах; часткова відмова дає 0.
-- [UO.EquipItems](UO-Topic-character#uoequipitems) · [UO.UnequipItems](UO-Topic-character-Part-5#uounequipitems) · [UO.DressSpeed](UO-Topic-character#uodressspeed) · [UO.DropDelay](UO-Topic-items#uodropdelay) · [UO.ObjAtLayerEx](UO-Topic-character-Part-4#uoobjatlayerex)
+- [UO.EquipItems](UO-Topic-character#uo-equipitems) · [UO.UnequipItems](UO-Topic-character-Part-5#uo-unequipitems) · [UO.DressSpeed](UO-Topic-character#uo-dressspeed) · [UO.DropDelay](UO-Topic-items#uo-dropdelay) · [UO.ObjAtLayerEx](UO-Topic-character-Part-4#uo-objatlayerex)
 
 <a name="uo-unequipitems-самостійні-c-скрипти"></a>
 ### Самостійні C#-скрипти
@@ -615,9 +615,9 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `dynamic` / `Any`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-20).
-- [`InjectionScript.Runtime.InjectionApiUO.ChangeEquipmentItems`](Runtime-Helpers-5#injectionscriptruntimeinjectionapiuochangeequipmentitems): `ChangeEquipmentItems(ArrayArg(0), false)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::ArrayArg`](Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarrayarg): `ArrayArg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-3#helper-3681766f89a6de1f).
+- [`InjectionScript.Runtime.InjectionApiUO.ChangeEquipmentItems`](Runtime-Helpers-5#helper-5f5c00389279fed9): `ChangeEquipmentItems(ArrayArg(0), false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::ArrayArg`](Runtime-Helpers-E#helper-e16b7932322fcc42): `ArrayArg(0)`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -634,7 +634,7 @@ case "unequipitems":
 <a name="uo-unsetarm"></a>
 ## UO.UnsetArm
 
-[Українська](UO-Topic-character-Part-5#uounsetarm) · [Русский](RU-UO-Topic-character-Part-5#uounsetarm) · [English](EN-UO-Topic-character-Part-5#uounsetarm) · [Deutsch](DE-UO-Topic-character-Part-5#uounsetarm) · [Français](FR-UO-Topic-character-Part-5#uounsetarm) · [Italiano](IT-UO-Topic-character-Part-5#uounsetarm) · [Español](ES-UO-Topic-character-Part-5#uounsetarm) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uounsetarm) · [日本語](JA-UO-Topic-character-Part-5#uounsetarm) · [한국어](KO-UO-Topic-character-Part-5#uounsetarm)
+[Українська](UO-Topic-character-Part-5#uo-unsetarm) · [Русский](RU-UO-Topic-character-Part-5#uo-unsetarm) · [English](EN-UO-Topic-character-Part-5#uo-unsetarm) · [Deutsch](DE-UO-Topic-character-Part-5#uo-unsetarm) · [Français](FR-UO-Topic-character-Part-5#uo-unsetarm) · [Italiano](IT-UO-Topic-character-Part-5#uo-unsetarm) · [Español](ES-UO-Topic-character-Part-5#uo-unsetarm) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uo-unsetarm) · [日本語](JA-UO-Topic-character-Part-5#uo-unsetarm) · [한국어](KO-UO-Topic-character-Part-5#uo-unsetarm)
 
 <a name="uo-unsetarm-c-сигнатури"></a>
 ### C#-сигнатури
@@ -662,7 +662,7 @@ void - значення немає. Викликайте окремим рядк
 - Записуються конкретні serial вже завантажених речей у своїх шарах. Повторне збереження того самого імені замінює запис. Порожні шари теж мають сенс: при відновленні відповідний шар буде звільнений у власний рюкзак. Тому збережений повністю порожній набір знімає речі своїх прошарків.
 - Набір зберігається в стані runtime. Сам виклик не створює файл і не гарантує перенесення набору в інший профіль або новий timer. Спочатку збережіть потрібний набір у стані. Завантаження/збереження загального стану клієнта – окремий механізм.
 - Видалення стосується лише запису вибраного імені. Речі залишаються на персонажі, інші імена та інший вид наборів не торкаються. Повторне видалення відсутнього запису допустиме. У UnsetDress та UnsetArm ім'я обов'язкове.
-- [UO.SetDress](UO-Topic-character-Part-4#uosetdress) · [UO.Dress](UO-Topic-character#uodress) · [UO.DressSavedSet](UO-Topic-character#uodresssavedset) · [UO.SetArm](UO-Topic-character-Part-4#uosetarm) · [UO.Arm](UO-Topic-character#uoarm) · [UO.DressSpeed](UO-Topic-character#uodressspeed)
+- [UO.SetDress](UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](UO-Topic-character#uo-dress) · [UO.DressSavedSet](UO-Topic-character#uo-dresssavedset) · [UO.SetArm](UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](UO-Topic-character#uo-arm) · [UO.DressSpeed](UO-Topic-character#uo-dressspeed)
 - Налаштування належить поточному виконанню скрипта. Новий запуск один раз копіює власні engine/chat defaults, а не графічний Profile. Setter скрипта не змінює GUI або інші вже запущені скрипти. Іменовані об’єкти, типи, набори спорядження, списки Ignore та globals навмисно залишаються спільними у своїй задокументованій області. Окрема команда чату змінює постійний контекст рушія: значення доступне наступним командам і копіюється новим запускам. Уже запущені скрипти зберігають свої значення. Автоматизація чату має власний контролер і продовжує працювати після повернення команди; GUI-автоматизація має окремі налаштування.
 
 <a name="uo-unsetarm-самостійні-c-скрипти"></a>
@@ -763,9 +763,9 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.UnsetArm`](Runtime-Helpers-E#injectionscriptruntimeinjectionapiuounsetarm).
-- [`InjectionScript.Runtime.State.RuntimeDictionary.Remove`](Runtime-Helpers-C#injectionscriptruntimestateruntimedictionaryremove): `armSets.Remove(name)`.
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosystemmessage): `SystemMessage("Arm set removed.")`.
+- [`InjectionScript.Runtime.InjectionApiUO.UnsetArm`](Runtime-Helpers-E#helper-e9e9969b9c5d6118).
+- [`InjectionScript.Runtime.State.RuntimeDictionary.Remove`](Runtime-Helpers-C#helper-c398e54996674988): `armSets.Remove(name)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("Arm set removed.")`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -788,7 +788,7 @@ public void UnsetArm(string name)
 <a name="uo-unsetdress"></a>
 ## UO.UnsetDress
 
-[Українська](UO-Topic-character-Part-5#uounsetdress) · [Русский](RU-UO-Topic-character-Part-5#uounsetdress) · [English](EN-UO-Topic-character-Part-5#uounsetdress) · [Deutsch](DE-UO-Topic-character-Part-5#uounsetdress) · [Français](FR-UO-Topic-character-Part-5#uounsetdress) · [Italiano](IT-UO-Topic-character-Part-5#uounsetdress) · [Español](ES-UO-Topic-character-Part-5#uounsetdress) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uounsetdress) · [日本語](JA-UO-Topic-character-Part-5#uounsetdress) · [한국어](KO-UO-Topic-character-Part-5#uounsetdress)
+[Українська](UO-Topic-character-Part-5#uo-unsetdress) · [Русский](RU-UO-Topic-character-Part-5#uo-unsetdress) · [English](EN-UO-Topic-character-Part-5#uo-unsetdress) · [Deutsch](DE-UO-Topic-character-Part-5#uo-unsetdress) · [Français](FR-UO-Topic-character-Part-5#uo-unsetdress) · [Italiano](IT-UO-Topic-character-Part-5#uo-unsetdress) · [Español](ES-UO-Topic-character-Part-5#uo-unsetdress) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uo-unsetdress) · [日本語](JA-UO-Topic-character-Part-5#uo-unsetdress) · [한국어](KO-UO-Topic-character-Part-5#uo-unsetdress)
 
 <a name="uo-unsetdress-c-сигнатури"></a>
 ### C#-сигнатури
@@ -816,7 +816,7 @@ void - значення немає. Викликайте окремим рядк
 - Записуються конкретні serial вже завантажених речей у своїх шарах. Повторне збереження того самого імені замінює запис. Порожні шари теж мають сенс: при відновленні відповідний шар буде звільнений у власний рюкзак. Тому збережений повністю порожній набір знімає речі своїх прошарків.
 - Набір зберігається в стані runtime. Сам виклик не створює файл і не гарантує перенесення набору в інший профіль або новий timer. Спочатку збережіть потрібний набір у стані. Завантаження/збереження загального стану клієнта – окремий механізм.
 - Видалення стосується лише запису вибраного імені. Речі залишаються на персонажі, інші імена та інший вид наборів не торкаються. Повторне видалення відсутнього запису допустиме. У UnsetDress та UnsetArm ім'я обов'язкове.
-- [UO.SetDress](UO-Topic-character-Part-4#uosetdress) · [UO.Dress](UO-Topic-character#uodress) · [UO.DressSavedSet](UO-Topic-character#uodresssavedset) · [UO.SetArm](UO-Topic-character-Part-4#uosetarm) · [UO.Arm](UO-Topic-character#uoarm) · [UO.DressSpeed](UO-Topic-character#uodressspeed)
+- [UO.SetDress](UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](UO-Topic-character#uo-dress) · [UO.DressSavedSet](UO-Topic-character#uo-dresssavedset) · [UO.SetArm](UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](UO-Topic-character#uo-arm) · [UO.DressSpeed](UO-Topic-character#uo-dressspeed)
 - Налаштування належить поточному виконанню скрипта. Новий запуск один раз копіює власні engine/chat defaults, а не графічний Profile. Setter скрипта не змінює GUI або інші вже запущені скрипти. Іменовані об’єкти, типи, набори спорядження, списки Ignore та globals навмисно залишаються спільними у своїй задокументованій області. Окрема команда чату змінює постійний контекст рушія: значення доступне наступним командам і копіюється новим запускам. Уже запущені скрипти зберігають свої значення. Автоматизація чату має власний контролер і продовжує працювати після повернення команди; GUI-автоматизація має окремі налаштування.
 
 <a name="uo-unsetdress-самостійні-c-скрипти"></a>
@@ -917,9 +917,9 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.UnsetDress`](Runtime-Helpers-4#injectionscriptruntimeinjectionapiuounsetdress).
-- [`InjectionScript.Runtime.State.RuntimeDictionary.Remove`](Runtime-Helpers-C#injectionscriptruntimestateruntimedictionaryremove): `dressSets.Remove(name)`.
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosystemmessage): `SystemMessage("Dress set removed.")`.
+- [`InjectionScript.Runtime.InjectionApiUO.UnsetDress`](Runtime-Helpers-4#helper-49cbd857b7f6fb4b).
+- [`InjectionScript.Runtime.State.RuntimeDictionary.Remove`](Runtime-Helpers-C#helper-c398e54996674988): `dressSets.Remove(name)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("Dress set removed.")`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -942,7 +942,7 @@ public void UnsetDress(string name)
 <a name="uo-useotherpaperdollscroll"></a>
 ## UO.UseOtherPaperdollScroll
 
-[Українська](UO-Topic-character-Part-5#uouseotherpaperdollscroll) · [Русский](RU-UO-Topic-character-Part-5#uouseotherpaperdollscroll) · [English](EN-UO-Topic-character-Part-5#uouseotherpaperdollscroll) · [Deutsch](DE-UO-Topic-character-Part-5#uouseotherpaperdollscroll) · [Français](FR-UO-Topic-character-Part-5#uouseotherpaperdollscroll) · [Italiano](IT-UO-Topic-character-Part-5#uouseotherpaperdollscroll) · [Español](ES-UO-Topic-character-Part-5#uouseotherpaperdollscroll) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uouseotherpaperdollscroll) · [日本語](JA-UO-Topic-character-Part-5#uouseotherpaperdollscroll) · [한국어](KO-UO-Topic-character-Part-5#uouseotherpaperdollscroll)
+[Українська](UO-Topic-character-Part-5#uo-useotherpaperdollscroll) · [Русский](RU-UO-Topic-character-Part-5#uo-useotherpaperdollscroll) · [English](EN-UO-Topic-character-Part-5#uo-useotherpaperdollscroll) · [Deutsch](DE-UO-Topic-character-Part-5#uo-useotherpaperdollscroll) · [Français](FR-UO-Topic-character-Part-5#uo-useotherpaperdollscroll) · [Italiano](IT-UO-Topic-character-Part-5#uo-useotherpaperdollscroll) · [Español](ES-UO-Topic-character-Part-5#uo-useotherpaperdollscroll) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uo-useotherpaperdollscroll) · [日本語](JA-UO-Topic-character-Part-5#uo-useotherpaperdollscroll) · [한국어](KO-UO-Topic-character-Part-5#uo-useotherpaperdollscroll)
 
 <a name="uo-useotherpaperdollscroll-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1083,9 +1083,9 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-29).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgeuseobject): `bridge.UseObject(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-E#helper-e26a29101106942c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](Runtime-Helpers-7#helper-712e0fa86f80746d): `bridge.UseObject(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -1100,7 +1100,7 @@ case "useotherpaperdollscroll": bridge.UseObject(Arg(0)); return InjectionValue.
 <a name="uo-useselfpaperdollscroll"></a>
 ## UO.UseSelfPaperdollScroll
 
-[Українська](UO-Topic-character-Part-5#uouseselfpaperdollscroll) · [Русский](RU-UO-Topic-character-Part-5#uouseselfpaperdollscroll) · [English](EN-UO-Topic-character-Part-5#uouseselfpaperdollscroll) · [Deutsch](DE-UO-Topic-character-Part-5#uouseselfpaperdollscroll) · [Français](FR-UO-Topic-character-Part-5#uouseselfpaperdollscroll) · [Italiano](IT-UO-Topic-character-Part-5#uouseselfpaperdollscroll) · [Español](ES-UO-Topic-character-Part-5#uouseselfpaperdollscroll) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uouseselfpaperdollscroll) · [日本語](JA-UO-Topic-character-Part-5#uouseselfpaperdollscroll) · [한국어](KO-UO-Topic-character-Part-5#uouseselfpaperdollscroll)
+[Українська](UO-Topic-character-Part-5#uo-useselfpaperdollscroll) · [Русский](RU-UO-Topic-character-Part-5#uo-useselfpaperdollscroll) · [English](EN-UO-Topic-character-Part-5#uo-useselfpaperdollscroll) · [Deutsch](DE-UO-Topic-character-Part-5#uo-useselfpaperdollscroll) · [Français](FR-UO-Topic-character-Part-5#uo-useselfpaperdollscroll) · [Italiano](IT-UO-Topic-character-Part-5#uo-useselfpaperdollscroll) · [Español](ES-UO-Topic-character-Part-5#uo-useselfpaperdollscroll) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uo-useselfpaperdollscroll) · [日本語](JA-UO-Topic-character-Part-5#uo-useselfpaperdollscroll) · [한국어](KO-UO-Topic-character-Part-5#uo-useselfpaperdollscroll)
 
 <a name="uo-useselfpaperdollscroll-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1226,9 +1226,9 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `void` / `Unit`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-21).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgeuseobject): `bridge.UseObject(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-2#helper-2ac8d003e9261d3a).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](Runtime-Helpers-7#helper-712e0fa86f80746d): `bridge.UseObject(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -1243,7 +1243,7 @@ case "useselfpaperdollscroll": bridge.UseObject(bridge.Self); return InjectionVa
 <a name="uo-wearitem"></a>
 ## UO.WearItem
 
-[Українська](UO-Topic-character-Part-5#uowearitem) · [Русский](RU-UO-Topic-character-Part-5#uowearitem) · [English](EN-UO-Topic-character-Part-5#uowearitem) · [Deutsch](DE-UO-Topic-character-Part-5#uowearitem) · [Français](FR-UO-Topic-character-Part-5#uowearitem) · [Italiano](IT-UO-Topic-character-Part-5#uowearitem) · [Español](ES-UO-Topic-character-Part-5#uowearitem) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uowearitem) · [日本語](JA-UO-Topic-character-Part-5#uowearitem) · [한국어](KO-UO-Topic-character-Part-5#uowearitem)
+[Українська](UO-Topic-character-Part-5#uo-wearitem) · [Русский](RU-UO-Topic-character-Part-5#uo-wearitem) · [English](EN-UO-Topic-character-Part-5#uo-wearitem) · [Deutsch](DE-UO-Topic-character-Part-5#uo-wearitem) · [Français](FR-UO-Topic-character-Part-5#uo-wearitem) · [Italiano](IT-UO-Topic-character-Part-5#uo-wearitem) · [Español](ES-UO-Topic-character-Part-5#uo-wearitem) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uo-wearitem) · [日本語](JA-UO-Topic-character-Part-5#uo-wearitem) · [한국어](KO-UO-Topic-character-Part-5#uo-wearitem)
 
 <a name="uo-wearitem-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1273,7 +1273,7 @@ dynamic UO.WearItem(object? layer, object? objID);
 - Потрібні завантажені предмети та вільна рука перетягування. При знятті потрібен справжній наплічник self: запасний GrabBag не використовується. Невідомі, знищені та невідповідні речі дають відмову. Чужі предмети не можна зняти через UnequipItems. Набір не є атомарною транзакцією.
 - EquipItems/UnequipItems застосовують DressSpeed після прийнятої операції перед наступним елементом; Disarm/Undress – після кожного зайнятого шару. Зняття додатково дотримується DropDelay при прийнятому перенесенні. Однойменні налаштування інших runtime не змінюються; прискорення не скасовує обмеження сервера.
 - Невірна форма виклику, невідоме ім'я шару або значення, що не переводиться в число, можуть викликати помилку скрипту замість 0. Знімок екіпірування містить лише завантажені дані. У помічнику ChangeAndConfirm layer=1 — права рука: для іншої речі передайте її реальний шар.
-- [UO.EquipItems](UO-Topic-character#uoequipitems) · [UO.UnequipItems](UO-Topic-character-Part-5#uounequipitems) · [UO.DressSpeed](UO-Topic-character#uodressspeed) · [UO.DropDelay](UO-Topic-items#uodropdelay) · [UO.ObjAtLayerEx](UO-Topic-character-Part-4#uoobjatlayerex)
+- [UO.EquipItems](UO-Topic-character#uo-equipitems) · [UO.UnequipItems](UO-Topic-character-Part-5#uo-unequipitems) · [UO.DressSpeed](UO-Topic-character#uo-dressspeed) · [UO.DropDelay](UO-Topic-items#uo-dropdelay) · [UO.ObjAtLayerEx](UO-Topic-character-Part-4#uo-objatlayerex)
 
 <a name="uo-wearitem-самостійні-c-скрипти"></a>
 ### Самостійні C#-скрипти
@@ -1435,9 +1435,9 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `dynamic` / `Any`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-34).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Equip`](Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgeequip): `bridge.Equip(Arg(0), Arg(1))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-A#helper-a3af1f402d37b20e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Equip`](Runtime-Helpers-8#helper-8fc98d218995ad68): `bridge.Equip(Arg(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 
@@ -1452,7 +1452,7 @@ case "wearitem": return new InjectionValue(bridge.Equip(Arg(0), Arg(1)));
 <a name="uo-weight"></a>
 ## UO.Weight
 
-[Українська](UO-Topic-character-Part-5#uoweight) · [Русский](RU-UO-Topic-character-Part-5#uoweight) · [English](EN-UO-Topic-character-Part-5#uoweight) · [Deutsch](DE-UO-Topic-character-Part-5#uoweight) · [Français](FR-UO-Topic-character-Part-5#uoweight) · [Italiano](IT-UO-Topic-character-Part-5#uoweight) · [Español](ES-UO-Topic-character-Part-5#uoweight) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uoweight) · [日本語](JA-UO-Topic-character-Part-5#uoweight) · [한국어](KO-UO-Topic-character-Part-5#uoweight)
+[Українська](UO-Topic-character-Part-5#uo-weight) · [Русский](RU-UO-Topic-character-Part-5#uo-weight) · [English](EN-UO-Topic-character-Part-5#uo-weight) · [Deutsch](DE-UO-Topic-character-Part-5#uo-weight) · [Français](FR-UO-Topic-character-Part-5#uo-weight) · [Italiano](IT-UO-Topic-character-Part-5#uo-weight) · [Español](ES-UO-Topic-character-Part-5#uo-weight) · [繁體中文](ZH-TW-UO-Topic-character-Part-5#uo-weight) · [日本語](JA-UO-Topic-character-Part-5#uo-weight) · [한국어](KO-UO-Topic-character-Part-5#uo-weight)
 
 <a name="uo-weight-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1608,8 +1608,8 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-21).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Weight`](Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgeweight): `bridge.Weight`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-6#helper-6e37075a9fed271e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Weight`](Runtime-Helpers-B#helper-ba8d744b2c98ef05): `bridge.Weight`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 

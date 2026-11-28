@@ -7,15 +7,15 @@
 Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos independientes.
 
 <a id="api-uo-mount"></a>
-### [UO.Mount](ES-UO-Topic-character-Part-4#uomount)
+### [UO.Mount](ES-UO-Topic-character-Part-4#uo-mount)
 
 [Personaje](ES-UO-Topic-character)
 
 Ofertas para montar el caballo, especificando la "silla de montar" realizada por el equipo de Dismount.
 
 <a id="api-uo-sell"></a>
-### [UO.Sell](ES-UO-Topic-shops-vendors#uosell)
+### [UO.Sell](ES-UO-Topic-shops-vendors#uo-sell)
 
 [Tiendas y vendedores](ES-UO-Topic-shops-vendors)
 
-Crea, actualiza o elimina una regla de venta automática en la lista principal predeterminada del perfil actual de Bad Newbie. El comando configura el procesamiento futuro de la oferta del vendedor NPC; no dice compra/venta, no abre tienda y no confirma la transacción. Procedimiento completo: [listados de tiendas](ES-Shop-Lists).
+Crea, actualiza o elimina una regla de venta automática en la lista principal predeterminada del perfil actual de BadNewbie. El comando configura el procesamiento futuro de la oferta del vendedor NPC; no dice compra/venta, no abre tienda y no confirma la transacción. Procedimiento completo: [listados de tiendas](ES-Shop-Lists).

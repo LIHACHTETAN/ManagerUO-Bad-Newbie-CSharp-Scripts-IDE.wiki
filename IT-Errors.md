@@ -34,7 +34,7 @@ I codici del compilatore, come CS1002, si trovano nel pannello di diagnostica de
 | `MUO-1021` | Il profilo, il gruppo o le impostazioni salvate sono cambiati dopo l’apertura di questa vista. | Aggiorna la vista del gestore e applica la modifica alle impostazioni correnti. |
 | `MUO-1022` | Il gestore non ha potuto aprire la finestra di gioco per questa sessione. | Controlla il messaggio e lo stato del profilo, quindi riprova ad aprire la finestra. |
 | `MUO-1023` | Il SessionHost del profilo non si è avviato o non è diventato operativo. | Verifica che sia installato il pacchetto completo del gestore. Se il problema si ripete, salva un rapporto. |
-| `MUO-1024` | Il client grafico selezionato o il relativo componente di sessione condivisa è mancante o incompatibile. | Seleziona l’eseguibile dalla cartella completa Full_Client o Client per questa versione del gestore. |
+| `MUO-1024` | Il client grafico selezionato o il relativo componente di sessione condivisa è mancante o incompatibile. | Seleziona l’eseguibile dalla cartella completa Full_Client per questa versione del gestore. |
 | `MUO-1025` | Il servizio locale del gestore non è riuscito a usare la porta configurata. | Seleziona Auto oppure indica una porta locale libera nelle impostazioni del gestore. |
 | `MUO-1026` | L’indirizzo IP locale configurato per il gestore non è disponibile su questo computer. | Seleziona Auto oppure usa un indirizzo di loopback disponibile su questo computer. |
 | `MUO-1027` | Il gestore non ha potuto chiudere una o più sessioni o servizi condivisi. | Controlla il messaggio e le finestre di gioco o dell’IDE, quindi scegli di nuovo Esci. |

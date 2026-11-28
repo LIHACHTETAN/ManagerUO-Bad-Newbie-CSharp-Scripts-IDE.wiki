@@ -28,34 +28,34 @@ GUI エディターで表示中のリストに関係なく、有効なすべて�
 
 | UO | 用途 | 初期値 |
 | --- | --- | --- |
-| [UO.AutoloadFile](JA-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) | 起動ファイルの選択 | `"autoload.csx"` |
-| [UO.AutoBuyDelay](JA-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) | 自動購入の遅延 | `3` |
-| [UO.AutoBuyEnabled](JA-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) | 自動購入 | `false` |
-| [UO.AutoBuyLists](JA-UO-Topic-gameplay-settings-Part-2#uoautobuylists) | 購入ルールのリスト | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.AutoBuyRules](JA-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) | 購入ルール | `[]` |
-| [UO.AutoCloseDoorDelayMs](JA-UO-Topic-gameplay-settings#uoautoclosedoordelayms) | 扉を閉じるまでの遅延 | `0` |
-| [UO.AutoCloseDoors](JA-UO-Topic-gameplay-settings#uoautoclosedoors) | 通過後に扉を閉じる設定 | `false` |
-| [UO.AutoLootBagSerial](JA-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) | 戦利品の格納バッグ | `0` |
-| [UO.AutoLootDelay](JA-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) | 戦利品取得の遅延 | `600` |
-| [UO.AutoLootEnabled](JA-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) | 戦利品の自動取得 | `false` |
-| [UO.AutoLootFromGround](JA-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) | 地面からの取得 | `false` |
-| [UO.AutoLootLists](JA-UO-Topic-gameplay-settings-Part-2#uoautolootlists) | 戦利品ルールのリスト | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.AutoLootRange](JA-UO-Topic-gameplay-settings-Part-2#uoautolootrange) | 取得半径 | `2` |
-| [UO.AutoLootRules](JA-UO-Topic-gameplay-settings-Part-2#uoautolootrules) | 戦利品ルール | `[]` |
-| [UO.AutoNavigateAroundObstacles](JA-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) | Step コマンドの障害物回避 | `false` |
-| [UO.AutoSellDelay](JA-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) | 自動売却の遅延 | `3` |
-| [UO.AutoSellEnabled](JA-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) | 自動売却 | `false` |
-| [UO.AutoSellLists](JA-UO-Topic-gameplay-settings-Part-2#uoautoselllists) | 売却ルールのリスト | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.AutoSellRules](JA-UO-Topic-gameplay-settings-Part-2#uoautosellrules) | 売却ルール | `[]` |
-| [UO.ObstacleLookAhead](JA-UO-Topic-gameplay-settings#uoobstaclelookahead) | 経路の先読み | `3` |
-| [UO.ObstacleScanDistance](JA-UO-Topic-gameplay-settings#uoobstaclescandistance) | 横方向の迂回範囲 | `2` |
-| [UO.ViewRange](JA-UO-Topic-gameplay-settings#uoviewrange) | 要求する可視距離 | `18` |
-| [UO.IgnoreDistanceCheck](JA-UO-Topic-gameplay-settings#uoignoredistancecheck) | ローカル距離確認の省略 | `false` |
-| [UO.IgnoreStaminaCheck](JA-UO-Topic-gameplay-settings#uoignorestaminacheck) | ローカルスタミナ閾値の省略 | `true` |
-| [UO.KeepGumpOpen](JA-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) | ゲームウィンドウの表示維持 | `null` || [UO.CommandPrefix](JA-UO-Topic-gameplay-settings-Part-3#uocommandprefix) | チャットコマンドの接頭辞 | `","` |
-| [UO.PauseScriptsOnDisconnect](JA-UO-Topic-gameplay-settings#uopausescriptsondisconnect) | 切断後の一時停止 | `false` |
-| [UO.SingleProcedureExecution](JA-UO-Topic-gameplay-settings#uosingleprocedureexecution) | 単一プロシージャの受付 | `false` |
-| [UO.SingleProcedurePerFile](JA-UO-Topic-gameplay-settings#uosingleprocedureperfile) | 同じファイルのプロシージャの直列実行 | `false` |
+| [UO.AutoloadFile](JA-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) | 起動ファイルの選択 | `"autoload.csx"` |
+| [UO.AutoBuyDelay](JA-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) | 自動購入の遅延 | `3` |
+| [UO.AutoBuyEnabled](JA-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) | 自動購入 | `false` |
+| [UO.AutoBuyLists](JA-UO-Topic-gameplay-settings-Part-2#uo-autobuylists) | 購入ルールのリスト | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoBuyRules](JA-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) | 購入ルール | `[]` |
+| [UO.AutoCloseDoorDelayMs](JA-UO-Topic-gameplay-settings#uo-autoclosedoordelayms) | 扉を閉じるまでの遅延 | `0` |
+| [UO.AutoCloseDoors](JA-UO-Topic-gameplay-settings#uo-autoclosedoors) | 通過後に扉を閉じる設定 | `false` |
+| [UO.AutoLootBagSerial](JA-UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) | 戦利品の格納バッグ | `0` |
+| [UO.AutoLootDelay](JA-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) | 戦利品取得の遅延 | `600` |
+| [UO.AutoLootEnabled](JA-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) | 戦利品の自動取得 | `false` |
+| [UO.AutoLootFromGround](JA-UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) | 地面からの取得 | `false` |
+| [UO.AutoLootLists](JA-UO-Topic-gameplay-settings-Part-2#uo-autolootlists) | 戦利品ルールのリスト | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoLootRange](JA-UO-Topic-gameplay-settings-Part-2#uo-autolootrange) | 取得半径 | `2` |
+| [UO.AutoLootRules](JA-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) | 戦利品ルール | `[]` |
+| [UO.AutoNavigateAroundObstacles](JA-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) | Step コマンドの障害物回避 | `false` |
+| [UO.AutoSellDelay](JA-UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) | 自動売却の遅延 | `3` |
+| [UO.AutoSellEnabled](JA-UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) | 自動売却 | `false` |
+| [UO.AutoSellLists](JA-UO-Topic-gameplay-settings-Part-2#uo-autoselllists) | 売却ルールのリスト | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoSellRules](JA-UO-Topic-gameplay-settings-Part-2#uo-autosellrules) | 売却ルール | `[]` |
+| [UO.ObstacleLookAhead](JA-UO-Topic-gameplay-settings#uo-obstaclelookahead) | 経路の先読み | `3` |
+| [UO.ObstacleScanDistance](JA-UO-Topic-gameplay-settings#uo-obstaclescandistance) | 横方向の迂回範囲 | `2` |
+| [UO.ViewRange](JA-UO-Topic-gameplay-settings#uo-viewrange) | 要求する可視距離 | `18` |
+| [UO.IgnoreDistanceCheck](JA-UO-Topic-gameplay-settings#uo-ignoredistancecheck) | ローカル距離確認の省略 | `false` |
+| [UO.IgnoreStaminaCheck](JA-UO-Topic-gameplay-settings#uo-ignorestaminacheck) | ローカルスタミナ閾値の省略 | `true` |
+| [UO.KeepGumpOpen](JA-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) | ゲームウィンドウの表示維持 | `null` || [UO.CommandPrefix](JA-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) | チャットコマンドの接頭辞 | `","` |
+| [UO.PauseScriptsOnDisconnect](JA-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) | 切断後の一時停止 | `false` |
+| [UO.SingleProcedureExecution](JA-UO-Topic-gameplay-settings#uo-singleprocedureexecution) | 単一プロシージャの受付 | `false` |
+| [UO.SingleProcedurePerFile](JA-UO-Topic-gameplay-settings#uo-singleprocedureperfile) | 同じファイルのプロシージャの直列実行 | `false` |
 
 ## 実際の動作
 

@@ -455,12 +455,12 @@ Performs the displayed calls and state updates.
 
 - `Invoke`
 - `GetOpenBook`
-- `.YokoGetPageText`
+- `.BadNewbieGetPageText`
 
 Internal implementation code; this is not a standalone script.
 
 ```csharp INTERNALIMPLEMENTATION
-public string BookGetPageText(int page) => Invoke(() => GetOpenBook()?.YokoGetPageText(page) ?? string.Empty);
+public string BookGetPageText(int page) => Invoke(() => GetOpenBook()?.BadNewbieGetPageText(page) ?? string.Empty);
 ```
 
 
@@ -819,7 +819,7 @@ Performs the displayed calls and state updates.
 - `_world.ServerMenus.Snapshot().LastOrDefault`
 - `_world.ServerMenus.Snapshot`
 - `string.Join`
-- `menu.GetYokoItemsEx`
+- `menu.GetBadNewbieItemsEx`
 
 Internal implementation code; this is not a standalone script.
 
@@ -834,9 +834,9 @@ public string GetLastMenuIdentity() => Invoke(() =>
 
                 return string.Empty;
 
-            string items = string.Join("\u001F", menu.GetYokoItemsEx());
+            string items = string.Join("\u001F", menu.GetBadNewbieItemsEx());
 
-            return $"{menu.LocalSerial:X8}:{menu.ServerSerial:X8}:{menu.YokoCaption}:{items}";
+            return $"{menu.LocalSerial:X8}:{menu.ServerSerial:X8}:{menu.BadNewbieCaption}:{items}";
 
         });
 ```
@@ -993,7 +993,7 @@ Performs the displayed calls and state updates.
 - `.GetItems`
 - `UIManager.Gumps.OfType<ShopGump>().LastOrDefault`
 - `UIManager.Gumps.OfType<ShopGump>`
-- `.GetYokoShopItems`
+- `.GetBadNewbieShopItems`
 - `Array.Empty<string>`
 
 Internal implementation code; this is not a standalone script.
@@ -1001,7 +1001,7 @@ Internal implementation code; this is not a standalone script.
 ```csharp INTERNALIMPLEMENTATION
 public string[] GetShopList() => Invoke(() => _world.Shops.Last?.GetItems()
 
-            ?? UIManager.Gumps.OfType<ShopGump>().LastOrDefault(g => g.World == _world && !g.IsDisposed && g.ShopState == null)?.GetYokoShopItems() ?? Array.Empty<string>());
+            ?? UIManager.Gumps.OfType<ShopGump>().LastOrDefault(g => g.World == _world && !g.IsDisposed && g.ShopState == null)?.GetBadNewbieShopItems() ?? Array.Empty<string>());
 ```
 
 
@@ -1709,7 +1709,7 @@ internal static string TranslateUi(string text)
 
 
 <a id="helper-b74ee01e27f6f947"></a>
-## `ClassicUO.Game.Managers.JournalManager.SetYokoHistoryLimit`
+## `ClassicUO.Game.Managers.JournalManager.SetBadNewbieHistoryLimit`
 
 Performs the displayed calls and state updates.
 
@@ -1717,7 +1717,7 @@ Performs the displayed calls and state updates.
 
 **Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/JournalManager.cs:42`.
 
-`internal static void SetYokoHistoryLimit(int length)`
+`internal static void SetBadNewbieHistoryLimit(int length)`
 
 **Result:** `void`.
 
@@ -1729,23 +1729,23 @@ Performs the displayed calls and state updates.
 Internal implementation code; this is not a standalone script.
 
 ```csharp INTERNALIMPLEMENTATION
-internal static void SetYokoHistoryLimit(int length)
+internal static void SetBadNewbieHistoryLimit(int length)
         {
-            _yokoHistoryLimit = Math.Clamp(length, 1, Constants.MAX_JOURNAL_HISTORY_COUNT);
-            while (Entries.Count > _yokoHistoryLimit)
+            _badnewbieHistoryLimit = Math.Clamp(length, 1, Constants.MAX_JOURNAL_HISTORY_COUNT);
+            while (Entries.Count > _badnewbieHistoryLimit)
                 Entries.RemoveFromFront();
         }
 ```
 
 
 <a id="helper-bcf0e6fb88b3884f"></a>
-## `ClassicUO.Game.Managers.YokoInjectionManager.BeginScriptControlledDisconnect`
+## `ClassicUO.Game.Managers.BadNewbieInjectionManager.BeginScriptControlledDisconnect`
 
 Performs the displayed calls and state updates.
 
 **Parameters:** `string scriptKey`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs:777`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:777`.
 
 `internal void BeginScriptControlledDisconnect(string scriptKey)`
 
@@ -1753,7 +1753,7 @@ Performs the displayed calls and state updates.
 
 **Conditions:**
 
-- `scriptKey != null && _running.TryGetValue(scriptKey, out YokoRunningScript script)`
+- `scriptKey != null && _running.TryGetValue(scriptKey, out BadNewbieRunningScript script)`
 
 **Calls:**
 
@@ -1767,7 +1767,7 @@ internal void BeginScriptControlledDisconnect(string scriptKey)
 
         {
 
-            if (scriptKey != null && _running.TryGetValue(scriptKey, out YokoRunningScript script))
+            if (scriptKey != null && _running.TryGetValue(scriptKey, out BadNewbieRunningScript script))
 
                 script.BeginControlledDisconnect();
 
@@ -1776,22 +1776,22 @@ internal void BeginScriptControlledDisconnect(string scriptKey)
 
 
 <a id="helper-b7c6bac0fd0e772e"></a>
-## `ClassicUO.Game.Managers.YokoInjectionManager.FindProcedureByName`
+## `ClassicUO.Game.Managers.BadNewbieInjectionManager.FindProcedureByName`
 
 Performs the displayed calls and state updates.
 
 **Parameters:** `string name`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs:3499`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:3499`.
 
-`internal YokoProcedureInfo FindProcedureByName(string name)`
+`internal BadNewbieProcedureInfo FindProcedureByName(string name)`
 
-**Result:** `YokoProcedureInfo`.
+**Result:** `BadNewbieProcedureInfo`.
 
 **Conditions:**
 
 - `string.IsNullOrWhiteSpace(name)`
-- `_proceduresByKey.TryGetValue(name, out YokoProcedureInfo qualified)`
+- `_proceduresByKey.TryGetValue(name, out BadNewbieProcedureInfo qualified)`
 - `!string.IsNullOrWhiteSpace(selectedPath)`
 - `TryGetSelectedAutoloadActionProcedures(fullPath, out var freshDeclarations)`
 
@@ -1829,7 +1829,7 @@ Performs the displayed calls and state updates.
 Internal implementation code; this is not a standalone script.
 
 ```csharp INTERNALIMPLEMENTATION
-internal YokoProcedureInfo FindProcedureByName(string name)
+internal BadNewbieProcedureInfo FindProcedureByName(string name)
 
         {
 
@@ -1841,7 +1841,7 @@ internal YokoProcedureInfo FindProcedureByName(string name)
 
             string selectedPath = RequestedAutoloadPath();
 
-            YokoProcedureInfo[] matches;
+            BadNewbieProcedureInfo[] matches;
 
             HashSet<string> loadedFiles;
 
@@ -1849,7 +1849,7 @@ internal YokoProcedureInfo FindProcedureByName(string name)
 
             {
 
-                if (_proceduresByKey.TryGetValue(name, out YokoProcedureInfo qualified))
+                if (_proceduresByKey.TryGetValue(name, out BadNewbieProcedureInfo qualified))
 
                     return qualified;
 
@@ -1875,7 +1875,7 @@ internal YokoProcedureInfo FindProcedureByName(string name)
 
                     // deleted names must not resolve to a cached backup.
 
-                    YokoProcedureInfo[] fresh = freshDeclarations.Where(p =>
+                    BadNewbieProcedureInfo[] fresh = freshDeclarations.Where(p =>
 
                         p.Name.Equals(name, StringComparison.OrdinalIgnoreCase)).ToArray();
 
@@ -1899,7 +1899,7 @@ internal YokoProcedureInfo FindProcedureByName(string name)
 
                 }
 
-                YokoProcedureInfo[] selected = matches.Where(p => string.Equals(
+                BadNewbieProcedureInfo[] selected = matches.Where(p => string.Equals(
 
                     Path.GetFullPath(p.FilePath), fullPath, StringComparison.OrdinalIgnoreCase)).ToArray();
 
@@ -1922,13 +1922,13 @@ internal YokoProcedureInfo FindProcedureByName(string name)
 
 
 <a id="helper-b3579f711f0e277c"></a>
-## `ClassicUO.Game.Managers.YokoInjectionManager.IsTopLevelAutoloadFile`
+## `ClassicUO.Game.Managers.BadNewbieInjectionManager.IsTopLevelAutoloadFile`
 
 Performs the displayed calls and state updates.
 
 **Parameters:** `string filePath`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs:3554`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:3554`.
 
 `private bool IsTopLevelAutoloadFile(string filePath)`
 
@@ -1955,13 +1955,13 @@ private bool IsTopLevelAutoloadFile(string filePath) => string.Equals(
 
 
 <a id="helper-ba5b7bfcb8eb48ba"></a>
-## `ClassicUO.Game.Managers.YokoInjectionManager.SetScriptName`
+## `ClassicUO.Game.Managers.BadNewbieInjectionManager.SetScriptName`
 
 Performs the displayed calls and state updates.
 
 **Parameters:** `int index, string value`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs:2830`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:2830`.
 
 `internal void SetScriptName(int index, string value)`
 
@@ -1985,7 +1985,7 @@ internal void SetScriptName(int index, string value)
 
         {
 
-            YokoRunningScript script = ElementAt(RunningScripts(), index);
+            BadNewbieRunningScript script = ElementAt(RunningScripts(), index);
 
             string nextName = value ?? string.Empty;
 
@@ -2004,13 +2004,13 @@ internal void SetScriptName(int index, string value)
 
 
 <a id="helper-bb0e3bc7e2a8da7d"></a>
-## `ClassicUO.Game.Managers.YokoInjectionManager.SetSpeechFilter`
+## `ClassicUO.Game.Managers.BadNewbieInjectionManager.SetSpeechFilter`
 
 Performs the displayed calls and state updates.
 
 **Parameters:** `bool enabled`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs:726`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:726`.
 
 `internal void SetSpeechFilter(bool enabled)`
 
@@ -2028,13 +2028,13 @@ internal void SetSpeechFilter(bool enabled) => _speechFilterEnabled = enabled;
 
 
 <a id="helper-b93a6abc5227fa4f"></a>
-## `ClassicUO.Game.Managers.YokoInjectionManager.StartScript`
+## `ClassicUO.Game.Managers.BadNewbieInjectionManager.StartScript`
 
 Performs the displayed calls and state updates.
 
 **Parameters:** `string scriptPath`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs:2878`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:2878`.
 
 `internal int StartScript(string scriptPath)`
 
@@ -2079,7 +2079,7 @@ internal int StartScript(string scriptPath)
                 string content = ReadScriptContent(fullPath);
                 var procedures = DiscoverProcedures(content, fullPath, Path.GetFileName(fullPath));
                 PublishLaunchValidationProblems(launch, procedures);
-                YokoProcedureInfo procedure = SelectFileEntryPoint(procedures, fullPath);
+                BadNewbieProcedureInfo procedure = SelectFileEntryPoint(procedures, fullPath);
                 if (procedure == null || !RunProcedure(procedure, Array.Empty<string>(), request: launch)) return 0xFFFF;
                 return GetScriptsCount();
             }
@@ -2090,15 +2090,15 @@ internal int StartScript(string scriptPath)
 
 
 <a id="helper-b2dd4f315fce00a9"></a>
-## `ClassicUO.Game.Managers.YokoInjectionManager.TryGetSelectedAutoloadActionProcedures`
+## `ClassicUO.Game.Managers.BadNewbieInjectionManager.TryGetSelectedAutoloadActionProcedures`
 
 Performs the displayed calls and state updates.
 
-**Parameters:** `string path, out IReadOnlyList<YokoProcedureInfo> procedures`
+**Parameters:** `string path, out IReadOnlyList<BadNewbieProcedureInfo> procedures`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoSelectedAutoloadActions.cs:69`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieSelectedAutoloadActions.cs:69`.
 
-`internal bool TryGetSelectedAutoloadActionProcedures(string path, out IReadOnlyList<YokoProcedureInfo> procedures)`
+`internal bool TryGetSelectedAutoloadActionProcedures(string path, out IReadOnlyList<BadNewbieProcedureInfo> procedures)`
 
 **Result:** `bool`.
 
@@ -2109,7 +2109,7 @@ Performs the displayed calls and state updates.
 Internal implementation code; this is not a standalone script.
 
 ```csharp INTERNALIMPLEMENTATION
-internal bool TryGetSelectedAutoloadActionProcedures(string path, out IReadOnlyList<YokoProcedureInfo> procedures)
+internal bool TryGetSelectedAutoloadActionProcedures(string path, out IReadOnlyList<BadNewbieProcedureInfo> procedures)
 
     {
 
@@ -2130,26 +2130,26 @@ internal bool TryGetSelectedAutoloadActionProcedures(string path, out IReadOnlyL
 
 
 <a id="helper-b8575291c9fbd169"></a>
-## `ClassicUO.Game.UI.Gumps.YokoScriptEditorGump.Open`
+## `ClassicUO.Game.UI.Gumps.BadNewbieScriptEditorGump.Open`
 
 Performs the displayed calls and state updates.
 
 **Parameters:** `World world, string filePath = null`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/UI/Gumps/YokoScriptEditorGump.cs:14`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/UI/Gumps/BadNewbieScriptEditorGump.cs:14`.
 
-`internal static YokoTheiaIdeGump Open(World world, string filePath = null)`
+`internal static BadNewbieTheiaIdeGump Open(World world, string filePath = null)`
 
-**Result:** `YokoTheiaIdeGump`.
+**Result:** `BadNewbieTheiaIdeGump`.
 
 **Calls:**
 
-- `YokoTheiaIdeGump.Open`
+- `BadNewbieTheiaIdeGump.Open`
 
 Internal implementation code; this is not a standalone script.
 
 ```csharp INTERNALIMPLEMENTATION
-internal static YokoTheiaIdeGump Open(World world, string filePath = null) => YokoTheiaIdeGump.Open(world, filePath);
+internal static BadNewbieTheiaIdeGump Open(World world, string filePath = null) => BadNewbieTheiaIdeGump.Open(world, filePath);
 ```
 
 
@@ -2211,19 +2211,19 @@ Checks the conditions below and returns the displayed result.
                 || !PortablePathSearch.ValidPoint(finishX, finishY, finishZ) || map < 0 || map > byte.MaxValue`; `map != bridge.WorldNumber`; `maxDistance > 0 && requestedDistance > maxDistance`; `state.BadLocations.Count != 0 || state.BadObjects.Count != 0`.
 
 **Calls:**
-- [`InjectionScript.Runtime.PortablePathSearch.ValidPoint`](EN-Runtime-Helpers-B#injectionscriptruntimeportablepathsearchvalidpoint): `PortablePathSearch.ValidPoint(startX, startY, startZ)`.
-- [`InjectionScript.Runtime.PortablePathSearch.ValidPoint`](EN-Runtime-Helpers-B#injectionscriptruntimeportablepathsearchvalidpoint): `PortablePathSearch.ValidPoint(finishX, finishY, finishZ)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMobiles`](EN-Runtime-Helpers-D#classicuogamemanagersclassicuoinjectionapibridgegetmobiles): `bridge.GetMobiles()`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](EN-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgegetx): `bridge.GetX(id)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](EN-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgegety): `bridge.GetY(id)`.
-- [`InjectionScript.Runtime.ScriptPathObstacles.Create`](EN-Runtime-Helpers-F#injectionscriptruntimescriptpathobstaclescreate): `ScriptPathObstacles.Create(state, bridge)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.HasDoorAt`](EN-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgehasdoorat): `bridge.HasDoorAt(nextX, nextY, z, map)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetStaticTiles`](EN-Runtime-Helpers-D#classicuogamemanagersclassicuoinjectionapibridgegetstatictiles): `bridge.GetStaticTiles(nextX, nextY, map)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CheckWorldStep`](EN-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgecheckworldstep): `bridge.CheckWorldStep(x, y, z, nextX, nextY, map)`.
-- [`InjectionScript.Runtime.PortablePathSearch.Find`](EN-Runtime-Helpers-7#injectionscriptruntimeportablepathsearchfind): `PortablePathSearch.Find(startX, startY, startZ, finishX, finishY, finishZ, safeAccuracy, safeAccuracyZ, maxSteps, allowDiagonal && (optimized || run), CheckStep, () => bridge.Wait(0), slice => { if (bridge is IApiPathQueryScheduler scheduler) scheduler.ExecutePathQuerySlice(slice); else slice(); })`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Wait`](EN-Runtime-Helpers-1#classicuogamemanagersclassicuoinjectionapibridgewait): `bridge.Wait(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](EN-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeworldnumber): `bridge.WorldNumber`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.PortablePathSearch.ValidPoint`](EN-Runtime-Helpers-B#helper-b3a51ac22c8b06b3): `PortablePathSearch.ValidPoint(startX, startY, startZ)`.
+- [`InjectionScript.Runtime.PortablePathSearch.ValidPoint`](EN-Runtime-Helpers-B#helper-b3a51ac22c8b06b3): `PortablePathSearch.ValidPoint(finishX, finishY, finishZ)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMobiles`](EN-Runtime-Helpers-D#helper-df514fc24611d9e9): `bridge.GetMobiles()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](EN-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](EN-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(id)`.
+- [`InjectionScript.Runtime.ScriptPathObstacles.Create`](EN-Runtime-Helpers-F#helper-f8123cfa5aff988d): `ScriptPathObstacles.Create(state, bridge)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.HasDoorAt`](EN-Runtime-Helpers-F#helper-f1fd2cd2b705b17f): `bridge.HasDoorAt(nextX, nextY, z, map)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetStaticTiles`](EN-Runtime-Helpers-D#helper-dd71c8c75041b3cd): `bridge.GetStaticTiles(nextX, nextY, map)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CheckWorldStep`](EN-Runtime-Helpers-3#helper-3c55a22e7586f433): `bridge.CheckWorldStep(x, y, z, nextX, nextY, map)`.
+- [`InjectionScript.Runtime.PortablePathSearch.Find`](EN-Runtime-Helpers-7#helper-7985caf31d158bf7): `PortablePathSearch.Find(startX, startY, startZ, finishX, finishY, finishZ, safeAccuracy, safeAccuracyZ, maxSteps, allowDiagonal && (optimized || run), CheckStep, () => bridge.Wait(0), slice => { if (bridge is IApiPathQueryScheduler scheduler) scheduler.ExecutePathQuerySlice(slice); else slice(); })`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Wait`](EN-Runtime-Helpers-1#helper-1cb3a0d87fe32793): `bridge.Wait(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](EN-Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2525,8 +2525,8 @@ This branch handles only the specified command name.
 **Result:** `[]`.
 
 **Calls:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.BookSetText`](EN-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgebooksettext): `bridge.BookSetText(bookText)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.BookSetText`](EN-Runtime-Helpers-0#helper-0c15188c1ae2b350): `bridge.BookSetText(bookText)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2560,7 +2560,7 @@ This branch handles only the specified command name.
 **Result:** `InjectionValue.Unit`.
 
 **Calls:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Bow`](EN-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgebow): `bridge.Bow()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Bow`](EN-Runtime-Helpers-7#helper-7e1c42317e683b25): `bridge.Bow()`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2580,9 +2580,9 @@ This branch handles only the specified command name.
 **Result:** `new InjectionValue(bridge.GetName(Arg(0, bridge.Self)))`.
 
 **Calls:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetName`](EN-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgegetname): `bridge.GetName(Arg(0, bridge.Self))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0, bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetName`](EN-Runtime-Helpers-8#helper-85a5bc26826c730b): `bridge.GetName(Arg(0, bridge.Self))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0, bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2604,8 +2604,8 @@ This branch handles only the specified command name.
 **Result:** `InjectionValue.Unit`.
 
 **Calls:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ReplyServerPrompt`](EN-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgereplyserverprompt): `bridge.ReplyServerPrompt(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ReplyServerPrompt`](EN-Runtime-Helpers-F#helper-fa1dd6bd15c9fbeb): `bridge.ReplyServerPrompt(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2627,8 +2627,8 @@ This branch handles only the specified command name.
 **Result:** `new InjectionValue(DecodeEasyUoId(Text(0)))`.
 
 **Calls:**
-- [`InjectionScript.Runtime.InjectionApiUO.DecodeEasyUoId`](EN-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuodecodeeasyuoid): `DecodeEasyUoId(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.DecodeEasyUoId`](EN-Runtime-Helpers-7#helper-7e2f3bcc3adc75c3): `DecodeEasyUoId(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2650,7 +2650,7 @@ This branch handles only the specified command name.
 **Result:** `new InjectionValue(bridge.FindFullQuantity())`.
 
 **Calls:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindFullQuantity`](EN-Runtime-Helpers-E#classicuogamemanagersclassicuoinjectionapibridgefindfullquantity): `bridge.FindFullQuantity()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindFullQuantity`](EN-Runtime-Helpers-E#helper-ed35e022d34774c5): `bridge.FindFullQuantity()`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2670,7 +2670,7 @@ This branch handles only the specified command name.
 **Result:** `new InjectionValue(bridge.GameServerAddress)`.
 
 **Calls:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GameServerAddress`](EN-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgegameserveraddress): `bridge.GameServerAddress`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GameServerAddress`](EN-Runtime-Helpers-0#helper-0b4808ae21b970c2): `bridge.GameServerAddress`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2692,13 +2692,13 @@ This branch handles only the specified command name.
 **Conditions:** `selection.Kind == InjectionValueKind.String`; `selection.Kind != InjectionValueKind.Integer && selection.Kind != InjectionValueKind.Decimal`; `container < 0 || container == 0 && !ground && !explicitZero`.
 
 **Calls:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
-- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](EN-Runtime-Helpers-F#injectionscriptruntimenumberconversionstrystr2int): `NumberConversions.TryStr2Int(text, out int literal)`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuogetobject): `GetObject(text)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetEquipment`](EN-Runtime-Helpers-9#classicuogamemanagersclassicuoinjectionapibridgegetequipment): `bridge.GetEquipment(container)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetContent`](EN-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgegetcontent): `bridge.GetContent(container)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Backpack`](EN-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgebackpack): `bridge.Backpack`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](EN-Runtime-Helpers-F#helper-f7c6a60c5d22cc91): `NumberConversions.TryStr2Int(text, out int literal)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](EN-Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(text)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetEquipment`](EN-Runtime-Helpers-9#helper-9b12cbe8922ba590): `bridge.GetEquipment(container)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetContent`](EN-Runtime-Helpers-2#helper-27a18aa011b7f9f7): `bridge.GetContent(container)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Backpack`](EN-Runtime-Helpers-8#helper-81fd871a61dae74c): `bridge.Backpack`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2776,8 +2776,8 @@ This branch handles only the specified command name.
 **Result:** `new InjectionValue(bridge.GetWorldItems().Where(id => bridge.IsHouse(id) != 0).Select(id => new InjectionValue(id)).ToArray())`.
 
 **Calls:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetWorldItems`](EN-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgegetworlditems): `bridge.GetWorldItems()`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsHouse`](EN-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgeishouse): `bridge.IsHouse(id)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetWorldItems`](EN-Runtime-Helpers-2#helper-23d42981a758d0ff): `bridge.GetWorldItems()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsHouse`](EN-Runtime-Helpers-8#helper-83a7a9a92f5dce8e): `bridge.IsHouse(id)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2799,9 +2799,9 @@ This branch handles only the specified command name.
 **Result:** `new InjectionValue(bridge.GetStaticArt(ResolveType(arguments[0]), Arg(1)).Select(value => new InjectionValue(value)).ToArray())`.
 
 **Calls:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetStaticArt`](EN-Runtime-Helpers-9#classicuogamemanagersclassicuoinjectionapibridgegetstaticart): `bridge.GetStaticArt(ResolveType(arguments[0]), Arg(1))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](EN-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(arguments[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(1)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetStaticArt`](EN-Runtime-Helpers-9#helper-92a5b4644f4a3adb): `bridge.GetStaticArt(ResolveType(arguments[0]), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](EN-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2823,9 +2823,9 @@ This branch handles only the specified command name.
 **Result:** `new InjectionValue(bridge.GetY(Arg(0, bridge.Self)))`.
 
 **Calls:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](EN-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgegety): `bridge.GetY(Arg(0, bridge.Self))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0, bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](EN-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(Arg(0, bridge.Self))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0, bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2845,9 +2845,9 @@ This branch handles only the specified command name.
 **Result:** `InjectionValue.Unit`.
 
 **Calls:**
-- [`InjectionScript.Runtime.InjectionApiUO.QueueGumpControl`](EN-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoqueuegumpcontrol): `QueueGumpControl("textentry", Arg(0), Text(1))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.QueueGumpControl`](EN-Runtime-Helpers-D#helper-dd5498a9e1de6347): `QueueGumpControl("textentry", Arg(0), Text(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(1)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2884,7 +2884,7 @@ This branch handles only the specified command name.
 **Result:** `InjectionValue.Unit`.
 
 **Calls:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Salute`](EN-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgesalute): `bridge.Salute()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Salute`](EN-Runtime-Helpers-8#helper-8bbd2de8d27cc8d9): `bridge.Salute()`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2904,9 +2904,9 @@ This branch handles only the specified command name.
 **Result:** `InjectionValue.Unit`.
 
 **Calls:**
-- [`InjectionScript.Runtime.InjectionApiUO.ClampMoveTimer`](EN-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoclampmovetimer): `ClampMoveTimer(Arg(0), 400)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetMovementTimers`](EN-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgesetmovementtimers): `bridge.SetMovementTimers(state.RunMountTimer, state.RunUnmountTimer, state.WalkMountTimer, state.WalkUnmountTimer)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ClampMoveTimer`](EN-Runtime-Helpers-C#helper-c37e2908ba1bbb7a): `ClampMoveTimer(Arg(0), 400)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetMovementTimers`](EN-Runtime-Helpers-5#helper-5ff537eb0063d9d2): `bridge.SetMovementTimers(state.RunMountTimer, state.RunUnmountTimer, state.WalkMountTimer, state.WalkUnmountTimer)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2934,11 +2934,11 @@ This branch handles only the specified command name.
 **Conditions:** `found != 0`.
 
 **Calls:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindType`](EN-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgefindtype): `bridge.FindType(ResolveType(arguments[1]), -1, 0, -1, true)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](EN-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(arguments[1])`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitTargetObject`](EN-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgewaittargetobject): `bridge.WaitTargetObject(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](EN-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgeuseobject): `bridge.UseObject(found)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FindType`](EN-Runtime-Helpers-0#helper-045e1b40d9b8d484): `bridge.FindType(ResolveType(arguments[1]), -1, 0, -1, true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](EN-Runtime-Helpers-3#helper-315706dd791672f4): `ResolveType(arguments[1])`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WaitTargetObject`](EN-Runtime-Helpers-8#helper-8632242dbf20d835): `bridge.WaitTargetObject(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](EN-Runtime-Helpers-7#helper-712e0fa86f80746d): `bridge.UseObject(found)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2968,9 +2968,9 @@ This branch handles only the specified command name.
 **Result:** `InjectionValue.Unit`.
 
 **Calls:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Say`](EN-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgesay): `bridge.Say(Text(0), Arg(1))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(1)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Say`](EN-Runtime-Helpers-F#helper-f3521d4999bb4b41): `bridge.Say(Text(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2990,8 +2990,8 @@ This branch handles only the specified command name.
 **Result:** `InjectionValue.Unit`.
 
 **Calls:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGumpValue`](EN-Runtime-Helpers-E#classicuogamemanagersclassicuoinjectionapibridgesetgumpvalue): `bridge.SetGumpValue(-1, "textentry", -1, Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGumpValue`](EN-Runtime-Helpers-E#helper-e73dfb2513a1160a): `bridge.SetGumpValue(-1, "textentry", -1, Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -3050,8 +3050,8 @@ This branch handles only the specified command name.
 **Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2844`.
 
 **Calls:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](EN-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliaslegacylist): `LegacyList(name)`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `value.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](EN-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList(name)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](EN-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -3081,8 +3081,8 @@ This branch handles only the specified command name.
 **Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2844`.
 
 **Calls:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](EN-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliaslegacylist): `LegacyList(name)`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `value.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](EN-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList(name)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](EN-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -3114,9 +3114,9 @@ This branch handles only the specified command name.
 **Conditions:** `arguments.Length >= 2`.
 
 **Calls:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AddMenuHook`](EN-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgeaddmenuhook): `bridge.AddMenuHook(arguments[0].ToString(), arguments[1].ToString(), true)`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `arguments[0].ToString()`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `arguments[1].ToString()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AddMenuHook`](EN-Runtime-Helpers-6#helper-62800ff204dc86e1): `bridge.AddMenuHook(arguments[0].ToString(), arguments[1].ToString(), true)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](EN-Runtime-Helpers-6#helper-62aab63838058ca3): `arguments[0].ToString()`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](EN-Runtime-Helpers-6#helper-62aab63838058ca3): `arguments[1].ToString()`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -3138,8 +3138,8 @@ This branch handles only the specified command name.
 **Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2951`.
 
 **Calls:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EmoteAction`](EN-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeemoteaction): `bridge.EmoteAction(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](EN-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliastext): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EmoteAction`](EN-Runtime-Helpers-5#helper-51064afdc3c824fd): `bridge.EmoteAction(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](EN-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -3157,9 +3157,9 @@ This branch handles only the specified command name.
 **Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3056`.
 
 **Calls:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Step`](EN-Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgestep): `bridge.Step(Arg(0) & 7, arguments.Length > 1 && Arg(1) != 0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](EN-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliasarg): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](EN-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliasarg): `Arg(1)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Step`](EN-Runtime-Helpers-C#helper-c70034395d6b6275): `bridge.Step(Arg(0) & 7, arguments.Length > 1 && Arg(1) != 0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](EN-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](EN-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(1)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -3177,9 +3177,9 @@ This branch handles only the specified command name.
 **Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3058`.
 
 **Calls:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGumpValue`](EN-Runtime-Helpers-E#classicuogamemanagersclassicuoinjectionapibridgesetgumpvalue): `bridge.SetGumpValue(-1, "checkbox", Arg(index), Text(index + 1))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](EN-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliasarg): `Arg(index)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](EN-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliastext): `Text(index + 1)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGumpValue`](EN-Runtime-Helpers-E#helper-e73dfb2513a1160a): `bridge.SetGumpValue(-1, "checkbox", Arg(index), Text(index + 1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](EN-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(index)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](EN-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(index + 1)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -3892,7 +3892,7 @@ The call executes the stored handler delegate. The registration method creates t
 **Calls:** `ClearClassMask`.
 
 **Calls:**
-- [`InjectionScript.Runtime.InjectionApiUO.ClearClassMask`](EN-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoclearclassmask): `ClearClassMask(null)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ClearClassMask`](EN-Runtime-Helpers-0#helper-05e4c63b67c51d20): `ClearClassMask(null)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -3918,7 +3918,7 @@ The call executes the stored handler delegate. The registration method creates t
 **Calls:** `FindType`.
 
 **Calls:**
-- [`InjectionScript.Runtime.InjectionApiUO.FindType`](EN-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuofindtype): `FindType(values[0], values[1], values[2], values[3], values[4])`.
+- [`InjectionScript.Runtime.InjectionApiUO.FindType`](EN-Runtime-Helpers-5#helper-5bf18893f49e3e3e): `FindType(values[0], values[1], values[2], values[3], values[4])`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -3940,7 +3940,7 @@ The call executes the stored handler delegate. The registration method creates t
 **Result:** `bridge.FireResistance`.
 
 **Calls:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FireResistance`](EN-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgefireresistance): `bridge.FireResistance`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FireResistance`](EN-Runtime-Helpers-5#helper-5f7dd6e1f7fb49cb): `bridge.FireResistance`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -3960,7 +3960,7 @@ The call executes the stored handler delegate. The registration method creates t
 **Result:** `bridge.Armor`.
 
 **Calls:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Armor`](EN-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgearmor): `bridge.Armor`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Armor`](EN-Runtime-Helpers-0#helper-0594a655f2413d4d): `bridge.Armor`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -3986,8 +3986,8 @@ The call executes the stored handler delegate. The registration method creates t
 **Calls:** `bridge.Exists`, `IsDeadState`.
 
 **Calls:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Exists`](EN-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeexists): `bridge.Exists(serial)`.
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::IsDeadState`](EN-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesisdeadstate): `IsDeadState(serial)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Exists`](EN-Runtime-Helpers-5#helper-55a39ddd7420e4b6): `bridge.Exists(serial)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::IsDeadState`](EN-Runtime-Helpers-D#helper-dd3b909aab902f33): `IsDeadState(serial)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -4013,7 +4013,7 @@ The call executes the stored handler delegate. The registration method creates t
 **Calls:** `CompactMoveItem`.
 
 **Calls:**
-- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveItem`](EN-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocompactmoveitem): `CompactMoveItem(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveItem`](EN-Runtime-Helpers-5#helper-5dc3c3d9f535fb63): `CompactMoveItem(values)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -4039,7 +4039,7 @@ The call executes the stored handler delegate. The registration method creates t
 **Calls:** `CompactMoveXYZ`.
 
 **Calls:**
-- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](EN-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuocompactmovexyz): `CompactMoveXYZ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](EN-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -4065,10 +4065,10 @@ The call executes the stored handler delegate. The registration method creates t
 **Calls:** `Snap`, `values[0].ToString`, `NumberConversions.ToInt`, `ToBoolean`.
 
 **Calls:**
-- [`InjectionScript.Runtime.InjectionApiUO.Snap`](EN-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuosnap-1): `Snap(values[0].ToString(), NumberConversions.ToInt(values[1]), ToBoolean(values[2]))`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `values[0].ToString()`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](EN-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotoboolean): `ToBoolean(values[2])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Snap`](EN-Runtime-Helpers-7#helper-7a14a2c9e3eca7f4): `Snap(values[0].ToString(), NumberConversions.ToInt(values[1]), ToBoolean(values[2]))`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](EN-Runtime-Helpers-6#helper-62aab63838058ca3): `values[0].ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](EN-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[2])`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -4094,7 +4094,7 @@ Returns the value of the expression below.
 **Calls:** `getter`, `GetObject`.
 
 **Calls:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](EN-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(value)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](EN-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -4114,7 +4114,7 @@ Returns the value of the expression below.
 **Result:** `getter(bridge.Self)`.
 
 **Calls:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 Internal implementation code; this is not a standalone script.
 

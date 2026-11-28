@@ -7,7 +7,7 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-drop"></a>
-### [UO.Drop](JA-UO-Topic-items#uodrop)
+### [UO.Drop](JA-UO-Topic-items#uo-drop)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-dropcheckcoord"></a>
-### [UO.DropCheckCoord](JA-UO-Topic-items#uodropcheckcoord)
+### [UO.DropCheckCoord](JA-UO-Topic-items#uo-dropcheckcoord)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-dropdelay"></a>
-### [UO.DropDelay](JA-UO-Topic-items#uodropdelay)
+### [UO.DropDelay](JA-UO-Topic-items#uo-dropdelay)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-drophere"></a>
-### [UO.DropHere](JA-UO-Topic-items#uodrophere)
+### [UO.DropHere](JA-UO-Topic-items#uo-drophere)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-dropitem"></a>
-### [UO.DropItem](JA-UO-Topic-items#uodropitem)
+### [UO.DropItem](JA-UO-Topic-items#uo-dropitem)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-grab"></a>
-### [UO.Grab](JA-UO-Topic-items#uograb)
+### [UO.Grab](JA-UO-Topic-items#uo-grab)
 
 [アイテム](JA-UO-Topic-items)
 

@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-drop"></a>
-### [UO.Drop](ZH-TW-UO-Topic-items#uodrop)
+### [UO.Drop](ZH-TW-UO-Topic-items#uo-drop)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-dropcheckcoord"></a>
-### [UO.DropCheckCoord](ZH-TW-UO-Topic-items#uodropcheckcoord)
+### [UO.DropCheckCoord](ZH-TW-UO-Topic-items#uo-dropcheckcoord)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-dropdelay"></a>
-### [UO.DropDelay](ZH-TW-UO-Topic-items#uodropdelay)
+### [UO.DropDelay](ZH-TW-UO-Topic-items#uo-dropdelay)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-drophere"></a>
-### [UO.DropHere](ZH-TW-UO-Topic-items#uodrophere)
+### [UO.DropHere](ZH-TW-UO-Topic-items#uo-drophere)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-dropitem"></a>
-### [UO.DropItem](ZH-TW-UO-Topic-items#uodropitem)
+### [UO.DropItem](ZH-TW-UO-Topic-items#uo-dropitem)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-grab"></a>
-### [UO.Grab](ZH-TW-UO-Topic-items#uograb)
+### [UO.Grab](ZH-TW-UO-Topic-items#uo-grab)
 
 [物品](ZH-TW-UO-Topic-items)
 

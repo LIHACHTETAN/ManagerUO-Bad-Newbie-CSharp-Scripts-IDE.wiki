@@ -7,7 +7,7 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-addfindlist"></a>
-### [UO.AddFindList](JA-UO-Topic-search#uoaddfindlist)
+### [UO.AddFindList](JA-UO-Topic-search#uo-addfindlist)
 
 [検索](JA-UO-Topic-search)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-clearfindlist"></a>
-### [UO.ClearFindList](JA-UO-Topic-search#uoclearfindlist)
+### [UO.ClearFindList](JA-UO-Topic-search#uo-clearfindlist)
 
 [検索](JA-UO-Topic-search)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-deletefindlist"></a>
-### [UO.DeleteFindList](JA-UO-Topic-search#uodeletefindlist)
+### [UO.DeleteFindList](JA-UO-Topic-search#uo-deletefindlist)
 
 [検索](JA-UO-Topic-search)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-findanytype"></a>
-### [UO.FindAnyType](JA-UO-Topic-search#uofindanytype)
+### [UO.FindAnyType](JA-UO-Topic-search#uo-findanytype)
 
 [検索](JA-UO-Topic-search)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-findatcoord"></a>
-### [UO.FindAtCoord](JA-UO-Topic-search#uofindatcoord)
+### [UO.FindAtCoord](JA-UO-Topic-search#uo-findatcoord)
 
 [検索](JA-UO-Topic-search)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-findcount"></a>
-### [UO.FindCount](JA-UO-Topic-search#uofindcount)
+### [UO.FindCount](JA-UO-Topic-search#uo-findcount)
 
 [検索](JA-UO-Topic-search)
 
@@ -55,7 +55,7 @@ ID が渡された場合、指定されたスタック内の 1 の数を読み�
 
 
 <a id="api-uo-findfullquantity"></a>
-### [UO.FindFullQuantity](JA-UO-Topic-search#uofindfullquantity-1)
+### [UO.FindFullQuantity](JA-UO-Topic-search#uo-findfullquantity)
 
 [検索](JA-UO-Topic-search)
 
@@ -63,7 +63,7 @@ ID が渡された場合、指定されたスタック内の 1 の数を読み�
 
 
 <a id="api-uo-findlist"></a>
-### [UO.FindList](JA-UO-Topic-search#uofindlist)
+### [UO.FindList](JA-UO-Topic-search#uo-findlist)
 
 [検索](JA-UO-Topic-search)
 
@@ -71,7 +71,7 @@ ID が渡された場合、指定されたスタック内の 1 の数を読み�
 
 
 <a id="api-uo-findman"></a>
-### [UO.FindMan](JA-UO-Topic-search-Part-2#uofindman)
+### [UO.FindMan](JA-UO-Topic-search-Part-2#uo-findman)
 
 [検索](JA-UO-Topic-search)
 
@@ -79,7 +79,7 @@ ID が渡された場合、指定されたスタック内の 1 の数を読み�
 
 
 <a id="api-uo-findnotoriety"></a>
-### [UO.FindNotoriety](JA-UO-Topic-search-Part-2#uofindnotoriety)
+### [UO.FindNotoriety](JA-UO-Topic-search-Part-2#uo-findnotoriety)
 
 [検索](JA-UO-Topic-search)
 
@@ -87,7 +87,7 @@ ID が渡された場合、指定されたスタック内の 1 の数を読み�
 
 
 <a id="api-uo-findquantity"></a>
-### [UO.FindQuantity](JA-UO-Topic-search-Part-2#uofindquantity)
+### [UO.FindQuantity](JA-UO-Topic-search-Part-2#uo-findquantity)
 
 [検索](JA-UO-Topic-search)
 
@@ -95,7 +95,7 @@ ID が渡された場合、指定されたスタック内の 1 の数を読み�
 
 
 <a id="api-uo-findtype"></a>
-### [UO.FindType](JA-UO-Topic-search-Part-2#uofindtype)
+### [UO.FindType](JA-UO-Topic-search-Part-2#uo-findtype)
 
 [検索](JA-UO-Topic-search)
 
@@ -103,7 +103,7 @@ ID が渡された場合、指定されたスタック内の 1 の数を読み�
 
 
 <a id="api-uo-findtypeex"></a>
-### [UO.FindTypeEx](JA-UO-Topic-search-Part-2#uofindtypeex)
+### [UO.FindTypeEx](JA-UO-Topic-search-Part-2#uo-findtypeex)
 
 [検索](JA-UO-Topic-search)
 
@@ -111,7 +111,7 @@ ID が渡された場合、指定されたスタック内の 1 の数を読み�
 
 
 <a id="api-uo-findvertical"></a>
-### [UO.FindVertical](JA-UO-Topic-search-Part-2#uofindvertical)
+### [UO.FindVertical](JA-UO-Topic-search-Part-2#uo-findvertical)
 
 [検索](JA-UO-Topic-search)
 
@@ -119,7 +119,7 @@ ID が渡された場合、指定されたスタック内の 1 の数を読み�
 
 
 <a id="api-uo-getfindedlist"></a>
-### [UO.GetFindedList](JA-UO-Topic-search-Part-2#uogetfindedlist)
+### [UO.GetFindedList](JA-UO-Topic-search-Part-2#uo-getfindedlist)
 
 [検索](JA-UO-Topic-search)
 
@@ -127,7 +127,7 @@ ID が渡された場合、指定されたスタック内の 1 の数を読み�
 
 
 <a id="api-uo-infofindlist"></a>
-### [UO.InfoFindList](JA-UO-Topic-search-Part-2#uoinfofindlist)
+### [UO.InfoFindList](JA-UO-Topic-search-Part-2#uo-infofindlist)
 
 [検索](JA-UO-Topic-search)
 

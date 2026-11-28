@@ -28,34 +28,34 @@ Si applicano le regole di tutti gli elenchi abilitati (`Enabled=true`), indipend
 
 | UO | Scopo | Valore iniziale |
 | --- | --- | --- |
-| [UO.AutoloadFile](IT-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) | selezione del file iniziale | `"autoload.csx"` |
-| [UO.AutoBuyDelay](IT-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) | ritardo degli acquisti automatici | `3` |
-| [UO.AutoBuyEnabled](IT-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) | acquisto automatico | `false` |
-| [UO.AutoBuyLists](IT-UO-Topic-gameplay-settings-Part-2#uoautobuylists) | elenchi di regole di acquisto | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.AutoBuyRules](IT-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) | regole di acquisto | `[]` |
-| [UO.AutoCloseDoorDelayMs](IT-UO-Topic-gameplay-settings#uoautoclosedoordelayms) | ritardo di chiusura delle porte | `0` |
-| [UO.AutoCloseDoors](IT-UO-Topic-gameplay-settings#uoautoclosedoors) | chiusura delle porte dietro al giocatore | `false` |
-| [UO.AutoLootBagSerial](IT-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) | borsa di destinazione del bottino | `0` |
-| [UO.AutoLootDelay](IT-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) | ritardo di raccolta del bottino | `600` |
-| [UO.AutoLootEnabled](IT-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) | raccolta automatica del bottino | `false` |
-| [UO.AutoLootFromGround](IT-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) | raccolta da terra | `false` |
-| [UO.AutoLootLists](IT-UO-Topic-gameplay-settings-Part-2#uoautolootlists) | elenchi di regole del bottino | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.AutoLootRange](IT-UO-Topic-gameplay-settings-Part-2#uoautolootrange) | raggio di raccolta | `2` |
-| [UO.AutoLootRules](IT-UO-Topic-gameplay-settings-Part-2#uoautolootrules) | regole del bottino | `[]` |
-| [UO.AutoNavigateAroundObstacles](IT-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) | aggiramento degli ostacoli per Step | `false` |
-| [UO.AutoSellDelay](IT-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) | ritardo delle vendite automatiche | `3` |
-| [UO.AutoSellEnabled](IT-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) | vendita automatica | `false` |
-| [UO.AutoSellLists](IT-UO-Topic-gameplay-settings-Part-2#uoautoselllists) | elenchi di regole di vendita | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.AutoSellRules](IT-UO-Topic-gameplay-settings-Part-2#uoautosellrules) | regole di vendita | `[]` |
-| [UO.ObstacleLookAhead](IT-UO-Topic-gameplay-settings#uoobstaclelookahead) | controllo anticipato del percorso | `3` |
-| [UO.ObstacleScanDistance](IT-UO-Topic-gameplay-settings#uoobstaclescandistance) | budget laterale di aggiramento | `2` |
-| [UO.ViewRange](IT-UO-Topic-gameplay-settings#uoviewrange) | distanza di visibilità richiesta | `18` |
-| [UO.IgnoreDistanceCheck](IT-UO-Topic-gameplay-settings#uoignoredistancecheck) | esclusione del controllo locale della distanza | `false` |
-| [UO.IgnoreStaminaCheck](IT-UO-Topic-gameplay-settings#uoignorestaminacheck) | esclusione della soglia locale di resistenza | `true` |
-| [UO.KeepGumpOpen](IT-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) | mantenimento di una finestra di gioco aperta | `null` || [UO.CommandPrefix](IT-UO-Topic-gameplay-settings-Part-3#uocommandprefix) | prefisso dei comandi in chat | `","` |
-| [UO.PauseScriptsOnDisconnect](IT-UO-Topic-gameplay-settings#uopausescriptsondisconnect) | pausa dopo la perdita di connessione | `false` |
-| [UO.SingleProcedureExecution](IT-UO-Topic-gameplay-settings#uosingleprocedureexecution) | ammissione di una sola procedura | `false` |
-| [UO.SingleProcedurePerFile](IT-UO-Topic-gameplay-settings#uosingleprocedureperfile) | esecuzione sequenziale delle procedure di un file | `false` |
+| [UO.AutoloadFile](IT-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) | selezione del file iniziale | `"autoload.csx"` |
+| [UO.AutoBuyDelay](IT-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) | ritardo degli acquisti automatici | `3` |
+| [UO.AutoBuyEnabled](IT-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) | acquisto automatico | `false` |
+| [UO.AutoBuyLists](IT-UO-Topic-gameplay-settings-Part-2#uo-autobuylists) | elenchi di regole di acquisto | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoBuyRules](IT-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) | regole di acquisto | `[]` |
+| [UO.AutoCloseDoorDelayMs](IT-UO-Topic-gameplay-settings#uo-autoclosedoordelayms) | ritardo di chiusura delle porte | `0` |
+| [UO.AutoCloseDoors](IT-UO-Topic-gameplay-settings#uo-autoclosedoors) | chiusura delle porte dietro al giocatore | `false` |
+| [UO.AutoLootBagSerial](IT-UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) | borsa di destinazione del bottino | `0` |
+| [UO.AutoLootDelay](IT-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) | ritardo di raccolta del bottino | `600` |
+| [UO.AutoLootEnabled](IT-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) | raccolta automatica del bottino | `false` |
+| [UO.AutoLootFromGround](IT-UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) | raccolta da terra | `false` |
+| [UO.AutoLootLists](IT-UO-Topic-gameplay-settings-Part-2#uo-autolootlists) | elenchi di regole del bottino | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoLootRange](IT-UO-Topic-gameplay-settings-Part-2#uo-autolootrange) | raggio di raccolta | `2` |
+| [UO.AutoLootRules](IT-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) | regole del bottino | `[]` |
+| [UO.AutoNavigateAroundObstacles](IT-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) | aggiramento degli ostacoli per Step | `false` |
+| [UO.AutoSellDelay](IT-UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) | ritardo delle vendite automatiche | `3` |
+| [UO.AutoSellEnabled](IT-UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) | vendita automatica | `false` |
+| [UO.AutoSellLists](IT-UO-Topic-gameplay-settings-Part-2#uo-autoselllists) | elenchi di regole di vendita | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoSellRules](IT-UO-Topic-gameplay-settings-Part-2#uo-autosellrules) | regole di vendita | `[]` |
+| [UO.ObstacleLookAhead](IT-UO-Topic-gameplay-settings#uo-obstaclelookahead) | controllo anticipato del percorso | `3` |
+| [UO.ObstacleScanDistance](IT-UO-Topic-gameplay-settings#uo-obstaclescandistance) | budget laterale di aggiramento | `2` |
+| [UO.ViewRange](IT-UO-Topic-gameplay-settings#uo-viewrange) | distanza di visibilità richiesta | `18` |
+| [UO.IgnoreDistanceCheck](IT-UO-Topic-gameplay-settings#uo-ignoredistancecheck) | esclusione del controllo locale della distanza | `false` |
+| [UO.IgnoreStaminaCheck](IT-UO-Topic-gameplay-settings#uo-ignorestaminacheck) | esclusione della soglia locale di resistenza | `true` |
+| [UO.KeepGumpOpen](IT-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) | mantenimento di una finestra di gioco aperta | `null` || [UO.CommandPrefix](IT-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) | prefisso dei comandi in chat | `","` |
+| [UO.PauseScriptsOnDisconnect](IT-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) | pausa dopo la perdita di connessione | `false` |
+| [UO.SingleProcedureExecution](IT-UO-Topic-gameplay-settings#uo-singleprocedureexecution) | ammissione di una sola procedura | `false` |
+| [UO.SingleProcedurePerFile](IT-UO-Topic-gameplay-settings#uo-singleprocedureperfile) | esecuzione sequenziale delle procedure di un file | `false` |
 
 ## Comportamento reale
 

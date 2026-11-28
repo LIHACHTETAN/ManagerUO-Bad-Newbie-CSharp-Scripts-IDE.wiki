@@ -7,7 +7,7 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-automenu"></a>
-### [UO.AutoMenu](KO-UO-Topic-menus-context-menus#uoautomenu)
+### [UO.AutoMenu](KO-UO-Topic-menus-context-menus#uo-automenu)
 
 [메뉴 및 컨텍스트 메뉴](KO-UO-Topic-menus-context-menus)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-cancelallmenuhooks"></a>
-### [UO.CancelAllMenuHooks](KO-UO-Topic-menus-context-menus#uocancelallmenuhooks)
+### [UO.CancelAllMenuHooks](KO-UO-Topic-menus-context-menus#uo-cancelallmenuhooks)
 
 [메뉴 및 컨텍스트 메뉴](KO-UO-Topic-menus-context-menus)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-cancelgump"></a>
-### [UO.CancelGump](KO-UO-Topic-gumps#uocancelgump)
+### [UO.CancelGump](KO-UO-Topic-gumps#uo-cancelgump)
 
 [Gump 창](KO-UO-Topic-gumps)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-cancelmenu"></a>
-### [UO.CancelMenu](KO-UO-Topic-menus-context-menus#uocancelmenu)
+### [UO.CancelMenu](KO-UO-Topic-menus-context-menus#uo-cancelmenu)
 
 [메뉴 및 컨텍스트 메뉴](KO-UO-Topic-menus-context-menus)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-closeclientgump"></a>
-### [UO.CloseClientGump](KO-UO-Topic-gumps#uocloseclientgump)
+### [UO.CloseClientGump](KO-UO-Topic-gumps#uo-closeclientgump)
 
 [Gump 창](KO-UO-Topic-gumps)
 
@@ -47,15 +47,15 @@ ServerSerial가 전달된 ID와 일치하는 로컬 서버 검프를 제거합�
 
 
 <a id="api-uo-closemenu"></a>
-### [UO.CloseMenu](KO-UO-Topic-menus-context-menus#uoclosemenu)
+### [UO.CloseMenu](KO-UO-Topic-menus-context-menus#uo-closemenu)
 
 [메뉴 및 컨텍스트 메뉴](KO-UO-Topic-menus-context-menus)
 
-CancelForYoko를 통해 활성화된 모든 이전 서버 메뉴를 취소합니다.
+CancelForBadNewbie를 통해 활성화된 모든 이전 서버 메뉴를 취소합니다.
 
 
 <a id="api-uo-closesimplegump"></a>
-### [UO.CloseSimpleGump](KO-UO-Topic-client-ui#uoclosesimplegump)
+### [UO.CloseSimpleGump](KO-UO-Topic-client-ui#uo-closesimplegump)
 
 [Client UI](KO-UO-Topic-client-ui)
 
@@ -63,7 +63,7 @@ CancelForYoko를 통해 활성화된 모든 이전 서버 메뉴를 취소합니
 
 
 <a id="api-uo-getgump"></a>
-### [UO.GetGump](KO-UO-Topic-gumps#uogetgump)
+### [UO.GetGump](KO-UO-Topic-gumps#uo-getgump)
 
 [Gump 창](KO-UO-Topic-gumps)
 
@@ -71,7 +71,7 @@ CancelForYoko를 통해 활성화된 모든 이전 서버 메뉴를 취소합니
 
 
 <a id="api-uo-getgumpbuttonsdescription"></a>
-### [UO.GetGumpButtonsDescription](KO-UO-Topic-gumps#uogetgumpbuttonsdescription)
+### [UO.GetGumpButtonsDescription](KO-UO-Topic-gumps#uo-getgumpbuttonsdescription)
 
 [Gump 창](KO-UO-Topic-gumps)
 
@@ -79,7 +79,7 @@ CancelForYoko를 통해 활성화된 모든 이전 서버 메뉴를 취소합니
 
 
 <a id="api-uo-getgumpcount"></a>
-### [UO.GetGumpCount](KO-UO-Topic-gumps#uogetgumpcount)
+### [UO.GetGumpCount](KO-UO-Topic-gumps#uo-getgumpcount)
 
 [Gump 창](KO-UO-Topic-gumps)
 
@@ -87,7 +87,7 @@ CancelForYoko를 통해 활성화된 모든 이전 서버 메뉴를 취소합니
 
 
 <a id="api-uo-getgumpfulllines"></a>
-### [UO.GetGumpFullLines](KO-UO-Topic-gumps#uogetgumpfulllines)
+### [UO.GetGumpFullLines](KO-UO-Topic-gumps#uo-getgumpfulllines)
 
 [Gump 창](KO-UO-Topic-gumps)
 
@@ -95,7 +95,7 @@ CancelForYoko를 통해 활성화된 모든 이전 서버 메뉴를 취소합니
 
 
 <a id="api-uo-getgumpid"></a>
-### [UO.GetGumpID](KO-UO-Topic-gumps#uogetgumpid)
+### [UO.GetGumpID](KO-UO-Topic-gumps#uo-getgumpid)
 
 [Gump 창](KO-UO-Topic-gumps)
 
@@ -103,7 +103,7 @@ CancelForYoko를 통해 활성화된 모든 이전 서버 메뉴를 취소합니
 
 
 <a id="api-uo-getgumpinfo"></a>
-### [UO.GetGumpInfo](KO-UO-Topic-gumps#uogetgumpinfo-1)
+### [UO.GetGumpInfo](KO-UO-Topic-gumps#uo-getgumpinfo)
 
 [Gump 창](KO-UO-Topic-gumps)
 
@@ -111,7 +111,7 @@ CancelForYoko를 통해 활성화된 모든 이전 서버 메뉴를 취소합니
 
 
 <a id="api-uo-getgumpscount"></a>
-### [UO.GetGumpsCount](KO-UO-Topic-gumps#uogetgumpscount)
+### [UO.GetGumpsCount](KO-UO-Topic-gumps#uo-getgumpscount)
 
 [Gump 창](KO-UO-Topic-gumps)
 
@@ -119,7 +119,7 @@ CancelForYoko를 통해 활성화된 모든 이전 서버 메뉴를 취소합니
 
 
 <a id="api-uo-getgumpserial"></a>
-### [UO.GetGumpSerial](KO-UO-Topic-gumps#uogetgumpserial)
+### [UO.GetGumpSerial](KO-UO-Topic-gumps#uo-getgumpserial)
 
 [Gump 창](KO-UO-Topic-gumps)
 
@@ -127,7 +127,7 @@ CancelForYoko를 통해 활성화된 모든 이전 서버 메뉴를 취소합니
 
 
 <a id="api-uo-getgumpshortlines"></a>
-### [UO.GetGumpShortLines](KO-UO-Topic-gumps#uogetgumpshortlines)
+### [UO.GetGumpShortLines](KO-UO-Topic-gumps#uo-getgumpshortlines)
 
 [Gump 창](KO-UO-Topic-gumps)
 
@@ -135,7 +135,7 @@ CancelForYoko를 통해 활성화된 모든 이전 서버 메뉴를 취소합니
 
 
 <a id="api-uo-getlastmenuitems"></a>
-### [UO.GetLastMenuItems](KO-UO-Topic-menus-context-menus#uogetlastmenuitems)
+### [UO.GetLastMenuItems](KO-UO-Topic-menus-context-menus#uo-getlastmenuitems)
 
 [메뉴 및 컨텍스트 메뉴](KO-UO-Topic-menus-context-menus)
 
@@ -143,7 +143,7 @@ CancelForYoko를 통해 활성화된 모든 이전 서버 메뉴를 취소합니
 
 
 <a id="api-uo-getmenuitems"></a>
-### [UO.GetMenuItems](KO-UO-Topic-menus-context-menus#uogetmenuitems)
+### [UO.GetMenuItems](KO-UO-Topic-menus-context-menus#uo-getmenuitems)
 
 [메뉴 및 컨텍스트 메뉴](KO-UO-Topic-menus-context-menus)
 
@@ -151,7 +151,7 @@ CancelForYoko를 통해 활성화된 모든 이전 서버 메뉴를 취소합니
 
 
 <a id="api-uo-getmenuitemsex"></a>
-### [UO.GetMenuItemsEx](KO-UO-Topic-menus-context-menus#uogetmenuitemsex)
+### [UO.GetMenuItemsEx](KO-UO-Topic-menus-context-menus#uo-getmenuitemsex)
 
 [메뉴 및 컨텍스트 메뉴](KO-UO-Topic-menus-context-menus)
 
@@ -159,7 +159,7 @@ CancelForYoko를 통해 활성화된 모든 이전 서버 메뉴를 취소합니
 
 
 <a id="api-uo-gumpautocheckbox"></a>
-### [UO.GumpAutoCheckBox](KO-UO-Topic-gumps#uogumpautocheckbox)
+### [UO.GumpAutoCheckBox](KO-UO-Topic-gumps#uo-gumpautocheckbox)
 
 [Gump 창](KO-UO-Topic-gumps)
 
@@ -167,7 +167,7 @@ CancelForYoko를 통해 활성화된 모든 이전 서버 메뉴를 취소합니
 
 
 <a id="api-uo-gumpautoradiobutton"></a>
-### [UO.GumpAutoRadiobutton](KO-UO-Topic-gumps#uogumpautoradiobutton)
+### [UO.GumpAutoRadiobutton](KO-UO-Topic-gumps#uo-gumpautoradiobutton)
 
 [Gump 창](KO-UO-Topic-gumps)
 
@@ -175,7 +175,7 @@ CancelForYoko를 통해 활성화된 모든 이전 서버 메뉴를 취소합니
 
 
 <a id="api-uo-gumpexists"></a>
-### [UO.GumpExists](KO-UO-Topic-gumps#uogumpexists)
+### [UO.GumpExists](KO-UO-Topic-gumps#uo-gumpexists)
 
 [Gump 창](KO-UO-Topic-gumps)
 
@@ -183,7 +183,7 @@ CancelForYoko를 통해 활성화된 모든 이전 서버 메뉴를 취소합니
 
 
 <a id="api-uo-gumpobject"></a>
-### [UO.GumpObject](KO-UO-Topic-gumps#uogumpobject)
+### [UO.GumpObject](KO-UO-Topic-gumps#uo-gumpobject)
 
 [Gump 창](KO-UO-Topic-gumps)
 
@@ -191,21 +191,21 @@ CancelForYoko를 통해 활성화된 모든 이전 서버 메뉴를 취소합니
 
 
 <a id="api-uo-infogump"></a>
-### [UO.InfoGump](KO-UO-Topic-diagnostics-introspection#uoinfogump-1)
+### [UO.InfoGump](KO-UO-Topic-diagnostics-introspection#uo-infogump)
 
 [진단 및 성찰](KO-UO-Topic-diagnostics-introspection)
 
 GumpID, 일련번호, 위치, 크기, 페이지, 버튼 및 ButtonID, 텍스트, 입력 필드 및 라디오 버튼 등 서버 창의 세부 검사기를 엽니다. 인수가 없으면 이전에 선택했거나 마지막 활성 서버 검프가 선택됩니다. 인수는 GumpID/serial로 확인된 다음 목록 인덱스로 확인됩니다. -1만 선택/마지막 창을 의미합니다. 다른 부정적인 int는 32비트 ID(예: 0x87654321)을 유지합니다. SendGumpSelect(buttonId)에 대해 검사한 창이 선택됩니다. 적합한 창이 없으면 클라이언트는 이를 보고합니다. 이 명령은 아무것도 반환하지 않습니다.
 
 <a id="api-uo-infogumps"></a>
-### [UO.InfoGumps](KO-UO-Topic-diagnostics-introspection#uoinfogumps)
+### [UO.InfoGumps](KO-UO-Topic-diagnostics-introspection#uo-infogumps)
 
 [진단 및 성찰](KO-UO-Topic-diagnostics-introspection)
 
 인수 없이 활성 서버 창, 해당 색인, GumpID, serial 및 크기 목록을 엽니다. 클라이언트 내부 창은 이 목록에 포함되지 않습니다. InfoGumps(gump) 형식은 InfoGump(gump)와 같이 지정된 창의 세부 검사기를 엽니다. 목록에는 개봉 당시의 상태가 반영됩니다.
 
 <a id="api-uo-isgump"></a>
-### [UO.IsGump](KO-UO-Topic-gumps#uoisgump)
+### [UO.IsGump](KO-UO-Topic-gumps#uo-isgump)
 
 [Gump 창](KO-UO-Topic-gumps)
 
@@ -213,7 +213,7 @@ GumpID, 일련번호, 위치, 크기, 페이지, 버튼 및 ButtonID, 텍스트,
 
 
 <a id="api-uo-isgumpcanbeclosed"></a>
-### [UO.IsGumpCanBeClosed](KO-UO-Topic-gumps#uoisgumpcanbeclosed)
+### [UO.IsGumpCanBeClosed](KO-UO-Topic-gumps#uo-isgumpcanbeclosed)
 
 [Gump 창](KO-UO-Topic-gumps)
 
@@ -221,7 +221,7 @@ GumpID, 일련번호, 위치, 크기, 페이지, 버튼 및 ButtonID, 텍스트,
 
 
 <a id="api-uo-lastgump"></a>
-### [UO.LastGump](KO-UO-Topic-gumps#uolastgump)
+### [UO.LastGump](KO-UO-Topic-gumps#uo-lastgump)
 
 [Gump 창](KO-UO-Topic-gumps)
 
@@ -229,7 +229,7 @@ GumpID, 일련번호, 위치, 크기, 페이지, 버튼 및 ButtonID, 텍스트,
 
 
 <a id="api-uo-menuhookpresent"></a>
-### [UO.MenuHookPresent](KO-UO-Topic-menus-context-menus#uomenuhookpresent)
+### [UO.MenuHookPresent](KO-UO-Topic-menus-context-menus#uo-menuhookpresent)
 
 [메뉴 및 컨텍스트 메뉴](KO-UO-Topic-menus-context-menus)
 
@@ -237,7 +237,7 @@ GumpID, 일련번호, 위치, 크기, 페이지, 버튼 및 ButtonID, 텍스트,
 
 
 <a id="api-uo-menupresent"></a>
-### [UO.MenuPresent](KO-UO-Topic-menus-context-menus#uomenupresent)
+### [UO.MenuPresent](KO-UO-Topic-menus-context-menus#uo-menupresent)
 
 [메뉴 및 컨텍스트 메뉴](KO-UO-Topic-menus-context-menus)
 
@@ -245,7 +245,7 @@ MenuPresent가 WaitingMenu에게 직접 전화를 겁니다.
 
 
 <a id="api-uo-numgumpbutton"></a>
-### [UO.NumGumpButton](KO-UO-Topic-gumps#uonumgumpbutton)
+### [UO.NumGumpButton](KO-UO-Topic-gumps#uo-numgumpbutton)
 
 [Gump 창](KO-UO-Topic-gumps)
 
@@ -253,7 +253,7 @@ MenuPresent가 WaitingMenu에게 직접 전화를 겁니다.
 
 
 <a id="api-uo-numgumpcheckbox"></a>
-### [UO.NumGumpCheckBox](KO-UO-Topic-gumps#uonumgumpcheckbox)
+### [UO.NumGumpCheckBox](KO-UO-Topic-gumps#uo-numgumpcheckbox)
 
 [Gump 창](KO-UO-Topic-gumps)
 
@@ -261,7 +261,7 @@ MenuPresent가 WaitingMenu에게 직접 전화를 겁니다.
 
 
 <a id="api-uo-numgumpradiobutton"></a>
-### [UO.NumGumpRadiobutton](KO-UO-Topic-gumps#uonumgumpradiobutton)
+### [UO.NumGumpRadiobutton](KO-UO-Topic-gumps#uo-numgumpradiobutton)
 
 [Gump 창](KO-UO-Topic-gumps)
 
@@ -269,7 +269,7 @@ MenuPresent가 WaitingMenu에게 직접 전화를 겁니다.
 
 
 <a id="api-uo-reqvirtuesgump"></a>
-### [UO.ReqVirtuesGump](KO-UO-Topic-quests-virtues#uoreqvirtuesgump)
+### [UO.ReqVirtuesGump](KO-UO-Topic-quests-virtues#uo-reqvirtuesgump)
 
 [퀘스트와 미덕](KO-UO-Topic-quests-virtues)
 
@@ -277,7 +277,7 @@ MenuPresent가 WaitingMenu에게 직접 전화를 겁니다.
 
 
 <a id="api-uo-selectgump"></a>
-### [UO.SelectGump](KO-UO-Topic-gumps#uoselectgump)
+### [UO.SelectGump](KO-UO-Topic-gumps#uo-selectgump)
 
 [Gump 창](KO-UO-Topic-gumps)
 
@@ -285,7 +285,7 @@ MenuPresent가 WaitingMenu에게 직접 전화를 겁니다.
 
 
 <a id="api-uo-sendgumpselect"></a>
-### [UO.SendGumpSelect](KO-UO-Topic-gumps#uosendgumpselect)
+### [UO.SendGumpSelect](KO-UO-Topic-gumps#uo-sendgumpselect)
 
 [Gump 창](KO-UO-Topic-gumps)
 
@@ -293,7 +293,7 @@ MenuPresent가 WaitingMenu에게 직접 전화를 겁니다.
 
 
 <a id="api-uo-setgump"></a>
-### [UO.SetGump](KO-UO-Topic-gumps#uosetgump)
+### [UO.SetGump](KO-UO-Topic-gumps#uo-setgump)
 
 [Gump 창](KO-UO-Topic-gumps)
 
@@ -301,7 +301,7 @@ MenuPresent가 WaitingMenu에게 직접 전화를 겁니다.
 
 
 <a id="api-uo-waitgump"></a>
-### [UO.WaitGump](KO-UO-Topic-gumps#uowaitgump-1)
+### [UO.WaitGump](KO-UO-Topic-gumps#uo-waitgump)
 
 [Gump 창](KO-UO-Topic-gumps)
 
@@ -309,7 +309,7 @@ MenuPresent가 WaitingMenu에게 직접 전화를 겁니다.
 
 
 <a id="api-uo-waitgumpcheck"></a>
-### [UO.WaitGumpCheck](KO-UO-Topic-gumps#uowaitgumpcheck)
+### [UO.WaitGumpCheck](KO-UO-Topic-gumps#uo-waitgumpcheck)
 
 [Gump 창](KO-UO-Topic-gumps)
 
@@ -317,7 +317,7 @@ MenuPresent가 WaitingMenu에게 직접 전화를 겁니다.
 
 
 <a id="api-uo-waitgumpentry"></a>
-### [UO.WaitGumpEntry](KO-UO-Topic-gumps#uowaitgumpentry)
+### [UO.WaitGumpEntry](KO-UO-Topic-gumps#uo-waitgumpentry)
 
 [Gump 창](KO-UO-Topic-gumps)
 
@@ -325,7 +325,7 @@ MenuPresent가 WaitingMenu에게 직접 전화를 겁니다.
 
 
 <a id="api-uo-waitingformenu"></a>
-### [UO.WaitingForMenu](KO-UO-Topic-menus-context-menus#uowaitingformenu)
+### [UO.WaitingForMenu](KO-UO-Topic-menus-context-menus#uo-waitingformenu)
 
 [메뉴 및 컨텍스트 메뉴](KO-UO-Topic-menus-context-menus)
 
@@ -333,7 +333,7 @@ MenuPresent가 WaitingMenu에게 직접 전화를 겁니다.
 
 
 <a id="api-uo-waitingmenu"></a>
-### [UO.WaitingMenu](KO-UO-Topic-menus-context-menus#uowaitingmenu)
+### [UO.WaitingMenu](KO-UO-Topic-menus-context-menus#uo-waitingmenu)
 
 [메뉴 및 컨텍스트 메뉴](KO-UO-Topic-menus-context-menus)
 
@@ -341,7 +341,7 @@ _world.ServerMenus.Snapshot().Length != 0을 읽습니다.
 
 
 <a id="api-uo-waitmenu"></a>
-### [UO.WaitMenu](KO-UO-Topic-menus-context-menus#uowaitmenu-1)
+### [UO.WaitMenu](KO-UO-Topic-menus-context-menus#uo-waitmenu)
 
 [메뉴 및 컨텍스트 메뉴](KO-UO-Topic-menus-context-menus)
 

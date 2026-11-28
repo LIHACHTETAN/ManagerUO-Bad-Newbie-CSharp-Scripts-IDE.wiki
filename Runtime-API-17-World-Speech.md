@@ -7,7 +7,7 @@
 Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
 
 <a id="api-uo-partysay"></a>
-### [UO.PartySay](UO-Topic-party#uopartysay-1)
+### [UO.PartySay](UO-Topic-party#uo-partysay)
 
 [Група](UO-Topic-party)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-say"></a>
-### [UO.Say](UO-Topic-speech-chat#uosay-1)
+### [UO.Say](UO-Topic-speech-chat#uo-say)
 
 [Мова та чат](UO-Topic-speech-chat)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-uosay"></a>
-### [UO.UOSay](UO-Topic-speech-chat#uouosay)
+### [UO.UOSay](UO-Topic-speech-chat#uo-uosay)
 
 [Мова та чат](UO-Topic-speech-chat)
 

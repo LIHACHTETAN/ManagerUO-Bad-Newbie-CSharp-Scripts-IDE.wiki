@@ -121,8 +121,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `dynamic` / `Any`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-20).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShardName`](JA-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeshardname): `bridge.ShardName`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-9#helper-9ecd8c4659ef2bff).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShardName`](JA-Runtime-Helpers-5#helper-5684d2f5dc1b72c2): `bridge.ShardName`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 

@@ -10,38 +10,38 @@
 
 |トピック |コマンドと説明 |
 | --- | --- |
-| StartScript | [UO.StartScript](JA-UO-Topic-scripts-runtime#uostartscript) |
-| StopScript | [UO.StopScript](JA-UO-Topic-scripts-runtime#uostopscript) |
-| StopAllScripts | [UO.StopAllScripts](JA-UO-Topic-scripts-runtime#uostopallscripts) |
-| PauseResumeScript | [UO.PauseResumeScript](JA-UO-Topic-scripts-runtime#uopauseresumescript) |
-| Script State | [UO.GetScriptState](JA-UO-Topic-scripts-runtime#uogetscriptstate) |
-| Script List | [UO.GetScriptsList](JA-UO-Topic-scripts-runtime#uogetscriptslist-1) · [UO.GetScriptsCount](JA-UO-Topic-scripts-runtime#uogetscriptscount) |
-| Script Name | [UO.GetScriptName](JA-UO-Topic-scripts-runtime#uogetscriptname) · [UO.SetScriptName](JA-UO-Topic-scripts-runtime#uosetscriptname) |
-| Script Path | [UO.GetScriptPath](JA-UO-Topic-scripts-runtime#uogetscriptpath) |
-| CallSub | [UO.CallSub](JA-UO-Topic-scripts-runtime#uocallsub) |
-| SubExists | [UO.SubExists](JA-UO-Topic-scripts-runtime#uosubexists) |
-| Events | [UO.SetEvent](JA-UO-Topic-scripts-runtime#uosetevent) · [UO.SetEventProc](JA-UO-Topic-scripts-runtime#uoseteventproc) |
-| Timers | [UO.Timer](JA-UO-Topic-scripts-runtime#uotimer) · UO.Wait |
-| Disconnect Behaviour | [UO.GetPauseScriptOnDisconnectStatus](JA-UO-Topic-scripts-runtime#uogetpausescriptondisconnectstatus) · [UO.SetPauseScriptOnDisconnectStatus](JA-UO-Topic-scripts-runtime#uosetpausescriptondisconnectstatus) |
+| StartScript | [UO.StartScript](JA-UO-Topic-scripts-runtime#uo-startscript) |
+| StopScript | [UO.StopScript](JA-UO-Topic-scripts-runtime#uo-stopscript) |
+| StopAllScripts | [UO.StopAllScripts](JA-UO-Topic-scripts-runtime#uo-stopallscripts) |
+| PauseResumeScript | [UO.PauseResumeScript](JA-UO-Topic-scripts-runtime#uo-pauseresumescript) |
+| Script State | [UO.GetScriptState](JA-UO-Topic-scripts-runtime#uo-getscriptstate) |
+| Script List | [UO.GetScriptsList](JA-UO-Topic-scripts-runtime#uo-getscriptslist) · [UO.GetScriptsCount](JA-UO-Topic-scripts-runtime#uo-getscriptscount) |
+| Script Name | [UO.GetScriptName](JA-UO-Topic-scripts-runtime#uo-getscriptname) · [UO.SetScriptName](JA-UO-Topic-scripts-runtime#uo-setscriptname) |
+| Script Path | [UO.GetScriptPath](JA-UO-Topic-scripts-runtime#uo-getscriptpath) |
+| CallSub | [UO.CallSub](JA-UO-Topic-scripts-runtime#uo-callsub) |
+| SubExists | [UO.SubExists](JA-UO-Topic-scripts-runtime#uo-subexists) |
+| Events | [UO.SetEvent](JA-UO-Topic-scripts-runtime#uo-setevent) · [UO.SetEventProc](JA-UO-Topic-scripts-runtime#uo-seteventproc) |
+| Timers | [UO.Timer](JA-UO-Topic-scripts-runtime#uo-timer) · UO.Wait |
+| Disconnect Behaviour | [UO.GetPauseScriptOnDisconnectStatus](JA-UO-Topic-scripts-runtime#uo-getpausescriptondisconnectstatus) · [UO.SetPauseScriptOnDisconnectStatus](JA-UO-Topic-scripts-runtime#uo-setpausescriptondisconnectstatus) |
 
 <a id="все-команды-темы"></a>
 ## すべてのテーマコマンド
 
 ### スクリプトのライフサイクル
 
-[UO.StartScript](JA-UO-Topic-scripts-runtime#uostartscript) · [UO.StopScript](JA-UO-Topic-scripts-runtime#uostopscript) · [UO.StopAllScripts](JA-UO-Topic-scripts-runtime#uostopallscripts) · [UO.PauseResumeScript](JA-UO-Topic-scripts-runtime#uopauseresumescript) · [UO.GetScriptName](JA-UO-Topic-scripts-runtime#uogetscriptname) · [UO.SetScriptName](JA-UO-Topic-scripts-runtime#uosetscriptname) · [UO.GetScriptPath](JA-UO-Topic-scripts-runtime#uogetscriptpath) · [UO.GetScriptsCount](JA-UO-Topic-scripts-runtime#uogetscriptscount) · [UO.GetScriptsList](JA-UO-Topic-scripts-runtime#uogetscriptslist-1) · [UO.GetScriptState](JA-UO-Topic-scripts-runtime#uogetscriptstate) · [UO.Exec](JA-UO-Topic-scripts-runtime#uoexec) · [UO.Launch](JA-UO-Topic-scripts-runtime#uolaunch)
+[UO.StartScript](JA-UO-Topic-scripts-runtime#uo-startscript) · [UO.StopScript](JA-UO-Topic-scripts-runtime#uo-stopscript) · [UO.StopAllScripts](JA-UO-Topic-scripts-runtime#uo-stopallscripts) · [UO.PauseResumeScript](JA-UO-Topic-scripts-runtime#uo-pauseresumescript) · [UO.GetScriptName](JA-UO-Topic-scripts-runtime#uo-getscriptname) · [UO.SetScriptName](JA-UO-Topic-scripts-runtime#uo-setscriptname) · [UO.GetScriptPath](JA-UO-Topic-scripts-runtime#uo-getscriptpath) · [UO.GetScriptsCount](JA-UO-Topic-scripts-runtime#uo-getscriptscount) · [UO.GetScriptsList](JA-UO-Topic-scripts-runtime#uo-getscriptslist) · [UO.GetScriptState](JA-UO-Topic-scripts-runtime#uo-getscriptstate) · [UO.Exec](JA-UO-Topic-scripts-runtime#uo-exec) · [UO.Launch](JA-UO-Topic-scripts-runtime#uo-launch)
 
 ### 手続き・イベント
 
-[UO.CallSub](JA-UO-Topic-scripts-runtime#uocallsub) · [UO.SubExists](JA-UO-Topic-scripts-runtime#uosubexists) · [UO.FunRunning](JA-UO-Topic-scripts-runtime#uofunrunning) · [UO.Terminate](JA-UO-Topic-scripts-runtime#uoterminate) · [UO.TerminateAll](JA-UO-Topic-scripts-runtime#uoterminateall-1) · [UO.SetEvent](JA-UO-Topic-scripts-runtime#uosetevent) · [UO.SetEventProc](JA-UO-Topic-scripts-runtime#uoseteventproc)
+[UO.CallSub](JA-UO-Topic-scripts-runtime#uo-callsub) · [UO.SubExists](JA-UO-Topic-scripts-runtime#uo-subexists) · [UO.FunRunning](JA-UO-Topic-scripts-runtime#uo-funrunning) · [UO.Terminate](JA-UO-Topic-scripts-runtime#uo-terminate) · [UO.TerminateAll](JA-UO-Topic-scripts-runtime#uo-terminateall) · [UO.SetEvent](JA-UO-Topic-scripts-runtime#uo-setevent) · [UO.SetEventProc](JA-UO-Topic-scripts-runtime#uo-seteventproc)
 
 ### タイマー / Waiting
 
-UO.Wait · [UO.Waiting](JA-UO-Topic-scripts-runtime#uowaiting) · [UO.Timer](JA-UO-Topic-scripts-runtime#uotimer) · [UO.Time](JA-UO-Topic-scripts-runtime#uotime) · [UO.Date](JA-UO-Topic-scripts-runtime#uodate)
+UO.Wait · [UO.Waiting](JA-UO-Topic-scripts-runtime#uo-waiting) · [UO.Timer](JA-UO-Topic-scripts-runtime#uo-timer) · [UO.Time](JA-UO-Topic-scripts-runtime#uo-time) · [UO.Date](JA-UO-Topic-scripts-runtime#uo-date)
 
 ### Disconnect 動作
 
-[UO.GetPauseScriptOnDisconnectStatus](JA-UO-Topic-scripts-runtime#uogetpausescriptondisconnectstatus) · [UO.SetPauseScriptOnDisconnectStatus](JA-UO-Topic-scripts-runtime#uosetpausescriptondisconnectstatus)
+[UO.GetPauseScriptOnDisconnectStatus](JA-UO-Topic-scripts-runtime#uo-getpausescriptondisconnectstatus) · [UO.SetPauseScriptOnDisconnectStatus](JA-UO-Topic-scripts-runtime#uo-setpausescriptondisconnectstatus)
 
 ## このトピックに関する例
 
@@ -49,7 +49,7 @@ UO.Wait · [UO.Waiting](JA-UO-Topic-scripts-runtime#uowaiting) · [UO.Timer](JA-
 
 ### UO.GetScriptsList
 
-[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-scripts-runtime#uogetscriptslist-1)
+[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-scripts-runtime#uo-getscriptslist)
 
 ```csharp
 var indices = UO.GetScriptsList();
@@ -61,7 +61,7 @@ foreach (var index in indices)
 
 ### UO.TerminateAll
 
-[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-scripts-runtime#uoterminateall-1)
+[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-scripts-runtime#uo-terminateall)
 
 ```csharp
 for (int cycle = (int)(1); cycle <= 10; cycle += (int)(1))
@@ -85,7 +85,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 <a name="uo-callsub"></a>
 ## UO.CallSub
 
-[Українська](UO-Topic-scripts-runtime#uocallsub) · [Русский](RU-UO-Topic-scripts-runtime#uocallsub) · [English](EN-UO-Topic-scripts-runtime#uocallsub) · [Deutsch](DE-UO-Topic-scripts-runtime#uocallsub) · [Français](FR-UO-Topic-scripts-runtime#uocallsub) · [Italiano](IT-UO-Topic-scripts-runtime#uocallsub) · [Español](ES-UO-Topic-scripts-runtime#uocallsub) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uocallsub) · [日本語](JA-UO-Topic-scripts-runtime#uocallsub) · [한국어](KO-UO-Topic-scripts-runtime#uocallsub)
+[Українська](UO-Topic-scripts-runtime#uo-callsub) · [Русский](RU-UO-Topic-scripts-runtime#uo-callsub) · [English](EN-UO-Topic-scripts-runtime#uo-callsub) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-callsub) · [Français](FR-UO-Topic-scripts-runtime#uo-callsub) · [Italiano](IT-UO-Topic-scripts-runtime#uo-callsub) · [Español](ES-UO-Topic-scripts-runtime#uo-callsub) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-callsub) · [日本語](JA-UO-Topic-scripts-runtime#uo-callsub) · [한국어](KO-UO-Topic-scripts-runtime#uo-callsub)
 
 <a name="uo-callsub-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -308,9 +308,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](JA-Runtime-Helpers-C#classicuocsharpcsharpcallbackstryinvoke).
-- [`InjectionScript.Runtime.InjectionApiUO.CallSub`](JA-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuocallsub).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Exec`](JA-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgeexec): `bridge.Exec(subrutineName)`.
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](JA-Runtime-Helpers-C#helper-caa7d4eeab0ee40d).
+- [`InjectionScript.Runtime.InjectionApiUO.CallSub`](JA-Runtime-Helpers-B#helper-b956df90f4c1f5ef).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Exec`](JA-Runtime-Helpers-6#helper-69fd37d20bf83ac7): `bridge.Exec(subrutineName)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -336,7 +336,7 @@ public void CallSub(string subrutineName) => bridge.Exec(subrutineName);
 <a name="uo-date"></a>
 ## UO.Date
 
-[Українська](UO-Topic-scripts-runtime#uodate) · [Русский](RU-UO-Topic-scripts-runtime#uodate) · [English](EN-UO-Topic-scripts-runtime#uodate) · [Deutsch](DE-UO-Topic-scripts-runtime#uodate) · [Français](FR-UO-Topic-scripts-runtime#uodate) · [Italiano](IT-UO-Topic-scripts-runtime#uodate) · [Español](ES-UO-Topic-scripts-runtime#uodate) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uodate) · [日本語](JA-UO-Topic-scripts-runtime#uodate) · [한국어](KO-UO-Topic-scripts-runtime#uodate)
+[Українська](UO-Topic-scripts-runtime#uo-date) · [Русский](RU-UO-Topic-scripts-runtime#uo-date) · [English](EN-UO-Topic-scripts-runtime#uo-date) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-date) · [Français](FR-UO-Topic-scripts-runtime#uo-date) · [Italiano](IT-UO-Topic-scripts-runtime#uo-date) · [Español](ES-UO-Topic-scripts-runtime#uo-date) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-date) · [日本語](JA-UO-Topic-scripts-runtime#uo-date) · [한국어](KO-UO-Topic-scripts-runtime#uo-date)
 
 <a name="uo-date-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -483,7 +483,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Date`](JA-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuodate).
+- [`InjectionScript.Runtime.InjectionApiUO.Date`](JA-Runtime-Helpers-7#helper-7f10b330acaf02c0).
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -506,7 +506,7 @@ public int Date()
 <a name="uo-exec"></a>
 ## UO.Exec
 
-[Українська](UO-Topic-scripts-runtime#uoexec) · [Русский](RU-UO-Topic-scripts-runtime#uoexec) · [English](EN-UO-Topic-scripts-runtime#uoexec) · [Deutsch](DE-UO-Topic-scripts-runtime#uoexec) · [Français](FR-UO-Topic-scripts-runtime#uoexec) · [Italiano](IT-UO-Topic-scripts-runtime#uoexec) · [Español](ES-UO-Topic-scripts-runtime#uoexec) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uoexec) · [日本語](JA-UO-Topic-scripts-runtime#uoexec) · [한국어](KO-UO-Topic-scripts-runtime#uoexec)
+[Українська](UO-Topic-scripts-runtime#uo-exec) · [Русский](RU-UO-Topic-scripts-runtime#uo-exec) · [English](EN-UO-Topic-scripts-runtime#uo-exec) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-exec) · [Français](FR-UO-Topic-scripts-runtime#uo-exec) · [Italiano](IT-UO-Topic-scripts-runtime#uo-exec) · [Español](ES-UO-Topic-scripts-runtime#uo-exec) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-exec) · [日本語](JA-UO-Topic-scripts-runtime#uo-exec) · [한국어](KO-UO-Topic-scripts-runtime#uo-exec)
 
 <a name="uo-exec-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -680,15 +680,15 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](JA-Runtime-Helpers-2#classicuocsharpcsharpcallbackstryinvoke).
-- [`InjectionScript.Runtime.InjectionRuntime.Exec`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionruntimeexec).
-- [`InjectionScript.Runtime.InjectionRuntime.Tokenize`](JA-Runtime-Helpers-5#injectionscriptruntimeinjectionruntimetokenize): `Tokenize(parameters)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Exec`](JA-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgeexec): `bridge.Exec(parts[1].Text)`.
-- [`InjectionScript.Runtime.InjectionRuntime.TryHandleLegacyConsoleCommand`](JA-Runtime-Helpers-4#injectionscriptruntimeinjectionruntimetryhandlelegacyconsolecommand): `TryHandleLegacyConsoleCommand(command, rawArguments)`.
-- [`InjectionScript.Runtime.InjectionRuntime.NormalizeConsoleAlias`](JA-Runtime-Helpers-C#injectionscriptruntimeinjectionruntimenormalizeconsolealias): `NormalizeConsoleAlias(command)`.
-- [`InjectionScript.Runtime.InjectionRuntime.IsRemainderTextCommand`](JA-Runtime-Helpers-0#injectionscriptruntimeinjectionruntimeisremaindertextcommand): `IsRemainderTextCommand(command)`.
-- [`InjectionScript.Runtime.InjectionRuntime.ToConsoleValue`](JA-Runtime-Helpers-C#injectionscriptruntimeinjectionruntimetoconsolevalue): `ToConsoleValue(token.Text)`.
-- [`InjectionScript.Runtime.InjectionRuntime.CallNativeSubrutine`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionruntimecallnativesubrutine): `CallNativeSubrutine(command, args)`.
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](JA-Runtime-Helpers-2#helper-29a2deba6b49fe23).
+- [`InjectionScript.Runtime.InjectionRuntime.Exec`](JA-Runtime-Helpers-6#helper-6751cde95d7a6bca).
+- [`InjectionScript.Runtime.InjectionRuntime.Tokenize`](JA-Runtime-Helpers-5#helper-54572e913ee302db): `Tokenize(parameters)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Exec`](JA-Runtime-Helpers-6#helper-69fd37d20bf83ac7): `bridge.Exec(parts[1].Text)`.
+- [`InjectionScript.Runtime.InjectionRuntime.TryHandleLegacyConsoleCommand`](JA-Runtime-Helpers-4#helper-4f59834924636595): `TryHandleLegacyConsoleCommand(command, rawArguments)`.
+- [`InjectionScript.Runtime.InjectionRuntime.NormalizeConsoleAlias`](JA-Runtime-Helpers-C#helper-c203c9d1727f4137): `NormalizeConsoleAlias(command)`.
+- [`InjectionScript.Runtime.InjectionRuntime.IsRemainderTextCommand`](JA-Runtime-Helpers-0#helper-00d4e9f87cda2172): `IsRemainderTextCommand(command)`.
+- [`InjectionScript.Runtime.InjectionRuntime.ToConsoleValue`](JA-Runtime-Helpers-C#helper-c19541b157b986d7): `ToConsoleValue(token.Text)`.
+- [`InjectionScript.Runtime.InjectionRuntime.CallNativeSubrutine`](JA-Runtime-Helpers-6#helper-6deb2edd03db077c): `CallNativeSubrutine(command, args)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -753,7 +753,7 @@ public void Exec(string parameters)
 <a name="uo-funrunning"></a>
 ## UO.FunRunning
 
-[Українська](UO-Topic-scripts-runtime#uofunrunning) · [Русский](RU-UO-Topic-scripts-runtime#uofunrunning) · [English](EN-UO-Topic-scripts-runtime#uofunrunning) · [Deutsch](DE-UO-Topic-scripts-runtime#uofunrunning) · [Français](FR-UO-Topic-scripts-runtime#uofunrunning) · [Italiano](IT-UO-Topic-scripts-runtime#uofunrunning) · [Español](ES-UO-Topic-scripts-runtime#uofunrunning) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uofunrunning) · [日本語](JA-UO-Topic-scripts-runtime#uofunrunning) · [한국어](KO-UO-Topic-scripts-runtime#uofunrunning)
+[Українська](UO-Topic-scripts-runtime#uo-funrunning) · [Русский](RU-UO-Topic-scripts-runtime#uo-funrunning) · [English](EN-UO-Topic-scripts-runtime#uo-funrunning) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-funrunning) · [Français](FR-UO-Topic-scripts-runtime#uo-funrunning) · [Italiano](IT-UO-Topic-scripts-runtime#uo-funrunning) · [Español](ES-UO-Topic-scripts-runtime#uo-funrunning) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-funrunning) · [日本語](JA-UO-Topic-scripts-runtime#uo-funrunning) · [한국어](KO-UO-Topic-scripts-runtime#uo-funrunning)
 
 <a name="uo-funrunning-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -927,9 +927,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](JA-Runtime-Helpers-7#classicuocsharpcsharpcallbackstryinvoke).
-- [`InjectionScript.Runtime.InjectionApiUO.FunRunning`](JA-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuofunrunning).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FunRunning`](JA-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgefunrunning): `bridge.FunRunning(subrutineName)`.
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](JA-Runtime-Helpers-7#helper-70d5a8bfb8058b88).
+- [`InjectionScript.Runtime.InjectionApiUO.FunRunning`](JA-Runtime-Helpers-E#helper-e59ef452343e10c2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FunRunning`](JA-Runtime-Helpers-5#helper-5e623a5fe213fe14): `bridge.FunRunning(subrutineName)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -953,7 +953,7 @@ public int FunRunning(string subrutineName) => bridge.FunRunning(subrutineName) 
 <a name="uo-getpausescriptondisconnectstatus"></a>
 ## UO.GetPauseScriptOnDisconnectStatus
 
-[Українська](UO-Topic-scripts-runtime#uogetpausescriptondisconnectstatus) · [Русский](RU-UO-Topic-scripts-runtime#uogetpausescriptondisconnectstatus) · [English](EN-UO-Topic-scripts-runtime#uogetpausescriptondisconnectstatus) · [Deutsch](DE-UO-Topic-scripts-runtime#uogetpausescriptondisconnectstatus) · [Français](FR-UO-Topic-scripts-runtime#uogetpausescriptondisconnectstatus) · [Italiano](IT-UO-Topic-scripts-runtime#uogetpausescriptondisconnectstatus) · [Español](ES-UO-Topic-scripts-runtime#uogetpausescriptondisconnectstatus) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uogetpausescriptondisconnectstatus) · [日本語](JA-UO-Topic-scripts-runtime#uogetpausescriptondisconnectstatus) · [한국어](KO-UO-Topic-scripts-runtime#uogetpausescriptondisconnectstatus)
+[Українська](UO-Topic-scripts-runtime#uo-getpausescriptondisconnectstatus) · [Русский](RU-UO-Topic-scripts-runtime#uo-getpausescriptondisconnectstatus) · [English](EN-UO-Topic-scripts-runtime#uo-getpausescriptondisconnectstatus) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-getpausescriptondisconnectstatus) · [Français](FR-UO-Topic-scripts-runtime#uo-getpausescriptondisconnectstatus) · [Italiano](IT-UO-Topic-scripts-runtime#uo-getpausescriptondisconnectstatus) · [Español](ES-UO-Topic-scripts-runtime#uo-getpausescriptondisconnectstatus) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-getpausescriptondisconnectstatus) · [日本語](JA-UO-Topic-scripts-runtime#uo-getpausescriptondisconnectstatus) · [한국어](KO-UO-Topic-scripts-runtime#uo-getpausescriptondisconnectstatus)
 
 <a name="uo-getpausescriptondisconnectstatus-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -972,12 +972,10 @@ dynamic UO.GetPauseScriptOnDisconnectStatus();
 <a name="uo-getpausescriptondisconnectstatus-戻り値"></a>
 ### 戻り値
 
-
 1 は現在の所有者の切断時一時停止が有効、0 は無効を示します。
 
 <a name="uo-getpausescriptondisconnectstatus-動作"></a>
 ### 動作
-
 
 - UO.PauseScriptsOnDisconnect() と同じ実行ローカルのフラグを読み取ります。これは切断時の方針であり、現在の一時停止状態や GUI フラグではありません。読み取りで実行を一時停止または再開しません。
 
@@ -1079,8 +1077,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `dynamic` / `Any`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-11).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetPauseScriptOnDisconnectStatus`](JA-Runtime-Helpers-9#classicuogamemanagersclassicuoinjectionapibridgegetpausescriptondisconnectstatus): `bridge.GetPauseScriptOnDisconnectStatus()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-A#helper-ab4f4e8aec086a7e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetPauseScriptOnDisconnectStatus`](JA-Runtime-Helpers-9#helper-91a6521675ace3d8): `bridge.GetPauseScriptOnDisconnectStatus()`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1095,7 +1093,7 @@ case "getpausescriptondisconnectstatus": return new InjectionValue(bridge.GetPau
 <a name="uo-getscriptname"></a>
 ## UO.GetScriptName
 
-[Українська](UO-Topic-scripts-runtime#uogetscriptname) · [Русский](RU-UO-Topic-scripts-runtime#uogetscriptname) · [English](EN-UO-Topic-scripts-runtime#uogetscriptname) · [Deutsch](DE-UO-Topic-scripts-runtime#uogetscriptname) · [Français](FR-UO-Topic-scripts-runtime#uogetscriptname) · [Italiano](IT-UO-Topic-scripts-runtime#uogetscriptname) · [Español](ES-UO-Topic-scripts-runtime#uogetscriptname) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uogetscriptname) · [日本語](JA-UO-Topic-scripts-runtime#uogetscriptname) · [한국어](KO-UO-Topic-scripts-runtime#uogetscriptname)
+[Українська](UO-Topic-scripts-runtime#uo-getscriptname) · [Русский](RU-UO-Topic-scripts-runtime#uo-getscriptname) · [English](EN-UO-Topic-scripts-runtime#uo-getscriptname) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-getscriptname) · [Français](FR-UO-Topic-scripts-runtime#uo-getscriptname) · [Italiano](IT-UO-Topic-scripts-runtime#uo-getscriptname) · [Español](ES-UO-Topic-scripts-runtime#uo-getscriptname) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-getscriptname) · [日本語](JA-UO-Topic-scripts-runtime#uo-getscriptname) · [한국어](KO-UO-Topic-scripts-runtime#uo-getscriptname)
 
 <a name="uo-getscriptname-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1244,9 +1242,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `string` / `String`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-5).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetScriptName`](JA-Runtime-Helpers-9#classicuogamemanagersclassicuoinjectionapibridgegetscriptname): `bridge.GetScriptName(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-1#helper-1e01ecd282c95acb).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetScriptName`](JA-Runtime-Helpers-9#helper-979764bb197ce411): `bridge.GetScriptName(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1261,7 +1259,7 @@ case "getscriptname": return new InjectionValue(bridge.GetScriptName(Arg(0)));
 <a name="uo-getscriptpath"></a>
 ## UO.GetScriptPath
 
-[Українська](UO-Topic-scripts-runtime#uogetscriptpath) · [Русский](RU-UO-Topic-scripts-runtime#uogetscriptpath) · [English](EN-UO-Topic-scripts-runtime#uogetscriptpath) · [Deutsch](DE-UO-Topic-scripts-runtime#uogetscriptpath) · [Français](FR-UO-Topic-scripts-runtime#uogetscriptpath) · [Italiano](IT-UO-Topic-scripts-runtime#uogetscriptpath) · [Español](ES-UO-Topic-scripts-runtime#uogetscriptpath) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uogetscriptpath) · [日本語](JA-UO-Topic-scripts-runtime#uogetscriptpath) · [한국어](KO-UO-Topic-scripts-runtime#uogetscriptpath)
+[Українська](UO-Topic-scripts-runtime#uo-getscriptpath) · [Русский](RU-UO-Topic-scripts-runtime#uo-getscriptpath) · [English](EN-UO-Topic-scripts-runtime#uo-getscriptpath) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-getscriptpath) · [Français](FR-UO-Topic-scripts-runtime#uo-getscriptpath) · [Italiano](IT-UO-Topic-scripts-runtime#uo-getscriptpath) · [Español](ES-UO-Topic-scripts-runtime#uo-getscriptpath) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-getscriptpath) · [日本語](JA-UO-Topic-scripts-runtime#uo-getscriptpath) · [한국어](KO-UO-Topic-scripts-runtime#uo-getscriptpath)
 
 <a name="uo-getscriptpath-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1415,9 +1413,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `string` / `String`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-11).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetScriptPath`](JA-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgegetscriptpath): `bridge.GetScriptPath(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-2#helper-21f819697225012f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetScriptPath`](JA-Runtime-Helpers-6#helper-6f6c1fa4aa5de610): `bridge.GetScriptPath(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1432,7 +1430,7 @@ case "getscriptpath": return new InjectionValue(bridge.GetScriptPath(Arg(0)));
 <a name="uo-getscriptstate"></a>
 ## UO.GetScriptState
 
-[Українська](UO-Topic-scripts-runtime#uogetscriptstate) · [Русский](RU-UO-Topic-scripts-runtime#uogetscriptstate) · [English](EN-UO-Topic-scripts-runtime#uogetscriptstate) · [Deutsch](DE-UO-Topic-scripts-runtime#uogetscriptstate) · [Français](FR-UO-Topic-scripts-runtime#uogetscriptstate) · [Italiano](IT-UO-Topic-scripts-runtime#uogetscriptstate) · [Español](ES-UO-Topic-scripts-runtime#uogetscriptstate) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uogetscriptstate) · [日本語](JA-UO-Topic-scripts-runtime#uogetscriptstate) · [한국어](KO-UO-Topic-scripts-runtime#uogetscriptstate)
+[Українська](UO-Topic-scripts-runtime#uo-getscriptstate) · [Русский](RU-UO-Topic-scripts-runtime#uo-getscriptstate) · [English](EN-UO-Topic-scripts-runtime#uo-getscriptstate) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-getscriptstate) · [Français](FR-UO-Topic-scripts-runtime#uo-getscriptstate) · [Italiano](IT-UO-Topic-scripts-runtime#uo-getscriptstate) · [Español](ES-UO-Topic-scripts-runtime#uo-getscriptstate) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-getscriptstate) · [日本語](JA-UO-Topic-scripts-runtime#uo-getscriptstate) · [한국어](KO-UO-Topic-scripts-runtime#uo-getscriptstate)
 
 <a name="uo-getscriptstate-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1596,9 +1594,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-8).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetScriptState`](JA-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgegetscriptstate): `bridge.GetScriptState(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-9#helper-9499adacc04b2f7f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetScriptState`](JA-Runtime-Helpers-A#helper-ad680e5140d33730): `bridge.GetScriptState(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1613,7 +1611,7 @@ case "getscriptstate": return new InjectionValue(bridge.GetScriptState(Arg(0)));
 <a name="uo-getscriptscount"></a>
 ## UO.GetScriptsCount
 
-[Українська](UO-Topic-scripts-runtime#uogetscriptscount) · [Русский](RU-UO-Topic-scripts-runtime#uogetscriptscount) · [English](EN-UO-Topic-scripts-runtime#uogetscriptscount) · [Deutsch](DE-UO-Topic-scripts-runtime#uogetscriptscount) · [Français](FR-UO-Topic-scripts-runtime#uogetscriptscount) · [Italiano](IT-UO-Topic-scripts-runtime#uogetscriptscount) · [Español](ES-UO-Topic-scripts-runtime#uogetscriptscount) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uogetscriptscount) · [日本語](JA-UO-Topic-scripts-runtime#uogetscriptscount) · [한국어](KO-UO-Topic-scripts-runtime#uogetscriptscount)
+[Українська](UO-Topic-scripts-runtime#uo-getscriptscount) · [Русский](RU-UO-Topic-scripts-runtime#uo-getscriptscount) · [English](EN-UO-Topic-scripts-runtime#uo-getscriptscount) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-getscriptscount) · [Français](FR-UO-Topic-scripts-runtime#uo-getscriptscount) · [Italiano](IT-UO-Topic-scripts-runtime#uo-getscriptscount) · [Español](ES-UO-Topic-scripts-runtime#uo-getscriptscount) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-getscriptscount) · [日本語](JA-UO-Topic-scripts-runtime#uo-getscriptscount) · [한국어](KO-UO-Topic-scripts-runtime#uo-getscriptscount)
 
 <a name="uo-getscriptscount-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1761,8 +1759,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-9).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetScriptsCount`](JA-Runtime-Helpers-D#classicuogamemanagersclassicuoinjectionapibridgegetscriptscount): `bridge.GetScriptsCount()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-9#helper-9de90986fa11e19a).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetScriptsCount`](JA-Runtime-Helpers-D#helper-d51576b6e7175e89): `bridge.GetScriptsCount()`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1777,7 +1775,7 @@ case "getscriptscount": return new InjectionValue(bridge.GetScriptsCount());
 <a name="uo-getscriptslist"></a>
 ## UO.GetScriptsList
 
-[Українська](UO-Topic-scripts-runtime#uogetscriptslist-1) · [Русский](RU-UO-Topic-scripts-runtime#uogetscriptslist-1) · [English](EN-UO-Topic-scripts-runtime#uogetscriptslist-1) · [Deutsch](DE-UO-Topic-scripts-runtime#uogetscriptslist-1) · [Français](FR-UO-Topic-scripts-runtime#uogetscriptslist-1) · [Italiano](IT-UO-Topic-scripts-runtime#uogetscriptslist-1) · [Español](ES-UO-Topic-scripts-runtime#uogetscriptslist-1) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uogetscriptslist-1) · [日本語](JA-UO-Topic-scripts-runtime#uogetscriptslist-1) · [한국어](KO-UO-Topic-scripts-runtime#uogetscriptslist-1)
+[Українська](UO-Topic-scripts-runtime#uo-getscriptslist) · [Русский](RU-UO-Topic-scripts-runtime#uo-getscriptslist) · [English](EN-UO-Topic-scripts-runtime#uo-getscriptslist) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-getscriptslist) · [Français](FR-UO-Topic-scripts-runtime#uo-getscriptslist) · [Italiano](IT-UO-Topic-scripts-runtime#uo-getscriptslist) · [Español](ES-UO-Topic-scripts-runtime#uo-getscriptslist) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-getscriptslist) · [日本語](JA-UO-Topic-scripts-runtime#uo-getscriptslist) · [한국어](KO-UO-Topic-scripts-runtime#uo-getscriptslist)
 
 <a name="uo-getscriptslist-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1941,8 +1939,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `dynamic` / `Array`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-12).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetScriptsList`](JA-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgegetscriptslist): `bridge.GetScriptsList()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-2#helper-29d518509a5bdef2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetScriptsList`](JA-Runtime-Helpers-8#helper-81fff8c572040f2d): `bridge.GetScriptsList()`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1957,7 +1955,7 @@ case "getscriptslist": return new InjectionValue(bridge.GetScriptsList().Select(
 <a name="uo-launch"></a>
 ## UO.Launch
 
-[Українська](UO-Topic-scripts-runtime#uolaunch) · [Русский](RU-UO-Topic-scripts-runtime#uolaunch) · [English](EN-UO-Topic-scripts-runtime#uolaunch) · [Deutsch](DE-UO-Topic-scripts-runtime#uolaunch) · [Français](FR-UO-Topic-scripts-runtime#uolaunch) · [Italiano](IT-UO-Topic-scripts-runtime#uolaunch) · [Español](ES-UO-Topic-scripts-runtime#uolaunch) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uolaunch) · [日本語](JA-UO-Topic-scripts-runtime#uolaunch) · [한국어](KO-UO-Topic-scripts-runtime#uolaunch)
+[Українська](UO-Topic-scripts-runtime#uo-launch) · [Русский](RU-UO-Topic-scripts-runtime#uo-launch) · [English](EN-UO-Topic-scripts-runtime#uo-launch) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-launch) · [Français](FR-UO-Topic-scripts-runtime#uo-launch) · [Italiano](IT-UO-Topic-scripts-runtime#uo-launch) · [Español](ES-UO-Topic-scripts-runtime#uo-launch) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-launch) · [日本語](JA-UO-Topic-scripts-runtime#uo-launch) · [한국어](KO-UO-Topic-scripts-runtime#uo-launch)
 
 <a name="uo-launch-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2092,8 +2090,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](JA-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregister-launch).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](JA-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocompactlaunch): `CompactLaunch(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](Runtime-Helpers-E.md#helper-e1a8f663e10dc80e).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](JA-Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
 
@@ -2111,8 +2109,8 @@ values => new InjectionValue(CompactLaunch(values))
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](JA-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregister-launch).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](JA-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocompactlaunch): `CompactLaunch(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](Runtime-Helpers-E.md#helper-e1a8f663e10dc80e).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](JA-Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
 
@@ -2130,8 +2128,8 @@ values => new InjectionValue(CompactLaunch(values))
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](JA-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregister-launch).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](JA-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocompactlaunch): `CompactLaunch(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](Runtime-Helpers-E.md#helper-e1a8f663e10dc80e).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](JA-Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
 
@@ -2149,8 +2147,8 @@ values => new InjectionValue(CompactLaunch(values))
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](JA-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregister-launch).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](JA-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocompactlaunch): `CompactLaunch(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](Runtime-Helpers-E.md#helper-e1a8f663e10dc80e).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](JA-Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
 
@@ -2167,7 +2165,7 @@ values => new InjectionValue(CompactLaunch(values))
 <a name="uo-pauseresumescript"></a>
 ## UO.PauseResumeScript
 
-[Українська](UO-Topic-scripts-runtime#uopauseresumescript) · [Русский](RU-UO-Topic-scripts-runtime#uopauseresumescript) · [English](EN-UO-Topic-scripts-runtime#uopauseresumescript) · [Deutsch](DE-UO-Topic-scripts-runtime#uopauseresumescript) · [Français](FR-UO-Topic-scripts-runtime#uopauseresumescript) · [Italiano](IT-UO-Topic-scripts-runtime#uopauseresumescript) · [Español](ES-UO-Topic-scripts-runtime#uopauseresumescript) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uopauseresumescript) · [日本語](JA-UO-Topic-scripts-runtime#uopauseresumescript) · [한국어](KO-UO-Topic-scripts-runtime#uopauseresumescript)
+[Українська](UO-Topic-scripts-runtime#uo-pauseresumescript) · [Русский](RU-UO-Topic-scripts-runtime#uo-pauseresumescript) · [English](EN-UO-Topic-scripts-runtime#uo-pauseresumescript) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-pauseresumescript) · [Français](FR-UO-Topic-scripts-runtime#uo-pauseresumescript) · [Italiano](IT-UO-Topic-scripts-runtime#uo-pauseresumescript) · [Español](ES-UO-Topic-scripts-runtime#uo-pauseresumescript) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-pauseresumescript) · [日本語](JA-UO-Topic-scripts-runtime#uo-pauseresumescript) · [한국어](KO-UO-Topic-scripts-runtime#uo-pauseresumescript)
 
 <a name="uo-pauseresumescript-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2355,9 +2353,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-24).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PauseResumeScript`](JA-Runtime-Helpers-E#classicuogamemanagersclassicuoinjectionapibridgepauseresumescript): `bridge.PauseResumeScript(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-E#helper-ee0180e0a4ce62fc).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PauseResumeScript`](JA-Runtime-Helpers-E#helper-eb45b6d1694177c2): `bridge.PauseResumeScript(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2372,7 +2370,7 @@ case "pauseresumescript": bridge.PauseResumeScript(Arg(0)); return InjectionValu
 <a name="uo-setevent"></a>
 ## UO.SetEvent
 
-[Українська](UO-Topic-scripts-runtime#uosetevent) · [Русский](RU-UO-Topic-scripts-runtime#uosetevent) · [English](EN-UO-Topic-scripts-runtime#uosetevent) · [Deutsch](DE-UO-Topic-scripts-runtime#uosetevent) · [Français](FR-UO-Topic-scripts-runtime#uosetevent) · [Italiano](IT-UO-Topic-scripts-runtime#uosetevent) · [Español](ES-UO-Topic-scripts-runtime#uosetevent) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uosetevent) · [日本語](JA-UO-Topic-scripts-runtime#uosetevent) · [한국어](KO-UO-Topic-scripts-runtime#uosetevent)
+[Українська](UO-Topic-scripts-runtime#uo-setevent) · [Русский](RU-UO-Topic-scripts-runtime#uo-setevent) · [English](EN-UO-Topic-scripts-runtime#uo-setevent) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-setevent) · [Français](FR-UO-Topic-scripts-runtime#uo-setevent) · [Italiano](IT-UO-Topic-scripts-runtime#uo-setevent) · [Español](ES-UO-Topic-scripts-runtime#uo-setevent) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-setevent) · [日本語](JA-UO-Topic-scripts-runtime#uo-setevent) · [한국어](KO-UO-Topic-scripts-runtime#uo-setevent)
 
 <a name="uo-setevent-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2593,9 +2591,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](JA-Runtime-Helpers-9#classicuocsharpcsharpcallbackstryinvoke).
-- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](JA-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuosetevent).
-- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](JA-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosetevent): `SetEvent(name, stateValue, InjectionValue.True, new InjectionValue(string.Empty))`.
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](JA-Runtime-Helpers-9#helper-9b4351c0ffc4b828).
+- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](JA-Runtime-Helpers-F#helper-f1e1a34fe9b9b2fe).
+- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](JA-Runtime-Helpers-B#helper-bdda263848663aa6): `SetEvent(name, stateValue, InjectionValue.True, new InjectionValue(string.Empty))`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2619,11 +2617,11 @@ public void SetEvent(InjectionValue name, InjectionValue stateValue)
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](JA-Runtime-Helpers-9#classicuocsharpcsharpcallbackstryinvoke).
-- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuosetevent).
-- [`InjectionScript.Runtime.InjectionValue.ToString`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `repeatOrHandler.ToString()`.
-- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](JA-Runtime-Helpers-F#injectionscriptruntimenumberconversionstrystr2int): `NumberConversions.TryStr2Int(raw, out _)`.
-- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](JA-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosetevent): `SetEvent(name, stateValue, InjectionValue.True, repeatOrHandler)`.
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](JA-Runtime-Helpers-9#helper-9b4351c0ffc4b828).
+- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](JA-Runtime-Helpers-6#helper-6e981e93342a160d).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](JA-Runtime-Helpers-6#helper-62aab63838058ca3): `repeatOrHandler.ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](JA-Runtime-Helpers-F#helper-f7c6a60c5d22cc91): `NumberConversions.TryStr2Int(raw, out _)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](JA-Runtime-Helpers-B#helper-bdda263848663aa6): `SetEvent(name, stateValue, InjectionValue.True, repeatOrHandler)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2659,15 +2657,15 @@ public void SetEvent(InjectionValue name, InjectionValue stateValue, InjectionVa
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](JA-Runtime-Helpers-9#classicuocsharpcsharpcallbackstryinvoke).
-- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](JA-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosetevent).
-- [`InjectionScript.Runtime.InjectionApiUO.NormalizeLegacyEventName`](JA-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuonormalizelegacyeventname): `NormalizeLegacyEventName(nameValue.ToString())`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `nameValue.ToString()`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(stateValue)`.
-- [`InjectionScript.Runtime.InjectionApiUO.IsSupportedLegacyEventName`](JA-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoissupportedlegacyeventname): `IsSupportedLegacyEventName(name)`.
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](JA-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosystemmessage): `SystemMessage($"SetEvent: unsupported event '{name}'. Supported: SeeNewPlayer, Death, ChangeHitPoints, ChangeMana, ChangeStamina.")`.
-- [`InjectionScript.Runtime.InjectionApiUO.NormalizeLegacyEventHandler`](JA-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuonormalizelegacyeventhandler): `NormalizeLegacyEventHandler(subNameValue.ToString())`.
-- [`InjectionScript.Runtime.InjectionApiUO.CaptureLegacyEventSnapshot`](JA-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuocapturelegacyeventsnapshot): `CaptureLegacyEventSnapshot(subscription)`.
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](JA-Runtime-Helpers-9#helper-9b4351c0ffc4b828).
+- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](JA-Runtime-Helpers-B#helper-bdda263848663aa6).
+- [`InjectionScript.Runtime.InjectionApiUO.NormalizeLegacyEventName`](JA-Runtime-Helpers-9#helper-9a7f589b32243acf): `NormalizeLegacyEventName(nameValue.ToString())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](JA-Runtime-Helpers-6#helper-62aab63838058ca3): `nameValue.ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(stateValue)`.
+- [`InjectionScript.Runtime.InjectionApiUO.IsSupportedLegacyEventName`](JA-Runtime-Helpers-F#helper-faeff96fcf78e8f0): `IsSupportedLegacyEventName(name)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](JA-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage($"SetEvent: unsupported event '{name}'. Supported: SeeNewPlayer, Death, ChangeHitPoints, ChangeMana, ChangeStamina.")`.
+- [`InjectionScript.Runtime.InjectionApiUO.NormalizeLegacyEventHandler`](JA-Runtime-Helpers-3#helper-32a7e0e316faee7b): `NormalizeLegacyEventHandler(subNameValue.ToString())`.
+- [`InjectionScript.Runtime.InjectionApiUO.CaptureLegacyEventSnapshot`](JA-Runtime-Helpers-D#helper-ddfeb819996655c4): `CaptureLegacyEventSnapshot(subscription)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2748,7 +2746,7 @@ public void SetEvent(InjectionValue nameValue, InjectionValue stateValue, Inject
 <a name="uo-seteventproc"></a>
 ## UO.SetEventProc
 
-[Українська](UO-Topic-scripts-runtime#uoseteventproc) · [Русский](RU-UO-Topic-scripts-runtime#uoseteventproc) · [English](EN-UO-Topic-scripts-runtime#uoseteventproc) · [Deutsch](DE-UO-Topic-scripts-runtime#uoseteventproc) · [Français](FR-UO-Topic-scripts-runtime#uoseteventproc) · [Italiano](IT-UO-Topic-scripts-runtime#uoseteventproc) · [Español](ES-UO-Topic-scripts-runtime#uoseteventproc) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uoseteventproc) · [日本語](JA-UO-Topic-scripts-runtime#uoseteventproc) · [한국어](KO-UO-Topic-scripts-runtime#uoseteventproc)
+[Українська](UO-Topic-scripts-runtime#uo-seteventproc) · [Русский](RU-UO-Topic-scripts-runtime#uo-seteventproc) · [English](EN-UO-Topic-scripts-runtime#uo-seteventproc) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-seteventproc) · [Français](FR-UO-Topic-scripts-runtime#uo-seteventproc) · [Italiano](IT-UO-Topic-scripts-runtime#uo-seteventproc) · [Español](ES-UO-Topic-scripts-runtime#uo-seteventproc) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-seteventproc) · [日本語](JA-UO-Topic-scripts-runtime#uo-seteventproc) · [한국어](KO-UO-Topic-scripts-runtime#uo-seteventproc)
 
 <a name="uo-seteventproc-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2965,11 +2963,11 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](JA-Runtime-Helpers-2#classicuocsharpcsharpcallbackstryinvoke-1).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-16).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(1)`.
-- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](JA-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuosetevent): `SetEvent(arguments[0], InjectionValue.False)`.
-- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](JA-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosetevent): `SetEvent(arguments[0], InjectionValue.True, InjectionValue.True, arguments[1])`.
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](JA-Runtime-Helpers-2#helper-224030bee2c1a030).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-4#helper-4467855f6896290e).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](JA-Runtime-Helpers-F#helper-f1e1a34fe9b9b2fe): `SetEvent(arguments[0], InjectionValue.False)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SetEvent`](JA-Runtime-Helpers-B#helper-bdda263848663aa6): `SetEvent(arguments[0], InjectionValue.True, InjectionValue.True, arguments[1])`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -3006,7 +3004,7 @@ case "seteventproc":
 <a name="uo-setpausescriptondisconnectstatus"></a>
 ## UO.SetPauseScriptOnDisconnectStatus
 
-[Українська](UO-Topic-scripts-runtime#uosetpausescriptondisconnectstatus) · [Русский](RU-UO-Topic-scripts-runtime#uosetpausescriptondisconnectstatus) · [English](EN-UO-Topic-scripts-runtime#uosetpausescriptondisconnectstatus) · [Deutsch](DE-UO-Topic-scripts-runtime#uosetpausescriptondisconnectstatus) · [Français](FR-UO-Topic-scripts-runtime#uosetpausescriptondisconnectstatus) · [Italiano](IT-UO-Topic-scripts-runtime#uosetpausescriptondisconnectstatus) · [Español](ES-UO-Topic-scripts-runtime#uosetpausescriptondisconnectstatus) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uosetpausescriptondisconnectstatus) · [日本語](JA-UO-Topic-scripts-runtime#uosetpausescriptondisconnectstatus) · [한국어](KO-UO-Topic-scripts-runtime#uosetpausescriptondisconnectstatus)
+[Українська](UO-Topic-scripts-runtime#uo-setpausescriptondisconnectstatus) · [Русский](RU-UO-Topic-scripts-runtime#uo-setpausescriptondisconnectstatus) · [English](EN-UO-Topic-scripts-runtime#uo-setpausescriptondisconnectstatus) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-setpausescriptondisconnectstatus) · [Français](FR-UO-Topic-scripts-runtime#uo-setpausescriptondisconnectstatus) · [Italiano](IT-UO-Topic-scripts-runtime#uo-setpausescriptondisconnectstatus) · [Español](ES-UO-Topic-scripts-runtime#uo-setpausescriptondisconnectstatus) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-setpausescriptondisconnectstatus) · [日本語](JA-UO-Topic-scripts-runtime#uo-setpausescriptondisconnectstatus) · [한국어](KO-UO-Topic-scripts-runtime#uo-setpausescriptondisconnectstatus)
 
 <a name="uo-setpausescriptondisconnectstatus-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -3029,7 +3027,6 @@ void - 値がありません。別の回線で電話してください。完了�
 
 <a name="uo-setpausescriptondisconnectstatus-動作"></a>
 ### 動作
-
 
 - UO.PauseScriptsOnDisconnect の数値互換別名です。0 で無効、0 以外の整数でこの実行について有効にします。GUI 設定、他の実行の既定値、他の所有者は変更しません。
 - これは接続切断時の方針であり、手動の一時停止・再開コマンドではありません。接続状態と現在の一時停止状態は別々に確認してください。
@@ -3130,9 +3127,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-23).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetPauseScriptOnDisconnectStatus`](JA-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgesetpausescriptondisconnectstatus): `bridge.SetPauseScriptOnDisconnectStatus(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-5#helper-5934c6f6cf0a52f5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetPauseScriptOnDisconnectStatus`](JA-Runtime-Helpers-7#helper-7a9010838e65ce91): `bridge.SetPauseScriptOnDisconnectStatus(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -3147,7 +3144,7 @@ case "setpausescriptondisconnectstatus": bridge.SetPauseScriptOnDisconnectStatus
 <a name="uo-setscriptname"></a>
 ## UO.SetScriptName
 
-[Українська](UO-Topic-scripts-runtime#uosetscriptname) · [Русский](RU-UO-Topic-scripts-runtime#uosetscriptname) · [English](EN-UO-Topic-scripts-runtime#uosetscriptname) · [Deutsch](DE-UO-Topic-scripts-runtime#uosetscriptname) · [Français](FR-UO-Topic-scripts-runtime#uosetscriptname) · [Italiano](IT-UO-Topic-scripts-runtime#uosetscriptname) · [Español](ES-UO-Topic-scripts-runtime#uosetscriptname) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uosetscriptname) · [日本語](JA-UO-Topic-scripts-runtime#uosetscriptname) · [한국어](KO-UO-Topic-scripts-runtime#uosetscriptname)
+[Українська](UO-Topic-scripts-runtime#uo-setscriptname) · [Русский](RU-UO-Topic-scripts-runtime#uo-setscriptname) · [English](EN-UO-Topic-scripts-runtime#uo-setscriptname) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-setscriptname) · [Français](FR-UO-Topic-scripts-runtime#uo-setscriptname) · [Italiano](IT-UO-Topic-scripts-runtime#uo-setscriptname) · [Español](ES-UO-Topic-scripts-runtime#uo-setscriptname) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-setscriptname) · [日本語](JA-UO-Topic-scripts-runtime#uo-setscriptname) · [한국어](KO-UO-Topic-scripts-runtime#uo-setscriptname)
 
 <a name="uo-setscriptname-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -3338,10 +3335,10 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-18).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetScriptName`](JA-Runtime-Helpers-1#classicuogamemanagersclassicuoinjectionapibridgesetscriptname): `bridge.SetScriptName(Arg(0), Text(1))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-9#helper-9a2b91d921b5e9eb).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetScriptName`](JA-Runtime-Helpers-1#helper-1c5a38d2cc7b62ef): `bridge.SetScriptName(Arg(0), Text(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(1)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -3356,7 +3353,7 @@ case "setscriptname": bridge.SetScriptName(Arg(0), Text(1)); return InjectionVal
 <a name="uo-startscript"></a>
 ## UO.StartScript
 
-[Українська](UO-Topic-scripts-runtime#uostartscript) · [Русский](RU-UO-Topic-scripts-runtime#uostartscript) · [English](EN-UO-Topic-scripts-runtime#uostartscript) · [Deutsch](DE-UO-Topic-scripts-runtime#uostartscript) · [Français](FR-UO-Topic-scripts-runtime#uostartscript) · [Italiano](IT-UO-Topic-scripts-runtime#uostartscript) · [Español](ES-UO-Topic-scripts-runtime#uostartscript) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uostartscript) · [日本語](JA-UO-Topic-scripts-runtime#uostartscript) · [한국어](KO-UO-Topic-scripts-runtime#uostartscript)
+[Українська](UO-Topic-scripts-runtime#uo-startscript) · [Русский](RU-UO-Topic-scripts-runtime#uo-startscript) · [English](EN-UO-Topic-scripts-runtime#uo-startscript) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-startscript) · [Français](FR-UO-Topic-scripts-runtime#uo-startscript) · [Italiano](IT-UO-Topic-scripts-runtime#uo-startscript) · [Español](ES-UO-Topic-scripts-runtime#uo-startscript) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-startscript) · [日本語](JA-UO-Topic-scripts-runtime#uo-startscript) · [한국어](KO-UO-Topic-scripts-runtime#uo-startscript)
 
 <a name="uo-startscript-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -3517,9 +3514,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-27).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StartScript`](JA-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgestartscript): `bridge.StartScript(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-F#helper-f1b52d1eb691c526).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StartScript`](JA-Runtime-Helpers-6#helper-6daa5764082c0242): `bridge.StartScript(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -3534,7 +3531,7 @@ case "startscript": return new InjectionValue(bridge.StartScript(Text(0)));
 <a name="uo-stopallscripts"></a>
 ## UO.StopAllScripts
 
-[Українська](UO-Topic-scripts-runtime#uostopallscripts) · [Русский](RU-UO-Topic-scripts-runtime#uostopallscripts) · [English](EN-UO-Topic-scripts-runtime#uostopallscripts) · [Deutsch](DE-UO-Topic-scripts-runtime#uostopallscripts) · [Français](FR-UO-Topic-scripts-runtime#uostopallscripts) · [Italiano](IT-UO-Topic-scripts-runtime#uostopallscripts) · [Español](ES-UO-Topic-scripts-runtime#uostopallscripts) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uostopallscripts) · [日本語](JA-UO-Topic-scripts-runtime#uostopallscripts) · [한국어](KO-UO-Topic-scripts-runtime#uostopallscripts)
+[Українська](UO-Topic-scripts-runtime#uo-stopallscripts) · [Русский](RU-UO-Topic-scripts-runtime#uo-stopallscripts) · [English](EN-UO-Topic-scripts-runtime#uo-stopallscripts) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-stopallscripts) · [Français](FR-UO-Topic-scripts-runtime#uo-stopallscripts) · [Italiano](IT-UO-Topic-scripts-runtime#uo-stopallscripts) · [Español](ES-UO-Topic-scripts-runtime#uo-stopallscripts) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-stopallscripts) · [日本語](JA-UO-Topic-scripts-runtime#uo-stopallscripts) · [한국어](KO-UO-Topic-scripts-runtime#uo-stopallscripts)
 
 <a name="uo-stopallscripts-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -3665,8 +3662,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-16).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StopAllScripts`](JA-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgestopallscripts): `bridge.StopAllScripts()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-8#helper-80a311c6a670e078).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StopAllScripts`](JA-Runtime-Helpers-2#helper-26c16927859ea765): `bridge.StopAllScripts()`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -3681,7 +3678,7 @@ case "stopallscripts": bridge.StopAllScripts(); return InjectionValue.Unit;
 <a name="uo-stopscript"></a>
 ## UO.StopScript
 
-[Українська](UO-Topic-scripts-runtime#uostopscript) · [Русский](RU-UO-Topic-scripts-runtime#uostopscript) · [English](EN-UO-Topic-scripts-runtime#uostopscript) · [Deutsch](DE-UO-Topic-scripts-runtime#uostopscript) · [Français](FR-UO-Topic-scripts-runtime#uostopscript) · [Italiano](IT-UO-Topic-scripts-runtime#uostopscript) · [Español](ES-UO-Topic-scripts-runtime#uostopscript) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uostopscript) · [日本語](JA-UO-Topic-scripts-runtime#uostopscript) · [한국어](KO-UO-Topic-scripts-runtime#uostopscript)
+[Українська](UO-Topic-scripts-runtime#uo-stopscript) · [Русский](RU-UO-Topic-scripts-runtime#uo-stopscript) · [English](EN-UO-Topic-scripts-runtime#uo-stopscript) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-stopscript) · [Français](FR-UO-Topic-scripts-runtime#uo-stopscript) · [Italiano](IT-UO-Topic-scripts-runtime#uo-stopscript) · [Español](ES-UO-Topic-scripts-runtime#uo-stopscript) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-stopscript) · [日本語](JA-UO-Topic-scripts-runtime#uo-stopscript) · [한국어](KO-UO-Topic-scripts-runtime#uo-stopscript)
 
 <a name="uo-stopscript-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -3869,9 +3866,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-13).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StopScript`](JA-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgestopscript): `bridge.StopScript(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-D#helper-dda0275558da7740).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StopScript`](JA-Runtime-Helpers-0#helper-0f2495420db3eec3): `bridge.StopScript(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -3886,7 +3883,7 @@ case "stopscript": bridge.StopScript(Arg(0)); return InjectionValue.Unit;
 <a name="uo-subexists"></a>
 ## UO.SubExists
 
-[Українська](UO-Topic-scripts-runtime#uosubexists) · [Русский](RU-UO-Topic-scripts-runtime#uosubexists) · [English](EN-UO-Topic-scripts-runtime#uosubexists) · [Deutsch](DE-UO-Topic-scripts-runtime#uosubexists) · [Français](FR-UO-Topic-scripts-runtime#uosubexists) · [Italiano](IT-UO-Topic-scripts-runtime#uosubexists) · [Español](ES-UO-Topic-scripts-runtime#uosubexists) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uosubexists) · [日本語](JA-UO-Topic-scripts-runtime#uosubexists) · [한국어](KO-UO-Topic-scripts-runtime#uosubexists)
+[Українська](UO-Topic-scripts-runtime#uo-subexists) · [Русский](RU-UO-Topic-scripts-runtime#uo-subexists) · [English](EN-UO-Topic-scripts-runtime#uo-subexists) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-subexists) · [Français](FR-UO-Topic-scripts-runtime#uo-subexists) · [Italiano](IT-UO-Topic-scripts-runtime#uo-subexists) · [Español](ES-UO-Topic-scripts-runtime#uo-subexists) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-subexists) · [日本語](JA-UO-Topic-scripts-runtime#uo-subexists) · [한국어](KO-UO-Topic-scripts-runtime#uo-subexists)
 
 <a name="uo-subexists-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -4109,9 +4106,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](JA-Runtime-Helpers-A#classicuocsharpcsharpcallbackstryinvoke).
-- [`InjectionScript.Runtime.InjectionApiUO.SubExists`](JA-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuosubexists).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SubExists`](JA-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgesubexists): `bridge.SubExists(subrutineName)`.
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](JA-Runtime-Helpers-A#helper-ab1077c24570fa16).
+- [`InjectionScript.Runtime.InjectionApiUO.SubExists`](JA-Runtime-Helpers-9#helper-9b79b7dc9c0bb1f9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SubExists`](JA-Runtime-Helpers-2#helper-2b08de49206f3314): `bridge.SubExists(subrutineName)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -4135,7 +4132,7 @@ public int SubExists(string subrutineName) => bridge.SubExists(subrutineName) ? 
 <a name="uo-terminate"></a>
 ## UO.Terminate
 
-[Українська](UO-Topic-scripts-runtime#uoterminate) · [Русский](RU-UO-Topic-scripts-runtime#uoterminate) · [English](EN-UO-Topic-scripts-runtime#uoterminate) · [Deutsch](DE-UO-Topic-scripts-runtime#uoterminate) · [Français](FR-UO-Topic-scripts-runtime#uoterminate) · [Italiano](IT-UO-Topic-scripts-runtime#uoterminate) · [Español](ES-UO-Topic-scripts-runtime#uoterminate) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uoterminate) · [日本語](JA-UO-Topic-scripts-runtime#uoterminate) · [한국어](KO-UO-Topic-scripts-runtime#uoterminate)
+[Українська](UO-Topic-scripts-runtime#uo-terminate) · [Русский](RU-UO-Topic-scripts-runtime#uo-terminate) · [English](EN-UO-Topic-scripts-runtime#uo-terminate) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-terminate) · [Français](FR-UO-Topic-scripts-runtime#uo-terminate) · [Italiano](IT-UO-Topic-scripts-runtime#uo-terminate) · [Español](ES-UO-Topic-scripts-runtime#uo-terminate) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-terminate) · [日本語](JA-UO-Topic-scripts-runtime#uo-terminate) · [한국어](KO-UO-Topic-scripts-runtime#uo-terminate)
 
 <a name="uo-terminate-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -4271,8 +4268,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Terminate`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoterminate).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Terminate`](JA-Runtime-Helpers-9#classicuogamemanagersclassicuoinjectionapibridgeterminate): `bridge.Terminate(string.Empty)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Terminate`](JA-Runtime-Helpers-6#helper-66fb45b9e4b6fdd2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Terminate`](JA-Runtime-Helpers-9#helper-95d64ec97c642bfc): `bridge.Terminate(string.Empty)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -4288,9 +4285,9 @@ public void Terminate() => bridge.Terminate(string.Empty);
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](JA-Runtime-Helpers-7#classicuocsharpcsharpcallbackstryinvoke-1).
-- [`InjectionScript.Runtime.InjectionApiUO.Terminate`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoterminate-1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Terminate`](JA-Runtime-Helpers-9#classicuogamemanagersclassicuoinjectionapibridgeterminate): `bridge.Terminate(subrutineName)`.
+- [`ClassicUO.CSharp.CSharpCallbacks.TryInvoke`](JA-Runtime-Helpers-7#helper-7695f77f11e1d761).
+- [`InjectionScript.Runtime.InjectionApiUO.Terminate`](JA-Runtime-Helpers-6#helper-6205bb5821527188).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Terminate`](JA-Runtime-Helpers-9#helper-95d64ec97c642bfc): `bridge.Terminate(subrutineName)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -4315,7 +4312,7 @@ public void Terminate(string subrutineName) => bridge.Terminate(subrutineName);
 <a name="uo-terminateall"></a>
 ## UO.TerminateAll
 
-[Українська](UO-Topic-scripts-runtime#uoterminateall-1) · [Русский](RU-UO-Topic-scripts-runtime#uoterminateall-1) · [English](EN-UO-Topic-scripts-runtime#uoterminateall-1) · [Deutsch](DE-UO-Topic-scripts-runtime#uoterminateall-1) · [Français](FR-UO-Topic-scripts-runtime#uoterminateall-1) · [Italiano](IT-UO-Topic-scripts-runtime#uoterminateall-1) · [Español](ES-UO-Topic-scripts-runtime#uoterminateall-1) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uoterminateall-1) · [日本語](JA-UO-Topic-scripts-runtime#uoterminateall-1) · [한국어](KO-UO-Topic-scripts-runtime#uoterminateall-1)
+[Українська](UO-Topic-scripts-runtime#uo-terminateall) · [Русский](RU-UO-Topic-scripts-runtime#uo-terminateall) · [English](EN-UO-Topic-scripts-runtime#uo-terminateall) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-terminateall) · [Français](FR-UO-Topic-scripts-runtime#uo-terminateall) · [Italiano](IT-UO-Topic-scripts-runtime#uo-terminateall) · [Español](ES-UO-Topic-scripts-runtime#uo-terminateall) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-terminateall) · [日本語](JA-UO-Topic-scripts-runtime#uo-terminateall) · [한국어](KO-UO-Topic-scripts-runtime#uo-terminateall)
 
 <a name="uo-terminateall-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -4474,8 +4471,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.TerminateAll`](JA-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoterminateall).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Terminate`](JA-Runtime-Helpers-9#classicuogamemanagersclassicuoinjectionapibridgeterminate): `bridge.Terminate("all")`.
+- [`InjectionScript.Runtime.InjectionApiUO.TerminateAll`](JA-Runtime-Helpers-0#helper-0673761e99013dfe).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Terminate`](JA-Runtime-Helpers-9#helper-95d64ec97c642bfc): `bridge.Terminate("all")`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -4490,7 +4487,7 @@ public void TerminateAll() => bridge.Terminate("all");
 <a name="uo-time"></a>
 ## UO.Time
 
-[Українська](UO-Topic-scripts-runtime#uotime) · [Русский](RU-UO-Topic-scripts-runtime#uotime) · [English](EN-UO-Topic-scripts-runtime#uotime) · [Deutsch](DE-UO-Topic-scripts-runtime#uotime) · [Français](FR-UO-Topic-scripts-runtime#uotime) · [Italiano](IT-UO-Topic-scripts-runtime#uotime) · [Español](ES-UO-Topic-scripts-runtime#uotime) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uotime) · [日本語](JA-UO-Topic-scripts-runtime#uotime) · [한국어](KO-UO-Topic-scripts-runtime#uotime)
+[Українська](UO-Topic-scripts-runtime#uo-time) · [Русский](RU-UO-Topic-scripts-runtime#uo-time) · [English](EN-UO-Topic-scripts-runtime#uo-time) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-time) · [Français](FR-UO-Topic-scripts-runtime#uo-time) · [Italiano](IT-UO-Topic-scripts-runtime#uo-time) · [Español](ES-UO-Topic-scripts-runtime#uo-time) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-time) · [日本語](JA-UO-Topic-scripts-runtime#uo-time) · [한국어](KO-UO-Topic-scripts-runtime#uo-time)
 
 <a name="uo-time-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -4649,7 +4646,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Time`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuotime).
+- [`InjectionScript.Runtime.InjectionApiUO.Time`](JA-Runtime-Helpers-A#helper-ae980b23d1c98929).
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -4672,7 +4669,7 @@ public int Time()
 <a name="uo-timer"></a>
 ## UO.Timer
 
-[Українська](UO-Topic-scripts-runtime#uotimer) · [Русский](RU-UO-Topic-scripts-runtime#uotimer) · [English](EN-UO-Topic-scripts-runtime#uotimer) · [Deutsch](DE-UO-Topic-scripts-runtime#uotimer) · [Français](FR-UO-Topic-scripts-runtime#uotimer) · [Italiano](IT-UO-Topic-scripts-runtime#uotimer) · [Español](ES-UO-Topic-scripts-runtime#uotimer) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uotimer) · [日本語](JA-UO-Topic-scripts-runtime#uotimer) · [한국어](KO-UO-Topic-scripts-runtime#uotimer)
+[Українська](UO-Topic-scripts-runtime#uo-timer) · [Русский](RU-UO-Topic-scripts-runtime#uo-timer) · [English](EN-UO-Topic-scripts-runtime#uo-timer) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-timer) · [Français](FR-UO-Topic-scripts-runtime#uo-timer) · [Italiano](IT-UO-Topic-scripts-runtime#uo-timer) · [Español](ES-UO-Topic-scripts-runtime#uo-timer) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-timer) · [日本語](JA-UO-Topic-scripts-runtime#uo-timer) · [한국어](KO-UO-Topic-scripts-runtime#uo-timer)
 
 <a name="uo-timer-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -4847,7 +4844,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Timer`](JA-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotimer).
+- [`InjectionScript.Runtime.InjectionApiUO.Timer`](JA-Runtime-Helpers-D#helper-da88028ce0608a94).
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -4862,7 +4859,7 @@ public int Timer() => (int)Math.Max(0d, Math.Min(int.MaxValue, timeSource.SinceS
 <a name="uo-wait"></a>
 ## UO.Wait
 
-[Українська](UO-Topic-scripts-runtime#uowait) · [Русский](RU-UO-Topic-scripts-runtime#uowait) · [English](EN-UO-Topic-scripts-runtime#uowait) · [Deutsch](DE-UO-Topic-scripts-runtime#uowait) · [Français](FR-UO-Topic-scripts-runtime#uowait) · [Italiano](IT-UO-Topic-scripts-runtime#uowait) · [Español](ES-UO-Topic-scripts-runtime#uowait) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uowait) · [日本語](JA-UO-Topic-scripts-runtime#uowait) · [한국어](KO-UO-Topic-scripts-runtime#uowait)
+[Українська](UO-Topic-scripts-runtime#uo-wait) · [Русский](RU-UO-Topic-scripts-runtime#uo-wait) · [English](EN-UO-Topic-scripts-runtime#uo-wait) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-wait) · [Français](FR-UO-Topic-scripts-runtime#uo-wait) · [Italiano](IT-UO-Topic-scripts-runtime#uo-wait) · [Español](ES-UO-Topic-scripts-runtime#uo-wait) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-wait) · [日本語](JA-UO-Topic-scripts-runtime#uo-wait) · [한국어](KO-UO-Topic-scripts-runtime#uo-wait)
 
 <a name="uo-wait-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -5026,10 +5023,10 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`ClassicUO.CSharp.CSharpScriptGlobals.WaitAsync`](JA-Runtime-Helpers-9#classicuocsharpcsharpscriptglobalswaitasync).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-21).
-- [`InjectionScript.Runtime.InjectionApiUO.WaitWithEvents`](JA-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuowaitwithevents): `WaitWithEvents(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`ClassicUO.CSharp.CSharpScriptGlobals.WaitAsync`](JA-Runtime-Helpers-9#helper-9c101b0f584344bd).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-C#helper-cdc8797b38537800).
+- [`InjectionScript.Runtime.InjectionApiUO.WaitWithEvents`](JA-Runtime-Helpers-0#helper-0b888612bd2babbf): `WaitWithEvents(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -5062,7 +5059,7 @@ case "wait": WaitWithEvents(Arg(0)); return InjectionValue.Unit;
 <a name="uo-waiting"></a>
 ## UO.Waiting
 
-[Українська](UO-Topic-scripts-runtime#uowaiting) · [Русский](RU-UO-Topic-scripts-runtime#uowaiting) · [English](EN-UO-Topic-scripts-runtime#uowaiting) · [Deutsch](DE-UO-Topic-scripts-runtime#uowaiting) · [Français](FR-UO-Topic-scripts-runtime#uowaiting) · [Italiano](IT-UO-Topic-scripts-runtime#uowaiting) · [Español](ES-UO-Topic-scripts-runtime#uowaiting) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uowaiting) · [日本語](JA-UO-Topic-scripts-runtime#uowaiting) · [한국어](KO-UO-Topic-scripts-runtime#uowaiting)
+[Українська](UO-Topic-scripts-runtime#uo-waiting) · [Русский](RU-UO-Topic-scripts-runtime#uo-waiting) · [English](EN-UO-Topic-scripts-runtime#uo-waiting) · [Deutsch](DE-UO-Topic-scripts-runtime#uo-waiting) · [Français](FR-UO-Topic-scripts-runtime#uo-waiting) · [Italiano](IT-UO-Topic-scripts-runtime#uo-waiting) · [Español](ES-UO-Topic-scripts-runtime#uo-waiting) · [繁體中文](ZH-TW-UO-Topic-scripts-runtime#uo-waiting) · [日本語](JA-UO-Topic-scripts-runtime#uo-waiting) · [한국어](KO-UO-Topic-scripts-runtime#uo-waiting)
 
 <a name="uo-waiting-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -5202,8 +5199,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Waiting`](JA-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuowaiting).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetWaitTargetQueue`](JA-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgegetwaittargetqueue): `bridge.GetWaitTargetQueue()`.
+- [`InjectionScript.Runtime.InjectionApiUO.Waiting`](JA-Runtime-Helpers-E#helper-e1bada92fcb5c152).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetWaitTargetQueue`](JA-Runtime-Helpers-6#helper-645bfb722a27829f): `bridge.GetWaitTargetQueue()`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 

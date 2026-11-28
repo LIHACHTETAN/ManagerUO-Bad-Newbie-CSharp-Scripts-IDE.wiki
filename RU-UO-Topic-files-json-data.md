@@ -25,11 +25,11 @@
 
 ### Коллекции совместимости
 
-UO.GetArrayLength · [UO.GetWord](RU-UO-Topic-files-json-data#uogetword-1) · [UO.GetWordCount](RU-UO-Topic-files-json-data#uogetwordcount)
+UO.GetArrayLength · [UO.GetWord](RU-UO-Topic-files-json-data#uo-getword) · [UO.GetWordCount](RU-UO-Topic-files-json-data#uo-getwordcount)
 
 ### Random Значения
 
-[UO.Random](RU-UO-Topic-files-json-data#uorandom)
+[UO.Random](RU-UO-Topic-files-json-data#uo-random)
 
 [C# и стандартная библиотека](RU-CSharp-Language-Manual) · [C# и стандартная библиотека](RU-CSharp-Language-Manual) · [C# и стандартная библиотека](RU-CSharp-Language-Manual)
 
@@ -39,7 +39,7 @@ UO.GetArrayLength · [UO.GetWord](RU-UO-Topic-files-json-data#uogetword-1) · [U
 
 ### UO.GetArrayLength
 
-[Параметры, результат и все сценарии](RU-UO-Topic-files-json-data#uogetarraylength-1)
+[Параметры, результат и все сценарии](RU-UO-Topic-files-json-data#uo-getarraylength)
 
 ```csharp
 dynamic[] amounts = new dynamic[checked((int)(2) + 1)];
@@ -56,7 +56,7 @@ return total;
 
 ### UO.GetWord
 
-[Параметры, результат и все сценарии](RU-UO-Topic-files-json-data#uogetword-1)
+[Параметры, результат и все сценарии](RU-UO-Topic-files-json-data#uo-getword)
 
 ```csharp
 return ReadX("move   1445 1690");
@@ -99,7 +99,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 <a name="uo-getarraylength"></a>
 ## UO.GetArrayLength
 
-[Українська](UO-Topic-files-json-data#uogetarraylength-1) · [Русский](RU-UO-Topic-files-json-data#uogetarraylength-1) · [English](EN-UO-Topic-files-json-data#uogetarraylength-1) · [Deutsch](DE-UO-Topic-files-json-data#uogetarraylength-1) · [Français](FR-UO-Topic-files-json-data#uogetarraylength-1) · [Italiano](IT-UO-Topic-files-json-data#uogetarraylength-1) · [Español](ES-UO-Topic-files-json-data#uogetarraylength-1) · [繁體中文](ZH-TW-UO-Topic-files-json-data#uogetarraylength-1) · [日本語](JA-UO-Topic-files-json-data#uogetarraylength-1) · [한국어](KO-UO-Topic-files-json-data#uogetarraylength-1)
+[Українська](UO-Topic-files-json-data#uo-getarraylength) · [Русский](RU-UO-Topic-files-json-data#uo-getarraylength) · [English](EN-UO-Topic-files-json-data#uo-getarraylength) · [Deutsch](DE-UO-Topic-files-json-data#uo-getarraylength) · [Français](FR-UO-Topic-files-json-data#uo-getarraylength) · [Italiano](IT-UO-Topic-files-json-data#uo-getarraylength) · [Español](ES-UO-Topic-files-json-data#uo-getarraylength) · [繁體中文](ZH-TW-UO-Topic-files-json-data#uo-getarraylength) · [日本語](JA-UO-Topic-files-json-data#uo-getarraylength) · [한국어](KO-UO-Topic-files-json-data#uo-getarraylength)
 
 <a name="uo-getarraylength-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -262,7 +262,7 @@ public static InjectionValue GetArrayLength(InjectionValue arg) => arg.Kind==Inj
 <a name="uo-getword"></a>
 ## UO.GetWord
 
-[Українська](UO-Topic-files-json-data#uogetword-1) · [Русский](RU-UO-Topic-files-json-data#uogetword-1) · [English](EN-UO-Topic-files-json-data#uogetword-1) · [Deutsch](DE-UO-Topic-files-json-data#uogetword-1) · [Français](FR-UO-Topic-files-json-data#uogetword-1) · [Italiano](IT-UO-Topic-files-json-data#uogetword-1) · [Español](ES-UO-Topic-files-json-data#uogetword-1) · [繁體中文](ZH-TW-UO-Topic-files-json-data#uogetword-1) · [日本語](JA-UO-Topic-files-json-data#uogetword-1) · [한국어](KO-UO-Topic-files-json-data#uogetword-1)
+[Українська](UO-Topic-files-json-data#uo-getword) · [Русский](RU-UO-Topic-files-json-data#uo-getword) · [English](EN-UO-Topic-files-json-data#uo-getword) · [Deutsch](DE-UO-Topic-files-json-data#uo-getword) · [Français](FR-UO-Topic-files-json-data#uo-getword) · [Italiano](IT-UO-Topic-files-json-data#uo-getword) · [Español](ES-UO-Topic-files-json-data#uo-getword) · [繁體中文](ZH-TW-UO-Topic-files-json-data#uo-getword) · [日本語](JA-UO-Topic-files-json-data#uo-getword) · [한국어](KO-UO-Topic-files-json-data#uo-getword)
 
 <a name="uo-getword-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -467,7 +467,7 @@ private static string GetWord(string value,int wordIndex,string delimiter)
 <a name="uo-getwordcount"></a>
 ## UO.GetWordCount
 
-[Українська](UO-Topic-files-json-data#uogetwordcount) · [Русский](RU-UO-Topic-files-json-data#uogetwordcount) · [English](EN-UO-Topic-files-json-data#uogetwordcount) · [Deutsch](DE-UO-Topic-files-json-data#uogetwordcount) · [Français](FR-UO-Topic-files-json-data#uogetwordcount) · [Italiano](IT-UO-Topic-files-json-data#uogetwordcount) · [Español](ES-UO-Topic-files-json-data#uogetwordcount) · [繁體中文](ZH-TW-UO-Topic-files-json-data#uogetwordcount) · [日本語](JA-UO-Topic-files-json-data#uogetwordcount) · [한국어](KO-UO-Topic-files-json-data#uogetwordcount)
+[Українська](UO-Topic-files-json-data#uo-getwordcount) · [Русский](RU-UO-Topic-files-json-data#uo-getwordcount) · [English](EN-UO-Topic-files-json-data#uo-getwordcount) · [Deutsch](DE-UO-Topic-files-json-data#uo-getwordcount) · [Français](FR-UO-Topic-files-json-data#uo-getwordcount) · [Italiano](IT-UO-Topic-files-json-data#uo-getwordcount) · [Español](ES-UO-Topic-files-json-data#uo-getwordcount) · [繁體中文](ZH-TW-UO-Topic-files-json-data#uo-getwordcount) · [日本語](JA-UO-Topic-files-json-data#uo-getwordcount) · [한국어](KO-UO-Topic-files-json-data#uo-getwordcount)
 
 <a name="uo-getwordcount-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -673,7 +673,7 @@ private static int GetWordCount(string value,string delimiter) => SplitWords(val
 <a name="uo-random"></a>
 ## UO.Random
 
-[Українська](UO-Topic-files-json-data#uorandom) · [Русский](RU-UO-Topic-files-json-data#uorandom) · [English](EN-UO-Topic-files-json-data#uorandom) · [Deutsch](DE-UO-Topic-files-json-data#uorandom) · [Français](FR-UO-Topic-files-json-data#uorandom) · [Italiano](IT-UO-Topic-files-json-data#uorandom) · [Español](ES-UO-Topic-files-json-data#uorandom) · [繁體中文](ZH-TW-UO-Topic-files-json-data#uorandom) · [日本語](JA-UO-Topic-files-json-data#uorandom) · [한국어](KO-UO-Topic-files-json-data#uorandom)
+[Українська](UO-Topic-files-json-data#uo-random) · [Русский](RU-UO-Topic-files-json-data#uo-random) · [English](EN-UO-Topic-files-json-data#uo-random) · [Deutsch](DE-UO-Topic-files-json-data#uo-random) · [Français](FR-UO-Topic-files-json-data#uo-random) · [Italiano](IT-UO-Topic-files-json-data#uo-random) · [Español](ES-UO-Topic-files-json-data#uo-random) · [繁體中文](ZH-TW-UO-Topic-files-json-data#uo-random) · [日本語](JA-UO-Topic-files-json-data#uo-random) · [한국어](KO-UO-Topic-files-json-data#uo-random)
 
 <a name="uo-random-c-сигнатуры"></a>
 ### C#-сигнатуры

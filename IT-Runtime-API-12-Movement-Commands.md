@@ -7,7 +7,7 @@
 Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendenti.
 
 <a id="api-uo-addstep"></a>
-### [UO.AddStep](IT-UO-Topic-movement#uoaddstep)
+### [UO.AddStep](IT-UO-Topic-movement#uo-addstep)
 
 [Movimento](IT-UO-Topic-movement)
 
@@ -15,7 +15,7 @@ Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendent
 
 
 <a id="api-uo-cancelmove"></a>
-### [UO.CancelMove](IT-UO-Topic-movement#uocancelmove)
+### [UO.CancelMove](IT-UO-Topic-movement#uo-cancelmove)
 
 [Movimento](IT-UO-Topic-movement)
 
@@ -23,7 +23,7 @@ Disabilita consentendo ulteriori movimenti da parte dello script tramite MoveOff
 
 
 <a id="api-uo-getdirection"></a>
-### [UO.GetDirection](IT-UO-Topic-movement#uogetdirection)
+### [UO.GetDirection](IT-UO-Topic-movement#uo-getdirection)
 
 [Movimento](IT-UO-Topic-movement)
 
@@ -31,7 +31,7 @@ Legge la direzione del carattere dal modello client.
 
 
 <a id="api-uo-getnextstepz"></a>
-### [UO.GetNextStepZ](IT-UO-Topic-world-geometry#uogetnextstepz)
+### [UO.GetNextStepZ](IT-UO-Topic-world-geometry#uo-getnextstepz)
 
 [Mondo e geometria](IT-UO-Topic-world-geometry)
 
@@ -39,7 +39,7 @@ Calcola l'altezza stimata del passo successivo nella direzione specificata.
 
 
 <a id="api-uo-getwalkmounttimer"></a>
-### [UO.GetWalkMountTimer](IT-UO-Topic-movement#uogetwalkmounttimer)
+### [UO.GetWalkMountTimer](IT-UO-Topic-movement#uo-getwalkmounttimer)
 
 [Movimento](IT-UO-Topic-movement)
 
@@ -47,7 +47,7 @@ Mostra l'intervallo configurato di un passo della camminata a cavallo in millise
 
 
 <a id="api-uo-getwalkunmounttimer"></a>
-### [UO.GetWalkUnmountTimer](IT-UO-Topic-movement#uogetwalkunmounttimer)
+### [UO.GetWalkUnmountTimer](IT-UO-Topic-movement#uo-getwalkunmounttimer)
 
 [Movimento](IT-UO-Topic-movement)
 
@@ -55,7 +55,7 @@ Mostra l'intervallo configurato di un passo di camminata in millisecondi. Utile 
 
 
 <a id="api-uo-laststepquseddoor"></a>
-### [UO.LastStepQUsedDoor](IT-UO-Topic-movement#uolaststepquseddoor)
+### [UO.LastStepQUsedDoor](IT-UO-Topic-movement#uo-laststepquseddoor)
 
 [Movimento](IT-UO-Topic-movement)
 
@@ -63,7 +63,7 @@ Legge o modifica manualmente il flag di tentativo di apertura della porta dell'u
 
 
 <a id="api-uo-massmove"></a>
-### [UO.MassMove](IT-UO-Topic-items#uomassmove-1)
+### [UO.MassMove](IT-UO-Topic-items#uo-massmove)
 
 [Oggetti](IT-UO-Topic-items)
 
@@ -71,7 +71,7 @@ Abilita un trasferimento di massa una tantum di elementi del tipo selezionato. D
 
 
 <a id="api-uo-masspricemove"></a>
-### [UO.MassPriceMove](IT-UO-Topic-shops-vendors#uomasspricemove-1)
+### [UO.MassPriceMove](IT-UO-Topic-shops-vendors#uo-masspricemove)
 
 [Negozi e venditori](IT-UO-Topic-shops-vendors)
 
@@ -79,7 +79,7 @@ Abilita il trasferimento di massa di articoli di un TYPE con prezzi automatici n
 
 
 <a id="api-uo-move"></a>
-### [UO.Move](IT-UO-Topic-movement#uomove)
+### [UO.Move](IT-UO-Topic-movement#uo-move)
 
 [Movimento](IT-UO-Topic-movement)
 
@@ -87,7 +87,7 @@ Legge se esiste un percorso automatico o passaggi di caratteri non ancora comple
 
 
 <a id="api-uo-movebetweentwocorners"></a>
-### [UO.moveBetweenTwoCorners](IT-UO-Topic-movement-Part-2#uomovebetweentwocorners)
+### [UO.moveBetweenTwoCorners](IT-UO-Topic-movement-Part-2#uo-movebetweentwocorners)
 
 [Movimento](IT-UO-Topic-movement)
 
@@ -95,7 +95,7 @@ Risoluzione diagonale con due quadrati laterali bloccati.
 
 
 <a id="api-uo-moveboat"></a>
-### [UO.MoveBoat](IT-UO-Topic-boats#uomoveboat-1)
+### [UO.MoveBoat](IT-UO-Topic-boats#uo-moveboat)
 
 [Barche](IT-UO-Topic-boats)
 
@@ -103,7 +103,7 @@ Richiede la direzione e la velocità della barca.
 
 
 <a id="api-uo-moveexitondisconnect"></a>
-### [UO.moveExitOnDisconnect](IT-UO-Topic-movement-Part-2#uomoveexitondisconnect)
+### [UO.moveExitOnDisconnect](IT-UO-Topic-movement-Part-2#uo-moveexitondisconnect)
 
 [Movimento](IT-UO-Topic-movement)
 
@@ -111,7 +111,7 @@ Arresta/rifiuta il movimento quando la connessione viene interrotta.
 
 
 <a id="api-uo-moveheuristicmult"></a>
-### [UO.moveHeuristicMult](IT-UO-Topic-movement-Part-2#uomoveheuristicmult)
+### [UO.moveHeuristicMult](IT-UO-Topic-movement-Part-2#uo-moveheuristicmult)
 
 [Movimento](IT-UO-Topic-movement)
 
@@ -119,7 +119,7 @@ Moltiplicatore euristico di Pathfinder come percentuale.
 
 
 <a id="api-uo-moveitem"></a>
-### [UO.MoveItem](IT-UO-Topic-items-Part-2#uomoveitem)
+### [UO.MoveItem](IT-UO-Topic-items-Part-2#uo-moveitem)
 
 [Oggetti](IT-UO-Topic-items)
 
@@ -127,7 +127,7 @@ Trasporta un oggetto/pila specifico tramite serial: catturato e lasciato cadere 
 
 
 <a id="api-uo-moveitems"></a>
-### [UO.MoveItems](IT-UO-Topic-items-Part-2#uomoveitems)
+### [UO.MoveItems](IT-UO-Topic-items-Part-2#uo-moveitems)
 
 [Oggetti](IT-UO-Topic-items)
 
@@ -135,23 +135,21 @@ Trasferisce tutti gli oggetti idonei direttamente da un contenitore all'altro o 
 
 
 <a id="api-uo-moveoff"></a>
-### [UO.MoveOff](IT-UO-Topic-movement#uomoveoff)
+### [UO.MoveOff](IT-UO-Topic-movement#uo-moveoff)
 
 [Movimento](IT-UO-Topic-movement)
 
-Disabilita il movimento tramite i passi da tastiera dell’API.
 
 
 <a id="api-uo-moveon"></a>
-### [UO.MoveOn](IT-UO-Topic-movement#uomoveon)
+### [UO.MoveOn](IT-UO-Topic-movement#uo-moveon)
 
 [Movimento](IT-UO-Topic-movement)
 
-Abilita il movimento tramite i passi da tastiera dell’API.
 
 
 <a id="api-uo-moverstop"></a>
-### [UO.MoverStop](IT-UO-Topic-movement#uomoverstop)
+### [UO.MoverStop](IT-UO-Topic-movement#uo-moverstop)
 
 [Movimento](IT-UO-Topic-movement)
 
@@ -159,7 +157,7 @@ Interrompe il percorso automatico di Pathfinder.
 
 
 <a id="api-uo-moveturncost"></a>
-### [UO.moveTurnCost](IT-UO-Topic-movement-Part-2#uomoveturncost)
+### [UO.moveTurnCost](IT-UO-Topic-movement-Part-2#uo-moveturncost)
 
 [Movimento](IT-UO-Topic-movement)
 
@@ -167,15 +165,15 @@ Costo aggiuntivo per cambiare direzione quando si trova un percorso.
 
 
 <a id="api-uo-movexy"></a>
-### [UO.MoveXY](IT-UO-Topic-movement#uomovexy)
+### [UO.MoveXY](IT-UO-Topic-movement#uo-movexy)
 
 [Movimento](IT-UO-Topic-movement)
 
-Sposta il carattere su X/Y con cinque parametri richiesti e attende il risultato.
+Sposta il carattere su X/Y con cinque parametri richiesti e attende il risultato. Dopo i cinque argomenti obbligatori si possono passare fino a otto argomenti facoltativi nell’ordine indicato.
 
 
 <a id="api-uo-movexyz"></a>
-### [UO.MoveXYZ](IT-UO-Topic-movement#uomovexyz)
+### [UO.MoveXYZ](IT-UO-Topic-movement#uo-movexyz)
 
 [Movimento](IT-UO-Topic-movement)
 
@@ -183,7 +181,7 @@ Sposta il personaggio in un punto del mondo con tolleranze orizzontali e vertica
 
 
 <a id="api-uo-predicteddirection"></a>
-### [UO.PredictedDirection](IT-UO-Topic-movement-Part-2#uopredicteddirection)
+### [UO.PredictedDirection](IT-UO-Topic-movement-Part-2#uo-predicteddirection)
 
 [Movimento](IT-UO-Topic-movement)
 
@@ -191,7 +189,7 @@ Legge il lato della direzione prevista dopo i passi già in coda del personaggio
 
 
 <a id="api-uo-removeearrings"></a>
-### [UO.RemoveEarrings](IT-UO-Topic-character-Part-4#uoremoveearrings)
+### [UO.RemoveEarrings](IT-UO-Topic-character-Part-4#uo-removeearrings)
 
 [Carattere](IT-UO-Topic-character)
 
@@ -199,7 +197,7 @@ Richiede la rimozione di un elemento dal livello Ear.
 
 
 <a id="api-uo-removefigure"></a>
-### [UO.RemoveFigure](IT-UO-Topic-client-ui#uoremovefigure)
+### [UO.RemoveFigure](IT-UO-Topic-client-ui#uo-removefigure)
 
 [Client UI](IT-UO-Topic-client-ui)
 
@@ -207,7 +205,7 @@ Elimina una figura sulla mappa locale tramite il suo ID.
 
 
 <a id="api-uo-removefromparty"></a>
-### [UO.RemoveFromParty](IT-UO-Topic-party#uoremovefromparty)
+### [UO.RemoveFromParty](IT-UO-Topic-party#uo-removefromparty)
 
 [Gruppo](IT-UO-Topic-party)
 
@@ -215,7 +213,7 @@ Richiede la rimozione di un membro del gruppo entro serial.
 
 
 <a id="api-uo-removehat"></a>
-### [UO.RemoveHat](IT-UO-Topic-character-Part-4#uoremovehat)
+### [UO.RemoveHat](IT-UO-Topic-character-Part-4#uo-removehat)
 
 [Carattere](IT-UO-Topic-character)
 
@@ -223,7 +221,7 @@ Richiede la rimozione di un elemento dal livello Hat.
 
 
 <a id="api-uo-removeneckless"></a>
-### [UO.RemoveNeckless](IT-UO-Topic-character-Part-4#uoremoveneckless)
+### [UO.RemoveNeckless](IT-UO-Topic-character-Part-4#uo-removeneckless)
 
 [Carattere](IT-UO-Topic-character)
 
@@ -231,7 +229,7 @@ Richiede la rimozione di un elemento dal livello Collo.
 
 
 <a id="api-uo-removering"></a>
-### [UO.RemoveRing](IT-UO-Topic-character-Part-4#uoremovering)
+### [UO.RemoveRing](IT-UO-Topic-character-Part-4#uo-removering)
 
 [Carattere](IT-UO-Topic-character)
 
@@ -239,7 +237,7 @@ Richiede la rimozione di un elemento dal livello Anello.
 
 
 <a id="api-uo-removeuserstatic"></a>
-### [UO.RemoveUserStatic](IT-UO-Topic-world-geometry-Part-2#uoremoveuserstatic)
+### [UO.RemoveUserStatic](IT-UO-Topic-world-geometry-Part-2#uo-removeuserstatic)
 
 [Mondo e geometria](IT-UO-Topic-world-geometry)
 
@@ -247,7 +245,7 @@ Elimina il record statico dell'utente su ID.
 
 
 <a id="api-uo-specmove"></a>
-### [UO.Specmove](IT-UO-Topic-combat#uospecmove)
+### [UO.Specmove](IT-UO-Topic-combat#uo-specmove)
 
 [Combattimento](IT-UO-Topic-combat)
 
@@ -255,7 +253,7 @@ Invia una richiesta di passaggio direttamente al bridge.
 
 
 <a id="api-uo-step"></a>
-### [UO.Step](IT-UO-Topic-movement-Part-2#uostep)
+### [UO.Step](IT-UO-Topic-movement-Part-2#uo-step)
 
 [Movimento](IT-UO-Topic-movement)
 
@@ -263,7 +261,7 @@ Richiede un singolo passo/rotazione e, se è stato inviato un passo, attende la 
 
 
 <a id="api-uo-stepq"></a>
-### [UO.StepQ](IT-UO-Topic-movement-Part-2#uostepq)
+### [UO.StepQ](IT-UO-Topic-movement-Part-2#uo-stepq)
 
 [Movimento](IT-UO-Topic-movement)
 
@@ -271,7 +269,7 @@ Richiede un passaggio nella coda; il modulo aggiuntivo potrà attendere che la c
 
 
 <a id="api-uo-stopboat"></a>
-### [UO.StopBoat](IT-UO-Topic-boats#uostopboat-1)
+### [UO.StopBoat](IT-UO-Topic-boats#uo-stopboat)
 
 [Barche](IT-UO-Topic-boats)
 

@@ -2,7 +2,7 @@
 
 # EnhancedMap：サーバー、参加者、共有マップ
 
-Manager、Full_Client、Client の内蔵マップは、互換性のある EnhancedMap サーバーに接続できます。3つのプログラムはサーバー設定とマップデータを共有します。Manager でキャラクターを選ぶと、そのゲームセッションがマップ接続を保持し、ゲーム画面を閉じても動作を続けます。
+Manager と Full_Client の内蔵マップは、互換性のある EnhancedMap サーバーに接続できます。両方のプログラムはサーバー設定とマップデータを共有します。Manager でキャラクターを選ぶと、そのゲームセッションがマップ接続を保持し、ゲーム画面を閉じても動作を続けます。
 
 ## 接続
 
@@ -67,7 +67,7 @@ var characterY = UO.GetY("self");
 UO.Print($"X={characterX}; Y={characterY}");
 ```
 
-[UO.GetX](JA-UO-Topic-world-geometry#uogetx) · [UO.GetY](JA-UO-Topic-world-geometry#uogety) · [C# Scripts IDE](JA-CSharp-IDE)
+UO.GetX · UO.GetY · [C# Scripts IDE](JA-CSharp-IDE)
 
 ## Manager の地図操作
 
@@ -77,7 +77,7 @@ UO.Print($"X={characterX}; Y={characterY}");
 <!-- ENHANCEDMAP-CONTEXT-ENTRY -->
 ## グラフィカルクライアントで EnhancedMap を開く
 
-Client または Full_Client の地図内を右クリックし、コンテキストメニューの中央付近にある **EnhancedMap サーバー** を選択します。従来の接続、参加者、チャット、マーカー、コマンドの画面が開きます。再選択すると既存の画面を前面に出します。地図に重なる独立ボタンは削除されました。Manager の地図上部の操作は従来どおりです。
+Full_Client の地図内を右クリックし、コンテキストメニューの中央付近にある **EnhancedMap サーバー** を選択します。従来の接続、参加者、チャット、マーカー、コマンドの画面が開きます。再選択すると既存の画面を前面に出します。地図に重なる独立ボタンは削除されました。Manager の地図上部の操作は従来どおりです。
 
 <!-- OPTIONS-PAGE-HELP -->
 Options の Default は選択したページを初期状態に戻し、Apply は現在のページを開いたまま変更を適用し、Cancel は未適用の変更を破棄します。長い内容はページ内でスクロールでき、操作項目はその範囲内に配置されます。Options を開いた状態でゲームウィンドウのサイズを変えた場合、配置の更新が必要なら閉じてから開き直してください。

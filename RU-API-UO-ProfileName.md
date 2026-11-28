@@ -121,8 +121,8 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `dynamic` / `Any`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-21).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ProfileName`](RU-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgeprofilename): `bridge.ProfileName`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](RU-Runtime-Helpers-F#helper-f388616b2852ce1d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ProfileName`](RU-Runtime-Helpers-A#helper-afe83dff6caaf76f): `bridge.ProfileName`.
 
 Внутренний код реализации, не самостоятельный скрипт.
 

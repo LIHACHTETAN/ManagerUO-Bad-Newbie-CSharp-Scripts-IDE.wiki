@@ -6,24 +6,24 @@
 
 [1](KO-UO-Topic-gameplay-settings) · [2](KO-UO-Topic-gameplay-settings-Part-2) · [3](KO-UO-Topic-gameplay-settings-Part-3)
 
-- [UO.AutoCloseDoorDelayMs](#uoautoclosedoordelayms) — 문 닫기 지연.
-- [UO.AutoCloseDoors](#uoautoclosedoors) — 지나간 문 자동 닫기.
-- [UO.AutoNavigateAroundObstacles](#uoautonavigatearoundobstacles) — Step 명령의 장애물 회피.
-- [UO.ObstacleLookAhead](#uoobstaclelookahead) — 경로 앞부분 확인.
-- [UO.ObstacleScanDistance](#uoobstaclescandistance) — 측면 우회 범위.
-- [UO.ViewRange](#uoviewrange) — 요청한 가시 거리.
-- [UO.IgnoreDistanceCheck](#uoignoredistancecheck) — 로컬 거리 검사 건너뛰기.
-- [UO.IgnoreStaminaCheck](#uoignorestaminacheck) — 로컬 기력 기준 건너뛰기.
-- [UO.PauseScriptsOnDisconnect](#uopausescriptsondisconnect) — 연결 끊김 후 일시 중지.
-- [UO.SingleProcedureExecution](#uosingleprocedureexecution) — 단일 프로시저 시작 제한.
-- [UO.SingleProcedurePerFile](#uosingleprocedureperfile) — 같은 파일의 프로시저 순차 실행.
+- [UO.AutoCloseDoorDelayMs](#uo-autoclosedoordelayms) — 문 닫기 지연.
+- [UO.AutoCloseDoors](#uo-autoclosedoors) — 지나간 문 자동 닫기.
+- [UO.AutoNavigateAroundObstacles](#uo-autonavigatearoundobstacles) — Step 명령의 장애물 회피.
+- [UO.ObstacleLookAhead](#uo-obstaclelookahead) — 경로 앞부분 확인.
+- [UO.ObstacleScanDistance](#uo-obstaclescandistance) — 측면 우회 범위.
+- [UO.ViewRange](#uo-viewrange) — 요청한 가시 거리.
+- [UO.IgnoreDistanceCheck](#uo-ignoredistancecheck) — 로컬 거리 검사 건너뛰기.
+- [UO.IgnoreStaminaCheck](#uo-ignorestaminacheck) — 로컬 기력 기준 건너뛰기.
+- [UO.PauseScriptsOnDisconnect](#uo-pausescriptsondisconnect) — 연결 끊김 후 일시 중지.
+- [UO.SingleProcedureExecution](#uo-singleprocedureexecution) — 단일 프로시저 시작 제한.
+- [UO.SingleProcedurePerFile](#uo-singleprocedureperfile) — 같은 파일의 프로시저 순차 실행.
 
 ---
 
 <a name="uo-autoclosedoordelayms"></a>
 ## UO.AutoCloseDoorDelayMs
 
-[Українська](UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [English](EN-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [Русский](RU-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [Deutsch](DE-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [Français](FR-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [Italiano](IT-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [Español](ES-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [日本語](JA-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [한국어](KO-UO-Topic-gameplay-settings#uoautoclosedoordelayms)
+[Українська](UO-Topic-gameplay-settings#uo-autoclosedoordelayms) · [English](EN-UO-Topic-gameplay-settings#uo-autoclosedoordelayms) · [Русский](RU-UO-Topic-gameplay-settings#uo-autoclosedoordelayms) · [Deutsch](DE-UO-Topic-gameplay-settings#uo-autoclosedoordelayms) · [Français](FR-UO-Topic-gameplay-settings#uo-autoclosedoordelayms) · [Italiano](IT-UO-Topic-gameplay-settings#uo-autoclosedoordelayms) · [Español](ES-UO-Topic-gameplay-settings#uo-autoclosedoordelayms) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uo-autoclosedoordelayms) · [日本語](JA-UO-Topic-gameplay-settings#uo-autoclosedoordelayms) · [한국어](KO-UO-Topic-gameplay-settings#uo-autoclosedoordelayms)
 
 <a name="uo-autoclosedoordelayms-signatures"></a>
 ### C# 시그니처
@@ -99,14 +99,14 @@ UO.Print("Clamped delay: " + applied);
 <a name="uo-autoclosedoordelayms-related"></a>
 ### 관련 명령
 
-[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoCloseDoors](KO-UO-Topic-gameplay-settings#uoautoclosedoors)
+[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoCloseDoors](KO-UO-Topic-gameplay-settings#uo-autoclosedoors)
 
 ---
 
 <a name="uo-autoclosedoors"></a>
 ## UO.AutoCloseDoors
 
-[Українська](UO-Topic-gameplay-settings#uoautoclosedoors) · [English](EN-UO-Topic-gameplay-settings#uoautoclosedoors) · [Русский](RU-UO-Topic-gameplay-settings#uoautoclosedoors) · [Deutsch](DE-UO-Topic-gameplay-settings#uoautoclosedoors) · [Français](FR-UO-Topic-gameplay-settings#uoautoclosedoors) · [Italiano](IT-UO-Topic-gameplay-settings#uoautoclosedoors) · [Español](ES-UO-Topic-gameplay-settings#uoautoclosedoors) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoautoclosedoors) · [日本語](JA-UO-Topic-gameplay-settings#uoautoclosedoors) · [한국어](KO-UO-Topic-gameplay-settings#uoautoclosedoors)
+[Українська](UO-Topic-gameplay-settings#uo-autoclosedoors) · [English](EN-UO-Topic-gameplay-settings#uo-autoclosedoors) · [Русский](RU-UO-Topic-gameplay-settings#uo-autoclosedoors) · [Deutsch](DE-UO-Topic-gameplay-settings#uo-autoclosedoors) · [Français](FR-UO-Topic-gameplay-settings#uo-autoclosedoors) · [Italiano](IT-UO-Topic-gameplay-settings#uo-autoclosedoors) · [Español](ES-UO-Topic-gameplay-settings#uo-autoclosedoors) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uo-autoclosedoors) · [日本語](JA-UO-Topic-gameplay-settings#uo-autoclosedoors) · [한국어](KO-UO-Topic-gameplay-settings#uo-autoclosedoors)
 
 <a name="uo-autoclosedoors-signatures"></a>
 ### C# 시그니처
@@ -182,14 +182,14 @@ UO.Print("Doors close behind this script after " + UO.AutoCloseDoorDelayMs() + "
 <a name="uo-autoclosedoors-related"></a>
 ### 관련 명령
 
-[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoCloseDoorDelayMs](KO-UO-Topic-gameplay-settings#uoautoclosedoordelayms)
+[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoCloseDoorDelayMs](KO-UO-Topic-gameplay-settings#uo-autoclosedoordelayms)
 
 ---
 
 <a name="uo-autonavigatearoundobstacles"></a>
 ## UO.AutoNavigateAroundObstacles
 
-[Українська](UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [English](EN-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [Русский](RU-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [Deutsch](DE-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [Français](FR-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [Italiano](IT-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [Español](ES-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [日本語](JA-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [한국어](KO-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles)
+[Українська](UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) · [English](EN-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) · [Русский](RU-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) · [Deutsch](DE-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) · [Français](FR-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) · [Italiano](IT-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) · [Español](ES-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) · [日本語](JA-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) · [한국어](KO-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles)
 
 <a name="uo-autonavigatearoundobstacles-signatures"></a>
 ### C# 시그니처
@@ -266,14 +266,14 @@ UO.Print("Step result: " + UO.Step(0, false));
 <a name="uo-autonavigatearoundobstacles-related"></a>
 ### 관련 명령
 
-[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.ObstacleScanDistance](KO-UO-Topic-gameplay-settings#uoobstaclescandistance) · [UO.ObstacleLookAhead](KO-UO-Topic-gameplay-settings#uoobstaclelookahead)
+[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.ObstacleScanDistance](KO-UO-Topic-gameplay-settings#uo-obstaclescandistance) · [UO.ObstacleLookAhead](KO-UO-Topic-gameplay-settings#uo-obstaclelookahead)
 
 ---
 
 <a name="uo-obstaclelookahead"></a>
 ## UO.ObstacleLookAhead
 
-[Українська](UO-Topic-gameplay-settings#uoobstaclelookahead) · [English](EN-UO-Topic-gameplay-settings#uoobstaclelookahead) · [Русский](RU-UO-Topic-gameplay-settings#uoobstaclelookahead) · [Deutsch](DE-UO-Topic-gameplay-settings#uoobstaclelookahead) · [Français](FR-UO-Topic-gameplay-settings#uoobstaclelookahead) · [Italiano](IT-UO-Topic-gameplay-settings#uoobstaclelookahead) · [Español](ES-UO-Topic-gameplay-settings#uoobstaclelookahead) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoobstaclelookahead) · [日本語](JA-UO-Topic-gameplay-settings#uoobstaclelookahead) · [한국어](KO-UO-Topic-gameplay-settings#uoobstaclelookahead)
+[Українська](UO-Topic-gameplay-settings#uo-obstaclelookahead) · [English](EN-UO-Topic-gameplay-settings#uo-obstaclelookahead) · [Русский](RU-UO-Topic-gameplay-settings#uo-obstaclelookahead) · [Deutsch](DE-UO-Topic-gameplay-settings#uo-obstaclelookahead) · [Français](FR-UO-Topic-gameplay-settings#uo-obstaclelookahead) · [Italiano](IT-UO-Topic-gameplay-settings#uo-obstaclelookahead) · [Español](ES-UO-Topic-gameplay-settings#uo-obstaclelookahead) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uo-obstaclelookahead) · [日本語](JA-UO-Topic-gameplay-settings#uo-obstaclelookahead) · [한국어](KO-UO-Topic-gameplay-settings#uo-obstaclelookahead)
 
 <a name="uo-obstaclelookahead-signatures"></a>
 ### C# 시그니처
@@ -350,14 +350,14 @@ UO.Print("Step result: " + UO.Step(2, false));
 <a name="uo-obstaclelookahead-related"></a>
 ### 관련 명령
 
-[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoNavigateAroundObstacles](KO-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [UO.ObstacleScanDistance](KO-UO-Topic-gameplay-settings#uoobstaclescandistance)
+[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoNavigateAroundObstacles](KO-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) · [UO.ObstacleScanDistance](KO-UO-Topic-gameplay-settings#uo-obstaclescandistance)
 
 ---
 
 <a name="uo-obstaclescandistance"></a>
 ## UO.ObstacleScanDistance
 
-[Українська](UO-Topic-gameplay-settings#uoobstaclescandistance) · [English](EN-UO-Topic-gameplay-settings#uoobstaclescandistance) · [Русский](RU-UO-Topic-gameplay-settings#uoobstaclescandistance) · [Deutsch](DE-UO-Topic-gameplay-settings#uoobstaclescandistance) · [Français](FR-UO-Topic-gameplay-settings#uoobstaclescandistance) · [Italiano](IT-UO-Topic-gameplay-settings#uoobstaclescandistance) · [Español](ES-UO-Topic-gameplay-settings#uoobstaclescandistance) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoobstaclescandistance) · [日本語](JA-UO-Topic-gameplay-settings#uoobstaclescandistance) · [한국어](KO-UO-Topic-gameplay-settings#uoobstaclescandistance)
+[Українська](UO-Topic-gameplay-settings#uo-obstaclescandistance) · [English](EN-UO-Topic-gameplay-settings#uo-obstaclescandistance) · [Русский](RU-UO-Topic-gameplay-settings#uo-obstaclescandistance) · [Deutsch](DE-UO-Topic-gameplay-settings#uo-obstaclescandistance) · [Français](FR-UO-Topic-gameplay-settings#uo-obstaclescandistance) · [Italiano](IT-UO-Topic-gameplay-settings#uo-obstaclescandistance) · [Español](ES-UO-Topic-gameplay-settings#uo-obstaclescandistance) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uo-obstaclescandistance) · [日本語](JA-UO-Topic-gameplay-settings#uo-obstaclescandistance) · [한국어](KO-UO-Topic-gameplay-settings#uo-obstaclescandistance)
 
 <a name="uo-obstaclescandistance-signatures"></a>
 ### C# 시그니처
@@ -435,14 +435,14 @@ UO.Print("Lateral budget: " + UO.ObstacleScanDistance());
 <a name="uo-obstaclescandistance-related"></a>
 ### 관련 명령
 
-[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoNavigateAroundObstacles](KO-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [UO.ObstacleLookAhead](KO-UO-Topic-gameplay-settings#uoobstaclelookahead)
+[실행 상태와 게임 설정](KO-Script-Gameplay-Settings) · [UO.AutoNavigateAroundObstacles](KO-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) · [UO.ObstacleLookAhead](KO-UO-Topic-gameplay-settings#uo-obstaclelookahead)
 
 ---
 
 <a name="uo-viewrange"></a>
 ## UO.ViewRange
 
-[Українська](UO-Topic-gameplay-settings#uoviewrange) · [English](EN-UO-Topic-gameplay-settings#uoviewrange) · [Русский](RU-UO-Topic-gameplay-settings#uoviewrange) · [Deutsch](DE-UO-Topic-gameplay-settings#uoviewrange) · [Français](FR-UO-Topic-gameplay-settings#uoviewrange) · [Italiano](IT-UO-Topic-gameplay-settings#uoviewrange) · [Español](ES-UO-Topic-gameplay-settings#uoviewrange) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoviewrange) · [日本語](JA-UO-Topic-gameplay-settings#uoviewrange) · [한국어](KO-UO-Topic-gameplay-settings#uoviewrange)
+[Українська](UO-Topic-gameplay-settings#uo-viewrange) · [English](EN-UO-Topic-gameplay-settings#uo-viewrange) · [Русский](RU-UO-Topic-gameplay-settings#uo-viewrange) · [Deutsch](DE-UO-Topic-gameplay-settings#uo-viewrange) · [Français](FR-UO-Topic-gameplay-settings#uo-viewrange) · [Italiano](IT-UO-Topic-gameplay-settings#uo-viewrange) · [Español](ES-UO-Topic-gameplay-settings#uo-viewrange) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uo-viewrange) · [日本語](JA-UO-Topic-gameplay-settings#uo-viewrange) · [한국어](KO-UO-Topic-gameplay-settings#uo-viewrange)
 
 <a name="uo-viewrange-signatures"></a>
 ### C# 시그니처
@@ -487,7 +487,7 @@ void UO.ViewRange(int value);
 
 클라이언트는 GUI, 실행 중인 스크립트, 명시한 채팅 거리의 최댓값을 `0xC8`로 요청합니다. 소유자가 종료되면 해당 요청을 해제합니다. 서버 응답은 객체 보존 범위를 제한하지만 GUI/스크립트 요청값을 덮어쓰지 않습니다. `FindDistance`는 별도 설정입니다.
 
-`YokoGameplayContexts.RefreshSessionViewRange → Send_ClientViewRange (0xC8) → World.EffectiveObjectViewRange`.
+`BadNewbieGameplayContexts.RefreshSessionViewRange → Send_ClientViewRange (0xC8) → World.EffectiveObjectViewRange`.
 
 <a name="uo-viewrange-examples"></a>
 ### 독립 실행 예제
@@ -527,7 +527,7 @@ UO.Wait(2500);
 <a name="uo-ignoredistancecheck"></a>
 ## UO.IgnoreDistanceCheck
 
-[Українська](UO-Topic-gameplay-settings#uoignoredistancecheck) · [English](EN-UO-Topic-gameplay-settings#uoignoredistancecheck) · [Русский](RU-UO-Topic-gameplay-settings#uoignoredistancecheck) · [Deutsch](DE-UO-Topic-gameplay-settings#uoignoredistancecheck) · [Français](FR-UO-Topic-gameplay-settings#uoignoredistancecheck) · [Italiano](IT-UO-Topic-gameplay-settings#uoignoredistancecheck) · [Español](ES-UO-Topic-gameplay-settings#uoignoredistancecheck) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoignoredistancecheck) · [日本語](JA-UO-Topic-gameplay-settings#uoignoredistancecheck) · [한국어](KO-UO-Topic-gameplay-settings#uoignoredistancecheck)
+[Українська](UO-Topic-gameplay-settings#uo-ignoredistancecheck) · [English](EN-UO-Topic-gameplay-settings#uo-ignoredistancecheck) · [Русский](RU-UO-Topic-gameplay-settings#uo-ignoredistancecheck) · [Deutsch](DE-UO-Topic-gameplay-settings#uo-ignoredistancecheck) · [Français](FR-UO-Topic-gameplay-settings#uo-ignoredistancecheck) · [Italiano](IT-UO-Topic-gameplay-settings#uo-ignoredistancecheck) · [Español](ES-UO-Topic-gameplay-settings#uo-ignoredistancecheck) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uo-ignoredistancecheck) · [日本語](JA-UO-Topic-gameplay-settings#uo-ignoredistancecheck) · [한국어](KO-UO-Topic-gameplay-settings#uo-ignoredistancecheck)
 
 <a name="uo-ignoredistancecheck-signatures"></a>
 ### C# 시그니처
@@ -611,7 +611,7 @@ UO.IgnoreDistanceCheck(previous);
 <a name="uo-ignorestaminacheck"></a>
 ## UO.IgnoreStaminaCheck
 
-[Українська](UO-Topic-gameplay-settings#uoignorestaminacheck) · [English](EN-UO-Topic-gameplay-settings#uoignorestaminacheck) · [Русский](RU-UO-Topic-gameplay-settings#uoignorestaminacheck) · [Deutsch](DE-UO-Topic-gameplay-settings#uoignorestaminacheck) · [Français](FR-UO-Topic-gameplay-settings#uoignorestaminacheck) · [Italiano](IT-UO-Topic-gameplay-settings#uoignorestaminacheck) · [Español](ES-UO-Topic-gameplay-settings#uoignorestaminacheck) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoignorestaminacheck) · [日本語](JA-UO-Topic-gameplay-settings#uoignorestaminacheck) · [한국어](KO-UO-Topic-gameplay-settings#uoignorestaminacheck)
+[Українська](UO-Topic-gameplay-settings#uo-ignorestaminacheck) · [English](EN-UO-Topic-gameplay-settings#uo-ignorestaminacheck) · [Русский](RU-UO-Topic-gameplay-settings#uo-ignorestaminacheck) · [Deutsch](DE-UO-Topic-gameplay-settings#uo-ignorestaminacheck) · [Français](FR-UO-Topic-gameplay-settings#uo-ignorestaminacheck) · [Italiano](IT-UO-Topic-gameplay-settings#uo-ignorestaminacheck) · [Español](ES-UO-Topic-gameplay-settings#uo-ignorestaminacheck) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uo-ignorestaminacheck) · [日本語](JA-UO-Topic-gameplay-settings#uo-ignorestaminacheck) · [한국어](KO-UO-Topic-gameplay-settings#uo-ignorestaminacheck)
 
 <a name="uo-ignorestaminacheck-signatures"></a>
 ### C# 시그니처
@@ -695,7 +695,7 @@ UO.Print("NPC threshold: " + UO.moveThroughNPC());
 <a name="uo-pausescriptsondisconnect"></a>
 ## UO.PauseScriptsOnDisconnect
 
-[Українська](UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [English](EN-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [Русский](RU-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [Deutsch](DE-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [Français](FR-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [Italiano](IT-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [Español](ES-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [日本語](JA-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [한국어](KO-UO-Topic-gameplay-settings#uopausescriptsondisconnect)
+[Українська](UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) · [English](EN-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) · [Русский](RU-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) · [Deutsch](DE-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) · [Français](FR-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) · [Italiano](IT-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) · [Español](ES-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) · [日本語](JA-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) · [한국어](KO-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect)
 
 <a name="uo-pausescriptsondisconnect-signatures"></a>
 ### C# 시그니처
@@ -740,7 +740,7 @@ void UO.PauseScriptsOnDisconnect(bool value);
 
 연결이 끊기면 체크포인트는 true일 때만 이 실행을 일시 중지합니다. 기본값 false는 독립적인 연결 명령을 허용합니다. 명시적으로 Disconnect를 호출한 소유자는 다음 Connect까지 진행할 수 있습니다.
 
-`YokoRunningScript.ExecutionState → ApplyDisconnectPauseState → cooperative checkpoints`.
+`BadNewbieRunningScript.ExecutionState → ApplyDisconnectPauseState → cooperative checkpoints`.
 
 <a name="uo-pausescriptsondisconnect-examples"></a>
 ### 독립 실행 예제
@@ -778,7 +778,7 @@ UO.Print("Pause policy: " + UO.PauseScriptsOnDisconnect());
 <a name="uo-singleprocedureexecution"></a>
 ## UO.SingleProcedureExecution
 
-[Українська](UO-Topic-gameplay-settings#uosingleprocedureexecution) · [English](EN-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [Русский](RU-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [Deutsch](DE-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [Français](FR-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [Italiano](IT-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [Español](ES-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [日本語](JA-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [한국어](KO-UO-Topic-gameplay-settings#uosingleprocedureexecution)
+[Українська](UO-Topic-gameplay-settings#uo-singleprocedureexecution) · [English](EN-UO-Topic-gameplay-settings#uo-singleprocedureexecution) · [Русский](RU-UO-Topic-gameplay-settings#uo-singleprocedureexecution) · [Deutsch](DE-UO-Topic-gameplay-settings#uo-singleprocedureexecution) · [Français](FR-UO-Topic-gameplay-settings#uo-singleprocedureexecution) · [Italiano](IT-UO-Topic-gameplay-settings#uo-singleprocedureexecution) · [Español](ES-UO-Topic-gameplay-settings#uo-singleprocedureexecution) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uo-singleprocedureexecution) · [日本語](JA-UO-Topic-gameplay-settings#uo-singleprocedureexecution) · [한국어](KO-UO-Topic-gameplay-settings#uo-singleprocedureexecution)
 
 <a name="uo-singleprocedureexecution-signatures"></a>
 ### C# 시그니처
@@ -864,7 +864,7 @@ UO.Print("Launch policy: " + UO.SingleProcedureExecution());
 <a name="uo-singleprocedureperfile"></a>
 ## UO.SingleProcedurePerFile
 
-[Українська](UO-Topic-gameplay-settings#uosingleprocedureperfile) · [English](EN-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [Русский](RU-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [Deutsch](DE-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [Français](FR-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [Italiano](IT-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [Español](ES-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [日本語](JA-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [한국어](KO-UO-Topic-gameplay-settings#uosingleprocedureperfile)
+[Українська](UO-Topic-gameplay-settings#uo-singleprocedureperfile) · [English](EN-UO-Topic-gameplay-settings#uo-singleprocedureperfile) · [Русский](RU-UO-Topic-gameplay-settings#uo-singleprocedureperfile) · [Deutsch](DE-UO-Topic-gameplay-settings#uo-singleprocedureperfile) · [Français](FR-UO-Topic-gameplay-settings#uo-singleprocedureperfile) · [Italiano](IT-UO-Topic-gameplay-settings#uo-singleprocedureperfile) · [Español](ES-UO-Topic-gameplay-settings#uo-singleprocedureperfile) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uo-singleprocedureperfile) · [日本語](JA-UO-Topic-gameplay-settings#uo-singleprocedureperfile) · [한국어](KO-UO-Topic-gameplay-settings#uo-singleprocedureperfile)
 
 <a name="uo-singleprocedureperfile-signatures"></a>
 ### C# 시그니처

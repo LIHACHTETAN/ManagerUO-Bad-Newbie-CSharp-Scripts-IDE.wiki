@@ -1,15 +1,14 @@
 [Українська](Home) · [Русский](RU-Home) · [English](EN-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Italiano](IT-Home) · [Español](ES-Home) · [繁體中文](ZH-TW-Home) · [日本語](JA-Home) · [한국어](KO-Home)
 
-# ClassicUO — Bad Newbie & C# Scripts IDE
+# ClassicUO — BadNewbie & C# Scripts IDE
+
+[V65.0.3 Rev9](https://github.com/LIHACHTETAN/ClassicUO-Bad-Newbie-CSharp-Scripts-IDE/releases/tag/v65.0.3-rev9) · Полный справочник API доступен в папке API Manual архивов Manager и Full Client.
 
 [Игровой сеанс и переподключение](RU-Sessions-and-Reconnect) · [Номера ошибок и способы устранения](RU-Errors)
-
-
-## Иллюстрированные руководства
-
 - [Manager — группы, профили, сервер и рабочие панели](RU-Manager-User-Guide)
 - [Full Client — игровые окна, карта, автоматизация и C# IDE](RU-Full-Client-User-Guide)
 - [Full Client — все вкладки Options](RU-Full-Client-Options)
+
 
 ## Начало работы
 
@@ -23,7 +22,7 @@
 
 ## Клиент и мир игры
 
-- [Bad Newbie](RU-Bad-Newbie-Features)
+- [BadNewbie](RU-Bad-Newbie-Features)
 - [Профили и настройки](RU-Settings-and-Profiles)
 - [Каталоги и справочники](RU-Reference-Catalogs)
 - [Многоязычные игровые руководства](RU-Languages)
@@ -55,3 +54,6 @@
 [Состояние выполнения и игровые настройки](RU-Script-Gameplay-Settings)
 
 [Manager: окна, журналы и карта](RU-Manager-Workspace-and-Journals)
+
+[Ошибки Manager, клиента и скриптов](RU-Errors)
+Работа с сеансом Manager

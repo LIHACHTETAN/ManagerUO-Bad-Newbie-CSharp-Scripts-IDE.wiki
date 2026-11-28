@@ -7,7 +7,7 @@
 Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
 
 <a id="api-uo-addfindlist"></a>
-### [UO.AddFindList](FR-UO-Topic-search#uoaddfindlist)
+### [UO.AddFindList](FR-UO-Topic-search#uo-addfindlist)
 
 [Rechercher](FR-UO-Topic-search)
 
@@ -15,7 +15,7 @@ Ajoute la règle type/hue à l'ensemble nommé pour UO.FindList. L'ensemble perm
 
 
 <a id="api-uo-clearfindlist"></a>
-### [UO.ClearFindList](FR-UO-Topic-search#uoclearfindlist)
+### [UO.ClearFindList](FR-UO-Topic-search#uo-clearfindlist)
 
 [Rechercher](FR-UO-Topic-search)
 
@@ -23,7 +23,7 @@ Supprime les définitions d'un ensemble de recherche nommé ou de tous les ensem
 
 
 <a id="api-uo-deletefindlist"></a>
-### [UO.DeleteFindList](FR-UO-Topic-search#uodeletefindlist)
+### [UO.DeleteFindList](FR-UO-Topic-search#uo-deletefindlist)
 
 [Rechercher](FR-UO-Topic-search)
 
@@ -31,7 +31,7 @@ Supprime toutes les définitions qui correspondent au préfixe list, list/type o
 
 
 <a id="api-uo-findanytype"></a>
-### [UO.FindAnyType](FR-UO-Topic-search#uofindanytype)
+### [UO.FindAnyType](FR-UO-Topic-search#uo-findanytype)
 
 [Rechercher](FR-UO-Topic-search)
 
@@ -39,7 +39,7 @@ Trouve le mobile chargé le plus proche avec l'un des corps graphic donnés. Uti
 
 
 <a id="api-uo-findatcoord"></a>
-### [UO.FindAtCoord](FR-UO-Topic-search#uofindatcoord)
+### [UO.FindAtCoord](FR-UO-Topic-search#uo-findatcoord)
 
 [Rechercher](FR-UO-Topic-search)
 
@@ -47,7 +47,7 @@ Recherche les objets du monde chargés sur une tuile X/Y exacte de la carte actu
 
 
 <a id="api-uo-findcount"></a>
-### [UO.FindCount](FR-UO-Topic-search#uofindcount)
+### [UO.FindCount](FR-UO-Topic-search#uo-findcount)
 
 [Rechercher](FR-UO-Topic-search)
 
@@ -55,7 +55,7 @@ Lit le nombre de un dans la pile spécifiée si ID est passé. La forme sans arg
 
 
 <a id="api-uo-findfullquantity"></a>
-### [UO.FindFullQuantity](FR-UO-Topic-search#uofindfullquantity-1)
+### [UO.FindFullQuantity](FR-UO-Topic-search#uo-findfullquantity)
 
 [Rechercher](FR-UO-Topic-search)
 
@@ -63,7 +63,7 @@ Lit le nombre total d'unités dans le dernier instantané de recherche.
 
 
 <a id="api-uo-findlist"></a>
-### [UO.FindList](FR-UO-Topic-search#uofindlist)
+### [UO.FindList](FR-UO-Topic-search#uo-findlist)
 
 [Rechercher](FR-UO-Topic-search)
 
@@ -71,7 +71,7 @@ Recherche des éléments téléchargés ou des mobiles sur plusieurs type/hue. R
 
 
 <a id="api-uo-findman"></a>
-### [UO.FindMan](FR-UO-Topic-search-Part-2#uofindman)
+### [UO.FindMan](FR-UO-Topic-search-Part-2#uo-findman)
 
 [Rechercher](FR-UO-Topic-search)
 
@@ -79,7 +79,7 @@ Trouve un serial par notoriété, distance, hauteur, corps et hue. Utilisé pour
 
 
 <a id="api-uo-findnotoriety"></a>
-### [UO.FindNotoriety](FR-UO-Topic-search-Part-2#uofindnotoriety)
+### [UO.FindNotoriety](FR-UO-Topic-search-Part-2#uo-findnotoriety)
 
 [Rechercher](FR-UO-Topic-search)
 
@@ -87,7 +87,7 @@ Recherche un autre mobile un par un body/type et une notoriété autorisée. Con
 
 
 <a id="api-uo-findquantity"></a>
-### [UO.FindQuantity](FR-UO-Topic-search-Part-2#uofindquantity)
+### [UO.FindQuantity](FR-UO-Topic-search-Part-2#uo-findquantity)
 
 [Rechercher](FR-UO-Topic-search)
 
@@ -95,7 +95,7 @@ Lit la quantité actuelle dans le premier résultat de recherche.
 
 
 <a id="api-uo-findtype"></a>
-### [UO.FindType](FR-UO-Topic-search-Part-2#uofindtype)
+### [UO.FindType](FR-UO-Topic-search-Part-2#uo-findtype)
 
 [Rechercher](FR-UO-Topic-search)
 
@@ -103,7 +103,7 @@ Recherche parmi les éléments et personnages déjà téléchargés par le clien
 
 
 <a id="api-uo-findtypeex"></a>
-### [UO.FindTypeEx](FR-UO-Topic-search-Part-2#uofindtypeex)
+### [UO.FindTypeEx](FR-UO-Topic-search-Part-2#uo-findtypeex)
 
 [Rechercher](FR-UO-Topic-search)
 
@@ -111,7 +111,7 @@ Recherche un graphique et une couleur dans un conteneur ou au sol et renvoie cel
 
 
 <a id="api-uo-findvertical"></a>
-### [UO.FindVertical](FR-UO-Topic-search-Part-2#uofindvertical)
+### [UO.FindVertical](FR-UO-Topic-search-Part-2#uo-findvertical)
 
 [Rechercher](FR-UO-Topic-search)
 
@@ -119,7 +119,7 @@ Lit ou modifie la différence de hauteur autorisée dans la recherche par défau
 
 
 <a id="api-uo-getfindedlist"></a>
-### [UO.GetFindedList](FR-UO-Topic-search-Part-2#uogetfindedlist)
+### [UO.GetFindedList](FR-UO-Topic-search-Part-2#uo-getfindedlist)
 
 [Rechercher](FR-UO-Topic-search)
 
@@ -127,7 +127,7 @@ Crée une copie de la liste ID de la dernière recherche normale.
 
 
 <a id="api-uo-infofindlist"></a>
-### [UO.InfoFindList](FR-UO-Topic-search-Part-2#uoinfofindlist)
+### [UO.InfoFindList](FR-UO-Topic-search-Part-2#uo-infofindlist)
 
 [Rechercher](FR-UO-Topic-search)
 

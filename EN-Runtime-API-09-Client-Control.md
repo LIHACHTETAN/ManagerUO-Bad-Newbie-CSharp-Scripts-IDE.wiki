@@ -7,7 +7,7 @@
 Each team opens a card with C#-signatures, parameters and several independent examples.
 
 <a id="api-uo-click"></a>
-### [UO.Click](EN-UO-Topic-mouse-keyboard#uoclick)
+### [UO.Click](EN-UO-Topic-mouse-keyboard#uo-click)
 
 [Mouse & Keyboard](EN-UO-Topic-mouse-keyboard)
 
@@ -15,7 +15,7 @@ Sends a single click on an object via GameActions.SingleClick.
 
 
 <a id="api-uo-clickonobject"></a>
-### [UO.ClickOnObject](EN-UO-Topic-items#uoclickonobject)
+### [UO.ClickOnObject](EN-UO-Topic-items#uo-clickonobject)
 
 [Items](EN-UO-Topic-items)
 
@@ -23,7 +23,7 @@ Sends a single click on an object via GameActions.SingleClick.
 
 
 <a id="api-uo-clienthide"></a>
-### [UO.ClientHide](EN-UO-Topic-client-ui#uoclienthide)
+### [UO.ClientHide](EN-UO-Topic-client-ui#uo-clienthide)
 
 [Client UI](EN-UO-Topic-client-ui)
 
@@ -31,14 +31,14 @@ Hides by serial a loaded item or other character only in the ClassicUO display, 
 
 
 <a id="api-uo-hide"></a>
-### [UO.Hide](EN-UO-Topic-client-ui#uohide)
+### [UO.Hide](EN-UO-Topic-client-ui#uo-hide)
 
 [Client UI](EN-UO-Topic-client-ui)
 
 Without an argument, enables a crosshair to locally hide an item or character. Hide(serial) hides the specified loaded object on the client side. You can't hide yourself. The server object is not deleted, the Hiding skill is not applied; server updates may make the object visible again.
 
 <a id="api-uo-lclick"></a>
-### [UO.LClick](EN-UO-Topic-mouse-keyboard#uolclick-1)
+### [UO.LClick](EN-UO-Topic-mouse-keyboard#uo-lclick)
 
 [Mouse & Keyboard](EN-UO-Topic-mouse-keyboard)
 
@@ -46,7 +46,7 @@ Synthesizes a single mouse click: left button.
 
 
 <a id="api-uo-ldblclick"></a>
-### [UO.LDblClick](EN-UO-Topic-mouse-keyboard#uoldblclick)
+### [UO.LDblClick](EN-UO-Topic-mouse-keyboard#uo-ldblclick)
 
 [Mouse & Keyboard](EN-UO-Topic-mouse-keyboard)
 
@@ -54,7 +54,7 @@ Synthesizes a double mouse click: left button.
 
 
 <a id="api-uo-rclick"></a>
-### [UO.RClick](EN-UO-Topic-mouse-keyboard#uorclick)
+### [UO.RClick](EN-UO-Topic-mouse-keyboard#uo-rclick)
 
 [Mouse & Keyboard](EN-UO-Topic-mouse-keyboard)
 
@@ -62,7 +62,7 @@ Synthesizes a single mouse click: right button.
 
 
 <a id="api-uo-rdblclick"></a>
-### [UO.RDblClick](EN-UO-Topic-mouse-keyboard#uordblclick)
+### [UO.RDblClick](EN-UO-Topic-mouse-keyboard#uo-rdblclick)
 
 [Mouse & Keyboard](EN-UO-Topic-mouse-keyboard)
 

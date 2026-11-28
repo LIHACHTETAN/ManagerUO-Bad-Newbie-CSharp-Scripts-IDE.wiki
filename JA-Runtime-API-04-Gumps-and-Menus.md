@@ -7,7 +7,7 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-automenu"></a>
-### [UO.AutoMenu](JA-UO-Topic-menus-context-menus#uoautomenu)
+### [UO.AutoMenu](JA-UO-Topic-menus-context-menus#uo-automenu)
 
 [メニューとコンテキストメニュー](JA-UO-Topic-menus-context-menus)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-cancelallmenuhooks"></a>
-### [UO.CancelAllMenuHooks](JA-UO-Topic-menus-context-menus#uocancelallmenuhooks)
+### [UO.CancelAllMenuHooks](JA-UO-Topic-menus-context-menus#uo-cancelallmenuhooks)
 
 [メニューとコンテキストメニュー](JA-UO-Topic-menus-context-menus)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-cancelgump"></a>
-### [UO.CancelGump](JA-UO-Topic-gumps#uocancelgump)
+### [UO.CancelGump](JA-UO-Topic-gumps#uo-cancelgump)
 
 [Gump ウィンドウ](JA-UO-Topic-gumps)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-cancelmenu"></a>
-### [UO.CancelMenu](JA-UO-Topic-menus-context-menus#uocancelmenu)
+### [UO.CancelMenu](JA-UO-Topic-menus-context-menus#uo-cancelmenu)
 
 [メニューとコンテキストメニュー](JA-UO-Topic-menus-context-menus)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-closeclientgump"></a>
-### [UO.CloseClientGump](JA-UO-Topic-gumps#uocloseclientgump)
+### [UO.CloseClientGump](JA-UO-Topic-gumps#uo-closeclientgump)
 
 [Gump ウィンドウ](JA-UO-Topic-gumps)
 
@@ -47,15 +47,15 @@ ServerSerial が渡された ID と一致するローカルサーバーのガン
 
 
 <a id="api-uo-closemenu"></a>
-### [UO.CloseMenu](JA-UO-Topic-menus-context-menus#uoclosemenu)
+### [UO.CloseMenu](JA-UO-Topic-menus-context-menus#uo-closemenu)
 
 [メニューとコンテキストメニュー](JA-UO-Topic-menus-context-menus)
 
-CancelForYoko を介して、アクティブな古いサーバーのメニューをすべてキャンセルします。
+CancelForBadNewbie を介して、アクティブな古いサーバーのメニューをすべてキャンセルします。
 
 
 <a id="api-uo-closesimplegump"></a>
-### [UO.CloseSimpleGump](JA-UO-Topic-client-ui#uoclosesimplegump)
+### [UO.CloseSimpleGump](JA-UO-Topic-client-ui#uo-closesimplegump)
 
 [Client UI](JA-UO-Topic-client-ui)
 
@@ -63,7 +63,7 @@ CancelForYoko を介して、アクティブな古いサーバーのメニュー
 
 
 <a id="api-uo-getgump"></a>
-### [UO.GetGump](JA-UO-Topic-gumps#uogetgump)
+### [UO.GetGump](JA-UO-Topic-gumps#uo-getgump)
 
 [Gump ウィンドウ](JA-UO-Topic-gumps)
 
@@ -71,7 +71,7 @@ CancelForYoko を介して、アクティブな古いサーバーのメニュー
 
 
 <a id="api-uo-getgumpbuttonsdescription"></a>
-### [UO.GetGumpButtonsDescription](JA-UO-Topic-gumps#uogetgumpbuttonsdescription)
+### [UO.GetGumpButtonsDescription](JA-UO-Topic-gumps#uo-getgumpbuttonsdescription)
 
 [Gump ウィンドウ](JA-UO-Topic-gumps)
 
@@ -79,7 +79,7 @@ CancelForYoko を介して、アクティブな古いサーバーのメニュー
 
 
 <a id="api-uo-getgumpcount"></a>
-### [UO.GetGumpCount](JA-UO-Topic-gumps#uogetgumpcount)
+### [UO.GetGumpCount](JA-UO-Topic-gumps#uo-getgumpcount)
 
 [Gump ウィンドウ](JA-UO-Topic-gumps)
 
@@ -87,7 +87,7 @@ CancelForYoko を介して、アクティブな古いサーバーのメニュー
 
 
 <a id="api-uo-getgumpfulllines"></a>
-### [UO.GetGumpFullLines](JA-UO-Topic-gumps#uogetgumpfulllines)
+### [UO.GetGumpFullLines](JA-UO-Topic-gumps#uo-getgumpfulllines)
 
 [Gump ウィンドウ](JA-UO-Topic-gumps)
 
@@ -95,7 +95,7 @@ CancelForYoko を介して、アクティブな古いサーバーのメニュー
 
 
 <a id="api-uo-getgumpid"></a>
-### [UO.GetGumpID](JA-UO-Topic-gumps#uogetgumpid)
+### [UO.GetGumpID](JA-UO-Topic-gumps#uo-getgumpid)
 
 [Gump ウィンドウ](JA-UO-Topic-gumps)
 
@@ -103,7 +103,7 @@ CancelForYoko を介して、アクティブな古いサーバーのメニュー
 
 
 <a id="api-uo-getgumpinfo"></a>
-### [UO.GetGumpInfo](JA-UO-Topic-gumps#uogetgumpinfo-1)
+### [UO.GetGumpInfo](JA-UO-Topic-gumps#uo-getgumpinfo)
 
 [Gump ウィンドウ](JA-UO-Topic-gumps)
 
@@ -111,7 +111,7 @@ CancelForYoko を介して、アクティブな古いサーバーのメニュー
 
 
 <a id="api-uo-getgumpscount"></a>
-### [UO.GetGumpsCount](JA-UO-Topic-gumps#uogetgumpscount)
+### [UO.GetGumpsCount](JA-UO-Topic-gumps#uo-getgumpscount)
 
 [Gump ウィンドウ](JA-UO-Topic-gumps)
 
@@ -119,7 +119,7 @@ CancelForYoko を介して、アクティブな古いサーバーのメニュー
 
 
 <a id="api-uo-getgumpserial"></a>
-### [UO.GetGumpSerial](JA-UO-Topic-gumps#uogetgumpserial)
+### [UO.GetGumpSerial](JA-UO-Topic-gumps#uo-getgumpserial)
 
 [Gump ウィンドウ](JA-UO-Topic-gumps)
 
@@ -127,7 +127,7 @@ CancelForYoko を介して、アクティブな古いサーバーのメニュー
 
 
 <a id="api-uo-getgumpshortlines"></a>
-### [UO.GetGumpShortLines](JA-UO-Topic-gumps#uogetgumpshortlines)
+### [UO.GetGumpShortLines](JA-UO-Topic-gumps#uo-getgumpshortlines)
 
 [Gump ウィンドウ](JA-UO-Topic-gumps)
 
@@ -135,7 +135,7 @@ CancelForYoko を介して、アクティブな古いサーバーのメニュー
 
 
 <a id="api-uo-getlastmenuitems"></a>
-### [UO.GetLastMenuItems](JA-UO-Topic-menus-context-menus#uogetlastmenuitems)
+### [UO.GetLastMenuItems](JA-UO-Topic-menus-context-menus#uo-getlastmenuitems)
 
 [メニューとコンテキストメニュー](JA-UO-Topic-menus-context-menus)
 
@@ -143,7 +143,7 @@ CancelForYoko を介して、アクティブな古いサーバーのメニュー
 
 
 <a id="api-uo-getmenuitems"></a>
-### [UO.GetMenuItems](JA-UO-Topic-menus-context-menus#uogetmenuitems)
+### [UO.GetMenuItems](JA-UO-Topic-menus-context-menus#uo-getmenuitems)
 
 [メニューとコンテキストメニュー](JA-UO-Topic-menus-context-menus)
 
@@ -151,7 +151,7 @@ CancelForYoko を介して、アクティブな古いサーバーのメニュー
 
 
 <a id="api-uo-getmenuitemsex"></a>
-### [UO.GetMenuItemsEx](JA-UO-Topic-menus-context-menus#uogetmenuitemsex)
+### [UO.GetMenuItemsEx](JA-UO-Topic-menus-context-menus#uo-getmenuitemsex)
 
 [メニューとコンテキストメニュー](JA-UO-Topic-menus-context-menus)
 
@@ -159,7 +159,7 @@ CancelForYoko を介して、アクティブな古いサーバーのメニュー
 
 
 <a id="api-uo-gumpautocheckbox"></a>
-### [UO.GumpAutoCheckBox](JA-UO-Topic-gumps#uogumpautocheckbox)
+### [UO.GumpAutoCheckBox](JA-UO-Topic-gumps#uo-gumpautocheckbox)
 
 [Gump ウィンドウ](JA-UO-Topic-gumps)
 
@@ -167,7 +167,7 @@ CancelForYoko を介して、アクティブな古いサーバーのメニュー
 
 
 <a id="api-uo-gumpautoradiobutton"></a>
-### [UO.GumpAutoRadiobutton](JA-UO-Topic-gumps#uogumpautoradiobutton)
+### [UO.GumpAutoRadiobutton](JA-UO-Topic-gumps#uo-gumpautoradiobutton)
 
 [Gump ウィンドウ](JA-UO-Topic-gumps)
 
@@ -175,7 +175,7 @@ CancelForYoko を介して、アクティブな古いサーバーのメニュー
 
 
 <a id="api-uo-gumpexists"></a>
-### [UO.GumpExists](JA-UO-Topic-gumps#uogumpexists)
+### [UO.GumpExists](JA-UO-Topic-gumps#uo-gumpexists)
 
 [Gump ウィンドウ](JA-UO-Topic-gumps)
 
@@ -183,7 +183,7 @@ CancelForYoko を介して、アクティブな古いサーバーのメニュー
 
 
 <a id="api-uo-gumpobject"></a>
-### [UO.GumpObject](JA-UO-Topic-gumps#uogumpobject)
+### [UO.GumpObject](JA-UO-Topic-gumps#uo-gumpobject)
 
 [Gump ウィンドウ](JA-UO-Topic-gumps)
 
@@ -191,21 +191,21 @@ CancelForYoko を介して、アクティブな古いサーバーのメニュー
 
 
 <a id="api-uo-infogump"></a>
-### [UO.InfoGump](JA-UO-Topic-diagnostics-introspection#uoinfogump-1)
+### [UO.InfoGump](JA-UO-Topic-diagnostics-introspection#uo-infogump)
 
 [診断と内観](JA-UO-Topic-diagnostics-introspection)
 
 サーバー ウィンドウの詳細なインスペクタを開きます: GumpID、シリアル、位置、寸法、ページ、ボタンと ButtonID、テキスト、入力フィールド、ラジオ ボタン。引数を指定しないと、以前に選択された、または最後にアクティブなサーバー ガンプが選択されます。引数は GumpID/serial によって解決され、次にリスト インデックスによって解決されます。 -1 のみが選択された/最後のウィンドウを意味します。他の負の int は、0x87654321 など、32 ビット ID を保持します。検査されたウィンドウがSendGumpSelect(buttonId)に選択されます。適切なウィンドウがない場合、クライアントはこれを報告します。コマンドは何も返しません。
 
 <a id="api-uo-infogumps"></a>
-### [UO.InfoGumps](JA-UO-Topic-diagnostics-introspection#uoinfogumps)
+### [UO.InfoGumps](JA-UO-Topic-diagnostics-introspection#uo-infogumps)
 
 [診断と内観](JA-UO-Topic-diagnostics-introspection)
 
 引数を指定しないと、アクティブなサーバー ウィンドウ、そのインデックス、GumpID、serial、およびサイズのリストが開きます。クライアントの内部窓はこのリストには含まれません。フォーム InfoGumps(gump) は、InfoGump(gump) のように、指定されたウィンドウの詳細インスペクターを開きます。リストは開設当時の状況を反映しています。
 
 <a id="api-uo-isgump"></a>
-### [UO.IsGump](JA-UO-Topic-gumps#uoisgump)
+### [UO.IsGump](JA-UO-Topic-gumps#uo-isgump)
 
 [Gump ウィンドウ](JA-UO-Topic-gumps)
 
@@ -213,7 +213,7 @@ CancelForYoko を介して、アクティブな古いサーバーのメニュー
 
 
 <a id="api-uo-isgumpcanbeclosed"></a>
-### [UO.IsGumpCanBeClosed](JA-UO-Topic-gumps#uoisgumpcanbeclosed)
+### [UO.IsGumpCanBeClosed](JA-UO-Topic-gumps#uo-isgumpcanbeclosed)
 
 [Gump ウィンドウ](JA-UO-Topic-gumps)
 
@@ -221,7 +221,7 @@ CancelForYoko を介して、アクティブな古いサーバーのメニュー
 
 
 <a id="api-uo-lastgump"></a>
-### [UO.LastGump](JA-UO-Topic-gumps#uolastgump)
+### [UO.LastGump](JA-UO-Topic-gumps#uo-lastgump)
 
 [Gump ウィンドウ](JA-UO-Topic-gumps)
 
@@ -229,7 +229,7 @@ CancelForYoko を介して、アクティブな古いサーバーのメニュー
 
 
 <a id="api-uo-menuhookpresent"></a>
-### [UO.MenuHookPresent](JA-UO-Topic-menus-context-menus#uomenuhookpresent)
+### [UO.MenuHookPresent](JA-UO-Topic-menus-context-menus#uo-menuhookpresent)
 
 [メニューとコンテキストメニュー](JA-UO-Topic-menus-context-menus)
 
@@ -237,7 +237,7 @@ CancelForYoko を介して、アクティブな古いサーバーのメニュー
 
 
 <a id="api-uo-menupresent"></a>
-### [UO.MenuPresent](JA-UO-Topic-menus-context-menus#uomenupresent)
+### [UO.MenuPresent](JA-UO-Topic-menus-context-menus#uo-menupresent)
 
 [メニューとコンテキストメニュー](JA-UO-Topic-menus-context-menus)
 
@@ -245,7 +245,7 @@ MenuPresent は WaitingMenu を直接呼び出します。
 
 
 <a id="api-uo-numgumpbutton"></a>
-### [UO.NumGumpButton](JA-UO-Topic-gumps#uonumgumpbutton)
+### [UO.NumGumpButton](JA-UO-Topic-gumps#uo-numgumpbutton)
 
 [Gump ウィンドウ](JA-UO-Topic-gumps)
 
@@ -253,7 +253,7 @@ MenuPresent は WaitingMenu を直接呼び出します。
 
 
 <a id="api-uo-numgumpcheckbox"></a>
-### [UO.NumGumpCheckBox](JA-UO-Topic-gumps#uonumgumpcheckbox)
+### [UO.NumGumpCheckBox](JA-UO-Topic-gumps#uo-numgumpcheckbox)
 
 [Gump ウィンドウ](JA-UO-Topic-gumps)
 
@@ -261,7 +261,7 @@ MenuPresent は WaitingMenu を直接呼び出します。
 
 
 <a id="api-uo-numgumpradiobutton"></a>
-### [UO.NumGumpRadiobutton](JA-UO-Topic-gumps#uonumgumpradiobutton)
+### [UO.NumGumpRadiobutton](JA-UO-Topic-gumps#uo-numgumpradiobutton)
 
 [Gump ウィンドウ](JA-UO-Topic-gumps)
 
@@ -269,7 +269,7 @@ MenuPresent は WaitingMenu を直接呼び出します。
 
 
 <a id="api-uo-reqvirtuesgump"></a>
-### [UO.ReqVirtuesGump](JA-UO-Topic-quests-virtues#uoreqvirtuesgump)
+### [UO.ReqVirtuesGump](JA-UO-Topic-quests-virtues#uo-reqvirtuesgump)
 
 [クエストと美徳](JA-UO-Topic-quests-virtues)
 
@@ -277,7 +277,7 @@ MenuPresent は WaitingMenu を直接呼び出します。
 
 
 <a id="api-uo-selectgump"></a>
-### [UO.SelectGump](JA-UO-Topic-gumps#uoselectgump)
+### [UO.SelectGump](JA-UO-Topic-gumps#uo-selectgump)
 
 [Gump ウィンドウ](JA-UO-Topic-gumps)
 
@@ -285,7 +285,7 @@ MenuPresent は WaitingMenu を直接呼び出します。
 
 
 <a id="api-uo-sendgumpselect"></a>
-### [UO.SendGumpSelect](JA-UO-Topic-gumps#uosendgumpselect)
+### [UO.SendGumpSelect](JA-UO-Topic-gumps#uo-sendgumpselect)
 
 [Gump ウィンドウ](JA-UO-Topic-gumps)
 
@@ -293,7 +293,7 @@ MenuPresent は WaitingMenu を直接呼び出します。
 
 
 <a id="api-uo-setgump"></a>
-### [UO.SetGump](JA-UO-Topic-gumps#uosetgump)
+### [UO.SetGump](JA-UO-Topic-gumps#uo-setgump)
 
 [Gump ウィンドウ](JA-UO-Topic-gumps)
 
@@ -301,7 +301,7 @@ MenuPresent は WaitingMenu を直接呼び出します。
 
 
 <a id="api-uo-waitgump"></a>
-### [UO.WaitGump](JA-UO-Topic-gumps#uowaitgump-1)
+### [UO.WaitGump](JA-UO-Topic-gumps#uo-waitgump)
 
 [Gump ウィンドウ](JA-UO-Topic-gumps)
 
@@ -309,7 +309,7 @@ MenuPresent は WaitingMenu を直接呼び出します。
 
 
 <a id="api-uo-waitgumpcheck"></a>
-### [UO.WaitGumpCheck](JA-UO-Topic-gumps#uowaitgumpcheck)
+### [UO.WaitGumpCheck](JA-UO-Topic-gumps#uo-waitgumpcheck)
 
 [Gump ウィンドウ](JA-UO-Topic-gumps)
 
@@ -317,7 +317,7 @@ MenuPresent は WaitingMenu を直接呼び出します。
 
 
 <a id="api-uo-waitgumpentry"></a>
-### [UO.WaitGumpEntry](JA-UO-Topic-gumps#uowaitgumpentry)
+### [UO.WaitGumpEntry](JA-UO-Topic-gumps#uo-waitgumpentry)
 
 [Gump ウィンドウ](JA-UO-Topic-gumps)
 
@@ -325,7 +325,7 @@ MenuPresent は WaitingMenu を直接呼び出します。
 
 
 <a id="api-uo-waitingformenu"></a>
-### [UO.WaitingForMenu](JA-UO-Topic-menus-context-menus#uowaitingformenu)
+### [UO.WaitingForMenu](JA-UO-Topic-menus-context-menus#uo-waitingformenu)
 
 [メニューとコンテキストメニュー](JA-UO-Topic-menus-context-menus)
 
@@ -333,7 +333,7 @@ MenuPresent は WaitingMenu を直接呼び出します。
 
 
 <a id="api-uo-waitingmenu"></a>
-### [UO.WaitingMenu](JA-UO-Topic-menus-context-menus#uowaitingmenu)
+### [UO.WaitingMenu](JA-UO-Topic-menus-context-menus#uo-waitingmenu)
 
 [メニューとコンテキストメニュー](JA-UO-Topic-menus-context-menus)
 
@@ -341,7 +341,7 @@ _world.ServerMenus.Snapshot().Length != 0 を読み取ります。
 
 
 <a id="api-uo-waitmenu"></a>
-### [UO.WaitMenu](JA-UO-Topic-menus-context-menus#uowaitmenu-1)
+### [UO.WaitMenu](JA-UO-Topic-menus-context-menus#uo-waitmenu)
 
 [メニューとコンテキストメニュー](JA-UO-Topic-menus-context-menus)
 

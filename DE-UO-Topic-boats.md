@@ -10,15 +10,15 @@ Kontrolle der Bewegung und des Anhaltens des Bootes; Die Teamverfügbarkeit wird
 
 | Thema | Befehle und Erklärungen |
 | --- | --- |
-| MoveBoat | [UO.MoveBoat](DE-UO-Topic-boats#uomoveboat-1) |
-| StopBoat | [UO.StopBoat](DE-UO-Topic-boats#uostopboat-1) |
+| MoveBoat | [UO.MoveBoat](DE-UO-Topic-boats#uo-moveboat) |
+| StopBoat | [UO.StopBoat](DE-UO-Topic-boats#uo-stopboat) |
 
 <a id="все-команды-темы"></a>
 ## Alle Theme-Befehle
 
 ### Bootskontrolle
 
-[UO.MoveBoat](DE-UO-Topic-boats#uomoveboat-1) · [UO.StopBoat](DE-UO-Topic-boats#uostopboat-1)
+[UO.MoveBoat](DE-UO-Topic-boats#uo-moveboat) · [UO.StopBoat](DE-UO-Topic-boats#uo-stopboat)
 
 ## Beispiele zum Thema
 
@@ -26,7 +26,7 @@ Jede Befehlskarte verfügt über mehrere unabhängige Szenarien: Direktcode, Fun
 
 ### UO.MoveBoat
 
-[Parameter, Ergebnis und alle Szenarien](DE-UO-Topic-boats#uomoveboat-1)
+[Parameter, Ergebnis und alle Szenarien](DE-UO-Topic-boats#uo-moveboat)
 
 ```csharp
 UO.MoveBoat(0, 1);
@@ -34,7 +34,7 @@ UO.MoveBoat(0, 1);
 
 ### UO.StopBoat
 
-[Parameter, Ergebnis und alle Szenarien](DE-UO-Topic-boats#uostopboat-1)
+[Parameter, Ergebnis und alle Szenarien](DE-UO-Topic-boats#uo-stopboat)
 
 ```csharp
 UO.StopBoat();
@@ -47,7 +47,7 @@ UO.StopBoat();
 <a name="uo-moveboat"></a>
 ## UO.MoveBoat
 
-[Українська](UO-Topic-boats#uomoveboat-1) · [Русский](RU-UO-Topic-boats#uomoveboat-1) · [English](EN-UO-Topic-boats#uomoveboat-1) · [Deutsch](DE-UO-Topic-boats#uomoveboat-1) · [Français](FR-UO-Topic-boats#uomoveboat-1) · [Italiano](IT-UO-Topic-boats#uomoveboat-1) · [Español](ES-UO-Topic-boats#uomoveboat-1) · [繁體中文](ZH-TW-UO-Topic-boats#uomoveboat-1) · [日本語](JA-UO-Topic-boats#uomoveboat-1) · [한국어](KO-UO-Topic-boats#uomoveboat-1)
+[Українська](UO-Topic-boats#uo-moveboat) · [Русский](RU-UO-Topic-boats#uo-moveboat) · [English](EN-UO-Topic-boats#uo-moveboat) · [Deutsch](DE-UO-Topic-boats#uo-moveboat) · [Français](FR-UO-Topic-boats#uo-moveboat) · [Italiano](IT-UO-Topic-boats#uo-moveboat) · [Español](ES-UO-Topic-boats#uo-moveboat) · [繁體中文](ZH-TW-UO-Topic-boats#uo-moveboat) · [日本語](JA-UO-Topic-boats#uo-moveboat) · [한국어](KO-UO-Topic-boats#uo-moveboat)
 
 <a name="uo-moveboat-c-signaturen"></a>
 ### C#-Signaturen
@@ -185,7 +185,7 @@ case "moveboat": bridge.MoveBoat(Arg(0), Arg(1)); return InjectionValue.Unit;
 <a name="uo-stopboat"></a>
 ## UO.StopBoat
 
-[Українська](UO-Topic-boats#uostopboat-1) · [Русский](RU-UO-Topic-boats#uostopboat-1) · [English](EN-UO-Topic-boats#uostopboat-1) · [Deutsch](DE-UO-Topic-boats#uostopboat-1) · [Français](FR-UO-Topic-boats#uostopboat-1) · [Italiano](IT-UO-Topic-boats#uostopboat-1) · [Español](ES-UO-Topic-boats#uostopboat-1) · [繁體中文](ZH-TW-UO-Topic-boats#uostopboat-1) · [日本語](JA-UO-Topic-boats#uostopboat-1) · [한국어](KO-UO-Topic-boats#uostopboat-1)
+[Українська](UO-Topic-boats#uo-stopboat) · [Русский](RU-UO-Topic-boats#uo-stopboat) · [English](EN-UO-Topic-boats#uo-stopboat) · [Deutsch](DE-UO-Topic-boats#uo-stopboat) · [Français](FR-UO-Topic-boats#uo-stopboat) · [Italiano](IT-UO-Topic-boats#uo-stopboat) · [Español](ES-UO-Topic-boats#uo-stopboat) · [繁體中文](ZH-TW-UO-Topic-boats#uo-stopboat) · [日本語](JA-UO-Topic-boats#uo-stopboat) · [한국어](KO-UO-Topic-boats#uo-stopboat)
 
 <a name="uo-stopboat-c-signaturen"></a>
 ### C#-Signaturen

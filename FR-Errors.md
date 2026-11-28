@@ -34,7 +34,7 @@ Consultez le panneau de diagnostic de l’IDE pour les codes du compilateur, com
 | `MUO-1021` | Le profil, le groupe ou les paramètres enregistrés ont changé depuis l’ouverture de cette vue. | Actualisez la vue du gestionnaire et appliquez le changement aux paramètres actuels. |
 | `MUO-1022` | Le gestionnaire n’a pas pu ouvrir la fenêtre de jeu pour cette session. | Vérifiez le message et l’état du profil, puis réessayez d’ouvrir la fenêtre. |
 | `MUO-1023` | Le SessionHost du profil n’a pas démarré ou n’a pas atteint l’état prêt. | Vérifiez que le gestionnaire est installé dans son intégralité. Si l’erreur se reproduit, enregistrez un rapport. |
-| `MUO-1024` | Le client graphique sélectionné ou son composant de session partagée est absent ou incompatible. | Sélectionnez l’exécutable du dossier complet Full_Client ou Client correspondant à cette version du gestionnaire. |
+| `MUO-1024` | Le client graphique sélectionné ou son composant de session partagée est absent ou incompatible. | Sélectionnez l’exécutable du dossier complet Full_Client correspondant à cette version du gestionnaire. |
 | `MUO-1025` | Le service local du gestionnaire n’a pas pu utiliser le port configuré. | Choisissez Auto ou indiquez un port local libre dans les paramètres. |
 | `MUO-1026` | L’adresse IP locale configurée est indisponible sur cet ordinateur. | Choisissez Auto ou indiquez une adresse de bouclage disponible sur cet ordinateur. |
 | `MUO-1027` | Le gestionnaire n’a pas pu arrêter une ou plusieurs sessions ou services partagés. | Vérifiez le message et les fenêtres de jeu ou d’IDE ouvertes, puis choisissez à nouveau Quitter. |

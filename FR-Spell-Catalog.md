@@ -6,7 +6,7 @@
 
 Liste complète intégrée : **enregistrements 182, écoles 8**. Il s'agit d'une référence aux valeurs des paramètres d'orthographe, pas à de nouvelles commandes.
 
-[UO.Cast](FR-UO-Topic-magic#uocast-1) · [UO.WaitForTarget](FR-UO-Topic-targeting#uowaitfortarget) · [UO.CancelWaitTarget](FR-UO-Topic-targeting#uocancelwaittarget)
+[UO.Cast](FR-UO-Topic-magic#uo-cast) · [UO.WaitForTarget](FR-UO-Topic-targeting#uo-waitfortarget) · [UO.CancelWaitTarget](FR-UO-Topic-targeting#uo-cancelwaittarget)
 
 ## Comment sélectionner et appeler
 
@@ -14,7 +14,7 @@ Le nom dans la première colonne est le seul argument : `UO.Cast("Greater Heal")
 
 Le client reconnaît également les mots du sort du tableau ; La casse, les espaces et la ponctuation ne sont pas pris en compte lors de la recherche dans les livres. Si les mots correspondent, la première école dans l’ordre du tableau est prise : utilisez le nom exact pour plus de clarté. Des noms supplémentaires sont répertoriés ci-dessous.
 
-Cast n'a pas de deuxième argument. Sélectionnez la cible séparément : avec la souris ou au préalable via [UO.WaitTargetObject](FR-UO-Topic-targeting#uowaittargetobject-1). Pour le terrain, préparez [UO.WaitTargetTile](FR-UO-Topic-targeting#uowaittargettile), puis Cast avec un seul nom. Pour un sort sans vue, une cible n'est pas nécessaire.
+Cast n'a pas de deuxième argument. Sélectionnez la cible séparément : avec la souris ou au préalable via [UO.WaitTargetObject](FR-UO-Topic-targeting#uo-waittargetobject). Pour le terrain, préparez [UO.WaitTargetTile](FR-UO-Topic-targeting#uo-waittargettile), puis Cast avec un seul nom. Pour un sort sans vue, une cible n'est pas nécessaire.
 
 1/TRUE indique l'acceptation de la demande, et non un effet réussi. Le serveur détermine la disponibilité, les ressources et les limitations. La maîtrise contient également des capacités passives : la présence d'un nom ne rend pas une telle capacité utilisable séparément. Cast n'attend pas la visée ou l'éclatement.
 
@@ -248,7 +248,7 @@ Cast n'a pas de deuxième argument. Sélectionnez la cible séparément : avec l
 
 ## Caste indicatrice
 
-Dans l'édition complète, l'indicateur est fourni pour 163 des entrées 182 de cette liste. Les paramètres Bad Newbie vous permettent de régler l'heure par école et séparément par sort. Il s'agit d'une estimation de la durée de la bande ; cela ne change pas la vitesse d'incantation du serveur et ne compte pas à rebours la durée de l'effet/buff. Dans Classic sans Bad Newbie, l'indicateur est désactivé.
+Dans l'édition complète, l'indicateur est fourni pour 163 des entrées 182 de cette liste. Les paramètres BadNewbie vous permettent de régler l'heure par école et séparément par sort. Il s'agit d'une estimation de la durée de la bande ; cela ne change pas la vitesse d'incantation du serveur et ne compte pas à rebours la durée de l'effet/buff. Dans Classic sans BadNewbie, l'indicateur est désactivé.
 
 Votre caste est reconnue par le numéro de sort que vous envoyez ; extraterrestre - par le nom ou les mots reçus. L'animation sans mots exacts permet de montrer uniquement le Casting général, et non de deviner le sort. Si le serveur n'a pas envoyé de signal approprié, la caste extraterrestre ne sera pas reconnue. Les horaires spécifiés nécessitent une configuration pour votre serveur.
 
@@ -287,6 +287,6 @@ Aucun objectif automatique n’est défini ici. Lorsque le serveur ouvre la vue 
 
 
 
-Le nom Bushido du tableau est utilisé ici. Cette capacité nécessite le support du serveur et des conditions appropriées ; 1 ne confirme pas l'effet obtenu. Les sorts de déplacement sont également appelés par leur nom via [UO.Cast](FR-UO-Topic-magic#uocast-1); la cible est spécifiée séparément via [UO.WaitTargetObject](FR-UO-Topic-targeting#uowaittargetobject-1).
+Le nom Bushido du tableau est utilisé ici. Cette capacité nécessite le support du serveur et des conditions appropriées ; 1 ne confirme pas l'effet obtenu. Les sorts de déplacement sont également appelés par leur nom via [UO.Cast](FR-UO-Topic-magic#uo-cast); la cible est spécifiée séparément via [UO.WaitTargetObject](FR-UO-Topic-targeting#uo-waittargetobject).
 
 [Accueil](FR-Home) · [C#](FR-CSharp-Language-Manual) · [IDE](FR-CSharp-IDE) · [API](FR-Runtime-API-Alphabetical-Index) · [Exemples](FR-Examples-and-Recipes)

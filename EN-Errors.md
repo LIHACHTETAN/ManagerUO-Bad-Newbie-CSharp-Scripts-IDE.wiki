@@ -34,7 +34,7 @@ Look up compiler codes such as CS1002 in the IDE diagnostic pane. It identifies 
 | `MUO-1021` | The profile, group or saved settings changed after this view was opened. | Refresh the Manager view and apply the change to the current settings. |
 | `MUO-1022` | Manager could not open the graphical game window for this session. | Check the message and the current state of the profile, then try to open the window again. |
 | `MUO-1023` | The SessionHost needed for this profile could not start or reach a ready state. | Check that the complete Manager package is installed. If the failure repeats, save an error report. |
-| `MUO-1024` | The selected graphical client or its matching shared-session component is missing or incompatible. | Select the executable from the complete Full_Client or Client folder for this Manager version. |
+| `MUO-1024` | The selected graphical client or its matching shared-session component is missing or incompatible. | Select the executable from the complete Full_Client folder for this Manager version. |
 | `MUO-1025` | The Manager local service could not bind to the configured port. | Select Auto or use a free local port in the Manager settings. |
 | `MUO-1026` | The local IP address configured for Manager is unavailable on this computer. | Select Auto or use a loopback IP address available on this computer. |
 | `MUO-1027` | Manager could not finish shutting down one or more sessions or shared services. | Check the displayed reason and the state of any open game or IDE windows, then choose Exit again. |

@@ -10,7 +10,7 @@ InfoGump() は最新のサーバーダイアログまたはクライアントの
 
 Hide は読み込み済みの物件をローカルで隠し、Hiding スキルは使いません。Resend/Resync はこの状態を解除し、元の描画状態を戻します。繰り返し Hide した場合も同じです。物件情報やサーバーの Hidden フラグは変わりません。
 
-Manager は C# IDE、API Manual、SessionHost を内蔵し、隣に Full_Client フォルダーは不要です。Client を選ぶと、外部エディターは再ログインせず同じセッションを使います。オフラインでも編集、C# 検証、コンパイル、逆コンパイル、ヘルプを利用できます。ゲーム動作には接続中の世界が必要です。設定は Game Manager に保存されます。
+Manager は C# IDE、API Manual、SessionHost を内蔵し、隣に Full_Client フォルダーは不要です。Manager から開いたエディターは、再ログインせずに選択したプロファイルの既存セッションを使います。オフラインでも編集、C# 検証、コンパイル、逆コンパイル、ヘルプを利用できます。ゲーム動作には接続中の世界が必要です。設定は Game Manager に保存されます。
 
 ```text
 #InfoTile
@@ -27,5 +27,3 @@ UO.Print(gumpReport);
 ```
 
 [UO.Resend()](JA-API-UO-Resend)
-
-[ゲームセッションと再接続](JA-Sessions-and-Reconnect)

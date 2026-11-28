@@ -4,6 +4,6 @@
 
 [Home](IT-Home) · [C#](IT-CSharp-Language-Manual) · [IDE](IT-CSharp-IDE) · [API](IT-Runtime-API-Alphabetical-Index) · [Esempi](IT-Examples-and-Recipes)
 
-- [UO.GetX](IT-UO-Topic-world-geometry#uogetx)
-- [UO.GetY](IT-UO-Topic-world-geometry#uogety)
-- [UO.Print](IT-UO-Topic-client-ui#uoprint-1)
+- [UO.GetX](IT-UO-Topic-world-geometry#uo-getx)
+- [UO.GetY](IT-UO-Topic-world-geometry#uo-gety)
+- [UO.Print](IT-UO-Topic-client-ui#uo-print)

@@ -75,7 +75,7 @@ Fumed의 경우 `92` 간격과 Holy의 경우 `97` 간격은 채워지지 않은
 
 `Piano Parts`를 특별하게 만들려면 `Piano Scheme`이 필요합니다. **영국** 매장 NPC에서 `50 000 gp`에 판매됩니다. 이름 NPC, 정확한 건물 및 타일 좌표는 제공되지 않습니다.
 
-![영국 Piano Scheme의 NPC 매장](images/aop/npc/npc-piano-scheme-britain.png)
+![영국 Piano Scheme의 NPC 매장](../images/aop/npc/npc-piano-scheme-britain.png)
 
 스크린샷에는 매장, 지역 지도의 NPC 위치, `piano scheme at 50000gp` 선이 표시되어 있습니다.
 

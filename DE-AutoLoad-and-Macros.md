@@ -26,7 +26,7 @@ Die drei Kontrollkästchen im Manager-Profil und in den Optionen von C# Scripts 
 - **Nur eine benannte AutoLoad-Prozedur pro Datei.** Während eine benannte Prozedur einer Datei vorbereitet wird, läuft, pausiert oder beendet wird, wird ein weiterer benannter AutoLoad-Start aus dieser Datei übersprungen. Bei ausgeschaltetem ersten Kontrollkästchen können Prozeduren aus verschiedenen Dateien gleichzeitig laufen.
 - **Wiederholte Starts derselben Prozedur überspringen.** Diese Option ist standardmäßig aktiviert. Während der Vorbereitung werden erneute Anfragen für dieselbe Datei und Prozedur übersprungen. Ein paralleler erneuter Start einer laufenden, pausierten oder gerade beendeten Prozedur wird bei jeder Einstellung dieses Kontrollkästchens übersprungen.
 
-Sind die ersten beiden Kontrollkästchen ausgeschaltet, können verschiedene benannte Prozeduren derselben Datei gleichzeitig laufen. Übersprungene Anfragen werden sofort verworfen. Drücken Sie die Taste oder Schaltfläche erneut, sobald die Prozedur oder Datei frei ist. Zum gezielten Beenden verwenden Sie Stop oder [`UO.Terminate`](DE-UO-Topic-scripts-runtime#uoterminate).
+Sind die ersten beiden Kontrollkästchen ausgeschaltet, können verschiedene benannte Prozeduren derselben Datei gleichzeitig laufen. Übersprungene Anfragen werden sofort verworfen. Drücken Sie die Taste oder Schaltfläche erneut, sobald die Prozedur oder Datei frei ist. Zum gezielten Beenden verwenden Sie Stop oder `UO.Terminate`.
 
 ## Beispiel AutoLoad
 
@@ -48,5 +48,3 @@ Ist der vorherige Code nach 15 Sekunden nicht beendet, erscheint statt dauerhaft
 ```csharp
 await Task.Delay(100, Cancellation);
 ```
-
-[Spielsitzung und Wiederverbindung](DE-Sessions-and-Reconnect)

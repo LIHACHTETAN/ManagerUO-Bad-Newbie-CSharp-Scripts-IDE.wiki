@@ -28,34 +28,34 @@
 
 | UO | Назначение | Начальное значение |
 | --- | --- | --- |
-| [UO.AutoloadFile](RU-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) | выбор стартового файла | `"autoload.csx"` |
-| [UO.AutoBuyDelay](RU-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) | задержка автоматической покупки | `3` |
-| [UO.AutoBuyEnabled](RU-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) | автоматическая покупка | `false` |
-| [UO.AutoBuyLists](RU-UO-Topic-gameplay-settings-Part-2#uoautobuylists) | списки правил покупки | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.AutoBuyRules](RU-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) | правила покупки | `[]` |
-| [UO.AutoCloseDoorDelayMs](RU-UO-Topic-gameplay-settings#uoautoclosedoordelayms) | задержка закрытия двери | `0` |
-| [UO.AutoCloseDoors](RU-UO-Topic-gameplay-settings#uoautoclosedoors) | закрытие дверей позади игрока | `false` |
-| [UO.AutoLootBagSerial](RU-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) | сумка для добычи | `0` |
-| [UO.AutoLootDelay](RU-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) | задержка сбора добычи | `600` |
-| [UO.AutoLootEnabled](RU-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) | автоматический сбор добычи | `false` |
-| [UO.AutoLootFromGround](RU-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) | сбор с земли | `false` |
-| [UO.AutoLootLists](RU-UO-Topic-gameplay-settings-Part-2#uoautolootlists) | списки правил добычи | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.AutoLootRange](RU-UO-Topic-gameplay-settings-Part-2#uoautolootrange) | радиус сбора добычи | `2` |
-| [UO.AutoLootRules](RU-UO-Topic-gameplay-settings-Part-2#uoautolootrules) | правила добычи | `[]` |
-| [UO.AutoNavigateAroundObstacles](RU-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) | обход препятствий в командах Step | `false` |
-| [UO.AutoSellDelay](RU-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) | задержка автоматической продажи | `3` |
-| [UO.AutoSellEnabled](RU-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) | автоматическая продажа | `false` |
-| [UO.AutoSellLists](RU-UO-Topic-gameplay-settings-Part-2#uoautoselllists) | списки правил продажи | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.AutoSellRules](RU-UO-Topic-gameplay-settings-Part-2#uoautosellrules) | правила продажи | `[]` |
-| [UO.ObstacleLookAhead](RU-UO-Topic-gameplay-settings#uoobstaclelookahead) | проверка маршрута вперёд | `3` |
-| [UO.ObstacleScanDistance](RU-UO-Topic-gameplay-settings#uoobstaclescandistance) | боковой бюджет обхода | `2` |
-| [UO.ViewRange](RU-UO-Topic-gameplay-settings#uoviewrange) | запрошенная дальность видимости | `18` |
-| [UO.IgnoreDistanceCheck](RU-UO-Topic-gameplay-settings#uoignoredistancecheck) | пропуск локальной проверки расстояния | `false` |
-| [UO.IgnoreStaminaCheck](RU-UO-Topic-gameplay-settings#uoignorestaminacheck) | пропуск локального порога выносливости | `true` |
-| [UO.KeepGumpOpen](RU-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) | удержание игрового окна открытым | `null` || [UO.CommandPrefix](RU-UO-Topic-gameplay-settings-Part-3#uocommandprefix) | префикс команд чата | `","` |
-| [UO.PauseScriptsOnDisconnect](RU-UO-Topic-gameplay-settings#uopausescriptsondisconnect) | пауза после потери соединения | `false` |
-| [UO.SingleProcedureExecution](RU-UO-Topic-gameplay-settings#uosingleprocedureexecution) | допуск одной процедуры | `false` |
-| [UO.SingleProcedurePerFile](RU-UO-Topic-gameplay-settings#uosingleprocedureperfile) | последовательные процедуры одного файла | `false` |
+| [UO.AutoloadFile](RU-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) | выбор стартового файла | `"autoload.csx"` |
+| [UO.AutoBuyDelay](RU-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) | задержка автоматической покупки | `3` |
+| [UO.AutoBuyEnabled](RU-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) | автоматическая покупка | `false` |
+| [UO.AutoBuyLists](RU-UO-Topic-gameplay-settings-Part-2#uo-autobuylists) | списки правил покупки | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoBuyRules](RU-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) | правила покупки | `[]` |
+| [UO.AutoCloseDoorDelayMs](RU-UO-Topic-gameplay-settings#uo-autoclosedoordelayms) | задержка закрытия двери | `0` |
+| [UO.AutoCloseDoors](RU-UO-Topic-gameplay-settings#uo-autoclosedoors) | закрытие дверей позади игрока | `false` |
+| [UO.AutoLootBagSerial](RU-UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) | сумка для добычи | `0` |
+| [UO.AutoLootDelay](RU-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) | задержка сбора добычи | `600` |
+| [UO.AutoLootEnabled](RU-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) | автоматический сбор добычи | `false` |
+| [UO.AutoLootFromGround](RU-UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) | сбор с земли | `false` |
+| [UO.AutoLootLists](RU-UO-Topic-gameplay-settings-Part-2#uo-autolootlists) | списки правил добычи | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoLootRange](RU-UO-Topic-gameplay-settings-Part-2#uo-autolootrange) | радиус сбора добычи | `2` |
+| [UO.AutoLootRules](RU-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) | правила добычи | `[]` |
+| [UO.AutoNavigateAroundObstacles](RU-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) | обход препятствий в командах Step | `false` |
+| [UO.AutoSellDelay](RU-UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) | задержка автоматической продажи | `3` |
+| [UO.AutoSellEnabled](RU-UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) | автоматическая продажа | `false` |
+| [UO.AutoSellLists](RU-UO-Topic-gameplay-settings-Part-2#uo-autoselllists) | списки правил продажи | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoSellRules](RU-UO-Topic-gameplay-settings-Part-2#uo-autosellrules) | правила продажи | `[]` |
+| [UO.ObstacleLookAhead](RU-UO-Topic-gameplay-settings#uo-obstaclelookahead) | проверка маршрута вперёд | `3` |
+| [UO.ObstacleScanDistance](RU-UO-Topic-gameplay-settings#uo-obstaclescandistance) | боковой бюджет обхода | `2` |
+| [UO.ViewRange](RU-UO-Topic-gameplay-settings#uo-viewrange) | запрошенная дальность видимости | `18` |
+| [UO.IgnoreDistanceCheck](RU-UO-Topic-gameplay-settings#uo-ignoredistancecheck) | пропуск локальной проверки расстояния | `false` |
+| [UO.IgnoreStaminaCheck](RU-UO-Topic-gameplay-settings#uo-ignorestaminacheck) | пропуск локального порога выносливости | `true` |
+| [UO.KeepGumpOpen](RU-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) | удержание игрового окна открытым | `null` || [UO.CommandPrefix](RU-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) | префикс команд чата | `","` |
+| [UO.PauseScriptsOnDisconnect](RU-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) | пауза после потери соединения | `false` |
+| [UO.SingleProcedureExecution](RU-UO-Topic-gameplay-settings#uo-singleprocedureexecution) | допуск одной процедуры | `false` |
+| [UO.SingleProcedurePerFile](RU-UO-Topic-gameplay-settings#uo-singleprocedureperfile) | последовательные процедуры одного файла | `false` |
 
 ## Реальное поведение
 

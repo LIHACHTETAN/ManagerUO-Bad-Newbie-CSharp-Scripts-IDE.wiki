@@ -6,24 +6,24 @@
 
 [1](ES-UO-Topic-gameplay-settings) · [2](ES-UO-Topic-gameplay-settings-Part-2) · [3](ES-UO-Topic-gameplay-settings-Part-3)
 
-- [UO.AutoCloseDoorDelayMs](#uoautoclosedoordelayms) — retraso del cierre de puertas.
-- [UO.AutoCloseDoors](#uoautoclosedoors) — cierre de puertas detrás del jugador.
-- [UO.AutoNavigateAroundObstacles](#uoautonavigatearoundobstacles) — evasión de obstáculos para Step.
-- [UO.ObstacleLookAhead](#uoobstaclelookahead) — comprobación anticipada de la ruta.
-- [UO.ObstacleScanDistance](#uoobstaclescandistance) — presupuesto lateral de desvío.
-- [UO.ViewRange](#uoviewrange) — alcance de visibilidad solicitado.
-- [UO.IgnoreDistanceCheck](#uoignoredistancecheck) — omisión del control local de distancia.
-- [UO.IgnoreStaminaCheck](#uoignorestaminacheck) — omisión del umbral local de resistencia.
-- [UO.PauseScriptsOnDisconnect](#uopausescriptsondisconnect) — pausa tras perder la conexión.
-- [UO.SingleProcedureExecution](#uosingleprocedureexecution) — admisión de un solo procedimiento.
-- [UO.SingleProcedurePerFile](#uosingleprocedureperfile) — ejecución secuencial de procedimientos de un archivo.
+- [UO.AutoCloseDoorDelayMs](#uo-autoclosedoordelayms) — retraso del cierre de puertas.
+- [UO.AutoCloseDoors](#uo-autoclosedoors) — cierre de puertas detrás del jugador.
+- [UO.AutoNavigateAroundObstacles](#uo-autonavigatearoundobstacles) — evasión de obstáculos para Step.
+- [UO.ObstacleLookAhead](#uo-obstaclelookahead) — comprobación anticipada de la ruta.
+- [UO.ObstacleScanDistance](#uo-obstaclescandistance) — presupuesto lateral de desvío.
+- [UO.ViewRange](#uo-viewrange) — alcance de visibilidad solicitado.
+- [UO.IgnoreDistanceCheck](#uo-ignoredistancecheck) — omisión del control local de distancia.
+- [UO.IgnoreStaminaCheck](#uo-ignorestaminacheck) — omisión del umbral local de resistencia.
+- [UO.PauseScriptsOnDisconnect](#uo-pausescriptsondisconnect) — pausa tras perder la conexión.
+- [UO.SingleProcedureExecution](#uo-singleprocedureexecution) — admisión de un solo procedimiento.
+- [UO.SingleProcedurePerFile](#uo-singleprocedureperfile) — ejecución secuencial de procedimientos de un archivo.
 
 ---
 
 <a name="uo-autoclosedoordelayms"></a>
 ## UO.AutoCloseDoorDelayMs
 
-[Українська](UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [English](EN-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [Русский](RU-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [Deutsch](DE-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [Français](FR-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [Italiano](IT-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [Español](ES-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [日本語](JA-UO-Topic-gameplay-settings#uoautoclosedoordelayms) · [한국어](KO-UO-Topic-gameplay-settings#uoautoclosedoordelayms)
+[Українська](UO-Topic-gameplay-settings#uo-autoclosedoordelayms) · [English](EN-UO-Topic-gameplay-settings#uo-autoclosedoordelayms) · [Русский](RU-UO-Topic-gameplay-settings#uo-autoclosedoordelayms) · [Deutsch](DE-UO-Topic-gameplay-settings#uo-autoclosedoordelayms) · [Français](FR-UO-Topic-gameplay-settings#uo-autoclosedoordelayms) · [Italiano](IT-UO-Topic-gameplay-settings#uo-autoclosedoordelayms) · [Español](ES-UO-Topic-gameplay-settings#uo-autoclosedoordelayms) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uo-autoclosedoordelayms) · [日本語](JA-UO-Topic-gameplay-settings#uo-autoclosedoordelayms) · [한국어](KO-UO-Topic-gameplay-settings#uo-autoclosedoordelayms)
 
 <a name="uo-autoclosedoordelayms-signatures"></a>
 ### Firmas de C#
@@ -99,14 +99,14 @@ Use el prefijo actual del chat, inicialmente `,`. Separe los argumentos con espa
 <a name="uo-autoclosedoordelayms-related"></a>
 ### Órdenes relacionadas
 
-[Estado de ejecución y ajustes del juego](ES-Script-Gameplay-Settings) · [UO.AutoCloseDoors](ES-UO-Topic-gameplay-settings#uoautoclosedoors)
+[Estado de ejecución y ajustes del juego](ES-Script-Gameplay-Settings) · [UO.AutoCloseDoors](ES-UO-Topic-gameplay-settings#uo-autoclosedoors)
 
 ---
 
 <a name="uo-autoclosedoors"></a>
 ## UO.AutoCloseDoors
 
-[Українська](UO-Topic-gameplay-settings#uoautoclosedoors) · [English](EN-UO-Topic-gameplay-settings#uoautoclosedoors) · [Русский](RU-UO-Topic-gameplay-settings#uoautoclosedoors) · [Deutsch](DE-UO-Topic-gameplay-settings#uoautoclosedoors) · [Français](FR-UO-Topic-gameplay-settings#uoautoclosedoors) · [Italiano](IT-UO-Topic-gameplay-settings#uoautoclosedoors) · [Español](ES-UO-Topic-gameplay-settings#uoautoclosedoors) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoautoclosedoors) · [日本語](JA-UO-Topic-gameplay-settings#uoautoclosedoors) · [한국어](KO-UO-Topic-gameplay-settings#uoautoclosedoors)
+[Українська](UO-Topic-gameplay-settings#uo-autoclosedoors) · [English](EN-UO-Topic-gameplay-settings#uo-autoclosedoors) · [Русский](RU-UO-Topic-gameplay-settings#uo-autoclosedoors) · [Deutsch](DE-UO-Topic-gameplay-settings#uo-autoclosedoors) · [Français](FR-UO-Topic-gameplay-settings#uo-autoclosedoors) · [Italiano](IT-UO-Topic-gameplay-settings#uo-autoclosedoors) · [Español](ES-UO-Topic-gameplay-settings#uo-autoclosedoors) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uo-autoclosedoors) · [日本語](JA-UO-Topic-gameplay-settings#uo-autoclosedoors) · [한국어](KO-UO-Topic-gameplay-settings#uo-autoclosedoors)
 
 <a name="uo-autoclosedoors-signatures"></a>
 ### Firmas de C#
@@ -182,14 +182,14 @@ Use el prefijo actual del chat, inicialmente `,`. Separe los argumentos con espa
 <a name="uo-autoclosedoors-related"></a>
 ### Órdenes relacionadas
 
-[Estado de ejecución y ajustes del juego](ES-Script-Gameplay-Settings) · [UO.AutoCloseDoorDelayMs](ES-UO-Topic-gameplay-settings#uoautoclosedoordelayms)
+[Estado de ejecución y ajustes del juego](ES-Script-Gameplay-Settings) · [UO.AutoCloseDoorDelayMs](ES-UO-Topic-gameplay-settings#uo-autoclosedoordelayms)
 
 ---
 
 <a name="uo-autonavigatearoundobstacles"></a>
 ## UO.AutoNavigateAroundObstacles
 
-[Українська](UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [English](EN-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [Русский](RU-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [Deutsch](DE-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [Français](FR-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [Italiano](IT-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [Español](ES-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [日本語](JA-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [한국어](KO-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles)
+[Українська](UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) · [English](EN-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) · [Русский](RU-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) · [Deutsch](DE-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) · [Français](FR-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) · [Italiano](IT-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) · [Español](ES-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) · [日本語](JA-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) · [한국어](KO-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles)
 
 <a name="uo-autonavigatearoundobstacles-signatures"></a>
 ### Firmas de C#
@@ -266,14 +266,14 @@ Use el prefijo actual del chat, inicialmente `,`. Separe los argumentos con espa
 <a name="uo-autonavigatearoundobstacles-related"></a>
 ### Órdenes relacionadas
 
-[Estado de ejecución y ajustes del juego](ES-Script-Gameplay-Settings) · [UO.ObstacleScanDistance](ES-UO-Topic-gameplay-settings#uoobstaclescandistance) · [UO.ObstacleLookAhead](ES-UO-Topic-gameplay-settings#uoobstaclelookahead)
+[Estado de ejecución y ajustes del juego](ES-Script-Gameplay-Settings) · [UO.ObstacleScanDistance](ES-UO-Topic-gameplay-settings#uo-obstaclescandistance) · [UO.ObstacleLookAhead](ES-UO-Topic-gameplay-settings#uo-obstaclelookahead)
 
 ---
 
 <a name="uo-obstaclelookahead"></a>
 ## UO.ObstacleLookAhead
 
-[Українська](UO-Topic-gameplay-settings#uoobstaclelookahead) · [English](EN-UO-Topic-gameplay-settings#uoobstaclelookahead) · [Русский](RU-UO-Topic-gameplay-settings#uoobstaclelookahead) · [Deutsch](DE-UO-Topic-gameplay-settings#uoobstaclelookahead) · [Français](FR-UO-Topic-gameplay-settings#uoobstaclelookahead) · [Italiano](IT-UO-Topic-gameplay-settings#uoobstaclelookahead) · [Español](ES-UO-Topic-gameplay-settings#uoobstaclelookahead) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoobstaclelookahead) · [日本語](JA-UO-Topic-gameplay-settings#uoobstaclelookahead) · [한국어](KO-UO-Topic-gameplay-settings#uoobstaclelookahead)
+[Українська](UO-Topic-gameplay-settings#uo-obstaclelookahead) · [English](EN-UO-Topic-gameplay-settings#uo-obstaclelookahead) · [Русский](RU-UO-Topic-gameplay-settings#uo-obstaclelookahead) · [Deutsch](DE-UO-Topic-gameplay-settings#uo-obstaclelookahead) · [Français](FR-UO-Topic-gameplay-settings#uo-obstaclelookahead) · [Italiano](IT-UO-Topic-gameplay-settings#uo-obstaclelookahead) · [Español](ES-UO-Topic-gameplay-settings#uo-obstaclelookahead) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uo-obstaclelookahead) · [日本語](JA-UO-Topic-gameplay-settings#uo-obstaclelookahead) · [한국어](KO-UO-Topic-gameplay-settings#uo-obstaclelookahead)
 
 <a name="uo-obstaclelookahead-signatures"></a>
 ### Firmas de C#
@@ -350,14 +350,14 @@ Use el prefijo actual del chat, inicialmente `,`. Separe los argumentos con espa
 <a name="uo-obstaclelookahead-related"></a>
 ### Órdenes relacionadas
 
-[Estado de ejecución y ajustes del juego](ES-Script-Gameplay-Settings) · [UO.AutoNavigateAroundObstacles](ES-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [UO.ObstacleScanDistance](ES-UO-Topic-gameplay-settings#uoobstaclescandistance)
+[Estado de ejecución y ajustes del juego](ES-Script-Gameplay-Settings) · [UO.AutoNavigateAroundObstacles](ES-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) · [UO.ObstacleScanDistance](ES-UO-Topic-gameplay-settings#uo-obstaclescandistance)
 
 ---
 
 <a name="uo-obstaclescandistance"></a>
 ## UO.ObstacleScanDistance
 
-[Українська](UO-Topic-gameplay-settings#uoobstaclescandistance) · [English](EN-UO-Topic-gameplay-settings#uoobstaclescandistance) · [Русский](RU-UO-Topic-gameplay-settings#uoobstaclescandistance) · [Deutsch](DE-UO-Topic-gameplay-settings#uoobstaclescandistance) · [Français](FR-UO-Topic-gameplay-settings#uoobstaclescandistance) · [Italiano](IT-UO-Topic-gameplay-settings#uoobstaclescandistance) · [Español](ES-UO-Topic-gameplay-settings#uoobstaclescandistance) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoobstaclescandistance) · [日本語](JA-UO-Topic-gameplay-settings#uoobstaclescandistance) · [한국어](KO-UO-Topic-gameplay-settings#uoobstaclescandistance)
+[Українська](UO-Topic-gameplay-settings#uo-obstaclescandistance) · [English](EN-UO-Topic-gameplay-settings#uo-obstaclescandistance) · [Русский](RU-UO-Topic-gameplay-settings#uo-obstaclescandistance) · [Deutsch](DE-UO-Topic-gameplay-settings#uo-obstaclescandistance) · [Français](FR-UO-Topic-gameplay-settings#uo-obstaclescandistance) · [Italiano](IT-UO-Topic-gameplay-settings#uo-obstaclescandistance) · [Español](ES-UO-Topic-gameplay-settings#uo-obstaclescandistance) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uo-obstaclescandistance) · [日本語](JA-UO-Topic-gameplay-settings#uo-obstaclescandistance) · [한국어](KO-UO-Topic-gameplay-settings#uo-obstaclescandistance)
 
 <a name="uo-obstaclescandistance-signatures"></a>
 ### Firmas de C#
@@ -435,14 +435,14 @@ Use el prefijo actual del chat, inicialmente `,`. Separe los argumentos con espa
 <a name="uo-obstaclescandistance-related"></a>
 ### Órdenes relacionadas
 
-[Estado de ejecución y ajustes del juego](ES-Script-Gameplay-Settings) · [UO.AutoNavigateAroundObstacles](ES-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) · [UO.ObstacleLookAhead](ES-UO-Topic-gameplay-settings#uoobstaclelookahead)
+[Estado de ejecución y ajustes del juego](ES-Script-Gameplay-Settings) · [UO.AutoNavigateAroundObstacles](ES-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) · [UO.ObstacleLookAhead](ES-UO-Topic-gameplay-settings#uo-obstaclelookahead)
 
 ---
 
 <a name="uo-viewrange"></a>
 ## UO.ViewRange
 
-[Українська](UO-Topic-gameplay-settings#uoviewrange) · [English](EN-UO-Topic-gameplay-settings#uoviewrange) · [Русский](RU-UO-Topic-gameplay-settings#uoviewrange) · [Deutsch](DE-UO-Topic-gameplay-settings#uoviewrange) · [Français](FR-UO-Topic-gameplay-settings#uoviewrange) · [Italiano](IT-UO-Topic-gameplay-settings#uoviewrange) · [Español](ES-UO-Topic-gameplay-settings#uoviewrange) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoviewrange) · [日本語](JA-UO-Topic-gameplay-settings#uoviewrange) · [한국어](KO-UO-Topic-gameplay-settings#uoviewrange)
+[Українська](UO-Topic-gameplay-settings#uo-viewrange) · [English](EN-UO-Topic-gameplay-settings#uo-viewrange) · [Русский](RU-UO-Topic-gameplay-settings#uo-viewrange) · [Deutsch](DE-UO-Topic-gameplay-settings#uo-viewrange) · [Français](FR-UO-Topic-gameplay-settings#uo-viewrange) · [Italiano](IT-UO-Topic-gameplay-settings#uo-viewrange) · [Español](ES-UO-Topic-gameplay-settings#uo-viewrange) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uo-viewrange) · [日本語](JA-UO-Topic-gameplay-settings#uo-viewrange) · [한국어](KO-UO-Topic-gameplay-settings#uo-viewrange)
 
 <a name="uo-viewrange-signatures"></a>
 ### Firmas de C#
@@ -487,7 +487,7 @@ Consulte [estado de ejecución y ajustes del juego](ES-Script-Gameplay-Settings)
 
 El cliente envía una solicitud de alcance `0xC8`: el máximo entre la interfaz, los scripts activos y el alcance explícito del chat. Terminar un propietario libera su solicitud. La respuesta del servidor limita los objetos conservados sin modificar los valores solicitados. `FindDistance` es independiente.
 
-`YokoGameplayContexts.RefreshSessionViewRange → Send_ClientViewRange (0xC8) → World.EffectiveObjectViewRange`.
+`BadNewbieGameplayContexts.RefreshSessionViewRange → Send_ClientViewRange (0xC8) → World.EffectiveObjectViewRange`.
 
 <a name="uo-viewrange-examples"></a>
 ### Ejemplos independientes
@@ -527,7 +527,7 @@ Use el prefijo actual del chat, inicialmente `,`. Separe los argumentos con espa
 <a name="uo-ignoredistancecheck"></a>
 ## UO.IgnoreDistanceCheck
 
-[Українська](UO-Topic-gameplay-settings#uoignoredistancecheck) · [English](EN-UO-Topic-gameplay-settings#uoignoredistancecheck) · [Русский](RU-UO-Topic-gameplay-settings#uoignoredistancecheck) · [Deutsch](DE-UO-Topic-gameplay-settings#uoignoredistancecheck) · [Français](FR-UO-Topic-gameplay-settings#uoignoredistancecheck) · [Italiano](IT-UO-Topic-gameplay-settings#uoignoredistancecheck) · [Español](ES-UO-Topic-gameplay-settings#uoignoredistancecheck) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoignoredistancecheck) · [日本語](JA-UO-Topic-gameplay-settings#uoignoredistancecheck) · [한국어](KO-UO-Topic-gameplay-settings#uoignoredistancecheck)
+[Українська](UO-Topic-gameplay-settings#uo-ignoredistancecheck) · [English](EN-UO-Topic-gameplay-settings#uo-ignoredistancecheck) · [Русский](RU-UO-Topic-gameplay-settings#uo-ignoredistancecheck) · [Deutsch](DE-UO-Topic-gameplay-settings#uo-ignoredistancecheck) · [Français](FR-UO-Topic-gameplay-settings#uo-ignoredistancecheck) · [Italiano](IT-UO-Topic-gameplay-settings#uo-ignoredistancecheck) · [Español](ES-UO-Topic-gameplay-settings#uo-ignoredistancecheck) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uo-ignoredistancecheck) · [日本語](JA-UO-Topic-gameplay-settings#uo-ignoredistancecheck) · [한국어](KO-UO-Topic-gameplay-settings#uo-ignoredistancecheck)
 
 <a name="uo-ignoredistancecheck-signatures"></a>
 ### Firmas de C#
@@ -611,7 +611,7 @@ Use el prefijo actual del chat, inicialmente `,`. Separe los argumentos con espa
 <a name="uo-ignorestaminacheck"></a>
 ## UO.IgnoreStaminaCheck
 
-[Українська](UO-Topic-gameplay-settings#uoignorestaminacheck) · [English](EN-UO-Topic-gameplay-settings#uoignorestaminacheck) · [Русский](RU-UO-Topic-gameplay-settings#uoignorestaminacheck) · [Deutsch](DE-UO-Topic-gameplay-settings#uoignorestaminacheck) · [Français](FR-UO-Topic-gameplay-settings#uoignorestaminacheck) · [Italiano](IT-UO-Topic-gameplay-settings#uoignorestaminacheck) · [Español](ES-UO-Topic-gameplay-settings#uoignorestaminacheck) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uoignorestaminacheck) · [日本語](JA-UO-Topic-gameplay-settings#uoignorestaminacheck) · [한국어](KO-UO-Topic-gameplay-settings#uoignorestaminacheck)
+[Українська](UO-Topic-gameplay-settings#uo-ignorestaminacheck) · [English](EN-UO-Topic-gameplay-settings#uo-ignorestaminacheck) · [Русский](RU-UO-Topic-gameplay-settings#uo-ignorestaminacheck) · [Deutsch](DE-UO-Topic-gameplay-settings#uo-ignorestaminacheck) · [Français](FR-UO-Topic-gameplay-settings#uo-ignorestaminacheck) · [Italiano](IT-UO-Topic-gameplay-settings#uo-ignorestaminacheck) · [Español](ES-UO-Topic-gameplay-settings#uo-ignorestaminacheck) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uo-ignorestaminacheck) · [日本語](JA-UO-Topic-gameplay-settings#uo-ignorestaminacheck) · [한국어](KO-UO-Topic-gameplay-settings#uo-ignorestaminacheck)
 
 <a name="uo-ignorestaminacheck-signatures"></a>
 ### Firmas de C#
@@ -695,7 +695,7 @@ Use el prefijo actual del chat, inicialmente `,`. Separe los argumentos con espa
 <a name="uo-pausescriptsondisconnect"></a>
 ## UO.PauseScriptsOnDisconnect
 
-[Українська](UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [English](EN-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [Русский](RU-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [Deutsch](DE-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [Français](FR-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [Italiano](IT-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [Español](ES-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [日本語](JA-UO-Topic-gameplay-settings#uopausescriptsondisconnect) · [한국어](KO-UO-Topic-gameplay-settings#uopausescriptsondisconnect)
+[Українська](UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) · [English](EN-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) · [Русский](RU-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) · [Deutsch](DE-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) · [Français](FR-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) · [Italiano](IT-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) · [Español](ES-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) · [日本語](JA-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) · [한국어](KO-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect)
 
 <a name="uo-pausescriptsondisconnect-signatures"></a>
 ### Firmas de C#
@@ -740,7 +740,7 @@ Consulte [estado de ejecución y ajustes del juego](ES-Script-Gameplay-Settings)
 
 Al perder la conexión, los puntos de control pausan esta ejecución solo con true. El valor inicial false permite órdenes de conexión independientes. El propietario de un Disconnect explícito puede alcanzar su siguiente Connect.
 
-`YokoRunningScript.ExecutionState → ApplyDisconnectPauseState → cooperative checkpoints`.
+`BadNewbieRunningScript.ExecutionState → ApplyDisconnectPauseState → cooperative checkpoints`.
 
 <a name="uo-pausescriptsondisconnect-examples"></a>
 ### Ejemplos independientes
@@ -778,7 +778,7 @@ Use el prefijo actual del chat, inicialmente `,`. Separe los argumentos con espa
 <a name="uo-singleprocedureexecution"></a>
 ## UO.SingleProcedureExecution
 
-[Українська](UO-Topic-gameplay-settings#uosingleprocedureexecution) · [English](EN-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [Русский](RU-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [Deutsch](DE-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [Français](FR-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [Italiano](IT-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [Español](ES-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [日本語](JA-UO-Topic-gameplay-settings#uosingleprocedureexecution) · [한국어](KO-UO-Topic-gameplay-settings#uosingleprocedureexecution)
+[Українська](UO-Topic-gameplay-settings#uo-singleprocedureexecution) · [English](EN-UO-Topic-gameplay-settings#uo-singleprocedureexecution) · [Русский](RU-UO-Topic-gameplay-settings#uo-singleprocedureexecution) · [Deutsch](DE-UO-Topic-gameplay-settings#uo-singleprocedureexecution) · [Français](FR-UO-Topic-gameplay-settings#uo-singleprocedureexecution) · [Italiano](IT-UO-Topic-gameplay-settings#uo-singleprocedureexecution) · [Español](ES-UO-Topic-gameplay-settings#uo-singleprocedureexecution) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uo-singleprocedureexecution) · [日本語](JA-UO-Topic-gameplay-settings#uo-singleprocedureexecution) · [한국어](KO-UO-Topic-gameplay-settings#uo-singleprocedureexecution)
 
 <a name="uo-singleprocedureexecution-signatures"></a>
 ### Firmas de C#
@@ -864,7 +864,7 @@ Use el prefijo actual del chat, inicialmente `,`. Separe los argumentos con espa
 <a name="uo-singleprocedureperfile"></a>
 ## UO.SingleProcedurePerFile
 
-[Українська](UO-Topic-gameplay-settings#uosingleprocedureperfile) · [English](EN-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [Русский](RU-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [Deutsch](DE-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [Français](FR-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [Italiano](IT-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [Español](ES-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [日本語](JA-UO-Topic-gameplay-settings#uosingleprocedureperfile) · [한국어](KO-UO-Topic-gameplay-settings#uosingleprocedureperfile)
+[Українська](UO-Topic-gameplay-settings#uo-singleprocedureperfile) · [English](EN-UO-Topic-gameplay-settings#uo-singleprocedureperfile) · [Русский](RU-UO-Topic-gameplay-settings#uo-singleprocedureperfile) · [Deutsch](DE-UO-Topic-gameplay-settings#uo-singleprocedureperfile) · [Français](FR-UO-Topic-gameplay-settings#uo-singleprocedureperfile) · [Italiano](IT-UO-Topic-gameplay-settings#uo-singleprocedureperfile) · [Español](ES-UO-Topic-gameplay-settings#uo-singleprocedureperfile) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings#uo-singleprocedureperfile) · [日本語](JA-UO-Topic-gameplay-settings#uo-singleprocedureperfile) · [한국어](KO-UO-Topic-gameplay-settings#uo-singleprocedureperfile)
 
 <a name="uo-singleprocedureperfile-signatures"></a>
 ### Firmas de C#

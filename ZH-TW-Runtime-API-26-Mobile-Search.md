@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-findbynotoriety"></a>
-### [UO.FindByNotoriety](ZH-TW-UO-Topic-search#uofindbynotoriety)
+### [UO.FindByNotoriety](ZH-TW-UO-Topic-search#uo-findbynotoriety)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-findmobile"></a>
-### [UO.FindMobile](ZH-TW-UO-Topic-search-Part-2#uofindmobile)
+### [UO.FindMobile](ZH-TW-UO-Topic-search-Part-2#uo-findmobile)
 
 使用聯合字串過濾器尋找一個最接近的載入角色/生物。球員本人被排除在外。
 

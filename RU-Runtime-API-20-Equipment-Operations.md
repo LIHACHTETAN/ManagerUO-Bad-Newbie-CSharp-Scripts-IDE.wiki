@@ -7,7 +7,7 @@
 Каждая команда открывает карточку с C#-сигнатурами, параметрами и несколькими самостоятельными примерами.
 
 <a id="api-uo-dress"></a>
-### [UO.Dress](RU-UO-Topic-character#uodress)
+### [UO.Dress](RU-UO-Topic-character#uo-dress)
 
 [Персонаж](RU-UO-Topic-character)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-dresssavedset"></a>
-### [UO.DressSavedSet](RU-UO-Topic-character#uodresssavedset)
+### [UO.DressSavedSet](RU-UO-Topic-character#uo-dresssavedset)
 
 [Персонаж](RU-UO-Topic-character)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-dressspeed"></a>
-### [UO.DressSpeed](RU-UO-Topic-character#uodressspeed)
+### [UO.DressSpeed](RU-UO-Topic-character#uo-dressspeed)
 
 [Персонаж](RU-UO-Topic-character)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-equip"></a>
-### [UO.Equip](RU-UO-Topic-character#uoequip)
+### [UO.Equip](RU-UO-Topic-character#uo-equip)
 
 [Персонаж](RU-UO-Topic-character)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-equipdressset"></a>
-### [UO.EquipDressSet](RU-UO-Topic-character#uoequipdressset)
+### [UO.EquipDressSet](RU-UO-Topic-character#uo-equipdressset)
 
 [Персонаж](RU-UO-Topic-character)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-equipitems"></a>
-### [UO.EquipItems](RU-UO-Topic-character#uoequipitems)
+### [UO.EquipItems](RU-UO-Topic-character#uo-equipitems)
 
 [Персонаж](RU-UO-Topic-character)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-equiplastweapon"></a>
-### [UO.EquipLastWeapon](RU-UO-Topic-character#uoequiplastweapon)
+### [UO.EquipLastWeapon](RU-UO-Topic-character#uo-equiplastweapon)
 
 [Персонаж](RU-UO-Topic-character)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-equipt"></a>
-### [UO.EquipT](RU-UO-Topic-character#uoequipt)
+### [UO.EquipT](RU-UO-Topic-character#uo-equipt)
 
 [Персонаж](RU-UO-Topic-character)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-getequipment"></a>
-### [UO.GetEquipment](RU-UO-Topic-character-Part-2#uogetequipment)
+### [UO.GetEquipment](RU-UO-Topic-character-Part-2#uo-getequipment)
 
 [Персонаж](RU-UO-Topic-character)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-getlayer"></a>
-### [UO.GetLayer](RU-UO-Topic-items#uogetlayer)
+### [UO.GetLayer](RU-UO-Topic-items#uo-getlayer)
 
 [Предметы](RU-UO-Topic-items)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-getlayercount"></a>
-### [UO.GetLayerCount](RU-UO-Topic-world-geometry#uogetlayercount)
+### [UO.GetLayerCount](RU-UO-Topic-world-geometry#uo-getlayercount)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-getplayerstatustext"></a>
-### [UO.GetPlayerStatusText](RU-UO-Topic-character-Part-2#uogetplayerstatustext)
+### [UO.GetPlayerStatusText](RU-UO-Topic-character-Part-2#uo-getplayerstatustext)
 
 [Персонаж](RU-UO-Topic-character)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-gettilelayer"></a>
-### [UO.GetTileLayer](RU-UO-Topic-world-geometry#uogettilelayer)
+### [UO.GetTileLayer](RU-UO-Topic-world-geometry#uo-gettilelayer)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-objatlayer"></a>
-### [UO.ObjAtLayer](RU-UO-Topic-character-Part-4#uoobjatlayer)
+### [UO.ObjAtLayer](RU-UO-Topic-character-Part-4#uo-objatlayer)
 
 [Персонаж](RU-UO-Topic-character)
 
@@ -119,14 +119,14 @@
 
 
 <a id="api-uo-objatlayerex"></a>
-### [UO.ObjAtLayerEx](RU-UO-Topic-character-Part-4#uoobjatlayerex)
+### [UO.ObjAtLayerEx](RU-UO-Topic-character-Part-4#uo-objatlayerex)
 
 Читает предмет/контейнер в заданном слое у указанного загруженного персонажа.
 
 Возвращает серийный номер (ID) предмета, экипированного в указанном слое заданного мобайла.
 
 <a id="api-uo-setdress"></a>
-### [UO.SetDress](RU-UO-Topic-character-Part-4#uosetdress)
+### [UO.SetDress](RU-UO-Topic-character-Part-4#uo-setdress)
 
 [Персонаж](RU-UO-Topic-character)
 
@@ -134,7 +134,7 @@
 
 
 <a id="api-uo-setdressspeed"></a>
-### [UO.SetDressSpeed](RU-UO-Topic-character-Part-4#uosetdressspeed)
+### [UO.SetDressSpeed](RU-UO-Topic-character-Part-4#uo-setdressspeed)
 
 [Персонаж](RU-UO-Topic-character)
 
@@ -142,7 +142,7 @@
 
 
 <a id="api-uo-undress"></a>
-### [UO.Undress](RU-UO-Topic-character-Part-5#uoundress)
+### [UO.Undress](RU-UO-Topic-character-Part-5#uo-undress)
 
 [Персонаж](RU-UO-Topic-character)
 
@@ -150,7 +150,7 @@
 
 
 <a id="api-uo-unequip"></a>
-### [UO.Unequip](RU-UO-Topic-character-Part-5#uounequip)
+### [UO.Unequip](RU-UO-Topic-character-Part-5#uo-unequip)
 
 [Персонаж](RU-UO-Topic-character)
 
@@ -158,7 +158,7 @@
 
 
 <a id="api-uo-unequipitems"></a>
-### [UO.UnequipItems](RU-UO-Topic-character-Part-5#uounequipitems)
+### [UO.UnequipItems](RU-UO-Topic-character-Part-5#uo-unequipitems)
 
 [Персонаж](RU-UO-Topic-character)
 
@@ -166,7 +166,7 @@
 
 
 <a id="api-uo-unsetdress"></a>
-### [UO.UnsetDress](RU-UO-Topic-character-Part-5#uounsetdress)
+### [UO.UnsetDress](RU-UO-Topic-character-Part-5#uo-unsetdress)
 
 [Персонаж](RU-UO-Topic-character)
 
@@ -174,7 +174,7 @@
 
 
 <a id="api-uo-wearitem"></a>
-### [UO.WearItem](RU-UO-Topic-character-Part-5#uowearitem)
+### [UO.WearItem](RU-UO-Topic-character-Part-5#uo-wearitem)
 
 [Персонаж](RU-UO-Topic-character)
 

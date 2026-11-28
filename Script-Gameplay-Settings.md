@@ -28,34 +28,34 @@ C# використовує типізований масив; getter повер
 
 | UO | Призначення | Початкове значення |
 | --- | --- | --- |
-| [UO.AutoloadFile](UO-Topic-gameplay-settings-Part-3#uoautoloadfile) | вибір стартового файлу | `"autoload.csx"` |
-| [UO.AutoBuyDelay](UO-Topic-gameplay-settings-Part-2#uoautobuydelay) | затримка автоматичної купівлі | `3` |
-| [UO.AutoBuyEnabled](UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) | автоматична купівля | `false` |
-| [UO.AutoBuyLists](UO-Topic-gameplay-settings-Part-2#uoautobuylists) | списки правил купівлі | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.AutoBuyRules](UO-Topic-gameplay-settings-Part-2#uoautobuyrules) | правила купівлі | `[]` |
-| [UO.AutoCloseDoorDelayMs](UO-Topic-gameplay-settings#uoautoclosedoordelayms) | затримка закриття дверей | `0` |
-| [UO.AutoCloseDoors](UO-Topic-gameplay-settings#uoautoclosedoors) | закриття дверей позаду | `false` |
-| [UO.AutoLootBagSerial](UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) | сумка для здобичі | `0` |
-| [UO.AutoLootDelay](UO-Topic-gameplay-settings-Part-2#uoautolootdelay) | затримка збирання здобичі | `600` |
-| [UO.AutoLootEnabled](UO-Topic-gameplay-settings-Part-2#uoautolootenabled) | автоматичне збирання здобичі | `false` |
-| [UO.AutoLootFromGround](UO-Topic-gameplay-settings-Part-2#uoautolootfromground) | збирання з землі | `false` |
-| [UO.AutoLootLists](UO-Topic-gameplay-settings-Part-2#uoautolootlists) | списки правил здобичі | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.AutoLootRange](UO-Topic-gameplay-settings-Part-2#uoautolootrange) | радіус збирання здобичі | `2` |
-| [UO.AutoLootRules](UO-Topic-gameplay-settings-Part-2#uoautolootrules) | правила здобичі | `[]` |
-| [UO.AutoNavigateAroundObstacles](UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) | обхід перешкод у командах Step | `false` |
-| [UO.AutoSellDelay](UO-Topic-gameplay-settings-Part-2#uoautoselldelay) | затримка автоматичного продажу | `3` |
-| [UO.AutoSellEnabled](UO-Topic-gameplay-settings-Part-2#uoautosellenabled) | автоматичний продаж | `false` |
-| [UO.AutoSellLists](UO-Topic-gameplay-settings-Part-2#uoautoselllists) | списки правил продажу | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.AutoSellRules](UO-Topic-gameplay-settings-Part-2#uoautosellrules) | правила продажу | `[]` |
-| [UO.ObstacleLookAhead](UO-Topic-gameplay-settings#uoobstaclelookahead) | перевірка маршруту наперед | `3` |
-| [UO.ObstacleScanDistance](UO-Topic-gameplay-settings#uoobstaclescandistance) | бічний бюджет обходу | `2` |
-| [UO.ViewRange](UO-Topic-gameplay-settings#uoviewrange) | запитана дальність видимості | `18` |
-| [UO.IgnoreDistanceCheck](UO-Topic-gameplay-settings#uoignoredistancecheck) | пропуск локальної перевірки відстані | `false` |
-| [UO.IgnoreStaminaCheck](UO-Topic-gameplay-settings#uoignorestaminacheck) | пропуск локального порога витривалості | `true` |
-| [UO.KeepGumpOpen](UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) | утримання ігрового вікна відкритим | `null` || [UO.CommandPrefix](UO-Topic-gameplay-settings-Part-3#uocommandprefix) | префікс команд чату | `","` |
-| [UO.PauseScriptsOnDisconnect](UO-Topic-gameplay-settings#uopausescriptsondisconnect) | пауза після втрати з’єднання | `false` |
-| [UO.SingleProcedureExecution](UO-Topic-gameplay-settings#uosingleprocedureexecution) | допуск однієї процедури | `false` |
-| [UO.SingleProcedurePerFile](UO-Topic-gameplay-settings#uosingleprocedureperfile) | послідовні процедури одного файлу | `false` |
+| [UO.AutoloadFile](UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) | вибір стартового файлу | `"autoload.csx"` |
+| [UO.AutoBuyDelay](UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) | затримка автоматичної купівлі | `3` |
+| [UO.AutoBuyEnabled](UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) | автоматична купівля | `false` |
+| [UO.AutoBuyLists](UO-Topic-gameplay-settings-Part-2#uo-autobuylists) | списки правил купівлі | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoBuyRules](UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) | правила купівлі | `[]` |
+| [UO.AutoCloseDoorDelayMs](UO-Topic-gameplay-settings#uo-autoclosedoordelayms) | затримка закриття дверей | `0` |
+| [UO.AutoCloseDoors](UO-Topic-gameplay-settings#uo-autoclosedoors) | закриття дверей позаду | `false` |
+| [UO.AutoLootBagSerial](UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) | сумка для здобичі | `0` |
+| [UO.AutoLootDelay](UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) | затримка збирання здобичі | `600` |
+| [UO.AutoLootEnabled](UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) | автоматичне збирання здобичі | `false` |
+| [UO.AutoLootFromGround](UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) | збирання з землі | `false` |
+| [UO.AutoLootLists](UO-Topic-gameplay-settings-Part-2#uo-autolootlists) | списки правил здобичі | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoLootRange](UO-Topic-gameplay-settings-Part-2#uo-autolootrange) | радіус збирання здобичі | `2` |
+| [UO.AutoLootRules](UO-Topic-gameplay-settings-Part-2#uo-autolootrules) | правила здобичі | `[]` |
+| [UO.AutoNavigateAroundObstacles](UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) | обхід перешкод у командах Step | `false` |
+| [UO.AutoSellDelay](UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) | затримка автоматичного продажу | `3` |
+| [UO.AutoSellEnabled](UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) | автоматичний продаж | `false` |
+| [UO.AutoSellLists](UO-Topic-gameplay-settings-Part-2#uo-autoselllists) | списки правил продажу | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoSellRules](UO-Topic-gameplay-settings-Part-2#uo-autosellrules) | правила продажу | `[]` |
+| [UO.ObstacleLookAhead](UO-Topic-gameplay-settings#uo-obstaclelookahead) | перевірка маршруту наперед | `3` |
+| [UO.ObstacleScanDistance](UO-Topic-gameplay-settings#uo-obstaclescandistance) | бічний бюджет обходу | `2` |
+| [UO.ViewRange](UO-Topic-gameplay-settings#uo-viewrange) | запитана дальність видимості | `18` |
+| [UO.IgnoreDistanceCheck](UO-Topic-gameplay-settings#uo-ignoredistancecheck) | пропуск локальної перевірки відстані | `false` |
+| [UO.IgnoreStaminaCheck](UO-Topic-gameplay-settings#uo-ignorestaminacheck) | пропуск локального порога витривалості | `true` |
+| [UO.KeepGumpOpen](UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) | утримання ігрового вікна відкритим | `null` || [UO.CommandPrefix](UO-Topic-gameplay-settings-Part-3#uo-commandprefix) | префікс команд чату | `","` |
+| [UO.PauseScriptsOnDisconnect](UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) | пауза після втрати з’єднання | `false` |
+| [UO.SingleProcedureExecution](UO-Topic-gameplay-settings#uo-singleprocedureexecution) | допуск однієї процедури | `false` |
+| [UO.SingleProcedurePerFile](UO-Topic-gameplay-settings#uo-singleprocedureperfile) | послідовні процедури одного файлу | `false` |
 
 ## Реальна поведінка
 

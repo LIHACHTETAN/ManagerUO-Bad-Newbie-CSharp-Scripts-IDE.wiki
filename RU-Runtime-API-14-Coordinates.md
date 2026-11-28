@@ -7,7 +7,7 @@
 Каждая команда открывает карточку с C#-сигнатурами, параметрами и несколькими самостоятельными примерами.
 
 <a id="api-uo-getx"></a>
-### [UO.GetX](RU-UO-Topic-world-geometry#uogetx)
+### [UO.GetX](RU-UO-Topic-world-geometry#uo-getx)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-gety"></a>
-### [UO.GetY](RU-UO-Topic-world-geometry#uogety)
+### [UO.GetY](RU-UO-Topic-world-geometry#uo-gety)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-getyellowbar"></a>
-### [UO.GetYellowBar](RU-UO-Topic-character-Part-3#uogetyellowbar)
+### [UO.GetYellowBar](RU-UO-Topic-character-Part-3#uo-getyellowbar)
 
 [Персонаж](RU-UO-Topic-character)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-getz"></a>
-### [UO.GetZ](RU-UO-Topic-world-geometry-Part-2#uogetz)
+### [UO.GetZ](RU-UO-Topic-world-geometry-Part-2#uo-getz)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-lasttargetx"></a>
-### [UO.LastTargetX](RU-UO-Topic-targeting#uolasttargetx)
+### [UO.LastTargetX](RU-UO-Topic-targeting#uo-lasttargetx)
 
 [Targeting](RU-UO-Topic-targeting)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-lasttargety"></a>
-### [UO.LastTargetY](RU-UO-Topic-targeting#uolasttargety)
+### [UO.LastTargetY](RU-UO-Topic-targeting#uo-lasttargety)
 
 [Targeting](RU-UO-Topic-targeting)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-waittargetxyz"></a>
-### [UO.WaitTargetXYZ](RU-UO-Topic-targeting#uowaittargetxyz)
+### [UO.WaitTargetXYZ](RU-UO-Topic-targeting#uo-waittargetxyz)
 
 [Targeting](RU-UO-Topic-targeting)
 

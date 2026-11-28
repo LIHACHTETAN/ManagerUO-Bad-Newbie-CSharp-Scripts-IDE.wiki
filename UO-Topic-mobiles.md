@@ -10,36 +10,36 @@
 
 | Тема | Команди та пояснення |
 | --- | --- |
-| Гравці | [UO.GetMobiles](UO-Topic-mobiles#uogetmobiles-1) · [UO.FindMobile](UO-Topic-search-Part-2#uofindmobile) |
-| Неігрові персонажі (NPC) | [UO.IsNpc](UO-Topic-mobiles#uoisnpc-1) · [UO.FindMobile](UO-Topic-search-Part-2#uofindmobile) |
-| Монстри | [UO.FindType](UO-Topic-search-Part-2#uofindtype) · [UO.FindMobile](UO-Topic-search-Part-2#uofindmobile) |
-| Приручені істоти | [UO.GetPetsCurrent](UO-Topic-mobiles#uogetpetscurrent) · [UO.GetPetsMax](UO-Topic-mobiles#uogetpetsmax) |
-| Підконтрольні істоти | [UO.GetFollowers](UO-Topic-mobiles#uogetfollowers) · [UO.GetFollowersMax](UO-Topic-mobiles#uogetfollowersmax) |
-| Ім’я, ідентифікатор і графічний тип | [UO.GetName](UO-Topic-items#uogetname) · [UO.GetSerial](UO-Topic-items#uogetserial) · [UO.GetType](UO-Topic-items#uogettype) |
-| Координати | [UO.GetX](UO-Topic-world-geometry#uogetx) · [UO.GetY](UO-Topic-world-geometry#uogety) · [UO.GetZ](UO-Topic-world-geometry-Part-2#uogetz) |
-| Відстань | [UO.GetDistance](UO-Topic-world-geometry#uogetdistance-1) |
-| Репутація та статус щодо гравця | [UO.Notoriety](UO-Topic-mobiles#uonotoriety) |
-| Стан | [UO.GetStatus](UO-Topic-character-Part-3#uogetstatus) · [UO.Alive](UO-Topic-character#uoalive) · [UO.Dead](UO-Topic-character#uodead) · [UO.Hidden](UO-Topic-character-Part-3#uohidden) · [UO.Poisoned](UO-Topic-character-Part-4#uopoisoned) · [UO.Paralyzed](UO-Topic-character-Part-4#uoparalyzed) |
-| Зміна імені | [UO.Rename](UO-Topic-mobiles#uorename) |
+| Гравці | [UO.GetMobiles](UO-Topic-mobiles#uo-getmobiles) · [UO.FindMobile](UO-Topic-search-Part-2#uo-findmobile) |
+| Неігрові персонажі (NPC) | [UO.IsNpc](UO-Topic-mobiles#uo-isnpc) · [UO.FindMobile](UO-Topic-search-Part-2#uo-findmobile) |
+| Монстри | [UO.FindType](UO-Topic-search-Part-2#uo-findtype) · [UO.FindMobile](UO-Topic-search-Part-2#uo-findmobile) |
+| Приручені істоти | [UO.GetPetsCurrent](UO-Topic-mobiles#uo-getpetscurrent) · [UO.GetPetsMax](UO-Topic-mobiles#uo-getpetsmax) |
+| Підконтрольні істоти | [UO.GetFollowers](UO-Topic-mobiles#uo-getfollowers) · [UO.GetFollowersMax](UO-Topic-mobiles#uo-getfollowersmax) |
+| Ім’я, ідентифікатор і графічний тип | [UO.GetName](UO-Topic-items#uo-getname) · [UO.GetSerial](UO-Topic-items#uo-getserial) · [UO.GetType](UO-Topic-items#uo-gettype) |
+| Координати | [UO.GetX](UO-Topic-world-geometry#uo-getx) · [UO.GetY](UO-Topic-world-geometry#uo-gety) · [UO.GetZ](UO-Topic-world-geometry-Part-2#uo-getz) |
+| Відстань | [UO.GetDistance](UO-Topic-world-geometry#uo-getdistance) |
+| Репутація та статус щодо гравця | [UO.Notoriety](UO-Topic-mobiles#uo-notoriety) |
+| Стан | [UO.GetStatus](UO-Topic-character-Part-3#uo-getstatus) · [UO.Alive](UO-Topic-character#uo-alive) · [UO.Dead](UO-Topic-character#uo-dead) · [UO.Hidden](UO-Topic-character-Part-3#uo-hidden) · [UO.Poisoned](UO-Topic-character-Part-4#uo-poisoned) · [UO.Paralyzed](UO-Topic-character-Part-4#uo-paralyzed) |
+| Зміна імені | [UO.Rename](UO-Topic-mobiles#uo-rename) |
 
 <a id="все-команды-темы"></a>
 ## Усі команди теми
 
 ### Гравці, NPC та монстри
 
-[UO.GetMobile](UO-Topic-mobiles#uogetmobile) · [UO.GetMobiles](UO-Topic-mobiles#uogetmobiles-1) · [UO.IsNpc](UO-Topic-mobiles#uoisnpc-1)
+[UO.GetMobile](UO-Topic-mobiles#uo-getmobile) · [UO.GetMobiles](UO-Topic-mobiles#uo-getmobiles) · [UO.IsNpc](UO-Topic-mobiles#uo-isnpc)
 
 ### Приручені та підконтрольні істоти
 
-[UO.Followers](UO-Topic-mobiles#uofollowers) · [UO.GetFollowers](UO-Topic-mobiles#uogetfollowers) · [UO.FollowersMax](UO-Topic-mobiles#uofollowersmax) · [UO.GetFollowersMax](UO-Topic-mobiles#uogetfollowersmax) · [UO.PetsCurrent](UO-Topic-mobiles#uopetscurrent) · [UO.GetPetsCurrent](UO-Topic-mobiles#uogetpetscurrent) · [UO.PetsMax](UO-Topic-mobiles#uopetsmax) · [UO.GetPetsMax](UO-Topic-mobiles#uogetpetsmax)
+[UO.Followers](UO-Topic-mobiles#uo-followers) · [UO.GetFollowers](UO-Topic-mobiles#uo-getfollowers) · [UO.FollowersMax](UO-Topic-mobiles#uo-followersmax) · [UO.GetFollowersMax](UO-Topic-mobiles#uo-getfollowersmax) · [UO.PetsCurrent](UO-Topic-mobiles#uo-petscurrent) · [UO.GetPetsCurrent](UO-Topic-mobiles#uo-getpetscurrent) · [UO.PetsMax](UO-Topic-mobiles#uo-petsmax) · [UO.GetPetsMax](UO-Topic-mobiles#uo-getpetsmax)
 
 ### Репутація та статус щодо гравця
 
-[UO.Notoriety](UO-Topic-mobiles#uonotoriety) · [UO.GetNotoriety](UO-Topic-mobiles#uogetnotoriety-1)
+[UO.Notoriety](UO-Topic-mobiles#uo-notoriety) · [UO.GetNotoriety](UO-Topic-mobiles#uo-getnotoriety)
 
 ### Зміна імені
 
-[UO.CanChangeName](UO-Topic-mobiles#uocanchangename) · [UO.MobileCanBeRenamed](UO-Topic-mobiles#uomobilecanberenamed) · [UO.Rename](UO-Topic-mobiles#uorename) · [UO.RenameMobile](UO-Topic-mobiles#uorenamemobile)
+[UO.CanChangeName](UO-Topic-mobiles#uo-canchangename) · [UO.MobileCanBeRenamed](UO-Topic-mobiles#uo-mobilecanberenamed) · [UO.Rename](UO-Topic-mobiles#uo-rename) · [UO.RenameMobile](UO-Topic-mobiles#uo-renamemobile)
 
 ## Приклади на тему
 
@@ -47,7 +47,7 @@
 
 ### UO.GetMobiles
 
-[Параметри, результат та всі сценарії](UO-Topic-mobiles#uogetmobiles-1)
+[Параметри, результат та всі сценарії](UO-Topic-mobiles#uo-getmobiles)
 
 ```csharp
 var radius = 12;
@@ -72,7 +72,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 
 ### UO.GetNotoriety
 
-[Параметри, результат та всі сценарії](UO-Topic-mobiles#uogetnotoriety-1)
+[Параметри, результат та всі сценарії](UO-Topic-mobiles#uo-getnotoriety)
 
 ```csharp
 var value = UO.GetNotoriety();
@@ -86,7 +86,7 @@ UO.Print("GetNotoriety: " + Convert.ToString(value));
 <a name="uo-canchangename"></a>
 ## UO.CanChangeName
 
-[Українська](UO-Topic-mobiles#uocanchangename) · [Русский](RU-UO-Topic-mobiles#uocanchangename) · [English](EN-UO-Topic-mobiles#uocanchangename) · [Deutsch](DE-UO-Topic-mobiles#uocanchangename) · [Français](FR-UO-Topic-mobiles#uocanchangename) · [Italiano](IT-UO-Topic-mobiles#uocanchangename) · [Español](ES-UO-Topic-mobiles#uocanchangename) · [繁體中文](ZH-TW-UO-Topic-mobiles#uocanchangename) · [日本語](JA-UO-Topic-mobiles#uocanchangename) · [한국어](KO-UO-Topic-mobiles#uocanchangename)
+[Українська](UO-Topic-mobiles#uo-canchangename) · [Русский](RU-UO-Topic-mobiles#uo-canchangename) · [English](EN-UO-Topic-mobiles#uo-canchangename) · [Deutsch](DE-UO-Topic-mobiles#uo-canchangename) · [Français](FR-UO-Topic-mobiles#uo-canchangename) · [Italiano](IT-UO-Topic-mobiles#uo-canchangename) · [Español](ES-UO-Topic-mobiles#uo-canchangename) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-canchangename) · [日本語](JA-UO-Topic-mobiles#uo-canchangename) · [한국어](KO-UO-Topic-mobiles#uo-canchangename)
 
 <a name="uo-canchangename-c-сигнатури"></a>
 ### C#-сигнатури
@@ -270,7 +270,7 @@ public int CanChangeName(InjectionValue id) => bridge.CanChangeName(GetObject(id
 <a name="uo-followers"></a>
 ## UO.Followers
 
-[Українська](UO-Topic-mobiles#uofollowers) · [Русский](RU-UO-Topic-mobiles#uofollowers) · [English](EN-UO-Topic-mobiles#uofollowers) · [Deutsch](DE-UO-Topic-mobiles#uofollowers) · [Français](FR-UO-Topic-mobiles#uofollowers) · [Italiano](IT-UO-Topic-mobiles#uofollowers) · [Español](ES-UO-Topic-mobiles#uofollowers) · [繁體中文](ZH-TW-UO-Topic-mobiles#uofollowers) · [日本語](JA-UO-Topic-mobiles#uofollowers) · [한국어](KO-UO-Topic-mobiles#uofollowers)
+[Українська](UO-Topic-mobiles#uo-followers) · [Русский](RU-UO-Topic-mobiles#uo-followers) · [English](EN-UO-Topic-mobiles#uo-followers) · [Deutsch](DE-UO-Topic-mobiles#uo-followers) · [Français](FR-UO-Topic-mobiles#uo-followers) · [Italiano](IT-UO-Topic-mobiles#uo-followers) · [Español](ES-UO-Topic-mobiles#uo-followers) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-followers) · [日本語](JA-UO-Topic-mobiles#uo-followers) · [한국어](KO-UO-Topic-mobiles#uo-followers)
 
 <a name="uo-followers-c-сигнатури"></a>
 ### C#-сигнатури
@@ -452,7 +452,7 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Followers]`](Runtime-Helpers-F#helper-f2cd726d2294c454).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Followers]`](Runtime-Helpers-F.md#helper-f2cd726d2294c454).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Followers`](Runtime-Helpers-E#helper-ed45f403e8e17b24): `bridge.Followers`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -473,7 +473,7 @@ C# враховує регістр. Використовуйте точне ім
 <a name="uo-followersmax"></a>
 ## UO.FollowersMax
 
-[Українська](UO-Topic-mobiles#uofollowersmax) · [Русский](RU-UO-Topic-mobiles#uofollowersmax) · [English](EN-UO-Topic-mobiles#uofollowersmax) · [Deutsch](DE-UO-Topic-mobiles#uofollowersmax) · [Français](FR-UO-Topic-mobiles#uofollowersmax) · [Italiano](IT-UO-Topic-mobiles#uofollowersmax) · [Español](ES-UO-Topic-mobiles#uofollowersmax) · [繁體中文](ZH-TW-UO-Topic-mobiles#uofollowersmax) · [日本語](JA-UO-Topic-mobiles#uofollowersmax) · [한국어](KO-UO-Topic-mobiles#uofollowersmax)
+[Українська](UO-Topic-mobiles#uo-followersmax) · [Русский](RU-UO-Topic-mobiles#uo-followersmax) · [English](EN-UO-Topic-mobiles#uo-followersmax) · [Deutsch](DE-UO-Topic-mobiles#uo-followersmax) · [Français](FR-UO-Topic-mobiles#uo-followersmax) · [Italiano](IT-UO-Topic-mobiles#uo-followersmax) · [Español](ES-UO-Topic-mobiles#uo-followersmax) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-followersmax) · [日本語](JA-UO-Topic-mobiles#uo-followersmax) · [한국어](KO-UO-Topic-mobiles#uo-followersmax)
 
 <a name="uo-followersmax-c-сигнатури"></a>
 ### C#-сигнатури
@@ -655,7 +655,7 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [FollowersMax]`](Runtime-Helpers-0#helper-0105e30390d979e5).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [FollowersMax]`](Runtime-Helpers-0.md#helper-0105e30390d979e5).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FollowersMax`](Runtime-Helpers-1#helper-1c8085a541f4961e): `bridge.FollowersMax`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -676,7 +676,7 @@ C# враховує регістр. Використовуйте точне ім
 <a name="uo-getfollowers"></a>
 ## UO.GetFollowers
 
-[Українська](UO-Topic-mobiles#uogetfollowers) · [Русский](RU-UO-Topic-mobiles#uogetfollowers) · [English](EN-UO-Topic-mobiles#uogetfollowers) · [Deutsch](DE-UO-Topic-mobiles#uogetfollowers) · [Français](FR-UO-Topic-mobiles#uogetfollowers) · [Italiano](IT-UO-Topic-mobiles#uogetfollowers) · [Español](ES-UO-Topic-mobiles#uogetfollowers) · [繁體中文](ZH-TW-UO-Topic-mobiles#uogetfollowers) · [日本語](JA-UO-Topic-mobiles#uogetfollowers) · [한국어](KO-UO-Topic-mobiles#uogetfollowers)
+[Українська](UO-Topic-mobiles#uo-getfollowers) · [Русский](RU-UO-Topic-mobiles#uo-getfollowers) · [English](EN-UO-Topic-mobiles#uo-getfollowers) · [Deutsch](DE-UO-Topic-mobiles#uo-getfollowers) · [Français](FR-UO-Topic-mobiles#uo-getfollowers) · [Italiano](IT-UO-Topic-mobiles#uo-getfollowers) · [Español](ES-UO-Topic-mobiles#uo-getfollowers) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-getfollowers) · [日本語](JA-UO-Topic-mobiles#uo-getfollowers) · [한국어](KO-UO-Topic-mobiles#uo-getfollowers)
 
 <a name="uo-getfollowers-c-сигнатури"></a>
 ### C#-сигнатури
@@ -858,7 +858,7 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetFollowers]`](Runtime-Helpers-8#helper-80b49df5e3c4b298).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetFollowers]`](Runtime-Helpers-8.md#helper-80b49df5e3c4b298).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Followers`](Runtime-Helpers-E#helper-ed45f403e8e17b24): `bridge.Followers`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -879,7 +879,7 @@ C# враховує регістр. Використовуйте точне ім
 <a name="uo-getfollowersmax"></a>
 ## UO.GetFollowersMax
 
-[Українська](UO-Topic-mobiles#uogetfollowersmax) · [Русский](RU-UO-Topic-mobiles#uogetfollowersmax) · [English](EN-UO-Topic-mobiles#uogetfollowersmax) · [Deutsch](DE-UO-Topic-mobiles#uogetfollowersmax) · [Français](FR-UO-Topic-mobiles#uogetfollowersmax) · [Italiano](IT-UO-Topic-mobiles#uogetfollowersmax) · [Español](ES-UO-Topic-mobiles#uogetfollowersmax) · [繁體中文](ZH-TW-UO-Topic-mobiles#uogetfollowersmax) · [日本語](JA-UO-Topic-mobiles#uogetfollowersmax) · [한국어](KO-UO-Topic-mobiles#uogetfollowersmax)
+[Українська](UO-Topic-mobiles#uo-getfollowersmax) · [Русский](RU-UO-Topic-mobiles#uo-getfollowersmax) · [English](EN-UO-Topic-mobiles#uo-getfollowersmax) · [Deutsch](DE-UO-Topic-mobiles#uo-getfollowersmax) · [Français](FR-UO-Topic-mobiles#uo-getfollowersmax) · [Italiano](IT-UO-Topic-mobiles#uo-getfollowersmax) · [Español](ES-UO-Topic-mobiles#uo-getfollowersmax) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-getfollowersmax) · [日本語](JA-UO-Topic-mobiles#uo-getfollowersmax) · [한국어](KO-UO-Topic-mobiles#uo-getfollowersmax)
 
 <a name="uo-getfollowersmax-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1061,7 +1061,7 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetFollowersMax]`](Runtime-Helpers-6#helper-65f249dc3519389d).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetFollowersMax]`](Runtime-Helpers-6.md#helper-65f249dc3519389d).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FollowersMax`](Runtime-Helpers-1#helper-1c8085a541f4961e): `bridge.FollowersMax`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -1082,7 +1082,7 @@ C# враховує регістр. Використовуйте точне ім
 <a name="uo-getmobile"></a>
 ## UO.GetMobile
 
-[Українська](UO-Topic-mobiles#uogetmobile) · [Русский](RU-UO-Topic-mobiles#uogetmobile) · [English](EN-UO-Topic-mobiles#uogetmobile) · [Deutsch](DE-UO-Topic-mobiles#uogetmobile) · [Français](FR-UO-Topic-mobiles#uogetmobile) · [Italiano](IT-UO-Topic-mobiles#uogetmobile) · [Español](ES-UO-Topic-mobiles#uogetmobile) · [繁體中文](ZH-TW-UO-Topic-mobiles#uogetmobile) · [日本語](JA-UO-Topic-mobiles#uogetmobile) · [한국어](KO-UO-Topic-mobiles#uogetmobile)
+[Українська](UO-Topic-mobiles#uo-getmobile) · [Русский](RU-UO-Topic-mobiles#uo-getmobile) · [English](EN-UO-Topic-mobiles#uo-getmobile) · [Deutsch](DE-UO-Topic-mobiles#uo-getmobile) · [Français](FR-UO-Topic-mobiles#uo-getmobile) · [Italiano](IT-UO-Topic-mobiles#uo-getmobile) · [Español](ES-UO-Topic-mobiles#uo-getmobile) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-getmobile) · [日本語](JA-UO-Topic-mobiles#uo-getmobile) · [한국어](KO-UO-Topic-mobiles#uo-getmobile)
 
 <a name="uo-getmobile-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1265,7 +1265,7 @@ case "getmobile":
 <a name="uo-getmobiles"></a>
 ## UO.GetMobiles
 
-[Українська](UO-Topic-mobiles#uogetmobiles-1) · [Русский](RU-UO-Topic-mobiles#uogetmobiles-1) · [English](EN-UO-Topic-mobiles#uogetmobiles-1) · [Deutsch](DE-UO-Topic-mobiles#uogetmobiles-1) · [Français](FR-UO-Topic-mobiles#uogetmobiles-1) · [Italiano](IT-UO-Topic-mobiles#uogetmobiles-1) · [Español](ES-UO-Topic-mobiles#uogetmobiles-1) · [繁體中文](ZH-TW-UO-Topic-mobiles#uogetmobiles-1) · [日本語](JA-UO-Topic-mobiles#uogetmobiles-1) · [한국어](KO-UO-Topic-mobiles#uogetmobiles-1)
+[Українська](UO-Topic-mobiles#uo-getmobiles) · [Русский](RU-UO-Topic-mobiles#uo-getmobiles) · [English](EN-UO-Topic-mobiles#uo-getmobiles) · [Deutsch](DE-UO-Topic-mobiles#uo-getmobiles) · [Français](FR-UO-Topic-mobiles#uo-getmobiles) · [Italiano](IT-UO-Topic-mobiles#uo-getmobiles) · [Español](ES-UO-Topic-mobiles#uo-getmobiles) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-getmobiles) · [日本語](JA-UO-Topic-mobiles#uo-getmobiles) · [한국어](KO-UO-Topic-mobiles#uo-getmobiles)
 
 <a name="uo-getmobiles-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1453,7 +1453,7 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `dynamic` / `Any`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetMobiles]`](Runtime-Helpers-2#helper-28fa8b3532f8368e).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetMobiles]`](Runtime-Helpers-2.md#helper-28fa8b3532f8368e).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetMobiles`](Runtime-Helpers-A#helper-af8ac31ea719387b): `CompactGetMobiles(values)`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -1472,7 +1472,7 @@ values => CompactGetMobiles(values)
 **Результат:** `dynamic` / `Any`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetMobiles]`](Runtime-Helpers-2#helper-28fa8b3532f8368e).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetMobiles]`](Runtime-Helpers-2.md#helper-28fa8b3532f8368e).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetMobiles`](Runtime-Helpers-A#helper-af8ac31ea719387b): `CompactGetMobiles(values)`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -1491,7 +1491,7 @@ values => CompactGetMobiles(values)
 **Результат:** `dynamic` / `Any`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetMobiles]`](Runtime-Helpers-2#helper-28fa8b3532f8368e).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetMobiles]`](Runtime-Helpers-2.md#helper-28fa8b3532f8368e).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetMobiles`](Runtime-Helpers-A#helper-af8ac31ea719387b): `CompactGetMobiles(values)`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -1510,7 +1510,7 @@ values => CompactGetMobiles(values)
 **Результат:** `dynamic` / `Any`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetMobiles]`](Runtime-Helpers-2#helper-28fa8b3532f8368e).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetMobiles]`](Runtime-Helpers-2.md#helper-28fa8b3532f8368e).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetMobiles`](Runtime-Helpers-A#helper-af8ac31ea719387b): `CompactGetMobiles(values)`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -1529,7 +1529,7 @@ values => CompactGetMobiles(values)
 **Результат:** `dynamic` / `Any`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetMobiles]`](Runtime-Helpers-2#helper-28fa8b3532f8368e).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetMobiles]`](Runtime-Helpers-2.md#helper-28fa8b3532f8368e).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetMobiles`](Runtime-Helpers-A#helper-af8ac31ea719387b): `CompactGetMobiles(values)`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -1548,7 +1548,7 @@ values => CompactGetMobiles(values)
 **Результат:** `dynamic` / `Any`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetMobiles]`](Runtime-Helpers-2#helper-28fa8b3532f8368e).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetMobiles]`](Runtime-Helpers-2.md#helper-28fa8b3532f8368e).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetMobiles`](Runtime-Helpers-A#helper-af8ac31ea719387b): `CompactGetMobiles(values)`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -1567,7 +1567,7 @@ values => CompactGetMobiles(values)
 **Результат:** `dynamic` / `Any`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetMobiles]`](Runtime-Helpers-2#helper-28fa8b3532f8368e).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetMobiles]`](Runtime-Helpers-2.md#helper-28fa8b3532f8368e).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetMobiles`](Runtime-Helpers-A#helper-af8ac31ea719387b): `CompactGetMobiles(values)`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -1586,7 +1586,7 @@ values => CompactGetMobiles(values)
 **Результат:** `dynamic` / `Any`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetMobiles]`](Runtime-Helpers-2#helper-28fa8b3532f8368e).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetMobiles]`](Runtime-Helpers-2.md#helper-28fa8b3532f8368e).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetMobiles`](Runtime-Helpers-A#helper-af8ac31ea719387b): `CompactGetMobiles(values)`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -1605,7 +1605,7 @@ values => CompactGetMobiles(values)
 **Результат:** `dynamic` / `Any`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetMobiles]`](Runtime-Helpers-2#helper-28fa8b3532f8368e).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetMobiles]`](Runtime-Helpers-2.md#helper-28fa8b3532f8368e).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetMobiles`](Runtime-Helpers-A#helper-af8ac31ea719387b): `CompactGetMobiles(values)`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -1623,7 +1623,7 @@ values => CompactGetMobiles(values)
 <a name="uo-getnotoriety"></a>
 ## UO.GetNotoriety
 
-[Українська](UO-Topic-mobiles#uogetnotoriety-1) · [Русский](RU-UO-Topic-mobiles#uogetnotoriety-1) · [English](EN-UO-Topic-mobiles#uogetnotoriety-1) · [Deutsch](DE-UO-Topic-mobiles#uogetnotoriety-1) · [Français](FR-UO-Topic-mobiles#uogetnotoriety-1) · [Italiano](IT-UO-Topic-mobiles#uogetnotoriety-1) · [Español](ES-UO-Topic-mobiles#uogetnotoriety-1) · [繁體中文](ZH-TW-UO-Topic-mobiles#uogetnotoriety-1) · [日本語](JA-UO-Topic-mobiles#uogetnotoriety-1) · [한국어](KO-UO-Topic-mobiles#uogetnotoriety-1)
+[Українська](UO-Topic-mobiles#uo-getnotoriety) · [Русский](RU-UO-Topic-mobiles#uo-getnotoriety) · [English](EN-UO-Topic-mobiles#uo-getnotoriety) · [Deutsch](DE-UO-Topic-mobiles#uo-getnotoriety) · [Français](FR-UO-Topic-mobiles#uo-getnotoriety) · [Italiano](IT-UO-Topic-mobiles#uo-getnotoriety) · [Español](ES-UO-Topic-mobiles#uo-getnotoriety) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-getnotoriety) · [日本語](JA-UO-Topic-mobiles#uo-getnotoriety) · [한국어](KO-UO-Topic-mobiles#uo-getnotoriety)
 
 <a name="uo-getnotoriety-c-сигнатури"></a>
 ### C#-сигнатури
@@ -1764,7 +1764,7 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetNotoriety]`](Runtime-Helpers-4#helper-417c2f66cdb83cef).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetNotoriety]`](Runtime-Helpers-4.md#helper-417c2f66cdb83cef).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetNotoriety`](Runtime-Helpers-2#helper-21db4f1b9aa0cfa5): `bridge.GetNotoriety(bridge.Self)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
@@ -1839,7 +1839,7 @@ public int GetNotoriety(string id) => GetNotoriety(GetObject(id));
 <a name="uo-getpetscurrent"></a>
 ## UO.GetPetsCurrent
 
-[Українська](UO-Topic-mobiles#uogetpetscurrent) · [Русский](RU-UO-Topic-mobiles#uogetpetscurrent) · [English](EN-UO-Topic-mobiles#uogetpetscurrent) · [Deutsch](DE-UO-Topic-mobiles#uogetpetscurrent) · [Français](FR-UO-Topic-mobiles#uogetpetscurrent) · [Italiano](IT-UO-Topic-mobiles#uogetpetscurrent) · [Español](ES-UO-Topic-mobiles#uogetpetscurrent) · [繁體中文](ZH-TW-UO-Topic-mobiles#uogetpetscurrent) · [日本語](JA-UO-Topic-mobiles#uogetpetscurrent) · [한국어](KO-UO-Topic-mobiles#uogetpetscurrent)
+[Українська](UO-Topic-mobiles#uo-getpetscurrent) · [Русский](RU-UO-Topic-mobiles#uo-getpetscurrent) · [English](EN-UO-Topic-mobiles#uo-getpetscurrent) · [Deutsch](DE-UO-Topic-mobiles#uo-getpetscurrent) · [Français](FR-UO-Topic-mobiles#uo-getpetscurrent) · [Italiano](IT-UO-Topic-mobiles#uo-getpetscurrent) · [Español](ES-UO-Topic-mobiles#uo-getpetscurrent) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-getpetscurrent) · [日本語](JA-UO-Topic-mobiles#uo-getpetscurrent) · [한국어](KO-UO-Topic-mobiles#uo-getpetscurrent)
 
 <a name="uo-getpetscurrent-c-сигнатури"></a>
 ### C#-сигнатури
@@ -2021,7 +2021,7 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetPetsCurrent]`](Runtime-Helpers-D#helper-de42215e00170610).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetPetsCurrent]`](Runtime-Helpers-D.md#helper-de42215e00170610).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Followers`](Runtime-Helpers-E#helper-ed45f403e8e17b24): `bridge.Followers`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -2042,7 +2042,7 @@ C# враховує регістр. Використовуйте точне ім
 <a name="uo-getpetsmax"></a>
 ## UO.GetPetsMax
 
-[Українська](UO-Topic-mobiles#uogetpetsmax) · [Русский](RU-UO-Topic-mobiles#uogetpetsmax) · [English](EN-UO-Topic-mobiles#uogetpetsmax) · [Deutsch](DE-UO-Topic-mobiles#uogetpetsmax) · [Français](FR-UO-Topic-mobiles#uogetpetsmax) · [Italiano](IT-UO-Topic-mobiles#uogetpetsmax) · [Español](ES-UO-Topic-mobiles#uogetpetsmax) · [繁體中文](ZH-TW-UO-Topic-mobiles#uogetpetsmax) · [日本語](JA-UO-Topic-mobiles#uogetpetsmax) · [한국어](KO-UO-Topic-mobiles#uogetpetsmax)
+[Українська](UO-Topic-mobiles#uo-getpetsmax) · [Русский](RU-UO-Topic-mobiles#uo-getpetsmax) · [English](EN-UO-Topic-mobiles#uo-getpetsmax) · [Deutsch](DE-UO-Topic-mobiles#uo-getpetsmax) · [Français](FR-UO-Topic-mobiles#uo-getpetsmax) · [Italiano](IT-UO-Topic-mobiles#uo-getpetsmax) · [Español](ES-UO-Topic-mobiles#uo-getpetsmax) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-getpetsmax) · [日本語](JA-UO-Topic-mobiles#uo-getpetsmax) · [한국어](KO-UO-Topic-mobiles#uo-getpetsmax)
 
 <a name="uo-getpetsmax-c-сигнатури"></a>
 ### C#-сигнатури
@@ -2224,7 +2224,7 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetPetsMax]`](Runtime-Helpers-2#helper-285bed8c2820be8d).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetPetsMax]`](Runtime-Helpers-2.md#helper-285bed8c2820be8d).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FollowersMax`](Runtime-Helpers-1#helper-1c8085a541f4961e): `bridge.FollowersMax`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -2245,7 +2245,7 @@ C# враховує регістр. Використовуйте точне ім
 <a name="uo-isnpc-explicit"></a>
 ## UO.IsNPC
 
-[Українська](UO-Topic-mobiles#uoisnpc) · [Русский](RU-UO-Topic-mobiles#uoisnpc) · [English](EN-UO-Topic-mobiles#uoisnpc) · [Deutsch](DE-UO-Topic-mobiles#uoisnpc) · [Français](FR-UO-Topic-mobiles#uoisnpc) · [Italiano](IT-UO-Topic-mobiles#uoisnpc) · [Español](ES-UO-Topic-mobiles#uoisnpc) · [繁體中文](ZH-TW-UO-Topic-mobiles#uoisnpc) · [日本語](JA-UO-Topic-mobiles#uoisnpc) · [한국어](KO-UO-Topic-mobiles#uoisnpc)
+[Українська](UO-Topic-mobiles#uo-isnpc-explicit) · [Русский](RU-UO-Topic-mobiles#uo-isnpc-explicit) · [English](EN-UO-Topic-mobiles#uo-isnpc-explicit) · [Deutsch](DE-UO-Topic-mobiles#uo-isnpc-explicit) · [Français](FR-UO-Topic-mobiles#uo-isnpc-explicit) · [Italiano](IT-UO-Topic-mobiles#uo-isnpc-explicit) · [Español](ES-UO-Topic-mobiles#uo-isnpc-explicit) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-isnpc-explicit) · [日本語](JA-UO-Topic-mobiles#uo-isnpc-explicit) · [한국어](KO-UO-Topic-mobiles#uo-isnpc-explicit)
 
 <a name="uo-isnpc-explicit-c-сигнатури"></a>
 ### C#-сигнатури
@@ -2392,7 +2392,7 @@ case "isnpc": return new InjectionValue(bridge.IsNpc(Arg(0)));
 <a name="uo-isnpc"></a>
 ## UO.IsNpc
 
-[Українська](UO-Topic-mobiles#uoisnpc-1) · [Русский](RU-UO-Topic-mobiles#uoisnpc-1) · [English](EN-UO-Topic-mobiles#uoisnpc-1) · [Deutsch](DE-UO-Topic-mobiles#uoisnpc-1) · [Français](FR-UO-Topic-mobiles#uoisnpc-1) · [Italiano](IT-UO-Topic-mobiles#uoisnpc-1) · [Español](ES-UO-Topic-mobiles#uoisnpc-1) · [繁體中文](ZH-TW-UO-Topic-mobiles#uoisnpc-1) · [日本語](JA-UO-Topic-mobiles#uoisnpc-1) · [한국어](KO-UO-Topic-mobiles#uoisnpc-1)
+[Українська](UO-Topic-mobiles#uo-isnpc) · [Русский](RU-UO-Topic-mobiles#uo-isnpc) · [English](EN-UO-Topic-mobiles#uo-isnpc) · [Deutsch](DE-UO-Topic-mobiles#uo-isnpc) · [Français](FR-UO-Topic-mobiles#uo-isnpc) · [Italiano](IT-UO-Topic-mobiles#uo-isnpc) · [Español](ES-UO-Topic-mobiles#uo-isnpc) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-isnpc) · [日本語](JA-UO-Topic-mobiles#uo-isnpc) · [한국어](KO-UO-Topic-mobiles#uo-isnpc)
 
 <a name="uo-isnpc-c-сигнатури"></a>
 ### C#-сигнатури
@@ -2571,7 +2571,7 @@ public int IsNpc(string id) => IsNpc(GetObject(id));
 <a name="uo-mobilecanberenamed"></a>
 ## UO.MobileCanBeRenamed
 
-[Українська](UO-Topic-mobiles#uomobilecanberenamed) · [Русский](RU-UO-Topic-mobiles#uomobilecanberenamed) · [English](EN-UO-Topic-mobiles#uomobilecanberenamed) · [Deutsch](DE-UO-Topic-mobiles#uomobilecanberenamed) · [Français](FR-UO-Topic-mobiles#uomobilecanberenamed) · [Italiano](IT-UO-Topic-mobiles#uomobilecanberenamed) · [Español](ES-UO-Topic-mobiles#uomobilecanberenamed) · [繁體中文](ZH-TW-UO-Topic-mobiles#uomobilecanberenamed) · [日本語](JA-UO-Topic-mobiles#uomobilecanberenamed) · [한국어](KO-UO-Topic-mobiles#uomobilecanberenamed)
+[Українська](UO-Topic-mobiles#uo-mobilecanberenamed) · [Русский](RU-UO-Topic-mobiles#uo-mobilecanberenamed) · [English](EN-UO-Topic-mobiles#uo-mobilecanberenamed) · [Deutsch](DE-UO-Topic-mobiles#uo-mobilecanberenamed) · [Français](FR-UO-Topic-mobiles#uo-mobilecanberenamed) · [Italiano](IT-UO-Topic-mobiles#uo-mobilecanberenamed) · [Español](ES-UO-Topic-mobiles#uo-mobilecanberenamed) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-mobilecanberenamed) · [日本語](JA-UO-Topic-mobiles#uo-mobilecanberenamed) · [한국어](KO-UO-Topic-mobiles#uo-mobilecanberenamed)
 
 <a name="uo-mobilecanberenamed-c-сигнатури"></a>
 ### C#-сигнатури
@@ -2755,7 +2755,7 @@ case "mobilecanberenamed": return new InjectionValue(bridge.CanChangeName(Arg(0)
 <a name="uo-notoriety"></a>
 ## UO.Notoriety
 
-[Українська](UO-Topic-mobiles#uonotoriety) · [Русский](RU-UO-Topic-mobiles#uonotoriety) · [English](EN-UO-Topic-mobiles#uonotoriety) · [Deutsch](DE-UO-Topic-mobiles#uonotoriety) · [Français](FR-UO-Topic-mobiles#uonotoriety) · [Italiano](IT-UO-Topic-mobiles#uonotoriety) · [Español](ES-UO-Topic-mobiles#uonotoriety) · [繁體中文](ZH-TW-UO-Topic-mobiles#uonotoriety) · [日本語](JA-UO-Topic-mobiles#uonotoriety) · [한국어](KO-UO-Topic-mobiles#uonotoriety)
+[Українська](UO-Topic-mobiles#uo-notoriety) · [Русский](RU-UO-Topic-mobiles#uo-notoriety) · [English](EN-UO-Topic-mobiles#uo-notoriety) · [Deutsch](DE-UO-Topic-mobiles#uo-notoriety) · [Français](FR-UO-Topic-mobiles#uo-notoriety) · [Italiano](IT-UO-Topic-mobiles#uo-notoriety) · [Español](ES-UO-Topic-mobiles#uo-notoriety) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-notoriety) · [日本語](JA-UO-Topic-mobiles#uo-notoriety) · [한국어](KO-UO-Topic-mobiles#uo-notoriety)
 
 <a name="uo-notoriety-c-сигнатури"></a>
 ### C#-сигнатури
@@ -2894,7 +2894,7 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Notoriety]`](Runtime-Helpers-3#helper-3f96de6c201325eb).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Notoriety]`](Runtime-Helpers-3.md#helper-3f96de6c201325eb).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetNotoriety`](Runtime-Helpers-2#helper-21db4f1b9aa0cfa5): `bridge.GetNotoriety(bridge.Self)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
@@ -2916,7 +2916,7 @@ C# враховує регістр. Використовуйте точне ім
 <a name="uo-petscurrent"></a>
 ## UO.PetsCurrent
 
-[Українська](UO-Topic-mobiles#uopetscurrent) · [Русский](RU-UO-Topic-mobiles#uopetscurrent) · [English](EN-UO-Topic-mobiles#uopetscurrent) · [Deutsch](DE-UO-Topic-mobiles#uopetscurrent) · [Français](FR-UO-Topic-mobiles#uopetscurrent) · [Italiano](IT-UO-Topic-mobiles#uopetscurrent) · [Español](ES-UO-Topic-mobiles#uopetscurrent) · [繁體中文](ZH-TW-UO-Topic-mobiles#uopetscurrent) · [日本語](JA-UO-Topic-mobiles#uopetscurrent) · [한국어](KO-UO-Topic-mobiles#uopetscurrent)
+[Українська](UO-Topic-mobiles#uo-petscurrent) · [Русский](RU-UO-Topic-mobiles#uo-petscurrent) · [English](EN-UO-Topic-mobiles#uo-petscurrent) · [Deutsch](DE-UO-Topic-mobiles#uo-petscurrent) · [Français](FR-UO-Topic-mobiles#uo-petscurrent) · [Italiano](IT-UO-Topic-mobiles#uo-petscurrent) · [Español](ES-UO-Topic-mobiles#uo-petscurrent) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-petscurrent) · [日本語](JA-UO-Topic-mobiles#uo-petscurrent) · [한국어](KO-UO-Topic-mobiles#uo-petscurrent)
 
 <a name="uo-petscurrent-c-сигнатури"></a>
 ### C#-сигнатури
@@ -3114,7 +3114,7 @@ case "petscurrent": return new InjectionValue(bridge.Followers);
 <a name="uo-petsmax"></a>
 ## UO.PetsMax
 
-[Українська](UO-Topic-mobiles#uopetsmax) · [Русский](RU-UO-Topic-mobiles#uopetsmax) · [English](EN-UO-Topic-mobiles#uopetsmax) · [Deutsch](DE-UO-Topic-mobiles#uopetsmax) · [Français](FR-UO-Topic-mobiles#uopetsmax) · [Italiano](IT-UO-Topic-mobiles#uopetsmax) · [Español](ES-UO-Topic-mobiles#uopetsmax) · [繁體中文](ZH-TW-UO-Topic-mobiles#uopetsmax) · [日本語](JA-UO-Topic-mobiles#uopetsmax) · [한국어](KO-UO-Topic-mobiles#uopetsmax)
+[Українська](UO-Topic-mobiles#uo-petsmax) · [Русский](RU-UO-Topic-mobiles#uo-petsmax) · [English](EN-UO-Topic-mobiles#uo-petsmax) · [Deutsch](DE-UO-Topic-mobiles#uo-petsmax) · [Français](FR-UO-Topic-mobiles#uo-petsmax) · [Italiano](IT-UO-Topic-mobiles#uo-petsmax) · [Español](ES-UO-Topic-mobiles#uo-petsmax) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-petsmax) · [日本語](JA-UO-Topic-mobiles#uo-petsmax) · [한국어](KO-UO-Topic-mobiles#uo-petsmax)
 
 <a name="uo-petsmax-c-сигнатури"></a>
 ### C#-сигнатури
@@ -3312,7 +3312,7 @@ case "petsmax": return new InjectionValue(bridge.FollowersMax);
 <a name="uo-rename"></a>
 ## UO.Rename
 
-[Українська](UO-Topic-mobiles#uorename) · [Русский](RU-UO-Topic-mobiles#uorename) · [English](EN-UO-Topic-mobiles#uorename) · [Deutsch](DE-UO-Topic-mobiles#uorename) · [Français](FR-UO-Topic-mobiles#uorename) · [Italiano](IT-UO-Topic-mobiles#uorename) · [Español](ES-UO-Topic-mobiles#uorename) · [繁體中文](ZH-TW-UO-Topic-mobiles#uorename) · [日本語](JA-UO-Topic-mobiles#uorename) · [한국어](KO-UO-Topic-mobiles#uorename)
+[Українська](UO-Topic-mobiles#uo-rename) · [Русский](RU-UO-Topic-mobiles#uo-rename) · [English](EN-UO-Topic-mobiles#uo-rename) · [Deutsch](DE-UO-Topic-mobiles#uo-rename) · [Français](FR-UO-Topic-mobiles#uo-rename) · [Italiano](IT-UO-Topic-mobiles#uo-rename) · [Español](ES-UO-Topic-mobiles#uo-rename) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-rename) · [日本語](JA-UO-Topic-mobiles#uo-rename) · [한국어](KO-UO-Topic-mobiles#uo-rename)
 
 <a name="uo-rename-c-сигнатури"></a>
 ### C#-сигнатури
@@ -3474,7 +3474,7 @@ case "rename": bridge.RenameMobile(Arg(0, bridge.LastTarget), Text(1)); break;
 <a name="uo-renamemobile"></a>
 ## UO.RenameMobile
 
-[Українська](UO-Topic-mobiles#uorenamemobile) · [Русский](RU-UO-Topic-mobiles#uorenamemobile) · [English](EN-UO-Topic-mobiles#uorenamemobile) · [Deutsch](DE-UO-Topic-mobiles#uorenamemobile) · [Français](FR-UO-Topic-mobiles#uorenamemobile) · [Italiano](IT-UO-Topic-mobiles#uorenamemobile) · [Español](ES-UO-Topic-mobiles#uorenamemobile) · [繁體中文](ZH-TW-UO-Topic-mobiles#uorenamemobile) · [日本語](JA-UO-Topic-mobiles#uorenamemobile) · [한국어](KO-UO-Topic-mobiles#uorenamemobile)
+[Українська](UO-Topic-mobiles#uo-renamemobile) · [Русский](RU-UO-Topic-mobiles#uo-renamemobile) · [English](EN-UO-Topic-mobiles#uo-renamemobile) · [Deutsch](DE-UO-Topic-mobiles#uo-renamemobile) · [Français](FR-UO-Topic-mobiles#uo-renamemobile) · [Italiano](IT-UO-Topic-mobiles#uo-renamemobile) · [Español](ES-UO-Topic-mobiles#uo-renamemobile) · [繁體中文](ZH-TW-UO-Topic-mobiles#uo-renamemobile) · [日本語](JA-UO-Topic-mobiles#uo-renamemobile) · [한국어](KO-UO-Topic-mobiles#uo-renamemobile)
 
 <a name="uo-renamemobile-c-сигнатури"></a>
 ### C#-сигнатури

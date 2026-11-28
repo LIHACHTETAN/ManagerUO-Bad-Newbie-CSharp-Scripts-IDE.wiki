@@ -7,7 +7,7 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-armor"></a>
-### [UO.Armor](KO-UO-Topic-character#uoarmor)
+### [UO.Armor](KO-UO-Topic-character#uo-armor)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-charprint"></a>
-### [UO.CharPrint](KO-UO-Topic-client-ui#uocharprint)
+### [UO.CharPrint](KO-UO-Topic-client-ui#uo-charprint)
 
 [Client UI](KO-UO-Topic-client-ui)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-clientmarkchar"></a>
-### [UO.ClientMarkChar](KO-UO-Topic-client-ui#uoclientmarkchar)
+### [UO.ClientMarkChar](KO-UO-Topic-client-ui#uo-clientmarkchar)
 
 [Client UI](KO-UO-Topic-client-ui)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-dex"></a>
-### [UO.Dex](KO-UO-Topic-character#uodex)
+### [UO.Dex](KO-UO-Topic-character#uo-dex)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-dexterity"></a>
-### [UO.Dexterity](KO-UO-Topic-character#uodexterity)
+### [UO.Dexterity](KO-UO-Topic-character#uo-dexterity)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-getarmor"></a>
-### [UO.GetArmor](KO-UO-Topic-character#uogetarmor)
+### [UO.GetArmor](KO-UO-Topic-character#uo-getarmor)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-getarstatus"></a>
-### [UO.GetARStatus](KO-UO-Topic-character#uogetarstatus)
+### [UO.GetARStatus](KO-UO-Topic-character#uo-getarstatus)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-getcharslistforshard"></a>
-### [UO.GetCharsListForShard](KO-UO-Topic-client-connection#uogetcharslistforshard)
+### [UO.GetCharsListForShard](KO-UO-Topic-client-connection#uo-getcharslistforshard)
 
 [클라이언트 및 연결](KO-UO-Topic-client-connection)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-getdexterity"></a>
-### [UO.GetDexterity](KO-UO-Topic-character#uogetdexterity)
+### [UO.GetDexterity](KO-UO-Topic-character#uo-getdexterity)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-gethp"></a>
-### [UO.GetHP](KO-UO-Topic-character-Part-2#uogethp)
+### [UO.GetHP](KO-UO-Topic-character-Part-2#uo-gethp)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-getintelligence"></a>
-### [UO.GetIntelligence](KO-UO-Topic-character-Part-2#uogetintelligence)
+### [UO.GetIntelligence](KO-UO-Topic-character-Part-2#uo-getintelligence)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-getlife"></a>
-### [UO.GetLife](KO-UO-Topic-character-Part-2#uogetlife)
+### [UO.GetLife](KO-UO-Topic-character-Part-2#uo-getlife)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-getluck"></a>
-### [UO.GetLuck](KO-UO-Topic-character-Part-2#uogetluck)
+### [UO.GetLuck](KO-UO-Topic-character-Part-2#uo-getluck)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-getmana"></a>
-### [UO.GetMana](KO-UO-Topic-character-Part-2#uogetmana)
+### [UO.GetMana](KO-UO-Topic-character-Part-2#uo-getmana)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-getmaxhp"></a>
-### [UO.GetMaxHP](KO-UO-Topic-character-Part-2#uogetmaxhp)
+### [UO.GetMaxHP](KO-UO-Topic-character-Part-2#uo-getmaxhp)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -127,7 +127,7 @@
 
 
 <a id="api-uo-getmaxlife"></a>
-### [UO.GetMaxLife](KO-UO-Topic-character-Part-2#uogetmaxlife)
+### [UO.GetMaxLife](KO-UO-Topic-character-Part-2#uo-getmaxlife)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -135,7 +135,7 @@
 
 
 <a id="api-uo-getmaxmana"></a>
-### [UO.GetMaxMana](KO-UO-Topic-character-Part-2#uogetmaxmana)
+### [UO.GetMaxMana](KO-UO-Topic-character-Part-2#uo-getmaxmana)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -143,7 +143,7 @@
 
 
 <a id="api-uo-getmaxstam"></a>
-### [UO.GetMaxStam](KO-UO-Topic-character-Part-2#uogetmaxstam)
+### [UO.GetMaxStam](KO-UO-Topic-character-Part-2#uo-getmaxstam)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -151,7 +151,7 @@
 
 
 <a id="api-uo-getmaxstamina"></a>
-### [UO.GetMaxStamina](KO-UO-Topic-character-Part-2#uogetmaxstamina)
+### [UO.GetMaxStamina](KO-UO-Topic-character-Part-2#uo-getmaxstamina)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -159,7 +159,7 @@
 
 
 <a id="api-uo-getmaxweight"></a>
-### [UO.GetMaxWeight](KO-UO-Topic-character-Part-2#uogetmaxweight)
+### [UO.GetMaxWeight](KO-UO-Topic-character-Part-2#uo-getmaxweight)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -167,7 +167,7 @@
 
 
 <a id="api-uo-getpausescriptondisconnectstatus"></a>
-### [UO.GetPauseScriptOnDisconnectStatus](KO-UO-Topic-scripts-runtime#uogetpausescriptondisconnectstatus)
+### [UO.GetPauseScriptOnDisconnectStatus](KO-UO-Topic-scripts-runtime#uo-getpausescriptondisconnectstatus)
 
 [스크립트 및 런타임](KO-UO-Topic-scripts-runtime)
 
@@ -175,7 +175,7 @@
 
 
 <a id="api-uo-getstam"></a>
-### [UO.GetStam](KO-UO-Topic-character-Part-3#uogetstam)
+### [UO.GetStam](KO-UO-Topic-character-Part-3#uo-getstam)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -183,7 +183,7 @@
 
 
 <a id="api-uo-getstamina"></a>
-### [UO.GetStamina](KO-UO-Topic-character-Part-3#uogetstamina)
+### [UO.GetStamina](KO-UO-Topic-character-Part-3#uo-getstamina)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -191,7 +191,7 @@
 
 
 <a id="api-uo-getstatus"></a>
-### [UO.GetStatus](KO-UO-Topic-character-Part-3#uogetstatus)
+### [UO.GetStatus](KO-UO-Topic-character-Part-3#uo-getstatus)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -199,7 +199,7 @@
 
 
 <a id="api-uo-getstrength"></a>
-### [UO.GetStrength](KO-UO-Topic-character-Part-3#uogetstrength)
+### [UO.GetStrength](KO-UO-Topic-character-Part-3#uo-getstrength)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -207,7 +207,7 @@
 
 
 <a id="api-uo-getweight"></a>
-### [UO.GetWeight](KO-UO-Topic-character-Part-3#uogetweight)
+### [UO.GetWeight](KO-UO-Topic-character-Part-3#uo-getweight)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -215,7 +215,7 @@
 
 
 <a id="api-uo-hp"></a>
-### [UO.HP](KO-UO-Topic-character-Part-3#uohp)
+### [UO.HP](KO-UO-Topic-character-Part-3#uo-hp)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -223,7 +223,7 @@
 
 
 <a id="api-uo-intelligence"></a>
-### [UO.Intelligence](KO-UO-Topic-character-Part-3#uointelligence)
+### [UO.Intelligence](KO-UO-Topic-character-Part-3#uo-intelligence)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -231,7 +231,7 @@
 
 
 <a id="api-uo-isnpc"></a>
-### [UO.IsNpc](KO-UO-Topic-mobiles#uoisnpc-1)
+### [UO.IsNpc](KO-UO-Topic-mobiles#uo-isnpc)
 
 [캐릭터와 생물](KO-UO-Topic-mobiles)
 
@@ -239,7 +239,7 @@
 
 
 <a id="api-uo-laststatusx"></a>
-### [UO.LastStatusX](KO-UO-Topic-character-Part-3#uolaststatusx)
+### [UO.LastStatusX](KO-UO-Topic-character-Part-3#uo-laststatusx)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -247,7 +247,7 @@
 
 
 <a id="api-uo-laststatusy"></a>
-### [UO.LastStatusY](KO-UO-Topic-character-Part-3#uolaststatusy)
+### [UO.LastStatusY](KO-UO-Topic-character-Part-3#uo-laststatusy)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -255,7 +255,7 @@
 
 
 <a id="api-uo-life"></a>
-### [UO.Life](KO-UO-Topic-character-Part-3#uolife)
+### [UO.Life](KO-UO-Topic-character-Part-3#uo-life)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -263,7 +263,7 @@
 
 
 <a id="api-uo-luck"></a>
-### [UO.Luck](KO-UO-Topic-character-Part-3#uoluck)
+### [UO.Luck](KO-UO-Topic-character-Part-3#uo-luck)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -271,7 +271,7 @@
 
 
 <a id="api-uo-mana"></a>
-### [UO.Mana](KO-UO-Topic-character-Part-3#uomana)
+### [UO.Mana](KO-UO-Topic-character-Part-3#uo-mana)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -279,7 +279,7 @@
 
 
 <a id="api-uo-maxhp"></a>
-### [UO.MaxHP](KO-UO-Topic-character-Part-3#uomaxhp)
+### [UO.MaxHP](KO-UO-Topic-character-Part-3#uo-maxhp)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -287,7 +287,7 @@
 
 
 <a id="api-uo-maxlife"></a>
-### [UO.MaxLife](KO-UO-Topic-character-Part-3#uomaxlife)
+### [UO.MaxLife](KO-UO-Topic-character-Part-3#uo-maxlife)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -295,7 +295,7 @@
 
 
 <a id="api-uo-maxmana"></a>
-### [UO.MaxMana](KO-UO-Topic-character-Part-3#uomaxmana)
+### [UO.MaxMana](KO-UO-Topic-character-Part-3#uo-maxmana)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -303,7 +303,7 @@
 
 
 <a id="api-uo-maxstam"></a>
-### [UO.MaxStam](KO-UO-Topic-character-Part-3#uomaxstam)
+### [UO.MaxStam](KO-UO-Topic-character-Part-3#uo-maxstam)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -311,7 +311,7 @@
 
 
 <a id="api-uo-maxstamina"></a>
-### [UO.MaxStamina](KO-UO-Topic-character-Part-4#uomaxstamina)
+### [UO.MaxStamina](KO-UO-Topic-character-Part-4#uo-maxstamina)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -319,7 +319,7 @@
 
 
 <a id="api-uo-maxweight"></a>
-### [UO.MaxWeight](KO-UO-Topic-character-Part-4#uomaxweight)
+### [UO.MaxWeight](KO-UO-Topic-character-Part-4#uo-maxweight)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -327,7 +327,7 @@
 
 
 <a id="api-uo-setarstatus"></a>
-### [UO.SetARStatus](KO-UO-Topic-character-Part-4#uosetarstatus)
+### [UO.SetARStatus](KO-UO-Topic-character-Part-4#uo-setarstatus)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -335,7 +335,7 @@
 
 
 <a id="api-uo-setpausescriptondisconnectstatus"></a>
-### [UO.SetPauseScriptOnDisconnectStatus](KO-UO-Topic-scripts-runtime#uosetpausescriptondisconnectstatus)
+### [UO.SetPauseScriptOnDisconnectStatus](KO-UO-Topic-scripts-runtime#uo-setpausescriptondisconnectstatus)
 
 [스크립트 및 런타임](KO-UO-Topic-scripts-runtime)
 
@@ -343,7 +343,7 @@
 
 
 <a id="api-uo-stam"></a>
-### [UO.Stam](KO-UO-Topic-character-Part-4#uostam)
+### [UO.Stam](KO-UO-Topic-character-Part-4#uo-stam)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -351,7 +351,7 @@
 
 
 <a id="api-uo-stamina"></a>
-### [UO.Stamina](KO-UO-Topic-character-Part-4#uostamina)
+### [UO.Stamina](KO-UO-Topic-character-Part-4#uo-stamina)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -359,7 +359,7 @@
 
 
 <a id="api-uo-strength"></a>
-### [UO.Strength](KO-UO-Topic-character-Part-4#uostrength)
+### [UO.Strength](KO-UO-Topic-character-Part-4#uo-strength)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -367,7 +367,7 @@
 
 
 <a id="api-uo-weight"></a>
-### [UO.Weight](KO-UO-Topic-character-Part-5#uoweight)
+### [UO.Weight](KO-UO-Topic-character-Part-5#uo-weight)
 
 [캐릭터](KO-UO-Topic-character)
 

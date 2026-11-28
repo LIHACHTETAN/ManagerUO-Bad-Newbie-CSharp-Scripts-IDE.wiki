@@ -75,7 +75,7 @@
 
 Для изготовления `Piano Parts` требуется специальный `Piano Scheme`. Его продаёт магазинный NPC в **Britain** за `50 000 gp`. Имя NPC, точное здание и координаты тайла не указаны.
 
-![Магазинный NPC с Piano Scheme в Britain](images/aop/npc/npc-piano-scheme-britain.png)
+![Магазинный NPC с Piano Scheme в Britain](../images/aop/npc/npc-piano-scheme-britain.png)
 
 На скриншоте показаны магазин, положение NPC на локальной карте и строка `piano scheme at 50000gp`.
 

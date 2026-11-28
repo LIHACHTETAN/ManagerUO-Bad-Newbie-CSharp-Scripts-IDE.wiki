@@ -2,7 +2,7 @@
 
 # EnhancedMap : serveur, participants et carte partagée
 
-Les cartes intégrées de Manager, Full_Client et Client se connectent aux serveurs EnhancedMap compatibles. Les trois programmes partagent les profils de serveur et les données cartographiques. Choisissez un personnage dans Manager : sa session de jeu possède la connexion et continue de fonctionner lorsque la fenêtre de jeu est fermée.
+Les cartes intégrées de Manager et Full_Client se connectent aux serveurs EnhancedMap compatibles. Les deux programmes partagent les profils de serveur et les données cartographiques. Choisissez un personnage dans Manager : sa session de jeu possède la connexion et continue de fonctionner lorsque la fenêtre de jeu est fermée.
 
 ## Connexion
 
@@ -67,7 +67,7 @@ var characterY = UO.GetY("self");
 UO.Print($"X={characterX}; Y={characterY}");
 ```
 
-[UO.GetX](FR-UO-Topic-world-geometry#uogetx) · [UO.GetY](FR-UO-Topic-world-geometry#uogety) · [C# Scripts IDE](FR-CSharp-IDE)
+UO.GetX · UO.GetY · [C# Scripts IDE](FR-CSharp-IDE)
 
 ## Commandes de la carte Manager
 
@@ -77,7 +77,7 @@ Boutons, options, connexions, repères, coordonnées et distances sont regroupé
 <!-- ENHANCEDMAP-CONTEXT-ENTRY -->
 ## Ouvrir EnhancedMap dans le client graphique
 
-Dans Client ou Full_Client, faites un clic droit dans la carte et choisissez **Serveur EnhancedMap** au milieu du menu contextuel. La fenêtre habituelle de connexions, participants, discussion, marqueurs et commandes s’ouvre ; un second choix remet cette fenêtre au premier plan. Le bouton séparé sur la carte a été retiré. Les commandes supérieures de la carte du Manager fonctionnent comme avant.
+Dans Full_Client, faites un clic droit dans la carte et choisissez **Serveur EnhancedMap** au milieu du menu contextuel. La fenêtre habituelle de connexions, participants, discussion, marqueurs et commandes s’ouvre ; un second choix remet cette fenêtre au premier plan. Le bouton séparé sur la carte a été retiré. Les commandes supérieures de la carte du Manager fonctionnent comme avant.
 
 <!-- OPTIONS-PAGE-HELP -->
 Dans Options, Default réinitialise la page sélectionnée, Apply applique les modifications en gardant cette page ouverte et Cancel abandonne les modifications non appliquées. Le contenu long défile dans la page et les commandes restent dans ses limites. Après un redimensionnement de la fenêtre de jeu alors qu’Options est ouvert, fermez puis rouvrez Options si la disposition doit être actualisée.

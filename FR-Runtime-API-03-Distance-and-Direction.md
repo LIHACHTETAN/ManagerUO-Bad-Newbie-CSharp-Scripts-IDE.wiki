@@ -7,7 +7,7 @@
 Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
 
 <a id="api-uo-calcdir"></a>
-### [UO.CalcDir](FR-UO-Topic-movement#uocalcdir)
+### [UO.CalcDir](FR-UO-Topic-movement#uo-calcdir)
 
 [Mouvement](FR-UO-Topic-movement)
 
@@ -15,7 +15,7 @@ Calcule la direction d'un point du monde à un autre. Le personnage ne bouge pas
 
 
 <a id="api-uo-finddistance"></a>
-### [UO.FindDistance](FR-UO-Topic-search#uofinddistance)
+### [UO.FindDistance](FR-UO-Topic-search#uo-finddistance)
 
 [Rechercher](FR-UO-Topic-search)
 
@@ -23,7 +23,7 @@ Lit ou modifie le rayon de recherche horizontal par défaut.
 
 
 <a id="api-uo-getdistance"></a>
-### [UO.GetDistance](FR-UO-Topic-world-geometry#uogetdistance-1)
+### [UO.GetDistance](FR-UO-Topic-world-geometry#uo-getdistance)
 
 [Monde et géométrie](FR-UO-Topic-world-geometry)
 

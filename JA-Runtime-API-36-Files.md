@@ -7,7 +7,7 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-changeprofile"></a>
-### [UO.ChangeProfile](JA-UO-Topic-profiles-configuration#uochangeprofile)
+### [UO.ChangeProfile](JA-UO-Topic-profiles-configuration#uo-changeprofile)
 
 [プロファイルと構成](JA-UO-Topic-profiles-configuration)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-extchangeprofile"></a>
-### [UO.ExtChangeProfile](JA-UO-Topic-profiles-configuration#uoextchangeprofile)
+### [UO.ExtChangeProfile](JA-UO-Topic-profiles-configuration#uo-extchangeprofile)
 
 [プロファイルと構成](JA-UO-Topic-profiles-configuration)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-getprofile"></a>
-### [UO.GetProfile](JA-UO-Topic-profiles-configuration#uogetprofile)
+### [UO.GetProfile](JA-UO-Topic-profiles-configuration#uo-getprofile)
 
 [プロファイルと構成](JA-UO-Topic-profiles-configuration)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-loadhotkeys"></a>
-### [UO.LoadHotkeys](JA-UO-Topic-profiles-configuration#uoloadhotkeys)
+### [UO.LoadHotkeys](JA-UO-Topic-profiles-configuration#uo-loadhotkeys)
 
 [プロファイルと構成](JA-UO-Topic-profiles-configuration)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-profilename"></a>
-### [UO.ProfileName](JA-UO-Topic-profiles-configuration#uoprofilename)
+### [UO.ProfileName](JA-UO-Topic-profiles-configuration#uo-profilename)
 
 [プロファイルと構成](JA-UO-Topic-profiles-configuration)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-profileshardname"></a>
-### [UO.ProfileShardName](JA-UO-Topic-profiles-configuration#uoprofileshardname)
+### [UO.ProfileShardName](JA-UO-Topic-profiles-configuration#uo-profileshardname)
 
 [プロファイルと構成](JA-UO-Topic-profiles-configuration)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-reqprofile"></a>
-### [UO.ReqProfile](JA-UO-Topic-profiles-configuration#uoreqprofile)
+### [UO.ReqProfile](JA-UO-Topic-profiles-configuration#uo-reqprofile)
 
 [プロファイルと構成](JA-UO-Topic-profiles-configuration)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-resetprofile"></a>
-### [UO.ResetProfile](JA-UO-Topic-profiles-configuration#uoresetprofile)
+### [UO.ResetProfile](JA-UO-Topic-profiles-configuration#uo-resetprofile)
 
 [プロファイルと構成](JA-UO-Topic-profiles-configuration)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-saveconfig"></a>
-### [UO.SaveConfig](JA-UO-Topic-profiles-configuration#uosaveconfig)
+### [UO.SaveConfig](JA-UO-Topic-profiles-configuration#uo-saveconfig)
 
 [プロファイルと構成](JA-UO-Topic-profiles-configuration)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-savehotkeys"></a>
-### [UO.SaveHotkeys](JA-UO-Topic-profiles-configuration#uosavehotkeys)
+### [UO.SaveHotkeys](JA-UO-Topic-profiles-configuration#uo-savehotkeys)
 
 [プロファイルと構成](JA-UO-Topic-profiles-configuration)
 

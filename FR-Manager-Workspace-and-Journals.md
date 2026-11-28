@@ -2,7 +2,7 @@
 
 # Manager : fenêtres, journaux et carte
 
-Manager, Full_Client et Client utilisent la session de jeu active du profil sélectionné. Fermer la fenêtre du jeu ne termine pas la session. Les fenêtres, panneaux sélectionnés, filtres et brouillons sont enregistrés dans Game Manager. Un brouillon restauré n’est jamais envoyé automatiquement.
+Manager et Full_Client partagent une session de jeu. Fermer la fenêtre du jeu ne termine pas la session. Les fenêtres, panneaux sélectionnés, filtres et brouillons sont enregistrés dans Game Manager. Un brouillon restauré n’est jamais envoyé automatiquement.
 
 Le chat du jeu contient les messages du serveur, la parole, les cris, le groupe, la guilde et l’alliance, avec des cases par catégorie. Le journal des scripts réunit sortie, débogage et erreurs d’exécution, dont UO.Print, UO.AddToSystemJournal et UO.AddToSystemJournalEx. Les diagnostics du code inachevé restent dans IDE Problems pendant la saisie.
 
@@ -18,12 +18,10 @@ UO.AddToSystemJournal("Script journal message");
 [Home](FR-Home) · [C#](FR-CSharp-Language-Manual) · [UO API](FR-UO-API-by-Topic)
 
 <a name="manager-bad-newbie-defaults"></a>
-## Panneau Bad Newbie : paramètres indépendants
+## Panneau BadNewbie : paramètres indépendants
 
-Le panneau Bad Newbie est disponible dans la barre latérale et l’espace de travail de Manager et peut être détaché. Le profil choisi dispose de 22 paramètres indépendants, dont ViewRange, AutoCloseDoors et IgnoreStaminaCheck. La modification et l’enregistrement restent possibles hors ligne ou avec le module désactivé.
+Le panneau BadNewbie est disponible dans la barre latérale et l’espace de travail de Manager et peut être détaché. Le profil choisi dispose de 22 paramètres indépendants, dont ViewRange, AutoCloseDoors et IgnoreStaminaCheck. La modification et l’enregistrement restent possibles hors ligne ou avec le module désactivé.
 
 Ce sont les valeurs par défaut du moteur pour les prochains lancements, distinctes du Profile graphique du client. Les scripts déjà actifs conservent leurs valeurs. Le statut indique une application immédiate ou différée. Les révisions et mises à jour entre fenêtres protègent les données récentes et celles des autres profils.
 
-Fichier portable : `Game Manager/Bad Newbie/<profileGuidN>.json`. Au démarrage, seul un fichier enregistré existant remplace les valeurs par défaut ; sinon le moteur garde ses propres valeurs. Voir les [paramètres d’exécution](FR-Script-Gameplay-Settings).
-
-[Sessions de jeu et reconnexion](FR-Sessions-and-Reconnect)
+Fichier portable : `Game Manager/BadNewbie/<profileGuidN>.json`. Au démarrage, seul un fichier enregistré existant remplace les valeurs par défaut ; sinon le moteur garde ses propres valeurs. Voir les [paramètres d’exécution](FR-Script-Gameplay-Settings).

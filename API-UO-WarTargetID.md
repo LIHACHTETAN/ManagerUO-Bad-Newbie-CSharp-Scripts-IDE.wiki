@@ -122,8 +122,8 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `dynamic` / `Any`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-23).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastAttack`](Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgelastattack): `bridge.LastAttack`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](Runtime-Helpers-2#helper-2c17583001bab319).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastAttack`](Runtime-Helpers-5#helper-51dabedd8620f36b): `bridge.LastAttack`.
 
 Внутрішній код реалізації, не самостійний скрипт.
 

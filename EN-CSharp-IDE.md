@@ -66,7 +66,7 @@ In ordinary `.cs` or `.csproj` code, `Main` or top-level statements take precede
 
 <!-- SHARED_CSHARP_SESSION -->
 
-Client and Full_Client include C# scripts and AutoLoad and share a session with Manager. Closing and reopening the game window preserves the connection and running scripts. The embedded C# Scripts IDE is available in Full_Client. In Client, manage scripts through Manager and Macros; enable or disable C# and AutoLoad in Bad Newbie.
+Full_Client includes C# Scripts IDE, C# scripts and AutoLoad. When launched from Manager, the game window uses the same session. Closing and reopening the game window preserves the connection and running scripts. You can manage scripts in Manager and Macros and enable or disable C# and AutoLoad in BadNewbie.
 
 
 [Info / Hide / Mount / Global](EN-Information-and-Shared-Globals)
@@ -149,7 +149,7 @@ UO.SingleProcedurePerFile(true);
 
 ## Standalone C# language examples
 
-The local Client and Full_Client source projects contain 22 readable standalone programs in `Project_Client/tests/CSharpLanguageSemantics/Scripts` and `Project_Full/tests/CSharpLanguageSemantics/Scripts`. Expected results are in `language-cases.json`. The matrix has 88 cases: source or serialized compiled form, each with observation on and off. These are concrete language examples, not a claim that every possible program or the whole .NET API has been verified.
+The Full Client source includes 22 readable standalone programs in `Project_Full/tests/CSharpLanguageSemantics/Scripts`. Expected results are in `language-cases.json`. The matrix has 88 cases: source or serialized compiled form, each with observation on and off. These are concrete language examples, not a claim that every possible program or the whole .NET API has been verified.
 
 <!-- CSHARP-CANCELLATION-CLEANUP -->
 ## CLR cancellation handlers
@@ -201,5 +201,3 @@ A standalone chat command changes the lasting engine context: later commands rea
 The graphical C# IDE checkbox controls the editor, not engine execution. Explicit session-module permission in Manager is a separate control.
 
 [Execution state and gameplay settings](EN-Script-Gameplay-Settings)
-
-[Game sessions and reconnection](EN-Sessions-and-Reconnect) · [Error numbers and troubleshooting](EN-Errors)

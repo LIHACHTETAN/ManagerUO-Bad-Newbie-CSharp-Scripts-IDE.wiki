@@ -121,8 +121,8 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `dynamic` / `Any`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-21).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ProfileName`](FR-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgeprofilename): `bridge.ProfileName`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-F#helper-f388616b2852ce1d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ProfileName`](FR-Runtime-Helpers-A#helper-afe83dff6caaf76f): `bridge.ProfileName`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 

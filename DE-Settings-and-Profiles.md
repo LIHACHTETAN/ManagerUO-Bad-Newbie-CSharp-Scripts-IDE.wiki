@@ -62,7 +62,7 @@ Die Farb-, Tiefen- und Schablonenpuffer der Welt werden vor jedem Bild gelöscht
 
 ## Offline-Skripte und gespeicherter Startsatz
 
-Vor der Verbindung lassen sich Dateien in der Manager-Liste laden und entladen. Dies ist eine Offline-Auswahl, keine Ausführung: Spielweltbefehle benötigen eine verbundene Sitzung. Die Auswahl wird je Profil unter Game Manager/ScriptWorkspaces gespeichert und nach einem Neustart wiederhergestellt, auch eine ausdrücklich leere Liste.
+Manager speichert die Skriptliste jedes Profils in `Game Manager/ScriptWorkspaces`, auch wenn sie leer ist. Laden fügt die Datei zur Liste hinzu. Start führt das vorbereitete Skript aus. Mit einer Manager-Sitzung arbeiten
 
 Satz speichern sichert die aktuelle Liste, Reihenfolge und Autostart-Optionen für die nächste Anmeldung. Laden oder Entladen allein verändert den gespeicherten Satz nicht und löscht keine Datei. Speichern von Code startet ein laufendes Skript nicht neu; der nächste Start oder Reload liest die gespeicherte Datei.
 

@@ -2,7 +2,7 @@
 
 # EnhancedMap: Server, Teilnehmer und gemeinsame Karte
 
-Die integrierten Karten in Manager, Full_Client und Client verbinden sich mit kompatiblen EnhancedMap-Servern. Die drei Programme nutzen gemeinsame Serverprofile und Kartendaten. Wählen Sie im Manager einen Charakter: Seine Spielsitzung besitzt die Kartenverbindung und läuft bei geschlossenem Spielfenster weiter.
+Die integrierten Karten in Manager und Full_Client verbinden sich mit kompatiblen EnhancedMap-Servern. Die beiden Programme nutzen gemeinsame Serverprofile und Kartendaten. Wählen Sie im Manager einen Charakter: Seine Spielsitzung besitzt die Kartenverbindung und läuft bei geschlossenem Spielfenster weiter.
 
 ## Verbinden
 
@@ -67,7 +67,7 @@ var characterY = UO.GetY("self");
 UO.Print($"X={characterX}; Y={characterY}");
 ```
 
-[UO.GetX](DE-UO-Topic-world-geometry#uogetx) · [UO.GetY](DE-UO-Topic-world-geometry#uogety) · [C# Scripts IDE](DE-CSharp-IDE)
+UO.GetX · UO.GetY · [C# Scripts IDE](DE-CSharp-IDE)
 
 ## Kartensteuerung in Manager
 
@@ -77,7 +77,7 @@ Schaltflächen, Optionen, Verbindungen, Markierungen, Koordinaten und Entfernung
 <!-- ENHANCEDMAP-CONTEXT-ENTRY -->
 ## EnhancedMap im grafischen Client öffnen
 
-Klicken Sie in Client oder Full_Client mit der rechten Maustaste in die Karte und wählen Sie **EnhancedMap-Server** im mittleren Teil des Kontextmenüs. Das bekannte Fenster für Verbindungen, Teilnehmer, Chat, Markierungen und Befehle öffnet sich; erneutes Wählen holt es nach vorne. Die separate Schaltfläche über der Karte wurde entfernt. Die oberen Kartensteuerungen von Manager funktionieren wie zuvor.
+Klicken Sie in Full_Client mit der rechten Maustaste in die Karte und wählen Sie **EnhancedMap-Server** im mittleren Teil des Kontextmenüs. Das bekannte Fenster für Verbindungen, Teilnehmer, Chat, Markierungen und Befehle öffnet sich; erneutes Wählen holt es nach vorne. Die separate Schaltfläche über der Karte wurde entfernt. Die oberen Kartensteuerungen von Manager funktionieren wie zuvor.
 
 <!-- OPTIONS-PAGE-HELP -->
 In Options setzt Default die ausgewählte Seite zurück, Apply übernimmt Änderungen bei geöffneter aktueller Seite und Cancel verwirft noch nicht übernommene Änderungen. Lange Inhalte werden innerhalb der Seite gescrollt; Bedienelemente bleiben in ihren Grenzen. Wurde das Spielfenster bei geöffnetem Options verändert, schließen und öffnen Sie Options bei Bedarf erneut, um das Layout zu aktualisieren.

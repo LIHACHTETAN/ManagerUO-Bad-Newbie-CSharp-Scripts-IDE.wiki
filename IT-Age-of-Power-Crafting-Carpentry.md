@@ -75,7 +75,7 @@ Gli spazi vuoti `92` per Fumed e `97` per Holy rimangono vuoti.
 
 Per creare `Piano Parts` è necessario uno speciale `Piano Scheme`. Viene venduto dal negozio NPC in **Gran Bretagna** per `50 000 gp`. Nome NPC, coordinate esatte dell'edificio e della tessera non fornite.
 
-![Negozio NPC da Piano Scheme in Gran Bretagna](images/aop/npc/npc-piano-scheme-britain.png)
+![Negozio NPC da Piano Scheme in Gran Bretagna](../images/aop/npc/npc-piano-scheme-britain.png)
 
 Lo screenshot mostra il negozio, la posizione di NPC sulla mappa locale e la linea `piano scheme at 50000gp`.
 

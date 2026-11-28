@@ -6,8 +6,16 @@
 
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
+<a id="api-uo-movexy"></a>
+### [UO.MoveXY](KO-UO-Topic-movement#uo-movexy)
+
+[이동](KO-UO-Topic-movement)
+
+5개의 필수 매개변수를 사용하여 캐릭터를 X/Y로 이동하고 결과를 기다립니다. 필수 인수 5개 다음에 표시된 순서대로 선택 인수를 최대 8개까지 전달할 수 있습니다.
+
+
 <a id="api-uo-getscriptpath"></a>
-### [UO.GetScriptPath](KO-UO-Topic-scripts-runtime#uogetscriptpath)
+### [UO.GetScriptPath](KO-UO-Topic-scripts-runtime#uo-getscriptpath)
 
 [스크립트 및 런타임](KO-UO-Topic-scripts-runtime)
 
@@ -15,7 +23,7 @@
 
 
 <a id="api-uo-setmulpath"></a>
-### [UO.SetMulPath](KO-UO-Topic-profiles-configuration#uosetmulpath)
+### [UO.SetMulPath](KO-UO-Topic-profiles-configuration#uo-setmulpath)
 
 [프로필 및 구성](KO-UO-Topic-profiles-configuration)
 
@@ -23,7 +31,7 @@
 
 
 <a id="api-uo-shardpath"></a>
-### [UO.ShardPath](KO-UO-Topic-client-connection#uoshardpath)
+### [UO.ShardPath](KO-UO-Topic-client-connection#uo-shardpath)
 
 [클라이언트 및 연결](KO-UO-Topic-client-connection)
 
@@ -31,7 +39,7 @@
 
 
 <a id="api-uo-stealthpath"></a>
-### [UO.ClientPath](KO-UO-Topic-profiles-configuration#uoclientpath)
+### [UO.ClientPath](KO-UO-Topic-profiles-configuration#uo-clientpath)
 
 [프로필 및 구성](KO-UO-Topic-profiles-configuration)
 
@@ -39,7 +47,7 @@
 
 
 <a id="api-uo-stealthprofilepath"></a>
-### [UO.ClientProfilePath](KO-UO-Topic-profiles-configuration#uoclientprofilepath)
+### [UO.ClientProfilePath](KO-UO-Topic-profiles-configuration#uo-clientprofilepath)
 
 [프로필 및 구성](KO-UO-Topic-profiles-configuration)
 
@@ -47,7 +55,7 @@
 
 
 <a id="api-uo-track"></a>
-### [UO.Track](KO-UO-Topic-skills#uotrack)
+### [UO.Track](KO-UO-Topic-skills#uo-track)
 
 [스킬](KO-UO-Topic-skills)
 

@@ -7,7 +7,7 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-getx"></a>
-### [UO.GetX](KO-UO-Topic-world-geometry#uogetx)
+### [UO.GetX](KO-UO-Topic-world-geometry#uo-getx)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-gety"></a>
-### [UO.GetY](KO-UO-Topic-world-geometry#uogety)
+### [UO.GetY](KO-UO-Topic-world-geometry#uo-gety)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-getyellowbar"></a>
-### [UO.GetYellowBar](KO-UO-Topic-character-Part-3#uogetyellowbar)
+### [UO.GetYellowBar](KO-UO-Topic-character-Part-3#uo-getyellowbar)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-getz"></a>
-### [UO.GetZ](KO-UO-Topic-world-geometry-Part-2#uogetz)
+### [UO.GetZ](KO-UO-Topic-world-geometry-Part-2#uo-getz)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-lasttargetx"></a>
-### [UO.LastTargetX](KO-UO-Topic-targeting#uolasttargetx)
+### [UO.LastTargetX](KO-UO-Topic-targeting#uo-lasttargetx)
 
 [Targeting](KO-UO-Topic-targeting)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-lasttargety"></a>
-### [UO.LastTargetY](KO-UO-Topic-targeting#uolasttargety)
+### [UO.LastTargetY](KO-UO-Topic-targeting#uo-lasttargety)
 
 [Targeting](KO-UO-Topic-targeting)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-waittargetxyz"></a>
-### [UO.WaitTargetXYZ](KO-UO-Topic-targeting#uowaittargetxyz)
+### [UO.WaitTargetXYZ](KO-UO-Topic-targeting#uo-waittargetxyz)
 
 [Targeting](KO-UO-Topic-targeting)
 

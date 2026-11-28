@@ -1,11 +1,11 @@
 [Українська](Bad-Newbie-Features) · [Русский](RU-Bad-Newbie-Features) · [English](EN-Bad-Newbie-Features) · [Deutsch](DE-Bad-Newbie-Features) · [Français](FR-Bad-Newbie-Features) · [Italiano](IT-Bad-Newbie-Features) · [Español](ES-Bad-Newbie-Features) · [繁體中文](ZH-TW-Bad-Newbie-Features) · [日本語](JA-Bad-Newbie-Features) · [한국어](KO-Bad-Newbie-Features)
 
-# Bad Newbie : Présentation des fonctionnalités
+# BadNewbie : Présentation des fonctionnalités
 
 
 
 
-La section **Options → Bad Newbie** combine des paramètres avancés pour l'interface, l'affichage du monde, le mouvement et l'automatisation. Les modifications sont appliquées via **Appliquer** et enregistrées dans le profil.
+La section **Options → BadNewbie** combine des paramètres avancés pour l'interface, l'affichage du monde, le mouvement et l'automatisation. Les modifications sont appliquées via **Appliquer** et enregistrées dans le profil.
 
 ## Mouvement et visibilité
 
@@ -60,9 +60,9 @@ Plus de détails :
 
 ## Indicateurs de bandage et de potion
 
-Ouvrez Options → Bad Newbie → Indicateurs de bandage et de potion pour régler activation, couleurs et durées. Leur position commune se règle au-dessus dans Indicateurs de sort → Position de mon indicateur : gauche, droite, dessus ou dessous. Une longueur de 0 masque toutes les barres. Les barres actives et leurs libellés sont séparés.
+Ouvrez Options → BadNewbie → Indicateurs de bandage et de potion pour régler activation, couleurs et durées. Leur position commune se règle au-dessus dans Indicateurs de sort → Position de mon indicateur : gauche, droite, dessus ou dessous. Une longueur de 0 masque toutes les barres. Les barres actives et leurs libellés sont séparés.
 
-Le bandage commence après le choix du patient et estime la durée des soins. La potion affiche l’utilisation pendant la durée choisie. Les deux fonctionnent sans sort actif. Manager enregistre les mêmes paramètres Bad Newbie pour le profil sélectionné.
+Le bandage commence après le choix du patient et estime la durée des soins. La potion affiche l’utilisation pendant la durée choisie. Les deux fonctionnent sans sort actif. Manager enregistre les mêmes paramètres BadNewbie pour le profil sélectionné.
 
 ## Maisons de joueurs sur la carte
 

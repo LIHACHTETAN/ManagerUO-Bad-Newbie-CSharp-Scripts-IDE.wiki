@@ -66,7 +66,7 @@ UO.Print(state + ": " + count + "/" + limit);
 
 <!-- SHARED_CSHARP_SESSION -->
 
-Client 和 Full_Client 都支援 C# 腳本及 AutoLoad，並與 Manager 共用遊戲工作階段。關閉並重新開啟遊戲視窗後，連線和執行中的腳本仍會保留。內建 C# Scripts IDE 位於 Full_Client。一般 Client 可透過 Manager 和 Macros 管理腳本，並在 Bad Newbie 中啟用或停用 C# 與 AutoLoad。
+Full_Client 包含 C# Scripts IDE、C# 指令碼與 AutoLoad。從 Manager 啟動時，遊戲視窗會使用同一個工作階段。關閉並重新開啟遊戲視窗後，連線與執行中的指令碼仍會保留。可以透過 Manager 和 Macros 管理指令碼，並在 BadNewbie 啟用或停用 C# 與 AutoLoad。
 
 
 [Info / Hide / Mount / Global](ZH-TW-Information-and-Shared-Globals)
@@ -149,7 +149,7 @@ UO.SingleProcedurePerFile(true);
 
 ## 獨立的 C# 語言範例
 
-本機 Client 與 Full_Client 原始碼專案在 `Project_Client/tests/CSharpLanguageSemantics/Scripts` 及 `Project_Full/tests/CSharpLanguageSemantics/Scripts` 中包含 22 個可閱讀的獨立程式。預期結果記於 `language-cases.json`。矩陣共有 88 種情況：原始碼或序列化的已編譯形式，各自搭配開啟及關閉觀察。這是具體語言範例，並不表示已驗證所有可能的程式或整個 .NET API。
+`Project_Full/tests/CSharpLanguageSemantics/Scripts` 內含 22 個容易閱讀的獨立程式。預期結果記於 `language-cases.json`。矩陣共有 88 種情況：原始碼或序列化的已編譯形式，各自搭配開啟及關閉觀察。這是具體語言範例，並不表示已驗證所有可能的程式或整個 .NET API。
 
 <!-- CSHARP-CANCELLATION-CLEANUP -->
 ## CLR 取消處理常式
@@ -201,5 +201,3 @@ Stop 之後，UO 遊戲指令仍受阻擋。CLR cleanup 可以完成資源釋放
 GUI 的 C# IDE 核取方塊只控制編輯器，不控制引擎執行。Manager 中明確的工作階段模組權限為另一項控制。
 
 [執行狀態與遊戲設定](ZH-TW-Script-Gameplay-Settings)
-
-[遊戲工作階段與重新連線](ZH-TW-Sessions-and-Reconnect) · [錯誤編號與解決方式](ZH-TW-Errors)

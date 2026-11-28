@@ -4,32 +4,30 @@
 
 [家](JA-Home) · [C#](JA-CSharp-Language-Manual) · [IDE](JA-CSharp-IDE) · [UO API](JA-UO-API-by-Topic) · [A–Z](JA-Runtime-API-Alphabetical-Index) · [例](JA-Examples-and-Recipes) · [Languages](JA-Languages)
 
-コマンドの詳細ページ: [UO.ShardName](JA-API-UO-ShardName) · [UO.ShardPath](JA-API-UO-ShardPath)
-
 接続、ワールドエントリーステータス、レイテンシー、サーバーアドレス、キャラクターリスト。
 
 ## セクション
 
 |トピック |コマンドと説明 |
 | --- | --- |
-| Connect | [UO.Connect](JA-UO-Topic-client-connection#uoconnect) |
-| Disconnect | [UO.Disconnect](JA-UO-Topic-client-connection#uodisconnect) |
-| Connected | [UO.Connected](JA-UO-Topic-client-connection#uoconnected-1) |
-| Online | [UO.Online](JA-UO-Topic-client-connection#uoonline) |
-| Ping | [UO.GetPing](JA-UO-Topic-client-connection#uogetping) |
-| Server IP | [UO.GameServerIPString](JA-UO-Topic-client-connection#uogameserveripstring-1) |
-| Shard Name | [UO.ShardName](JA-UO-Topic-client-connection#uoshardname) |
-| Shard Path | [UO.ShardPath](JA-UO-Topic-client-connection#uoshardpath) |
-|キャラクターリスト | [UO.GetCharsListForShard](JA-UO-Topic-client-connection#uogetcharslistforshard) |
-| Resend | [UO.Resend](JA-UO-Topic-client-connection#uoresend) |
-| CheckLag | [UO.CheckLag](JA-UO-Topic-client-connection#uochecklag) |
+| Connect | [UO.Connect](JA-UO-Topic-client-connection#uo-connect) |
+| Disconnect | [UO.Disconnect](JA-UO-Topic-client-connection#uo-disconnect) |
+| Connected | [UO.Connected](JA-UO-Topic-client-connection#uo-connected) |
+| Online | [UO.Online](JA-UO-Topic-client-connection#uo-online) |
+| Ping | [UO.GetPing](JA-UO-Topic-client-connection#uo-getping) |
+| Server IP | [UO.GameServerIPString](JA-UO-Topic-client-connection#uo-gameserveripstring) |
+| Shard Name | [UO.ShardName](JA-UO-Topic-client-connection#uo-shardname) |
+| Shard Path | [UO.ShardPath](JA-UO-Topic-client-connection#uo-shardpath) |
+|キャラクターリスト | [UO.GetCharsListForShard](JA-UO-Topic-client-connection#uo-getcharslistforshard) |
+| Resend | [UO.Resend](JA-UO-Topic-client-connection#uo-resend) |
+| CheckLag | [UO.CheckLag](JA-UO-Topic-client-connection#uo-checklag) |
 
 <a id="все-команды-темы"></a>
 ## すべてのテーマコマンド
 
 ### 繋がり
 
-[UO.Connect](JA-UO-Topic-client-connection#uoconnect) · [UO.Disconnect](JA-UO-Topic-client-connection#uodisconnect) · [UO.Connected](JA-UO-Topic-client-connection#uoconnected-1) · [UO.Online](JA-UO-Topic-client-connection#uoonline) · [UO.IsOnline](JA-UO-Topic-client-connection#uoisonline) · [UO.ConnectedTime](JA-UO-Topic-client-connection#uoconnectedtime) · [UO.DisconnectedTime](JA-UO-Topic-client-connection#uodisconnectedtime) · [UO.GetPing](JA-UO-Topic-client-connection#uogetping) · [UO.CheckLag](JA-UO-Topic-client-connection#uochecklag) · [UO.GameServerIPString](JA-UO-Topic-client-connection#uogameserveripstring-1) · [UO.ShardName](JA-UO-Topic-client-connection#uoshardname) · [UO.ShardPath](JA-UO-Topic-client-connection#uoshardpath) · [UO.GetCharsListForShard](JA-UO-Topic-client-connection#uogetcharslistforshard) · [UO.Resend](JA-UO-Topic-client-connection#uoresend) · [UO.CloseUO](JA-UO-Topic-client-connection#uocloseuo)
+[UO.Connect](JA-UO-Topic-client-connection#uo-connect) · [UO.Disconnect](JA-UO-Topic-client-connection#uo-disconnect) · [UO.Connected](JA-UO-Topic-client-connection#uo-connected) · [UO.Online](JA-UO-Topic-client-connection#uo-online) · [UO.IsOnline](JA-UO-Topic-client-connection#uo-isonline) · [UO.ConnectedTime](JA-UO-Topic-client-connection#uo-connectedtime) · [UO.DisconnectedTime](JA-UO-Topic-client-connection#uo-disconnectedtime) · [UO.GetPing](JA-UO-Topic-client-connection#uo-getping) · [UO.CheckLag](JA-UO-Topic-client-connection#uo-checklag) · [UO.GameServerIPString](JA-UO-Topic-client-connection#uo-gameserveripstring) · [UO.ShardName](JA-UO-Topic-client-connection#uo-shardname) · [UO.ShardPath](JA-UO-Topic-client-connection#uo-shardpath) · [UO.GetCharsListForShard](JA-UO-Topic-client-connection#uo-getcharslistforshard) · [UO.Resend](JA-UO-Topic-client-connection#uo-resend) · [UO.CloseUO](JA-UO-Topic-client-connection#uo-closeuo)
 
 ## このトピックに関する例
 
@@ -37,7 +35,7 @@
 
 ### UO.Connected
 
-[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-client-connection#uoconnected-1)
+[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-client-connection#uo-connected)
 
 ```csharp
 if (Truth(Truth(UO.Connected()) == false))
@@ -51,7 +49,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 
 ### UO.GameServerIPString
 
-[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-client-connection#uogameserveripstring-1)
+[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-client-connection#uo-gameserveripstring)
 
 ```csharp
 var address = UO.GameServerIPString();
@@ -65,7 +63,7 @@ UO.Print(address);
 <a name="uo-checklag"></a>
 ## UO.CheckLag
 
-[Українська](UO-Topic-client-connection#uochecklag) · [Русский](RU-UO-Topic-client-connection#uochecklag) · [English](EN-UO-Topic-client-connection#uochecklag) · [Deutsch](DE-UO-Topic-client-connection#uochecklag) · [Français](FR-UO-Topic-client-connection#uochecklag) · [Italiano](IT-UO-Topic-client-connection#uochecklag) · [Español](ES-UO-Topic-client-connection#uochecklag) · [繁體中文](ZH-TW-UO-Topic-client-connection#uochecklag) · [日本語](JA-UO-Topic-client-connection#uochecklag) · [한국어](KO-UO-Topic-client-connection#uochecklag)
+[Українська](UO-Topic-client-connection#uo-checklag) · [Русский](RU-UO-Topic-client-connection#uo-checklag) · [English](EN-UO-Topic-client-connection#uo-checklag) · [Deutsch](DE-UO-Topic-client-connection#uo-checklag) · [Français](FR-UO-Topic-client-connection#uo-checklag) · [Italiano](IT-UO-Topic-client-connection#uo-checklag) · [Español](ES-UO-Topic-client-connection#uo-checklag) · [繁體中文](ZH-TW-UO-Topic-client-connection#uo-checklag) · [日本語](JA-UO-Topic-client-connection#uo-checklag) · [한국어](KO-UO-Topic-client-connection#uo-checklag)
 
 <a name="uo-checklag-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -95,7 +93,7 @@ int UO.CheckLag(object? timeout, object? retries);
 
 - CheckLag() は 1 回試行し、最大 10000 ミリ秒待機します。 CheckLag(timeoutMS) - 指定された期待値での 1 回の試行。 CheckLag(タイムアウト、再試行) は、成功するか試行の合計回数がなくなるまでチェックを繰り返します。
 - 待機すると、ゲームのアクションを確認するのではなく、呼び出しスクリプトが遅延します。このコマンドは再接続せず、ネットワーク設定も変更しません。サーバーが echo に応答しない場合があります: 失敗自体は、接続が切断されたことを証明するものではありません。タイミングはフローのスケジューリングにも依存します。すべてのフレームでアクティブなチェックを呼び出さないでください。スクリプトを停止すると待機が中断されます。
-- [UO.GetPing](JA-UO-Topic-client-connection#uogetping) · [UO.CheckLag](JA-UO-Topic-client-connection#uochecklag) · [UO.IsOnline](JA-UO-Topic-client-connection#uoisonline)
+- [UO.GetPing](JA-UO-Topic-client-connection#uo-getping) · [UO.CheckLag](JA-UO-Topic-client-connection#uo-checklag) · [UO.IsOnline](JA-UO-Topic-client-connection#uo-isonline)
 
 <a name="uo-checklag-単独で実行できる-c-スクリプト"></a>
 ### 単独で実行できる C# スクリプト
@@ -295,7 +293,7 @@ public int CheckLag(InjectionValue timeout, InjectionValue retries)
 <a name="uo-closeuo"></a>
 ## UO.CloseUO
 
-[Українська](UO-Topic-client-connection#uocloseuo) · [Русский](RU-UO-Topic-client-connection#uocloseuo) · [English](EN-UO-Topic-client-connection#uocloseuo) · [Deutsch](DE-UO-Topic-client-connection#uocloseuo) · [Français](FR-UO-Topic-client-connection#uocloseuo) · [Italiano](IT-UO-Topic-client-connection#uocloseuo) · [Español](ES-UO-Topic-client-connection#uocloseuo) · [繁體中文](ZH-TW-UO-Topic-client-connection#uocloseuo) · [日本語](JA-UO-Topic-client-connection#uocloseuo) · [한국어](KO-UO-Topic-client-connection#uocloseuo)
+[Українська](UO-Topic-client-connection#uo-closeuo) · [Русский](RU-UO-Topic-client-connection#uo-closeuo) · [English](EN-UO-Topic-client-connection#uo-closeuo) · [Deutsch](DE-UO-Topic-client-connection#uo-closeuo) · [Français](FR-UO-Topic-client-connection#uo-closeuo) · [Italiano](IT-UO-Topic-client-connection#uo-closeuo) · [Español](ES-UO-Topic-client-connection#uo-closeuo) · [繁體中文](ZH-TW-UO-Topic-client-connection#uo-closeuo) · [日本語](JA-UO-Topic-client-connection#uo-closeuo) · [한국어](KO-UO-Topic-client-connection#uo-closeuo)
 
 <a name="uo-closeuo-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -445,7 +443,7 @@ case "closeuo": bridge.CloseHandle(); break;
 <a name="uo-connect"></a>
 ## UO.Connect
 
-[Українська](UO-Topic-client-connection#uoconnect) · [Русский](RU-UO-Topic-client-connection#uoconnect) · [English](EN-UO-Topic-client-connection#uoconnect) · [Deutsch](DE-UO-Topic-client-connection#uoconnect) · [Français](FR-UO-Topic-client-connection#uoconnect) · [Italiano](IT-UO-Topic-client-connection#uoconnect) · [Español](ES-UO-Topic-client-connection#uoconnect) · [繁體中文](ZH-TW-UO-Topic-client-connection#uoconnect) · [日本語](JA-UO-Topic-client-connection#uoconnect) · [한국어](KO-UO-Topic-client-connection#uoconnect)
+[Українська](UO-Topic-client-connection#uo-connect) · [Русский](RU-UO-Topic-client-connection#uo-connect) · [English](EN-UO-Topic-client-connection#uo-connect) · [Deutsch](DE-UO-Topic-client-connection#uo-connect) · [Français](FR-UO-Topic-client-connection#uo-connect) · [Italiano](IT-UO-Topic-client-connection#uo-connect) · [Español](ES-UO-Topic-client-connection#uo-connect) · [繁體中文](ZH-TW-UO-Topic-client-connection#uo-connect) · [日本語](JA-UO-Topic-client-connection#uo-connect) · [한국어](KO-UO-Topic-client-connection#uo-connect)
 
 <a name="uo-connect-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -590,7 +588,7 @@ case "connect": bridge.ConnectClient(); return InjectionValue.Unit;
 <a name="uo-connected"></a>
 ## UO.Connected
 
-[Українська](UO-Topic-client-connection#uoconnected-1) · [Русский](RU-UO-Topic-client-connection#uoconnected-1) · [English](EN-UO-Topic-client-connection#uoconnected-1) · [Deutsch](DE-UO-Topic-client-connection#uoconnected-1) · [Français](FR-UO-Topic-client-connection#uoconnected-1) · [Italiano](IT-UO-Topic-client-connection#uoconnected-1) · [Español](ES-UO-Topic-client-connection#uoconnected-1) · [繁體中文](ZH-TW-UO-Topic-client-connection#uoconnected-1) · [日本語](JA-UO-Topic-client-connection#uoconnected-1) · [한국어](KO-UO-Topic-client-connection#uoconnected-1)
+[Українська](UO-Topic-client-connection#uo-connected) · [Русский](RU-UO-Topic-client-connection#uo-connected) · [English](EN-UO-Topic-client-connection#uo-connected) · [Deutsch](DE-UO-Topic-client-connection#uo-connected) · [Français](FR-UO-Topic-client-connection#uo-connected) · [Italiano](IT-UO-Topic-client-connection#uo-connected) · [Español](ES-UO-Topic-client-connection#uo-connected) · [繁體中文](ZH-TW-UO-Topic-client-connection#uo-connected) · [日本語](JA-UO-Topic-client-connection#uo-connected) · [한국어](KO-UO-Topic-client-connection#uo-connected)
 
 <a name="uo-connected-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -775,7 +773,7 @@ case "connected": return new InjectionValue(bridge.IsOnline());
 <a name="uo-connectedtime"></a>
 ## UO.ConnectedTime
 
-[Українська](UO-Topic-client-connection#uoconnectedtime) · [Русский](RU-UO-Topic-client-connection#uoconnectedtime) · [English](EN-UO-Topic-client-connection#uoconnectedtime) · [Deutsch](DE-UO-Topic-client-connection#uoconnectedtime) · [Français](FR-UO-Topic-client-connection#uoconnectedtime) · [Italiano](IT-UO-Topic-client-connection#uoconnectedtime) · [Español](ES-UO-Topic-client-connection#uoconnectedtime) · [繁體中文](ZH-TW-UO-Topic-client-connection#uoconnectedtime) · [日本語](JA-UO-Topic-client-connection#uoconnectedtime) · [한국어](KO-UO-Topic-client-connection#uoconnectedtime)
+[Українська](UO-Topic-client-connection#uo-connectedtime) · [Русский](RU-UO-Topic-client-connection#uo-connectedtime) · [English](EN-UO-Topic-client-connection#uo-connectedtime) · [Deutsch](DE-UO-Topic-client-connection#uo-connectedtime) · [Français](FR-UO-Topic-client-connection#uo-connectedtime) · [Italiano](IT-UO-Topic-client-connection#uo-connectedtime) · [Español](ES-UO-Topic-client-connection#uo-connectedtime) · [繁體中文](ZH-TW-UO-Topic-client-connection#uo-connectedtime) · [日本語](JA-UO-Topic-client-connection#uo-connectedtime) · [한국어](KO-UO-Topic-client-connection#uo-connectedtime)
 
 <a name="uo-connectedtime-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -953,7 +951,7 @@ case "connectedtime":
 <a name="uo-disconnect"></a>
 ## UO.Disconnect
 
-[Українська](UO-Topic-client-connection#uodisconnect) · [Русский](RU-UO-Topic-client-connection#uodisconnect) · [English](EN-UO-Topic-client-connection#uodisconnect) · [Deutsch](DE-UO-Topic-client-connection#uodisconnect) · [Français](FR-UO-Topic-client-connection#uodisconnect) · [Italiano](IT-UO-Topic-client-connection#uodisconnect) · [Español](ES-UO-Topic-client-connection#uodisconnect) · [繁體中文](ZH-TW-UO-Topic-client-connection#uodisconnect) · [日本語](JA-UO-Topic-client-connection#uodisconnect) · [한국어](KO-UO-Topic-client-connection#uodisconnect)
+[Українська](UO-Topic-client-connection#uo-disconnect) · [Русский](RU-UO-Topic-client-connection#uo-disconnect) · [English](EN-UO-Topic-client-connection#uo-disconnect) · [Deutsch](DE-UO-Topic-client-connection#uo-disconnect) · [Français](FR-UO-Topic-client-connection#uo-disconnect) · [Italiano](IT-UO-Topic-client-connection#uo-disconnect) · [Español](ES-UO-Topic-client-connection#uo-disconnect) · [繁體中文](ZH-TW-UO-Topic-client-connection#uo-disconnect) · [日本語](JA-UO-Topic-client-connection#uo-disconnect) · [한국어](KO-UO-Topic-client-connection#uo-disconnect)
 
 <a name="uo-disconnect-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1098,7 +1096,7 @@ case "disconnect": bridge.DisconnectClient(); return InjectionValue.Unit;
 <a name="uo-disconnectedtime"></a>
 ## UO.DisconnectedTime
 
-[Українська](UO-Topic-client-connection#uodisconnectedtime) · [Русский](RU-UO-Topic-client-connection#uodisconnectedtime) · [English](EN-UO-Topic-client-connection#uodisconnectedtime) · [Deutsch](DE-UO-Topic-client-connection#uodisconnectedtime) · [Français](FR-UO-Topic-client-connection#uodisconnectedtime) · [Italiano](IT-UO-Topic-client-connection#uodisconnectedtime) · [Español](ES-UO-Topic-client-connection#uodisconnectedtime) · [繁體中文](ZH-TW-UO-Topic-client-connection#uodisconnectedtime) · [日本語](JA-UO-Topic-client-connection#uodisconnectedtime) · [한국어](KO-UO-Topic-client-connection#uodisconnectedtime)
+[Українська](UO-Topic-client-connection#uo-disconnectedtime) · [Русский](RU-UO-Topic-client-connection#uo-disconnectedtime) · [English](EN-UO-Topic-client-connection#uo-disconnectedtime) · [Deutsch](DE-UO-Topic-client-connection#uo-disconnectedtime) · [Français](FR-UO-Topic-client-connection#uo-disconnectedtime) · [Italiano](IT-UO-Topic-client-connection#uo-disconnectedtime) · [Español](ES-UO-Topic-client-connection#uo-disconnectedtime) · [繁體中文](ZH-TW-UO-Topic-client-connection#uo-disconnectedtime) · [日本語](JA-UO-Topic-client-connection#uo-disconnectedtime) · [한국어](KO-UO-Topic-client-connection#uo-disconnectedtime)
 
 <a name="uo-disconnectedtime-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1296,7 +1294,7 @@ case "disconnectedtime":
 <a name="uo-gameserveripstring"></a>
 ## UO.GameServerIPString
 
-[Українська](UO-Topic-client-connection#uogameserveripstring-1) · [Русский](RU-UO-Topic-client-connection#uogameserveripstring-1) · [English](EN-UO-Topic-client-connection#uogameserveripstring-1) · [Deutsch](DE-UO-Topic-client-connection#uogameserveripstring-1) · [Français](FR-UO-Topic-client-connection#uogameserveripstring-1) · [Italiano](IT-UO-Topic-client-connection#uogameserveripstring-1) · [Español](ES-UO-Topic-client-connection#uogameserveripstring-1) · [繁體中文](ZH-TW-UO-Topic-client-connection#uogameserveripstring-1) · [日本語](JA-UO-Topic-client-connection#uogameserveripstring-1) · [한국어](KO-UO-Topic-client-connection#uogameserveripstring-1)
+[Українська](UO-Topic-client-connection#uo-gameserveripstring) · [Русский](RU-UO-Topic-client-connection#uo-gameserveripstring) · [English](EN-UO-Topic-client-connection#uo-gameserveripstring) · [Deutsch](DE-UO-Topic-client-connection#uo-gameserveripstring) · [Français](FR-UO-Topic-client-connection#uo-gameserveripstring) · [Italiano](IT-UO-Topic-client-connection#uo-gameserveripstring) · [Español](ES-UO-Topic-client-connection#uo-gameserveripstring) · [繁體中文](ZH-TW-UO-Topic-client-connection#uo-gameserveripstring) · [日本語](JA-UO-Topic-client-connection#uo-gameserveripstring) · [한국어](KO-UO-Topic-client-connection#uo-gameserveripstring)
 
 <a name="uo-gameserveripstring-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1442,7 +1440,7 @@ case "gameserveripstring": return new InjectionValue(bridge.GameServerAddress);
 <a name="uo-getcharslistforshard"></a>
 ## UO.GetCharsListForShard
 
-[Українська](UO-Topic-client-connection#uogetcharslistforshard) · [Русский](RU-UO-Topic-client-connection#uogetcharslistforshard) · [English](EN-UO-Topic-client-connection#uogetcharslistforshard) · [Deutsch](DE-UO-Topic-client-connection#uogetcharslistforshard) · [Français](FR-UO-Topic-client-connection#uogetcharslistforshard) · [Italiano](IT-UO-Topic-client-connection#uogetcharslistforshard) · [Español](ES-UO-Topic-client-connection#uogetcharslistforshard) · [繁體中文](ZH-TW-UO-Topic-client-connection#uogetcharslistforshard) · [日本語](JA-UO-Topic-client-connection#uogetcharslistforshard) · [한국어](KO-UO-Topic-client-connection#uogetcharslistforshard)
+[Українська](UO-Topic-client-connection#uo-getcharslistforshard) · [Русский](RU-UO-Topic-client-connection#uo-getcharslistforshard) · [English](EN-UO-Topic-client-connection#uo-getcharslistforshard) · [Deutsch](DE-UO-Topic-client-connection#uo-getcharslistforshard) · [Français](FR-UO-Topic-client-connection#uo-getcharslistforshard) · [Italiano](IT-UO-Topic-client-connection#uo-getcharslistforshard) · [Español](ES-UO-Topic-client-connection#uo-getcharslistforshard) · [繁體中文](ZH-TW-UO-Topic-client-connection#uo-getcharslistforshard) · [日本語](JA-UO-Topic-client-connection#uo-getcharslistforshard) · [한국어](KO-UO-Topic-client-connection#uo-getcharslistforshard)
 
 <a name="uo-getcharslistforshard-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1594,7 +1592,7 @@ case "getcharslistforshard": return StringArray(bridge.GetCharactersForCurrentSh
 <a name="uo-getping"></a>
 ## UO.GetPing
 
-[Українська](UO-Topic-client-connection#uogetping) · [Русский](RU-UO-Topic-client-connection#uogetping) · [English](EN-UO-Topic-client-connection#uogetping) · [Deutsch](DE-UO-Topic-client-connection#uogetping) · [Français](FR-UO-Topic-client-connection#uogetping) · [Italiano](IT-UO-Topic-client-connection#uogetping) · [Español](ES-UO-Topic-client-connection#uogetping) · [繁體中文](ZH-TW-UO-Topic-client-connection#uogetping) · [日本語](JA-UO-Topic-client-connection#uogetping) · [한국어](KO-UO-Topic-client-connection#uogetping)
+[Українська](UO-Topic-client-connection#uo-getping) · [Русский](RU-UO-Topic-client-connection#uo-getping) · [English](EN-UO-Topic-client-connection#uo-getping) · [Deutsch](DE-UO-Topic-client-connection#uo-getping) · [Français](FR-UO-Topic-client-connection#uo-getping) · [Italiano](IT-UO-Topic-client-connection#uo-getping) · [Español](ES-UO-Topic-client-connection#uo-getping) · [繁體中文](ZH-TW-UO-Topic-client-connection#uo-getping) · [日本語](JA-UO-Topic-client-connection#uo-getping) · [한국어](KO-UO-Topic-client-connection#uo-getping)
 
 <a name="uo-getping-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1621,7 +1619,7 @@ int、ミリ秒。値 >= 0 – 測定値。 0 ms も許容されます。 -1 - �
 
 - GetPing() は何も送信せず、すぐに最後の ServerPing を読み取ります。古い値自体は、接続が現在機能していることを証明するものではありません。これは最後のサーバー エコー測定であり、平滑化/バックアップ TCP インジケーター ping や ICMP Ping (ホスト) ではありません。 GetPing(タイムアウト) は、新しい応答を待ってから、最後のサーバー測定値を読み取ります。
 - 待機すると、ゲームのアクションを確認するのではなく、呼び出しスクリプトが遅延します。このコマンドは再接続せず、ネットワーク設定も変更しません。サーバーが echo に応答しない場合があります: 失敗自体は、接続が切断されたことを証明するものではありません。タイミングはフローのスケジューリングにも依存します。すべてのフレームでアクティブなチェックを呼び出さないでください。スクリプトを停止すると待機が中断されます。
-- [UO.GetPing](JA-UO-Topic-client-connection#uogetping) · [UO.CheckLag](JA-UO-Topic-client-connection#uochecklag) · [UO.IsOnline](JA-UO-Topic-client-connection#uoisonline)
+- [UO.GetPing](JA-UO-Topic-client-connection#uo-getping) · [UO.CheckLag](JA-UO-Topic-client-connection#uo-checklag) · [UO.IsOnline](JA-UO-Topic-client-connection#uo-isonline)
 
 <a name="uo-getping-単独で実行できる-c-スクリプト"></a>
 ### 単独で実行できる C# スクリプト
@@ -1812,7 +1810,7 @@ public int GetPing(InjectionValue timeout) => bridge.GetPing(Math.Max(0, NumberC
 <a name="uo-isonline"></a>
 ## UO.IsOnline
 
-[Українська](UO-Topic-client-connection#uoisonline) · [Русский](RU-UO-Topic-client-connection#uoisonline) · [English](EN-UO-Topic-client-connection#uoisonline) · [Deutsch](DE-UO-Topic-client-connection#uoisonline) · [Français](FR-UO-Topic-client-connection#uoisonline) · [Italiano](IT-UO-Topic-client-connection#uoisonline) · [Español](ES-UO-Topic-client-connection#uoisonline) · [繁體中文](ZH-TW-UO-Topic-client-connection#uoisonline) · [日本語](JA-UO-Topic-client-connection#uoisonline) · [한국어](KO-UO-Topic-client-connection#uoisonline)
+[Українська](UO-Topic-client-connection#uo-isonline) · [Русский](RU-UO-Topic-client-connection#uo-isonline) · [English](EN-UO-Topic-client-connection#uo-isonline) · [Deutsch](DE-UO-Topic-client-connection#uo-isonline) · [Français](FR-UO-Topic-client-connection#uo-isonline) · [Italiano](IT-UO-Topic-client-connection#uo-isonline) · [Español](ES-UO-Topic-client-connection#uo-isonline) · [繁體中文](ZH-TW-UO-Topic-client-connection#uo-isonline) · [日本語](JA-UO-Topic-client-connection#uo-isonline) · [한국어](KO-UO-Topic-client-connection#uo-isonline)
 
 <a name="uo-isonline-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1997,7 +1995,7 @@ public int IsOnline() => bridge.IsOnline();
 <a name="uo-online"></a>
 ## UO.Online
 
-[Українська](UO-Topic-client-connection#uoonline) · [Русский](RU-UO-Topic-client-connection#uoonline) · [English](EN-UO-Topic-client-connection#uoonline) · [Deutsch](DE-UO-Topic-client-connection#uoonline) · [Français](FR-UO-Topic-client-connection#uoonline) · [Italiano](IT-UO-Topic-client-connection#uoonline) · [Español](ES-UO-Topic-client-connection#uoonline) · [繁體中文](ZH-TW-UO-Topic-client-connection#uoonline) · [日本語](JA-UO-Topic-client-connection#uoonline) · [한국어](KO-UO-Topic-client-connection#uoonline)
+[Українська](UO-Topic-client-connection#uo-online) · [Русский](RU-UO-Topic-client-connection#uo-online) · [English](EN-UO-Topic-client-connection#uo-online) · [Deutsch](DE-UO-Topic-client-connection#uo-online) · [Français](FR-UO-Topic-client-connection#uo-online) · [Italiano](IT-UO-Topic-client-connection#uo-online) · [Español](ES-UO-Topic-client-connection#uo-online) · [繁體中文](ZH-TW-UO-Topic-client-connection#uo-online) · [日本語](JA-UO-Topic-client-connection#uo-online) · [한국어](KO-UO-Topic-client-connection#uo-online)
 
 <a name="uo-online-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2166,7 +2164,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Online]`](JA-Runtime-Helpers-C#helper-ca87f1a438835003).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Online]`](Runtime-Helpers-C.md#helper-ca87f1a438835003).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsOnline`](JA-Runtime-Helpers-C#helper-c5014b34d35385e7): `bridge.IsOnline()`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -2187,7 +2185,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 <a name="uo-resend"></a>
 ## UO.Resend
 
-[Українська](UO-Topic-client-connection#uoresend) · [Русский](RU-UO-Topic-client-connection#uoresend) · [English](EN-UO-Topic-client-connection#uoresend) · [Deutsch](DE-UO-Topic-client-connection#uoresend) · [Français](FR-UO-Topic-client-connection#uoresend) · [Italiano](IT-UO-Topic-client-connection#uoresend) · [Español](ES-UO-Topic-client-connection#uoresend) · [繁體中文](ZH-TW-UO-Topic-client-connection#uoresend) · [日本語](JA-UO-Topic-client-connection#uoresend) · [한국어](KO-UO-Topic-client-connection#uoresend)
+[Українська](UO-Topic-client-connection#uo-resend) · [Русский](RU-UO-Topic-client-connection#uo-resend) · [English](EN-UO-Topic-client-connection#uo-resend) · [Deutsch](DE-UO-Topic-client-connection#uo-resend) · [Français](FR-UO-Topic-client-connection#uo-resend) · [Italiano](IT-UO-Topic-client-connection#uo-resend) · [Español](ES-UO-Topic-client-connection#uo-resend) · [繁體中文](ZH-TW-UO-Topic-client-connection#uo-resend) · [日本語](JA-UO-Topic-client-connection#uo-resend) · [한국어](KO-UO-Topic-client-connection#uo-resend)
 
 <a name="uo-resend-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2329,7 +2327,7 @@ case "resend": bridge.Resync(); break;
 <a name="uo-shardname"></a>
 ## UO.ShardName
 
-[Українська](UO-Topic-client-connection#uoshardname) · [Русский](RU-UO-Topic-client-connection#uoshardname) · [English](EN-UO-Topic-client-connection#uoshardname) · [Deutsch](DE-UO-Topic-client-connection#uoshardname) · [Français](FR-UO-Topic-client-connection#uoshardname) · [Italiano](IT-UO-Topic-client-connection#uoshardname) · [Español](ES-UO-Topic-client-connection#uoshardname) · [繁體中文](ZH-TW-UO-Topic-client-connection#uoshardname) · [日本語](JA-UO-Topic-client-connection#uoshardname) · [한국어](KO-UO-Topic-client-connection#uoshardname)
+[Українська](UO-Topic-client-connection#uo-shardname) · [Русский](RU-UO-Topic-client-connection#uo-shardname) · [English](EN-UO-Topic-client-connection#uo-shardname) · [Deutsch](DE-UO-Topic-client-connection#uo-shardname) · [Français](FR-UO-Topic-client-connection#uo-shardname) · [Italiano](IT-UO-Topic-client-connection#uo-shardname) · [Español](ES-UO-Topic-client-connection#uo-shardname) · [繁體中文](ZH-TW-UO-Topic-client-connection#uo-shardname) · [日本語](JA-UO-Topic-client-connection#uo-shardname) · [한국어](KO-UO-Topic-client-connection#uo-shardname)
 
 <a name="uo-shardname-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2477,7 +2475,7 @@ case "shardname":
 <a name="uo-shardpath"></a>
 ## UO.ShardPath
 
-[Українська](UO-Topic-client-connection#uoshardpath) · [Русский](RU-UO-Topic-client-connection#uoshardpath) · [English](EN-UO-Topic-client-connection#uoshardpath) · [Deutsch](DE-UO-Topic-client-connection#uoshardpath) · [Français](FR-UO-Topic-client-connection#uoshardpath) · [Italiano](IT-UO-Topic-client-connection#uoshardpath) · [Español](ES-UO-Topic-client-connection#uoshardpath) · [繁體中文](ZH-TW-UO-Topic-client-connection#uoshardpath) · [日本語](JA-UO-Topic-client-connection#uoshardpath) · [한국어](KO-UO-Topic-client-connection#uoshardpath)
+[Українська](UO-Topic-client-connection#uo-shardpath) · [Русский](RU-UO-Topic-client-connection#uo-shardpath) · [English](EN-UO-Topic-client-connection#uo-shardpath) · [Deutsch](DE-UO-Topic-client-connection#uo-shardpath) · [Français](FR-UO-Topic-client-connection#uo-shardpath) · [Italiano](IT-UO-Topic-client-connection#uo-shardpath) · [Español](ES-UO-Topic-client-connection#uo-shardpath) · [繁體中文](ZH-TW-UO-Topic-client-connection#uo-shardpath) · [日本語](JA-UO-Topic-client-connection#uo-shardpath) · [한국어](KO-UO-Topic-client-connection#uo-shardpath)
 
 <a name="uo-shardpath-c-のシグネチャ"></a>
 ### C# のシグネチャ

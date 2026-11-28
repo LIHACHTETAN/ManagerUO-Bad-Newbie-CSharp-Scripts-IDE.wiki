@@ -6,7 +6,7 @@
 
 Lista integrada completa: **182 registros, 8 escuelas**. Esta es una referencia para deletrear valores de parámetros, no nuevos comandos.
 
-[UO.Cast](ES-UO-Topic-magic#uocast-1) · [UO.WaitForTarget](ES-UO-Topic-targeting#uowaitfortarget) · [UO.CancelWaitTarget](ES-UO-Topic-targeting#uocancelwaittarget)
+[UO.Cast](ES-UO-Topic-magic#uo-cast) · [UO.WaitForTarget](ES-UO-Topic-targeting#uo-waitfortarget) · [UO.CancelWaitTarget](ES-UO-Topic-targeting#uo-cancelwaittarget)
 
 ## Cómo seleccionar y llamar
 
@@ -14,7 +14,7 @@ El nombre de la primera columna es el único argumento: `UO.Cast("Greater Heal")
 
 El cliente también reconoce las palabras del hechizo de la tabla; En este caso, los espacios y la puntuación no se tienen en cuenta al buscar libros. Si las palabras coinciden, se toma la primera escuela en el orden de la tabla: use el nombre exacto para mayor claridad. A continuación se enumeran nombres adicionales.
 
-Cast no tiene un segundo argumento. Seleccione el objetivo por separado: con el mouse o por adelantado mediante [UO.WaitTargetObject](ES-UO-Topic-targeting#uowaittargetobject-1). Para terreno, prepare [UO.WaitTargetTile](ES-UO-Topic-targeting#uowaittargettile), luego Cast con un nombre. Para un hechizo sin mira, no se necesita un objetivo.
+Cast no tiene un segundo argumento. Seleccione el objetivo por separado: con el mouse o por adelantado mediante [UO.WaitTargetObject](ES-UO-Topic-targeting#uo-waittargetobject). Para terreno, prepare [UO.WaitTargetTile](ES-UO-Topic-targeting#uo-waittargettile), luego Cast con un nombre. Para un hechizo sin mira, no se necesita un objetivo.
 
 1/TRUE indica la aceptación de la solicitud, no un efecto exitoso. El servidor determina la disponibilidad, los recursos y las limitaciones. La maestría también contiene habilidades pasivas: la presencia de un nombre no hace que dicha habilidad se pueda lanzar por separado. Cast no espera a que se vea o explote.
 
@@ -248,7 +248,7 @@ Cast no tiene un segundo argumento. Seleccione el objetivo por separado: con el 
 
 ## Casta indicadora
 
-En la edición completa, el indicador se proporciona para 163 de las entradas 182 de esta lista. La configuración de Bad Newbie te permite establecer el tiempo por escuela y por separado por hechizo. Esta es una estimación de la duración de la franja; no cambia la velocidad de lanzamiento del servidor y no cuenta la duración del efecto/buff. En Classic without Bad Newbie el indicador está desactivado.
+En la edición completa, el indicador se proporciona para 163 de las entradas 182 de esta lista. La configuración de BadNewbie te permite establecer el tiempo por escuela y por separado por hechizo. Esta es una estimación de la duración de la franja; no cambia la velocidad de lanzamiento del servidor y no cuenta la duración del efecto/buff. En Classic without BadNewbie el indicador está desactivado.
 
 Tu casta se reconoce por el número de hechizo que envías; extraterrestre: por el nombre o las palabras recibidas. La animación sin palabras exactas te permite mostrar solo el casting general y no adivinar el hechizo. Si el servidor no ha enviado una señal adecuada, la casta alienígena no será reconocida. Los tiempos especificados requieren configuración para su servidor.
 
@@ -287,6 +287,6 @@ Aquí no se establece ningún objetivo automático. Cuando el servidor abra la v
 
 
 
-Aquí se utiliza el nombre Bushido de la tabla. La capacidad requiere soporte de servidor y condiciones adecuadas; 1 no confirma el efecto obtenido. Los hechizos de movimiento también se llaman por su nombre mediante [UO.Cast](ES-UO-Topic-magic#uocast-1); el objetivo se especifica por separado mediante [UO.WaitTargetObject](ES-UO-Topic-targeting#uowaittargetobject-1).
+Aquí se utiliza el nombre Bushido de la tabla. La capacidad requiere soporte de servidor y condiciones adecuadas; 1 no confirma el efecto obtenido. Los hechizos de movimiento también se llaman por su nombre mediante [UO.Cast](ES-UO-Topic-magic#uo-cast); el objetivo se especifica por separado mediante [UO.WaitTargetObject](ES-UO-Topic-targeting#uo-waittargetobject).
 
 [Inicio](ES-Home) · [C#](ES-CSharp-Language-Manual) · [IDE](ES-CSharp-IDE) · [API](ES-Runtime-API-Alphabetical-Index) · [Ejemplos](ES-Examples-and-Recipes)

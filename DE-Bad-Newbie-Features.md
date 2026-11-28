@@ -1,11 +1,11 @@
 [Українська](Bad-Newbie-Features) · [Русский](RU-Bad-Newbie-Features) · [English](EN-Bad-Newbie-Features) · [Deutsch](DE-Bad-Newbie-Features) · [Français](FR-Bad-Newbie-Features) · [Italiano](IT-Bad-Newbie-Features) · [Español](ES-Bad-Newbie-Features) · [繁體中文](ZH-TW-Bad-Newbie-Features) · [日本語](JA-Bad-Newbie-Features) · [한국어](KO-Bad-Newbie-Features)
 
-# Bad Newbie: Funktionsübersicht
+# BadNewbie: Funktionsübersicht
 
 
 
 
-Der Abschnitt **Optionen → Bad Newbie** vereint erweiterte Einstellungen für die Benutzeroberfläche, die Weltanzeige, Bewegung und Automatisierung. Änderungen werden über **Übernehmen** übernommen und im Profil gespeichert.
+Der Abschnitt **Optionen → BadNewbie** vereint erweiterte Einstellungen für die Benutzeroberfläche, die Weltanzeige, Bewegung und Automatisierung. Änderungen werden über **Übernehmen** übernommen und im Profil gespeichert.
 
 ## Bewegung und Sichtbarkeit
 
@@ -60,9 +60,9 @@ Weitere Details:
 
 ## Verband- und Trankindikatoren
 
-Unter Options → Bad Newbie → Verband- und Trankindikatoren lassen sich die Balken, Farben und Anzeigedauern einstellen. Die gemeinsame Position steht darüber unter Zauberindikatoren → Position meines Indikators: links, rechts, oben oder unten. Länge 0 blendet alle Balken aus. Aktive Balken und Beschriftungen bleiben getrennt.
+Unter Options → BadNewbie → Verband- und Trankindikatoren lassen sich die Balken, Farben und Anzeigedauern einstellen. Die gemeinsame Position steht darüber unter Zauberindikatoren → Position meines Indikators: links, rechts, oben oder unten. Länge 0 blendet alle Balken aus. Aktive Balken und Beschriftungen bleiben getrennt.
 
-Der Verbandtimer beginnt nach der Patientenauswahl und schätzt die Heilzeit. Der Trankbalken zeigt die Gegenstandsbenutzung für die eingestellte Dauer. Beide funktionieren auch ohne aktiven Zauber. Manager speichert dieselben Einstellungen für das gewählte Profil unter Bad Newbie.
+Der Verbandtimer beginnt nach der Patientenauswahl und schätzt die Heilzeit. Der Trankbalken zeigt die Gegenstandsbenutzung für die eingestellte Dauer. Beide funktionieren auch ohne aktiven Zauber. Manager speichert dieselben Einstellungen für das gewählte Profil unter BadNewbie.
 
 ## Spielerhäuser auf der Karte
 

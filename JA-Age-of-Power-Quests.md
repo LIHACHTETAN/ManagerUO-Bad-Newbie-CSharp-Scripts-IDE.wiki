@@ -37,15 +37,15 @@
 
 |画像 | NPC |場所と座標 |
 | --- | --- | --- |
-| ![ベネディクト - イギリス](images/aop/npc/npc-benedict-britain.jpeg) |ベネディクト |英国;座標が指定されていません |
-| ![Xenos — Yew](images/aop/npc/npc-xenos-yew.jpeg) | Xenos | Yew; `475, 846` |
-| ![Barton — Skara Brae](images/aop/npc/npc-barton-skara-brae.jpeg) | Barton | Skara Brae; `891, 2390` |
-| ![Nolan — Trinsic](images/aop/npc/npc-nolan-trinsic.jpeg) | Nolan | トリンシック、パラディンの島。 `1983, 2735` |
-| ![ティロン - 英国](images/aop/npc/npc-tyrone-britain.jpeg) |ティロン |英国;座標が指定されていません |
-| ![マーク - オーク砦](images/aop/npc/npc-mark-orc-fort.png) |マーク |オークの砦。座標が指定されていません |
-| ![モートラム - ヴェスパー](images/aop/npc/npc-mortram-vesper.png) ​​|モートラム |ヴェスパー、中央広場の西。 `2857, 808` |
-| ![ヴァン-ヴェスパー](images/aop/npc/npc-van-vesper.png) ​​|ヴァン |ヴェスパー、中央広場の西。 `2857, 808` |
-| ![ミカ - ヴェスパー](images/aop/npc/npc-mika-vesper.png) ​​|ミカ |ヴェスパー、中央広場の西。 `2857, 808` |
+| ![ベネディクト - イギリス](../images/aop/npc/npc-benedict-britain.jpeg) |ベネディクト |英国;座標が指定されていません |
+| ![Xenos — Yew](../images/aop/npc/npc-xenos-yew.jpeg) | Xenos | Yew; `475, 846` |
+| ![Barton — Skara Brae](../images/aop/npc/npc-barton-skara-brae.jpeg) | Barton | Skara Brae; `891, 2390` |
+| ![Nolan — Trinsic](../images/aop/npc/npc-nolan-trinsic.jpeg) | Nolan | トリンシック、パラディンの島。 `1983, 2735` |
+| ![ティロン - 英国](../images/aop/npc/npc-tyrone-britain.jpeg) |ティロン |英国;座標が指定されていません |
+| ![マーク - オーク砦](../images/aop/npc/npc-mark-orc-fort.png) |マーク |オークの砦。座標が指定されていません |
+| ![モートラム - ヴェスパー](../images/aop/npc/npc-mortram-vesper.png) ​​|モートラム |ヴェスパー、中央広場の西。 `2857, 808` |
+| ![ヴァン-ヴェスパー](../images/aop/npc/npc-van-vesper.png) ​​|ヴァン |ヴェスパー、中央広場の西。 `2857, 808` |
+| ![ミカ - ヴェスパー](../images/aop/npc/npc-mika-vesper.png) ​​|ミカ |ヴェスパー、中央広場の西。 `2857, 808` |
 
 ## 永続的なタスク
 
@@ -65,13 +65,13 @@
 
 | No-Dachi | Composite Bow |
 | --- | --- |
-| ![イラスト野太刀](images/aop/quest/reward-no-dachi-illustration.jpg) | ![イラスト合成 Bow](images/aop/quest/reward-composite-bow-illustration.jpg) |
+| ![イラスト野太刀](../images/aop/quest/reward-no-dachi-illustration.jpg) | ![イラスト合成 Bow](../images/aop/quest/reward-composite-bow-illustration.jpg) |
 
 #### 基本的な報酬タイプのアイコン
 
 | No-Dachi | Composite Bow |
 | --- | --- |
-| ![野太刀アイコン](images/aop/quest/reward-no-dachi.gif) | ![複合アイコン Bow](images/aop/quest/reward-composite-bow.gif) |
+| ![野太刀アイコン](../images/aop/quest/reward-no-dachi.gif) | ![複合アイコン Bow](../images/aop/quest/reward-composite-bow.gif) |
 
 アイコンは、特定のキャラクターの報酬の色、名前、追加プロパティを除いて、アイテムの基本的なタイプを示しています。
 
@@ -230,7 +230,7 @@
 - **報酬:** ラインリスト `essence of fireproof` および `10 000` ゴールド;エッセンスの量は指定されていません
 ゲーム内のスクリーンショットには、個々のクエスト ポーションのアイコンではなく、NPC ベネディクトが表示されています。
 
-![NPC Benedict](images/aop/quest/benedict-npc-starinnyie-zelya.jpg)
+![NPC Benedict](../images/aop/quest/benedict-npc-starinnyie-zelya.jpg)
 
 ## 永久カルト システム - モートラム、ヴァン、ミカ
 
@@ -240,7 +240,7 @@
 
 画像には、象徴的な NPC の 3 つのバリエーションが示されています。名前のスペルは修正せずに保存されています。
 
-![狂信者オプション](images/aop/quest/cultist-reference.png)
+![狂信者オプション](../images/aop/quest/cultist-reference.png)
 
 ### モートラム
 
@@ -283,7 +283,7 @@
 
 |非アクティブな祭壇 |活性化された祭壇 |
 | --- | --- |
-| ![非アクティブなカルト祭壇](images/aop/quest/cult-altar-inactive.png) | ![活性化されたカルト祭壇](images/aop/quest/cult-altar-active.png) ​​|
+| ![非アクティブなカルト祭壇](../images/aop/quest/cult-altar-inactive.png) | ![活性化されたカルト祭壇](../images/aop/quest/cult-altar-active.png) ​​|
 
 ## 「カルトの破片」 - モートラム (19.08.2025追加)
 

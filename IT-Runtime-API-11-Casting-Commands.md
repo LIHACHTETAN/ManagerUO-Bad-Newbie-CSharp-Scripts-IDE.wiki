@@ -7,7 +7,7 @@
 Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendenti.
 
 <a id="api-uo-cast"></a>
-### [UO.Cast](IT-UO-Topic-magic#uocast-1)
+### [UO.Cast](IT-UO-Topic-magic#uo-cast)
 
 [Magia](IT-UO-Topic-magic)
 
@@ -15,7 +15,7 @@ Richiede l'uso di un incantesimo per nome. Esattamente un parametro: spellName, 
 
 
 <a id="api-uo-castability"></a>
-### [UO.CastAbility](IT-UO-Topic-magic#uocastability)
+### [UO.CastAbility](IT-UO-Topic-magic#uo-castability)
 
 [Magia](IT-UO-Topic-magic)
 
@@ -23,7 +23,7 @@ Attiva/disattiva l'abilità attualmente selezionata dell'arma attuale tramite Us
 
 
 <a id="api-uo-casttoobject"></a>
-### [UO.CastToObject](IT-UO-Topic-magic#uocasttoobject-1)
+### [UO.CastToObject](IT-UO-Topic-magic#uo-casttoobject)
 
 [Magia](IT-UO-Topic-magic)
 
@@ -31,7 +31,7 @@ Posiziona un oggetto bersaglio in attesa e invia un incantesimo per nome o numer
 
 
 <a id="api-uo-isactivespellability"></a>
-### [UO.IsActiveSpellAbility](IT-UO-Topic-magic#uoisactivespellability)
+### [UO.IsActiveSpellAbility](IT-UO-Topic-magic#uo-isactivespellability)
 
 [Magia](IT-UO-Topic-magic)
 
@@ -39,7 +39,7 @@ Controlla se il server ha segnalato lo stato attivo dell'abilità/incantesimo se
 
 
 <a id="api-uo-ticksspell"></a>
-### [UO.TicksSpell](IT-UO-Topic-magic#uoticksspell)
+### [UO.TicksSpell](IT-UO-Topic-magic#uo-ticksspell)
 
 [Magia](IT-UO-Topic-magic)
 

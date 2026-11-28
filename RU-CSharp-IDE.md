@@ -66,7 +66,7 @@ UO.Print(state + ": " + count + "/" + limit);
 
 <!-- SHARED_CSHARP_SESSION -->
 
-Client и Full_Client содержат C#-скрипты и AutoLoad и работают в общей сессии с Manager. Закрытие и повторное открытие игрового окна сохраняет соединение и работающие скрипты. Встроенный C# Scripts IDE доступен в Full_Client. В обычном Client скриптами можно управлять через Manager и Macros; в Bad Newbie можно включить или выключить C# и AutoLoad.
+В Full_Client есть C# Scripts IDE, C#-скрипты и AutoLoad. При запуске из Manager игровое окно использует тот же сеанс. Закрытие и повторное открытие игрового окна сохраняет соединение и запущенные скрипты. Скриптами можно управлять через Manager и Macros. C# и AutoLoad можно включить или отключить в BadNewbie.
 
 
 [Info / Hide / Mount / Global](RU-Information-and-Shared-Globals)
@@ -149,7 +149,7 @@ UO.SingleProcedurePerFile(true);
 
 ## Самостоятельные примеры языка C#
 
-В локальных исходниках Client и Full_Client есть 22 читаемые самостоятельные программы в `Project_Client/tests/CSharpLanguageSemantics/Scripts` и `Project_Full/tests/CSharpLanguageSemantics/Scripts`. В `language-cases.json` указаны ожидаемые результаты. Матрица содержит 88 случаев: исходный или сериализованный скомпилированный вариант, каждый с включённым и выключенным наблюдением. Это конкретные примеры конструкций языка, а не утверждение о проверке всех возможных программ или всего .NET API.
+В `Project_Full/tests/CSharpLanguageSemantics/Scripts` находятся 22 самостоятельные программы, которые можно использовать как примеры. В `language-cases.json` указаны ожидаемые результаты. Матрица содержит 88 случаев: исходный или сериализованный скомпилированный вариант, каждый с включённым и выключенным наблюдением. Это конкретные примеры конструкций языка, а не утверждение о проверке всех возможных программ или всего .NET API.
 
 <!-- CSHARP-CANCELLATION-CLEANUP -->
 ## Обработчики отмены CLR
@@ -201,5 +201,3 @@ UO.SingleProcedurePerFile(true);
 Галочка C# IDE в GUI управляет редактором, а не выполнением движка. Явное разрешение модуля сессии в Manager — отдельное управление.
 
 [Состояние выполнения и игровые настройки](RU-Script-Gameplay-Settings)
-
-[Игровой сеанс и переподключение](RU-Sessions-and-Reconnect) · [Номера ошибок и способы устранения](RU-Errors)

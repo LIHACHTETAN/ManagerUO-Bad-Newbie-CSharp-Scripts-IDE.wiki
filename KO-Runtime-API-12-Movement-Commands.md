@@ -7,7 +7,7 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-addstep"></a>
-### [UO.AddStep](KO-UO-Topic-movement#uoaddstep)
+### [UO.AddStep](KO-UO-Topic-movement#uo-addstep)
 
 [이동](KO-UO-Topic-movement)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-cancelmove"></a>
-### [UO.CancelMove](KO-UO-Topic-movement#uocancelmove)
+### [UO.CancelMove](KO-UO-Topic-movement#uo-cancelmove)
 
 [이동](KO-UO-Topic-movement)
 
@@ -23,7 +23,7 @@ MoveOff를 통한 스크립트의 추가 이동 허용을 비활성화합니다.
 
 
 <a id="api-uo-getdirection"></a>
-### [UO.GetDirection](KO-UO-Topic-movement#uogetdirection)
+### [UO.GetDirection](KO-UO-Topic-movement#uo-getdirection)
 
 [이동](KO-UO-Topic-movement)
 
@@ -31,7 +31,7 @@ MoveOff를 통한 스크립트의 추가 이동 허용을 비활성화합니다.
 
 
 <a id="api-uo-getnextstepz"></a>
-### [UO.GetNextStepZ](KO-UO-Topic-world-geometry#uogetnextstepz)
+### [UO.GetNextStepZ](KO-UO-Topic-world-geometry#uo-getnextstepz)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -39,7 +39,7 @@ MoveOff를 통한 스크립트의 추가 이동 허용을 비활성화합니다.
 
 
 <a id="api-uo-getwalkmounttimer"></a>
-### [UO.GetWalkMountTimer](KO-UO-Topic-movement#uogetwalkmounttimer)
+### [UO.GetWalkMountTimer](KO-UO-Topic-movement#uo-getwalkmounttimer)
 
 [이동](KO-UO-Topic-movement)
 
@@ -47,7 +47,7 @@ MoveOff를 통한 스크립트의 추가 이동 허용을 비활성화합니다.
 
 
 <a id="api-uo-getwalkunmounttimer"></a>
-### [UO.GetWalkUnmountTimer](KO-UO-Topic-movement#uogetwalkunmounttimer)
+### [UO.GetWalkUnmountTimer](KO-UO-Topic-movement#uo-getwalkunmounttimer)
 
 [이동](KO-UO-Topic-movement)
 
@@ -55,7 +55,7 @@ MoveOff를 통한 스크립트의 추가 이동 허용을 비활성화합니다.
 
 
 <a id="api-uo-laststepquseddoor"></a>
-### [UO.LastStepQUsedDoor](KO-UO-Topic-movement#uolaststepquseddoor)
+### [UO.LastStepQUsedDoor](KO-UO-Topic-movement#uo-laststepquseddoor)
 
 [이동](KO-UO-Topic-movement)
 
@@ -63,7 +63,7 @@ MoveOff를 통한 스크립트의 추가 이동 허용을 비활성화합니다.
 
 
 <a id="api-uo-massmove"></a>
-### [UO.MassMove](KO-UO-Topic-items#uomassmove-1)
+### [UO.MassMove](KO-UO-Topic-items#uo-massmove)
 
 [아이템](KO-UO-Topic-items)
 
@@ -71,7 +71,7 @@ MoveOff를 통한 스크립트의 추가 이동 허용을 비활성화합니다.
 
 
 <a id="api-uo-masspricemove"></a>
-### [UO.MassPriceMove](KO-UO-Topic-shops-vendors#uomasspricemove-1)
+### [UO.MassPriceMove](KO-UO-Topic-shops-vendors#uo-masspricemove)
 
 [상점 및 상인](KO-UO-Topic-shops-vendors)
 
@@ -79,7 +79,7 @@ MoveOff를 통한 스크립트의 추가 이동 허용을 비활성화합니다.
 
 
 <a id="api-uo-move"></a>
-### [UO.Move](KO-UO-Topic-movement#uomove)
+### [UO.Move](KO-UO-Topic-movement#uo-move)
 
 [이동](KO-UO-Topic-movement)
 
@@ -87,7 +87,7 @@ MoveOff를 통한 스크립트의 추가 이동 허용을 비활성화합니다.
 
 
 <a id="api-uo-movebetweentwocorners"></a>
-### [UO.moveBetweenTwoCorners](KO-UO-Topic-movement-Part-2#uomovebetweentwocorners)
+### [UO.moveBetweenTwoCorners](KO-UO-Topic-movement-Part-2#uo-movebetweentwocorners)
 
 [이동](KO-UO-Topic-movement)
 
@@ -95,7 +95,7 @@ MoveOff를 통한 스크립트의 추가 이동 허용을 비활성화합니다.
 
 
 <a id="api-uo-moveboat"></a>
-### [UO.MoveBoat](KO-UO-Topic-boats#uomoveboat-1)
+### [UO.MoveBoat](KO-UO-Topic-boats#uo-moveboat)
 
 [보트](KO-UO-Topic-boats)
 
@@ -103,7 +103,7 @@ MoveOff를 통한 스크립트의 추가 이동 허용을 비활성화합니다.
 
 
 <a id="api-uo-moveexitondisconnect"></a>
-### [UO.moveExitOnDisconnect](KO-UO-Topic-movement-Part-2#uomoveexitondisconnect)
+### [UO.moveExitOnDisconnect](KO-UO-Topic-movement-Part-2#uo-moveexitondisconnect)
 
 [이동](KO-UO-Topic-movement)
 
@@ -111,7 +111,7 @@ MoveOff를 통한 스크립트의 추가 이동 허용을 비활성화합니다.
 
 
 <a id="api-uo-moveheuristicmult"></a>
-### [UO.moveHeuristicMult](KO-UO-Topic-movement-Part-2#uomoveheuristicmult)
+### [UO.moveHeuristicMult](KO-UO-Topic-movement-Part-2#uo-moveheuristicmult)
 
 [이동](KO-UO-Topic-movement)
 
@@ -119,7 +119,7 @@ MoveOff를 통한 스크립트의 추가 이동 허용을 비활성화합니다.
 
 
 <a id="api-uo-moveitem"></a>
-### [UO.MoveItem](KO-UO-Topic-items-Part-2#uomoveitem)
+### [UO.MoveItem](KO-UO-Topic-items-Part-2#uo-moveitem)
 
 [아이템](KO-UO-Topic-items)
 
@@ -127,7 +127,7 @@ serial로 하나의 특정 아이템/스택을 운반합니다. 포획하여 컨
 
 
 <a id="api-uo-moveitems"></a>
-### [UO.MoveItems](KO-UO-Topic-items-Part-2#uomoveitems)
+### [UO.MoveItems](KO-UO-Topic-items-Part-2#uo-moveitems)
 
 [아이템](KO-UO-Topic-items)
 
@@ -135,23 +135,21 @@ serial로 하나의 특정 아이템/스택을 운반합니다. 포획하여 컨
 
 
 <a id="api-uo-moveoff"></a>
-### [UO.MoveOff](KO-UO-Topic-movement#uomoveoff)
+### [UO.MoveOff](KO-UO-Topic-movement#uo-moveoff)
 
 [이동](KO-UO-Topic-movement)
 
-API 키 입력을 통한 이동을 비활성화합니다.
 
 
 <a id="api-uo-moveon"></a>
-### [UO.MoveOn](KO-UO-Topic-movement#uomoveon)
+### [UO.MoveOn](KO-UO-Topic-movement#uo-moveon)
 
 [이동](KO-UO-Topic-movement)
 
-API 키 입력을 통한 이동을 활성화합니다.
 
 
 <a id="api-uo-moverstop"></a>
-### [UO.MoverStop](KO-UO-Topic-movement#uomoverstop)
+### [UO.MoverStop](KO-UO-Topic-movement#uo-moverstop)
 
 [이동](KO-UO-Topic-movement)
 
@@ -159,7 +157,7 @@ Pathfinder의 자동 경로를 중지합니다.
 
 
 <a id="api-uo-moveturncost"></a>
-### [UO.moveTurnCost](KO-UO-Topic-movement-Part-2#uomoveturncost)
+### [UO.moveTurnCost](KO-UO-Topic-movement-Part-2#uo-moveturncost)
 
 [이동](KO-UO-Topic-movement)
 
@@ -167,15 +165,15 @@ Pathfinder의 자동 경로를 중지합니다.
 
 
 <a id="api-uo-movexy"></a>
-### [UO.MoveXY](KO-UO-Topic-movement#uomovexy)
+### [UO.MoveXY](KO-UO-Topic-movement#uo-movexy)
 
 [이동](KO-UO-Topic-movement)
 
-5개의 필수 매개변수를 사용하여 캐릭터를 X/Y로 이동하고 결과를 기다립니다.
+5개의 필수 매개변수를 사용하여 캐릭터를 X/Y로 이동하고 결과를 기다립니다. 필수 인수 5개 다음에 표시된 순서대로 선택 인수를 최대 8개까지 전달할 수 있습니다.
 
 
 <a id="api-uo-movexyz"></a>
-### [UO.MoveXYZ](KO-UO-Topic-movement#uomovexyz)
+### [UO.MoveXYZ](KO-UO-Topic-movement#uo-movexyz)
 
 [이동](KO-UO-Topic-movement)
 
@@ -183,7 +181,7 @@ Pathfinder의 자동 경로를 중지합니다.
 
 
 <a id="api-uo-predicteddirection"></a>
-### [UO.PredictedDirection](KO-UO-Topic-movement-Part-2#uopredicteddirection)
+### [UO.PredictedDirection](KO-UO-Topic-movement-Part-2#uo-predicteddirection)
 
 [이동](KO-UO-Topic-movement)
 
@@ -191,7 +189,7 @@ Pathfinder의 자동 경로를 중지합니다.
 
 
 <a id="api-uo-removeearrings"></a>
-### [UO.RemoveEarrings](KO-UO-Topic-character-Part-4#uoremoveearrings)
+### [UO.RemoveEarrings](KO-UO-Topic-character-Part-4#uo-removeearrings)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -199,7 +197,7 @@ Ear 레이어에서 항목 제거를 요청합니다.
 
 
 <a id="api-uo-removefigure"></a>
-### [UO.RemoveFigure](KO-UO-Topic-client-ui#uoremovefigure)
+### [UO.RemoveFigure](KO-UO-Topic-client-ui#uo-removefigure)
 
 [Client UI](KO-UO-Topic-client-ui)
 
@@ -207,7 +205,7 @@ ID로 지역 지도 그림을 삭제합니다.
 
 
 <a id="api-uo-removefromparty"></a>
-### [UO.RemoveFromParty](KO-UO-Topic-party#uoremovefromparty)
+### [UO.RemoveFromParty](KO-UO-Topic-party#uo-removefromparty)
 
 [파티](KO-UO-Topic-party)
 
@@ -215,7 +213,7 @@ serial까지 그룹 회원 삭제를 요청합니다.
 
 
 <a id="api-uo-removehat"></a>
-### [UO.RemoveHat](KO-UO-Topic-character-Part-4#uoremovehat)
+### [UO.RemoveHat](KO-UO-Topic-character-Part-4#uo-removehat)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -223,7 +221,7 @@ serial까지 그룹 회원 삭제를 요청합니다.
 
 
 <a id="api-uo-removeneckless"></a>
-### [UO.RemoveNeckless](KO-UO-Topic-character-Part-4#uoremoveneckless)
+### [UO.RemoveNeckless](KO-UO-Topic-character-Part-4#uo-removeneckless)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -231,7 +229,7 @@ Neck 레이어에서 항목을 제거하도록 요청합니다.
 
 
 <a id="api-uo-removering"></a>
-### [UO.RemoveRing](KO-UO-Topic-character-Part-4#uoremovering)
+### [UO.RemoveRing](KO-UO-Topic-character-Part-4#uo-removering)
 
 [캐릭터](KO-UO-Topic-character)
 
@@ -239,7 +237,7 @@ Neck 레이어에서 항목을 제거하도록 요청합니다.
 
 
 <a id="api-uo-removeuserstatic"></a>
-### [UO.RemoveUserStatic](KO-UO-Topic-world-geometry-Part-2#uoremoveuserstatic)
+### [UO.RemoveUserStatic](KO-UO-Topic-world-geometry-Part-2#uo-removeuserstatic)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -247,7 +245,7 @@ ID에서 사용자 정적 레코드를 삭제합니다.
 
 
 <a id="api-uo-specmove"></a>
-### [UO.Specmove](KO-UO-Topic-combat#uospecmove)
+### [UO.Specmove](KO-UO-Topic-combat#uo-specmove)
 
 [전투](KO-UO-Topic-combat)
 
@@ -255,7 +253,7 @@ ID에서 사용자 정적 레코드를 삭제합니다.
 
 
 <a id="api-uo-step"></a>
-### [UO.Step](KO-UO-Topic-movement-Part-2#uostep)
+### [UO.Step](KO-UO-Topic-movement-Part-2#uo-step)
 
 [이동](KO-UO-Topic-movement)
 
@@ -263,7 +261,7 @@ ID에서 사용자 정적 레코드를 삭제합니다.
 
 
 <a id="api-uo-stepq"></a>
-### [UO.StepQ](KO-UO-Topic-movement-Part-2#uostepq)
+### [UO.StepQ](KO-UO-Topic-movement-Part-2#uo-stepq)
 
 [이동](KO-UO-Topic-movement)
 
@@ -271,7 +269,7 @@ ID에서 사용자 정적 레코드를 삭제합니다.
 
 
 <a id="api-uo-stopboat"></a>
-### [UO.StopBoat](KO-UO-Topic-boats#uostopboat-1)
+### [UO.StopBoat](KO-UO-Topic-boats#uo-stopboat)
 
 [보트](KO-UO-Topic-boats)
 

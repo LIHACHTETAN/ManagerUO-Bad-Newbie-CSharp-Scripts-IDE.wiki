@@ -10,7 +10,7 @@ InfoGump() reads the latest active server dialog or local client window. Supply 
 
 Hide hides a loaded object locally without using Hiding. Resend/Resync clears this local hiding and restores the previous drawing state of loaded objects, including after repeated Hide. Object data is retained; the server Hidden flag is unchanged.
 
-Manager includes its own C# IDE, API Manual and SessionHost. No neighbouring Full_Client folder is required. With Client selected, the external editor uses its existing session without another login. Offline editing, C# validation, compilation, decompilation and reference browsing are available; game actions require a live world. Editor settings stay inside Game Manager.
+Manager includes its own C# IDE, API Manual and SessionHost. No neighbouring Full_Client folder is required. The editor opened from Manager uses the selected profile’s existing session without another login. Offline editing, C# validation, compilation, decompilation and reference browsing are available; game actions require a live world. Editor settings stay inside Game Manager.
 
 ```text
 #InfoTile
@@ -27,5 +27,3 @@ UO.Print(gumpReport);
 ```
 
 [UO.Resend()](EN-API-UO-Resend)
-
-[Game sessions and reconnection](EN-Sessions-and-Reconnect)

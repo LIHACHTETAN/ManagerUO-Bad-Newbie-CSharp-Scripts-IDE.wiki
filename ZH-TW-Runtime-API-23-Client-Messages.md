@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-bookcleartext"></a>
-### [UO.BookClearText](ZH-TW-UO-Topic-books#uobookcleartext)
+### [UO.BookClearText](ZH-TW-UO-Topic-books#uo-bookcleartext)
 
 [書籍](ZH-TW-UO-Topic-books)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-bookgetpagetext"></a>
-### [UO.BookGetPageText](ZH-TW-UO-Topic-books#uobookgetpagetext-1)
+### [UO.BookGetPageText](ZH-TW-UO-Topic-books#uo-bookgetpagetext)
 
 [書籍](ZH-TW-UO-Topic-books)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-booksetpagetext"></a>
-### [UO.BookSetPageText](ZH-TW-UO-Topic-books#uobooksetpagetext-1)
+### [UO.BookSetPageText](ZH-TW-UO-Topic-books#uo-booksetpagetext)
 
 [書籍](ZH-TW-UO-Topic-books)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-booksettext"></a>
-### [UO.BookSetText](ZH-TW-UO-Topic-books#uobooksettext)
+### [UO.BookSetText](ZH-TW-UO-Topic-books#uo-booksettext)
 
 [書籍](ZH-TW-UO-Topic-books)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-clearcontextmenu"></a>
-### [UO.ClearContextMenu](ZH-TW-UO-Topic-menus-context-menus#uoclearcontextmenu)
+### [UO.ClearContextMenu](ZH-TW-UO-Topic-menus-context-menus#uo-clearcontextmenu)
 
 [選單與上下文選單](ZH-TW-UO-Topic-menus-context-menus)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-clientprintex"></a>
-### [UO.ClientPrintEx](ZH-TW-UO-Topic-client-ui#uoclientprintex)
+### [UO.ClientPrintEx](ZH-TW-UO-Topic-client-ui#uo-clientprintex)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-getcontextmenu"></a>
-### [UO.GetContextMenu](ZH-TW-UO-Topic-menus-context-menus#uogetcontextmenu)
+### [UO.GetContextMenu](ZH-TW-UO-Topic-menus-context-menus#uo-getcontextmenu)
 
 [選單與上下文選單](ZH-TW-UO-Topic-menus-context-menus)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-getfoundedtext"></a>
-### [UO.GetFoundedText](ZH-TW-UO-Topic-journal#uogetfoundedtext)
+### [UO.GetFoundedText](ZH-TW-UO-Topic-journal#uo-getfoundedtext)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-getfoundedtextcolor"></a>
-### [UO.GetFoundedTextColor](ZH-TW-UO-Topic-journal#uogetfoundedtextcolor)
+### [UO.GetFoundedTextColor](ZH-TW-UO-Topic-journal#uo-getfoundedtextcolor)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-getfoundedtextid"></a>
-### [UO.GetFoundedTextID](ZH-TW-UO-Topic-journal#uogetfoundedtextid)
+### [UO.GetFoundedTextID](ZH-TW-UO-Topic-journal#uo-getfoundedtextid)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-getfoundedtextindex"></a>
-### [UO.GetFoundedTextIndex](ZH-TW-UO-Topic-journal#uogetfoundedtextindex)
+### [UO.GetFoundedTextIndex](ZH-TW-UO-Topic-journal#uo-getfoundedtextindex)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-getfoundedtextserial"></a>
-### [UO.GetFoundedTextSerial](ZH-TW-UO-Topic-journal#uogetfoundedtextserial)
+### [UO.GetFoundedTextSerial](ZH-TW-UO-Topic-journal#uo-getfoundedtextserial)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-getfoundedtexttimer"></a>
-### [UO.GetFoundedTextTimer](ZH-TW-UO-Topic-journal#uogetfoundedtexttimer)
+### [UO.GetFoundedTextTimer](ZH-TW-UO-Topic-journal#uo-getfoundedtexttimer)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-gumpautotextentry"></a>
-### [UO.GumpAutoTextEntry](ZH-TW-UO-Topic-gumps#uogumpautotextentry)
+### [UO.GumpAutoTextEntry](ZH-TW-UO-Topic-gumps#uo-gumpautotextentry)
 
 [Gump 視窗](ZH-TW-UO-Topic-gumps)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-numgumptextentry"></a>
-### [UO.NumGumpTextEntry](ZH-TW-UO-Topic-gumps#uonumgumptextentry)
+### [UO.NumGumpTextEntry](ZH-TW-UO-Topic-gumps#uo-numgumptextentry)
 
 [Gump 視窗](ZH-TW-UO-Topic-gumps)
 
@@ -127,7 +127,7 @@
 
 
 <a id="api-uo-requestcontextmenu"></a>
-### [UO.RequestContextMenu](ZH-TW-UO-Topic-menus-context-menus#uorequestcontextmenu-1)
+### [UO.RequestContextMenu](ZH-TW-UO-Topic-menus-context-menus#uo-requestcontextmenu)
 
 [選單與上下文選單](ZH-TW-UO-Topic-menus-context-menus)
 
@@ -135,7 +135,7 @@
 
 
 <a id="api-uo-setcontextmenuhook"></a>
-### [UO.SetContextMenuHook](ZH-TW-UO-Topic-menus-context-menus#uosetcontextmenuhook)
+### [UO.SetContextMenuHook](ZH-TW-UO-Topic-menus-context-menus#uo-setcontextmenuhook)
 
 [選單與上下文選單](ZH-TW-UO-Topic-menus-context-menus)
 
@@ -143,7 +143,7 @@
 
 
 <a id="api-uo-textclear"></a>
-### [UO.TextClear](ZH-TW-UO-Topic-client-ui#uotextclear)
+### [UO.TextClear](ZH-TW-UO-Topic-client-ui#uo-textclear)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
@@ -151,7 +151,7 @@
 
 
 <a id="api-uo-textclose"></a>
-### [UO.TextClose](ZH-TW-UO-Topic-client-ui#uotextclose)
+### [UO.TextClose](ZH-TW-UO-Topic-client-ui#uo-textclose)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
@@ -159,7 +159,7 @@
 
 
 <a id="api-uo-textopen"></a>
-### [UO.TextOpen](ZH-TW-UO-Topic-client-ui#uotextopen)
+### [UO.TextOpen](ZH-TW-UO-Topic-client-ui#uo-textopen)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
@@ -167,7 +167,7 @@
 
 
 <a id="api-uo-waittextentry"></a>
-### [UO.WaitTextEntry](ZH-TW-UO-Topic-menus-context-menus#uowaittextentry)
+### [UO.WaitTextEntry](ZH-TW-UO-Topic-menus-context-menus#uo-waittextentry)
 
 [選單與上下文選單](ZH-TW-UO-Topic-menus-context-menus)
 

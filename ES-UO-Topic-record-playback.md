@@ -10,15 +10,15 @@ Registre y repita las acciones admitidas. La composición de las restricciones d
 
 | Tema | Comandos y explicaciones |
 | --- | --- |
-| SetRec | [UO.SetRec](ES-UO-Topic-record-playback#uosetrec-1) |
-| UseRec | [UO.UseRec](ES-UO-Topic-record-playback#uouserec-1) |
+| SetRec | [UO.SetRec](ES-UO-Topic-record-playback#uo-setrec) |
+| UseRec | [UO.UseRec](ES-UO-Topic-record-playback#uo-userec) |
 
 <a id="все-команды-темы"></a>
 ## Todos los comandos del tema
 
 ### Grabación
 
-[UO.SetRec](ES-UO-Topic-record-playback#uosetrec-1) · [UO.UseRec](ES-UO-Topic-record-playback#uouserec-1)
+[UO.SetRec](ES-UO-Topic-record-playback#uo-setrec) · [UO.UseRec](ES-UO-Topic-record-playback#uo-userec)
 
 ## Ejemplos sobre el tema.
 
@@ -26,7 +26,7 @@ Cada tarjeta de comando tiene varios escenarios independientes: código directo,
 
 ### UO.SetRec
 
-[Parámetros, resultado y todos los escenarios](ES-UO-Topic-record-playback#uosetrec-1)
+[Parámetros, resultado y todos los escenarios](ES-UO-Topic-record-playback#uo-setrec)
 
 ```csharp
 UO.SetRec();
@@ -35,7 +35,7 @@ UO.Light(15);
 
 ### UO.UseRec
 
-[Parámetros, resultado y todos los escenarios](ES-UO-Topic-record-playback#uouserec-1)
+[Parámetros, resultado y todos los escenarios](ES-UO-Topic-record-playback#uo-userec)
 
 ```csharp
 UO.SetRec();
@@ -50,7 +50,7 @@ UO.UseRec();
 <a name="uo-setrec"></a>
 ## UO.SetRec
 
-[Українська](UO-Topic-record-playback#uosetrec-1) · [Русский](RU-UO-Topic-record-playback#uosetrec-1) · [English](EN-UO-Topic-record-playback#uosetrec-1) · [Deutsch](DE-UO-Topic-record-playback#uosetrec-1) · [Français](FR-UO-Topic-record-playback#uosetrec-1) · [Italiano](IT-UO-Topic-record-playback#uosetrec-1) · [Español](ES-UO-Topic-record-playback#uosetrec-1) · [繁體中文](ZH-TW-UO-Topic-record-playback#uosetrec-1) · [日本語](JA-UO-Topic-record-playback#uosetrec-1) · [한국어](KO-UO-Topic-record-playback#uosetrec-1)
+[Українська](UO-Topic-record-playback#uo-setrec) · [Русский](RU-UO-Topic-record-playback#uo-setrec) · [English](EN-UO-Topic-record-playback#uo-setrec) · [Deutsch](DE-UO-Topic-record-playback#uo-setrec) · [Français](FR-UO-Topic-record-playback#uo-setrec) · [Italiano](IT-UO-Topic-record-playback#uo-setrec) · [Español](ES-UO-Topic-record-playback#uo-setrec) · [繁體中文](ZH-TW-UO-Topic-record-playback#uo-setrec) · [日本語](JA-UO-Topic-record-playback#uo-setrec) · [한국어](KO-UO-Topic-record-playback#uo-setrec)
 
 <a name="uo-setrec-firmas-de-c"></a>
 ### Firmas de C#
@@ -178,7 +178,7 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ES-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-3).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ES-Runtime-Helpers-3#helper-3990a714d447d5bb).
 
 Código interno de implementación; no es un script independiente.
 
@@ -199,7 +199,7 @@ case "setrec":
 <a name="uo-userec"></a>
 ## UO.UseRec
 
-[Українська](UO-Topic-record-playback#uouserec-1) · [Русский](RU-UO-Topic-record-playback#uouserec-1) · [English](EN-UO-Topic-record-playback#uouserec-1) · [Deutsch](DE-UO-Topic-record-playback#uouserec-1) · [Français](FR-UO-Topic-record-playback#uouserec-1) · [Italiano](IT-UO-Topic-record-playback#uouserec-1) · [Español](ES-UO-Topic-record-playback#uouserec-1) · [繁體中文](ZH-TW-UO-Topic-record-playback#uouserec-1) · [日本語](JA-UO-Topic-record-playback#uouserec-1) · [한국어](KO-UO-Topic-record-playback#uouserec-1)
+[Українська](UO-Topic-record-playback#uo-userec) · [Русский](RU-UO-Topic-record-playback#uo-userec) · [English](EN-UO-Topic-record-playback#uo-userec) · [Deutsch](DE-UO-Topic-record-playback#uo-userec) · [Français](FR-UO-Topic-record-playback#uo-userec) · [Italiano](IT-UO-Topic-record-playback#uo-userec) · [Español](ES-UO-Topic-record-playback#uo-userec) · [繁體中文](ZH-TW-UO-Topic-record-playback#uo-userec) · [日本語](JA-UO-Topic-record-playback#uo-userec) · [한국어](KO-UO-Topic-record-playback#uo-userec)
 
 <a name="uo-userec-firmas-de-c"></a>
 ### Firmas de C#
@@ -329,10 +329,10 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ES-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-3).
-- [`InjectionScript.Runtime.InjectionApiUO.TryDeserializeRecordedLegacyAction`](ES-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuotrydeserializerecordedlegacyaction): `TryDeserializeRecordedLegacyAction(state.RecordedAction, out string recordedName, out InjectionValue[] recordedArguments)`.
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](ES-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosystemmessage): `SystemMessage("UseRec: no recorded UO action is available. Call UO.SetRec() before the action to record.")`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ES-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias): `ExecuteLegacyManualAlias(recordedName, recordedArguments)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ES-Runtime-Helpers-A#helper-a8f7074a0b563cc9).
+- [`InjectionScript.Runtime.InjectionApiUO.TryDeserializeRecordedLegacyAction`](ES-Runtime-Helpers-7#helper-7815ddb7b91c6fe1): `TryDeserializeRecordedLegacyAction(state.RecordedAction, out string recordedName, out InjectionValue[] recordedArguments)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](ES-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("UseRec: no recorded UO action is available. Call UO.SetRec() before the action to record.")`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ES-Runtime-Helpers-E#helper-e61e45c2b595e6b9): `ExecuteLegacyManualAlias(recordedName, recordedArguments)`.
 
 Código interno de implementación; no es un script independiente.
 

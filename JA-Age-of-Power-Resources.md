@@ -24,13 +24,13 @@
 
 | Iron | Dull Copper | Shadow Iron |
 | --- | --- | --- |
-| ![Iron ingots](images/aop/resources/ingot-iron.gif) | ![Dull Copper ingots](images/aop/resources/ingot-dull-copper.gif) | ![Shadow Iron ingots](images/aop/resources/ingot-shadow-iron.gif) |
+| ![Iron ingots](../images/aop/resources/ingot-iron.gif) | ![Dull Copper ingots](../images/aop/resources/ingot-dull-copper.gif) | ![Shadow Iron ingots](../images/aop/resources/ingot-shadow-iron.gif) |
 | Copper | Bronze | Gold |
 | --- | --- | --- |
-| ![Copper ingots](images/aop/resources/ingot-copper.gif) | ![Bronze ingots](images/aop/resources/ingot-bronze.gif) | ![Gold ingots](images/aop/resources/ingot-gold.gif) |
+| ![Copper ingots](../images/aop/resources/ingot-copper.gif) | ![Bronze ingots](../images/aop/resources/ingot-bronze.gif) | ![Gold ingots](../images/aop/resources/ingot-gold.gif) |
 | Agapite | Verite | Valorite |
 | --- | --- | --- |
-| ![Agapite ingots](images/aop/resources/ingot-agapite.gif) | ![Verite ingots](images/aop/resources/ingot-verite.gif) | ![Valorite ingots](images/aop/resources/ingot-valorite.gif) |
+| ![Agapite ingots](../images/aop/resources/ingot-agapite.gif) | ![Verite ingots](../images/aop/resources/ingot-verite.gif) | ![Valorite ingots](../images/aop/resources/ingot-valorite.gif) |
 
 これらの画像は、各種類のインゴットの標準的な外観を示しています。ユニークな金属 Age of Power の場合、別の材質の同様の画像は置き換えられません。
 
@@ -50,7 +50,7 @@
 
 | Plain Log | Boards |
 | --- | --- |
-| ![Plain Log](images/aop/resources/log-plain.gif) | ![Boards](images/aop/resources/boards-standard.gif) |
+| ![Plain Log](../images/aop/resources/log-plain.gif) | ![Boards](../images/aop/resources/boards-standard.gif) |
 
 Age of Power のカラードおよびユニークな品種の場合、これらの基本画像は代替として使用されません。
 
@@ -75,7 +75,7 @@ Age of Power のカラードおよびユニークな品種の場合、これら�
 
 | Plain Hides |
 | --- |
-| ![Plain Hides](images/aop/resources/leather-plain-hides.gif) |
+| ![Plain Hides](../images/aop/resources/leather-plain-hides.gif) |
 
 この画像は通常の革にのみ適用され、オフィディアン、バジリスク、サイクロペディアン、ドラコニアン、ナイトメア、またはワームの革を表すものではありません。
 
@@ -99,14 +99,14 @@ Age of Power のカラードおよびユニークな品種の場合、これら�
 
 |画像 |リソース |
 | --- | --- |
-| ![Black Pearl](images/aop/resources/reagent-black-pearl.png) | Black Pearl |
-| ![Blood Moss](images/aop/resources/reagent-blood-moss.png) | Blood Moss |
-| ![Garlic](images/aop/resources/reagent-garlic.png) | Garlic |
-| ![Ginseng](images/aop/resources/reagent-ginseng.png) | Ginseng |
-| ![Mandrake Root](images/aop/resources/reagent-mandrake-root.png) | Mandrake Root |
-| ![Nightshade](images/aop/resources/reagent-nightshade.png) | Nightshade |
-| ![Spider Silk](images/aop/resources/reagent-spider-silk.png) | Spider Silk |
-| ![Sulphurous Ash](images/aop/resources/reagent-sulphurous-ash.png) | Sulphurous Ash |
+| ![Black Pearl](../images/aop/resources/reagent-black-pearl.png) | Black Pearl |
+| ![Blood Moss](../images/aop/resources/reagent-blood-moss.png) | Blood Moss |
+| ![Garlic](../images/aop/resources/reagent-garlic.png) | Garlic |
+| ![Ginseng](../images/aop/resources/reagent-ginseng.png) | Ginseng |
+| ![Mandrake Root](../images/aop/resources/reagent-mandrake-root.png) | Mandrake Root |
+| ![Nightshade](../images/aop/resources/reagent-nightshade.png) | Nightshade |
+| ![Spider Silk](../images/aop/resources/reagent-spider-silk.png) | Spider Silk |
+| ![Sulphurous Ash](../images/aop/resources/reagent-sulphurous-ash.png) | Sulphurous Ash |
 
 <a id="unique-reagents"></a>
 ## ユニークな試薬
@@ -128,14 +128,14 @@ Age of Power のカラードおよびユニークな品種の場合、これら�
 
 |画像 |リソース |
 | --- | --- |
-| ![Blackmoor](images/aop/resources/reagent-blackmoor.png) | Blackmoor |
-| ![Bloodspawn](images/aop/resources/reagent-bloodspawn.png) | Bloodspawn |
-| ![Eyes of Newt](images/aop/resources/reagent-eyes-of-newt.png) | Eyes of Newt |
-| ![Fertile Dirt](images/aop/resources/reagent-fertile-dirt.png) | Fertile Dirt |
-| ![Serpents Scales](images/aop/resources/reagent-serpents-scales.png) | Serpents Scales |
-| ![Volcanic Ash](images/aop/resources/reagent-volcanic-ash.png) | Volcanic Ash |
-| ![Obsidian](images/aop/resources/reagent-obsidian.png) | Obsidian |
-| ![Dead Wood](images/aop/resources/reagent-dead-wood.png) | Dead Wood |
+| ![Blackmoor](../images/aop/resources/reagent-blackmoor.png) | Blackmoor |
+| ![Bloodspawn](../images/aop/resources/reagent-bloodspawn.png) | Bloodspawn |
+| ![Eyes of Newt](../images/aop/resources/reagent-eyes-of-newt.png) | Eyes of Newt |
+| ![Fertile Dirt](../images/aop/resources/reagent-fertile-dirt.png) | Fertile Dirt |
+| ![Serpents Scales](../images/aop/resources/reagent-serpents-scales.png) | Serpents Scales |
+| ![Volcanic Ash](../images/aop/resources/reagent-volcanic-ash.png) | Volcanic Ash |
+| ![Obsidian](../images/aop/resources/reagent-obsidian.png) | Obsidian |
+| ![Dead Wood](../images/aop/resources/reagent-dead-wood.png) | Dead Wood |
 
 <a id="gemstones-and-alchemy-stones"></a>
 ## 宝石と錬金石
@@ -153,9 +153,9 @@ Age of Power のカラードおよびユニークな品種の場合、これら�
 
 |画像 |リソース |
 | --- | --- |
-| ![Stone of Justice](images/aop/resources/stone-of-justice.png) | Stone of Justice |
-| ![Stone of Valor](images/aop/resources/stone-of-valor.png) | Stone of Valor |
-| ![Sapphire Stone](images/aop/resources/stone-sapphire.png) | Sapphire Stone |
+| ![Stone of Justice](../images/aop/resources/stone-of-justice.png) | Stone of Justice |
+| ![Stone of Valor](../images/aop/resources/stone-of-valor.png) | Stone of Valor |
+| ![Sapphire Stone](../images/aop/resources/stone-sapphire.png) | Sapphire Stone |
 
 <a id="mechanical-components"></a>
 ## 機械部品
@@ -174,20 +174,20 @@ Age of Power のカラードおよびユニークな品種の場合、これら�
 
 |画像 |コンポーネント |
 | --- | --- |
-| ![Gears](images/aop/resources/component-gears.jpg) | Gears |
-| ![Hinge](images/aop/resources/component-hinge.jpg) | Hinge |
-| ![Springs](images/aop/resources/component-springs.jpg) | Springs |
-| ![Iron Crossbow Gears](images/aop/resources/component-iron-crossbow-gears.jpg) | Iron Crossbow Gears |
-| ![Agapite Crossbow Gears](images/aop/resources/component-agapite-crossbow-gears.jpg) | Agapite Crossbow Gears |
-| ![Mythril Crossbow Gears](images/aop/resources/component-mythril-crossbow-gears.jpg) | Mythril Crossbow Gears |
-| ![Iron Wire](images/aop/resources/component-iron-wire.jpg) | Iron Wire |
-| ![Copper Wire](images/aop/resources/component-copper-wire.jpg) | Copper Wire |
-| ![Silver Wire](images/aop/resources/component-silver-wire.jpg) | Silver Wire |
-| ![Gold Wire](images/aop/resources/component-gold-wire.jpg) | Gold Wire |
-| ![Valorite Wire](images/aop/resources/component-valorite-wire.jpg) | Valorite Wire |
-| ![Holy Wire](images/aop/resources/component-holy-wire.jpg) | Holy Wire |
-| ![Heating Stand](images/aop/resources/component-heating-stand.jpg) | Heating Stand |
-| ![Empty Vessel](images/aop/resources/component-empty-vessel.jpg) | Empty Vessel |
+| ![Gears](../images/aop/resources/component-gears.jpg) | Gears |
+| ![Hinge](../images/aop/resources/component-hinge.jpg) | Hinge |
+| ![Springs](../images/aop/resources/component-springs.jpg) | Springs |
+| ![Iron Crossbow Gears](../images/aop/resources/component-iron-crossbow-gears.jpg) | Iron Crossbow Gears |
+| ![Agapite Crossbow Gears](../images/aop/resources/component-agapite-crossbow-gears.jpg) | Agapite Crossbow Gears |
+| ![Mythril Crossbow Gears](../images/aop/resources/component-mythril-crossbow-gears.jpg) | Mythril Crossbow Gears |
+| ![Iron Wire](../images/aop/resources/component-iron-wire.jpg) | Iron Wire |
+| ![Copper Wire](../images/aop/resources/component-copper-wire.jpg) | Copper Wire |
+| ![Silver Wire](../images/aop/resources/component-silver-wire.jpg) | Silver Wire |
+| ![Gold Wire](../images/aop/resources/component-gold-wire.jpg) | Gold Wire |
+| ![Valorite Wire](../images/aop/resources/component-valorite-wire.jpg) | Valorite Wire |
+| ![Holy Wire](../images/aop/resources/component-holy-wire.jpg) | Holy Wire |
+| ![Heating Stand](../images/aop/resources/component-heating-stand.jpg) | Heating Stand |
+| ![Empty Vessel](../images/aop/resources/component-empty-vessel.jpg) | Empty Vessel |
 
 ## クエストとレアコンポーネント
 

@@ -2,7 +2,7 @@
 
 # EnhancedMap：伺服器、參與者與共用地圖
 
-Manager、Full_Client 與 Client 的內建地圖可連線至相容的 EnhancedMap 伺服器。三個程式共用伺服器設定與地圖資料。在 Manager 選取角色後，由該角色的遊戲工作階段持有地圖連線；關閉遊戲畫面後仍可繼續運作。
+Manager 與 Full_Client 的內建地圖可連線至相容的 EnhancedMap 伺服器。兩個程式共用伺服器設定與地圖資料。在 Manager 選取角色後，由該角色的遊戲工作階段持有地圖連線；關閉遊戲畫面後仍可繼續運作。
 
 ## 連線
 
@@ -67,7 +67,7 @@ var characterY = UO.GetY("self");
 UO.Print($"X={characterX}; Y={characterY}");
 ```
 
-[UO.GetX](ZH-TW-UO-Topic-world-geometry#uogetx) · [UO.GetY](ZH-TW-UO-Topic-world-geometry#uogety) · [C# Scripts IDE](ZH-TW-CSharp-IDE)
+UO.GetX · UO.GetY · [C# Scripts IDE](ZH-TW-CSharp-IDE)
 
 ## Manager 地圖控制項
 
@@ -77,7 +77,7 @@ UO.Print($"X={characterX}; Y={characterY}");
 <!-- ENHANCEDMAP-CONTEXT-ENTRY -->
 ## 在圖形客戶端開啟 EnhancedMap
 
-在 Client 或 Full_Client 的地圖內按滑鼠右鍵，於快顯功能表中間選取 **EnhancedMap 伺服器**。這會開啟既有的連線、參與者、聊天、標記及命令視窗；再次選取會將該視窗移到最上層。覆蓋在地圖上的獨立按鈕已移除。Manager 地圖上方的控制項仍按原方式運作。
+在 Full_Client 的地圖內按滑鼠右鍵，於快顯功能表中間選取 **EnhancedMap 伺服器**。這會開啟既有的連線、參與者、聊天、標記及命令視窗；再次選取會將該視窗移到最上層。覆蓋在地圖上的獨立按鈕已移除。Manager 地圖上方的控制項仍按原方式運作。
 
 <!-- OPTIONS-PAGE-HELP -->
 在 Options 中，Default 會重設所選頁面，Apply 會套用變更並保留目前頁面，Cancel 則捨棄尚未套用的變更。長內容可在頁面內捲動，控制項維持在頁面範圍內。如果調整遊戲視窗大小時 Options 已開啟，必要時請關閉並重新開啟 Options，以更新版面配置。

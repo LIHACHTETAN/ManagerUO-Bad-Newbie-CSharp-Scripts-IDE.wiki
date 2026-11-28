@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-getnotoriety"></a>
-### [UO.GetNotoriety](ZH-TW-UO-Topic-mobiles#uogetnotoriety-1)
+### [UO.GetNotoriety](ZH-TW-UO-Topic-mobiles#uo-getnotoriety)
 
 [角色與生物](ZH-TW-UO-Topic-mobiles)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-notoriety"></a>
-### [UO.Notoriety](ZH-TW-UO-Topic-mobiles#uonotoriety)
+### [UO.Notoriety](ZH-TW-UO-Topic-mobiles#uo-notoriety)
 
 [角色與生物](ZH-TW-UO-Topic-mobiles)
 

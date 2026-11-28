@@ -119,7 +119,7 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.TicksSkill`](Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoticksskill).
+- [`InjectionScript.Runtime.InjectionApiUO.TicksSkill`](Runtime-Helpers-8#helper-8413268c9ac41c6f).
 
 Внутрішній код реалізації, не самостійний скрипт.
 

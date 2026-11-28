@@ -2,7 +2,7 @@
 
 # Manager: Fenster, Protokolle und Karte
 
-Manager, Full_Client und Client verwenden die aktive Spielsitzung des gewählten Profils. Das Schließen des Spielfensters beendet sie nicht. Fenster, ausgewählte Ansichten, Filter und Entwürfe werden in Game Manager gespeichert. Wiederhergestellte Entwürfe werden niemals automatisch gesendet.
+Manager und Full_Client teilen eine Spielsitzung. Das Schließen des Spielfensters beendet sie nicht. Fenster, ausgewählte Ansichten, Filter und Entwürfe werden in Game Manager gespeichert. Wiederhergestellte Entwürfe werden niemals automatisch gesendet.
 
 Der Spielchat enthält Servermeldungen, Sprache, Rufe, Gruppe, Gilde und Allianz mit Kontrollkästchen für die Kategorien. Das Skriptprotokoll vereint Ausgabe, Debugging und Ausführungsfehler, einschließlich UO.Print, UO.AddToSystemJournal und UO.AddToSystemJournalEx. Diagnosen für unvollständigen Code bleiben beim Bearbeiten in IDE Problems.
 
@@ -24,6 +24,4 @@ Der Bad-Newbie-Bereich ist in Seitenleiste und Arbeitsbereich des Managers verf�
 
 Dies sind Engine-Standardwerte für künftige Ausführungen, getrennt vom grafischen Client-Profile. Laufende Skripte behalten ihre Werte. Der Status zeigt sofortige oder spätere Anwendung an. Revisionen und Fensteraktualisierungen schützen neuere Daten sowie Daten anderer Profile vor veralteten Fenstern.
 
-Portable Datei: `Game Manager/Bad Newbie/<profileGuidN>.json`. Beim Start überschreibt nur eine vorhandene gespeicherte Datei die Standardwerte; ohne Datei bleiben die eigenen Engine-Standardwerte. Siehe [Ausführungseinstellungen](DE-Script-Gameplay-Settings).
-
-[Spielsitzung und Wiederverbindung](DE-Sessions-and-Reconnect)
+Portable Datei: `Game Manager/BadNewbie/<profileGuidN>.json`. Beim Start überschreibt nur eine vorhandene gespeicherte Datei die Standardwerte; ohne Datei bleiben die eigenen Engine-Standardwerte. Siehe [Ausführungseinstellungen](DE-Script-Gameplay-Settings).

@@ -7,7 +7,7 @@
 Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
 
 <a id="api-uo-canceltarget"></a>
-### [UO.CancelTarget](UO-Topic-targeting#uocanceltarget)
+### [UO.CancelTarget](UO-Topic-targeting#uo-canceltarget)
 
 [Targeting](UO-Topic-targeting)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-cancelwaittarget"></a>
-### [UO.CancelWaitTarget](UO-Topic-targeting#uocancelwaittarget)
+### [UO.CancelWaitTarget](UO-Topic-targeting#uo-cancelwaittarget)
 
 [Targeting](UO-Topic-targeting)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-clientrequestobjecttarget"></a>
-### [UO.ClientRequestObjectTarget](UO-Topic-targeting#uoclientrequestobjecttarget)
+### [UO.ClientRequestObjectTarget](UO-Topic-targeting#uo-clientrequestobjecttarget)
 
 [Targeting](UO-Topic-targeting)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-clientrequesttiletarget"></a>
-### [UO.ClientRequestTileTarget](UO-Topic-targeting#uoclientrequesttiletarget)
+### [UO.ClientRequestTileTarget](UO-Topic-targeting#uo-clientrequesttiletarget)
 
 [Targeting](UO-Topic-targeting)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-clienttargetresponse"></a>
-### [UO.ClientTargetResponse](UO-Topic-targeting#uoclienttargetresponse)
+### [UO.ClientTargetResponse](UO-Topic-targeting#uo-clienttargetresponse)
 
 [Targeting](UO-Topic-targeting)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-clienttargetresponsepresent"></a>
-### [UO.ClientTargetResponsePresent](UO-Topic-targeting#uoclienttargetresponsepresent)
+### [UO.ClientTargetResponsePresent](UO-Topic-targeting#uo-clienttargetresponsepresent)
 
 [Targeting](UO-Topic-targeting)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-iswaittargetactive"></a>
-### [UO.IsWaitTargetActive](UO-Topic-targeting#uoiswaittargetactive)
+### [UO.IsWaitTargetActive](UO-Topic-targeting#uo-iswaittargetactive)
 
 [Targeting](UO-Topic-targeting)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-target"></a>
-### [UO.Target](UO-Topic-targeting#uotarget)
+### [UO.Target](UO-Topic-targeting#uo-target)
 
 [Targeting](UO-Topic-targeting)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-targetbyresource"></a>
-### [UO.TargetByResource](UO-Topic-targeting#uotargetbyresource)
+### [UO.TargetByResource](UO-Topic-targeting#uo-targetbyresource)
 
 [Targeting](UO-Topic-targeting)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-targetid"></a>
-### [UO.TargetID](UO-Topic-targeting#uotargetid)
+### [UO.TargetID](UO-Topic-targeting#uo-targetid)
 
 [Targeting](UO-Topic-targeting)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-targeting"></a>
-### [UO.Targeting](UO-Topic-targeting#uotargeting)
+### [UO.Targeting](UO-Topic-targeting#uo-targeting)
 
 [Targeting](UO-Topic-targeting)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-targetpresent"></a>
-### [UO.TargetPresent](UO-Topic-targeting#uotargetpresent)
+### [UO.TargetPresent](UO-Topic-targeting#uo-targetpresent)
 
 [Targeting](UO-Topic-targeting)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-targettoobject"></a>
-### [UO.TargetToObject](UO-Topic-targeting#uotargettoobject)
+### [UO.TargetToObject](UO-Topic-targeting#uo-targettoobject)
 
 [Targeting](UO-Topic-targeting)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-targettotile"></a>
-### [UO.TargetToTile](UO-Topic-targeting#uotargettotile)
+### [UO.TargetToTile](UO-Topic-targeting#uo-targettotile)
 
 [Targeting](UO-Topic-targeting)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-targettoxyz"></a>
-### [UO.TargetToXYZ](UO-Topic-targeting#uotargettoxyz-1)
+### [UO.TargetToXYZ](UO-Topic-targeting#uo-targettoxyz)
 
 [Targeting](UO-Topic-targeting)
 
@@ -127,7 +127,7 @@
 
 
 <a id="api-uo-tickstarget"></a>
-### [UO.TicksTarget](UO-Topic-targeting#uotickstarget)
+### [UO.TicksTarget](UO-Topic-targeting#uo-tickstarget)
 
 [Targeting](UO-Topic-targeting)
 
@@ -135,7 +135,7 @@
 
 
 <a id="api-uo-waitforclienttargetresponse"></a>
-### [UO.WaitForClientTargetResponse](UO-Topic-targeting#uowaitforclienttargetresponse)
+### [UO.WaitForClientTargetResponse](UO-Topic-targeting#uo-waitforclienttargetresponse)
 
 [Targeting](UO-Topic-targeting)
 
@@ -143,7 +143,7 @@
 
 
 <a id="api-uo-waitfortarget"></a>
-### [UO.WaitForTarget](UO-Topic-targeting#uowaitfortarget)
+### [UO.WaitForTarget](UO-Topic-targeting#uo-waitfortarget)
 
 [Targeting](UO-Topic-targeting)
 
@@ -151,7 +151,7 @@
 
 
 <a id="api-uo-waittarget"></a>
-### [UO.WaitTarget](UO-Topic-targeting#uowaittarget)
+### [UO.WaitTarget](UO-Topic-targeting#uo-waittarget)
 
 [Targeting](UO-Topic-targeting)
 
@@ -159,7 +159,7 @@
 
 
 <a id="api-uo-waittargetground"></a>
-### [UO.WaitTargetGround](UO-Topic-targeting#uowaittargetground)
+### [UO.WaitTargetGround](UO-Topic-targeting#uo-waittargetground)
 
 [Targeting](UO-Topic-targeting)
 
@@ -167,7 +167,7 @@
 
 
 <a id="api-uo-waittargetlast"></a>
-### [UO.WaitTargetLast](UO-Topic-targeting#uowaittargetlast)
+### [UO.WaitTargetLast](UO-Topic-targeting#uo-waittargetlast)
 
 [Targeting](UO-Topic-targeting)
 
@@ -175,7 +175,7 @@
 
 
 <a id="api-uo-waittargetobject"></a>
-### [UO.WaitTargetObject](UO-Topic-targeting#uowaittargetobject-1)
+### [UO.WaitTargetObject](UO-Topic-targeting#uo-waittargetobject)
 
 [Targeting](UO-Topic-targeting)
 
@@ -183,7 +183,7 @@
 
 
 <a id="api-uo-waittargetobjecttype"></a>
-### [UO.WaitTargetObjectType](UO-Topic-targeting#uowaittargetobjecttype)
+### [UO.WaitTargetObjectType](UO-Topic-targeting#uo-waittargetobjecttype)
 
 [Targeting](UO-Topic-targeting)
 
@@ -191,7 +191,7 @@
 
 
 <a id="api-uo-waittargetself"></a>
-### [UO.WaitTargetSelf](UO-Topic-targeting#uowaittargetself)
+### [UO.WaitTargetSelf](UO-Topic-targeting#uo-waittargetself)
 
 [Targeting](UO-Topic-targeting)
 
@@ -199,7 +199,7 @@
 
 
 <a id="api-uo-waittargettile"></a>
-### [UO.WaitTargetTile](UO-Topic-targeting#uowaittargettile)
+### [UO.WaitTargetTile](UO-Topic-targeting#uo-waittargettile)
 
 [Targeting](UO-Topic-targeting)
 
@@ -207,7 +207,7 @@
 
 
 <a id="api-uo-waittargettype"></a>
-### [UO.WaitTargetType](UO-Topic-targeting#uowaittargettype)
+### [UO.WaitTargetType](UO-Topic-targeting#uo-waittargettype)
 
 [Targeting](UO-Topic-targeting)
 

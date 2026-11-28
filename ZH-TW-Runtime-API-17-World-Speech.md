@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-partysay"></a>
-### [UO.PartySay](ZH-TW-UO-Topic-party#uopartysay-1)
+### [UO.PartySay](ZH-TW-UO-Topic-party#uo-partysay)
 
 [隊伍](ZH-TW-UO-Topic-party)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-say"></a>
-### [UO.Say](ZH-TW-UO-Topic-speech-chat#uosay-1)
+### [UO.Say](ZH-TW-UO-Topic-speech-chat#uo-say)
 
 [語音聊天](ZH-TW-UO-Topic-speech-chat)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-uosay"></a>
-### [UO.UOSay](ZH-TW-UO-Topic-speech-chat#uouosay)
+### [UO.UOSay](ZH-TW-UO-Topic-speech-chat#uo-uosay)
 
 [語音聊天](ZH-TW-UO-Topic-speech-chat)
 

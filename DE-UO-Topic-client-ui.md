@@ -10,34 +10,34 @@ Meldungen anzeigen, Fenster warten, Objekte anzeigen und IDE öffnen. Diese Schr
 
 | Thema | Befehle und Erklärungen |
 | --- | --- |
-| Print | [UO.Print](DE-UO-Topic-client-ui#uoprint-1) |
-| ClientPrint | [UO.ClientPrint](DE-UO-Topic-client-ui#uoclientprint) |
-| Info Window | [UO.FillInfoWindow](DE-UO-Topic-client-ui#uofillinfowindow-1) · [UO.ClearInfoWindow](DE-UO-Topic-client-ui#uoclearinfowindow) · [UO.FillNewWindow](DE-UO-Topic-client-ui#uofillnewwindow) |
-| Text Window | [UO.TextOpen](DE-UO-Topic-client-ui#uotextopen) · [UO.TextPrint](DE-UO-Topic-client-ui#uotextprint) · [UO.TextClear](DE-UO-Topic-client-ui#uotextclear) · [UO.TextClose](DE-UO-Topic-client-ui#uotextclose) |
-| Einfache Gumps | [UO.CloseSimpleGump](DE-UO-Topic-client-ui#uoclosesimplegump) |
-| Close UI Window | [UO.CloseClientUIWindow](DE-UO-Topic-client-ui#uocloseclientuiwindow) |
-| Circle Transparency | [UO.CircleTrans](DE-UO-Topic-client-ui#uocircletrans) |
-| Show Z | [UO.SetShowZ](DE-UO-Topic-client-ui#uosetshowz) |
-| Open IDE | [UO.OpenIDE](DE-UO-Topic-client-ui#uoopenide) |
+| Print | [UO.Print](DE-UO-Topic-client-ui#uo-print) |
+| ClientPrint | [UO.ClientPrint](DE-UO-Topic-client-ui#uo-clientprint) |
+| Info Window | [UO.FillInfoWindow](DE-UO-Topic-client-ui#uo-fillinfowindow) · [UO.ClearInfoWindow](DE-UO-Topic-client-ui#uo-clearinfowindow) · [UO.FillNewWindow](DE-UO-Topic-client-ui#uo-fillnewwindow) |
+| Text Window | [UO.TextOpen](DE-UO-Topic-client-ui#uo-textopen) · [UO.TextPrint](DE-UO-Topic-client-ui#uo-textprint) · [UO.TextClear](DE-UO-Topic-client-ui#uo-textclear) · [UO.TextClose](DE-UO-Topic-client-ui#uo-textclose) |
+| Einfache Gumps | [UO.CloseSimpleGump](DE-UO-Topic-client-ui#uo-closesimplegump) |
+| Close UI Window | [UO.CloseClientUIWindow](DE-UO-Topic-client-ui#uo-closeclientuiwindow) |
+| Circle Transparency | [UO.CircleTrans](DE-UO-Topic-client-ui#uo-circletrans) |
+| Show Z | [UO.SetShowZ](DE-UO-Topic-client-ui#uo-setshowz) |
+| Open IDE | [UO.OpenIDE](DE-UO-Topic-client-ui#uo-openide) |
 
 <a id="все-команды-темы"></a>
 ## Alle Theme-Befehle
 
 ### Nachrichten
 
-[UO.Print](DE-UO-Topic-client-ui#uoprint-1) · [UO.ClientPrint](DE-UO-Topic-client-ui#uoclientprint) · [UO.ClientPrintEx](DE-UO-Topic-client-ui#uoclientprintex) · [UO.CharPrint](DE-UO-Topic-client-ui#uocharprint) · [UO.ColorPrint](DE-UO-Topic-client-ui#uocolorprint) · [UO.ConsolePrint](DE-UO-Topic-client-ui#uoconsoleprint) · [UO.ServerPrint](DE-UO-Topic-client-ui#uoserverprint) · [UO.SetSilentMode](DE-UO-Topic-client-ui#uosetsilentmode) · [UO.ConColor](DE-UO-Topic-client-ui#uoconcolor) · [UO.FontColor](DE-UO-Topic-client-ui#uofontcolor)
+[UO.Print](DE-UO-Topic-client-ui#uo-print) · [UO.ClientPrint](DE-UO-Topic-client-ui#uo-clientprint) · [UO.ClientPrintEx](DE-UO-Topic-client-ui#uo-clientprintex) · [UO.CharPrint](DE-UO-Topic-client-ui#uo-charprint) · [UO.ColorPrint](DE-UO-Topic-client-ui#uo-colorprint) · [UO.ConsolePrint](DE-UO-Topic-client-ui#uo-consoleprint) · [UO.ServerPrint](DE-UO-Topic-client-ui#uo-serverprint) · [UO.SetSilentMode](DE-UO-Topic-client-ui#uo-setsilentmode) · [UO.ConColor](DE-UO-Topic-client-ui#uo-concolor) · [UO.FontColor](DE-UO-Topic-client-ui#uo-fontcolor)
 
 ### Windows
 
-[UO.ClearInfoWindow](DE-UO-Topic-client-ui#uoclearinfowindow) · [UO.FillInfoWindow](DE-UO-Topic-client-ui#uofillinfowindow-1) · [UO.FillNewWindow](DE-UO-Topic-client-ui#uofillnewwindow) · [UO.TextOpen](DE-UO-Topic-client-ui#uotextopen) · [UO.TextClear](DE-UO-Topic-client-ui#uotextclear) · [UO.TextClose](DE-UO-Topic-client-ui#uotextclose) · [UO.TextPrint](DE-UO-Topic-client-ui#uotextprint) · [UO.CloseSimpleGump](DE-UO-Topic-client-ui#uoclosesimplegump) · [UO.CloseClientUIWindow](DE-UO-Topic-client-ui#uocloseclientuiwindow) · [UO.ShowJournal](DE-UO-Topic-client-ui#uoshowjournal) · [UO.OpenIDE](DE-UO-Topic-client-ui#uoopenide) · [UO.HelpRequest](DE-UO-Topic-client-ui#uohelprequest) · [UO.ActivateHandle](DE-UO-Topic-client-ui#uoactivatehandle) · [UO.CloseHandle](DE-UO-Topic-client-ui#uoclosehandle) · [UO.Snap](DE-UO-Topic-client-ui#uosnap)
+[UO.ClearInfoWindow](DE-UO-Topic-client-ui#uo-clearinfowindow) · [UO.FillInfoWindow](DE-UO-Topic-client-ui#uo-fillinfowindow) · [UO.FillNewWindow](DE-UO-Topic-client-ui#uo-fillnewwindow) · [UO.TextOpen](DE-UO-Topic-client-ui#uo-textopen) · [UO.TextClear](DE-UO-Topic-client-ui#uo-textclear) · [UO.TextClose](DE-UO-Topic-client-ui#uo-textclose) · [UO.TextPrint](DE-UO-Topic-client-ui#uo-textprint) · [UO.CloseSimpleGump](DE-UO-Topic-client-ui#uo-closesimplegump) · [UO.CloseClientUIWindow](DE-UO-Topic-client-ui#uo-closeclientuiwindow) · [UO.ShowJournal](DE-UO-Topic-client-ui#uo-showjournal) · [UO.OpenIDE](DE-UO-Topic-client-ui#uo-openide) · [UO.HelpRequest](DE-UO-Topic-client-ui#uo-helprequest) · [UO.ActivateHandle](DE-UO-Topic-client-ui#uo-activatehandle) · [UO.CloseHandle](DE-UO-Topic-client-ui#uo-closehandle) · [UO.Snap](DE-UO-Topic-client-ui#uo-snap)
 
 ### Objektanzeige
 
-[UO.Hide](DE-UO-Topic-client-ui#uohide) · [UO.ClientHide](DE-UO-Topic-client-ui#uoclienthide) · [UO.ClientMarkChar](DE-UO-Topic-client-ui#uoclientmarkchar) · [UO.CircleTrans](DE-UO-Topic-client-ui#uocircletrans) · [UO.SetShowZ](DE-UO-Topic-client-ui#uosetshowz) · [UO.Morph](DE-UO-Topic-client-ui#uomorph)
+[UO.Hide](DE-UO-Topic-client-ui#uo-hide) · [UO.ClientHide](DE-UO-Topic-client-ui#uo-clienthide) · [UO.ClientMarkChar](DE-UO-Topic-client-ui#uo-clientmarkchar) · [UO.CircleTrans](DE-UO-Topic-client-ui#uo-circletrans) · [UO.SetShowZ](DE-UO-Topic-client-ui#uo-setshowz) · [UO.Morph](DE-UO-Topic-client-ui#uo-morph)
 
 ### Zahlen
 
-[UO.AddFigure](DE-UO-Topic-client-ui#uoaddfigure) · [UO.UpdateFigure](DE-UO-Topic-client-ui#uoupdatefigure) · [UO.RemoveFigure](DE-UO-Topic-client-ui#uoremovefigure) · [UO.ClearFigures](DE-UO-Topic-client-ui#uoclearfigures)
+[UO.AddFigure](DE-UO-Topic-client-ui#uo-addfigure) · [UO.UpdateFigure](DE-UO-Topic-client-ui#uo-updatefigure) · [UO.RemoveFigure](DE-UO-Topic-client-ui#uo-removefigure) · [UO.ClearFigures](DE-UO-Topic-client-ui#uo-clearfigures)
 
 ## Beispiele zum Thema
 
@@ -45,7 +45,7 @@ Jede Befehlskarte verfügt über mehrere unabhängige Szenarien: Direktcode, Fun
 
 ### UO.Print
 
-[Parameter, Ergebnis und alle Szenarien](DE-UO-Topic-client-ui#uoprint-1)
+[Parameter, Ergebnis und alle Szenarien](DE-UO-Topic-client-ui#uo-print)
 
 ```csharp
 var processed = 12;
@@ -54,7 +54,7 @@ UO.Print("Processed item entries: " + Convert.ToString(processed), 0x0044);
 
 ### UO.FillInfoWindow
 
-[Parameter, Ergebnis und alle Szenarien](DE-UO-Topic-client-ui#uofillinfowindow-1)
+[Parameter, Ergebnis und alle Szenarien](DE-UO-Topic-client-ui#uo-fillinfowindow)
 
 ```csharp
 UO.FillInfoWindow("Status ready");
@@ -67,7 +67,7 @@ UO.FillInfoWindow("Status ready");
 <a name="uo-activatehandle"></a>
 ## UO.ActivateHandle
 
-[Українська](UO-Topic-client-ui#uoactivatehandle) · [Русский](RU-UO-Topic-client-ui#uoactivatehandle) · [English](EN-UO-Topic-client-ui#uoactivatehandle) · [Deutsch](DE-UO-Topic-client-ui#uoactivatehandle) · [Français](FR-UO-Topic-client-ui#uoactivatehandle) · [Italiano](IT-UO-Topic-client-ui#uoactivatehandle) · [Español](ES-UO-Topic-client-ui#uoactivatehandle) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoactivatehandle) · [日本語](JA-UO-Topic-client-ui#uoactivatehandle) · [한국어](KO-UO-Topic-client-ui#uoactivatehandle)
+[Українська](UO-Topic-client-ui#uo-activatehandle) · [Русский](RU-UO-Topic-client-ui#uo-activatehandle) · [English](EN-UO-Topic-client-ui#uo-activatehandle) · [Deutsch](DE-UO-Topic-client-ui#uo-activatehandle) · [Français](FR-UO-Topic-client-ui#uo-activatehandle) · [Italiano](IT-UO-Topic-client-ui#uo-activatehandle) · [Español](ES-UO-Topic-client-ui#uo-activatehandle) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-activatehandle) · [日本語](JA-UO-Topic-client-ui#uo-activatehandle) · [한국어](KO-UO-Topic-client-ui#uo-activatehandle)
 
 <a name="uo-activatehandle-c-signaturen"></a>
 ### C#-Signaturen
@@ -197,8 +197,8 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ActivateHandle`](DE-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoactivatehandle).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ActivateHandle`](DE-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgeactivatehandle): `bridge.ActivateHandle()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ActivateHandle`](DE-Runtime-Helpers-2#helper-29cd54cec880ce23).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ActivateHandle`](DE-Runtime-Helpers-6#helper-6051ff22f14bcce9): `bridge.ActivateHandle()`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -213,7 +213,7 @@ public void ActivateHandle() => bridge.ActivateHandle();
 <a name="uo-addfigure"></a>
 ## UO.AddFigure
 
-[Українська](UO-Topic-client-ui#uoaddfigure) · [Русский](RU-UO-Topic-client-ui#uoaddfigure) · [English](EN-UO-Topic-client-ui#uoaddfigure) · [Deutsch](DE-UO-Topic-client-ui#uoaddfigure) · [Français](FR-UO-Topic-client-ui#uoaddfigure) · [Italiano](IT-UO-Topic-client-ui#uoaddfigure) · [Español](ES-UO-Topic-client-ui#uoaddfigure) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoaddfigure) · [日本語](JA-UO-Topic-client-ui#uoaddfigure) · [한국어](KO-UO-Topic-client-ui#uoaddfigure)
+[Українська](UO-Topic-client-ui#uo-addfigure) · [Русский](RU-UO-Topic-client-ui#uo-addfigure) · [English](EN-UO-Topic-client-ui#uo-addfigure) · [Deutsch](DE-UO-Topic-client-ui#uo-addfigure) · [Français](FR-UO-Topic-client-ui#uo-addfigure) · [Italiano](IT-UO-Topic-client-ui#uo-addfigure) · [Español](ES-UO-Topic-client-ui#uo-addfigure) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-addfigure) · [日本語](JA-UO-Topic-client-ui#uo-addfigure) · [한국어](KO-UO-Topic-client-ui#uo-addfigure)
 
 <a name="uo-addfigure-c-signaturen"></a>
 ### C#-Signaturen
@@ -240,7 +240,7 @@ Fügt der ClassicUO-Weltkarte eine lokale Figur hinzu und gibt ihre ID zurück. 
 Array-Format: `[kind, coord, x1, y1, x2, y2, brushColor, brushStyle, color, worldNum, text]`. `kind`: `0` Linie, `1` Ellipse, `2` Rechteck, `3` Richtungspfeil, `4` Text. `coord`: `0` world, `1` Bildschirm. `color` verwendet die Bytereihenfolge Delphi `TColor` (`0x00BBGGRR`). Bei einem Pfeil mit Weltkoordinaten und `x2=0,y2=0` ist der Startpunkt das aktuelle Zeichen. Aus Kompatibilitätsgründen werden die historischen Versionen `brushColor` und `brushStyle` übernommen; Die visuelle Schattierung garantiert keine vollständige Übereinstimmung mit Delphi.
 
 Die Figur verbleibt in der Client-Sammlung, bis sie gelöscht/bereinigt wird oder der Prozess endet. Bei einem Facettenwechsel werden nur Figuren ausgeblendet, die zu einer anderen Facette gehören.
-- Es werden mindestens 9 Felder akzeptiert. Fehlt worldNum, wird die aktuelle Karte verwendet; ohne Text wird ein leerer String genommen. Art ist beschränkt auf 0..4, Koordinate - 0..1; andere Bedeutungen geben 0. Negativ worldNum ermöglicht die Anzeige auf jeder Facette. Der ID-Zähler wird erhöht, bevor SetYokoMapFigure geprüft wird, sodass ein abgelehntes Stück eine Lücke in ID hinterlassen kann. Sammlung WorldMapGump statisch in Bearbeitung; Reguläre Skripte eines Managers verwenden einen gemeinsamen persistenten Laufzeitstatus.
+- Es werden mindestens 9 Felder akzeptiert. Fehlt worldNum, wird die aktuelle Karte verwendet; ohne Text wird ein leerer String genommen. Art ist beschränkt auf 0..4, Koordinate - 0..1; andere Bedeutungen geben 0. Negativ worldNum ermöglicht die Anzeige auf jeder Facette. Der ID-Zähler wird erhöht, bevor SetBadNewbieMapFigure geprüft wird, sodass ein abgelehntes Stück eine Lücke in ID hinterlassen kann. Sammlung WorldMapGump statisch in Bearbeitung; Reguläre Skripte eines Managers verwenden einen gemeinsamen persistenten Laufzeitstatus.
 - brushColor und brushStyle werden im Eintrag gespeichert, aber der aktuelle Renderer verwendet sie nicht. Die Linie und das Rechteck werden als Umriss gezeichnet; Die Ellipse besteht aus 32 Segmenten. Die Textsignatur wird nur für kind=4; andere Arten geben es nicht aus. Farbe gibt den Umriss im Format COLORREF 0x00BBGGRR an.
 
 <a name="uo-addfigure-eigenständige-c-skripte"></a>
@@ -370,10 +370,10 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `dynamic` / `Any`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::TryMapFigureArg`](DE-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytrymapfigurearg): `TryMapFigureArg(0, out int[] figure, out string figureText)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetMapFigure`](DE-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgesetmapfigure): `bridge.SetMapFigure(id, figure[0], figure[1], figure[2], figure[3], figure[4], figure[5], figure[6], figure[7], figure[8], figure[9], figureText)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::SerializeMapFigure`](DE-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityserializemapfigure): `SerializeMapFigure(figure, figureText)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-9#helper-94fcaa9dd57afb0a).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::TryMapFigureArg`](DE-Runtime-Helpers-3#helper-35cf24539e81de11): `TryMapFigureArg(0, out int[] figure, out string figureText)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetMapFigure`](DE-Runtime-Helpers-7#helper-75867d3798246055): `bridge.SetMapFigure(id, figure[0], figure[1], figure[2], figure[3], figure[4], figure[5], figure[6], figure[7], figure[8], figure[9], figureText)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::SerializeMapFigure`](DE-Runtime-Helpers-8#helper-82885928c6e118ce): `SerializeMapFigure(figure, figureText)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -406,7 +406,7 @@ case "addfigure":
 <a name="uo-charprint"></a>
 ## UO.CharPrint
 
-[Українська](UO-Topic-client-ui#uocharprint) · [Русский](RU-UO-Topic-client-ui#uocharprint) · [English](EN-UO-Topic-client-ui#uocharprint) · [Deutsch](DE-UO-Topic-client-ui#uocharprint) · [Français](FR-UO-Topic-client-ui#uocharprint) · [Italiano](IT-UO-Topic-client-ui#uocharprint) · [Español](ES-UO-Topic-client-ui#uocharprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uocharprint) · [日本語](JA-UO-Topic-client-ui#uocharprint) · [한국어](KO-UO-Topic-client-ui#uocharprint)
+[Українська](UO-Topic-client-ui#uo-charprint) · [Русский](RU-UO-Topic-client-ui#uo-charprint) · [English](EN-UO-Topic-client-ui#uo-charprint) · [Deutsch](DE-UO-Topic-client-ui#uo-charprint) · [Français](FR-UO-Topic-client-ui#uo-charprint) · [Italiano](IT-UO-Topic-client-ui#uo-charprint) · [Español](ES-UO-Topic-client-ui#uo-charprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-charprint) · [日本語](JA-UO-Topic-client-ui#uo-charprint) · [한국어](KO-UO-Topic-client-ui#uo-charprint)
 
 <a name="uo-charprint-c-signaturen"></a>
 ### C#-Signaturen
@@ -436,7 +436,7 @@ Ein Aufruf einer Methode mit einem Rückgabetyp `void` wird als eigenständige A
 - UO.CharPrint(color, msg) wählt seinen Charakter aus. UO.CharPrint(id, color, msg) wählt das angegebene Objekt aus. Beide Formulare verwenden die Schriftart 3. UO.ClientPrintEx erfordert alle vier Argumente in der Reihenfolge SenderID, Farbe, Schriftart, Text.
 - Die Schriftartnummer ist UO, nicht die Punktgröße oder der Windows-Schriftartname. Die Anzahl ist auf den Bereich 0..255 beschränkt; Die Verfügbarkeit einer bestimmten Schriftart hängt von den Spieldateien ab. Im Beispiel ist 3 die normale Schriftartnummer.
 - GetSerial gibt eine Hex-Zeichenfolge zurück. Hex2Int wandelt es in ein int um, bevor es mit der Zahl 0 verglichen wird; Die Zeichenfolge „0x00000000“ kann nicht als Zahl 0 überprüft werden.
-- [UO.Print](DE-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](DE-UO-Topic-client-ui#uocharprint) · [UO.ClientPrintEx](DE-UO-Topic-client-ui#uoclientprintex) · [UO.AddToSystemJournalEx](DE-UO-Topic-journal#uoaddtosystemjournalex)
+- [UO.Print](DE-UO-Topic-client-ui#uo-print) · [UO.CharPrint](DE-UO-Topic-client-ui#uo-charprint) · [UO.ClientPrintEx](DE-UO-Topic-client-ui#uo-clientprintex) · [UO.AddToSystemJournalEx](DE-UO-Topic-journal#uo-addtosystemjournalex)
 
 <a name="uo-charprint-eigenständige-c-skripte"></a>
 ### Eigenständige C#-Skripte
@@ -549,9 +549,9 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](DE-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuocharprint).
-- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](DE-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuocharprint): `CharPrint(bridge.Self, color, msg)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](DE-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](DE-Runtime-Helpers-4#helper-4166d51365284e2d).
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](DE-Runtime-Helpers-C#helper-c6b2d2eeab816add): `CharPrint(bridge.Self, color, msg)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](DE-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -567,10 +567,10 @@ public void CharPrint(int color, string msg) => CharPrint(bridge.Self, color, ms
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](DE-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuocharprint).
-- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](DE-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuocharprint): `CharPrint(bridge.Self, NumberConversions.ToInt(color), msg)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-9#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(color)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](DE-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](DE-Runtime-Helpers-E#helper-e6466a2cd818449b).
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](DE-Runtime-Helpers-C#helper-c6b2d2eeab816add): `CharPrint(bridge.Self, NumberConversions.ToInt(color), msg)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-9#helper-9b3e2faa64b683f5): `NumberConversions.ToInt(color)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](DE-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -586,10 +586,10 @@ public void CharPrint(string color, string msg) => CharPrint(bridge.Self, Number
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](DE-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuocharprint).
-- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](DE-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuocharprint): `CharPrint(GetObject(id), NumberConversions.ToInt(color), (string)msg)`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](DE-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(color)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](DE-Runtime-Helpers-2#helper-23b284b581d4eff4).
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](DE-Runtime-Helpers-C#helper-c6b2d2eeab816add): `CharPrint(GetObject(id), NumberConversions.ToInt(color), (string)msg)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](DE-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -607,8 +607,8 @@ public void CharPrint(InjectionValue id, InjectionValue color, InjectionValue ms
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](DE-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuocharprint).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CharPrint`](DE-Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgecharprint): `bridge.CharPrint(id, color, msg)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CharPrint`](DE-Runtime-Helpers-C#helper-c6b2d2eeab816add).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CharPrint`](DE-Runtime-Helpers-C#helper-cc35463a1ff678fd): `bridge.CharPrint(id, color, msg)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -623,7 +623,7 @@ public void CharPrint(int id, int color, string msg) => bridge.CharPrint(id, col
 <a name="uo-circletrans"></a>
 ## UO.CircleTrans
 
-[Українська](UO-Topic-client-ui#uocircletrans) · [Русский](RU-UO-Topic-client-ui#uocircletrans) · [English](EN-UO-Topic-client-ui#uocircletrans) · [Deutsch](DE-UO-Topic-client-ui#uocircletrans) · [Français](FR-UO-Topic-client-ui#uocircletrans) · [Italiano](IT-UO-Topic-client-ui#uocircletrans) · [Español](ES-UO-Topic-client-ui#uocircletrans) · [繁體中文](ZH-TW-UO-Topic-client-ui#uocircletrans) · [日本語](JA-UO-Topic-client-ui#uocircletrans) · [한국어](KO-UO-Topic-client-ui#uocircletrans)
+[Українська](UO-Topic-client-ui#uo-circletrans) · [Русский](RU-UO-Topic-client-ui#uo-circletrans) · [English](EN-UO-Topic-client-ui#uo-circletrans) · [Deutsch](DE-UO-Topic-client-ui#uo-circletrans) · [Français](FR-UO-Topic-client-ui#uo-circletrans) · [Italiano](IT-UO-Topic-client-ui#uo-circletrans) · [Español](ES-UO-Topic-client-ui#uo-circletrans) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-circletrans) · [日本語](JA-UO-Topic-client-ui#uo-circletrans) · [한국어](KO-UO-Topic-client-ui#uo-circletrans)
 
 <a name="uo-circletrans-c-signaturen"></a>
 ### C#-Signaturen
@@ -744,8 +744,8 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `int` / `Integer`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.CircleTrans`](DE-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuocircletrans).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CircleTrans`](DE-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgecircletrans): `bridge.CircleTrans()`.
+- [`InjectionScript.Runtime.InjectionApiUO.CircleTrans`](DE-Runtime-Helpers-E#helper-e00f11bc787f52de).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CircleTrans`](DE-Runtime-Helpers-F#helper-f82f7b8c0202ae8a): `bridge.CircleTrans()`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -761,8 +761,8 @@ public int CircleTrans() => bridge.CircleTrans();
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.CircleTrans`](DE-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuocircletrans).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CircleTrans`](DE-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgecircletrans): `bridge.CircleTrans(enabled)`.
+- [`InjectionScript.Runtime.InjectionApiUO.CircleTrans`](DE-Runtime-Helpers-D#helper-d60653e1e790917d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CircleTrans`](DE-Runtime-Helpers-5#helper-5f9c3819d88f5ee7): `bridge.CircleTrans(enabled)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -777,7 +777,7 @@ public void CircleTrans(int enabled) => bridge.CircleTrans(enabled);
 <a name="uo-clearfigures"></a>
 ## UO.ClearFigures
 
-[Українська](UO-Topic-client-ui#uoclearfigures) · [Русский](RU-UO-Topic-client-ui#uoclearfigures) · [English](EN-UO-Topic-client-ui#uoclearfigures) · [Deutsch](DE-UO-Topic-client-ui#uoclearfigures) · [Français](FR-UO-Topic-client-ui#uoclearfigures) · [Italiano](IT-UO-Topic-client-ui#uoclearfigures) · [Español](ES-UO-Topic-client-ui#uoclearfigures) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoclearfigures) · [日本語](JA-UO-Topic-client-ui#uoclearfigures) · [한국어](KO-UO-Topic-client-ui#uoclearfigures)
+[Українська](UO-Topic-client-ui#uo-clearfigures) · [Русский](RU-UO-Topic-client-ui#uo-clearfigures) · [English](EN-UO-Topic-client-ui#uo-clearfigures) · [Deutsch](DE-UO-Topic-client-ui#uo-clearfigures) · [Français](FR-UO-Topic-client-ui#uo-clearfigures) · [Italiano](IT-UO-Topic-client-ui#uo-clearfigures) · [Español](ES-UO-Topic-client-ui#uo-clearfigures) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-clearfigures) · [日本語](JA-UO-Topic-client-ui#uo-clearfigures) · [한국어](KO-UO-Topic-client-ui#uo-clearfigures)
 
 <a name="uo-clearfigures-c-signaturen"></a>
 ### C#-Signaturen
@@ -801,8 +801,8 @@ void – kein Rückgabewert.
 <a name="uo-clearfigures-verhalten"></a>
 ### Verhalten
 
-- Löscht WorldMapGump.ClearYokoMapFigures und Status.MapFigures. Die Basiskarte und UserStatics werden nicht verändert.
-- ClearYokoMapFigures löscht die laufende statische Sammlung von WorldMapGump, dann löscht der Befehl MapFigures aus seinem Laufzeitstatus. Dieser Bereinigungsbereich wird durch die gesamte Clientsammlung bestimmt, nicht nur durch den Namen des aufrufenden Skripts.
+- Löscht WorldMapGump.ClearBadNewbieMapFigures und Status.MapFigures. Die Basiskarte und UserStatics werden nicht verändert.
+- ClearBadNewbieMapFigures löscht die laufende statische Sammlung von WorldMapGump, dann löscht der Befehl MapFigures aus seinem Laufzeitstatus. Dieser Bereinigungsbereich wird durch die gesamte Clientsammlung bestimmt, nicht nur durch den Namen des aufrufenden Skripts.
 - Reguläre benutzerdefinierte Kartenbeschriftungen (userMarkers.usr) bleiben erhalten.
 
 <a name="uo-clearfigures-eigenständige-c-skripte"></a>
@@ -909,8 +909,8 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearMapFigures`](DE-Runtime-Helpers-D#classicuogamemanagersclassicuoinjectionapibridgeclearmapfigures): `bridge.ClearMapFigures()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-C#helper-c03cec55412ccfa2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearMapFigures`](DE-Runtime-Helpers-D#helper-d8671edf399a1709): `bridge.ClearMapFigures()`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -931,7 +931,7 @@ case "clearfigures":
 <a name="uo-clearinfowindow"></a>
 ## UO.ClearInfoWindow
 
-[Українська](UO-Topic-client-ui#uoclearinfowindow) · [Русский](RU-UO-Topic-client-ui#uoclearinfowindow) · [English](EN-UO-Topic-client-ui#uoclearinfowindow) · [Deutsch](DE-UO-Topic-client-ui#uoclearinfowindow) · [Français](FR-UO-Topic-client-ui#uoclearinfowindow) · [Italiano](IT-UO-Topic-client-ui#uoclearinfowindow) · [Español](ES-UO-Topic-client-ui#uoclearinfowindow) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoclearinfowindow) · [日本語](JA-UO-Topic-client-ui#uoclearinfowindow) · [한국어](KO-UO-Topic-client-ui#uoclearinfowindow)
+[Українська](UO-Topic-client-ui#uo-clearinfowindow) · [Русский](RU-UO-Topic-client-ui#uo-clearinfowindow) · [English](EN-UO-Topic-client-ui#uo-clearinfowindow) · [Deutsch](DE-UO-Topic-client-ui#uo-clearinfowindow) · [Français](FR-UO-Topic-client-ui#uo-clearinfowindow) · [Italiano](IT-UO-Topic-client-ui#uo-clearinfowindow) · [Español](ES-UO-Topic-client-ui#uo-clearinfowindow) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-clearinfowindow) · [日本語](JA-UO-Topic-client-ui#uo-clearinfowindow) · [한국어](KO-UO-Topic-client-ui#uo-clearinfowindow)
 
 <a name="uo-clearinfowindow-c-signaturen"></a>
 ### C#-Signaturen
@@ -1050,8 +1050,8 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClear`](DE-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgetextclear): `bridge.TextClear()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-7#helper-7b60ca5d159440b4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClear`](DE-Runtime-Helpers-4#helper-488d2e1c9f8a315a): `bridge.TextClear()`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -1066,7 +1066,7 @@ case "clearinfowindow": bridge.TextClear(); return InjectionValue.Unit;
 <a name="uo-clienthide"></a>
 ## UO.ClientHide
 
-[Українська](UO-Topic-client-ui#uoclienthide) · [Русский](RU-UO-Topic-client-ui#uoclienthide) · [English](EN-UO-Topic-client-ui#uoclienthide) · [Deutsch](DE-UO-Topic-client-ui#uoclienthide) · [Français](FR-UO-Topic-client-ui#uoclienthide) · [Italiano](IT-UO-Topic-client-ui#uoclienthide) · [Español](ES-UO-Topic-client-ui#uoclienthide) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoclienthide) · [日本語](JA-UO-Topic-client-ui#uoclienthide) · [한국어](KO-UO-Topic-client-ui#uoclienthide)
+[Українська](UO-Topic-client-ui#uo-clienthide) · [Русский](RU-UO-Topic-client-ui#uo-clienthide) · [English](EN-UO-Topic-client-ui#uo-clienthide) · [Deutsch](DE-UO-Topic-client-ui#uo-clienthide) · [Français](FR-UO-Topic-client-ui#uo-clienthide) · [Italiano](IT-UO-Topic-client-ui#uo-clienthide) · [Español](ES-UO-Topic-client-ui#uo-clienthide) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-clienthide) · [日本語](JA-UO-Topic-client-ui#uo-clienthide) · [한국어](KO-UO-Topic-client-ui#uo-clienthide)
 
 <a name="uo-clienthide-c-signaturen"></a>
 ### C#-Signaturen
@@ -1210,9 +1210,9 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `dynamic` / `Any`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-2).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientHide`](DE-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgeclienthide): `bridge.ClientHide(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-7#helper-7c38c5d10758ead5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientHide`](DE-Runtime-Helpers-2#helper-207c56325672a43e): `bridge.ClientHide(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -1227,7 +1227,7 @@ case "clienthide": bridge.ClientHide(Arg(0)); return InjectionValue.True;
 <a name="uo-clientmarkchar"></a>
 ## UO.ClientMarkChar
 
-[Українська](UO-Topic-client-ui#uoclientmarkchar) · [Русский](RU-UO-Topic-client-ui#uoclientmarkchar) · [English](EN-UO-Topic-client-ui#uoclientmarkchar) · [Deutsch](DE-UO-Topic-client-ui#uoclientmarkchar) · [Français](FR-UO-Topic-client-ui#uoclientmarkchar) · [Italiano](IT-UO-Topic-client-ui#uoclientmarkchar) · [Español](ES-UO-Topic-client-ui#uoclientmarkchar) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoclientmarkchar) · [日本語](JA-UO-Topic-client-ui#uoclientmarkchar) · [한국어](KO-UO-Topic-client-ui#uoclientmarkchar)
+[Українська](UO-Topic-client-ui#uo-clientmarkchar) · [Русский](RU-UO-Topic-client-ui#uo-clientmarkchar) · [English](EN-UO-Topic-client-ui#uo-clientmarkchar) · [Deutsch](DE-UO-Topic-client-ui#uo-clientmarkchar) · [Français](FR-UO-Topic-client-ui#uo-clientmarkchar) · [Italiano](IT-UO-Topic-client-ui#uo-clientmarkchar) · [Español](ES-UO-Topic-client-ui#uo-clientmarkchar) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-clientmarkchar) · [日本語](JA-UO-Topic-client-ui#uo-clientmarkchar) · [한국어](KO-UO-Topic-client-ui#uo-clientmarkchar)
 
 <a name="uo-clientmarkchar-c-signaturen"></a>
 ### C#-Signaturen
@@ -1352,10 +1352,10 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ClientMarkChar`](DE-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoclientmarkchar).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientMarkChar`](DE-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgeclientmarkchar): `bridge.ClientMarkChar(NumberConversions.ToInt(actionIndex), GetObject(id))`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(actionIndex)`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](DE-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ClientMarkChar`](DE-Runtime-Helpers-C#helper-c93867236dc9ea37).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientMarkChar`](DE-Runtime-Helpers-3#helper-385eb9360b147d46): `bridge.ClientMarkChar(NumberConversions.ToInt(actionIndex), GetObject(id))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(actionIndex)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](DE-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -1372,7 +1372,7 @@ public void ClientMarkChar(InjectionValue actionIndex, InjectionValue id)
 <a name="uo-clientprint"></a>
 ## UO.ClientPrint
 
-[Українська](UO-Topic-client-ui#uoclientprint) · [Русский](RU-UO-Topic-client-ui#uoclientprint) · [English](EN-UO-Topic-client-ui#uoclientprint) · [Deutsch](DE-UO-Topic-client-ui#uoclientprint) · [Français](FR-UO-Topic-client-ui#uoclientprint) · [Italiano](IT-UO-Topic-client-ui#uoclientprint) · [Español](ES-UO-Topic-client-ui#uoclientprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoclientprint) · [日本語](JA-UO-Topic-client-ui#uoclientprint) · [한국어](KO-UO-Topic-client-ui#uoclientprint)
+[Українська](UO-Topic-client-ui#uo-clientprint) · [Русский](RU-UO-Topic-client-ui#uo-clientprint) · [English](EN-UO-Topic-client-ui#uo-clientprint) · [Deutsch](DE-UO-Topic-client-ui#uo-clientprint) · [Français](FR-UO-Topic-client-ui#uo-clientprint) · [Italiano](IT-UO-Topic-client-ui#uo-clientprint) · [Español](ES-UO-Topic-client-ui#uo-clientprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-clientprint) · [日本語](JA-UO-Topic-client-ui#uo-clientprint) · [한국어](KO-UO-Topic-client-ui#uo-clientprint)
 
 <a name="uo-clientprint-c-signaturen"></a>
 ### C#-Signaturen
@@ -1397,7 +1397,7 @@ Ein Aufruf einer Methode mit einem Rückgabetyp `void` wird als eigenständige A
 - Die Nachricht wird im unteren linken Bereich des Spielfensters und im lokalen Protokoll angezeigt. Eine Kopie ist im Ausgang IDE verfügbar. Aktivieren Sie im allgemeinen Protokoll des Managers den Skriptnachrichtenfilter: Der Eintrag ist ohne das Spielfenster verfügbar. Der Nachrichtenfilter des Serversystems wählt solche Datensätze nicht aus. Das Netzwerk-Sprachpaket wird nicht gesendet. Für die Inschrift über dem Kopf steht UO.CharPrint.
 - `UO.Print` fügt einen neuen Eintrag zum Spielnachrichtenprotokoll hinzu: Lesen oder speichern Sie zuerst die gewünschte Suchzeichenfolge/das gewünschte Suchergebnis und zeichnen Sie dann die Diagnosemeldung auf. Zeichnen Sie in einer schnellen Schleife Nachrichten auf, wenn Änderungen auftreten, und nicht bei jeder Iteration.
 - Die Farbe der Systemmeldungen dieser Skriptlaufzeit wird verwendet: zunächst 0x0440, geändert UO.ConColor. Dies ist ein lokaler Eintrag; Der Befehlsname bedeutet nicht, dass er an den Server gesendet wird.
-- [UO.Print](DE-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](DE-UO-Topic-client-ui#uocharprint) · [UO.Say](DE-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](DE-UO-Topic-client-ui#uoconcolor)
+- [UO.Print](DE-UO-Topic-client-ui#uo-print) · [UO.CharPrint](DE-UO-Topic-client-ui#uo-charprint) · [UO.Say](DE-UO-Topic-speech-chat#uo-say) · [UO.ConColor](DE-UO-Topic-client-ui#uo-concolor)
 
 <a name="uo-clientprint-eigenständige-c-skripte"></a>
 ### Eigenständige C#-Skripte
@@ -1513,9 +1513,9 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-4).
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](DE-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosystemmessage): `SystemMessage(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](DE-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-F#helper-fb3378221a657d3f).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](DE-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](DE-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -1536,7 +1536,7 @@ case "addtojournal":
 <a name="uo-clientprintex"></a>
 ## UO.ClientPrintEx
 
-[Українська](UO-Topic-client-ui#uoclientprintex) · [Русский](RU-UO-Topic-client-ui#uoclientprintex) · [English](EN-UO-Topic-client-ui#uoclientprintex) · [Deutsch](DE-UO-Topic-client-ui#uoclientprintex) · [Français](FR-UO-Topic-client-ui#uoclientprintex) · [Italiano](IT-UO-Topic-client-ui#uoclientprintex) · [Español](ES-UO-Topic-client-ui#uoclientprintex) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoclientprintex) · [日本語](JA-UO-Topic-client-ui#uoclientprintex) · [한국어](KO-UO-Topic-client-ui#uoclientprintex)
+[Українська](UO-Topic-client-ui#uo-clientprintex) · [Русский](RU-UO-Topic-client-ui#uo-clientprintex) · [English](EN-UO-Topic-client-ui#uo-clientprintex) · [Deutsch](DE-UO-Topic-client-ui#uo-clientprintex) · [Français](FR-UO-Topic-client-ui#uo-clientprintex) · [Italiano](IT-UO-Topic-client-ui#uo-clientprintex) · [Español](ES-UO-Topic-client-ui#uo-clientprintex) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-clientprintex) · [日本語](JA-UO-Topic-client-ui#uo-clientprintex) · [한국어](KO-UO-Topic-client-ui#uo-clientprintex)
 
 <a name="uo-clientprintex-c-signaturen"></a>
 ### C#-Signaturen
@@ -1566,7 +1566,7 @@ Ein Aufruf einer Methode mit einem Rückgabetyp `void` wird als eigenständige A
 - UO.CharPrint(color, msg) wählt seinen Charakter aus. UO.CharPrint(id, color, msg) wählt das angegebene Objekt aus. Beide Formulare verwenden die Schriftart 3. UO.ClientPrintEx erfordert alle vier Argumente in der Reihenfolge SenderID, Farbe, Schriftart, Text.
 - Die Schriftartnummer ist UO, nicht die Punktgröße oder der Windows-Schriftartname. Die Anzahl ist auf den Bereich 0..255 beschränkt; Die Verfügbarkeit einer bestimmten Schriftart hängt von den Spieldateien ab. Im Beispiel ist 3 die normale Schriftartnummer.
 - GetSerial gibt eine Hex-Zeichenfolge zurück. Hex2Int wandelt es in ein int um, bevor es mit der Zahl 0 verglichen wird; Die Zeichenfolge „0x00000000“ kann nicht als Zahl 0 überprüft werden.
-- [UO.Print](DE-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](DE-UO-Topic-client-ui#uocharprint) · [UO.ClientPrintEx](DE-UO-Topic-client-ui#uoclientprintex) · [UO.AddToSystemJournalEx](DE-UO-Topic-journal#uoaddtosystemjournalex)
+- [UO.Print](DE-UO-Topic-client-ui#uo-print) · [UO.CharPrint](DE-UO-Topic-client-ui#uo-charprint) · [UO.ClientPrintEx](DE-UO-Topic-client-ui#uo-clientprintex) · [UO.AddToSystemJournalEx](DE-UO-Topic-journal#uo-addtosystemjournalex)
 
 <a name="uo-clientprintex-eigenständige-c-skripte"></a>
 ### Eigenständige C#-Skripte
@@ -1679,10 +1679,10 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-3).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CharPrintEx`](DE-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgecharprintex): `bridge.CharPrintEx(Arg(0), Arg(1), Arg(2), Text(3))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](DE-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(3)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-7#helper-70cefee220f133ae).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CharPrintEx`](DE-Runtime-Helpers-B#helper-bbd923faacaec229): `bridge.CharPrintEx(Arg(0), Arg(1), Arg(2), Text(3))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](DE-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(3)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -1699,7 +1699,7 @@ case "clientprintex":
 <a name="uo-closeclientuiwindow"></a>
 ## UO.CloseClientUIWindow
 
-[Українська](UO-Topic-client-ui#uocloseclientuiwindow) · [Русский](RU-UO-Topic-client-ui#uocloseclientuiwindow) · [English](EN-UO-Topic-client-ui#uocloseclientuiwindow) · [Deutsch](DE-UO-Topic-client-ui#uocloseclientuiwindow) · [Français](FR-UO-Topic-client-ui#uocloseclientuiwindow) · [Italiano](IT-UO-Topic-client-ui#uocloseclientuiwindow) · [Español](ES-UO-Topic-client-ui#uocloseclientuiwindow) · [繁體中文](ZH-TW-UO-Topic-client-ui#uocloseclientuiwindow) · [日本語](JA-UO-Topic-client-ui#uocloseclientuiwindow) · [한국어](KO-UO-Topic-client-ui#uocloseclientuiwindow)
+[Українська](UO-Topic-client-ui#uo-closeclientuiwindow) · [Русский](RU-UO-Topic-client-ui#uo-closeclientuiwindow) · [English](EN-UO-Topic-client-ui#uo-closeclientuiwindow) · [Deutsch](DE-UO-Topic-client-ui#uo-closeclientuiwindow) · [Français](FR-UO-Topic-client-ui#uo-closeclientuiwindow) · [Italiano](IT-UO-Topic-client-ui#uo-closeclientuiwindow) · [Español](ES-UO-Topic-client-ui#uo-closeclientuiwindow) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-closeclientuiwindow) · [日本語](JA-UO-Topic-client-ui#uo-closeclientuiwindow) · [한국어](KO-UO-Topic-client-ui#uo-closeclientuiwindow)
 
 <a name="uo-closeclientuiwindow-c-signaturen"></a>
 ### C#-Signaturen
@@ -1727,7 +1727,7 @@ void – kein Wert. Der Aufruf wird in eine separate Zeile geschrieben, ohne var
 - Beide Parameter sind erforderlich. Es werden sowohl die Fensterklasse als auch LocalSerial verglichen. Das Aufrufen mit (3, self) bedeutet nicht Rucksack: Der Rucksack erfordert backpack.
 - Bypass betrifft offene, noch nicht zerstörte Fenster dieses Typs/serial; Alle passenden Fenster im Spielthread werden geschlossen. Die restlichen Fenster bleiben geöffnet.
 - Die Schnittstelle wird geschlossen, Gegenstände werden nicht aus dem Container entfernt und der Charakter verschwindet nicht aus der Welt. Man kann es getrost wiederholen: Wenn das Fenster bereits geschlossen ist, gibt es keine Übereinstimmung.
-- Für serverseitige Dialoge studieren Sie [UO.CloseSimpleGump](DE-UO-Topic-client-ui#uoclosesimplegump) und [UO.NumGumpButton](DE-UO-Topic-gumps#uonumgumpbutton); die Codes 0..3 dieses Befehls gelten dort nicht.
+- Für serverseitige Dialoge studieren Sie [UO.CloseSimpleGump](DE-UO-Topic-client-ui#uo-closesimplegump) und [UO.NumGumpButton](DE-UO-Topic-gumps#uo-numgumpbutton); die Codes 0..3 dieses Befehls gelten dort nicht.
 
 <a name="uo-closeclientuiwindow-eigenständige-c-skripte"></a>
 ### Eigenständige C#-Skripte
@@ -1848,9 +1848,9 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-2).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseClientWindow`](DE-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgecloseclientwindow): `bridge.CloseClientWindow(Arg(0), Arg(1))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-9#helper-90ee0776a55f40f1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseClientWindow`](DE-Runtime-Helpers-6#helper-6b064fd7a70d83c1): `bridge.CloseClientWindow(Arg(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -1865,7 +1865,7 @@ case "closeclientuiwindow": bridge.CloseClientWindow(Arg(0), Arg(1)); return Inj
 <a name="uo-closehandle"></a>
 ## UO.CloseHandle
 
-[Українська](UO-Topic-client-ui#uoclosehandle) · [Русский](RU-UO-Topic-client-ui#uoclosehandle) · [English](EN-UO-Topic-client-ui#uoclosehandle) · [Deutsch](DE-UO-Topic-client-ui#uoclosehandle) · [Français](FR-UO-Topic-client-ui#uoclosehandle) · [Italiano](IT-UO-Topic-client-ui#uoclosehandle) · [Español](ES-UO-Topic-client-ui#uoclosehandle) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoclosehandle) · [日本語](JA-UO-Topic-client-ui#uoclosehandle) · [한국어](KO-UO-Topic-client-ui#uoclosehandle)
+[Українська](UO-Topic-client-ui#uo-closehandle) · [Русский](RU-UO-Topic-client-ui#uo-closehandle) · [English](EN-UO-Topic-client-ui#uo-closehandle) · [Deutsch](DE-UO-Topic-client-ui#uo-closehandle) · [Français](FR-UO-Topic-client-ui#uo-closehandle) · [Italiano](IT-UO-Topic-client-ui#uo-closehandle) · [Español](ES-UO-Topic-client-ui#uo-closehandle) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-closehandle) · [日本語](JA-UO-Topic-client-ui#uo-closehandle) · [한국어](KO-UO-Topic-client-ui#uo-closehandle)
 
 <a name="uo-closehandle-c-signaturen"></a>
 ### C#-Signaturen
@@ -1999,8 +1999,8 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.CloseHandle`](DE-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoclosehandle).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseHandle`](DE-Runtime-Helpers-E#classicuogamemanagersclassicuoinjectionapibridgeclosehandle): `bridge.CloseHandle()`.
+- [`InjectionScript.Runtime.InjectionApiUO.CloseHandle`](DE-Runtime-Helpers-C#helper-cd31cbfe4370e6c4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseHandle`](DE-Runtime-Helpers-E#helper-ec566364e3fede18): `bridge.CloseHandle()`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -2015,7 +2015,7 @@ public void CloseHandle() => bridge.CloseHandle();
 <a name="uo-closesimplegump"></a>
 ## UO.CloseSimpleGump
 
-[Українська](UO-Topic-client-ui#uoclosesimplegump) · [Русский](RU-UO-Topic-client-ui#uoclosesimplegump) · [English](EN-UO-Topic-client-ui#uoclosesimplegump) · [Deutsch](DE-UO-Topic-client-ui#uoclosesimplegump) · [Français](FR-UO-Topic-client-ui#uoclosesimplegump) · [Italiano](IT-UO-Topic-client-ui#uoclosesimplegump) · [Español](ES-UO-Topic-client-ui#uoclosesimplegump) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoclosesimplegump) · [日本語](JA-UO-Topic-client-ui#uoclosesimplegump) · [한국어](KO-UO-Topic-client-ui#uoclosesimplegump)
+[Українська](UO-Topic-client-ui#uo-closesimplegump) · [Русский](RU-UO-Topic-client-ui#uo-closesimplegump) · [English](EN-UO-Topic-client-ui#uo-closesimplegump) · [Deutsch](DE-UO-Topic-client-ui#uo-closesimplegump) · [Français](FR-UO-Topic-client-ui#uo-closesimplegump) · [Italiano](IT-UO-Topic-client-ui#uo-closesimplegump) · [Español](ES-UO-Topic-client-ui#uo-closesimplegump) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-closesimplegump) · [日本語](JA-UO-Topic-client-ui#uo-closesimplegump) · [한국어](KO-UO-Topic-client-ui#uo-closesimplegump)
 
 <a name="uo-closesimplegump-c-signaturen"></a>
 ### C#-Signaturen
@@ -2152,9 +2152,9 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-3).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseSimpleGump`](DE-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeclosesimplegump): `bridge.CloseSimpleGump(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-3#helper-306d12871cfc2393).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CloseSimpleGump`](DE-Runtime-Helpers-5#helper-54e26b70a29761a4): `bridge.CloseSimpleGump(Arg(0))`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -2175,7 +2175,7 @@ case "closesimplegump":
 <a name="uo-colorprint"></a>
 ## UO.ColorPrint
 
-[Українська](UO-Topic-client-ui#uocolorprint) · [Русский](RU-UO-Topic-client-ui#uocolorprint) · [English](EN-UO-Topic-client-ui#uocolorprint) · [Deutsch](DE-UO-Topic-client-ui#uocolorprint) · [Français](FR-UO-Topic-client-ui#uocolorprint) · [Italiano](IT-UO-Topic-client-ui#uocolorprint) · [Español](ES-UO-Topic-client-ui#uocolorprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uocolorprint) · [日本語](JA-UO-Topic-client-ui#uocolorprint) · [한국어](KO-UO-Topic-client-ui#uocolorprint)
+[Українська](UO-Topic-client-ui#uo-colorprint) · [Русский](RU-UO-Topic-client-ui#uo-colorprint) · [English](EN-UO-Topic-client-ui#uo-colorprint) · [Deutsch](DE-UO-Topic-client-ui#uo-colorprint) · [Français](FR-UO-Topic-client-ui#uo-colorprint) · [Italiano](IT-UO-Topic-client-ui#uo-colorprint) · [Español](ES-UO-Topic-client-ui#uo-colorprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-colorprint) · [日本語](JA-UO-Topic-client-ui#uo-colorprint) · [한국어](KO-UO-Topic-client-ui#uo-colorprint)
 
 <a name="uo-colorprint-c-signaturen"></a>
 ### C#-Signaturen
@@ -2202,7 +2202,7 @@ Ein Aufruf einer Methode mit einem Rückgabetyp `void` wird als eigenständige A
 - Die Nachricht wird im unteren linken Bereich des Spielfensters und im lokalen Protokoll angezeigt. Eine Kopie ist im Ausgang IDE verfügbar. Aktivieren Sie im allgemeinen Protokoll des Managers den Skriptnachrichtenfilter: Der Eintrag ist ohne das Spielfenster verfügbar. Der Nachrichtenfilter des Serversystems wählt solche Datensätze nicht aus. Das Netzwerk-Sprachpaket wird nicht gesendet. Für die Inschrift über dem Kopf steht UO.CharPrint.
 - `UO.Print` fügt einen neuen Eintrag zum Spielnachrichtenprotokoll hinzu: Lesen oder speichern Sie zuerst die gewünschte Suchzeichenfolge/das gewünschte Suchergebnis und zeichnen Sie dann die Diagnosemeldung auf. Zeichnen Sie in einer schnellen Schleife Nachrichten auf, wenn Änderungen auftreten, und nicht bei jeder Iteration.
 - Ohne Farbe wird hue 0x03B2 verwendet. UO.Print(text, color) akzeptiert zuerst Text; UO.ColorPrint(color, text) – Farbe zuerst.
-- [UO.Print](DE-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](DE-UO-Topic-client-ui#uocharprint) · [UO.Say](DE-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](DE-UO-Topic-client-ui#uoconcolor)
+- [UO.Print](DE-UO-Topic-client-ui#uo-print) · [UO.CharPrint](DE-UO-Topic-client-ui#uo-charprint) · [UO.Say](DE-UO-Topic-speech-chat#uo-say) · [UO.ConColor](DE-UO-Topic-client-ui#uo-concolor)
 
 <a name="uo-colorprint-eigenständige-c-skripte"></a>
 ### Eigenständige C#-Skripte
@@ -2318,10 +2318,10 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ColorPrint`](DE-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuocolorprint).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](DE-Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgeprint): `bridge.Print(NumberConversions.ToInt(color), msg.ToString())`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(color)`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](DE-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `msg.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ColorPrint`](DE-Runtime-Helpers-5#helper-5728cbe63315896a).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](DE-Runtime-Helpers-C#helper-c717484eee38f833): `bridge.Print(NumberConversions.ToInt(color), msg.ToString())`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](DE-Runtime-Helpers-6#helper-62aab63838058ca3): `msg.ToString()`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -2336,7 +2336,7 @@ public void ColorPrint(InjectionValue color, InjectionValue msg) => bridge.Print
 <a name="uo-concolor"></a>
 ## UO.ConColor
 
-[Українська](UO-Topic-client-ui#uoconcolor) · [Русский](RU-UO-Topic-client-ui#uoconcolor) · [English](EN-UO-Topic-client-ui#uoconcolor) · [Deutsch](DE-UO-Topic-client-ui#uoconcolor) · [Français](FR-UO-Topic-client-ui#uoconcolor) · [Italiano](IT-UO-Topic-client-ui#uoconcolor) · [Español](ES-UO-Topic-client-ui#uoconcolor) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoconcolor) · [日本語](JA-UO-Topic-client-ui#uoconcolor) · [한국어](KO-UO-Topic-client-ui#uoconcolor)
+[Українська](UO-Topic-client-ui#uo-concolor) · [Русский](RU-UO-Topic-client-ui#uo-concolor) · [English](EN-UO-Topic-client-ui#uo-concolor) · [Deutsch](DE-UO-Topic-client-ui#uo-concolor) · [Français](FR-UO-Topic-client-ui#uo-concolor) · [Italiano](IT-UO-Topic-client-ui#uo-concolor) · [Español](ES-UO-Topic-client-ui#uo-concolor) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-concolor) · [日本語](JA-UO-Topic-client-ui#uo-concolor) · [한국어](KO-UO-Topic-client-ui#uo-concolor)
 
 <a name="uo-concolor-c-signaturen"></a>
 ### C#-Signaturen
@@ -2361,7 +2361,7 @@ Ein Aufruf einer Methode mit einem Rückgabetyp `void` wird als eigenständige A
 ### Verhalten
 
 - Betrifft nachfolgende UO.ClientPrint, UO.AddToJournal und UO.AddToSystemJournal. Färbt vorherige Zeilen nicht neu, ändert nicht das SpeechHue-Profil und ändert nicht die Farbe von UO.Print ohne Farbargument. Der alte Color Getter ist nicht hier: Speichern Sie den ausgewählten regulären hue in seiner Variablen.
-- [UO.Print](DE-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](DE-UO-Topic-client-ui#uocharprint) · [UO.Say](DE-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](DE-UO-Topic-client-ui#uoconcolor)
+- [UO.Print](DE-UO-Topic-client-ui#uo-print) · [UO.CharPrint](DE-UO-Topic-client-ui#uo-charprint) · [UO.Say](DE-UO-Topic-speech-chat#uo-say) · [UO.ConColor](DE-UO-Topic-client-ui#uo-concolor)
 
 <a name="uo-concolor-eigenständige-c-skripte"></a>
 ### Eigenständige C#-Skripte
@@ -2469,8 +2469,8 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ConColor`](DE-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoconcolor).
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(color)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ConColor`](DE-Runtime-Helpers-8#helper-893dcbb12d3c5ddf).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -2491,7 +2491,7 @@ public void ConColor(InjectionValue color)
 <a name="uo-consoleprint"></a>
 ## UO.ConsolePrint
 
-[Українська](UO-Topic-client-ui#uoconsoleprint) · [Русский](RU-UO-Topic-client-ui#uoconsoleprint) · [English](EN-UO-Topic-client-ui#uoconsoleprint) · [Deutsch](DE-UO-Topic-client-ui#uoconsoleprint) · [Français](FR-UO-Topic-client-ui#uoconsoleprint) · [Italiano](IT-UO-Topic-client-ui#uoconsoleprint) · [Español](ES-UO-Topic-client-ui#uoconsoleprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoconsoleprint) · [日本語](JA-UO-Topic-client-ui#uoconsoleprint) · [한국어](KO-UO-Topic-client-ui#uoconsoleprint)
+[Українська](UO-Topic-client-ui#uo-consoleprint) · [Русский](RU-UO-Topic-client-ui#uo-consoleprint) · [English](EN-UO-Topic-client-ui#uo-consoleprint) · [Deutsch](DE-UO-Topic-client-ui#uo-consoleprint) · [Français](FR-UO-Topic-client-ui#uo-consoleprint) · [Italiano](IT-UO-Topic-client-ui#uo-consoleprint) · [Español](ES-UO-Topic-client-ui#uo-consoleprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-consoleprint) · [日本語](JA-UO-Topic-client-ui#uo-consoleprint) · [한국어](KO-UO-Topic-client-ui#uo-consoleprint)
 
 <a name="uo-consoleprint-c-signaturen"></a>
 ### C#-Signaturen
@@ -2517,7 +2517,7 @@ Ein Aufruf einer Methode mit einem Rückgabetyp `void` wird als eigenständige A
 - `UO.Print` fügt einen neuen Eintrag zum Spielnachrichtenprotokoll hinzu: Lesen oder speichern Sie zuerst die gewünschte Suchzeichenfolge/das gewünschte Suchergebnis und zeichnen Sie dann die Diagnosemeldung auf. Zeichnen Sie in einer schnellen Schleife Nachrichten auf, wenn Änderungen auftreten, und nicht bei jeder Iteration.
 - Ohne Farbe wird hue 0x03B2 verwendet. UO.Print(text, color) akzeptiert zuerst Text; UO.ColorPrint(color, text) – Farbe zuerst.
 - Trotz der Konsole im Namen handelt es sich hierbei um dieselbe lokale Spielausgabe und nicht um ein separates Windows-Terminal.
-- [UO.Print](DE-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](DE-UO-Topic-client-ui#uocharprint) · [UO.Say](DE-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](DE-UO-Topic-client-ui#uoconcolor)
+- [UO.Print](DE-UO-Topic-client-ui#uo-print) · [UO.CharPrint](DE-UO-Topic-client-ui#uo-charprint) · [UO.Say](DE-UO-Topic-speech-chat#uo-say) · [UO.ConColor](DE-UO-Topic-client-ui#uo-concolor)
 
 <a name="uo-consoleprint-eigenständige-c-skripte"></a>
 ### Eigenständige C#-Skripte
@@ -2633,9 +2633,9 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ConsolePrint`](DE-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoconsoleprint).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](DE-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeprint): `bridge.Print(msg.ToString())`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](DE-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `msg.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ConsolePrint`](DE-Runtime-Helpers-2#helper-22d94c2148dcd0f6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](DE-Runtime-Helpers-4#helper-41a6467268a37a5e): `bridge.Print(msg.ToString())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](DE-Runtime-Helpers-6#helper-62aab63838058ca3): `msg.ToString()`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -2650,7 +2650,7 @@ public void ConsolePrint(InjectionValue msg) => bridge.Print(msg.ToString());
 <a name="uo-fillinfowindow"></a>
 ## UO.FillInfoWindow
 
-[Українська](UO-Topic-client-ui#uofillinfowindow-1) · [Русский](RU-UO-Topic-client-ui#uofillinfowindow-1) · [English](EN-UO-Topic-client-ui#uofillinfowindow-1) · [Deutsch](DE-UO-Topic-client-ui#uofillinfowindow-1) · [Français](FR-UO-Topic-client-ui#uofillinfowindow-1) · [Italiano](IT-UO-Topic-client-ui#uofillinfowindow-1) · [Español](ES-UO-Topic-client-ui#uofillinfowindow-1) · [繁體中文](ZH-TW-UO-Topic-client-ui#uofillinfowindow-1) · [日本語](JA-UO-Topic-client-ui#uofillinfowindow-1) · [한국어](KO-UO-Topic-client-ui#uofillinfowindow-1)
+[Українська](UO-Topic-client-ui#uo-fillinfowindow) · [Русский](RU-UO-Topic-client-ui#uo-fillinfowindow) · [English](EN-UO-Topic-client-ui#uo-fillinfowindow) · [Deutsch](DE-UO-Topic-client-ui#uo-fillinfowindow) · [Français](FR-UO-Topic-client-ui#uo-fillinfowindow) · [Italiano](IT-UO-Topic-client-ui#uo-fillinfowindow) · [Español](ES-UO-Topic-client-ui#uo-fillinfowindow) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-fillinfowindow) · [日本語](JA-UO-Topic-client-ui#uo-fillinfowindow) · [한국어](KO-UO-Topic-client-ui#uo-fillinfowindow)
 
 <a name="uo-fillinfowindow-c-signaturen"></a>
 ### C#-Signaturen
@@ -2675,7 +2675,7 @@ void – kein Rückgabewert.
 ### Verhalten
 
 - Zuvor akkumulierte Zeilen bleiben bis zur Grenze MaxTextWindowLines erhalten.
-- TextPrint fügt eine Zeile hinzu und zeigt YokoTextWindowGump selbst an; TextOpen sichert den offenen Zustand. Bei Pufferüberlauf werden die ältesten Zeilen gelöscht. Dies ist ein separates Textfenster, kein Server-Gump und kein UO.GetInfo.
+- TextPrint fügt eine Zeile hinzu und zeigt BadNewbieTextWindowGump selbst an; TextOpen sichert den offenen Zustand. Bei Pufferüberlauf werden die ältesten Zeilen gelöscht. Dies ist ein separates Textfenster, kein Server-Gump und kein UO.GetInfo.
 
 <a name="uo-fillinfowindow-eigenständige-c-skripte"></a>
 ### Eigenständige C#-Skripte
@@ -2770,10 +2770,10 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-6).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextPrint`](DE-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgetextprint): `bridge.TextPrint(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](DE-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextOpen`](DE-Runtime-Helpers-1#classicuogamemanagersclassicuoinjectionapibridgetextopen): `bridge.TextOpen()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-8#helper-80c5f9c3300a8c95).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextPrint`](DE-Runtime-Helpers-7#helper-7ea4efb7a9a3052c): `bridge.TextPrint(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](DE-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextOpen`](DE-Runtime-Helpers-1#helper-1a586c0558acf8ce): `bridge.TextOpen()`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -2794,7 +2794,7 @@ case "fillinfowindow":
 <a name="uo-fillnewwindow"></a>
 ## UO.FillNewWindow
 
-[Українська](UO-Topic-client-ui#uofillnewwindow) · [Русский](RU-UO-Topic-client-ui#uofillnewwindow) · [English](EN-UO-Topic-client-ui#uofillnewwindow) · [Deutsch](DE-UO-Topic-client-ui#uofillnewwindow) · [Français](FR-UO-Topic-client-ui#uofillnewwindow) · [Italiano](IT-UO-Topic-client-ui#uofillnewwindow) · [Español](ES-UO-Topic-client-ui#uofillnewwindow) · [繁體中文](ZH-TW-UO-Topic-client-ui#uofillnewwindow) · [日本語](JA-UO-Topic-client-ui#uofillnewwindow) · [한국어](KO-UO-Topic-client-ui#uofillnewwindow)
+[Українська](UO-Topic-client-ui#uo-fillnewwindow) · [Русский](RU-UO-Topic-client-ui#uo-fillnewwindow) · [English](EN-UO-Topic-client-ui#uo-fillnewwindow) · [Deutsch](DE-UO-Topic-client-ui#uo-fillnewwindow) · [Français](FR-UO-Topic-client-ui#uo-fillnewwindow) · [Italiano](IT-UO-Topic-client-ui#uo-fillnewwindow) · [Español](ES-UO-Topic-client-ui#uo-fillnewwindow) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-fillnewwindow) · [日本語](JA-UO-Topic-client-ui#uo-fillnewwindow) · [한국어](KO-UO-Topic-client-ui#uo-fillnewwindow)
 
 <a name="uo-fillnewwindow-c-signaturen"></a>
 ### C#-Signaturen
@@ -2819,7 +2819,7 @@ void – kein Rückgabewert.
 ### Verhalten
 
 - Vor TextPrint wird TextClear ausgeführt; zuvor angesammelte Zeilen werden gelöscht.
-- TextPrint fügt eine Zeile hinzu und zeigt YokoTextWindowGump selbst an; TextOpen sichert den offenen Zustand. Bei Pufferüberlauf werden die ältesten Zeilen gelöscht. Dies ist ein separates Textfenster, kein Server-Gump und kein UO.GetInfo.
+- TextPrint fügt eine Zeile hinzu und zeigt BadNewbieTextWindowGump selbst an; TextOpen sichert den offenen Zustand. Bei Pufferüberlauf werden die ältesten Zeilen gelöscht. Dies ist ein separates Textfenster, kein Server-Gump und kein UO.GetInfo.
 
 <a name="uo-fillnewwindow-eigenständige-c-skripte"></a>
 ### Eigenständige C#-Skripte
@@ -2914,11 +2914,11 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-5).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClear`](DE-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgetextclear): `bridge.TextClear()`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextPrint`](DE-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgetextprint): `bridge.TextPrint(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](DE-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextOpen`](DE-Runtime-Helpers-1#classicuogamemanagersclassicuoinjectionapibridgetextopen): `bridge.TextOpen()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-A#helper-a1d9f645af88ef54).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClear`](DE-Runtime-Helpers-4#helper-488d2e1c9f8a315a): `bridge.TextClear()`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextPrint`](DE-Runtime-Helpers-7#helper-7ea4efb7a9a3052c): `bridge.TextPrint(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](DE-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextOpen`](DE-Runtime-Helpers-1#helper-1a586c0558acf8ce): `bridge.TextOpen()`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -2933,7 +2933,7 @@ case "fillnewwindow": bridge.TextClear(); bridge.TextPrint(Text(0)); bridge.Text
 <a name="uo-fontcolor"></a>
 ## UO.FontColor
 
-[Українська](UO-Topic-client-ui#uofontcolor) · [Русский](RU-UO-Topic-client-ui#uofontcolor) · [English](EN-UO-Topic-client-ui#uofontcolor) · [Deutsch](DE-UO-Topic-client-ui#uofontcolor) · [Français](FR-UO-Topic-client-ui#uofontcolor) · [Italiano](IT-UO-Topic-client-ui#uofontcolor) · [Español](ES-UO-Topic-client-ui#uofontcolor) · [繁體中文](ZH-TW-UO-Topic-client-ui#uofontcolor) · [日本語](JA-UO-Topic-client-ui#uofontcolor) · [한국어](KO-UO-Topic-client-ui#uofontcolor)
+[Українська](UO-Topic-client-ui#uo-fontcolor) · [Русский](RU-UO-Topic-client-ui#uo-fontcolor) · [English](EN-UO-Topic-client-ui#uo-fontcolor) · [Deutsch](DE-UO-Topic-client-ui#uo-fontcolor) · [Français](FR-UO-Topic-client-ui#uo-fontcolor) · [Italiano](IT-UO-Topic-client-ui#uo-fontcolor) · [Español](ES-UO-Topic-client-ui#uo-fontcolor) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-fontcolor) · [日本語](JA-UO-Topic-client-ui#uo-fontcolor) · [한국어](KO-UO-Topic-client-ui#uo-fontcolor)
 
 <a name="uo-fontcolor-c-signaturen"></a>
 ### C#-Signaturen
@@ -3081,8 +3081,8 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-1).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](DE-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliasarg): `Arg(0, state.FontColor)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-8#helper-89671fd2258300b2).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](DE-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, state.FontColor)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -3097,7 +3097,7 @@ case "fontcolor": state.FontColor = Arg(0, state.FontColor); break;
 <a name="uo-helprequest"></a>
 ## UO.HelpRequest
 
-[Українська](UO-Topic-client-ui#uohelprequest) · [Русский](RU-UO-Topic-client-ui#uohelprequest) · [English](EN-UO-Topic-client-ui#uohelprequest) · [Deutsch](DE-UO-Topic-client-ui#uohelprequest) · [Français](FR-UO-Topic-client-ui#uohelprequest) · [Italiano](IT-UO-Topic-client-ui#uohelprequest) · [Español](ES-UO-Topic-client-ui#uohelprequest) · [繁體中文](ZH-TW-UO-Topic-client-ui#uohelprequest) · [日本語](JA-UO-Topic-client-ui#uohelprequest) · [한국어](KO-UO-Topic-client-ui#uohelprequest)
+[Українська](UO-Topic-client-ui#uo-helprequest) · [Русский](RU-UO-Topic-client-ui#uo-helprequest) · [English](EN-UO-Topic-client-ui#uo-helprequest) · [Deutsch](DE-UO-Topic-client-ui#uo-helprequest) · [Français](FR-UO-Topic-client-ui#uo-helprequest) · [Italiano](IT-UO-Topic-client-ui#uo-helprequest) · [Español](ES-UO-Topic-client-ui#uo-helprequest) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-helprequest) · [日本語](JA-UO-Topic-client-ui#uo-helprequest) · [한국어](KO-UO-Topic-client-ui#uo-helprequest)
 
 <a name="uo-helprequest-c-signaturen"></a>
 ### C#-Signaturen
@@ -3228,8 +3228,8 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-8).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.HelpRequest`](DE-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgehelprequest): `bridge.HelpRequest()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-4#helper-4f826a5e374c9f15).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.HelpRequest`](DE-Runtime-Helpers-F#helper-fd3c134a852fbffb): `bridge.HelpRequest()`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -3346,7 +3346,7 @@ ClassicUOInjectionApiBridge -> target / serial / type-position selection
 <a name="uo-morph"></a>
 ## UO.Morph
 
-[Українська](UO-Topic-client-ui#uomorph) · [Русский](RU-UO-Topic-client-ui#uomorph) · [English](EN-UO-Topic-client-ui#uomorph) · [Deutsch](DE-UO-Topic-client-ui#uomorph) · [Français](FR-UO-Topic-client-ui#uomorph) · [Italiano](IT-UO-Topic-client-ui#uomorph) · [Español](ES-UO-Topic-client-ui#uomorph) · [繁體中文](ZH-TW-UO-Topic-client-ui#uomorph) · [日本語](JA-UO-Topic-client-ui#uomorph) · [한국어](KO-UO-Topic-client-ui#uomorph)
+[Українська](UO-Topic-client-ui#uo-morph) · [Русский](RU-UO-Topic-client-ui#uo-morph) · [English](EN-UO-Topic-client-ui#uo-morph) · [Deutsch](DE-UO-Topic-client-ui#uo-morph) · [Français](FR-UO-Topic-client-ui#uo-morph) · [Italiano](IT-UO-Topic-client-ui#uo-morph) · [Español](ES-UO-Topic-client-ui#uo-morph) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-morph) · [日本語](JA-UO-Topic-client-ui#uo-morph) · [한국어](KO-UO-Topic-client-ui#uo-morph)
 
 <a name="uo-morph-c-signaturen"></a>
 ### C#-Signaturen
@@ -3466,9 +3466,9 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Morph`](DE-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuomorph).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Morph`](DE-Runtime-Helpers-1#classicuogamemanagersclassicuoinjectionapibridgemorph): `bridge.Morph(type)`.
-- [`InjectionScript.Runtime.InjectionApiUO.Timer`](DE-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotimer): `Timer()`.
+- [`InjectionScript.Runtime.InjectionApiUO.Morph`](DE-Runtime-Helpers-6#helper-602327d3972ac4dc).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Morph`](DE-Runtime-Helpers-1#helper-1cd0af3bc01b64c1): `bridge.Morph(type)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Timer`](DE-Runtime-Helpers-D#helper-da88028ce0608a94): `Timer()`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -3492,9 +3492,9 @@ public void Morph(int type)
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Morph`](DE-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuomorph).
-- [`InjectionScript.Runtime.InjectionApiUO.Morph`](DE-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuomorph): `Morph(ResolveType(type))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](DE-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoresolvetype): `ResolveType(type)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Morph`](DE-Runtime-Helpers-5#helper-5a9beab88b0c9f6f).
+- [`InjectionScript.Runtime.InjectionApiUO.Morph`](DE-Runtime-Helpers-6#helper-602327d3972ac4dc): `Morph(ResolveType(type))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ResolveType`](DE-Runtime-Helpers-B#helper-b7d1434bbe1d3ee1): `ResolveType(type)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -3509,7 +3509,7 @@ public void Morph(string type) => Morph(ResolveType(type));
 <a name="uo-openide"></a>
 ## UO.OpenIDE
 
-[Українська](UO-Topic-client-ui#uoopenide) · [Русский](RU-UO-Topic-client-ui#uoopenide) · [English](EN-UO-Topic-client-ui#uoopenide) · [Deutsch](DE-UO-Topic-client-ui#uoopenide) · [Français](FR-UO-Topic-client-ui#uoopenide) · [Italiano](IT-UO-Topic-client-ui#uoopenide) · [Español](ES-UO-Topic-client-ui#uoopenide) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoopenide) · [日本語](JA-UO-Topic-client-ui#uoopenide) · [한국어](KO-UO-Topic-client-ui#uoopenide)
+[Українська](UO-Topic-client-ui#uo-openide) · [Русский](RU-UO-Topic-client-ui#uo-openide) · [English](EN-UO-Topic-client-ui#uo-openide) · [Deutsch](DE-UO-Topic-client-ui#uo-openide) · [Français](FR-UO-Topic-client-ui#uo-openide) · [Italiano](IT-UO-Topic-client-ui#uo-openide) · [Español](ES-UO-Topic-client-ui#uo-openide) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-openide) · [日本語](JA-UO-Topic-client-ui#uo-openide) · [한국어](KO-UO-Topic-client-ui#uo-openide)
 
 <a name="uo-openide-c-signaturen"></a>
 ### C#-Signaturen
@@ -3532,7 +3532,7 @@ void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt
 <a name="uo-openide-verhalten"></a>
 ### Verhalten
 
-- Bridge.OpenIDE bereitet den angeforderten Pfad vor, dann ruft Invoke YokoScriptEditorGump.Open(_world,requested) auf. Das Skript aus der Datei wird nicht vom OpenIDE-Befehl ausgeführt.
+- Bridge.OpenIDE bereitet den angeforderten Pfad vor, dann ruft Invoke BadNewbieScriptEditorGump.Open(_world,requested) auf. Das Skript aus der Datei wird nicht vom OpenIDE-Befehl ausgeführt.
 - Der Editor ist ein grafisches Fenster, keine externe Anwendung Launch. Das Lesen/Anzeigen der Datei hängt von der Existenz des Pfads und der Editorlogik ab.
 
 <a name="uo-openide-eigenständige-c-skripte"></a>
@@ -3568,7 +3568,7 @@ UO.OpenIDE();
 
 **Parameter und Ablauf:**
 
-- Bridge.OpenIDE bereitet den angeforderten Pfad vor, dann ruft Invoke YokoScriptEditorGump.Open(_world,requested) auf. Das Skript aus der Datei wird nicht vom OpenIDE-Befehl ausgeführt.
+- Bridge.OpenIDE bereitet den angeforderten Pfad vor, dann ruft Invoke BadNewbieScriptEditorGump.Open(_world,requested) auf. Das Skript aus der Datei wird nicht vom OpenIDE-Befehl ausgeführt.
 
 ```csharp
 return  RunScenario();
@@ -3627,8 +3627,8 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.OpenIDE`](DE-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoopenide).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenIDE`](DE-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgeopenide): `bridge.OpenIDE(string.Empty)`.
+- [`InjectionScript.Runtime.InjectionApiUO.OpenIDE`](DE-Runtime-Helpers-B#helper-b5e0620052939f11).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenIDE`](DE-Runtime-Helpers-3#helper-36856a299c9b6306): `bridge.OpenIDE(string.Empty)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -3644,9 +3644,9 @@ public void OpenIDE() => bridge.OpenIDE(string.Empty);
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.OpenIDE`](DE-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoopenide).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenIDE`](DE-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgeopenide): `bridge.OpenIDE(filePath.ToString())`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](DE-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `filePath.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.OpenIDE`](DE-Runtime-Helpers-5#helper-5cf2a477abae6eea).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.OpenIDE`](DE-Runtime-Helpers-3#helper-36856a299c9b6306): `bridge.OpenIDE(filePath.ToString())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](DE-Runtime-Helpers-6#helper-62aab63838058ca3): `filePath.ToString()`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -3661,7 +3661,7 @@ public void OpenIDE(InjectionValue filePath) => bridge.OpenIDE(filePath.ToString
 <a name="uo-print"></a>
 ## UO.Print
 
-[Українська](UO-Topic-client-ui#uoprint-1) · [Русский](RU-UO-Topic-client-ui#uoprint-1) · [English](EN-UO-Topic-client-ui#uoprint-1) · [Deutsch](DE-UO-Topic-client-ui#uoprint-1) · [Français](FR-UO-Topic-client-ui#uoprint-1) · [Italiano](IT-UO-Topic-client-ui#uoprint-1) · [Español](ES-UO-Topic-client-ui#uoprint-1) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoprint-1) · [日本語](JA-UO-Topic-client-ui#uoprint-1) · [한국어](KO-UO-Topic-client-ui#uoprint-1)
+[Українська](UO-Topic-client-ui#uo-print) · [Русский](RU-UO-Topic-client-ui#uo-print) · [English](EN-UO-Topic-client-ui#uo-print) · [Deutsch](DE-UO-Topic-client-ui#uo-print) · [Français](FR-UO-Topic-client-ui#uo-print) · [Italiano](IT-UO-Topic-client-ui#uo-print) · [Español](ES-UO-Topic-client-ui#uo-print) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-print) · [日本語](JA-UO-Topic-client-ui#uo-print) · [한국어](KO-UO-Topic-client-ui#uo-print)
 
 <a name="uo-print-c-signaturen"></a>
 ### C#-Signaturen
@@ -3689,7 +3689,7 @@ Ein Aufruf einer Methode mit einem Rückgabetyp `void` wird als eigenständige A
 - Die Nachricht wird im unteren linken Bereich des Spielfensters und im lokalen Protokoll angezeigt. Eine Kopie ist im Ausgang IDE verfügbar. Aktivieren Sie im allgemeinen Protokoll des Managers den Skriptnachrichtenfilter: Der Eintrag ist ohne das Spielfenster verfügbar. Der Nachrichtenfilter des Serversystems wählt solche Datensätze nicht aus. Das Netzwerk-Sprachpaket wird nicht gesendet. Für die Inschrift über dem Kopf steht UO.CharPrint.
 - `UO.Print` fügt einen neuen Eintrag zum Spielnachrichtenprotokoll hinzu: Lesen oder speichern Sie zuerst die gewünschte Suchzeichenfolge/das gewünschte Suchergebnis und zeichnen Sie dann die Diagnosemeldung auf. Zeichnen Sie in einer schnellen Schleife Nachrichten auf, wenn Änderungen auftreten, und nicht bei jeder Iteration.
 - Ohne Farbe wird hue 0x03B2 verwendet. UO.Print(text, color) akzeptiert zuerst Text; UO.ColorPrint(color, text) – Farbe zuerst.
-- [UO.Print](DE-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](DE-UO-Topic-client-ui#uocharprint) · [UO.Say](DE-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](DE-UO-Topic-client-ui#uoconcolor)
+- [UO.Print](DE-UO-Topic-client-ui#uo-print) · [UO.CharPrint](DE-UO-Topic-client-ui#uo-charprint) · [UO.Say](DE-UO-Topic-speech-chat#uo-say) · [UO.ConColor](DE-UO-Topic-client-ui#uo-concolor)
 
 <a name="uo-print-beispiel-csx"></a>
 ### Beispiel .csx
@@ -3813,9 +3813,9 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Print`](DE-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoprint).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](DE-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeprint): `bridge.Print(msg.ToString())`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](DE-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `msg.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.Print`](DE-Runtime-Helpers-4#helper-4c2c34ebac4ab5a7).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](DE-Runtime-Helpers-4#helper-41a6467268a37a5e): `bridge.Print(msg.ToString())`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](DE-Runtime-Helpers-6#helper-62aab63838058ca3): `msg.ToString()`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -3837,10 +3837,10 @@ public void Print(InjectionValue msg)
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Print`](DE-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoprint).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](DE-Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgeprint): `bridge.Print(NumberConversions.ToInt(color), msg.ToString())`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(color)`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](DE-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `msg.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.Print`](DE-Runtime-Helpers-5#helper-53434bcf4a88ec2d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](DE-Runtime-Helpers-C#helper-c717484eee38f833): `bridge.Print(NumberConversions.ToInt(color), msg.ToString())`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(color)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](DE-Runtime-Helpers-6#helper-62aab63838058ca3): `msg.ToString()`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -3861,7 +3861,7 @@ public void Print(InjectionValue msg, InjectionValue color)
 <a name="uo-removefigure"></a>
 ## UO.RemoveFigure
 
-[Українська](UO-Topic-client-ui#uoremovefigure) · [Русский](RU-UO-Topic-client-ui#uoremovefigure) · [English](EN-UO-Topic-client-ui#uoremovefigure) · [Deutsch](DE-UO-Topic-client-ui#uoremovefigure) · [Français](FR-UO-Topic-client-ui#uoremovefigure) · [Italiano](IT-UO-Topic-client-ui#uoremovefigure) · [Español](ES-UO-Topic-client-ui#uoremovefigure) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoremovefigure) · [日本語](JA-UO-Topic-client-ui#uoremovefigure) · [한국어](KO-UO-Topic-client-ui#uoremovefigure)
+[Українська](UO-Topic-client-ui#uo-removefigure) · [Русский](RU-UO-Topic-client-ui#uo-removefigure) · [English](EN-UO-Topic-client-ui#uo-removefigure) · [Deutsch](DE-UO-Topic-client-ui#uo-removefigure) · [Français](FR-UO-Topic-client-ui#uo-removefigure) · [Italiano](IT-UO-Topic-client-ui#uo-removefigure) · [Español](ES-UO-Topic-client-ui#uo-removefigure) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-removefigure) · [日本語](JA-UO-Topic-client-ui#uo-removefigure) · [한국어](KO-UO-Topic-client-ui#uo-removefigure)
 
 <a name="uo-removefigure-c-signaturen"></a>
 ### C#-Signaturen
@@ -4000,9 +4000,9 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `dynamic` / `Any`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-19).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RemoveMapFigure`](DE-Runtime-Helpers-9#classicuogamemanagersclassicuoinjectionapibridgeremovemapfigure): `bridge.RemoveMapFigure(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-3#helper-375a2e2749cb27c5).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RemoveMapFigure`](DE-Runtime-Helpers-9#helper-9ea2278d07741555): `bridge.RemoveMapFigure(id)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -4029,7 +4029,7 @@ case "removefigure":
 <a name="uo-serverprint"></a>
 ## UO.ServerPrint
 
-[Українська](UO-Topic-client-ui#uoserverprint) · [Русский](RU-UO-Topic-client-ui#uoserverprint) · [English](EN-UO-Topic-client-ui#uoserverprint) · [Deutsch](DE-UO-Topic-client-ui#uoserverprint) · [Français](FR-UO-Topic-client-ui#uoserverprint) · [Italiano](IT-UO-Topic-client-ui#uoserverprint) · [Español](ES-UO-Topic-client-ui#uoserverprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoserverprint) · [日本語](JA-UO-Topic-client-ui#uoserverprint) · [한국어](KO-UO-Topic-client-ui#uoserverprint)
+[Українська](UO-Topic-client-ui#uo-serverprint) · [Русский](RU-UO-Topic-client-ui#uo-serverprint) · [English](EN-UO-Topic-client-ui#uo-serverprint) · [Deutsch](DE-UO-Topic-client-ui#uo-serverprint) · [Français](FR-UO-Topic-client-ui#uo-serverprint) · [Italiano](IT-UO-Topic-client-ui#uo-serverprint) · [Español](ES-UO-Topic-client-ui#uo-serverprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-serverprint) · [日本語](JA-UO-Topic-client-ui#uo-serverprint) · [한국어](KO-UO-Topic-client-ui#uo-serverprint)
 
 <a name="uo-serverprint-c-signaturen"></a>
 ### C#-Signaturen
@@ -4055,7 +4055,7 @@ Ein Aufruf einer Methode mit einem Rückgabetyp `void` wird als eigenständige A
 - `UO.Print` fügt einen neuen Eintrag zum Spielnachrichtenprotokoll hinzu: Lesen oder speichern Sie zuerst die gewünschte Suchzeichenfolge/das gewünschte Suchergebnis und zeichnen Sie dann die Diagnosemeldung auf. Zeichnen Sie in einer schnellen Schleife Nachrichten auf, wenn Änderungen auftreten, und nicht bei jeder Iteration.
 - Ohne Farbe wird hue 0x03B2 verwendet. UO.Print(text, color) akzeptiert zuerst Text; UO.ColorPrint(color, text) – Farbe zuerst.
 - Trotz des Servernamens oder der Ähnlichkeit mit einer Netzwerknachricht gibt der Befehl nur lokalen Text aus. Um mit der Welt zu sprechen, verwenden Sie UO.Say.
-- [UO.Print](DE-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](DE-UO-Topic-client-ui#uocharprint) · [UO.Say](DE-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](DE-UO-Topic-client-ui#uoconcolor)
+- [UO.Print](DE-UO-Topic-client-ui#uo-print) · [UO.CharPrint](DE-UO-Topic-client-ui#uo-charprint) · [UO.Say](DE-UO-Topic-speech-chat#uo-say) · [UO.ConColor](DE-UO-Topic-client-ui#uo-concolor)
 
 <a name="uo-serverprint-eigenständige-c-skripte"></a>
 ### Eigenständige C#-Skripte
@@ -4171,8 +4171,8 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ServerPrint`](DE-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoserverprint).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ServerPrint`](DE-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgeserverprint): `bridge.ServerPrint(message)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ServerPrint`](DE-Runtime-Helpers-4#helper-4c8b1074e87c7147).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ServerPrint`](DE-Runtime-Helpers-A#helper-a346bde8beea23df): `bridge.ServerPrint(message)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -4187,7 +4187,7 @@ public void ServerPrint(string message) => bridge.ServerPrint(message);
 <a name="uo-setshowz"></a>
 ## UO.SetShowZ
 
-[Українська](UO-Topic-client-ui#uosetshowz) · [Русский](RU-UO-Topic-client-ui#uosetshowz) · [English](EN-UO-Topic-client-ui#uosetshowz) · [Deutsch](DE-UO-Topic-client-ui#uosetshowz) · [Français](FR-UO-Topic-client-ui#uosetshowz) · [Italiano](IT-UO-Topic-client-ui#uosetshowz) · [Español](ES-UO-Topic-client-ui#uosetshowz) · [繁體中文](ZH-TW-UO-Topic-client-ui#uosetshowz) · [日本語](JA-UO-Topic-client-ui#uosetshowz) · [한국어](KO-UO-Topic-client-ui#uosetshowz)
+[Українська](UO-Topic-client-ui#uo-setshowz) · [Русский](RU-UO-Topic-client-ui#uo-setshowz) · [English](EN-UO-Topic-client-ui#uo-setshowz) · [Deutsch](DE-UO-Topic-client-ui#uo-setshowz) · [Français](FR-UO-Topic-client-ui#uo-setshowz) · [Italiano](IT-UO-Topic-client-ui#uo-setshowz) · [Español](ES-UO-Topic-client-ui#uo-setshowz) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-setshowz) · [日本語](JA-UO-Topic-client-ui#uo-setshowz) · [한국어](KO-UO-Topic-client-ui#uo-setshowz)
 
 <a name="uo-setshowz-c-signaturen"></a>
 ### C#-Signaturen
@@ -4310,8 +4310,8 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.SetShowZ`](DE-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuosetshowz).
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(stateValue)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SetShowZ`](DE-Runtime-Helpers-0#helper-0001c359ff180853).
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(stateValue)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -4326,7 +4326,7 @@ public void SetShowZ(InjectionValue stateValue) => showZ = NumberConversions.ToI
 <a name="uo-setsilentmode"></a>
 ## UO.SetSilentMode
 
-[Українська](UO-Topic-client-ui#uosetsilentmode) · [Русский](RU-UO-Topic-client-ui#uosetsilentmode) · [English](EN-UO-Topic-client-ui#uosetsilentmode) · [Deutsch](DE-UO-Topic-client-ui#uosetsilentmode) · [Français](FR-UO-Topic-client-ui#uosetsilentmode) · [Italiano](IT-UO-Topic-client-ui#uosetsilentmode) · [Español](ES-UO-Topic-client-ui#uosetsilentmode) · [繁體中文](ZH-TW-UO-Topic-client-ui#uosetsilentmode) · [日本語](JA-UO-Topic-client-ui#uosetsilentmode) · [한국어](KO-UO-Topic-client-ui#uosetsilentmode)
+[Українська](UO-Topic-client-ui#uo-setsilentmode) · [Русский](RU-UO-Topic-client-ui#uo-setsilentmode) · [English](EN-UO-Topic-client-ui#uo-setsilentmode) · [Deutsch](DE-UO-Topic-client-ui#uo-setsilentmode) · [Français](FR-UO-Topic-client-ui#uo-setsilentmode) · [Italiano](IT-UO-Topic-client-ui#uo-setsilentmode) · [Español](ES-UO-Topic-client-ui#uo-setsilentmode) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-setsilentmode) · [日本語](JA-UO-Topic-client-ui#uo-setsilentmode) · [한국어](KO-UO-Topic-client-ui#uo-setsilentmode)
 
 <a name="uo-setsilentmode-c-signaturen"></a>
 ### C#-Signaturen
@@ -4449,8 +4449,8 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-15).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-6#helper-647432a633a9e16d).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -4465,7 +4465,7 @@ case "setsilentmode": state.SilentMode = Arg(0) != 0 ? 1 : 0; return InjectionVa
 <a name="uo-showjournal"></a>
 ## UO.ShowJournal
 
-[Українська](UO-Topic-client-ui#uoshowjournal) · [Русский](RU-UO-Topic-client-ui#uoshowjournal) · [English](EN-UO-Topic-client-ui#uoshowjournal) · [Deutsch](DE-UO-Topic-client-ui#uoshowjournal) · [Français](FR-UO-Topic-client-ui#uoshowjournal) · [Italiano](IT-UO-Topic-client-ui#uoshowjournal) · [Español](ES-UO-Topic-client-ui#uoshowjournal) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoshowjournal) · [日本語](JA-UO-Topic-client-ui#uoshowjournal) · [한국어](KO-UO-Topic-client-ui#uoshowjournal)
+[Українська](UO-Topic-client-ui#uo-showjournal) · [Русский](RU-UO-Topic-client-ui#uo-showjournal) · [English](EN-UO-Topic-client-ui#uo-showjournal) · [Deutsch](DE-UO-Topic-client-ui#uo-showjournal) · [Français](FR-UO-Topic-client-ui#uo-showjournal) · [Italiano](IT-UO-Topic-client-ui#uo-showjournal) · [Español](ES-UO-Topic-client-ui#uo-showjournal) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-showjournal) · [日本語](JA-UO-Topic-client-ui#uo-showjournal) · [한국어](KO-UO-Topic-client-ui#uo-showjournal)
 
 <a name="uo-showjournal-c-signaturen"></a>
 ### C#-Signaturen
@@ -4585,8 +4585,8 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-4).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShowJournal`](DE-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgeshowjournal): `bridge.ShowJournal()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](DE-Runtime-Helpers-1#helper-1eba0520ab4ebf71).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShowJournal`](DE-Runtime-Helpers-B#helper-b1efd5ddca8003bd): `bridge.ShowJournal()`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -4601,7 +4601,7 @@ case "showjournal": bridge.ShowJournal(); break;
 <a name="uo-snap"></a>
 ## UO.Snap
 
-[Українська](UO-Topic-client-ui#uosnap) · [Русский](RU-UO-Topic-client-ui#uosnap) · [English](EN-UO-Topic-client-ui#uosnap) · [Deutsch](DE-UO-Topic-client-ui#uosnap) · [Français](FR-UO-Topic-client-ui#uosnap) · [Italiano](IT-UO-Topic-client-ui#uosnap) · [Español](ES-UO-Topic-client-ui#uosnap) · [繁體中文](ZH-TW-UO-Topic-client-ui#uosnap) · [日本語](JA-UO-Topic-client-ui#uosnap) · [한국어](KO-UO-Topic-client-ui#uosnap)
+[Українська](UO-Topic-client-ui#uo-snap) · [Русский](RU-UO-Topic-client-ui#uo-snap) · [English](EN-UO-Topic-client-ui#uo-snap) · [Deutsch](DE-UO-Topic-client-ui#uo-snap) · [Français](FR-UO-Topic-client-ui#uo-snap) · [Italiano](IT-UO-Topic-client-ui#uo-snap) · [Español](ES-UO-Topic-client-ui#uo-snap) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-snap) · [日本語](JA-UO-Topic-client-ui#uo-snap) · [한국어](KO-UO-Topic-client-ui#uo-snap)
 
 <a name="uo-snap-c-signaturen"></a>
 ### C#-Signaturen
@@ -4725,8 +4725,8 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `int` / `Integer`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Snap`](DE-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuosnap).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Snap`](DE-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgesnap): `bridge.Snap(null, 100, true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Snap`](DE-Runtime-Helpers-D#helper-dc807891033dd955).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Snap`](DE-Runtime-Helpers-2#helper-2a14269a99e31840): `bridge.Snap(null, 100, true)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -4742,8 +4742,8 @@ public int Snap() => bridge.Snap(null, 100, true);
 **Ergebnis:** `int` / `Integer`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Snap`](DE-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuosnap-1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Snap`](DE-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgesnap): `bridge.Snap(name, 100, true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Snap`](DE-Runtime-Helpers-D#helper-df92ca5d6a13eed2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Snap`](DE-Runtime-Helpers-2#helper-2a14269a99e31840): `bridge.Snap(name, 100, true)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -4759,8 +4759,8 @@ public int Snap(string name) => bridge.Snap(name, 100, true);
 **Ergebnis:** `int` / `Integer`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Snap`](DE-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuosnap).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Snap`](DE-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgesnap): `bridge.Snap(name, Math.Max(1, Math.Min(100, quality)), true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Snap`](DE-Runtime-Helpers-7#helper-73e809a5f83cd494).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Snap`](DE-Runtime-Helpers-2#helper-2a14269a99e31840): `bridge.Snap(name, Math.Max(1, Math.Min(100, quality)), true)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -4776,11 +4776,11 @@ public int Snap(string name, int quality) => bridge.Snap(name, Math.Max(1, Math.
 **Ergebnis:** `int` / `Integer`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Snap]`](DE-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-snap).
-- [`InjectionScript.Runtime.InjectionApiUO.Snap`](DE-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuosnap-1): `Snap(values[0].ToString(), NumberConversions.ToInt(values[1]), ToBoolean(values[2]))`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](DE-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `values[0].ToString()`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](DE-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotoboolean): `ToBoolean(values[2])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Snap]`](Runtime-Helpers-B.md#helper-bd5c7087ebd39f47).
+- [`InjectionScript.Runtime.InjectionApiUO.Snap`](DE-Runtime-Helpers-7#helper-7a14a2c9e3eca7f4): `Snap(values[0].ToString(), NumberConversions.ToInt(values[1]), ToBoolean(values[2]))`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](DE-Runtime-Helpers-6#helper-62aab63838058ca3): `values[0].ToString()`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](DE-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[2])`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
 
@@ -4797,7 +4797,7 @@ values => new InjectionValue(Snap(values[0].ToString(), NumberConversions.ToInt(
 <a name="uo-textclear"></a>
 ## UO.TextClear
 
-[Українська](UO-Topic-client-ui#uotextclear) · [Русский](RU-UO-Topic-client-ui#uotextclear) · [English](EN-UO-Topic-client-ui#uotextclear) · [Deutsch](DE-UO-Topic-client-ui#uotextclear) · [Français](FR-UO-Topic-client-ui#uotextclear) · [Italiano](IT-UO-Topic-client-ui#uotextclear) · [Español](ES-UO-Topic-client-ui#uotextclear) · [繁體中文](ZH-TW-UO-Topic-client-ui#uotextclear) · [日本語](JA-UO-Topic-client-ui#uotextclear) · [한국어](KO-UO-Topic-client-ui#uotextclear)
+[Українська](UO-Topic-client-ui#uo-textclear) · [Русский](RU-UO-Topic-client-ui#uo-textclear) · [English](EN-UO-Topic-client-ui#uo-textclear) · [Deutsch](DE-UO-Topic-client-ui#uo-textclear) · [Français](FR-UO-Topic-client-ui#uo-textclear) · [Italiano](IT-UO-Topic-client-ui#uo-textclear) · [Español](ES-UO-Topic-client-ui#uo-textclear) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-textclear) · [日本語](JA-UO-Topic-client-ui#uo-textclear) · [한국어](KO-UO-Topic-client-ui#uo-textclear)
 
 <a name="uo-textclear-c-signaturen"></a>
 ### C#-Signaturen
@@ -4918,8 +4918,8 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.TextClear`](DE-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuotextclear).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClear`](DE-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgetextclear): `bridge.TextClear()`.
+- [`InjectionScript.Runtime.InjectionApiUO.TextClear`](DE-Runtime-Helpers-0#helper-009cc8c5e186a5b0).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClear`](DE-Runtime-Helpers-4#helper-488d2e1c9f8a315a): `bridge.TextClear()`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -4934,7 +4934,7 @@ public void TextClear() => bridge.TextClear();
 <a name="uo-textclose"></a>
 ## UO.TextClose
 
-[Українська](UO-Topic-client-ui#uotextclose) · [Русский](RU-UO-Topic-client-ui#uotextclose) · [English](EN-UO-Topic-client-ui#uotextclose) · [Deutsch](DE-UO-Topic-client-ui#uotextclose) · [Français](FR-UO-Topic-client-ui#uotextclose) · [Italiano](IT-UO-Topic-client-ui#uotextclose) · [Español](ES-UO-Topic-client-ui#uotextclose) · [繁體中文](ZH-TW-UO-Topic-client-ui#uotextclose) · [日本語](JA-UO-Topic-client-ui#uotextclose) · [한국어](KO-UO-Topic-client-ui#uotextclose)
+[Українська](UO-Topic-client-ui#uo-textclose) · [Русский](RU-UO-Topic-client-ui#uo-textclose) · [English](EN-UO-Topic-client-ui#uo-textclose) · [Deutsch](DE-UO-Topic-client-ui#uo-textclose) · [Français](FR-UO-Topic-client-ui#uo-textclose) · [Italiano](IT-UO-Topic-client-ui#uo-textclose) · [Español](ES-UO-Topic-client-ui#uo-textclose) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-textclose) · [日本語](JA-UO-Topic-client-ui#uo-textclose) · [한국어](KO-UO-Topic-client-ui#uo-textclose)
 
 <a name="uo-textclose-c-signaturen"></a>
 ### C#-Signaturen
@@ -4958,7 +4958,7 @@ void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt
 <a name="uo-textclose-verhalten"></a>
 ### Verhalten
 
-- Setzt _textWindowOpen=false und entsorgt das vorhandene YokoTextWindowGump. Die _textWindow-Liste wird nicht gelöscht; TextOpen zeigt seine Linien wieder an.
+- Setzt _textWindowOpen=false und entsorgt das vorhandene BadNewbieTextWindowGump. Die _textWindow-Liste wird nicht gelöscht; TextOpen zeigt seine Linien wieder an.
 - Die Aktion ist lokale Schnittstelle/Puffer; Es gibt keine Netzwerknachricht oder Serverbestätigung.
 
 <a name="uo-textclose-eigenständige-c-skripte"></a>
@@ -4994,7 +4994,7 @@ UO.TextClose();
 
 **Parameter und Ablauf:**
 
-- Setzt _textWindowOpen=false und entsorgt das vorhandene YokoTextWindowGump. Die _textWindow-Liste wird nicht gelöscht; TextOpen zeigt seine Linien wieder an.
+- Setzt _textWindowOpen=false und entsorgt das vorhandene BadNewbieTextWindowGump. Die _textWindow-Liste wird nicht gelöscht; TextOpen zeigt seine Linien wieder an.
 
 ```csharp
 return  RunScenario();
@@ -5056,8 +5056,8 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.TextClose`](DE-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuotextclose).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClose`](DE-Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgetextclose): `bridge.TextClose()`.
+- [`InjectionScript.Runtime.InjectionApiUO.TextClose`](DE-Runtime-Helpers-9#helper-943f68a281f99c3d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextClose`](DE-Runtime-Helpers-C#helper-ca59d5df4fb0f279): `bridge.TextClose()`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -5072,7 +5072,7 @@ public void TextClose() => bridge.TextClose();
 <a name="uo-textopen"></a>
 ## UO.TextOpen
 
-[Українська](UO-Topic-client-ui#uotextopen) · [Русский](RU-UO-Topic-client-ui#uotextopen) · [English](EN-UO-Topic-client-ui#uotextopen) · [Deutsch](DE-UO-Topic-client-ui#uotextopen) · [Français](FR-UO-Topic-client-ui#uotextopen) · [Italiano](IT-UO-Topic-client-ui#uotextopen) · [Español](ES-UO-Topic-client-ui#uotextopen) · [繁體中文](ZH-TW-UO-Topic-client-ui#uotextopen) · [日本語](JA-UO-Topic-client-ui#uotextopen) · [한국어](KO-UO-Topic-client-ui#uotextopen)
+[Українська](UO-Topic-client-ui#uo-textopen) · [Русский](RU-UO-Topic-client-ui#uo-textopen) · [English](EN-UO-Topic-client-ui#uo-textopen) · [Deutsch](DE-UO-Topic-client-ui#uo-textopen) · [Français](FR-UO-Topic-client-ui#uo-textopen) · [Italiano](IT-UO-Topic-client-ui#uo-textopen) · [Español](ES-UO-Topic-client-ui#uo-textopen) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-textopen) · [日本語](JA-UO-Topic-client-ui#uo-textopen) · [한국어](KO-UO-Topic-client-ui#uo-textopen)
 
 <a name="uo-textopen-c-signaturen"></a>
 ### C#-Signaturen
@@ -5096,7 +5096,7 @@ void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt
 <a name="uo-textopen-verhalten"></a>
 ### Verhalten
 
-- Speichert _textWindowOpen=true und ruft YokoTextWindowGump.Show mit dem aktuellen _textWindow auf. Der Puffer wird nicht gelöscht; Beim erneuten Öffnen werden die akkumulierten Zeilen angezeigt.
+- Speichert _textWindowOpen=true und ruft BadNewbieTextWindowGump.Show mit dem aktuellen _textWindow auf. Der Puffer wird nicht gelöscht; Beim erneuten Öffnen werden die akkumulierten Zeilen angezeigt.
 - Die Aktion ist lokale Schnittstelle/Puffer; Es gibt keine Netzwerknachricht oder Serverbestätigung.
 
 <a name="uo-textopen-eigenständige-c-skripte"></a>
@@ -5132,7 +5132,7 @@ UO.TextOpen();
 
 **Parameter und Ablauf:**
 
-- Speichert _textWindowOpen=true und ruft YokoTextWindowGump.Show mit dem aktuellen _textWindow auf. Der Puffer wird nicht gelöscht; Beim erneuten Öffnen werden die akkumulierten Zeilen angezeigt.
+- Speichert _textWindowOpen=true und ruft BadNewbieTextWindowGump.Show mit dem aktuellen _textWindow auf. Der Puffer wird nicht gelöscht; Beim erneuten Öffnen werden die akkumulierten Zeilen angezeigt.
 
 ```csharp
 return  RunScenario();
@@ -5193,8 +5193,8 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.TextOpen`](DE-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuotextopen).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextOpen`](DE-Runtime-Helpers-1#classicuogamemanagersclassicuoinjectionapibridgetextopen): `bridge.TextOpen()`.
+- [`InjectionScript.Runtime.InjectionApiUO.TextOpen`](DE-Runtime-Helpers-6#helper-68926b02930238ec).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextOpen`](DE-Runtime-Helpers-1#helper-1a586c0558acf8ce): `bridge.TextOpen()`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -5209,7 +5209,7 @@ public void TextOpen() => bridge.TextOpen();
 <a name="uo-textprint"></a>
 ## UO.TextPrint
 
-[Українська](UO-Topic-client-ui#uotextprint) · [Русский](RU-UO-Topic-client-ui#uotextprint) · [English](EN-UO-Topic-client-ui#uotextprint) · [Deutsch](DE-UO-Topic-client-ui#uotextprint) · [Français](FR-UO-Topic-client-ui#uotextprint) · [Italiano](IT-UO-Topic-client-ui#uotextprint) · [Español](ES-UO-Topic-client-ui#uotextprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uotextprint) · [日本語](JA-UO-Topic-client-ui#uotextprint) · [한국어](KO-UO-Topic-client-ui#uotextprint)
+[Українська](UO-Topic-client-ui#uo-textprint) · [Русский](RU-UO-Topic-client-ui#uo-textprint) · [English](EN-UO-Topic-client-ui#uo-textprint) · [Deutsch](DE-UO-Topic-client-ui#uo-textprint) · [Français](FR-UO-Topic-client-ui#uo-textprint) · [Italiano](IT-UO-Topic-client-ui#uo-textprint) · [Español](ES-UO-Topic-client-ui#uo-textprint) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-textprint) · [日本語](JA-UO-Topic-client-ui#uo-textprint) · [한국어](KO-UO-Topic-client-ui#uo-textprint)
 
 <a name="uo-textprint-c-signaturen"></a>
 ### C#-Signaturen
@@ -5331,8 +5331,8 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `void` / `Unit`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.TextPrint`](DE-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuotextprint).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextPrint`](DE-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgetextprint): `bridge.TextPrint(text)`.
+- [`InjectionScript.Runtime.InjectionApiUO.TextPrint`](DE-Runtime-Helpers-C#helper-c869807c1683b0ea).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextPrint`](DE-Runtime-Helpers-7#helper-7ea4efb7a9a3052c): `bridge.TextPrint(text)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 
@@ -5347,7 +5347,7 @@ public void TextPrint(string text) => bridge.TextPrint(text);
 <a name="uo-updatefigure"></a>
 ## UO.UpdateFigure
 
-[Українська](UO-Topic-client-ui#uoupdatefigure) · [Русский](RU-UO-Topic-client-ui#uoupdatefigure) · [English](EN-UO-Topic-client-ui#uoupdatefigure) · [Deutsch](DE-UO-Topic-client-ui#uoupdatefigure) · [Français](FR-UO-Topic-client-ui#uoupdatefigure) · [Italiano](IT-UO-Topic-client-ui#uoupdatefigure) · [Español](ES-UO-Topic-client-ui#uoupdatefigure) · [繁體中文](ZH-TW-UO-Topic-client-ui#uoupdatefigure) · [日本語](JA-UO-Topic-client-ui#uoupdatefigure) · [한국어](KO-UO-Topic-client-ui#uoupdatefigure)
+[Українська](UO-Topic-client-ui#uo-updatefigure) · [Русский](RU-UO-Topic-client-ui#uo-updatefigure) · [English](EN-UO-Topic-client-ui#uo-updatefigure) · [Deutsch](DE-UO-Topic-client-ui#uo-updatefigure) · [Français](FR-UO-Topic-client-ui#uo-updatefigure) · [Italiano](IT-UO-Topic-client-ui#uo-updatefigure) · [Español](ES-UO-Topic-client-ui#uo-updatefigure) · [繁體中文](ZH-TW-UO-Topic-client-ui#uo-updatefigure) · [日本語](JA-UO-Topic-client-ui#uo-updatefigure) · [한국어](KO-UO-Topic-client-ui#uo-updatefigure)
 
 <a name="uo-updatefigure-c-signaturen"></a>
 ### C#-Signaturen
@@ -5363,8 +5363,8 @@ Ersetzt die Beschreibung einer vorhandenen lokalen Kartenfigur.
 
 - `figureID` - int ID im Zustand. MapFigures wurde von AddFigure empfangen. Unbekannt ID ergibt 0.
 - `figure` – Array oder String mit |: [kind,coord,x1,y1,x2,y2,brushColor,brushStyle,color,worldNum,text]. Mindestens erste 9 numerische Felder; worldNum ist standardmäßig die aktuelle Karte, der Text ist standardmäßig leer.
-- `figure[0] (kind)` – Art sollte 0..4 sein, Koordinate – 0..1, FigureID – positiv. WorldMapGump.SetYokoMapFigure gibt 0 zurück, wenn diese Grenzen verletzt werden.
-- `figure[1] (coord)` – Art sollte 0..4 sein, Koordinate – 0..1, FigureID – positiv. WorldMapGump.SetYokoMapFigure gibt 0 zurück, wenn diese Grenzen verletzt werden.
+- `figure[0] (kind)` – Art sollte 0..4 sein, Koordinate – 0..1, FigureID – positiv. WorldMapGump.SetBadNewbieMapFigure gibt 0 zurück, wenn diese Grenzen verletzt werden.
+- `figure[1] (coord)` – Art sollte 0..4 sein, Koordinate – 0..1, FigureID – positiv. WorldMapGump.SetBadNewbieMapFigure gibt 0 zurück, wenn diese Grenzen verletzt werden.
 
 <a name="uo-updatefigure-rückgabewert"></a>
 ### Rückgabewert
@@ -5501,11 +5501,11 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `dynamic` / `Any`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-18).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::TryMapFigureArg`](DE-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytrymapfigurearg): `TryMapFigureArg(1, out int[] figure, out string figureText)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetMapFigure`](DE-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgesetmapfigure): `bridge.SetMapFigure(id, figure[0], figure[1], figure[2], figure[3], figure[4], figure[5], figure[6], figure[7], figure[8], figure[9], figureText)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::SerializeMapFigure`](DE-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityserializemapfigure): `SerializeMapFigure(figure, figureText)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](DE-Runtime-Helpers-8#helper-8bc5c88d4cb43eac).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](DE-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::TryMapFigureArg`](DE-Runtime-Helpers-3#helper-35cf24539e81de11): `TryMapFigureArg(1, out int[] figure, out string figureText)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetMapFigure`](DE-Runtime-Helpers-7#helper-75867d3798246055): `bridge.SetMapFigure(id, figure[0], figure[1], figure[2], figure[3], figure[4], figure[5], figure[6], figure[7], figure[8], figure[9], figureText)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::SerializeMapFigure`](DE-Runtime-Helpers-8#helper-82885928c6e118ce): `SerializeMapFigure(figure, figureText)`.
 
 Interner Implementierungscode; kein eigenständiges Skript.
 

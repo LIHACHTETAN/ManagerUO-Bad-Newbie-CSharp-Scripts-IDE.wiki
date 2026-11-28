@@ -28,34 +28,34 @@ C# 使用具型別陣列：讀取傳回獨立副本，設定則取代整個陣�
 
 | UO | 用途 | 預設值 |
 | --- | --- | --- |
-| [UO.AutoloadFile](ZH-TW-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) | 啟動檔選擇 | `"autoload.csx"` |
-| [UO.AutoBuyDelay](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) | 自動購買延遲 | `3` |
-| [UO.AutoBuyEnabled](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) | 自動購買 | `false` |
-| [UO.AutoBuyLists](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautobuylists) | 購買規則清單 | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.AutoBuyRules](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) | 購買規則 | `[]` |
-| [UO.AutoCloseDoorDelayMs](ZH-TW-UO-Topic-gameplay-settings#uoautoclosedoordelayms) | 關門延遲 | `0` |
-| [UO.AutoCloseDoors](ZH-TW-UO-Topic-gameplay-settings#uoautoclosedoors) | 通過後自動關門 | `false` |
-| [UO.AutoLootBagSerial](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) | 戰利品目標背包 | `0` |
-| [UO.AutoLootDelay](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) | 拾取延遲 | `600` |
-| [UO.AutoLootEnabled](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) | 自動拾取戰利品 | `false` |
-| [UO.AutoLootFromGround](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) | 拾取地面物品 | `false` |
-| [UO.AutoLootLists](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautolootlists) | 戰利品規則清單 | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.AutoLootRange](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautolootrange) | 拾取半徑 | `2` |
-| [UO.AutoLootRules](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautolootrules) | 戰利品規則 | `[]` |
-| [UO.AutoNavigateAroundObstacles](ZH-TW-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) | Step 指令的避障 | `false` |
-| [UO.AutoSellDelay](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) | 自動出售延遲 | `3` |
-| [UO.AutoSellEnabled](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) | 自動出售 | `false` |
-| [UO.AutoSellLists](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautoselllists) | 出售規則清單 | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.AutoSellRules](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautosellrules) | 出售規則 | `[]` |
-| [UO.ObstacleLookAhead](ZH-TW-UO-Topic-gameplay-settings#uoobstaclelookahead) | 路線前方檢查 | `3` |
-| [UO.ObstacleScanDistance](ZH-TW-UO-Topic-gameplay-settings#uoobstaclescandistance) | 側向繞行範圍 | `2` |
-| [UO.ViewRange](ZH-TW-UO-Topic-gameplay-settings#uoviewrange) | 請求的可視距離 | `18` |
-| [UO.IgnoreDistanceCheck](ZH-TW-UO-Topic-gameplay-settings#uoignoredistancecheck) | 略過本機距離檢查 | `false` |
-| [UO.IgnoreStaminaCheck](ZH-TW-UO-Topic-gameplay-settings#uoignorestaminacheck) | 略過本機體力門檻 | `true` |
-| [UO.KeepGumpOpen](ZH-TW-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) | 保持遊戲視窗開啟 | `null` || [UO.CommandPrefix](ZH-TW-UO-Topic-gameplay-settings-Part-3#uocommandprefix) | 聊天指令前綴 | `","` |
-| [UO.PauseScriptsOnDisconnect](ZH-TW-UO-Topic-gameplay-settings#uopausescriptsondisconnect) | 斷線後暫停 | `false` |
-| [UO.SingleProcedureExecution](ZH-TW-UO-Topic-gameplay-settings#uosingleprocedureexecution) | 單一程序准入 | `false` |
-| [UO.SingleProcedurePerFile](ZH-TW-UO-Topic-gameplay-settings#uosingleprocedureperfile) | 同一檔案程序依序執行 | `false` |
+| [UO.AutoloadFile](ZH-TW-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) | 啟動檔選擇 | `"autoload.csx"` |
+| [UO.AutoBuyDelay](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) | 自動購買延遲 | `3` |
+| [UO.AutoBuyEnabled](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) | 自動購買 | `false` |
+| [UO.AutoBuyLists](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autobuylists) | 購買規則清單 | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoBuyRules](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) | 購買規則 | `[]` |
+| [UO.AutoCloseDoorDelayMs](ZH-TW-UO-Topic-gameplay-settings#uo-autoclosedoordelayms) | 關門延遲 | `0` |
+| [UO.AutoCloseDoors](ZH-TW-UO-Topic-gameplay-settings#uo-autoclosedoors) | 通過後自動關門 | `false` |
+| [UO.AutoLootBagSerial](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) | 戰利品目標背包 | `0` |
+| [UO.AutoLootDelay](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) | 拾取延遲 | `600` |
+| [UO.AutoLootEnabled](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) | 自動拾取戰利品 | `false` |
+| [UO.AutoLootFromGround](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) | 拾取地面物品 | `false` |
+| [UO.AutoLootLists](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autolootlists) | 戰利品規則清單 | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoLootRange](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autolootrange) | 拾取半徑 | `2` |
+| [UO.AutoLootRules](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) | 戰利品規則 | `[]` |
+| [UO.AutoNavigateAroundObstacles](ZH-TW-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) | Step 指令的避障 | `false` |
+| [UO.AutoSellDelay](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) | 自動出售延遲 | `3` |
+| [UO.AutoSellEnabled](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) | 自動出售 | `false` |
+| [UO.AutoSellLists](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autoselllists) | 出售規則清單 | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoSellRules](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autosellrules) | 出售規則 | `[]` |
+| [UO.ObstacleLookAhead](ZH-TW-UO-Topic-gameplay-settings#uo-obstaclelookahead) | 路線前方檢查 | `3` |
+| [UO.ObstacleScanDistance](ZH-TW-UO-Topic-gameplay-settings#uo-obstaclescandistance) | 側向繞行範圍 | `2` |
+| [UO.ViewRange](ZH-TW-UO-Topic-gameplay-settings#uo-viewrange) | 請求的可視距離 | `18` |
+| [UO.IgnoreDistanceCheck](ZH-TW-UO-Topic-gameplay-settings#uo-ignoredistancecheck) | 略過本機距離檢查 | `false` |
+| [UO.IgnoreStaminaCheck](ZH-TW-UO-Topic-gameplay-settings#uo-ignorestaminacheck) | 略過本機體力門檻 | `true` |
+| [UO.KeepGumpOpen](ZH-TW-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) | 保持遊戲視窗開啟 | `null` || [UO.CommandPrefix](ZH-TW-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) | 聊天指令前綴 | `","` |
+| [UO.PauseScriptsOnDisconnect](ZH-TW-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) | 斷線後暫停 | `false` |
+| [UO.SingleProcedureExecution](ZH-TW-UO-Topic-gameplay-settings#uo-singleprocedureexecution) | 單一程序准入 | `false` |
+| [UO.SingleProcedurePerFile](ZH-TW-UO-Topic-gameplay-settings#uo-singleprocedureperfile) | 同一檔案程序依序執行 | `false` |
 
 ## 實際行為
 

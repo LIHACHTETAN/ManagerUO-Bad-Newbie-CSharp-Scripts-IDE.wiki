@@ -2,7 +2,7 @@
 
 # EnhancedMap: servidor, participantes y mapa compartido
 
-Los mapas integrados de Manager, Full_Client y Client se conectan a servidores EnhancedMap compatibles. Los tres programas comparten perfiles de servidor y datos del mapa. Elige un personaje en Manager: su sesión de juego posee la conexión y sigue funcionando con la ventana del juego cerrada.
+Los mapas integrados de Manager y Full_Client se conectan a servidores EnhancedMap compatibles. Ambos programas comparten perfiles de servidor y datos del mapa. Elige un personaje en Manager: su sesión de juego posee la conexión y sigue funcionando con la ventana del juego cerrada.
 
 ## Conexión
 
@@ -67,7 +67,7 @@ var characterY = UO.GetY("self");
 UO.Print($"X={characterX}; Y={characterY}");
 ```
 
-[UO.GetX](ES-UO-Topic-world-geometry#uogetx) · [UO.GetY](ES-UO-Topic-world-geometry#uogety) · [C# Scripts IDE](ES-CSharp-IDE)
+UO.GetX · UO.GetY · [C# Scripts IDE](ES-CSharp-IDE)
 
 ## Controles del mapa de Manager
 
@@ -77,7 +77,7 @@ Los botones, opciones, conexiones, marcadores, coordenadas y distancias están e
 <!-- ENHANCEDMAP-CONTEXT-ENTRY -->
 ## Abrir EnhancedMap en el cliente gráfico
 
-En Client o Full_Client, pulse con el botón derecho dentro del mapa y elija **Servidor EnhancedMap** en la parte central del menú contextual. Se abre la ventana existente de conexiones, participantes, chat, marcas y comandos; al elegirlo otra vez se trae esa ventana al frente. Se ha retirado el botón separado sobre el mapa. Los controles superiores del mapa del Manager siguen funcionando como antes.
+En Full_Client, pulse con el botón derecho dentro del mapa y elija **Servidor EnhancedMap** en la parte central del menú contextual. Se abre la ventana existente de conexiones, participantes, chat, marcas y comandos; al elegirlo otra vez se trae esa ventana al frente. Se ha retirado el botón separado sobre el mapa. Los controles superiores del mapa del Manager siguen funcionando como antes.
 
 <!-- OPTIONS-PAGE-HELP -->
 En Options, Default restablece la página seleccionada, Apply aplica los cambios manteniendo esa página abierta y Cancel descarta los cambios que aún no se han aplicado. El contenido largo se desplaza dentro de la página y los controles permanecen en sus límites. Tras cambiar el tamaño de la ventana del juego con Options abierto, ciérrelo y vuelva a abrirlo si necesita actualizar la distribución.

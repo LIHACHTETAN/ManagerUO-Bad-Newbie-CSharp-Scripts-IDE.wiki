@@ -7,15 +7,15 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-mount"></a>
-### [UO.Mount](ZH-TW-UO-Topic-character-Part-4#uomount)
+### [UO.Mount](ZH-TW-UO-Topic-character-Part-4#uo-mount)
 
 [人物](ZH-TW-UO-Topic-character)
 
 提供上馬的機會，表示由指令Dismount製作的「馬鞍」。
 
 <a id="api-uo-sell"></a>
-### [UO.Sell](ZH-TW-UO-Topic-shops-vendors#uosell)
+### [UO.Sell](ZH-TW-UO-Topic-shops-vendors#uo-sell)
 
 [商店和供應商](ZH-TW-UO-Topic-shops-vendors)
 
-在目前設定檔Bad Newbie的主預設清單中建立、更新或刪除自動銷售規則。團隊配置NPC-賣家報價的未來處理；不說買/賣，不開店，也不確認交易。完整程序：[商店列表](ZH-TW-Shop-Lists)。
+在目前設定檔BadNewbie的主預設清單中建立、更新或刪除自動銷售規則。團隊配置NPC-賣家報價的未來處理；不說買/賣，不開店，也不確認交易。完整程序：[商店列表](ZH-TW-Shop-Lists)。

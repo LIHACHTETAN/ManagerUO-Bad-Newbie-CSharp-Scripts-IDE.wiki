@@ -13,24 +13,24 @@
 
 | 주제 | 명령 및 설명 |
 | --- | --- |
-| Follow | [UO.Follow](KO-UO-Topic-movement#uofollow) - 배경 추적, 거리 및 정지. |
-| Move | [UO.Move](KO-UO-Topic-movement#uomove) |
-| MoveXY | [UO.MoveXY](KO-UO-Topic-movement#uomovexy) |
-| MoveXYZ | [UO.MoveXYZ](KO-UO-Topic-movement#uomovexyz) |
-| Step | [UO.Step](KO-UO-Topic-movement-Part-2#uostep) |
-| StepQ | [UO.StepQ](KO-UO-Topic-movement-Part-2#uostepq) |
-| Direction | [UO.Direction](KO-UO-Topic-movement#uodirection) |
-| CalcDir | [UO.CalcDir](KO-UO-Topic-movement#uocalcdir) |
-| AlwaysRun | [UO.AlwaysRun](KO-UO-Topic-movement#uoalwaysrun) |
-| 길 찾기 | [UO.GetPathArray](KO-UO-Topic-movement#uogetpatharray) · [UO.GetPathArray3D](KO-UO-Topic-movement#uogetpatharray3d-1) |
-| GetPathArray | [UO.GetPathArray](KO-UO-Topic-movement#uogetpatharray) |
-| GetPathArray3D | [UO.GetPathArray3D](KO-UO-Topic-movement#uogetpatharray3d-1) |
-| ClientPath | [UO.ClientPath](KO-UO-Topic-profiles-configuration#uoclientpath) - 게임 경로가 아닌 클라이언트 폴더 경로입니다. 프로필 및 구성을 참조하세요. |
-| Doors | [UO.OpenDoor](KO-UO-Topic-movement-Part-2#uoopendoor) · [UO.LastStepQUsedDoor](KO-UO-Topic-movement#uolaststepquseddoor) · [UO.moveOpenDoor](KO-UO-Topic-movement-Part-2#uomoveopendoor) |
-| Obstacles | [UO.IsWorldCellPassable](KO-UO-Topic-world-geometry-Part-2#uoisworldcellpassable) · [UO.SetBadLocation](KO-UO-Topic-search-Part-2#uosetbadlocation) · [UO.moveThroughNPC](KO-UO-Topic-movement-Part-2#uomovethroughnpc) · [UO.moveThroughCorner](KO-UO-Topic-movement-Part-2#uomovethroughcorner) |
-| 이동 설정 | [UO.moveCheckStamina](KO-UO-Topic-movement-Part-2#uomovecheckstamina) · [UO.moveExitOnDisconnect](KO-UO-Topic-movement-Part-2#uomoveexitondisconnect) · [UO.moveHeuristicMult](KO-UO-Topic-movement-Part-2#uomoveheuristicmult) · [UO.moveTurnCost](KO-UO-Topic-movement-Part-2#uomoveturncost) · [UO.moveBetweenTwoCorners](KO-UO-Topic-movement-Part-2#uomovebetweentwocorners) |
-| Predicted X / Y / Z | [UO.PredictedX](KO-UO-Topic-movement-Part-2#uopredictedx) · [UO.PredictedY](KO-UO-Topic-movement-Part-2#uopredictedy) · [UO.PredictedZ](KO-UO-Topic-movement-Part-2#uopredictedz) |
-| 운동 타이머 | [UO.GetRunMountTimer](KO-UO-Topic-movement#uogetrunmounttimer) · [UO.GetRunUnMountTimer](KO-UO-Topic-movement#uogetrununmounttimer) · [UO.GetWalkMountTimer](KO-UO-Topic-movement#uogetwalkmounttimer) · [UO.GetWalkUnmountTimer](KO-UO-Topic-movement#uogetwalkunmounttimer) · [UO.SetRunMountTimer](KO-UO-Topic-movement-Part-2#uosetrunmounttimer) · [UO.SetRunUnmountTimer](KO-UO-Topic-movement-Part-2#uosetrununmounttimer) · [UO.SetWalkMountTimer](KO-UO-Topic-movement-Part-2#uosetwalkmounttimer) · [UO.SetWalkUnmountTimer](KO-UO-Topic-movement-Part-2#uosetwalkunmounttimer) |
+| Follow | [UO.Follow](KO-UO-Topic-movement#uo-follow) - 배경 추적, 거리 및 정지. |
+| Move | [UO.Move](KO-UO-Topic-movement#uo-move) |
+| MoveXY | [UO.MoveXY](KO-UO-Topic-movement#uo-movexy) |
+| MoveXYZ | [UO.MoveXYZ](KO-UO-Topic-movement#uo-movexyz) |
+| Step | [UO.Step](KO-UO-Topic-movement-Part-2#uo-step) |
+| StepQ | [UO.StepQ](KO-UO-Topic-movement-Part-2#uo-stepq) |
+| Direction | [UO.Direction](KO-UO-Topic-movement#uo-direction) |
+| CalcDir | [UO.CalcDir](KO-UO-Topic-movement#uo-calcdir) |
+| AlwaysRun | [UO.AlwaysRun](KO-UO-Topic-movement#uo-alwaysrun) |
+| 길 찾기 | [UO.GetPathArray](KO-UO-Topic-movement#uo-getpatharray) · [UO.GetPathArray3D](KO-UO-Topic-movement#uo-getpatharray3d) |
+| GetPathArray | [UO.GetPathArray](KO-UO-Topic-movement#uo-getpatharray) |
+| GetPathArray3D | [UO.GetPathArray3D](KO-UO-Topic-movement#uo-getpatharray3d) |
+| ClientPath | [UO.ClientPath](KO-UO-Topic-profiles-configuration#uo-clientpath) - 게임 경로가 아닌 클라이언트 폴더 경로입니다. 프로필 및 구성을 참조하세요. |
+| Doors | [UO.OpenDoor](KO-UO-Topic-movement-Part-2#uo-opendoor) · [UO.LastStepQUsedDoor](KO-UO-Topic-movement#uo-laststepquseddoor) · [UO.moveOpenDoor](KO-UO-Topic-movement-Part-2#uo-moveopendoor) |
+| Obstacles | [UO.IsWorldCellPassable](KO-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [UO.SetBadLocation](KO-UO-Topic-search-Part-2#uo-setbadlocation) · [UO.moveThroughNPC](KO-UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveThroughCorner](KO-UO-Topic-movement-Part-2#uo-movethroughcorner) |
+| 이동 설정 | [UO.moveCheckStamina](KO-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](KO-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](KO-UO-Topic-movement-Part-2#uo-moveheuristicmult) · UO.moveHiddenObstacleRadius · [UO.moveTurnCost](KO-UO-Topic-movement-Part-2#uo-moveturncost) · [UO.moveBetweenTwoCorners](KO-UO-Topic-movement-Part-2#uo-movebetweentwocorners) |
+| Predicted X / Y / Z | [UO.PredictedX](KO-UO-Topic-movement-Part-2#uo-predictedx) · [UO.PredictedY](KO-UO-Topic-movement-Part-2#uo-predictedy) · [UO.PredictedZ](KO-UO-Topic-movement-Part-2#uo-predictedz) |
+| 운동 타이머 | [UO.GetRunMountTimer](KO-UO-Topic-movement#uo-getrunmounttimer) · [UO.GetRunUnMountTimer](KO-UO-Topic-movement#uo-getrununmounttimer) · [UO.GetWalkMountTimer](KO-UO-Topic-movement#uo-getwalkmounttimer) · [UO.GetWalkUnmountTimer](KO-UO-Topic-movement#uo-getwalkunmounttimer) · [UO.SetRunMountTimer](KO-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [UO.SetRunUnmountTimer](KO-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [UO.SetWalkMountTimer](KO-UO-Topic-movement-Part-2#uo-setwalkmounttimer) · [UO.SetWalkUnmountTimer](KO-UO-Topic-movement-Part-2#uo-setwalkunmounttimer) |
 
 <a id="все-команды-темы"></a>
 ## 모든 테마 명령
@@ -40,27 +40,27 @@
 
 ### Direction
 
-[UO.Dir](KO-UO-Topic-movement#uodir) · [UO.Direction](KO-UO-Topic-movement#uodirection) · [UO.GetDir](KO-UO-Topic-movement#uogetdir) · [UO.GetDirection](KO-UO-Topic-movement#uogetdirection) · [UO.CalcDir](KO-UO-Topic-movement#uocalcdir) · [UO.PredictedDirection](KO-UO-Topic-movement-Part-2#uopredicteddirection)
+[UO.Dir](KO-UO-Topic-movement#uo-dir) · [UO.Direction](KO-UO-Topic-movement#uo-direction) · [UO.GetDir](KO-UO-Topic-movement#uo-getdir) · [UO.GetDirection](KO-UO-Topic-movement#uo-getdirection) · [UO.CalcDir](KO-UO-Topic-movement#uo-calcdir) · [UO.PredictedDirection](KO-UO-Topic-movement-Part-2#uo-predicteddirection)
 
 ### 길찾기
 
-[UO.GetPathArray](KO-UO-Topic-movement#uogetpatharray) · [UO.GetPathArray3D](KO-UO-Topic-movement#uogetpatharray3d-1) · [UO.AddStep](KO-UO-Topic-movement#uoaddstep) · [UO.AddDir](KO-UO-Topic-movement#uoadddir)
+[UO.GetPathArray](KO-UO-Topic-movement#uo-getpatharray) · [UO.GetPathArray3D](KO-UO-Topic-movement#uo-getpatharray3d) · [UO.AddStep](KO-UO-Topic-movement#uo-addstep) · [UO.AddDir](KO-UO-Topic-movement#uo-adddir)
 
 ### 문
 
-[UO.OpenDoor](KO-UO-Topic-movement-Part-2#uoopendoor) · [UO.LastStepQUsedDoor](KO-UO-Topic-movement#uolaststepquseddoor)
+[UO.OpenDoor](KO-UO-Topic-movement-Part-2#uo-opendoor) · [UO.LastStepQUsedDoor](KO-UO-Topic-movement#uo-laststepquseddoor)
 
 ### 움직임 설정
 
-[UO.moveBetweenTwoCorners](KO-UO-Topic-movement-Part-2#uomovebetweentwocorners) · [UO.moveCheckStamina](KO-UO-Topic-movement-Part-2#uomovecheckstamina) · [UO.moveExitOnDisconnect](KO-UO-Topic-movement-Part-2#uomoveexitondisconnect) · [UO.moveHeuristicMult](KO-UO-Topic-movement-Part-2#uomoveheuristicmult) · [UO.moveOpenDoor](KO-UO-Topic-movement-Part-2#uomoveopendoor) · [UO.moveThroughCorner](KO-UO-Topic-movement-Part-2#uomovethroughcorner) · [UO.moveThroughNPC](KO-UO-Topic-movement-Part-2#uomovethroughnpc) · [UO.moveTurnCost](KO-UO-Topic-movement-Part-2#uomoveturncost)
+[UO.moveBetweenTwoCorners](KO-UO-Topic-movement-Part-2#uo-movebetweentwocorners) · [UO.moveCheckStamina](KO-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](KO-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](KO-UO-Topic-movement-Part-2#uo-moveheuristicmult) · UO.moveHiddenObstacleRadius · [UO.moveOpenDoor](KO-UO-Topic-movement-Part-2#uo-moveopendoor) · [UO.moveThroughCorner](KO-UO-Topic-movement-Part-2#uo-movethroughcorner) · [UO.moveThroughNPC](KO-UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveTurnCost](KO-UO-Topic-movement-Part-2#uo-moveturncost)
 
 ### 예측됨 X / Y / Z
 
-[UO.PredictedX](KO-UO-Topic-movement-Part-2#uopredictedx) · [UO.PredictedY](KO-UO-Topic-movement-Part-2#uopredictedy) · [UO.PredictedZ](KO-UO-Topic-movement-Part-2#uopredictedz)
+[UO.PredictedX](KO-UO-Topic-movement-Part-2#uo-predictedx) · [UO.PredictedY](KO-UO-Topic-movement-Part-2#uo-predictedy) · [UO.PredictedZ](KO-UO-Topic-movement-Part-2#uo-predictedz)
 
 ### 이동 타이머
 
-[UO.GetRunMountTimer](KO-UO-Topic-movement#uogetrunmounttimer) · [UO.GetRunUnMountTimer](KO-UO-Topic-movement#uogetrununmounttimer) · [UO.GetWalkMountTimer](KO-UO-Topic-movement#uogetwalkmounttimer) · [UO.GetWalkUnmountTimer](KO-UO-Topic-movement#uogetwalkunmounttimer) · [UO.SetRunMountTimer](KO-UO-Topic-movement-Part-2#uosetrunmounttimer) · [UO.SetRunUnmountTimer](KO-UO-Topic-movement-Part-2#uosetrununmounttimer) · [UO.SetWalkMountTimer](KO-UO-Topic-movement-Part-2#uosetwalkmounttimer) · [UO.SetWalkUnmountTimer](KO-UO-Topic-movement-Part-2#uosetwalkunmounttimer)
+[UO.GetRunMountTimer](KO-UO-Topic-movement#uo-getrunmounttimer) · [UO.GetRunUnMountTimer](KO-UO-Topic-movement#uo-getrununmounttimer) · [UO.GetWalkMountTimer](KO-UO-Topic-movement#uo-getwalkmounttimer) · [UO.GetWalkUnmountTimer](KO-UO-Topic-movement#uo-getwalkunmounttimer) · [UO.SetRunMountTimer](KO-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [UO.SetRunUnmountTimer](KO-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [UO.SetWalkMountTimer](KO-UO-Topic-movement-Part-2#uo-setwalkmounttimer) · [UO.SetWalkUnmountTimer](KO-UO-Topic-movement-Part-2#uo-setwalkunmounttimer)
 
 ## 주제에 대한 예
 
@@ -68,7 +68,7 @@
 
 ### UO.GetPathArray3D
 
-[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-movement#uogetpatharray3d-1)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-movement#uo-getpatharray3d)
 
 ```csharp
 var x = UO.GetX();
@@ -95,7 +95,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 <a name="uo-adddir"></a>
 ## UO.AddDir
 
-[Українська](UO-Topic-movement#uoadddir) · [Русский](RU-UO-Topic-movement#uoadddir) · [English](EN-UO-Topic-movement#uoadddir) · [Deutsch](DE-UO-Topic-movement#uoadddir) · [Français](FR-UO-Topic-movement#uoadddir) · [Italiano](IT-UO-Topic-movement#uoadddir) · [Español](ES-UO-Topic-movement#uoadddir) · [繁體中文](ZH-TW-UO-Topic-movement#uoadddir) · [日本語](JA-UO-Topic-movement#uoadddir) · [한국어](KO-UO-Topic-movement#uoadddir)
+[Українська](UO-Topic-movement#uo-adddir) · [Русский](RU-UO-Topic-movement#uo-adddir) · [English](EN-UO-Topic-movement#uo-adddir) · [Deutsch](DE-UO-Topic-movement#uo-adddir) · [Français](FR-UO-Topic-movement#uo-adddir) · [Italiano](IT-UO-Topic-movement#uo-adddir) · [Español](ES-UO-Topic-movement#uo-adddir) · [繁體中文](ZH-TW-UO-Topic-movement#uo-adddir) · [日本語](JA-UO-Topic-movement#uo-adddir) · [한국어](KO-UO-Topic-movement#uo-adddir)
 
 <a name="uo-adddir-c-시그니처"></a>
 ### C# 시그니처
@@ -217,9 +217,9 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](KO-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliaslegacylist): `LegacyList(name)`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `value.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-6#helper-685bbe2236caf830).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](KO-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList(name)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -246,7 +246,7 @@ case "adddir":
 <a name="uo-addstep"></a>
 ## UO.AddStep
 
-[Українська](UO-Topic-movement#uoaddstep) · [Русский](RU-UO-Topic-movement#uoaddstep) · [English](EN-UO-Topic-movement#uoaddstep) · [Deutsch](DE-UO-Topic-movement#uoaddstep) · [Français](FR-UO-Topic-movement#uoaddstep) · [Italiano](IT-UO-Topic-movement#uoaddstep) · [Español](ES-UO-Topic-movement#uoaddstep) · [繁體中文](ZH-TW-UO-Topic-movement#uoaddstep) · [日本語](JA-UO-Topic-movement#uoaddstep) · [한국어](KO-UO-Topic-movement#uoaddstep)
+[Українська](UO-Topic-movement#uo-addstep) · [Русский](RU-UO-Topic-movement#uo-addstep) · [English](EN-UO-Topic-movement#uo-addstep) · [Deutsch](DE-UO-Topic-movement#uo-addstep) · [Français](FR-UO-Topic-movement#uo-addstep) · [Italiano](IT-UO-Topic-movement#uo-addstep) · [Español](ES-UO-Topic-movement#uo-addstep) · [繁體中文](ZH-TW-UO-Topic-movement#uo-addstep) · [日本語](JA-UO-Topic-movement#uo-addstep) · [한국어](KO-UO-Topic-movement#uo-addstep)
 
 <a name="uo-addstep-c-시그니처"></a>
 ### C# 시그니처
@@ -363,9 +363,9 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-1).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](KO-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliaslegacylist): `LegacyList(name)`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `value.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-1#helper-17111d5c209122e5).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](KO-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList(name)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](KO-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -392,7 +392,7 @@ case "adddir":
 <a name="uo-alwaysrun"></a>
 ## UO.AlwaysRun
 
-[Українська](UO-Topic-movement#uoalwaysrun) · [English](EN-UO-Topic-movement#uoalwaysrun) · [Русский](RU-UO-Topic-movement#uoalwaysrun) · [Deutsch](DE-UO-Topic-movement#uoalwaysrun) · [Français](FR-UO-Topic-movement#uoalwaysrun) · [Italiano](IT-UO-Topic-movement#uoalwaysrun) · [Español](ES-UO-Topic-movement#uoalwaysrun) · [繁體中文](ZH-TW-UO-Topic-movement#uoalwaysrun) · [日本語](JA-UO-Topic-movement#uoalwaysrun) · [한국어](KO-UO-Topic-movement#uoalwaysrun)
+[Українська](UO-Topic-movement#uo-alwaysrun) · [English](EN-UO-Topic-movement#uo-alwaysrun) · [Русский](RU-UO-Topic-movement#uo-alwaysrun) · [Deutsch](DE-UO-Topic-movement#uo-alwaysrun) · [Français](FR-UO-Topic-movement#uo-alwaysrun) · [Italiano](IT-UO-Topic-movement#uo-alwaysrun) · [Español](ES-UO-Topic-movement#uo-alwaysrun) · [繁體中文](ZH-TW-UO-Topic-movement#uo-alwaysrun) · [日本語](JA-UO-Topic-movement#uo-alwaysrun) · [한국어](KO-UO-Topic-movement#uo-alwaysrun)
 
 ### C# 시그니처
 
@@ -458,7 +458,7 @@ UO.AlwaysRun(previous);
 <a name="uo-calcdir"></a>
 ## UO.CalcDir
 
-[Українська](UO-Topic-movement#uocalcdir) · [Русский](RU-UO-Topic-movement#uocalcdir) · [English](EN-UO-Topic-movement#uocalcdir) · [Deutsch](DE-UO-Topic-movement#uocalcdir) · [Français](FR-UO-Topic-movement#uocalcdir) · [Italiano](IT-UO-Topic-movement#uocalcdir) · [Español](ES-UO-Topic-movement#uocalcdir) · [繁體中文](ZH-TW-UO-Topic-movement#uocalcdir) · [日本語](JA-UO-Topic-movement#uocalcdir) · [한국어](KO-UO-Topic-movement#uocalcdir)
+[Українська](UO-Topic-movement#uo-calcdir) · [Русский](RU-UO-Topic-movement#uo-calcdir) · [English](EN-UO-Topic-movement#uo-calcdir) · [Deutsch](DE-UO-Topic-movement#uo-calcdir) · [Français](FR-UO-Topic-movement#uo-calcdir) · [Italiano](IT-UO-Topic-movement#uo-calcdir) · [Español](ES-UO-Topic-movement#uo-calcdir) · [繁體中文](ZH-TW-UO-Topic-movement#uo-calcdir) · [日本語](JA-UO-Topic-movement#uo-calcdir) · [한국어](KO-UO-Topic-movement#uo-calcdir)
 
 <a name="uo-calcdir-c-시그니처"></a>
 ### C# 시그니처
@@ -645,9 +645,9 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility).
-- [`InjectionScript.Runtime.InjectionApiUO.CalculateDirection`](KO-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuocalculatedirection): `CalculateDirection(Arg(0), Arg(1), Arg(2), Arg(3))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-3#helper-32ffd4a835a5d606).
+- [`InjectionScript.Runtime.InjectionApiUO.CalculateDirection`](KO-Runtime-Helpers-6#helper-6ae8d30e9c9f4c69): `CalculateDirection(Arg(0), Arg(1), Arg(2), Arg(3))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -662,7 +662,7 @@ case "calcdir": return new InjectionValue(CalculateDirection(Arg(0), Arg(1), Arg
 <a name="uo-cancelmove"></a>
 ## UO.CancelMove
 
-[Українська](UO-Topic-movement#uocancelmove) · [Русский](RU-UO-Topic-movement#uocancelmove) · [English](EN-UO-Topic-movement#uocancelmove) · [Deutsch](DE-UO-Topic-movement#uocancelmove) · [Français](FR-UO-Topic-movement#uocancelmove) · [Italiano](IT-UO-Topic-movement#uocancelmove) · [Español](ES-UO-Topic-movement#uocancelmove) · [繁體中文](ZH-TW-UO-Topic-movement#uocancelmove) · [日本語](JA-UO-Topic-movement#uocancelmove) · [한국어](KO-UO-Topic-movement#uocancelmove)
+[Українська](UO-Topic-movement#uo-cancelmove) · [Русский](RU-UO-Topic-movement#uo-cancelmove) · [English](EN-UO-Topic-movement#uo-cancelmove) · [Deutsch](DE-UO-Topic-movement#uo-cancelmove) · [Français](FR-UO-Topic-movement#uo-cancelmove) · [Italiano](IT-UO-Topic-movement#uo-cancelmove) · [Español](ES-UO-Topic-movement#uo-cancelmove) · [繁體中文](ZH-TW-UO-Topic-movement#uo-cancelmove) · [日本語](JA-UO-Topic-movement#uo-cancelmove) · [한국어](KO-UO-Topic-movement#uo-cancelmove)
 
 <a name="uo-cancelmove-c-시그니처"></a>
 ### C# 시그니처
@@ -786,8 +786,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-1).
-- [`InjectionScript.Runtime.InjectionApiUO.MoveOff`](KO-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuomoveoff): `MoveOff()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](KO-Runtime-Helpers-0#helper-0b81f3e8d845601e).
+- [`InjectionScript.Runtime.InjectionApiUO.MoveOff`](KO-Runtime-Helpers-E#helper-ea8c1cf03da978bf): `MoveOff()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -802,7 +802,7 @@ case "cancelmove": MoveOff(); break;
 <a name="uo-dir"></a>
 ## UO.Dir
 
-[Українська](UO-Topic-movement#uodir) · [Русский](RU-UO-Topic-movement#uodir) · [English](EN-UO-Topic-movement#uodir) · [Deutsch](DE-UO-Topic-movement#uodir) · [Français](FR-UO-Topic-movement#uodir) · [Italiano](IT-UO-Topic-movement#uodir) · [Español](ES-UO-Topic-movement#uodir) · [繁體中文](ZH-TW-UO-Topic-movement#uodir) · [日本語](JA-UO-Topic-movement#uodir) · [한국어](KO-UO-Topic-movement#uodir)
+[Українська](UO-Topic-movement#uo-dir) · [Русский](RU-UO-Topic-movement#uo-dir) · [English](EN-UO-Topic-movement#uo-dir) · [Deutsch](DE-UO-Topic-movement#uo-dir) · [Français](FR-UO-Topic-movement#uo-dir) · [Italiano](IT-UO-Topic-movement#uo-dir) · [Español](ES-UO-Topic-movement#uo-dir) · [繁體中文](ZH-TW-UO-Topic-movement#uo-dir) · [日本語](JA-UO-Topic-movement#uo-dir) · [한국어](KO-UO-Topic-movement#uo-dir)
 
 <a name="uo-dir-c-시그니처"></a>
 ### C# 시그니처
@@ -941,9 +941,9 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Dir]`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-dir).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](KO-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetdir): `bridge.GetDir(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Dir]`](Runtime-Helpers-3.md#helper-313e2091bc968b14).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](KO-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -954,7 +954,7 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 ```
 
 **API 생성:** 이 함수들은 API를 등록합니다. 명령을 호출할 때마다 다시 실행되지 않습니다.
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](KO-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](KO-Runtime-Helpers-1#helper-1127a889e367028d).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
@@ -963,7 +963,7 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 <a name="uo-direction"></a>
 ## UO.Direction
 
-[Українська](UO-Topic-movement#uodirection) · [Русский](RU-UO-Topic-movement#uodirection) · [English](EN-UO-Topic-movement#uodirection) · [Deutsch](DE-UO-Topic-movement#uodirection) · [Français](FR-UO-Topic-movement#uodirection) · [Italiano](IT-UO-Topic-movement#uodirection) · [Español](ES-UO-Topic-movement#uodirection) · [繁體中文](ZH-TW-UO-Topic-movement#uodirection) · [日本語](JA-UO-Topic-movement#uodirection) · [한국어](KO-UO-Topic-movement#uodirection)
+[Українська](UO-Topic-movement#uo-direction) · [Русский](RU-UO-Topic-movement#uo-direction) · [English](EN-UO-Topic-movement#uo-direction) · [Deutsch](DE-UO-Topic-movement#uo-direction) · [Français](FR-UO-Topic-movement#uo-direction) · [Italiano](IT-UO-Topic-movement#uo-direction) · [Español](ES-UO-Topic-movement#uo-direction) · [繁體中文](ZH-TW-UO-Topic-movement#uo-direction) · [日本語](JA-UO-Topic-movement#uo-direction) · [한국어](KO-UO-Topic-movement#uo-direction)
 
 <a name="uo-direction-c-시그니처"></a>
 ### C# 시그니처
@@ -1102,9 +1102,9 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Direction]`](KO-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-direction).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](KO-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetdir): `bridge.GetDir(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Direction]`](Runtime-Helpers-2.md#helper-28f4310893d7bccc).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](KO-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -1115,7 +1115,7 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 ```
 
 **API 생성:** 이 함수들은 API를 등록합니다. 명령을 호출할 때마다 다시 실행되지 않습니다.
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](KO-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](KO-Runtime-Helpers-1#helper-1127a889e367028d).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
@@ -1126,7 +1126,7 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 
 Follow는 UO.LimitMove, moveCheckStamina, moveOpenDoor, moveThroughCorner, moveThroughNPC, moveHeuristicMult, moveTurnCost, moveExitOnDisconnect, moveBetweenTwoCorners와 SetBadLocation/SetBadObject 스냅샷을 적용합니다. 캐릭터 접근 거리에도 0을 지정할 수 있으며 UO.LimitMove 목적지 거리와 별개입니다.
 
-[Українська](UO-Topic-movement#uofollow) · [Русский](RU-UO-Topic-movement#uofollow) · [English](EN-UO-Topic-movement#uofollow) · [Deutsch](DE-UO-Topic-movement#uofollow) · [Français](FR-UO-Topic-movement#uofollow) · [Italiano](IT-UO-Topic-movement#uofollow) · [Español](ES-UO-Topic-movement#uofollow) · [繁體中文](ZH-TW-UO-Topic-movement#uofollow) · [日本語](JA-UO-Topic-movement#uofollow) · [한국어](KO-UO-Topic-movement#uofollow)
+[Українська](UO-Topic-movement#uo-follow) · [Русский](RU-UO-Topic-movement#uo-follow) · [English](EN-UO-Topic-movement#uo-follow) · [Deutsch](DE-UO-Topic-movement#uo-follow) · [Français](FR-UO-Topic-movement#uo-follow) · [Italiano](IT-UO-Topic-movement#uo-follow) · [Español](ES-UO-Topic-movement#uo-follow) · [繁體中文](ZH-TW-UO-Topic-movement#uo-follow) · [日本語](JA-UO-Topic-movement#uo-follow) · [한국어](KO-UO-Topic-movement#uo-follow)
 
 <a name="uo-follow-c-시그니처"></a>
 ### C# 시그니처
@@ -1627,9 +1627,9 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](KO-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoregister-follow).
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7.md#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -1653,9 +1653,9 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](KO-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoregister-follow).
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7.md#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -1679,9 +1679,9 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](KO-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoregister-follow).
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7.md#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -1705,9 +1705,9 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](KO-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoregister-follow).
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7.md#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -1731,11 +1731,11 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](KO-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoregister-follow).
-- [`InjectionScript.Runtime.FollowStopCondition.Parse`](KO-Runtime-Helpers-8#injectionscriptruntimefollowstopconditionparse): `FollowStopCondition.Parse(values[3])`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](KO-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotoboolean): `ToBoolean(values[2])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-F.md#helper-ffb51c852a49da33).
+- [`InjectionScript.Runtime.FollowStopCondition.Parse`](KO-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[3])`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](KO-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[2])`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -1763,10 +1763,10 @@ values =>
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](KO-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregister-follow).
-- [`InjectionScript.Runtime.FollowStopCondition.Parse`](KO-Runtime-Helpers-8#injectionscriptruntimefollowstopconditionparse): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](KO-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotoboolean): `ToBoolean(values[4])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-E.md#helper-eca321d6e19568f7).
+- [`InjectionScript.Runtime.FollowStopCondition.Parse`](KO-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](KO-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[4])`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -1798,10 +1798,10 @@ values =>
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](KO-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregister-follow).
-- [`InjectionScript.Runtime.FollowStopCondition.Parse`](KO-Runtime-Helpers-8#injectionscriptruntimefollowstopconditionparse): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](KO-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotoboolean): `ToBoolean(values[4])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-E.md#helper-eca321d6e19568f7).
+- [`InjectionScript.Runtime.FollowStopCondition.Parse`](KO-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](KO-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[4])`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -1832,7 +1832,7 @@ values =>
 <a name="uo-getdir"></a>
 ## UO.GetDir
 
-[Українська](UO-Topic-movement#uogetdir) · [Русский](RU-UO-Topic-movement#uogetdir) · [English](EN-UO-Topic-movement#uogetdir) · [Deutsch](DE-UO-Topic-movement#uogetdir) · [Français](FR-UO-Topic-movement#uogetdir) · [Italiano](IT-UO-Topic-movement#uogetdir) · [Español](ES-UO-Topic-movement#uogetdir) · [繁體中文](ZH-TW-UO-Topic-movement#uogetdir) · [日本語](JA-UO-Topic-movement#uogetdir) · [한국어](KO-UO-Topic-movement#uogetdir)
+[Українська](UO-Topic-movement#uo-getdir) · [Русский](RU-UO-Topic-movement#uo-getdir) · [English](EN-UO-Topic-movement#uo-getdir) · [Deutsch](DE-UO-Topic-movement#uo-getdir) · [Français](FR-UO-Topic-movement#uo-getdir) · [Italiano](IT-UO-Topic-movement#uo-getdir) · [Español](ES-UO-Topic-movement#uo-getdir) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getdir) · [日本語](JA-UO-Topic-movement#uo-getdir) · [한국어](KO-UO-Topic-movement#uo-getdir)
 
 <a name="uo-getdir-c-시그니처"></a>
 ### C# 시그니처
@@ -1973,8 +1973,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](KO-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuogetdir).
-- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](KO-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuogetdir-1): `GetDir("self")`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](KO-Runtime-Helpers-F#helper-f980607d06f5862f).
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](KO-Runtime-Helpers-F#helper-fd1142a34d004147): `GetDir("self")`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1990,8 +1990,8 @@ public int GetDir() => GetDir("self");
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](KO-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuogetdir).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](KO-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetdir): `bridge.GetDir(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](KO-Runtime-Helpers-5#helper-524e6476c4489f1e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](KO-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(id)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2007,9 +2007,9 @@ public int GetDir(int id) => bridge.GetDir(id);
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](KO-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuogetdir-1).
-- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](KO-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuogetdir): `GetDir(GetObject(id))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](KO-Runtime-Helpers-F#helper-fd1142a34d004147).
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](KO-Runtime-Helpers-5#helper-524e6476c4489f1e): `GetDir(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2024,7 +2024,7 @@ public int GetDir(string id) => GetDir(GetObject(id));
 <a name="uo-getdirection"></a>
 ## UO.GetDirection
 
-[Українська](UO-Topic-movement#uogetdirection) · [Русский](RU-UO-Topic-movement#uogetdirection) · [English](EN-UO-Topic-movement#uogetdirection) · [Deutsch](DE-UO-Topic-movement#uogetdirection) · [Français](FR-UO-Topic-movement#uogetdirection) · [Italiano](IT-UO-Topic-movement#uogetdirection) · [Español](ES-UO-Topic-movement#uogetdirection) · [繁體中文](ZH-TW-UO-Topic-movement#uogetdirection) · [日本語](JA-UO-Topic-movement#uogetdirection) · [한국어](KO-UO-Topic-movement#uogetdirection)
+[Українська](UO-Topic-movement#uo-getdirection) · [Русский](RU-UO-Topic-movement#uo-getdirection) · [English](EN-UO-Topic-movement#uo-getdirection) · [Deutsch](DE-UO-Topic-movement#uo-getdirection) · [Français](FR-UO-Topic-movement#uo-getdirection) · [Italiano](IT-UO-Topic-movement#uo-getdirection) · [Español](ES-UO-Topic-movement#uo-getdirection) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getdirection) · [日本語](JA-UO-Topic-movement#uo-getdirection) · [한국어](KO-UO-Topic-movement#uo-getdirection)
 
 <a name="uo-getdirection-c-시그니처"></a>
 ### C# 시그니처
@@ -2165,9 +2165,9 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDirection]`](KO-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-getdirection).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](KO-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetdir): `bridge.GetDir(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDirection]`](Runtime-Helpers-E.md#helper-e83f04da6df95964).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](KO-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -2178,7 +2178,7 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 ```
 
 **API 생성:** 이 함수들은 API를 등록합니다. 명령을 호출할 때마다 다시 실행되지 않습니다.
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](KO-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](KO-Runtime-Helpers-1#helper-1127a889e367028d).
 
 <a name="uo-getdirection-uogetdirectionobjid--uogetdirectionany"></a>
 #### `UO.GetDirection(objID)` — `UO.GetDirection(Any)`
@@ -2188,9 +2188,9 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-5).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](KO-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetdir): `bridge.GetDir(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-D#helper-d349da02eec52ab6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](KO-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2205,7 +2205,7 @@ case "getdirection": return new InjectionValue(bridge.GetDir(Arg(0)));
 <a name="uo-getpatharray"></a>
 ## UO.GetPathArray
 
-[Українська](UO-Topic-movement#uogetpatharray) · [Русский](RU-UO-Topic-movement#uogetpatharray) · [English](EN-UO-Topic-movement#uogetpatharray) · [Deutsch](DE-UO-Topic-movement#uogetpatharray) · [Français](FR-UO-Topic-movement#uogetpatharray) · [Italiano](IT-UO-Topic-movement#uogetpatharray) · [Español](ES-UO-Topic-movement#uogetpatharray) · [繁體中文](ZH-TW-UO-Topic-movement#uogetpatharray) · [日本語](JA-UO-Topic-movement#uogetpatharray) · [한국어](KO-UO-Topic-movement#uogetpatharray)
+[Українська](UO-Topic-movement#uo-getpatharray) · [Русский](RU-UO-Topic-movement#uo-getpatharray) · [English](EN-UO-Topic-movement#uo-getpatharray) · [Deutsch](DE-UO-Topic-movement#uo-getpatharray) · [Français](FR-UO-Topic-movement#uo-getpatharray) · [Italiano](IT-UO-Topic-movement#uo-getpatharray) · [Español](ES-UO-Topic-movement#uo-getpatharray) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getpatharray) · [日本語](JA-UO-Topic-movement#uo-getpatharray) · [한국어](KO-UO-Topic-movement#uo-getpatharray)
 
 <a name="uo-getpatharray-c-시그니처"></a>
 ### C# 시그니처
@@ -2322,14 +2322,14 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-13).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-0#helper-084436625bc54921).
 - 현재 지도와 시작 X/Y/Z는 캐릭터에서 가져오며 Z 허용값은 255입니다. moveThroughNPC는 체력 기준을, moveOpenDoor는 문을 통과하는 경로 계획을 지정합니다. GetPathArray는 문을 열거나 캐릭터를 이동하지 않습니다.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](KO-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgegetx): `bridge.GetX(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](KO-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgegety): `bridge.GetY(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](KO-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgegetz): `bridge.GetZ(bridge.Self)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](KO-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeworldnumber): `bridge.WorldNumber`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](KO-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](KO-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](KO-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(bridge.Self)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](KO-Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2348,7 +2348,7 @@ case "getpatharray":
 <a name="uo-getpatharray3d"></a>
 ## UO.GetPathArray3D
 
-[Українська](UO-Topic-movement#uogetpatharray3d-1) · [Русский](RU-UO-Topic-movement#uogetpatharray3d-1) · [English](EN-UO-Topic-movement#uogetpatharray3d-1) · [Deutsch](DE-UO-Topic-movement#uogetpatharray3d-1) · [Français](FR-UO-Topic-movement#uogetpatharray3d-1) · [Italiano](IT-UO-Topic-movement#uogetpatharray3d-1) · [Español](ES-UO-Topic-movement#uogetpatharray3d-1) · [繁體中文](ZH-TW-UO-Topic-movement#uogetpatharray3d-1) · [日本語](JA-UO-Topic-movement#uogetpatharray3d-1) · [한국어](KO-UO-Topic-movement#uogetpatharray3d-1)
+[Українська](UO-Topic-movement#uo-getpatharray3d) · [Русский](RU-UO-Topic-movement#uo-getpatharray3d) · [English](EN-UO-Topic-movement#uo-getpatharray3d) · [Deutsch](DE-UO-Topic-movement#uo-getpatharray3d) · [Français](FR-UO-Topic-movement#uo-getpatharray3d) · [Italiano](IT-UO-Topic-movement#uo-getpatharray3d) · [Español](ES-UO-Topic-movement#uo-getpatharray3d) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getpatharray3d) · [日本語](JA-UO-Topic-movement#uo-getpatharray3d) · [한국어](KO-UO-Topic-movement#uo-getpatharray3d)
 
 <a name="uo-getpatharray3d-c-시그니처"></a>
 ### C# 시그니처
@@ -2519,8 +2519,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `dynamic` / `Array`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](KO-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](KO-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -2538,8 +2538,8 @@ values => CompactGetPathArray3D(values)
 **결과:** `dynamic` / `Array`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](KO-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](KO-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -2557,8 +2557,8 @@ values => CompactGetPathArray3D(values)
 **결과:** `dynamic` / `Array`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](KO-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](KO-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -2576,8 +2576,8 @@ values => CompactGetPathArray3D(values)
 **결과:** `dynamic` / `Array`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](KO-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](KO-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -2595,8 +2595,8 @@ values => CompactGetPathArray3D(values)
 **결과:** `dynamic` / `Array`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](KO-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](KO-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -2614,8 +2614,8 @@ values => CompactGetPathArray3D(values)
 **결과:** `dynamic` / `Array`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](KO-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](KO-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -2633,8 +2633,8 @@ values => CompactGetPathArray3D(values)
 **결과:** `dynamic` / `Array`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](KO-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](KO-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -2651,7 +2651,7 @@ values => CompactGetPathArray3D(values)
 <a name="uo-getrun"></a>
 ## UO.GetRun
 
-[Українська](UO-Topic-movement#uogetrun) · [Русский](RU-UO-Topic-movement#uogetrun) · [English](EN-UO-Topic-movement#uogetrun) · [Deutsch](DE-UO-Topic-movement#uogetrun) · [Français](FR-UO-Topic-movement#uogetrun) · [Italiano](IT-UO-Topic-movement#uogetrun) · [Español](ES-UO-Topic-movement#uogetrun) · [繁體中文](ZH-TW-UO-Topic-movement#uogetrun) · [日本語](JA-UO-Topic-movement#uogetrun) · [한국어](KO-UO-Topic-movement#uogetrun)
+[Українська](UO-Topic-movement#uo-getrun) · [Русский](RU-UO-Topic-movement#uo-getrun) · [English](EN-UO-Topic-movement#uo-getrun) · [Deutsch](DE-UO-Topic-movement#uo-getrun) · [Français](FR-UO-Topic-movement#uo-getrun) · [Italiano](IT-UO-Topic-movement#uo-getrun) · [Español](ES-UO-Topic-movement#uo-getrun) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getrun) · [日本語](JA-UO-Topic-movement#uo-getrun) · [한국어](KO-UO-Topic-movement#uo-getrun)
 
 <a name="uo-getrun-c-시그니처"></a>
 ### C# 시그니처
@@ -2812,9 +2812,9 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetRun`](KO-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuogetrun).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](KO-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgegetrun): `bridge.GetRun(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetRun`](KO-Runtime-Helpers-7#helper-7a1dc780695f5b7f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](KO-Runtime-Helpers-A#helper-a10a815b62b6f713): `bridge.GetRun(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2830,9 +2830,9 @@ public int GetRun() => bridge.GetRun(bridge.Self);
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetRun`](KO-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuogetrun).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](KO-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgegetrun): `bridge.GetRun(GetObject(id))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetRun`](KO-Runtime-Helpers-B#helper-b08929da7711b8ca).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](KO-Runtime-Helpers-A#helper-a10a815b62b6f713): `bridge.GetRun(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2847,7 +2847,7 @@ public int GetRun(InjectionValue id) => bridge.GetRun(GetObject(id));
 <a name="uo-getrunmounttimer"></a>
 ## UO.GetRunMountTimer
 
-[Українська](UO-Topic-movement#uogetrunmounttimer) · [Русский](RU-UO-Topic-movement#uogetrunmounttimer) · [English](EN-UO-Topic-movement#uogetrunmounttimer) · [Deutsch](DE-UO-Topic-movement#uogetrunmounttimer) · [Français](FR-UO-Topic-movement#uogetrunmounttimer) · [Italiano](IT-UO-Topic-movement#uogetrunmounttimer) · [Español](ES-UO-Topic-movement#uogetrunmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uogetrunmounttimer) · [日本語](JA-UO-Topic-movement#uogetrunmounttimer) · [한국어](KO-UO-Topic-movement#uogetrunmounttimer)
+[Українська](UO-Topic-movement#uo-getrunmounttimer) · [Русский](RU-UO-Topic-movement#uo-getrunmounttimer) · [English](EN-UO-Topic-movement#uo-getrunmounttimer) · [Deutsch](DE-UO-Topic-movement#uo-getrunmounttimer) · [Français](FR-UO-Topic-movement#uo-getrunmounttimer) · [Italiano](IT-UO-Topic-movement#uo-getrunmounttimer) · [Español](ES-UO-Topic-movement#uo-getrunmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getrunmounttimer) · [日本語](JA-UO-Topic-movement#uo-getrunmounttimer) · [한국어](KO-UO-Topic-movement#uo-getrunmounttimer)
 
 <a name="uo-getrunmounttimer-c-시그니처"></a>
 ### C# 시그니처
@@ -2979,7 +2979,7 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-10).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-3#helper-30b91a6684eafd46).
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2994,7 +2994,7 @@ case "getrunmounttimer": return new InjectionValue(state.RunMountTimer);
 <a name="uo-getrununmounttimer"></a>
 ## UO.GetRunUnMountTimer
 
-[Українська](UO-Topic-movement#uogetrununmounttimer) · [Русский](RU-UO-Topic-movement#uogetrununmounttimer) · [English](EN-UO-Topic-movement#uogetrununmounttimer) · [Deutsch](DE-UO-Topic-movement#uogetrununmounttimer) · [Français](FR-UO-Topic-movement#uogetrununmounttimer) · [Italiano](IT-UO-Topic-movement#uogetrununmounttimer) · [Español](ES-UO-Topic-movement#uogetrununmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uogetrununmounttimer) · [日本語](JA-UO-Topic-movement#uogetrununmounttimer) · [한국어](KO-UO-Topic-movement#uogetrununmounttimer)
+[Українська](UO-Topic-movement#uo-getrununmounttimer) · [Русский](RU-UO-Topic-movement#uo-getrununmounttimer) · [English](EN-UO-Topic-movement#uo-getrununmounttimer) · [Deutsch](DE-UO-Topic-movement#uo-getrununmounttimer) · [Français](FR-UO-Topic-movement#uo-getrununmounttimer) · [Italiano](IT-UO-Topic-movement#uo-getrununmounttimer) · [Español](ES-UO-Topic-movement#uo-getrununmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getrununmounttimer) · [日本語](JA-UO-Topic-movement#uo-getrununmounttimer) · [한국어](KO-UO-Topic-movement#uo-getrununmounttimer)
 
 <a name="uo-getrununmounttimer-c-시그니처"></a>
 ### C# 시그니처
@@ -3126,7 +3126,7 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-7).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-D#helper-d1ff5c2d53324701).
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3141,7 +3141,7 @@ case "getrununmounttimer": return new InjectionValue(state.RunUnmountTimer);
 <a name="uo-getwalkmounttimer"></a>
 ## UO.GetWalkMountTimer
 
-[Українська](UO-Topic-movement#uogetwalkmounttimer) · [Русский](RU-UO-Topic-movement#uogetwalkmounttimer) · [English](EN-UO-Topic-movement#uogetwalkmounttimer) · [Deutsch](DE-UO-Topic-movement#uogetwalkmounttimer) · [Français](FR-UO-Topic-movement#uogetwalkmounttimer) · [Italiano](IT-UO-Topic-movement#uogetwalkmounttimer) · [Español](ES-UO-Topic-movement#uogetwalkmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uogetwalkmounttimer) · [日本語](JA-UO-Topic-movement#uogetwalkmounttimer) · [한국어](KO-UO-Topic-movement#uogetwalkmounttimer)
+[Українська](UO-Topic-movement#uo-getwalkmounttimer) · [Русский](RU-UO-Topic-movement#uo-getwalkmounttimer) · [English](EN-UO-Topic-movement#uo-getwalkmounttimer) · [Deutsch](DE-UO-Topic-movement#uo-getwalkmounttimer) · [Français](FR-UO-Topic-movement#uo-getwalkmounttimer) · [Italiano](IT-UO-Topic-movement#uo-getwalkmounttimer) · [Español](ES-UO-Topic-movement#uo-getwalkmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getwalkmounttimer) · [日本語](JA-UO-Topic-movement#uo-getwalkmounttimer) · [한국어](KO-UO-Topic-movement#uo-getwalkmounttimer)
 
 <a name="uo-getwalkmounttimer-c-시그니처"></a>
 ### C# 시그니처
@@ -3274,7 +3274,7 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-10).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-9#helper-94b3a30973f11448).
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3289,7 +3289,7 @@ case "getwalkmounttimer": return new InjectionValue(state.WalkMountTimer);
 <a name="uo-getwalkunmounttimer"></a>
 ## UO.GetWalkUnmountTimer
 
-[Українська](UO-Topic-movement#uogetwalkunmounttimer) · [Русский](RU-UO-Topic-movement#uogetwalkunmounttimer) · [English](EN-UO-Topic-movement#uogetwalkunmounttimer) · [Deutsch](DE-UO-Topic-movement#uogetwalkunmounttimer) · [Français](FR-UO-Topic-movement#uogetwalkunmounttimer) · [Italiano](IT-UO-Topic-movement#uogetwalkunmounttimer) · [Español](ES-UO-Topic-movement#uogetwalkunmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uogetwalkunmounttimer) · [日本語](JA-UO-Topic-movement#uogetwalkunmounttimer) · [한국어](KO-UO-Topic-movement#uogetwalkunmounttimer)
+[Українська](UO-Topic-movement#uo-getwalkunmounttimer) · [Русский](RU-UO-Topic-movement#uo-getwalkunmounttimer) · [English](EN-UO-Topic-movement#uo-getwalkunmounttimer) · [Deutsch](DE-UO-Topic-movement#uo-getwalkunmounttimer) · [Français](FR-UO-Topic-movement#uo-getwalkunmounttimer) · [Italiano](IT-UO-Topic-movement#uo-getwalkunmounttimer) · [Español](ES-UO-Topic-movement#uo-getwalkunmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getwalkunmounttimer) · [日本語](JA-UO-Topic-movement#uo-getwalkunmounttimer) · [한국어](KO-UO-Topic-movement#uo-getwalkunmounttimer)
 
 <a name="uo-getwalkunmounttimer-c-시그니처"></a>
 ### C# 시그니처
@@ -3422,7 +3422,7 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-10).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-8#helper-8a6f53c3b388b9ba).
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3437,7 +3437,7 @@ case "getwalkunmounttimer": return new InjectionValue(state.WalkUnmountTimer);
 <a name="uo-ismoving"></a>
 ## UO.IsMoving
 
-[Українська](UO-Topic-movement#uoismoving) · [Русский](RU-UO-Topic-movement#uoismoving) · [English](EN-UO-Topic-movement#uoismoving) · [Deutsch](DE-UO-Topic-movement#uoismoving) · [Français](FR-UO-Topic-movement#uoismoving) · [Italiano](IT-UO-Topic-movement#uoismoving) · [Español](ES-UO-Topic-movement#uoismoving) · [繁體中文](ZH-TW-UO-Topic-movement#uoismoving) · [日本語](JA-UO-Topic-movement#uoismoving) · [한국어](KO-UO-Topic-movement#uoismoving)
+[Українська](UO-Topic-movement#uo-ismoving) · [Русский](RU-UO-Topic-movement#uo-ismoving) · [English](EN-UO-Topic-movement#uo-ismoving) · [Deutsch](DE-UO-Topic-movement#uo-ismoving) · [Français](FR-UO-Topic-movement#uo-ismoving) · [Italiano](IT-UO-Topic-movement#uo-ismoving) · [Español](ES-UO-Topic-movement#uo-ismoving) · [繁體中文](ZH-TW-UO-Topic-movement#uo-ismoving) · [日本語](JA-UO-Topic-movement#uo-ismoving) · [한국어](KO-UO-Topic-movement#uo-ismoving)
 
 <a name="uo-ismoving-c-시그니처"></a>
 ### C# 시그니처
@@ -3446,7 +3446,7 @@ case "getwalkunmounttimer": return new InjectionValue(state.WalkUnmountTimer);
 int UO.IsMoving();
 ```
 
-캐릭터의 움직임을 확인합니다.
+클라이언트 지도에서 캐릭터의 현재 이동 상태를 읽습니다.
 
 <a name="uo-ismoving-매개변수"></a>
 ### 매개변수
@@ -3456,7 +3456,7 @@ int UO.IsMoving();
 <a name="uo-ismoving-반환값"></a>
 ### 반환값
 
-int bool (1/0): 1 - 자동 패스파인더가 활성화되어 있거나 캐릭터 대기열에 아직 단계가 있습니다. 0 - 둘 다 없거나 캐릭터가 로드되지 않습니다. 이는 목표 달성이나 단계 수를 확인하는 것이 아닙니다.
+정수를 반환합니다. `1`은 다른 칸으로 이동 중임을 뜻합니다. `0`은 정지, 제자리 방향 전환 또는 경로 계산 대기를 뜻합니다.
 
 명령의 결과는 숫자 플래그입니다. 1는 충족된 조건을 의미하고, 0는 충족되지 않은 조건을 의미합니다. var result = command(...) 후에 (결과 != 0) 또는 (결과 == 0)인지 확인하세요. 한 번의 호출 결과를 저장합니다. 반복된 호출을 통해 해당 작업을 다시 수행하거나 이미 변경된 상태를 읽을 수 있습니다.
 
@@ -3587,8 +3587,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.IsMoving`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoismoving).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](KO-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeismoving): `bridge.IsMoving()`.
+- [`InjectionScript.Runtime.InjectionApiUO.IsMoving`](KO-Runtime-Helpers-3#helper-3926f7f50155d8c9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](KO-Runtime-Helpers-F#helper-f441b7694ce5c2a7): `bridge.IsMoving()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3603,7 +3603,7 @@ public int IsMoving() => bridge.IsMoving();
 <a name="uo-isrunning"></a>
 ## UO.IsRunning
 
-[Українська](UO-Topic-movement#uoisrunning) · [Русский](RU-UO-Topic-movement#uoisrunning) · [English](EN-UO-Topic-movement#uoisrunning) · [Deutsch](DE-UO-Topic-movement#uoisrunning) · [Français](FR-UO-Topic-movement#uoisrunning) · [Italiano](IT-UO-Topic-movement#uoisrunning) · [Español](ES-UO-Topic-movement#uoisrunning) · [繁體中文](ZH-TW-UO-Topic-movement#uoisrunning) · [日本語](JA-UO-Topic-movement#uoisrunning) · [한국어](KO-UO-Topic-movement#uoisrunning)
+[Українська](UO-Topic-movement#uo-isrunning) · [Русский](RU-UO-Topic-movement#uo-isrunning) · [English](EN-UO-Topic-movement#uo-isrunning) · [Deutsch](DE-UO-Topic-movement#uo-isrunning) · [Français](FR-UO-Topic-movement#uo-isrunning) · [Italiano](IT-UO-Topic-movement#uo-isrunning) · [Español](ES-UO-Topic-movement#uo-isrunning) · [繁體中文](ZH-TW-UO-Topic-movement#uo-isrunning) · [日本語](JA-UO-Topic-movement#uo-isrunning) · [한국어](KO-UO-Topic-movement#uo-isrunning)
 
 <a name="uo-isrunning-c-시그니처"></a>
 ### C# 시그니처
@@ -3763,10 +3763,10 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-17).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](KO-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgegetrun): `bridge.GetRun(Arg(0, bridge.Self))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0, bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-5#helper-5e617299a76d225d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](KO-Runtime-Helpers-A#helper-a10a815b62b6f713): `bridge.GetRun(Arg(0, bridge.Self))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0, bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3781,7 +3781,7 @@ case "isrunning": return new InjectionValue(bridge.GetRun(Arg(0, bridge.Self)));
 <a name="uo-laststepquseddoor"></a>
 ## UO.LastStepQUsedDoor
 
-[Українська](UO-Topic-movement#uolaststepquseddoor) · [Русский](RU-UO-Topic-movement#uolaststepquseddoor) · [English](EN-UO-Topic-movement#uolaststepquseddoor) · [Deutsch](DE-UO-Topic-movement#uolaststepquseddoor) · [Français](FR-UO-Topic-movement#uolaststepquseddoor) · [Italiano](IT-UO-Topic-movement#uolaststepquseddoor) · [Español](ES-UO-Topic-movement#uolaststepquseddoor) · [繁體中文](ZH-TW-UO-Topic-movement#uolaststepquseddoor) · [日本語](JA-UO-Topic-movement#uolaststepquseddoor) · [한국어](KO-UO-Topic-movement#uolaststepquseddoor)
+[Українська](UO-Topic-movement#uo-laststepquseddoor) · [Русский](RU-UO-Topic-movement#uo-laststepquseddoor) · [English](EN-UO-Topic-movement#uo-laststepquseddoor) · [Deutsch](DE-UO-Topic-movement#uo-laststepquseddoor) · [Français](FR-UO-Topic-movement#uo-laststepquseddoor) · [Italiano](IT-UO-Topic-movement#uo-laststepquseddoor) · [Español](ES-UO-Topic-movement#uo-laststepquseddoor) · [繁體中文](ZH-TW-UO-Topic-movement#uo-laststepquseddoor) · [日本語](JA-UO-Topic-movement#uo-laststepquseddoor) · [한국어](KO-UO-Topic-movement#uo-laststepquseddoor)
 
 <a name="uo-laststepquseddoor-c-시그니처"></a>
 ### C# 시그니처
@@ -3909,8 +3909,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-17).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-F#helper-f6f5f16c273c671c).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3930,8 +3930,8 @@ case "laststepquseddoor":
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-17).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-F#helper-f6f5f16c273c671c).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -3950,7 +3950,7 @@ case "laststepquseddoor":
 <a name="uo-move"></a>
 ## UO.Move
 
-[Українська](UO-Topic-movement#uomove) · [Русский](RU-UO-Topic-movement#uomove) · [English](EN-UO-Topic-movement#uomove) · [Deutsch](DE-UO-Topic-movement#uomove) · [Français](FR-UO-Topic-movement#uomove) · [Italiano](IT-UO-Topic-movement#uomove) · [Español](ES-UO-Topic-movement#uomove) · [繁體中文](ZH-TW-UO-Topic-movement#uomove) · [日本語](JA-UO-Topic-movement#uomove) · [한국어](KO-UO-Topic-movement#uomove)
+[Українська](UO-Topic-movement#uo-move) · [Русский](RU-UO-Topic-movement#uo-move) · [English](EN-UO-Topic-movement#uo-move) · [Deutsch](DE-UO-Topic-movement#uo-move) · [Français](FR-UO-Topic-movement#uo-move) · [Italiano](IT-UO-Topic-movement#uo-move) · [Español](ES-UO-Topic-movement#uo-move) · [繁體中文](ZH-TW-UO-Topic-movement#uo-move) · [日本語](JA-UO-Topic-movement#uo-move) · [한국어](KO-UO-Topic-movement#uo-move)
 
 <a name="uo-move-c-시그니처"></a>
 ### C# 시그니처
@@ -3959,7 +3959,7 @@ case "laststepquseddoor":
 int UO.Move();
 ```
 
-아직 완료되지 않은 자동 루트나 캐릭터 단계가 있는지 읽어옵니다.
+클라이언트 지도에서 캐릭터의 현재 이동 상태를 읽습니다.
 
 <a name="uo-move-매개변수"></a>
 ### 매개변수
@@ -3969,7 +3969,7 @@ int UO.Move();
 <a name="uo-move-반환값"></a>
 ### 반환값
 
-int 1 — 패스파인더가 활성화되어 있거나 단계가 캐릭터 애니메이션 대기열에 남아 있습니다. 0 - 둘 다 없거나 캐릭터가 로드되지 않았습니다. 이것은 걸음 수나 이전 목표 달성의 결과, 마우스를 쥐고 있다는 표시가 아닙니다.
+정수를 반환합니다. `1`은 다른 칸으로 이동 중임을 뜻합니다. `0`은 정지, 제자리 방향 전환 또는 경로 계산 대기를 뜻합니다.
 
 명령의 결과는 숫자 플래그입니다. 1는 충족된 조건을 의미하고, 0는 충족되지 않은 조건을 의미합니다. var result = command(...) 후에 (결과 != 0) 또는 (결과 == 0)인지 확인하세요. 한 번의 호출 결과를 저장합니다. 반복된 호출을 통해 해당 작업을 다시 수행하거나 이미 변경된 상태를 읽을 수 있습니다.
 
@@ -4089,9 +4089,9 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Move`](KO-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuomove).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Move`](KO-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgemove): `bridge.Move()`.
-- [`InjectionScript.Runtime.InjectionApiUO.Timer`](KO-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotimer): `Timer()`.
+- [`InjectionScript.Runtime.InjectionApiUO.Move`](KO-Runtime-Helpers-1#helper-154b50b709d95991).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Move`](KO-Runtime-Helpers-5#helper-51e2f2df2f86bdb0): `bridge.Move()`.
+- [`InjectionScript.Runtime.InjectionApiUO.Timer`](KO-Runtime-Helpers-D#helper-da88028ce0608a94): `Timer()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -4118,7 +4118,7 @@ public int Move()
 <a name="uo-moveoff"></a>
 ## UO.MoveOff
 
-[Українська](UO-Topic-movement#uomoveoff) · [Русский](RU-UO-Topic-movement#uomoveoff) · [English](EN-UO-Topic-movement#uomoveoff) · [Deutsch](DE-UO-Topic-movement#uomoveoff) · [Français](FR-UO-Topic-movement#uomoveoff) · [Italiano](IT-UO-Topic-movement#uomoveoff) · [Español](ES-UO-Topic-movement#uomoveoff) · [繁體中文](ZH-TW-UO-Topic-movement#uomoveoff) · [日本語](JA-UO-Topic-movement#uomoveoff) · [한국어](KO-UO-Topic-movement#uomoveoff)
+[Українська](UO-Topic-movement#uo-moveoff) · [Русский](RU-UO-Topic-movement#uo-moveoff) · [English](EN-UO-Topic-movement#uo-moveoff) · [Deutsch](DE-UO-Topic-movement#uo-moveoff) · [Français](FR-UO-Topic-movement#uo-moveoff) · [Italiano](IT-UO-Topic-movement#uo-moveoff) · [Español](ES-UO-Topic-movement#uo-moveoff) · [繁體中文](ZH-TW-UO-Topic-movement#uo-moveoff) · [日本語](JA-UO-Topic-movement#uo-moveoff) · [한국어](KO-UO-Topic-movement#uo-moveoff)
 
 <a name="uo-moveoff-c-시그니처"></a>
 ### C# 시그니처
@@ -4127,7 +4127,6 @@ public int Move()
 void UO.MoveOff();
 ```
 
-API 키 입력을 통한 이동을 비활성화합니다.
 
 <a name="uo-moveoff-매개변수"></a>
 ### 매개변수
@@ -4169,7 +4168,6 @@ UO.MoveOff();
 **매개변수와 실행 흐름:**
 
 - 논쟁이 없습니다.
-- MoveEnabled 플래그를 변경하며 반환값은 없습니다.
 
 ```csharp
 UO.MoveOff();
@@ -4225,8 +4223,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.MoveOff`](KO-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuomoveoff).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnableMove`](KO-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeenablemove): `bridge.EnableMove(false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.MoveOff`](KO-Runtime-Helpers-E#helper-ea8c1cf03da978bf).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnableMove`](KO-Runtime-Helpers-4#helper-4522f6fec946a11c): `bridge.EnableMove(false)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -4241,7 +4239,7 @@ public void MoveOff() => bridge.EnableMove(false);
 <a name="uo-moveon"></a>
 ## UO.MoveOn
 
-[Українська](UO-Topic-movement#uomoveon) · [Русский](RU-UO-Topic-movement#uomoveon) · [English](EN-UO-Topic-movement#uomoveon) · [Deutsch](DE-UO-Topic-movement#uomoveon) · [Français](FR-UO-Topic-movement#uomoveon) · [Italiano](IT-UO-Topic-movement#uomoveon) · [Español](ES-UO-Topic-movement#uomoveon) · [繁體中文](ZH-TW-UO-Topic-movement#uomoveon) · [日本語](JA-UO-Topic-movement#uomoveon) · [한국어](KO-UO-Topic-movement#uomoveon)
+[Українська](UO-Topic-movement#uo-moveon) · [Русский](RU-UO-Topic-movement#uo-moveon) · [English](EN-UO-Topic-movement#uo-moveon) · [Deutsch](DE-UO-Topic-movement#uo-moveon) · [Français](FR-UO-Topic-movement#uo-moveon) · [Italiano](IT-UO-Topic-movement#uo-moveon) · [Español](ES-UO-Topic-movement#uo-moveon) · [繁體中文](ZH-TW-UO-Topic-movement#uo-moveon) · [日本語](JA-UO-Topic-movement#uo-moveon) · [한국어](KO-UO-Topic-movement#uo-moveon)
 
 <a name="uo-moveon-c-시그니처"></a>
 ### C# 시그니처
@@ -4250,7 +4248,6 @@ public void MoveOff() => bridge.EnableMove(false);
 void UO.MoveOn();
 ```
 
-API 키 입력을 통한 이동을 활성화합니다.
 
 <a name="uo-moveon-매개변수"></a>
 ### 매개변수
@@ -4292,7 +4289,6 @@ UO.MoveOn();
 **매개변수와 실행 흐름:**
 
 - 논쟁이 없습니다.
-- MoveEnabled 플래그를 변경하며 반환값은 없습니다.
 
 ```csharp
 UO.MoveOn();
@@ -4311,8 +4307,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.MoveOn`](KO-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuomoveon).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnableMove`](KO-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeenablemove): `bridge.EnableMove(true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.MoveOn`](KO-Runtime-Helpers-3#helper-390b4557b5fb67a5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnableMove`](KO-Runtime-Helpers-4#helper-4522f6fec946a11c): `bridge.EnableMove(true)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -4327,16 +4323,24 @@ public void MoveOn() => bridge.EnableMove(true);
 <a name="uo-movexy"></a>
 ## UO.MoveXY
 
-[Українська](UO-Topic-movement#uomovexy) · [Русский](RU-UO-Topic-movement#uomovexy) · [English](EN-UO-Topic-movement#uomovexy) · [Deutsch](DE-UO-Topic-movement#uomovexy) · [Français](FR-UO-Topic-movement#uomovexy) · [Italiano](IT-UO-Topic-movement#uomovexy) · [Español](ES-UO-Topic-movement#uomovexy) · [繁體中文](ZH-TW-UO-Topic-movement#uomovexy) · [日本語](JA-UO-Topic-movement#uomovexy) · [한국어](KO-UO-Topic-movement#uomovexy)
+[Українська](UO-Topic-movement#uo-movexy) · [Русский](RU-UO-Topic-movement#uo-movexy) · [English](EN-UO-Topic-movement#uo-movexy) · [Deutsch](DE-UO-Topic-movement#uo-movexy) · [Français](FR-UO-Topic-movement#uo-movexy) · [Italiano](IT-UO-Topic-movement#uo-movexy) · [Español](ES-UO-Topic-movement#uo-movexy) · [繁體中文](ZH-TW-UO-Topic-movement#uo-movexy) · [日本語](JA-UO-Topic-movement#uo-movexy) · [한국어](KO-UO-Topic-movement#uo-movexy)
 
 <a name="uo-movexy-c-시그니처"></a>
 ### C# 시그니처
 
 ```csharp
 dynamic UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running);
+int UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback);
+int UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout);
+int UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout, object? maxSteps);
+int UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout, object? maxSteps, object? maxDistance);
+int UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout, object? maxSteps, object? maxDistance, object? accuracyZ);
+int UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout, object? maxSteps, object? maxDistance, object? accuracyZ, object? avoidMobiles);
+int UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout, object? maxSteps, object? maxDistance, object? accuracyZ, object? avoidMobiles, object? openDoors);
+int UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout, object? maxSteps, object? maxDistance, object? accuracyZ, object? avoidMobiles, object? openDoors, object? stopOnStuck);
 ```
 
-5개의 필수 매개변수를 사용하여 캐릭터를 X/Y로 이동하고 결과를 기다립니다.
+5개의 필수 매개변수를 사용하여 캐릭터를 X/Y로 이동하고 결과를 기다립니다. 필수 인수 5개 다음에 표시된 순서대로 선택 인수를 최대 8개까지 전달할 수 있습니다.
 
 <a name="uo-movexy-매개변수"></a>
 ### 매개변수
@@ -4346,6 +4350,14 @@ dynamic UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accurac
 - `optimized` - true - 앞으로의 경로를 검색하고 확인하는 일반 모드입니다. false - 감소된 경험적 방법과 가장 가까운 단계 확인. false는 장애물 회피를 비활성화하지 않습니다.
 - `accuracy` — 셀의 X 및 Y에 대한 공차: 두 편차가 모두 그 안에 맞아야 합니다. 값은 0..20 범위로 제한됩니다. 0에는 정확한 X/Y가 필요합니다.
 - `running` - true/1 - 실행 요청, false/0 - 단계. 서버 동작 지연이 지속됩니다. 속도 승수가 아닙니다.
+- `stepCallback` — 좌표가 바뀐 뒤 호출할 등록된 함수의 이름입니다. 0이나 null을 전달하거나 인수를 생략하면 콜백이 비활성화됩니다.
+- `timeout` — 선택적 대기 제한(밀리초). 누락된 인수 0 및 음수 값은 이 추가 제한이 없음을 나타냅니다.
+- `maxSteps` — 네트워크 패킷이 아닌 관찰된 위치 변경의 선택적 제한입니다. 0/negative/absent - 이 제한은 없습니다. 폴링 사이에는 여러 단계가 있을 수 있으므로 이는 정확한 셀 카운터가 아닙니다.
+- `maxDistance` — 대상까지의 초기 거리 max(abs(dx),abs(dy))에 대한 선택적 제한입니다. 0/absence는 이를 비활성화합니다. 이는 탐색 중에 허용되는 편차가 아니며 발견된 경로의 길이도 아닙니다.
+- `accuracyZ` — 높이 허용 오차: abs(실제 Z - 필수 Z), 0..255로 제한됩니다. 0에는 정확한 고도가 필요합니다. 255는 실질적으로 Z 제한을 비활성화합니다. MoveXY의 경우 대상 Z는 소환 시 캐릭터의 Z와 동일합니다. 기본 공차는 255입니다.
+- `avoidMobiles` — 선택적 플래그: true는 고려되는 문자 통과를 금지합니다. false는 시도를 허용합니다. 인수가 없으면 moveThroughNPC가 사용됩니다. 서버가 여전히 액세스를 거부할 수 있습니다.
+- `openDoors` — 도중에 문을 여는 데 사용되는 선택적 플래그입니다. 인수가 없으면 moveOpenDoor가 사용됩니다. true에서는 잠긴 문에 접근할 수 없습니다.
+- `stopOnStuck` - true는 0로 이동을 완료합니다. 약 1000ms X/Y/Z를 계획한 후 변경되지 않은 경우입니다. 활성 검색 및 재계산 부분은 이 타이머를 재설정합니다. 별도의 시간 초과는 계속 작동합니다. 기본값은 false입니다.
 
 <a name="uo-movexy-반환값"></a>
 ### 반환값
@@ -4366,9 +4378,10 @@ int 1 - 확인이 끝나면 캐릭터는 주어진 허용 오차 X/Y/Z(챌린지
 - 결과는 클라이언트의 로컬 위치를 고려합니다. 후속 서버 수정은 여전히 ​​가능합니다. 다양한 루틴에서 경쟁적인 이동 명령을 실행하면 캐릭터의 전체 경로가 변경됩니다.
 - moveCheckStamina, moveExitOnDisconnect, moveOpenDoor, moveThroughCorner, moveThroughNPC, moveHeuristicMult, moveTurnCost 및 moveBetweenTwoCorners 설정은 성능에 영향을 미칩니다. 명시적 avoidMobiles/openDoors는 이 호출에 해당하는 값을 재정의합니다.
 - 결과 0는 정확한 원인을 나타내지 않습니다. 좌표, 연결, 체력, 로그를 확인하세요. UO.Wait 및 시도 횟수 제한 없이 끝없이 동작을 반복하지 마세요.
-- 호출 시 대상 Z을 취하고 허용 오차는 Z=255입니다. 목표 높이를 직접 지정하려면 MoveXYZ를 사용합니다.
 - 메인 브리지는 요청 번호, 플레이어/패스파인더/맵 인스턴스 및 지도 인덱스를 기록합니다. 새로운 요청, 상황 변경 또는 최종 거부는 0; 좌표와 마지막 콜백을 읽은 후 확인이 반복됩니다. Timeout, maxSteps 및 callback=0는 저장된 요청만 중지하며 새로운 외부 경로는 중지하지 않습니다. 임시 차단됨은 복구가 활성화되어 있는 동안 소유권을 잃지 않고 대기가 계속됩니다. IApiMovementOwnershipBridge가 없는 외부 레거시 브리지의 경우 이전 호환 메커니즘이 유지됩니다.
 - 일반 Pathfinder는 해당 활성 요청의 거부된 이동에만 2000 ms 동안 방향 전환 X/Y/Z에 대한 최대 8 임시 금지를 저장합니다. 회전, 알 수 없는 시퀀스, 재동기화 및 이전/외부 요청은 이러한 금지를 생성하지 않습니다. 새로운 외부 요청 및 지도/플레이어 컨텍스트 손실로 인해 해당 컨텍스트가 지워집니다. 로드된 형상 검색은 전환을 우회하려고 시도합니다. 서버의 모든 장애물을 아는 것은 아닙니다. 플레이어의 X/Y/Z를 변경하지 않고 최소 40 ms의 일시 중지를 통해 최대 8 내부 재계산이 허용됩니다. 완전한 경로가 없거나 이 예산이 소진되었습니다. 경로가 종료됩니다. 그런 다음 제출된 단계를 처리한 후 조정 작업이 완료됩니다. mobile~Follow는 지연 시간에 따라 다시 시도할 수 있습니다.
+
+C#의 단계 콜백은 RegisterStepCallback(name, Func<int,int,int,bool>) 또는 Func<int,int,int,int>를 통해 명시적으로 등록됩니다. x/y/z 좌표는 int로 전송됩니다. false/0는 경로를 중지하고, true/0이 아닌 숫자는 계속됩니다. 등록은 현재 실행에서 유효하며 함께 해제됩니다.
 
 <a name="uo-movexy-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트
@@ -4471,6 +4484,18 @@ class ScriptScenario
 }
 ```
 
+<a name="uo-movexy-stamina-timeout-example"></a>
+#### 스태미나 확인과 제한 시간 예제
+
+```csharp
+using (global::ClassicUO.CSharp.CSharpScriptContext.Current.RegisterStepCallback(
+    "AfterStep", (int x, int y, int z) => UO.Stamina() > 10))
+{
+    int arrived = UO.MoveXY(UO.GetX() + 2, UO.GetY(), true, 0, false, "AfterStep", 5000);
+    UO.Print("MoveXY: " + Convert.ToString(arrived));
+}
+```
+
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-movexy-명령-구현"></a>
 ### 명령 구현
@@ -4485,11 +4510,11 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `dynamic` / `Any`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-13).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::MoveTo`](KO-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitymoveto): `MoveTo(Arg(0), Arg(1), bridge.GetZ(bridge.Self), Arg(3), Arg(4) != 0, 255, Arg(2) != 0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](KO-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgegetz): `bridge.GetZ(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-1#helper-1d551c3e6f81d380).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::MoveTo`](KO-Runtime-Helpers-1#helper-199391bf84b8bf39): `MoveTo(Arg(0), Arg(1), bridge.GetZ(bridge.Self), Arg(3), Arg(4) != 0, 255, Arg(2) != 0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](KO-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -4506,7 +4531,7 @@ case "movexy":
 <a name="uo-movexyz"></a>
 ## UO.MoveXYZ
 
-[Українська](UO-Topic-movement#uomovexyz) · [Русский](RU-UO-Topic-movement#uomovexyz) · [English](EN-UO-Topic-movement#uomovexyz) · [Deutsch](DE-UO-Topic-movement#uomovexyz) · [Français](FR-UO-Topic-movement#uomovexyz) · [Italiano](IT-UO-Topic-movement#uomovexyz) · [Español](ES-UO-Topic-movement#uomovexyz) · [繁體中文](ZH-TW-UO-Topic-movement#uomovexyz) · [日本語](JA-UO-Topic-movement#uomovexyz) · [한국어](KO-UO-Topic-movement#uomovexyz)
+[Українська](UO-Topic-movement#uo-movexyz) · [Русский](RU-UO-Topic-movement#uo-movexyz) · [English](EN-UO-Topic-movement#uo-movexyz) · [Deutsch](DE-UO-Topic-movement#uo-movexyz) · [Français](FR-UO-Topic-movement#uo-movexyz) · [Italiano](IT-UO-Topic-movement#uo-movexyz) · [Español](ES-UO-Topic-movement#uo-movexyz) · [繁體中文](ZH-TW-UO-Topic-movement#uo-movexyz) · [日本語](JA-UO-Topic-movement#uo-movexyz) · [한국어](KO-UO-Topic-movement#uo-movexyz)
 
 <a name="uo-movexyz-c-시그니처"></a>
 ### C# 시그니처
@@ -4551,7 +4576,6 @@ int 1 - 확인이 끝나면 캐릭터는 주어진 허용 오차 X/Y/Z(챌린지
 - 4단계: 단계가 실패하거나 새로운 장애물이 발생하면 클라이언트는 현재 위치에서 경로를 다시 계산할 수 있습니다. 시도는 제한되어 있습니다. 시간 초과가 발생하거나 목표를 넘어 관찰 가능한 움직임의 한계에 도달하면 0로 움직임이 중지됩니다.
 - 5 단계: 이동 종료 후 클라이언트의 실제 X/Y/Z를 목표와 비교합니다. abs(X-x)<=accuracyXY, abs(Y-y)<=accuracyXY 및 abs(Z-z)<=accuracyZ가 모두 필요합니다. 예를 들어, 공차 1 및 2 X=1278..1280가 있는 1279/540/20 목적에 적합합니다. Y=539..541, Z=18..22.
 - 최소 형식에는 6개의 인수(UO.MoveXYZ(1279,540,20,1,2,true))가 포함됩니다. 추가 인수는 순서 시간 초과 maxSteps, avoidMobiles, openDoors 오른쪽에 추가됩니다. openDoors를 지정하려면 이전 위치도 전달되어야 합니다. 쉼표 사이의 공백은 지원되지 않습니다.
-- MoveXYZ는 타겟 높이를 세 번째 인수로 사용합니다. 이 런타임에는 MoveXYZ에 대한 콜백이 없습니다.
 - 경로는 경로를 시작한 절차에 속합니다. 비상 정지는 나머지 자동 경로를 취소합니다. 다른 달리기나 사용자가 이미 경로를 교체한 경우 이전 소유자를 취소해도 새 경로에는 영향을 미치지 않습니다. 이미 전송된 단계는 회수되지 않습니다.
 - SetBadLocation 및 SetBadObject는 경로가 시작될 때 현재 런타임 금지 사항의 스냅샷으로 사용됩니다. 내부 재계산 중에 저장됩니다. 목록을 변경하거나 지우면 이미 진행 중인 경로를 덮어쓰는 것이 아니라 다음 경로에 영향을 줍니다.
 - UO.LimitMove는 목적지 거리를 제한합니다. 기본값은 2000이고 0은 무제한입니다. 숨겨진 4096걸음/노드 및 10000노드 제한은 없습니다. 작업은 중단 가능한 단위로 나뉩니다. GetPathArray는 moveThroughNPC 체력 기준과 moveOpenDoor를 따릅니다.
@@ -4734,8 +4758,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](KO-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-movexyz).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](KO-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuocompactmovexyz): `CompactMoveXYZ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](KO-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -4753,8 +4777,8 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](KO-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-movexyz).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](KO-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuocompactmovexyz): `CompactMoveXYZ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](KO-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -4772,8 +4796,8 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](KO-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-movexyz).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](KO-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuocompactmovexyz): `CompactMoveXYZ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](KO-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -4791,8 +4815,8 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](KO-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-movexyz).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](KO-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuocompactmovexyz): `CompactMoveXYZ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](KO-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -4810,8 +4834,8 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](KO-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-movexyz).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](KO-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuocompactmovexyz): `CompactMoveXYZ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](KO-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -4828,7 +4852,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 <a name="uo-moverstop"></a>
 ## UO.MoverStop
 
-[Українська](UO-Topic-movement#uomoverstop) · [Русский](RU-UO-Topic-movement#uomoverstop) · [English](EN-UO-Topic-movement#uomoverstop) · [Deutsch](DE-UO-Topic-movement#uomoverstop) · [Français](FR-UO-Topic-movement#uomoverstop) · [Italiano](IT-UO-Topic-movement#uomoverstop) · [Español](ES-UO-Topic-movement#uomoverstop) · [繁體中文](ZH-TW-UO-Topic-movement#uomoverstop) · [日本語](JA-UO-Topic-movement#uomoverstop) · [한국어](KO-UO-Topic-movement#uomoverstop)
+[Українська](UO-Topic-movement#uo-moverstop) · [Русский](RU-UO-Topic-movement#uo-moverstop) · [English](EN-UO-Topic-movement#uo-moverstop) · [Deutsch](DE-UO-Topic-movement#uo-moverstop) · [Français](FR-UO-Topic-movement#uo-moverstop) · [Italiano](IT-UO-Topic-movement#uo-moverstop) · [Español](ES-UO-Topic-movement#uo-moverstop) · [繁體中文](ZH-TW-UO-Topic-movement#uo-moverstop) · [日本語](JA-UO-Topic-movement#uo-moverstop) · [한국어](KO-UO-Topic-movement#uo-moverstop)
 
 <a name="uo-moverstop-c-시그니처"></a>
 ### C# 시그니처
@@ -4960,8 +4984,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-12).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StopMoving`](KO-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgestopmoving): `bridge.StopMoving()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](KO-Runtime-Helpers-C#helper-cb77bbb81037f93d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StopMoving`](KO-Runtime-Helpers-F#helper-f8d64fb3c413a3c5): `bridge.StopMoving()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -4976,7 +5000,7 @@ case "moverstop": bridge.StopMoving(); return InjectionValue.Unit;
 <a name="uo-moving"></a>
 ## UO.Moving
 
-[Українська](UO-Topic-movement#uomoving) · [Русский](RU-UO-Topic-movement#uomoving) · [English](EN-UO-Topic-movement#uomoving) · [Deutsch](DE-UO-Topic-movement#uomoving) · [Français](FR-UO-Topic-movement#uomoving) · [Italiano](IT-UO-Topic-movement#uomoving) · [Español](ES-UO-Topic-movement#uomoving) · [繁體中文](ZH-TW-UO-Topic-movement#uomoving) · [日本語](JA-UO-Topic-movement#uomoving) · [한국어](KO-UO-Topic-movement#uomoving)
+[Українська](UO-Topic-movement#uo-moving) · [Русский](RU-UO-Topic-movement#uo-moving) · [English](EN-UO-Topic-movement#uo-moving) · [Deutsch](DE-UO-Topic-movement#uo-moving) · [Français](FR-UO-Topic-movement#uo-moving) · [Italiano](IT-UO-Topic-movement#uo-moving) · [Español](ES-UO-Topic-movement#uo-moving) · [繁體中文](ZH-TW-UO-Topic-movement#uo-moving) · [日本語](JA-UO-Topic-movement#uo-moving) · [한국어](KO-UO-Topic-movement#uo-moving)
 
 <a name="uo-moving-c-시그니처"></a>
 ### C# 시그니처
@@ -4985,7 +5009,7 @@ case "moverstop": bridge.StopMoving(); return InjectionValue.Unit;
 int UO.Moving();
 ```
 
-캐릭터의 움직임을 확인합니다.
+클라이언트 지도에서 캐릭터의 현재 이동 상태를 읽습니다.
 
 <a name="uo-moving-매개변수"></a>
 ### 매개변수
@@ -4995,7 +5019,7 @@ int UO.Moving();
 <a name="uo-moving-반환값"></a>
 ### 반환값
 
-int bool (1/0): 1 - 자동 패스파인더가 활성화되어 있거나 캐릭터 대기열에 아직 단계가 있습니다. 0 - 둘 다 없거나 캐릭터가 로드되지 않습니다. 이는 목표 달성이나 단계 수를 확인하는 것이 아닙니다.
+정수를 반환합니다. `1`은 다른 칸으로 이동 중임을 뜻합니다. `0`은 정지, 제자리 방향 전환 또는 경로 계산 대기를 뜻합니다.
 
 명령의 결과는 숫자 플래그입니다. 1는 충족된 조건을 의미하고, 0는 충족되지 않은 조건을 의미합니다. var result = command(...) 후에 (결과 != 0) 또는 (결과 == 0)인지 확인하세요. 한 번의 호출 결과를 저장합니다. 반복된 호출을 통해 해당 작업을 다시 수행하거나 이미 변경된 상태를 읽을 수 있습니다.
 
@@ -5126,8 +5150,8 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Moving]`](KO-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-moving).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](KO-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeismoving): `bridge.IsMoving()`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Moving]`](Runtime-Helpers-F.md#helper-f340681abf4115e4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](KO-Runtime-Helpers-F#helper-f441b7694ce5c2a7): `bridge.IsMoving()`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
 
@@ -5138,7 +5162,7 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 ```
 
 **API 생성:** 이 함수들은 API를 등록합니다. 명령을 호출할 때마다 다시 실행되지 않습니다.
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](KO-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](KO-Runtime-Helpers-1#helper-1127a889e367028d).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 

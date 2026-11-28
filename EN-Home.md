@@ -1,6 +1,8 @@
 [Українська](Home) · [Русский](RU-Home) · [English](EN-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Italiano](IT-Home) · [Español](ES-Home) · [繁體中文](ZH-TW-Home) · [日本語](JA-Home) · [한국어](KO-Home)
 
-# ClassicUO — Bad Newbie & C# Scripts IDE
+# ClassicUO — BadNewbie & C# Scripts IDE
+
+[V65.0.3 Rev9](https://github.com/LIHACHTETAN/ClassicUO-Bad-Newbie-CSharp-Scripts-IDE/releases/tag/v65.0.3-rev9) · The complete API reference is in the API Manual folder of the Manager and Full Client archives.
 
 [Game sessions and reconnection](EN-Sessions-and-Reconnect) · [Error numbers and troubleshooting](EN-Errors)
 
@@ -17,7 +19,7 @@
 
 ## Client and game world
 
-- [Bad Newbie](EN-Bad-Newbie-Features)
+- [BadNewbie](EN-Bad-Newbie-Features)
 - [Profiles and Settings](EN-Settings-and-Profiles)
 - [Catalogs and directories](EN-Reference-Catalogs)
 - [Multilingual Game Guides](EN-Languages)
@@ -49,3 +51,6 @@ The graphical C# IDE checkbox controls the editor, not engine execution. Explici
 [Execution state and gameplay settings](EN-Script-Gameplay-Settings)
 
 [Manager: windows, journals and map](EN-Manager-Workspace-and-Journals)
+
+[Manager, client and script errors](EN-Errors)
+Working with a Manager session

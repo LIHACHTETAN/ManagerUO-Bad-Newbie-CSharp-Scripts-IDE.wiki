@@ -2,7 +2,7 @@
 
 # Solución de problemas
 
-[Sesiones de juego y reconexión](ES-Sessions-and-Reconnect) · [Códigos de error y solución de problemas](ES-Errors)
+Sesiones de juego y reconexión · [Códigos de error y solución de problemas](ES-Errors)
 
 ## El archivo no se ejecutará
 

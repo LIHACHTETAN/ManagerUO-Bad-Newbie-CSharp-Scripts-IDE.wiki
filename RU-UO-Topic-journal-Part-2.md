@@ -15,7 +15,7 @@
 <a name="uo-waitjournalline"></a>
 ## UO.WaitJournalLine
 
-[Українська](UO-Topic-journal-Part-2#uowaitjournalline) · [Русский](RU-UO-Topic-journal-Part-2#uowaitjournalline) · [English](EN-UO-Topic-journal-Part-2#uowaitjournalline) · [Deutsch](DE-UO-Topic-journal-Part-2#uowaitjournalline) · [Français](FR-UO-Topic-journal-Part-2#uowaitjournalline) · [Italiano](IT-UO-Topic-journal-Part-2#uowaitjournalline) · [Español](ES-UO-Topic-journal-Part-2#uowaitjournalline) · [繁體中文](ZH-TW-UO-Topic-journal-Part-2#uowaitjournalline) · [日本語](JA-UO-Topic-journal-Part-2#uowaitjournalline) · [한국어](KO-UO-Topic-journal-Part-2#uowaitjournalline)
+[Українська](UO-Topic-journal-Part-2#uo-waitjournalline) · [Русский](RU-UO-Topic-journal-Part-2#uo-waitjournalline) · [English](EN-UO-Topic-journal-Part-2#uo-waitjournalline) · [Deutsch](DE-UO-Topic-journal-Part-2#uo-waitjournalline) · [Français](FR-UO-Topic-journal-Part-2#uo-waitjournalline) · [Italiano](IT-UO-Topic-journal-Part-2#uo-waitjournalline) · [Español](ES-UO-Topic-journal-Part-2#uo-waitjournalline) · [繁體中文](ZH-TW-UO-Topic-journal-Part-2#uo-waitjournalline) · [日本語](JA-UO-Topic-journal-Part-2#uo-waitjournalline) · [한국어](KO-UO-Topic-journal-Part-2#uo-waitjournalline)
 
 <a name="uo-waitjournalline-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -184,7 +184,7 @@ case "waitjournalline": return WaitJournalLine(arguments, false);
 <a name="uo-waitjournallinesystem"></a>
 ## UO.WaitJournalLineSystem
 
-[Українська](UO-Topic-journal-Part-2#uowaitjournallinesystem) · [Русский](RU-UO-Topic-journal-Part-2#uowaitjournallinesystem) · [English](EN-UO-Topic-journal-Part-2#uowaitjournallinesystem) · [Deutsch](DE-UO-Topic-journal-Part-2#uowaitjournallinesystem) · [Français](FR-UO-Topic-journal-Part-2#uowaitjournallinesystem) · [Italiano](IT-UO-Topic-journal-Part-2#uowaitjournallinesystem) · [Español](ES-UO-Topic-journal-Part-2#uowaitjournallinesystem) · [繁體中文](ZH-TW-UO-Topic-journal-Part-2#uowaitjournallinesystem) · [日本語](JA-UO-Topic-journal-Part-2#uowaitjournallinesystem) · [한국어](KO-UO-Topic-journal-Part-2#uowaitjournallinesystem)
+[Українська](UO-Topic-journal-Part-2#uo-waitjournallinesystem) · [Русский](RU-UO-Topic-journal-Part-2#uo-waitjournallinesystem) · [English](EN-UO-Topic-journal-Part-2#uo-waitjournallinesystem) · [Deutsch](DE-UO-Topic-journal-Part-2#uo-waitjournallinesystem) · [Français](FR-UO-Topic-journal-Part-2#uo-waitjournallinesystem) · [Italiano](IT-UO-Topic-journal-Part-2#uo-waitjournallinesystem) · [Español](ES-UO-Topic-journal-Part-2#uo-waitjournallinesystem) · [繁體中文](ZH-TW-UO-Topic-journal-Part-2#uo-waitjournallinesystem) · [日本語](JA-UO-Topic-journal-Part-2#uo-waitjournallinesystem) · [한국어](KO-UO-Topic-journal-Part-2#uo-waitjournallinesystem)
 
 <a name="uo-waitjournallinesystem-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -353,7 +353,7 @@ case "waitjournallinesystem": return WaitJournalLine(arguments, true);
 <a name="uo-waitingforjournaltext"></a>
 ## UO.WaitingForJournalText
 
-[Українська](UO-Topic-journal-Part-2#uowaitingforjournaltext) · [Русский](RU-UO-Topic-journal-Part-2#uowaitingforjournaltext) · [English](EN-UO-Topic-journal-Part-2#uowaitingforjournaltext) · [Deutsch](DE-UO-Topic-journal-Part-2#uowaitingforjournaltext) · [Français](FR-UO-Topic-journal-Part-2#uowaitingforjournaltext) · [Italiano](IT-UO-Topic-journal-Part-2#uowaitingforjournaltext) · [Español](ES-UO-Topic-journal-Part-2#uowaitingforjournaltext) · [繁體中文](ZH-TW-UO-Topic-journal-Part-2#uowaitingforjournaltext) · [日本語](JA-UO-Topic-journal-Part-2#uowaitingforjournaltext) · [한국어](KO-UO-Topic-journal-Part-2#uowaitingforjournaltext)
+[Українська](UO-Topic-journal-Part-2#uo-waitingforjournaltext) · [Русский](RU-UO-Topic-journal-Part-2#uo-waitingforjournaltext) · [English](EN-UO-Topic-journal-Part-2#uo-waitingforjournaltext) · [Deutsch](DE-UO-Topic-journal-Part-2#uo-waitingforjournaltext) · [Français](FR-UO-Topic-journal-Part-2#uo-waitingforjournaltext) · [Italiano](IT-UO-Topic-journal-Part-2#uo-waitingforjournaltext) · [Español](ES-UO-Topic-journal-Part-2#uo-waitingforjournaltext) · [繁體中文](ZH-TW-UO-Topic-journal-Part-2#uo-waitingforjournaltext) · [日本語](JA-UO-Topic-journal-Part-2#uo-waitingforjournaltext) · [한국어](KO-UO-Topic-journal-Part-2#uo-waitingforjournaltext)
 
 <a name="uo-waitingforjournaltext-c-сигнатуры"></a>
 ### C#-сигнатуры

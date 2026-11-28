@@ -66,7 +66,7 @@ UO.Print(state + ": " + count + "/" + limit);
 
 <!-- SHARED_CSHARP_SESSION -->
 
-Client と Full_Client は C# スクリプトと AutoLoad に対応し、Manager と同じゲームセッションを共有します。ゲーム画面を閉じて再度開いても、接続と実行中のスクリプトは維持されます。組み込みの C# Scripts IDE は Full_Client で利用できます。通常の Client では Manager と Macros からスクリプトを操作し、Bad Newbie で C# と AutoLoad を有効または無効にできます。
+Full_Client には C# Scripts IDE、C# スクリプト、AutoLoad が含まれます。Manager から起動すると、ゲームウィンドウは同じセッションを使用します。ゲームウィンドウを閉じて再度開いても、接続と実行中のスクリプトは維持されます。Manager と Macros でスクリプトを管理でき、BadNewbie で C# と AutoLoad の有効・無効を切り替えられます。
 
 
 [Info / Hide / Mount / Global](JA-Information-and-Shared-Globals)
@@ -149,7 +149,7 @@ UO.SingleProcedurePerFile(true);
 
 ## 独立した C# 言語の例
 
-ローカルの Client と Full_Client ソースには、`Project_Client/tests/CSharpLanguageSemantics/Scripts` と `Project_Full/tests/CSharpLanguageSemantics/Scripts` に読みやすい独立した22本のプログラムがあります。期待結果は `language-cases.json` に記載されています。ソースまたはシリアル化したコンパイル済み形式と、観察の有効・無効を組み合わせた88ケースです。具体的な言語の例であり、すべてのプログラムや .NET API 全体の検証を意味しません。
+`Project_Full/tests/CSharpLanguageSemantics/Scripts` には、読みやすい独立したプログラムが 22 本あります。期待結果は `language-cases.json` に記載されています。ソースまたはシリアル化したコンパイル済み形式と、観察の有効・無効を組み合わせた88ケースです。具体的な言語の例であり、すべてのプログラムや .NET API 全体の検証を意味しません。
 
 <!-- CSHARP-CANCELLATION-CLEANUP -->
 ## CLR のキャンセルハンドラー
@@ -201,5 +201,3 @@ Stop 後も UO ゲームコマンドはブロックされます。CLR cleanup �
 GUI の C# IDE チェックボックスはエディターを制御し、エンジン実行は制御しません。Manager による明示的なセッションモジュール許可は別の制御です。
 
 [実行状態とゲーム設定](JA-Script-Gameplay-Settings)
-
-[ゲームセッションと再接続](JA-Sessions-and-Reconnect) · [エラー番号と対処方法](JA-Errors)

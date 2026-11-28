@@ -7,7 +7,7 @@
 Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
 
 <a id="api-uo-dress"></a>
-### [UO.Dress](FR-UO-Topic-character#uodress)
+### [UO.Dress](FR-UO-Topic-character#uo-dress)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -15,7 +15,7 @@ Restaure un ensemble de vêtements nommé précédemment enregistré.
 
 
 <a id="api-uo-dresssavedset"></a>
-### [UO.DressSavedSet](FR-UO-Topic-character#uodresssavedset)
+### [UO.DressSavedSet](FR-UO-Topic-character#uo-dresssavedset)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -23,7 +23,7 @@ Restaure un ensemble de vêtements enregistré en appelant UO.SetDress() sans no
 
 
 <a id="api-uo-dressspeed"></a>
-### [UO.DressSpeed](FR-UO-Topic-character#uodressspeed)
+### [UO.DressSpeed](FR-UO-Topic-character#uo-dressspeed)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -31,7 +31,7 @@ Lit ou définit la pause entre les opérations d'habillage/déshabillage dans l'
 
 
 <a id="api-uo-equip"></a>
-### [UO.Equip](FR-UO-Topic-character#uoequip)
+### [UO.Equip](FR-UO-Topic-character#uo-equip)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -39,7 +39,7 @@ Lit ou définit la pause entre les opérations d'habillage/déshabillage dans l'
 
 
 <a id="api-uo-equipdressset"></a>
-### [UO.EquipDressSet](FR-UO-Topic-character#uoequipdressset)
+### [UO.EquipDressSet](FR-UO-Topic-character#uo-equipdressset)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -47,7 +47,7 @@ Autre nom DressSavedSet : restaure le même ensemble de vêtements sans nom.
 
 
 <a id="api-uo-equipitems"></a>
-### [UO.EquipItems](FR-UO-Topic-character#uoequipitems)
+### [UO.EquipItems](FR-UO-Topic-character#uo-equipitems)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -55,7 +55,7 @@ Autre nom DressSavedSet : restaure le même ensemble de vêtements sans nom.
 
 
 <a id="api-uo-equiplastweapon"></a>
-### [UO.EquipLastWeapon](FR-UO-Topic-character#uoequiplastweapon)
+### [UO.EquipLastWeapon](FR-UO-Topic-character#uo-equiplastweapon)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -63,7 +63,7 @@ Demande le rééquipement des derniers éléments enregistrés de droite et de g
 
 
 <a id="api-uo-equipt"></a>
-### [UO.EquipT](FR-UO-Topic-character#uoequipt)
+### [UO.EquipT](FR-UO-Topic-character#uo-equipt)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -71,7 +71,7 @@ Demande le rééquipement des derniers éléments enregistrés de droite et de g
 
 
 <a id="api-uo-getequipment"></a>
-### [UO.GetEquipment](FR-UO-Topic-character-Part-2#uogetequipment)
+### [UO.GetEquipment](FR-UO-Topic-character-Part-2#uo-getequipment)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -79,7 +79,7 @@ Lit la liste des équipements sur les couches d'objets non nulles.
 
 
 <a id="api-uo-getlayer"></a>
-### [UO.GetLayer](FR-UO-Topic-items#uogetlayer)
+### [UO.GetLayer](FR-UO-Topic-items#uo-getlayer)
 
 [Objets](FR-UO-Topic-items)
 
@@ -87,7 +87,7 @@ Lit la liste des équipements sur les couches d'objets non nulles.
 
 
 <a id="api-uo-getlayercount"></a>
-### [UO.GetLayerCount](FR-UO-Topic-world-geometry#uogetlayercount)
+### [UO.GetLayerCount](FR-UO-Topic-world-geometry#uo-getlayercount)
 
 [Monde et géométrie](FR-UO-Topic-world-geometry)
 
@@ -95,7 +95,7 @@ Compte les enregistrements de géométrie non terrestre dans une cellule.
 
 
 <a id="api-uo-getplayerstatustext"></a>
-### [UO.GetPlayerStatusText](FR-UO-Topic-character-Part-2#uogetplayerstatustext)
+### [UO.GetPlayerStatusText](FR-UO-Topic-character-Part-2#uo-getplayerstatustext)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -103,7 +103,7 @@ Génère un court texte du nom et de la santé de l'objet.
 
 
 <a id="api-uo-gettilelayer"></a>
-### [UO.GetTileLayer](FR-UO-Topic-world-geometry#uogettilelayer)
+### [UO.GetTileLayer](FR-UO-Topic-world-geometry#uo-gettilelayer)
 
 [Monde et géométrie](FR-UO-Topic-world-geometry)
 
@@ -111,7 +111,7 @@ Lit le numéro de couche d'équipement à partir de l'entrée de données de tui
 
 
 <a id="api-uo-objatlayer"></a>
-### [UO.ObjAtLayer](FR-UO-Topic-character-Part-4#uoobjatlayer)
+### [UO.ObjAtLayer](FR-UO-Topic-character-Part-4#uo-objatlayer)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -119,14 +119,14 @@ Trouve un élément sur la couche spécifiée de l'équipement de votre propre p
 
 
 <a id="api-uo-objatlayerex"></a>
-### [UO.ObjAtLayerEx](FR-UO-Topic-character-Part-4#uoobjatlayerex)
+### [UO.ObjAtLayerEx](FR-UO-Topic-character-Part-4#uo-objatlayerex)
 
 Lit un élément/conteneur dans le calque spécifié pour le caractère chargé spécifié.
 
 Renvoie le numéro de série (ID) de l'élément équipé dans la couche spécifiée du mobile donné.
 
 <a id="api-uo-setdress"></a>
-### [UO.SetDress](FR-UO-Topic-character-Part-4#uosetdress)
+### [UO.SetDress](FR-UO-Topic-character-Part-4#uo-setdress)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -134,7 +134,7 @@ Se souvient des vêtements et armures actuellement portés pour une restauration
 
 
 <a id="api-uo-setdressspeed"></a>
-### [UO.SetDressSpeed](FR-UO-Topic-character-Part-4#uosetdressspeed)
+### [UO.SetDressSpeed](FR-UO-Topic-character-Part-4#uo-setdressspeed)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -142,7 +142,7 @@ Définit une pause entre les demandes de changement de vêtements.
 
 
 <a id="api-uo-undress"></a>
-### [UO.Undress](FR-UO-Topic-character-Part-5#uoundress)
+### [UO.Undress](FR-UO-Topic-character-Part-5#uo-undress)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -150,7 +150,7 @@ Supprime les vêtements et les armures des calques 3,4,5,6,7,8,10,12,13,14,17,18
 
 
 <a id="api-uo-unequip"></a>
-### [UO.Unequip](FR-UO-Topic-character-Part-5#uounequip)
+### [UO.Unequip](FR-UO-Topic-character-Part-5#uo-unequip)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -158,7 +158,7 @@ Supprime son objet du calque spécifié dans son propre sac à dos.
 
 
 <a id="api-uo-unequipitems"></a>
-### [UO.UnequipItems](FR-UO-Topic-character-Part-5#uounequipitems)
+### [UO.UnequipItems](FR-UO-Topic-character-Part-5#uo-unequipitems)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -166,7 +166,7 @@ Prend les objets personnels répertoriés dans le sac à dos. ID de l'élément 
 
 
 <a id="api-uo-unsetdress"></a>
-### [UO.UnsetDress](FR-UO-Topic-character-Part-5#uounsetdress)
+### [UO.UnsetDress](FR-UO-Topic-character-Part-5#uo-unsetdress)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -174,7 +174,7 @@ Supprime une entrée pour un ensemble de vêtements nommé sans supprimer les é
 
 
 <a id="api-uo-wearitem"></a>
-### [UO.WearItem](FR-UO-Topic-character-Part-5#uowearitem)
+### [UO.WearItem](FR-UO-Topic-character-Part-5#uo-wearitem)
 
 [Personnage](FR-UO-Topic-character)
 

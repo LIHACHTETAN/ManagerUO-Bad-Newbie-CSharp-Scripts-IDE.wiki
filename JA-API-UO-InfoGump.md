@@ -78,5 +78,5 @@ CSharpGameApi.InfoGump
 ```
 
 ```text
-ClassicUOInjectionApiBridge -> YokoInfoReport -> YokoInfoGump
+ClassicUOInjectionApiBridge -> BadNewbieInfoReport -> BadNewbieInfoGump
 ```

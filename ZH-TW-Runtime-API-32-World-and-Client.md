@@ -7,14 +7,14 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-activatehandle"></a>
-### [UO.ActivateHandle](ZH-TW-UO-Topic-client-ui#uoactivatehandle)
+### [UO.ActivateHandle](ZH-TW-UO-Topic-client-ui#uo-activatehandle)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
 請求 Windows/SDL 將目前用戶端視窗置於最前面。沒有爭論或結果。這是一個視窗命令，而不是一個專案、技能或目標應用程式；實際焦點取決於視窗系統。
 
 <a id="api-uo-getmultiallparts"></a>
-### [UO.GetMultiAllParts](ZH-TW-UO-Topic-multis-houses#uogetmultiallparts-1)
+### [UO.GetMultiAllParts](ZH-TW-UO-Topic-multis-houses#uo-getmultiallparts)
 
 [多用途住宅](ZH-TW-UO-Topic-multis-houses)
 
@@ -22,7 +22,7 @@
 
 
 <a id="api-uo-getmultipartsatposition"></a>
-### [UO.GetMultiPartsAtPosition](ZH-TW-UO-Topic-multis-houses#uogetmultipartsatposition)
+### [UO.GetMultiPartsAtPosition](ZH-TW-UO-Topic-multis-houses#uo-getmultipartsatposition)
 
 [多用途住宅](ZH-TW-UO-Topic-multis-houses)
 
@@ -30,7 +30,7 @@
 
 
 <a id="api-uo-getmultis"></a>
-### [UO.GetMultis](ZH-TW-UO-Topic-multis-houses#uogetmultis-1)
+### [UO.GetMultis](ZH-TW-UO-Topic-multis-houses#uo-getmultis)
 
 [多用途住宅](ZH-TW-UO-Topic-multis-houses)
 
@@ -38,7 +38,7 @@
 
 
 <a id="api-uo-getworldcell"></a>
-### [UO.GetWorldCell](ZH-TW-UO-Topic-world-geometry#uogetworldcell)
+### [UO.GetWorldCell](ZH-TW-UO-Topic-world-geometry#uo-getworldcell)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -46,7 +46,7 @@
 
 
 <a id="api-uo-getworlditems"></a>
-### [UO.GetWorldItems](ZH-TW-UO-Topic-search-Part-2#uogetworlditems)
+### [UO.GetWorldItems](ZH-TW-UO-Topic-search-Part-2#uo-getworlditems)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
@@ -54,7 +54,7 @@
 
 
 <a id="api-uo-isworldcellpassable"></a>
-### [UO.IsWorldCellPassable](ZH-TW-UO-Topic-world-geometry-Part-2#uoisworldcellpassable)
+### [UO.IsWorldCellPassable](ZH-TW-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -62,7 +62,7 @@
 
 
 <a id="api-uo-useworldobject"></a>
-### [UO.UseWorldObject](ZH-TW-UO-Topic-items-Part-2#uouseworldobject)
+### [UO.UseWorldObject](ZH-TW-UO-Topic-items-Part-2#uo-useworldobject)
 
 [物品](ZH-TW-UO-Topic-items)
 

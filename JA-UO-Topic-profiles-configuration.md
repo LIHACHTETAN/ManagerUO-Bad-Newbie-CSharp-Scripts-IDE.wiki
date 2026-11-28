@@ -4,39 +4,37 @@
 
 [家](JA-Home) · [C#](JA-CSharp-Language-Manual) · [IDE](JA-CSharp-IDE) · [UO API](JA-UO-API-by-Topic) · [A–Z](JA-Runtime-API-Alphabetical-Index) · [例](JA-Examples-and-Recipes) · [Languages](JA-Languages)
 
-コマンドの詳細ページ: [UO.ProfileName](JA-API-UO-ProfileName) · [UO.ProfileShardName](JA-API-UO-ProfileShardName)
-
 プロファイル、設定の保存、グローバル値、ホットキー。グローバル ランタイム値とローカル プロシージャ変数の有効期間は異なります。
 
 ## セクション
 
 |トピック |コマンドと説明 |
 | --- | --- |
-| GetProfile | [UO.GetProfile](JA-UO-Topic-profiles-configuration#uogetprofile) |
-| ProfileName | [UO.ProfileName](JA-UO-Topic-profiles-configuration#uoprofilename) |
-| ProfileShardName | [UO.ProfileShardName](JA-UO-Topic-profiles-configuration#uoprofileshardname) |
-| ChangeProfile | [UO.ChangeProfile](JA-UO-Topic-profiles-configuration#uochangeprofile) |
-| ExtChangeProfile | [UO.ExtChangeProfile](JA-UO-Topic-profiles-configuration#uoextchangeprofile) |
-| ResetProfile | [UO.ResetProfile](JA-UO-Topic-profiles-configuration#uoresetprofile) |
-| SaveConfig | [UO.SaveConfig](JA-UO-Topic-profiles-configuration#uosaveconfig) |
-| Global Variables | [UO.GetGlobal](JA-UO-Topic-profiles-configuration#uogetglobal-1) · [UO.SetGlobal](JA-UO-Topic-profiles-configuration#uosetglobal-1) · [UO.GListGet](JA-UO-Topic-profiles-configuration#uoglistget) · [UO.GListSet](JA-UO-Topic-profiles-configuration#uoglistset) · [UO.GListSize](JA-UO-Topic-profiles-configuration#uoglistsize) |
-| EasyUO Variables | [UO.GetEasyUO](JA-UO-Topic-profiles-configuration#uogeteasyuo) · [UO.SetEasyUO](JA-UO-Topic-profiles-configuration#uoseteasyuo) |
-| MUL Path | [UO.SetMulPath](JA-UO-Topic-profiles-configuration#uosetmulpath) |
+| GetProfile | [UO.GetProfile](JA-UO-Topic-profiles-configuration#uo-getprofile) |
+| ProfileName | [UO.ProfileName](JA-UO-Topic-profiles-configuration#uo-profilename) |
+| ProfileShardName | [UO.ProfileShardName](JA-UO-Topic-profiles-configuration#uo-profileshardname) |
+| ChangeProfile | [UO.ChangeProfile](JA-UO-Topic-profiles-configuration#uo-changeprofile) |
+| ExtChangeProfile | [UO.ExtChangeProfile](JA-UO-Topic-profiles-configuration#uo-extchangeprofile) |
+| ResetProfile | [UO.ResetProfile](JA-UO-Topic-profiles-configuration#uo-resetprofile) |
+| SaveConfig | [UO.SaveConfig](JA-UO-Topic-profiles-configuration#uo-saveconfig) |
+| Global Variables | [UO.GetGlobal](JA-UO-Topic-profiles-configuration#uo-getglobal) · [UO.SetGlobal](JA-UO-Topic-profiles-configuration#uo-setglobal) · [UO.GListGet](JA-UO-Topic-profiles-configuration#uo-glistget) · [UO.GListSet](JA-UO-Topic-profiles-configuration#uo-glistset) · [UO.GListSize](JA-UO-Topic-profiles-configuration#uo-glistsize) |
+| EasyUO Variables | [UO.GetEasyUO](JA-UO-Topic-profiles-configuration#uo-geteasyuo) · [UO.SetEasyUO](JA-UO-Topic-profiles-configuration#uo-seteasyuo) |
+| MUL Path | [UO.SetMulPath](JA-UO-Topic-profiles-configuration#uo-setmulpath) |
 
 <a id="все-команды-темы"></a>
 ## すべてのテーマコマンド
 
 ### プロフィール
 
-[UO.GetProfile](JA-UO-Topic-profiles-configuration#uogetprofile) · [UO.ProfileName](JA-UO-Topic-profiles-configuration#uoprofilename) · [UO.ProfileShardName](JA-UO-Topic-profiles-configuration#uoprofileshardname) · [UO.ChangeProfile](JA-UO-Topic-profiles-configuration#uochangeprofile) · [UO.ExtChangeProfile](JA-UO-Topic-profiles-configuration#uoextchangeprofile) · [UO.ResetProfile](JA-UO-Topic-profiles-configuration#uoresetprofile) · [UO.SaveConfig](JA-UO-Topic-profiles-configuration#uosaveconfig) · [UO.ReqProfile](JA-UO-Topic-profiles-configuration#uoreqprofile) · [UO.ClientProfilePath](JA-UO-Topic-profiles-configuration#uoclientprofilepath) · [UO.ClientPath](JA-UO-Topic-profiles-configuration#uoclientpath) · [UO.SetMulPath](JA-UO-Topic-profiles-configuration#uosetmulpath)
+[UO.GetProfile](JA-UO-Topic-profiles-configuration#uo-getprofile) · [UO.ProfileName](JA-UO-Topic-profiles-configuration#uo-profilename) · [UO.ProfileShardName](JA-UO-Topic-profiles-configuration#uo-profileshardname) · [UO.ChangeProfile](JA-UO-Topic-profiles-configuration#uo-changeprofile) · [UO.ExtChangeProfile](JA-UO-Topic-profiles-configuration#uo-extchangeprofile) · [UO.ResetProfile](JA-UO-Topic-profiles-configuration#uo-resetprofile) · [UO.SaveConfig](JA-UO-Topic-profiles-configuration#uo-saveconfig) · [UO.ReqProfile](JA-UO-Topic-profiles-configuration#uo-reqprofile) · [UO.ClientProfilePath](JA-UO-Topic-profiles-configuration#uo-clientprofilepath) · [UO.ClientPath](JA-UO-Topic-profiles-configuration#uo-clientpath) · [UO.SetMulPath](JA-UO-Topic-profiles-configuration#uo-setmulpath)
 
 ### グローバル変数
 
-[UO.GetGlobal](JA-UO-Topic-profiles-configuration#uogetglobal-1) · [UO.SetGlobal](JA-UO-Topic-profiles-configuration#uosetglobal-1) · [UO.GetEasyUO](JA-UO-Topic-profiles-configuration#uogeteasyuo) · [UO.SetEasyUO](JA-UO-Topic-profiles-configuration#uoseteasyuo) · [UO.GListClear](JA-UO-Topic-profiles-configuration#uoglistclear) · [UO.GListGet](JA-UO-Topic-profiles-configuration#uoglistget) · [UO.GListPosName](JA-UO-Topic-profiles-configuration#uoglistposname) · [UO.GListPosValue](JA-UO-Topic-profiles-configuration#uoglistposvalue) · [UO.GListSet](JA-UO-Topic-profiles-configuration#uoglistset) · [UO.GListSize](JA-UO-Topic-profiles-configuration#uoglistsize)
+[UO.GetGlobal](JA-UO-Topic-profiles-configuration#uo-getglobal) · [UO.SetGlobal](JA-UO-Topic-profiles-configuration#uo-setglobal) · [UO.GetEasyUO](JA-UO-Topic-profiles-configuration#uo-geteasyuo) · [UO.SetEasyUO](JA-UO-Topic-profiles-configuration#uo-seteasyuo) · [UO.GListClear](JA-UO-Topic-profiles-configuration#uo-glistclear) · [UO.GListGet](JA-UO-Topic-profiles-configuration#uo-glistget) · [UO.GListPosName](JA-UO-Topic-profiles-configuration#uo-glistposname) · [UO.GListPosValue](JA-UO-Topic-profiles-configuration#uo-glistposvalue) · [UO.GListSet](JA-UO-Topic-profiles-configuration#uo-glistset) · [UO.GListSize](JA-UO-Topic-profiles-configuration#uo-glistsize)
 
 ### ホットキー/設定
 
-[UO.LoadHotkeys](JA-UO-Topic-profiles-configuration#uoloadhotkeys) · [UO.SaveHotkeys](JA-UO-Topic-profiles-configuration#uosavehotkeys) · [UO.Set](JA-UO-Topic-profiles-configuration#uoset) · [UO.SetDefault](JA-UO-Topic-profiles-configuration#uosetdefault)
+[UO.LoadHotkeys](JA-UO-Topic-profiles-configuration#uo-loadhotkeys) · [UO.SaveHotkeys](JA-UO-Topic-profiles-configuration#uo-savehotkeys) · [UO.Set](JA-UO-Topic-profiles-configuration#uo-set) · [UO.SetDefault](JA-UO-Topic-profiles-configuration#uo-setdefault)
 
 ## このトピックに関する例
 
@@ -44,7 +42,7 @@
 
 ### UO.GetGlobal
 
-[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-profiles-configuration#uogetglobal-1)
+[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-profiles-configuration#uo-getglobal)
 
 ```csharp
 var text = UO.GetGlobal("manual.delay");
@@ -67,7 +65,7 @@ double Val(object? value) => double.TryParse(Convert.ToString(value), System.Glo
 
 ### UO.SetGlobal
 
-[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-profiles-configuration#uosetglobal-1)
+[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-profiles-configuration#uo-setglobal)
 
 ```csharp
 UO.SetGlobal("manual.delay", 350);
@@ -91,7 +89,7 @@ double Val(object? value) => double.TryParse(Convert.ToString(value), System.Glo
 <a name="uo-changeprofile"></a>
 ## UO.ChangeProfile
 
-[Українська](UO-Topic-profiles-configuration#uochangeprofile) · [Русский](RU-UO-Topic-profiles-configuration#uochangeprofile) · [English](EN-UO-Topic-profiles-configuration#uochangeprofile) · [Deutsch](DE-UO-Topic-profiles-configuration#uochangeprofile) · [Français](FR-UO-Topic-profiles-configuration#uochangeprofile) · [Italiano](IT-UO-Topic-profiles-configuration#uochangeprofile) · [Español](ES-UO-Topic-profiles-configuration#uochangeprofile) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uochangeprofile) · [日本語](JA-UO-Topic-profiles-configuration#uochangeprofile) · [한국어](KO-UO-Topic-profiles-configuration#uochangeprofile)
+[Українська](UO-Topic-profiles-configuration#uo-changeprofile) · [Русский](RU-UO-Topic-profiles-configuration#uo-changeprofile) · [English](EN-UO-Topic-profiles-configuration#uo-changeprofile) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-changeprofile) · [Français](FR-UO-Topic-profiles-configuration#uo-changeprofile) · [Italiano](IT-UO-Topic-profiles-configuration#uo-changeprofile) · [Español](ES-UO-Topic-profiles-configuration#uo-changeprofile) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-changeprofile) · [日本語](JA-UO-Topic-profiles-configuration#uo-changeprofile) · [한국어](KO-UO-Topic-profiles-configuration#uo-changeprofile)
 
 <a name="uo-changeprofile-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -218,9 +216,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `dynamic` / `Any`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ChangeProfileSelection`](JA-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgechangeprofileselection): `bridge.ChangeProfileSelection(Text(0), string.Empty, string.Empty)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-4#helper-48e2e9ffdaced83c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ChangeProfileSelection`](JA-Runtime-Helpers-8#helper-8cd1cf66093f5349): `bridge.ChangeProfileSelection(Text(0), string.Empty, string.Empty)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -237,7 +235,7 @@ case "changeprofile":
 <a name="uo-clientpath"></a>
 ## UO.ClientPath
 
-[Українська](UO-Topic-profiles-configuration#uoclientpath) · [Русский](RU-UO-Topic-profiles-configuration#uoclientpath) · [English](EN-UO-Topic-profiles-configuration#uoclientpath) · [Deutsch](DE-UO-Topic-profiles-configuration#uoclientpath) · [Français](FR-UO-Topic-profiles-configuration#uoclientpath) · [Italiano](IT-UO-Topic-profiles-configuration#uoclientpath) · [Español](ES-UO-Topic-profiles-configuration#uoclientpath) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uoclientpath) · [日本語](JA-UO-Topic-profiles-configuration#uoclientpath) · [한국어](KO-UO-Topic-profiles-configuration#uoclientpath)
+[Українська](UO-Topic-profiles-configuration#uo-clientpath) · [Русский](RU-UO-Topic-profiles-configuration#uo-clientpath) · [English](EN-UO-Topic-profiles-configuration#uo-clientpath) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-clientpath) · [Français](FR-UO-Topic-profiles-configuration#uo-clientpath) · [Italiano](IT-UO-Topic-profiles-configuration#uo-clientpath) · [Español](ES-UO-Topic-profiles-configuration#uo-clientpath) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-clientpath) · [日本語](JA-UO-Topic-profiles-configuration#uo-clientpath) · [한국어](KO-UO-Topic-profiles-configuration#uo-clientpath)
 
 <a name="uo-clientpath-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -408,8 +406,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `string` / `String`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-3).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientPath`](JA-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgeclientpath): `bridge.ClientPath`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-C#helper-cd6115196f08b7e0).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClientPath`](JA-Runtime-Helpers-3#helper-3422af6b90270cdd): `bridge.ClientPath`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -424,7 +422,7 @@ case "clientpath": return new InjectionValue(bridge.ClientPath);
 <a name="uo-clientprofilepath"></a>
 ## UO.ClientProfilePath
 
-[Українська](UO-Topic-profiles-configuration#uoclientprofilepath) · [Русский](RU-UO-Topic-profiles-configuration#uoclientprofilepath) · [English](EN-UO-Topic-profiles-configuration#uoclientprofilepath) · [Deutsch](DE-UO-Topic-profiles-configuration#uoclientprofilepath) · [Français](FR-UO-Topic-profiles-configuration#uoclientprofilepath) · [Italiano](IT-UO-Topic-profiles-configuration#uoclientprofilepath) · [Español](ES-UO-Topic-profiles-configuration#uoclientprofilepath) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uoclientprofilepath) · [日本語](JA-UO-Topic-profiles-configuration#uoclientprofilepath) · [한국어](KO-UO-Topic-profiles-configuration#uoclientprofilepath)
+[Українська](UO-Topic-profiles-configuration#uo-clientprofilepath) · [Русский](RU-UO-Topic-profiles-configuration#uo-clientprofilepath) · [English](EN-UO-Topic-profiles-configuration#uo-clientprofilepath) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-clientprofilepath) · [Français](FR-UO-Topic-profiles-configuration#uo-clientprofilepath) · [Italiano](IT-UO-Topic-profiles-configuration#uo-clientprofilepath) · [Español](ES-UO-Topic-profiles-configuration#uo-clientprofilepath) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-clientprofilepath) · [日本語](JA-UO-Topic-profiles-configuration#uo-clientprofilepath) · [한국어](KO-UO-Topic-profiles-configuration#uo-clientprofilepath)
 
 <a name="uo-clientprofilepath-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -595,8 +593,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `string` / `String`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-2).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CurrentProfilePath`](JA-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgecurrentprofilepath): `bridge.CurrentProfilePath`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-A#helper-a7ddadfc918f28b2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CurrentProfilePath`](JA-Runtime-Helpers-0#helper-03791d9cd245078e): `bridge.CurrentProfilePath`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -613,7 +611,7 @@ case "shardpath":
 <a name="uo-extchangeprofile"></a>
 ## UO.ExtChangeProfile
 
-[Українська](UO-Topic-profiles-configuration#uoextchangeprofile) · [Русский](RU-UO-Topic-profiles-configuration#uoextchangeprofile) · [English](EN-UO-Topic-profiles-configuration#uoextchangeprofile) · [Deutsch](DE-UO-Topic-profiles-configuration#uoextchangeprofile) · [Français](FR-UO-Topic-profiles-configuration#uoextchangeprofile) · [Italiano](IT-UO-Topic-profiles-configuration#uoextchangeprofile) · [Español](ES-UO-Topic-profiles-configuration#uoextchangeprofile) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uoextchangeprofile) · [日本語](JA-UO-Topic-profiles-configuration#uoextchangeprofile) · [한국어](KO-UO-Topic-profiles-configuration#uoextchangeprofile)
+[Українська](UO-Topic-profiles-configuration#uo-extchangeprofile) · [Русский](RU-UO-Topic-profiles-configuration#uo-extchangeprofile) · [English](EN-UO-Topic-profiles-configuration#uo-extchangeprofile) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-extchangeprofile) · [Français](FR-UO-Topic-profiles-configuration#uo-extchangeprofile) · [Italiano](IT-UO-Topic-profiles-configuration#uo-extchangeprofile) · [Español](ES-UO-Topic-profiles-configuration#uo-extchangeprofile) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-extchangeprofile) · [日本語](JA-UO-Topic-profiles-configuration#uo-extchangeprofile) · [한국어](KO-UO-Topic-profiles-configuration#uo-extchangeprofile)
 
 <a name="uo-extchangeprofile-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -744,9 +742,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `dynamic` / `Any`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-7).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ChangeProfileSelection`](JA-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgechangeprofileselection): `bridge.ChangeProfileSelection(requestedProfile, requestedShard, requestedCharacter)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-0#helper-01a1be0f4a8d445a).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ChangeProfileSelection`](JA-Runtime-Helpers-8#helper-8cd1cf66093f5349): `bridge.ChangeProfileSelection(requestedProfile, requestedShard, requestedCharacter)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -774,9 +772,9 @@ case "extchangeprofile":
 **結果:** `dynamic` / `Any`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-7).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ChangeProfileSelection`](JA-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgechangeprofileselection): `bridge.ChangeProfileSelection(requestedProfile, requestedShard, requestedCharacter)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-0#helper-01a1be0f4a8d445a).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ChangeProfileSelection`](JA-Runtime-Helpers-8#helper-8cd1cf66093f5349): `bridge.ChangeProfileSelection(requestedProfile, requestedShard, requestedCharacter)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -804,9 +802,9 @@ case "extchangeprofile":
 **結果:** `dynamic` / `Any`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-7).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ChangeProfileSelection`](JA-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgechangeprofileselection): `bridge.ChangeProfileSelection(requestedProfile, requestedShard, requestedCharacter)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-0#helper-01a1be0f4a8d445a).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](JA-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ChangeProfileSelection`](JA-Runtime-Helpers-8#helper-8cd1cf66093f5349): `bridge.ChangeProfileSelection(requestedProfile, requestedShard, requestedCharacter)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -833,7 +831,7 @@ case "extchangeprofile":
 <a name="uo-glistclear"></a>
 ## UO.GListClear
 
-[Українська](UO-Topic-profiles-configuration#uoglistclear) · [Русский](RU-UO-Topic-profiles-configuration#uoglistclear) · [English](EN-UO-Topic-profiles-configuration#uoglistclear) · [Deutsch](DE-UO-Topic-profiles-configuration#uoglistclear) · [Français](FR-UO-Topic-profiles-configuration#uoglistclear) · [Italiano](IT-UO-Topic-profiles-configuration#uoglistclear) · [Español](ES-UO-Topic-profiles-configuration#uoglistclear) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uoglistclear) · [日本語](JA-UO-Topic-profiles-configuration#uoglistclear) · [한국어](KO-UO-Topic-profiles-configuration#uoglistclear)
+[Українська](UO-Topic-profiles-configuration#uo-glistclear) · [Русский](RU-UO-Topic-profiles-configuration#uo-glistclear) · [English](EN-UO-Topic-profiles-configuration#uo-glistclear) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-glistclear) · [Français](FR-UO-Topic-profiles-configuration#uo-glistclear) · [Italiano](IT-UO-Topic-profiles-configuration#uo-glistclear) · [Español](ES-UO-Topic-profiles-configuration#uo-glistclear) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-glistclear) · [日本語](JA-UO-Topic-profiles-configuration#uo-glistclear) · [한국어](KO-UO-Topic-profiles-configuration#uo-glistclear)
 
 <a name="uo-glistclear-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -982,7 +980,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.GListClear`](JA-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoglistclear).
+- [`InjectionScript.Runtime.InjectionApiUO.GListClear`](JA-Runtime-Helpers-0#helper-0185522eca3ac0ef).
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -997,7 +995,7 @@ public void GListClear() => globalList.Clear();
 <a name="uo-glistget"></a>
 ## UO.GListGet
 
-[Українська](UO-Topic-profiles-configuration#uoglistget) · [Русский](RU-UO-Topic-profiles-configuration#uoglistget) · [English](EN-UO-Topic-profiles-configuration#uoglistget) · [Deutsch](DE-UO-Topic-profiles-configuration#uoglistget) · [Français](FR-UO-Topic-profiles-configuration#uoglistget) · [Italiano](IT-UO-Topic-profiles-configuration#uoglistget) · [Español](ES-UO-Topic-profiles-configuration#uoglistget) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uoglistget) · [日本語](JA-UO-Topic-profiles-configuration#uoglistget) · [한국어](KO-UO-Topic-profiles-configuration#uoglistget)
+[Українська](UO-Topic-profiles-configuration#uo-glistget) · [Русский](RU-UO-Topic-profiles-configuration#uo-glistget) · [English](EN-UO-Topic-profiles-configuration#uo-glistget) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-glistget) · [Français](FR-UO-Topic-profiles-configuration#uo-glistget) · [Italiano](IT-UO-Topic-profiles-configuration#uo-glistget) · [Español](ES-UO-Topic-profiles-configuration#uo-glistget) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-glistget) · [日本語](JA-UO-Topic-profiles-configuration#uo-glistget) · [한국어](KO-UO-Topic-profiles-configuration#uo-glistget)
 
 <a name="uo-glistget-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1170,8 +1168,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `dynamic` / `Any`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.GListGet`](JA-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoglistget).
-- [`InjectionScript.Runtime.InjectionValue.ToString`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `nameValue.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.GListGet`](JA-Runtime-Helpers-0#helper-07e0ea2a2ee1cbee).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](JA-Runtime-Helpers-6#helper-62aab63838058ca3): `nameValue.ToString()`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1196,7 +1194,7 @@ public InjectionValue GListGet(InjectionValue nameValue)
 <a name="uo-glistposname"></a>
 ## UO.GListPosName
 
-[Українська](UO-Topic-profiles-configuration#uoglistposname) · [Русский](RU-UO-Topic-profiles-configuration#uoglistposname) · [English](EN-UO-Topic-profiles-configuration#uoglistposname) · [Deutsch](DE-UO-Topic-profiles-configuration#uoglistposname) · [Français](FR-UO-Topic-profiles-configuration#uoglistposname) · [Italiano](IT-UO-Topic-profiles-configuration#uoglistposname) · [Español](ES-UO-Topic-profiles-configuration#uoglistposname) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uoglistposname) · [日本語](JA-UO-Topic-profiles-configuration#uoglistposname) · [한국어](KO-UO-Topic-profiles-configuration#uoglistposname)
+[Українська](UO-Topic-profiles-configuration#uo-glistposname) · [Русский](RU-UO-Topic-profiles-configuration#uo-glistposname) · [English](EN-UO-Topic-profiles-configuration#uo-glistposname) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-glistposname) · [Français](FR-UO-Topic-profiles-configuration#uo-glistposname) · [Italiano](IT-UO-Topic-profiles-configuration#uo-glistposname) · [Español](ES-UO-Topic-profiles-configuration#uo-glistposname) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-glistposname) · [日本語](JA-UO-Topic-profiles-configuration#uo-glistposname) · [한국어](KO-UO-Topic-profiles-configuration#uo-glistposname)
 
 <a name="uo-glistposname-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1370,7 +1368,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `string` / `String`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.GListPosName`](JA-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoglistposname).
+- [`InjectionScript.Runtime.InjectionApiUO.GListPosName`](JA-Runtime-Helpers-1#helper-149313f30e67ae7e).
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1385,7 +1383,7 @@ public string GListPosName(int index) => index >= 0 && index < globalList.Count 
 <a name="uo-glistposvalue"></a>
 ## UO.GListPosValue
 
-[Українська](UO-Topic-profiles-configuration#uoglistposvalue) · [Русский](RU-UO-Topic-profiles-configuration#uoglistposvalue) · [English](EN-UO-Topic-profiles-configuration#uoglistposvalue) · [Deutsch](DE-UO-Topic-profiles-configuration#uoglistposvalue) · [Français](FR-UO-Topic-profiles-configuration#uoglistposvalue) · [Italiano](IT-UO-Topic-profiles-configuration#uoglistposvalue) · [Español](ES-UO-Topic-profiles-configuration#uoglistposvalue) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uoglistposvalue) · [日本語](JA-UO-Topic-profiles-configuration#uoglistposvalue) · [한국어](KO-UO-Topic-profiles-configuration#uoglistposvalue)
+[Українська](UO-Topic-profiles-configuration#uo-glistposvalue) · [Русский](RU-UO-Topic-profiles-configuration#uo-glistposvalue) · [English](EN-UO-Topic-profiles-configuration#uo-glistposvalue) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-glistposvalue) · [Français](FR-UO-Topic-profiles-configuration#uo-glistposvalue) · [Italiano](IT-UO-Topic-profiles-configuration#uo-glistposvalue) · [Español](ES-UO-Topic-profiles-configuration#uo-glistposvalue) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-glistposvalue) · [日本語](JA-UO-Topic-profiles-configuration#uo-glistposvalue) · [한국어](KO-UO-Topic-profiles-configuration#uo-glistposvalue)
 
 <a name="uo-glistposvalue-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1543,7 +1541,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `dynamic` / `Any`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.GListPosValue`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoglistposvalue).
+- [`InjectionScript.Runtime.InjectionApiUO.GListPosValue`](JA-Runtime-Helpers-A#helper-ae7ded435b32a801).
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1558,7 +1556,7 @@ public InjectionValue GListPosValue(int index) => index >= 0 && index < globalLi
 <a name="uo-glistset"></a>
 ## UO.GListSet
 
-[Українська](UO-Topic-profiles-configuration#uoglistset) · [Русский](RU-UO-Topic-profiles-configuration#uoglistset) · [English](EN-UO-Topic-profiles-configuration#uoglistset) · [Deutsch](DE-UO-Topic-profiles-configuration#uoglistset) · [Français](FR-UO-Topic-profiles-configuration#uoglistset) · [Italiano](IT-UO-Topic-profiles-configuration#uoglistset) · [Español](ES-UO-Topic-profiles-configuration#uoglistset) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uoglistset) · [日本語](JA-UO-Topic-profiles-configuration#uoglistset) · [한국어](KO-UO-Topic-profiles-configuration#uoglistset)
+[Українська](UO-Topic-profiles-configuration#uo-glistset) · [Русский](RU-UO-Topic-profiles-configuration#uo-glistset) · [English](EN-UO-Topic-profiles-configuration#uo-glistset) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-glistset) · [Français](FR-UO-Topic-profiles-configuration#uo-glistset) · [Italiano](IT-UO-Topic-profiles-configuration#uo-glistset) · [Español](ES-UO-Topic-profiles-configuration#uo-glistset) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-glistset) · [日本語](JA-UO-Topic-profiles-configuration#uo-glistset) · [한국어](KO-UO-Topic-profiles-configuration#uo-glistset)
 
 <a name="uo-glistset-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1709,8 +1707,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.GListSet`](JA-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoglistset).
-- [`InjectionScript.Runtime.InjectionValue.ToString`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `nameValue.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.GListSet`](JA-Runtime-Helpers-C#helper-c6196ee8d35de5e7).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](JA-Runtime-Helpers-6#helper-62aab63838058ca3): `nameValue.ToString()`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1743,7 +1741,7 @@ public void GListSet(InjectionValue nameValue, InjectionValue value)
 <a name="uo-glistsize"></a>
 ## UO.GListSize
 
-[Українська](UO-Topic-profiles-configuration#uoglistsize) · [Русский](RU-UO-Topic-profiles-configuration#uoglistsize) · [English](EN-UO-Topic-profiles-configuration#uoglistsize) · [Deutsch](DE-UO-Topic-profiles-configuration#uoglistsize) · [Français](FR-UO-Topic-profiles-configuration#uoglistsize) · [Italiano](IT-UO-Topic-profiles-configuration#uoglistsize) · [Español](ES-UO-Topic-profiles-configuration#uoglistsize) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uoglistsize) · [日本語](JA-UO-Topic-profiles-configuration#uoglistsize) · [한국어](KO-UO-Topic-profiles-configuration#uoglistsize)
+[Українська](UO-Topic-profiles-configuration#uo-glistsize) · [Русский](RU-UO-Topic-profiles-configuration#uo-glistsize) · [English](EN-UO-Topic-profiles-configuration#uo-glistsize) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-glistsize) · [Français](FR-UO-Topic-profiles-configuration#uo-glistsize) · [Italiano](IT-UO-Topic-profiles-configuration#uo-glistsize) · [Español](ES-UO-Topic-profiles-configuration#uo-glistsize) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-glistsize) · [日本語](JA-UO-Topic-profiles-configuration#uo-glistsize) · [한국어](KO-UO-Topic-profiles-configuration#uo-glistsize)
 
 <a name="uo-glistsize-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1893,7 +1891,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.GListSize`](JA-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoglistsize).
+- [`InjectionScript.Runtime.InjectionApiUO.GListSize`](JA-Runtime-Helpers-D#helper-d377d3de4a07781d).
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1908,7 +1906,7 @@ public int GListSize() => globalList.Count;
 <a name="uo-geteasyuo"></a>
 ## UO.GetEasyUO
 
-[Українська](UO-Topic-profiles-configuration#uogeteasyuo) · [Русский](RU-UO-Topic-profiles-configuration#uogeteasyuo) · [English](EN-UO-Topic-profiles-configuration#uogeteasyuo) · [Deutsch](DE-UO-Topic-profiles-configuration#uogeteasyuo) · [Français](FR-UO-Topic-profiles-configuration#uogeteasyuo) · [Italiano](IT-UO-Topic-profiles-configuration#uogeteasyuo) · [Español](ES-UO-Topic-profiles-configuration#uogeteasyuo) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uogeteasyuo) · [日本語](JA-UO-Topic-profiles-configuration#uogeteasyuo) · [한국어](KO-UO-Topic-profiles-configuration#uogeteasyuo)
+[Українська](UO-Topic-profiles-configuration#uo-geteasyuo) · [Русский](RU-UO-Topic-profiles-configuration#uo-geteasyuo) · [English](EN-UO-Topic-profiles-configuration#uo-geteasyuo) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-geteasyuo) · [Français](FR-UO-Topic-profiles-configuration#uo-geteasyuo) · [Italiano](IT-UO-Topic-profiles-configuration#uo-geteasyuo) · [Español](ES-UO-Topic-profiles-configuration#uo-geteasyuo) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-geteasyuo) · [日本語](JA-UO-Topic-profiles-configuration#uo-geteasyuo) · [한국어](KO-UO-Topic-profiles-configuration#uo-geteasyuo)
 
 <a name="uo-geteasyuo-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2036,9 +2034,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `string` / `String`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetEasyUO`](JA-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuogeteasyuo).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetEasyUO`](JA-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgegeteasyuo): `bridge.GetEasyUO(NumberConversions.ToInt(number))`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(number)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetEasyUO`](JA-Runtime-Helpers-2#helper-205e7a43f3e4400d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetEasyUO`](JA-Runtime-Helpers-8#helper-8487d2f608321491): `bridge.GetEasyUO(NumberConversions.ToInt(number))`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(number)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2150,7 +2148,7 @@ Globals -> SharedGlobalStore -> named mutex -> atomic JSON replacement
 <a name="uo-getprofile"></a>
 ## UO.GetProfile
 
-[Українська](UO-Topic-profiles-configuration#uogetprofile) · [Русский](RU-UO-Topic-profiles-configuration#uogetprofile) · [English](EN-UO-Topic-profiles-configuration#uogetprofile) · [Deutsch](DE-UO-Topic-profiles-configuration#uogetprofile) · [Français](FR-UO-Topic-profiles-configuration#uogetprofile) · [Italiano](IT-UO-Topic-profiles-configuration#uogetprofile) · [Español](ES-UO-Topic-profiles-configuration#uogetprofile) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uogetprofile) · [日本語](JA-UO-Topic-profiles-configuration#uogetprofile) · [한국어](KO-UO-Topic-profiles-configuration#uogetprofile)
+[Українська](UO-Topic-profiles-configuration#uo-getprofile) · [Русский](RU-UO-Topic-profiles-configuration#uo-getprofile) · [English](EN-UO-Topic-profiles-configuration#uo-getprofile) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-getprofile) · [Français](FR-UO-Topic-profiles-configuration#uo-getprofile) · [Italiano](IT-UO-Topic-profiles-configuration#uo-getprofile) · [Español](ES-UO-Topic-profiles-configuration#uo-getprofile) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-getprofile) · [日本語](JA-UO-Topic-profiles-configuration#uo-getprofile) · [한국어](KO-UO-Topic-profiles-configuration#uo-getprofile)
 
 <a name="uo-getprofile-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2313,9 +2311,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `string` / `String`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetProfile`](JA-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuogetprofile).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetProfile`](JA-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgegetprofile): `bridge.GetProfile(GetObject(serial))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(serial)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetProfile`](JA-Runtime-Helpers-B#helper-b2188aa159bbcf8f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetProfile`](JA-Runtime-Helpers-5#helper-5990082e102ee666): `bridge.GetProfile(GetObject(serial))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(serial)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2330,7 +2328,7 @@ public string GetProfile(InjectionValue serial) => bridge.GetProfile(GetObject(s
 <a name="uo-loadhotkeys"></a>
 ## UO.LoadHotkeys
 
-[Українська](UO-Topic-profiles-configuration#uoloadhotkeys) · [Русский](RU-UO-Topic-profiles-configuration#uoloadhotkeys) · [English](EN-UO-Topic-profiles-configuration#uoloadhotkeys) · [Deutsch](DE-UO-Topic-profiles-configuration#uoloadhotkeys) · [Français](FR-UO-Topic-profiles-configuration#uoloadhotkeys) · [Italiano](IT-UO-Topic-profiles-configuration#uoloadhotkeys) · [Español](ES-UO-Topic-profiles-configuration#uoloadhotkeys) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uoloadhotkeys) · [日本語](JA-UO-Topic-profiles-configuration#uoloadhotkeys) · [한국어](KO-UO-Topic-profiles-configuration#uoloadhotkeys)
+[Українська](UO-Topic-profiles-configuration#uo-loadhotkeys) · [Русский](RU-UO-Topic-profiles-configuration#uo-loadhotkeys) · [English](EN-UO-Topic-profiles-configuration#uo-loadhotkeys) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-loadhotkeys) · [Français](FR-UO-Topic-profiles-configuration#uo-loadhotkeys) · [Italiano](IT-UO-Topic-profiles-configuration#uo-loadhotkeys) · [Español](ES-UO-Topic-profiles-configuration#uo-loadhotkeys) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-loadhotkeys) · [日本語](JA-UO-Topic-profiles-configuration#uo-loadhotkeys) · [한국어](KO-UO-Topic-profiles-configuration#uo-loadhotkeys)
 
 <a name="uo-loadhotkeys-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2450,8 +2448,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LoadHotkeys`](JA-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeloadhotkeys): `bridge.LoadHotkeys()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-2#helper-28cf5f8d3d289284).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LoadHotkeys`](JA-Runtime-Helpers-F#helper-f64758d6b573bfc5): `bridge.LoadHotkeys()`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2466,7 +2464,7 @@ case "loadhotkeys": bridge.LoadHotkeys(); break;
 <a name="uo-profilename"></a>
 ## UO.ProfileName
 
-[Українська](UO-Topic-profiles-configuration#uoprofilename) · [Русский](RU-UO-Topic-profiles-configuration#uoprofilename) · [English](EN-UO-Topic-profiles-configuration#uoprofilename) · [Deutsch](DE-UO-Topic-profiles-configuration#uoprofilename) · [Français](FR-UO-Topic-profiles-configuration#uoprofilename) · [Italiano](IT-UO-Topic-profiles-configuration#uoprofilename) · [Español](ES-UO-Topic-profiles-configuration#uoprofilename) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uoprofilename) · [日本語](JA-UO-Topic-profiles-configuration#uoprofilename) · [한국어](KO-UO-Topic-profiles-configuration#uoprofilename)
+[Українська](UO-Topic-profiles-configuration#uo-profilename) · [Русский](RU-UO-Topic-profiles-configuration#uo-profilename) · [English](EN-UO-Topic-profiles-configuration#uo-profilename) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-profilename) · [Français](FR-UO-Topic-profiles-configuration#uo-profilename) · [Italiano](IT-UO-Topic-profiles-configuration#uo-profilename) · [Español](ES-UO-Topic-profiles-configuration#uo-profilename) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-profilename) · [日本語](JA-UO-Topic-profiles-configuration#uo-profilename) · [한국어](KO-UO-Topic-profiles-configuration#uo-profilename)
 
 <a name="uo-profilename-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2596,8 +2594,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `dynamic` / `Any`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-21).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ProfileName`](JA-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgeprofilename): `bridge.ProfileName`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-F#helper-f388616b2852ce1d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ProfileName`](JA-Runtime-Helpers-A#helper-afe83dff6caaf76f): `bridge.ProfileName`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2612,7 +2610,7 @@ case "profilename": return new InjectionValue(bridge.ProfileName);
 <a name="uo-profileshardname"></a>
 ## UO.ProfileShardName
 
-[Українська](UO-Topic-profiles-configuration#uoprofileshardname) · [Русский](RU-UO-Topic-profiles-configuration#uoprofileshardname) · [English](EN-UO-Topic-profiles-configuration#uoprofileshardname) · [Deutsch](DE-UO-Topic-profiles-configuration#uoprofileshardname) · [Français](FR-UO-Topic-profiles-configuration#uoprofileshardname) · [Italiano](IT-UO-Topic-profiles-configuration#uoprofileshardname) · [Español](ES-UO-Topic-profiles-configuration#uoprofileshardname) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uoprofileshardname) · [日本語](JA-UO-Topic-profiles-configuration#uoprofileshardname) · [한국어](KO-UO-Topic-profiles-configuration#uoprofileshardname)
+[Українська](UO-Topic-profiles-configuration#uo-profileshardname) · [Русский](RU-UO-Topic-profiles-configuration#uo-profileshardname) · [English](EN-UO-Topic-profiles-configuration#uo-profileshardname) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-profileshardname) · [Français](FR-UO-Topic-profiles-configuration#uo-profileshardname) · [Italiano](IT-UO-Topic-profiles-configuration#uo-profileshardname) · [Español](ES-UO-Topic-profiles-configuration#uo-profileshardname) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-profileshardname) · [日本語](JA-UO-Topic-profiles-configuration#uo-profileshardname) · [한국어](KO-UO-Topic-profiles-configuration#uo-profileshardname)
 
 <a name="uo-profileshardname-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2742,8 +2740,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `dynamic` / `Any`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-26).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShardName`](JA-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeshardname): `bridge.ShardName`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-A#helper-af6cc269e52fb6a8).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShardName`](JA-Runtime-Helpers-5#helper-5684d2f5dc1b72c2): `bridge.ShardName`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2760,7 +2758,7 @@ case "shardname":
 <a name="uo-reqprofile"></a>
 ## UO.ReqProfile
 
-[Українська](UO-Topic-profiles-configuration#uoreqprofile) · [Русский](RU-UO-Topic-profiles-configuration#uoreqprofile) · [English](EN-UO-Topic-profiles-configuration#uoreqprofile) · [Deutsch](DE-UO-Topic-profiles-configuration#uoreqprofile) · [Français](FR-UO-Topic-profiles-configuration#uoreqprofile) · [Italiano](IT-UO-Topic-profiles-configuration#uoreqprofile) · [Español](ES-UO-Topic-profiles-configuration#uoreqprofile) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uoreqprofile) · [日本語](JA-UO-Topic-profiles-configuration#uoreqprofile) · [한국어](KO-UO-Topic-profiles-configuration#uoreqprofile)
+[Українська](UO-Topic-profiles-configuration#uo-reqprofile) · [Русский](RU-UO-Topic-profiles-configuration#uo-reqprofile) · [English](EN-UO-Topic-profiles-configuration#uo-reqprofile) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-reqprofile) · [Français](FR-UO-Topic-profiles-configuration#uo-reqprofile) · [Italiano](IT-UO-Topic-profiles-configuration#uo-reqprofile) · [Español](ES-UO-Topic-profiles-configuration#uo-reqprofile) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-reqprofile) · [日本語](JA-UO-Topic-profiles-configuration#uo-reqprofile) · [한국어](KO-UO-Topic-profiles-configuration#uo-reqprofile)
 
 <a name="uo-reqprofile-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2886,9 +2884,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-5).
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](JA-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosystemmessage): `SystemMessage(GetProfile(arguments.Length > 0 ? arguments[0] : new InjectionValue("lasttarget")))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetProfile`](JA-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuogetprofile): `GetProfile(arguments.Length > 0 ? arguments[0] : new InjectionValue("lasttarget"))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-0#helper-0e597eef8a2f6657).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](JA-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(GetProfile(arguments.Length > 0 ? arguments[0] : new InjectionValue("lasttarget")))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetProfile`](JA-Runtime-Helpers-B#helper-b2188aa159bbcf8f): `GetProfile(arguments.Length > 0 ? arguments[0] : new InjectionValue("lasttarget"))`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2908,9 +2906,9 @@ case "reqprofile":
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-5).
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](JA-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosystemmessage): `SystemMessage(GetProfile(arguments.Length > 0 ? arguments[0] : new InjectionValue("lasttarget")))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetProfile`](JA-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuogetprofile): `GetProfile(arguments.Length > 0 ? arguments[0] : new InjectionValue("lasttarget"))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-0#helper-0e597eef8a2f6657).
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](JA-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(GetProfile(arguments.Length > 0 ? arguments[0] : new InjectionValue("lasttarget")))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetProfile`](JA-Runtime-Helpers-B#helper-b2188aa159bbcf8f): `GetProfile(arguments.Length > 0 ? arguments[0] : new InjectionValue("lasttarget"))`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2929,7 +2927,7 @@ case "reqprofile":
 <a name="uo-resetprofile"></a>
 ## UO.ResetProfile
 
-[Українська](UO-Topic-profiles-configuration#uoresetprofile) · [Русский](RU-UO-Topic-profiles-configuration#uoresetprofile) · [English](EN-UO-Topic-profiles-configuration#uoresetprofile) · [Deutsch](DE-UO-Topic-profiles-configuration#uoresetprofile) · [Français](FR-UO-Topic-profiles-configuration#uoresetprofile) · [Italiano](IT-UO-Topic-profiles-configuration#uoresetprofile) · [Español](ES-UO-Topic-profiles-configuration#uoresetprofile) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uoresetprofile) · [日本語](JA-UO-Topic-profiles-configuration#uoresetprofile) · [한국어](KO-UO-Topic-profiles-configuration#uoresetprofile)
+[Українська](UO-Topic-profiles-configuration#uo-resetprofile) · [Русский](RU-UO-Topic-profiles-configuration#uo-resetprofile) · [English](EN-UO-Topic-profiles-configuration#uo-resetprofile) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-resetprofile) · [Français](FR-UO-Topic-profiles-configuration#uo-resetprofile) · [Italiano](IT-UO-Topic-profiles-configuration#uo-resetprofile) · [Español](ES-UO-Topic-profiles-configuration#uo-resetprofile) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-resetprofile) · [日本語](JA-UO-Topic-profiles-configuration#uo-resetprofile) · [한국어](KO-UO-Topic-profiles-configuration#uo-resetprofile)
 
 <a name="uo-resetprofile-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -3049,8 +3047,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-2).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ResetProfile`](JA-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgeresetprofile): `bridge.ResetProfile()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-C#helper-c9cec2dc5efa45f3).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ResetProfile`](JA-Runtime-Helpers-0#helper-0b4cbedf06f0c46b): `bridge.ResetProfile()`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -3065,7 +3063,7 @@ case "resetprofile": bridge.ResetProfile(); break;
 <a name="uo-saveconfig"></a>
 ## UO.SaveConfig
 
-[Українська](UO-Topic-profiles-configuration#uosaveconfig) · [Русский](RU-UO-Topic-profiles-configuration#uosaveconfig) · [English](EN-UO-Topic-profiles-configuration#uosaveconfig) · [Deutsch](DE-UO-Topic-profiles-configuration#uosaveconfig) · [Français](FR-UO-Topic-profiles-configuration#uosaveconfig) · [Italiano](IT-UO-Topic-profiles-configuration#uosaveconfig) · [Español](ES-UO-Topic-profiles-configuration#uosaveconfig) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uosaveconfig) · [日本語](JA-UO-Topic-profiles-configuration#uosaveconfig) · [한국어](KO-UO-Topic-profiles-configuration#uosaveconfig)
+[Українська](UO-Topic-profiles-configuration#uo-saveconfig) · [Русский](RU-UO-Topic-profiles-configuration#uo-saveconfig) · [English](EN-UO-Topic-profiles-configuration#uo-saveconfig) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-saveconfig) · [Français](FR-UO-Topic-profiles-configuration#uo-saveconfig) · [Italiano](IT-UO-Topic-profiles-configuration#uo-saveconfig) · [Español](ES-UO-Topic-profiles-configuration#uo-saveconfig) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-saveconfig) · [日本語](JA-UO-Topic-profiles-configuration#uo-saveconfig) · [한국어](KO-UO-Topic-profiles-configuration#uo-saveconfig)
 
 <a name="uo-saveconfig-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -3185,8 +3183,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.SaveConfig`](JA-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuosaveconfig).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SaveConfig`](JA-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgesaveconfig): `bridge.SaveConfig()`.
+- [`InjectionScript.Runtime.InjectionApiUO.SaveConfig`](JA-Runtime-Helpers-D#helper-d550dc34614cab80).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SaveConfig`](JA-Runtime-Helpers-5#helper-5a556197256f5342): `bridge.SaveConfig()`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -3201,7 +3199,7 @@ public void SaveConfig() => bridge.SaveConfig();
 <a name="uo-savehotkeys"></a>
 ## UO.SaveHotkeys
 
-[Українська](UO-Topic-profiles-configuration#uosavehotkeys) · [Русский](RU-UO-Topic-profiles-configuration#uosavehotkeys) · [English](EN-UO-Topic-profiles-configuration#uosavehotkeys) · [Deutsch](DE-UO-Topic-profiles-configuration#uosavehotkeys) · [Français](FR-UO-Topic-profiles-configuration#uosavehotkeys) · [Italiano](IT-UO-Topic-profiles-configuration#uosavehotkeys) · [Español](ES-UO-Topic-profiles-configuration#uosavehotkeys) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uosavehotkeys) · [日本語](JA-UO-Topic-profiles-configuration#uosavehotkeys) · [한국어](KO-UO-Topic-profiles-configuration#uosavehotkeys)
+[Українська](UO-Topic-profiles-configuration#uo-savehotkeys) · [Русский](RU-UO-Topic-profiles-configuration#uo-savehotkeys) · [English](EN-UO-Topic-profiles-configuration#uo-savehotkeys) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-savehotkeys) · [Français](FR-UO-Topic-profiles-configuration#uo-savehotkeys) · [Italiano](IT-UO-Topic-profiles-configuration#uo-savehotkeys) · [Español](ES-UO-Topic-profiles-configuration#uo-savehotkeys) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-savehotkeys) · [日本語](JA-UO-Topic-profiles-configuration#uo-savehotkeys) · [한국어](KO-UO-Topic-profiles-configuration#uo-savehotkeys)
 
 <a name="uo-savehotkeys-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -3321,8 +3319,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-2).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SaveHotkeys`](JA-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgesavehotkeys): `bridge.SaveHotkeys()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-3#helper-3a60414d2527c7fc).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SaveHotkeys`](JA-Runtime-Helpers-A#helper-a3639fbb024ad35f): `bridge.SaveHotkeys()`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -3337,7 +3335,7 @@ case "savehotkeys": bridge.SaveHotkeys(); break;
 <a name="uo-set"></a>
 ## UO.Set
 
-[Українська](UO-Topic-profiles-configuration#uoset) · [Русский](RU-UO-Topic-profiles-configuration#uoset) · [English](EN-UO-Topic-profiles-configuration#uoset) · [Deutsch](DE-UO-Topic-profiles-configuration#uoset) · [Français](FR-UO-Topic-profiles-configuration#uoset) · [Italiano](IT-UO-Topic-profiles-configuration#uoset) · [Español](ES-UO-Topic-profiles-configuration#uoset) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uoset) · [日本語](JA-UO-Topic-profiles-configuration#uoset) · [한국어](KO-UO-Topic-profiles-configuration#uoset)
+[Українська](UO-Topic-profiles-configuration#uo-set) · [Русский](RU-UO-Topic-profiles-configuration#uo-set) · [English](EN-UO-Topic-profiles-configuration#uo-set) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-set) · [Français](FR-UO-Topic-profiles-configuration#uo-set) · [Italiano](IT-UO-Topic-profiles-configuration#uo-set) · [Español](ES-UO-Topic-profiles-configuration#uo-set) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-set) · [日本語](JA-UO-Topic-profiles-configuration#uo-set) · [한국어](KO-UO-Topic-profiles-configuration#uo-set)
 
 <a name="uo-set-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -3457,9 +3455,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Set`](JA-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoset).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetFindDistance`](JA-Runtime-Helpers-9#classicuogamemanagersclassicuoinjectionapibridgesetfinddistance): `bridge.SetFindDistance(value)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGrabDelay`](JA-Runtime-Helpers-9#classicuogamemanagersclassicuoinjectionapibridgesetgrabdelay): `bridge.SetGrabDelay(value)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Set`](JA-Runtime-Helpers-4#helper-4024f7cce074d2cc).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetFindDistance`](JA-Runtime-Helpers-9#helper-9e86f2c1751a8fb7): `bridge.SetFindDistance(value)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGrabDelay`](JA-Runtime-Helpers-9#helper-99c1232bc8992938): `bridge.SetGrabDelay(value)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -3503,9 +3501,9 @@ public void Set(string name, int value)
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Set`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoset).
-- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](JA-Runtime-Helpers-F#injectionscriptruntimenumberconversionstrystr2int): `NumberConversions.TryStr2Int(valueStr, out var value)`.
-- [`InjectionScript.Runtime.InjectionApiUO.Set`](JA-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoset): `Set(name, valueInt)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Set`](JA-Runtime-Helpers-A#helper-ae035b8db8f18f06).
+- [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](JA-Runtime-Helpers-F#helper-f7c6a60c5d22cc91): `NumberConversions.TryStr2Int(valueStr, out var value)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Set`](JA-Runtime-Helpers-4#helper-4024f7cce074d2cc): `Set(name, valueInt)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -3528,7 +3526,7 @@ public void Set(string name, string valueStr)
 <a name="uo-setdefault"></a>
 ## UO.SetDefault
 
-[Українська](UO-Topic-profiles-configuration#uosetdefault) · [Русский](RU-UO-Topic-profiles-configuration#uosetdefault) · [English](EN-UO-Topic-profiles-configuration#uosetdefault) · [Deutsch](DE-UO-Topic-profiles-configuration#uosetdefault) · [Français](FR-UO-Topic-profiles-configuration#uosetdefault) · [Italiano](IT-UO-Topic-profiles-configuration#uosetdefault) · [Español](ES-UO-Topic-profiles-configuration#uosetdefault) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uosetdefault) · [日本語](JA-UO-Topic-profiles-configuration#uosetdefault) · [한국어](KO-UO-Topic-profiles-configuration#uosetdefault)
+[Українська](UO-Topic-profiles-configuration#uo-setdefault) · [Русский](RU-UO-Topic-profiles-configuration#uo-setdefault) · [English](EN-UO-Topic-profiles-configuration#uo-setdefault) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-setdefault) · [Français](FR-UO-Topic-profiles-configuration#uo-setdefault) · [Italiano](IT-UO-Topic-profiles-configuration#uo-setdefault) · [Español](ES-UO-Topic-profiles-configuration#uo-setdefault) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-setdefault) · [日本語](JA-UO-Topic-profiles-configuration#uo-setdefault) · [한국어](KO-UO-Topic-profiles-configuration#uo-setdefault)
 
 <a name="uo-setdefault-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -3657,10 +3655,10 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-3).
-- [`InjectionScript.Runtime.State.RuntimeDictionary.Set`](JA-Runtime-Helpers-7#injectionscriptruntimestateruntimedictionaryset): `state.Objects.Set(Text(0), Arg(1))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](JA-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliastext): `Text(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](JA-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliasarg): `Arg(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-1#helper-1d212f3bf5c64e7c).
+- [`InjectionScript.Runtime.State.RuntimeDictionary.Set`](JA-Runtime-Helpers-7#helper-7a1287893d4f497e): `state.Objects.Set(Text(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](JA-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](JA-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(1)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -3679,7 +3677,7 @@ case "setdefault":
 <a name="uo-seteasyuo"></a>
 ## UO.SetEasyUO
 
-[Українська](UO-Topic-profiles-configuration#uoseteasyuo) · [Русский](RU-UO-Topic-profiles-configuration#uoseteasyuo) · [English](EN-UO-Topic-profiles-configuration#uoseteasyuo) · [Deutsch](DE-UO-Topic-profiles-configuration#uoseteasyuo) · [Français](FR-UO-Topic-profiles-configuration#uoseteasyuo) · [Italiano](IT-UO-Topic-profiles-configuration#uoseteasyuo) · [Español](ES-UO-Topic-profiles-configuration#uoseteasyuo) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uoseteasyuo) · [日本語](JA-UO-Topic-profiles-configuration#uoseteasyuo) · [한국어](KO-UO-Topic-profiles-configuration#uoseteasyuo)
+[Українська](UO-Topic-profiles-configuration#uo-seteasyuo) · [Русский](RU-UO-Topic-profiles-configuration#uo-seteasyuo) · [English](EN-UO-Topic-profiles-configuration#uo-seteasyuo) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-seteasyuo) · [Français](FR-UO-Topic-profiles-configuration#uo-seteasyuo) · [Italiano](IT-UO-Topic-profiles-configuration#uo-seteasyuo) · [Español](ES-UO-Topic-profiles-configuration#uo-seteasyuo) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-seteasyuo) · [日本語](JA-UO-Topic-profiles-configuration#uo-seteasyuo) · [한국어](KO-UO-Topic-profiles-configuration#uo-seteasyuo)
 
 <a name="uo-seteasyuo-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -3799,10 +3797,10 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.SetEasyUO`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoseteasyuo).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetEasyUO`](JA-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeseteasyuo): `bridge.SetEasyUO(NumberConversions.ToInt(number), value.ToString())`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(number)`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `value.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.SetEasyUO`](JA-Runtime-Helpers-A#helper-a3c6ad4e4efe6b33).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetEasyUO`](JA-Runtime-Helpers-5#helper-52a91cc86def7a37): `bridge.SetEasyUO(NumberConversions.ToInt(number), value.ToString())`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(number)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](JA-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -3920,7 +3918,7 @@ Globals -> SharedGlobalStore -> named mutex -> atomic JSON replacement
 <a name="uo-setmulpath"></a>
 ## UO.SetMulPath
 
-[Українська](UO-Topic-profiles-configuration#uosetmulpath) · [Русский](RU-UO-Topic-profiles-configuration#uosetmulpath) · [English](EN-UO-Topic-profiles-configuration#uosetmulpath) · [Deutsch](DE-UO-Topic-profiles-configuration#uosetmulpath) · [Français](FR-UO-Topic-profiles-configuration#uosetmulpath) · [Italiano](IT-UO-Topic-profiles-configuration#uosetmulpath) · [Español](ES-UO-Topic-profiles-configuration#uosetmulpath) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uosetmulpath) · [日本語](JA-UO-Topic-profiles-configuration#uosetmulpath) · [한국어](KO-UO-Topic-profiles-configuration#uosetmulpath)
+[Українська](UO-Topic-profiles-configuration#uo-setmulpath) · [Русский](RU-UO-Topic-profiles-configuration#uo-setmulpath) · [English](EN-UO-Topic-profiles-configuration#uo-setmulpath) · [Deutsch](DE-UO-Topic-profiles-configuration#uo-setmulpath) · [Français](FR-UO-Topic-profiles-configuration#uo-setmulpath) · [Italiano](IT-UO-Topic-profiles-configuration#uo-setmulpath) · [Español](ES-UO-Topic-profiles-configuration#uo-setmulpath) · [繁體中文](ZH-TW-UO-Topic-profiles-configuration#uo-setmulpath) · [日本語](JA-UO-Topic-profiles-configuration#uo-setmulpath) · [한국어](KO-UO-Topic-profiles-configuration#uo-setmulpath)
 
 <a name="uo-setmulpath-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -4043,8 +4041,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.SetMulPath`](JA-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuosetmulpath).
-- [`InjectionScript.Runtime.InjectionValue.ToString`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `pathValue.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.SetMulPath`](JA-Runtime-Helpers-4#helper-4dc7a96757270342).
+- [`InjectionScript.Runtime.InjectionValue.ToString`](JA-Runtime-Helpers-6#helper-62aab63838058ca3): `pathValue.ToString()`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 

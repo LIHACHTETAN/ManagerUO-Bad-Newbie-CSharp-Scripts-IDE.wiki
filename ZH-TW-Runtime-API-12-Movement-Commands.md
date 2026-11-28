@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-addstep"></a>
-### [UO.AddStep](ZH-TW-UO-Topic-movement#uoaddstep)
+### [UO.AddStep](ZH-TW-UO-Topic-movement#uo-addstep)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-cancelmove"></a>
-### [UO.CancelMove](ZH-TW-UO-Topic-movement#uocancelmove)
+### [UO.CancelMove](ZH-TW-UO-Topic-movement#uo-cancelmove)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-getdirection"></a>
-### [UO.GetDirection](ZH-TW-UO-Topic-movement#uogetdirection)
+### [UO.GetDirection](ZH-TW-UO-Topic-movement#uo-getdirection)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-getnextstepz"></a>
-### [UO.GetNextStepZ](ZH-TW-UO-Topic-world-geometry#uogetnextstepz)
+### [UO.GetNextStepZ](ZH-TW-UO-Topic-world-geometry#uo-getnextstepz)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-getwalkmounttimer"></a>
-### [UO.GetWalkMountTimer](ZH-TW-UO-Topic-movement#uogetwalkmounttimer)
+### [UO.GetWalkMountTimer](ZH-TW-UO-Topic-movement#uo-getwalkmounttimer)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-getwalkunmounttimer"></a>
-### [UO.GetWalkUnmountTimer](ZH-TW-UO-Topic-movement#uogetwalkunmounttimer)
+### [UO.GetWalkUnmountTimer](ZH-TW-UO-Topic-movement#uo-getwalkunmounttimer)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-laststepquseddoor"></a>
-### [UO.LastStepQUsedDoor](ZH-TW-UO-Topic-movement#uolaststepquseddoor)
+### [UO.LastStepQUsedDoor](ZH-TW-UO-Topic-movement#uo-laststepquseddoor)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-massmove"></a>
-### [UO.MassMove](ZH-TW-UO-Topic-items#uomassmove-1)
+### [UO.MassMove](ZH-TW-UO-Topic-items#uo-massmove)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-masspricemove"></a>
-### [UO.MassPriceMove](ZH-TW-UO-Topic-shops-vendors#uomasspricemove-1)
+### [UO.MassPriceMove](ZH-TW-UO-Topic-shops-vendors#uo-masspricemove)
 
 [商店和供應商](ZH-TW-UO-Topic-shops-vendors)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-move"></a>
-### [UO.Move](ZH-TW-UO-Topic-movement#uomove)
+### [UO.Move](ZH-TW-UO-Topic-movement#uo-move)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-movebetweentwocorners"></a>
-### [UO.moveBetweenTwoCorners](ZH-TW-UO-Topic-movement-Part-2#uomovebetweentwocorners)
+### [UO.moveBetweenTwoCorners](ZH-TW-UO-Topic-movement-Part-2#uo-movebetweentwocorners)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-moveboat"></a>
-### [UO.MoveBoat](ZH-TW-UO-Topic-boats#uomoveboat-1)
+### [UO.MoveBoat](ZH-TW-UO-Topic-boats#uo-moveboat)
 
 [船](ZH-TW-UO-Topic-boats)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-moveexitondisconnect"></a>
-### [UO.moveExitOnDisconnect](ZH-TW-UO-Topic-movement-Part-2#uomoveexitondisconnect)
+### [UO.moveExitOnDisconnect](ZH-TW-UO-Topic-movement-Part-2#uo-moveexitondisconnect)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-moveheuristicmult"></a>
-### [UO.moveHeuristicMult](ZH-TW-UO-Topic-movement-Part-2#uomoveheuristicmult)
+### [UO.moveHeuristicMult](ZH-TW-UO-Topic-movement-Part-2#uo-moveheuristicmult)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-moveitem"></a>
-### [UO.MoveItem](ZH-TW-UO-Topic-items-Part-2#uomoveitem)
+### [UO.MoveItem](ZH-TW-UO-Topic-items-Part-2#uo-moveitem)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -127,7 +127,7 @@
 
 
 <a id="api-uo-moveitems"></a>
-### [UO.MoveItems](ZH-TW-UO-Topic-items-Part-2#uomoveitems)
+### [UO.MoveItems](ZH-TW-UO-Topic-items-Part-2#uo-moveitems)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -135,23 +135,21 @@
 
 
 <a id="api-uo-moveoff"></a>
-### [UO.MoveOff](ZH-TW-UO-Topic-movement#uomoveoff)
+### [UO.MoveOff](ZH-TW-UO-Topic-movement#uo-moveoff)
 
 [運動](ZH-TW-UO-Topic-movement)
 
-停用透過 API 按鍵步進移動。
 
 
 <a id="api-uo-moveon"></a>
-### [UO.MoveOn](ZH-TW-UO-Topic-movement#uomoveon)
+### [UO.MoveOn](ZH-TW-UO-Topic-movement#uo-moveon)
 
 [運動](ZH-TW-UO-Topic-movement)
 
-啟用透過 API 按鍵步進移動。
 
 
 <a id="api-uo-moverstop"></a>
-### [UO.MoverStop](ZH-TW-UO-Topic-movement#uomoverstop)
+### [UO.MoverStop](ZH-TW-UO-Topic-movement#uo-moverstop)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -159,7 +157,7 @@
 
 
 <a id="api-uo-moveturncost"></a>
-### [UO.moveTurnCost](ZH-TW-UO-Topic-movement-Part-2#uomoveturncost)
+### [UO.moveTurnCost](ZH-TW-UO-Topic-movement-Part-2#uo-moveturncost)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -167,15 +165,15 @@
 
 
 <a id="api-uo-movexy"></a>
-### [UO.MoveXY](ZH-TW-UO-Topic-movement#uomovexy)
+### [UO.MoveXY](ZH-TW-UO-Topic-movement#uo-movexy)
 
 [運動](ZH-TW-UO-Topic-movement)
 
-使用五個必需參數將字元移到 X/Y 並等待結果。
+使用五個必需參數將字元移到 X/Y 並等待結果。 五個必要引數之後，可依照所示順序傳入最多八個選用引數。
 
 
 <a id="api-uo-movexyz"></a>
-### [UO.MoveXYZ](ZH-TW-UO-Topic-movement#uomovexyz)
+### [UO.MoveXYZ](ZH-TW-UO-Topic-movement#uo-movexyz)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -183,7 +181,7 @@
 
 
 <a id="api-uo-predicteddirection"></a>
-### [UO.PredictedDirection](ZH-TW-UO-Topic-movement-Part-2#uopredicteddirection)
+### [UO.PredictedDirection](ZH-TW-UO-Topic-movement-Part-2#uo-predicteddirection)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -191,7 +189,7 @@
 
 
 <a id="api-uo-removeearrings"></a>
-### [UO.RemoveEarrings](ZH-TW-UO-Topic-character-Part-4#uoremoveearrings)
+### [UO.RemoveEarrings](ZH-TW-UO-Topic-character-Part-4#uo-removeearrings)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -199,7 +197,7 @@
 
 
 <a id="api-uo-removefigure"></a>
-### [UO.RemoveFigure](ZH-TW-UO-Topic-client-ui#uoremovefigure)
+### [UO.RemoveFigure](ZH-TW-UO-Topic-client-ui#uo-removefigure)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
@@ -207,7 +205,7 @@
 
 
 <a id="api-uo-removefromparty"></a>
-### [UO.RemoveFromParty](ZH-TW-UO-Topic-party#uoremovefromparty)
+### [UO.RemoveFromParty](ZH-TW-UO-Topic-party#uo-removefromparty)
 
 [隊伍](ZH-TW-UO-Topic-party)
 
@@ -215,7 +213,7 @@
 
 
 <a id="api-uo-removehat"></a>
-### [UO.RemoveHat](ZH-TW-UO-Topic-character-Part-4#uoremovehat)
+### [UO.RemoveHat](ZH-TW-UO-Topic-character-Part-4#uo-removehat)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -223,7 +221,7 @@
 
 
 <a id="api-uo-removeneckless"></a>
-### [UO.RemoveNeckless](ZH-TW-UO-Topic-character-Part-4#uoremoveneckless)
+### [UO.RemoveNeckless](ZH-TW-UO-Topic-character-Part-4#uo-removeneckless)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -231,7 +229,7 @@
 
 
 <a id="api-uo-removering"></a>
-### [UO.RemoveRing](ZH-TW-UO-Topic-character-Part-4#uoremovering)
+### [UO.RemoveRing](ZH-TW-UO-Topic-character-Part-4#uo-removering)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -239,7 +237,7 @@
 
 
 <a id="api-uo-removeuserstatic"></a>
-### [UO.RemoveUserStatic](ZH-TW-UO-Topic-world-geometry-Part-2#uoremoveuserstatic)
+### [UO.RemoveUserStatic](ZH-TW-UO-Topic-world-geometry-Part-2#uo-removeuserstatic)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -247,7 +245,7 @@
 
 
 <a id="api-uo-specmove"></a>
-### [UO.Specmove](ZH-TW-UO-Topic-combat#uospecmove)
+### [UO.Specmove](ZH-TW-UO-Topic-combat#uo-specmove)
 
 [戰鬥](ZH-TW-UO-Topic-combat)
 
@@ -255,7 +253,7 @@
 
 
 <a id="api-uo-step"></a>
-### [UO.Step](ZH-TW-UO-Topic-movement-Part-2#uostep)
+### [UO.Step](ZH-TW-UO-Topic-movement-Part-2#uo-step)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -263,7 +261,7 @@
 
 
 <a id="api-uo-stepq"></a>
-### [UO.StepQ](ZH-TW-UO-Topic-movement-Part-2#uostepq)
+### [UO.StepQ](ZH-TW-UO-Topic-movement-Part-2#uo-stepq)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -271,7 +269,7 @@
 
 
 <a id="api-uo-stopboat"></a>
-### [UO.StopBoat](ZH-TW-UO-Topic-boats#uostopboat-1)
+### [UO.StopBoat](ZH-TW-UO-Topic-boats#uo-stopboat)
 
 [船](ZH-TW-UO-Topic-boats)
 

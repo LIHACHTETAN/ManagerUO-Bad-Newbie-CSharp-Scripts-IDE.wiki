@@ -7,7 +7,7 @@
 Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
 
 <a id="api-uo-getabilityid"></a>
-### [UO.GetAbilityID](FR-UO-Topic-combat#uogetabilityid)
+### [UO.GetAbilityID](FR-UO-Topic-combat#uo-getabilityid)
 
 [Combat](FR-UO-Topic-combat)
 
@@ -15,7 +15,7 @@ Résout un nom de capacité d'arme ou une chaîne numérique dans le répertoire
 
 
 <a id="api-uo-getabilityname"></a>
-### [UO.GetAbilityName](FR-UO-Topic-combat#uogetabilityname)
+### [UO.GetAbilityName](FR-UO-Topic-combat#uo-getabilityname)
 
 [Combat](FR-UO-Topic-combat)
 
@@ -23,7 +23,7 @@ Renvoie le nom de la capacité d'une arme depuis son répertoire ID.
 
 
 <a id="api-uo-getactiveability"></a>
-### [UO.GetActiveAbility](FR-UO-Topic-combat#uogetactiveability)
+### [UO.GetActiveAbility](FR-UO-Topic-combat#uo-getactiveability)
 
 [Combat](FR-UO-Topic-combat)
 
@@ -31,7 +31,7 @@ Lit le nom de la capacité de combat activée de votre personnage.
 
 
 <a id="api-uo-getweaponabilities"></a>
-### [UO.GetWeaponAbilities](FR-UO-Topic-combat#uogetweaponabilities-1)
+### [UO.GetWeaponAbilities](FR-UO-Topic-combat#uo-getweaponabilities)
 
 [Combat](FR-UO-Topic-combat)
 
@@ -39,7 +39,7 @@ Bridge lit Player.Abilities, applique ((byte)valeur & 0x7F), stocke ID positif d
 
 
 <a id="api-uo-useability"></a>
-### [UO.UseAbility](FR-UO-Topic-combat#uouseability)
+### [UO.UseAbility](FR-UO-Topic-combat#uo-useability)
 
 [Combat](FR-UO-Topic-combat)
 
@@ -47,7 +47,7 @@ Demande la capacité disponible pour l’arme actuelle.
 
 
 <a id="api-uo-useprimaryability"></a>
-### [UO.UsePrimaryAbility](FR-UO-Topic-combat#uouseprimaryability)
+### [UO.UsePrimaryAbility](FR-UO-Topic-combat#uo-useprimaryability)
 
 [Combat](FR-UO-Topic-combat)
 
@@ -55,7 +55,7 @@ Invoque la capacité principale de l'arme.
 
 
 <a id="api-uo-usesecondaryability"></a>
-### [UO.UseSecondaryAbility](FR-UO-Topic-combat#uousesecondaryability)
+### [UO.UseSecondaryAbility](FR-UO-Topic-combat#uo-usesecondaryability)
 
 [Combat](FR-UO-Topic-combat)
 

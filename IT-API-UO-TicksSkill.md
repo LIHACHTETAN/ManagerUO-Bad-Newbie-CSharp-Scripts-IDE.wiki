@@ -119,7 +119,7 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.TicksSkill`](IT-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoticksskill).
+- [`InjectionScript.Runtime.InjectionApiUO.TicksSkill`](IT-Runtime-Helpers-8#helper-8413268c9ac41c6f).
 
 Codice interno di implementazione; non è uno script autonomo.
 

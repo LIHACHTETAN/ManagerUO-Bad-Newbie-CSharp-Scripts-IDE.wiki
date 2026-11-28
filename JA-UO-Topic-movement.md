@@ -13,24 +13,24 @@
 
 |トピック |コマンドと説明 |
 | --- | --- |
-| Follow | [UO.Follow](JA-UO-Topic-movement#uofollow) - 背景追従、距離、停止。 |
-| Move | [UO.Move](JA-UO-Topic-movement#uomove) |
-| MoveXY | [UO.MoveXY](JA-UO-Topic-movement#uomovexy) |
-| MoveXYZ | [UO.MoveXYZ](JA-UO-Topic-movement#uomovexyz) |
-| Step | [UO.Step](JA-UO-Topic-movement-Part-2#uostep) |
-| StepQ | [UO.StepQ](JA-UO-Topic-movement-Part-2#uostepq) |
-| Direction | [UO.Direction](JA-UO-Topic-movement#uodirection) |
-| CalcDir | [UO.CalcDir](JA-UO-Topic-movement#uocalcdir) |
-| AlwaysRun | [UO.AlwaysRun](JA-UO-Topic-movement#uoalwaysrun) |
-|パスファインディング | [UO.GetPathArray](JA-UO-Topic-movement#uogetpatharray) · [UO.GetPathArray3D](JA-UO-Topic-movement#uogetpatharray3d-1) ​​ |
-| GetPathArray | [UO.GetPathArray](JA-UO-Topic-movement#uogetpatharray) |
-| GetPathArray3D | [UO.GetPathArray3D](JA-UO-Topic-movement#uogetpatharray3d-1) |
-| ClientPath | [UO.ClientPath](JA-UO-Topic-profiles-configuration#uoclientpath) - ゲームルートではなく、クライアントフォルダーへのパス。 「プロファイルと設定」を参照してください。 |
-| Doors | [UO.OpenDoor](JA-UO-Topic-movement-Part-2#uoopendoor) · [UO.LastStepQUsedDoor](JA-UO-Topic-movement#uolaststepquseddoor) · [UO.moveOpenDoor](JA-UO-Topic-movement-Part-2#uomoveopendoor) |
-| Obstacles | [UO.IsWorldCellPassable](JA-UO-Topic-world-geometry-Part-2#uoisworldcellpassable) · [UO.SetBadLocation](JA-UO-Topic-search-Part-2#uosetbadlocation) · [UO.moveThroughNPC](JA-UO-Topic-movement-Part-2#uomovethroughnpc) · [UO.moveThroughCorner](JA-UO-Topic-movement-Part-2#uomovethroughcorner) |
-|動作設定 | [UO.moveCheckStamina](JA-UO-Topic-movement-Part-2#uomovecheckstamina) · [UO.moveExitOnDisconnect](JA-UO-Topic-movement-Part-2#uomoveexitondisconnect) ​​· [UO.moveHeuristicMult](JA-UO-Topic-movement-Part-2#uomoveheuristicmult) · [UO.moveTurnCost](JA-UO-Topic-movement-Part-2#uomoveturncost) · [UO.moveBetweenTwoCorners](JA-UO-Topic-movement-Part-2#uomovebetweentwocorners) |
-| Predicted X / Y / Z | [UO.PredictedX](JA-UO-Topic-movement-Part-2#uopredictedx) · [UO.PredictedY](JA-UO-Topic-movement-Part-2#uopredictedy) · [UO.PredictedZ](JA-UO-Topic-movement-Part-2#uopredictedz) |
-|移動タイマー | [UO.GetRunMountTimer](JA-UO-Topic-movement#uogetrunmounttimer) · [UO.GetRunUnMountTimer](JA-UO-Topic-movement#uogetrununmounttimer) · [UO.GetWalkMountTimer](JA-UO-Topic-movement#uogetwalkmounttimer) · [UO.GetWalkUnmountTimer](JA-UO-Topic-movement#uogetwalkunmounttimer) · [UO.SetRunMountTimer](JA-UO-Topic-movement-Part-2#uosetrunmounttimer) · [UO.SetRunUnmountTimer](JA-UO-Topic-movement-Part-2#uosetrununmounttimer) · [UO.SetWalkMountTimer](JA-UO-Topic-movement-Part-2#uosetwalkmounttimer) · [UO.SetWalkUnmountTimer](JA-UO-Topic-movement-Part-2#uosetwalkunmounttimer) |
+| Follow | [UO.Follow](JA-UO-Topic-movement#uo-follow) - 背景追従、距離、停止。 |
+| Move | [UO.Move](JA-UO-Topic-movement#uo-move) |
+| MoveXY | [UO.MoveXY](JA-UO-Topic-movement#uo-movexy) |
+| MoveXYZ | [UO.MoveXYZ](JA-UO-Topic-movement#uo-movexyz) |
+| Step | [UO.Step](JA-UO-Topic-movement-Part-2#uo-step) |
+| StepQ | [UO.StepQ](JA-UO-Topic-movement-Part-2#uo-stepq) |
+| Direction | [UO.Direction](JA-UO-Topic-movement#uo-direction) |
+| CalcDir | [UO.CalcDir](JA-UO-Topic-movement#uo-calcdir) |
+| AlwaysRun | [UO.AlwaysRun](JA-UO-Topic-movement#uo-alwaysrun) |
+|パスファインディング | [UO.GetPathArray](JA-UO-Topic-movement#uo-getpatharray) · [UO.GetPathArray3D](JA-UO-Topic-movement#uo-getpatharray3d) ​​ |
+| GetPathArray | [UO.GetPathArray](JA-UO-Topic-movement#uo-getpatharray) |
+| GetPathArray3D | [UO.GetPathArray3D](JA-UO-Topic-movement#uo-getpatharray3d) |
+| ClientPath | [UO.ClientPath](JA-UO-Topic-profiles-configuration#uo-clientpath) - ゲームルートではなく、クライアントフォルダーへのパス。 「プロファイルと設定」を参照してください。 |
+| Doors | [UO.OpenDoor](JA-UO-Topic-movement-Part-2#uo-opendoor) · [UO.LastStepQUsedDoor](JA-UO-Topic-movement#uo-laststepquseddoor) · [UO.moveOpenDoor](JA-UO-Topic-movement-Part-2#uo-moveopendoor) |
+| Obstacles | [UO.IsWorldCellPassable](JA-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [UO.SetBadLocation](JA-UO-Topic-search-Part-2#uo-setbadlocation) · [UO.moveThroughNPC](JA-UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveThroughCorner](JA-UO-Topic-movement-Part-2#uo-movethroughcorner) |
+|動作設定 | [UO.moveCheckStamina](JA-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](JA-UO-Topic-movement-Part-2#uo-moveexitondisconnect) ​​· [UO.moveHeuristicMult](JA-UO-Topic-movement-Part-2#uo-moveheuristicmult) · UO.moveHiddenObstacleRadius · [UO.moveTurnCost](JA-UO-Topic-movement-Part-2#uo-moveturncost) · [UO.moveBetweenTwoCorners](JA-UO-Topic-movement-Part-2#uo-movebetweentwocorners) |
+| Predicted X / Y / Z | [UO.PredictedX](JA-UO-Topic-movement-Part-2#uo-predictedx) · [UO.PredictedY](JA-UO-Topic-movement-Part-2#uo-predictedy) · [UO.PredictedZ](JA-UO-Topic-movement-Part-2#uo-predictedz) |
+|移動タイマー | [UO.GetRunMountTimer](JA-UO-Topic-movement#uo-getrunmounttimer) · [UO.GetRunUnMountTimer](JA-UO-Topic-movement#uo-getrununmounttimer) · [UO.GetWalkMountTimer](JA-UO-Topic-movement#uo-getwalkmounttimer) · [UO.GetWalkUnmountTimer](JA-UO-Topic-movement#uo-getwalkunmounttimer) · [UO.SetRunMountTimer](JA-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [UO.SetRunUnmountTimer](JA-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [UO.SetWalkMountTimer](JA-UO-Topic-movement-Part-2#uo-setwalkmounttimer) · [UO.SetWalkUnmountTimer](JA-UO-Topic-movement-Part-2#uo-setwalkunmounttimer) |
 
 <a id="все-команды-темы"></a>
 ## すべてのテーマコマンド
@@ -40,27 +40,27 @@
 
 ### Direction
 
-[UO.Dir](JA-UO-Topic-movement#uodir) · [UO.Direction](JA-UO-Topic-movement#uodirection) · [UO.GetDir](JA-UO-Topic-movement#uogetdir) · [UO.GetDirection](JA-UO-Topic-movement#uogetdirection) · [UO.CalcDir](JA-UO-Topic-movement#uocalcdir) · [UO.PredictedDirection](JA-UO-Topic-movement-Part-2#uopredicteddirection)
+[UO.Dir](JA-UO-Topic-movement#uo-dir) · [UO.Direction](JA-UO-Topic-movement#uo-direction) · [UO.GetDir](JA-UO-Topic-movement#uo-getdir) · [UO.GetDirection](JA-UO-Topic-movement#uo-getdirection) · [UO.CalcDir](JA-UO-Topic-movement#uo-calcdir) · [UO.PredictedDirection](JA-UO-Topic-movement-Part-2#uo-predicteddirection)
 
 ### 経路探索
 
-[UO.GetPathArray](JA-UO-Topic-movement#uogetpatharray) · [UO.GetPathArray3D](JA-UO-Topic-movement#uogetpatharray3d-1) · [UO.AddStep](JA-UO-Topic-movement#uoaddstep) · [UO.AddDir](JA-UO-Topic-movement#uoadddir)
+[UO.GetPathArray](JA-UO-Topic-movement#uo-getpatharray) · [UO.GetPathArray3D](JA-UO-Topic-movement#uo-getpatharray3d) · [UO.AddStep](JA-UO-Topic-movement#uo-addstep) · [UO.AddDir](JA-UO-Topic-movement#uo-adddir)
 
 ### ドア
 
-[UO.OpenDoor](JA-UO-Topic-movement-Part-2#uoopendoor) · [UO.LastStepQUsedDoor](JA-UO-Topic-movement#uolaststepquseddoor)
+[UO.OpenDoor](JA-UO-Topic-movement-Part-2#uo-opendoor) · [UO.LastStepQUsedDoor](JA-UO-Topic-movement#uo-laststepquseddoor)
 
 ### 動作設定
 
-[UO.moveBetweenTwoCorners](JA-UO-Topic-movement-Part-2#uomovebetweentwocorners) · [UO.moveCheckStamina](JA-UO-Topic-movement-Part-2#uomovecheckstamina) · [UO.moveExitOnDisconnect](JA-UO-Topic-movement-Part-2#uomoveexitondisconnect) · [UO.moveHeuristicMult](JA-UO-Topic-movement-Part-2#uomoveheuristicmult) · [UO.moveOpenDoor](JA-UO-Topic-movement-Part-2#uomoveopendoor) · [UO.moveThroughCorner](JA-UO-Topic-movement-Part-2#uomovethroughcorner) · [UO.moveThroughNPC](JA-UO-Topic-movement-Part-2#uomovethroughnpc) · [UO.moveTurnCost](JA-UO-Topic-movement-Part-2#uomoveturncost)
+[UO.moveBetweenTwoCorners](JA-UO-Topic-movement-Part-2#uo-movebetweentwocorners) · [UO.moveCheckStamina](JA-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](JA-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](JA-UO-Topic-movement-Part-2#uo-moveheuristicmult) · UO.moveHiddenObstacleRadius · [UO.moveOpenDoor](JA-UO-Topic-movement-Part-2#uo-moveopendoor) · [UO.moveThroughCorner](JA-UO-Topic-movement-Part-2#uo-movethroughcorner) · [UO.moveThroughNPC](JA-UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveTurnCost](JA-UO-Topic-movement-Part-2#uo-moveturncost)
 
 ### 予測 X / Y / Z
 
-[UO.PredictedX](JA-UO-Topic-movement-Part-2#uopredictedx) · [UO.PredictedY](JA-UO-Topic-movement-Part-2#uopredictedy) · [UO.PredictedZ](JA-UO-Topic-movement-Part-2#uopredictedz)
+[UO.PredictedX](JA-UO-Topic-movement-Part-2#uo-predictedx) · [UO.PredictedY](JA-UO-Topic-movement-Part-2#uo-predictedy) · [UO.PredictedZ](JA-UO-Topic-movement-Part-2#uo-predictedz)
 
 ### 移動タイマー
 
-[UO.GetRunMountTimer](JA-UO-Topic-movement#uogetrunmounttimer) · [UO.GetRunUnMountTimer](JA-UO-Topic-movement#uogetrununmounttimer) · [UO.GetWalkMountTimer](JA-UO-Topic-movement#uogetwalkmounttimer) · [UO.GetWalkUnmountTimer](JA-UO-Topic-movement#uogetwalkunmounttimer) · [UO.SetRunMountTimer](JA-UO-Topic-movement-Part-2#uosetrunmounttimer) · [UO.SetRunUnmountTimer](JA-UO-Topic-movement-Part-2#uosetrununmounttimer) · [UO.SetWalkMountTimer](JA-UO-Topic-movement-Part-2#uosetwalkmounttimer) · [UO.SetWalkUnmountTimer](JA-UO-Topic-movement-Part-2#uosetwalkunmounttimer)
+[UO.GetRunMountTimer](JA-UO-Topic-movement#uo-getrunmounttimer) · [UO.GetRunUnMountTimer](JA-UO-Topic-movement#uo-getrununmounttimer) · [UO.GetWalkMountTimer](JA-UO-Topic-movement#uo-getwalkmounttimer) · [UO.GetWalkUnmountTimer](JA-UO-Topic-movement#uo-getwalkunmounttimer) · [UO.SetRunMountTimer](JA-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [UO.SetRunUnmountTimer](JA-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [UO.SetWalkMountTimer](JA-UO-Topic-movement-Part-2#uo-setwalkmounttimer) · [UO.SetWalkUnmountTimer](JA-UO-Topic-movement-Part-2#uo-setwalkunmounttimer)
 
 ## このトピックに関する例
 
@@ -68,7 +68,7 @@
 
 ### UO.GetPathArray3D
 
-[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-movement#uogetpatharray3d-1)
+[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-movement#uo-getpatharray3d)
 
 ```csharp
 var x = UO.GetX();
@@ -95,7 +95,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 <a name="uo-adddir"></a>
 ## UO.AddDir
 
-[Українська](UO-Topic-movement#uoadddir) · [Русский](RU-UO-Topic-movement#uoadddir) · [English](EN-UO-Topic-movement#uoadddir) · [Deutsch](DE-UO-Topic-movement#uoadddir) · [Français](FR-UO-Topic-movement#uoadddir) · [Italiano](IT-UO-Topic-movement#uoadddir) · [Español](ES-UO-Topic-movement#uoadddir) · [繁體中文](ZH-TW-UO-Topic-movement#uoadddir) · [日本語](JA-UO-Topic-movement#uoadddir) · [한국어](KO-UO-Topic-movement#uoadddir)
+[Українська](UO-Topic-movement#uo-adddir) · [Русский](RU-UO-Topic-movement#uo-adddir) · [English](EN-UO-Topic-movement#uo-adddir) · [Deutsch](DE-UO-Topic-movement#uo-adddir) · [Français](FR-UO-Topic-movement#uo-adddir) · [Italiano](IT-UO-Topic-movement#uo-adddir) · [Español](ES-UO-Topic-movement#uo-adddir) · [繁體中文](ZH-TW-UO-Topic-movement#uo-adddir) · [日本語](JA-UO-Topic-movement#uo-adddir) · [한국어](KO-UO-Topic-movement#uo-adddir)
 
 <a name="uo-adddir-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -217,9 +217,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](JA-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliaslegacylist): `LegacyList(name)`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `value.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-6#helper-685bbe2236caf830).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](JA-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList(name)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](JA-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -246,7 +246,7 @@ case "adddir":
 <a name="uo-addstep"></a>
 ## UO.AddStep
 
-[Українська](UO-Topic-movement#uoaddstep) · [Русский](RU-UO-Topic-movement#uoaddstep) · [English](EN-UO-Topic-movement#uoaddstep) · [Deutsch](DE-UO-Topic-movement#uoaddstep) · [Français](FR-UO-Topic-movement#uoaddstep) · [Italiano](IT-UO-Topic-movement#uoaddstep) · [Español](ES-UO-Topic-movement#uoaddstep) · [繁體中文](ZH-TW-UO-Topic-movement#uoaddstep) · [日本語](JA-UO-Topic-movement#uoaddstep) · [한국어](KO-UO-Topic-movement#uoaddstep)
+[Українська](UO-Topic-movement#uo-addstep) · [Русский](RU-UO-Topic-movement#uo-addstep) · [English](EN-UO-Topic-movement#uo-addstep) · [Deutsch](DE-UO-Topic-movement#uo-addstep) · [Français](FR-UO-Topic-movement#uo-addstep) · [Italiano](IT-UO-Topic-movement#uo-addstep) · [Español](ES-UO-Topic-movement#uo-addstep) · [繁體中文](ZH-TW-UO-Topic-movement#uo-addstep) · [日本語](JA-UO-Topic-movement#uo-addstep) · [한국어](KO-UO-Topic-movement#uo-addstep)
 
 <a name="uo-addstep-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -363,9 +363,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-1).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](JA-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliaslegacylist): `LegacyList(name)`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `value.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-1#helper-17111d5c209122e5).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](JA-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList(name)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](JA-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -392,7 +392,7 @@ case "adddir":
 <a name="uo-alwaysrun"></a>
 ## UO.AlwaysRun
 
-[Українська](UO-Topic-movement#uoalwaysrun) · [English](EN-UO-Topic-movement#uoalwaysrun) · [Русский](RU-UO-Topic-movement#uoalwaysrun) · [Deutsch](DE-UO-Topic-movement#uoalwaysrun) · [Français](FR-UO-Topic-movement#uoalwaysrun) · [Italiano](IT-UO-Topic-movement#uoalwaysrun) · [Español](ES-UO-Topic-movement#uoalwaysrun) · [繁體中文](ZH-TW-UO-Topic-movement#uoalwaysrun) · [日本語](JA-UO-Topic-movement#uoalwaysrun) · [한국어](KO-UO-Topic-movement#uoalwaysrun)
+[Українська](UO-Topic-movement#uo-alwaysrun) · [English](EN-UO-Topic-movement#uo-alwaysrun) · [Русский](RU-UO-Topic-movement#uo-alwaysrun) · [Deutsch](DE-UO-Topic-movement#uo-alwaysrun) · [Français](FR-UO-Topic-movement#uo-alwaysrun) · [Italiano](IT-UO-Topic-movement#uo-alwaysrun) · [Español](ES-UO-Topic-movement#uo-alwaysrun) · [繁體中文](ZH-TW-UO-Topic-movement#uo-alwaysrun) · [日本語](JA-UO-Topic-movement#uo-alwaysrun) · [한국어](KO-UO-Topic-movement#uo-alwaysrun)
 
 ### C# シグネチャ
 
@@ -458,7 +458,7 @@ UO.AlwaysRun(previous);
 <a name="uo-calcdir"></a>
 ## UO.CalcDir
 
-[Українська](UO-Topic-movement#uocalcdir) · [Русский](RU-UO-Topic-movement#uocalcdir) · [English](EN-UO-Topic-movement#uocalcdir) · [Deutsch](DE-UO-Topic-movement#uocalcdir) · [Français](FR-UO-Topic-movement#uocalcdir) · [Italiano](IT-UO-Topic-movement#uocalcdir) · [Español](ES-UO-Topic-movement#uocalcdir) · [繁體中文](ZH-TW-UO-Topic-movement#uocalcdir) · [日本語](JA-UO-Topic-movement#uocalcdir) · [한국어](KO-UO-Topic-movement#uocalcdir)
+[Українська](UO-Topic-movement#uo-calcdir) · [Русский](RU-UO-Topic-movement#uo-calcdir) · [English](EN-UO-Topic-movement#uo-calcdir) · [Deutsch](DE-UO-Topic-movement#uo-calcdir) · [Français](FR-UO-Topic-movement#uo-calcdir) · [Italiano](IT-UO-Topic-movement#uo-calcdir) · [Español](ES-UO-Topic-movement#uo-calcdir) · [繁體中文](ZH-TW-UO-Topic-movement#uo-calcdir) · [日本語](JA-UO-Topic-movement#uo-calcdir) · [한국어](KO-UO-Topic-movement#uo-calcdir)
 
 <a name="uo-calcdir-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -645,9 +645,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility).
-- [`InjectionScript.Runtime.InjectionApiUO.CalculateDirection`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuocalculatedirection): `CalculateDirection(Arg(0), Arg(1), Arg(2), Arg(3))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-3#helper-32ffd4a835a5d606).
+- [`InjectionScript.Runtime.InjectionApiUO.CalculateDirection`](JA-Runtime-Helpers-6#helper-6ae8d30e9c9f4c69): `CalculateDirection(Arg(0), Arg(1), Arg(2), Arg(3))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -662,7 +662,7 @@ case "calcdir": return new InjectionValue(CalculateDirection(Arg(0), Arg(1), Arg
 <a name="uo-cancelmove"></a>
 ## UO.CancelMove
 
-[Українська](UO-Topic-movement#uocancelmove) · [Русский](RU-UO-Topic-movement#uocancelmove) · [English](EN-UO-Topic-movement#uocancelmove) · [Deutsch](DE-UO-Topic-movement#uocancelmove) · [Français](FR-UO-Topic-movement#uocancelmove) · [Italiano](IT-UO-Topic-movement#uocancelmove) · [Español](ES-UO-Topic-movement#uocancelmove) · [繁體中文](ZH-TW-UO-Topic-movement#uocancelmove) · [日本語](JA-UO-Topic-movement#uocancelmove) · [한국어](KO-UO-Topic-movement#uocancelmove)
+[Українська](UO-Topic-movement#uo-cancelmove) · [Русский](RU-UO-Topic-movement#uo-cancelmove) · [English](EN-UO-Topic-movement#uo-cancelmove) · [Deutsch](DE-UO-Topic-movement#uo-cancelmove) · [Français](FR-UO-Topic-movement#uo-cancelmove) · [Italiano](IT-UO-Topic-movement#uo-cancelmove) · [Español](ES-UO-Topic-movement#uo-cancelmove) · [繁體中文](ZH-TW-UO-Topic-movement#uo-cancelmove) · [日本語](JA-UO-Topic-movement#uo-cancelmove) · [한국어](KO-UO-Topic-movement#uo-cancelmove)
 
 <a name="uo-cancelmove-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -786,8 +786,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-1).
-- [`InjectionScript.Runtime.InjectionApiUO.MoveOff`](JA-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuomoveoff): `MoveOff()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-0#helper-0b81f3e8d845601e).
+- [`InjectionScript.Runtime.InjectionApiUO.MoveOff`](JA-Runtime-Helpers-E#helper-ea8c1cf03da978bf): `MoveOff()`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -802,7 +802,7 @@ case "cancelmove": MoveOff(); break;
 <a name="uo-dir"></a>
 ## UO.Dir
 
-[Українська](UO-Topic-movement#uodir) · [Русский](RU-UO-Topic-movement#uodir) · [English](EN-UO-Topic-movement#uodir) · [Deutsch](DE-UO-Topic-movement#uodir) · [Français](FR-UO-Topic-movement#uodir) · [Italiano](IT-UO-Topic-movement#uodir) · [Español](ES-UO-Topic-movement#uodir) · [繁體中文](ZH-TW-UO-Topic-movement#uodir) · [日本語](JA-UO-Topic-movement#uodir) · [한국어](KO-UO-Topic-movement#uodir)
+[Українська](UO-Topic-movement#uo-dir) · [Русский](RU-UO-Topic-movement#uo-dir) · [English](EN-UO-Topic-movement#uo-dir) · [Deutsch](DE-UO-Topic-movement#uo-dir) · [Français](FR-UO-Topic-movement#uo-dir) · [Italiano](IT-UO-Topic-movement#uo-dir) · [Español](ES-UO-Topic-movement#uo-dir) · [繁體中文](ZH-TW-UO-Topic-movement#uo-dir) · [日本語](JA-UO-Topic-movement#uo-dir) · [한국어](KO-UO-Topic-movement#uo-dir)
 
 <a name="uo-dir-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -941,9 +941,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Dir]`](JA-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-dir).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](JA-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetdir): `bridge.GetDir(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Dir]`](Runtime-Helpers-3.md#helper-313e2091bc968b14).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](JA-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
 
@@ -954,7 +954,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 ```
 
 **API の作成:** これらの関数は API を登録します。コマンドを呼ぶたびに実行されるものではありません。
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](JA-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](JA-Runtime-Helpers-1#helper-1127a889e367028d).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
@@ -963,7 +963,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 <a name="uo-direction"></a>
 ## UO.Direction
 
-[Українська](UO-Topic-movement#uodirection) · [Русский](RU-UO-Topic-movement#uodirection) · [English](EN-UO-Topic-movement#uodirection) · [Deutsch](DE-UO-Topic-movement#uodirection) · [Français](FR-UO-Topic-movement#uodirection) · [Italiano](IT-UO-Topic-movement#uodirection) · [Español](ES-UO-Topic-movement#uodirection) · [繁體中文](ZH-TW-UO-Topic-movement#uodirection) · [日本語](JA-UO-Topic-movement#uodirection) · [한국어](KO-UO-Topic-movement#uodirection)
+[Українська](UO-Topic-movement#uo-direction) · [Русский](RU-UO-Topic-movement#uo-direction) · [English](EN-UO-Topic-movement#uo-direction) · [Deutsch](DE-UO-Topic-movement#uo-direction) · [Français](FR-UO-Topic-movement#uo-direction) · [Italiano](IT-UO-Topic-movement#uo-direction) · [Español](ES-UO-Topic-movement#uo-direction) · [繁體中文](ZH-TW-UO-Topic-movement#uo-direction) · [日本語](JA-UO-Topic-movement#uo-direction) · [한국어](KO-UO-Topic-movement#uo-direction)
 
 <a name="uo-direction-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1102,9 +1102,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Direction]`](JA-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-direction).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](JA-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetdir): `bridge.GetDir(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Direction]`](Runtime-Helpers-2.md#helper-28f4310893d7bccc).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](JA-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
 
@@ -1115,7 +1115,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 ```
 
 **API の作成:** これらの関数は API を登録します。コマンドを呼ぶたびに実行されるものではありません。
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](JA-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](JA-Runtime-Helpers-1#helper-1127a889e367028d).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
@@ -1126,7 +1126,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 
 Follow は UO.LimitMove、moveCheckStamina、moveOpenDoor、moveThroughCorner、moveThroughNPC、moveHeuristicMult、moveTurnCost、moveExitOnDisconnect、moveBetweenTwoCorners と SetBadLocation/SetBadObject のスナップショットを適用します。キャラクターへの接近距離も 0 を指定できます。これは UO.LimitMove の目的地距離とは別です。
 
-[Українська](UO-Topic-movement#uofollow) · [Русский](RU-UO-Topic-movement#uofollow) · [English](EN-UO-Topic-movement#uofollow) · [Deutsch](DE-UO-Topic-movement#uofollow) · [Français](FR-UO-Topic-movement#uofollow) · [Italiano](IT-UO-Topic-movement#uofollow) · [Español](ES-UO-Topic-movement#uofollow) · [繁體中文](ZH-TW-UO-Topic-movement#uofollow) · [日本語](JA-UO-Topic-movement#uofollow) · [한국어](KO-UO-Topic-movement#uofollow)
+[Українська](UO-Topic-movement#uo-follow) · [Русский](RU-UO-Topic-movement#uo-follow) · [English](EN-UO-Topic-movement#uo-follow) · [Deutsch](DE-UO-Topic-movement#uo-follow) · [Français](FR-UO-Topic-movement#uo-follow) · [Italiano](IT-UO-Topic-movement#uo-follow) · [Español](ES-UO-Topic-movement#uo-follow) · [繁體中文](ZH-TW-UO-Topic-movement#uo-follow) · [日本語](JA-UO-Topic-movement#uo-follow) · [한국어](KO-UO-Topic-movement#uo-follow)
 
 <a name="uo-follow-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1627,9 +1627,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](JA-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoregister-follow).
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7.md#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
 
@@ -1653,9 +1653,9 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](JA-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoregister-follow).
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7.md#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
 
@@ -1679,9 +1679,9 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](JA-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoregister-follow).
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7.md#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
 
@@ -1705,9 +1705,9 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](JA-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoregister-follow).
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7.md#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
 
@@ -1731,11 +1731,11 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](JA-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoregister-follow).
-- [`InjectionScript.Runtime.FollowStopCondition.Parse`](JA-Runtime-Helpers-8#injectionscriptruntimefollowstopconditionparse): `FollowStopCondition.Parse(values[3])`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](JA-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotoboolean): `ToBoolean(values[2])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-F.md#helper-ffb51c852a49da33).
+- [`InjectionScript.Runtime.FollowStopCondition.Parse`](JA-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[3])`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](JA-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[2])`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
 
@@ -1763,10 +1763,10 @@ values =>
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](JA-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregister-follow).
-- [`InjectionScript.Runtime.FollowStopCondition.Parse`](JA-Runtime-Helpers-8#injectionscriptruntimefollowstopconditionparse): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](JA-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotoboolean): `ToBoolean(values[4])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-E.md#helper-eca321d6e19568f7).
+- [`InjectionScript.Runtime.FollowStopCondition.Parse`](JA-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](JA-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[4])`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
 
@@ -1798,10 +1798,10 @@ values =>
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](JA-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregister-follow).
-- [`InjectionScript.Runtime.FollowStopCondition.Parse`](JA-Runtime-Helpers-8#injectionscriptruntimefollowstopconditionparse): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](JA-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotoboolean): `ToBoolean(values[4])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-E.md#helper-eca321d6e19568f7).
+- [`InjectionScript.Runtime.FollowStopCondition.Parse`](JA-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](JA-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[4])`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
 
@@ -1832,7 +1832,7 @@ values =>
 <a name="uo-getdir"></a>
 ## UO.GetDir
 
-[Українська](UO-Topic-movement#uogetdir) · [Русский](RU-UO-Topic-movement#uogetdir) · [English](EN-UO-Topic-movement#uogetdir) · [Deutsch](DE-UO-Topic-movement#uogetdir) · [Français](FR-UO-Topic-movement#uogetdir) · [Italiano](IT-UO-Topic-movement#uogetdir) · [Español](ES-UO-Topic-movement#uogetdir) · [繁體中文](ZH-TW-UO-Topic-movement#uogetdir) · [日本語](JA-UO-Topic-movement#uogetdir) · [한국어](KO-UO-Topic-movement#uogetdir)
+[Українська](UO-Topic-movement#uo-getdir) · [Русский](RU-UO-Topic-movement#uo-getdir) · [English](EN-UO-Topic-movement#uo-getdir) · [Deutsch](DE-UO-Topic-movement#uo-getdir) · [Français](FR-UO-Topic-movement#uo-getdir) · [Italiano](IT-UO-Topic-movement#uo-getdir) · [Español](ES-UO-Topic-movement#uo-getdir) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getdir) · [日本語](JA-UO-Topic-movement#uo-getdir) · [한국어](KO-UO-Topic-movement#uo-getdir)
 
 <a name="uo-getdir-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1973,8 +1973,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](JA-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuogetdir).
-- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](JA-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuogetdir-1): `GetDir("self")`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](JA-Runtime-Helpers-F#helper-f980607d06f5862f).
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](JA-Runtime-Helpers-F#helper-fd1142a34d004147): `GetDir("self")`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1990,8 +1990,8 @@ public int GetDir() => GetDir("self");
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](JA-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuogetdir).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](JA-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetdir): `bridge.GetDir(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](JA-Runtime-Helpers-5#helper-524e6476c4489f1e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](JA-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(id)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2007,9 +2007,9 @@ public int GetDir(int id) => bridge.GetDir(id);
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](JA-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuogetdir-1).
-- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](JA-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuogetdir): `GetDir(GetObject(id))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](JA-Runtime-Helpers-F#helper-fd1142a34d004147).
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](JA-Runtime-Helpers-5#helper-524e6476c4489f1e): `GetDir(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2024,7 +2024,7 @@ public int GetDir(string id) => GetDir(GetObject(id));
 <a name="uo-getdirection"></a>
 ## UO.GetDirection
 
-[Українська](UO-Topic-movement#uogetdirection) · [Русский](RU-UO-Topic-movement#uogetdirection) · [English](EN-UO-Topic-movement#uogetdirection) · [Deutsch](DE-UO-Topic-movement#uogetdirection) · [Français](FR-UO-Topic-movement#uogetdirection) · [Italiano](IT-UO-Topic-movement#uogetdirection) · [Español](ES-UO-Topic-movement#uogetdirection) · [繁體中文](ZH-TW-UO-Topic-movement#uogetdirection) · [日本語](JA-UO-Topic-movement#uogetdirection) · [한국어](KO-UO-Topic-movement#uogetdirection)
+[Українська](UO-Topic-movement#uo-getdirection) · [Русский](RU-UO-Topic-movement#uo-getdirection) · [English](EN-UO-Topic-movement#uo-getdirection) · [Deutsch](DE-UO-Topic-movement#uo-getdirection) · [Français](FR-UO-Topic-movement#uo-getdirection) · [Italiano](IT-UO-Topic-movement#uo-getdirection) · [Español](ES-UO-Topic-movement#uo-getdirection) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getdirection) · [日本語](JA-UO-Topic-movement#uo-getdirection) · [한국어](KO-UO-Topic-movement#uo-getdirection)
 
 <a name="uo-getdirection-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2165,9 +2165,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDirection]`](JA-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-getdirection).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](JA-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetdir): `bridge.GetDir(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDirection]`](Runtime-Helpers-E.md#helper-e83f04da6df95964).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](JA-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
 
@@ -2178,7 +2178,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 ```
 
 **API の作成:** これらの関数は API を登録します。コマンドを呼ぶたびに実行されるものではありません。
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](JA-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](JA-Runtime-Helpers-1#helper-1127a889e367028d).
 
 <a name="uo-getdirection-uogetdirectionobjid--uogetdirectionany"></a>
 #### `UO.GetDirection(objID)` — `UO.GetDirection(Any)`
@@ -2188,9 +2188,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `dynamic` / `Any`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-5).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](JA-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetdir): `bridge.GetDir(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-D#helper-d349da02eec52ab6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](JA-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2205,7 +2205,7 @@ case "getdirection": return new InjectionValue(bridge.GetDir(Arg(0)));
 <a name="uo-getpatharray"></a>
 ## UO.GetPathArray
 
-[Українська](UO-Topic-movement#uogetpatharray) · [Русский](RU-UO-Topic-movement#uogetpatharray) · [English](EN-UO-Topic-movement#uogetpatharray) · [Deutsch](DE-UO-Topic-movement#uogetpatharray) · [Français](FR-UO-Topic-movement#uogetpatharray) · [Italiano](IT-UO-Topic-movement#uogetpatharray) · [Español](ES-UO-Topic-movement#uogetpatharray) · [繁體中文](ZH-TW-UO-Topic-movement#uogetpatharray) · [日本語](JA-UO-Topic-movement#uogetpatharray) · [한국어](KO-UO-Topic-movement#uogetpatharray)
+[Українська](UO-Topic-movement#uo-getpatharray) · [Русский](RU-UO-Topic-movement#uo-getpatharray) · [English](EN-UO-Topic-movement#uo-getpatharray) · [Deutsch](DE-UO-Topic-movement#uo-getpatharray) · [Français](FR-UO-Topic-movement#uo-getpatharray) · [Italiano](IT-UO-Topic-movement#uo-getpatharray) · [Español](ES-UO-Topic-movement#uo-getpatharray) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getpatharray) · [日本語](JA-UO-Topic-movement#uo-getpatharray) · [한국어](KO-UO-Topic-movement#uo-getpatharray)
 
 <a name="uo-getpatharray-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2309,6 +2309,16 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 ```
 
+<a name="uo-getpatharray-3個々の移動コマンドの前にパスを確認する---スクリプト-クラス"></a>
+#### 3。個々の移動コマンドの前にパスを確認する - スクリプト クラス
+
+**引数と実行の流れ：**
+
+- 最初のチームはパスのみをカウントします。 2 つ目は、動作を再度確認/実行します (コールバック=0、タイムアウト=5000)。
+- 単に行く必要がある場合、予備の GetPathArray はオプションであり、作業が追加されます。
+
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-getpatharray-コマンドの実装"></a>
 ### コマンドの実装
 
@@ -2322,14 +2332,14 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `dynamic` / `Any`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-13).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-0#helper-084436625bc54921).
 - 現在のマップと開始 X/Y/Z はキャラクターから取得し、Z 許容値は 255 です。moveThroughNPC はスタミナ閾値、moveOpenDoor はドアを通る経路計画を指定します。GetPathArray はドアを開けずキャラクターを動かしません。
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](JA-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgegetx): `bridge.GetX(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](JA-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgegety): `bridge.GetY(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](JA-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgegetz): `bridge.GetZ(bridge.Self)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](JA-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeworldnumber): `bridge.WorldNumber`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](JA-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](JA-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](JA-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(bridge.Self)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](JA-Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2348,7 +2358,7 @@ case "getpatharray":
 <a name="uo-getpatharray3d"></a>
 ## UO.GetPathArray3D
 
-[Українська](UO-Topic-movement#uogetpatharray3d-1) · [Русский](RU-UO-Topic-movement#uogetpatharray3d-1) · [English](EN-UO-Topic-movement#uogetpatharray3d-1) · [Deutsch](DE-UO-Topic-movement#uogetpatharray3d-1) · [Français](FR-UO-Topic-movement#uogetpatharray3d-1) · [Italiano](IT-UO-Topic-movement#uogetpatharray3d-1) · [Español](ES-UO-Topic-movement#uogetpatharray3d-1) · [繁體中文](ZH-TW-UO-Topic-movement#uogetpatharray3d-1) · [日本語](JA-UO-Topic-movement#uogetpatharray3d-1) · [한국어](KO-UO-Topic-movement#uogetpatharray3d-1)
+[Українська](UO-Topic-movement#uo-getpatharray3d) · [Русский](RU-UO-Topic-movement#uo-getpatharray3d) · [English](EN-UO-Topic-movement#uo-getpatharray3d) · [Deutsch](DE-UO-Topic-movement#uo-getpatharray3d) · [Français](FR-UO-Topic-movement#uo-getpatharray3d) · [Italiano](IT-UO-Topic-movement#uo-getpatharray3d) · [Español](ES-UO-Topic-movement#uo-getpatharray3d) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getpatharray3d) · [日本語](JA-UO-Topic-movement#uo-getpatharray3d) · [한국어](KO-UO-Topic-movement#uo-getpatharray3d)
 
 <a name="uo-getpatharray3d-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2519,8 +2529,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `dynamic` / `Array`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](JA-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](JA-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](JA-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
 
@@ -2538,8 +2548,8 @@ values => CompactGetPathArray3D(values)
 **結果:** `dynamic` / `Array`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](JA-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](JA-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](JA-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
 
@@ -2557,8 +2567,8 @@ values => CompactGetPathArray3D(values)
 **結果:** `dynamic` / `Array`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](JA-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](JA-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](JA-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
 
@@ -2576,8 +2586,8 @@ values => CompactGetPathArray3D(values)
 **結果:** `dynamic` / `Array`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](JA-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](JA-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](JA-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
 
@@ -2595,8 +2605,8 @@ values => CompactGetPathArray3D(values)
 **結果:** `dynamic` / `Array`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](JA-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](JA-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](JA-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
 
@@ -2614,8 +2624,8 @@ values => CompactGetPathArray3D(values)
 **結果:** `dynamic` / `Array`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](JA-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](JA-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](JA-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
 
@@ -2633,8 +2643,8 @@ values => CompactGetPathArray3D(values)
 **結果:** `dynamic` / `Array`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](JA-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](JA-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](JA-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
 
@@ -2651,7 +2661,7 @@ values => CompactGetPathArray3D(values)
 <a name="uo-getrun"></a>
 ## UO.GetRun
 
-[Українська](UO-Topic-movement#uogetrun) · [Русский](RU-UO-Topic-movement#uogetrun) · [English](EN-UO-Topic-movement#uogetrun) · [Deutsch](DE-UO-Topic-movement#uogetrun) · [Français](FR-UO-Topic-movement#uogetrun) · [Italiano](IT-UO-Topic-movement#uogetrun) · [Español](ES-UO-Topic-movement#uogetrun) · [繁體中文](ZH-TW-UO-Topic-movement#uogetrun) · [日本語](JA-UO-Topic-movement#uogetrun) · [한국어](KO-UO-Topic-movement#uogetrun)
+[Українська](UO-Topic-movement#uo-getrun) · [Русский](RU-UO-Topic-movement#uo-getrun) · [English](EN-UO-Topic-movement#uo-getrun) · [Deutsch](DE-UO-Topic-movement#uo-getrun) · [Français](FR-UO-Topic-movement#uo-getrun) · [Italiano](IT-UO-Topic-movement#uo-getrun) · [Español](ES-UO-Topic-movement#uo-getrun) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getrun) · [日本語](JA-UO-Topic-movement#uo-getrun) · [한국어](KO-UO-Topic-movement#uo-getrun)
 
 <a name="uo-getrun-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2812,9 +2822,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetRun`](JA-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuogetrun).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](JA-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgegetrun): `bridge.GetRun(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetRun`](JA-Runtime-Helpers-7#helper-7a1dc780695f5b7f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](JA-Runtime-Helpers-A#helper-a10a815b62b6f713): `bridge.GetRun(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2830,9 +2840,9 @@ public int GetRun() => bridge.GetRun(bridge.Self);
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetRun`](JA-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuogetrun).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](JA-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgegetrun): `bridge.GetRun(GetObject(id))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetRun`](JA-Runtime-Helpers-B#helper-b08929da7711b8ca).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](JA-Runtime-Helpers-A#helper-a10a815b62b6f713): `bridge.GetRun(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2847,7 +2857,7 @@ public int GetRun(InjectionValue id) => bridge.GetRun(GetObject(id));
 <a name="uo-getrunmounttimer"></a>
 ## UO.GetRunMountTimer
 
-[Українська](UO-Topic-movement#uogetrunmounttimer) · [Русский](RU-UO-Topic-movement#uogetrunmounttimer) · [English](EN-UO-Topic-movement#uogetrunmounttimer) · [Deutsch](DE-UO-Topic-movement#uogetrunmounttimer) · [Français](FR-UO-Topic-movement#uogetrunmounttimer) · [Italiano](IT-UO-Topic-movement#uogetrunmounttimer) · [Español](ES-UO-Topic-movement#uogetrunmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uogetrunmounttimer) · [日本語](JA-UO-Topic-movement#uogetrunmounttimer) · [한국어](KO-UO-Topic-movement#uogetrunmounttimer)
+[Українська](UO-Topic-movement#uo-getrunmounttimer) · [Русский](RU-UO-Topic-movement#uo-getrunmounttimer) · [English](EN-UO-Topic-movement#uo-getrunmounttimer) · [Deutsch](DE-UO-Topic-movement#uo-getrunmounttimer) · [Français](FR-UO-Topic-movement#uo-getrunmounttimer) · [Italiano](IT-UO-Topic-movement#uo-getrunmounttimer) · [Español](ES-UO-Topic-movement#uo-getrunmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getrunmounttimer) · [日本語](JA-UO-Topic-movement#uo-getrunmounttimer) · [한국어](KO-UO-Topic-movement#uo-getrunmounttimer)
 
 <a name="uo-getrunmounttimer-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -2979,7 +2989,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `dynamic` / `Any`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-10).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-3#helper-30b91a6684eafd46).
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2994,7 +3004,7 @@ case "getrunmounttimer": return new InjectionValue(state.RunMountTimer);
 <a name="uo-getrununmounttimer"></a>
 ## UO.GetRunUnMountTimer
 
-[Українська](UO-Topic-movement#uogetrununmounttimer) · [Русский](RU-UO-Topic-movement#uogetrununmounttimer) · [English](EN-UO-Topic-movement#uogetrununmounttimer) · [Deutsch](DE-UO-Topic-movement#uogetrununmounttimer) · [Français](FR-UO-Topic-movement#uogetrununmounttimer) · [Italiano](IT-UO-Topic-movement#uogetrununmounttimer) · [Español](ES-UO-Topic-movement#uogetrununmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uogetrununmounttimer) · [日本語](JA-UO-Topic-movement#uogetrununmounttimer) · [한국어](KO-UO-Topic-movement#uogetrununmounttimer)
+[Українська](UO-Topic-movement#uo-getrununmounttimer) · [Русский](RU-UO-Topic-movement#uo-getrununmounttimer) · [English](EN-UO-Topic-movement#uo-getrununmounttimer) · [Deutsch](DE-UO-Topic-movement#uo-getrununmounttimer) · [Français](FR-UO-Topic-movement#uo-getrununmounttimer) · [Italiano](IT-UO-Topic-movement#uo-getrununmounttimer) · [Español](ES-UO-Topic-movement#uo-getrununmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getrununmounttimer) · [日本語](JA-UO-Topic-movement#uo-getrununmounttimer) · [한국어](KO-UO-Topic-movement#uo-getrununmounttimer)
 
 <a name="uo-getrununmounttimer-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -3126,7 +3136,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `dynamic` / `Any`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-7).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-D#helper-d1ff5c2d53324701).
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -3141,7 +3151,7 @@ case "getrununmounttimer": return new InjectionValue(state.RunUnmountTimer);
 <a name="uo-getwalkmounttimer"></a>
 ## UO.GetWalkMountTimer
 
-[Українська](UO-Topic-movement#uogetwalkmounttimer) · [Русский](RU-UO-Topic-movement#uogetwalkmounttimer) · [English](EN-UO-Topic-movement#uogetwalkmounttimer) · [Deutsch](DE-UO-Topic-movement#uogetwalkmounttimer) · [Français](FR-UO-Topic-movement#uogetwalkmounttimer) · [Italiano](IT-UO-Topic-movement#uogetwalkmounttimer) · [Español](ES-UO-Topic-movement#uogetwalkmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uogetwalkmounttimer) · [日本語](JA-UO-Topic-movement#uogetwalkmounttimer) · [한국어](KO-UO-Topic-movement#uogetwalkmounttimer)
+[Українська](UO-Topic-movement#uo-getwalkmounttimer) · [Русский](RU-UO-Topic-movement#uo-getwalkmounttimer) · [English](EN-UO-Topic-movement#uo-getwalkmounttimer) · [Deutsch](DE-UO-Topic-movement#uo-getwalkmounttimer) · [Français](FR-UO-Topic-movement#uo-getwalkmounttimer) · [Italiano](IT-UO-Topic-movement#uo-getwalkmounttimer) · [Español](ES-UO-Topic-movement#uo-getwalkmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getwalkmounttimer) · [日本語](JA-UO-Topic-movement#uo-getwalkmounttimer) · [한국어](KO-UO-Topic-movement#uo-getwalkmounttimer)
 
 <a name="uo-getwalkmounttimer-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -3274,7 +3284,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `dynamic` / `Any`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-10).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-9#helper-94b3a30973f11448).
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -3289,7 +3299,7 @@ case "getwalkmounttimer": return new InjectionValue(state.WalkMountTimer);
 <a name="uo-getwalkunmounttimer"></a>
 ## UO.GetWalkUnmountTimer
 
-[Українська](UO-Topic-movement#uogetwalkunmounttimer) · [Русский](RU-UO-Topic-movement#uogetwalkunmounttimer) · [English](EN-UO-Topic-movement#uogetwalkunmounttimer) · [Deutsch](DE-UO-Topic-movement#uogetwalkunmounttimer) · [Français](FR-UO-Topic-movement#uogetwalkunmounttimer) · [Italiano](IT-UO-Topic-movement#uogetwalkunmounttimer) · [Español](ES-UO-Topic-movement#uogetwalkunmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uogetwalkunmounttimer) · [日本語](JA-UO-Topic-movement#uogetwalkunmounttimer) · [한국어](KO-UO-Topic-movement#uogetwalkunmounttimer)
+[Українська](UO-Topic-movement#uo-getwalkunmounttimer) · [Русский](RU-UO-Topic-movement#uo-getwalkunmounttimer) · [English](EN-UO-Topic-movement#uo-getwalkunmounttimer) · [Deutsch](DE-UO-Topic-movement#uo-getwalkunmounttimer) · [Français](FR-UO-Topic-movement#uo-getwalkunmounttimer) · [Italiano](IT-UO-Topic-movement#uo-getwalkunmounttimer) · [Español](ES-UO-Topic-movement#uo-getwalkunmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getwalkunmounttimer) · [日本語](JA-UO-Topic-movement#uo-getwalkunmounttimer) · [한국어](KO-UO-Topic-movement#uo-getwalkunmounttimer)
 
 <a name="uo-getwalkunmounttimer-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -3422,7 +3432,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `dynamic` / `Any`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-10).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-8#helper-8a6f53c3b388b9ba).
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -3437,7 +3447,7 @@ case "getwalkunmounttimer": return new InjectionValue(state.WalkUnmountTimer);
 <a name="uo-ismoving"></a>
 ## UO.IsMoving
 
-[Українська](UO-Topic-movement#uoismoving) · [Русский](RU-UO-Topic-movement#uoismoving) · [English](EN-UO-Topic-movement#uoismoving) · [Deutsch](DE-UO-Topic-movement#uoismoving) · [Français](FR-UO-Topic-movement#uoismoving) · [Italiano](IT-UO-Topic-movement#uoismoving) · [Español](ES-UO-Topic-movement#uoismoving) · [繁體中文](ZH-TW-UO-Topic-movement#uoismoving) · [日本語](JA-UO-Topic-movement#uoismoving) · [한국어](KO-UO-Topic-movement#uoismoving)
+[Українська](UO-Topic-movement#uo-ismoving) · [Русский](RU-UO-Topic-movement#uo-ismoving) · [English](EN-UO-Topic-movement#uo-ismoving) · [Deutsch](DE-UO-Topic-movement#uo-ismoving) · [Français](FR-UO-Topic-movement#uo-ismoving) · [Italiano](IT-UO-Topic-movement#uo-ismoving) · [Español](ES-UO-Topic-movement#uo-ismoving) · [繁體中文](ZH-TW-UO-Topic-movement#uo-ismoving) · [日本語](JA-UO-Topic-movement#uo-ismoving) · [한국어](KO-UO-Topic-movement#uo-ismoving)
 
 <a name="uo-ismoving-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -3446,7 +3456,7 @@ case "getwalkunmounttimer": return new InjectionValue(state.WalkUnmountTimer);
 int UO.IsMoving();
 ```
 
-キャラクターの動きを確認します。
+クライアントのマップ上でキャラクターの現在の移動状態を取得します。
 
 <a name="uo-ismoving-引数"></a>
 ### 引数
@@ -3456,7 +3466,7 @@ int UO.IsMoving();
 <a name="uo-ismoving-戻り値"></a>
 ### 戻り値
 
-int bool (1/0): 1 - 自動パスファインダーがアクティブであるか、キャラクターのキューにまだステップが存在します。 0 - 両方が欠落しているか、キャラクターがロードされていません。これは目標や歩数の達成を確認するものではありません。
+整数を返します。`1` は別のマスへの移動中です。`0` は停止中、その場での方向転換中、または経路の計算待ちです。
 
 コマンドの結果は数値フラグです。1 は条件が満たされたことを意味し、0 は条件が満たされていないことを意味します。 var result = command(...) の後、(result != 0) または (result == 0) を確認します。 1 回の呼び出しの結果を保存します。呼び出しを繰り返すと、アクションを再度実行したり、すでに変更された状態を読み取ることができます。
 
@@ -3587,8 +3597,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.IsMoving`](JA-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoismoving).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](JA-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeismoving): `bridge.IsMoving()`.
+- [`InjectionScript.Runtime.InjectionApiUO.IsMoving`](JA-Runtime-Helpers-3#helper-3926f7f50155d8c9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](JA-Runtime-Helpers-F#helper-f441b7694ce5c2a7): `bridge.IsMoving()`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -3603,7 +3613,7 @@ public int IsMoving() => bridge.IsMoving();
 <a name="uo-isrunning"></a>
 ## UO.IsRunning
 
-[Українська](UO-Topic-movement#uoisrunning) · [Русский](RU-UO-Topic-movement#uoisrunning) · [English](EN-UO-Topic-movement#uoisrunning) · [Deutsch](DE-UO-Topic-movement#uoisrunning) · [Français](FR-UO-Topic-movement#uoisrunning) · [Italiano](IT-UO-Topic-movement#uoisrunning) · [Español](ES-UO-Topic-movement#uoisrunning) · [繁體中文](ZH-TW-UO-Topic-movement#uoisrunning) · [日本語](JA-UO-Topic-movement#uoisrunning) · [한국어](KO-UO-Topic-movement#uoisrunning)
+[Українська](UO-Topic-movement#uo-isrunning) · [Русский](RU-UO-Topic-movement#uo-isrunning) · [English](EN-UO-Topic-movement#uo-isrunning) · [Deutsch](DE-UO-Topic-movement#uo-isrunning) · [Français](FR-UO-Topic-movement#uo-isrunning) · [Italiano](IT-UO-Topic-movement#uo-isrunning) · [Español](ES-UO-Topic-movement#uo-isrunning) · [繁體中文](ZH-TW-UO-Topic-movement#uo-isrunning) · [日本語](JA-UO-Topic-movement#uo-isrunning) · [한국어](KO-UO-Topic-movement#uo-isrunning)
 
 <a name="uo-isrunning-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -3763,10 +3773,10 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-17).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](JA-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgegetrun): `bridge.GetRun(Arg(0, bridge.Self))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0, bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-5#helper-5e617299a76d225d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](JA-Runtime-Helpers-A#helper-a10a815b62b6f713): `bridge.GetRun(Arg(0, bridge.Self))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0, bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -3781,7 +3791,7 @@ case "isrunning": return new InjectionValue(bridge.GetRun(Arg(0, bridge.Self)));
 <a name="uo-laststepquseddoor"></a>
 ## UO.LastStepQUsedDoor
 
-[Українська](UO-Topic-movement#uolaststepquseddoor) · [Русский](RU-UO-Topic-movement#uolaststepquseddoor) · [English](EN-UO-Topic-movement#uolaststepquseddoor) · [Deutsch](DE-UO-Topic-movement#uolaststepquseddoor) · [Français](FR-UO-Topic-movement#uolaststepquseddoor) · [Italiano](IT-UO-Topic-movement#uolaststepquseddoor) · [Español](ES-UO-Topic-movement#uolaststepquseddoor) · [繁體中文](ZH-TW-UO-Topic-movement#uolaststepquseddoor) · [日本語](JA-UO-Topic-movement#uolaststepquseddoor) · [한국어](KO-UO-Topic-movement#uolaststepquseddoor)
+[Українська](UO-Topic-movement#uo-laststepquseddoor) · [Русский](RU-UO-Topic-movement#uo-laststepquseddoor) · [English](EN-UO-Topic-movement#uo-laststepquseddoor) · [Deutsch](DE-UO-Topic-movement#uo-laststepquseddoor) · [Français](FR-UO-Topic-movement#uo-laststepquseddoor) · [Italiano](IT-UO-Topic-movement#uo-laststepquseddoor) · [Español](ES-UO-Topic-movement#uo-laststepquseddoor) · [繁體中文](ZH-TW-UO-Topic-movement#uo-laststepquseddoor) · [日本語](JA-UO-Topic-movement#uo-laststepquseddoor) · [한국어](KO-UO-Topic-movement#uo-laststepquseddoor)
 
 <a name="uo-laststepquseddoor-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -3909,8 +3919,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `dynamic` / `Any`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-17).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-F#helper-f6f5f16c273c671c).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -3930,8 +3940,8 @@ case "laststepquseddoor":
 **結果:** `dynamic` / `Any`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-17).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-F#helper-f6f5f16c273c671c).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -3950,7 +3960,7 @@ case "laststepquseddoor":
 <a name="uo-move"></a>
 ## UO.Move
 
-[Українська](UO-Topic-movement#uomove) · [Русский](RU-UO-Topic-movement#uomove) · [English](EN-UO-Topic-movement#uomove) · [Deutsch](DE-UO-Topic-movement#uomove) · [Français](FR-UO-Topic-movement#uomove) · [Italiano](IT-UO-Topic-movement#uomove) · [Español](ES-UO-Topic-movement#uomove) · [繁體中文](ZH-TW-UO-Topic-movement#uomove) · [日本語](JA-UO-Topic-movement#uomove) · [한국어](KO-UO-Topic-movement#uomove)
+[Українська](UO-Topic-movement#uo-move) · [Русский](RU-UO-Topic-movement#uo-move) · [English](EN-UO-Topic-movement#uo-move) · [Deutsch](DE-UO-Topic-movement#uo-move) · [Français](FR-UO-Topic-movement#uo-move) · [Italiano](IT-UO-Topic-movement#uo-move) · [Español](ES-UO-Topic-movement#uo-move) · [繁體中文](ZH-TW-UO-Topic-movement#uo-move) · [日本語](JA-UO-Topic-movement#uo-move) · [한국어](KO-UO-Topic-movement#uo-move)
 
 <a name="uo-move-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -3959,7 +3969,7 @@ case "laststepquseddoor":
 int UO.Move();
 ```
 
-まだ完了していない自動ルートまたはキャラクターステップがあるかどうかを読み取ります。
+クライアントのマップ上でキャラクターの現在の移動状態を取得します。
 
 <a name="uo-move-引数"></a>
 ### 引数
@@ -3969,7 +3979,7 @@ int UO.Move();
 <a name="uo-move-戻り値"></a>
 ### 戻り値
 
-int 1 — パスファインダーがアクティブであるか、ステップがキャラクター アニメーション キューに残っています。 0 - 両方が欠落しているか、キャラクターがロードされていません。これは、歩数、前の目標に到達した結果、またはマウスを保持している兆候ではありません。
+整数を返します。`1` は別のマスへの移動中です。`0` は停止中、その場での方向転換中、または経路の計算待ちです。
 
 コマンドの結果は数値フラグです。1 は条件が満たされたことを意味し、0 は条件が満たされていないことを意味します。 var result = command(...) の後、(result != 0) または (result == 0) を確認します。 1 回の呼び出しの結果を保存します。呼び出しを繰り返すと、アクションを再度実行したり、すでに変更された状態を読み取ることができます。
 
@@ -4089,9 +4099,9 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Move`](JA-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuomove).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Move`](JA-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgemove): `bridge.Move()`.
-- [`InjectionScript.Runtime.InjectionApiUO.Timer`](JA-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotimer): `Timer()`.
+- [`InjectionScript.Runtime.InjectionApiUO.Move`](JA-Runtime-Helpers-1#helper-154b50b709d95991).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Move`](JA-Runtime-Helpers-5#helper-51e2f2df2f86bdb0): `bridge.Move()`.
+- [`InjectionScript.Runtime.InjectionApiUO.Timer`](JA-Runtime-Helpers-D#helper-da88028ce0608a94): `Timer()`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -4118,7 +4128,7 @@ public int Move()
 <a name="uo-moveoff"></a>
 ## UO.MoveOff
 
-[Українська](UO-Topic-movement#uomoveoff) · [Русский](RU-UO-Topic-movement#uomoveoff) · [English](EN-UO-Topic-movement#uomoveoff) · [Deutsch](DE-UO-Topic-movement#uomoveoff) · [Français](FR-UO-Topic-movement#uomoveoff) · [Italiano](IT-UO-Topic-movement#uomoveoff) · [Español](ES-UO-Topic-movement#uomoveoff) · [繁體中文](ZH-TW-UO-Topic-movement#uomoveoff) · [日本語](JA-UO-Topic-movement#uomoveoff) · [한국어](KO-UO-Topic-movement#uomoveoff)
+[Українська](UO-Topic-movement#uo-moveoff) · [Русский](RU-UO-Topic-movement#uo-moveoff) · [English](EN-UO-Topic-movement#uo-moveoff) · [Deutsch](DE-UO-Topic-movement#uo-moveoff) · [Français](FR-UO-Topic-movement#uo-moveoff) · [Italiano](IT-UO-Topic-movement#uo-moveoff) · [Español](ES-UO-Topic-movement#uo-moveoff) · [繁體中文](ZH-TW-UO-Topic-movement#uo-moveoff) · [日本語](JA-UO-Topic-movement#uo-moveoff) · [한국어](KO-UO-Topic-movement#uo-moveoff)
 
 <a name="uo-moveoff-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -4127,7 +4137,6 @@ public int Move()
 void UO.MoveOff();
 ```
 
-API のキー入力による移動を無効にします。
 
 <a name="uo-moveoff-引数"></a>
 ### 引数
@@ -4169,7 +4178,6 @@ UO.MoveOff();
 **引数と実行の流れ：**
 
 - 議論はありません。
-- MoveEnabled フラグを変更します。戻り値はありません。
 
 ```csharp
 UO.MoveOff();
@@ -4225,8 +4233,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.MoveOff`](JA-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuomoveoff).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnableMove`](JA-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeenablemove): `bridge.EnableMove(false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.MoveOff`](JA-Runtime-Helpers-E#helper-ea8c1cf03da978bf).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnableMove`](JA-Runtime-Helpers-4#helper-4522f6fec946a11c): `bridge.EnableMove(false)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -4241,7 +4249,7 @@ public void MoveOff() => bridge.EnableMove(false);
 <a name="uo-moveon"></a>
 ## UO.MoveOn
 
-[Українська](UO-Topic-movement#uomoveon) · [Русский](RU-UO-Topic-movement#uomoveon) · [English](EN-UO-Topic-movement#uomoveon) · [Deutsch](DE-UO-Topic-movement#uomoveon) · [Français](FR-UO-Topic-movement#uomoveon) · [Italiano](IT-UO-Topic-movement#uomoveon) · [Español](ES-UO-Topic-movement#uomoveon) · [繁體中文](ZH-TW-UO-Topic-movement#uomoveon) · [日本語](JA-UO-Topic-movement#uomoveon) · [한국어](KO-UO-Topic-movement#uomoveon)
+[Українська](UO-Topic-movement#uo-moveon) · [Русский](RU-UO-Topic-movement#uo-moveon) · [English](EN-UO-Topic-movement#uo-moveon) · [Deutsch](DE-UO-Topic-movement#uo-moveon) · [Français](FR-UO-Topic-movement#uo-moveon) · [Italiano](IT-UO-Topic-movement#uo-moveon) · [Español](ES-UO-Topic-movement#uo-moveon) · [繁體中文](ZH-TW-UO-Topic-movement#uo-moveon) · [日本語](JA-UO-Topic-movement#uo-moveon) · [한국어](KO-UO-Topic-movement#uo-moveon)
 
 <a name="uo-moveon-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -4250,7 +4258,6 @@ public void MoveOff() => bridge.EnableMove(false);
 void UO.MoveOn();
 ```
 
-API のキー入力による移動を有効にします。
 
 <a name="uo-moveon-引数"></a>
 ### 引数
@@ -4292,7 +4299,6 @@ UO.MoveOn();
 **引数と実行の流れ：**
 
 - 議論はありません。
-- MoveEnabled フラグを変更します。戻り値はありません。
 
 ```csharp
 UO.MoveOn();
@@ -4311,8 +4317,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.MoveOn`](JA-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuomoveon).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnableMove`](JA-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeenablemove): `bridge.EnableMove(true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.MoveOn`](JA-Runtime-Helpers-3#helper-390b4557b5fb67a5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnableMove`](JA-Runtime-Helpers-4#helper-4522f6fec946a11c): `bridge.EnableMove(true)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -4327,16 +4333,24 @@ public void MoveOn() => bridge.EnableMove(true);
 <a name="uo-movexy"></a>
 ## UO.MoveXY
 
-[Українська](UO-Topic-movement#uomovexy) · [Русский](RU-UO-Topic-movement#uomovexy) · [English](EN-UO-Topic-movement#uomovexy) · [Deutsch](DE-UO-Topic-movement#uomovexy) · [Français](FR-UO-Topic-movement#uomovexy) · [Italiano](IT-UO-Topic-movement#uomovexy) · [Español](ES-UO-Topic-movement#uomovexy) · [繁體中文](ZH-TW-UO-Topic-movement#uomovexy) · [日本語](JA-UO-Topic-movement#uomovexy) · [한국어](KO-UO-Topic-movement#uomovexy)
+[Українська](UO-Topic-movement#uo-movexy) · [Русский](RU-UO-Topic-movement#uo-movexy) · [English](EN-UO-Topic-movement#uo-movexy) · [Deutsch](DE-UO-Topic-movement#uo-movexy) · [Français](FR-UO-Topic-movement#uo-movexy) · [Italiano](IT-UO-Topic-movement#uo-movexy) · [Español](ES-UO-Topic-movement#uo-movexy) · [繁體中文](ZH-TW-UO-Topic-movement#uo-movexy) · [日本語](JA-UO-Topic-movement#uo-movexy) · [한국어](KO-UO-Topic-movement#uo-movexy)
 
 <a name="uo-movexy-c-のシグネチャ"></a>
 ### C# のシグネチャ
 
 ```csharp
 dynamic UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running);
+int UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback);
+int UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout);
+int UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout, object? maxSteps);
+int UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout, object? maxSteps, object? maxDistance);
+int UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout, object? maxSteps, object? maxDistance, object? accuracyZ);
+int UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout, object? maxSteps, object? maxDistance, object? accuracyZ, object? avoidMobiles);
+int UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout, object? maxSteps, object? maxDistance, object? accuracyZ, object? avoidMobiles, object? openDoors);
+int UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout, object? maxSteps, object? maxDistance, object? accuracyZ, object? avoidMobiles, object? openDoors, object? stopOnStuck);
 ```
 
-5 つの必須パラメーターを使用してキャラクターを X/Y に移動し、結果を待ちます。
+5 つの必須パラメーターを使用してキャラクターを X/Y に移動し、結果を待ちます。 必須の 5 つの引数に続けて、示された順序で最大 8 つの省略可能な引数を指定できます。
 
 <a name="uo-movexy-引数"></a>
 ### 引数
@@ -4346,6 +4360,14 @@ dynamic UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accurac
 - `optimized` - true - 前方のパスを検索および確認する通常モード。 false - ヒューリスティックと最近接ステップのチェックを削減します。 false は障害物回避を無効にしません。
 - `accuracy` — セル内の X と Y の許容値: 両方の偏差がその範囲内に収まる必要があります。値は 0..20 の範囲に制限されます。 0 には正確な X/Y が必要です。
 - `running` - true/1 - リクエストの実行、false/0 - ステップ。サーバー動作の遅延は継続します。速度倍率ではありません。
+- `stepCallback` — 座標が変わった後に呼び出す登録済み関数の名前です。0 または null を指定するか、この引数を省略すると、コールバックは無効になります。
+- `timeout` — ミリ秒単位のオプションの待機制限。引数 0 が欠落しており、負の値は、この追加制限がないことを示します。
+- `maxSteps` — ネットワークパケットではなく、観測された位置変化のオプションの制限。 0/陰性/不在 - この制限なし。ポーリング間にいくつかのステップが存在する可能性があるため、これは正確なセルカウンターではありません。
+- `maxDistance` — ターゲットまでの初期距離 max(abs(dx),abs(dy)) のオプション制限。 0/不在はそれを無効にします。これは、トラバース中に許容される偏差ではなく、見つかったパスの長さでもありません。
+- `accuracyZ` — 高さの許容差: abs(実際の Z - 必要な Z)、0..255 によって制限されます。ゼロには正確な高度が必要です。 255 は基本的に Z リミットを無効にします。 MoveXY の場合、ターゲット Z は召喚時のキャラクターの Z と等しくなります。デフォルトの許容誤差は 255 です。
+- `avoidMobiles` — オプションのフラグ: true は、考慮される文字を通過することを禁止します。 false はその試みを許可します。引数なしでは、moveThroughNPC が使用されます。サーバーは依然としてアクセスを拒否する可能性があります。
+- `openDoors` — 途中でドアを開けるためのオプションのフラグ。引数なしでは、moveOpenDoor が使用されます。 true では、ロックされたドアにはアクセスできません。
+- `stopOnStuck` - true は、約 1000 ms の計画の後、X/Y/Z が変化していない場合、0 で移動を完了します。アクティブな検索と再計算部分はこのタイマーをリセットします。個別のタイムアウトは引き続き動作します。デフォルトはfalseです。
 
 <a name="uo-movexy-戻り値"></a>
 ### 戻り値
@@ -4366,9 +4388,10 @@ int 1 - チェックの最後に、キャラクターは、チャレンジ前に
 - 結果にはクライアントのローカル位置が考慮されます。その後のサーバー修正はまだ可能です。異なるルーチンから競合する移動コマンドを実行すると、キャラクターの全体的なルートが変更されます。
 - 設定 moveCheckStamina、moveExitOnDisconnect、moveOpenDoor、moveThroughCorner、moveThroughNPC、moveHeuristicMult、moveTurnCost、moveBetweenTwoCorners はパフォーマンスに影響します。明示的な avoidMobiles/openDoors は、この呼び出しに対応する値をオーバーライドします。
 - 結果 0 は正確な原因を示していません。座標、接続、スタミナ、ログを確認します。 UO.Wait と試行回数制限なしで動きを際限なく繰り返さないでください。
-- ターゲット Z は呼び出されたときに取得されます (許容値 Z=255)。 目的地の高さを指定するには MoveXYZ を使用します。
 - メイン ブリッジは、リクエスト番号、プレーヤー/パスファインダー/マップ インスタンス、およびマップ インデックスを記録します。新しいリクエスト、コンテキストの変更、または最終的な拒否では、0 が与えられます。座標と最後のコールバックを読み取った後、チェックが繰り返されます。タイムアウト、maxSteps、およびコールバック=0 は、保存されたリクエストを停止するだけであり、新しい外部ルートは停止しません。一時的にブロックされても、回復がまだアクティブである間は所有権を失うことはなく、待機は継続されます。 IApiMovementOwnershipBridge のない外部レガシー ブリッジの場合、以前の互換性のあるメカニズムが保持されます。
 - 一般的なパスファインダーは、対応するアクティブなリクエストの移動が拒否された場合に限り、2000 ミリ秒間の方向遷移 X/Y/Z の一時的な禁止を最大 8 まで保存します。ローテーション、未知のシーケンス、再同期、および古い/外部リクエストでは、そのような禁止は発生しません。新しい外部リクエストとマップ/プレイヤー コンテキストの損失により、それらはクリアされます。ロードされたジオメトリ検索は遷移をバイパスしようとします。サーバーの障害をすべて知っているわけではありません。プレーヤーの X/Y/Z を変更せずに、少なくとも 40 ミリ秒の一時停止を伴って、最大 8 の内部再計算が許可されます。完全なパスが存在しないか、この予算が使い果たされているため、ルートは終了します。調整タスクは、送信されたステップを処理した後に完了します。 mobile-Follow は遅延に基づいて再試行する場合があります。
+
+C# のステップ コールバックは、RegisterStepCallback(name, Func<int,int,int,bool>) または Func<int,int,int,int> を介して明示的に登録されます。 x/y/z 座標は int として送信されます。 false/0 はルートを停止し、true/ゼロ以外の番号は継続します。登録は現在の実行では有効であり、それとともに解放されます。
 
 <a name="uo-movexy-単独で実行できる-c-スクリプト"></a>
 ### 単独で実行できる C# スクリプト
@@ -4471,6 +4494,18 @@ class ScriptScenario
 }
 ```
 
+<a name="uo-movexy-stamina-timeout-example"></a>
+#### スタミナの確認とタイムアウトの例
+
+```csharp
+using (global::ClassicUO.CSharp.CSharpScriptContext.Current.RegisterStepCallback(
+    "AfterStep", (int x, int y, int z) => UO.Stamina() > 10))
+{
+    int arrived = UO.MoveXY(UO.GetX() + 2, UO.GetY(), true, 0, false, "AfterStep", 5000);
+    UO.Print("MoveXY: " + Convert.ToString(arrived));
+}
+```
+
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-movexy-コマンドの実装"></a>
 ### コマンドの実装
@@ -4485,11 +4520,11 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `dynamic` / `Any`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-13).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::MoveTo`](JA-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitymoveto): `MoveTo(Arg(0), Arg(1), bridge.GetZ(bridge.Self), Arg(3), Arg(4) != 0, 255, Arg(2) != 0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](JA-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgegetz): `bridge.GetZ(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-1#helper-1d551c3e6f81d380).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::MoveTo`](JA-Runtime-Helpers-1#helper-199391bf84b8bf39): `MoveTo(Arg(0), Arg(1), bridge.GetZ(bridge.Self), Arg(3), Arg(4) != 0, 255, Arg(2) != 0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](JA-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -4506,7 +4541,7 @@ case "movexy":
 <a name="uo-movexyz"></a>
 ## UO.MoveXYZ
 
-[Українська](UO-Topic-movement#uomovexyz) · [Русский](RU-UO-Topic-movement#uomovexyz) · [English](EN-UO-Topic-movement#uomovexyz) · [Deutsch](DE-UO-Topic-movement#uomovexyz) · [Français](FR-UO-Topic-movement#uomovexyz) · [Italiano](IT-UO-Topic-movement#uomovexyz) · [Español](ES-UO-Topic-movement#uomovexyz) · [繁體中文](ZH-TW-UO-Topic-movement#uomovexyz) · [日本語](JA-UO-Topic-movement#uomovexyz) · [한국어](KO-UO-Topic-movement#uomovexyz)
+[Українська](UO-Topic-movement#uo-movexyz) · [Русский](RU-UO-Topic-movement#uo-movexyz) · [English](EN-UO-Topic-movement#uo-movexyz) · [Deutsch](DE-UO-Topic-movement#uo-movexyz) · [Français](FR-UO-Topic-movement#uo-movexyz) · [Italiano](IT-UO-Topic-movement#uo-movexyz) · [Español](ES-UO-Topic-movement#uo-movexyz) · [繁體中文](ZH-TW-UO-Topic-movement#uo-movexyz) · [日本語](JA-UO-Topic-movement#uo-movexyz) · [한국어](KO-UO-Topic-movement#uo-movexyz)
 
 <a name="uo-movexyz-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -4551,7 +4586,6 @@ int 1 - チェックの最後に、キャラクターは、チャレンジ前に
 - ステップ 4: ステップが失敗した場合、または新たな障害物が発生した場合、クライアントは現在位置からルートを再計算できます。試みには限界があります。タイムアウトが発生したり、目標を超えて観察可能な移動の限界に達した場合、移動は0で停止します。
 - ステップ 5: 移動終了後、クライアントの実際の X/Y/Z をターゲットと比較します。 abs(X-x)<=accuracyXY、abs(Y-y)<=accuracyXY、および abs(Z-z)<=accuracyZ の両方が必要です。たとえば、ターゲット 1279/540/20 に許容誤差 1 および 2 X=1278..1280、Y=539..541 が適しています。 Z=18..22。
 - 最小形式には 6 つの引数 UO.MoveXYZ(1279,540,20,1,2,true) が含まれます。追加の引数は、タイムアウト、maxSteps、avoidMobiles、openDoors の順序で右側に追加されます。 openDoors を指定するには、前の位置も渡す必要があります。カンマ間の空白はサポートされていません。
-- MoveXYZ は 3 番目の引数としてターゲットの高さを受け取ります。 このランタイムでは、MoveXYZ にはコールバックがありません。
 - ルートは、それを開始したプロシージャに属します。その緊急停止により、残りの自動パスがキャンセルされます。別の実行またはユーザーがすでにルートを置き換えている場合、前の所有者をキャンセルしても新しいルートには影響しません。すでに送信されたステップは呼び出されません。
 - SetBadLocation と SetBadObject は、ルートの開始時に現在のランタイムの禁止事項のスナップショットとして使用されます。これらは内部の再計算中に保存されます。リストを変更またはクリアすると、すでに進行中のルートが上書きされるのではなく、次のルートに影響します。
 - UO.LimitMove は目的地の距離を制限します。初期値 2000、0 は無制限です。4096 ステップ／ノード、10000 ノードの隠れた上限はありません。処理は分割され停止できます。GetPathArray は moveThroughNPC のスタミナ閾値と moveOpenDoor を使います。
@@ -4734,8 +4768,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](JA-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-movexyz).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](JA-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuocompactmovexyz): `CompactMoveXYZ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](JA-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
 
@@ -4753,8 +4787,8 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](JA-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-movexyz).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](JA-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuocompactmovexyz): `CompactMoveXYZ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](JA-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
 
@@ -4772,8 +4806,8 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](JA-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-movexyz).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](JA-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuocompactmovexyz): `CompactMoveXYZ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](JA-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
 
@@ -4791,8 +4825,8 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](JA-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-movexyz).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](JA-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuocompactmovexyz): `CompactMoveXYZ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](JA-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
 
@@ -4810,8 +4844,8 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](JA-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-movexyz).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](JA-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuocompactmovexyz): `CompactMoveXYZ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](JA-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
 
@@ -4828,7 +4862,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 <a name="uo-moverstop"></a>
 ## UO.MoverStop
 
-[Українська](UO-Topic-movement#uomoverstop) · [Русский](RU-UO-Topic-movement#uomoverstop) · [English](EN-UO-Topic-movement#uomoverstop) · [Deutsch](DE-UO-Topic-movement#uomoverstop) · [Français](FR-UO-Topic-movement#uomoverstop) · [Italiano](IT-UO-Topic-movement#uomoverstop) · [Español](ES-UO-Topic-movement#uomoverstop) · [繁體中文](ZH-TW-UO-Topic-movement#uomoverstop) · [日本語](JA-UO-Topic-movement#uomoverstop) · [한국어](KO-UO-Topic-movement#uomoverstop)
+[Українська](UO-Topic-movement#uo-moverstop) · [Русский](RU-UO-Topic-movement#uo-moverstop) · [English](EN-UO-Topic-movement#uo-moverstop) · [Deutsch](DE-UO-Topic-movement#uo-moverstop) · [Français](FR-UO-Topic-movement#uo-moverstop) · [Italiano](IT-UO-Topic-movement#uo-moverstop) · [Español](ES-UO-Topic-movement#uo-moverstop) · [繁體中文](ZH-TW-UO-Topic-movement#uo-moverstop) · [日本語](JA-UO-Topic-movement#uo-moverstop) · [한국어](KO-UO-Topic-movement#uo-moverstop)
 
 <a name="uo-moverstop-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -4960,8 +4994,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-12).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StopMoving`](JA-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgestopmoving): `bridge.StopMoving()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](JA-Runtime-Helpers-C#helper-cb77bbb81037f93d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StopMoving`](JA-Runtime-Helpers-F#helper-f8d64fb3c413a3c5): `bridge.StopMoving()`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -4976,7 +5010,7 @@ case "moverstop": bridge.StopMoving(); return InjectionValue.Unit;
 <a name="uo-moving"></a>
 ## UO.Moving
 
-[Українська](UO-Topic-movement#uomoving) · [Русский](RU-UO-Topic-movement#uomoving) · [English](EN-UO-Topic-movement#uomoving) · [Deutsch](DE-UO-Topic-movement#uomoving) · [Français](FR-UO-Topic-movement#uomoving) · [Italiano](IT-UO-Topic-movement#uomoving) · [Español](ES-UO-Topic-movement#uomoving) · [繁體中文](ZH-TW-UO-Topic-movement#uomoving) · [日本語](JA-UO-Topic-movement#uomoving) · [한국어](KO-UO-Topic-movement#uomoving)
+[Українська](UO-Topic-movement#uo-moving) · [Русский](RU-UO-Topic-movement#uo-moving) · [English](EN-UO-Topic-movement#uo-moving) · [Deutsch](DE-UO-Topic-movement#uo-moving) · [Français](FR-UO-Topic-movement#uo-moving) · [Italiano](IT-UO-Topic-movement#uo-moving) · [Español](ES-UO-Topic-movement#uo-moving) · [繁體中文](ZH-TW-UO-Topic-movement#uo-moving) · [日本語](JA-UO-Topic-movement#uo-moving) · [한국어](KO-UO-Topic-movement#uo-moving)
 
 <a name="uo-moving-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -4985,7 +5019,7 @@ case "moverstop": bridge.StopMoving(); return InjectionValue.Unit;
 int UO.Moving();
 ```
 
-キャラクターの動きを確認します。
+クライアントのマップ上でキャラクターの現在の移動状態を取得します。
 
 <a name="uo-moving-引数"></a>
 ### 引数
@@ -4995,7 +5029,7 @@ int UO.Moving();
 <a name="uo-moving-戻り値"></a>
 ### 戻り値
 
-int bool (1/0): 1 - 自動パスファインダーがアクティブであるか、キャラクターのキューにまだステップが存在します。 0 - 両方が欠落しているか、キャラクターがロードされていません。これは目標や歩数の達成を確認するものではありません。
+整数を返します。`1` は別のマスへの移動中です。`0` は停止中、その場での方向転換中、または経路の計算待ちです。
 
 コマンドの結果は数値フラグです。1 は条件が満たされたことを意味し、0 は条件が満たされていないことを意味します。 var result = command(...) の後、(result != 0) または (result == 0) を確認します。 1 回の呼び出しの結果を保存します。呼び出しを繰り返すと、アクションを再度実行したり、すでに変更された状態を読み取ることができます。
 
@@ -5126,8 +5160,8 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Moving]`](JA-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-moving).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](JA-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeismoving): `bridge.IsMoving()`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Moving]`](Runtime-Helpers-F.md#helper-f340681abf4115e4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](JA-Runtime-Helpers-F#helper-f441b7694ce5c2a7): `bridge.IsMoving()`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
 
@@ -5138,7 +5172,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 ```
 
 **API の作成:** これらの関数は API を登録します。コマンドを呼ぶたびに実行されるものではありません。
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](JA-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](JA-Runtime-Helpers-1#helper-1127a889e367028d).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 

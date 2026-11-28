@@ -2,6 +2,12 @@
 
 # Игровой API C#
 
+[V65.0.3 Rev9](https://github.com/LIHACHTETAN/ClassicUO-Bad-Newbie-CSharp-Scripts-IDE/releases/tag/v65.0.3-rev9) · Полный справочник API доступен в папке API Manual архивов Manager и Full Client.
+
 [Главная](RU-Home) · [C#](RU-CSharp-Language-Manual) · [IDE](RU-CSharp-IDE) · [API](RU-Runtime-API-Alphabetical-Index) · [Примеры](RU-Examples-and-Recipes)
 
 [Все команды](RU-Runtime-API-Alphabetical-Index). Контракты игровых действий перенесены из 55.0.28; C#-сигнатуры сформированы из текущей оболочки.
+
+## Ошибки Manager, клиента и скриптов
+
+[Ошибки Manager, клиента и скриптов](RU-Errors)

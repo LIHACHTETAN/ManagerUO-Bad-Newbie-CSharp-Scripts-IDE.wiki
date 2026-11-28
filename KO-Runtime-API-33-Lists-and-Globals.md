@@ -5,7 +5,7 @@
 ## 공유 영구 전역 값
 
 
-`UO.SetGlobal`과 `UO.GetGlobal`의 두 형식은 하나의 영구 프로세스 간 저장소를 사용합니다. 모든 Manager, Full_Client, Client 프로필의 스크립트, C# 매크로, 채팅 명령이 같은 값을 봅니다.
+`UO.SetGlobal`과 `UO.GetGlobal`의 두 형식은 하나의 영구 프로세스 간 저장소를 사용합니다. 모든 Manager와 Full_Client 프로필의 스크립트, C# 매크로, 채팅 명령이 같은 값을 봅니다.
 
 Manager는 `Manager/Game Manager/CSharp/globals.json`에 저장합니다. 독립 클라이언트는 인접한 `Manager` 폴더가 있으면 그것을 사용하고, 없으면 `<클라이언트 폴더>/Game Manager/CSharp/globals.json`을 사용합니다. 쓰기는 원자적이며 모든 읽기는 최신 데이터를 가져옵니다.
 
@@ -17,7 +17,7 @@ Manager는 `Manager/Game Manager/CSharp/globals.json`에 저장합니다. 독립
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-clearbadlocationlist"></a>
-### [UO.ClearBadLocationList](KO-UO-Topic-search#uoclearbadlocationlist)
+### [UO.ClearBadLocationList](KO-UO-Topic-search#uo-clearbadlocationlist)
 
 [검색](KO-UO-Topic-search)
 
@@ -25,7 +25,7 @@ SetBadLocation에 의해 저장된 모든 쌍을 삭제합니다.
 
 
 <a id="api-uo-clearbadobjectlist"></a>
-### [UO.ClearBadObjectList](KO-UO-Topic-search#uoclearbadobjectlist)
+### [UO.ClearBadObjectList](KO-UO-Topic-search#uo-clearbadobjectlist)
 
 [검색](KO-UO-Topic-search)
 
@@ -33,14 +33,14 @@ SetBadLocation에 의해 저장된 모든 쌍을 삭제합니다.
 
 
 <a id="api-uo-getglobal"></a>
-### [UO.GetGlobal](KO-UO-Topic-profiles-configuration#uogetglobal-1)
+### [UO.GetGlobal](KO-UO-Topic-profiles-configuration#uo-getglobal)
 
 [프로필 및 구성](KO-UO-Topic-profiles-configuration)
 
 지정된 GlobalRegion에서 전역 변수 VarName의 값을 반환합니다.
 
 <a id="api-uo-glistclear"></a>
-### [UO.GListClear](KO-UO-Topic-profiles-configuration#uoglistclear)
+### [UO.GListClear](KO-UO-Topic-profiles-configuration#uo-glistclear)
 
 [프로필 및 구성](KO-UO-Topic-profiles-configuration)
 
@@ -48,7 +48,7 @@ SetBadLocation에 의해 저장된 모든 쌍을 삭제합니다.
 
 
 <a id="api-uo-glistget"></a>
-### [UO.GListGet](KO-UO-Topic-profiles-configuration#uoglistget)
+### [UO.GListGet](KO-UO-Topic-profiles-configuration#uo-glistget)
 
 [프로필 및 구성](KO-UO-Topic-profiles-configuration)
 
@@ -56,7 +56,7 @@ SetBadLocation에 의해 저장된 모든 쌍을 삭제합니다.
 
 
 <a id="api-uo-glistposname"></a>
-### [UO.GListPosName](KO-UO-Topic-profiles-configuration#uoglistposname)
+### [UO.GListPosName](KO-UO-Topic-profiles-configuration#uo-glistposname)
 
 [프로필 및 구성](KO-UO-Topic-profiles-configuration)
 
@@ -64,7 +64,7 @@ SetBadLocation에 의해 저장된 모든 쌍을 삭제합니다.
 
 
 <a id="api-uo-glistposvalue"></a>
-### [UO.GListPosValue](KO-UO-Topic-profiles-configuration#uoglistposvalue)
+### [UO.GListPosValue](KO-UO-Topic-profiles-configuration#uo-glistposvalue)
 
 [프로필 및 구성](KO-UO-Topic-profiles-configuration)
 
@@ -72,7 +72,7 @@ SetBadLocation에 의해 저장된 모든 쌍을 삭제합니다.
 
 
 <a id="api-uo-glistset"></a>
-### [UO.GListSet](KO-UO-Topic-profiles-configuration#uoglistset)
+### [UO.GListSet](KO-UO-Topic-profiles-configuration#uo-glistset)
 
 [프로필 및 구성](KO-UO-Topic-profiles-configuration)
 
@@ -80,7 +80,7 @@ SetBadLocation에 의해 저장된 모든 쌍을 삭제합니다.
 
 
 <a id="api-uo-glistsize"></a>
-### [UO.GListSize](KO-UO-Topic-profiles-configuration#uoglistsize)
+### [UO.GListSize](KO-UO-Topic-profiles-configuration#uo-glistsize)
 
 [프로필 및 구성](KO-UO-Topic-profiles-configuration)
 
@@ -88,7 +88,7 @@ SetBadLocation에 의해 저장된 모든 쌍을 삭제합니다.
 
 
 <a id="api-uo-partymemberslist"></a>
-### [UO.PartyMembersList](KO-UO-Topic-party#uopartymemberslist-1)
+### [UO.PartyMembersList](KO-UO-Topic-party#uo-partymemberslist)
 
 [파티](KO-UO-Topic-party)
 
@@ -96,7 +96,7 @@ Bridge는 비어 있지 않은 Party.Members 항목을 필터링하고 목록 �
 
 
 <a id="api-uo-setglobal"></a>
-### [UO.SetGlobal](KO-UO-Topic-profiles-configuration#uosetglobal-1)
+### [UO.SetGlobal](KO-UO-Topic-profiles-configuration#uo-setglobal)
 
 [프로필 및 구성](KO-UO-Topic-profiles-configuration)
 

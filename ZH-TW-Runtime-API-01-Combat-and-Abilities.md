@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-attack"></a>
-### [UO.Attack](ZH-TW-UO-Topic-combat#uoattack-1)
+### [UO.Attack](ZH-TW-UO-Topic-combat#uo-attack)
 
 [戰鬥](ZH-TW-UO-Topic-combat)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-attacknearest"></a>
-### [UO.AttackNearest](ZH-TW-UO-Topic-combat#uoattacknearest)
+### [UO.AttackNearest](ZH-TW-UO-Topic-combat#uo-attacknearest)
 
 [戰鬥](ZH-TW-UO-Topic-combat)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-iswarmode"></a>
-### [UO.IsWarMode](ZH-TW-UO-Topic-combat#uoiswarmode)
+### [UO.IsWarMode](ZH-TW-UO-Topic-combat#uo-iswarmode)
 
 [戰鬥](ZH-TW-UO-Topic-combat)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-lastattack"></a>
-### [UO.LastAttack](ZH-TW-UO-Topic-combat#uolastattack)
+### [UO.LastAttack](ZH-TW-UO-Topic-combat#uo-lastattack)
 
 [戰鬥](ZH-TW-UO-Topic-combat)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-setwarmode"></a>
-### [UO.SetWarMode](ZH-TW-UO-Topic-combat#uosetwarmode)
+### [UO.SetWarMode](ZH-TW-UO-Topic-combat#uo-setwarmode)
 
 [戰鬥](ZH-TW-UO-Topic-combat)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-warmode"></a>
-### [UO.WarMode](ZH-TW-UO-Topic-combat#uowarmode)
+### [UO.WarMode](ZH-TW-UO-Topic-combat#uo-warmode)
 
 [戰鬥](ZH-TW-UO-Topic-combat)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-wartargetid"></a>
-### [UO.WarTargetID](ZH-TW-UO-Topic-combat#uowartargetid)
+### [UO.WarTargetID](ZH-TW-UO-Topic-combat#uo-wartargetid)
 
 [戰鬥](ZH-TW-UO-Topic-combat)
 

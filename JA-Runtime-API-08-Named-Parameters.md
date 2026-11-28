@@ -7,7 +7,7 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-backpack"></a>
-### [UO.Backpack](JA-UO-Topic-containers#uobackpack)
+### [UO.Backpack](JA-UO-Topic-containers#uo-backpack)
 
 [コンテナ](JA-UO-Topic-containers)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-connected"></a>
-### [UO.Connected](JA-UO-Topic-client-connection#uoconnected-1)
+### [UO.Connected](JA-UO-Topic-client-connection#uo-connected)
 
 [クライアントと接続](JA-UO-Topic-client-connection)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-dir"></a>
-### [UO.Dir](JA-UO-Topic-movement#uodir)
+### [UO.Dir](JA-UO-Topic-movement#uo-dir)
 
 [移動](JA-UO-Topic-movement)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-direction"></a>
-### [UO.Direction](JA-UO-Topic-movement#uodirection)
+### [UO.Direction](JA-UO-Topic-movement#uo-direction)
 
 [移動](JA-UO-Topic-movement)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-finditem"></a>
-### [UO.FindItem](JA-UO-Topic-search#uofinditem)
+### [UO.FindItem](JA-UO-Topic-search#uo-finditem)
 
 [検索](JA-UO-Topic-search)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-followers"></a>
-### [UO.Followers](JA-UO-Topic-mobiles#uofollowers)
+### [UO.Followers](JA-UO-Topic-mobiles#uo-followers)
 
 [キャラクターと生物](JA-UO-Topic-mobiles)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-followersmax"></a>
-### [UO.FollowersMax](JA-UO-Topic-mobiles#uofollowersmax)
+### [UO.FollowersMax](JA-UO-Topic-mobiles#uo-followersmax)
 
 [キャラクターと生物](JA-UO-Topic-mobiles)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-getfollowers"></a>
-### [UO.GetFollowers](JA-UO-Topic-mobiles#uogetfollowers)
+### [UO.GetFollowers](JA-UO-Topic-mobiles#uo-getfollowers)
 
 [キャラクターと生物](JA-UO-Topic-mobiles)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-getfollowersmax"></a>
-### [UO.GetFollowersMax](JA-UO-Topic-mobiles#uogetfollowersmax)
+### [UO.GetFollowersMax](JA-UO-Topic-mobiles#uo-getfollowersmax)
 
 [キャラクターと生物](JA-UO-Topic-mobiles)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-getgold"></a>
-### [UO.GetGold](JA-UO-Topic-character-Part-2#uogetgold)
+### [UO.GetGold](JA-UO-Topic-character-Part-2#uo-getgold)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-getpetscurrent"></a>
-### [UO.GetPetsCurrent](JA-UO-Topic-mobiles#uogetpetscurrent)
+### [UO.GetPetsCurrent](JA-UO-Topic-mobiles#uo-getpetscurrent)
 
 [キャラクターと生物](JA-UO-Topic-mobiles)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-getpetsmax"></a>
-### [UO.GetPetsMax](JA-UO-Topic-mobiles#uogetpetsmax)
+### [UO.GetPetsMax](JA-UO-Topic-mobiles#uo-getpetsmax)
 
 [キャラクターと生物](JA-UO-Topic-mobiles)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-getworldnum"></a>
-### [UO.GetWorldNum](JA-UO-Topic-world-geometry#uogetworldnum)
+### [UO.GetWorldNum](JA-UO-Topic-world-geometry#uo-getworldnum)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-gold"></a>
-### [UO.Gold](JA-UO-Topic-character-Part-3#uogold)
+### [UO.Gold](JA-UO-Topic-character-Part-3#uo-gold)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-ismoving"></a>
-### [UO.IsMoving](JA-UO-Topic-movement#uoismoving)
+### [UO.IsMoving](JA-UO-Topic-movement#uo-ismoving)
 
 [移動](JA-UO-Topic-movement)
 
@@ -127,7 +127,7 @@
 
 
 <a id="api-uo-isonline"></a>
-### [UO.IsOnline](JA-UO-Topic-client-connection#uoisonline)
+### [UO.IsOnline](JA-UO-Topic-client-connection#uo-isonline)
 
 [クライアントと接続](JA-UO-Topic-client-connection)
 
@@ -135,7 +135,7 @@
 
 
 <a id="api-uo-laststatus"></a>
-### [UO.LastStatus](JA-UO-Topic-character-Part-3#uolaststatus)
+### [UO.LastStatus](JA-UO-Topic-character-Part-3#uo-laststatus)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -143,7 +143,7 @@
 
 
 <a id="api-uo-lasttarget"></a>
-### [UO.LastTarget](JA-UO-Topic-targeting#uolasttarget)
+### [UO.LastTarget](JA-UO-Topic-targeting#uo-lasttarget)
 
 [Targeting](JA-UO-Topic-targeting)
 
@@ -151,7 +151,7 @@
 
 
 <a id="api-uo-moving"></a>
-### [UO.Moving](JA-UO-Topic-movement#uomoving)
+### [UO.Moving](JA-UO-Topic-movement#uo-moving)
 
 [移動](JA-UO-Topic-movement)
 
@@ -159,7 +159,7 @@
 
 
 <a id="api-uo-name"></a>
-### [UO.Name](JA-UO-Topic-items-Part-2#uoname)
+### [UO.Name](JA-UO-Topic-items-Part-2#uo-name)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -167,7 +167,7 @@
 
 
 <a id="api-uo-online"></a>
-### [UO.Online](JA-UO-Topic-client-connection#uoonline)
+### [UO.Online](JA-UO-Topic-client-connection#uo-online)
 
 [クライアントと接続](JA-UO-Topic-client-connection)
 
@@ -175,7 +175,7 @@
 
 
 <a id="api-uo-petscurrent"></a>
-### [UO.PetsCurrent](JA-UO-Topic-mobiles#uopetscurrent)
+### [UO.PetsCurrent](JA-UO-Topic-mobiles#uo-petscurrent)
 
 [キャラクターと生物](JA-UO-Topic-mobiles)
 
@@ -183,7 +183,7 @@
 
 
 <a id="api-uo-petsmax"></a>
-### [UO.PetsMax](JA-UO-Topic-mobiles#uopetsmax)
+### [UO.PetsMax](JA-UO-Topic-mobiles#uo-petsmax)
 
 [キャラクターと生物](JA-UO-Topic-mobiles)
 
@@ -191,7 +191,7 @@
 
 
 <a id="api-uo-self"></a>
-### [UO.Self](JA-UO-Topic-character-Part-4#uoself)
+### [UO.Self](JA-UO-Topic-character-Part-4#uo-self)
 
 [キャラクター](JA-UO-Topic-character)
 
@@ -199,7 +199,7 @@
 
 
 <a id="api-uo-worldnum"></a>
-### [UO.WorldNum](JA-UO-Topic-world-geometry-Part-2#uoworldnum)
+### [UO.WorldNum](JA-UO-Topic-world-geometry-Part-2#uo-worldnum)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -207,7 +207,7 @@
 
 
 <a id="api-uo-x"></a>
-### [UO.X](JA-UO-Topic-world-geometry-Part-2#uox)
+### [UO.X](JA-UO-Topic-world-geometry-Part-2#uo-x)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -215,7 +215,7 @@
 
 
 <a id="api-uo-y"></a>
-### [UO.Y](JA-UO-Topic-world-geometry-Part-2#uoy)
+### [UO.Y](JA-UO-Topic-world-geometry-Part-2#uo-y)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 
@@ -223,7 +223,7 @@
 
 
 <a id="api-uo-z"></a>
-### [UO.Z](JA-UO-Topic-world-geometry-Part-2#uoz)
+### [UO.Z](JA-UO-Topic-world-geometry-Part-2#uo-z)
 
 [ワールドと幾何学](JA-UO-Topic-world-geometry)
 

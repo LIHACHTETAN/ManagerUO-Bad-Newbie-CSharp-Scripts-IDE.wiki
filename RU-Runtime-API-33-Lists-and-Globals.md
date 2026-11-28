@@ -5,7 +5,7 @@
 ## Общие постоянные globals
 
 
-Обе формы `UO.SetGlobal` и `UO.GetGlobal` используют одно постоянное межпроцессное хранилище. Значения видят скрипты, C#-макросы и chat-команды Manager, Full_Client и Client всех профилей.
+Обе формы `UO.SetGlobal` и `UO.GetGlobal` используют одно постоянное межпроцессное хранилище. Значения видят скрипты, C#-макросы и chat-команды Manager и Full_Client всех профилей.
 
 Manager хранит данные в `Manager/Game Manager/CSharp/globals.json`. Отдельный клиент использует папку соседнего `Manager`, а без него — `<папка клиента>/Game Manager/CSharp/globals.json`. Каждая запись атомарна, каждое чтение получает свежие данные.
 
@@ -17,7 +17,7 @@ Manager хранит данные в `Manager/Game Manager/CSharp/globals.json`.
 Каждая команда открывает карточку с C#-сигнатурами, параметрами и несколькими самостоятельными примерами.
 
 <a id="api-uo-clearbadlocationlist"></a>
-### [UO.ClearBadLocationList](RU-UO-Topic-search#uoclearbadlocationlist)
+### [UO.ClearBadLocationList](RU-UO-Topic-search#uo-clearbadlocationlist)
 
 [Поиск](RU-UO-Topic-search)
 
@@ -25,7 +25,7 @@ Manager хранит данные в `Manager/Game Manager/CSharp/globals.json`.
 
 
 <a id="api-uo-clearbadobjectlist"></a>
-### [UO.ClearBadObjectList](RU-UO-Topic-search#uoclearbadobjectlist)
+### [UO.ClearBadObjectList](RU-UO-Topic-search#uo-clearbadobjectlist)
 
 [Поиск](RU-UO-Topic-search)
 
@@ -33,14 +33,14 @@ Manager хранит данные в `Manager/Game Manager/CSharp/globals.json`.
 
 
 <a id="api-uo-getglobal"></a>
-### [UO.GetGlobal](RU-UO-Topic-profiles-configuration#uogetglobal-1)
+### [UO.GetGlobal](RU-UO-Topic-profiles-configuration#uo-getglobal)
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
 Возвращает значение глобальной переменной VarName из указанного GlobalRegion .
 
 <a id="api-uo-glistclear"></a>
-### [UO.GListClear](RU-UO-Topic-profiles-configuration#uoglistclear)
+### [UO.GListClear](RU-UO-Topic-profiles-configuration#uo-glistclear)
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
@@ -48,7 +48,7 @@ Manager хранит данные в `Manager/Game Manager/CSharp/globals.json`.
 
 
 <a id="api-uo-glistget"></a>
-### [UO.GListGet](RU-UO-Topic-profiles-configuration#uoglistget)
+### [UO.GListGet](RU-UO-Topic-profiles-configuration#uo-glistget)
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
@@ -56,7 +56,7 @@ Manager хранит данные в `Manager/Game Manager/CSharp/globals.json`.
 
 
 <a id="api-uo-glistposname"></a>
-### [UO.GListPosName](RU-UO-Topic-profiles-configuration#uoglistposname)
+### [UO.GListPosName](RU-UO-Topic-profiles-configuration#uo-glistposname)
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
@@ -64,7 +64,7 @@ Manager хранит данные в `Manager/Game Manager/CSharp/globals.json`.
 
 
 <a id="api-uo-glistposvalue"></a>
-### [UO.GListPosValue](RU-UO-Topic-profiles-configuration#uoglistposvalue)
+### [UO.GListPosValue](RU-UO-Topic-profiles-configuration#uo-glistposvalue)
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
@@ -72,7 +72,7 @@ Manager хранит данные в `Manager/Game Manager/CSharp/globals.json`.
 
 
 <a id="api-uo-glistset"></a>
-### [UO.GListSet](RU-UO-Topic-profiles-configuration#uoglistset)
+### [UO.GListSet](RU-UO-Topic-profiles-configuration#uo-glistset)
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
@@ -80,7 +80,7 @@ Manager хранит данные в `Manager/Game Manager/CSharp/globals.json`.
 
 
 <a id="api-uo-glistsize"></a>
-### [UO.GListSize](RU-UO-Topic-profiles-configuration#uoglistsize)
+### [UO.GListSize](RU-UO-Topic-profiles-configuration#uo-glistsize)
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 
@@ -88,7 +88,7 @@ Manager хранит данные в `Manager/Game Manager/CSharp/globals.json`.
 
 
 <a id="api-uo-partymemberslist"></a>
-### [UO.PartyMembersList](RU-UO-Topic-party#uopartymemberslist-1)
+### [UO.PartyMembersList](RU-UO-Topic-party#uo-partymemberslist)
 
 [Группа](RU-UO-Topic-party)
 
@@ -96,7 +96,7 @@ Bridge фильтрует непустые записи Party.Members и сох�
 
 
 <a id="api-uo-setglobal"></a>
-### [UO.SetGlobal](RU-UO-Topic-profiles-configuration#uosetglobal-1)
+### [UO.SetGlobal](RU-UO-Topic-profiles-configuration#uo-setglobal)
 
 [Профили и конфигурация](RU-UO-Topic-profiles-configuration)
 

@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-addrecall"></a>
-### [UO.AddRecall](ZH-TW-UO-Topic-magic#uoaddrecall)
+### [UO.AddRecall](ZH-TW-UO-Topic-magic#uo-addrecall)
 
 [魔法](ZH-TW-UO-Topic-magic)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-callsub"></a>
-### [UO.CallSub](ZH-TW-UO-Topic-scripts-runtime#uocallsub)
+### [UO.CallSub](ZH-TW-UO-Topic-scripts-runtime#uo-callsub)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-connectedtime"></a>
-### [UO.ConnectedTime](ZH-TW-UO-Topic-client-connection#uoconnectedtime)
+### [UO.ConnectedTime](ZH-TW-UO-Topic-client-connection#uo-connectedtime)
 
 [客戶端與連線](ZH-TW-UO-Topic-client-connection)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-date"></a>
-### [UO.Date](ZH-TW-UO-Topic-scripts-runtime#uodate)
+### [UO.Date](ZH-TW-UO-Topic-scripts-runtime#uo-date)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-disconnectedtime"></a>
-### [UO.DisconnectedTime](ZH-TW-UO-Topic-client-connection#uodisconnectedtime)
+### [UO.DisconnectedTime](ZH-TW-UO-Topic-client-connection#uo-disconnectedtime)
 
 [客戶端與連線](ZH-TW-UO-Topic-client-connection)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-exec"></a>
-### [UO.Exec](ZH-TW-UO-Topic-scripts-runtime#uoexec)
+### [UO.Exec](ZH-TW-UO-Topic-scripts-runtime#uo-exec)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-getping"></a>
-### [UO.GetPing](ZH-TW-UO-Topic-client-connection#uogetping)
+### [UO.GetPing](ZH-TW-UO-Topic-client-connection#uo-getping)
 
 [客戶端與連線](ZH-TW-UO-Topic-client-connection)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-getrunmounttimer"></a>
-### [UO.GetRunMountTimer](ZH-TW-UO-Topic-movement#uogetrunmounttimer)
+### [UO.GetRunMountTimer](ZH-TW-UO-Topic-movement#uo-getrunmounttimer)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-getrununmounttimer"></a>
-### [UO.GetRunUnMountTimer](ZH-TW-UO-Topic-movement#uogetrununmounttimer)
+### [UO.GetRunUnMountTimer](ZH-TW-UO-Topic-movement#uo-getrununmounttimer)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-getscriptname"></a>
-### [UO.GetScriptName](ZH-TW-UO-Topic-scripts-runtime#uogetscriptname)
+### [UO.GetScriptName](ZH-TW-UO-Topic-scripts-runtime#uo-getscriptname)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-getscriptscount"></a>
-### [UO.GetScriptsCount](ZH-TW-UO-Topic-scripts-runtime#uogetscriptscount)
+### [UO.GetScriptsCount](ZH-TW-UO-Topic-scripts-runtime#uo-getscriptscount)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-getscriptslist"></a>
-### [UO.GetScriptsList](ZH-TW-UO-Topic-scripts-runtime#uogetscriptslist-1)
+### [UO.GetScriptsList](ZH-TW-UO-Topic-scripts-runtime#uo-getscriptslist)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-getscriptstate"></a>
-### [UO.GetScriptState](ZH-TW-UO-Topic-scripts-runtime#uogetscriptstate)
+### [UO.GetScriptState](ZH-TW-UO-Topic-scripts-runtime#uo-getscriptstate)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
@@ -111,14 +111,14 @@
 
 
 <a id="api-uo-hide"></a>
-### [UO.Hide](ZH-TW-UO-Topic-client-ui#uohide)
+### [UO.Hide](ZH-TW-UO-Topic-client-ui#uo-hide)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
 如果沒有參數，則使十字準線能夠在本機隱藏項目或字元。 Hide(serial) 在客戶端隱藏指定的載入物件。你無法隱藏自己。伺服器物件未刪除，隱藏技能未套用；伺服器更新可能會使該物件再次可見。
 
 <a id="api-uo-linetime"></a>
-### [UO.LineTime](ZH-TW-UO-Topic-journal#uolinetime)
+### [UO.LineTime](ZH-TW-UO-Topic-journal#uo-linetime)
 
 [Journal](ZH-TW-UO-Topic-journal)
 
@@ -126,7 +126,7 @@
 
 
 <a id="api-uo-openide"></a>
-### [UO.OpenIDE](ZH-TW-UO-Topic-client-ui#uoopenide)
+### [UO.OpenIDE](ZH-TW-UO-Topic-client-ui#uo-openide)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
@@ -134,7 +134,7 @@
 
 
 <a id="api-uo-pauseresumescript"></a>
-### [UO.PauseResumeScript](ZH-TW-UO-Topic-scripts-runtime#uopauseresumescript)
+### [UO.PauseResumeScript](ZH-TW-UO-Topic-scripts-runtime#uo-pauseresumescript)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
@@ -142,7 +142,7 @@
 
 
 <a id="api-uo-setrunmounttimer"></a>
-### [UO.SetRunMountTimer](ZH-TW-UO-Topic-movement-Part-2#uosetrunmounttimer)
+### [UO.SetRunMountTimer](ZH-TW-UO-Topic-movement-Part-2#uo-setrunmounttimer)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -150,7 +150,7 @@
 
 
 <a id="api-uo-setrununmounttimer"></a>
-### [UO.SetRunUnmountTimer](ZH-TW-UO-Topic-movement-Part-2#uosetrununmounttimer)
+### [UO.SetRunUnmountTimer](ZH-TW-UO-Topic-movement-Part-2#uo-setrununmounttimer)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -158,7 +158,7 @@
 
 
 <a id="api-uo-setscriptname"></a>
-### [UO.SetScriptName](ZH-TW-UO-Topic-scripts-runtime#uosetscriptname)
+### [UO.SetScriptName](ZH-TW-UO-Topic-scripts-runtime#uo-setscriptname)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
@@ -166,7 +166,7 @@
 
 
 <a id="api-uo-startscript"></a>
-### [UO.StartScript](ZH-TW-UO-Topic-scripts-runtime#uostartscript)
+### [UO.StartScript](ZH-TW-UO-Topic-scripts-runtime#uo-startscript)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
@@ -174,7 +174,7 @@
 
 
 <a id="api-uo-stopallscripts"></a>
-### [UO.StopAllScripts](ZH-TW-UO-Topic-scripts-runtime#uostopallscripts)
+### [UO.StopAllScripts](ZH-TW-UO-Topic-scripts-runtime#uo-stopallscripts)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
@@ -182,7 +182,7 @@
 
 
 <a id="api-uo-stopscript"></a>
-### [UO.StopScript](ZH-TW-UO-Topic-scripts-runtime#uostopscript)
+### [UO.StopScript](ZH-TW-UO-Topic-scripts-runtime#uo-stopscript)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
@@ -190,7 +190,7 @@
 
 
 <a id="api-uo-subexists"></a>
-### [UO.SubExists](ZH-TW-UO-Topic-scripts-runtime#uosubexists)
+### [UO.SubExists](ZH-TW-UO-Topic-scripts-runtime#uo-subexists)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
@@ -198,7 +198,7 @@
 
 
 <a id="api-uo-terminate"></a>
-### [UO.Terminate](ZH-TW-UO-Topic-scripts-runtime#uoterminate)
+### [UO.Terminate](ZH-TW-UO-Topic-scripts-runtime#uo-terminate)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
@@ -206,7 +206,7 @@
 
 
 <a id="api-uo-time"></a>
-### [UO.Time](ZH-TW-UO-Topic-scripts-runtime#uotime)
+### [UO.Time](ZH-TW-UO-Topic-scripts-runtime#uo-time)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
@@ -214,7 +214,7 @@
 
 
 <a id="api-uo-timer"></a>
-### [UO.Timer](ZH-TW-UO-Topic-scripts-runtime#uotimer)
+### [UO.Timer](ZH-TW-UO-Topic-scripts-runtime#uo-timer)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 
@@ -222,7 +222,7 @@
 
 
 <a id="api-uo-updatefigure"></a>
-### [UO.UpdateFigure](ZH-TW-UO-Topic-client-ui#uoupdatefigure)
+### [UO.UpdateFigure](ZH-TW-UO-Topic-client-ui#uo-updatefigure)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
@@ -237,7 +237,7 @@
 將腳本執行暫停指定的時間。
 
 <a id="api-uo-waiting"></a>
-### [UO.Waiting](ZH-TW-UO-Topic-scripts-runtime#uowaiting)
+### [UO.Waiting](ZH-TW-UO-Topic-scripts-runtime#uo-waiting)
 
 [腳本與運行時](ZH-TW-UO-Topic-scripts-runtime)
 

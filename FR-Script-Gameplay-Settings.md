@@ -28,34 +28,34 @@ Les règles de toutes les listes activées (`Enabled=true`) sont appliquées, qu
 
 | UO | Rôle | Valeur initiale |
 | --- | --- | --- |
-| [UO.AutoloadFile](FR-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) | sélection du fichier de démarrage | `"autoload.csx"` |
-| [UO.AutoBuyDelay](FR-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) | délai des achats automatiques | `3` |
-| [UO.AutoBuyEnabled](FR-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) | achat automatique | `false` |
-| [UO.AutoBuyLists](FR-UO-Topic-gameplay-settings-Part-2#uoautobuylists) | listes de règles d’achat | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.AutoBuyRules](FR-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) | règles d’achat | `[]` |
-| [UO.AutoCloseDoorDelayMs](FR-UO-Topic-gameplay-settings#uoautoclosedoordelayms) | délai de fermeture des portes | `0` |
-| [UO.AutoCloseDoors](FR-UO-Topic-gameplay-settings#uoautoclosedoors) | fermeture des portes derrière le joueur | `false` |
-| [UO.AutoLootBagSerial](FR-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) | sac de destination du butin | `0` |
-| [UO.AutoLootDelay](FR-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) | délai de ramassage du butin | `600` |
-| [UO.AutoLootEnabled](FR-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) | ramassage automatique du butin | `false` |
-| [UO.AutoLootFromGround](FR-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) | ramassage au sol | `false` |
-| [UO.AutoLootLists](FR-UO-Topic-gameplay-settings-Part-2#uoautolootlists) | listes de règles de butin | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.AutoLootRange](FR-UO-Topic-gameplay-settings-Part-2#uoautolootrange) | rayon de ramassage | `2` |
-| [UO.AutoLootRules](FR-UO-Topic-gameplay-settings-Part-2#uoautolootrules) | règles de butin | `[]` |
-| [UO.AutoNavigateAroundObstacles](FR-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) | évitement des obstacles pour Step | `false` |
-| [UO.AutoSellDelay](FR-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) | délai des ventes automatiques | `3` |
-| [UO.AutoSellEnabled](FR-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) | vente automatique | `false` |
-| [UO.AutoSellLists](FR-UO-Topic-gameplay-settings-Part-2#uoautoselllists) | listes de règles de vente | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.AutoSellRules](FR-UO-Topic-gameplay-settings-Part-2#uoautosellrules) | règles de vente | `[]` |
-| [UO.ObstacleLookAhead](FR-UO-Topic-gameplay-settings#uoobstaclelookahead) | anticipation du trajet | `3` |
-| [UO.ObstacleScanDistance](FR-UO-Topic-gameplay-settings#uoobstaclescandistance) | budget latéral de contournement | `2` |
-| [UO.ViewRange](FR-UO-Topic-gameplay-settings#uoviewrange) | portée de visibilité demandée | `18` |
-| [UO.IgnoreDistanceCheck](FR-UO-Topic-gameplay-settings#uoignoredistancecheck) | désactivation de la vérification locale de distance | `false` |
-| [UO.IgnoreStaminaCheck](FR-UO-Topic-gameplay-settings#uoignorestaminacheck) | désactivation du seuil local d’endurance | `true` |
-| [UO.KeepGumpOpen](FR-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) | maintien d’une fenêtre de jeu ouverte | `null` || [UO.CommandPrefix](FR-UO-Topic-gameplay-settings-Part-3#uocommandprefix) | préfixe des commandes du chat | `","` |
-| [UO.PauseScriptsOnDisconnect](FR-UO-Topic-gameplay-settings#uopausescriptsondisconnect) | pause après une perte de connexion | `false` |
-| [UO.SingleProcedureExecution](FR-UO-Topic-gameplay-settings#uosingleprocedureexecution) | admission d’une seule procédure | `false` |
-| [UO.SingleProcedurePerFile](FR-UO-Topic-gameplay-settings#uosingleprocedureperfile) | exécution séquentielle des procédures d’un fichier | `false` |
+| [UO.AutoloadFile](FR-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) | sélection du fichier de démarrage | `"autoload.csx"` |
+| [UO.AutoBuyDelay](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) | délai des achats automatiques | `3` |
+| [UO.AutoBuyEnabled](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) | achat automatique | `false` |
+| [UO.AutoBuyLists](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuylists) | listes de règles d’achat | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoBuyRules](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) | règles d’achat | `[]` |
+| [UO.AutoCloseDoorDelayMs](FR-UO-Topic-gameplay-settings#uo-autoclosedoordelayms) | délai de fermeture des portes | `0` |
+| [UO.AutoCloseDoors](FR-UO-Topic-gameplay-settings#uo-autoclosedoors) | fermeture des portes derrière le joueur | `false` |
+| [UO.AutoLootBagSerial](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) | sac de destination du butin | `0` |
+| [UO.AutoLootDelay](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) | délai de ramassage du butin | `600` |
+| [UO.AutoLootEnabled](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) | ramassage automatique du butin | `false` |
+| [UO.AutoLootFromGround](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) | ramassage au sol | `false` |
+| [UO.AutoLootLists](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootlists) | listes de règles de butin | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoLootRange](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootrange) | rayon de ramassage | `2` |
+| [UO.AutoLootRules](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) | règles de butin | `[]` |
+| [UO.AutoNavigateAroundObstacles](FR-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) | évitement des obstacles pour Step | `false` |
+| [UO.AutoSellDelay](FR-UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) | délai des ventes automatiques | `3` |
+| [UO.AutoSellEnabled](FR-UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) | vente automatique | `false` |
+| [UO.AutoSellLists](FR-UO-Topic-gameplay-settings-Part-2#uo-autoselllists) | listes de règles de vente | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoSellRules](FR-UO-Topic-gameplay-settings-Part-2#uo-autosellrules) | règles de vente | `[]` |
+| [UO.ObstacleLookAhead](FR-UO-Topic-gameplay-settings#uo-obstaclelookahead) | anticipation du trajet | `3` |
+| [UO.ObstacleScanDistance](FR-UO-Topic-gameplay-settings#uo-obstaclescandistance) | budget latéral de contournement | `2` |
+| [UO.ViewRange](FR-UO-Topic-gameplay-settings#uo-viewrange) | portée de visibilité demandée | `18` |
+| [UO.IgnoreDistanceCheck](FR-UO-Topic-gameplay-settings#uo-ignoredistancecheck) | désactivation de la vérification locale de distance | `false` |
+| [UO.IgnoreStaminaCheck](FR-UO-Topic-gameplay-settings#uo-ignorestaminacheck) | désactivation du seuil local d’endurance | `true` |
+| [UO.KeepGumpOpen](FR-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) | maintien d’une fenêtre de jeu ouverte | `null` || [UO.CommandPrefix](FR-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) | préfixe des commandes du chat | `","` |
+| [UO.PauseScriptsOnDisconnect](FR-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) | pause après une perte de connexion | `false` |
+| [UO.SingleProcedureExecution](FR-UO-Topic-gameplay-settings#uo-singleprocedureexecution) | admission d’une seule procédure | `false` |
+| [UO.SingleProcedurePerFile](FR-UO-Topic-gameplay-settings#uo-singleprocedureperfile) | exécution séquentielle des procédures d’un fichier | `false` |
 
 ## Comportement réel
 

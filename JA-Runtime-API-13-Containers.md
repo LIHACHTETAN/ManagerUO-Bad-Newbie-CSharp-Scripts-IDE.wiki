@@ -7,7 +7,7 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-containerof"></a>
-### [UO.ContainerOf](JA-UO-Topic-containers#uocontainerof)
+### [UO.ContainerOf](JA-UO-Topic-containers#uo-containerof)
 
 [コンテナ](JA-UO-Topic-containers)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-containeroff"></a>
-### [UO.ContainerOff](JA-UO-Topic-containers#uocontaineroff)
+### [UO.ContainerOff](JA-UO-Topic-containers#uo-containeroff)
 
 [コンテナ](JA-UO-Topic-containers)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-emptycontainer"></a>
-### [UO.EmptyContainer](JA-UO-Topic-items#uoemptycontainer)
+### [UO.EmptyContainer](JA-UO-Topic-items#uo-emptycontainer)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-iscontainer"></a>
-### [UO.IsContainer](JA-UO-Topic-containers#uoiscontainer)
+### [UO.IsContainer](JA-UO-Topic-containers#uo-iscontainer)
 
 [コンテナ](JA-UO-Topic-containers)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-lastcontainer"></a>
-### [UO.LastContainer](JA-UO-Topic-containers#uolastcontainer)
+### [UO.LastContainer](JA-UO-Topic-containers#uo-lastcontainer)
 
 [コンテナ](JA-UO-Topic-containers)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-opencontainer"></a>
-### [UO.OpenContainer](JA-UO-Topic-containers#uoopencontainer-1)
+### [UO.OpenContainer](JA-UO-Topic-containers#uo-opencontainer)
 
 [コンテナ](JA-UO-Topic-containers)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-setreceivingcontainer"></a>
-### [UO.SetReceivingContainer](JA-UO-Topic-containers#uosetreceivingcontainer)
+### [UO.SetReceivingContainer](JA-UO-Topic-containers#uo-setreceivingcontainer)
 
 [コンテナ](JA-UO-Topic-containers)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-unsetreceivingcontainer"></a>
-### [UO.UnsetReceivingContainer](JA-UO-Topic-containers#uounsetreceivingcontainer)
+### [UO.UnsetReceivingContainer](JA-UO-Topic-containers#uo-unsetreceivingcontainer)
 
 [コンテナ](JA-UO-Topic-containers)
 

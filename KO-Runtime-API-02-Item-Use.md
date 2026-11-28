@@ -7,7 +7,7 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-useitemonmobile"></a>
-### [UO.UseItemOnMobile](KO-UO-Topic-items-Part-2#uouseitemonmobile)
+### [UO.UseItemOnMobile](KO-UO-Topic-items-Part-2#uo-useitemonmobile)
 
 [아이템](KO-UO-Topic-items)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-useobject"></a>
-### [UO.UseObject](KO-UO-Topic-items-Part-2#uouseobject)
+### [UO.UseObject](KO-UO-Topic-items-Part-2#uo-useobject)
 
 [아이템](KO-UO-Topic-items)
 
@@ -23,7 +23,7 @@ serial로 객체의 사용을 요청합니다. 브리지 통화 GameActions.Doub
 
 
 <a id="api-uo-usetype"></a>
-### [UO.UseType](KO-UO-Topic-items-Part-2#uousetype)
+### [UO.UseType](KO-UO-Topic-items-Part-2#uo-usetype)
 
 [아이템](KO-UO-Topic-items)
 

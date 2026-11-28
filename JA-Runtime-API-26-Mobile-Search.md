@@ -7,7 +7,7 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-findbynotoriety"></a>
-### [UO.FindByNotoriety](JA-UO-Topic-search#uofindbynotoriety)
+### [UO.FindByNotoriety](JA-UO-Topic-search#uo-findbynotoriety)
 
 [検索](JA-UO-Topic-search)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-findmobile"></a>
-### [UO.FindMobile](JA-UO-Topic-search-Part-2#uofindmobile)
+### [UO.FindMobile](JA-UO-Topic-search-Part-2#uo-findmobile)
 
 ジョイント文字列フィルターを使用して、ロードされた最も近い 1 つのキャラクター/クリーチャーを検索します。プレイヤー本人は対象外となります。
 

@@ -7,14 +7,14 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-activatehandle"></a>
-### [UO.ActivateHandle](KO-UO-Topic-client-ui#uoactivatehandle)
+### [UO.ActivateHandle](KO-UO-Topic-client-ui#uo-activatehandle)
 
 [Client UI](KO-UO-Topic-client-ui)
 
 Windows/SDL에 현재 클라이언트 창을 앞으로 가져오도록 요청합니다. 논쟁이나 결과가 없습니다. 이는 아이템, 스킬 또는 대상 애플리케이션이 아닌 창 명령입니다. 실제 초점은 창 시스템에 따라 다릅니다.
 
 <a id="api-uo-getmultiallparts"></a>
-### [UO.GetMultiAllParts](KO-UO-Topic-multis-houses#uogetmultiallparts-1)
+### [UO.GetMultiAllParts](KO-UO-Topic-multis-houses#uo-getmultiallparts)
 
 [다세대 및 주택](KO-UO-Topic-multis-houses)
 
@@ -22,7 +22,7 @@ Windows/SDL에 현재 클라이언트 창을 앞으로 가져오도록 요청합
 
 
 <a id="api-uo-getmultipartsatposition"></a>
-### [UO.GetMultiPartsAtPosition](KO-UO-Topic-multis-houses#uogetmultipartsatposition)
+### [UO.GetMultiPartsAtPosition](KO-UO-Topic-multis-houses#uo-getmultipartsatposition)
 
 [다세대 및 주택](KO-UO-Topic-multis-houses)
 
@@ -30,7 +30,7 @@ Windows/SDL에 현재 클라이언트 창을 앞으로 가져오도록 요청합
 
 
 <a id="api-uo-getmultis"></a>
-### [UO.GetMultis](KO-UO-Topic-multis-houses#uogetmultis-1)
+### [UO.GetMultis](KO-UO-Topic-multis-houses#uo-getmultis)
 
 [다세대 및 주택](KO-UO-Topic-multis-houses)
 
@@ -38,7 +38,7 @@ Windows/SDL에 현재 클라이언트 창을 앞으로 가져오도록 요청합
 
 
 <a id="api-uo-getworldcell"></a>
-### [UO.GetWorldCell](KO-UO-Topic-world-geometry#uogetworldcell)
+### [UO.GetWorldCell](KO-UO-Topic-world-geometry#uo-getworldcell)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -46,7 +46,7 @@ Windows/SDL에 현재 클라이언트 창을 앞으로 가져오도록 요청합
 
 
 <a id="api-uo-getworlditems"></a>
-### [UO.GetWorldItems](KO-UO-Topic-search-Part-2#uogetworlditems)
+### [UO.GetWorldItems](KO-UO-Topic-search-Part-2#uo-getworlditems)
 
 [검색](KO-UO-Topic-search)
 
@@ -54,7 +54,7 @@ Windows/SDL에 현재 클라이언트 창을 앞으로 가져오도록 요청합
 
 
 <a id="api-uo-isworldcellpassable"></a>
-### [UO.IsWorldCellPassable](KO-UO-Topic-world-geometry-Part-2#uoisworldcellpassable)
+### [UO.IsWorldCellPassable](KO-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 
@@ -62,7 +62,7 @@ Windows/SDL에 현재 클라이언트 창을 앞으로 가져오도록 요청합
 
 
 <a id="api-uo-useworldobject"></a>
-### [UO.UseWorldObject](KO-UO-Topic-items-Part-2#uouseworldobject)
+### [UO.UseWorldObject](KO-UO-Topic-items-Part-2#uo-useworldobject)
 
 [아이템](KO-UO-Topic-items)
 

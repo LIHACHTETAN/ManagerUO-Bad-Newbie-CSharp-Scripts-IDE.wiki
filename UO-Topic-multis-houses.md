@@ -10,17 +10,17 @@
 
 | Тема | Команди та пояснення |
 | --- | --- |
-| Список складених об’єктів | [UO.GetMultis](UO-Topic-multis-houses#uogetmultis-1) |
-| Частини складеного об’єкта | [UO.GetMultiAllParts](UO-Topic-multis-houses#uogetmultiallparts-1) |
-| Частини об’єкта в точці | [UO.GetMultiPartsAtPosition](UO-Topic-multis-houses#uogetmultipartsatposition) |
-| Перевірка будинку | [UO.IsHouse](UO-Topic-multis-houses#uoishouse) |
+| Список складених об’єктів | [UO.GetMultis](UO-Topic-multis-houses#uo-getmultis) |
+| Частини складеного об’єкта | [UO.GetMultiAllParts](UO-Topic-multis-houses#uo-getmultiallparts) |
+| Частини об’єкта в точці | [UO.GetMultiPartsAtPosition](UO-Topic-multis-houses#uo-getmultipartsatposition) |
+| Перевірка будинку | [UO.IsHouse](UO-Topic-multis-houses#uo-ishouse) |
 
 <a id="все-команды-темы"></a>
 ## Усі команди теми
 
 ### Складені об’єкти та будинки
 
-[UO.GetMultis](UO-Topic-multis-houses#uogetmultis-1) · [UO.GetMultiAllParts](UO-Topic-multis-houses#uogetmultiallparts-1) · [UO.GetMultiPartsAtPosition](UO-Topic-multis-houses#uogetmultipartsatposition) · [UO.IsHouse](UO-Topic-multis-houses#uoishouse)
+[UO.GetMultis](UO-Topic-multis-houses#uo-getmultis) · [UO.GetMultiAllParts](UO-Topic-multis-houses#uo-getmultiallparts) · [UO.GetMultiPartsAtPosition](UO-Topic-multis-houses#uo-getmultipartsatposition) · [UO.IsHouse](UO-Topic-multis-houses#uo-ishouse)
 
 ## Приклади на тему
 
@@ -28,7 +28,7 @@
 
 ### UO.GetMultis
 
-[Параметри, результат та всі сценарії](UO-Topic-multis-houses#uogetmultis-1)
+[Параметри, результат та всі сценарії](UO-Topic-multis-houses#uo-getmultis)
 
 ```csharp
 var items = UO.GetMultis();
@@ -39,7 +39,7 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 
 ### UO.GetMultiAllParts
 
-[Параметри, результат та всі сценарії](UO-Topic-multis-houses#uogetmultiallparts-1)
+[Параметри, результат та всі сценарії](UO-Topic-multis-houses#uo-getmultiallparts)
 
 ```csharp
 var houses = UO.GetMultis();
@@ -61,7 +61,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 <a name="uo-getmultiallparts"></a>
 ## UO.GetMultiAllParts
 
-[Українська](UO-Topic-multis-houses#uogetmultiallparts-1) · [Русский](RU-UO-Topic-multis-houses#uogetmultiallparts-1) · [English](EN-UO-Topic-multis-houses#uogetmultiallparts-1) · [Deutsch](DE-UO-Topic-multis-houses#uogetmultiallparts-1) · [Français](FR-UO-Topic-multis-houses#uogetmultiallparts-1) · [Italiano](IT-UO-Topic-multis-houses#uogetmultiallparts-1) · [Español](ES-UO-Topic-multis-houses#uogetmultiallparts-1) · [繁體中文](ZH-TW-UO-Topic-multis-houses#uogetmultiallparts-1) · [日本語](JA-UO-Topic-multis-houses#uogetmultiallparts-1) · [한국어](KO-UO-Topic-multis-houses#uogetmultiallparts-1)
+[Українська](UO-Topic-multis-houses#uo-getmultiallparts) · [Русский](RU-UO-Topic-multis-houses#uo-getmultiallparts) · [English](EN-UO-Topic-multis-houses#uo-getmultiallparts) · [Deutsch](DE-UO-Topic-multis-houses#uo-getmultiallparts) · [Français](FR-UO-Topic-multis-houses#uo-getmultiallparts) · [Italiano](IT-UO-Topic-multis-houses#uo-getmultiallparts) · [Español](ES-UO-Topic-multis-houses#uo-getmultiallparts) · [繁體中文](ZH-TW-UO-Topic-multis-houses#uo-getmultiallparts) · [日本語](JA-UO-Topic-multis-houses#uo-getmultiallparts) · [한국어](KO-UO-Topic-multis-houses#uo-getmultiallparts)
 
 <a name="uo-getmultiallparts-c-сигнатури"></a>
 ### C#-сигнатури
@@ -249,7 +249,7 @@ case "getmultiallparts":
 <a name="uo-getmultipartsatposition"></a>
 ## UO.GetMultiPartsAtPosition
 
-[Українська](UO-Topic-multis-houses#uogetmultipartsatposition) · [Русский](RU-UO-Topic-multis-houses#uogetmultipartsatposition) · [English](EN-UO-Topic-multis-houses#uogetmultipartsatposition) · [Deutsch](DE-UO-Topic-multis-houses#uogetmultipartsatposition) · [Français](FR-UO-Topic-multis-houses#uogetmultipartsatposition) · [Italiano](IT-UO-Topic-multis-houses#uogetmultipartsatposition) · [Español](ES-UO-Topic-multis-houses#uogetmultipartsatposition) · [繁體中文](ZH-TW-UO-Topic-multis-houses#uogetmultipartsatposition) · [日本語](JA-UO-Topic-multis-houses#uogetmultipartsatposition) · [한국어](KO-UO-Topic-multis-houses#uogetmultipartsatposition)
+[Українська](UO-Topic-multis-houses#uo-getmultipartsatposition) · [Русский](RU-UO-Topic-multis-houses#uo-getmultipartsatposition) · [English](EN-UO-Topic-multis-houses#uo-getmultipartsatposition) · [Deutsch](DE-UO-Topic-multis-houses#uo-getmultipartsatposition) · [Français](FR-UO-Topic-multis-houses#uo-getmultipartsatposition) · [Italiano](IT-UO-Topic-multis-houses#uo-getmultipartsatposition) · [Español](ES-UO-Topic-multis-houses#uo-getmultipartsatposition) · [繁體中文](ZH-TW-UO-Topic-multis-houses#uo-getmultipartsatposition) · [日本語](JA-UO-Topic-multis-houses#uo-getmultipartsatposition) · [한국어](KO-UO-Topic-multis-houses#uo-getmultipartsatposition)
 
 <a name="uo-getmultipartsatposition-c-сигнатури"></a>
 ### C#-сигнатури
@@ -419,7 +419,7 @@ case "getmultipartsatposition":
 <a name="uo-getmultis"></a>
 ## UO.GetMultis
 
-[Українська](UO-Topic-multis-houses#uogetmultis-1) · [Русский](RU-UO-Topic-multis-houses#uogetmultis-1) · [English](EN-UO-Topic-multis-houses#uogetmultis-1) · [Deutsch](DE-UO-Topic-multis-houses#uogetmultis-1) · [Français](FR-UO-Topic-multis-houses#uogetmultis-1) · [Italiano](IT-UO-Topic-multis-houses#uogetmultis-1) · [Español](ES-UO-Topic-multis-houses#uogetmultis-1) · [繁體中文](ZH-TW-UO-Topic-multis-houses#uogetmultis-1) · [日本語](JA-UO-Topic-multis-houses#uogetmultis-1) · [한국어](KO-UO-Topic-multis-houses#uogetmultis-1)
+[Українська](UO-Topic-multis-houses#uo-getmultis) · [Русский](RU-UO-Topic-multis-houses#uo-getmultis) · [English](EN-UO-Topic-multis-houses#uo-getmultis) · [Deutsch](DE-UO-Topic-multis-houses#uo-getmultis) · [Français](FR-UO-Topic-multis-houses#uo-getmultis) · [Italiano](IT-UO-Topic-multis-houses#uo-getmultis) · [Español](ES-UO-Topic-multis-houses#uo-getmultis) · [繁體中文](ZH-TW-UO-Topic-multis-houses#uo-getmultis) · [日本語](JA-UO-Topic-multis-houses#uo-getmultis) · [한국어](KO-UO-Topic-multis-houses#uo-getmultis)
 
 <a name="uo-getmultis-c-сигнатури"></a>
 ### C#-сигнатури
@@ -590,7 +590,7 @@ case "getmultis":
 <a name="uo-ishouse"></a>
 ## UO.IsHouse
 
-[Українська](UO-Topic-multis-houses#uoishouse) · [Русский](RU-UO-Topic-multis-houses#uoishouse) · [English](EN-UO-Topic-multis-houses#uoishouse) · [Deutsch](DE-UO-Topic-multis-houses#uoishouse) · [Français](FR-UO-Topic-multis-houses#uoishouse) · [Italiano](IT-UO-Topic-multis-houses#uoishouse) · [Español](ES-UO-Topic-multis-houses#uoishouse) · [繁體中文](ZH-TW-UO-Topic-multis-houses#uoishouse) · [日本語](JA-UO-Topic-multis-houses#uoishouse) · [한국어](KO-UO-Topic-multis-houses#uoishouse)
+[Українська](UO-Topic-multis-houses#uo-ishouse) · [Русский](RU-UO-Topic-multis-houses#uo-ishouse) · [English](EN-UO-Topic-multis-houses#uo-ishouse) · [Deutsch](DE-UO-Topic-multis-houses#uo-ishouse) · [Français](FR-UO-Topic-multis-houses#uo-ishouse) · [Italiano](IT-UO-Topic-multis-houses#uo-ishouse) · [Español](ES-UO-Topic-multis-houses#uo-ishouse) · [繁體中文](ZH-TW-UO-Topic-multis-houses#uo-ishouse) · [日本語](JA-UO-Topic-multis-houses#uo-ishouse) · [한국어](KO-UO-Topic-multis-houses#uo-ishouse)
 
 <a name="uo-ishouse-c-сигнатури"></a>
 ### C#-сигнатури

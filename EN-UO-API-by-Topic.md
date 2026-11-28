@@ -44,7 +44,7 @@ Select an object or action. Each link to a team reveals its only full card. Buil
 | [Profiles & Configuration](EN-UO-Topic-profiles-configuration) | Profiles, saving settings, global values ​​and hotkeys. The global runtime value and the local procedure variable have different lifetimes. |
 | [Scripts & Runtime](EN-UO-Topic-scripts-runtime) | Start, pause, stop scripts and procedures, instance information, events and wait. Terminate and StopScript operate at different execution levels. |
 | [Record/Playback](EN-UO-Topic-record-playback) | Record and repeat supported actions. The composition of the recording and playback restrictions are determined by the implementation of the commands. |
-| [HTTP](EN-UO-Topic-http) | HTTP-queries and reading the response. The status code, header, and response body are separate data. [UO.Messenger](EN-UO-Topic-http#uomessenger) - text messages on Telegram, Discord and Viber. |
+| [HTTP](EN-UO-Topic-http) | HTTP-queries and reading the response. The status code, header, and response body are separate data. [UO.Messenger](EN-UO-Topic-http#uo-messenger) - text messages on Telegram, Discord and Viber. |
 | [Files/JSON/Data](EN-UO-Topic-files-json-data) | Files, JSON, C# arrays and collections, and compatible UO helpers. Built-in functions C# are written without UO. |
 | [Conversion & Compatibility](EN-UO-Topic-conversion-compatibility) | Converts numbers, serial and old script formats. A compatible name may have restrictions or an explicitly prohibited operation - this is indicated on the card. |
 | [Localization](EN-UO-Topic-localization) | Retrieving localized cliloc text and encoding information. The command names API are not translated when changing the language. |

@@ -1,6 +1,8 @@
 [Українська](Home) · [Русский](RU-Home) · [English](EN-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Italiano](IT-Home) · [Español](ES-Home) · [繁體中文](ZH-TW-Home) · [日本語](JA-Home) · [한국어](KO-Home)
 
-# ClassicUO — Bad Newbie & C# Scripts IDE
+# ClassicUO — BadNewbie & C# Scripts IDE
+
+[V65.0.3 Rev9](https://github.com/LIHACHTETAN/ClassicUO-Bad-Newbie-CSharp-Scripts-IDE/releases/tag/v65.0.3-rev9) · 전체 API 참조는 Manager 및 Full Client 아카이브의 API Manual 폴더에 있습니다.
 
 [게임 세션과 재연결](KO-Sessions-and-Reconnect) · [오류 번호와 해결 방법](KO-Errors)
 
@@ -17,7 +19,7 @@
 
 ## 클라이언트와 게임 세계
 
-- [Bad Newbie](KO-Bad-Newbie-Features)
+- [BadNewbie](KO-Bad-Newbie-Features)
 - [프로필 및 설정](KO-Settings-and-Profiles)
 - [카탈로그 및 디렉토리](KO-Reference-Catalogs)
 - [다국어 게임 가이드](KO-Languages)
@@ -49,3 +51,6 @@ GUI의 C# IDE 체크 상자는 편집기만 제어하며 엔진 실행은 제어
 [실행 상태와 게임 설정](KO-Script-Gameplay-Settings)
 
 [Manager: 창, 로그 및 지도](KO-Manager-Workspace-and-Journals)
+
+[Manager, 클라이언트 및 스크립트 오류](KO-Errors)
+Manager 세션으로 작업하기

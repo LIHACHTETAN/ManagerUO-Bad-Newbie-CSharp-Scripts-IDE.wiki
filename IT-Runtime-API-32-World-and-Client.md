@@ -7,14 +7,14 @@
 Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendenti.
 
 <a id="api-uo-activatehandle"></a>
-### [UO.ActivateHandle](IT-UO-Topic-client-ui#uoactivatehandle)
+### [UO.ActivateHandle](IT-UO-Topic-client-ui#uo-activatehandle)
 
 [Client UI](IT-UO-Topic-client-ui)
 
 Richiede a Windows/SDL di portare in primo piano la finestra del client corrente. Non ci sono argomenti né risultati. Questo è un comando della finestra, non un oggetto, un'abilità o un'applicazione di destinazione; la messa a fuoco effettiva dipende dal sistema di finestre.
 
 <a id="api-uo-getmultiallparts"></a>
-### [UO.GetMultiAllParts](IT-UO-Topic-multis-houses#uogetmultiallparts-1)
+### [UO.GetMultiAllParts](IT-UO-Topic-multis-houses#uo-getmultiallparts)
 
 [Multi e case](IT-UO-Topic-multis-houses)
 
@@ -22,7 +22,7 @@ Legge i record di un componente di una casa.
 
 
 <a id="api-uo-getmultipartsatposition"></a>
-### [UO.GetMultiPartsAtPosition](IT-UO-Topic-multis-houses#uogetmultipartsatposition)
+### [UO.GetMultiPartsAtPosition](IT-UO-Topic-multis-houses#uo-getmultipartsatposition)
 
 [Multi e case](IT-UO-Topic-multis-houses)
 
@@ -30,7 +30,7 @@ Legge i componenti delle case nella cella del mondo specificata.
 
 
 <a id="api-uo-getmultis"></a>
-### [UO.GetMultis](IT-UO-Topic-multis-houses#uogetmultis-1)
+### [UO.GetMultis](IT-UO-Topic-multis-houses#uo-getmultis)
 
 [Multi e case](IT-UO-Topic-multis-houses)
 
@@ -38,7 +38,7 @@ Elenco degli oggetti caricati riconosciuti dal client come home/multi.
 
 
 <a id="api-uo-getworldcell"></a>
-### [UO.GetWorldCell](IT-UO-Topic-world-geometry#uogetworldcell)
+### [UO.GetWorldCell](IT-UO-Topic-world-geometry#uo-getworldcell)
 
 [Mondo e geometria](IT-UO-Topic-world-geometry)
 
@@ -46,7 +46,7 @@ Legge i record estesi al suolo, i record fuori terra e gli oggetti del mondo car
 
 
 <a id="api-uo-getworlditems"></a>
-### [UO.GetWorldItems](IT-UO-Topic-search-Part-2#uogetworlditems)
+### [UO.GetWorldItems](IT-UO-Topic-search-Part-2#uo-getworlditems)
 
 [Cerca](IT-UO-Topic-search)
 
@@ -54,7 +54,7 @@ Restituisce un array ID di elementi del mondo o il contenitore selezionato.
 
 
 <a id="api-uo-isworldcellpassable"></a>
-### [UO.IsWorldCellPassable](IT-UO-Topic-world-geometry-Part-2#uoisworldcellpassable)
+### [UO.IsWorldCellPassable](IT-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable)
 
 [Mondo e geometria](IT-UO-Topic-world-geometry)
 
@@ -62,7 +62,7 @@ Controlla una transizione verso una cella del mondo adiacente e restituisce la b
 
 
 <a id="api-uo-useworldobject"></a>
-### [UO.UseWorldObject](IT-UO-Topic-items-Part-2#uouseworldobject)
+### [UO.UseWorldObject](IT-UO-Topic-items-Part-2#uo-useworldobject)
 
 [Oggetti](IT-UO-Topic-items)
 

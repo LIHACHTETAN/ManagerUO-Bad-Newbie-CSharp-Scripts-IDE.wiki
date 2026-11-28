@@ -7,7 +7,7 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-changeprofile"></a>
-### [UO.ChangeProfile](KO-UO-Topic-profiles-configuration#uochangeprofile)
+### [UO.ChangeProfile](KO-UO-Topic-profiles-configuration#uo-changeprofile)
 
 [프로필 및 구성](KO-UO-Topic-profiles-configuration)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-extchangeprofile"></a>
-### [UO.ExtChangeProfile](KO-UO-Topic-profiles-configuration#uoextchangeprofile)
+### [UO.ExtChangeProfile](KO-UO-Topic-profiles-configuration#uo-extchangeprofile)
 
 [프로필 및 구성](KO-UO-Topic-profiles-configuration)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-getprofile"></a>
-### [UO.GetProfile](KO-UO-Topic-profiles-configuration#uogetprofile)
+### [UO.GetProfile](KO-UO-Topic-profiles-configuration#uo-getprofile)
 
 [프로필 및 구성](KO-UO-Topic-profiles-configuration)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-loadhotkeys"></a>
-### [UO.LoadHotkeys](KO-UO-Topic-profiles-configuration#uoloadhotkeys)
+### [UO.LoadHotkeys](KO-UO-Topic-profiles-configuration#uo-loadhotkeys)
 
 [프로필 및 구성](KO-UO-Topic-profiles-configuration)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-profilename"></a>
-### [UO.ProfileName](KO-UO-Topic-profiles-configuration#uoprofilename)
+### [UO.ProfileName](KO-UO-Topic-profiles-configuration#uo-profilename)
 
 [프로필 및 구성](KO-UO-Topic-profiles-configuration)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-profileshardname"></a>
-### [UO.ProfileShardName](KO-UO-Topic-profiles-configuration#uoprofileshardname)
+### [UO.ProfileShardName](KO-UO-Topic-profiles-configuration#uo-profileshardname)
 
 [프로필 및 구성](KO-UO-Topic-profiles-configuration)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-reqprofile"></a>
-### [UO.ReqProfile](KO-UO-Topic-profiles-configuration#uoreqprofile)
+### [UO.ReqProfile](KO-UO-Topic-profiles-configuration#uo-reqprofile)
 
 [프로필 및 구성](KO-UO-Topic-profiles-configuration)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-resetprofile"></a>
-### [UO.ResetProfile](KO-UO-Topic-profiles-configuration#uoresetprofile)
+### [UO.ResetProfile](KO-UO-Topic-profiles-configuration#uo-resetprofile)
 
 [프로필 및 구성](KO-UO-Topic-profiles-configuration)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-saveconfig"></a>
-### [UO.SaveConfig](KO-UO-Topic-profiles-configuration#uosaveconfig)
+### [UO.SaveConfig](KO-UO-Topic-profiles-configuration#uo-saveconfig)
 
 [프로필 및 구성](KO-UO-Topic-profiles-configuration)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-savehotkeys"></a>
-### [UO.SaveHotkeys](KO-UO-Topic-profiles-configuration#uosavehotkeys)
+### [UO.SaveHotkeys](KO-UO-Topic-profiles-configuration#uo-savehotkeys)
 
 [프로필 및 구성](KO-UO-Topic-profiles-configuration)
 

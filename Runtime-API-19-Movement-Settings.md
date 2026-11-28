@@ -31,7 +31,7 @@ finally
 <!-- /PATHFINDING-INITIAL-SETTINGS -->
 
 <a id="api-uo-movecheckstamina"></a>
-### [UO.moveCheckStamina](UO-Topic-movement-Part-2#uomovecheckstamina)
+### [UO.moveCheckStamina](UO-Topic-movement-Part-2#uo-movecheckstamina)
 
 [Рух](UO-Topic-movement)
 
@@ -39,7 +39,7 @@ finally
 
 
 <a id="api-uo-moveopendoor"></a>
-### [UO.moveOpenDoor](UO-Topic-movement-Part-2#uomoveopendoor)
+### [UO.moveOpenDoor](UO-Topic-movement-Part-2#uo-moveopendoor)
 
 [Рух](UO-Topic-movement)
 
@@ -47,7 +47,7 @@ finally
 
 
 <a id="api-uo-movethroughcorner"></a>
-### [UO.moveThroughCorner](UO-Topic-movement-Part-2#uomovethroughcorner)
+### [UO.moveThroughCorner](UO-Topic-movement-Part-2#uo-movethroughcorner)
 
 [Рух](UO-Topic-movement)
 
@@ -55,7 +55,7 @@ finally
 
 
 <a id="api-uo-movethroughnpc"></a>
-### [UO.moveThroughNPC](UO-Topic-movement-Part-2#uomovethroughnpc)
+### [UO.moveThroughNPC](UO-Topic-movement-Part-2#uo-movethroughnpc)
 
 [Рух](UO-Topic-movement)
 
@@ -63,7 +63,7 @@ finally
 
 
 <a id="api-uo-setwalkmounttimer"></a>
-### [UO.SetWalkMountTimer](UO-Topic-movement-Part-2#uosetwalkmounttimer)
+### [UO.SetWalkMountTimer](UO-Topic-movement-Part-2#uo-setwalkmounttimer)
 
 [Рух](UO-Topic-movement)
 
@@ -71,7 +71,7 @@ finally
 
 
 <a id="api-uo-setwalkunmounttimer"></a>
-### [UO.SetWalkUnmountTimer](UO-Topic-movement-Part-2#uosetwalkunmounttimer)
+### [UO.SetWalkUnmountTimer](UO-Topic-movement-Part-2#uo-setwalkunmounttimer)
 
 [Рух](UO-Topic-movement)
 

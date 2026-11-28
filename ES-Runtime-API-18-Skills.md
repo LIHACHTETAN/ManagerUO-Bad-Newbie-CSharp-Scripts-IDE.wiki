@@ -7,7 +7,7 @@
 Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos independientes.
 
 <a id="api-uo-getskillcap"></a>
-### [UO.GetSkillCap](ES-UO-Topic-skills#uogetskillcap)
+### [UO.GetSkillCap](ES-UO-Topic-skills#uo-getskillcap)
 
 [Habilidades](ES-UO-Topic-skills)
 
@@ -15,7 +15,7 @@ Lee el límite de habilidades recibido del servidor.
 
 
 <a id="api-uo-getskillcurrentvalue"></a>
-### [UO.GetSkillCurrentValue](ES-UO-Topic-skills#uogetskillcurrentvalue)
+### [UO.GetSkillCurrentValue](ES-UO-Topic-skills#uo-getskillcurrentvalue)
 
 [Habilidades](ES-UO-Topic-skills)
 
@@ -23,7 +23,7 @@ Lee el valor efectivo de la habilidad con modificadores.
 
 
 <a id="api-uo-getskilllockstate"></a>
-### [UO.GetSkillLockState](ES-UO-Topic-skills#uogetskilllockstate)
+### [UO.GetSkillLockState](ES-UO-Topic-skills#uo-getskilllockstate)
 
 [Habilidades](ES-UO-Topic-skills)
 
@@ -31,7 +31,7 @@ Lee el modo de cambio de habilidad local.
 
 
 <a id="api-uo-getskillvalue"></a>
-### [UO.GetSkillValue](ES-UO-Topic-skills#uogetskillvalue-1)
+### [UO.GetSkillValue](ES-UO-Topic-skills#uo-getskillvalue)
 
 [Habilidades](ES-UO-Topic-skills)
 
@@ -39,7 +39,7 @@ Lee el valor base de la habilidad sin modificadores.
 
 
 <a id="api-uo-setskilllockstate"></a>
-### [UO.SetSkillLockState](ES-UO-Topic-skills#uosetskilllockstate)
+### [UO.SetSkillLockState](ES-UO-Topic-skills#uo-setskilllockstate)
 
 [Habilidades](ES-UO-Topic-skills)
 
@@ -47,7 +47,7 @@ Solicita un cambio al modo de habilidad.
 
 
 <a id="api-uo-skilllockstate"></a>
-### [UO.SkillLockState](ES-UO-Topic-skills#uoskilllockstate)
+### [UO.SkillLockState](ES-UO-Topic-skills#uo-skilllockstate)
 
 [Habilidades](ES-UO-Topic-skills)
 
@@ -55,7 +55,7 @@ Solicita un cambio al modo de habilidad.
 
 
 <a id="api-uo-skillval"></a>
-### [UO.SkillVal](ES-UO-Topic-skills#uoskillval)
+### [UO.SkillVal](ES-UO-Topic-skills#uo-skillval)
 
 [Habilidades](ES-UO-Topic-skills)
 
@@ -63,7 +63,7 @@ Lee el valor heredado de una habilidad o su modo/crecimiento.
 
 
 <a id="api-uo-ticksskill"></a>
-### [UO.TicksSkill](ES-UO-Topic-skills#uoticksskill)
+### [UO.TicksSkill](ES-UO-Topic-skills#uo-ticksskill)
 
 [Habilidades](ES-UO-Topic-skills)
 
@@ -71,7 +71,7 @@ Lee la marca guardada TicksSkill.
 
 
 <a id="api-uo-useskill"></a>
-### [UO.UseSkill](ES-UO-Topic-skills#uouseskill-1)
+### [UO.UseSkill](ES-UO-Topic-skills#uo-useskill)
 
 [Habilidades](ES-UO-Topic-skills)
 

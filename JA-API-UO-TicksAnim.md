@@ -115,7 +115,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.TicksAnim`](JA-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoticksanim).
+- [`InjectionScript.Runtime.InjectionApiUO.TicksAnim`](JA-Runtime-Helpers-9#helper-957d579448ef70b2).
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 

@@ -7,7 +7,7 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-getnotoriety"></a>
-### [UO.GetNotoriety](KO-UO-Topic-mobiles#uogetnotoriety-1)
+### [UO.GetNotoriety](KO-UO-Topic-mobiles#uo-getnotoriety)
 
 [캐릭터와 생물](KO-UO-Topic-mobiles)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-notoriety"></a>
-### [UO.Notoriety](KO-UO-Topic-mobiles#uonotoriety)
+### [UO.Notoriety](KO-UO-Topic-mobiles#uo-notoriety)
 
 [캐릭터와 생물](KO-UO-Topic-mobiles)
 

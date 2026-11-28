@@ -37,15 +37,15 @@ Benedict, Xenos, Barton, Nolan 및 Tyrone의 경우 다이어그램 또는 랜�
 
 | 이미지 | NPC | 위치 및 좌표 |
 | --- | --- | --- |
-| ![베네딕트 - 영국](images/aop/npc/npc-benedict-britain.jpeg) | 베네딕트 | 영국; 좌표가 지정되지 않았습니다 |
-| ![Xenos — Yew](images/aop/npc/npc-xenos-yew.jpeg) | Xenos | Yew; `475, 846` |
-| ![Barton — Skara Brae](images/aop/npc/npc-barton-skara-brae.jpeg) | Barton | Skara Brae; `891, 2390` |
-| ![놀란 - 트린식](images/aop/npc/npc-nolan-trinsic.jpeg) | 놀란 | 성기사의 섬인 트린식(Trinsic); `1983, 2735` |
-| ![타이론 - 영국](images/aop/npc/npc-tyrone-britain.jpeg) | 타이론 | 영국; 좌표가 지정되지 않았습니다 |
-| ![마크 - 오크 요새](images/aop/npc/npc-mark-orc-fort.png) | 마크 | 오크 요새; 좌표가 지정되지 않았습니다 |
-| ![모트람 - 베스퍼](images/aop/npc/npc-mortram-vesper.png) | 모르트람 | 중앙 광장 서쪽의 Vesper; `2857, 808` |
-| ![밴 - 베스페르](images/aop/npc/npc-van-vesper.png) | 밴 | 중앙 광장 서쪽의 Vesper; `2857, 808` |
-| ![미카 - 베스페르](images/aop/npc/npc-mika-vesper.png) | 미카 | 중앙 광장 서쪽의 Vesper; `2857, 808` |
+| ![베네딕트 - 영국](../images/aop/npc/npc-benedict-britain.jpeg) | 베네딕트 | 영국; 좌표가 지정되지 않았습니다 |
+| ![Xenos — Yew](../images/aop/npc/npc-xenos-yew.jpeg) | Xenos | Yew; `475, 846` |
+| ![Barton — Skara Brae](../images/aop/npc/npc-barton-skara-brae.jpeg) | Barton | Skara Brae; `891, 2390` |
+| ![놀란 - 트린식](../images/aop/npc/npc-nolan-trinsic.jpeg) | 놀란 | 성기사의 섬인 트린식(Trinsic); `1983, 2735` |
+| ![타이론 - 영국](../images/aop/npc/npc-tyrone-britain.jpeg) | 타이론 | 영국; 좌표가 지정되지 않았습니다 |
+| ![마크 - 오크 요새](../images/aop/npc/npc-mark-orc-fort.png) | 마크 | 오크 요새; 좌표가 지정되지 않았습니다 |
+| ![모트람 - 베스퍼](../images/aop/npc/npc-mortram-vesper.png) | 모르트람 | 중앙 광장 서쪽의 Vesper; `2857, 808` |
+| ![밴 - 베스페르](../images/aop/npc/npc-van-vesper.png) | 밴 | 중앙 광장 서쪽의 Vesper; `2857, 808` |
+| ![미카 - 베스페르](../images/aop/npc/npc-mika-vesper.png) | 미카 | 중앙 광장 서쪽의 Vesper; `2857, 808` |
 
 ## 영구 작업
 
@@ -65,13 +65,13 @@ Benedict, Xenos, Barton, Nolan 및 Tyrone의 경우 다이어그램 또는 랜�
 
 | No-Dachi | Composite Bow |
 | --- | --- |
-| ![일러스트 노다치](images/aop/quest/reward-no-dachi-illustration.jpg) | ![일러스트 합성 Bow](images/aop/quest/reward-composite-bow-illustration.jpg) |
+| ![일러스트 노다치](../images/aop/quest/reward-no-dachi-illustration.jpg) | ![일러스트 합성 Bow](../images/aop/quest/reward-composite-bow-illustration.jpg) |
 
 #### 기본 보상 유형 아이콘
 
 | No-Dachi | Composite Bow |
 | --- | --- |
-| ![노다치 아이콘](images/aop/quest/reward-no-dachi.gif) | ![복합 아이콘 Bow](images/aop/quest/reward-composite-bow.gif) |
+| ![노다치 아이콘](../images/aop/quest/reward-no-dachi.gif) | ![복합 아이콘 Bow](../images/aop/quest/reward-composite-bow.gif) |
 
 아이콘은 특정 캐릭터 보상의 색상, 이름, 추가 속성 없이 기본 아이템 유형을 표시합니다.
 
@@ -230,7 +230,7 @@ Benedict, Xenos, Barton, Nolan 및 Tyrone의 경우 다이어그램 또는 랜�
 - **보상:** 라인에는 `essence of fireproof` 및 `10 000` 골드가 나열되어 있습니다. 에센스의 양이 명시되지 않음
 게임 내 스크린샷에는 개별 퀘스트 포션 아이콘이 아닌 NPC 베네딕트가 표시됩니다.
 
-![NPC Benedict](images/aop/quest/benedict-npc-starinnyie-zelya.jpg)
+![NPC Benedict](../images/aop/quest/benedict-npc-starinnyie-zelya.jpg)
 
 ## 영구 컬트 시스템 - Mortram, Van 및 Mika
 
@@ -240,7 +240,7 @@ Benedict, Xenos, Barton, Nolan 및 Tyrone의 경우 다이어그램 또는 랜�
 
 이미지는 상징적인 NPC의 세 가지 변형을 보여줍니다. 이름의 철자는 수정 없이 그대로 유지되었습니다.
 
-![광신도 옵션](images/aop/quest/cultist-reference.png)
+![광신도 옵션](../images/aop/quest/cultist-reference.png)
 
 ### 모르트람
 
@@ -283,7 +283,7 @@ Benedict, Xenos, Barton, Nolan 및 Tyrone의 경우 다이어그램 또는 랜�
 
 | 비활성 제단 | 활성화된 제단 |
 | --- | --- |
-| ![비활성 제단](images/aop/quest/cult-altar-inactive.png) | ![활성화된 제단](images/aop/quest/cult-altar-active.png) |
+| ![비활성 제단](../images/aop/quest/cult-altar-inactive.png) | ![활성화된 제단](../images/aop/quest/cult-altar-active.png) |
 
 ## "Cult Shards" - Mortram(추가됨 19.08.2025)
 

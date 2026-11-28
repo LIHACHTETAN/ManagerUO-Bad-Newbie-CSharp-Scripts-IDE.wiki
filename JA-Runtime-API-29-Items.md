@@ -7,7 +7,7 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-addtype"></a>
-### [UO.AddType](JA-UO-Topic-items#uoaddtype)
+### [UO.AddType](JA-UO-Topic-items#uo-addtype)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-count"></a>
-### [UO.Count](JA-UO-Topic-search#uocount)
+### [UO.Count](JA-UO-Topic-search#uo-count)
 
 [検索](JA-UO-Topic-search)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-countex"></a>
-### [UO.CountEx](JA-UO-Topic-search#uocountex)
+### [UO.CountEx](JA-UO-Topic-search#uo-countex)
 
 [検索](JA-UO-Topic-search)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-countground"></a>
-### [UO.CountGround](JA-UO-Topic-search#uocountground)
+### [UO.CountGround](JA-UO-Topic-search#uo-countground)
 
 [検索](JA-UO-Topic-search)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-deleteobject"></a>
-### [UO.DeleteObject](JA-UO-Topic-items#uodeleteobject)
+### [UO.DeleteObject](JA-UO-Topic-items#uo-deleteobject)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-dragitem"></a>
-### [UO.DragItem](JA-UO-Topic-items#uodragitem)
+### [UO.DragItem](JA-UO-Topic-items#uo-dragitem)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-euo2type"></a>
-### [UO.EUO2Type](JA-UO-Topic-conversion-compatibility#uoeuo2type)
+### [UO.EUO2Type](JA-UO-Topic-conversion-compatibility#uo-euo2type)
 
 [変換と互換性](JA-UO-Topic-conversion-compatibility)
 
@@ -63,7 +63,7 @@ EasyUO リテラル表記を基数 26 で A=0 でデコードします。
 
 
 <a id="api-uo-getfounditems"></a>
-### [UO.GetFoundItems](JA-UO-Topic-search-Part-2#uogetfounditems)
+### [UO.GetFoundItems](JA-UO-Topic-search-Part-2#uo-getfounditems)
 
 [検索](JA-UO-Topic-search)
 
@@ -71,7 +71,7 @@ EasyUO リテラル表記を基数 26 で A=0 でデコードします。
 
 
 <a id="api-uo-getserial"></a>
-### [UO.GetSerial](JA-UO-Topic-items#uogetserial)
+### [UO.GetSerial](JA-UO-Topic-items#uo-getserial)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -79,7 +79,7 @@ EasyUO リテラル表記を基数 26 で A=0 でデコードします。
 
 
 <a id="api-uo-gettype"></a>
-### [UO.GetType](JA-UO-Topic-items#uogettype)
+### [UO.GetType](JA-UO-Topic-items#uo-gettype)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -87,7 +87,7 @@ EasyUO リテラル表記を基数 26 で A=0 でデコードします。
 
 
 <a id="api-uo-getwordcount"></a>
-### [UO.GetWordCount](JA-UO-Topic-files-json-data#uogetwordcount)
+### [UO.GetWordCount](JA-UO-Topic-files-json-data#uo-getwordcount)
 
 [ファイル / JSON / データ](JA-UO-Topic-files-json-data)
 
@@ -95,7 +95,7 @@ EasyUO リテラル表記を基数 26 で A=0 でデコードします。
 
 
 <a id="api-uo-isobjectexists"></a>
-### [UO.IsObjectExists](JA-UO-Topic-items#uoisobjectexists)
+### [UO.IsObjectExists](JA-UO-Topic-items#uo-isobjectexists)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -103,7 +103,7 @@ EasyUO リテラル表記を基数 26 で A=0 でデコードします。
 
 
 <a id="api-uo-lastobject"></a>
-### [UO.LastObject](JA-UO-Topic-items#uolastobject)
+### [UO.LastObject](JA-UO-Topic-items#uo-lastobject)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -111,7 +111,7 @@ EasyUO リテラル表記を基数 26 で A=0 でデコードします。
 
 
 <a id="api-uo-linecount"></a>
-### [UO.LineCount](JA-UO-Topic-journal#uolinecount)
+### [UO.LineCount](JA-UO-Topic-journal#uo-linecount)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -119,7 +119,7 @@ EasyUO リテラル表記を基数 26 で A=0 でデコードします。
 
 
 <a id="api-uo-linemsgtype"></a>
-### [UO.LineMsgType](JA-UO-Topic-journal#uolinemsgtype)
+### [UO.LineMsgType](JA-UO-Topic-journal#uo-linemsgtype)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -127,7 +127,7 @@ EasyUO リテラル表記を基数 26 で A=0 でデコードします。
 
 
 <a id="api-uo-linetype"></a>
-### [UO.LineType](JA-UO-Topic-journal#uolinetype)
+### [UO.LineType](JA-UO-Topic-journal#uo-linetype)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -135,7 +135,7 @@ EasyUO リテラル表記を基数 26 で A=0 でデコードします。
 
 
 <a id="api-uo-makefakeitem"></a>
-### [UO.MakeFakeItem](JA-UO-Topic-items#uomakefakeitem)
+### [UO.MakeFakeItem](JA-UO-Topic-items#uo-makefakeitem)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -143,7 +143,7 @@ EasyUO リテラル表記を基数 26 で A=0 でデコードします。
 
 
 <a id="api-uo-receiveobjectname"></a>
-### [UO.ReceiveObjectName](JA-UO-Topic-items-Part-2#uoreceiveobjectname)
+### [UO.ReceiveObjectName](JA-UO-Topic-items-Part-2#uo-receiveobjectname)
 
 [アイテム](JA-UO-Topic-items)
 
@@ -151,7 +151,7 @@ EasyUO リテラル表記を基数 26 で A=0 でデコードします。
 
 
 <a id="api-uo-setbadobject"></a>
-### [UO.SetBadObject](JA-UO-Topic-search-Part-2#uosetbadobject)
+### [UO.SetBadObject](JA-UO-Topic-search-Part-2#uo-setbadobject)
 
 [検索](JA-UO-Topic-search)
 

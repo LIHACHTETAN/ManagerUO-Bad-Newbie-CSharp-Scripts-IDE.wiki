@@ -1,6 +1,8 @@
 [Українська](Home) · [Русский](RU-Home) · [English](EN-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Italiano](IT-Home) · [Español](ES-Home) · [繁體中文](ZH-TW-Home) · [日本語](JA-Home) · [한국어](KO-Home)
 
-# ClassicUO — Bad Newbie & C# Scripts IDE
+# ClassicUO — BadNewbie & C# Scripts IDE
+
+[V65.0.3 Rev9](https://github.com/LIHACHTETAN/ClassicUO-Bad-Newbie-CSharp-Scripts-IDE/releases/tag/v65.0.3-rev9) · 完全版の API リファレンスは Manager と Full Client のアーカイブ内の API Manual フォルダーにあります。
 
 [ゲームセッションと再接続](JA-Sessions-and-Reconnect) · [エラー番号と対処方法](JA-Errors)
 
@@ -17,7 +19,7 @@
 
 ## クライアントとゲームの世界
 
-- [Bad Newbie](JA-Bad-Newbie-Features)
+- [BadNewbie](JA-Bad-Newbie-Features)
 - [プロフィールと設定](JA-Settings-and-Profiles)
 - [カタログとディレクトリ](JA-Reference-Catalogs)
 - [多言語ゲームガイド](JA-Languages)
@@ -49,3 +51,6 @@ GUI の C# IDE チェックボックスはエディターを制御し、エン�
 [実行状態とゲーム設定](JA-Script-Gameplay-Settings)
 
 [Manager：ウィンドウ、ログ、マップ](JA-Manager-Workspace-and-Journals)
+
+[Manager・クライアント・スクリプトのエラー](JA-Errors)
+Manager のセッションを使う

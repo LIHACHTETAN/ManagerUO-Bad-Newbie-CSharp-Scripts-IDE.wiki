@@ -4,7 +4,7 @@
 
 [Home](IT-Home) · [Cataloghi](IT-Reference-Catalogs)
 
-[Tutti gli incantesimi / Tutti gli incantesimi](IT-Spell-Catalog) · [UO.Cast](IT-UO-Topic-magic#uocast-1)
+[Tutti gli incantesimi / Tutti gli incantesimi](IT-Spell-Catalog) · [UO.Cast](IT-UO-Topic-magic#uo-cast)
 
 Regole complete per la scelta del nome, ID, significato del bersaglio e della colonna: [catalogo degli incantesimi](IT-Spell-Catalog).
 
@@ -21,7 +21,7 @@ Regole complete per la scelta del nome, ID, significato del bersaglio e della co
 
 ## Casta indicatore
 
-Nell'edizione completa, l'indicatore è fornito per 3 delle voci 8 in questo elenco. Le impostazioni Bad Newbie ti consentono di impostare l'orario per scuola e separatamente per incantesimo. Questa è una stima della durata della striscia; non cambia la velocità di lancio del server e non conta alla rovescia la durata dell'effetto/buff. In Classic senza Bad Newbie l'indicatore è disabilitato.
+Nell'edizione completa, l'indicatore è fornito per 3 delle voci 8 in questo elenco. Le impostazioni BadNewbie ti consentono di impostare l'orario per scuola e separatamente per incantesimo. Questa è una stima della durata della striscia; non cambia la velocità di lancio del server e non conta alla rovescia la durata dell'effetto/buff. In Classic senza BadNewbie l'indicatore è disabilitato.
 
 La tua casta è riconosciuta dal numero dell'incantesimo che invii; alieno - dal nome o dalle parole ricevute. L'animazione senza parole esatte consente di mostrare solo il Casting generale e di non indovinare l'incantesimo. Se il server non ha inviato un segnale adeguato, la casta aliena non verrà riconosciuta. Gli orari specificati richiedono la configurazione del tuo server.
 

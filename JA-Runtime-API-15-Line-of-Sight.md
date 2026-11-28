@@ -7,7 +7,7 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-closeclientuiwindow"></a>
-### [UO.CloseClientUIWindow](JA-UO-Topic-client-ui#uocloseclientuiwindow)
+### [UO.CloseClientUIWindow](JA-UO-Topic-client-ui#uo-closeclientuiwindow)
 
 [Client UI](JA-UO-Topic-client-ui)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-closehandle"></a>
-### [UO.CloseHandle](JA-UO-Topic-client-ui#uoclosehandle)
+### [UO.CloseHandle](JA-UO-Topic-client-ui#uo-closehandle)
 
 [Client UI](JA-UO-Topic-client-ui)
 

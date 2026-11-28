@@ -7,7 +7,7 @@
 Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
 
 <a id="api-uo-armor"></a>
-### [UO.Armor](FR-UO-Topic-character#uoarmor)
+### [UO.Armor](FR-UO-Topic-character#uo-armor)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -15,7 +15,7 @@ Lit le champ de résistance du personnage actuel : armure physique/résistance.
 
 
 <a id="api-uo-charprint"></a>
-### [UO.CharPrint](FR-UO-Topic-client-ui#uocharprint)
+### [UO.CharPrint](FR-UO-Topic-client-ui#uo-charprint)
 
 [Client UI](FR-UO-Topic-client-ui)
 
@@ -23,7 +23,7 @@ Crée une inscription visible uniquement par vous au-dessus de l'objet chargé :
 
 
 <a id="api-uo-clientmarkchar"></a>
-### [UO.ClientMarkChar](FR-UO-Topic-client-ui#uoclientmarkchar)
+### [UO.ClientMarkChar](FR-UO-Topic-client-ui#uo-clientmarkchar)
 
 [Client UI](FR-UO-Topic-client-ui)
 
@@ -31,7 +31,7 @@ Met à jour les étiquettes client LastTarget et/ou LastAttack.
 
 
 <a id="api-uo-dex"></a>
-### [UO.Dex](FR-UO-Topic-character#uodex)
+### [UO.Dex](FR-UO-Topic-character#uo-dex)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -39,7 +39,7 @@ Lit l'agilité actuelle (Dexterity, DEX) du personnage.
 
 
 <a id="api-uo-dexterity"></a>
-### [UO.Dexterity](FR-UO-Topic-character#uodexterity)
+### [UO.Dexterity](FR-UO-Topic-character#uo-dexterity)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -47,7 +47,7 @@ Lit l'agilité actuelle (Dexterity, DEX) du personnage.
 
 
 <a id="api-uo-getarmor"></a>
-### [UO.GetArmor](FR-UO-Topic-character#uogetarmor)
+### [UO.GetArmor](FR-UO-Topic-character#uo-getarmor)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -55,7 +55,7 @@ Lit le champ de résistance du personnage actuel : armure physique/résistance.
 
 
 <a id="api-uo-getarstatus"></a>
-### [UO.GetARStatus](FR-UO-Topic-character#uogetarstatus)
+### [UO.GetARStatus](FR-UO-Topic-character#uo-getarstatus)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -63,7 +63,7 @@ Lit l'indicateur de reconnexion automatique de la session de gestionnaire actuel
 
 
 <a id="api-uo-getcharslistforshard"></a>
-### [UO.GetCharsListForShard](FR-UO-Topic-client-connection#uogetcharslistforshard)
+### [UO.GetCharsListForShard](FR-UO-Topic-client-connection#uo-getcharslistforshard)
 
 [Client et connexion](FR-UO-Topic-client-connection)
 
@@ -71,7 +71,7 @@ Renvoie les noms de caractères de la partition actuelle connus du client.
 
 
 <a id="api-uo-getdexterity"></a>
-### [UO.GetDexterity](FR-UO-Topic-character#uogetdexterity)
+### [UO.GetDexterity](FR-UO-Topic-character#uo-getdexterity)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -79,7 +79,7 @@ Lit l'agilité actuelle (Dexterity, DEX) du personnage.
 
 
 <a id="api-uo-gethp"></a>
-### [UO.GetHP](FR-UO-Topic-character-Part-2#uogethp)
+### [UO.GetHP](FR-UO-Topic-character-Part-2#uo-gethp)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -87,7 +87,7 @@ Lit l’état de santé actuel à partir du modèle local.
 
 
 <a id="api-uo-getintelligence"></a>
-### [UO.GetIntelligence](FR-UO-Topic-character-Part-2#uogetintelligence)
+### [UO.GetIntelligence](FR-UO-Topic-character-Part-2#uo-getintelligence)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -95,7 +95,7 @@ Lit l'intelligence actuelle (Intelligence, INT) du personnage.
 
 
 <a id="api-uo-getlife"></a>
-### [UO.GetLife](FR-UO-Topic-character-Part-2#uogetlife)
+### [UO.GetLife](FR-UO-Topic-character-Part-2#uo-getlife)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -103,7 +103,7 @@ Lit l’état de santé actuel à partir du modèle local.
 
 
 <a id="api-uo-getluck"></a>
-### [UO.GetLuck](FR-UO-Topic-character-Part-2#uogetluck)
+### [UO.GetLuck](FR-UO-Topic-character-Part-2#uo-getluck)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -111,7 +111,7 @@ Lit le compteur de statut de votre personnage : points de chance.
 
 
 <a id="api-uo-getmana"></a>
-### [UO.GetMana](FR-UO-Topic-character-Part-2#uogetmana)
+### [UO.GetMana](FR-UO-Topic-character-Part-2#uo-getmana)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -119,7 +119,7 @@ Lit le mana actuel du modèle local.
 
 
 <a id="api-uo-getmaxhp"></a>
-### [UO.GetMaxHP](FR-UO-Topic-character-Part-2#uogetmaxhp)
+### [UO.GetMaxHP](FR-UO-Topic-character-Part-2#uo-getmaxhp)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -127,7 +127,7 @@ Lit la santé maximale du modèle local.
 
 
 <a id="api-uo-getmaxlife"></a>
-### [UO.GetMaxLife](FR-UO-Topic-character-Part-2#uogetmaxlife)
+### [UO.GetMaxLife](FR-UO-Topic-character-Part-2#uo-getmaxlife)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -135,7 +135,7 @@ Lit la santé maximale du modèle local.
 
 
 <a id="api-uo-getmaxmana"></a>
-### [UO.GetMaxMana](FR-UO-Topic-character-Part-2#uogetmaxmana)
+### [UO.GetMaxMana](FR-UO-Topic-character-Part-2#uo-getmaxmana)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -143,7 +143,7 @@ Lit le mana maximum du modèle local.
 
 
 <a id="api-uo-getmaxstam"></a>
-### [UO.GetMaxStam](FR-UO-Topic-character-Part-2#uogetmaxstam)
+### [UO.GetMaxStam](FR-UO-Topic-character-Part-2#uo-getmaxstam)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -151,7 +151,7 @@ Lit l'endurance maximale du modèle local.
 
 
 <a id="api-uo-getmaxstamina"></a>
-### [UO.GetMaxStamina](FR-UO-Topic-character-Part-2#uogetmaxstamina)
+### [UO.GetMaxStamina](FR-UO-Topic-character-Part-2#uo-getmaxstamina)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -159,7 +159,7 @@ Lit l'endurance maximale du modèle local.
 
 
 <a id="api-uo-getmaxweight"></a>
-### [UO.GetMaxWeight](FR-UO-Topic-character-Part-2#uogetmaxweight)
+### [UO.GetMaxWeight](FR-UO-Topic-character-Part-2#uo-getmaxweight)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -167,7 +167,7 @@ Lit le compteur de statut de votre personnage : poids maximum en pierres.
 
 
 <a id="api-uo-getpausescriptondisconnectstatus"></a>
-### [UO.GetPauseScriptOnDisconnectStatus](FR-UO-Topic-scripts-runtime#uogetpausescriptondisconnectstatus)
+### [UO.GetPauseScriptOnDisconnectStatus](FR-UO-Topic-scripts-runtime#uo-getpausescriptondisconnectstatus)
 
 [Scripts et exécution](FR-UO-Topic-scripts-runtime)
 
@@ -175,7 +175,7 @@ Lit la règle de pause à la déconnexion du propriétaire de l'exécution C# co
 
 
 <a id="api-uo-getstam"></a>
-### [UO.GetStam](FR-UO-Topic-character-Part-3#uogetstam)
+### [UO.GetStam](FR-UO-Topic-character-Part-3#uo-getstam)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -183,7 +183,7 @@ Lit l'endurance actuelle du modèle local.
 
 
 <a id="api-uo-getstamina"></a>
-### [UO.GetStamina](FR-UO-Topic-character-Part-3#uogetstamina)
+### [UO.GetStamina](FR-UO-Topic-character-Part-3#uo-getstamina)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -191,7 +191,7 @@ Lit l'endurance actuelle du modèle local.
 
 
 <a id="api-uo-getstatus"></a>
-### [UO.GetStatus](FR-UO-Topic-character-Part-3#uogetstatus)
+### [UO.GetStatus](FR-UO-Topic-character-Part-3#uo-getstatus)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -199,7 +199,7 @@ Envoie une requête au serveur pour l'état du mobile spécifié.
 
 
 <a id="api-uo-getstrength"></a>
-### [UO.GetStrength](FR-UO-Topic-character-Part-3#uogetstrength)
+### [UO.GetStrength](FR-UO-Topic-character-Part-3#uo-getstrength)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -207,7 +207,7 @@ Lit la puissance actuelle (Strength, Str) du personnage.
 
 
 <a id="api-uo-getweight"></a>
-### [UO.GetWeight](FR-UO-Topic-character-Part-3#uogetweight)
+### [UO.GetWeight](FR-UO-Topic-character-Part-3#uo-getweight)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -215,7 +215,7 @@ Lit le compteur de statut de votre personnage : poids actuel en pierres.
 
 
 <a id="api-uo-hp"></a>
-### [UO.HP](FR-UO-Topic-character-Part-3#uohp)
+### [UO.HP](FR-UO-Topic-character-Part-3#uo-hp)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -223,7 +223,7 @@ Lit l’état de santé actuel à partir du modèle local.
 
 
 <a id="api-uo-intelligence"></a>
-### [UO.Intelligence](FR-UO-Topic-character-Part-3#uointelligence)
+### [UO.Intelligence](FR-UO-Topic-character-Part-3#uo-intelligence)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -231,7 +231,7 @@ Lit l'intelligence actuelle (Intelligence, INT) du personnage.
 
 
 <a id="api-uo-isnpc"></a>
-### [UO.IsNpc](FR-UO-Topic-mobiles#uoisnpc-1)
+### [UO.IsNpc](FR-UO-Topic-mobiles#uo-isnpc)
 
 [Personnages et créatures](FR-UO-Topic-mobiles)
 
@@ -239,7 +239,7 @@ Lit l'intelligence actuelle (Intelligence, INT) du personnage.
 
 
 <a id="api-uo-laststatusx"></a>
-### [UO.LastStatusX](FR-UO-Topic-character-Part-3#uolaststatusx)
+### [UO.LastStatusX](FR-UO-Topic-character-Part-3#uo-laststatusx)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -247,7 +247,7 @@ Renvoie la coordonnée X stockée du dernier objet d'état accepté.
 
 
 <a id="api-uo-laststatusy"></a>
-### [UO.LastStatusY](FR-UO-Topic-character-Part-3#uolaststatusy)
+### [UO.LastStatusY](FR-UO-Topic-character-Part-3#uo-laststatusy)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -255,7 +255,7 @@ Renvoie la coordonnée Y stockée du dernier objet d'état accepté.
 
 
 <a id="api-uo-life"></a>
-### [UO.Life](FR-UO-Topic-character-Part-3#uolife)
+### [UO.Life](FR-UO-Topic-character-Part-3#uo-life)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -263,7 +263,7 @@ Lit l’état de santé actuel à partir du modèle local.
 
 
 <a id="api-uo-luck"></a>
-### [UO.Luck](FR-UO-Topic-character-Part-3#uoluck)
+### [UO.Luck](FR-UO-Topic-character-Part-3#uo-luck)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -271,7 +271,7 @@ Lit le compteur de statut de votre personnage : points de chance.
 
 
 <a id="api-uo-mana"></a>
-### [UO.Mana](FR-UO-Topic-character-Part-3#uomana)
+### [UO.Mana](FR-UO-Topic-character-Part-3#uo-mana)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -279,7 +279,7 @@ Lit le mana actuel du modèle local.
 
 
 <a id="api-uo-maxhp"></a>
-### [UO.MaxHP](FR-UO-Topic-character-Part-3#uomaxhp)
+### [UO.MaxHP](FR-UO-Topic-character-Part-3#uo-maxhp)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -287,7 +287,7 @@ Lit la santé maximale du modèle local.
 
 
 <a id="api-uo-maxlife"></a>
-### [UO.MaxLife](FR-UO-Topic-character-Part-3#uomaxlife)
+### [UO.MaxLife](FR-UO-Topic-character-Part-3#uo-maxlife)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -295,7 +295,7 @@ Lit la santé maximale du modèle local.
 
 
 <a id="api-uo-maxmana"></a>
-### [UO.MaxMana](FR-UO-Topic-character-Part-3#uomaxmana)
+### [UO.MaxMana](FR-UO-Topic-character-Part-3#uo-maxmana)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -303,7 +303,7 @@ Lit le mana maximum du modèle local.
 
 
 <a id="api-uo-maxstam"></a>
-### [UO.MaxStam](FR-UO-Topic-character-Part-3#uomaxstam)
+### [UO.MaxStam](FR-UO-Topic-character-Part-3#uo-maxstam)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -311,7 +311,7 @@ Lit l'endurance maximale du modèle local.
 
 
 <a id="api-uo-maxstamina"></a>
-### [UO.MaxStamina](FR-UO-Topic-character-Part-4#uomaxstamina)
+### [UO.MaxStamina](FR-UO-Topic-character-Part-4#uo-maxstamina)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -319,7 +319,7 @@ Lit l'endurance maximale du modèle local.
 
 
 <a id="api-uo-maxweight"></a>
-### [UO.MaxWeight](FR-UO-Topic-character-Part-4#uomaxweight)
+### [UO.MaxWeight](FR-UO-Topic-character-Part-4#uo-maxweight)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -327,7 +327,7 @@ Lit le compteur de statut de votre personnage : poids maximum en pierres.
 
 
 <a id="api-uo-setarstatus"></a>
-### [UO.SetARStatus](FR-UO-Topic-character-Part-4#uosetarstatus)
+### [UO.SetARStatus](FR-UO-Topic-character-Part-4#uo-setarstatus)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -335,7 +335,7 @@ Active ou désactive la reconnexion automatique.
 
 
 <a id="api-uo-setpausescriptondisconnectstatus"></a>
-### [UO.SetPauseScriptOnDisconnectStatus](FR-UO-Topic-scripts-runtime#uosetpausescriptondisconnectstatus)
+### [UO.SetPauseScriptOnDisconnectStatus](FR-UO-Topic-scripts-runtime#uo-setpausescriptondisconnectstatus)
 
 [Scripts et exécution](FR-UO-Topic-scripts-runtime)
 
@@ -343,7 +343,7 @@ Modifie la règle de pause à la déconnexion du propriétaire de l'exécution C
 
 
 <a id="api-uo-stam"></a>
-### [UO.Stam](FR-UO-Topic-character-Part-4#uostam)
+### [UO.Stam](FR-UO-Topic-character-Part-4#uo-stam)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -351,7 +351,7 @@ Lit l'endurance actuelle du modèle local.
 
 
 <a id="api-uo-stamina"></a>
-### [UO.Stamina](FR-UO-Topic-character-Part-4#uostamina)
+### [UO.Stamina](FR-UO-Topic-character-Part-4#uo-stamina)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -359,7 +359,7 @@ Lit l'endurance actuelle du modèle local.
 
 
 <a id="api-uo-strength"></a>
-### [UO.Strength](FR-UO-Topic-character-Part-4#uostrength)
+### [UO.Strength](FR-UO-Topic-character-Part-4#uo-strength)
 
 [Personnage](FR-UO-Topic-character)
 
@@ -367,7 +367,7 @@ Lit la puissance actuelle (Strength, Str) du personnage.
 
 
 <a id="api-uo-weight"></a>
-### [UO.Weight](FR-UO-Topic-character-Part-5#uoweight)
+### [UO.Weight](FR-UO-Topic-character-Part-5#uo-weight)
 
 [Personnage](FR-UO-Topic-character)
 

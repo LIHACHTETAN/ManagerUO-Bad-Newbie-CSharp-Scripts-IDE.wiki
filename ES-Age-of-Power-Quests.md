@@ -37,15 +37,15 @@ Para Benedict, Xenos, Barton, Nolan y Tyrone, se muestra un diagrama o ubicació
 
 | Imagen | NPC | Ubicación y coordenadas |
 | --- | --- | --- |
-| ![Benedicto - Gran Bretaña](images/aop/npc/npc-benedict-britain.jpeg) | Benito | Gran Bretaña; coordenadas no especificadas |
-| ![Xenos — Yew](images/aop/npc/npc-xenos-yew.jpeg) | Xenos | Yew; `475, 846` |
-| ![Barton — Skara Brae](images/aop/npc/npc-barton-skara-brae.jpeg) | Barton | Skara Brae; `891, 2390` |
-| ![Nolan - Trinsic](images/aop/npc/npc-nolan-trinsic.jpeg) | Nolan | Trinsic, isla de paladines; `1983, 2735` |
-| ![Tyrone - Gran Bretaña](images/aop/npc/npc-tyrone-britain.jpeg) | Tyrone | Gran Bretaña; coordenadas no especificadas |
-| ![Marca - Fuerte Orco](images/aop/npc/npc-mark-orc-fort.png) | marca | Fuerte Orco; coordenadas no especificadas |
-| ![Mortram - Vesper](images/aop/npc/npc-mortram-vesper.png) | Mortram | Vesper, al oeste de la plaza central; `2857, 808` |
-| ![Van - Vesper](images/aop/npc/npc-van-vesper.png) | Furgoneta | Vesper, al oeste de la plaza central; `2857, 808` |
-| ![Mika - Víspera](images/aop/npc/npc-mika-vesper.png) | mika | Vesper, al oeste de la plaza central; `2857, 808` |
+| ![Benedicto - Gran Bretaña](../images/aop/npc/npc-benedict-britain.jpeg) | Benito | Gran Bretaña; coordenadas no especificadas |
+| ![Xenos — Yew](../images/aop/npc/npc-xenos-yew.jpeg) | Xenos | Yew; `475, 846` |
+| ![Barton — Skara Brae](../images/aop/npc/npc-barton-skara-brae.jpeg) | Barton | Skara Brae; `891, 2390` |
+| ![Nolan - Trinsic](../images/aop/npc/npc-nolan-trinsic.jpeg) | Nolan | Trinsic, isla de paladines; `1983, 2735` |
+| ![Tyrone - Gran Bretaña](../images/aop/npc/npc-tyrone-britain.jpeg) | Tyrone | Gran Bretaña; coordenadas no especificadas |
+| ![Marca - Fuerte Orco](../images/aop/npc/npc-mark-orc-fort.png) | marca | Fuerte Orco; coordenadas no especificadas |
+| ![Mortram - Vesper](../images/aop/npc/npc-mortram-vesper.png) | Mortram | Vesper, al oeste de la plaza central; `2857, 808` |
+| ![Van - Vesper](../images/aop/npc/npc-van-vesper.png) | Furgoneta | Vesper, al oeste de la plaza central; `2857, 808` |
+| ![Mika - Víspera](../images/aop/npc/npc-mika-vesper.png) | mika | Vesper, al oeste de la plaza central; `2857, 808` |
 
 ## Tareas permanentes
 
@@ -65,13 +65,13 @@ Los tipos básicos `No-Dachi` y `Composite Bow` se muestran a continuación. El 
 
 | No-Dachi | Composite Bow |
 | --- | --- |
-| ![Ilustración No-Dachi](images/aop/quest/reward-no-dachi-illustration.jpg) | ![Ilustración compuesta Bow](images/aop/quest/reward-composite-bow-illustration.jpg) |
+| ![Ilustración No-Dachi](../images/aop/quest/reward-no-dachi-illustration.jpg) | ![Ilustración compuesta Bow](../images/aop/quest/reward-composite-bow-illustration.jpg) |
 
 #### Íconos para tipos de recompensas básicas
 
 | No-Dachi | Composite Bow |
 | --- | --- |
-| ![Icono sin Dachi](images/aop/quest/reward-no-dachi.gif) | ![Icono compuesto Bow](images/aop/quest/reward-composite-bow.gif) |
+| ![Icono sin Dachi](../images/aop/quest/reward-no-dachi.gif) | ![Icono compuesto Bow](../images/aop/quest/reward-composite-bow.gif) |
 
 Los íconos muestran los tipos básicos de elementos sin el color, nombre o propiedades adicionales de la recompensa del personaje específico.
 
@@ -230,7 +230,7 @@ Los íconos muestran los tipos básicos de elementos sin el color, nombre o prop
 - **Recompensa:** la línea enumera `essence of fireproof` y `10 000` oro; cantidad de esencia no especificada
 La captura de pantalla del juego muestra NPC Benedict, no el ícono de la poción de misión individual.
 
-![NPC Benedict](images/aop/quest/benedict-npc-starinnyie-zelya.jpg)
+![NPC Benedict](../images/aop/quest/benedict-npc-starinnyie-zelya.jpg)
 
 ## Sistema de culto permanente: Mortram, Van y Mika
 
@@ -240,7 +240,7 @@ El artículo llama directamente al sistema permanente y no limitado en el tiempo
 
 La imagen muestra tres variantes del icónico NPC. La ortografía de los nombres se ha conservado sin correcciones.
 
-![Opciones de cultista](images/aop/quest/cultist-reference.png)
+![Opciones de cultista](../images/aop/quest/cultist-reference.png)
 
 ### Mortram
 
@@ -283,7 +283,7 @@ El altar se muestra antes de la activación y después de completar el progreso 
 
 | Altar inactivo | Altar activado |
 | --- | --- |
-| ![Altar de culto inactivo](images/aop/quest/cult-altar-inactive.png) | ![Altar de culto activado](images/aop/quest/cult-altar-active.png) |
+| ![Altar de culto inactivo](../images/aop/quest/cult-altar-inactive.png) | ![Altar de culto activado](../images/aop/quest/cult-altar-active.png) |
 
 ## "Fragmentos de culto" - Mortram (agregado 19.08.2025)
 

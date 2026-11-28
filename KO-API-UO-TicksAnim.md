@@ -115,7 +115,7 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.TicksAnim`](KO-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoticksanim).
+- [`InjectionScript.Runtime.InjectionApiUO.TicksAnim`](KO-Runtime-Helpers-9#helper-957d579448ef70b2).
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 

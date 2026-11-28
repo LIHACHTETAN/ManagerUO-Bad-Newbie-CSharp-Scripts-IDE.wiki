@@ -4,5 +4,5 @@
 
 [Accueil](FR-Home) · [C#](FR-CSharp-Language-Manual) · [IDE](FR-CSharp-IDE) · [API](FR-Runtime-API-Alphabetical-Index) · [Exemples](FR-Examples-and-Recipes)
 
-- [UO.HTTP_Get](FR-UO-Topic-http#uohttp_get-1)
-- [UO.Print](FR-UO-Topic-client-ui#uoprint-1)
+- [UO.HTTP_Get](FR-UO-Topic-http#uo-http_get)
+- [UO.Print](FR-UO-Topic-client-ui#uo-print)

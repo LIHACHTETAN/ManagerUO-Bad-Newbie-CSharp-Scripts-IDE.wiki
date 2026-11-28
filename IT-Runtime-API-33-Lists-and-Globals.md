@@ -5,7 +5,7 @@
 ## Variabili globali condivise e persistenti
 
 
-Entrambe le forme di `UO.SetGlobal` e `UO.GetGlobal` usano un archivio persistente condiviso tra processi. Script, macro C# e comandi chat di tutti i profili Manager, Full_Client e Client vedono gli stessi valori.
+Entrambe le forme di `UO.SetGlobal` e `UO.GetGlobal` usano un archivio persistente condiviso tra processi. Script, macro C# e comandi chat di tutti i profili Manager e Full_Client vedono gli stessi valori.
 
 Manager lo salva in `Manager/Game Manager/CSharp/globals.json`. Un client autonomo usa la cartella `Manager` adiacente se presente, altrimenti `<cartella client>/Game Manager/CSharp/globals.json`. Le scritture sono atomiche e ogni lettura ottiene dati aggiornati.
 
@@ -17,7 +17,7 @@ Le maiuscole/minuscole nelle chiavi contano. La forma breve e `(globalRegion, va
 Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendenti.
 
 <a id="api-uo-clearbadlocationlist"></a>
-### [UO.ClearBadLocationList](IT-UO-Topic-search#uoclearbadlocationlist)
+### [UO.ClearBadLocationList](IT-UO-Topic-search#uo-clearbadlocationlist)
 
 [Cerca](IT-UO-Topic-search)
 
@@ -25,7 +25,7 @@ Cancella tutte le coppie salvate da SetBadLocation.
 
 
 <a id="api-uo-clearbadobjectlist"></a>
-### [UO.ClearBadObjectList](IT-UO-Topic-search#uoclearbadobjectlist)
+### [UO.ClearBadObjectList](IT-UO-Topic-search#uo-clearbadobjectlist)
 
 [Cerca](IT-UO-Topic-search)
 
@@ -33,14 +33,14 @@ Rimuove tutte le regole type/hue/radius aggiunte da SetBadObject nel runtime cor
 
 
 <a id="api-uo-getglobal"></a>
-### [UO.GetGlobal](IT-UO-Topic-profiles-configuration#uogetglobal-1)
+### [UO.GetGlobal](IT-UO-Topic-profiles-configuration#uo-getglobal)
 
 [Profili e configurazione](IT-UO-Topic-profiles-configuration)
 
 Restituisce il valore della variabile globale VarName dal GlobalRegion specificato.
 
 <a id="api-uo-glistclear"></a>
-### [UO.GListClear](IT-UO-Topic-profiles-configuration#uoglistclear)
+### [UO.GListClear](IT-UO-Topic-profiles-configuration#uo-glistclear)
 
 [Profili e configurazione](IT-UO-Topic-profiles-configuration)
 
@@ -48,7 +48,7 @@ Cancella l'intero elenco temporaneo prima di una nuova serie di azioni.
 
 
 <a id="api-uo-glistget"></a>
-### [UO.GListGet](IT-UO-Topic-profiles-configuration#uoglistget)
+### [UO.GListGet](IT-UO-Topic-profiles-configuration#uo-glistget)
 
 [Profili e configurazione](IT-UO-Topic-profiles-configuration)
 
@@ -56,7 +56,7 @@ Legge un valore da un elenco temporaneo in base al nome della regola o del conta
 
 
 <a id="api-uo-glistposname"></a>
-### [UO.GListPosName](IT-UO-Topic-profiles-configuration#uoglistposname)
+### [UO.GListPosName](IT-UO-Topic-profiles-configuration#uo-glistposname)
 
 [Profili e configurazione](IT-UO-Topic-profiles-configuration)
 
@@ -64,7 +64,7 @@ Legge il nome del record in base alla sua posizione per enumerare le regole.
 
 
 <a id="api-uo-glistposvalue"></a>
-### [UO.GListPosValue](IT-UO-Topic-profiles-configuration#uoglistposvalue)
+### [UO.GListPosValue](IT-UO-Topic-profiles-configuration#uo-glistposvalue)
 
 [Profili e configurazione](IT-UO-Topic-profiles-configuration)
 
@@ -72,7 +72,7 @@ Legge il valore di una voce per posizione, ad esempio graphic, da un elenco prec
 
 
 <a id="api-uo-glistset"></a>
-### [UO.GListSet](IT-UO-Topic-profiles-configuration#uoglistset)
+### [UO.GListSet](IT-UO-Topic-profiles-configuration#uo-glistset)
 
 [Profili e configurazione](IT-UO-Topic-profiles-configuration)
 
@@ -80,7 +80,7 @@ Scrive un valore denominato in un elenco temporaneo: ad esempio, graphic regole 
 
 
 <a id="api-uo-glistsize"></a>
-### [UO.GListSize](IT-UO-Topic-profiles-configuration#uoglistsize)
+### [UO.GListSize](IT-UO-Topic-profiles-configuration#uo-glistsize)
 
 [Profili e configurazione](IT-UO-Topic-profiles-configuration)
 
@@ -88,7 +88,7 @@ Conta le voci denominate in un elenco temporaneo per verificare la presenza di v
 
 
 <a id="api-uo-partymemberslist"></a>
-### [UO.PartyMembersList](IT-UO-Topic-party#uopartymemberslist-1)
+### [UO.PartyMembersList](IT-UO-Topic-party#uo-partymemberslist)
 
 [Gruppo](IT-UO-Topic-party)
 
@@ -96,7 +96,7 @@ Bridge filtra le voci Party.Members non vuote e le memorizza serial nell'ordine 
 
 
 <a id="api-uo-setglobal"></a>
-### [UO.SetGlobal](IT-UO-Topic-profiles-configuration#uosetglobal-1)
+### [UO.SetGlobal](IT-UO-Topic-profiles-configuration#uo-setglobal)
 
 [Profili e configurazione](IT-UO-Topic-profiles-configuration)
 

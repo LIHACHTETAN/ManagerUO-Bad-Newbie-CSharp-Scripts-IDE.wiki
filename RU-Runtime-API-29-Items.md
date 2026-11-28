@@ -7,7 +7,7 @@
 Каждая команда открывает карточку с C#-сигнатурами, параметрами и несколькими самостоятельными примерами.
 
 <a id="api-uo-addtype"></a>
-### [UO.AddType](RU-UO-Topic-items#uoaddtype)
+### [UO.AddType](RU-UO-Topic-items#uo-addtype)
 
 [Предметы](RU-UO-Topic-items)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-count"></a>
-### [UO.Count](RU-UO-Topic-search#uocount)
+### [UO.Count](RU-UO-Topic-search#uo-count)
 
 [Поиск](RU-UO-Topic-search)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-countex"></a>
-### [UO.CountEx](RU-UO-Topic-search#uocountex)
+### [UO.CountEx](RU-UO-Topic-search#uo-countex)
 
 [Поиск](RU-UO-Topic-search)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-countground"></a>
-### [UO.CountGround](RU-UO-Topic-search#uocountground)
+### [UO.CountGround](RU-UO-Topic-search#uo-countground)
 
 [Поиск](RU-UO-Topic-search)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-deleteobject"></a>
-### [UO.DeleteObject](RU-UO-Topic-items#uodeleteobject)
+### [UO.DeleteObject](RU-UO-Topic-items#uo-deleteobject)
 
 [Предметы](RU-UO-Topic-items)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-dragitem"></a>
-### [UO.DragItem](RU-UO-Topic-items#uodragitem)
+### [UO.DragItem](RU-UO-Topic-items#uo-dragitem)
 
 [Предметы](RU-UO-Topic-items)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-euo2type"></a>
-### [UO.EUO2Type](RU-UO-Topic-conversion-compatibility#uoeuo2type)
+### [UO.EUO2Type](RU-UO-Topic-conversion-compatibility#uo-euo2type)
 
 [Преобразование и совместимость](RU-UO-Topic-conversion-compatibility)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-getfounditems"></a>
-### [UO.GetFoundItems](RU-UO-Topic-search-Part-2#uogetfounditems)
+### [UO.GetFoundItems](RU-UO-Topic-search-Part-2#uo-getfounditems)
 
 [Поиск](RU-UO-Topic-search)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-getserial"></a>
-### [UO.GetSerial](RU-UO-Topic-items#uogetserial)
+### [UO.GetSerial](RU-UO-Topic-items#uo-getserial)
 
 [Предметы](RU-UO-Topic-items)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-gettype"></a>
-### [UO.GetType](RU-UO-Topic-items#uogettype)
+### [UO.GetType](RU-UO-Topic-items#uo-gettype)
 
 [Предметы](RU-UO-Topic-items)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-getwordcount"></a>
-### [UO.GetWordCount](RU-UO-Topic-files-json-data#uogetwordcount)
+### [UO.GetWordCount](RU-UO-Topic-files-json-data#uo-getwordcount)
 
 [Файлы / JSON / Данные](RU-UO-Topic-files-json-data)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-isobjectexists"></a>
-### [UO.IsObjectExists](RU-UO-Topic-items#uoisobjectexists)
+### [UO.IsObjectExists](RU-UO-Topic-items#uo-isobjectexists)
 
 [Предметы](RU-UO-Topic-items)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-lastobject"></a>
-### [UO.LastObject](RU-UO-Topic-items#uolastobject)
+### [UO.LastObject](RU-UO-Topic-items#uo-lastobject)
 
 [Предметы](RU-UO-Topic-items)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-linecount"></a>
-### [UO.LineCount](RU-UO-Topic-journal#uolinecount)
+### [UO.LineCount](RU-UO-Topic-journal#uo-linecount)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-linemsgtype"></a>
-### [UO.LineMsgType](RU-UO-Topic-journal#uolinemsgtype)
+### [UO.LineMsgType](RU-UO-Topic-journal#uo-linemsgtype)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -127,7 +127,7 @@
 
 
 <a id="api-uo-linetype"></a>
-### [UO.LineType](RU-UO-Topic-journal#uolinetype)
+### [UO.LineType](RU-UO-Topic-journal#uo-linetype)
 
 [Journal](RU-UO-Topic-journal)
 
@@ -135,7 +135,7 @@
 
 
 <a id="api-uo-makefakeitem"></a>
-### [UO.MakeFakeItem](RU-UO-Topic-items#uomakefakeitem)
+### [UO.MakeFakeItem](RU-UO-Topic-items#uo-makefakeitem)
 
 [Предметы](RU-UO-Topic-items)
 
@@ -143,7 +143,7 @@
 
 
 <a id="api-uo-receiveobjectname"></a>
-### [UO.ReceiveObjectName](RU-UO-Topic-items-Part-2#uoreceiveobjectname)
+### [UO.ReceiveObjectName](RU-UO-Topic-items-Part-2#uo-receiveobjectname)
 
 [Предметы](RU-UO-Topic-items)
 
@@ -151,7 +151,7 @@
 
 
 <a id="api-uo-setbadobject"></a>
-### [UO.SetBadObject](RU-UO-Topic-search-Part-2#uosetbadobject)
+### [UO.SetBadObject](RU-UO-Topic-search-Part-2#uo-setbadobject)
 
 [Поиск](RU-UO-Topic-search)
 

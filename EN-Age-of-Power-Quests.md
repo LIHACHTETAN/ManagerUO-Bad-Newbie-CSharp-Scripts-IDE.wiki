@@ -37,15 +37,15 @@ For Benedict, Xenos, Barton, Nolan and Tyrone, a diagram or landmark location is
 
 | Image | NPC | Location and coordinates |
 | --- | --- | --- |
-| ![Benedict - Britain](images/aop/npc/npc-benedict-britain.jpeg) | Benedict | Britain; coordinates not specified |
-| ![Xenos — Yew](images/aop/npc/npc-xenos-yew.jpeg) | Xenos | Yew; `475, 846` |
-| ![Barton — Skara Brae](images/aop/npc/npc-barton-skara-brae.jpeg) | Barton | Skara Brae; `891, 2390` |
-| ![Nolan - Trinsic](images/aop/npc/npc-nolan-trinsic.jpeg) | Nolan | Trinsic, island of paladins; `1983, 2735` |
-| ![Tyrone - Britain](images/aop/npc/npc-tyrone-britain.jpeg) | Tyrone | Britain; coordinates not specified |
-| ![Mark - Orc Fort](images/aop/npc/npc-mark-orc-fort.png) | Mark | Orc Fort; coordinates not specified |
-| ![Mortram - Vesper](images/aop/npc/npc-mortram-vesper.png) | Mortram | Vesper, west of the central square; `2857, 808` |
-| ![Van - Vesper](images/aop/npc/npc-van-vesper.png) | Van | Vesper, west of the central square; `2857, 808` |
-| ![Mika - Vesper](images/aop/npc/npc-mika-vesper.png) | Mika | Vesper, west of the central square; `2857, 808` |
+| ![Benedict - Britain](../images/aop/npc/npc-benedict-britain.jpeg) | Benedict | Britain; coordinates not specified |
+| ![Xenos — Yew](../images/aop/npc/npc-xenos-yew.jpeg) | Xenos | Yew; `475, 846` |
+| ![Barton — Skara Brae](../images/aop/npc/npc-barton-skara-brae.jpeg) | Barton | Skara Brae; `891, 2390` |
+| ![Nolan - Trinsic](../images/aop/npc/npc-nolan-trinsic.jpeg) | Nolan | Trinsic, island of paladins; `1983, 2735` |
+| ![Tyrone - Britain](../images/aop/npc/npc-tyrone-britain.jpeg) | Tyrone | Britain; coordinates not specified |
+| ![Mark - Orc Fort](../images/aop/npc/npc-mark-orc-fort.png) | Mark | Orc Fort; coordinates not specified |
+| ![Mortram - Vesper](../images/aop/npc/npc-mortram-vesper.png) | Mortram | Vesper, west of the central square; `2857, 808` |
+| ![Van - Vesper](../images/aop/npc/npc-van-vesper.png) | Van | Vesper, west of the central square; `2857, 808` |
+| ![Mika - Vesper](../images/aop/npc/npc-mika-vesper.png) | Mika | Vesper, west of the central square; `2857, 808` |
 
 ## Permanent tasks
 
@@ -65,13 +65,13 @@ The simple types `No-Dachi` and `Composite Bow` are shown below. The color and a
 
 | No-Dachi | Composite Bow |
 | --- | --- |
-| ![Illustration by No-Dachi](images/aop/quest/reward-no-dachi-illustration.jpg) | ![Composite Bow Illustration](images/aop/quest/reward-composite-bow-illustration.jpg) |
+| ![Illustration by No-Dachi](../images/aop/quest/reward-no-dachi-illustration.jpg) | ![Composite Bow Illustration](../images/aop/quest/reward-composite-bow-illustration.jpg) |
 
 #### Icons for simple reward types
 
 | No-Dachi | Composite Bow |
 | --- | --- |
-| ![No-Dachi icon](images/aop/quest/reward-no-dachi.gif) | ![Composite Bow Icon](images/aop/quest/reward-composite-bow.gif) |
+| ![No-Dachi icon](../images/aop/quest/reward-no-dachi.gif) | ![Composite Bow Icon](../images/aop/quest/reward-composite-bow.gif) |
 
 The icons show the simple types of items without the color, name, or additional properties of the specific character's reward.
 
@@ -230,7 +230,7 @@ The icons show the simple types of items without the color, name, or additional 
 - **Reward:** line lists `essence of fireproof` and `10 000` gold; amount of essence not specified
 The in-game screenshot shows NPC Benedict, not the individual quest potion icon.
 
-![NPC Benedict](images/aop/quest/benedict-npc-starinnyie-zelya.jpg)
+![NPC Benedict](../images/aop/quest/benedict-npc-starinnyie-zelya.jpg)
 
 ## Permanent Cult System - Mortram, Van and Mika
 
@@ -240,7 +240,7 @@ The article directly calls the system permanent and not limited in time, except 
 
 The image shows three variants of the iconic NPC. The spelling of names has been preserved without corrections.
 
-![Cultist options](images/aop/quest/cultist-reference.png)
+![Cultist options](../images/aop/quest/cultist-reference.png)
 
 ### Mortram
 
@@ -283,7 +283,7 @@ The altar is shown before activation and after completing the overall progress. 
 
 | Inactive altar | Activated Altar |
 | --- | --- |
-| ![Inactive Cult Altar](images/aop/quest/cult-altar-inactive.png) | ![Activated Cult Altar](images/aop/quest/cult-altar-active.png) |
+| ![Inactive Cult Altar](../images/aop/quest/cult-altar-inactive.png) | ![Activated Cult Altar](../images/aop/quest/cult-altar-active.png) |
 
 ## "Cult Shards" - Mortram (added 19.08.2025)
 

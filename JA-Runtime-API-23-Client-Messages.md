@@ -7,7 +7,7 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-bookcleartext"></a>
-### [UO.BookClearText](JA-UO-Topic-books#uobookcleartext)
+### [UO.BookClearText](JA-UO-Topic-books#uo-bookcleartext)
 
 [書籍](JA-UO-Topic-books)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-bookgetpagetext"></a>
-### [UO.BookGetPageText](JA-UO-Topic-books#uobookgetpagetext-1)
+### [UO.BookGetPageText](JA-UO-Topic-books#uo-bookgetpagetext)
 
 [書籍](JA-UO-Topic-books)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-booksetpagetext"></a>
-### [UO.BookSetPageText](JA-UO-Topic-books#uobooksetpagetext-1)
+### [UO.BookSetPageText](JA-UO-Topic-books#uo-booksetpagetext)
 
 [書籍](JA-UO-Topic-books)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-booksettext"></a>
-### [UO.BookSetText](JA-UO-Topic-books#uobooksettext)
+### [UO.BookSetText](JA-UO-Topic-books#uo-booksettext)
 
 [書籍](JA-UO-Topic-books)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-clearcontextmenu"></a>
-### [UO.ClearContextMenu](JA-UO-Topic-menus-context-menus#uoclearcontextmenu)
+### [UO.ClearContextMenu](JA-UO-Topic-menus-context-menus#uo-clearcontextmenu)
 
 [メニューとコンテキストメニュー](JA-UO-Topic-menus-context-menus)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-clientprintex"></a>
-### [UO.ClientPrintEx](JA-UO-Topic-client-ui#uoclientprintex)
+### [UO.ClientPrintEx](JA-UO-Topic-client-ui#uo-clientprintex)
 
 [Client UI](JA-UO-Topic-client-ui)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-getcontextmenu"></a>
-### [UO.GetContextMenu](JA-UO-Topic-menus-context-menus#uogetcontextmenu)
+### [UO.GetContextMenu](JA-UO-Topic-menus-context-menus#uo-getcontextmenu)
 
 [メニューとコンテキストメニュー](JA-UO-Topic-menus-context-menus)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-getfoundedtext"></a>
-### [UO.GetFoundedText](JA-UO-Topic-journal#uogetfoundedtext)
+### [UO.GetFoundedText](JA-UO-Topic-journal#uo-getfoundedtext)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-getfoundedtextcolor"></a>
-### [UO.GetFoundedTextColor](JA-UO-Topic-journal#uogetfoundedtextcolor)
+### [UO.GetFoundedTextColor](JA-UO-Topic-journal#uo-getfoundedtextcolor)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-getfoundedtextid"></a>
-### [UO.GetFoundedTextID](JA-UO-Topic-journal#uogetfoundedtextid)
+### [UO.GetFoundedTextID](JA-UO-Topic-journal#uo-getfoundedtextid)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-getfoundedtextindex"></a>
-### [UO.GetFoundedTextIndex](JA-UO-Topic-journal#uogetfoundedtextindex)
+### [UO.GetFoundedTextIndex](JA-UO-Topic-journal#uo-getfoundedtextindex)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-getfoundedtextserial"></a>
-### [UO.GetFoundedTextSerial](JA-UO-Topic-journal#uogetfoundedtextserial)
+### [UO.GetFoundedTextSerial](JA-UO-Topic-journal#uo-getfoundedtextserial)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-getfoundedtexttimer"></a>
-### [UO.GetFoundedTextTimer](JA-UO-Topic-journal#uogetfoundedtexttimer)
+### [UO.GetFoundedTextTimer](JA-UO-Topic-journal#uo-getfoundedtexttimer)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-gumpautotextentry"></a>
-### [UO.GumpAutoTextEntry](JA-UO-Topic-gumps#uogumpautotextentry)
+### [UO.GumpAutoTextEntry](JA-UO-Topic-gumps#uo-gumpautotextentry)
 
 [Gump ウィンドウ](JA-UO-Topic-gumps)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-numgumptextentry"></a>
-### [UO.NumGumpTextEntry](JA-UO-Topic-gumps#uonumgumptextentry)
+### [UO.NumGumpTextEntry](JA-UO-Topic-gumps#uo-numgumptextentry)
 
 [Gump ウィンドウ](JA-UO-Topic-gumps)
 
@@ -127,7 +127,7 @@
 
 
 <a id="api-uo-requestcontextmenu"></a>
-### [UO.RequestContextMenu](JA-UO-Topic-menus-context-menus#uorequestcontextmenu-1)
+### [UO.RequestContextMenu](JA-UO-Topic-menus-context-menus#uo-requestcontextmenu)
 
 [メニューとコンテキストメニュー](JA-UO-Topic-menus-context-menus)
 
@@ -135,7 +135,7 @@
 
 
 <a id="api-uo-setcontextmenuhook"></a>
-### [UO.SetContextMenuHook](JA-UO-Topic-menus-context-menus#uosetcontextmenuhook)
+### [UO.SetContextMenuHook](JA-UO-Topic-menus-context-menus#uo-setcontextmenuhook)
 
 [メニューとコンテキストメニュー](JA-UO-Topic-menus-context-menus)
 
@@ -143,7 +143,7 @@
 
 
 <a id="api-uo-textclear"></a>
-### [UO.TextClear](JA-UO-Topic-client-ui#uotextclear)
+### [UO.TextClear](JA-UO-Topic-client-ui#uo-textclear)
 
 [Client UI](JA-UO-Topic-client-ui)
 
@@ -151,7 +151,7 @@
 
 
 <a id="api-uo-textclose"></a>
-### [UO.TextClose](JA-UO-Topic-client-ui#uotextclose)
+### [UO.TextClose](JA-UO-Topic-client-ui#uo-textclose)
 
 [Client UI](JA-UO-Topic-client-ui)
 
@@ -159,7 +159,7 @@
 
 
 <a id="api-uo-textopen"></a>
-### [UO.TextOpen](JA-UO-Topic-client-ui#uotextopen)
+### [UO.TextOpen](JA-UO-Topic-client-ui#uo-textopen)
 
 [Client UI](JA-UO-Topic-client-ui)
 
@@ -167,7 +167,7 @@
 
 
 <a id="api-uo-waittextentry"></a>
-### [UO.WaitTextEntry](JA-UO-Topic-menus-context-menus#uowaittextentry)
+### [UO.WaitTextEntry](JA-UO-Topic-menus-context-menus#uo-waittextentry)
 
 [メニューとコンテキストメニュー](JA-UO-Topic-menus-context-menus)
 

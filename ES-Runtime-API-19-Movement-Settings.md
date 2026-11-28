@@ -31,7 +31,7 @@ finally
 <!-- /PATHFINDING-INITIAL-SETTINGS -->
 
 <a id="api-uo-movecheckstamina"></a>
-### [UO.moveCheckStamina](ES-UO-Topic-movement-Part-2#uomovecheckstamina)
+### [UO.moveCheckStamina](ES-UO-Topic-movement-Part-2#uo-movecheckstamina)
 
 [Movimiento](ES-UO-Topic-movement)
 
@@ -39,7 +39,7 @@ Resistencia mínima para comandos de movimiento.
 
 
 <a id="api-uo-moveopendoor"></a>
-### [UO.moveOpenDoor](ES-UO-Topic-movement-Part-2#uomoveopendoor)
+### [UO.moveOpenDoor](ES-UO-Topic-movement-Part-2#uo-moveopendoor)
 
 [Movimiento](ES-UO-Topic-movement)
 
@@ -47,7 +47,7 @@ Intenta abrir puertas en el sentido de la marcha.
 
 
 <a id="api-uo-movethroughcorner"></a>
-### [UO.moveThroughCorner](ES-UO-Topic-movement-Part-2#uomovethroughcorner)
+### [UO.moveThroughCorner](ES-UO-Topic-movement-Part-2#uo-movethroughcorner)
 
 [Movimiento](ES-UO-Topic-movement)
 
@@ -55,7 +55,7 @@ Resolución de la diagonal entre celdas con una celda lateral bloqueada.
 
 
 <a id="api-uo-movethroughnpc"></a>
-### [UO.moveThroughNPC](ES-UO-Topic-movement-Part-2#uomovethroughnpc)
+### [UO.moveThroughNPC](ES-UO-Topic-movement-Part-2#uo-movethroughnpc)
 
 [Movimiento](ES-UO-Topic-movement)
 
@@ -63,7 +63,7 @@ Permitir intentos de atravesar personajes.
 
 
 <a id="api-uo-setwalkmounttimer"></a>
-### [UO.SetWalkMountTimer](ES-UO-Topic-movement-Part-2#uosetwalkmounttimer)
+### [UO.SetWalkMountTimer](ES-UO-Topic-movement-Part-2#uo-setwalkmounttimer)
 
 [Movimiento](ES-UO-Topic-movement)
 
@@ -71,7 +71,7 @@ Establece el intervalo de pasos para caminar a caballo. Úselo para reducir la v
 
 
 <a id="api-uo-setwalkunmounttimer"></a>
-### [UO.SetWalkUnmountTimer](ES-UO-Topic-movement-Part-2#uosetwalkunmounttimer)
+### [UO.SetWalkUnmountTimer](ES-UO-Topic-movement-Part-2#uo-setwalkunmounttimer)
 
 [Movimiento](ES-UO-Topic-movement)
 

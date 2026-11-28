@@ -2,7 +2,7 @@
 
 # Fehlerbehebung
 
-[Spielsitzung und Wiederverbindung](DE-Sessions-and-Reconnect) · [Fehlernummern und Fehlerbehebung](DE-Errors)
+Spielsitzung und Wiederverbindung · [Fehlernummern und Fehlerbehebung](DE-Errors)
 
 ## Die Datei wird nicht ausgeführt
 

@@ -4,7 +4,7 @@
 
 [Home](DE-Home) · [Verzeichnisse](DE-Reference-Catalogs)
 
-[Alle Zaubersprüche / Alle Zaubersprüche](DE-Spell-Catalog) · [UO.Cast](DE-UO-Topic-magic#uocast-1)
+[Alle Zaubersprüche / Alle Zaubersprüche](DE-Spell-Catalog) · [UO.Cast](DE-UO-Topic-magic#uo-cast)
 
 Vollständige Regeln für die Auswahl von Namen, ID, Ziel und Spaltenbedeutungen: [Zauberkatalog](DE-Spell-Catalog).
 
@@ -30,7 +30,7 @@ Vollständige Regeln für die Auswahl von Namen, ID, Ziel und Spaltenbedeutungen
 
 ## Gussanzeiger
 
-In der Vollversion wird der Indikator für 17 der 17 Einträge in dieser Liste bereitgestellt. Mit den Bad Newbie-Einstellungen können Sie die Zeit nach Schule und getrennt nach Zauberspruch festlegen. Dies ist eine Schätzung der Dauer des Streifens; Es ändert nicht die Zaubergeschwindigkeit des Servers und zählt nicht die Dauer des Effekts/Buffs herunter. In Classic ohne Bad Newbie ist die Anzeige deaktiviert.
+In der Vollversion wird der Indikator für 17 der 17 Einträge in dieser Liste bereitgestellt. Mit den BadNewbie-Einstellungen können Sie die Zeit nach Schule und getrennt nach Zauberspruch festlegen. Dies ist eine Schätzung der Dauer des Streifens; Es ändert nicht die Zaubergeschwindigkeit des Servers und zählt nicht die Dauer des Effekts/Buffs herunter. In Classic ohne BadNewbie ist die Anzeige deaktiviert.
 
 Ihre Kaste wird anhand der von Ihnen gesendeten Zaubernummer erkannt. Alien - durch den Namen oder die erhaltenen Wörter. Eine Animation ohne genaue Worte ermöglicht es Ihnen, nur die allgemeine Besetzung zu zeigen und den Zauber nicht zu erraten. Wenn der Server kein geeignetes Signal gesendet hat, wird die außerirdische Kaste nicht erkannt. Die angegebenen Zeiten erfordern eine Konfiguration für Ihren Server.
 

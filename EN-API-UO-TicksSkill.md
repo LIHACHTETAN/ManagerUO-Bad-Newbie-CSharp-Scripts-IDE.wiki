@@ -119,7 +119,7 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.TicksSkill`](EN-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoticksskill).
+- [`InjectionScript.Runtime.InjectionApiUO.TicksSkill`](EN-Runtime-Helpers-8#helper-8413268c9ac41c6f).
 
 Internal implementation code; this is not a standalone script.
 

@@ -115,7 +115,7 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.TicksAnim`](EN-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoticksanim).
+- [`InjectionScript.Runtime.InjectionApiUO.TicksAnim`](EN-Runtime-Helpers-9#helper-957d579448ef70b2).
 
 Internal implementation code; this is not a standalone script.
 

@@ -10,14 +10,14 @@ Discours des personnages, émotions, canaux de discussion et filtres. L'impressi
 
 | Sujet | Commandes et explications |
 | --- | --- |
-| Say | [UO.Say](FR-UO-Topic-speech-chat#uosay-1) |
-| SayU | [UO.SayU](FR-UO-Topic-speech-chat#uosayu) |
-| UOSay | [UO.UOSay](FR-UO-Topic-speech-chat#uouosay) |
-| Emote | [UO.EmoteAction](FR-UO-Topic-speech-chat#uoemoteaction) · [UO.Bow](FR-UO-Topic-speech-chat#uobow) · [UO.Salute](FR-UO-Topic-speech-chat#uosalute) |
-| Speech Filters | [UO.FilterSpeech](FR-UO-Topic-speech-chat#uofilterspeech) |
-| Global Chat | [UO.GlobalChatSendMsg](FR-UO-Topic-speech-chat#uoglobalchatsendmsg-1) · [UO.GlobalChatActiveChannel](FR-UO-Topic-speech-chat#uoglobalchatactivechannel) |
-| Channels | [UO.GlobalChatChannelsList](FR-UO-Topic-speech-chat#uoglobalchatchannelslist) · [UO.GlobalChatJoinChannel](FR-UO-Topic-speech-chat#uoglobalchatjoinchannel) · [UO.GlobalChatLeaveChannel](FR-UO-Topic-speech-chat#uoglobalchatleavechannel) |
-| Ignore Users | [UO.AddChatUserIgnore](FR-UO-Topic-speech-chat#uoaddchatuserignore) · [UO.ClearChatUserIgnore](FR-UO-Topic-speech-chat#uoclearchatuserignore) |
+| Say | [UO.Say](FR-UO-Topic-speech-chat#uo-say) |
+| SayU | [UO.SayU](FR-UO-Topic-speech-chat#uo-sayu) |
+| UOSay | [UO.UOSay](FR-UO-Topic-speech-chat#uo-uosay) |
+| Emote | [UO.EmoteAction](FR-UO-Topic-speech-chat#uo-emoteaction) · [UO.Bow](FR-UO-Topic-speech-chat#uo-bow) · [UO.Salute](FR-UO-Topic-speech-chat#uo-salute) |
+| Speech Filters | [UO.FilterSpeech](FR-UO-Topic-speech-chat#uo-filterspeech) |
+| Global Chat | [UO.GlobalChatSendMsg](FR-UO-Topic-speech-chat#uo-globalchatsendmsg) · [UO.GlobalChatActiveChannel](FR-UO-Topic-speech-chat#uo-globalchatactivechannel) |
+| Channels | [UO.GlobalChatChannelsList](FR-UO-Topic-speech-chat#uo-globalchatchannelslist) · [UO.GlobalChatJoinChannel](FR-UO-Topic-speech-chat#uo-globalchatjoinchannel) · [UO.GlobalChatLeaveChannel](FR-UO-Topic-speech-chat#uo-globalchatleavechannel) |
+| Ignore Users | [UO.AddChatUserIgnore](FR-UO-Topic-speech-chat#uo-addchatuserignore) · [UO.ClearChatUserIgnore](FR-UO-Topic-speech-chat#uo-clearchatuserignore) |
 
 <a id="все-команды-темы"></a>
 ## Toutes les commandes du thème
@@ -27,11 +27,11 @@ Discours des personnages, émotions, canaux de discussion et filtres. L'impressi
 
 ### Émote
 
-[UO.Bow](FR-UO-Topic-speech-chat#uobow) · [UO.Salute](FR-UO-Topic-speech-chat#uosalute) · [UO.EmoteAction](FR-UO-Topic-speech-chat#uoemoteaction)
+[UO.Bow](FR-UO-Topic-speech-chat#uo-bow) · [UO.Salute](FR-UO-Topic-speech-chat#uo-salute) · [UO.EmoteAction](FR-UO-Topic-speech-chat#uo-emoteaction)
 
 ### Filtres / Canaux
 
-[UO.FilterSpeech](FR-UO-Topic-speech-chat#uofilterspeech) · [UO.AddChatUserIgnore](FR-UO-Topic-speech-chat#uoaddchatuserignore) · [UO.ClearChatUserIgnore](FR-UO-Topic-speech-chat#uoclearchatuserignore) · [UO.GlobalChatActiveChannel](FR-UO-Topic-speech-chat#uoglobalchatactivechannel) · [UO.GlobalChatChannelsList](FR-UO-Topic-speech-chat#uoglobalchatchannelslist) · [UO.GlobalChatJoinChannel](FR-UO-Topic-speech-chat#uoglobalchatjoinchannel) · [UO.GlobalChatLeaveChannel](FR-UO-Topic-speech-chat#uoglobalchatleavechannel) · [UO.GlobalChatSendMsg](FR-UO-Topic-speech-chat#uoglobalchatsendmsg-1)
+[UO.FilterSpeech](FR-UO-Topic-speech-chat#uo-filterspeech) · [UO.AddChatUserIgnore](FR-UO-Topic-speech-chat#uo-addchatuserignore) · [UO.ClearChatUserIgnore](FR-UO-Topic-speech-chat#uo-clearchatuserignore) · [UO.GlobalChatActiveChannel](FR-UO-Topic-speech-chat#uo-globalchatactivechannel) · [UO.GlobalChatChannelsList](FR-UO-Topic-speech-chat#uo-globalchatchannelslist) · [UO.GlobalChatJoinChannel](FR-UO-Topic-speech-chat#uo-globalchatjoinchannel) · [UO.GlobalChatLeaveChannel](FR-UO-Topic-speech-chat#uo-globalchatleavechannel) · [UO.GlobalChatSendMsg](FR-UO-Topic-speech-chat#uo-globalchatsendmsg)
 
 ## Exemples sur le sujet
 
@@ -39,7 +39,7 @@ Chaque carte de commande possède plusieurs scénarios indépendants : code dire
 
 ### UO.Say
 
-[Paramètres, résultat et tous les scénarios](FR-UO-Topic-speech-chat#uosay-1)
+[Paramètres, résultat et tous les scénarios](FR-UO-Topic-speech-chat#uo-say)
 
 ```csharp
 if (Truth(UO.Connected()))
@@ -52,7 +52,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 
 ### UO.GlobalChatSendMsg
 
-[Paramètres, résultat et tous les scénarios](FR-UO-Topic-speech-chat#uoglobalchatsendmsg-1)
+[Paramètres, résultat et tous les scénarios](FR-UO-Topic-speech-chat#uo-globalchatsendmsg)
 
 ```csharp
 UO.GlobalChatSendMsg("Hello");
@@ -65,7 +65,7 @@ UO.GlobalChatSendMsg("Hello");
 <a name="uo-addchatuserignore"></a>
 ## UO.AddChatUserIgnore
 
-[Українська](UO-Topic-speech-chat#uoaddchatuserignore) · [Русский](RU-UO-Topic-speech-chat#uoaddchatuserignore) · [English](EN-UO-Topic-speech-chat#uoaddchatuserignore) · [Deutsch](DE-UO-Topic-speech-chat#uoaddchatuserignore) · [Français](FR-UO-Topic-speech-chat#uoaddchatuserignore) · [Italiano](IT-UO-Topic-speech-chat#uoaddchatuserignore) · [Español](ES-UO-Topic-speech-chat#uoaddchatuserignore) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uoaddchatuserignore) · [日本語](JA-UO-Topic-speech-chat#uoaddchatuserignore) · [한국어](KO-UO-Topic-speech-chat#uoaddchatuserignore)
+[Українська](UO-Topic-speech-chat#uo-addchatuserignore) · [Русский](RU-UO-Topic-speech-chat#uo-addchatuserignore) · [English](EN-UO-Topic-speech-chat#uo-addchatuserignore) · [Deutsch](DE-UO-Topic-speech-chat#uo-addchatuserignore) · [Français](FR-UO-Topic-speech-chat#uo-addchatuserignore) · [Italiano](IT-UO-Topic-speech-chat#uo-addchatuserignore) · [Español](ES-UO-Topic-speech-chat#uo-addchatuserignore) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-addchatuserignore) · [日本語](JA-UO-Topic-speech-chat#uo-addchatuserignore) · [한국어](KO-UO-Topic-speech-chat#uo-addchatuserignore)
 
 <a name="uo-addchatuserignore-signatures-c"></a>
 ### Signatures C#
@@ -184,9 +184,9 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AddChatUserIgnore`](FR-Runtime-Helpers-6#classicuogamemanagersclassicuoinjectionapibridgeaddchatuserignore): `bridge.AddChatUserIgnore(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](FR-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-0#helper-09563d39850bb9de).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.AddChatUserIgnore`](FR-Runtime-Helpers-6#helper-6aed3108867cf0c8): `bridge.AddChatUserIgnore(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](FR-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -201,7 +201,7 @@ case "addchatuserignore": bridge.AddChatUserIgnore(Text(0)); return InjectionVal
 <a name="uo-bow"></a>
 ## UO.Bow
 
-[Українська](UO-Topic-speech-chat#uobow) · [Русский](RU-UO-Topic-speech-chat#uobow) · [English](EN-UO-Topic-speech-chat#uobow) · [Deutsch](DE-UO-Topic-speech-chat#uobow) · [Français](FR-UO-Topic-speech-chat#uobow) · [Italiano](IT-UO-Topic-speech-chat#uobow) · [Español](ES-UO-Topic-speech-chat#uobow) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uobow) · [日本語](JA-UO-Topic-speech-chat#uobow) · [한국어](KO-UO-Topic-speech-chat#uobow)
+[Українська](UO-Topic-speech-chat#uo-bow) · [Русский](RU-UO-Topic-speech-chat#uo-bow) · [English](EN-UO-Topic-speech-chat#uo-bow) · [Deutsch](DE-UO-Topic-speech-chat#uo-bow) · [Français](FR-UO-Topic-speech-chat#uo-bow) · [Italiano](IT-UO-Topic-speech-chat#uo-bow) · [Español](ES-UO-Topic-speech-chat#uo-bow) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-bow) · [日本語](JA-UO-Topic-speech-chat#uo-bow) · [한국어](KO-UO-Topic-speech-chat#uo-bow)
 
 <a name="uo-bow-signatures-c"></a>
 ### Signatures C#
@@ -329,8 +329,8 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-1).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Bow`](FR-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgebow): `bridge.Bow()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-B#helper-b5c49ece93be294e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Bow`](FR-Runtime-Helpers-7#helper-7e1c42317e683b25): `bridge.Bow()`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -345,7 +345,7 @@ case "bow": bridge.Bow(); return InjectionValue.Unit;
 <a name="uo-clearchatuserignore"></a>
 ## UO.ClearChatUserIgnore
 
-[Українська](UO-Topic-speech-chat#uoclearchatuserignore) · [Русский](RU-UO-Topic-speech-chat#uoclearchatuserignore) · [English](EN-UO-Topic-speech-chat#uoclearchatuserignore) · [Deutsch](DE-UO-Topic-speech-chat#uoclearchatuserignore) · [Français](FR-UO-Topic-speech-chat#uoclearchatuserignore) · [Italiano](IT-UO-Topic-speech-chat#uoclearchatuserignore) · [Español](ES-UO-Topic-speech-chat#uoclearchatuserignore) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uoclearchatuserignore) · [日本語](JA-UO-Topic-speech-chat#uoclearchatuserignore) · [한국어](KO-UO-Topic-speech-chat#uoclearchatuserignore)
+[Українська](UO-Topic-speech-chat#uo-clearchatuserignore) · [Русский](RU-UO-Topic-speech-chat#uo-clearchatuserignore) · [English](EN-UO-Topic-speech-chat#uo-clearchatuserignore) · [Deutsch](DE-UO-Topic-speech-chat#uo-clearchatuserignore) · [Français](FR-UO-Topic-speech-chat#uo-clearchatuserignore) · [Italiano](IT-UO-Topic-speech-chat#uo-clearchatuserignore) · [Español](ES-UO-Topic-speech-chat#uo-clearchatuserignore) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-clearchatuserignore) · [日本語](JA-UO-Topic-speech-chat#uo-clearchatuserignore) · [한국어](KO-UO-Topic-speech-chat#uo-clearchatuserignore)
 
 <a name="uo-clearchatuserignore-signatures-c"></a>
 ### Signatures C#
@@ -464,8 +464,8 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-2).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearChatUserIgnore`](FR-Runtime-Helpers-D#classicuogamemanagersclassicuoinjectionapibridgeclearchatuserignore): `bridge.ClearChatUserIgnore()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-5#helper-55c3395fc29a09fc).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ClearChatUserIgnore`](FR-Runtime-Helpers-D#helper-df67821e71bcc138): `bridge.ClearChatUserIgnore()`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -480,7 +480,7 @@ case "clearchatuserignore": bridge.ClearChatUserIgnore(); return InjectionValue.
 <a name="uo-emoteaction"></a>
 ## UO.EmoteAction
 
-[Українська](UO-Topic-speech-chat#uoemoteaction) · [Русский](RU-UO-Topic-speech-chat#uoemoteaction) · [English](EN-UO-Topic-speech-chat#uoemoteaction) · [Deutsch](DE-UO-Topic-speech-chat#uoemoteaction) · [Français](FR-UO-Topic-speech-chat#uoemoteaction) · [Italiano](IT-UO-Topic-speech-chat#uoemoteaction) · [Español](ES-UO-Topic-speech-chat#uoemoteaction) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uoemoteaction) · [日本語](JA-UO-Topic-speech-chat#uoemoteaction) · [한국어](KO-UO-Topic-speech-chat#uoemoteaction)
+[Українська](UO-Topic-speech-chat#uo-emoteaction) · [Русский](RU-UO-Topic-speech-chat#uo-emoteaction) · [English](EN-UO-Topic-speech-chat#uo-emoteaction) · [Deutsch](DE-UO-Topic-speech-chat#uo-emoteaction) · [Français](FR-UO-Topic-speech-chat#uo-emoteaction) · [Italiano](IT-UO-Topic-speech-chat#uo-emoteaction) · [Español](ES-UO-Topic-speech-chat#uo-emoteaction) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-emoteaction) · [日本語](JA-UO-Topic-speech-chat#uo-emoteaction) · [한국어](KO-UO-Topic-speech-chat#uo-emoteaction)
 
 <a name="uo-emoteaction-signatures-c"></a>
 ### Signatures C#
@@ -598,9 +598,9 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](FR-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-3).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EmoteAction`](FR-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeemoteaction): `bridge.EmoteAction(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](FR-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliastext): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](FR-Runtime-Helpers-B#helper-b444e90bbe174b77).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EmoteAction`](FR-Runtime-Helpers-5#helper-51064afdc3c824fd): `bridge.EmoteAction(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](FR-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -615,7 +615,7 @@ case "emoteaction": bridge.EmoteAction(Text(0)); break;
 <a name="uo-filterspeech"></a>
 ## UO.FilterSpeech
 
-[Українська](UO-Topic-speech-chat#uofilterspeech) · [Русский](RU-UO-Topic-speech-chat#uofilterspeech) · [English](EN-UO-Topic-speech-chat#uofilterspeech) · [Deutsch](DE-UO-Topic-speech-chat#uofilterspeech) · [Français](FR-UO-Topic-speech-chat#uofilterspeech) · [Italiano](IT-UO-Topic-speech-chat#uofilterspeech) · [Español](ES-UO-Topic-speech-chat#uofilterspeech) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uofilterspeech) · [日本語](JA-UO-Topic-speech-chat#uofilterspeech) · [한국어](KO-UO-Topic-speech-chat#uofilterspeech)
+[Українська](UO-Topic-speech-chat#uo-filterspeech) · [Русский](RU-UO-Topic-speech-chat#uo-filterspeech) · [English](EN-UO-Topic-speech-chat#uo-filterspeech) · [Deutsch](DE-UO-Topic-speech-chat#uo-filterspeech) · [Français](FR-UO-Topic-speech-chat#uo-filterspeech) · [Italiano](IT-UO-Topic-speech-chat#uo-filterspeech) · [Español](ES-UO-Topic-speech-chat#uo-filterspeech) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-filterspeech) · [日本語](JA-UO-Topic-speech-chat#uo-filterspeech) · [한국어](KO-UO-Topic-speech-chat#uo-filterspeech)
 
 <a name="uo-filterspeech-signatures-c"></a>
 ### Signatures C#
@@ -734,9 +734,9 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](FR-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-3).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](FR-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliasarg): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetSpeechFilter`](FR-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgesetspeechfilter): `bridge.SetSpeechFilter(state.SpeechFilter)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](FR-Runtime-Helpers-E#helper-e816ec42616b9761).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](FR-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetSpeechFilter`](FR-Runtime-Helpers-8#helper-86f8746f23acdc2f): `bridge.SetSpeechFilter(state.SpeechFilter)`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -752,9 +752,9 @@ case "filterspeech": state.SpeechFilter = arguments.Length == 0 || Arg(0) != 0 ?
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](FR-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-3).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](FR-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliasarg): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetSpeechFilter`](FR-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgesetspeechfilter): `bridge.SetSpeechFilter(state.SpeechFilter)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](FR-Runtime-Helpers-E#helper-e816ec42616b9761).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](FR-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetSpeechFilter`](FR-Runtime-Helpers-8#helper-86f8746f23acdc2f): `bridge.SetSpeechFilter(state.SpeechFilter)`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -769,7 +769,7 @@ case "filterspeech": state.SpeechFilter = arguments.Length == 0 || Arg(0) != 0 ?
 <a name="uo-globalchatactivechannel"></a>
 ## UO.GlobalChatActiveChannel
 
-[Українська](UO-Topic-speech-chat#uoglobalchatactivechannel) · [Русский](RU-UO-Topic-speech-chat#uoglobalchatactivechannel) · [English](EN-UO-Topic-speech-chat#uoglobalchatactivechannel) · [Deutsch](DE-UO-Topic-speech-chat#uoglobalchatactivechannel) · [Français](FR-UO-Topic-speech-chat#uoglobalchatactivechannel) · [Italiano](IT-UO-Topic-speech-chat#uoglobalchatactivechannel) · [Español](ES-UO-Topic-speech-chat#uoglobalchatactivechannel) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uoglobalchatactivechannel) · [日本語](JA-UO-Topic-speech-chat#uoglobalchatactivechannel) · [한국어](KO-UO-Topic-speech-chat#uoglobalchatactivechannel)
+[Українська](UO-Topic-speech-chat#uo-globalchatactivechannel) · [Русский](RU-UO-Topic-speech-chat#uo-globalchatactivechannel) · [English](EN-UO-Topic-speech-chat#uo-globalchatactivechannel) · [Deutsch](DE-UO-Topic-speech-chat#uo-globalchatactivechannel) · [Français](FR-UO-Topic-speech-chat#uo-globalchatactivechannel) · [Italiano](IT-UO-Topic-speech-chat#uo-globalchatactivechannel) · [Español](ES-UO-Topic-speech-chat#uo-globalchatactivechannel) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-globalchatactivechannel) · [日本語](JA-UO-Topic-speech-chat#uo-globalchatactivechannel) · [한국어](KO-UO-Topic-speech-chat#uo-globalchatactivechannel)
 
 <a name="uo-globalchatactivechannel-signatures-c"></a>
 ### Signatures C#
@@ -899,8 +899,8 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `dynamic` / `Any`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-12).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatActiveChannel`](FR-Runtime-Helpers-1#classicuogamemanagersclassicuoinjectionapibridgeglobalchatactivechannel): `bridge.GlobalChatActiveChannel()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-F#helper-f699f03db152709c).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatActiveChannel`](FR-Runtime-Helpers-1#helper-1d3bf3541ea9ea75): `bridge.GlobalChatActiveChannel()`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -915,7 +915,7 @@ case "globalchatactivechannel": return new InjectionValue(bridge.GlobalChatActiv
 <a name="uo-globalchatchannelslist"></a>
 ## UO.GlobalChatChannelsList
 
-[Українська](UO-Topic-speech-chat#uoglobalchatchannelslist) · [Русский](RU-UO-Topic-speech-chat#uoglobalchatchannelslist) · [English](EN-UO-Topic-speech-chat#uoglobalchatchannelslist) · [Deutsch](DE-UO-Topic-speech-chat#uoglobalchatchannelslist) · [Français](FR-UO-Topic-speech-chat#uoglobalchatchannelslist) · [Italiano](IT-UO-Topic-speech-chat#uoglobalchatchannelslist) · [Español](ES-UO-Topic-speech-chat#uoglobalchatchannelslist) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uoglobalchatchannelslist) · [日本語](JA-UO-Topic-speech-chat#uoglobalchatchannelslist) · [한국어](KO-UO-Topic-speech-chat#uoglobalchatchannelslist)
+[Українська](UO-Topic-speech-chat#uo-globalchatchannelslist) · [Русский](RU-UO-Topic-speech-chat#uo-globalchatchannelslist) · [English](EN-UO-Topic-speech-chat#uo-globalchatchannelslist) · [Deutsch](DE-UO-Topic-speech-chat#uo-globalchatchannelslist) · [Français](FR-UO-Topic-speech-chat#uo-globalchatchannelslist) · [Italiano](IT-UO-Topic-speech-chat#uo-globalchatchannelslist) · [Español](ES-UO-Topic-speech-chat#uo-globalchatchannelslist) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-globalchatchannelslist) · [日本語](JA-UO-Topic-speech-chat#uo-globalchatchannelslist) · [한국어](KO-UO-Topic-speech-chat#uo-globalchatchannelslist)
 
 <a name="uo-globalchatchannelslist-signatures-c"></a>
 ### Signatures C#
@@ -1045,9 +1045,9 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `dynamic` / `Any`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-17).
-- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](FR-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuostringarray): `StringArray(bridge.GlobalChatChannels())`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatChannels`](FR-Runtime-Helpers-1#classicuogamemanagersclassicuoinjectionapibridgeglobalchatchannels): `bridge.GlobalChatChannels()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-A#helper-ab8887dbb9e34da5).
+- [`InjectionScript.Runtime.InjectionApiUO.StringArray`](FR-Runtime-Helpers-D#helper-da043bae27ec249f): `StringArray(bridge.GlobalChatChannels())`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatChannels`](FR-Runtime-Helpers-1#helper-118ee599099eb245): `bridge.GlobalChatChannels()`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -1062,7 +1062,7 @@ case "globalchatchannelslist": return StringArray(bridge.GlobalChatChannels());
 <a name="uo-globalchatjoinchannel"></a>
 ## UO.GlobalChatJoinChannel
 
-[Українська](UO-Topic-speech-chat#uoglobalchatjoinchannel) · [Русский](RU-UO-Topic-speech-chat#uoglobalchatjoinchannel) · [English](EN-UO-Topic-speech-chat#uoglobalchatjoinchannel) · [Deutsch](DE-UO-Topic-speech-chat#uoglobalchatjoinchannel) · [Français](FR-UO-Topic-speech-chat#uoglobalchatjoinchannel) · [Italiano](IT-UO-Topic-speech-chat#uoglobalchatjoinchannel) · [Español](ES-UO-Topic-speech-chat#uoglobalchatjoinchannel) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uoglobalchatjoinchannel) · [日本語](JA-UO-Topic-speech-chat#uoglobalchatjoinchannel) · [한국어](KO-UO-Topic-speech-chat#uoglobalchatjoinchannel)
+[Українська](UO-Topic-speech-chat#uo-globalchatjoinchannel) · [Русский](RU-UO-Topic-speech-chat#uo-globalchatjoinchannel) · [English](EN-UO-Topic-speech-chat#uo-globalchatjoinchannel) · [Deutsch](DE-UO-Topic-speech-chat#uo-globalchatjoinchannel) · [Français](FR-UO-Topic-speech-chat#uo-globalchatjoinchannel) · [Italiano](IT-UO-Topic-speech-chat#uo-globalchatjoinchannel) · [Español](ES-UO-Topic-speech-chat#uo-globalchatjoinchannel) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-globalchatjoinchannel) · [日本語](JA-UO-Topic-speech-chat#uo-globalchatjoinchannel) · [한국어](KO-UO-Topic-speech-chat#uo-globalchatjoinchannel)
 
 <a name="uo-globalchatjoinchannel-signatures-c"></a>
 ### Signatures C#
@@ -1198,9 +1198,9 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-13).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatJoin`](FR-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgeglobalchatjoin): `bridge.GlobalChatJoin(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](FR-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-2#helper-22e59a9eced3b948).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatJoin`](FR-Runtime-Helpers-8#helper-8dde0acad3ce0eab): `bridge.GlobalChatJoin(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](FR-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -1215,7 +1215,7 @@ case "globalchatjoinchannel": bridge.GlobalChatJoin(Text(0)); return InjectionVa
 <a name="uo-globalchatleavechannel"></a>
 ## UO.GlobalChatLeaveChannel
 
-[Українська](UO-Topic-speech-chat#uoglobalchatleavechannel) · [Русский](RU-UO-Topic-speech-chat#uoglobalchatleavechannel) · [English](EN-UO-Topic-speech-chat#uoglobalchatleavechannel) · [Deutsch](DE-UO-Topic-speech-chat#uoglobalchatleavechannel) · [Français](FR-UO-Topic-speech-chat#uoglobalchatleavechannel) · [Italiano](IT-UO-Topic-speech-chat#uoglobalchatleavechannel) · [Español](ES-UO-Topic-speech-chat#uoglobalchatleavechannel) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uoglobalchatleavechannel) · [日本語](JA-UO-Topic-speech-chat#uoglobalchatleavechannel) · [한국어](KO-UO-Topic-speech-chat#uoglobalchatleavechannel)
+[Українська](UO-Topic-speech-chat#uo-globalchatleavechannel) · [Русский](RU-UO-Topic-speech-chat#uo-globalchatleavechannel) · [English](EN-UO-Topic-speech-chat#uo-globalchatleavechannel) · [Deutsch](DE-UO-Topic-speech-chat#uo-globalchatleavechannel) · [Français](FR-UO-Topic-speech-chat#uo-globalchatleavechannel) · [Italiano](IT-UO-Topic-speech-chat#uo-globalchatleavechannel) · [Español](ES-UO-Topic-speech-chat#uo-globalchatleavechannel) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-globalchatleavechannel) · [日本語](JA-UO-Topic-speech-chat#uo-globalchatleavechannel) · [한국어](KO-UO-Topic-speech-chat#uo-globalchatleavechannel)
 
 <a name="uo-globalchatleavechannel-signatures-c"></a>
 ### Signatures C#
@@ -1336,8 +1336,8 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-13).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatLeave`](FR-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgeglobalchatleave): `bridge.GlobalChatLeave()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-F#helper-f22f86662f5910e3).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatLeave`](FR-Runtime-Helpers-A#helper-a07dd956e0152d3b): `bridge.GlobalChatLeave()`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -1352,7 +1352,7 @@ case "globalchatleavechannel": bridge.GlobalChatLeave(); return InjectionValue.U
 <a name="uo-globalchatsendmsg"></a>
 ## UO.GlobalChatSendMsg
 
-[Українська](UO-Topic-speech-chat#uoglobalchatsendmsg-1) · [Русский](RU-UO-Topic-speech-chat#uoglobalchatsendmsg-1) · [English](EN-UO-Topic-speech-chat#uoglobalchatsendmsg-1) · [Deutsch](DE-UO-Topic-speech-chat#uoglobalchatsendmsg-1) · [Français](FR-UO-Topic-speech-chat#uoglobalchatsendmsg-1) · [Italiano](IT-UO-Topic-speech-chat#uoglobalchatsendmsg-1) · [Español](ES-UO-Topic-speech-chat#uoglobalchatsendmsg-1) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uoglobalchatsendmsg-1) · [日本語](JA-UO-Topic-speech-chat#uoglobalchatsendmsg-1) · [한국어](KO-UO-Topic-speech-chat#uoglobalchatsendmsg-1)
+[Українська](UO-Topic-speech-chat#uo-globalchatsendmsg) · [Русский](RU-UO-Topic-speech-chat#uo-globalchatsendmsg) · [English](EN-UO-Topic-speech-chat#uo-globalchatsendmsg) · [Deutsch](DE-UO-Topic-speech-chat#uo-globalchatsendmsg) · [Français](FR-UO-Topic-speech-chat#uo-globalchatsendmsg) · [Italiano](IT-UO-Topic-speech-chat#uo-globalchatsendmsg) · [Español](ES-UO-Topic-speech-chat#uo-globalchatsendmsg) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-globalchatsendmsg) · [日本語](JA-UO-Topic-speech-chat#uo-globalchatsendmsg) · [한국어](KO-UO-Topic-speech-chat#uo-globalchatsendmsg)
 
 <a name="uo-globalchatsendmsg-signatures-c"></a>
 ### Signatures C#
@@ -1488,9 +1488,9 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-10).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatSend`](FR-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeglobalchatsend): `bridge.GlobalChatSend(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](FR-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-6#helper-6a1f49a0b42e2c49).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GlobalChatSend`](FR-Runtime-Helpers-F#helper-f754b355dd89436c): `bridge.GlobalChatSend(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](FR-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -1505,7 +1505,7 @@ case "globalchatsendmsg": bridge.GlobalChatSend(Text(0)); return InjectionValue.
 <a name="uo-msg"></a>
 ## UO.Msg
 
-[Українська](UO-Topic-speech-chat#uomsg) · [Русский](RU-UO-Topic-speech-chat#uomsg) · [English](EN-UO-Topic-speech-chat#uomsg) · [Deutsch](DE-UO-Topic-speech-chat#uomsg) · [Français](FR-UO-Topic-speech-chat#uomsg) · [Italiano](IT-UO-Topic-speech-chat#uomsg) · [Español](ES-UO-Topic-speech-chat#uomsg) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uomsg) · [日本語](JA-UO-Topic-speech-chat#uomsg) · [한국어](KO-UO-Topic-speech-chat#uomsg)
+[Українська](UO-Topic-speech-chat#uo-msg) · [Русский](RU-UO-Topic-speech-chat#uo-msg) · [English](EN-UO-Topic-speech-chat#uo-msg) · [Deutsch](DE-UO-Topic-speech-chat#uo-msg) · [Français](FR-UO-Topic-speech-chat#uo-msg) · [Italiano](IT-UO-Topic-speech-chat#uo-msg) · [Español](ES-UO-Topic-speech-chat#uo-msg) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-msg) · [日本語](JA-UO-Topic-speech-chat#uo-msg) · [한국어](KO-UO-Topic-speech-chat#uo-msg)
 
 <a name="uo-msg-signatures-c"></a>
 ### Signatures C#
@@ -1531,7 +1531,7 @@ Un appel à une méthode avec un type de retour `void` est écrit sous la forme 
 - `UO.Print` ajoute une nouvelle entrée au journal des messages du jeu : lisez ou enregistrez d'abord la chaîne/le résultat de recherche souhaité, puis enregistrez le message de diagnostic. Dans une boucle rapide, enregistrez les messages lorsque des changements se produisent plutôt qu'à chaque itération.
 - Sans couleur, hue 0x03B2 est utilisé. UO.Print(text, color) accepte le texte en premier ; UO.ColorPrint(color, text) – la couleur d'abord.
 - Malgré le nom du serveur ou la similitude avec un message réseau, la commande n'imprime que le texte local. Pour parler au monde, utilisez UO.Say.
-- [UO.Print](FR-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](FR-UO-Topic-client-ui#uocharprint) · [UO.Say](FR-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](FR-UO-Topic-client-ui#uoconcolor)
+- [UO.Print](FR-UO-Topic-client-ui#uo-print) · [UO.CharPrint](FR-UO-Topic-client-ui#uo-charprint) · [UO.Say](FR-UO-Topic-speech-chat#uo-say) · [UO.ConColor](FR-UO-Topic-client-ui#uo-concolor)
 
 <a name="uo-msg-scripts-c-autonomes"></a>
 ### Scripts C# autonomes
@@ -1647,8 +1647,8 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Msg`](FR-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuomsg).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ServerPrint`](FR-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgeserverprint): `bridge.ServerPrint(message)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Msg`](FR-Runtime-Helpers-0#helper-0153fb60b97570b9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ServerPrint`](FR-Runtime-Helpers-A#helper-a346bde8beea23df): `bridge.ServerPrint(message)`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -1663,7 +1663,7 @@ public void Msg(string message) => bridge.ServerPrint(message);
 <a name="uo-salute"></a>
 ## UO.Salute
 
-[Українська](UO-Topic-speech-chat#uosalute) · [Русский](RU-UO-Topic-speech-chat#uosalute) · [English](EN-UO-Topic-speech-chat#uosalute) · [Deutsch](DE-UO-Topic-speech-chat#uosalute) · [Français](FR-UO-Topic-speech-chat#uosalute) · [Italiano](IT-UO-Topic-speech-chat#uosalute) · [Español](ES-UO-Topic-speech-chat#uosalute) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uosalute) · [日本語](JA-UO-Topic-speech-chat#uosalute) · [한국어](KO-UO-Topic-speech-chat#uosalute)
+[Українська](UO-Topic-speech-chat#uo-salute) · [Русский](RU-UO-Topic-speech-chat#uo-salute) · [English](EN-UO-Topic-speech-chat#uo-salute) · [Deutsch](DE-UO-Topic-speech-chat#uo-salute) · [Français](FR-UO-Topic-speech-chat#uo-salute) · [Italiano](IT-UO-Topic-speech-chat#uo-salute) · [Español](ES-UO-Topic-speech-chat#uo-salute) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-salute) · [日本語](JA-UO-Topic-speech-chat#uo-salute) · [한국어](KO-UO-Topic-speech-chat#uo-salute)
 
 <a name="uo-salute-signatures-c"></a>
 ### Signatures C#
@@ -1789,8 +1789,8 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-13).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Salute`](FR-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgesalute): `bridge.Salute()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-B#helper-b3399a6a704b1b77).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Salute`](FR-Runtime-Helpers-8#helper-8bbd2de8d27cc8d9): `bridge.Salute()`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -1805,7 +1805,7 @@ case "salute": bridge.Salute(); return InjectionValue.Unit;
 <a name="uo-say"></a>
 ## UO.Say
 
-[Українська](UO-Topic-speech-chat#uosay-1) · [Русский](RU-UO-Topic-speech-chat#uosay-1) · [English](EN-UO-Topic-speech-chat#uosay-1) · [Deutsch](DE-UO-Topic-speech-chat#uosay-1) · [Français](FR-UO-Topic-speech-chat#uosay-1) · [Italiano](IT-UO-Topic-speech-chat#uosay-1) · [Español](ES-UO-Topic-speech-chat#uosay-1) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uosay-1) · [日本語](JA-UO-Topic-speech-chat#uosay-1) · [한국어](KO-UO-Topic-speech-chat#uosay-1)
+[Українська](UO-Topic-speech-chat#uo-say) · [Русский](RU-UO-Topic-speech-chat#uo-say) · [English](EN-UO-Topic-speech-chat#uo-say) · [Deutsch](DE-UO-Topic-speech-chat#uo-say) · [Français](FR-UO-Topic-speech-chat#uo-say) · [Italiano](IT-UO-Topic-speech-chat#uo-say) · [Español](ES-UO-Topic-speech-chat#uo-say) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-say) · [日本語](JA-UO-Topic-speech-chat#uo-say) · [한국어](KO-UO-Topic-speech-chat#uo-say)
 
 <a name="uo-say-signatures-c"></a>
 ### Signatures C#
@@ -1828,7 +1828,7 @@ Un appel à une méthode avec un type de retour `void` est écrit sous la forme 
 ### Comportement
 
 - Pour la version de protocole 2.0.0 et versions ultérieures, le client envoie la parole Unicode ; pour le plus âgé - discours ASCII. Le nom SayU ne force pas l'ancien protocole à Unicode. Sans couleur explicite, SpeechHue du profil est pris ; 0xFFFF dans UO.UOSayColor sélectionne également cette couleur. Le texte est envoyé au serveur, mais le script ne l'exécute pas sous forme de code.
-- [UO.Print](FR-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](FR-UO-Topic-client-ui#uocharprint) · [UO.Say](FR-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](FR-UO-Topic-client-ui#uoconcolor)
+- [UO.Print](FR-UO-Topic-client-ui#uo-print) · [UO.CharPrint](FR-UO-Topic-client-ui#uo-charprint) · [UO.Say](FR-UO-Topic-speech-chat#uo-say) · [UO.ConColor](FR-UO-Topic-client-ui#uo-concolor)
 
 <a name="uo-say-scripts-c-autonomes"></a>
 ### Scripts C# autonomes
@@ -1952,8 +1952,8 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Say`](FR-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuosay).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Say`](FR-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgesay): `bridge.Say(message)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Say`](FR-Runtime-Helpers-7#helper-768e8e197d391cd4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Say`](FR-Runtime-Helpers-8#helper-8bd8b705484ddc52): `bridge.Say(message)`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -1968,7 +1968,7 @@ public void Say(string message) => bridge.Say(message);
 <a name="uo-sayu"></a>
 ## UO.SayU
 
-[Українська](UO-Topic-speech-chat#uosayu) · [Русский](RU-UO-Topic-speech-chat#uosayu) · [English](EN-UO-Topic-speech-chat#uosayu) · [Deutsch](DE-UO-Topic-speech-chat#uosayu) · [Français](FR-UO-Topic-speech-chat#uosayu) · [Italiano](IT-UO-Topic-speech-chat#uosayu) · [Español](ES-UO-Topic-speech-chat#uosayu) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uosayu) · [日本語](JA-UO-Topic-speech-chat#uosayu) · [한국어](KO-UO-Topic-speech-chat#uosayu)
+[Українська](UO-Topic-speech-chat#uo-sayu) · [Русский](RU-UO-Topic-speech-chat#uo-sayu) · [English](EN-UO-Topic-speech-chat#uo-sayu) · [Deutsch](DE-UO-Topic-speech-chat#uo-sayu) · [Français](FR-UO-Topic-speech-chat#uo-sayu) · [Italiano](IT-UO-Topic-speech-chat#uo-sayu) · [Español](ES-UO-Topic-speech-chat#uo-sayu) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-sayu) · [日本語](JA-UO-Topic-speech-chat#uo-sayu) · [한국어](KO-UO-Topic-speech-chat#uo-sayu)
 
 <a name="uo-sayu-signatures-c"></a>
 ### Signatures C#
@@ -1991,7 +1991,7 @@ Un appel à une méthode avec un type de retour `void` est écrit sous la forme 
 ### Comportement
 
 - Pour la version de protocole 2.0.0 et versions ultérieures, le client envoie la parole Unicode ; pour le plus âgé - discours ASCII. Le nom SayU ne force pas l'ancien protocole à Unicode. Sans couleur explicite, SpeechHue du profil est pris ; 0xFFFF dans UO.UOSayColor sélectionne également cette couleur. Le texte est envoyé au serveur, mais le script ne l'exécute pas sous forme de code.
-- [UO.Print](FR-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](FR-UO-Topic-client-ui#uocharprint) · [UO.Say](FR-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](FR-UO-Topic-client-ui#uoconcolor)
+- [UO.Print](FR-UO-Topic-client-ui#uo-print) · [UO.CharPrint](FR-UO-Topic-client-ui#uo-charprint) · [UO.Say](FR-UO-Topic-speech-chat#uo-say) · [UO.ConColor](FR-UO-Topic-client-ui#uo-concolor)
 
 <a name="uo-sayu-scripts-c-autonomes"></a>
 ### Scripts C# autonomes
@@ -2115,9 +2115,9 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](FR-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-1).
-- [`InjectionScript.Runtime.InjectionApiUO.Say`](FR-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuosay): `Say(arguments.Length > 0 ? arguments[0].ToString() : string.Empty)`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](FR-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `arguments[0].ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](FR-Runtime-Helpers-4#helper-42b888ecdbe82df7).
+- [`InjectionScript.Runtime.InjectionApiUO.Say`](FR-Runtime-Helpers-7#helper-768e8e197d391cd4): `Say(arguments.Length > 0 ? arguments[0].ToString() : string.Empty)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](FR-Runtime-Helpers-6#helper-62aab63838058ca3): `arguments[0].ToString()`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -2132,7 +2132,7 @@ case "sayu": Say(arguments.Length > 0 ? arguments[0].ToString() : string.Empty);
 <a name="uo-uoamessage"></a>
 ## UO.UOAMessage
 
-[Українська](UO-Topic-speech-chat#uouoamessage) · [Русский](RU-UO-Topic-speech-chat#uouoamessage) · [English](EN-UO-Topic-speech-chat#uouoamessage) · [Deutsch](DE-UO-Topic-speech-chat#uouoamessage) · [Français](FR-UO-Topic-speech-chat#uouoamessage) · [Italiano](IT-UO-Topic-speech-chat#uouoamessage) · [Español](ES-UO-Topic-speech-chat#uouoamessage) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uouoamessage) · [日本語](JA-UO-Topic-speech-chat#uouoamessage) · [한국어](KO-UO-Topic-speech-chat#uouoamessage)
+[Українська](UO-Topic-speech-chat#uo-uoamessage) · [Русский](RU-UO-Topic-speech-chat#uo-uoamessage) · [English](EN-UO-Topic-speech-chat#uo-uoamessage) · [Deutsch](DE-UO-Topic-speech-chat#uo-uoamessage) · [Français](FR-UO-Topic-speech-chat#uo-uoamessage) · [Italiano](IT-UO-Topic-speech-chat#uo-uoamessage) · [Español](ES-UO-Topic-speech-chat#uo-uoamessage) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-uoamessage) · [日本語](JA-UO-Topic-speech-chat#uo-uoamessage) · [한국어](KO-UO-Topic-speech-chat#uo-uoamessage)
 
 <a name="uo-uoamessage-signatures-c"></a>
 ### Signatures C#
@@ -2278,9 +2278,9 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](FR-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-5).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](FR-Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgeprint): `bridge.Print(state.FontColor, Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](FR-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliastext): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](FR-Runtime-Helpers-9#helper-9d04d05271e2912b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Print`](FR-Runtime-Helpers-C#helper-c717484eee38f833): `bridge.Print(state.FontColor, Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](FR-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(0)`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -2295,7 +2295,7 @@ case "uoamessage": bridge.Print(state.FontColor, Text(0)); break;
 <a name="uo-uosay"></a>
 ## UO.UOSay
 
-[Українська](UO-Topic-speech-chat#uouosay) · [Русский](RU-UO-Topic-speech-chat#uouosay) · [English](EN-UO-Topic-speech-chat#uouosay) · [Deutsch](DE-UO-Topic-speech-chat#uouosay) · [Français](FR-UO-Topic-speech-chat#uouosay) · [Italiano](IT-UO-Topic-speech-chat#uouosay) · [Español](ES-UO-Topic-speech-chat#uouosay) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uouosay) · [日本語](JA-UO-Topic-speech-chat#uouosay) · [한국어](KO-UO-Topic-speech-chat#uouosay)
+[Українська](UO-Topic-speech-chat#uo-uosay) · [Русский](RU-UO-Topic-speech-chat#uo-uosay) · [English](EN-UO-Topic-speech-chat#uo-uosay) · [Deutsch](DE-UO-Topic-speech-chat#uo-uosay) · [Français](FR-UO-Topic-speech-chat#uo-uosay) · [Italiano](IT-UO-Topic-speech-chat#uo-uosay) · [Español](ES-UO-Topic-speech-chat#uo-uosay) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-uosay) · [日本語](JA-UO-Topic-speech-chat#uo-uosay) · [한국어](KO-UO-Topic-speech-chat#uo-uosay)
 
 <a name="uo-uosay-signatures-c"></a>
 ### Signatures C#
@@ -2318,7 +2318,7 @@ Un appel à une méthode avec un type de retour `void` est écrit sous la forme 
 ### Comportement
 
 - Pour la version de protocole 2.0.0 et versions ultérieures, le client envoie la parole Unicode ; pour le plus âgé - discours ASCII. Le nom SayU ne force pas l'ancien protocole à Unicode. Sans couleur explicite, SpeechHue du profil est pris ; 0xFFFF dans UO.UOSayColor sélectionne également cette couleur. Le texte est envoyé au serveur, mais le script ne l'exécute pas sous forme de code.
-- [UO.Print](FR-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](FR-UO-Topic-client-ui#uocharprint) · [UO.Say](FR-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](FR-UO-Topic-client-ui#uoconcolor)
+- [UO.Print](FR-UO-Topic-client-ui#uo-print) · [UO.CharPrint](FR-UO-Topic-client-ui#uo-charprint) · [UO.Say](FR-UO-Topic-speech-chat#uo-say) · [UO.ConColor](FR-UO-Topic-client-ui#uo-concolor)
 
 <a name="uo-uosay-scripts-c-autonomes"></a>
 ### Scripts C# autonomes
@@ -2442,9 +2442,9 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-24).
-- [`InjectionScript.Runtime.InjectionApiUO.Say`](FR-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuosay): `Say(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](FR-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-5#helper-582011eed19aca09).
+- [`InjectionScript.Runtime.InjectionApiUO.Say`](FR-Runtime-Helpers-7#helper-768e8e197d391cd4): `Say(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](FR-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 
@@ -2459,7 +2459,7 @@ case "uosay": Say(Text(0)); return InjectionValue.Unit;
 <a name="uo-uosaycolor"></a>
 ## UO.UOSayColor
 
-[Українська](UO-Topic-speech-chat#uouosaycolor) · [Русский](RU-UO-Topic-speech-chat#uouosaycolor) · [English](EN-UO-Topic-speech-chat#uouosaycolor) · [Deutsch](DE-UO-Topic-speech-chat#uouosaycolor) · [Français](FR-UO-Topic-speech-chat#uouosaycolor) · [Italiano](IT-UO-Topic-speech-chat#uouosaycolor) · [Español](ES-UO-Topic-speech-chat#uouosaycolor) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uouosaycolor) · [日本語](JA-UO-Topic-speech-chat#uouosaycolor) · [한국어](KO-UO-Topic-speech-chat#uouosaycolor)
+[Українська](UO-Topic-speech-chat#uo-uosaycolor) · [Русский](RU-UO-Topic-speech-chat#uo-uosaycolor) · [English](EN-UO-Topic-speech-chat#uo-uosaycolor) · [Deutsch](DE-UO-Topic-speech-chat#uo-uosaycolor) · [Français](FR-UO-Topic-speech-chat#uo-uosaycolor) · [Italiano](IT-UO-Topic-speech-chat#uo-uosaycolor) · [Español](ES-UO-Topic-speech-chat#uo-uosaycolor) · [繁體中文](ZH-TW-UO-Topic-speech-chat#uo-uosaycolor) · [日本語](JA-UO-Topic-speech-chat#uo-uosaycolor) · [한국어](KO-UO-Topic-speech-chat#uo-uosaycolor)
 
 <a name="uo-uosaycolor-signatures-c"></a>
 ### Signatures C#
@@ -2484,7 +2484,7 @@ Un appel à une méthode avec un type de retour `void` est écrit sous la forme 
 ### Comportement
 
 - Pour la version de protocole 2.0.0 et versions ultérieures, le client envoie la parole Unicode ; pour le plus âgé - discours ASCII. Le nom SayU ne force pas l'ancien protocole à Unicode. Sans couleur explicite, SpeechHue du profil est pris ; 0xFFFF dans UO.UOSayColor sélectionne également cette couleur. Le texte est envoyé au serveur, mais le script ne l'exécute pas sous forme de code.
-- [UO.Print](FR-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](FR-UO-Topic-client-ui#uocharprint) · [UO.Say](FR-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](FR-UO-Topic-client-ui#uoconcolor)
+- [UO.Print](FR-UO-Topic-client-ui#uo-print) · [UO.CharPrint](FR-UO-Topic-client-ui#uo-charprint) · [UO.Say](FR-UO-Topic-speech-chat#uo-say) · [UO.ConColor](FR-UO-Topic-client-ui#uo-concolor)
 
 <a name="uo-uosaycolor-scripts-c-autonomes"></a>
 ### Scripts C# autonomes
@@ -2608,10 +2608,10 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-16).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Say`](FR-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgesay): `bridge.Say(Text(0), Arg(1))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](FR-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](FR-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(1)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](FR-Runtime-Helpers-B#helper-b6f1a0b6298c4afc).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Say`](FR-Runtime-Helpers-F#helper-f3521d4999bb4b41): `bridge.Say(Text(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](FR-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](FR-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 

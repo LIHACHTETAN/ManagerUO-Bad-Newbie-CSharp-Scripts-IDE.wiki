@@ -7,7 +7,7 @@
 Каждая команда открывает карточку с C#-сигнатурами, параметрами и несколькими самостоятельными примерами.
 
 <a id="api-uo-closeclientuiwindow"></a>
-### [UO.CloseClientUIWindow](RU-UO-Topic-client-ui#uocloseclientuiwindow)
+### [UO.CloseClientUIWindow](RU-UO-Topic-client-ui#uo-closeclientuiwindow)
 
 [Client UI](RU-UO-Topic-client-ui)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-closehandle"></a>
-### [UO.CloseHandle](RU-UO-Topic-client-ui#uoclosehandle)
+### [UO.CloseHandle](RU-UO-Topic-client-ui#uo-closehandle)
 
 [Client UI](RU-UO-Topic-client-ui)
 

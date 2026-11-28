@@ -2,7 +2,7 @@
 
 # Manager: windows, journals and map
 
-Manager, Full_Client and Client use the selected profile’s active game session. Closing the game window does not end it. Windows, selected panels, filters and drafts are saved in Game Manager. Restoring a draft never sends it automatically.
+Manager and Full_Client share one game session. Closing the game window does not end it. Windows, selected panels, filters and drafts are saved in Game Manager. Restoring a draft never sends it automatically.
 
 Game chat contains server messages, speech, yell, party, guild and alliance, with category checkboxes. The script journal combines output, debugging and execution errors, including UO.Print, UO.AddToSystemJournal and UO.AddToSystemJournalEx. Diagnostics for unfinished code while editing remain in IDE Problems.
 
@@ -18,12 +18,10 @@ UO.AddToSystemJournal("Script journal message");
 [Home](EN-Home) · [C#](EN-CSharp-Language-Manual) · [UO API](EN-UO-API-by-Topic)
 
 <a name="manager-bad-newbie-defaults"></a>
-## Bad Newbie pane: independent settings
+## BadNewbie pane: independent settings
 
-The Bad Newbie pane is available in the Manager sidebar and workspace and can be detached into its own window. The selected profile has 22 independent settings, including ViewRange, AutoCloseDoors and IgnoreStaminaCheck. Editing and saving also work offline or with the module disabled.
+The BadNewbie pane is available in the Manager sidebar and workspace and can be detached into its own window. The selected profile has 22 independent settings, including ViewRange, AutoCloseDoors and IgnoreStaminaCheck. Editing and saving also work offline or with the module disabled.
 
 These are engine defaults for future runs, separate from the client graphical Profile. Existing scripts keep their own values. The status shows whether the current session can accept the changes or they are saved for a future start. Revisions and cross-window updates prevent an older window from replacing newer data or another profile’s data.
 
-Portable storage: `Game Manager/Bad Newbie/<profileGuidN>.json`. At startup only an existing saved file overrides defaults; without it the engine retains its own defaults. Script commands are documented in [execution settings](EN-Script-Gameplay-Settings).
-
-[Game sessions and reconnection](EN-Sessions-and-Reconnect)
+Portable storage: `Game Manager/BadNewbie/<profileGuidN>.json`. At startup only an existing saved file overrides defaults; without it the engine retains its own defaults. Script commands are documented in [execution settings](EN-Script-Gameplay-Settings).

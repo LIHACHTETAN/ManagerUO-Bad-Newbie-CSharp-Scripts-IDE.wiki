@@ -10,15 +10,15 @@
 
 |トピック |コマンドと説明 |
 | --- | --- |
-| SetRec | [UO.SetRec](JA-UO-Topic-record-playback#uosetrec-1) |
-| UseRec | [UO.UseRec](JA-UO-Topic-record-playback#uouserec-1) |
+| SetRec | [UO.SetRec](JA-UO-Topic-record-playback#uo-setrec) |
+| UseRec | [UO.UseRec](JA-UO-Topic-record-playback#uo-userec) |
 
 <a id="все-команды-темы"></a>
 ## すべてのテーマコマンド
 
 ### 録音
 
-[UO.SetRec](JA-UO-Topic-record-playback#uosetrec-1) · [UO.UseRec](JA-UO-Topic-record-playback#uouserec-1)
+[UO.SetRec](JA-UO-Topic-record-playback#uo-setrec) · [UO.UseRec](JA-UO-Topic-record-playback#uo-userec)
 
 ## このトピックに関する例
 
@@ -26,7 +26,7 @@
 
 ### UO.SetRec
 
-[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-record-playback#uosetrec-1)
+[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-record-playback#uo-setrec)
 
 ```csharp
 UO.SetRec();
@@ -35,7 +35,7 @@ UO.Light(15);
 
 ### UO.UseRec
 
-[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-record-playback#uouserec-1)
+[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-record-playback#uo-userec)
 
 ```csharp
 UO.SetRec();
@@ -50,7 +50,7 @@ UO.UseRec();
 <a name="uo-setrec"></a>
 ## UO.SetRec
 
-[Українська](UO-Topic-record-playback#uosetrec-1) · [Русский](RU-UO-Topic-record-playback#uosetrec-1) · [English](EN-UO-Topic-record-playback#uosetrec-1) · [Deutsch](DE-UO-Topic-record-playback#uosetrec-1) · [Français](FR-UO-Topic-record-playback#uosetrec-1) · [Italiano](IT-UO-Topic-record-playback#uosetrec-1) · [Español](ES-UO-Topic-record-playback#uosetrec-1) · [繁體中文](ZH-TW-UO-Topic-record-playback#uosetrec-1) · [日本語](JA-UO-Topic-record-playback#uosetrec-1) · [한국어](KO-UO-Topic-record-playback#uosetrec-1)
+[Українська](UO-Topic-record-playback#uo-setrec) · [Русский](RU-UO-Topic-record-playback#uo-setrec) · [English](EN-UO-Topic-record-playback#uo-setrec) · [Deutsch](DE-UO-Topic-record-playback#uo-setrec) · [Français](FR-UO-Topic-record-playback#uo-setrec) · [Italiano](IT-UO-Topic-record-playback#uo-setrec) · [Español](ES-UO-Topic-record-playback#uo-setrec) · [繁體中文](ZH-TW-UO-Topic-record-playback#uo-setrec) · [日本語](JA-UO-Topic-record-playback#uo-setrec) · [한국어](KO-UO-Topic-record-playback#uo-setrec)
 
 <a name="uo-setrec-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -178,7 +178,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-3).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-3#helper-3990a714d447d5bb).
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -199,7 +199,7 @@ case "setrec":
 <a name="uo-userec"></a>
 ## UO.UseRec
 
-[Українська](UO-Topic-record-playback#uouserec-1) · [Русский](RU-UO-Topic-record-playback#uouserec-1) · [English](EN-UO-Topic-record-playback#uouserec-1) · [Deutsch](DE-UO-Topic-record-playback#uouserec-1) · [Français](FR-UO-Topic-record-playback#uouserec-1) · [Italiano](IT-UO-Topic-record-playback#uouserec-1) · [Español](ES-UO-Topic-record-playback#uouserec-1) · [繁體中文](ZH-TW-UO-Topic-record-playback#uouserec-1) · [日本語](JA-UO-Topic-record-playback#uouserec-1) · [한국어](KO-UO-Topic-record-playback#uouserec-1)
+[Українська](UO-Topic-record-playback#uo-userec) · [Русский](RU-UO-Topic-record-playback#uo-userec) · [English](EN-UO-Topic-record-playback#uo-userec) · [Deutsch](DE-UO-Topic-record-playback#uo-userec) · [Français](FR-UO-Topic-record-playback#uo-userec) · [Italiano](IT-UO-Topic-record-playback#uo-userec) · [Español](ES-UO-Topic-record-playback#uo-userec) · [繁體中文](ZH-TW-UO-Topic-record-playback#uo-userec) · [日本語](JA-UO-Topic-record-playback#uo-userec) · [한국어](KO-UO-Topic-record-playback#uo-userec)
 
 <a name="uo-userec-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -329,10 +329,10 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-3).
-- [`InjectionScript.Runtime.InjectionApiUO.TryDeserializeRecordedLegacyAction`](JA-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuotrydeserializerecordedlegacyaction): `TryDeserializeRecordedLegacyAction(state.RecordedAction, out string recordedName, out InjectionValue[] recordedArguments)`.
-- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](JA-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuosystemmessage): `SystemMessage("UseRec: no recorded UO action is available. Call UO.SetRec() before the action to record.")`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias): `ExecuteLegacyManualAlias(recordedName, recordedArguments)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-A#helper-a8f7074a0b563cc9).
+- [`InjectionScript.Runtime.InjectionApiUO.TryDeserializeRecordedLegacyAction`](JA-Runtime-Helpers-7#helper-7815ddb7b91c6fe1): `TryDeserializeRecordedLegacyAction(state.RecordedAction, out string recordedName, out InjectionValue[] recordedArguments)`.
+- [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](JA-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage("UseRec: no recorded UO action is available. Call UO.SetRec() before the action to record.")`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](JA-Runtime-Helpers-E#helper-e61e45c2b595e6b9): `ExecuteLegacyManualAlias(recordedName, recordedArguments)`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 

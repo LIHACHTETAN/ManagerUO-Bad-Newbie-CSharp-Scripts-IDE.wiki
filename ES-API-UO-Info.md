@@ -89,7 +89,7 @@ CSharpGameApi.Info
 ```
 
 ```text
-ClassicUOInjectionApiBridge -> YokoInfoReport -> YokoInfoGump
+ClassicUOInjectionApiBridge -> BadNewbieInfoReport -> BadNewbieInfoGump
 ```
 <!-- INFO-TYPE-LOOKUP -->
 

@@ -7,7 +7,7 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-calcdir"></a>
-### [UO.CalcDir](KO-UO-Topic-movement#uocalcdir)
+### [UO.CalcDir](KO-UO-Topic-movement#uo-calcdir)
 
 [이동](KO-UO-Topic-movement)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-finddistance"></a>
-### [UO.FindDistance](KO-UO-Topic-search#uofinddistance)
+### [UO.FindDistance](KO-UO-Topic-search#uo-finddistance)
 
 [검색](KO-UO-Topic-search)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-getdistance"></a>
-### [UO.GetDistance](KO-UO-Topic-world-geometry#uogetdistance-1)
+### [UO.GetDistance](KO-UO-Topic-world-geometry#uo-getdistance)
 
 [세계 및 기하학](KO-UO-Topic-world-geometry)
 

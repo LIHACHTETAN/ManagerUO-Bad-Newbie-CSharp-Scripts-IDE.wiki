@@ -37,15 +37,15 @@
 
 | Изображение | NPC | Место и координаты |
 | --- | --- | --- |
-| ![Benedict — Britain](images/aop/npc/npc-benedict-britain.jpeg) | Benedict | Britain; координаты не указаны |
-| ![Xenos — Yew](images/aop/npc/npc-xenos-yew.jpeg) | Xenos | Yew; `475, 846` |
-| ![Barton — Skara Brae](images/aop/npc/npc-barton-skara-brae.jpeg) | Barton | Skara Brae; `891, 2390` |
-| ![Nolan — Trinsic](images/aop/npc/npc-nolan-trinsic.jpeg) | Nolan | Trinsic, остров паладинов; `1983, 2735` |
-| ![Tyrone — Britain](images/aop/npc/npc-tyrone-britain.jpeg) | Tyrone | Britain; координаты не указаны |
-| ![Mark — Orc Fort](images/aop/npc/npc-mark-orc-fort.png) | Mark | Orc Fort; координаты не указаны |
-| ![Mortram — Vesper](images/aop/npc/npc-mortram-vesper.png) | Mortram | Vesper, западнее центральной площади; `2857, 808` |
-| ![Van — Vesper](images/aop/npc/npc-van-vesper.png) | Van | Vesper, западнее центральной площади; `2857, 808` |
-| ![Mika — Vesper](images/aop/npc/npc-mika-vesper.png) | Mika | Vesper, западнее центральной площади; `2857, 808` |
+| ![Benedict — Britain](../images/aop/npc/npc-benedict-britain.jpeg) | Benedict | Britain; координаты не указаны |
+| ![Xenos — Yew](../images/aop/npc/npc-xenos-yew.jpeg) | Xenos | Yew; `475, 846` |
+| ![Barton — Skara Brae](../images/aop/npc/npc-barton-skara-brae.jpeg) | Barton | Skara Brae; `891, 2390` |
+| ![Nolan — Trinsic](../images/aop/npc/npc-nolan-trinsic.jpeg) | Nolan | Trinsic, остров паладинов; `1983, 2735` |
+| ![Tyrone — Britain](../images/aop/npc/npc-tyrone-britain.jpeg) | Tyrone | Britain; координаты не указаны |
+| ![Mark — Orc Fort](../images/aop/npc/npc-mark-orc-fort.png) | Mark | Orc Fort; координаты не указаны |
+| ![Mortram — Vesper](../images/aop/npc/npc-mortram-vesper.png) | Mortram | Vesper, западнее центральной площади; `2857, 808` |
+| ![Van — Vesper](../images/aop/npc/npc-van-vesper.png) | Van | Vesper, западнее центральной площади; `2857, 808` |
+| ![Mika — Vesper](../images/aop/npc/npc-mika-vesper.png) | Mika | Vesper, западнее центральной площади; `2857, 808` |
 
 ## Постоянные задания
 
@@ -65,13 +65,13 @@
 
 | No-Dachi | Composite Bow |
 | --- | --- |
-| ![Иллюстрация No-Dachi](images/aop/quest/reward-no-dachi-illustration.jpg) | ![Иллюстрация Composite Bow](images/aop/quest/reward-composite-bow-illustration.jpg) |
+| ![Иллюстрация No-Dachi](../images/aop/quest/reward-no-dachi-illustration.jpg) | ![Иллюстрация Composite Bow](../images/aop/quest/reward-composite-bow-illustration.jpg) |
 
 #### Иконки базовых типов наград
 
 | No-Dachi | Composite Bow |
 | --- | --- |
-| ![Иконка No-Dachi](images/aop/quest/reward-no-dachi.gif) | ![Иконка Composite Bow](images/aop/quest/reward-composite-bow.gif) |
+| ![Иконка No-Dachi](../images/aop/quest/reward-no-dachi.gif) | ![Иконка Composite Bow](../images/aop/quest/reward-composite-bow.gif) |
 
 Иконки показывают базовые типы предметов без цвета, имени и дополнительных свойств награды конкретного персонажа.
 
@@ -230,7 +230,7 @@
 - **Награда:** строка перечисляет `essence of fireproof` и `10 000` gold; количество essence не уточнено
 На игровом скриншоте показан NPC Benedict, а не отдельная иконка квестового potion.
 
-![NPC Benedict](images/aop/quest/benedict-npc-starinnyie-zelya.jpg)
+![NPC Benedict](../images/aop/quest/benedict-npc-starinnyie-zelya.jpg)
 
 ## Постоянная система «Культ» — Mortram, Van и Mika
 
@@ -240,7 +240,7 @@
 
 Изображение показывает три варианта культовых NPC. Написание имён сохранено без исправлений.
 
-![Варианты культистов](images/aop/quest/cultist-reference.png)
+![Варианты культистов](../images/aop/quest/cultist-reference.png)
 
 ### Мортрам
 
@@ -283,7 +283,7 @@
 
 | Неактивный алтарь | Активированный алтарь |
 | --- | --- |
-| ![Неактивный алтарь Культа](images/aop/quest/cult-altar-inactive.png) | ![Активированный алтарь Культа](images/aop/quest/cult-altar-active.png) |
+| ![Неактивный алтарь Культа](../images/aop/quest/cult-altar-inactive.png) | ![Активированный алтарь Культа](../images/aop/quest/cult-altar-active.png) |
 
 ## «Осколки Культа» — Mortram (добавлено 19.08.2025)
 

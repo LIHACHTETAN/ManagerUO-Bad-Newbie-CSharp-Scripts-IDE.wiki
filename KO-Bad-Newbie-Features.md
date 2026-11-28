@@ -1,11 +1,11 @@
 [Українська](Bad-Newbie-Features) · [Русский](RU-Bad-Newbie-Features) · [English](EN-Bad-Newbie-Features) · [Deutsch](DE-Bad-Newbie-Features) · [Français](FR-Bad-Newbie-Features) · [Italiano](IT-Bad-Newbie-Features) · [Español](ES-Bad-Newbie-Features) · [繁體中文](ZH-TW-Bad-Newbie-Features) · [日本語](JA-Bad-Newbie-Features) · [한국어](KO-Bad-Newbie-Features)
 
-# Bad Newbie: 기능 개요
+# BadNewbie: 기능 개요
 
 
 
 
-**옵션 → Bad Newbie** 섹션에는 인터페이스, 세계 표시, 이동 및 자동화에 대한 고급 설정이 결합되어 있습니다. 변경 사항은 **적용**을 통해 적용되고 프로필에 저장됩니다.
+**옵션 → BadNewbie** 섹션에는 인터페이스, 세계 표시, 이동 및 자동화에 대한 고급 설정이 결합되어 있습니다. 변경 사항은 **적용**을 통해 적용되고 프로필에 저장됩니다.
 
 ## 이동 및 가시성
 
@@ -60,9 +60,9 @@
 
 ## 붕대와 물약 표시기
 
-Options → Bad Newbie → 붕대와 물약 표시기에서 활성화, 색상, 표시 시간을 설정합니다. 공통 위치는 위쪽 주문 표시기 → 내 표시기 위치에서 왼쪽, 오른쪽, 위, 아래로 지정합니다. 길이가 0이면 모든 막대가 숨겨집니다. 활성 막대와 설명은 서로 겹치지 않습니다.
+Options → BadNewbie → 붕대와 물약 표시기에서 활성화, 색상, 표시 시간을 설정합니다. 공통 위치는 위쪽 주문 표시기 → 내 표시기 위치에서 왼쪽, 오른쪽, 위, 아래로 지정합니다. 길이가 0이면 모든 막대가 숨겨집니다. 활성 막대와 설명은 서로 겹치지 않습니다.
 
-붕대는 치료 대상을 선택한 뒤 예상 치료 시간을 표시합니다. 물약은 설정된 시간 동안 아이템 사용을 표시합니다. 주문을 시전하지 않을 때도 두 표시기는 독립적으로 작동합니다. Manager의 Bad Newbie 설정에서도 같은 값을 선택한 프로필에 저장할 수 있습니다.
+붕대는 치료 대상을 선택한 뒤 예상 치료 시간을 표시합니다. 물약은 설정된 시간 동안 아이템 사용을 표시합니다. 주문을 시전하지 않을 때도 두 표시기는 독립적으로 작동합니다. Manager의 BadNewbie 설정에서도 같은 값을 선택한 프로필에 저장할 수 있습니다.
 
 ## 지도에 표시되는 플레이어의 집
 

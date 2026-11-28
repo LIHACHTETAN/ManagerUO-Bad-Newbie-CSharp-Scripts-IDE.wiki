@@ -7,7 +7,7 @@
 Каждая команда открывает карточку с C#-сигнатурами, параметрами и несколькими самостоятельными примерами.
 
 <a id="api-uo-click"></a>
-### [UO.Click](RU-UO-Topic-mouse-keyboard#uoclick)
+### [UO.Click](RU-UO-Topic-mouse-keyboard#uo-click)
 
 [Мышь и клавиатура](RU-UO-Topic-mouse-keyboard)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-clickonobject"></a>
-### [UO.ClickOnObject](RU-UO-Topic-items#uoclickonobject)
+### [UO.ClickOnObject](RU-UO-Topic-items#uo-clickonobject)
 
 [Предметы](RU-UO-Topic-items)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-clienthide"></a>
-### [UO.ClientHide](RU-UO-Topic-client-ui#uoclienthide)
+### [UO.ClientHide](RU-UO-Topic-client-ui#uo-clienthide)
 
 [Client UI](RU-UO-Topic-client-ui)
 
@@ -31,14 +31,14 @@
 
 
 <a id="api-uo-hide"></a>
-### [UO.Hide](RU-UO-Topic-client-ui#uohide)
+### [UO.Hide](RU-UO-Topic-client-ui#uo-hide)
 
 [Client UI](RU-UO-Topic-client-ui)
 
 Без аргумента включает прицел для локального скрытия предмета или персонажа. Hide(serial) скрывает указанный загруженный объект на стороне клиента. Себя скрыть нельзя. Серверный объект не удаляется, навык Hiding не применяется; серверные обновления могут вновь сделать объект видимым.
 
 <a id="api-uo-lclick"></a>
-### [UO.LClick](RU-UO-Topic-mouse-keyboard#uolclick-1)
+### [UO.LClick](RU-UO-Topic-mouse-keyboard#uo-lclick)
 
 [Мышь и клавиатура](RU-UO-Topic-mouse-keyboard)
 
@@ -46,7 +46,7 @@
 
 
 <a id="api-uo-ldblclick"></a>
-### [UO.LDblClick](RU-UO-Topic-mouse-keyboard#uoldblclick)
+### [UO.LDblClick](RU-UO-Topic-mouse-keyboard#uo-ldblclick)
 
 [Мышь и клавиатура](RU-UO-Topic-mouse-keyboard)
 
@@ -54,7 +54,7 @@
 
 
 <a id="api-uo-rclick"></a>
-### [UO.RClick](RU-UO-Topic-mouse-keyboard#uorclick)
+### [UO.RClick](RU-UO-Topic-mouse-keyboard#uo-rclick)
 
 [Мышь и клавиатура](RU-UO-Topic-mouse-keyboard)
 
@@ -62,7 +62,7 @@
 
 
 <a id="api-uo-rdblclick"></a>
-### [UO.RDblClick](RU-UO-Topic-mouse-keyboard#uordblclick)
+### [UO.RDblClick](RU-UO-Topic-mouse-keyboard#uo-rdblclick)
 
 [Мышь и клавиатура](RU-UO-Topic-mouse-keyboard)
 

@@ -4,7 +4,7 @@
 
 [Accueil](FR-Home) · [Catalogues](FR-Reference-Catalogs)
 
-[Tous les sorts / Tous les sorts](FR-Spell-Catalog) · [UO.Cast](FR-UO-Topic-magic#uocast-1)
+[Tous les sorts / Tous les sorts](FR-Spell-Catalog) · [UO.Cast](FR-UO-Topic-magic#uo-cast)
 
 Règles complètes pour choisir le nom, ID, la cible et la signification des colonnes : [catalogue de sorts](FR-Spell-Catalog).
 
@@ -30,7 +30,7 @@ Règles complètes pour choisir le nom, ID, la cible et la signification des col
 
 ## Caste indicatrice
 
-Dans l'édition complète, l'indicateur est fourni pour 17 des entrées 17 de cette liste. Les paramètres Bad Newbie vous permettent de régler l'heure par école et séparément par sort. Il s'agit d'une estimation de la durée de la bande ; cela ne change pas la vitesse d'incantation du serveur et ne compte pas à rebours la durée de l'effet/buff. Dans Classic sans Bad Newbie, l'indicateur est désactivé.
+Dans l'édition complète, l'indicateur est fourni pour 17 des entrées 17 de cette liste. Les paramètres BadNewbie vous permettent de régler l'heure par école et séparément par sort. Il s'agit d'une estimation de la durée de la bande ; cela ne change pas la vitesse d'incantation du serveur et ne compte pas à rebours la durée de l'effet/buff. Dans Classic sans BadNewbie, l'indicateur est désactivé.
 
 Votre caste est reconnue par le numéro de sort que vous envoyez ; extraterrestre - par le nom ou les mots reçus. L'animation sans mots exacts permet de montrer uniquement le Casting général, et non de deviner le sort. Si le serveur n'a pas envoyé de signal approprié, la caste extraterrestre ne sera pas reconnue. Les horaires spécifiés nécessitent une configuration pour votre serveur.
 

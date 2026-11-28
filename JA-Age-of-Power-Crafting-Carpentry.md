@@ -75,7 +75,7 @@ Fumed のギャップ `92` と Holy の `97` は埋められないままにな�
 
 `Piano Parts`を作成するには、特別な`Piano Scheme`が必要です。 **英国**の店舗NPCから`50 000 gp`で販売されています。名前は NPC、正確な建物とタイルの座標は提供されていません。
 
-![英国の Piano Scheme から NPC を購入](images/aop/npc/npc-piano-scheme-britain.png)
+![英国の Piano Scheme から NPC を購入](../images/aop/npc/npc-piano-scheme-britain.png)
 
 スクリーンショットには、店舗、ローカルマップ上のNPCの位置、およびライン`piano scheme at 50000gp`が表示されます。
 

@@ -37,15 +37,15 @@
 
 |圖| NPC |位置與座標 |
 | --- | --- | --- |
-| ![本尼迪克特-英國](images/aop/npc/npc-benedict-britain.jpeg) |本尼迪克特|英國;未指定坐標 |
-| ![Xenos — Yew](images/aop/npc/npc-xenos-yew.jpeg) | Xenos | Yew; `475, 846` |
-| ![Barton — Skara Brae](images/aop/npc/npc-barton-skara-brae.jpeg) | Barton | Skara Brae; `891, 2390` |
-| ![諾蘭 - Trinsic](images/aop/npc/npc-nolan-trinsic.jpeg) ​​|諾蘭 |特林西克，聖騎士島；`1983, 2735` |
-| ![泰隆-英國](images/aop/npc/npc-tyrone-britain.jpeg) |蒂龍 |英國;未指定座標 |
-| ![馬克-獸人堡壘](images/aop/npc/npc-mark-orc-fort.png) |馬克|獸人堡壘；未指定座標 |
-| ![莫特拉姆 - 晚禱](images/aop/npc/npc-mortram-vesper.png) ​​|莫特拉姆 | Vesper，中心廣場西側；`2857, 808` |
-| ![範-維斯帕](images/aop/npc/npc-van-vesper.png) ​​|貨車 | Vesper，中心廣場西側；`2857, 808` |
-| ![米卡 - 維斯帕](images/aop/npc/npc-mika-vesper.png) ​​|米卡| Vesper，中心廣場西側；`2857, 808` |
+| ![本尼迪克特-英國](../images/aop/npc/npc-benedict-britain.jpeg) |本尼迪克特|英國;未指定坐標 |
+| ![Xenos — Yew](../images/aop/npc/npc-xenos-yew.jpeg) | Xenos | Yew; `475, 846` |
+| ![Barton — Skara Brae](../images/aop/npc/npc-barton-skara-brae.jpeg) | Barton | Skara Brae; `891, 2390` |
+| ![諾蘭 - Trinsic](../images/aop/npc/npc-nolan-trinsic.jpeg) ​​|諾蘭 |特林西克，聖騎士島；`1983, 2735` |
+| ![泰隆-英國](../images/aop/npc/npc-tyrone-britain.jpeg) |蒂龍 |英國;未指定座標 |
+| ![馬克-獸人堡壘](../images/aop/npc/npc-mark-orc-fort.png) |馬克|獸人堡壘；未指定座標 |
+| ![莫特拉姆 - 晚禱](../images/aop/npc/npc-mortram-vesper.png) ​​|莫特拉姆 | Vesper，中心廣場西側；`2857, 808` |
+| ![範-維斯帕](../images/aop/npc/npc-van-vesper.png) ​​|貨車 | Vesper，中心廣場西側；`2857, 808` |
+| ![米卡 - 維斯帕](../images/aop/npc/npc-mika-vesper.png) ​​|米卡| Vesper，中心廣場西側；`2857, 808` |
 
 ## 永久任務
 
@@ -65,13 +65,13 @@
 
 | No-Dachi | Composite Bow |
 | --- | --- |
-| ![插圖野太](images/aop/quest/reward-no-dachi-illustration.jpg) | ![插圖合成Bow](images/aop/quest/reward-composite-bow-illustration.jpg) ​​|
+| ![插圖野太](../images/aop/quest/reward-no-dachi-illustration.jpg) | ![插圖合成Bow](../images/aop/quest/reward-composite-bow-illustration.jpg) ​​|
 
 #### 基本獎勵類型的圖標
 
 | No-Dachi | Composite Bow |
 | --- | --- |
-| ![無大智圖示](images/aop/quest/reward-no-dachi.gif) | ![複合圖示Bow](images/aop/quest/reward-composite-bow.gif) |
+| ![無大智圖示](../images/aop/quest/reward-no-dachi.gif) | ![複合圖示Bow](../images/aop/quest/reward-composite-bow.gif) |
 
 圖示顯示物品的基本類型，不包含特定角色獎勵的顏色、名稱或附加屬性。
 
@@ -230,7 +230,7 @@
 - **獎勵：**線路列出`essence of fireproof`和`10 000`金幣；未指定香精量
 遊戲內的截圖顯示的是NPC本尼迪克特，而不是單一任務藥水圖示。
 
-![NPC Benedict](images/aop/quest/benedict-npc-starinnyie-zelya.jpg)
+![NPC Benedict](../images/aop/quest/benedict-npc-starinnyie-zelya.jpg)
 
 ## 永久邪教系統 - Mortram、Van 和 Mika
 
@@ -240,7 +240,7 @@
 
 該圖像顯示了標誌性 NPC 的三種變體。名字的拼字被保留，沒有更正。
 
-![邪教選項](images/aop/quest/cultist-reference.png)
+![邪教選項](../images/aop/quest/cultist-reference.png)
 
 ### 莫特拉姆
 
@@ -283,7 +283,7 @@
 
 |不活動的祭壇 |啟動祭壇|
 | --- | --- |
-| ![不活躍的邪教祭壇](images/aop/quest/cult-altar-inactive.png) | ![激活的邪教祭壇](images/aop/quest/cult-altar-active.png) ​​|
+| ![不活躍的邪教祭壇](../images/aop/quest/cult-altar-inactive.png) | ![激活的邪教祭壇](../images/aop/quest/cult-altar-active.png) ​​|
 
 ## 「邪教碎片」-莫特拉姆（添加19.08.2025）
 

@@ -7,7 +7,7 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-addfindlist"></a>
-### [UO.AddFindList](KO-UO-Topic-search#uoaddfindlist)
+### [UO.AddFindList](KO-UO-Topic-search#uo-addfindlist)
 
 [검색](KO-UO-Topic-search)
 
@@ -15,7 +15,7 @@ UO.FindList의 명명된 집합에 type/hue 규칙을 추가합니다. 이 세�
 
 
 <a id="api-uo-clearfindlist"></a>
-### [UO.ClearFindList](KO-UO-Topic-search#uoclearfindlist)
+### [UO.ClearFindList](KO-UO-Topic-search#uo-clearfindlist)
 
 [검색](KO-UO-Topic-search)
 
@@ -23,7 +23,7 @@ UO.FindList의 명명된 집합에 type/hue 규칙을 추가합니다. 이 세�
 
 
 <a id="api-uo-deletefindlist"></a>
-### [UO.DeleteFindList](KO-UO-Topic-search#uodeletefindlist)
+### [UO.DeleteFindList](KO-UO-Topic-search#uo-deletefindlist)
 
 [검색](KO-UO-Topic-search)
 
@@ -31,7 +31,7 @@ UO.FindList의 명명된 집합에 type/hue 규칙을 추가합니다. 이 세�
 
 
 <a id="api-uo-findanytype"></a>
-### [UO.FindAnyType](KO-UO-Topic-search#uofindanytype)
+### [UO.FindAnyType](KO-UO-Topic-search#uo-findanytype)
 
 [검색](KO-UO-Topic-search)
 
@@ -39,7 +39,7 @@ UO.FindList의 명명된 집합에 type/hue 규칙을 추가합니다. 이 세�
 
 
 <a id="api-uo-findatcoord"></a>
-### [UO.FindAtCoord](KO-UO-Topic-search#uofindatcoord)
+### [UO.FindAtCoord](KO-UO-Topic-search#uo-findatcoord)
 
 [검색](KO-UO-Topic-search)
 
@@ -47,7 +47,7 @@ UO.FindList의 명명된 집합에 type/hue 규칙을 추가합니다. 이 세�
 
 
 <a id="api-uo-findcount"></a>
-### [UO.FindCount](KO-UO-Topic-search#uofindcount)
+### [UO.FindCount](KO-UO-Topic-search#uo-findcount)
 
 [검색](KO-UO-Topic-search)
 
@@ -55,7 +55,7 @@ ID가 전달되면 지정된 스택에 있는 1의 개수를 읽습니다. 인�
 
 
 <a id="api-uo-findfullquantity"></a>
-### [UO.FindFullQuantity](KO-UO-Topic-search#uofindfullquantity-1)
+### [UO.FindFullQuantity](KO-UO-Topic-search#uo-findfullquantity)
 
 [검색](KO-UO-Topic-search)
 
@@ -63,7 +63,7 @@ ID가 전달되면 지정된 스택에 있는 1의 개수를 읽습니다. 인�
 
 
 <a id="api-uo-findlist"></a>
-### [UO.FindList](KO-UO-Topic-search#uofindlist)
+### [UO.FindList](KO-UO-Topic-search#uo-findlist)
 
 [검색](KO-UO-Topic-search)
 
@@ -71,7 +71,7 @@ ID가 전달되면 지정된 스택에 있는 1의 개수를 읽습니다. 인�
 
 
 <a id="api-uo-findman"></a>
-### [UO.FindMan](KO-UO-Topic-search-Part-2#uofindman)
+### [UO.FindMan](KO-UO-Topic-search-Part-2#uo-findman)
 
 [검색](KO-UO-Topic-search)
 
@@ -79,7 +79,7 @@ ID가 전달되면 지정된 스택에 있는 1의 개수를 읽습니다. 인�
 
 
 <a id="api-uo-findnotoriety"></a>
-### [UO.FindNotoriety](KO-UO-Topic-search-Part-2#uofindnotoriety)
+### [UO.FindNotoriety](KO-UO-Topic-search-Part-2#uo-findnotoriety)
 
 [검색](KO-UO-Topic-search)
 
@@ -87,7 +87,7 @@ ID가 전달되면 지정된 스택에 있는 1의 개수를 읽습니다. 인�
 
 
 <a id="api-uo-findquantity"></a>
-### [UO.FindQuantity](KO-UO-Topic-search-Part-2#uofindquantity)
+### [UO.FindQuantity](KO-UO-Topic-search-Part-2#uo-findquantity)
 
 [검색](KO-UO-Topic-search)
 
@@ -95,7 +95,7 @@ ID가 전달되면 지정된 스택에 있는 1의 개수를 읽습니다. 인�
 
 
 <a id="api-uo-findtype"></a>
-### [UO.FindType](KO-UO-Topic-search-Part-2#uofindtype)
+### [UO.FindType](KO-UO-Topic-search-Part-2#uo-findtype)
 
 [검색](KO-UO-Topic-search)
 
@@ -103,7 +103,7 @@ ID가 전달되면 지정된 스택에 있는 1의 개수를 읽습니다. 인�
 
 
 <a id="api-uo-findtypeex"></a>
-### [UO.FindTypeEx](KO-UO-Topic-search-Part-2#uofindtypeex)
+### [UO.FindTypeEx](KO-UO-Topic-search-Part-2#uo-findtypeex)
 
 [검색](KO-UO-Topic-search)
 
@@ -111,7 +111,7 @@ ID가 전달되면 지정된 스택에 있는 1의 개수를 읽습니다. 인�
 
 
 <a id="api-uo-findvertical"></a>
-### [UO.FindVertical](KO-UO-Topic-search-Part-2#uofindvertical)
+### [UO.FindVertical](KO-UO-Topic-search-Part-2#uo-findvertical)
 
 [검색](KO-UO-Topic-search)
 
@@ -119,7 +119,7 @@ ID가 전달되면 지정된 스택에 있는 1의 개수를 읽습니다. 인�
 
 
 <a id="api-uo-getfindedlist"></a>
-### [UO.GetFindedList](KO-UO-Topic-search-Part-2#uogetfindedlist)
+### [UO.GetFindedList](KO-UO-Topic-search-Part-2#uo-getfindedlist)
 
 [검색](KO-UO-Topic-search)
 
@@ -127,7 +127,7 @@ ID가 전달되면 지정된 스택에 있는 1의 개수를 읽습니다. 인�
 
 
 <a id="api-uo-infofindlist"></a>
-### [UO.InfoFindList](KO-UO-Topic-search-Part-2#uoinfofindlist)
+### [UO.InfoFindList](KO-UO-Topic-search-Part-2#uo-infofindlist)
 
 [검색](KO-UO-Topic-search)
 

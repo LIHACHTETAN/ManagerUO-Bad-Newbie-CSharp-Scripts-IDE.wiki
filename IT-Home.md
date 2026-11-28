@@ -1,6 +1,8 @@
 [Українська](Home) · [Русский](RU-Home) · [English](EN-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Italiano](IT-Home) · [Español](ES-Home) · [繁體中文](ZH-TW-Home) · [日本語](JA-Home) · [한국어](KO-Home)
 
-# ClassicUO — Bad Newbie & C# Scripts IDE
+# ClassicUO — BadNewbie & C# Scripts IDE
+
+[V65.0.3 Rev9](https://github.com/LIHACHTETAN/ClassicUO-Bad-Newbie-CSharp-Scripts-IDE/releases/tag/v65.0.3-rev9) · La guida completa si trova nella cartella API Manual degli archivi Manager e Full Client.
 
 [Sessioni di gioco e riconnessione](IT-Sessions-and-Reconnect) · [Numeri degli errori e risoluzione dei problemi](IT-Errors)
 
@@ -17,7 +19,7 @@
 
 ## Client e mondo di gioco
 
-- [Bad Newbie](IT-Bad-Newbie-Features)
+- [BadNewbie](IT-Bad-Newbie-Features)
 - [Profili e impostazioni](IT-Settings-and-Profiles)
 - [Cataloghi e directory](IT-Reference-Catalogs)
 - [Guide di gioco multilingue](IT-Languages)
@@ -49,3 +51,6 @@ La casella grafica C# IDE controlla l’editor, non l’esecuzione del motore. L
 [Stato di esecuzione e impostazioni di gioco](IT-Script-Gameplay-Settings)
 
 [Manager: finestre, registri e mappa](IT-Manager-Workspace-and-Journals)
+
+[Errori di Manager, del client e degli script](IT-Errors)
+Lavorare con una sessione di Manager

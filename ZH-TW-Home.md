@@ -1,6 +1,8 @@
 [Українська](Home) · [Русский](RU-Home) · [English](EN-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Italiano](IT-Home) · [Español](ES-Home) · [繁體中文](ZH-TW-Home) · [日本語](JA-Home) · [한국어](KO-Home)
 
-# ClassicUO — Bad Newbie & C# Scripts IDE
+# ClassicUO — BadNewbie & C# Scripts IDE
+
+[V65.0.3 Rev9](https://github.com/LIHACHTETAN/ClassicUO-Bad-Newbie-CSharp-Scripts-IDE/releases/tag/v65.0.3-rev9) · 完整 API 參考資料位於 Manager 與 Full Client 壓縮檔中的 API Manual 資料夾。
 
 [遊戲工作階段與重新連線](ZH-TW-Sessions-and-Reconnect) · [錯誤編號與解決方式](ZH-TW-Errors)
 
@@ -17,7 +19,7 @@
 
 ## 客戶端和遊戲世界
 
-- [Bad Newbie](ZH-TW-Bad-Newbie-Features)
+- [BadNewbie](ZH-TW-Bad-Newbie-Features)
 - [個人資料與設定](ZH-TW-Settings-and-Profiles)
 - [目錄與目錄](ZH-TW-Reference-Catalogs)
 - [多國語言遊戲指南](ZH-TW-Languages)
@@ -49,3 +51,6 @@ GUI 的 C# IDE 核取方塊只控制編輯器，不控制引擎執行。Manager 
 [執行狀態與遊戲設定](ZH-TW-Script-Gameplay-Settings)
 
 [Manager：視窗、日誌與地圖](ZH-TW-Manager-Workspace-and-Journals)
+
+[Manager、客戶端與指令碼錯誤](ZH-TW-Errors)
+使用 Manager 工作階段

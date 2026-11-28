@@ -62,7 +62,7 @@ Les tampons de couleur, de profondeur et de stencil du monde sont effacés avant
 
 ## Scripts hors ligne et ensemble de démarrage enregistré
 
-Avant la connexion, vous pouvez charger et décharger les fichiers de la liste Manager. Il s’agit d’une sélection hors ligne, pas d’une exécution : les commandes du monde nécessitent une session connectée. La sélection est conservée par profil dans Game Manager/ScriptWorkspaces et restaurée au redémarrage, même si elle est explicitement vide.
+Manager enregistre la liste de chaque profil dans `Game Manager/ScriptWorkspaces`, même si elle est vide. Charger ajoute le fichier à la liste. Démarrer exécute le script préparé. Travailler avec une session Manager
 
 Enregistrer l’ensemble conserve explicitement la liste, son ordre et les options de démarrage pour la prochaine connexion. Charger ou décharger seul ne modifie pas cet ensemble et ne supprime pas le fichier. Enregistrer le code ne redémarre pas un script actif ; le prochain lancement ou Reload lit le fichier enregistré.
 

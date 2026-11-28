@@ -7,7 +7,7 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-canceltarget"></a>
-### [UO.CancelTarget](JA-UO-Topic-targeting#uocanceltarget)
+### [UO.CancelTarget](JA-UO-Topic-targeting#uo-canceltarget)
 
 [Targeting](JA-UO-Topic-targeting)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-cancelwaittarget"></a>
-### [UO.CancelWaitTarget](JA-UO-Topic-targeting#uocancelwaittarget)
+### [UO.CancelWaitTarget](JA-UO-Topic-targeting#uo-cancelwaittarget)
 
 [Targeting](JA-UO-Topic-targeting)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-clientrequestobjecttarget"></a>
-### [UO.ClientRequestObjectTarget](JA-UO-Topic-targeting#uoclientrequestobjecttarget)
+### [UO.ClientRequestObjectTarget](JA-UO-Topic-targeting#uo-clientrequestobjecttarget)
 
 [Targeting](JA-UO-Topic-targeting)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-clientrequesttiletarget"></a>
-### [UO.ClientRequestTileTarget](JA-UO-Topic-targeting#uoclientrequesttiletarget)
+### [UO.ClientRequestTileTarget](JA-UO-Topic-targeting#uo-clientrequesttiletarget)
 
 [Targeting](JA-UO-Topic-targeting)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-clienttargetresponse"></a>
-### [UO.ClientTargetResponse](JA-UO-Topic-targeting#uoclienttargetresponse)
+### [UO.ClientTargetResponse](JA-UO-Topic-targeting#uo-clienttargetresponse)
 
 [Targeting](JA-UO-Topic-targeting)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-clienttargetresponsepresent"></a>
-### [UO.ClientTargetResponsePresent](JA-UO-Topic-targeting#uoclienttargetresponsepresent)
+### [UO.ClientTargetResponsePresent](JA-UO-Topic-targeting#uo-clienttargetresponsepresent)
 
 [Targeting](JA-UO-Topic-targeting)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-iswaittargetactive"></a>
-### [UO.IsWaitTargetActive](JA-UO-Topic-targeting#uoiswaittargetactive)
+### [UO.IsWaitTargetActive](JA-UO-Topic-targeting#uo-iswaittargetactive)
 
 [Targeting](JA-UO-Topic-targeting)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-target"></a>
-### [UO.Target](JA-UO-Topic-targeting#uotarget)
+### [UO.Target](JA-UO-Topic-targeting#uo-target)
 
 [Targeting](JA-UO-Topic-targeting)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-targetbyresource"></a>
-### [UO.TargetByResource](JA-UO-Topic-targeting#uotargetbyresource)
+### [UO.TargetByResource](JA-UO-Topic-targeting#uo-targetbyresource)
 
 [Targeting](JA-UO-Topic-targeting)
 
@@ -79,7 +79,7 @@ graphicでアイテムを検索し、指定されたターゲットを準備し�
 
 
 <a id="api-uo-targetid"></a>
-### [UO.TargetID](JA-UO-Topic-targeting#uotargetid)
+### [UO.TargetID](JA-UO-Topic-targeting#uo-targetid)
 
 [Targeting](JA-UO-Topic-targeting)
 
@@ -87,7 +87,7 @@ graphicでアイテムを検索し、指定されたターゲットを準備し�
 
 
 <a id="api-uo-targeting"></a>
-### [UO.Targeting](JA-UO-Topic-targeting#uotargeting)
+### [UO.Targeting](JA-UO-Topic-targeting#uo-targeting)
 
 [Targeting](JA-UO-Topic-targeting)
 
@@ -95,7 +95,7 @@ graphicでアイテムを検索し、指定されたターゲットを準備し�
 
 
 <a id="api-uo-targetpresent"></a>
-### [UO.TargetPresent](JA-UO-Topic-targeting#uotargetpresent)
+### [UO.TargetPresent](JA-UO-Topic-targeting#uo-targetpresent)
 
 [Targeting](JA-UO-Topic-targeting)
 
@@ -103,7 +103,7 @@ graphicでアイテムを検索し、指定されたターゲットを準備し�
 
 
 <a id="api-uo-targettoobject"></a>
-### [UO.TargetToObject](JA-UO-Topic-targeting#uotargettoobject)
+### [UO.TargetToObject](JA-UO-Topic-targeting#uo-targettoobject)
 
 [Targeting](JA-UO-Topic-targeting)
 
@@ -111,7 +111,7 @@ graphicでアイテムを検索し、指定されたターゲットを準備し�
 
 
 <a id="api-uo-targettotile"></a>
-### [UO.TargetToTile](JA-UO-Topic-targeting#uotargettotile)
+### [UO.TargetToTile](JA-UO-Topic-targeting#uo-targettotile)
 
 [Targeting](JA-UO-Topic-targeting)
 
@@ -119,7 +119,7 @@ graphicでアイテムを検索し、指定されたターゲットを準備し�
 
 
 <a id="api-uo-targettoxyz"></a>
-### [UO.TargetToXYZ](JA-UO-Topic-targeting#uotargettoxyz-1)
+### [UO.TargetToXYZ](JA-UO-Topic-targeting#uo-targettoxyz)
 
 [Targeting](JA-UO-Topic-targeting)
 
@@ -127,7 +127,7 @@ graphicでアイテムを検索し、指定されたターゲットを準備し�
 
 
 <a id="api-uo-tickstarget"></a>
-### [UO.TicksTarget](JA-UO-Topic-targeting#uotickstarget)
+### [UO.TicksTarget](JA-UO-Topic-targeting#uo-tickstarget)
 
 [Targeting](JA-UO-Topic-targeting)
 
@@ -135,7 +135,7 @@ WaitTargetObject/WaitTargetTile とその呼び出しシェルを介して、タ
 
 
 <a id="api-uo-waitforclienttargetresponse"></a>
-### [UO.WaitForClientTargetResponse](JA-UO-Topic-targeting#uowaitforclienttargetresponse)
+### [UO.WaitForClientTargetResponse](JA-UO-Topic-targeting#uo-waitforclienttargetresponse)
 
 [Targeting](JA-UO-Topic-targeting)
 
@@ -143,7 +143,7 @@ WaitTargetObject/WaitTargetTile とその呼び出しシェルを介して、タ
 
 
 <a id="api-uo-waitfortarget"></a>
-### [UO.WaitForTarget](JA-UO-Topic-targeting#uowaitfortarget)
+### [UO.WaitForTarget](JA-UO-Topic-targeting#uo-waitfortarget)
 
 [Targeting](JA-UO-Topic-targeting)
 
@@ -151,7 +151,7 @@ WaitTargetObject/WaitTargetTile とその呼び出しシェルを介して、タ
 
 
 <a id="api-uo-waittarget"></a>
-### [UO.WaitTarget](JA-UO-Topic-targeting#uowaittarget)
+### [UO.WaitTarget](JA-UO-Topic-targeting#uo-waittarget)
 
 [Targeting](JA-UO-Topic-targeting)
 
@@ -159,7 +159,7 @@ serial を次のターゲット要求のキューに入れるか、フィルタ�
 
 
 <a id="api-uo-waittargetground"></a>
-### [UO.WaitTargetGround](JA-UO-Topic-targeting#uowaittargetground)
+### [UO.WaitTargetGround](JA-UO-Topic-targeting#uo-waittargetground)
 
 [Targeting](JA-UO-Topic-targeting)
 
@@ -167,7 +167,7 @@ graphic/hue でアイテムを検索し、次のターゲットのキューに�
 
 
 <a id="api-uo-waittargetlast"></a>
-### [UO.WaitTargetLast](JA-UO-Topic-targeting#uowaittargetlast)
+### [UO.WaitTargetLast](JA-UO-Topic-targeting#uo-waittargetlast)
 
 [Targeting](JA-UO-Topic-targeting)
 
@@ -175,7 +175,7 @@ graphic/hue でアイテムを検索し、次のターゲットのキューに�
 
 
 <a id="api-uo-waittargetobject"></a>
-### [UO.WaitTargetObject](JA-UO-Topic-targeting#uowaittargetobject-1)
+### [UO.WaitTargetObject](JA-UO-Topic-targeting#uo-waittargetobject)
 
 [Targeting](JA-UO-Topic-targeting)
 
@@ -183,7 +183,7 @@ graphic/hue でアイテムを検索し、次のターゲットのキューに�
 
 
 <a id="api-uo-waittargetobjecttype"></a>
-### [UO.WaitTargetObjectType](JA-UO-Topic-targeting#uowaittargetobjecttype)
+### [UO.WaitTargetObjectType](JA-UO-Topic-targeting#uo-waittargetobjecttype)
 
 [Targeting](JA-UO-Topic-targeting)
 
@@ -191,7 +191,7 @@ graphic/hue でアイテムを検索し、次のターゲットのキューに�
 
 
 <a id="api-uo-waittargetself"></a>
-### [UO.WaitTargetSelf](JA-UO-Topic-targeting#uowaittargetself)
+### [UO.WaitTargetSelf](JA-UO-Topic-targeting#uo-waittargetself)
 
 [Targeting](JA-UO-Topic-targeting)
 
@@ -199,7 +199,7 @@ graphic/hue でアイテムを検索し、次のターゲットのキューに�
 
 
 <a id="api-uo-waittargettile"></a>
-### [UO.WaitTargetTile](JA-UO-Topic-targeting#uowaittargettile)
+### [UO.WaitTargetTile](JA-UO-Topic-targeting#uo-waittargettile)
 
 [Targeting](JA-UO-Topic-targeting)
 
@@ -207,7 +207,7 @@ graphic/hue でアイテムを検索し、次のターゲットのキューに�
 
 
 <a id="api-uo-waittargettype"></a>
-### [UO.WaitTargetType](JA-UO-Topic-targeting#uowaittargettype)
+### [UO.WaitTargetType](JA-UO-Topic-targeting#uo-waittargettype)
 
 [Targeting](JA-UO-Topic-targeting)
 

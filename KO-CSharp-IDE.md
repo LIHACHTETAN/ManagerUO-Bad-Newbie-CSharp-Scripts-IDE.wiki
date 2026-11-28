@@ -66,7 +66,7 @@ UO.Print(state + ": " + count + "/" + limit);
 
 <!-- SHARED_CSHARP_SESSION -->
 
-Client와 Full_Client는 C# 스크립트 및 AutoLoad를 지원하며 Manager와 같은 게임 세션을 공유합니다. 게임 창을 닫았다가 다시 열어도 연결과 실행 중인 스크립트가 유지됩니다. 내장 C# Scripts IDE는 Full_Client에서 사용할 수 있습니다. 일반 Client에서는 Manager와 Macros로 스크립트를 관리하고 Bad Newbie에서 C# 및 AutoLoad를 켜거나 끌 수 있습니다.
+Full_Client에는 C# Scripts IDE, C# 스크립트 및 AutoLoad가 포함되어 있습니다. Manager에서 실행하면 게임 창은 같은 세션을 사용합니다. 게임 창을 닫았다가 다시 열어도 연결과 실행 중인 스크립트가 유지됩니다. Manager와 Macros에서 스크립트를 관리할 수 있고 BadNewbie에서 C#과 AutoLoad를 켜거나 끌 수 있습니다.
 
 
 [Info / Hide / Mount / Global](KO-Information-and-Shared-Globals)
@@ -149,7 +149,7 @@ UO.SingleProcedurePerFile(true);
 
 ## 독립적인 C# 언어 예제
 
-로컬 Client 및 Full_Client 소스 프로젝트의 `Project_Client/tests/CSharpLanguageSemantics/Scripts`와 `Project_Full/tests/CSharpLanguageSemantics/Scripts`에는 읽기 쉬운 독립 프로그램22개가 있습니다. 예상 결과는 `language-cases.json`에 있습니다. 소스 또는 직렬화된 컴파일 형식을 관찰 켜기/끄기와 조합하여88개 사례를 구성합니다. 이는 구체적인 언어 예제이며 가능한 모든 프로그램이나 전체 .NET API를 검증했다는 뜻은 아닙니다.
+`Project_Full/tests/CSharpLanguageSemantics/Scripts`에는 읽기 쉬운 독립 프로그램 22개가 있습니다. 예상 결과는 `language-cases.json`에 있습니다. 소스 또는 직렬화된 컴파일 형식을 관찰 켜기/끄기와 조합하여88개 사례를 구성합니다. 이는 구체적인 언어 예제이며 가능한 모든 프로그램이나 전체 .NET API를 검증했다는 뜻은 아닙니다.
 
 <!-- CSHARP-CANCELLATION-CLEANUP -->
 ## CLR 취소 처리기
@@ -201,5 +201,3 @@ Stop 이후에도 UO 게임 명령은 차단됩니다. CLR cleanup은 리소스 
 GUI의 C# IDE 체크 상자는 편집기만 제어하며 엔진 실행은 제어하지 않습니다. Manager의 명시적인 세션 모듈 권한은 별도 제어입니다.
 
 [실행 상태와 게임 설정](KO-Script-Gameplay-Settings)
-
-[게임 세션과 재연결](KO-Sessions-and-Reconnect) · [오류 번호와 해결 방법](KO-Errors)

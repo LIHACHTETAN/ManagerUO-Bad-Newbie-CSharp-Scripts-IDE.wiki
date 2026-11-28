@@ -7,7 +7,7 @@
 Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
 
 <a id="api-uo-armor"></a>
-### [UO.Armor](UO-Topic-character#uoarmor)
+### [UO.Armor](UO-Topic-character#uo-armor)
 
 [Персонаж](UO-Topic-character)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-charprint"></a>
-### [UO.CharPrint](UO-Topic-client-ui#uocharprint)
+### [UO.CharPrint](UO-Topic-client-ui#uo-charprint)
 
 [Client UI](UO-Topic-client-ui)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-clientmarkchar"></a>
-### [UO.ClientMarkChar](UO-Topic-client-ui#uoclientmarkchar)
+### [UO.ClientMarkChar](UO-Topic-client-ui#uo-clientmarkchar)
 
 [Client UI](UO-Topic-client-ui)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-dex"></a>
-### [UO.Dex](UO-Topic-character#uodex)
+### [UO.Dex](UO-Topic-character#uo-dex)
 
 [Персонаж](UO-Topic-character)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-dexterity"></a>
-### [UO.Dexterity](UO-Topic-character#uodexterity)
+### [UO.Dexterity](UO-Topic-character#uo-dexterity)
 
 [Персонаж](UO-Topic-character)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-getarmor"></a>
-### [UO.GetArmor](UO-Topic-character#uogetarmor)
+### [UO.GetArmor](UO-Topic-character#uo-getarmor)
 
 [Персонаж](UO-Topic-character)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-getarstatus"></a>
-### [UO.GetARStatus](UO-Topic-character#uogetarstatus)
+### [UO.GetARStatus](UO-Topic-character#uo-getarstatus)
 
 [Персонаж](UO-Topic-character)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-getcharslistforshard"></a>
-### [UO.GetCharsListForShard](UO-Topic-client-connection#uogetcharslistforshard)
+### [UO.GetCharsListForShard](UO-Topic-client-connection#uo-getcharslistforshard)
 
 [Клієнт і підключення](UO-Topic-client-connection)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-getdexterity"></a>
-### [UO.GetDexterity](UO-Topic-character#uogetdexterity)
+### [UO.GetDexterity](UO-Topic-character#uo-getdexterity)
 
 [Персонаж](UO-Topic-character)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-gethp"></a>
-### [UO.GetHP](UO-Topic-character-Part-2#uogethp)
+### [UO.GetHP](UO-Topic-character-Part-2#uo-gethp)
 
 [Персонаж](UO-Topic-character)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-getintelligence"></a>
-### [UO.GetIntelligence](UO-Topic-character-Part-2#uogetintelligence)
+### [UO.GetIntelligence](UO-Topic-character-Part-2#uo-getintelligence)
 
 [Персонаж](UO-Topic-character)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-getlife"></a>
-### [UO.GetLife](UO-Topic-character-Part-2#uogetlife)
+### [UO.GetLife](UO-Topic-character-Part-2#uo-getlife)
 
 [Персонаж](UO-Topic-character)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-getluck"></a>
-### [UO.GetLuck](UO-Topic-character-Part-2#uogetluck)
+### [UO.GetLuck](UO-Topic-character-Part-2#uo-getluck)
 
 [Персонаж](UO-Topic-character)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-getmana"></a>
-### [UO.GetMana](UO-Topic-character-Part-2#uogetmana)
+### [UO.GetMana](UO-Topic-character-Part-2#uo-getmana)
 
 [Персонаж](UO-Topic-character)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-getmaxhp"></a>
-### [UO.GetMaxHP](UO-Topic-character-Part-2#uogetmaxhp)
+### [UO.GetMaxHP](UO-Topic-character-Part-2#uo-getmaxhp)
 
 [Персонаж](UO-Topic-character)
 
@@ -127,7 +127,7 @@
 
 
 <a id="api-uo-getmaxlife"></a>
-### [UO.GetMaxLife](UO-Topic-character-Part-2#uogetmaxlife)
+### [UO.GetMaxLife](UO-Topic-character-Part-2#uo-getmaxlife)
 
 [Персонаж](UO-Topic-character)
 
@@ -135,7 +135,7 @@
 
 
 <a id="api-uo-getmaxmana"></a>
-### [UO.GetMaxMana](UO-Topic-character-Part-2#uogetmaxmana)
+### [UO.GetMaxMana](UO-Topic-character-Part-2#uo-getmaxmana)
 
 [Персонаж](UO-Topic-character)
 
@@ -143,7 +143,7 @@
 
 
 <a id="api-uo-getmaxstam"></a>
-### [UO.GetMaxStam](UO-Topic-character-Part-2#uogetmaxstam)
+### [UO.GetMaxStam](UO-Topic-character-Part-2#uo-getmaxstam)
 
 [Персонаж](UO-Topic-character)
 
@@ -151,7 +151,7 @@
 
 
 <a id="api-uo-getmaxstamina"></a>
-### [UO.GetMaxStamina](UO-Topic-character-Part-2#uogetmaxstamina)
+### [UO.GetMaxStamina](UO-Topic-character-Part-2#uo-getmaxstamina)
 
 [Персонаж](UO-Topic-character)
 
@@ -159,7 +159,7 @@
 
 
 <a id="api-uo-getmaxweight"></a>
-### [UO.GetMaxWeight](UO-Topic-character-Part-2#uogetmaxweight)
+### [UO.GetMaxWeight](UO-Topic-character-Part-2#uo-getmaxweight)
 
 [Персонаж](UO-Topic-character)
 
@@ -167,7 +167,7 @@
 
 
 <a id="api-uo-getpausescriptondisconnectstatus"></a>
-### [UO.GetPauseScriptOnDisconnectStatus](UO-Topic-scripts-runtime#uogetpausescriptondisconnectstatus)
+### [UO.GetPauseScriptOnDisconnectStatus](UO-Topic-scripts-runtime#uo-getpausescriptondisconnectstatus)
 
 [Сценарії та середовище виконання](UO-Topic-scripts-runtime)
 
@@ -175,7 +175,7 @@
 
 
 <a id="api-uo-getstam"></a>
-### [UO.GetStam](UO-Topic-character-Part-3#uogetstam)
+### [UO.GetStam](UO-Topic-character-Part-3#uo-getstam)
 
 [Персонаж](UO-Topic-character)
 
@@ -183,7 +183,7 @@
 
 
 <a id="api-uo-getstamina"></a>
-### [UO.GetStamina](UO-Topic-character-Part-3#uogetstamina)
+### [UO.GetStamina](UO-Topic-character-Part-3#uo-getstamina)
 
 [Персонаж](UO-Topic-character)
 
@@ -191,7 +191,7 @@
 
 
 <a id="api-uo-getstatus"></a>
-### [UO.GetStatus](UO-Topic-character-Part-3#uogetstatus)
+### [UO.GetStatus](UO-Topic-character-Part-3#uo-getstatus)
 
 [Персонаж](UO-Topic-character)
 
@@ -199,7 +199,7 @@
 
 
 <a id="api-uo-getstrength"></a>
-### [UO.GetStrength](UO-Topic-character-Part-3#uogetstrength)
+### [UO.GetStrength](UO-Topic-character-Part-3#uo-getstrength)
 
 [Персонаж](UO-Topic-character)
 
@@ -207,7 +207,7 @@
 
 
 <a id="api-uo-getweight"></a>
-### [UO.GetWeight](UO-Topic-character-Part-3#uogetweight)
+### [UO.GetWeight](UO-Topic-character-Part-3#uo-getweight)
 
 [Персонаж](UO-Topic-character)
 
@@ -215,7 +215,7 @@
 
 
 <a id="api-uo-hp"></a>
-### [UO.HP](UO-Topic-character-Part-3#uohp)
+### [UO.HP](UO-Topic-character-Part-3#uo-hp)
 
 [Персонаж](UO-Topic-character)
 
@@ -223,7 +223,7 @@
 
 
 <a id="api-uo-intelligence"></a>
-### [UO.Intelligence](UO-Topic-character-Part-3#uointelligence)
+### [UO.Intelligence](UO-Topic-character-Part-3#uo-intelligence)
 
 [Персонаж](UO-Topic-character)
 
@@ -231,7 +231,7 @@
 
 
 <a id="api-uo-isnpc"></a>
-### [UO.IsNpc](UO-Topic-mobiles#uoisnpc-1)
+### [UO.IsNpc](UO-Topic-mobiles#uo-isnpc)
 
 [Персонажі та істоти](UO-Topic-mobiles)
 
@@ -239,7 +239,7 @@
 
 
 <a id="api-uo-laststatusx"></a>
-### [UO.LastStatusX](UO-Topic-character-Part-3#uolaststatusx)
+### [UO.LastStatusX](UO-Topic-character-Part-3#uo-laststatusx)
 
 [Персонаж](UO-Topic-character)
 
@@ -247,7 +247,7 @@
 
 
 <a id="api-uo-laststatusy"></a>
-### [UO.LastStatusY](UO-Topic-character-Part-3#uolaststatusy)
+### [UO.LastStatusY](UO-Topic-character-Part-3#uo-laststatusy)
 
 [Персонаж](UO-Topic-character)
 
@@ -255,7 +255,7 @@
 
 
 <a id="api-uo-life"></a>
-### [UO.Life](UO-Topic-character-Part-3#uolife)
+### [UO.Life](UO-Topic-character-Part-3#uo-life)
 
 [Персонаж](UO-Topic-character)
 
@@ -263,7 +263,7 @@
 
 
 <a id="api-uo-luck"></a>
-### [UO.Luck](UO-Topic-character-Part-3#uoluck)
+### [UO.Luck](UO-Topic-character-Part-3#uo-luck)
 
 [Персонаж](UO-Topic-character)
 
@@ -271,7 +271,7 @@
 
 
 <a id="api-uo-mana"></a>
-### [UO.Mana](UO-Topic-character-Part-3#uomana)
+### [UO.Mana](UO-Topic-character-Part-3#uo-mana)
 
 [Персонаж](UO-Topic-character)
 
@@ -279,7 +279,7 @@
 
 
 <a id="api-uo-maxhp"></a>
-### [UO.MaxHP](UO-Topic-character-Part-3#uomaxhp)
+### [UO.MaxHP](UO-Topic-character-Part-3#uo-maxhp)
 
 [Персонаж](UO-Topic-character)
 
@@ -287,7 +287,7 @@
 
 
 <a id="api-uo-maxlife"></a>
-### [UO.MaxLife](UO-Topic-character-Part-3#uomaxlife)
+### [UO.MaxLife](UO-Topic-character-Part-3#uo-maxlife)
 
 [Персонаж](UO-Topic-character)
 
@@ -295,7 +295,7 @@
 
 
 <a id="api-uo-maxmana"></a>
-### [UO.MaxMana](UO-Topic-character-Part-3#uomaxmana)
+### [UO.MaxMana](UO-Topic-character-Part-3#uo-maxmana)
 
 [Персонаж](UO-Topic-character)
 
@@ -303,7 +303,7 @@
 
 
 <a id="api-uo-maxstam"></a>
-### [UO.MaxStam](UO-Topic-character-Part-3#uomaxstam)
+### [UO.MaxStam](UO-Topic-character-Part-3#uo-maxstam)
 
 [Персонаж](UO-Topic-character)
 
@@ -311,7 +311,7 @@
 
 
 <a id="api-uo-maxstamina"></a>
-### [UO.MaxStamina](UO-Topic-character-Part-4#uomaxstamina)
+### [UO.MaxStamina](UO-Topic-character-Part-4#uo-maxstamina)
 
 [Персонаж](UO-Topic-character)
 
@@ -319,7 +319,7 @@
 
 
 <a id="api-uo-maxweight"></a>
-### [UO.MaxWeight](UO-Topic-character-Part-4#uomaxweight)
+### [UO.MaxWeight](UO-Topic-character-Part-4#uo-maxweight)
 
 [Персонаж](UO-Topic-character)
 
@@ -327,7 +327,7 @@
 
 
 <a id="api-uo-setarstatus"></a>
-### [UO.SetARStatus](UO-Topic-character-Part-4#uosetarstatus)
+### [UO.SetARStatus](UO-Topic-character-Part-4#uo-setarstatus)
 
 [Персонаж](UO-Topic-character)
 
@@ -335,7 +335,7 @@
 
 
 <a id="api-uo-setpausescriptondisconnectstatus"></a>
-### [UO.SetPauseScriptOnDisconnectStatus](UO-Topic-scripts-runtime#uosetpausescriptondisconnectstatus)
+### [UO.SetPauseScriptOnDisconnectStatus](UO-Topic-scripts-runtime#uo-setpausescriptondisconnectstatus)
 
 [Сценарії та середовище виконання](UO-Topic-scripts-runtime)
 
@@ -343,7 +343,7 @@
 
 
 <a id="api-uo-stam"></a>
-### [UO.Stam](UO-Topic-character-Part-4#uostam)
+### [UO.Stam](UO-Topic-character-Part-4#uo-stam)
 
 [Персонаж](UO-Topic-character)
 
@@ -351,7 +351,7 @@
 
 
 <a id="api-uo-stamina"></a>
-### [UO.Stamina](UO-Topic-character-Part-4#uostamina)
+### [UO.Stamina](UO-Topic-character-Part-4#uo-stamina)
 
 [Персонаж](UO-Topic-character)
 
@@ -359,7 +359,7 @@
 
 
 <a id="api-uo-strength"></a>
-### [UO.Strength](UO-Topic-character-Part-4#uostrength)
+### [UO.Strength](UO-Topic-character-Part-4#uo-strength)
 
 [Персонаж](UO-Topic-character)
 
@@ -367,7 +367,7 @@
 
 
 <a id="api-uo-weight"></a>
-### [UO.Weight](UO-Topic-character-Part-5#uoweight)
+### [UO.Weight](UO-Topic-character-Part-5#uo-weight)
 
 [Персонаж](UO-Topic-character)
 

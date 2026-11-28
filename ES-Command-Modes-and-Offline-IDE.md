@@ -10,7 +10,7 @@ InfoGump() lee la última ventana activa del servidor o del cliente. ID o índic
 
 Hide oculta localmente un objeto cargado sin usar Hiding. Resend/Resync cancela esta ocultación y restaura el estado de dibujo anterior, incluso tras varios Hide. Los datos y el indicador Hidden del servidor no cambian.
 
-Manager incluye C# IDE, API Manual y SessionHost. No requiere una carpeta Full_Client vecina. Con Client, el editor externo utiliza la misma sesión sin otro inicio de sesión. Edición, validación C#, compilación, descompilación y ayuda están disponibles sin conexión; las acciones de juego necesitan un mundo activo. Los ajustes se guardan en Game Manager.
+Manager incluye C# IDE, API Manual y SessionHost. No requiere una carpeta Full_Client vecina. El editor abierto desde Manager utiliza la sesión existente del perfil seleccionado sin volver a iniciar sesión. Edición, validación C#, compilación, descompilación y ayuda están disponibles sin conexión; las acciones de juego necesitan un mundo activo. Los ajustes se guardan en Game Manager.
 
 ```text
 #InfoTile
@@ -27,5 +27,3 @@ UO.Print(gumpReport);
 ```
 
 [UO.Resend()](ES-API-UO-Resend)
-
-[Sesiones de juego y reconexión](ES-Sessions-and-Reconnect)

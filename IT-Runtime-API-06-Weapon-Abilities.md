@@ -7,7 +7,7 @@
 Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendenti.
 
 <a id="api-uo-getabilityid"></a>
-### [UO.GetAbilityID](IT-UO-Topic-combat#uogetabilityid)
+### [UO.GetAbilityID](IT-UO-Topic-combat#uo-getabilityid)
 
 [Combattimento](IT-UO-Topic-combat)
 
@@ -15,7 +15,7 @@ Risolve il nome dell'abilità dell'arma o la stringa numerica nella directory de
 
 
 <a id="api-uo-getabilityname"></a>
-### [UO.GetAbilityName](IT-UO-Topic-combat#uogetabilityname)
+### [UO.GetAbilityName](IT-UO-Topic-combat#uo-getabilityname)
 
 [Combattimento](IT-UO-Topic-combat)
 
@@ -23,7 +23,7 @@ Restituisce il nome dell'abilità di un'arma dalla sua directory ID.
 
 
 <a id="api-uo-getactiveability"></a>
-### [UO.GetActiveAbility](IT-UO-Topic-combat#uogetactiveability)
+### [UO.GetActiveAbility](IT-UO-Topic-combat#uo-getactiveability)
 
 [Combattimento](IT-UO-Topic-combat)
 
@@ -31,7 +31,7 @@ Legge il nome dell'abilità di combattimento attivata del tuo personaggio.
 
 
 <a id="api-uo-getweaponabilities"></a>
-### [UO.GetWeaponAbilities](IT-UO-Topic-combat#uogetweaponabilities-1)
+### [UO.GetWeaponAbilities](IT-UO-Topic-combat#uo-getweaponabilities)
 
 [Combattimento](IT-UO-Topic-combat)
 
@@ -39,7 +39,7 @@ Bridge legge Player.Abilities, applica il valore ((byte) e 0x7F), memorizza il p
 
 
 <a id="api-uo-useability"></a>
-### [UO.UseAbility](IT-UO-Topic-combat#uouseability)
+### [UO.UseAbility](IT-UO-Topic-combat#uo-useability)
 
 [Combattimento](IT-UO-Topic-combat)
 
@@ -47,7 +47,7 @@ Richiede l'abilità disponibile per l'arma attuale.
 
 
 <a id="api-uo-useprimaryability"></a>
-### [UO.UsePrimaryAbility](IT-UO-Topic-combat#uouseprimaryability)
+### [UO.UsePrimaryAbility](IT-UO-Topic-combat#uo-useprimaryability)
 
 [Combattimento](IT-UO-Topic-combat)
 
@@ -55,7 +55,7 @@ Evoca l'abilità primaria dell'arma.
 
 
 <a id="api-uo-usesecondaryability"></a>
-### [UO.UseSecondaryAbility](IT-UO-Topic-combat#uousesecondaryability)
+### [UO.UseSecondaryAbility](IT-UO-Topic-combat#uo-usesecondaryability)
 
 [Combattimento](IT-UO-Topic-combat)
 

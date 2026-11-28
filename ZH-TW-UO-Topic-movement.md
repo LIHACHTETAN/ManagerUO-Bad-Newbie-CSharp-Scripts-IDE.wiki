@@ -13,24 +13,24 @@
 
 |主題 |命令與解釋 |
 | --- | --- |
-| Follow | [UO.Follow](ZH-TW-UO-Topic-movement#uofollow) - 背景跟隨、距離與停止。 |
-| Move | [UO.Move](ZH-TW-UO-Topic-movement#uomove) |
-| MoveXY | [UO.MoveXY](ZH-TW-UO-Topic-movement#uomovexy) |
-| MoveXYZ | [UO.MoveXYZ](ZH-TW-UO-Topic-movement#uomovexyz) |
-| Step | [UO.Step](ZH-TW-UO-Topic-movement-Part-2#uostep) |
-| StepQ | [UO.StepQ](ZH-TW-UO-Topic-movement-Part-2#uostepq) |
-| Direction | [UO.Direction](ZH-TW-UO-Topic-movement#uodirection) |
-| CalcDir | [UO.CalcDir](ZH-TW-UO-Topic-movement#uocalcdir) |
-| AlwaysRun | [UO.AlwaysRun](ZH-TW-UO-Topic-movement#uoalwaysrun) |
-|尋路| [UO.GetPathArray](ZH-TW-UO-Topic-movement#uogetpatharray) · [UO.GetPathArray3D](ZH-TW-UO-Topic-movement#uogetpatharray3d-1) ​​ |
-| GetPathArray | [UO.GetPathArray](ZH-TW-UO-Topic-movement#uogetpatharray) |
-| GetPathArray3D | [UO.GetPathArray3D](ZH-TW-UO-Topic-movement#uogetpatharray3d-1) |
-| ClientPath | [UO.ClientPath](ZH-TW-UO-Topic-profiles-configuration#uoclientpath) - 客戶端資料夾路徑，不是遊戲路徑；請參閱設定檔和設定。 |
-| Doors | [UO.OpenDoor](ZH-TW-UO-Topic-movement-Part-2#uoopendoor) · [UO.LastStepQUsedDoor](ZH-TW-UO-Topic-movement#uolaststepquseddoor) · [UO.moveOpenDoor](ZH-TW-UO-Topic-movement-Part-2#uomoveopendoor) |
-| Obstacles | [UO.IsWorldCellPassable](ZH-TW-UO-Topic-world-geometry-Part-2#uoisworldcellpassable) · [UO.SetBadLocation](ZH-TW-UO-Topic-search-Part-2#uosetbadlocation) · [UO.moveThroughNPC](ZH-TW-UO-Topic-movement-Part-2#uomovethroughnpc) · [UO.moveThroughCorner](ZH-TW-UO-Topic-movement-Part-2#uomovethroughcorner) |
-| 運動設定 | [UO.moveCheckStamina](ZH-TW-UO-Topic-movement-Part-2#uomovecheckstamina) · [UO.moveExitOnDisconnect](ZH-TW-UO-Topic-movement-Part-2#uomoveexitondisconnect) · [UO.moveHeuristicMult](ZH-TW-UO-Topic-movement-Part-2#uomoveheuristicmult) · [UO.moveTurnCost](ZH-TW-UO-Topic-movement-Part-2#uomoveturncost) · [UO.moveBetweenTwoCorners](ZH-TW-UO-Topic-movement-Part-2#uomovebetweentwocorners) |
-| Predicted X / Y / Z | [UO.PredictedX](ZH-TW-UO-Topic-movement-Part-2#uopredictedx) · [UO.PredictedY](ZH-TW-UO-Topic-movement-Part-2#uopredictedy) · [UO.PredictedZ](ZH-TW-UO-Topic-movement-Part-2#uopredictedz) |
-| 運動計時器 | [UO.GetRunMountTimer](ZH-TW-UO-Topic-movement#uogetrunmounttimer) · [UO.GetRunUnMountTimer](ZH-TW-UO-Topic-movement#uogetrununmounttimer) · [UO.GetWalkMountTimer](ZH-TW-UO-Topic-movement#uogetwalkmounttimer) · [UO.GetWalkUnmountTimer](ZH-TW-UO-Topic-movement#uogetwalkunmounttimer) · [UO.SetRunMountTimer](ZH-TW-UO-Topic-movement-Part-2#uosetrunmounttimer) · [UO.SetRunUnmountTimer](ZH-TW-UO-Topic-movement-Part-2#uosetrununmounttimer) · [UO.SetWalkMountTimer](ZH-TW-UO-Topic-movement-Part-2#uosetwalkmounttimer) · [UO.SetWalkUnmountTimer](ZH-TW-UO-Topic-movement-Part-2#uosetwalkunmounttimer) |
+| Follow | [UO.Follow](ZH-TW-UO-Topic-movement#uo-follow) - 背景跟隨、距離與停止。 |
+| Move | [UO.Move](ZH-TW-UO-Topic-movement#uo-move) |
+| MoveXY | [UO.MoveXY](ZH-TW-UO-Topic-movement#uo-movexy) |
+| MoveXYZ | [UO.MoveXYZ](ZH-TW-UO-Topic-movement#uo-movexyz) |
+| Step | [UO.Step](ZH-TW-UO-Topic-movement-Part-2#uo-step) |
+| StepQ | [UO.StepQ](ZH-TW-UO-Topic-movement-Part-2#uo-stepq) |
+| Direction | [UO.Direction](ZH-TW-UO-Topic-movement#uo-direction) |
+| CalcDir | [UO.CalcDir](ZH-TW-UO-Topic-movement#uo-calcdir) |
+| AlwaysRun | [UO.AlwaysRun](ZH-TW-UO-Topic-movement#uo-alwaysrun) |
+|尋路| [UO.GetPathArray](ZH-TW-UO-Topic-movement#uo-getpatharray) · [UO.GetPathArray3D](ZH-TW-UO-Topic-movement#uo-getpatharray3d) ​​ |
+| GetPathArray | [UO.GetPathArray](ZH-TW-UO-Topic-movement#uo-getpatharray) |
+| GetPathArray3D | [UO.GetPathArray3D](ZH-TW-UO-Topic-movement#uo-getpatharray3d) |
+| ClientPath | [UO.ClientPath](ZH-TW-UO-Topic-profiles-configuration#uo-clientpath) - 客戶端資料夾路徑，不是遊戲路徑；請參閱設定檔和設定。 |
+| Doors | [UO.OpenDoor](ZH-TW-UO-Topic-movement-Part-2#uo-opendoor) · [UO.LastStepQUsedDoor](ZH-TW-UO-Topic-movement#uo-laststepquseddoor) · [UO.moveOpenDoor](ZH-TW-UO-Topic-movement-Part-2#uo-moveopendoor) |
+| Obstacles | [UO.IsWorldCellPassable](ZH-TW-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [UO.SetBadLocation](ZH-TW-UO-Topic-search-Part-2#uo-setbadlocation) · [UO.moveThroughNPC](ZH-TW-UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveThroughCorner](ZH-TW-UO-Topic-movement-Part-2#uo-movethroughcorner) |
+| 運動設定 | [UO.moveCheckStamina](ZH-TW-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](ZH-TW-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](ZH-TW-UO-Topic-movement-Part-2#uo-moveheuristicmult) · UO.moveHiddenObstacleRadius · [UO.moveTurnCost](ZH-TW-UO-Topic-movement-Part-2#uo-moveturncost) · [UO.moveBetweenTwoCorners](ZH-TW-UO-Topic-movement-Part-2#uo-movebetweentwocorners) |
+| Predicted X / Y / Z | [UO.PredictedX](ZH-TW-UO-Topic-movement-Part-2#uo-predictedx) · [UO.PredictedY](ZH-TW-UO-Topic-movement-Part-2#uo-predictedy) · [UO.PredictedZ](ZH-TW-UO-Topic-movement-Part-2#uo-predictedz) |
+| 運動計時器 | [UO.GetRunMountTimer](ZH-TW-UO-Topic-movement#uo-getrunmounttimer) · [UO.GetRunUnMountTimer](ZH-TW-UO-Topic-movement#uo-getrununmounttimer) · [UO.GetWalkMountTimer](ZH-TW-UO-Topic-movement#uo-getwalkmounttimer) · [UO.GetWalkUnmountTimer](ZH-TW-UO-Topic-movement#uo-getwalkunmounttimer) · [UO.SetRunMountTimer](ZH-TW-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [UO.SetRunUnmountTimer](ZH-TW-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [UO.SetWalkMountTimer](ZH-TW-UO-Topic-movement-Part-2#uo-setwalkmounttimer) · [UO.SetWalkUnmountTimer](ZH-TW-UO-Topic-movement-Part-2#uo-setwalkunmounttimer) |
 
 <a id="все-команды-темы"></a>
 ## 所有主題命令
@@ -40,27 +40,27 @@
 
 ### Direction
 
-[UO.Dir](ZH-TW-UO-Topic-movement#uodir) · [UO.Direction](ZH-TW-UO-Topic-movement#uodirection) · [UO.GetDir](ZH-TW-UO-Topic-movement#uogetdir) · [UO.GetDirection](ZH-TW-UO-Topic-movement#uogetdirection) · [UO.CalcDir](ZH-TW-UO-Topic-movement#uocalcdir) · [UO.PredictedDirection](ZH-TW-UO-Topic-movement-Part-2#uopredicteddirection)
+[UO.Dir](ZH-TW-UO-Topic-movement#uo-dir) · [UO.Direction](ZH-TW-UO-Topic-movement#uo-direction) · [UO.GetDir](ZH-TW-UO-Topic-movement#uo-getdir) · [UO.GetDirection](ZH-TW-UO-Topic-movement#uo-getdirection) · [UO.CalcDir](ZH-TW-UO-Topic-movement#uo-calcdir) · [UO.PredictedDirection](ZH-TW-UO-Topic-movement-Part-2#uo-predicteddirection)
 
 ### 尋路
 
-[UO.GetPathArray](ZH-TW-UO-Topic-movement#uogetpatharray) · [UO.GetPathArray3D](ZH-TW-UO-Topic-movement#uogetpatharray3d-1) · [UO.AddStep](ZH-TW-UO-Topic-movement#uoaddstep) · [UO.AddDir](ZH-TW-UO-Topic-movement#uoadddir)
+[UO.GetPathArray](ZH-TW-UO-Topic-movement#uo-getpatharray) · [UO.GetPathArray3D](ZH-TW-UO-Topic-movement#uo-getpatharray3d) · [UO.AddStep](ZH-TW-UO-Topic-movement#uo-addstep) · [UO.AddDir](ZH-TW-UO-Topic-movement#uo-adddir)
 
 ### 門
 
-[UO.OpenDoor](ZH-TW-UO-Topic-movement-Part-2#uoopendoor) · [UO.LastStepQUsedDoor](ZH-TW-UO-Topic-movement#uolaststepquseddoor)
+[UO.OpenDoor](ZH-TW-UO-Topic-movement-Part-2#uo-opendoor) · [UO.LastStepQUsedDoor](ZH-TW-UO-Topic-movement#uo-laststepquseddoor)
 
 ### 運動設定
 
-[UO.moveBetweenTwoCorners](ZH-TW-UO-Topic-movement-Part-2#uomovebetweentwocorners) · [UO.moveCheckStamina](ZH-TW-UO-Topic-movement-Part-2#uomovecheckstamina) · [UO.moveExitOnDisconnect](ZH-TW-UO-Topic-movement-Part-2#uomoveexitondisconnect) · [UO.moveHeuristicMult](ZH-TW-UO-Topic-movement-Part-2#uomoveheuristicmult) · [UO.moveOpenDoor](ZH-TW-UO-Topic-movement-Part-2#uomoveopendoor) · [UO.moveThroughCorner](ZH-TW-UO-Topic-movement-Part-2#uomovethroughcorner) · [UO.moveThroughNPC](ZH-TW-UO-Topic-movement-Part-2#uomovethroughnpc) · [UO.moveTurnCost](ZH-TW-UO-Topic-movement-Part-2#uomoveturncost)
+[UO.moveBetweenTwoCorners](ZH-TW-UO-Topic-movement-Part-2#uo-movebetweentwocorners) · [UO.moveCheckStamina](ZH-TW-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](ZH-TW-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](ZH-TW-UO-Topic-movement-Part-2#uo-moveheuristicmult) · UO.moveHiddenObstacleRadius · [UO.moveOpenDoor](ZH-TW-UO-Topic-movement-Part-2#uo-moveopendoor) · [UO.moveThroughCorner](ZH-TW-UO-Topic-movement-Part-2#uo-movethroughcorner) · [UO.moveThroughNPC](ZH-TW-UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveTurnCost](ZH-TW-UO-Topic-movement-Part-2#uo-moveturncost)
 
 ### 預測 X / Y / Z
 
-[UO.PredictedX](ZH-TW-UO-Topic-movement-Part-2#uopredictedx) · [UO.PredictedY](ZH-TW-UO-Topic-movement-Part-2#uopredictedy) · [UO.PredictedZ](ZH-TW-UO-Topic-movement-Part-2#uopredictedz)
+[UO.PredictedX](ZH-TW-UO-Topic-movement-Part-2#uo-predictedx) · [UO.PredictedY](ZH-TW-UO-Topic-movement-Part-2#uo-predictedy) · [UO.PredictedZ](ZH-TW-UO-Topic-movement-Part-2#uo-predictedz)
 
 ### 運動計時器
 
-[UO.GetRunMountTimer](ZH-TW-UO-Topic-movement#uogetrunmounttimer) · [UO.GetRunUnMountTimer](ZH-TW-UO-Topic-movement#uogetrununmounttimer) · [UO.GetWalkMountTimer](ZH-TW-UO-Topic-movement#uogetwalkmounttimer) · [UO.GetWalkUnmountTimer](ZH-TW-UO-Topic-movement#uogetwalkunmounttimer) · [UO.SetRunMountTimer](ZH-TW-UO-Topic-movement-Part-2#uosetrunmounttimer) · [UO.SetRunUnmountTimer](ZH-TW-UO-Topic-movement-Part-2#uosetrununmounttimer) · [UO.SetWalkMountTimer](ZH-TW-UO-Topic-movement-Part-2#uosetwalkmounttimer) · [UO.SetWalkUnmountTimer](ZH-TW-UO-Topic-movement-Part-2#uosetwalkunmounttimer)
+[UO.GetRunMountTimer](ZH-TW-UO-Topic-movement#uo-getrunmounttimer) · [UO.GetRunUnMountTimer](ZH-TW-UO-Topic-movement#uo-getrununmounttimer) · [UO.GetWalkMountTimer](ZH-TW-UO-Topic-movement#uo-getwalkmounttimer) · [UO.GetWalkUnmountTimer](ZH-TW-UO-Topic-movement#uo-getwalkunmounttimer) · [UO.SetRunMountTimer](ZH-TW-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [UO.SetRunUnmountTimer](ZH-TW-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [UO.SetWalkMountTimer](ZH-TW-UO-Topic-movement-Part-2#uo-setwalkmounttimer) · [UO.SetWalkUnmountTimer](ZH-TW-UO-Topic-movement-Part-2#uo-setwalkunmounttimer)
 
 ## 關於該主題的範例
 
@@ -68,7 +68,7 @@
 
 ### UO.GetPathArray3D
 
-[參數、結果及所有場景](ZH-TW-UO-Topic-movement#uogetpatharray3d-1)
+[參數、結果及所有場景](ZH-TW-UO-Topic-movement#uo-getpatharray3d)
 
 ```csharp
 var x = UO.GetX();
@@ -95,7 +95,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 <a name="uo-adddir"></a>
 ## UO.AddDir
 
-[Українська](UO-Topic-movement#uoadddir) · [Русский](RU-UO-Topic-movement#uoadddir) · [English](EN-UO-Topic-movement#uoadddir) · [Deutsch](DE-UO-Topic-movement#uoadddir) · [Français](FR-UO-Topic-movement#uoadddir) · [Italiano](IT-UO-Topic-movement#uoadddir) · [Español](ES-UO-Topic-movement#uoadddir) · [繁體中文](ZH-TW-UO-Topic-movement#uoadddir) · [日本語](JA-UO-Topic-movement#uoadddir) · [한국어](KO-UO-Topic-movement#uoadddir)
+[Українська](UO-Topic-movement#uo-adddir) · [Русский](RU-UO-Topic-movement#uo-adddir) · [English](EN-UO-Topic-movement#uo-adddir) · [Deutsch](DE-UO-Topic-movement#uo-adddir) · [Français](FR-UO-Topic-movement#uo-adddir) · [Italiano](IT-UO-Topic-movement#uo-adddir) · [Español](ES-UO-Topic-movement#uo-adddir) · [繁體中文](ZH-TW-UO-Topic-movement#uo-adddir) · [日本語](JA-UO-Topic-movement#uo-adddir) · [한국어](KO-UO-Topic-movement#uo-adddir)
 
 <a name="uo-adddir-c-簽章"></a>
 ### C# 簽章
@@ -217,9 +217,9 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](ZH-TW-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliaslegacylist): `LegacyList(name)`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `value.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-6#helper-685bbe2236caf830).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](ZH-TW-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList(name)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](ZH-TW-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -246,7 +246,7 @@ case "adddir":
 <a name="uo-addstep"></a>
 ## UO.AddStep
 
-[Українська](UO-Topic-movement#uoaddstep) · [Русский](RU-UO-Topic-movement#uoaddstep) · [English](EN-UO-Topic-movement#uoaddstep) · [Deutsch](DE-UO-Topic-movement#uoaddstep) · [Français](FR-UO-Topic-movement#uoaddstep) · [Italiano](IT-UO-Topic-movement#uoaddstep) · [Español](ES-UO-Topic-movement#uoaddstep) · [繁體中文](ZH-TW-UO-Topic-movement#uoaddstep) · [日本語](JA-UO-Topic-movement#uoaddstep) · [한국어](KO-UO-Topic-movement#uoaddstep)
+[Українська](UO-Topic-movement#uo-addstep) · [Русский](RU-UO-Topic-movement#uo-addstep) · [English](EN-UO-Topic-movement#uo-addstep) · [Deutsch](DE-UO-Topic-movement#uo-addstep) · [Français](FR-UO-Topic-movement#uo-addstep) · [Italiano](IT-UO-Topic-movement#uo-addstep) · [Español](ES-UO-Topic-movement#uo-addstep) · [繁體中文](ZH-TW-UO-Topic-movement#uo-addstep) · [日本語](JA-UO-Topic-movement#uo-addstep) · [한국어](KO-UO-Topic-movement#uo-addstep)
 
 <a name="uo-addstep-c-簽章"></a>
 ### C# 簽章
@@ -363,9 +363,9 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-1).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](ZH-TW-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliaslegacylist): `LegacyList(name)`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `value.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-1#helper-17111d5c209122e5).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](ZH-TW-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList(name)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](ZH-TW-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -392,7 +392,7 @@ case "adddir":
 <a name="uo-alwaysrun"></a>
 ## UO.AlwaysRun
 
-[Українська](UO-Topic-movement#uoalwaysrun) · [English](EN-UO-Topic-movement#uoalwaysrun) · [Русский](RU-UO-Topic-movement#uoalwaysrun) · [Deutsch](DE-UO-Topic-movement#uoalwaysrun) · [Français](FR-UO-Topic-movement#uoalwaysrun) · [Italiano](IT-UO-Topic-movement#uoalwaysrun) · [Español](ES-UO-Topic-movement#uoalwaysrun) · [繁體中文](ZH-TW-UO-Topic-movement#uoalwaysrun) · [日本語](JA-UO-Topic-movement#uoalwaysrun) · [한국어](KO-UO-Topic-movement#uoalwaysrun)
+[Українська](UO-Topic-movement#uo-alwaysrun) · [English](EN-UO-Topic-movement#uo-alwaysrun) · [Русский](RU-UO-Topic-movement#uo-alwaysrun) · [Deutsch](DE-UO-Topic-movement#uo-alwaysrun) · [Français](FR-UO-Topic-movement#uo-alwaysrun) · [Italiano](IT-UO-Topic-movement#uo-alwaysrun) · [Español](ES-UO-Topic-movement#uo-alwaysrun) · [繁體中文](ZH-TW-UO-Topic-movement#uo-alwaysrun) · [日本語](JA-UO-Topic-movement#uo-alwaysrun) · [한국어](KO-UO-Topic-movement#uo-alwaysrun)
 
 ### C# 簽章
 
@@ -458,7 +458,7 @@ UO.AlwaysRun(previous);
 <a name="uo-calcdir"></a>
 ## UO.CalcDir
 
-[Українська](UO-Topic-movement#uocalcdir) · [Русский](RU-UO-Topic-movement#uocalcdir) · [English](EN-UO-Topic-movement#uocalcdir) · [Deutsch](DE-UO-Topic-movement#uocalcdir) · [Français](FR-UO-Topic-movement#uocalcdir) · [Italiano](IT-UO-Topic-movement#uocalcdir) · [Español](ES-UO-Topic-movement#uocalcdir) · [繁體中文](ZH-TW-UO-Topic-movement#uocalcdir) · [日本語](JA-UO-Topic-movement#uocalcdir) · [한국어](KO-UO-Topic-movement#uocalcdir)
+[Українська](UO-Topic-movement#uo-calcdir) · [Русский](RU-UO-Topic-movement#uo-calcdir) · [English](EN-UO-Topic-movement#uo-calcdir) · [Deutsch](DE-UO-Topic-movement#uo-calcdir) · [Français](FR-UO-Topic-movement#uo-calcdir) · [Italiano](IT-UO-Topic-movement#uo-calcdir) · [Español](ES-UO-Topic-movement#uo-calcdir) · [繁體中文](ZH-TW-UO-Topic-movement#uo-calcdir) · [日本語](JA-UO-Topic-movement#uo-calcdir) · [한국어](KO-UO-Topic-movement#uo-calcdir)
 
 <a name="uo-calcdir-c-簽章"></a>
 ### C# 簽章
@@ -645,9 +645,9 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility).
-- [`InjectionScript.Runtime.InjectionApiUO.CalculateDirection`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuocalculatedirection): `CalculateDirection(Arg(0), Arg(1), Arg(2), Arg(3))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-3#helper-32ffd4a835a5d606).
+- [`InjectionScript.Runtime.InjectionApiUO.CalculateDirection`](ZH-TW-Runtime-Helpers-6#helper-6ae8d30e9c9f4c69): `CalculateDirection(Arg(0), Arg(1), Arg(2), Arg(3))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -662,7 +662,7 @@ case "calcdir": return new InjectionValue(CalculateDirection(Arg(0), Arg(1), Arg
 <a name="uo-cancelmove"></a>
 ## UO.CancelMove
 
-[Українська](UO-Topic-movement#uocancelmove) · [Русский](RU-UO-Topic-movement#uocancelmove) · [English](EN-UO-Topic-movement#uocancelmove) · [Deutsch](DE-UO-Topic-movement#uocancelmove) · [Français](FR-UO-Topic-movement#uocancelmove) · [Italiano](IT-UO-Topic-movement#uocancelmove) · [Español](ES-UO-Topic-movement#uocancelmove) · [繁體中文](ZH-TW-UO-Topic-movement#uocancelmove) · [日本語](JA-UO-Topic-movement#uocancelmove) · [한국어](KO-UO-Topic-movement#uocancelmove)
+[Українська](UO-Topic-movement#uo-cancelmove) · [Русский](RU-UO-Topic-movement#uo-cancelmove) · [English](EN-UO-Topic-movement#uo-cancelmove) · [Deutsch](DE-UO-Topic-movement#uo-cancelmove) · [Français](FR-UO-Topic-movement#uo-cancelmove) · [Italiano](IT-UO-Topic-movement#uo-cancelmove) · [Español](ES-UO-Topic-movement#uo-cancelmove) · [繁體中文](ZH-TW-UO-Topic-movement#uo-cancelmove) · [日本語](JA-UO-Topic-movement#uo-cancelmove) · [한국어](KO-UO-Topic-movement#uo-cancelmove)
 
 <a name="uo-cancelmove-c-簽章"></a>
 ### C# 簽章
@@ -786,8 +786,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-1).
-- [`InjectionScript.Runtime.InjectionApiUO.MoveOff`](ZH-TW-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuomoveoff): `MoveOff()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](ZH-TW-Runtime-Helpers-0#helper-0b81f3e8d845601e).
+- [`InjectionScript.Runtime.InjectionApiUO.MoveOff`](ZH-TW-Runtime-Helpers-E#helper-ea8c1cf03da978bf): `MoveOff()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -802,7 +802,7 @@ case "cancelmove": MoveOff(); break;
 <a name="uo-dir"></a>
 ## UO.Dir
 
-[Українська](UO-Topic-movement#uodir) · [Русский](RU-UO-Topic-movement#uodir) · [English](EN-UO-Topic-movement#uodir) · [Deutsch](DE-UO-Topic-movement#uodir) · [Français](FR-UO-Topic-movement#uodir) · [Italiano](IT-UO-Topic-movement#uodir) · [Español](ES-UO-Topic-movement#uodir) · [繁體中文](ZH-TW-UO-Topic-movement#uodir) · [日本語](JA-UO-Topic-movement#uodir) · [한국어](KO-UO-Topic-movement#uodir)
+[Українська](UO-Topic-movement#uo-dir) · [Русский](RU-UO-Topic-movement#uo-dir) · [English](EN-UO-Topic-movement#uo-dir) · [Deutsch](DE-UO-Topic-movement#uo-dir) · [Français](FR-UO-Topic-movement#uo-dir) · [Italiano](IT-UO-Topic-movement#uo-dir) · [Español](ES-UO-Topic-movement#uo-dir) · [繁體中文](ZH-TW-UO-Topic-movement#uo-dir) · [日本語](JA-UO-Topic-movement#uo-dir) · [한국어](KO-UO-Topic-movement#uo-dir)
 
 <a name="uo-dir-c-簽章"></a>
 ### C# 簽章
@@ -941,9 +941,9 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Dir]`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-dir).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](ZH-TW-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetdir): `bridge.GetDir(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Dir]`](Runtime-Helpers-3.md#helper-313e2091bc968b14).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](ZH-TW-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -954,7 +954,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 ```
 
 **建立 API:** 這些函式負責註冊 API，不會在每次命令呼叫時重新執行。
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](ZH-TW-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](ZH-TW-Runtime-Helpers-1#helper-1127a889e367028d).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
@@ -963,7 +963,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 <a name="uo-direction"></a>
 ## UO.Direction
 
-[Українська](UO-Topic-movement#uodirection) · [Русский](RU-UO-Topic-movement#uodirection) · [English](EN-UO-Topic-movement#uodirection) · [Deutsch](DE-UO-Topic-movement#uodirection) · [Français](FR-UO-Topic-movement#uodirection) · [Italiano](IT-UO-Topic-movement#uodirection) · [Español](ES-UO-Topic-movement#uodirection) · [繁體中文](ZH-TW-UO-Topic-movement#uodirection) · [日本語](JA-UO-Topic-movement#uodirection) · [한국어](KO-UO-Topic-movement#uodirection)
+[Українська](UO-Topic-movement#uo-direction) · [Русский](RU-UO-Topic-movement#uo-direction) · [English](EN-UO-Topic-movement#uo-direction) · [Deutsch](DE-UO-Topic-movement#uo-direction) · [Français](FR-UO-Topic-movement#uo-direction) · [Italiano](IT-UO-Topic-movement#uo-direction) · [Español](ES-UO-Topic-movement#uo-direction) · [繁體中文](ZH-TW-UO-Topic-movement#uo-direction) · [日本語](JA-UO-Topic-movement#uo-direction) · [한국어](KO-UO-Topic-movement#uo-direction)
 
 <a name="uo-direction-c-簽章"></a>
 ### C# 簽章
@@ -1102,9 +1102,9 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Direction]`](ZH-TW-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-direction).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](ZH-TW-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetdir): `bridge.GetDir(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Direction]`](Runtime-Helpers-2.md#helper-28f4310893d7bccc).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](ZH-TW-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -1115,7 +1115,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 ```
 
 **建立 API:** 這些函式負責註冊 API，不會在每次命令呼叫時重新執行。
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](ZH-TW-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](ZH-TW-Runtime-Helpers-1#helper-1127a889e367028d).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
@@ -1126,7 +1126,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 
 Follow 套用 UO.LimitMove、moveCheckStamina、moveOpenDoor、moveThroughCorner、moveThroughNPC、moveHeuristicMult、moveTurnCost、moveExitOnDisconnect、moveBetweenTwoCorners，以及 SetBadLocation/SetBadObject 快照。角色的接近距離也允許為 0，這與 UO.LimitMove 的目的地距離不同。
 
-[Українська](UO-Topic-movement#uofollow) · [Русский](RU-UO-Topic-movement#uofollow) · [English](EN-UO-Topic-movement#uofollow) · [Deutsch](DE-UO-Topic-movement#uofollow) · [Français](FR-UO-Topic-movement#uofollow) · [Italiano](IT-UO-Topic-movement#uofollow) · [Español](ES-UO-Topic-movement#uofollow) · [繁體中文](ZH-TW-UO-Topic-movement#uofollow) · [日本語](JA-UO-Topic-movement#uofollow) · [한국어](KO-UO-Topic-movement#uofollow)
+[Українська](UO-Topic-movement#uo-follow) · [Русский](RU-UO-Topic-movement#uo-follow) · [English](EN-UO-Topic-movement#uo-follow) · [Deutsch](DE-UO-Topic-movement#uo-follow) · [Français](FR-UO-Topic-movement#uo-follow) · [Italiano](IT-UO-Topic-movement#uo-follow) · [Español](ES-UO-Topic-movement#uo-follow) · [繁體中文](ZH-TW-UO-Topic-movement#uo-follow) · [日本語](JA-UO-Topic-movement#uo-follow) · [한국어](KO-UO-Topic-movement#uo-follow)
 
 <a name="uo-follow-c-簽章"></a>
 ### C# 簽章
@@ -1627,9 +1627,9 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](ZH-TW-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoregister-follow).
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7.md#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -1653,9 +1653,9 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](ZH-TW-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoregister-follow).
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7.md#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -1679,9 +1679,9 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](ZH-TW-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoregister-follow).
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7.md#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -1705,9 +1705,9 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](ZH-TW-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoregister-follow).
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7.md#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -1731,11 +1731,11 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoregister-follow).
-- [`InjectionScript.Runtime.FollowStopCondition.Parse`](ZH-TW-Runtime-Helpers-8#injectionscriptruntimefollowstopconditionparse): `FollowStopCondition.Parse(values[3])`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](ZH-TW-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotoboolean): `ToBoolean(values[2])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-F.md#helper-ffb51c852a49da33).
+- [`InjectionScript.Runtime.FollowStopCondition.Parse`](ZH-TW-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[3])`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](ZH-TW-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[2])`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -1763,10 +1763,10 @@ values =>
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](ZH-TW-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregister-follow).
-- [`InjectionScript.Runtime.FollowStopCondition.Parse`](ZH-TW-Runtime-Helpers-8#injectionscriptruntimefollowstopconditionparse): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](ZH-TW-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotoboolean): `ToBoolean(values[4])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-E.md#helper-eca321d6e19568f7).
+- [`InjectionScript.Runtime.FollowStopCondition.Parse`](ZH-TW-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](ZH-TW-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[4])`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -1798,10 +1798,10 @@ values =>
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](ZH-TW-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregister-follow).
-- [`InjectionScript.Runtime.FollowStopCondition.Parse`](ZH-TW-Runtime-Helpers-8#injectionscriptruntimefollowstopconditionparse): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](ZH-TW-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotoboolean): `ToBoolean(values[4])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-E.md#helper-eca321d6e19568f7).
+- [`InjectionScript.Runtime.FollowStopCondition.Parse`](ZH-TW-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](ZH-TW-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[4])`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -1832,7 +1832,7 @@ values =>
 <a name="uo-getdir"></a>
 ## UO.GetDir
 
-[Українська](UO-Topic-movement#uogetdir) · [Русский](RU-UO-Topic-movement#uogetdir) · [English](EN-UO-Topic-movement#uogetdir) · [Deutsch](DE-UO-Topic-movement#uogetdir) · [Français](FR-UO-Topic-movement#uogetdir) · [Italiano](IT-UO-Topic-movement#uogetdir) · [Español](ES-UO-Topic-movement#uogetdir) · [繁體中文](ZH-TW-UO-Topic-movement#uogetdir) · [日本語](JA-UO-Topic-movement#uogetdir) · [한국어](KO-UO-Topic-movement#uogetdir)
+[Українська](UO-Topic-movement#uo-getdir) · [Русский](RU-UO-Topic-movement#uo-getdir) · [English](EN-UO-Topic-movement#uo-getdir) · [Deutsch](DE-UO-Topic-movement#uo-getdir) · [Français](FR-UO-Topic-movement#uo-getdir) · [Italiano](IT-UO-Topic-movement#uo-getdir) · [Español](ES-UO-Topic-movement#uo-getdir) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getdir) · [日本語](JA-UO-Topic-movement#uo-getdir) · [한국어](KO-UO-Topic-movement#uo-getdir)
 
 <a name="uo-getdir-c-簽章"></a>
 ### C# 簽章
@@ -1973,8 +1973,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuogetdir).
-- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuogetdir-1): `GetDir("self")`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](ZH-TW-Runtime-Helpers-F#helper-f980607d06f5862f).
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](ZH-TW-Runtime-Helpers-F#helper-fd1142a34d004147): `GetDir("self")`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1990,8 +1990,8 @@ public int GetDir() => GetDir("self");
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](ZH-TW-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuogetdir).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](ZH-TW-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetdir): `bridge.GetDir(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](ZH-TW-Runtime-Helpers-5#helper-524e6476c4489f1e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](ZH-TW-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(id)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2007,9 +2007,9 @@ public int GetDir(int id) => bridge.GetDir(id);
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuogetdir-1).
-- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](ZH-TW-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuogetdir): `GetDir(GetObject(id))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](ZH-TW-Runtime-Helpers-F#helper-fd1142a34d004147).
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](ZH-TW-Runtime-Helpers-5#helper-524e6476c4489f1e): `GetDir(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2024,7 +2024,7 @@ public int GetDir(string id) => GetDir(GetObject(id));
 <a name="uo-getdirection"></a>
 ## UO.GetDirection
 
-[Українська](UO-Topic-movement#uogetdirection) · [Русский](RU-UO-Topic-movement#uogetdirection) · [English](EN-UO-Topic-movement#uogetdirection) · [Deutsch](DE-UO-Topic-movement#uogetdirection) · [Français](FR-UO-Topic-movement#uogetdirection) · [Italiano](IT-UO-Topic-movement#uogetdirection) · [Español](ES-UO-Topic-movement#uogetdirection) · [繁體中文](ZH-TW-UO-Topic-movement#uogetdirection) · [日本語](JA-UO-Topic-movement#uogetdirection) · [한국어](KO-UO-Topic-movement#uogetdirection)
+[Українська](UO-Topic-movement#uo-getdirection) · [Русский](RU-UO-Topic-movement#uo-getdirection) · [English](EN-UO-Topic-movement#uo-getdirection) · [Deutsch](DE-UO-Topic-movement#uo-getdirection) · [Français](FR-UO-Topic-movement#uo-getdirection) · [Italiano](IT-UO-Topic-movement#uo-getdirection) · [Español](ES-UO-Topic-movement#uo-getdirection) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getdirection) · [日本語](JA-UO-Topic-movement#uo-getdirection) · [한국어](KO-UO-Topic-movement#uo-getdirection)
 
 <a name="uo-getdirection-c-簽章"></a>
 ### C# 簽章
@@ -2165,9 +2165,9 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDirection]`](ZH-TW-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-getdirection).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](ZH-TW-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetdir): `bridge.GetDir(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDirection]`](Runtime-Helpers-E.md#helper-e83f04da6df95964).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](ZH-TW-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -2178,7 +2178,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 ```
 
 **建立 API:** 這些函式負責註冊 API，不會在每次命令呼叫時重新執行。
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](ZH-TW-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](ZH-TW-Runtime-Helpers-1#helper-1127a889e367028d).
 
 <a name="uo-getdirection-uogetdirectionobjid--uogetdirectionany"></a>
 #### `UO.GetDirection(objID)` — `UO.GetDirection(Any)`
@@ -2188,9 +2188,9 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-5).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](ZH-TW-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetdir): `bridge.GetDir(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-D#helper-d349da02eec52ab6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](ZH-TW-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2205,7 +2205,7 @@ case "getdirection": return new InjectionValue(bridge.GetDir(Arg(0)));
 <a name="uo-getpatharray"></a>
 ## UO.GetPathArray
 
-[Українська](UO-Topic-movement#uogetpatharray) · [Русский](RU-UO-Topic-movement#uogetpatharray) · [English](EN-UO-Topic-movement#uogetpatharray) · [Deutsch](DE-UO-Topic-movement#uogetpatharray) · [Français](FR-UO-Topic-movement#uogetpatharray) · [Italiano](IT-UO-Topic-movement#uogetpatharray) · [Español](ES-UO-Topic-movement#uogetpatharray) · [繁體中文](ZH-TW-UO-Topic-movement#uogetpatharray) · [日本語](JA-UO-Topic-movement#uogetpatharray) · [한국어](KO-UO-Topic-movement#uogetpatharray)
+[Українська](UO-Topic-movement#uo-getpatharray) · [Русский](RU-UO-Topic-movement#uo-getpatharray) · [English](EN-UO-Topic-movement#uo-getpatharray) · [Deutsch](DE-UO-Topic-movement#uo-getpatharray) · [Français](FR-UO-Topic-movement#uo-getpatharray) · [Italiano](IT-UO-Topic-movement#uo-getpatharray) · [Español](ES-UO-Topic-movement#uo-getpatharray) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getpatharray) · [日本語](JA-UO-Topic-movement#uo-getpatharray) · [한국어](KO-UO-Topic-movement#uo-getpatharray)
 
 <a name="uo-getpatharray-c-簽章"></a>
 ### C# 簽章
@@ -2309,6 +2309,16 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 ```
 
+<a name="uo-getpatharray-3在單一移動命令之前檢查路徑---腳本類"></a>
+#### 3。在單一移動命令之前檢查路徑 - 腳本類
+
+**參數與執行流程：**
+
+- 第一隊只計算路徑。第二個再檢查/執行動作，回呼=0，超時=5000。
+- 如果你只是需要走，初步的GetPathArray是可選的，並且增加了工作量。
+
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-getpatharray-命令實作"></a>
 ### 命令實作
 
@@ -2322,14 +2332,14 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-13).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-0#helper-084436625bc54921).
 - 目前地圖與起始 X/Y/Z 來自角色，Z 容許誤差為 255。moveThroughNPC 提供體力門檻，moveOpenDoor 允許規劃通過門的路線。GetPathArray 不會開門或移動角色。
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](ZH-TW-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgegetx): `bridge.GetX(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](ZH-TW-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgegety): `bridge.GetY(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](ZH-TW-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgegetz): `bridge.GetZ(bridge.Self)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](ZH-TW-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeworldnumber): `bridge.WorldNumber`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](ZH-TW-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](ZH-TW-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](ZH-TW-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(bridge.Self)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](ZH-TW-Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2348,7 +2358,7 @@ case "getpatharray":
 <a name="uo-getpatharray3d"></a>
 ## UO.GetPathArray3D
 
-[Українська](UO-Topic-movement#uogetpatharray3d-1) · [Русский](RU-UO-Topic-movement#uogetpatharray3d-1) · [English](EN-UO-Topic-movement#uogetpatharray3d-1) · [Deutsch](DE-UO-Topic-movement#uogetpatharray3d-1) · [Français](FR-UO-Topic-movement#uogetpatharray3d-1) · [Italiano](IT-UO-Topic-movement#uogetpatharray3d-1) · [Español](ES-UO-Topic-movement#uogetpatharray3d-1) · [繁體中文](ZH-TW-UO-Topic-movement#uogetpatharray3d-1) · [日本語](JA-UO-Topic-movement#uogetpatharray3d-1) · [한국어](KO-UO-Topic-movement#uogetpatharray3d-1)
+[Українська](UO-Topic-movement#uo-getpatharray3d) · [Русский](RU-UO-Topic-movement#uo-getpatharray3d) · [English](EN-UO-Topic-movement#uo-getpatharray3d) · [Deutsch](DE-UO-Topic-movement#uo-getpatharray3d) · [Français](FR-UO-Topic-movement#uo-getpatharray3d) · [Italiano](IT-UO-Topic-movement#uo-getpatharray3d) · [Español](ES-UO-Topic-movement#uo-getpatharray3d) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getpatharray3d) · [日本語](JA-UO-Topic-movement#uo-getpatharray3d) · [한국어](KO-UO-Topic-movement#uo-getpatharray3d)
 
 <a name="uo-getpatharray3d-c-簽章"></a>
 ### C# 簽章
@@ -2519,8 +2529,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Array`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](ZH-TW-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -2538,8 +2548,8 @@ values => CompactGetPathArray3D(values)
 **結果:** `dynamic` / `Array`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](ZH-TW-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -2557,8 +2567,8 @@ values => CompactGetPathArray3D(values)
 **結果:** `dynamic` / `Array`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](ZH-TW-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -2576,8 +2586,8 @@ values => CompactGetPathArray3D(values)
 **結果:** `dynamic` / `Array`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](ZH-TW-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -2595,8 +2605,8 @@ values => CompactGetPathArray3D(values)
 **結果:** `dynamic` / `Array`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](ZH-TW-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -2614,8 +2624,8 @@ values => CompactGetPathArray3D(values)
 **結果:** `dynamic` / `Array`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](ZH-TW-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -2633,8 +2643,8 @@ values => CompactGetPathArray3D(values)
 **結果:** `dynamic` / `Array`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](ZH-TW-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -2651,7 +2661,7 @@ values => CompactGetPathArray3D(values)
 <a name="uo-getrun"></a>
 ## UO.GetRun
 
-[Українська](UO-Topic-movement#uogetrun) · [Русский](RU-UO-Topic-movement#uogetrun) · [English](EN-UO-Topic-movement#uogetrun) · [Deutsch](DE-UO-Topic-movement#uogetrun) · [Français](FR-UO-Topic-movement#uogetrun) · [Italiano](IT-UO-Topic-movement#uogetrun) · [Español](ES-UO-Topic-movement#uogetrun) · [繁體中文](ZH-TW-UO-Topic-movement#uogetrun) · [日本語](JA-UO-Topic-movement#uogetrun) · [한국어](KO-UO-Topic-movement#uogetrun)
+[Українська](UO-Topic-movement#uo-getrun) · [Русский](RU-UO-Topic-movement#uo-getrun) · [English](EN-UO-Topic-movement#uo-getrun) · [Deutsch](DE-UO-Topic-movement#uo-getrun) · [Français](FR-UO-Topic-movement#uo-getrun) · [Italiano](IT-UO-Topic-movement#uo-getrun) · [Español](ES-UO-Topic-movement#uo-getrun) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getrun) · [日本語](JA-UO-Topic-movement#uo-getrun) · [한국어](KO-UO-Topic-movement#uo-getrun)
 
 <a name="uo-getrun-c-簽章"></a>
 ### C# 簽章
@@ -2812,9 +2822,9 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetRun`](ZH-TW-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuogetrun).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](ZH-TW-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgegetrun): `bridge.GetRun(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetRun`](ZH-TW-Runtime-Helpers-7#helper-7a1dc780695f5b7f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](ZH-TW-Runtime-Helpers-A#helper-a10a815b62b6f713): `bridge.GetRun(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2830,9 +2840,9 @@ public int GetRun() => bridge.GetRun(bridge.Self);
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetRun`](ZH-TW-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuogetrun).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](ZH-TW-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgegetrun): `bridge.GetRun(GetObject(id))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetRun`](ZH-TW-Runtime-Helpers-B#helper-b08929da7711b8ca).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](ZH-TW-Runtime-Helpers-A#helper-a10a815b62b6f713): `bridge.GetRun(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2847,7 +2857,7 @@ public int GetRun(InjectionValue id) => bridge.GetRun(GetObject(id));
 <a name="uo-getrunmounttimer"></a>
 ## UO.GetRunMountTimer
 
-[Українська](UO-Topic-movement#uogetrunmounttimer) · [Русский](RU-UO-Topic-movement#uogetrunmounttimer) · [English](EN-UO-Topic-movement#uogetrunmounttimer) · [Deutsch](DE-UO-Topic-movement#uogetrunmounttimer) · [Français](FR-UO-Topic-movement#uogetrunmounttimer) · [Italiano](IT-UO-Topic-movement#uogetrunmounttimer) · [Español](ES-UO-Topic-movement#uogetrunmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uogetrunmounttimer) · [日本語](JA-UO-Topic-movement#uogetrunmounttimer) · [한국어](KO-UO-Topic-movement#uogetrunmounttimer)
+[Українська](UO-Topic-movement#uo-getrunmounttimer) · [Русский](RU-UO-Topic-movement#uo-getrunmounttimer) · [English](EN-UO-Topic-movement#uo-getrunmounttimer) · [Deutsch](DE-UO-Topic-movement#uo-getrunmounttimer) · [Français](FR-UO-Topic-movement#uo-getrunmounttimer) · [Italiano](IT-UO-Topic-movement#uo-getrunmounttimer) · [Español](ES-UO-Topic-movement#uo-getrunmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getrunmounttimer) · [日本語](JA-UO-Topic-movement#uo-getrunmounttimer) · [한국어](KO-UO-Topic-movement#uo-getrunmounttimer)
 
 <a name="uo-getrunmounttimer-c-簽章"></a>
 ### C# 簽章
@@ -2979,7 +2989,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-10).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-3#helper-30b91a6684eafd46).
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2994,7 +3004,7 @@ case "getrunmounttimer": return new InjectionValue(state.RunMountTimer);
 <a name="uo-getrununmounttimer"></a>
 ## UO.GetRunUnMountTimer
 
-[Українська](UO-Topic-movement#uogetrununmounttimer) · [Русский](RU-UO-Topic-movement#uogetrununmounttimer) · [English](EN-UO-Topic-movement#uogetrununmounttimer) · [Deutsch](DE-UO-Topic-movement#uogetrununmounttimer) · [Français](FR-UO-Topic-movement#uogetrununmounttimer) · [Italiano](IT-UO-Topic-movement#uogetrununmounttimer) · [Español](ES-UO-Topic-movement#uogetrununmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uogetrununmounttimer) · [日本語](JA-UO-Topic-movement#uogetrununmounttimer) · [한국어](KO-UO-Topic-movement#uogetrununmounttimer)
+[Українська](UO-Topic-movement#uo-getrununmounttimer) · [Русский](RU-UO-Topic-movement#uo-getrununmounttimer) · [English](EN-UO-Topic-movement#uo-getrununmounttimer) · [Deutsch](DE-UO-Topic-movement#uo-getrununmounttimer) · [Français](FR-UO-Topic-movement#uo-getrununmounttimer) · [Italiano](IT-UO-Topic-movement#uo-getrununmounttimer) · [Español](ES-UO-Topic-movement#uo-getrununmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getrununmounttimer) · [日本語](JA-UO-Topic-movement#uo-getrununmounttimer) · [한국어](KO-UO-Topic-movement#uo-getrununmounttimer)
 
 <a name="uo-getrununmounttimer-c-簽章"></a>
 ### C# 簽章
@@ -3126,7 +3136,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-7).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-D#helper-d1ff5c2d53324701).
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3141,7 +3151,7 @@ case "getrununmounttimer": return new InjectionValue(state.RunUnmountTimer);
 <a name="uo-getwalkmounttimer"></a>
 ## UO.GetWalkMountTimer
 
-[Українська](UO-Topic-movement#uogetwalkmounttimer) · [Русский](RU-UO-Topic-movement#uogetwalkmounttimer) · [English](EN-UO-Topic-movement#uogetwalkmounttimer) · [Deutsch](DE-UO-Topic-movement#uogetwalkmounttimer) · [Français](FR-UO-Topic-movement#uogetwalkmounttimer) · [Italiano](IT-UO-Topic-movement#uogetwalkmounttimer) · [Español](ES-UO-Topic-movement#uogetwalkmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uogetwalkmounttimer) · [日本語](JA-UO-Topic-movement#uogetwalkmounttimer) · [한국어](KO-UO-Topic-movement#uogetwalkmounttimer)
+[Українська](UO-Topic-movement#uo-getwalkmounttimer) · [Русский](RU-UO-Topic-movement#uo-getwalkmounttimer) · [English](EN-UO-Topic-movement#uo-getwalkmounttimer) · [Deutsch](DE-UO-Topic-movement#uo-getwalkmounttimer) · [Français](FR-UO-Topic-movement#uo-getwalkmounttimer) · [Italiano](IT-UO-Topic-movement#uo-getwalkmounttimer) · [Español](ES-UO-Topic-movement#uo-getwalkmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getwalkmounttimer) · [日本語](JA-UO-Topic-movement#uo-getwalkmounttimer) · [한국어](KO-UO-Topic-movement#uo-getwalkmounttimer)
 
 <a name="uo-getwalkmounttimer-c-簽章"></a>
 ### C# 簽章
@@ -3274,7 +3284,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-10).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-9#helper-94b3a30973f11448).
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3289,7 +3299,7 @@ case "getwalkmounttimer": return new InjectionValue(state.WalkMountTimer);
 <a name="uo-getwalkunmounttimer"></a>
 ## UO.GetWalkUnmountTimer
 
-[Українська](UO-Topic-movement#uogetwalkunmounttimer) · [Русский](RU-UO-Topic-movement#uogetwalkunmounttimer) · [English](EN-UO-Topic-movement#uogetwalkunmounttimer) · [Deutsch](DE-UO-Topic-movement#uogetwalkunmounttimer) · [Français](FR-UO-Topic-movement#uogetwalkunmounttimer) · [Italiano](IT-UO-Topic-movement#uogetwalkunmounttimer) · [Español](ES-UO-Topic-movement#uogetwalkunmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uogetwalkunmounttimer) · [日本語](JA-UO-Topic-movement#uogetwalkunmounttimer) · [한국어](KO-UO-Topic-movement#uogetwalkunmounttimer)
+[Українська](UO-Topic-movement#uo-getwalkunmounttimer) · [Русский](RU-UO-Topic-movement#uo-getwalkunmounttimer) · [English](EN-UO-Topic-movement#uo-getwalkunmounttimer) · [Deutsch](DE-UO-Topic-movement#uo-getwalkunmounttimer) · [Français](FR-UO-Topic-movement#uo-getwalkunmounttimer) · [Italiano](IT-UO-Topic-movement#uo-getwalkunmounttimer) · [Español](ES-UO-Topic-movement#uo-getwalkunmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getwalkunmounttimer) · [日本語](JA-UO-Topic-movement#uo-getwalkunmounttimer) · [한국어](KO-UO-Topic-movement#uo-getwalkunmounttimer)
 
 <a name="uo-getwalkunmounttimer-c-簽章"></a>
 ### C# 簽章
@@ -3422,7 +3432,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-10).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-8#helper-8a6f53c3b388b9ba).
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3437,7 +3447,7 @@ case "getwalkunmounttimer": return new InjectionValue(state.WalkUnmountTimer);
 <a name="uo-ismoving"></a>
 ## UO.IsMoving
 
-[Українська](UO-Topic-movement#uoismoving) · [Русский](RU-UO-Topic-movement#uoismoving) · [English](EN-UO-Topic-movement#uoismoving) · [Deutsch](DE-UO-Topic-movement#uoismoving) · [Français](FR-UO-Topic-movement#uoismoving) · [Italiano](IT-UO-Topic-movement#uoismoving) · [Español](ES-UO-Topic-movement#uoismoving) · [繁體中文](ZH-TW-UO-Topic-movement#uoismoving) · [日本語](JA-UO-Topic-movement#uoismoving) · [한국어](KO-UO-Topic-movement#uoismoving)
+[Українська](UO-Topic-movement#uo-ismoving) · [Русский](RU-UO-Topic-movement#uo-ismoving) · [English](EN-UO-Topic-movement#uo-ismoving) · [Deutsch](DE-UO-Topic-movement#uo-ismoving) · [Français](FR-UO-Topic-movement#uo-ismoving) · [Italiano](IT-UO-Topic-movement#uo-ismoving) · [Español](ES-UO-Topic-movement#uo-ismoving) · [繁體中文](ZH-TW-UO-Topic-movement#uo-ismoving) · [日本語](JA-UO-Topic-movement#uo-ismoving) · [한국어](KO-UO-Topic-movement#uo-ismoving)
 
 <a name="uo-ismoving-c-簽章"></a>
 ### C# 簽章
@@ -3446,7 +3456,7 @@ case "getwalkunmounttimer": return new InjectionValue(state.WalkUnmountTimer);
 int UO.IsMoving();
 ```
 
-檢查角色的動作。
+讀取角色在用戶端地圖上的目前移動狀態。
 
 <a name="uo-ismoving-參數"></a>
 ### 參數
@@ -3456,7 +3466,7 @@ int UO.IsMoving();
 <a name="uo-ismoving-傳回值"></a>
 ### 傳回值
 
-int bool (1/0): 1 - 自動探路器處於活動狀態或角色佇列中仍有步驟； 0 - 兩者皆缺失或角色未載入。這並不是對實現目標或步驟數量的確認。
+傳回整數。`1` 表示正在走向另一個格子。`0` 表示原地停留、原地轉向或等待路徑計算。
 
 該命令的結果是一個數字標誌： 1 表示滿足條件， 0 - 未實現。後 var 結果=命令（...）檢查是否（結果！= 0) 或 if (結果 == 0）。儲存一次呼叫的結果：重複呼叫可以再次執行該操作或讀取已經變更的狀態。
 
@@ -3489,7 +3499,7 @@ UO.Print("IsMoving: " + Convert.ToString(result));
 **參數與執行流程：**
 
 - 空括號讀作 self。活動 — 編號 1 或 0；訊息文字用作分支處理的範例。
-- 1 - 自動探路器處於活動狀態或角色佇列中仍有步驟； 0 - 兩者皆缺失或角色未載入。這並不是對實現目標或步驟數量的確認。
+- 傳回整數。`1` 表示正在走向另一個格子。`0` 表示原地停留、原地轉向或等待路徑計算。
 
 ```csharp
 var active = UO.IsMoving();
@@ -3587,8 +3597,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.IsMoving`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoismoving).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](ZH-TW-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeismoving): `bridge.IsMoving()`.
+- [`InjectionScript.Runtime.InjectionApiUO.IsMoving`](ZH-TW-Runtime-Helpers-3#helper-3926f7f50155d8c9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](ZH-TW-Runtime-Helpers-F#helper-f441b7694ce5c2a7): `bridge.IsMoving()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3603,7 +3613,7 @@ public int IsMoving() => bridge.IsMoving();
 <a name="uo-isrunning"></a>
 ## UO.IsRunning
 
-[Українська](UO-Topic-movement#uoisrunning) · [Русский](RU-UO-Topic-movement#uoisrunning) · [English](EN-UO-Topic-movement#uoisrunning) · [Deutsch](DE-UO-Topic-movement#uoisrunning) · [Français](FR-UO-Topic-movement#uoisrunning) · [Italiano](IT-UO-Topic-movement#uoisrunning) · [Español](ES-UO-Topic-movement#uoisrunning) · [繁體中文](ZH-TW-UO-Topic-movement#uoisrunning) · [日本語](JA-UO-Topic-movement#uoisrunning) · [한국어](KO-UO-Topic-movement#uoisrunning)
+[Українська](UO-Topic-movement#uo-isrunning) · [Русский](RU-UO-Topic-movement#uo-isrunning) · [English](EN-UO-Topic-movement#uo-isrunning) · [Deutsch](DE-UO-Topic-movement#uo-isrunning) · [Français](FR-UO-Topic-movement#uo-isrunning) · [Italiano](IT-UO-Topic-movement#uo-isrunning) · [Español](ES-UO-Topic-movement#uo-isrunning) · [繁體中文](ZH-TW-UO-Topic-movement#uo-isrunning) · [日本語](JA-UO-Topic-movement#uo-isrunning) · [한국어](KO-UO-Topic-movement#uo-isrunning)
 
 <a name="uo-isrunning-c-簽章"></a>
 ### C# 簽章
@@ -3763,10 +3773,10 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-17).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](ZH-TW-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgegetrun): `bridge.GetRun(Arg(0, bridge.Self))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0, bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-5#helper-5e617299a76d225d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](ZH-TW-Runtime-Helpers-A#helper-a10a815b62b6f713): `bridge.GetRun(Arg(0, bridge.Self))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0, bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3781,7 +3791,7 @@ case "isrunning": return new InjectionValue(bridge.GetRun(Arg(0, bridge.Self)));
 <a name="uo-laststepquseddoor"></a>
 ## UO.LastStepQUsedDoor
 
-[Українська](UO-Topic-movement#uolaststepquseddoor) · [Русский](RU-UO-Topic-movement#uolaststepquseddoor) · [English](EN-UO-Topic-movement#uolaststepquseddoor) · [Deutsch](DE-UO-Topic-movement#uolaststepquseddoor) · [Français](FR-UO-Topic-movement#uolaststepquseddoor) · [Italiano](IT-UO-Topic-movement#uolaststepquseddoor) · [Español](ES-UO-Topic-movement#uolaststepquseddoor) · [繁體中文](ZH-TW-UO-Topic-movement#uolaststepquseddoor) · [日本語](JA-UO-Topic-movement#uolaststepquseddoor) · [한국어](KO-UO-Topic-movement#uolaststepquseddoor)
+[Українська](UO-Topic-movement#uo-laststepquseddoor) · [Русский](RU-UO-Topic-movement#uo-laststepquseddoor) · [English](EN-UO-Topic-movement#uo-laststepquseddoor) · [Deutsch](DE-UO-Topic-movement#uo-laststepquseddoor) · [Français](FR-UO-Topic-movement#uo-laststepquseddoor) · [Italiano](IT-UO-Topic-movement#uo-laststepquseddoor) · [Español](ES-UO-Topic-movement#uo-laststepquseddoor) · [繁體中文](ZH-TW-UO-Topic-movement#uo-laststepquseddoor) · [日本語](JA-UO-Topic-movement#uo-laststepquseddoor) · [한국어](KO-UO-Topic-movement#uo-laststepquseddoor)
 
 <a name="uo-laststepquseddoor-c-簽章"></a>
 ### C# 簽章
@@ -3909,8 +3919,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-17).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-F#helper-f6f5f16c273c671c).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3930,8 +3940,8 @@ case "laststepquseddoor":
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-17).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-F#helper-f6f5f16c273c671c).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3950,7 +3960,7 @@ case "laststepquseddoor":
 <a name="uo-move"></a>
 ## UO.Move
 
-[Українська](UO-Topic-movement#uomove) · [Русский](RU-UO-Topic-movement#uomove) · [English](EN-UO-Topic-movement#uomove) · [Deutsch](DE-UO-Topic-movement#uomove) · [Français](FR-UO-Topic-movement#uomove) · [Italiano](IT-UO-Topic-movement#uomove) · [Español](ES-UO-Topic-movement#uomove) · [繁體中文](ZH-TW-UO-Topic-movement#uomove) · [日本語](JA-UO-Topic-movement#uomove) · [한국어](KO-UO-Topic-movement#uomove)
+[Українська](UO-Topic-movement#uo-move) · [Русский](RU-UO-Topic-movement#uo-move) · [English](EN-UO-Topic-movement#uo-move) · [Deutsch](DE-UO-Topic-movement#uo-move) · [Français](FR-UO-Topic-movement#uo-move) · [Italiano](IT-UO-Topic-movement#uo-move) · [Español](ES-UO-Topic-movement#uo-move) · [繁體中文](ZH-TW-UO-Topic-movement#uo-move) · [日本語](JA-UO-Topic-movement#uo-move) · [한국어](KO-UO-Topic-movement#uo-move)
 
 <a name="uo-move-c-簽章"></a>
 ### C# 簽章
@@ -3959,7 +3969,7 @@ case "laststepquseddoor":
 int UO.Move();
 ```
 
-讀取是否有尚未完成的自動路線或角色步驟。
+讀取角色在用戶端地圖上的目前移動狀態。
 
 <a name="uo-move-參數"></a>
 ### 參數
@@ -3969,7 +3979,7 @@ int UO.Move();
 <a name="uo-move-傳回值"></a>
 ### 傳回值
 
-int 1 — 探路者處於活動狀態或步驟保留在角色動畫佇列中； 0 - 兩者皆缺失或角色未載入。這不是步數、達到先前目標的結果，也不是按住滑鼠的標誌。
+傳回整數。`1` 表示正在走向另一個格子。`0` 表示原地停留、原地轉向或等待路徑計算。
 
 該命令的結果是一個數字標誌： 1 表示滿足條件， 0 - 未實現。後 var 結果=命令（...）檢查是否（結果！= 0) 或 if (結果 == 0）。儲存一次呼叫的結果：重複呼叫可以再次執行該操作或讀取已經變更的狀態。
 
@@ -4089,9 +4099,9 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Move`](ZH-TW-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuomove).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Move`](ZH-TW-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgemove): `bridge.Move()`.
-- [`InjectionScript.Runtime.InjectionApiUO.Timer`](ZH-TW-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotimer): `Timer()`.
+- [`InjectionScript.Runtime.InjectionApiUO.Move`](ZH-TW-Runtime-Helpers-1#helper-154b50b709d95991).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Move`](ZH-TW-Runtime-Helpers-5#helper-51e2f2df2f86bdb0): `bridge.Move()`.
+- [`InjectionScript.Runtime.InjectionApiUO.Timer`](ZH-TW-Runtime-Helpers-D#helper-da88028ce0608a94): `Timer()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -4118,7 +4128,7 @@ public int Move()
 <a name="uo-moveoff"></a>
 ## UO.MoveOff
 
-[Українська](UO-Topic-movement#uomoveoff) · [Русский](RU-UO-Topic-movement#uomoveoff) · [English](EN-UO-Topic-movement#uomoveoff) · [Deutsch](DE-UO-Topic-movement#uomoveoff) · [Français](FR-UO-Topic-movement#uomoveoff) · [Italiano](IT-UO-Topic-movement#uomoveoff) · [Español](ES-UO-Topic-movement#uomoveoff) · [繁體中文](ZH-TW-UO-Topic-movement#uomoveoff) · [日本語](JA-UO-Topic-movement#uomoveoff) · [한국어](KO-UO-Topic-movement#uomoveoff)
+[Українська](UO-Topic-movement#uo-moveoff) · [Русский](RU-UO-Topic-movement#uo-moveoff) · [English](EN-UO-Topic-movement#uo-moveoff) · [Deutsch](DE-UO-Topic-movement#uo-moveoff) · [Français](FR-UO-Topic-movement#uo-moveoff) · [Italiano](IT-UO-Topic-movement#uo-moveoff) · [Español](ES-UO-Topic-movement#uo-moveoff) · [繁體中文](ZH-TW-UO-Topic-movement#uo-moveoff) · [日本語](JA-UO-Topic-movement#uo-moveoff) · [한국어](KO-UO-Topic-movement#uo-moveoff)
 
 <a name="uo-moveoff-c-簽章"></a>
 ### C# 簽章
@@ -4127,7 +4137,6 @@ public int Move()
 void UO.MoveOff();
 ```
 
-停用透過 API 按鍵步進移動。
 
 <a name="uo-moveoff-參數"></a>
 ### 參數
@@ -4169,7 +4178,6 @@ UO.MoveOff();
 **參數與執行流程：**
 
 - 沒有爭論。
-- 變更 MoveEnabled 旗標，沒有回傳值。
 
 ```csharp
 UO.MoveOff();
@@ -4225,8 +4233,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.MoveOff`](ZH-TW-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuomoveoff).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnableMove`](ZH-TW-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeenablemove): `bridge.EnableMove(false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.MoveOff`](ZH-TW-Runtime-Helpers-E#helper-ea8c1cf03da978bf).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnableMove`](ZH-TW-Runtime-Helpers-4#helper-4522f6fec946a11c): `bridge.EnableMove(false)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -4241,7 +4249,7 @@ public void MoveOff() => bridge.EnableMove(false);
 <a name="uo-moveon"></a>
 ## UO.MoveOn
 
-[Українська](UO-Topic-movement#uomoveon) · [Русский](RU-UO-Topic-movement#uomoveon) · [English](EN-UO-Topic-movement#uomoveon) · [Deutsch](DE-UO-Topic-movement#uomoveon) · [Français](FR-UO-Topic-movement#uomoveon) · [Italiano](IT-UO-Topic-movement#uomoveon) · [Español](ES-UO-Topic-movement#uomoveon) · [繁體中文](ZH-TW-UO-Topic-movement#uomoveon) · [日本語](JA-UO-Topic-movement#uomoveon) · [한국어](KO-UO-Topic-movement#uomoveon)
+[Українська](UO-Topic-movement#uo-moveon) · [Русский](RU-UO-Topic-movement#uo-moveon) · [English](EN-UO-Topic-movement#uo-moveon) · [Deutsch](DE-UO-Topic-movement#uo-moveon) · [Français](FR-UO-Topic-movement#uo-moveon) · [Italiano](IT-UO-Topic-movement#uo-moveon) · [Español](ES-UO-Topic-movement#uo-moveon) · [繁體中文](ZH-TW-UO-Topic-movement#uo-moveon) · [日本語](JA-UO-Topic-movement#uo-moveon) · [한국어](KO-UO-Topic-movement#uo-moveon)
 
 <a name="uo-moveon-c-簽章"></a>
 ### C# 簽章
@@ -4250,7 +4258,6 @@ public void MoveOff() => bridge.EnableMove(false);
 void UO.MoveOn();
 ```
 
-啟用透過 API 按鍵步進移動。
 
 <a name="uo-moveon-參數"></a>
 ### 參數
@@ -4292,7 +4299,6 @@ UO.MoveOn();
 **參數與執行流程：**
 
 - 沒有爭論。
-- 變更 MoveEnabled 旗標，沒有回傳值。
 
 ```csharp
 UO.MoveOn();
@@ -4311,8 +4317,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.MoveOn`](ZH-TW-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuomoveon).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnableMove`](ZH-TW-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeenablemove): `bridge.EnableMove(true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.MoveOn`](ZH-TW-Runtime-Helpers-3#helper-390b4557b5fb67a5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnableMove`](ZH-TW-Runtime-Helpers-4#helper-4522f6fec946a11c): `bridge.EnableMove(true)`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -4327,16 +4333,24 @@ public void MoveOn() => bridge.EnableMove(true);
 <a name="uo-movexy"></a>
 ## UO.MoveXY
 
-[Українська](UO-Topic-movement#uomovexy) · [Русский](RU-UO-Topic-movement#uomovexy) · [English](EN-UO-Topic-movement#uomovexy) · [Deutsch](DE-UO-Topic-movement#uomovexy) · [Français](FR-UO-Topic-movement#uomovexy) · [Italiano](IT-UO-Topic-movement#uomovexy) · [Español](ES-UO-Topic-movement#uomovexy) · [繁體中文](ZH-TW-UO-Topic-movement#uomovexy) · [日本語](JA-UO-Topic-movement#uomovexy) · [한국어](KO-UO-Topic-movement#uomovexy)
+[Українська](UO-Topic-movement#uo-movexy) · [Русский](RU-UO-Topic-movement#uo-movexy) · [English](EN-UO-Topic-movement#uo-movexy) · [Deutsch](DE-UO-Topic-movement#uo-movexy) · [Français](FR-UO-Topic-movement#uo-movexy) · [Italiano](IT-UO-Topic-movement#uo-movexy) · [Español](ES-UO-Topic-movement#uo-movexy) · [繁體中文](ZH-TW-UO-Topic-movement#uo-movexy) · [日本語](JA-UO-Topic-movement#uo-movexy) · [한국어](KO-UO-Topic-movement#uo-movexy)
 
 <a name="uo-movexy-c-簽章"></a>
 ### C# 簽章
 
 ```csharp
 dynamic UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running);
+int UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback);
+int UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout);
+int UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout, object? maxSteps);
+int UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout, object? maxSteps, object? maxDistance);
+int UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout, object? maxSteps, object? maxDistance, object? accuracyZ);
+int UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout, object? maxSteps, object? maxDistance, object? accuracyZ, object? avoidMobiles);
+int UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout, object? maxSteps, object? maxDistance, object? accuracyZ, object? avoidMobiles, object? openDoors);
+int UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout, object? maxSteps, object? maxDistance, object? accuracyZ, object? avoidMobiles, object? openDoors, object? stopOnStuck);
 ```
 
-使用五個必需參數將字元移到 X/Y 並等待結果。
+使用五個必需參數將字元移到 X/Y 並等待結果。 五個必要引數之後，可依照所示順序傳入最多八個選用引數。
 
 <a name="uo-movexy-參數"></a>
 ### 參數
@@ -4346,6 +4360,14 @@ dynamic UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accurac
 - `optimized` - true - 搜尋和檢查前進路徑的普通模式； false - 減少啟發式和最近步驟檢查。 false 不会禁用避障功能。
 - `accuracy` — 單元格中 X 和 Y 的公差：兩個偏差都必須在其中。值限制在0..20範圍內； 0 需要精確的 X/Y。
 - `running` - true/1 - 運行請求，false/0 - 步驟。伺服器運動延遲仍然存在；這不是速度倍增器。
+- `stepCallback` — 座標變更後要呼叫的已註冊函式名稱。傳入 0 或 null，或省略此引數，即可停用回呼。
+- `timeout` — 選用的等待上限，以毫秒計算。省略、傳入 0 或負值時，不另設等待上限。
+- `maxSteps` — 可限制偵測到的座標變化次數。省略、傳入 0 或負值時，不設此限制。兩次檢查之間可能已移動數格。
+- `maxDistance` — 可限制起點與目標之間的水平距離 max(abs(dx), abs(dy))。省略、傳入 0 或負值時，不另設距離上限。
+- `accuracyZ` — 高度容許誤差，範圍 0 至 255。目標高度取自呼叫 MoveXY 時角色的高度。0 要求高度完全相同，預設值 255 接受所有有效高度。
+- `avoidMobiles` — 傳入 true 時避開納入考量的角色。false 允許嘗試通過。省略時使用 moveThroughNPC 的設定，伺服器仍可拒絕通過。
+- `openDoors` — 傳入 true 時可嘗試開啟路上的門。省略時使用 moveOpenDoor 的設定。上鎖的門需要相應權限。
+- `stopOnStuck` — 預設為 false。傳入 true 時，路徑完成規劃後約 1,000 毫秒內若座標沒有改變，移動會結束並回傳 0。重新規劃路徑會重設這項計時，timeout 繼續計時。
 
 <a name="uo-movexy-傳回值"></a>
 ### 傳回值
@@ -4366,9 +4388,10 @@ int 1 - 在檢查結束時，角色處於給定容差 X/Y/Z 內，包括當他�
 - 結果考慮了客戶的本地位置；後續伺服器修正仍然是可能的。從不同的例程運行競爭的運動命令會改變角色的整體路線。
 - 設定moveCheckStamina、moveExitOnDisconnect、moveOpenDoor、moveThroughCorner、moveThroughNPC、moveHeuristicMult、moveTurnCost 和 moveBetweenTwoCorners 會影響性能。顯式的avoidMobiles/openDoors會覆寫本次呼叫的對應值。
 - 結果0並不能顯示確切的原因。檢查座標、連結、體力和日誌；不要在沒有 UO.Wait 和嘗試次數限制的情況下無休止地重複該動作。
-- 呼叫時取目標Z，公差Z=255。 如需明確指定目標高度，請使用 MoveXYZ。
 - 主橋記錄請求編號、玩家/探路者/地圖實例和地圖索引。新請求、上下文變更或最終拒絕都會給予 0；在讀取座標和最後一次回調後重複檢查。超時、maxSteps和callback=0僅停止已儲存的請求，而不是新的外部路由。臨時封鎖，雖然恢復仍然有效，但不會失去控球權：等待繼續。對於沒有IApiMovementOwnershipBridge的外部legacy-bridge，保留先前的相容機制。
 - 僅當相應活動請求被拒絕時，通用探路者最多可儲存 8 2000 毫秒的暫時 X/Y/Z 方向禁止。輪換、未知順序、重新同步和舊/外來請求不會產生此類禁止。新的外部請求和地圖/玩家上下文的遺失會清除它們。載入的幾何搜尋嘗試繞過過渡；它不知道所有伺服器障礙。在不更改玩家 X/Y/Z 的情況下，允許最多 8 內部重新計算，並暫停至少 40 毫秒。沒有完整的路徑或預算已用完 - 路線結束。處理完提交的步驟後，協調任務完成； mobile-Follow 可能會因延遲而重試。
+
+回調步驟進入 C# 明確註冊透過 RegisterStepCallback(name, Func<int,int,int,bool>) 或函數<int,int,int,int>。 x/y/z 座標傳輸為 int; false/0 停止路線， true/非零數字繼續。該註冊在當前執行中有效，並隨之釋放。
 
 <a name="uo-movexy-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -4471,6 +4494,18 @@ class ScriptScenario
 }
 ```
 
+<a name="uo-movexy-stamina-timeout-example"></a>
+#### 包含耐力檢查與逾時的範例
+
+```csharp
+using (global::ClassicUO.CSharp.CSharpScriptContext.Current.RegisterStepCallback(
+    "AfterStep", (int x, int y, int z) => UO.Stamina() > 10))
+{
+    int arrived = UO.MoveXY(UO.GetX() + 2, UO.GetY(), true, 0, false, "AfterStep", 5000);
+    UO.Print("MoveXY: " + Convert.ToString(arrived));
+}
+```
+
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-movexy-命令實作"></a>
 ### 命令實作
@@ -4485,11 +4520,11 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-13).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::MoveTo`](ZH-TW-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitymoveto): `MoveTo(Arg(0), Arg(1), bridge.GetZ(bridge.Self), Arg(3), Arg(4) != 0, 255, Arg(2) != 0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](ZH-TW-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgegetz): `bridge.GetZ(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-1#helper-1d551c3e6f81d380).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::MoveTo`](ZH-TW-Runtime-Helpers-1#helper-199391bf84b8bf39): `MoveTo(Arg(0), Arg(1), bridge.GetZ(bridge.Self), Arg(3), Arg(4) != 0, 255, Arg(2) != 0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](ZH-TW-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](ZH-TW-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -4506,7 +4541,7 @@ case "movexy":
 <a name="uo-movexyz"></a>
 ## UO.MoveXYZ
 
-[Українська](UO-Topic-movement#uomovexyz) · [Русский](RU-UO-Topic-movement#uomovexyz) · [English](EN-UO-Topic-movement#uomovexyz) · [Deutsch](DE-UO-Topic-movement#uomovexyz) · [Français](FR-UO-Topic-movement#uomovexyz) · [Italiano](IT-UO-Topic-movement#uomovexyz) · [Español](ES-UO-Topic-movement#uomovexyz) · [繁體中文](ZH-TW-UO-Topic-movement#uomovexyz) · [日本語](JA-UO-Topic-movement#uomovexyz) · [한국어](KO-UO-Topic-movement#uomovexyz)
+[Українська](UO-Topic-movement#uo-movexyz) · [Русский](RU-UO-Topic-movement#uo-movexyz) · [English](EN-UO-Topic-movement#uo-movexyz) · [Deutsch](DE-UO-Topic-movement#uo-movexyz) · [Français](FR-UO-Topic-movement#uo-movexyz) · [Italiano](IT-UO-Topic-movement#uo-movexyz) · [Español](ES-UO-Topic-movement#uo-movexyz) · [繁體中文](ZH-TW-UO-Topic-movement#uo-movexyz) · [日本語](JA-UO-Topic-movement#uo-movexyz) · [한국어](KO-UO-Topic-movement#uo-movexyz)
 
 <a name="uo-movexyz-c-簽章"></a>
 ### C# 簽章
@@ -4551,7 +4586,6 @@ int 1 - 在檢查結束時，角色處於給定容差 X/Y/Z 內，包括當他�
 - 步驟4：如果步驟失敗或出現新的障礙物，客戶端可以從目前位置重新計算路線。嘗試是有限的。當發生超時或達到超出目標的可觀察運動限制時，運動將停止並出現 0。
 - 步驟5：運動結束後，將客戶的實際X/Y/Z與目標進行比較。需要有abs(X-x)<=accuracyXY、abs(Y-y)<=accuracyXY和abs(Z-z)<=accuracyZ。例如，對於1279/540/20，公差為1和2X=1278..1280是適當的， Y=539..541，Z=18..22。
 - 最小形式包含六個參數：UO.MoveXYZ(1279,540,20,1,2,true)。其他參數依超時順序加到右側，maxSteps、avoidMobiles、openDoors。要指定openDoors，先前的位置也必須通過；不支援逗號之間的空格。
-- MoveXYZ將目標高度作為第三個參數。 此運行時中沒有MoveXYZ的回呼。
 - 路線屬於啟動它的程序：其緊急停止會取消剩餘的自動路徑。如果另一個跑步或用戶已經替換了該路線，則取消前所有者不會影響新路線。已發送的步驟不會被撤銷。
 - SetBadLocation和SetBadObject用作路徑啟動時當前運行時間禁止的快照。它們在內部重新計算期間被保存。更改或清除清單會影響下一條路線，而不是覆蓋已經在進行中的路線。
 - UO.LimitMove 控制目的地距離：預設 2000，0 無限制。沒有隱藏的 4096 步／節點或 10000 節點上限。工作分批執行並可停止。GetPathArray 會套用 moveThroughNPC 的體力門檻與 moveOpenDoor。
@@ -4734,8 +4768,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](ZH-TW-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-movexyz).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](ZH-TW-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuocompactmovexyz): `CompactMoveXYZ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](ZH-TW-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -4753,8 +4787,8 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](ZH-TW-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-movexyz).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](ZH-TW-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuocompactmovexyz): `CompactMoveXYZ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](ZH-TW-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -4772,8 +4806,8 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](ZH-TW-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-movexyz).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](ZH-TW-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuocompactmovexyz): `CompactMoveXYZ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](ZH-TW-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -4791,8 +4825,8 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](ZH-TW-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-movexyz).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](ZH-TW-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuocompactmovexyz): `CompactMoveXYZ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](ZH-TW-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -4810,8 +4844,8 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](ZH-TW-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-movexyz).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](ZH-TW-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuocompactmovexyz): `CompactMoveXYZ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](ZH-TW-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -4828,7 +4862,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 <a name="uo-moverstop"></a>
 ## UO.MoverStop
 
-[Українська](UO-Topic-movement#uomoverstop) · [Русский](RU-UO-Topic-movement#uomoverstop) · [English](EN-UO-Topic-movement#uomoverstop) · [Deutsch](DE-UO-Topic-movement#uomoverstop) · [Français](FR-UO-Topic-movement#uomoverstop) · [Italiano](IT-UO-Topic-movement#uomoverstop) · [Español](ES-UO-Topic-movement#uomoverstop) · [繁體中文](ZH-TW-UO-Topic-movement#uomoverstop) · [日本語](JA-UO-Topic-movement#uomoverstop) · [한국어](KO-UO-Topic-movement#uomoverstop)
+[Українська](UO-Topic-movement#uo-moverstop) · [Русский](RU-UO-Topic-movement#uo-moverstop) · [English](EN-UO-Topic-movement#uo-moverstop) · [Deutsch](DE-UO-Topic-movement#uo-moverstop) · [Français](FR-UO-Topic-movement#uo-moverstop) · [Italiano](IT-UO-Topic-movement#uo-moverstop) · [Español](ES-UO-Topic-movement#uo-moverstop) · [繁體中文](ZH-TW-UO-Topic-movement#uo-moverstop) · [日本語](JA-UO-Topic-movement#uo-moverstop) · [한국어](KO-UO-Topic-movement#uo-moverstop)
 
 <a name="uo-moverstop-c-簽章"></a>
 ### C# 簽章
@@ -4960,8 +4994,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-12).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StopMoving`](ZH-TW-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgestopmoving): `bridge.StopMoving()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](ZH-TW-Runtime-Helpers-C#helper-cb77bbb81037f93d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StopMoving`](ZH-TW-Runtime-Helpers-F#helper-f8d64fb3c413a3c5): `bridge.StopMoving()`.
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -4976,7 +5010,7 @@ case "moverstop": bridge.StopMoving(); return InjectionValue.Unit;
 <a name="uo-moving"></a>
 ## UO.Moving
 
-[Українська](UO-Topic-movement#uomoving) · [Русский](RU-UO-Topic-movement#uomoving) · [English](EN-UO-Topic-movement#uomoving) · [Deutsch](DE-UO-Topic-movement#uomoving) · [Français](FR-UO-Topic-movement#uomoving) · [Italiano](IT-UO-Topic-movement#uomoving) · [Español](ES-UO-Topic-movement#uomoving) · [繁體中文](ZH-TW-UO-Topic-movement#uomoving) · [日本語](JA-UO-Topic-movement#uomoving) · [한국어](KO-UO-Topic-movement#uomoving)
+[Українська](UO-Topic-movement#uo-moving) · [Русский](RU-UO-Topic-movement#uo-moving) · [English](EN-UO-Topic-movement#uo-moving) · [Deutsch](DE-UO-Topic-movement#uo-moving) · [Français](FR-UO-Topic-movement#uo-moving) · [Italiano](IT-UO-Topic-movement#uo-moving) · [Español](ES-UO-Topic-movement#uo-moving) · [繁體中文](ZH-TW-UO-Topic-movement#uo-moving) · [日本語](JA-UO-Topic-movement#uo-moving) · [한국어](KO-UO-Topic-movement#uo-moving)
 
 <a name="uo-moving-c-簽章"></a>
 ### C# 簽章
@@ -4985,7 +5019,7 @@ case "moverstop": bridge.StopMoving(); return InjectionValue.Unit;
 int UO.Moving();
 ```
 
-檢查角色的動作。
+讀取角色在用戶端地圖上的目前移動狀態。
 
 <a name="uo-moving-參數"></a>
 ### 參數
@@ -4995,7 +5029,7 @@ int UO.Moving();
 <a name="uo-moving-傳回值"></a>
 ### 傳回值
 
-int bool (1/0): 1 - 自動探路器處於活動狀態或角色佇列中仍有步驟； 0 - 兩者皆缺失或角色未載入。這並不是對實現目標或步驟數量的確認。
+傳回整數。`1` 表示正在走向另一個格子。`0` 表示原地停留、原地轉向或等待路徑計算。
 
 該命令的結果是一個數字標誌： 1 表示滿足條件， 0 - 未實現。後 var 結果=命令（...）檢查是否（結果！= 0) 或 if (結果 == 0）。儲存一次呼叫的結果：重複呼叫可以再次執行該操作或讀取已經變更的狀態。
 
@@ -5028,7 +5062,7 @@ UO.Print("Moving: " + Convert.ToString(result));
 **參數與執行流程：**
 
 - 空括號讀作 self。活動 — 編號 1 或 0；訊息文字用作分支處理的範例。
-- 1 - 自動探路器處於活動狀態或角色佇列中仍有步驟； 0 - 兩者皆缺失或角色未載入。這並不是對實現目標或步驟數量的確認。
+- 傳回整數。`1` 表示正在走向另一個格子。`0` 表示原地停留、原地轉向或等待路徑計算。
 
 ```csharp
 var active = UO.Moving();
@@ -5126,8 +5160,8 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Moving]`](ZH-TW-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-moving).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](ZH-TW-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeismoving): `bridge.IsMoving()`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Moving]`](Runtime-Helpers-F.md#helper-f340681abf4115e4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](ZH-TW-Runtime-Helpers-F#helper-f441b7694ce5c2a7): `bridge.IsMoving()`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
 
@@ -5138,7 +5172,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 ```
 
 **建立 API:** 這些函式負責註冊 API，不會在每次命令呼叫時重新執行。
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](ZH-TW-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](ZH-TW-Runtime-Helpers-1#helper-1127a889e367028d).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 

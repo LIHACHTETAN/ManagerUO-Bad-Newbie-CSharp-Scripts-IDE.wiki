@@ -7,7 +7,7 @@
 Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
 
 <a id="api-uo-backpack"></a>
-### [UO.Backpack](UO-Topic-containers#uobackpack)
+### [UO.Backpack](UO-Topic-containers#uo-backpack)
 
 [Контейнери](UO-Topic-containers)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-connected"></a>
-### [UO.Connected](UO-Topic-client-connection#uoconnected-1)
+### [UO.Connected](UO-Topic-client-connection#uo-connected)
 
 [Клієнт і підключення](UO-Topic-client-connection)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-dir"></a>
-### [UO.Dir](UO-Topic-movement#uodir)
+### [UO.Dir](UO-Topic-movement#uo-dir)
 
 [Рух](UO-Topic-movement)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-direction"></a>
-### [UO.Direction](UO-Topic-movement#uodirection)
+### [UO.Direction](UO-Topic-movement#uo-direction)
 
 [Рух](UO-Topic-movement)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-finditem"></a>
-### [UO.FindItem](UO-Topic-search#uofinditem)
+### [UO.FindItem](UO-Topic-search#uo-finditem)
 
 [Пошук](UO-Topic-search)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-followers"></a>
-### [UO.Followers](UO-Topic-mobiles#uofollowers)
+### [UO.Followers](UO-Topic-mobiles#uo-followers)
 
 [Персонажі та істоти](UO-Topic-mobiles)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-followersmax"></a>
-### [UO.FollowersMax](UO-Topic-mobiles#uofollowersmax)
+### [UO.FollowersMax](UO-Topic-mobiles#uo-followersmax)
 
 [Персонажі та істоти](UO-Topic-mobiles)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-getfollowers"></a>
-### [UO.GetFollowers](UO-Topic-mobiles#uogetfollowers)
+### [UO.GetFollowers](UO-Topic-mobiles#uo-getfollowers)
 
 [Персонажі та істоти](UO-Topic-mobiles)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-getfollowersmax"></a>
-### [UO.GetFollowersMax](UO-Topic-mobiles#uogetfollowersmax)
+### [UO.GetFollowersMax](UO-Topic-mobiles#uo-getfollowersmax)
 
 [Персонажі та істоти](UO-Topic-mobiles)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-getgold"></a>
-### [UO.GetGold](UO-Topic-character-Part-2#uogetgold)
+### [UO.GetGold](UO-Topic-character-Part-2#uo-getgold)
 
 [Персонаж](UO-Topic-character)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-getpetscurrent"></a>
-### [UO.GetPetsCurrent](UO-Topic-mobiles#uogetpetscurrent)
+### [UO.GetPetsCurrent](UO-Topic-mobiles#uo-getpetscurrent)
 
 [Персонажі та істоти](UO-Topic-mobiles)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-getpetsmax"></a>
-### [UO.GetPetsMax](UO-Topic-mobiles#uogetpetsmax)
+### [UO.GetPetsMax](UO-Topic-mobiles#uo-getpetsmax)
 
 [Персонажі та істоти](UO-Topic-mobiles)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-getworldnum"></a>
-### [UO.GetWorldNum](UO-Topic-world-geometry#uogetworldnum)
+### [UO.GetWorldNum](UO-Topic-world-geometry#uo-getworldnum)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-gold"></a>
-### [UO.Gold](UO-Topic-character-Part-3#uogold)
+### [UO.Gold](UO-Topic-character-Part-3#uo-gold)
 
 [Персонаж](UO-Topic-character)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-ismoving"></a>
-### [UO.IsMoving](UO-Topic-movement#uoismoving)
+### [UO.IsMoving](UO-Topic-movement#uo-ismoving)
 
 [Рух](UO-Topic-movement)
 
@@ -127,7 +127,7 @@
 
 
 <a id="api-uo-isonline"></a>
-### [UO.IsOnline](UO-Topic-client-connection#uoisonline)
+### [UO.IsOnline](UO-Topic-client-connection#uo-isonline)
 
 [Клієнт і підключення](UO-Topic-client-connection)
 
@@ -135,7 +135,7 @@
 
 
 <a id="api-uo-laststatus"></a>
-### [UO.LastStatus](UO-Topic-character-Part-3#uolaststatus)
+### [UO.LastStatus](UO-Topic-character-Part-3#uo-laststatus)
 
 [Персонаж](UO-Topic-character)
 
@@ -143,7 +143,7 @@
 
 
 <a id="api-uo-lasttarget"></a>
-### [UO.LastTarget](UO-Topic-targeting#uolasttarget)
+### [UO.LastTarget](UO-Topic-targeting#uo-lasttarget)
 
 [Targeting](UO-Topic-targeting)
 
@@ -151,7 +151,7 @@
 
 
 <a id="api-uo-moving"></a>
-### [UO.Moving](UO-Topic-movement#uomoving)
+### [UO.Moving](UO-Topic-movement#uo-moving)
 
 [Рух](UO-Topic-movement)
 
@@ -159,7 +159,7 @@
 
 
 <a id="api-uo-name"></a>
-### [UO.Name](UO-Topic-items-Part-2#uoname)
+### [UO.Name](UO-Topic-items-Part-2#uo-name)
 
 [Предмети](UO-Topic-items)
 
@@ -167,7 +167,7 @@
 
 
 <a id="api-uo-online"></a>
-### [UO.Online](UO-Topic-client-connection#uoonline)
+### [UO.Online](UO-Topic-client-connection#uo-online)
 
 [Клієнт і підключення](UO-Topic-client-connection)
 
@@ -175,7 +175,7 @@
 
 
 <a id="api-uo-petscurrent"></a>
-### [UO.PetsCurrent](UO-Topic-mobiles#uopetscurrent)
+### [UO.PetsCurrent](UO-Topic-mobiles#uo-petscurrent)
 
 [Персонажі та істоти](UO-Topic-mobiles)
 
@@ -183,7 +183,7 @@
 
 
 <a id="api-uo-petsmax"></a>
-### [UO.PetsMax](UO-Topic-mobiles#uopetsmax)
+### [UO.PetsMax](UO-Topic-mobiles#uo-petsmax)
 
 [Персонажі та істоти](UO-Topic-mobiles)
 
@@ -191,7 +191,7 @@
 
 
 <a id="api-uo-self"></a>
-### [UO.Self](UO-Topic-character-Part-4#uoself)
+### [UO.Self](UO-Topic-character-Part-4#uo-self)
 
 [Персонаж](UO-Topic-character)
 
@@ -199,7 +199,7 @@
 
 
 <a id="api-uo-worldnum"></a>
-### [UO.WorldNum](UO-Topic-world-geometry-Part-2#uoworldnum)
+### [UO.WorldNum](UO-Topic-world-geometry-Part-2#uo-worldnum)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -207,7 +207,7 @@
 
 
 <a id="api-uo-x"></a>
-### [UO.X](UO-Topic-world-geometry-Part-2#uox)
+### [UO.X](UO-Topic-world-geometry-Part-2#uo-x)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -215,7 +215,7 @@
 
 
 <a id="api-uo-y"></a>
-### [UO.Y](UO-Topic-world-geometry-Part-2#uoy)
+### [UO.Y](UO-Topic-world-geometry-Part-2#uo-y)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 
@@ -223,7 +223,7 @@
 
 
 <a id="api-uo-z"></a>
-### [UO.Z](UO-Topic-world-geometry-Part-2#uoz)
+### [UO.Z](UO-Topic-world-geometry-Part-2#uo-z)
 
 [Світ і геометрія](UO-Topic-world-geometry)
 

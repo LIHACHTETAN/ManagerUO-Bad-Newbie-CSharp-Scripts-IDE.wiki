@@ -4,6 +4,6 @@
 
 [ホーム](JA-Home) · [C#](JA-CSharp-Language-Manual) ​​· [IDE](JA-CSharp-IDE) · [API](JA-Runtime-API-Alphabetical-Index) · [例](JA-Examples-and-Recipes)
 
-- [UO.GetX](JA-UO-Topic-world-geometry#uogetx)
-- [UO.GetY](JA-UO-Topic-world-geometry#uogety)
-- [UO.Print](JA-UO-Topic-client-ui#uoprint-1)
+- [UO.GetX](JA-UO-Topic-world-geometry#uo-getx)
+- [UO.GetY](JA-UO-Topic-world-geometry#uo-gety)
+- [UO.Print](JA-UO-Topic-client-ui#uo-print)

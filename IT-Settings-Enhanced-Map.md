@@ -2,7 +2,7 @@
 
 # EnhancedMap: server, partecipanti e mappa condivisa
 
-Le mappe integrate in Manager, Full_Client e Client si collegano ai server EnhancedMap compatibili. I tre programmi condividono profili dei server e dati della mappa. Seleziona un personaggio in Manager: la sua sessione di gioco possiede la connessione e continua a funzionare con la finestra di gioco chiusa.
+Le mappe integrate in Manager e Full_Client si collegano ai server EnhancedMap compatibili. Entrambi i programmi condividono profili dei server e dati della mappa. Seleziona un personaggio in Manager: la sua sessione di gioco possiede la connessione e continua a funzionare con la finestra di gioco chiusa.
 
 ## Connessione
 
@@ -67,7 +67,7 @@ var characterY = UO.GetY("self");
 UO.Print($"X={characterX}; Y={characterY}");
 ```
 
-[UO.GetX](IT-UO-Topic-world-geometry#uogetx) · [UO.GetY](IT-UO-Topic-world-geometry#uogety) · [C# Scripts IDE](IT-CSharp-IDE)
+UO.GetX · UO.GetY · [C# Scripts IDE](IT-CSharp-IDE)
 
 ## Controlli della mappa Manager
 
@@ -77,7 +77,7 @@ Pulsanti, opzioni, connessioni, marcatori, coordinate e distanze sono riuniti so
 <!-- ENHANCEDMAP-CONTEXT-ENTRY -->
 ## Aprire EnhancedMap nel client grafico
 
-In Client o Full_Client fare clic destro nella mappa e scegliere **Server EnhancedMap** nella parte centrale del menu contestuale. Si apre la finestra esistente di connessioni, partecipanti, chat, indicatori e comandi; un’altra selezione la porta in primo piano. Il pulsante separato sopra la mappa è stato rimosso. I controlli superiori della mappa del Manager funzionano come prima.
+In Full_Client fare clic destro nella mappa e scegliere **Server EnhancedMap** nella parte centrale del menu contestuale. Si apre la finestra esistente di connessioni, partecipanti, chat, indicatori e comandi; un’altra selezione la porta in primo piano. Il pulsante separato sopra la mappa è stato rimosso. I controlli superiori della mappa del Manager funzionano come prima.
 
 <!-- OPTIONS-PAGE-HELP -->
 In Options, Default ripristina la pagina selezionata, Apply applica le modifiche mantenendo aperta la pagina e Cancel scarta le modifiche non ancora applicate. I contenuti lunghi scorrono nella pagina e i controlli restano nei suoi limiti. Dopo aver ridimensionato la finestra di gioco con Options già aperto, chiudere e riaprire Options se occorre aggiornare la disposizione.

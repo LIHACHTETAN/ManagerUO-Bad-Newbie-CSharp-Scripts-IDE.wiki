@@ -7,7 +7,7 @@
 Каждая команда открывает карточку с C#-сигнатурами, параметрами и несколькими самостоятельными примерами.
 
 <a id="api-uo-backpack"></a>
-### [UO.Backpack](RU-UO-Topic-containers#uobackpack)
+### [UO.Backpack](RU-UO-Topic-containers#uo-backpack)
 
 [Контейнеры](RU-UO-Topic-containers)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-connected"></a>
-### [UO.Connected](RU-UO-Topic-client-connection#uoconnected-1)
+### [UO.Connected](RU-UO-Topic-client-connection#uo-connected)
 
 [Клиент и подключение](RU-UO-Topic-client-connection)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-dir"></a>
-### [UO.Dir](RU-UO-Topic-movement#uodir)
+### [UO.Dir](RU-UO-Topic-movement#uo-dir)
 
 [Движение](RU-UO-Topic-movement)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-direction"></a>
-### [UO.Direction](RU-UO-Topic-movement#uodirection)
+### [UO.Direction](RU-UO-Topic-movement#uo-direction)
 
 [Движение](RU-UO-Topic-movement)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-finditem"></a>
-### [UO.FindItem](RU-UO-Topic-search#uofinditem)
+### [UO.FindItem](RU-UO-Topic-search#uo-finditem)
 
 [Поиск](RU-UO-Topic-search)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-followers"></a>
-### [UO.Followers](RU-UO-Topic-mobiles#uofollowers)
+### [UO.Followers](RU-UO-Topic-mobiles#uo-followers)
 
 [Персонажи и существа](RU-UO-Topic-mobiles)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-followersmax"></a>
-### [UO.FollowersMax](RU-UO-Topic-mobiles#uofollowersmax)
+### [UO.FollowersMax](RU-UO-Topic-mobiles#uo-followersmax)
 
 [Персонажи и существа](RU-UO-Topic-mobiles)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-getfollowers"></a>
-### [UO.GetFollowers](RU-UO-Topic-mobiles#uogetfollowers)
+### [UO.GetFollowers](RU-UO-Topic-mobiles#uo-getfollowers)
 
 [Персонажи и существа](RU-UO-Topic-mobiles)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-getfollowersmax"></a>
-### [UO.GetFollowersMax](RU-UO-Topic-mobiles#uogetfollowersmax)
+### [UO.GetFollowersMax](RU-UO-Topic-mobiles#uo-getfollowersmax)
 
 [Персонажи и существа](RU-UO-Topic-mobiles)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-getgold"></a>
-### [UO.GetGold](RU-UO-Topic-character-Part-2#uogetgold)
+### [UO.GetGold](RU-UO-Topic-character-Part-2#uo-getgold)
 
 [Персонаж](RU-UO-Topic-character)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-getpetscurrent"></a>
-### [UO.GetPetsCurrent](RU-UO-Topic-mobiles#uogetpetscurrent)
+### [UO.GetPetsCurrent](RU-UO-Topic-mobiles#uo-getpetscurrent)
 
 [Персонажи и существа](RU-UO-Topic-mobiles)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-getpetsmax"></a>
-### [UO.GetPetsMax](RU-UO-Topic-mobiles#uogetpetsmax)
+### [UO.GetPetsMax](RU-UO-Topic-mobiles#uo-getpetsmax)
 
 [Персонажи и существа](RU-UO-Topic-mobiles)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-getworldnum"></a>
-### [UO.GetWorldNum](RU-UO-Topic-world-geometry#uogetworldnum)
+### [UO.GetWorldNum](RU-UO-Topic-world-geometry#uo-getworldnum)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-gold"></a>
-### [UO.Gold](RU-UO-Topic-character-Part-3#uogold)
+### [UO.Gold](RU-UO-Topic-character-Part-3#uo-gold)
 
 [Персонаж](RU-UO-Topic-character)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-ismoving"></a>
-### [UO.IsMoving](RU-UO-Topic-movement#uoismoving)
+### [UO.IsMoving](RU-UO-Topic-movement#uo-ismoving)
 
 [Движение](RU-UO-Topic-movement)
 
@@ -127,7 +127,7 @@
 
 
 <a id="api-uo-isonline"></a>
-### [UO.IsOnline](RU-UO-Topic-client-connection#uoisonline)
+### [UO.IsOnline](RU-UO-Topic-client-connection#uo-isonline)
 
 [Клиент и подключение](RU-UO-Topic-client-connection)
 
@@ -135,7 +135,7 @@
 
 
 <a id="api-uo-laststatus"></a>
-### [UO.LastStatus](RU-UO-Topic-character-Part-3#uolaststatus)
+### [UO.LastStatus](RU-UO-Topic-character-Part-3#uo-laststatus)
 
 [Персонаж](RU-UO-Topic-character)
 
@@ -143,7 +143,7 @@
 
 
 <a id="api-uo-lasttarget"></a>
-### [UO.LastTarget](RU-UO-Topic-targeting#uolasttarget)
+### [UO.LastTarget](RU-UO-Topic-targeting#uo-lasttarget)
 
 [Targeting](RU-UO-Topic-targeting)
 
@@ -151,7 +151,7 @@
 
 
 <a id="api-uo-moving"></a>
-### [UO.Moving](RU-UO-Topic-movement#uomoving)
+### [UO.Moving](RU-UO-Topic-movement#uo-moving)
 
 [Движение](RU-UO-Topic-movement)
 
@@ -159,7 +159,7 @@
 
 
 <a id="api-uo-name"></a>
-### [UO.Name](RU-UO-Topic-items-Part-2#uoname)
+### [UO.Name](RU-UO-Topic-items-Part-2#uo-name)
 
 [Предметы](RU-UO-Topic-items)
 
@@ -167,7 +167,7 @@
 
 
 <a id="api-uo-online"></a>
-### [UO.Online](RU-UO-Topic-client-connection#uoonline)
+### [UO.Online](RU-UO-Topic-client-connection#uo-online)
 
 [Клиент и подключение](RU-UO-Topic-client-connection)
 
@@ -175,7 +175,7 @@
 
 
 <a id="api-uo-petscurrent"></a>
-### [UO.PetsCurrent](RU-UO-Topic-mobiles#uopetscurrent)
+### [UO.PetsCurrent](RU-UO-Topic-mobiles#uo-petscurrent)
 
 [Персонажи и существа](RU-UO-Topic-mobiles)
 
@@ -183,7 +183,7 @@
 
 
 <a id="api-uo-petsmax"></a>
-### [UO.PetsMax](RU-UO-Topic-mobiles#uopetsmax)
+### [UO.PetsMax](RU-UO-Topic-mobiles#uo-petsmax)
 
 [Персонажи и существа](RU-UO-Topic-mobiles)
 
@@ -191,7 +191,7 @@
 
 
 <a id="api-uo-self"></a>
-### [UO.Self](RU-UO-Topic-character-Part-4#uoself)
+### [UO.Self](RU-UO-Topic-character-Part-4#uo-self)
 
 [Персонаж](RU-UO-Topic-character)
 
@@ -199,7 +199,7 @@
 
 
 <a id="api-uo-worldnum"></a>
-### [UO.WorldNum](RU-UO-Topic-world-geometry-Part-2#uoworldnum)
+### [UO.WorldNum](RU-UO-Topic-world-geometry-Part-2#uo-worldnum)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
@@ -207,7 +207,7 @@
 
 
 <a id="api-uo-x"></a>
-### [UO.X](RU-UO-Topic-world-geometry-Part-2#uox)
+### [UO.X](RU-UO-Topic-world-geometry-Part-2#uo-x)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
@@ -215,7 +215,7 @@
 
 
 <a id="api-uo-y"></a>
-### [UO.Y](RU-UO-Topic-world-geometry-Part-2#uoy)
+### [UO.Y](RU-UO-Topic-world-geometry-Part-2#uo-y)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 
@@ -223,7 +223,7 @@
 
 
 <a id="api-uo-z"></a>
-### [UO.Z](RU-UO-Topic-world-geometry-Part-2#uoz)
+### [UO.Z](RU-UO-Topic-world-geometry-Part-2#uo-z)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 

@@ -24,13 +24,13 @@ Several spellings are used: `Copper/Cooper`, `Coper`, `Mythril/Mythrill`; The sp
 
 | Iron | Dull Copper | Shadow Iron |
 | --- | --- | --- |
-| ![Iron ingots](images/aop/resources/ingot-iron.gif) | ![Dull Copper ingots](images/aop/resources/ingot-dull-copper.gif) | ![Shadow Iron ingots](images/aop/resources/ingot-shadow-iron.gif) |
+| ![Iron ingots](../images/aop/resources/ingot-iron.gif) | ![Dull Copper ingots](../images/aop/resources/ingot-dull-copper.gif) | ![Shadow Iron ingots](../images/aop/resources/ingot-shadow-iron.gif) |
 | Copper | Bronze | Gold |
 | --- | --- | --- |
-| ![Copper ingots](images/aop/resources/ingot-copper.gif) | ![Bronze ingots](images/aop/resources/ingot-bronze.gif) | ![Gold ingots](images/aop/resources/ingot-gold.gif) |
+| ![Copper ingots](../images/aop/resources/ingot-copper.gif) | ![Bronze ingots](../images/aop/resources/ingot-bronze.gif) | ![Gold ingots](../images/aop/resources/ingot-gold.gif) |
 | Agapite | Verite | Valorite |
 | --- | --- | --- |
-| ![Agapite ingots](images/aop/resources/ingot-agapite.gif) | ![Verite ingots](images/aop/resources/ingot-verite.gif) | ![Valorite ingots](images/aop/resources/ingot-valorite.gif) |
+| ![Agapite ingots](../images/aop/resources/ingot-agapite.gif) | ![Verite ingots](../images/aop/resources/ingot-verite.gif) | ![Valorite ingots](../images/aop/resources/ingot-valorite.gif) |
 
 These images show the standard appearance of the respective types of ingots. For unique Age of Power metals, a similar picture of another material is not substituted.
 
@@ -50,7 +50,7 @@ Each boards are created from the corresponding logs. The exact exits, skill and 
 
 | Plain Log | Boards |
 | --- | --- |
-| ![Plain Log](images/aop/resources/log-plain.gif) | ![Boards](images/aop/resources/boards-standard.gif) |
+| ![Plain Log](../images/aop/resources/log-plain.gif) | ![Boards](../images/aop/resources/boards-standard.gif) |
 
 For Age of Power colored and unique breeds, these base images are not used as a substitute.
 
@@ -75,7 +75,7 @@ For Age of Power colored and unique breeds, these base images are not used as a 
 
 | Plain Hides |
 | --- |
-| ![Plain Hides](images/aop/resources/leather-plain-hides.gif) |
+| ![Plain Hides](../images/aop/resources/leather-plain-hides.gif) |
 
 This image only applies to regular hides and does not represent Ophidian, Basilisk, Cyclopedian, Draconian, Nightmare or Wyrm leather.
 
@@ -99,14 +99,14 @@ Each image corresponds to a resource on the same row.
 
 | Image | Resource |
 | --- | --- |
-| ![Black Pearl](images/aop/resources/reagent-black-pearl.png) | Black Pearl |
-| ![Blood Moss](images/aop/resources/reagent-blood-moss.png) | Blood Moss |
-| ![Garlic](images/aop/resources/reagent-garlic.png) | Garlic |
-| ![Ginseng](images/aop/resources/reagent-ginseng.png) | Ginseng |
-| ![Mandrake Root](images/aop/resources/reagent-mandrake-root.png) | Mandrake Root |
-| ![Nightshade](images/aop/resources/reagent-nightshade.png) | Nightshade |
-| ![Spider Silk](images/aop/resources/reagent-spider-silk.png) | Spider Silk |
-| ![Sulphurous Ash](images/aop/resources/reagent-sulphurous-ash.png) | Sulphurous Ash |
+| ![Black Pearl](../images/aop/resources/reagent-black-pearl.png) | Black Pearl |
+| ![Blood Moss](../images/aop/resources/reagent-blood-moss.png) | Blood Moss |
+| ![Garlic](../images/aop/resources/reagent-garlic.png) | Garlic |
+| ![Ginseng](../images/aop/resources/reagent-ginseng.png) | Ginseng |
+| ![Mandrake Root](../images/aop/resources/reagent-mandrake-root.png) | Mandrake Root |
+| ![Nightshade](../images/aop/resources/reagent-nightshade.png) | Nightshade |
+| ![Spider Silk](../images/aop/resources/reagent-spider-silk.png) | Spider Silk |
+| ![Sulphurous Ash](../images/aop/resources/reagent-sulphurous-ash.png) | Sulphurous Ash |
 
 <a id="unique-reagents"></a>
 ## Unique reagents
@@ -128,14 +128,14 @@ The amount and drop rate of these reagents are not specified.
 
 | Image | Resource |
 | --- | --- |
-| ![Blackmoor](images/aop/resources/reagent-blackmoor.png) | Blackmoor |
-| ![Bloodspawn](images/aop/resources/reagent-bloodspawn.png) | Bloodspawn |
-| ![Eyes of Newt](images/aop/resources/reagent-eyes-of-newt.png) | Eyes of Newt |
-| ![Fertile Dirt](images/aop/resources/reagent-fertile-dirt.png) | Fertile Dirt |
-| ![Serpents Scales](images/aop/resources/reagent-serpents-scales.png) | Serpents Scales |
-| ![Volcanic Ash](images/aop/resources/reagent-volcanic-ash.png) | Volcanic Ash |
-| ![Obsidian](images/aop/resources/reagent-obsidian.png) | Obsidian |
-| ![Dead Wood](images/aop/resources/reagent-dead-wood.png) | Dead Wood |
+| ![Blackmoor](../images/aop/resources/reagent-blackmoor.png) | Blackmoor |
+| ![Bloodspawn](../images/aop/resources/reagent-bloodspawn.png) | Bloodspawn |
+| ![Eyes of Newt](../images/aop/resources/reagent-eyes-of-newt.png) | Eyes of Newt |
+| ![Fertile Dirt](../images/aop/resources/reagent-fertile-dirt.png) | Fertile Dirt |
+| ![Serpents Scales](../images/aop/resources/reagent-serpents-scales.png) | Serpents Scales |
+| ![Volcanic Ash](../images/aop/resources/reagent-volcanic-ash.png) | Volcanic Ash |
+| ![Obsidian](../images/aop/resources/reagent-obsidian.png) | Obsidian |
+| ![Dead Wood](../images/aop/resources/reagent-dead-wood.png) | Dead Wood |
 
 <a id="gemstones-and-alchemy-stones"></a>
 ## Gemstones and Alchemy stones
@@ -153,9 +153,9 @@ The amount and drop rate of these reagents are not specified.
 
 | Image | Resource |
 | --- | --- |
-| ![Stone of Justice](images/aop/resources/stone-of-justice.png) | Stone of Justice |
-| ![Stone of Valor](images/aop/resources/stone-of-valor.png) | Stone of Valor |
-| ![Sapphire Stone](images/aop/resources/stone-sapphire.png) | Sapphire Stone |
+| ![Stone of Justice](../images/aop/resources/stone-of-justice.png) | Stone of Justice |
+| ![Stone of Valor](../images/aop/resources/stone-of-valor.png) | Stone of Valor |
+| ![Sapphire Stone](../images/aop/resources/stone-sapphire.png) | Sapphire Stone |
 
 <a id="mechanical-components"></a>
 ## Mechanical components
@@ -174,20 +174,20 @@ The exact recipes are in [Tinkering](EN-Age-of-Power-Crafting-Tinkering).
 
 | Image | Component |
 | --- | --- |
-| ![Gears](images/aop/resources/component-gears.jpg) | Gears |
-| ![Hinge](images/aop/resources/component-hinge.jpg) | Hinge |
-| ![Springs](images/aop/resources/component-springs.jpg) | Springs |
-| ![Iron Crossbow Gears](images/aop/resources/component-iron-crossbow-gears.jpg) | Iron Crossbow Gears |
-| ![Agapite Crossbow Gears](images/aop/resources/component-agapite-crossbow-gears.jpg) | Agapite Crossbow Gears |
-| ![Mythril Crossbow Gears](images/aop/resources/component-mythril-crossbow-gears.jpg) | Mythril Crossbow Gears |
-| ![Iron Wire](images/aop/resources/component-iron-wire.jpg) | Iron Wire |
-| ![Copper Wire](images/aop/resources/component-copper-wire.jpg) | Copper Wire |
-| ![Silver Wire](images/aop/resources/component-silver-wire.jpg) | Silver Wire |
-| ![Gold Wire](images/aop/resources/component-gold-wire.jpg) | Gold Wire |
-| ![Valorite Wire](images/aop/resources/component-valorite-wire.jpg) | Valorite Wire |
-| ![Holy Wire](images/aop/resources/component-holy-wire.jpg) | Holy Wire |
-| ![Heating Stand](images/aop/resources/component-heating-stand.jpg) | Heating Stand |
-| ![Empty Vessel](images/aop/resources/component-empty-vessel.jpg) | Empty Vessel |
+| ![Gears](../images/aop/resources/component-gears.jpg) | Gears |
+| ![Hinge](../images/aop/resources/component-hinge.jpg) | Hinge |
+| ![Springs](../images/aop/resources/component-springs.jpg) | Springs |
+| ![Iron Crossbow Gears](../images/aop/resources/component-iron-crossbow-gears.jpg) | Iron Crossbow Gears |
+| ![Agapite Crossbow Gears](../images/aop/resources/component-agapite-crossbow-gears.jpg) | Agapite Crossbow Gears |
+| ![Mythril Crossbow Gears](../images/aop/resources/component-mythril-crossbow-gears.jpg) | Mythril Crossbow Gears |
+| ![Iron Wire](../images/aop/resources/component-iron-wire.jpg) | Iron Wire |
+| ![Copper Wire](../images/aop/resources/component-copper-wire.jpg) | Copper Wire |
+| ![Silver Wire](../images/aop/resources/component-silver-wire.jpg) | Silver Wire |
+| ![Gold Wire](../images/aop/resources/component-gold-wire.jpg) | Gold Wire |
+| ![Valorite Wire](../images/aop/resources/component-valorite-wire.jpg) | Valorite Wire |
+| ![Holy Wire](../images/aop/resources/component-holy-wire.jpg) | Holy Wire |
+| ![Heating Stand](../images/aop/resources/component-heating-stand.jpg) | Heating Stand |
+| ![Empty Vessel](../images/aop/resources/component-empty-vessel.jpg) | Empty Vessel |
 
 ## Quest and rare components
 

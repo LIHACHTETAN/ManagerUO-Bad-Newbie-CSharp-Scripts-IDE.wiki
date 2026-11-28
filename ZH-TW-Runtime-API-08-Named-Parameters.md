@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-backpack"></a>
-### [UO.Backpack](ZH-TW-UO-Topic-containers#uobackpack)
+### [UO.Backpack](ZH-TW-UO-Topic-containers#uo-backpack)
 
 [容器](ZH-TW-UO-Topic-containers)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-connected"></a>
-### [UO.Connected](ZH-TW-UO-Topic-client-connection#uoconnected-1)
+### [UO.Connected](ZH-TW-UO-Topic-client-connection#uo-connected)
 
 [客戶端與連線](ZH-TW-UO-Topic-client-connection)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-dir"></a>
-### [UO.Dir](ZH-TW-UO-Topic-movement#uodir)
+### [UO.Dir](ZH-TW-UO-Topic-movement#uo-dir)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-direction"></a>
-### [UO.Direction](ZH-TW-UO-Topic-movement#uodirection)
+### [UO.Direction](ZH-TW-UO-Topic-movement#uo-direction)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-finditem"></a>
-### [UO.FindItem](ZH-TW-UO-Topic-search#uofinditem)
+### [UO.FindItem](ZH-TW-UO-Topic-search#uo-finditem)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-followers"></a>
-### [UO.Followers](ZH-TW-UO-Topic-mobiles#uofollowers)
+### [UO.Followers](ZH-TW-UO-Topic-mobiles#uo-followers)
 
 [角色與生物](ZH-TW-UO-Topic-mobiles)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-followersmax"></a>
-### [UO.FollowersMax](ZH-TW-UO-Topic-mobiles#uofollowersmax)
+### [UO.FollowersMax](ZH-TW-UO-Topic-mobiles#uo-followersmax)
 
 [角色與生物](ZH-TW-UO-Topic-mobiles)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-getfollowers"></a>
-### [UO.GetFollowers](ZH-TW-UO-Topic-mobiles#uogetfollowers)
+### [UO.GetFollowers](ZH-TW-UO-Topic-mobiles#uo-getfollowers)
 
 [角色與生物](ZH-TW-UO-Topic-mobiles)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-getfollowersmax"></a>
-### [UO.GetFollowersMax](ZH-TW-UO-Topic-mobiles#uogetfollowersmax)
+### [UO.GetFollowersMax](ZH-TW-UO-Topic-mobiles#uo-getfollowersmax)
 
 [角色與生物](ZH-TW-UO-Topic-mobiles)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-getgold"></a>
-### [UO.GetGold](ZH-TW-UO-Topic-character-Part-2#uogetgold)
+### [UO.GetGold](ZH-TW-UO-Topic-character-Part-2#uo-getgold)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-getpetscurrent"></a>
-### [UO.GetPetsCurrent](ZH-TW-UO-Topic-mobiles#uogetpetscurrent)
+### [UO.GetPetsCurrent](ZH-TW-UO-Topic-mobiles#uo-getpetscurrent)
 
 [角色與生物](ZH-TW-UO-Topic-mobiles)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-getpetsmax"></a>
-### [UO.GetPetsMax](ZH-TW-UO-Topic-mobiles#uogetpetsmax)
+### [UO.GetPetsMax](ZH-TW-UO-Topic-mobiles#uo-getpetsmax)
 
 [角色與生物](ZH-TW-UO-Topic-mobiles)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-getworldnum"></a>
-### [UO.GetWorldNum](ZH-TW-UO-Topic-world-geometry#uogetworldnum)
+### [UO.GetWorldNum](ZH-TW-UO-Topic-world-geometry#uo-getworldnum)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-gold"></a>
-### [UO.Gold](ZH-TW-UO-Topic-character-Part-3#uogold)
+### [UO.Gold](ZH-TW-UO-Topic-character-Part-3#uo-gold)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-ismoving"></a>
-### [UO.IsMoving](ZH-TW-UO-Topic-movement#uoismoving)
+### [UO.IsMoving](ZH-TW-UO-Topic-movement#uo-ismoving)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -127,7 +127,7 @@
 
 
 <a id="api-uo-isonline"></a>
-### [UO.IsOnline](ZH-TW-UO-Topic-client-connection#uoisonline)
+### [UO.IsOnline](ZH-TW-UO-Topic-client-connection#uo-isonline)
 
 [客戶端與連線](ZH-TW-UO-Topic-client-connection)
 
@@ -135,7 +135,7 @@
 
 
 <a id="api-uo-laststatus"></a>
-### [UO.LastStatus](ZH-TW-UO-Topic-character-Part-3#uolaststatus)
+### [UO.LastStatus](ZH-TW-UO-Topic-character-Part-3#uo-laststatus)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -143,7 +143,7 @@
 
 
 <a id="api-uo-lasttarget"></a>
-### [UO.LastTarget](ZH-TW-UO-Topic-targeting#uolasttarget)
+### [UO.LastTarget](ZH-TW-UO-Topic-targeting#uo-lasttarget)
 
 [Targeting](ZH-TW-UO-Topic-targeting)
 
@@ -151,7 +151,7 @@
 
 
 <a id="api-uo-moving"></a>
-### [UO.Moving](ZH-TW-UO-Topic-movement#uomoving)
+### [UO.Moving](ZH-TW-UO-Topic-movement#uo-moving)
 
 [運動](ZH-TW-UO-Topic-movement)
 
@@ -159,7 +159,7 @@
 
 
 <a id="api-uo-name"></a>
-### [UO.Name](ZH-TW-UO-Topic-items-Part-2#uoname)
+### [UO.Name](ZH-TW-UO-Topic-items-Part-2#uo-name)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -167,7 +167,7 @@
 
 
 <a id="api-uo-online"></a>
-### [UO.Online](ZH-TW-UO-Topic-client-connection#uoonline)
+### [UO.Online](ZH-TW-UO-Topic-client-connection#uo-online)
 
 [客戶端與連線](ZH-TW-UO-Topic-client-connection)
 
@@ -175,7 +175,7 @@
 
 
 <a id="api-uo-petscurrent"></a>
-### [UO.PetsCurrent](ZH-TW-UO-Topic-mobiles#uopetscurrent)
+### [UO.PetsCurrent](ZH-TW-UO-Topic-mobiles#uo-petscurrent)
 
 [角色與生物](ZH-TW-UO-Topic-mobiles)
 
@@ -183,7 +183,7 @@
 
 
 <a id="api-uo-petsmax"></a>
-### [UO.PetsMax](ZH-TW-UO-Topic-mobiles#uopetsmax)
+### [UO.PetsMax](ZH-TW-UO-Topic-mobiles#uo-petsmax)
 
 [角色與生物](ZH-TW-UO-Topic-mobiles)
 
@@ -191,7 +191,7 @@
 
 
 <a id="api-uo-self"></a>
-### [UO.Self](ZH-TW-UO-Topic-character-Part-4#uoself)
+### [UO.Self](ZH-TW-UO-Topic-character-Part-4#uo-self)
 
 [人物](ZH-TW-UO-Topic-character)
 
@@ -199,7 +199,7 @@
 
 
 <a id="api-uo-worldnum"></a>
-### [UO.WorldNum](ZH-TW-UO-Topic-world-geometry-Part-2#uoworldnum)
+### [UO.WorldNum](ZH-TW-UO-Topic-world-geometry-Part-2#uo-worldnum)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -207,7 +207,7 @@
 
 
 <a id="api-uo-x"></a>
-### [UO.X](ZH-TW-UO-Topic-world-geometry-Part-2#uox)
+### [UO.X](ZH-TW-UO-Topic-world-geometry-Part-2#uo-x)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -215,7 +215,7 @@
 
 
 <a id="api-uo-y"></a>
-### [UO.Y](ZH-TW-UO-Topic-world-geometry-Part-2#uoy)
+### [UO.Y](ZH-TW-UO-Topic-world-geometry-Part-2#uo-y)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 
@@ -223,7 +223,7 @@
 
 
 <a id="api-uo-z"></a>
-### [UO.Z](ZH-TW-UO-Topic-world-geometry-Part-2#uoz)
+### [UO.Z](ZH-TW-UO-Topic-world-geometry-Part-2#uo-z)
 
 [世界與幾何](ZH-TW-UO-Topic-world-geometry)
 

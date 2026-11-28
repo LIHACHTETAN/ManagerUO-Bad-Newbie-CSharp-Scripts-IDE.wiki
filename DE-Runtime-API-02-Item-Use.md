@@ -7,7 +7,7 @@
 Jedes Team öffnet eine Karte mit C#-Signaturen, Parametern und mehreren unabhängigen Beispielen.
 
 <a id="api-uo-useitemonmobile"></a>
-### [UO.UseItemOnMobile](DE-UO-Topic-items-Part-2#uouseitemonmobile)
+### [UO.UseItemOnMobile](DE-UO-Topic-items-Part-2#uo-useitemonmobile)
 
 [Gegenstände](DE-UO-Topic-items)
 
@@ -15,7 +15,7 @@ Bereitet das Ziel des Charakters vor und verwendet den Gegenstand.
 
 
 <a id="api-uo-useobject"></a>
-### [UO.UseObject](DE-UO-Topic-items-Part-2#uouseobject)
+### [UO.UseObject](DE-UO-Topic-items-Part-2#uo-useobject)
 
 [Gegenstände](DE-UO-Topic-items)
 
@@ -23,7 +23,7 @@ Fordert die Verwendung eines Objekts durch serial an. Bridge-Aufrufe GameActions
 
 
 <a id="api-uo-usetype"></a>
-### [UO.UseType](DE-UO-Topic-items-Part-2#uousetype)
+### [UO.UseType](DE-UO-Topic-items-Part-2#uo-usetype)
 
 [Gegenstände](DE-UO-Topic-items)
 

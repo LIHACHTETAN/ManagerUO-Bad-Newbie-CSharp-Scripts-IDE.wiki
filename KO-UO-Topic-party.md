@@ -10,22 +10,22 @@
 
 | 주제 | 명령 및 설명 |
 | --- | --- |
-| InParty | [UO.InParty](KO-UO-Topic-party#uoinparty) |
-| Invite | [UO.InviteToParty](KO-UO-Topic-party#uoinvitetoparty) |
-| Accept | [UO.PartyAcceptInvite](KO-UO-Topic-party#uopartyacceptinvite) |
-| Decline | [UO.PartyDeclineInvite](KO-UO-Topic-party#uopartydeclineinvite) |
-| Leave | [UO.PartyLeave](KO-UO-Topic-party#uopartyleave) |
-| Remove Member | [UO.RemoveFromParty](KO-UO-Topic-party#uoremovefromparty) |
-| Members List | [UO.PartyMembersList](KO-UO-Topic-party#uopartymemberslist-1) |
-| PartySay | [UO.PartySay](KO-UO-Topic-party#uopartysay-1) |
-| 비공개 파티 메시지 | [UO.PartyPrivateMessageTo](KO-UO-Topic-party#uopartyprivatemessageto) |
+| InParty | [UO.InParty](KO-UO-Topic-party#uo-inparty) |
+| Invite | [UO.InviteToParty](KO-UO-Topic-party#uo-invitetoparty) |
+| Accept | [UO.PartyAcceptInvite](KO-UO-Topic-party#uo-partyacceptinvite) |
+| Decline | [UO.PartyDeclineInvite](KO-UO-Topic-party#uo-partydeclineinvite) |
+| Leave | [UO.PartyLeave](KO-UO-Topic-party#uo-partyleave) |
+| Remove Member | [UO.RemoveFromParty](KO-UO-Topic-party#uo-removefromparty) |
+| Members List | [UO.PartyMembersList](KO-UO-Topic-party#uo-partymemberslist) |
+| PartySay | [UO.PartySay](KO-UO-Topic-party#uo-partysay) |
+| 비공개 파티 메시지 | [UO.PartyPrivateMessageTo](KO-UO-Topic-party#uo-partyprivatemessageto) |
 
 <a id="все-команды-темы"></a>
 ## 모든 테마 명령
 
 ### 파티
 
-[UO.InParty](KO-UO-Topic-party#uoinparty) · [UO.InviteToParty](KO-UO-Topic-party#uoinvitetoparty) · [UO.PartyAcceptInvite](KO-UO-Topic-party#uopartyacceptinvite) · [UO.PartyDeclineInvite](KO-UO-Topic-party#uopartydeclineinvite) · [UO.PartyLeave](KO-UO-Topic-party#uopartyleave) · [UO.RemoveFromParty](KO-UO-Topic-party#uoremovefromparty) · [UO.PartyMembersList](KO-UO-Topic-party#uopartymemberslist-1) · [UO.PartyCanLootMe](KO-UO-Topic-party#uopartycanlootme) · [UO.PartySay](KO-UO-Topic-party#uopartysay-1) · [UO.PartyPrivateMessageTo](KO-UO-Topic-party#uopartyprivatemessageto)
+[UO.InParty](KO-UO-Topic-party#uo-inparty) · [UO.InviteToParty](KO-UO-Topic-party#uo-invitetoparty) · [UO.PartyAcceptInvite](KO-UO-Topic-party#uo-partyacceptinvite) · [UO.PartyDeclineInvite](KO-UO-Topic-party#uo-partydeclineinvite) · [UO.PartyLeave](KO-UO-Topic-party#uo-partyleave) · [UO.RemoveFromParty](KO-UO-Topic-party#uo-removefromparty) · [UO.PartyMembersList](KO-UO-Topic-party#uo-partymemberslist) · [UO.PartyCanLootMe](KO-UO-Topic-party#uo-partycanlootme) · [UO.PartySay](KO-UO-Topic-party#uo-partysay) · [UO.PartyPrivateMessageTo](KO-UO-Topic-party#uo-partyprivatemessageto)
 
 ## 주제에 대한 예
 
@@ -33,7 +33,7 @@
 
 ### UO.PartyMembersList
 
-[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-party#uopartymemberslist-1)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-party#uo-partymemberslist)
 
 ```csharp
 var members = UO.PartyMembersList();
@@ -42,7 +42,7 @@ UO.Print(UO.GetArrayLength(members));
 
 ### UO.PartySay
 
-[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-party#uopartysay-1)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-party#uo-partysay)
 
 ```csharp
 UO.PartySay("Ready");
@@ -55,7 +55,7 @@ UO.PartySay("Ready");
 <a name="uo-inparty"></a>
 ## UO.InParty
 
-[Українська](UO-Topic-party#uoinparty) · [Русский](RU-UO-Topic-party#uoinparty) · [English](EN-UO-Topic-party#uoinparty) · [Deutsch](DE-UO-Topic-party#uoinparty) · [Français](FR-UO-Topic-party#uoinparty) · [Italiano](IT-UO-Topic-party#uoinparty) · [Español](ES-UO-Topic-party#uoinparty) · [繁體中文](ZH-TW-UO-Topic-party#uoinparty) · [日本語](JA-UO-Topic-party#uoinparty) · [한국어](KO-UO-Topic-party#uoinparty)
+[Українська](UO-Topic-party#uo-inparty) · [Русский](RU-UO-Topic-party#uo-inparty) · [English](EN-UO-Topic-party#uo-inparty) · [Deutsch](DE-UO-Topic-party#uo-inparty) · [Français](FR-UO-Topic-party#uo-inparty) · [Italiano](IT-UO-Topic-party#uo-inparty) · [Español](ES-UO-Topic-party#uo-inparty) · [繁體中文](ZH-TW-UO-Topic-party#uo-inparty) · [日本語](JA-UO-Topic-party#uo-inparty) · [한국어](KO-UO-Topic-party#uo-inparty)
 
 <a name="uo-inparty-c-시그니처"></a>
 ### C# 시그니처
@@ -223,7 +223,7 @@ case "inparty": return new InjectionValue(bridge.InParty());
 <a name="uo-invitetoparty"></a>
 ## UO.InviteToParty
 
-[Українська](UO-Topic-party#uoinvitetoparty) · [Русский](RU-UO-Topic-party#uoinvitetoparty) · [English](EN-UO-Topic-party#uoinvitetoparty) · [Deutsch](DE-UO-Topic-party#uoinvitetoparty) · [Français](FR-UO-Topic-party#uoinvitetoparty) · [Italiano](IT-UO-Topic-party#uoinvitetoparty) · [Español](ES-UO-Topic-party#uoinvitetoparty) · [繁體中文](ZH-TW-UO-Topic-party#uoinvitetoparty) · [日本語](JA-UO-Topic-party#uoinvitetoparty) · [한국어](KO-UO-Topic-party#uoinvitetoparty)
+[Українська](UO-Topic-party#uo-invitetoparty) · [Русский](RU-UO-Topic-party#uo-invitetoparty) · [English](EN-UO-Topic-party#uo-invitetoparty) · [Deutsch](DE-UO-Topic-party#uo-invitetoparty) · [Français](FR-UO-Topic-party#uo-invitetoparty) · [Italiano](IT-UO-Topic-party#uo-invitetoparty) · [Español](ES-UO-Topic-party#uo-invitetoparty) · [繁體中文](ZH-TW-UO-Topic-party#uo-invitetoparty) · [日本語](JA-UO-Topic-party#uo-invitetoparty) · [한국어](KO-UO-Topic-party#uo-invitetoparty)
 
 <a name="uo-invitetoparty-c-시그니처"></a>
 ### C# 시그니처
@@ -381,7 +381,7 @@ case "invitetoparty": bridge.PartyInvite(Arg(0)); return InjectionValue.Unit;
 <a name="uo-partyacceptinvite"></a>
 ## UO.PartyAcceptInvite
 
-[Українська](UO-Topic-party#uopartyacceptinvite) · [Русский](RU-UO-Topic-party#uopartyacceptinvite) · [English](EN-UO-Topic-party#uopartyacceptinvite) · [Deutsch](DE-UO-Topic-party#uopartyacceptinvite) · [Français](FR-UO-Topic-party#uopartyacceptinvite) · [Italiano](IT-UO-Topic-party#uopartyacceptinvite) · [Español](ES-UO-Topic-party#uopartyacceptinvite) · [繁體中文](ZH-TW-UO-Topic-party#uopartyacceptinvite) · [日本語](JA-UO-Topic-party#uopartyacceptinvite) · [한국어](KO-UO-Topic-party#uopartyacceptinvite)
+[Українська](UO-Topic-party#uo-partyacceptinvite) · [Русский](RU-UO-Topic-party#uo-partyacceptinvite) · [English](EN-UO-Topic-party#uo-partyacceptinvite) · [Deutsch](DE-UO-Topic-party#uo-partyacceptinvite) · [Français](FR-UO-Topic-party#uo-partyacceptinvite) · [Italiano](IT-UO-Topic-party#uo-partyacceptinvite) · [Español](ES-UO-Topic-party#uo-partyacceptinvite) · [繁體中文](ZH-TW-UO-Topic-party#uo-partyacceptinvite) · [日本語](JA-UO-Topic-party#uo-partyacceptinvite) · [한국어](KO-UO-Topic-party#uo-partyacceptinvite)
 
 <a name="uo-partyacceptinvite-c-시그니처"></a>
 ### C# 시그니처
@@ -518,7 +518,7 @@ case "partyacceptinvite": bridge.PartyAcceptInvite(); return InjectionValue.Unit
 <a name="uo-partycanlootme"></a>
 ## UO.PartyCanLootMe
 
-[Українська](UO-Topic-party#uopartycanlootme) · [Русский](RU-UO-Topic-party#uopartycanlootme) · [English](EN-UO-Topic-party#uopartycanlootme) · [Deutsch](DE-UO-Topic-party#uopartycanlootme) · [Français](FR-UO-Topic-party#uopartycanlootme) · [Italiano](IT-UO-Topic-party#uopartycanlootme) · [Español](ES-UO-Topic-party#uopartycanlootme) · [繁體中文](ZH-TW-UO-Topic-party#uopartycanlootme) · [日本語](JA-UO-Topic-party#uopartycanlootme) · [한국어](KO-UO-Topic-party#uopartycanlootme)
+[Українська](UO-Topic-party#uo-partycanlootme) · [Русский](RU-UO-Topic-party#uo-partycanlootme) · [English](EN-UO-Topic-party#uo-partycanlootme) · [Deutsch](DE-UO-Topic-party#uo-partycanlootme) · [Français](FR-UO-Topic-party#uo-partycanlootme) · [Italiano](IT-UO-Topic-party#uo-partycanlootme) · [Español](ES-UO-Topic-party#uo-partycanlootme) · [繁體中文](ZH-TW-UO-Topic-party#uo-partycanlootme) · [日本語](JA-UO-Topic-party#uo-partycanlootme) · [한국어](KO-UO-Topic-party#uo-partycanlootme)
 
 <a name="uo-partycanlootme-c-시그니처"></a>
 ### C# 시그니처
@@ -658,7 +658,7 @@ case "partycanlootme": bridge.PartyCanLoot(Arg(0) != 0); return InjectionValue.U
 <a name="uo-partydeclineinvite"></a>
 ## UO.PartyDeclineInvite
 
-[Українська](UO-Topic-party#uopartydeclineinvite) · [Русский](RU-UO-Topic-party#uopartydeclineinvite) · [English](EN-UO-Topic-party#uopartydeclineinvite) · [Deutsch](DE-UO-Topic-party#uopartydeclineinvite) · [Français](FR-UO-Topic-party#uopartydeclineinvite) · [Italiano](IT-UO-Topic-party#uopartydeclineinvite) · [Español](ES-UO-Topic-party#uopartydeclineinvite) · [繁體中文](ZH-TW-UO-Topic-party#uopartydeclineinvite) · [日本語](JA-UO-Topic-party#uopartydeclineinvite) · [한국어](KO-UO-Topic-party#uopartydeclineinvite)
+[Українська](UO-Topic-party#uo-partydeclineinvite) · [Русский](RU-UO-Topic-party#uo-partydeclineinvite) · [English](EN-UO-Topic-party#uo-partydeclineinvite) · [Deutsch](DE-UO-Topic-party#uo-partydeclineinvite) · [Français](FR-UO-Topic-party#uo-partydeclineinvite) · [Italiano](IT-UO-Topic-party#uo-partydeclineinvite) · [Español](ES-UO-Topic-party#uo-partydeclineinvite) · [繁體中文](ZH-TW-UO-Topic-party#uo-partydeclineinvite) · [日本語](JA-UO-Topic-party#uo-partydeclineinvite) · [한국어](KO-UO-Topic-party#uo-partydeclineinvite)
 
 <a name="uo-partydeclineinvite-c-시그니처"></a>
 ### C# 시그니처
@@ -795,7 +795,7 @@ case "partydeclineinvite": bridge.PartyDeclineInvite(); return InjectionValue.Un
 <a name="uo-partyleave"></a>
 ## UO.PartyLeave
 
-[Українська](UO-Topic-party#uopartyleave) · [Русский](RU-UO-Topic-party#uopartyleave) · [English](EN-UO-Topic-party#uopartyleave) · [Deutsch](DE-UO-Topic-party#uopartyleave) · [Français](FR-UO-Topic-party#uopartyleave) · [Italiano](IT-UO-Topic-party#uopartyleave) · [Español](ES-UO-Topic-party#uopartyleave) · [繁體中文](ZH-TW-UO-Topic-party#uopartyleave) · [日本語](JA-UO-Topic-party#uopartyleave) · [한국어](KO-UO-Topic-party#uopartyleave)
+[Українська](UO-Topic-party#uo-partyleave) · [Русский](RU-UO-Topic-party#uo-partyleave) · [English](EN-UO-Topic-party#uo-partyleave) · [Deutsch](DE-UO-Topic-party#uo-partyleave) · [Français](FR-UO-Topic-party#uo-partyleave) · [Italiano](IT-UO-Topic-party#uo-partyleave) · [Español](ES-UO-Topic-party#uo-partyleave) · [繁體中文](ZH-TW-UO-Topic-party#uo-partyleave) · [日本語](JA-UO-Topic-party#uo-partyleave) · [한국어](KO-UO-Topic-party#uo-partyleave)
 
 <a name="uo-partyleave-c-시그니처"></a>
 ### C# 시그니처
@@ -937,7 +937,7 @@ case "partyleave": bridge.PartyLeave(); return InjectionValue.Unit;
 <a name="uo-partymemberslist"></a>
 ## UO.PartyMembersList
 
-[Українська](UO-Topic-party#uopartymemberslist-1) · [Русский](RU-UO-Topic-party#uopartymemberslist-1) · [English](EN-UO-Topic-party#uopartymemberslist-1) · [Deutsch](DE-UO-Topic-party#uopartymemberslist-1) · [Français](FR-UO-Topic-party#uopartymemberslist-1) · [Italiano](IT-UO-Topic-party#uopartymemberslist-1) · [Español](ES-UO-Topic-party#uopartymemberslist-1) · [繁體中文](ZH-TW-UO-Topic-party#uopartymemberslist-1) · [日本語](JA-UO-Topic-party#uopartymemberslist-1) · [한국어](KO-UO-Topic-party#uopartymemberslist-1)
+[Українська](UO-Topic-party#uo-partymemberslist) · [Русский](RU-UO-Topic-party#uo-partymemberslist) · [English](EN-UO-Topic-party#uo-partymemberslist) · [Deutsch](DE-UO-Topic-party#uo-partymemberslist) · [Français](FR-UO-Topic-party#uo-partymemberslist) · [Italiano](IT-UO-Topic-party#uo-partymemberslist) · [Español](ES-UO-Topic-party#uo-partymemberslist) · [繁體中文](ZH-TW-UO-Topic-party#uo-partymemberslist) · [日本語](JA-UO-Topic-party#uo-partymemberslist) · [한국어](KO-UO-Topic-party#uo-partymemberslist)
 
 <a name="uo-partymemberslist-c-시그니처"></a>
 ### C# 시그니처
@@ -1086,7 +1086,7 @@ case "partymemberslist":
 <a name="uo-partyprivatemessageto"></a>
 ## UO.PartyPrivateMessageTo
 
-[Українська](UO-Topic-party#uopartyprivatemessageto) · [Русский](RU-UO-Topic-party#uopartyprivatemessageto) · [English](EN-UO-Topic-party#uopartyprivatemessageto) · [Deutsch](DE-UO-Topic-party#uopartyprivatemessageto) · [Français](FR-UO-Topic-party#uopartyprivatemessageto) · [Italiano](IT-UO-Topic-party#uopartyprivatemessageto) · [Español](ES-UO-Topic-party#uopartyprivatemessageto) · [繁體中文](ZH-TW-UO-Topic-party#uopartyprivatemessageto) · [日本語](JA-UO-Topic-party#uopartyprivatemessageto) · [한국어](KO-UO-Topic-party#uopartyprivatemessageto)
+[Українська](UO-Topic-party#uo-partyprivatemessageto) · [Русский](RU-UO-Topic-party#uo-partyprivatemessageto) · [English](EN-UO-Topic-party#uo-partyprivatemessageto) · [Deutsch](DE-UO-Topic-party#uo-partyprivatemessageto) · [Français](FR-UO-Topic-party#uo-partyprivatemessageto) · [Italiano](IT-UO-Topic-party#uo-partyprivatemessageto) · [Español](ES-UO-Topic-party#uo-partyprivatemessageto) · [繁體中文](ZH-TW-UO-Topic-party#uo-partyprivatemessageto) · [日本語](JA-UO-Topic-party#uo-partyprivatemessageto) · [한국어](KO-UO-Topic-party#uo-partyprivatemessageto)
 
 <a name="uo-partyprivatemessageto-c-시그니처"></a>
 ### C# 시그니처
@@ -1241,7 +1241,7 @@ case "partyprivatemessageto": bridge.PartySay(Text(1), Arg(0)); return Injection
 <a name="uo-partysay"></a>
 ## UO.PartySay
 
-[Українська](UO-Topic-party#uopartysay-1) · [Русский](RU-UO-Topic-party#uopartysay-1) · [English](EN-UO-Topic-party#uopartysay-1) · [Deutsch](DE-UO-Topic-party#uopartysay-1) · [Français](FR-UO-Topic-party#uopartysay-1) · [Italiano](IT-UO-Topic-party#uopartysay-1) · [Español](ES-UO-Topic-party#uopartysay-1) · [繁體中文](ZH-TW-UO-Topic-party#uopartysay-1) · [日本語](JA-UO-Topic-party#uopartysay-1) · [한국어](KO-UO-Topic-party#uopartysay-1)
+[Українська](UO-Topic-party#uo-partysay) · [Русский](RU-UO-Topic-party#uo-partysay) · [English](EN-UO-Topic-party#uo-partysay) · [Deutsch](DE-UO-Topic-party#uo-partysay) · [Français](FR-UO-Topic-party#uo-partysay) · [Italiano](IT-UO-Topic-party#uo-partysay) · [Español](ES-UO-Topic-party#uo-partysay) · [繁體中文](ZH-TW-UO-Topic-party#uo-partysay) · [日本語](JA-UO-Topic-party#uo-partysay) · [한국어](KO-UO-Topic-party#uo-partysay)
 
 <a name="uo-partysay-c-시그니처"></a>
 ### C# 시그니처
@@ -1394,7 +1394,7 @@ case "partysay": bridge.PartySay(Text(0), 0); return InjectionValue.Unit;
 <a name="uo-removefromparty"></a>
 ## UO.RemoveFromParty
 
-[Українська](UO-Topic-party#uoremovefromparty) · [Русский](RU-UO-Topic-party#uoremovefromparty) · [English](EN-UO-Topic-party#uoremovefromparty) · [Deutsch](DE-UO-Topic-party#uoremovefromparty) · [Français](FR-UO-Topic-party#uoremovefromparty) · [Italiano](IT-UO-Topic-party#uoremovefromparty) · [Español](ES-UO-Topic-party#uoremovefromparty) · [繁體中文](ZH-TW-UO-Topic-party#uoremovefromparty) · [日本語](JA-UO-Topic-party#uoremovefromparty) · [한국어](KO-UO-Topic-party#uoremovefromparty)
+[Українська](UO-Topic-party#uo-removefromparty) · [Русский](RU-UO-Topic-party#uo-removefromparty) · [English](EN-UO-Topic-party#uo-removefromparty) · [Deutsch](DE-UO-Topic-party#uo-removefromparty) · [Français](FR-UO-Topic-party#uo-removefromparty) · [Italiano](IT-UO-Topic-party#uo-removefromparty) · [Español](ES-UO-Topic-party#uo-removefromparty) · [繁體中文](ZH-TW-UO-Topic-party#uo-removefromparty) · [日本語](JA-UO-Topic-party#uo-removefromparty) · [한국어](KO-UO-Topic-party#uo-removefromparty)
 
 <a name="uo-removefromparty-c-시그니처"></a>
 ### C# 시그니처

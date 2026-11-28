@@ -111,7 +111,7 @@ internal static bool ResetCurrentProfileToDefault()
 
 
 <a id="helper-1c1bad9e4453edef"></a>
-## `ClassicUO.Game.Data.MovementSpeed.ConfigureYokoMovementTimers`
+## `ClassicUO.Game.Data.MovementSpeed.ConfigureBadNewbieMovementTimers`
 
 표시된 호출 및 상태 변경을 수행합니다.
 
@@ -119,7 +119,7 @@ internal static bool ResetCurrentProfileToDefault()
 
 **소스:** `Project_Full/src/ClassicUO.Client/Game/Data/MovementSpeed.cs:32`.
 
-`internal static void ConfigureYokoMovementTimers(
+`internal static void ConfigureBadNewbieMovementTimers(
             int runMount, int runUnmount, int walkMount, int walkUnmount)`
 
 **결과:** `void`.
@@ -129,7 +129,7 @@ internal static bool ResetCurrentProfileToDefault()
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
 ```csharp INTERNALIMPLEMENTATION
-internal static void ConfigureYokoMovementTimers(
+internal static void ConfigureBadNewbieMovementTimers(
             int runMount, int runUnmount, int walkMount, int walkUnmount)
         {
             // Script settings may slow movement down, never exceed the client's
@@ -209,12 +209,12 @@ internal static void ConfigureYokoMovementTimers(
 **호출:**
 
 - `Invoke`
-- `JournalManager.AddYokoIgnoredText`
+- `JournalManager.AddBadNewbieIgnoredText`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
 ```csharp INTERNALIMPLEMENTATION
-public void AddJournalIgnore(string text) => Invoke(() => JournalManager.AddYokoIgnoredText(text));
+public void AddJournalIgnore(string text) => Invoke(() => JournalManager.AddBadNewbieIgnoredText(text));
 ```
 
 
@@ -1081,7 +1081,7 @@ public int Strength => Invoke(() => _world.Player is { IsDestroyed: false } play
 **호출:**
 
 - `Invoke`
-- `YokoTextWindowGump.Show`
+- `BadNewbieTextWindowGump.Show`
 - `ReportStatus`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
@@ -1097,7 +1097,7 @@ public void TextOpen()
 
             {
 
-                YokoTextWindowGump.Show(_world, _textWindow);
+                BadNewbieTextWindowGump.Show(_world, _textWindow);
 
                 ReportStatus("UO.TextOpen: text window is visible");
 
@@ -1162,13 +1162,13 @@ public void Wait(int ms)
 
 
 <a id="helper-142772e6d71400c7"></a>
-## `ClassicUO.Game.Managers.YokoInjectionManager.SetContextMenuHook`
+## `ClassicUO.Game.Managers.BadNewbieInjectionManager.SetContextMenuHook`
 
 표시된 호출 및 상태 변경을 수행합니다.
 
 **매개변수:** `uint serial, int entry`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs:975`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:975`.
 
 `internal void SetContextMenuHook(uint serial, int entry)`
 
@@ -1194,13 +1194,13 @@ internal void SetContextMenuHook(uint serial, int entry)
 
 
 <a id="helper-17c871c6a619c00c"></a>
-## `ClassicUO.Game.Managers.YokoInjectionManager.SetWeatherFilter`
+## `ClassicUO.Game.Managers.BadNewbieInjectionManager.SetWeatherFilter`
 
 표시된 호출 및 상태 변경을 수행합니다.
 
 **매개변수:** `bool enabled`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs:727`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:727`.
 
 `internal void SetWeatherFilter(bool enabled)`
 
@@ -1230,13 +1230,13 @@ internal void SetWeatherFilter(bool enabled)
 
 
 <a id="helper-1383297b29b6b892"></a>
-## `ClassicUO.Game.Managers.YokoInjectionManager.StopAll`
+## `ClassicUO.Game.Managers.BadNewbieInjectionManager.StopAll`
 
 표시된 호출 및 상태 변경을 수행합니다.
 
 **매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs:3154`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:3154`.
 
 `public void StopAll()`
 
@@ -1260,13 +1260,13 @@ public void StopAll()
 
 
 <a id="helper-1595c06522e71b22"></a>
-## `ClassicUO.Game.Managers.YokoInjectionManager.StopFollowing`
+## `ClassicUO.Game.Managers.BadNewbieInjectionManager.StopFollowing`
 
 표시된 호출 및 상태 변경을 수행합니다.
 
 **매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/YokoInjectionManager.cs:290`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:290`.
 
 `internal void StopFollowing()`
 

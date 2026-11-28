@@ -7,7 +7,7 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-addchatuserignore"></a>
-### [UO.AddChatUserIgnore](KO-UO-Topic-speech-chat#uoaddchatuserignore)
+### [UO.AddChatUserIgnore](KO-UO-Topic-speech-chat#uo-addchatuserignore)
 
 [스피치&채팅](KO-UO-Topic-speech-chat)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-addgumpignorebyid"></a>
-### [UO.AddGumpIgnoreByID](KO-UO-Topic-gumps#uoaddgumpignorebyid)
+### [UO.AddGumpIgnoreByID](KO-UO-Topic-gumps#uo-addgumpignorebyid)
 
 [Gump 창](KO-UO-Topic-gumps)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-addgumpignorebyserial"></a>
-### [UO.AddGumpIgnoreBySerial](KO-UO-Topic-gumps#uoaddgumpignorebyserial)
+### [UO.AddGumpIgnoreBySerial](KO-UO-Topic-gumps#uo-addgumpignorebyserial)
 
 [Gump 창](KO-UO-Topic-gumps)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-addignorelist"></a>
-### [UO.AddIgnoreList](KO-UO-Topic-search#uoaddignorelist)
+### [UO.AddIgnoreList](KO-UO-Topic-search#uo-addignorelist)
 
 [검색](KO-UO-Topic-search)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-addjournalignore"></a>
-### [UO.AddJournalIgnore](KO-UO-Topic-journal#uoaddjournalignore)
+### [UO.AddJournalIgnore](KO-UO-Topic-journal#uo-addjournalignore)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -47,7 +47,7 @@ ClassicUO 게임 로그 항목에 대한 로컬 텍스트 필터를 추가합니
 
 
 <a id="api-uo-clearchatuserignore"></a>
-### [UO.ClearChatUserIgnore](KO-UO-Topic-speech-chat#uoclearchatuserignore)
+### [UO.ClearChatUserIgnore](KO-UO-Topic-speech-chat#uo-clearchatuserignore)
 
 [스피치&채팅](KO-UO-Topic-speech-chat)
 
@@ -55,7 +55,7 @@ ClassicUO 게임 로그 항목에 대한 로컬 텍스트 필터를 추가합니
 
 
 <a id="api-uo-cleargumpsignore"></a>
-### [UO.ClearGumpsIgnore](KO-UO-Topic-gumps#uocleargumpsignore)
+### [UO.ClearGumpsIgnore](KO-UO-Topic-gumps#uo-cleargumpsignore)
 
 [Gump 창](KO-UO-Topic-gumps)
 
@@ -63,7 +63,7 @@ ClassicUO 게임 로그 항목에 대한 로컬 텍스트 필터를 추가합니
 
 
 <a id="api-uo-clearignorelist"></a>
-### [UO.ClearIgnoreList](KO-UO-Topic-search#uoclearignorelist)
+### [UO.ClearIgnoreList](KO-UO-Topic-search#uo-clearignorelist)
 
 [검색](KO-UO-Topic-search)
 
@@ -71,7 +71,7 @@ ClassicUO 게임 로그 항목에 대한 로컬 텍스트 필터를 추가합니
 
 
 <a id="api-uo-clearjournalignore"></a>
-### [UO.ClearJournalIgnore](KO-UO-Topic-journal#uoclearjournalignore)
+### [UO.ClearJournalIgnore](KO-UO-Topic-journal#uo-clearjournalignore)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -79,7 +79,7 @@ ClassicUO 게임 로그 항목에 대한 로컬 텍스트 필터를 추가합니
 
 
 <a id="api-uo-deleteignorelist"></a>
-### [UO.DeleteIgnoreList](KO-UO-Topic-search#uodeleteignorelist)
+### [UO.DeleteIgnoreList](KO-UO-Topic-search#uo-deleteignorelist)
 
 [검색](KO-UO-Topic-search)
 
@@ -87,7 +87,7 @@ ClassicUO 게임 로그 항목에 대한 로컬 텍스트 필터를 추가합니
 
 
 <a id="api-uo-getignorelist"></a>
-### [UO.GetIgnoreList](KO-UO-Topic-search-Part-2#uogetignorelist)
+### [UO.GetIgnoreList](KO-UO-Topic-search-Part-2#uo-getignorelist)
 
 [검색](KO-UO-Topic-search)
 
@@ -95,7 +95,7 @@ Ignore를 통해 serial 필터에 추가된 특정 ID을 보여줍니다. 이미
 
 
 <a id="api-uo-ignore"></a>
-### [UO.Ignore](KO-UO-Topic-search-Part-2#uoignore)
+### [UO.Ignore](KO-UO-Topic-search-Part-2#uo-ignore)
 
 [검색](KO-UO-Topic-search)
 
@@ -103,7 +103,7 @@ Ignore를 통해 serial 필터에 추가된 특정 ID을 보여줍니다. 이미
 
 
 <a id="api-uo-ignoreoff"></a>
-### [UO.IgnoreOff](KO-UO-Topic-search-Part-2#uoignoreoff)
+### [UO.IgnoreOff](KO-UO-Topic-search-Part-2#uo-ignoreoff)
 
 [검색](KO-UO-Topic-search)
 
@@ -111,7 +111,7 @@ Ignore를 통해 serial 필터에 추가된 특정 ID을 보여줍니다. 이미
 
 
 <a id="api-uo-ignorereset"></a>
-### [UO.IgnoreReset](KO-UO-Topic-search-Part-2#uoignorereset)
+### [UO.IgnoreReset](KO-UO-Topic-search-Part-2#uo-ignorereset)
 
 [검색](KO-UO-Topic-search)
 
@@ -119,7 +119,7 @@ Ignore를 통해 serial 필터에 추가된 특정 ID을 보여줍니다. 이미
 
 
 <a id="api-uo-selectignorelist"></a>
-### [UO.SelectIgnoreList](KO-UO-Topic-search-Part-2#uoselectignorelist)
+### [UO.SelectIgnoreList](KO-UO-Topic-search-Part-2#uo-selectignorelist)
 
 [검색](KO-UO-Topic-search)
 

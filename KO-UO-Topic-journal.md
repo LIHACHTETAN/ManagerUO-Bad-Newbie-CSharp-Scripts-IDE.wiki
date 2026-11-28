@@ -10,43 +10,43 @@
 
 | 주제 | 명령 및 설명 |
 | --- | --- |
-| Journal | [UO.Journal](KO-UO-Topic-journal#uojournal) |
-| InJournal | [UO.InJournal](KO-UO-Topic-journal#uoinjournal-1) |
-| InJournalBetweenTimes | [UO.InJournalBetweenTimes](KO-UO-Topic-journal#uoinjournalbetweentimes) |
-| WaitJournalLine | [UO.WaitJournalLine](KO-UO-Topic-journal-Part-2#uowaitjournalline) |
-| System Journal | [UO.AddToSystemJournal](KO-UO-Topic-journal#uoaddtosystemjournal) · [UO.AddToSystemJournalEx](KO-UO-Topic-journal#uoaddtosystemjournalex) · [UO.ClearSystemJournal](KO-UO-Topic-journal#uoclearsystemjournal) · [UO.WaitJournalLineSystem](KO-UO-Topic-journal-Part-2#uowaitjournallinesystem) |
-| Journal Ignore | [UO.AddJournalIgnore](KO-UO-Topic-journal#uoaddjournalignore) · [UO.ClearJournalIgnore](KO-UO-Topic-journal#uoclearjournalignore) |
-| Journal Color | [UO.JournalColor](KO-UO-Topic-journal#uojournalcolor) · [UO.GetJournalColor](KO-UO-Topic-journal#uogetjournalcolor) |
-| Journal Serial | [UO.JournalSerial](KO-UO-Topic-journal#uojournalserial) · [UO.GetJournalSerial](KO-UO-Topic-journal#uogetjournalserial) |
-| Journal Timer | [UO.JournalTimer](KO-UO-Topic-journal#uojournaltimer) |
-| Found Text | [UO.GetFoundedText](KO-UO-Topic-journal#uogetfoundedtext) · [UO.GetFoundedTextColor](KO-UO-Topic-journal#uogetfoundedtextcolor) · [UO.GetFoundedTextID](KO-UO-Topic-journal#uogetfoundedtextid) · [UO.GetFoundedTextIndex](KO-UO-Topic-journal#uogetfoundedtextindex) · [UO.GetFoundedTextSerial](KO-UO-Topic-journal#uogetfoundedtextserial) · [UO.GetFoundedTextTimer](KO-UO-Topic-journal#uogetfoundedtexttimer) |
+| Journal | [UO.Journal](KO-UO-Topic-journal#uo-journal) |
+| InJournal | [UO.InJournal](KO-UO-Topic-journal#uo-injournal) |
+| InJournalBetweenTimes | [UO.InJournalBetweenTimes](KO-UO-Topic-journal#uo-injournalbetweentimes) |
+| WaitJournalLine | [UO.WaitJournalLine](KO-UO-Topic-journal-Part-2#uo-waitjournalline) |
+| System Journal | [UO.AddToSystemJournal](KO-UO-Topic-journal#uo-addtosystemjournal) · [UO.AddToSystemJournalEx](KO-UO-Topic-journal#uo-addtosystemjournalex) · [UO.ClearSystemJournal](KO-UO-Topic-journal#uo-clearsystemjournal) · [UO.WaitJournalLineSystem](KO-UO-Topic-journal-Part-2#uo-waitjournallinesystem) |
+| Journal Ignore | [UO.AddJournalIgnore](KO-UO-Topic-journal#uo-addjournalignore) · [UO.ClearJournalIgnore](KO-UO-Topic-journal#uo-clearjournalignore) |
+| Journal Color | [UO.JournalColor](KO-UO-Topic-journal#uo-journalcolor) · [UO.GetJournalColor](KO-UO-Topic-journal#uo-getjournalcolor) |
+| Journal Serial | [UO.JournalSerial](KO-UO-Topic-journal#uo-journalserial) · [UO.GetJournalSerial](KO-UO-Topic-journal#uo-getjournalserial) |
+| Journal Timer | [UO.JournalTimer](KO-UO-Topic-journal#uo-journaltimer) |
+| Found Text | [UO.GetFoundedText](KO-UO-Topic-journal#uo-getfoundedtext) · [UO.GetFoundedTextColor](KO-UO-Topic-journal#uo-getfoundedtextcolor) · [UO.GetFoundedTextID](KO-UO-Topic-journal#uo-getfoundedtextid) · [UO.GetFoundedTextIndex](KO-UO-Topic-journal#uo-getfoundedtextindex) · [UO.GetFoundedTextSerial](KO-UO-Topic-journal#uo-getfoundedtextserial) · [UO.GetFoundedTextTimer](KO-UO-Topic-journal#uo-getfoundedtexttimer) |
 
 <a id="все-команды-темы"></a>
 ## 모든 테마 명령
 
 ### Journal
 
-[UO.Journal](KO-UO-Topic-journal#uojournal) · [UO.GetJournal](KO-UO-Topic-journal#uogetjournal) · [UO.InJournal](KO-UO-Topic-journal#uoinjournal-1) · [UO.InJournalBetweenTimes](KO-UO-Topic-journal#uoinjournalbetweentimes) · [UO.LowJournal](KO-UO-Topic-journal#uolowjournal) · [UO.HighJournal](KO-UO-Topic-journal#uohighjournal) · [UO.ClearJournal](KO-UO-Topic-journal#uoclearjournal) · [UO.DeleteJournal](KO-UO-Topic-journal#uodeletejournal) · [UO.ChangeJournalLength](KO-UO-Topic-journal#uochangejournallength) · [UO.SetJournalLine](KO-UO-Topic-journal#uosetjournalline) · [UO.AddToJournal](KO-UO-Topic-journal#uoaddtojournal) · [UO.LastJournalMessage](KO-UO-Topic-journal#uolastjournalmessage) · [UO.LastMessage](KO-UO-Topic-journal#uolastmessage)
+[UO.Journal](KO-UO-Topic-journal#uo-journal) · [UO.GetJournal](KO-UO-Topic-journal#uo-getjournal) · [UO.InJournal](KO-UO-Topic-journal#uo-injournal) · [UO.InJournalBetweenTimes](KO-UO-Topic-journal#uo-injournalbetweentimes) · [UO.LowJournal](KO-UO-Topic-journal#uo-lowjournal) · [UO.HighJournal](KO-UO-Topic-journal#uo-highjournal) · [UO.ClearJournal](KO-UO-Topic-journal#uo-clearjournal) · [UO.DeleteJournal](KO-UO-Topic-journal#uo-deletejournal) · [UO.ChangeJournalLength](KO-UO-Topic-journal#uo-changejournallength) · [UO.SetJournalLine](KO-UO-Topic-journal#uo-setjournalline) · [UO.AddToJournal](KO-UO-Topic-journal#uo-addtojournal) · [UO.LastJournalMessage](KO-UO-Topic-journal#uo-lastjournalmessage) · [UO.LastMessage](KO-UO-Topic-journal#uo-lastmessage)
 
 ### Waiting
 
-[UO.WaitJournalLine](KO-UO-Topic-journal-Part-2#uowaitjournalline) · [UO.WaitJournalLineSystem](KO-UO-Topic-journal-Part-2#uowaitjournallinesystem) · [UO.WaitingForJournalText](KO-UO-Topic-journal-Part-2#uowaitingforjournaltext)
+[UO.WaitJournalLine](KO-UO-Topic-journal-Part-2#uo-waitjournalline) · [UO.WaitJournalLineSystem](KO-UO-Topic-journal-Part-2#uo-waitjournallinesystem) · [UO.WaitingForJournalText](KO-UO-Topic-journal-Part-2#uo-waitingforjournaltext)
 
 ### 시스템 Journal
 
-[UO.AddToSystemJournal](KO-UO-Topic-journal#uoaddtosystemjournal) · [UO.AddToSystemJournalEx](KO-UO-Topic-journal#uoaddtosystemjournalex) · [UO.ClearSystemJournal](KO-UO-Topic-journal#uoclearsystemjournal)
+[UO.AddToSystemJournal](KO-UO-Topic-journal#uo-addtosystemjournal) · [UO.AddToSystemJournalEx](KO-UO-Topic-journal#uo-addtosystemjournalex) · [UO.ClearSystemJournal](KO-UO-Topic-journal#uo-clearsystemjournal)
 
 ### Journal Ignore
 
-[UO.AddJournalIgnore](KO-UO-Topic-journal#uoaddjournalignore) · [UO.ClearJournalIgnore](KO-UO-Topic-journal#uoclearjournalignore)
+[UO.AddJournalIgnore](KO-UO-Topic-journal#uo-addjournalignore) · [UO.ClearJournalIgnore](KO-UO-Topic-journal#uo-clearjournalignore)
 
 ### 노선정보
 
-[UO.JournalColor](KO-UO-Topic-journal#uojournalcolor) · [UO.GetJournalColor](KO-UO-Topic-journal#uogetjournalcolor) · [UO.JournalSerial](KO-UO-Topic-journal#uojournalserial) · [UO.GetJournalSerial](KO-UO-Topic-journal#uogetjournalserial) · [UO.JournalTimer](KO-UO-Topic-journal#uojournaltimer) · [UO.LineCount](KO-UO-Topic-journal#uolinecount) · [UO.LineID](KO-UO-Topic-journal#uolineid) · [UO.LineIndex](KO-UO-Topic-journal#uolineindex) · [UO.LineMsgType](KO-UO-Topic-journal#uolinemsgtype) · [UO.LineName](KO-UO-Topic-journal#uolinename) · [UO.LineTextColor](KO-UO-Topic-journal#uolinetextcolor) · [UO.LineTextFont](KO-UO-Topic-journal#uolinetextfont) · [UO.LineTime](KO-UO-Topic-journal#uolinetime) · [UO.LineType](KO-UO-Topic-journal#uolinetype)
+[UO.JournalColor](KO-UO-Topic-journal#uo-journalcolor) · [UO.GetJournalColor](KO-UO-Topic-journal#uo-getjournalcolor) · [UO.JournalSerial](KO-UO-Topic-journal#uo-journalserial) · [UO.GetJournalSerial](KO-UO-Topic-journal#uo-getjournalserial) · [UO.JournalTimer](KO-UO-Topic-journal#uo-journaltimer) · [UO.LineCount](KO-UO-Topic-journal#uo-linecount) · [UO.LineID](KO-UO-Topic-journal#uo-lineid) · [UO.LineIndex](KO-UO-Topic-journal#uo-lineindex) · [UO.LineMsgType](KO-UO-Topic-journal#uo-linemsgtype) · [UO.LineName](KO-UO-Topic-journal#uo-linename) · [UO.LineTextColor](KO-UO-Topic-journal#uo-linetextcolor) · [UO.LineTextFont](KO-UO-Topic-journal#uo-linetextfont) · [UO.LineTime](KO-UO-Topic-journal#uo-linetime) · [UO.LineType](KO-UO-Topic-journal#uo-linetype)
 
 ### 찾은 텍스트
 
-[UO.FoundedParamId](KO-UO-Topic-journal#uofoundedparamid) · [UO.GetFoundedText](KO-UO-Topic-journal#uogetfoundedtext) · [UO.GetFoundedTextColor](KO-UO-Topic-journal#uogetfoundedtextcolor) · [UO.GetFoundedTextID](KO-UO-Topic-journal#uogetfoundedtextid) · [UO.GetFoundedTextIndex](KO-UO-Topic-journal#uogetfoundedtextindex) · [UO.GetFoundedTextSerial](KO-UO-Topic-journal#uogetfoundedtextserial) · [UO.GetFoundedTextTimer](KO-UO-Topic-journal#uogetfoundedtexttimer)
+[UO.FoundedParamId](KO-UO-Topic-journal#uo-foundedparamid) · [UO.GetFoundedText](KO-UO-Topic-journal#uo-getfoundedtext) · [UO.GetFoundedTextColor](KO-UO-Topic-journal#uo-getfoundedtextcolor) · [UO.GetFoundedTextID](KO-UO-Topic-journal#uo-getfoundedtextid) · [UO.GetFoundedTextIndex](KO-UO-Topic-journal#uo-getfoundedtextindex) · [UO.GetFoundedTextSerial](KO-UO-Topic-journal#uo-getfoundedtextserial) · [UO.GetFoundedTextTimer](KO-UO-Topic-journal#uo-getfoundedtexttimer)
 
 ## 주제에 대한 예
 
@@ -54,7 +54,7 @@
 
 ### UO.InJournal
 
-[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-journal#uoinjournal-1)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-journal#uo-injournal)
 
 ```csharp
 var found = UO.InJournal("You see");
@@ -69,7 +69,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 
 ### UO.WaitJournalLine
 
-[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-journal-Part-2#uowaitjournalline)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-journal-Part-2#uo-waitjournalline)
 
 ```csharp
 var started = Now();
@@ -97,7 +97,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 <a name="uo-addjournalignore"></a>
 ## UO.AddJournalIgnore
 
-[Українська](UO-Topic-journal#uoaddjournalignore) · [Русский](RU-UO-Topic-journal#uoaddjournalignore) · [English](EN-UO-Topic-journal#uoaddjournalignore) · [Deutsch](DE-UO-Topic-journal#uoaddjournalignore) · [Français](FR-UO-Topic-journal#uoaddjournalignore) · [Italiano](IT-UO-Topic-journal#uoaddjournalignore) · [Español](ES-UO-Topic-journal#uoaddjournalignore) · [繁體中文](ZH-TW-UO-Topic-journal#uoaddjournalignore) · [日本語](JA-UO-Topic-journal#uoaddjournalignore) · [한국어](KO-UO-Topic-journal#uoaddjournalignore)
+[Українська](UO-Topic-journal#uo-addjournalignore) · [Русский](RU-UO-Topic-journal#uo-addjournalignore) · [English](EN-UO-Topic-journal#uo-addjournalignore) · [Deutsch](DE-UO-Topic-journal#uo-addjournalignore) · [Français](FR-UO-Topic-journal#uo-addjournalignore) · [Italiano](IT-UO-Topic-journal#uo-addjournalignore) · [Español](ES-UO-Topic-journal#uo-addjournalignore) · [繁體中文](ZH-TW-UO-Topic-journal#uo-addjournalignore) · [日本語](JA-UO-Topic-journal#uo-addjournalignore) · [한국어](KO-UO-Topic-journal#uo-addjournalignore)
 
 <a name="uo-addjournalignore-c-시그니처"></a>
 ### C# 시그니처
@@ -233,7 +233,7 @@ case "addjournalignore": bridge.AddJournalIgnore(Text(0)); return InjectionValue
 <a name="uo-addtojournal"></a>
 ## UO.AddToJournal
 
-[Українська](UO-Topic-journal#uoaddtojournal) · [Русский](RU-UO-Topic-journal#uoaddtojournal) · [English](EN-UO-Topic-journal#uoaddtojournal) · [Deutsch](DE-UO-Topic-journal#uoaddtojournal) · [Français](FR-UO-Topic-journal#uoaddtojournal) · [Italiano](IT-UO-Topic-journal#uoaddtojournal) · [Español](ES-UO-Topic-journal#uoaddtojournal) · [繁體中文](ZH-TW-UO-Topic-journal#uoaddtojournal) · [日本語](JA-UO-Topic-journal#uoaddtojournal) · [한국어](KO-UO-Topic-journal#uoaddtojournal)
+[Українська](UO-Topic-journal#uo-addtojournal) · [Русский](RU-UO-Topic-journal#uo-addtojournal) · [English](EN-UO-Topic-journal#uo-addtojournal) · [Deutsch](DE-UO-Topic-journal#uo-addtojournal) · [Français](FR-UO-Topic-journal#uo-addtojournal) · [Italiano](IT-UO-Topic-journal#uo-addtojournal) · [Español](ES-UO-Topic-journal#uo-addtojournal) · [繁體中文](ZH-TW-UO-Topic-journal#uo-addtojournal) · [日本語](JA-UO-Topic-journal#uo-addtojournal) · [한국어](KO-UO-Topic-journal#uo-addtojournal)
 
 <a name="uo-addtojournal-c-시그니처"></a>
 ### C# 시그니처
@@ -258,7 +258,7 @@ void UO.AddToJournal(object? text);
 - 메시지는 게임창 좌측하단과 로컬로그로 이동합니다. 출력 IDE에서 사본을 사용할 수 있습니다. 관리자의 일반 로그에서 스크립트 메시지 필터를 활성화하면 게임 창 없이 항목을 사용할 수 있습니다. 서버 시스템 메시지 필터는 그러한 레코드를 선택하지 않습니다. 네트워크 음성 패킷이 전송되지 않습니다. 머리 위의 비문에는 UO.CharPrint이 있습니다.
 - `UO.Print`는 게임 메시지 로그에 새 항목을 추가합니다. 먼저 원하는 검색 문자열/결과를 읽거나 저장한 다음 진단 메시지를 기록합니다. 빠른 루프에서는 모든 반복이 아닌 변경 사항이 발생할 때 메시지를 기록합니다.
 - 이 스크립트 런타임의 시스템 메시지 색상이 사용됩니다. 처음에는 0x0440, 변경됨 UO.ConColor. 이것은 로컬 항목입니다. 명령 이름은 서버로 보내는 것을 의미하지 않습니다.
-- [UO.Print](KO-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](KO-UO-Topic-client-ui#uocharprint) · [UO.Say](KO-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](KO-UO-Topic-client-ui#uoconcolor)
+- [UO.Print](KO-UO-Topic-client-ui#uo-print) · [UO.CharPrint](KO-UO-Topic-client-ui#uo-charprint) · [UO.Say](KO-UO-Topic-speech-chat#uo-say) · [UO.ConColor](KO-UO-Topic-client-ui#uo-concolor)
 
 <a name="uo-addtojournal-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트
@@ -398,7 +398,7 @@ case "addtojournal":
 <a name="uo-addtosystemjournal"></a>
 ## UO.AddToSystemJournal
 
-[Українська](UO-Topic-journal#uoaddtosystemjournal) · [Русский](RU-UO-Topic-journal#uoaddtosystemjournal) · [English](EN-UO-Topic-journal#uoaddtosystemjournal) · [Deutsch](DE-UO-Topic-journal#uoaddtosystemjournal) · [Français](FR-UO-Topic-journal#uoaddtosystemjournal) · [Italiano](IT-UO-Topic-journal#uoaddtosystemjournal) · [Español](ES-UO-Topic-journal#uoaddtosystemjournal) · [繁體中文](ZH-TW-UO-Topic-journal#uoaddtosystemjournal) · [日本語](JA-UO-Topic-journal#uoaddtosystemjournal) · [한국어](KO-UO-Topic-journal#uoaddtosystemjournal)
+[Українська](UO-Topic-journal#uo-addtosystemjournal) · [Русский](RU-UO-Topic-journal#uo-addtosystemjournal) · [English](EN-UO-Topic-journal#uo-addtosystemjournal) · [Deutsch](DE-UO-Topic-journal#uo-addtosystemjournal) · [Français](FR-UO-Topic-journal#uo-addtosystemjournal) · [Italiano](IT-UO-Topic-journal#uo-addtosystemjournal) · [Español](ES-UO-Topic-journal#uo-addtosystemjournal) · [繁體中文](ZH-TW-UO-Topic-journal#uo-addtosystemjournal) · [日本語](JA-UO-Topic-journal#uo-addtosystemjournal) · [한국어](KO-UO-Topic-journal#uo-addtosystemjournal)
 
 <a name="uo-addtosystemjournal-c-시그니처"></a>
 ### C# 시그니처
@@ -423,7 +423,7 @@ void UO.AddToSystemJournal(object? text);
 - 메시지는 게임창 좌측하단과 로컬로그로 이동합니다. 출력 IDE에서 사본을 사용할 수 있습니다. 관리자의 일반 로그에서 스크립트 메시지 필터를 활성화하면 게임 창 없이 항목을 사용할 수 있습니다. 서버 시스템 메시지 필터는 그러한 레코드를 선택하지 않습니다. 네트워크 음성 패킷이 전송되지 않습니다. 머리 위의 비문에는 UO.CharPrint이 있습니다.
 - `UO.Print`는 게임 메시지 로그에 새 항목을 추가합니다. 먼저 원하는 검색 문자열/결과를 읽거나 저장한 다음 진단 메시지를 기록합니다. 빠른 루프에서는 모든 반복이 아닌 변경 사항이 발생할 때 메시지를 기록합니다.
 - 이 스크립트 런타임의 시스템 메시지 색상이 사용됩니다. 처음에는 0x0440, 변경됨 UO.ConColor. 이것은 로컬 항목입니다. 명령 이름은 서버로 보내는 것을 의미하지 않습니다.
-- [UO.Print](KO-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](KO-UO-Topic-client-ui#uocharprint) · [UO.Say](KO-UO-Topic-speech-chat#uosay-1) · [UO.ConColor](KO-UO-Topic-client-ui#uoconcolor)
+- [UO.Print](KO-UO-Topic-client-ui#uo-print) · [UO.CharPrint](KO-UO-Topic-client-ui#uo-charprint) · [UO.Say](KO-UO-Topic-speech-chat#uo-say) · [UO.ConColor](KO-UO-Topic-client-ui#uo-concolor)
 
 <a name="uo-addtosystemjournal-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트
@@ -563,7 +563,7 @@ case "addtojournal":
 <a name="uo-addtosystemjournalex"></a>
 ## UO.AddToSystemJournalEx
 
-[Українська](UO-Topic-journal#uoaddtosystemjournalex) · [Русский](RU-UO-Topic-journal#uoaddtosystemjournalex) · [English](EN-UO-Topic-journal#uoaddtosystemjournalex) · [Deutsch](DE-UO-Topic-journal#uoaddtosystemjournalex) · [Français](FR-UO-Topic-journal#uoaddtosystemjournalex) · [Italiano](IT-UO-Topic-journal#uoaddtosystemjournalex) · [Español](ES-UO-Topic-journal#uoaddtosystemjournalex) · [繁體中文](ZH-TW-UO-Topic-journal#uoaddtosystemjournalex) · [日本語](JA-UO-Topic-journal#uoaddtosystemjournalex) · [한국어](KO-UO-Topic-journal#uoaddtosystemjournalex)
+[Українська](UO-Topic-journal#uo-addtosystemjournalex) · [Русский](RU-UO-Topic-journal#uo-addtosystemjournalex) · [English](EN-UO-Topic-journal#uo-addtosystemjournalex) · [Deutsch](DE-UO-Topic-journal#uo-addtosystemjournalex) · [Français](FR-UO-Topic-journal#uo-addtosystemjournalex) · [Italiano](IT-UO-Topic-journal#uo-addtosystemjournalex) · [Español](ES-UO-Topic-journal#uo-addtosystemjournalex) · [繁體中文](ZH-TW-UO-Topic-journal#uo-addtosystemjournalex) · [日本語](JA-UO-Topic-journal#uo-addtosystemjournalex) · [한국어](KO-UO-Topic-journal#uo-addtosystemjournalex)
 
 <a name="uo-addtosystemjournalex-c-시그니처"></a>
 ### C# 시그니처
@@ -592,7 +592,7 @@ void UO.AddToSystemJournalEx(object? text, object? textColor, object? bgColor, o
 
 - 다섯 가지 인수(Text, TextColor, BGColor, FontSize, FontName)가 모두 필요합니다. 텍스트는 로컬로 표시됩니다. IDE에서는 요청하신 디자인이 추가로 저장됩니다. 배경색과 글꼴 이름은 디자인 단서이므로 정확하게 재현되지는 않습니다. ConColor는 명시적으로 전달된 RGB를 변경하지 않습니다.
 - 메시지는 게임창 좌측하단과 로컬로그로 이동합니다. 출력 IDE에서 사본을 사용할 수 있습니다. 관리자의 일반 로그에서 스크립트 메시지 필터를 활성화하면 게임 창 없이 항목을 사용할 수 있습니다. 서버 시스템 메시지 필터는 그러한 레코드를 선택하지 않습니다. 네트워크 음성 패킷이 전송되지 않습니다. 머리 위의 비문에는 UO.CharPrint이 있습니다.
-- [UO.Print](KO-UO-Topic-client-ui#uoprint-1) · [UO.CharPrint](KO-UO-Topic-client-ui#uocharprint) · [UO.ClientPrintEx](KO-UO-Topic-client-ui#uoclientprintex) · [UO.AddToSystemJournalEx](KO-UO-Topic-journal#uoaddtosystemjournalex)
+- [UO.Print](KO-UO-Topic-client-ui#uo-print) · [UO.CharPrint](KO-UO-Topic-client-ui#uo-charprint) · [UO.ClientPrintEx](KO-UO-Topic-client-ui#uo-clientprintex) · [UO.AddToSystemJournalEx](KO-UO-Topic-journal#uo-addtosystemjournalex)
 
 <a name="uo-addtosystemjournalex-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트
@@ -724,7 +724,7 @@ case "addtosystemjournalex":
 <a name="uo-changejournallength"></a>
 ## UO.ChangeJournalLength
 
-[Українська](UO-Topic-journal#uochangejournallength) · [Русский](RU-UO-Topic-journal#uochangejournallength) · [English](EN-UO-Topic-journal#uochangejournallength) · [Deutsch](DE-UO-Topic-journal#uochangejournallength) · [Français](FR-UO-Topic-journal#uochangejournallength) · [Italiano](IT-UO-Topic-journal#uochangejournallength) · [Español](ES-UO-Topic-journal#uochangejournallength) · [繁體中文](ZH-TW-UO-Topic-journal#uochangejournallength) · [日本語](JA-UO-Topic-journal#uochangejournallength) · [한국어](KO-UO-Topic-journal#uochangejournallength)
+[Українська](UO-Topic-journal#uo-changejournallength) · [Русский](RU-UO-Topic-journal#uo-changejournallength) · [English](EN-UO-Topic-journal#uo-changejournallength) · [Deutsch](DE-UO-Topic-journal#uo-changejournallength) · [Français](FR-UO-Topic-journal#uo-changejournallength) · [Italiano](IT-UO-Topic-journal#uo-changejournallength) · [Español](ES-UO-Topic-journal#uo-changejournallength) · [繁體中文](ZH-TW-UO-Topic-journal#uo-changejournallength) · [日本語](JA-UO-Topic-journal#uo-changejournallength) · [한국어](KO-UO-Topic-journal#uo-changejournallength)
 
 <a name="uo-changejournallength-c-시그니처"></a>
 ### C# 시그니처
@@ -858,7 +858,7 @@ case "changejournallength": state.JournalLength = Math.Max(1, Arg(0, 100)); brid
 <a name="uo-clearjournal"></a>
 ## UO.ClearJournal
 
-[Українська](UO-Topic-journal#uoclearjournal) · [Русский](RU-UO-Topic-journal#uoclearjournal) · [English](EN-UO-Topic-journal#uoclearjournal) · [Deutsch](DE-UO-Topic-journal#uoclearjournal) · [Français](FR-UO-Topic-journal#uoclearjournal) · [Italiano](IT-UO-Topic-journal#uoclearjournal) · [Español](ES-UO-Topic-journal#uoclearjournal) · [繁體中文](ZH-TW-UO-Topic-journal#uoclearjournal) · [日本語](JA-UO-Topic-journal#uoclearjournal) · [한국어](KO-UO-Topic-journal#uoclearjournal)
+[Українська](UO-Topic-journal#uo-clearjournal) · [Русский](RU-UO-Topic-journal#uo-clearjournal) · [English](EN-UO-Topic-journal#uo-clearjournal) · [Deutsch](DE-UO-Topic-journal#uo-clearjournal) · [Français](FR-UO-Topic-journal#uo-clearjournal) · [Italiano](IT-UO-Topic-journal#uo-clearjournal) · [Español](ES-UO-Topic-journal#uo-clearjournal) · [繁體中文](ZH-TW-UO-Topic-journal#uo-clearjournal) · [日本語](JA-UO-Topic-journal#uo-clearjournal) · [한국어](KO-UO-Topic-journal#uo-clearjournal)
 
 <a name="uo-clearjournal-c-시그니처"></a>
 ### C# 시그니처
@@ -1003,7 +1003,7 @@ case "clearjournal": DeleteJournal(); return InjectionValue.Unit;
 <a name="uo-clearjournalignore"></a>
 ## UO.ClearJournalIgnore
 
-[Українська](UO-Topic-journal#uoclearjournalignore) · [Русский](RU-UO-Topic-journal#uoclearjournalignore) · [English](EN-UO-Topic-journal#uoclearjournalignore) · [Deutsch](DE-UO-Topic-journal#uoclearjournalignore) · [Français](FR-UO-Topic-journal#uoclearjournalignore) · [Italiano](IT-UO-Topic-journal#uoclearjournalignore) · [Español](ES-UO-Topic-journal#uoclearjournalignore) · [繁體中文](ZH-TW-UO-Topic-journal#uoclearjournalignore) · [日本語](JA-UO-Topic-journal#uoclearjournalignore) · [한국어](KO-UO-Topic-journal#uoclearjournalignore)
+[Українська](UO-Topic-journal#uo-clearjournalignore) · [Русский](RU-UO-Topic-journal#uo-clearjournalignore) · [English](EN-UO-Topic-journal#uo-clearjournalignore) · [Deutsch](DE-UO-Topic-journal#uo-clearjournalignore) · [Français](FR-UO-Topic-journal#uo-clearjournalignore) · [Italiano](IT-UO-Topic-journal#uo-clearjournalignore) · [Español](ES-UO-Topic-journal#uo-clearjournalignore) · [繁體中文](ZH-TW-UO-Topic-journal#uo-clearjournalignore) · [日本語](JA-UO-Topic-journal#uo-clearjournalignore) · [한국어](KO-UO-Topic-journal#uo-clearjournalignore)
 
 <a name="uo-clearjournalignore-c-시그니처"></a>
 ### C# 시그니처
@@ -1138,7 +1138,7 @@ case "clearjournalignore": bridge.ClearJournalIgnore(); return InjectionValue.Un
 <a name="uo-clearsystemjournal"></a>
 ## UO.ClearSystemJournal
 
-[Українська](UO-Topic-journal#uoclearsystemjournal) · [Русский](RU-UO-Topic-journal#uoclearsystemjournal) · [English](EN-UO-Topic-journal#uoclearsystemjournal) · [Deutsch](DE-UO-Topic-journal#uoclearsystemjournal) · [Français](FR-UO-Topic-journal#uoclearsystemjournal) · [Italiano](IT-UO-Topic-journal#uoclearsystemjournal) · [Español](ES-UO-Topic-journal#uoclearsystemjournal) · [繁體中文](ZH-TW-UO-Topic-journal#uoclearsystemjournal) · [日本語](JA-UO-Topic-journal#uoclearsystemjournal) · [한국어](KO-UO-Topic-journal#uoclearsystemjournal)
+[Українська](UO-Topic-journal#uo-clearsystemjournal) · [Русский](RU-UO-Topic-journal#uo-clearsystemjournal) · [English](EN-UO-Topic-journal#uo-clearsystemjournal) · [Deutsch](DE-UO-Topic-journal#uo-clearsystemjournal) · [Français](FR-UO-Topic-journal#uo-clearsystemjournal) · [Italiano](IT-UO-Topic-journal#uo-clearsystemjournal) · [Español](ES-UO-Topic-journal#uo-clearsystemjournal) · [繁體中文](ZH-TW-UO-Topic-journal#uo-clearsystemjournal) · [日本語](JA-UO-Topic-journal#uo-clearsystemjournal) · [한국어](KO-UO-Topic-journal#uo-clearsystemjournal)
 
 <a name="uo-clearsystemjournal-c-시그니처"></a>
 ### C# 시그니처
@@ -1284,7 +1284,7 @@ case "clearsystemjournal": bridge.DeleteSystemJournal(); SelectJournalEntry(null
 <a name="uo-deletejournal"></a>
 ## UO.DeleteJournal
 
-[Українська](UO-Topic-journal#uodeletejournal) · [Русский](RU-UO-Topic-journal#uodeletejournal) · [English](EN-UO-Topic-journal#uodeletejournal) · [Deutsch](DE-UO-Topic-journal#uodeletejournal) · [Français](FR-UO-Topic-journal#uodeletejournal) · [Italiano](IT-UO-Topic-journal#uodeletejournal) · [Español](ES-UO-Topic-journal#uodeletejournal) · [繁體中文](ZH-TW-UO-Topic-journal#uodeletejournal) · [日本語](JA-UO-Topic-journal#uodeletejournal) · [한국어](KO-UO-Topic-journal#uodeletejournal)
+[Українська](UO-Topic-journal#uo-deletejournal) · [Русский](RU-UO-Topic-journal#uo-deletejournal) · [English](EN-UO-Topic-journal#uo-deletejournal) · [Deutsch](DE-UO-Topic-journal#uo-deletejournal) · [Français](FR-UO-Topic-journal#uo-deletejournal) · [Italiano](IT-UO-Topic-journal#uo-deletejournal) · [Español](ES-UO-Topic-journal#uo-deletejournal) · [繁體中文](ZH-TW-UO-Topic-journal#uo-deletejournal) · [日本語](JA-UO-Topic-journal#uo-deletejournal) · [한국어](KO-UO-Topic-journal#uo-deletejournal)
 
 <a name="uo-deletejournal-c-시그니처"></a>
 ### C# 시그니처
@@ -1470,7 +1470,7 @@ public void DeleteJournal(InjectionValue text) => DeleteJournal((string)text);
 <a name="uo-foundedparamid"></a>
 ## UO.FoundedParamId
 
-[Українська](UO-Topic-journal#uofoundedparamid) · [Русский](RU-UO-Topic-journal#uofoundedparamid) · [English](EN-UO-Topic-journal#uofoundedparamid) · [Deutsch](DE-UO-Topic-journal#uofoundedparamid) · [Français](FR-UO-Topic-journal#uofoundedparamid) · [Italiano](IT-UO-Topic-journal#uofoundedparamid) · [Español](ES-UO-Topic-journal#uofoundedparamid) · [繁體中文](ZH-TW-UO-Topic-journal#uofoundedparamid) · [日本語](JA-UO-Topic-journal#uofoundedparamid) · [한국어](KO-UO-Topic-journal#uofoundedparamid)
+[Українська](UO-Topic-journal#uo-foundedparamid) · [Русский](RU-UO-Topic-journal#uo-foundedparamid) · [English](EN-UO-Topic-journal#uo-foundedparamid) · [Deutsch](DE-UO-Topic-journal#uo-foundedparamid) · [Français](FR-UO-Topic-journal#uo-foundedparamid) · [Italiano](IT-UO-Topic-journal#uo-foundedparamid) · [Español](ES-UO-Topic-journal#uo-foundedparamid) · [繁體中文](ZH-TW-UO-Topic-journal#uo-foundedparamid) · [日本語](JA-UO-Topic-journal#uo-foundedparamid) · [한국어](KO-UO-Topic-journal#uo-foundedparamid)
 
 <a name="uo-foundedparamid-c-시그니처"></a>
 ### C# 시그니처
@@ -1637,7 +1637,7 @@ case "foundedparamid":
 <a name="uo-getfoundedtext"></a>
 ## UO.GetFoundedText
 
-[Українська](UO-Topic-journal#uogetfoundedtext) · [Русский](RU-UO-Topic-journal#uogetfoundedtext) · [English](EN-UO-Topic-journal#uogetfoundedtext) · [Deutsch](DE-UO-Topic-journal#uogetfoundedtext) · [Français](FR-UO-Topic-journal#uogetfoundedtext) · [Italiano](IT-UO-Topic-journal#uogetfoundedtext) · [Español](ES-UO-Topic-journal#uogetfoundedtext) · [繁體中文](ZH-TW-UO-Topic-journal#uogetfoundedtext) · [日本語](JA-UO-Topic-journal#uogetfoundedtext) · [한국어](KO-UO-Topic-journal#uogetfoundedtext)
+[Українська](UO-Topic-journal#uo-getfoundedtext) · [Русский](RU-UO-Topic-journal#uo-getfoundedtext) · [English](EN-UO-Topic-journal#uo-getfoundedtext) · [Deutsch](DE-UO-Topic-journal#uo-getfoundedtext) · [Français](FR-UO-Topic-journal#uo-getfoundedtext) · [Italiano](IT-UO-Topic-journal#uo-getfoundedtext) · [Español](ES-UO-Topic-journal#uo-getfoundedtext) · [繁體中文](ZH-TW-UO-Topic-journal#uo-getfoundedtext) · [日本語](JA-UO-Topic-journal#uo-getfoundedtext) · [한국어](KO-UO-Topic-journal#uo-getfoundedtext)
 
 <a name="uo-getfoundedtext-c-시그니처"></a>
 ### C# 시그니처
@@ -1797,7 +1797,7 @@ public string GetFoundedText() => selectedJournalEntry?.Text ?? string.Empty;
 <a name="uo-getfoundedtextcolor"></a>
 ## UO.GetFoundedTextColor
 
-[Українська](UO-Topic-journal#uogetfoundedtextcolor) · [Русский](RU-UO-Topic-journal#uogetfoundedtextcolor) · [English](EN-UO-Topic-journal#uogetfoundedtextcolor) · [Deutsch](DE-UO-Topic-journal#uogetfoundedtextcolor) · [Français](FR-UO-Topic-journal#uogetfoundedtextcolor) · [Italiano](IT-UO-Topic-journal#uogetfoundedtextcolor) · [Español](ES-UO-Topic-journal#uogetfoundedtextcolor) · [繁體中文](ZH-TW-UO-Topic-journal#uogetfoundedtextcolor) · [日本語](JA-UO-Topic-journal#uogetfoundedtextcolor) · [한국어](KO-UO-Topic-journal#uogetfoundedtextcolor)
+[Українська](UO-Topic-journal#uo-getfoundedtextcolor) · [Русский](RU-UO-Topic-journal#uo-getfoundedtextcolor) · [English](EN-UO-Topic-journal#uo-getfoundedtextcolor) · [Deutsch](DE-UO-Topic-journal#uo-getfoundedtextcolor) · [Français](FR-UO-Topic-journal#uo-getfoundedtextcolor) · [Italiano](IT-UO-Topic-journal#uo-getfoundedtextcolor) · [Español](ES-UO-Topic-journal#uo-getfoundedtextcolor) · [繁體中文](ZH-TW-UO-Topic-journal#uo-getfoundedtextcolor) · [日本語](JA-UO-Topic-journal#uo-getfoundedtextcolor) · [한국어](KO-UO-Topic-journal#uo-getfoundedtextcolor)
 
 <a name="uo-getfoundedtextcolor-c-시그니처"></a>
 ### C# 시그니처
@@ -1957,7 +1957,7 @@ public string GetFoundedTextColor() => selectedJournalEntry != null ? $"0x{selec
 <a name="uo-getfoundedtextid"></a>
 ## UO.GetFoundedTextID
 
-[Українська](UO-Topic-journal#uogetfoundedtextid) · [Русский](RU-UO-Topic-journal#uogetfoundedtextid) · [English](EN-UO-Topic-journal#uogetfoundedtextid) · [Deutsch](DE-UO-Topic-journal#uogetfoundedtextid) · [Français](FR-UO-Topic-journal#uogetfoundedtextid) · [Italiano](IT-UO-Topic-journal#uogetfoundedtextid) · [Español](ES-UO-Topic-journal#uogetfoundedtextid) · [繁體中文](ZH-TW-UO-Topic-journal#uogetfoundedtextid) · [日本語](JA-UO-Topic-journal#uogetfoundedtextid) · [한국어](KO-UO-Topic-journal#uogetfoundedtextid)
+[Українська](UO-Topic-journal#uo-getfoundedtextid) · [Русский](RU-UO-Topic-journal#uo-getfoundedtextid) · [English](EN-UO-Topic-journal#uo-getfoundedtextid) · [Deutsch](DE-UO-Topic-journal#uo-getfoundedtextid) · [Français](FR-UO-Topic-journal#uo-getfoundedtextid) · [Italiano](IT-UO-Topic-journal#uo-getfoundedtextid) · [Español](ES-UO-Topic-journal#uo-getfoundedtextid) · [繁體中文](ZH-TW-UO-Topic-journal#uo-getfoundedtextid) · [日本語](JA-UO-Topic-journal#uo-getfoundedtextid) · [한국어](KO-UO-Topic-journal#uo-getfoundedtextid)
 
 <a name="uo-getfoundedtextid-c-시그니처"></a>
 ### C# 시그니처
@@ -2122,7 +2122,7 @@ public int GetFoundedTextID() => foundedTextId >= 0 ? foundedTextId : 0;
 <a name="uo-getfoundedtextindex"></a>
 ## UO.GetFoundedTextIndex
 
-[Українська](UO-Topic-journal#uogetfoundedtextindex) · [Русский](RU-UO-Topic-journal#uogetfoundedtextindex) · [English](EN-UO-Topic-journal#uogetfoundedtextindex) · [Deutsch](DE-UO-Topic-journal#uogetfoundedtextindex) · [Français](FR-UO-Topic-journal#uogetfoundedtextindex) · [Italiano](IT-UO-Topic-journal#uogetfoundedtextindex) · [Español](ES-UO-Topic-journal#uogetfoundedtextindex) · [繁體中文](ZH-TW-UO-Topic-journal#uogetfoundedtextindex) · [日本語](JA-UO-Topic-journal#uogetfoundedtextindex) · [한국어](KO-UO-Topic-journal#uogetfoundedtextindex)
+[Українська](UO-Topic-journal#uo-getfoundedtextindex) · [Русский](RU-UO-Topic-journal#uo-getfoundedtextindex) · [English](EN-UO-Topic-journal#uo-getfoundedtextindex) · [Deutsch](DE-UO-Topic-journal#uo-getfoundedtextindex) · [Français](FR-UO-Topic-journal#uo-getfoundedtextindex) · [Italiano](IT-UO-Topic-journal#uo-getfoundedtextindex) · [Español](ES-UO-Topic-journal#uo-getfoundedtextindex) · [繁體中文](ZH-TW-UO-Topic-journal#uo-getfoundedtextindex) · [日本語](JA-UO-Topic-journal#uo-getfoundedtextindex) · [한국어](KO-UO-Topic-journal#uo-getfoundedtextindex)
 
 <a name="uo-getfoundedtextindex-c-시그니처"></a>
 ### C# 시그니처
@@ -2283,7 +2283,7 @@ public int GetFoundedTextIndex() => selectedJournalEntry != null && bridge is IA
 <a name="uo-getfoundedtextserial"></a>
 ## UO.GetFoundedTextSerial
 
-[Українська](UO-Topic-journal#uogetfoundedtextserial) · [Русский](RU-UO-Topic-journal#uogetfoundedtextserial) · [English](EN-UO-Topic-journal#uogetfoundedtextserial) · [Deutsch](DE-UO-Topic-journal#uogetfoundedtextserial) · [Français](FR-UO-Topic-journal#uogetfoundedtextserial) · [Italiano](IT-UO-Topic-journal#uogetfoundedtextserial) · [Español](ES-UO-Topic-journal#uogetfoundedtextserial) · [繁體中文](ZH-TW-UO-Topic-journal#uogetfoundedtextserial) · [日本語](JA-UO-Topic-journal#uogetfoundedtextserial) · [한국어](KO-UO-Topic-journal#uogetfoundedtextserial)
+[Українська](UO-Topic-journal#uo-getfoundedtextserial) · [Русский](RU-UO-Topic-journal#uo-getfoundedtextserial) · [English](EN-UO-Topic-journal#uo-getfoundedtextserial) · [Deutsch](DE-UO-Topic-journal#uo-getfoundedtextserial) · [Français](FR-UO-Topic-journal#uo-getfoundedtextserial) · [Italiano](IT-UO-Topic-journal#uo-getfoundedtextserial) · [Español](ES-UO-Topic-journal#uo-getfoundedtextserial) · [繁體中文](ZH-TW-UO-Topic-journal#uo-getfoundedtextserial) · [日本語](JA-UO-Topic-journal#uo-getfoundedtextserial) · [한국어](KO-UO-Topic-journal#uo-getfoundedtextserial)
 
 <a name="uo-getfoundedtextserial-c-시그니처"></a>
 ### C# 시그니처
@@ -2445,7 +2445,7 @@ public string GetFoundedTextSerial() => selectedJournalEntry != null
 <a name="uo-getfoundedtexttimer"></a>
 ## UO.GetFoundedTextTimer
 
-[Українська](UO-Topic-journal#uogetfoundedtexttimer) · [Русский](RU-UO-Topic-journal#uogetfoundedtexttimer) · [English](EN-UO-Topic-journal#uogetfoundedtexttimer) · [Deutsch](DE-UO-Topic-journal#uogetfoundedtexttimer) · [Français](FR-UO-Topic-journal#uogetfoundedtexttimer) · [Italiano](IT-UO-Topic-journal#uogetfoundedtexttimer) · [Español](ES-UO-Topic-journal#uogetfoundedtexttimer) · [繁體中文](ZH-TW-UO-Topic-journal#uogetfoundedtexttimer) · [日本語](JA-UO-Topic-journal#uogetfoundedtexttimer) · [한국어](KO-UO-Topic-journal#uogetfoundedtexttimer)
+[Українська](UO-Topic-journal#uo-getfoundedtexttimer) · [Русский](RU-UO-Topic-journal#uo-getfoundedtexttimer) · [English](EN-UO-Topic-journal#uo-getfoundedtexttimer) · [Deutsch](DE-UO-Topic-journal#uo-getfoundedtexttimer) · [Français](FR-UO-Topic-journal#uo-getfoundedtexttimer) · [Italiano](IT-UO-Topic-journal#uo-getfoundedtexttimer) · [Español](ES-UO-Topic-journal#uo-getfoundedtexttimer) · [繁體中文](ZH-TW-UO-Topic-journal#uo-getfoundedtexttimer) · [日本語](JA-UO-Topic-journal#uo-getfoundedtexttimer) · [한국어](KO-UO-Topic-journal#uo-getfoundedtexttimer)
 
 <a name="uo-getfoundedtexttimer-c-시그니처"></a>
 ### C# 시그니처
@@ -2606,7 +2606,7 @@ public int GetFoundedTextTimer() => selectedJournalEntry != null ? JournalEntryT
 <a name="uo-getjournal"></a>
 ## UO.GetJournal
 
-[Українська](UO-Topic-journal#uogetjournal) · [Русский](RU-UO-Topic-journal#uogetjournal) · [English](EN-UO-Topic-journal#uogetjournal) · [Deutsch](DE-UO-Topic-journal#uogetjournal) · [Français](FR-UO-Topic-journal#uogetjournal) · [Italiano](IT-UO-Topic-journal#uogetjournal) · [Español](ES-UO-Topic-journal#uogetjournal) · [繁體中文](ZH-TW-UO-Topic-journal#uogetjournal) · [日本語](JA-UO-Topic-journal#uogetjournal) · [한국어](KO-UO-Topic-journal#uogetjournal)
+[Українська](UO-Topic-journal#uo-getjournal) · [Русский](RU-UO-Topic-journal#uo-getjournal) · [English](EN-UO-Topic-journal#uo-getjournal) · [Deutsch](DE-UO-Topic-journal#uo-getjournal) · [Français](FR-UO-Topic-journal#uo-getjournal) · [Italiano](IT-UO-Topic-journal#uo-getjournal) · [Español](ES-UO-Topic-journal#uo-getjournal) · [繁體中文](ZH-TW-UO-Topic-journal#uo-getjournal) · [日本語](JA-UO-Topic-journal#uo-getjournal) · [한국어](KO-UO-Topic-journal#uo-getjournal)
 
 <a name="uo-getjournal-c-시그니처"></a>
 ### C# 시그니처
@@ -2775,7 +2775,7 @@ public string GetJournalText(int index)
 <a name="uo-getjournalcolor"></a>
 ## UO.GetJournalColor
 
-[Українська](UO-Topic-journal#uogetjournalcolor) · [Русский](RU-UO-Topic-journal#uogetjournalcolor) · [English](EN-UO-Topic-journal#uogetjournalcolor) · [Deutsch](DE-UO-Topic-journal#uogetjournalcolor) · [Français](FR-UO-Topic-journal#uogetjournalcolor) · [Italiano](IT-UO-Topic-journal#uogetjournalcolor) · [Español](ES-UO-Topic-journal#uogetjournalcolor) · [繁體中文](ZH-TW-UO-Topic-journal#uogetjournalcolor) · [日本語](JA-UO-Topic-journal#uogetjournalcolor) · [한국어](KO-UO-Topic-journal#uogetjournalcolor)
+[Українська](UO-Topic-journal#uo-getjournalcolor) · [Русский](RU-UO-Topic-journal#uo-getjournalcolor) · [English](EN-UO-Topic-journal#uo-getjournalcolor) · [Deutsch](DE-UO-Topic-journal#uo-getjournalcolor) · [Français](FR-UO-Topic-journal#uo-getjournalcolor) · [Italiano](IT-UO-Topic-journal#uo-getjournalcolor) · [Español](ES-UO-Topic-journal#uo-getjournalcolor) · [繁體中文](ZH-TW-UO-Topic-journal#uo-getjournalcolor) · [日本語](JA-UO-Topic-journal#uo-getjournalcolor) · [한국어](KO-UO-Topic-journal#uo-getjournalcolor)
 
 <a name="uo-getjournalcolor-c-시그니처"></a>
 ### C# 시그니처
@@ -2926,7 +2926,7 @@ public string JournalColor(int index) => bridge.JournalColor(index);
 <a name="uo-getjournalserial"></a>
 ## UO.GetJournalSerial
 
-[Українська](UO-Topic-journal#uogetjournalserial) · [Русский](RU-UO-Topic-journal#uogetjournalserial) · [English](EN-UO-Topic-journal#uogetjournalserial) · [Deutsch](DE-UO-Topic-journal#uogetjournalserial) · [Français](FR-UO-Topic-journal#uogetjournalserial) · [Italiano](IT-UO-Topic-journal#uogetjournalserial) · [Español](ES-UO-Topic-journal#uogetjournalserial) · [繁體中文](ZH-TW-UO-Topic-journal#uogetjournalserial) · [日本語](JA-UO-Topic-journal#uogetjournalserial) · [한국어](KO-UO-Topic-journal#uogetjournalserial)
+[Українська](UO-Topic-journal#uo-getjournalserial) · [Русский](RU-UO-Topic-journal#uo-getjournalserial) · [English](EN-UO-Topic-journal#uo-getjournalserial) · [Deutsch](DE-UO-Topic-journal#uo-getjournalserial) · [Français](FR-UO-Topic-journal#uo-getjournalserial) · [Italiano](IT-UO-Topic-journal#uo-getjournalserial) · [Español](ES-UO-Topic-journal#uo-getjournalserial) · [繁體中文](ZH-TW-UO-Topic-journal#uo-getjournalserial) · [日本語](JA-UO-Topic-journal#uo-getjournalserial) · [한국어](KO-UO-Topic-journal#uo-getjournalserial)
 
 <a name="uo-getjournalserial-c-시그니처"></a>
 ### C# 시그니처
@@ -3077,7 +3077,7 @@ public string JournalSerial(int index) => bridge.JournalSerial(index);
 <a name="uo-highjournal"></a>
 ## UO.HighJournal
 
-[Українська](UO-Topic-journal#uohighjournal) · [Русский](RU-UO-Topic-journal#uohighjournal) · [English](EN-UO-Topic-journal#uohighjournal) · [Deutsch](DE-UO-Topic-journal#uohighjournal) · [Français](FR-UO-Topic-journal#uohighjournal) · [Italiano](IT-UO-Topic-journal#uohighjournal) · [Español](ES-UO-Topic-journal#uohighjournal) · [繁體中文](ZH-TW-UO-Topic-journal#uohighjournal) · [日本語](JA-UO-Topic-journal#uohighjournal) · [한국어](KO-UO-Topic-journal#uohighjournal)
+[Українська](UO-Topic-journal#uo-highjournal) · [Русский](RU-UO-Topic-journal#uo-highjournal) · [English](EN-UO-Topic-journal#uo-highjournal) · [Deutsch](DE-UO-Topic-journal#uo-highjournal) · [Français](FR-UO-Topic-journal#uo-highjournal) · [Italiano](IT-UO-Topic-journal#uo-highjournal) · [Español](ES-UO-Topic-journal#uo-highjournal) · [繁體中文](ZH-TW-UO-Topic-journal#uo-highjournal) · [日本語](JA-UO-Topic-journal#uo-highjournal) · [한국어](KO-UO-Topic-journal#uo-highjournal)
 
 <a name="uo-highjournal-c-시그니처"></a>
 ### C# 시그니처
@@ -3227,7 +3227,7 @@ case "highjournal": return new InjectionValue(bridge.JournalEntryCount() == 0 ? 
 <a name="uo-injournal"></a>
 ## UO.InJournal
 
-[Українська](UO-Topic-journal#uoinjournal-1) · [Русский](RU-UO-Topic-journal#uoinjournal-1) · [English](EN-UO-Topic-journal#uoinjournal-1) · [Deutsch](DE-UO-Topic-journal#uoinjournal-1) · [Français](FR-UO-Topic-journal#uoinjournal-1) · [Italiano](IT-UO-Topic-journal#uoinjournal-1) · [Español](ES-UO-Topic-journal#uoinjournal-1) · [繁體中文](ZH-TW-UO-Topic-journal#uoinjournal-1) · [日本語](JA-UO-Topic-journal#uoinjournal-1) · [한국어](KO-UO-Topic-journal#uoinjournal-1)
+[Українська](UO-Topic-journal#uo-injournal) · [Русский](RU-UO-Topic-journal#uo-injournal) · [English](EN-UO-Topic-journal#uo-injournal) · [Deutsch](DE-UO-Topic-journal#uo-injournal) · [Français](FR-UO-Topic-journal#uo-injournal) · [Italiano](IT-UO-Topic-journal#uo-injournal) · [Español](ES-UO-Topic-journal#uo-injournal) · [繁體中文](ZH-TW-UO-Topic-journal#uo-injournal) · [日本語](JA-UO-Topic-journal#uo-injournal) · [한국어](KO-UO-Topic-journal#uo-injournal)
 
 <a name="uo-injournal-c-시그니처"></a>
 ### C# 시그니처
@@ -3487,7 +3487,7 @@ public int InJournal(string pattern, int maxLinesOrIgnoreCase)
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](KO-Runtime-Helpers-C#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](Runtime-Helpers-C.md#helper-ccadf3846778b17a).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](KO-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -3506,7 +3506,7 @@ values => new InjectionValue(CompactInJournal(values))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](KO-Runtime-Helpers-C#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](Runtime-Helpers-C.md#helper-ccadf3846778b17a).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](KO-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -3525,7 +3525,7 @@ values => new InjectionValue(CompactInJournal(values))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](KO-Runtime-Helpers-C#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](Runtime-Helpers-C.md#helper-ccadf3846778b17a).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](KO-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -3544,7 +3544,7 @@ values => new InjectionValue(CompactInJournal(values))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](KO-Runtime-Helpers-C#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](Runtime-Helpers-C.md#helper-ccadf3846778b17a).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](KO-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -3563,7 +3563,7 @@ values => new InjectionValue(CompactInJournal(values))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](KO-Runtime-Helpers-C#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](Runtime-Helpers-C.md#helper-ccadf3846778b17a).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](KO-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -3581,7 +3581,7 @@ values => new InjectionValue(CompactInJournal(values))
 <a name="uo-injournalbetweentimes"></a>
 ## UO.InJournalBetweenTimes
 
-[Українська](UO-Topic-journal#uoinjournalbetweentimes) · [Русский](RU-UO-Topic-journal#uoinjournalbetweentimes) · [English](EN-UO-Topic-journal#uoinjournalbetweentimes) · [Deutsch](DE-UO-Topic-journal#uoinjournalbetweentimes) · [Français](FR-UO-Topic-journal#uoinjournalbetweentimes) · [Italiano](IT-UO-Topic-journal#uoinjournalbetweentimes) · [Español](ES-UO-Topic-journal#uoinjournalbetweentimes) · [繁體中文](ZH-TW-UO-Topic-journal#uoinjournalbetweentimes) · [日本語](JA-UO-Topic-journal#uoinjournalbetweentimes) · [한국어](KO-UO-Topic-journal#uoinjournalbetweentimes)
+[Українська](UO-Topic-journal#uo-injournalbetweentimes) · [Русский](RU-UO-Topic-journal#uo-injournalbetweentimes) · [English](EN-UO-Topic-journal#uo-injournalbetweentimes) · [Deutsch](DE-UO-Topic-journal#uo-injournalbetweentimes) · [Français](FR-UO-Topic-journal#uo-injournalbetweentimes) · [Italiano](IT-UO-Topic-journal#uo-injournalbetweentimes) · [Español](ES-UO-Topic-journal#uo-injournalbetweentimes) · [繁體中文](ZH-TW-UO-Topic-journal#uo-injournalbetweentimes) · [日本語](JA-UO-Topic-journal#uo-injournalbetweentimes) · [한국어](KO-UO-Topic-journal#uo-injournalbetweentimes)
 
 <a name="uo-injournalbetweentimes-c-시그니처"></a>
 ### C# 시그니처
@@ -3881,7 +3881,7 @@ public int InJournalBetweenTimes(string pattern, int startTime, int endTime, int
 <a name="uo-journal"></a>
 ## UO.Journal
 
-[Українська](UO-Topic-journal#uojournal) · [Русский](RU-UO-Topic-journal#uojournal) · [English](EN-UO-Topic-journal#uojournal) · [Deutsch](DE-UO-Topic-journal#uojournal) · [Français](FR-UO-Topic-journal#uojournal) · [Italiano](IT-UO-Topic-journal#uojournal) · [Español](ES-UO-Topic-journal#uojournal) · [繁體中文](ZH-TW-UO-Topic-journal#uojournal) · [日本語](JA-UO-Topic-journal#uojournal) · [한국어](KO-UO-Topic-journal#uojournal)
+[Українська](UO-Topic-journal#uo-journal) · [Русский](RU-UO-Topic-journal#uo-journal) · [English](EN-UO-Topic-journal#uo-journal) · [Deutsch](DE-UO-Topic-journal#uo-journal) · [Français](FR-UO-Topic-journal#uo-journal) · [Italiano](IT-UO-Topic-journal#uo-journal) · [Español](ES-UO-Topic-journal#uo-journal) · [繁體中文](ZH-TW-UO-Topic-journal#uo-journal) · [日本語](JA-UO-Topic-journal#uo-journal) · [한국어](KO-UO-Topic-journal#uo-journal)
 
 <a name="uo-journal-c-시그니처"></a>
 ### C# 시그니처
@@ -4068,7 +4068,7 @@ public string GetJournalText(int index)
 <a name="uo-journalcolor"></a>
 ## UO.JournalColor
 
-[Українська](UO-Topic-journal#uojournalcolor) · [Русский](RU-UO-Topic-journal#uojournalcolor) · [English](EN-UO-Topic-journal#uojournalcolor) · [Deutsch](DE-UO-Topic-journal#uojournalcolor) · [Français](FR-UO-Topic-journal#uojournalcolor) · [Italiano](IT-UO-Topic-journal#uojournalcolor) · [Español](ES-UO-Topic-journal#uojournalcolor) · [繁體中文](ZH-TW-UO-Topic-journal#uojournalcolor) · [日本語](JA-UO-Topic-journal#uojournalcolor) · [한국어](KO-UO-Topic-journal#uojournalcolor)
+[Українська](UO-Topic-journal#uo-journalcolor) · [Русский](RU-UO-Topic-journal#uo-journalcolor) · [English](EN-UO-Topic-journal#uo-journalcolor) · [Deutsch](DE-UO-Topic-journal#uo-journalcolor) · [Français](FR-UO-Topic-journal#uo-journalcolor) · [Italiano](IT-UO-Topic-journal#uo-journalcolor) · [Español](ES-UO-Topic-journal#uo-journalcolor) · [繁體中文](ZH-TW-UO-Topic-journal#uo-journalcolor) · [日本語](JA-UO-Topic-journal#uo-journalcolor) · [한국어](KO-UO-Topic-journal#uo-journalcolor)
 
 <a name="uo-journalcolor-c-시그니처"></a>
 ### C# 시그니처
@@ -4219,7 +4219,7 @@ public string JournalColor(int index) => bridge.JournalColor(index);
 <a name="uo-journalserial"></a>
 ## UO.JournalSerial
 
-[Українська](UO-Topic-journal#uojournalserial) · [Русский](RU-UO-Topic-journal#uojournalserial) · [English](EN-UO-Topic-journal#uojournalserial) · [Deutsch](DE-UO-Topic-journal#uojournalserial) · [Français](FR-UO-Topic-journal#uojournalserial) · [Italiano](IT-UO-Topic-journal#uojournalserial) · [Español](ES-UO-Topic-journal#uojournalserial) · [繁體中文](ZH-TW-UO-Topic-journal#uojournalserial) · [日本語](JA-UO-Topic-journal#uojournalserial) · [한국어](KO-UO-Topic-journal#uojournalserial)
+[Українська](UO-Topic-journal#uo-journalserial) · [Русский](RU-UO-Topic-journal#uo-journalserial) · [English](EN-UO-Topic-journal#uo-journalserial) · [Deutsch](DE-UO-Topic-journal#uo-journalserial) · [Français](FR-UO-Topic-journal#uo-journalserial) · [Italiano](IT-UO-Topic-journal#uo-journalserial) · [Español](ES-UO-Topic-journal#uo-journalserial) · [繁體中文](ZH-TW-UO-Topic-journal#uo-journalserial) · [日本語](JA-UO-Topic-journal#uo-journalserial) · [한국어](KO-UO-Topic-journal#uo-journalserial)
 
 <a name="uo-journalserial-c-시그니처"></a>
 ### C# 시그니처
@@ -4370,7 +4370,7 @@ public string JournalSerial(int index) => bridge.JournalSerial(index);
 <a name="uo-journaltimer"></a>
 ## UO.JournalTimer
 
-[Українська](UO-Topic-journal#uojournaltimer) · [Русский](RU-UO-Topic-journal#uojournaltimer) · [English](EN-UO-Topic-journal#uojournaltimer) · [Deutsch](DE-UO-Topic-journal#uojournaltimer) · [Français](FR-UO-Topic-journal#uojournaltimer) · [Italiano](IT-UO-Topic-journal#uojournaltimer) · [Español](ES-UO-Topic-journal#uojournaltimer) · [繁體中文](ZH-TW-UO-Topic-journal#uojournaltimer) · [日本語](JA-UO-Topic-journal#uojournaltimer) · [한국어](KO-UO-Topic-journal#uojournaltimer)
+[Українська](UO-Topic-journal#uo-journaltimer) · [Русский](RU-UO-Topic-journal#uo-journaltimer) · [English](EN-UO-Topic-journal#uo-journaltimer) · [Deutsch](DE-UO-Topic-journal#uo-journaltimer) · [Français](FR-UO-Topic-journal#uo-journaltimer) · [Italiano](IT-UO-Topic-journal#uo-journaltimer) · [Español](ES-UO-Topic-journal#uo-journaltimer) · [繁體中文](ZH-TW-UO-Topic-journal#uo-journaltimer) · [日本語](JA-UO-Topic-journal#uo-journaltimer) · [한국어](KO-UO-Topic-journal#uo-journaltimer)
 
 <a name="uo-journaltimer-c-시그니처"></a>
 ### C# 시그니처
@@ -4521,7 +4521,7 @@ public int JournalTimer(int index) => JournalEntryTime(index);
 <a name="uo-lastjournalmessage"></a>
 ## UO.LastJournalMessage
 
-[Українська](UO-Topic-journal#uolastjournalmessage) · [Русский](RU-UO-Topic-journal#uolastjournalmessage) · [English](EN-UO-Topic-journal#uolastjournalmessage) · [Deutsch](DE-UO-Topic-journal#uolastjournalmessage) · [Français](FR-UO-Topic-journal#uolastjournalmessage) · [Italiano](IT-UO-Topic-journal#uolastjournalmessage) · [Español](ES-UO-Topic-journal#uolastjournalmessage) · [繁體中文](ZH-TW-UO-Topic-journal#uolastjournalmessage) · [日本語](JA-UO-Topic-journal#uolastjournalmessage) · [한국어](KO-UO-Topic-journal#uolastjournalmessage)
+[Українська](UO-Topic-journal#uo-lastjournalmessage) · [Русский](RU-UO-Topic-journal#uo-lastjournalmessage) · [English](EN-UO-Topic-journal#uo-lastjournalmessage) · [Deutsch](DE-UO-Topic-journal#uo-lastjournalmessage) · [Français](FR-UO-Topic-journal#uo-lastjournalmessage) · [Italiano](IT-UO-Topic-journal#uo-lastjournalmessage) · [Español](ES-UO-Topic-journal#uo-lastjournalmessage) · [繁體中文](ZH-TW-UO-Topic-journal#uo-lastjournalmessage) · [日本語](JA-UO-Topic-journal#uo-lastjournalmessage) · [한국어](KO-UO-Topic-journal#uo-lastjournalmessage)
 
 <a name="uo-lastjournalmessage-c-시그니처"></a>
 ### C# 시그니처
@@ -4676,7 +4676,7 @@ case "lastjournalmessage": return new InjectionValue(GetJournalText(0));
 <a name="uo-lastmessage"></a>
 ## UO.LastMessage
 
-[Українська](UO-Topic-journal#uolastmessage) · [Русский](RU-UO-Topic-journal#uolastmessage) · [English](EN-UO-Topic-journal#uolastmessage) · [Deutsch](DE-UO-Topic-journal#uolastmessage) · [Français](FR-UO-Topic-journal#uolastmessage) · [Italiano](IT-UO-Topic-journal#uolastmessage) · [Español](ES-UO-Topic-journal#uolastmessage) · [繁體中文](ZH-TW-UO-Topic-journal#uolastmessage) · [日本語](JA-UO-Topic-journal#uolastmessage) · [한국어](KO-UO-Topic-journal#uolastmessage)
+[Українська](UO-Topic-journal#uo-lastmessage) · [Русский](RU-UO-Topic-journal#uo-lastmessage) · [English](EN-UO-Topic-journal#uo-lastmessage) · [Deutsch](DE-UO-Topic-journal#uo-lastmessage) · [Français](FR-UO-Topic-journal#uo-lastmessage) · [Italiano](IT-UO-Topic-journal#uo-lastmessage) · [Español](ES-UO-Topic-journal#uo-lastmessage) · [繁體中文](ZH-TW-UO-Topic-journal#uo-lastmessage) · [日本語](JA-UO-Topic-journal#uo-lastmessage) · [한국어](KO-UO-Topic-journal#uo-lastmessage)
 
 <a name="uo-lastmessage-c-시그니처"></a>
 ### C# 시그니처
@@ -4831,7 +4831,7 @@ public string LastMessage() => bridge.LastMessage();
 <a name="uo-linecount"></a>
 ## UO.LineCount
 
-[Українська](UO-Topic-journal#uolinecount) · [Русский](RU-UO-Topic-journal#uolinecount) · [English](EN-UO-Topic-journal#uolinecount) · [Deutsch](DE-UO-Topic-journal#uolinecount) · [Français](FR-UO-Topic-journal#uolinecount) · [Italiano](IT-UO-Topic-journal#uolinecount) · [Español](ES-UO-Topic-journal#uolinecount) · [繁體中文](ZH-TW-UO-Topic-journal#uolinecount) · [日本語](JA-UO-Topic-journal#uolinecount) · [한국어](KO-UO-Topic-journal#uolinecount)
+[Українська](UO-Topic-journal#uo-linecount) · [Русский](RU-UO-Topic-journal#uo-linecount) · [English](EN-UO-Topic-journal#uo-linecount) · [Deutsch](DE-UO-Topic-journal#uo-linecount) · [Français](FR-UO-Topic-journal#uo-linecount) · [Italiano](IT-UO-Topic-journal#uo-linecount) · [Español](ES-UO-Topic-journal#uo-linecount) · [繁體中文](ZH-TW-UO-Topic-journal#uo-linecount) · [日本語](JA-UO-Topic-journal#uo-linecount) · [한국어](KO-UO-Topic-journal#uo-linecount)
 
 <a name="uo-linecount-c-시그니처"></a>
 ### C# 시그니처
@@ -4972,7 +4972,7 @@ case "linecount": return new InjectionValue(bridge.JournalMatchCount());
 <a name="uo-lineid"></a>
 ## UO.LineID
 
-[Українська](UO-Topic-journal#uolineid) · [Русский](RU-UO-Topic-journal#uolineid) · [English](EN-UO-Topic-journal#uolineid) · [Deutsch](DE-UO-Topic-journal#uolineid) · [Français](FR-UO-Topic-journal#uolineid) · [Italiano](IT-UO-Topic-journal#uolineid) · [Español](ES-UO-Topic-journal#uolineid) · [繁體中文](ZH-TW-UO-Topic-journal#uolineid) · [日本語](JA-UO-Topic-journal#uolineid) · [한국어](KO-UO-Topic-journal#uolineid)
+[Українська](UO-Topic-journal#uo-lineid) · [Русский](RU-UO-Topic-journal#uo-lineid) · [English](EN-UO-Topic-journal#uo-lineid) · [Deutsch](DE-UO-Topic-journal#uo-lineid) · [Français](FR-UO-Topic-journal#uo-lineid) · [Italiano](IT-UO-Topic-journal#uo-lineid) · [Español](ES-UO-Topic-journal#uo-lineid) · [繁體中文](ZH-TW-UO-Topic-journal#uo-lineid) · [日本語](JA-UO-Topic-journal#uo-lineid) · [한국어](KO-UO-Topic-journal#uo-lineid)
 
 <a name="uo-lineid-c-시그니처"></a>
 ### C# 시그니처
@@ -5131,7 +5131,7 @@ case "lineid": return new InjectionValue(selectedJournalEntry?.Serial ?? 0);
 <a name="uo-lineindex"></a>
 ## UO.LineIndex
 
-[Українська](UO-Topic-journal#uolineindex) · [Русский](RU-UO-Topic-journal#uolineindex) · [English](EN-UO-Topic-journal#uolineindex) · [Deutsch](DE-UO-Topic-journal#uolineindex) · [Français](FR-UO-Topic-journal#uolineindex) · [Italiano](IT-UO-Topic-journal#uolineindex) · [Español](ES-UO-Topic-journal#uolineindex) · [繁體中文](ZH-TW-UO-Topic-journal#uolineindex) · [日本語](JA-UO-Topic-journal#uolineindex) · [한국어](KO-UO-Topic-journal#uolineindex)
+[Українська](UO-Topic-journal#uo-lineindex) · [Русский](RU-UO-Topic-journal#uo-lineindex) · [English](EN-UO-Topic-journal#uo-lineindex) · [Deutsch](DE-UO-Topic-journal#uo-lineindex) · [Français](FR-UO-Topic-journal#uo-lineindex) · [Italiano](IT-UO-Topic-journal#uo-lineindex) · [Español](ES-UO-Topic-journal#uo-lineindex) · [繁體中文](ZH-TW-UO-Topic-journal#uo-lineindex) · [日本語](JA-UO-Topic-journal#uo-lineindex) · [한국어](KO-UO-Topic-journal#uo-lineindex)
 
 <a name="uo-lineindex-c-시그니처"></a>
 ### C# 시그니처
@@ -5291,7 +5291,7 @@ case "lineindex": return new InjectionValue(GetFoundedTextIndex());
 <a name="uo-linemsgtype"></a>
 ## UO.LineMsgType
 
-[Українська](UO-Topic-journal#uolinemsgtype) · [Русский](RU-UO-Topic-journal#uolinemsgtype) · [English](EN-UO-Topic-journal#uolinemsgtype) · [Deutsch](DE-UO-Topic-journal#uolinemsgtype) · [Français](FR-UO-Topic-journal#uolinemsgtype) · [Italiano](IT-UO-Topic-journal#uolinemsgtype) · [Español](ES-UO-Topic-journal#uolinemsgtype) · [繁體中文](ZH-TW-UO-Topic-journal#uolinemsgtype) · [日本語](JA-UO-Topic-journal#uolinemsgtype) · [한국어](KO-UO-Topic-journal#uolinemsgtype)
+[Українська](UO-Topic-journal#uo-linemsgtype) · [Русский](RU-UO-Topic-journal#uo-linemsgtype) · [English](EN-UO-Topic-journal#uo-linemsgtype) · [Deutsch](DE-UO-Topic-journal#uo-linemsgtype) · [Français](FR-UO-Topic-journal#uo-linemsgtype) · [Italiano](IT-UO-Topic-journal#uo-linemsgtype) · [Español](ES-UO-Topic-journal#uo-linemsgtype) · [繁體中文](ZH-TW-UO-Topic-journal#uo-linemsgtype) · [日本語](JA-UO-Topic-journal#uo-linemsgtype) · [한국어](KO-UO-Topic-journal#uo-linemsgtype)
 
 <a name="uo-linemsgtype-c-시그니처"></a>
 ### C# 시그니처
@@ -5450,7 +5450,7 @@ case "linemsgtype": return new InjectionValue(selectedJournalEntry?.MessageType 
 <a name="uo-linename"></a>
 ## UO.LineName
 
-[Українська](UO-Topic-journal#uolinename) · [Русский](RU-UO-Topic-journal#uolinename) · [English](EN-UO-Topic-journal#uolinename) · [Deutsch](DE-UO-Topic-journal#uolinename) · [Français](FR-UO-Topic-journal#uolinename) · [Italiano](IT-UO-Topic-journal#uolinename) · [Español](ES-UO-Topic-journal#uolinename) · [繁體中文](ZH-TW-UO-Topic-journal#uolinename) · [日本語](JA-UO-Topic-journal#uolinename) · [한국어](KO-UO-Topic-journal#uolinename)
+[Українська](UO-Topic-journal#uo-linename) · [Русский](RU-UO-Topic-journal#uo-linename) · [English](EN-UO-Topic-journal#uo-linename) · [Deutsch](DE-UO-Topic-journal#uo-linename) · [Français](FR-UO-Topic-journal#uo-linename) · [Italiano](IT-UO-Topic-journal#uo-linename) · [Español](ES-UO-Topic-journal#uo-linename) · [繁體中文](ZH-TW-UO-Topic-journal#uo-linename) · [日本語](JA-UO-Topic-journal#uo-linename) · [한국어](KO-UO-Topic-journal#uo-linename)
 
 <a name="uo-linename-c-시그니처"></a>
 ### C# 시그니처
@@ -5609,7 +5609,7 @@ case "linename": return new InjectionValue(selectedJournalEntry?.Name ?? string.
 <a name="uo-linetextcolor"></a>
 ## UO.LineTextColor
 
-[Українська](UO-Topic-journal#uolinetextcolor) · [Русский](RU-UO-Topic-journal#uolinetextcolor) · [English](EN-UO-Topic-journal#uolinetextcolor) · [Deutsch](DE-UO-Topic-journal#uolinetextcolor) · [Français](FR-UO-Topic-journal#uolinetextcolor) · [Italiano](IT-UO-Topic-journal#uolinetextcolor) · [Español](ES-UO-Topic-journal#uolinetextcolor) · [繁體中文](ZH-TW-UO-Topic-journal#uolinetextcolor) · [日本語](JA-UO-Topic-journal#uolinetextcolor) · [한국어](KO-UO-Topic-journal#uolinetextcolor)
+[Українська](UO-Topic-journal#uo-linetextcolor) · [Русский](RU-UO-Topic-journal#uo-linetextcolor) · [English](EN-UO-Topic-journal#uo-linetextcolor) · [Deutsch](DE-UO-Topic-journal#uo-linetextcolor) · [Français](FR-UO-Topic-journal#uo-linetextcolor) · [Italiano](IT-UO-Topic-journal#uo-linetextcolor) · [Español](ES-UO-Topic-journal#uo-linetextcolor) · [繁體中文](ZH-TW-UO-Topic-journal#uo-linetextcolor) · [日本語](JA-UO-Topic-journal#uo-linetextcolor) · [한국어](KO-UO-Topic-journal#uo-linetextcolor)
 
 <a name="uo-linetextcolor-c-시그니처"></a>
 ### C# 시그니처
@@ -5770,7 +5770,7 @@ case "linetextcolor":
 <a name="uo-linetextfont"></a>
 ## UO.LineTextFont
 
-[Українська](UO-Topic-journal#uolinetextfont) · [Русский](RU-UO-Topic-journal#uolinetextfont) · [English](EN-UO-Topic-journal#uolinetextfont) · [Deutsch](DE-UO-Topic-journal#uolinetextfont) · [Français](FR-UO-Topic-journal#uolinetextfont) · [Italiano](IT-UO-Topic-journal#uolinetextfont) · [Español](ES-UO-Topic-journal#uolinetextfont) · [繁體中文](ZH-TW-UO-Topic-journal#uolinetextfont) · [日本語](JA-UO-Topic-journal#uolinetextfont) · [한국어](KO-UO-Topic-journal#uolinetextfont)
+[Українська](UO-Topic-journal#uo-linetextfont) · [Русский](RU-UO-Topic-journal#uo-linetextfont) · [English](EN-UO-Topic-journal#uo-linetextfont) · [Deutsch](DE-UO-Topic-journal#uo-linetextfont) · [Français](FR-UO-Topic-journal#uo-linetextfont) · [Italiano](IT-UO-Topic-journal#uo-linetextfont) · [Español](ES-UO-Topic-journal#uo-linetextfont) · [繁體中文](ZH-TW-UO-Topic-journal#uo-linetextfont) · [日本語](JA-UO-Topic-journal#uo-linetextfont) · [한국어](KO-UO-Topic-journal#uo-linetextfont)
 
 <a name="uo-linetextfont-c-시그니처"></a>
 ### C# 시그니처
@@ -5929,7 +5929,7 @@ case "linetextfont": return new InjectionValue(selectedJournalEntry?.Font ?? 0);
 <a name="uo-linetime"></a>
 ## UO.LineTime
 
-[Українська](UO-Topic-journal#uolinetime) · [Русский](RU-UO-Topic-journal#uolinetime) · [English](EN-UO-Topic-journal#uolinetime) · [Deutsch](DE-UO-Topic-journal#uolinetime) · [Français](FR-UO-Topic-journal#uolinetime) · [Italiano](IT-UO-Topic-journal#uolinetime) · [Español](ES-UO-Topic-journal#uolinetime) · [繁體中文](ZH-TW-UO-Topic-journal#uolinetime) · [日本語](JA-UO-Topic-journal#uolinetime) · [한국어](KO-UO-Topic-journal#uolinetime)
+[Українська](UO-Topic-journal#uo-linetime) · [Русский](RU-UO-Topic-journal#uo-linetime) · [English](EN-UO-Topic-journal#uo-linetime) · [Deutsch](DE-UO-Topic-journal#uo-linetime) · [Français](FR-UO-Topic-journal#uo-linetime) · [Italiano](IT-UO-Topic-journal#uo-linetime) · [Español](ES-UO-Topic-journal#uo-linetime) · [繁體中文](ZH-TW-UO-Topic-journal#uo-linetime) · [日本語](JA-UO-Topic-journal#uo-linetime) · [한국어](KO-UO-Topic-journal#uo-linetime)
 
 <a name="uo-linetime-c-시그니처"></a>
 ### C# 시그니처
@@ -6088,7 +6088,7 @@ case "linetime": return new InjectionValue(selectedJournalEntry?.Timestamp ?? 0d
 <a name="uo-linetype"></a>
 ## UO.LineType
 
-[Українська](UO-Topic-journal#uolinetype) · [Русский](RU-UO-Topic-journal#uolinetype) · [English](EN-UO-Topic-journal#uolinetype) · [Deutsch](DE-UO-Topic-journal#uolinetype) · [Français](FR-UO-Topic-journal#uolinetype) · [Italiano](IT-UO-Topic-journal#uolinetype) · [Español](ES-UO-Topic-journal#uolinetype) · [繁體中文](ZH-TW-UO-Topic-journal#uolinetype) · [日本語](JA-UO-Topic-journal#uolinetype) · [한국어](KO-UO-Topic-journal#uolinetype)
+[Українська](UO-Topic-journal#uo-linetype) · [Русский](RU-UO-Topic-journal#uo-linetype) · [English](EN-UO-Topic-journal#uo-linetype) · [Deutsch](DE-UO-Topic-journal#uo-linetype) · [Français](FR-UO-Topic-journal#uo-linetype) · [Italiano](IT-UO-Topic-journal#uo-linetype) · [Español](ES-UO-Topic-journal#uo-linetype) · [繁體中文](ZH-TW-UO-Topic-journal#uo-linetype) · [日本語](JA-UO-Topic-journal#uo-linetype) · [한국어](KO-UO-Topic-journal#uo-linetype)
 
 <a name="uo-linetype-c-시그니처"></a>
 ### C# 시그니처
@@ -6247,7 +6247,7 @@ case "linetype": return new InjectionValue(selectedJournalEntry?.TextType ?? 0);
 <a name="uo-lowjournal"></a>
 ## UO.LowJournal
 
-[Українська](UO-Topic-journal#uolowjournal) · [Русский](RU-UO-Topic-journal#uolowjournal) · [English](EN-UO-Topic-journal#uolowjournal) · [Deutsch](DE-UO-Topic-journal#uolowjournal) · [Français](FR-UO-Topic-journal#uolowjournal) · [Italiano](IT-UO-Topic-journal#uolowjournal) · [Español](ES-UO-Topic-journal#uolowjournal) · [繁體中文](ZH-TW-UO-Topic-journal#uolowjournal) · [日本語](JA-UO-Topic-journal#uolowjournal) · [한국어](KO-UO-Topic-journal#uolowjournal)
+[Українська](UO-Topic-journal#uo-lowjournal) · [Русский](RU-UO-Topic-journal#uo-lowjournal) · [English](EN-UO-Topic-journal#uo-lowjournal) · [Deutsch](DE-UO-Topic-journal#uo-lowjournal) · [Français](FR-UO-Topic-journal#uo-lowjournal) · [Italiano](IT-UO-Topic-journal#uo-lowjournal) · [Español](ES-UO-Topic-journal#uo-lowjournal) · [繁體中文](ZH-TW-UO-Topic-journal#uo-lowjournal) · [日本語](JA-UO-Topic-journal#uo-lowjournal) · [한국어](KO-UO-Topic-journal#uo-lowjournal)
 
 <a name="uo-lowjournal-c-시그니처"></a>
 ### C# 시그니처
@@ -6400,7 +6400,7 @@ case "lowjournal": return new InjectionValue(bridge.JournalEntryCount() == 0 ? -
 <a name="uo-setjournalline"></a>
 ## UO.SetJournalLine
 
-[Українська](UO-Topic-journal#uosetjournalline) · [Русский](RU-UO-Topic-journal#uosetjournalline) · [English](EN-UO-Topic-journal#uosetjournalline) · [Deutsch](DE-UO-Topic-journal#uosetjournalline) · [Français](FR-UO-Topic-journal#uosetjournalline) · [Italiano](IT-UO-Topic-journal#uosetjournalline) · [Español](ES-UO-Topic-journal#uosetjournalline) · [繁體中文](ZH-TW-UO-Topic-journal#uosetjournalline) · [日本語](JA-UO-Topic-journal#uosetjournalline) · [한국어](KO-UO-Topic-journal#uosetjournalline)
+[Українська](UO-Topic-journal#uo-setjournalline) · [Русский](RU-UO-Topic-journal#uo-setjournalline) · [English](EN-UO-Topic-journal#uo-setjournalline) · [Deutsch](DE-UO-Topic-journal#uo-setjournalline) · [Français](FR-UO-Topic-journal#uo-setjournalline) · [Italiano](IT-UO-Topic-journal#uo-setjournalline) · [Español](ES-UO-Topic-journal#uo-setjournalline) · [繁體中文](ZH-TW-UO-Topic-journal#uo-setjournalline) · [日本語](JA-UO-Topic-journal#uo-setjournalline) · [한국어](KO-UO-Topic-journal#uo-setjournalline)
 
 <a name="uo-setjournalline-c-시그니처"></a>
 ### C# 시그니처

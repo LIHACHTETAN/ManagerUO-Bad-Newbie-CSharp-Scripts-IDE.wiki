@@ -7,7 +7,7 @@
 Каждая команда открывает карточку с C#-сигнатурами, параметрами и несколькими самостоятельными примерами.
 
 <a id="api-uo-canceltrade"></a>
-### [UO.CancelTrade](RU-UO-Topic-trade#uocanceltrade)
+### [UO.CancelTrade](RU-UO-Topic-trade#uo-canceltrade)
 
 [Торговля](RU-UO-Topic-trade)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-clearshoplist"></a>
-### [UO.ClearShopList](RU-UO-Topic-shops-vendors#uoclearshoplist)
+### [UO.ClearShopList](RU-UO-Topic-shops-vendors#uo-clearshoplist)
 
 [Магазины и продавцы](RU-UO-Topic-shops-vendors)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-confirmtrade"></a>
-### [UO.ConfirmTrade](RU-UO-Topic-trade#uoconfirmtrade-1)
+### [UO.ConfirmTrade](RU-UO-Topic-trade#uo-confirmtrade)
 
 [Торговля](RU-UO-Topic-trade)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-getshoplist"></a>
-### [UO.GetShopList](RU-UO-Topic-shops-vendors#uogetshoplist)
+### [UO.GetShopList](RU-UO-Topic-shops-vendors#uo-getshoplist)
 
 [Магазины и продавцы](RU-UO-Topic-shops-vendors)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-gettradecontainer"></a>
-### [UO.GetTradeContainer](RU-UO-Topic-trade#uogettradecontainer-1)
+### [UO.GetTradeContainer](RU-UO-Topic-trade#uo-gettradecontainer)
 
 [Торговля](RU-UO-Topic-trade)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-gettradeopponent"></a>
-### [UO.GetTradeOpponent](RU-UO-Topic-trade#uogettradeopponent)
+### [UO.GetTradeOpponent](RU-UO-Topic-trade#uo-gettradeopponent)
 
 [Торговля](RU-UO-Topic-trade)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-gettradeopponentname"></a>
-### [UO.GetTradeOpponentName](RU-UO-Topic-trade#uogettradeopponentname)
+### [UO.GetTradeOpponentName](RU-UO-Topic-trade#uo-gettradeopponentname)
 
 [Торговля](RU-UO-Topic-trade)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-istrade"></a>
-### [UO.IsTrade](RU-UO-Topic-trade#uoistrade)
+### [UO.IsTrade](RU-UO-Topic-trade#uo-istrade)
 
 [Торговля](RU-UO-Topic-trade)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-sendshopreply"></a>
-### [UO.SendShopReply](RU-UO-Topic-shops-vendors#uosendshopreply)
+### [UO.SendShopReply](RU-UO-Topic-shops-vendors#uo-sendshopreply)
 
 [Магазины и продавцы](RU-UO-Topic-shops-vendors)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-shop"></a>
-### [UO.Shop](RU-UO-Topic-shops-vendors#uoshop)
+### [UO.Shop](RU-UO-Topic-shops-vendors#uo-shop)
 
 [Магазины и продавцы](RU-UO-Topic-shops-vendors)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-tradecheck"></a>
-### [UO.TradeCheck](RU-UO-Topic-trade#uotradecheck)
+### [UO.TradeCheck](RU-UO-Topic-trade#uo-tradecheck)
 
 [Торговля](RU-UO-Topic-trade)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-tradecontainer"></a>
-### [UO.TradeContainer](RU-UO-Topic-trade#uotradecontainer)
+### [UO.TradeContainer](RU-UO-Topic-trade#uo-tradecontainer)
 
 [Торговля](RU-UO-Topic-trade)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-tradecount"></a>
-### [UO.TradeCount](RU-UO-Topic-trade#uotradecount)
+### [UO.TradeCount](RU-UO-Topic-trade#uo-tradecount)
 
 [Торговля](RU-UO-Topic-trade)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-tradename"></a>
-### [UO.TradeName](RU-UO-Topic-trade#uotradename)
+### [UO.TradeName](RU-UO-Topic-trade#uo-tradename)
 
 [Торговля](RU-UO-Topic-trade)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-tradeopponent"></a>
-### [UO.TradeOpponent](RU-UO-Topic-trade#uotradeopponent)
+### [UO.TradeOpponent](RU-UO-Topic-trade#uo-tradeopponent)
 
 [Торговля](RU-UO-Topic-trade)
 
@@ -127,7 +127,7 @@
 
 
 <a id="api-uo-vendormenu"></a>
-### [UO.VendorMenu](RU-UO-Topic-shops-vendors#uovendormenu)
+### [UO.VendorMenu](RU-UO-Topic-shops-vendors#uo-vendormenu)
 
 [Магазины и продавцы](RU-UO-Topic-shops-vendors)
 

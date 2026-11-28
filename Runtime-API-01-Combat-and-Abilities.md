@@ -7,7 +7,7 @@
 Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
 
 <a id="api-uo-attack"></a>
-### [UO.Attack](UO-Topic-combat#uoattack-1)
+### [UO.Attack](UO-Topic-combat#uo-attack)
 
 [Бій](UO-Topic-combat)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-attacknearest"></a>
-### [UO.AttackNearest](UO-Topic-combat#uoattacknearest)
+### [UO.AttackNearest](UO-Topic-combat#uo-attacknearest)
 
 [Бій](UO-Topic-combat)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-iswarmode"></a>
-### [UO.IsWarMode](UO-Topic-combat#uoiswarmode)
+### [UO.IsWarMode](UO-Topic-combat#uo-iswarmode)
 
 [Бій](UO-Topic-combat)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-lastattack"></a>
-### [UO.LastAttack](UO-Topic-combat#uolastattack)
+### [UO.LastAttack](UO-Topic-combat#uo-lastattack)
 
 [Бій](UO-Topic-combat)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-setwarmode"></a>
-### [UO.SetWarMode](UO-Topic-combat#uosetwarmode)
+### [UO.SetWarMode](UO-Topic-combat#uo-setwarmode)
 
 [Бій](UO-Topic-combat)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-warmode"></a>
-### [UO.WarMode](UO-Topic-combat#uowarmode)
+### [UO.WarMode](UO-Topic-combat#uo-warmode)
 
 [Бій](UO-Topic-combat)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-wartargetid"></a>
-### [UO.WarTargetID](UO-Topic-combat#uowartargetid)
+### [UO.WarTargetID](UO-Topic-combat#uo-wartargetid)
 
 [Бій](UO-Topic-combat)
 

@@ -7,7 +7,7 @@
 Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendenti.
 
 <a id="api-uo-backpack"></a>
-### [UO.Backpack](IT-UO-Topic-containers#uobackpack)
+### [UO.Backpack](IT-UO-Topic-containers#uo-backpack)
 
 [Contenitori](IT-UO-Topic-containers)
 
@@ -15,7 +15,7 @@ Restituisce il ID dello zaino equipaggiato del personaggio attuale.
 
 
 <a id="api-uo-connected"></a>
-### [UO.Connected](IT-UO-Topic-client-connection#uoconnected-1)
+### [UO.Connected](IT-UO-Topic-client-connection#uo-connected)
 
 [Cliente e connessione](IT-UO-Topic-client-connection)
 
@@ -23,7 +23,7 @@ Controlla se la sessione corrente è nel mondo di gioco e se la sua connessione 
 
 
 <a id="api-uo-dir"></a>
-### [UO.Dir](IT-UO-Topic-movement#uodir)
+### [UO.Dir](IT-UO-Topic-movement#uo-dir)
 
 [Movimento](IT-UO-Topic-movement)
 
@@ -31,7 +31,7 @@ Legge la direzione del carattere dal modello client.
 
 
 <a id="api-uo-direction"></a>
-### [UO.Direction](IT-UO-Topic-movement#uodirection)
+### [UO.Direction](IT-UO-Topic-movement#uo-direction)
 
 [Movimento](IT-UO-Topic-movement)
 
@@ -39,7 +39,7 @@ Legge la direzione del carattere dal modello client.
 
 
 <a id="api-uo-finditem"></a>
-### [UO.FindItem](IT-UO-Topic-search#uofinditem)
+### [UO.FindItem](IT-UO-Topic-search#uo-finditem)
 
 [Cerca](IT-UO-Topic-search)
 
@@ -47,7 +47,7 @@ Legge serial del primo risultato dell'ultima ricerca regolare.
 
 
 <a id="api-uo-followers"></a>
-### [UO.Followers](IT-UO-Topic-mobiles#uofollowers)
+### [UO.Followers](IT-UO-Topic-mobiles#uo-followers)
 
 [Personaggi e creature](IT-UO-Topic-mobiles)
 
@@ -55,7 +55,7 @@ Aiuta a decidere in anticipo se il personaggio ha abbastanza spazio per la pross
 
 
 <a id="api-uo-followersmax"></a>
-### [UO.FollowersMax](IT-UO-Topic-mobiles#uofollowersmax)
+### [UO.FollowersMax](IT-UO-Topic-mobiles#uo-followersmax)
 
 [Personaggi e creature](IT-UO-Topic-mobiles)
 
@@ -63,7 +63,7 @@ Aiuta a decidere in anticipo se il personaggio ha abbastanza spazio per la pross
 
 
 <a id="api-uo-getfollowers"></a>
-### [UO.GetFollowers](IT-UO-Topic-mobiles#uogetfollowers)
+### [UO.GetFollowers](IT-UO-Topic-mobiles#uo-getfollowers)
 
 [Personaggi e creature](IT-UO-Topic-mobiles)
 
@@ -71,7 +71,7 @@ Aiuta a decidere in anticipo se il personaggio ha abbastanza spazio per la pross
 
 
 <a id="api-uo-getfollowersmax"></a>
-### [UO.GetFollowersMax](IT-UO-Topic-mobiles#uogetfollowersmax)
+### [UO.GetFollowersMax](IT-UO-Topic-mobiles#uo-getfollowersmax)
 
 [Personaggi e creature](IT-UO-Topic-mobiles)
 
@@ -79,7 +79,7 @@ Aiuta a decidere in anticipo se il personaggio ha abbastanza spazio per la pross
 
 
 <a id="api-uo-getgold"></a>
-### [UO.GetGold](IT-UO-Topic-character-Part-2#uogetgold)
+### [UO.GetGold](IT-UO-Topic-character-Part-2#uo-getgold)
 
 [Carattere](IT-UO-Topic-character)
 
@@ -87,7 +87,7 @@ Legge la quantità di oro dallo stato attuale del personaggio.
 
 
 <a id="api-uo-getpetscurrent"></a>
-### [UO.GetPetsCurrent](IT-UO-Topic-mobiles#uogetpetscurrent)
+### [UO.GetPetsCurrent](IT-UO-Topic-mobiles#uo-getpetscurrent)
 
 [Personaggi e creature](IT-UO-Topic-mobiles)
 
@@ -95,7 +95,7 @@ Aiuta a decidere in anticipo se il personaggio ha abbastanza spazio per la pross
 
 
 <a id="api-uo-getpetsmax"></a>
-### [UO.GetPetsMax](IT-UO-Topic-mobiles#uogetpetsmax)
+### [UO.GetPetsMax](IT-UO-Topic-mobiles#uo-getpetsmax)
 
 [Personaggi e creature](IT-UO-Topic-mobiles)
 
@@ -103,7 +103,7 @@ Aiuta a decidere in anticipo se il personaggio ha abbastanza spazio per la pross
 
 
 <a id="api-uo-getworldnum"></a>
-### [UO.GetWorldNum](IT-UO-Topic-world-geometry#uogetworldnum)
+### [UO.GetWorldNum](IT-UO-Topic-world-geometry#uo-getworldnum)
 
 [Mondo e geometria](IT-UO-Topic-world-geometry)
 
@@ -111,7 +111,7 @@ Legge il numero della carta corrente dal modello client.
 
 
 <a id="api-uo-gold"></a>
-### [UO.Gold](IT-UO-Topic-character-Part-3#uogold)
+### [UO.Gold](IT-UO-Topic-character-Part-3#uo-gold)
 
 [Carattere](IT-UO-Topic-character)
 
@@ -119,7 +119,7 @@ Legge la quantità di oro dallo stato attuale del personaggio.
 
 
 <a id="api-uo-ismoving"></a>
-### [UO.IsMoving](IT-UO-Topic-movement#uoismoving)
+### [UO.IsMoving](IT-UO-Topic-movement#uo-ismoving)
 
 [Movimento](IT-UO-Topic-movement)
 
@@ -127,7 +127,7 @@ Controlla il movimento del tuo personaggio.
 
 
 <a id="api-uo-isonline"></a>
-### [UO.IsOnline](IT-UO-Topic-client-connection#uoisonline)
+### [UO.IsOnline](IT-UO-Topic-client-connection#uo-isonline)
 
 [Cliente e connessione](IT-UO-Topic-client-connection)
 
@@ -135,7 +135,7 @@ Controlla se la sessione corrente è nel mondo di gioco e se la sua connessione 
 
 
 <a id="api-uo-laststatus"></a>
-### [UO.LastStatus](IT-UO-Topic-character-Part-3#uolaststatus)
+### [UO.LastStatus](IT-UO-Topic-character-Part-3#uo-laststatus)
 
 [Carattere](IT-UO-Topic-character)
 
@@ -143,7 +143,7 @@ Restituisce serial dell'ultimo oggetto per il quale il client ha accettato lo st
 
 
 <a id="api-uo-lasttarget"></a>
-### [UO.LastTarget](IT-UO-Topic-targeting#uolasttarget)
+### [UO.LastTarget](IT-UO-Topic-targeting#uo-lasttarget)
 
 [Targeting](IT-UO-Topic-targeting)
 
@@ -151,7 +151,7 @@ Legge serial dell'ultimo oggetto target salvato.
 
 
 <a id="api-uo-moving"></a>
-### [UO.Moving](IT-UO-Topic-movement#uomoving)
+### [UO.Moving](IT-UO-Topic-movement#uo-moving)
 
 [Movimento](IT-UO-Topic-movement)
 
@@ -159,7 +159,7 @@ Controlla il movimento del tuo personaggio.
 
 
 <a id="api-uo-name"></a>
-### [UO.Name](IT-UO-Topic-items-Part-2#uoname)
+### [UO.Name](IT-UO-Topic-items-Part-2#uo-name)
 
 [Oggetti](IT-UO-Topic-items)
 
@@ -167,7 +167,7 @@ Legge il nome del personaggio.
 
 
 <a id="api-uo-online"></a>
-### [UO.Online](IT-UO-Topic-client-connection#uoonline)
+### [UO.Online](IT-UO-Topic-client-connection#uo-online)
 
 [Cliente e connessione](IT-UO-Topic-client-connection)
 
@@ -175,7 +175,7 @@ Controlla se la sessione corrente è nel mondo di gioco e se la sua connessione 
 
 
 <a id="api-uo-petscurrent"></a>
-### [UO.PetsCurrent](IT-UO-Topic-mobiles#uopetscurrent)
+### [UO.PetsCurrent](IT-UO-Topic-mobiles#uo-petscurrent)
 
 [Personaggi e creature](IT-UO-Topic-mobiles)
 
@@ -183,7 +183,7 @@ Aiuta a decidere in anticipo se il personaggio ha abbastanza spazio per la pross
 
 
 <a id="api-uo-petsmax"></a>
-### [UO.PetsMax](IT-UO-Topic-mobiles#uopetsmax)
+### [UO.PetsMax](IT-UO-Topic-mobiles#uo-petsmax)
 
 [Personaggi e creature](IT-UO-Topic-mobiles)
 
@@ -191,7 +191,7 @@ Aiuta a decidere in anticipo se il personaggio ha abbastanza spazio per la pross
 
 
 <a id="api-uo-self"></a>
-### [UO.Self](IT-UO-Topic-character-Part-4#uoself)
+### [UO.Self](IT-UO-Topic-character-Part-4#uo-self)
 
 [Carattere](IT-UO-Topic-character)
 
@@ -199,7 +199,7 @@ Restituisce ID del carattere corrente.
 
 
 <a id="api-uo-worldnum"></a>
-### [UO.WorldNum](IT-UO-Topic-world-geometry-Part-2#uoworldnum)
+### [UO.WorldNum](IT-UO-Topic-world-geometry-Part-2#uo-worldnum)
 
 [Mondo e geometria](IT-UO-Topic-world-geometry)
 
@@ -207,7 +207,7 @@ Legge il numero della carta corrente dal modello client.
 
 
 <a id="api-uo-x"></a>
-### [UO.X](IT-UO-Topic-world-geometry-Part-2#uox)
+### [UO.X](IT-UO-Topic-world-geometry-Part-2#uo-x)
 
 [Mondo e geometria](IT-UO-Topic-world-geometry)
 
@@ -215,7 +215,7 @@ Legge la coordinata X dal modello client.
 
 
 <a id="api-uo-y"></a>
-### [UO.Y](IT-UO-Topic-world-geometry-Part-2#uoy)
+### [UO.Y](IT-UO-Topic-world-geometry-Part-2#uo-y)
 
 [Mondo e geometria](IT-UO-Topic-world-geometry)
 
@@ -223,7 +223,7 @@ Legge la coordinata Y dal modello client.
 
 
 <a id="api-uo-z"></a>
-### [UO.Z](IT-UO-Topic-world-geometry-Part-2#uoz)
+### [UO.Z](IT-UO-Topic-world-geometry-Part-2#uo-z)
 
 [Mondo e geometria](IT-UO-Topic-world-geometry)
 

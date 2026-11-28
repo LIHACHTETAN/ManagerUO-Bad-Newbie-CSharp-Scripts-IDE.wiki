@@ -66,7 +66,7 @@ En el código `.cs` o `.csproj` normal, `Main` o las instrucciones de nivel supe
 
 <!-- SHARED_CSHARP_SESSION -->
 
-Client y Full_Client incluyen scripts C# y AutoLoad y comparten una sesión con Manager. Cerrar y volver a abrir la ventana del juego conserva la conexión y los scripts en ejecución. El C# Scripts IDE integrado está disponible en Full_Client. En Client, administra los scripts mediante Manager y Macros; activa o desactiva C# y AutoLoad en Bad Newbie.
+Full_Client incluye C# Scripts IDE, scripts C# y AutoLoad. Al iniciarse desde Manager, la ventana del juego usa la misma sesión. Cerrar y volver a abrir la ventana del juego conserva la conexión y los scripts en ejecución. Los scripts se pueden administrar con Manager y Macros. En BadNewbie se pueden activar o desactivar C# y AutoLoad.
 
 
 [Info / Hide / Mount / Global](ES-Information-and-Shared-Globals)
@@ -149,7 +149,7 @@ UO.SingleProcedurePerFile(true);
 
 ## Ejemplos independientes del lenguaje C#
 
-Los proyectos fuente locales Client y Full_Client incluyen 22 programas independientes legibles en `Project_Client/tests/CSharpLanguageSemantics/Scripts` y `Project_Full/tests/CSharpLanguageSemantics/Scripts`. Los resultados esperados están en `language-cases.json`. La matriz tiene 88 casos: fuente o formato compilado serializado, cada uno con observación activada y desactivada. Son ejemplos concretos, no una comprobación de todos los programas posibles ni de toda la API .NET.
+El directorio `Project_Full/tests/CSharpLanguageSemantics/Scripts` contiene 22 programas independientes y legibles. Los resultados esperados están en `language-cases.json`. La matriz tiene 88 casos: fuente o formato compilado serializado, cada uno con observación activada y desactivada. Son ejemplos concretos, no una comprobación de todos los programas posibles ni de toda la API .NET.
 
 <!-- CSHARP-CANCELLATION-CLEANUP -->
 ## Controladores de cancelación CLR
@@ -201,5 +201,3 @@ Una orden aislada del chat cambia el contexto persistente del motor. Las órdene
 La casilla gráfica C# IDE controla el editor, no la ejecución del motor. El permiso explícito del módulo de sesión en Manager es un control separado.
 
 [Estado de ejecución y ajustes del juego](ES-Script-Gameplay-Settings)
-
-[Sesiones de juego y reconexión](ES-Sessions-and-Reconnect) · [Códigos de error y solución de problemas](ES-Errors)

@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-addobject"></a>
-### [UO.AddObject](ZH-TW-UO-Topic-items#uoaddobject)
+### [UO.AddObject](ZH-TW-UO-Topic-items#uo-addobject)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-easyobject"></a>
-### [UO.EasyObject](ZH-TW-UO-Topic-items#uoeasyobject)
+### [UO.EasyObject](ZH-TW-UO-Topic-items#uo-easyobject)
 
 [物品](ZH-TW-UO-Topic-items)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-userobject"></a>
-### [UO.UserObject](ZH-TW-UO-Topic-items-Part-2#uouserobject)
+### [UO.UserObject](ZH-TW-UO-Topic-items-Part-2#uo-userobject)
 
 [物品](ZH-TW-UO-Topic-items)
 

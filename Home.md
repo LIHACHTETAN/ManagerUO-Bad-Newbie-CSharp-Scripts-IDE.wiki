@@ -1,23 +1,22 @@
 [Українська](Home) · [Русский](RU-Home) · [English](EN-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Italiano](IT-Home) · [Español](ES-Home) · [繁體中文](ZH-TW-Home) · [日本語](JA-Home) · [한국어](KO-Home)
 
-# ClassicUO — Bad Newbie & C# Scripts IDE
+# ClassicUO — BadNewbie & C# Scripts IDE
+
+[V65.0.3 Rev9](https://github.com/LIHACHTETAN/ClassicUO-Bad-Newbie-CSharp-Scripts-IDE/releases/tag/v65.0.3-rev9) · Повна довідка API доступна в папці API Manual архівів Manager і Full Client.
 
 [Ігрова сесія та повторне підключення](Sessions-and-Reconnect) · [Номери помилок і способи усунення](Errors)
+- [Manager — групи, профілі, сервер і робочі панелі](RU-Manager-User-Guide) (російською)
+- [Full Client — ігрові вікна, налаштування та автоматизація](RU-Full-Client-User-Guide) (російською)
 
-Це клієнт Ultima Online з помічником Bad Newbie та редактором ігрових скриптів C#. Скрипт може читати стан персонажа, працювати з предметами й журналом та виконувати доступні ігрові команди.
+Це клієнт Ultima Online з помічником BadNewbie та редактором ігрових скриптів C#. Скрипт може читати стан персонажа, працювати з предметами й журналом та виконувати доступні ігрові команди.
 
-У комплекті є три програми: **Manager** керує профілями та ігровими сесіями, **Full_Client** містить клієнт і C# Scripts IDE, а **Client** — клієнт із Bad Newbie. Менеджер і клієнти працюють разом; клієнти можна також запускати окремо.
+До комплекту входять **Manager** і **Full_Client**. Manager керує профілями та ігровими сесіями. Full_Client містить клієнт із BadNewbie та C# Scripts IDE. Full_Client можна також запускати окремо.
 
 ## З чого почати
 
 1. [Встановіть і запустіть потрібну програму](Installation).
 2. [Створіть перший скрипт C#](CSharp-Quick-Start).
 3. [Навчіться створювати, відкривати та запускати файли в IDE](CSharp-IDE).
-
-## Ілюстровані посібники користувача
-
-- [Manager — групи, профілі, сервер і робочі панелі](RU-Manager-User-Guide) (російською)
-- [Full Client — ігрові вікна, налаштування та автоматизація](RU-Full-Client-User-Guide) (російською)
 
 ## Написання скриптів
 
@@ -31,7 +30,7 @@
 
 ## Клієнт і гра
 
-- [Можливості Bad Newbie](Bad-Newbie-Features)
+- [Можливості BadNewbie](Bad-Newbie-Features)
 - [Профілі та налаштування](Settings-and-Profiles)
 - [Ігрові каталоги](Reference-Catalogs)
 
@@ -64,3 +63,6 @@
 [Стан виконання та ігрові налаштування](Script-Gameplay-Settings)
 
 [Manager: вікна, журнали та карта](Manager-Workspace-and-Journals)
+
+[Помилки Manager, клієнта та скриптів](Errors)
+Робота із сеансом Manager

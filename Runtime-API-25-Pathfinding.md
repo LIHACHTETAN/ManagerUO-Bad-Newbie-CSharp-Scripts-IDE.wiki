@@ -6,8 +6,16 @@
 
 Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
 
+<a id="api-uo-movexy"></a>
+### [UO.MoveXY](UO-Topic-movement#uo-movexy)
+
+[Рух](UO-Topic-movement)
+
+Переміщає персонажа до X/Y з п'ятьма обов'язковими параметрами та очікує на результат. Після п’яти обов’язкових аргументів можна передати до восьми додаткових аргументів у вказаному порядку.
+
+
 <a id="api-uo-getscriptpath"></a>
-### [UO.GetScriptPath](UO-Topic-scripts-runtime#uogetscriptpath)
+### [UO.GetScriptPath](UO-Topic-scripts-runtime#uo-getscriptpath)
 
 [Сценарії та середовище виконання](UO-Topic-scripts-runtime)
 
@@ -15,7 +23,7 @@
 
 
 <a id="api-uo-setmulpath"></a>
-### [UO.SetMulPath](UO-Topic-profiles-configuration#uosetmulpath)
+### [UO.SetMulPath](UO-Topic-profiles-configuration#uo-setmulpath)
 
 [Профілі та конфігурація](UO-Topic-profiles-configuration)
 
@@ -23,7 +31,7 @@
 
 
 <a id="api-uo-shardpath"></a>
-### [UO.ShardPath](UO-Topic-client-connection#uoshardpath)
+### [UO.ShardPath](UO-Topic-client-connection#uo-shardpath)
 
 [Клієнт і підключення](UO-Topic-client-connection)
 
@@ -31,7 +39,7 @@
 
 
 <a id="api-uo-stealthpath"></a>
-### [UO.ClientPath](UO-Topic-profiles-configuration#uoclientpath)
+### [UO.ClientPath](UO-Topic-profiles-configuration#uo-clientpath)
 
 [Профілі та конфігурація](UO-Topic-profiles-configuration)
 
@@ -39,7 +47,7 @@
 
 
 <a id="api-uo-stealthprofilepath"></a>
-### [UO.ClientProfilePath](UO-Topic-profiles-configuration#uoclientprofilepath)
+### [UO.ClientProfilePath](UO-Topic-profiles-configuration#uo-clientprofilepath)
 
 [Профілі та конфігурація](UO-Topic-profiles-configuration)
 
@@ -47,7 +55,7 @@
 
 
 <a id="api-uo-track"></a>
-### [UO.Track](UO-Topic-skills#uotrack)
+### [UO.Track](UO-Topic-skills#uo-track)
 
 [Навички](UO-Topic-skills)
 

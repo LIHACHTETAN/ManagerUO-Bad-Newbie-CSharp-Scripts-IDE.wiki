@@ -7,7 +7,7 @@
 Каждая команда открывает карточку с C#-сигнатурами, параметрами и несколькими самостоятельными примерами.
 
 <a id="api-uo-automenu"></a>
-### [UO.AutoMenu](RU-UO-Topic-menus-context-menus#uoautomenu)
+### [UO.AutoMenu](RU-UO-Topic-menus-context-menus#uo-automenu)
 
 [Меню и контекстные меню](RU-UO-Topic-menus-context-menus)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-cancelallmenuhooks"></a>
-### [UO.CancelAllMenuHooks](RU-UO-Topic-menus-context-menus#uocancelallmenuhooks)
+### [UO.CancelAllMenuHooks](RU-UO-Topic-menus-context-menus#uo-cancelallmenuhooks)
 
 [Меню и контекстные меню](RU-UO-Topic-menus-context-menus)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-cancelgump"></a>
-### [UO.CancelGump](RU-UO-Topic-gumps#uocancelgump)
+### [UO.CancelGump](RU-UO-Topic-gumps#uo-cancelgump)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-cancelmenu"></a>
-### [UO.CancelMenu](RU-UO-Topic-menus-context-menus#uocancelmenu)
+### [UO.CancelMenu](RU-UO-Topic-menus-context-menus#uo-cancelmenu)
 
 [Меню и контекстные меню](RU-UO-Topic-menus-context-menus)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-closeclientgump"></a>
-### [UO.CloseClientGump](RU-UO-Topic-gumps#uocloseclientgump)
+### [UO.CloseClientGump](RU-UO-Topic-gumps#uo-closeclientgump)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
@@ -47,15 +47,15 @@
 
 
 <a id="api-uo-closemenu"></a>
-### [UO.CloseMenu](RU-UO-Topic-menus-context-menus#uoclosemenu)
+### [UO.CloseMenu](RU-UO-Topic-menus-context-menus#uo-closemenu)
 
 [Меню и контекстные меню](RU-UO-Topic-menus-context-menus)
 
-Отменяет все активные старые серверные меню через CancelForYoko.
+Отменяет все активные старые серверные меню через CancelForBadNewbie.
 
 
 <a id="api-uo-closesimplegump"></a>
-### [UO.CloseSimpleGump](RU-UO-Topic-client-ui#uoclosesimplegump)
+### [UO.CloseSimpleGump](RU-UO-Topic-client-ui#uo-closesimplegump)
 
 [Client UI](RU-UO-Topic-client-ui)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-getgump"></a>
-### [UO.GetGump](RU-UO-Topic-gumps#uogetgump)
+### [UO.GetGump](RU-UO-Topic-gumps#uo-getgump)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-getgumpbuttonsdescription"></a>
-### [UO.GetGumpButtonsDescription](RU-UO-Topic-gumps#uogetgumpbuttonsdescription)
+### [UO.GetGumpButtonsDescription](RU-UO-Topic-gumps#uo-getgumpbuttonsdescription)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-getgumpcount"></a>
-### [UO.GetGumpCount](RU-UO-Topic-gumps#uogetgumpcount)
+### [UO.GetGumpCount](RU-UO-Topic-gumps#uo-getgumpcount)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-getgumpfulllines"></a>
-### [UO.GetGumpFullLines](RU-UO-Topic-gumps#uogetgumpfulllines)
+### [UO.GetGumpFullLines](RU-UO-Topic-gumps#uo-getgumpfulllines)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-getgumpid"></a>
-### [UO.GetGumpID](RU-UO-Topic-gumps#uogetgumpid)
+### [UO.GetGumpID](RU-UO-Topic-gumps#uo-getgumpid)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-getgumpinfo"></a>
-### [UO.GetGumpInfo](RU-UO-Topic-gumps#uogetgumpinfo-1)
+### [UO.GetGumpInfo](RU-UO-Topic-gumps#uo-getgumpinfo)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-getgumpscount"></a>
-### [UO.GetGumpsCount](RU-UO-Topic-gumps#uogetgumpscount)
+### [UO.GetGumpsCount](RU-UO-Topic-gumps#uo-getgumpscount)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-getgumpserial"></a>
-### [UO.GetGumpSerial](RU-UO-Topic-gumps#uogetgumpserial)
+### [UO.GetGumpSerial](RU-UO-Topic-gumps#uo-getgumpserial)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
@@ -127,7 +127,7 @@
 
 
 <a id="api-uo-getgumpshortlines"></a>
-### [UO.GetGumpShortLines](RU-UO-Topic-gumps#uogetgumpshortlines)
+### [UO.GetGumpShortLines](RU-UO-Topic-gumps#uo-getgumpshortlines)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
@@ -135,7 +135,7 @@
 
 
 <a id="api-uo-getlastmenuitems"></a>
-### [UO.GetLastMenuItems](RU-UO-Topic-menus-context-menus#uogetlastmenuitems)
+### [UO.GetLastMenuItems](RU-UO-Topic-menus-context-menus#uo-getlastmenuitems)
 
 [Меню и контекстные меню](RU-UO-Topic-menus-context-menus)
 
@@ -143,7 +143,7 @@
 
 
 <a id="api-uo-getmenuitems"></a>
-### [UO.GetMenuItems](RU-UO-Topic-menus-context-menus#uogetmenuitems)
+### [UO.GetMenuItems](RU-UO-Topic-menus-context-menus#uo-getmenuitems)
 
 [Меню и контекстные меню](RU-UO-Topic-menus-context-menus)
 
@@ -151,7 +151,7 @@
 
 
 <a id="api-uo-getmenuitemsex"></a>
-### [UO.GetMenuItemsEx](RU-UO-Topic-menus-context-menus#uogetmenuitemsex)
+### [UO.GetMenuItemsEx](RU-UO-Topic-menus-context-menus#uo-getmenuitemsex)
 
 [Меню и контекстные меню](RU-UO-Topic-menus-context-menus)
 
@@ -159,7 +159,7 @@
 
 
 <a id="api-uo-gumpautocheckbox"></a>
-### [UO.GumpAutoCheckBox](RU-UO-Topic-gumps#uogumpautocheckbox)
+### [UO.GumpAutoCheckBox](RU-UO-Topic-gumps#uo-gumpautocheckbox)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
@@ -167,7 +167,7 @@
 
 
 <a id="api-uo-gumpautoradiobutton"></a>
-### [UO.GumpAutoRadiobutton](RU-UO-Topic-gumps#uogumpautoradiobutton)
+### [UO.GumpAutoRadiobutton](RU-UO-Topic-gumps#uo-gumpautoradiobutton)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
@@ -175,7 +175,7 @@
 
 
 <a id="api-uo-gumpexists"></a>
-### [UO.GumpExists](RU-UO-Topic-gumps#uogumpexists)
+### [UO.GumpExists](RU-UO-Topic-gumps#uo-gumpexists)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
@@ -183,7 +183,7 @@
 
 
 <a id="api-uo-gumpobject"></a>
-### [UO.GumpObject](RU-UO-Topic-gumps#uogumpobject)
+### [UO.GumpObject](RU-UO-Topic-gumps#uo-gumpobject)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
@@ -191,21 +191,21 @@
 
 
 <a id="api-uo-infogump"></a>
-### [UO.InfoGump](RU-UO-Topic-diagnostics-introspection#uoinfogump-1)
+### [UO.InfoGump](RU-UO-Topic-diagnostics-introspection#uo-infogump)
 
 [Диагностика и самоанализ](RU-UO-Topic-diagnostics-introspection)
 
 Открывает подробный инспектор серверного окна: GumpID, Serial, положение, размеры, страницы, кнопки и ButtonID, текст, поля ввода и переключатели. Без аргумента выбирается ранее выбранный или последний активный серверный gump. Аргумент разрешается по GumpID/serial, затем по индексу списка. Только -1 означает выбранное/последнее окно; другие отрицательные int сохраняют 32-битный ID, например 0x87654321. Инспектируемое окно становится выбранным для SendGumpSelect(buttonId). При отсутствии подходящего окна клиент сообщает об этом; команда ничего не возвращает.
 
 <a id="api-uo-infogumps"></a>
-### [UO.InfoGumps](RU-UO-Topic-diagnostics-introspection#uoinfogumps)
+### [UO.InfoGumps](RU-UO-Topic-diagnostics-introspection#uo-infogumps)
 
 [Диагностика и самоанализ](RU-UO-Topic-diagnostics-introspection)
 
 Без аргумента открывает список активных серверных окон, их индексов, GumpID, serial и размеров. Внутренние окна клиента в этот список не входят. Форма InfoGumps(gump) открывает подробный инспектор указанного окна, как InfoGump(gump). Список отражает состояние на момент открытия.
 
 <a id="api-uo-isgump"></a>
-### [UO.IsGump](RU-UO-Topic-gumps#uoisgump)
+### [UO.IsGump](RU-UO-Topic-gumps#uo-isgump)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
@@ -213,7 +213,7 @@
 
 
 <a id="api-uo-isgumpcanbeclosed"></a>
-### [UO.IsGumpCanBeClosed](RU-UO-Topic-gumps#uoisgumpcanbeclosed)
+### [UO.IsGumpCanBeClosed](RU-UO-Topic-gumps#uo-isgumpcanbeclosed)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
@@ -221,7 +221,7 @@
 
 
 <a id="api-uo-lastgump"></a>
-### [UO.LastGump](RU-UO-Topic-gumps#uolastgump)
+### [UO.LastGump](RU-UO-Topic-gumps#uo-lastgump)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
@@ -229,7 +229,7 @@
 
 
 <a id="api-uo-menuhookpresent"></a>
-### [UO.MenuHookPresent](RU-UO-Topic-menus-context-menus#uomenuhookpresent)
+### [UO.MenuHookPresent](RU-UO-Topic-menus-context-menus#uo-menuhookpresent)
 
 [Меню и контекстные меню](RU-UO-Topic-menus-context-menus)
 
@@ -237,7 +237,7 @@
 
 
 <a id="api-uo-menupresent"></a>
-### [UO.MenuPresent](RU-UO-Topic-menus-context-menus#uomenupresent)
+### [UO.MenuPresent](RU-UO-Topic-menus-context-menus#uo-menupresent)
 
 [Меню и контекстные меню](RU-UO-Topic-menus-context-menus)
 
@@ -245,7 +245,7 @@ MenuPresent прямо вызывает WaitingMenu.
 
 
 <a id="api-uo-numgumpbutton"></a>
-### [UO.NumGumpButton](RU-UO-Topic-gumps#uonumgumpbutton)
+### [UO.NumGumpButton](RU-UO-Topic-gumps#uo-numgumpbutton)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
@@ -253,7 +253,7 @@ MenuPresent прямо вызывает WaitingMenu.
 
 
 <a id="api-uo-numgumpcheckbox"></a>
-### [UO.NumGumpCheckBox](RU-UO-Topic-gumps#uonumgumpcheckbox)
+### [UO.NumGumpCheckBox](RU-UO-Topic-gumps#uo-numgumpcheckbox)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
@@ -261,7 +261,7 @@ MenuPresent прямо вызывает WaitingMenu.
 
 
 <a id="api-uo-numgumpradiobutton"></a>
-### [UO.NumGumpRadiobutton](RU-UO-Topic-gumps#uonumgumpradiobutton)
+### [UO.NumGumpRadiobutton](RU-UO-Topic-gumps#uo-numgumpradiobutton)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
@@ -269,7 +269,7 @@ MenuPresent прямо вызывает WaitingMenu.
 
 
 <a id="api-uo-reqvirtuesgump"></a>
-### [UO.ReqVirtuesGump](RU-UO-Topic-quests-virtues#uoreqvirtuesgump)
+### [UO.ReqVirtuesGump](RU-UO-Topic-quests-virtues#uo-reqvirtuesgump)
 
 [Квесты и добродетели](RU-UO-Topic-quests-virtues)
 
@@ -277,7 +277,7 @@ MenuPresent прямо вызывает WaitingMenu.
 
 
 <a id="api-uo-selectgump"></a>
-### [UO.SelectGump](RU-UO-Topic-gumps#uoselectgump)
+### [UO.SelectGump](RU-UO-Topic-gumps#uo-selectgump)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
@@ -285,7 +285,7 @@ MenuPresent прямо вызывает WaitingMenu.
 
 
 <a id="api-uo-sendgumpselect"></a>
-### [UO.SendGumpSelect](RU-UO-Topic-gumps#uosendgumpselect)
+### [UO.SendGumpSelect](RU-UO-Topic-gumps#uo-sendgumpselect)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
@@ -293,7 +293,7 @@ MenuPresent прямо вызывает WaitingMenu.
 
 
 <a id="api-uo-setgump"></a>
-### [UO.SetGump](RU-UO-Topic-gumps#uosetgump)
+### [UO.SetGump](RU-UO-Topic-gumps#uo-setgump)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
@@ -301,7 +301,7 @@ MenuPresent прямо вызывает WaitingMenu.
 
 
 <a id="api-uo-waitgump"></a>
-### [UO.WaitGump](RU-UO-Topic-gumps#uowaitgump-1)
+### [UO.WaitGump](RU-UO-Topic-gumps#uo-waitgump)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
@@ -309,7 +309,7 @@ MenuPresent прямо вызывает WaitingMenu.
 
 
 <a id="api-uo-waitgumpcheck"></a>
-### [UO.WaitGumpCheck](RU-UO-Topic-gumps#uowaitgumpcheck)
+### [UO.WaitGumpCheck](RU-UO-Topic-gumps#uo-waitgumpcheck)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
@@ -317,7 +317,7 @@ MenuPresent прямо вызывает WaitingMenu.
 
 
 <a id="api-uo-waitgumpentry"></a>
-### [UO.WaitGumpEntry](RU-UO-Topic-gumps#uowaitgumpentry)
+### [UO.WaitGumpEntry](RU-UO-Topic-gumps#uo-waitgumpentry)
 
 [Окна Gump](RU-UO-Topic-gumps)
 
@@ -325,7 +325,7 @@ MenuPresent прямо вызывает WaitingMenu.
 
 
 <a id="api-uo-waitingformenu"></a>
-### [UO.WaitingForMenu](RU-UO-Topic-menus-context-menus#uowaitingformenu)
+### [UO.WaitingForMenu](RU-UO-Topic-menus-context-menus#uo-waitingformenu)
 
 [Меню и контекстные меню](RU-UO-Topic-menus-context-menus)
 
@@ -333,7 +333,7 @@ MenuPresent прямо вызывает WaitingMenu.
 
 
 <a id="api-uo-waitingmenu"></a>
-### [UO.WaitingMenu](RU-UO-Topic-menus-context-menus#uowaitingmenu)
+### [UO.WaitingMenu](RU-UO-Topic-menus-context-menus#uo-waitingmenu)
 
 [Меню и контекстные меню](RU-UO-Topic-menus-context-menus)
 
@@ -341,7 +341,7 @@ MenuPresent прямо вызывает WaitingMenu.
 
 
 <a id="api-uo-waitmenu"></a>
-### [UO.WaitMenu](RU-UO-Topic-menus-context-menus#uowaitmenu-1)
+### [UO.WaitMenu](RU-UO-Topic-menus-context-menus#uo-waitmenu)
 
 [Меню и контекстные меню](RU-UO-Topic-menus-context-menus)
 

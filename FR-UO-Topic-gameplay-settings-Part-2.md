@@ -6,28 +6,28 @@
 
 [1](FR-UO-Topic-gameplay-settings) · [2](FR-UO-Topic-gameplay-settings-Part-2) · [3](FR-UO-Topic-gameplay-settings-Part-3)
 
-- [UO.AutoBuyDelay](#uoautobuydelay) — délai des achats automatiques.
-- [UO.AutoBuyEnabled](#uoautobuyenabled) — achat automatique.
-- [UO.AutoBuyLists](#uoautobuylists) — listes de règles d’achat.
-- [UO.AutoBuyRules](#uoautobuyrules) — règles d’achat.
-- [UO.AutoLootBagSerial](#uoautolootbagserial) — sac de destination du butin.
-- [UO.AutoLootDelay](#uoautolootdelay) — délai de ramassage du butin.
-- [UO.AutoLootEnabled](#uoautolootenabled) — ramassage automatique du butin.
-- [UO.AutoLootFromGround](#uoautolootfromground) — ramassage au sol.
-- [UO.AutoLootLists](#uoautolootlists) — listes de règles de butin.
-- [UO.AutoLootRange](#uoautolootrange) — rayon de ramassage.
-- [UO.AutoLootRules](#uoautolootrules) — règles de butin.
-- [UO.AutoSellDelay](#uoautoselldelay) — délai des ventes automatiques.
-- [UO.AutoSellEnabled](#uoautosellenabled) — vente automatique.
-- [UO.AutoSellLists](#uoautoselllists) — listes de règles de vente.
-- [UO.AutoSellRules](#uoautosellrules) — règles de vente.
+- [UO.AutoBuyDelay](#uo-autobuydelay) — délai des achats automatiques.
+- [UO.AutoBuyEnabled](#uo-autobuyenabled) — achat automatique.
+- [UO.AutoBuyLists](#uo-autobuylists) — listes de règles d’achat.
+- [UO.AutoBuyRules](#uo-autobuyrules) — règles d’achat.
+- [UO.AutoLootBagSerial](#uo-autolootbagserial) — sac de destination du butin.
+- [UO.AutoLootDelay](#uo-autolootdelay) — délai de ramassage du butin.
+- [UO.AutoLootEnabled](#uo-autolootenabled) — ramassage automatique du butin.
+- [UO.AutoLootFromGround](#uo-autolootfromground) — ramassage au sol.
+- [UO.AutoLootLists](#uo-autolootlists) — listes de règles de butin.
+- [UO.AutoLootRange](#uo-autolootrange) — rayon de ramassage.
+- [UO.AutoLootRules](#uo-autolootrules) — règles de butin.
+- [UO.AutoSellDelay](#uo-autoselldelay) — délai des ventes automatiques.
+- [UO.AutoSellEnabled](#uo-autosellenabled) — vente automatique.
+- [UO.AutoSellLists](#uo-autoselllists) — listes de règles de vente.
+- [UO.AutoSellRules](#uo-autosellrules) — règles de vente.
 
 ---
 
 <a name="uo-autobuydelay"></a>
 ## UO.AutoBuyDelay
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautobuydelay)
+[Українська](UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) · [English](EN-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay)
 
 <a name="uo-autobuydelay-signatures"></a>
 ### Signatures C#
@@ -102,14 +102,14 @@ Utilisez le préfixe actuel du chat, initialement `,`. Séparez les arguments pa
 <a name="uo-autobuydelay-related"></a>
 ### Commandes associées
 
-[État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](FR-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [UO.AutoBuyRules](FR-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) · [UO.AutoBuyLists](FR-UO-Topic-gameplay-settings-Part-2#uoautobuylists)
+[État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) · [UO.AutoBuyRules](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) · [UO.AutoBuyLists](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuylists)
 
 ---
 
 <a name="uo-autobuyenabled"></a>
 ## UO.AutoBuyEnabled
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled)
+[Українська](UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) · [English](EN-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled)
 
 <a name="uo-autobuyenabled-signatures"></a>
 ### Signatures C#
@@ -154,7 +154,7 @@ Voir [état d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings).
 
 Le contrôleur traite une véritable offre du vendeur reçue du serveur, applique les limites de quantité/prix et envoie la demande d’achat/vente. La lecture n’ouvre aucun commerce. Le délai est planifié après la demande ; ce n’est pas Wait et une échéance existante ne change pas. L’automatisme du script s’arrête à la fin de son exécution ou avec Stop. Gardez l’exécution active pendant les actions voulues ; un script qui configure seulement des règles puis se termine ne laisse aucun contrôleur en arrière-plan.
 
-`YokoGameplayContexts → BackNewbieAutomationManager.TryAutoBuy`.
+`BadNewbieGameplayContexts → BackNewbieAutomationManager.TryAutoBuy`.
 
 <a name="uo-autobuyenabled-examples"></a>
 ### Exemples autonomes
@@ -186,14 +186,14 @@ Utilisez le préfixe actuel du chat, initialement `,`. Séparez les arguments pa
 <a name="uo-autobuyenabled-related"></a>
 ### Commandes associées
 
-[État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings) · [UO.AutoBuyDelay](FR-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [UO.AutoBuyRules](FR-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) · [UO.AutoBuyLists](FR-UO-Topic-gameplay-settings-Part-2#uoautobuylists)
+[État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings) · [UO.AutoBuyDelay](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) · [UO.AutoBuyRules](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) · [UO.AutoBuyLists](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuylists)
 
 ---
 
 <a name="uo-autobuylists"></a>
 ## UO.AutoBuyLists
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uoautobuylists) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautobuylists) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautobuylists) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautobuylists) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautobuylists) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautobuylists) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautobuylists) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautobuylists) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautobuylists) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautobuylists)
+[Українська](UO-Topic-gameplay-settings-Part-2#uo-autobuylists) · [English](EN-UO-Topic-gameplay-settings-Part-2#uo-autobuylists) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uo-autobuylists) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uo-autobuylists) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuylists) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uo-autobuylists) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uo-autobuylists) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autobuylists) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uo-autobuylists) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuylists)
 
 <a name="uo-autobuylists-signatures"></a>
 ### Signatures C#
@@ -284,14 +284,14 @@ Utilisez le préfixe actuel du chat, initialement `,`. Séparez les arguments pa
 <a name="uo-autobuylists-related"></a>
 ### Commandes associées
 
-[État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](FR-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [UO.AutoBuyDelay](FR-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [UO.AutoBuyRules](FR-UO-Topic-gameplay-settings-Part-2#uoautobuyrules)
+[État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) · [UO.AutoBuyDelay](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) · [UO.AutoBuyRules](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules)
 
 ---
 
 <a name="uo-autobuyrules"></a>
 ## UO.AutoBuyRules
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uoautobuyrules) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautobuyrules)
+[Українська](UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) · [English](EN-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules)
 
 <a name="uo-autobuyrules-signatures"></a>
 ### Signatures C#
@@ -388,14 +388,14 @@ Utilisez le préfixe actuel du chat, initialement `,`. Séparez les arguments pa
 <a name="uo-autobuyrules-related"></a>
 ### Commandes associées
 
-[État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](FR-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [UO.AutoBuyDelay](FR-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [UO.AutoBuyLists](FR-UO-Topic-gameplay-settings-Part-2#uoautobuylists)
+[État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) · [UO.AutoBuyDelay](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) · [UO.AutoBuyLists](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuylists)
 
 ---
 
 <a name="uo-autolootbagserial"></a>
 ## UO.AutoLootBagSerial
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial)
+[Українська](UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) · [English](EN-UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial)
 
 <a name="uo-autolootbagserial-signatures"></a>
 ### Signatures C#
@@ -471,14 +471,14 @@ Utilisez le préfixe actuel du chat, initialement `,`. Séparez les arguments pa
 <a name="uo-autolootbagserial-related"></a>
 ### Commandes associées
 
-[État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings) · [UO.AutoLootEnabled](FR-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [UO.AutoLootDelay](FR-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [UO.AutoLootRules](FR-UO-Topic-gameplay-settings-Part-2#uoautolootrules)
+[État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings) · [UO.AutoLootEnabled](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) · [UO.AutoLootDelay](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) · [UO.AutoLootRules](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootrules)
 
 ---
 
 <a name="uo-autolootdelay"></a>
 ## UO.AutoLootDelay
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautolootdelay)
+[Українська](UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) · [English](EN-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay)
 
 <a name="uo-autolootdelay-signatures"></a>
 ### Signatures C#
@@ -553,14 +553,14 @@ Utilisez le préfixe actuel du chat, initialement `,`. Séparez les arguments pa
 <a name="uo-autolootdelay-related"></a>
 ### Commandes associées
 
-[État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings) · [UO.AutoLootEnabled](FR-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [UO.AutoLootRules](FR-UO-Topic-gameplay-settings-Part-2#uoautolootrules) · [UO.AutoLootLists](FR-UO-Topic-gameplay-settings-Part-2#uoautolootlists)
+[État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings) · [UO.AutoLootEnabled](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) · [UO.AutoLootRules](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) · [UO.AutoLootLists](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootlists)
 
 ---
 
 <a name="uo-autolootenabled"></a>
 ## UO.AutoLootEnabled
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautolootenabled)
+[Українська](UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) · [English](EN-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled)
 
 <a name="uo-autolootenabled-signatures"></a>
 ### Signatures C#
@@ -605,7 +605,7 @@ Voir [état d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings).
 
 Un contrôleur de session distinct examine les objets déjà chargés et les règles activées. Il lui faut un conteneur/cadavre accessible ou le ramassage au sol autorisé, et un sac adapté. La lecture ne charge aucun contenu caché ; le serveur confirme le déplacement. L’automatisme du script s’arrête à la fin de son exécution ou avec Stop. Gardez l’exécution active pendant les actions voulues ; un script qui configure seulement des règles puis se termine ne laisse aucun contrôleur en arrière-plan.
 
-`YokoGameplayContexts → BackNewbieAutomationManager.Update`.
+`BadNewbieGameplayContexts → BackNewbieAutomationManager.Update`.
 
 <a name="uo-autolootenabled-examples"></a>
 ### Exemples autonomes
@@ -637,14 +637,14 @@ Utilisez le préfixe actuel du chat, initialement `,`. Séparez les arguments pa
 <a name="uo-autolootenabled-related"></a>
 ### Commandes associées
 
-[État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings) · [UO.AutoLootDelay](FR-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [UO.AutoLootRules](FR-UO-Topic-gameplay-settings-Part-2#uoautolootrules) · [UO.AutoLootLists](FR-UO-Topic-gameplay-settings-Part-2#uoautolootlists)
+[État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings) · [UO.AutoLootDelay](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) · [UO.AutoLootRules](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) · [UO.AutoLootLists](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootlists)
 
 ---
 
 <a name="uo-autolootfromground"></a>
 ## UO.AutoLootFromGround
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uoautolootfromground) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautolootfromground)
+[Українська](UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) · [English](EN-UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootfromground)
 
 <a name="uo-autolootfromground-signatures"></a>
 ### Signatures C#
@@ -720,14 +720,14 @@ Utilisez le préfixe actuel du chat, initialement `,`. Séparez les arguments pa
 <a name="uo-autolootfromground-related"></a>
 ### Commandes associées
 
-[État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings) · [UO.AutoLootEnabled](FR-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [UO.AutoLootDelay](FR-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [UO.AutoLootRules](FR-UO-Topic-gameplay-settings-Part-2#uoautolootrules)
+[État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings) · [UO.AutoLootEnabled](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) · [UO.AutoLootDelay](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) · [UO.AutoLootRules](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootrules)
 
 ---
 
 <a name="uo-autolootlists"></a>
 ## UO.AutoLootLists
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uoautolootlists) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautolootlists) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautolootlists) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautolootlists) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautolootlists) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautolootlists) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautolootlists) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautolootlists) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautolootlists) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautolootlists)
+[Українська](UO-Topic-gameplay-settings-Part-2#uo-autolootlists) · [English](EN-UO-Topic-gameplay-settings-Part-2#uo-autolootlists) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uo-autolootlists) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uo-autolootlists) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootlists) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uo-autolootlists) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uo-autolootlists) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autolootlists) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uo-autolootlists) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootlists)
 
 <a name="uo-autolootlists-signatures"></a>
 ### Signatures C#
@@ -818,14 +818,14 @@ Utilisez le préfixe actuel du chat, initialement `,`. Séparez les arguments pa
 <a name="uo-autolootlists-related"></a>
 ### Commandes associées
 
-[État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings) · [UO.AutoLootEnabled](FR-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [UO.AutoLootDelay](FR-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [UO.AutoLootRules](FR-UO-Topic-gameplay-settings-Part-2#uoautolootrules)
+[État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings) · [UO.AutoLootEnabled](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) · [UO.AutoLootDelay](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) · [UO.AutoLootRules](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootrules)
 
 ---
 
 <a name="uo-autolootrange"></a>
 ## UO.AutoLootRange
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uoautolootrange) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautolootrange) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautolootrange) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautolootrange) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautolootrange) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautolootrange) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautolootrange) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautolootrange) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautolootrange) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautolootrange)
+[Українська](UO-Topic-gameplay-settings-Part-2#uo-autolootrange) · [English](EN-UO-Topic-gameplay-settings-Part-2#uo-autolootrange) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uo-autolootrange) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uo-autolootrange) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootrange) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uo-autolootrange) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uo-autolootrange) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autolootrange) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uo-autolootrange) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootrange)
 
 <a name="uo-autolootrange-signatures"></a>
 ### Signatures C#
@@ -900,14 +900,14 @@ Utilisez le préfixe actuel du chat, initialement `,`. Séparez les arguments pa
 <a name="uo-autolootrange-related"></a>
 ### Commandes associées
 
-[État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings) · [UO.AutoLootEnabled](FR-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [UO.AutoLootDelay](FR-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [UO.AutoLootRules](FR-UO-Topic-gameplay-settings-Part-2#uoautolootrules)
+[État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings) · [UO.AutoLootEnabled](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) · [UO.AutoLootDelay](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) · [UO.AutoLootRules](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootrules)
 
 ---
 
 <a name="uo-autolootrules"></a>
 ## UO.AutoLootRules
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uoautolootrules) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautolootrules) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautolootrules) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautolootrules) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautolootrules) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautolootrules) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautolootrules) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautolootrules) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautolootrules) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautolootrules)
+[Українська](UO-Topic-gameplay-settings-Part-2#uo-autolootrules) · [English](EN-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootrules)
 
 <a name="uo-autolootrules-signatures"></a>
 ### Signatures C#
@@ -1004,14 +1004,14 @@ Utilisez le préfixe actuel du chat, initialement `,`. Séparez les arguments pa
 <a name="uo-autolootrules-related"></a>
 ### Commandes associées
 
-[État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings) · [UO.AutoLootEnabled](FR-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) · [UO.AutoLootDelay](FR-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) · [UO.AutoLootLists](FR-UO-Topic-gameplay-settings-Part-2#uoautolootlists)
+[État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings) · [UO.AutoLootEnabled](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) · [UO.AutoLootDelay](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) · [UO.AutoLootLists](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootlists)
 
 ---
 
 <a name="uo-autoselldelay"></a>
 ## UO.AutoSellDelay
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uoautoselldelay) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautoselldelay)
+[Українська](UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) · [English](EN-UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uo-autoselldelay)
 
 <a name="uo-autoselldelay-signatures"></a>
 ### Signatures C#
@@ -1086,14 +1086,14 @@ Utilisez le préfixe actuel du chat, initialement `,`. Séparez les arguments pa
 <a name="uo-autoselldelay-related"></a>
 ### Commandes associées
 
-[État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](FR-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [UO.AutoBuyDelay](FR-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [UO.AutoBuyRules](FR-UO-Topic-gameplay-settings-Part-2#uoautobuyrules)
+[État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) · [UO.AutoBuyDelay](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) · [UO.AutoBuyRules](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules)
 
 ---
 
 <a name="uo-autosellenabled"></a>
 ## UO.AutoSellEnabled
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uoautosellenabled) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautosellenabled)
+[Українська](UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) · [English](EN-UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uo-autosellenabled)
 
 <a name="uo-autosellenabled-signatures"></a>
 ### Signatures C#
@@ -1138,7 +1138,7 @@ Voir [état d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings).
 
 Le contrôleur traite une véritable offre du vendeur reçue du serveur, applique les limites de quantité/prix et envoie la demande d’achat/vente. La lecture n’ouvre aucun commerce. Le délai est planifié après la demande ; ce n’est pas Wait et une échéance existante ne change pas. L’automatisme du script s’arrête à la fin de son exécution ou avec Stop. Gardez l’exécution active pendant les actions voulues ; un script qui configure seulement des règles puis se termine ne laisse aucun contrôleur en arrière-plan.
 
-`YokoGameplayContexts → BackNewbieAutomationManager.TryAutoSell`.
+`BadNewbieGameplayContexts → BackNewbieAutomationManager.TryAutoSell`.
 
 <a name="uo-autosellenabled-examples"></a>
 ### Exemples autonomes
@@ -1170,14 +1170,14 @@ Utilisez le préfixe actuel du chat, initialement `,`. Séparez les arguments pa
 <a name="uo-autosellenabled-related"></a>
 ### Commandes associées
 
-[État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](FR-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [UO.AutoBuyDelay](FR-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [UO.AutoBuyRules](FR-UO-Topic-gameplay-settings-Part-2#uoautobuyrules)
+[État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) · [UO.AutoBuyDelay](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) · [UO.AutoBuyRules](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules)
 
 ---
 
 <a name="uo-autoselllists"></a>
 ## UO.AutoSellLists
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uoautoselllists) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautoselllists) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautoselllists) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautoselllists) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautoselllists) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautoselllists) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautoselllists) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautoselllists) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautoselllists) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautoselllists)
+[Українська](UO-Topic-gameplay-settings-Part-2#uo-autoselllists) · [English](EN-UO-Topic-gameplay-settings-Part-2#uo-autoselllists) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uo-autoselllists) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uo-autoselllists) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uo-autoselllists) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uo-autoselllists) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uo-autoselllists) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autoselllists) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uo-autoselllists) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uo-autoselllists)
 
 <a name="uo-autoselllists-signatures"></a>
 ### Signatures C#
@@ -1268,14 +1268,14 @@ Utilisez le préfixe actuel du chat, initialement `,`. Séparez les arguments pa
 <a name="uo-autoselllists-related"></a>
 ### Commandes associées
 
-[État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](FR-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [UO.AutoBuyDelay](FR-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [UO.AutoBuyRules](FR-UO-Topic-gameplay-settings-Part-2#uoautobuyrules)
+[État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) · [UO.AutoBuyDelay](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) · [UO.AutoBuyRules](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules)
 
 ---
 
 <a name="uo-autosellrules"></a>
 ## UO.AutoSellRules
 
-[Українська](UO-Topic-gameplay-settings-Part-2#uoautosellrules) · [English](EN-UO-Topic-gameplay-settings-Part-2#uoautosellrules) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uoautosellrules) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uoautosellrules) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uoautosellrules) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uoautosellrules) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uoautosellrules) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uoautosellrules) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uoautosellrules) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uoautosellrules)
+[Українська](UO-Topic-gameplay-settings-Part-2#uo-autosellrules) · [English](EN-UO-Topic-gameplay-settings-Part-2#uo-autosellrules) · [Русский](RU-UO-Topic-gameplay-settings-Part-2#uo-autosellrules) · [Deutsch](DE-UO-Topic-gameplay-settings-Part-2#uo-autosellrules) · [Français](FR-UO-Topic-gameplay-settings-Part-2#uo-autosellrules) · [Italiano](IT-UO-Topic-gameplay-settings-Part-2#uo-autosellrules) · [Español](ES-UO-Topic-gameplay-settings-Part-2#uo-autosellrules) · [繁體中文](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autosellrules) · [日本語](JA-UO-Topic-gameplay-settings-Part-2#uo-autosellrules) · [한국어](KO-UO-Topic-gameplay-settings-Part-2#uo-autosellrules)
 
 <a name="uo-autosellrules-signatures"></a>
 ### Signatures C#
@@ -1372,4 +1372,4 @@ Utilisez le préfixe actuel du chat, initialement `,`. Séparez les arguments pa
 <a name="uo-autosellrules-related"></a>
 ### Commandes associées
 
-[État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](FR-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) · [UO.AutoBuyDelay](FR-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) · [UO.AutoBuyRules](FR-UO-Topic-gameplay-settings-Part-2#uoautobuyrules)
+[État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings) · [UO.AutoBuyEnabled](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) · [UO.AutoBuyDelay](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) · [UO.AutoBuyRules](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules)

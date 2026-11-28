@@ -10,36 +10,36 @@
 
 | Тема | Команды и пояснения |
 | --- | --- |
-| Target | [UO.Target](RU-UO-Topic-targeting#uotarget) |
-| TargetID | [UO.TargetID](RU-UO-Topic-targeting#uotargetid) |
-| TargetToObject | [UO.TargetToObject](RU-UO-Topic-targeting#uotargettoobject) |
-| TargetToTile | [UO.TargetToTile](RU-UO-Topic-targeting#uotargettotile) |
-| TargetToXYZ | [UO.TargetToXYZ](RU-UO-Topic-targeting#uotargettoxyz-1) |
-| TargetByResource | [UO.TargetByResource](RU-UO-Topic-targeting#uotargetbyresource) |
-| WaitTarget | [UO.WaitTarget](RU-UO-Topic-targeting#uowaittarget) |
-| WaitTargetObject | [UO.WaitTargetObject](RU-UO-Topic-targeting#uowaittargetobject-1) |
-| WaitTargetType | [UO.WaitTargetType](RU-UO-Topic-targeting#uowaittargettype) |
-| WaitTargetTile | [UO.WaitTargetTile](RU-UO-Topic-targeting#uowaittargettile) |
-| WaitTargetXYZ | [UO.WaitTargetXYZ](RU-UO-Topic-targeting#uowaittargetxyz) |
-| WaitTargetSelf | [UO.WaitTargetSelf](RU-UO-Topic-targeting#uowaittargetself) |
-| LastTarget | [UO.LastTarget](RU-UO-Topic-targeting#uolasttarget) |
-| CancelTarget | [UO.CancelTarget](RU-UO-Topic-targeting#uocanceltarget) |
-| Client Target Response | [UO.ClientRequestObjectTarget](RU-UO-Topic-targeting#uoclientrequestobjecttarget) · [UO.ClientRequestTileTarget](RU-UO-Topic-targeting#uoclientrequesttiletarget) · [UO.WaitForClientTargetResponse](RU-UO-Topic-targeting#uowaitforclienttargetresponse) · [UO.ClientTargetResponse](RU-UO-Topic-targeting#uoclienttargetresponse) |
+| Target | [UO.Target](RU-UO-Topic-targeting#uo-target) |
+| TargetID | [UO.TargetID](RU-UO-Topic-targeting#uo-targetid) |
+| TargetToObject | [UO.TargetToObject](RU-UO-Topic-targeting#uo-targettoobject) |
+| TargetToTile | [UO.TargetToTile](RU-UO-Topic-targeting#uo-targettotile) |
+| TargetToXYZ | [UO.TargetToXYZ](RU-UO-Topic-targeting#uo-targettoxyz) |
+| TargetByResource | [UO.TargetByResource](RU-UO-Topic-targeting#uo-targetbyresource) |
+| WaitTarget | [UO.WaitTarget](RU-UO-Topic-targeting#uo-waittarget) |
+| WaitTargetObject | [UO.WaitTargetObject](RU-UO-Topic-targeting#uo-waittargetobject) |
+| WaitTargetType | [UO.WaitTargetType](RU-UO-Topic-targeting#uo-waittargettype) |
+| WaitTargetTile | [UO.WaitTargetTile](RU-UO-Topic-targeting#uo-waittargettile) |
+| WaitTargetXYZ | [UO.WaitTargetXYZ](RU-UO-Topic-targeting#uo-waittargetxyz) |
+| WaitTargetSelf | [UO.WaitTargetSelf](RU-UO-Topic-targeting#uo-waittargetself) |
+| LastTarget | [UO.LastTarget](RU-UO-Topic-targeting#uo-lasttarget) |
+| CancelTarget | [UO.CancelTarget](RU-UO-Topic-targeting#uo-canceltarget) |
+| Client Target Response | [UO.ClientRequestObjectTarget](RU-UO-Topic-targeting#uo-clientrequestobjecttarget) · [UO.ClientRequestTileTarget](RU-UO-Topic-targeting#uo-clientrequesttiletarget) · [UO.WaitForClientTargetResponse](RU-UO-Topic-targeting#uo-waitforclienttargetresponse) · [UO.ClientTargetResponse](RU-UO-Topic-targeting#uo-clienttargetresponse) |
 
 <a id="все-команды-темы"></a>
 ## Все команды темы
 
 ### Цели
 
-[UO.Target](RU-UO-Topic-targeting#uotarget) · [UO.TargetID](RU-UO-Topic-targeting#uotargetid) · [UO.Targeting](RU-UO-Topic-targeting#uotargeting) · [UO.TargetPresent](RU-UO-Topic-targeting#uotargetpresent) · [UO.TargetToObject](RU-UO-Topic-targeting#uotargettoobject) · [UO.TargetToTile](RU-UO-Topic-targeting#uotargettotile) · [UO.TargetToXYZ](RU-UO-Topic-targeting#uotargettoxyz-1) · [UO.TargetByResource](RU-UO-Topic-targeting#uotargetbyresource) · [UO.LastTarget](RU-UO-Topic-targeting#uolasttarget) · [UO.LastTargetX](RU-UO-Topic-targeting#uolasttargetx) · [UO.LastTargetY](RU-UO-Topic-targeting#uolasttargety) · [UO.LastTile](RU-UO-Topic-targeting#uolasttile) · [UO.TicksTarget](RU-UO-Topic-targeting#uotickstarget)
+[UO.Target](RU-UO-Topic-targeting#uo-target) · [UO.TargetID](RU-UO-Topic-targeting#uo-targetid) · [UO.Targeting](RU-UO-Topic-targeting#uo-targeting) · [UO.TargetPresent](RU-UO-Topic-targeting#uo-targetpresent) · [UO.TargetToObject](RU-UO-Topic-targeting#uo-targettoobject) · [UO.TargetToTile](RU-UO-Topic-targeting#uo-targettotile) · [UO.TargetToXYZ](RU-UO-Topic-targeting#uo-targettoxyz) · [UO.TargetByResource](RU-UO-Topic-targeting#uo-targetbyresource) · [UO.LastTarget](RU-UO-Topic-targeting#uo-lasttarget) · [UO.LastTargetX](RU-UO-Topic-targeting#uo-lasttargetx) · [UO.LastTargetY](RU-UO-Topic-targeting#uo-lasttargety) · [UO.LastTile](RU-UO-Topic-targeting#uo-lasttile) · [UO.TicksTarget](RU-UO-Topic-targeting#uo-tickstarget)
 
 ### Waiting / Отмена
 
-[UO.WaitTarget](RU-UO-Topic-targeting#uowaittarget) · [UO.WaitTargetObject](RU-UO-Topic-targeting#uowaittargetobject-1) · [UO.WaitTargetType](RU-UO-Topic-targeting#uowaittargettype) · [UO.WaitTargetObjectType](RU-UO-Topic-targeting#uowaittargetobjecttype) · [UO.WaitTargetTile](RU-UO-Topic-targeting#uowaittargettile) · [UO.WaitTargetXYZ](RU-UO-Topic-targeting#uowaittargetxyz) · [UO.WaitTargetSelf](RU-UO-Topic-targeting#uowaittargetself) · [UO.WaitTargetGround](RU-UO-Topic-targeting#uowaittargetground) · [UO.WaitTargetLast](RU-UO-Topic-targeting#uowaittargetlast) · [UO.WaitForTarget](RU-UO-Topic-targeting#uowaitfortarget) · [UO.IsWaitTargetActive](RU-UO-Topic-targeting#uoiswaittargetactive) · [UO.CancelTarget](RU-UO-Topic-targeting#uocanceltarget) · [UO.CancelWaitTarget](RU-UO-Topic-targeting#uocancelwaittarget)
+[UO.WaitTarget](RU-UO-Topic-targeting#uo-waittarget) · [UO.WaitTargetObject](RU-UO-Topic-targeting#uo-waittargetobject) · [UO.WaitTargetType](RU-UO-Topic-targeting#uo-waittargettype) · [UO.WaitTargetObjectType](RU-UO-Topic-targeting#uo-waittargetobjecttype) · [UO.WaitTargetTile](RU-UO-Topic-targeting#uo-waittargettile) · [UO.WaitTargetXYZ](RU-UO-Topic-targeting#uo-waittargetxyz) · [UO.WaitTargetSelf](RU-UO-Topic-targeting#uo-waittargetself) · [UO.WaitTargetGround](RU-UO-Topic-targeting#uo-waittargetground) · [UO.WaitTargetLast](RU-UO-Topic-targeting#uo-waittargetlast) · [UO.WaitForTarget](RU-UO-Topic-targeting#uo-waitfortarget) · [UO.IsWaitTargetActive](RU-UO-Topic-targeting#uo-iswaittargetactive) · [UO.CancelTarget](RU-UO-Topic-targeting#uo-canceltarget) · [UO.CancelWaitTarget](RU-UO-Topic-targeting#uo-cancelwaittarget)
 
 ### Ответ клиента Target
 
-[UO.ClientRequestObjectTarget](RU-UO-Topic-targeting#uoclientrequestobjecttarget) · [UO.ClientRequestTileTarget](RU-UO-Topic-targeting#uoclientrequesttiletarget) · [UO.ClientTargetResponse](RU-UO-Topic-targeting#uoclienttargetresponse) · [UO.ClientTargetResponsePresent](RU-UO-Topic-targeting#uoclienttargetresponsepresent) · [UO.WaitForClientTargetResponse](RU-UO-Topic-targeting#uowaitforclienttargetresponse)
+[UO.ClientRequestObjectTarget](RU-UO-Topic-targeting#uo-clientrequestobjecttarget) · [UO.ClientRequestTileTarget](RU-UO-Topic-targeting#uo-clientrequesttiletarget) · [UO.ClientTargetResponse](RU-UO-Topic-targeting#uo-clienttargetresponse) · [UO.ClientTargetResponsePresent](RU-UO-Topic-targeting#uo-clienttargetresponsepresent) · [UO.WaitForClientTargetResponse](RU-UO-Topic-targeting#uo-waitforclienttargetresponse)
 
 ## Примеры по теме
 
@@ -47,7 +47,7 @@
 
 ### UO.WaitTargetObject
 
-[Параметры, результат и все сценарии](RU-UO-Topic-targeting#uowaittargetobject-1)
+[Параметры, результат и все сценарии](RU-UO-Topic-targeting#uo-waittargetobject)
 
 ```csharp
 UO.CancelWaitTarget();
@@ -57,7 +57,7 @@ UO.UseSkill("Anatomy");
 
 ### UO.TargetToXYZ
 
-[Параметры, результат и все сценарии](RU-UO-Topic-targeting#uotargettoxyz-1)
+[Параметры, результат и все сценарии](RU-UO-Topic-targeting#uo-targettoxyz)
 
 ```csharp
 if (Truth(UO.TargetPresent()))
@@ -75,7 +75,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 <a name="uo-canceltarget"></a>
 ## UO.CancelTarget
 
-[Українська](UO-Topic-targeting#uocanceltarget) · [Русский](RU-UO-Topic-targeting#uocanceltarget) · [English](EN-UO-Topic-targeting#uocanceltarget) · [Deutsch](DE-UO-Topic-targeting#uocanceltarget) · [Français](FR-UO-Topic-targeting#uocanceltarget) · [Italiano](IT-UO-Topic-targeting#uocanceltarget) · [Español](ES-UO-Topic-targeting#uocanceltarget) · [繁體中文](ZH-TW-UO-Topic-targeting#uocanceltarget) · [日本語](JA-UO-Topic-targeting#uocanceltarget) · [한국어](KO-UO-Topic-targeting#uocanceltarget)
+[Українська](UO-Topic-targeting#uo-canceltarget) · [Русский](RU-UO-Topic-targeting#uo-canceltarget) · [English](EN-UO-Topic-targeting#uo-canceltarget) · [Deutsch](DE-UO-Topic-targeting#uo-canceltarget) · [Français](FR-UO-Topic-targeting#uo-canceltarget) · [Italiano](IT-UO-Topic-targeting#uo-canceltarget) · [Español](ES-UO-Topic-targeting#uo-canceltarget) · [繁體中文](ZH-TW-UO-Topic-targeting#uo-canceltarget) · [日本語](JA-UO-Topic-targeting#uo-canceltarget) · [한국어](KO-UO-Topic-targeting#uo-canceltarget)
 
 <a name="uo-canceltarget-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -248,7 +248,7 @@ public void CancelTarget()
 <a name="uo-cancelwaittarget"></a>
 ## UO.CancelWaitTarget
 
-[Українська](UO-Topic-targeting#uocancelwaittarget) · [Русский](RU-UO-Topic-targeting#uocancelwaittarget) · [English](EN-UO-Topic-targeting#uocancelwaittarget) · [Deutsch](DE-UO-Topic-targeting#uocancelwaittarget) · [Français](FR-UO-Topic-targeting#uocancelwaittarget) · [Italiano](IT-UO-Topic-targeting#uocancelwaittarget) · [Español](ES-UO-Topic-targeting#uocancelwaittarget) · [繁體中文](ZH-TW-UO-Topic-targeting#uocancelwaittarget) · [日本語](JA-UO-Topic-targeting#uocancelwaittarget) · [한국어](KO-UO-Topic-targeting#uocancelwaittarget)
+[Українська](UO-Topic-targeting#uo-cancelwaittarget) · [Русский](RU-UO-Topic-targeting#uo-cancelwaittarget) · [English](EN-UO-Topic-targeting#uo-cancelwaittarget) · [Deutsch](DE-UO-Topic-targeting#uo-cancelwaittarget) · [Français](FR-UO-Topic-targeting#uo-cancelwaittarget) · [Italiano](IT-UO-Topic-targeting#uo-cancelwaittarget) · [Español](ES-UO-Topic-targeting#uo-cancelwaittarget) · [繁體中文](ZH-TW-UO-Topic-targeting#uo-cancelwaittarget) · [日本語](JA-UO-Topic-targeting#uo-cancelwaittarget) · [한국어](KO-UO-Topic-targeting#uo-cancelwaittarget)
 
 <a name="uo-cancelwaittarget-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -398,7 +398,7 @@ case "cancelwaittarget": bridge.CancelWaitTarget(); return InjectionValue.Unit;
 <a name="uo-clientrequestobjecttarget"></a>
 ## UO.ClientRequestObjectTarget
 
-[Українська](UO-Topic-targeting#uoclientrequestobjecttarget) · [Русский](RU-UO-Topic-targeting#uoclientrequestobjecttarget) · [English](EN-UO-Topic-targeting#uoclientrequestobjecttarget) · [Deutsch](DE-UO-Topic-targeting#uoclientrequestobjecttarget) · [Français](FR-UO-Topic-targeting#uoclientrequestobjecttarget) · [Italiano](IT-UO-Topic-targeting#uoclientrequestobjecttarget) · [Español](ES-UO-Topic-targeting#uoclientrequestobjecttarget) · [繁體中文](ZH-TW-UO-Topic-targeting#uoclientrequestobjecttarget) · [日本語](JA-UO-Topic-targeting#uoclientrequestobjecttarget) · [한국어](KO-UO-Topic-targeting#uoclientrequestobjecttarget)
+[Українська](UO-Topic-targeting#uo-clientrequestobjecttarget) · [Русский](RU-UO-Topic-targeting#uo-clientrequestobjecttarget) · [English](EN-UO-Topic-targeting#uo-clientrequestobjecttarget) · [Deutsch](DE-UO-Topic-targeting#uo-clientrequestobjecttarget) · [Français](FR-UO-Topic-targeting#uo-clientrequestobjecttarget) · [Italiano](IT-UO-Topic-targeting#uo-clientrequestobjecttarget) · [Español](ES-UO-Topic-targeting#uo-clientrequestobjecttarget) · [繁體中文](ZH-TW-UO-Topic-targeting#uo-clientrequestobjecttarget) · [日本語](JA-UO-Topic-targeting#uo-clientrequestobjecttarget) · [한국어](KO-UO-Topic-targeting#uo-clientrequestobjecttarget)
 
 <a name="uo-clientrequestobjecttarget-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -569,7 +569,7 @@ case "clientrequestobjecttarget": bridge.RequestClientTarget(false); return Inje
 <a name="uo-clientrequesttiletarget"></a>
 ## UO.ClientRequestTileTarget
 
-[Українська](UO-Topic-targeting#uoclientrequesttiletarget) · [Русский](RU-UO-Topic-targeting#uoclientrequesttiletarget) · [English](EN-UO-Topic-targeting#uoclientrequesttiletarget) · [Deutsch](DE-UO-Topic-targeting#uoclientrequesttiletarget) · [Français](FR-UO-Topic-targeting#uoclientrequesttiletarget) · [Italiano](IT-UO-Topic-targeting#uoclientrequesttiletarget) · [Español](ES-UO-Topic-targeting#uoclientrequesttiletarget) · [繁體中文](ZH-TW-UO-Topic-targeting#uoclientrequesttiletarget) · [日本語](JA-UO-Topic-targeting#uoclientrequesttiletarget) · [한국어](KO-UO-Topic-targeting#uoclientrequesttiletarget)
+[Українська](UO-Topic-targeting#uo-clientrequesttiletarget) · [Русский](RU-UO-Topic-targeting#uo-clientrequesttiletarget) · [English](EN-UO-Topic-targeting#uo-clientrequesttiletarget) · [Deutsch](DE-UO-Topic-targeting#uo-clientrequesttiletarget) · [Français](FR-UO-Topic-targeting#uo-clientrequesttiletarget) · [Italiano](IT-UO-Topic-targeting#uo-clientrequesttiletarget) · [Español](ES-UO-Topic-targeting#uo-clientrequesttiletarget) · [繁體中文](ZH-TW-UO-Topic-targeting#uo-clientrequesttiletarget) · [日本語](JA-UO-Topic-targeting#uo-clientrequesttiletarget) · [한국어](KO-UO-Topic-targeting#uo-clientrequesttiletarget)
 
 <a name="uo-clientrequesttiletarget-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -735,7 +735,7 @@ case "clientrequesttiletarget": bridge.RequestClientTarget(true); return Injecti
 <a name="uo-clienttargetresponse"></a>
 ## UO.ClientTargetResponse
 
-[Українська](UO-Topic-targeting#uoclienttargetresponse) · [Русский](RU-UO-Topic-targeting#uoclienttargetresponse) · [English](EN-UO-Topic-targeting#uoclienttargetresponse) · [Deutsch](DE-UO-Topic-targeting#uoclienttargetresponse) · [Français](FR-UO-Topic-targeting#uoclienttargetresponse) · [Italiano](IT-UO-Topic-targeting#uoclienttargetresponse) · [Español](ES-UO-Topic-targeting#uoclienttargetresponse) · [繁體中文](ZH-TW-UO-Topic-targeting#uoclienttargetresponse) · [日本語](JA-UO-Topic-targeting#uoclienttargetresponse) · [한국어](KO-UO-Topic-targeting#uoclienttargetresponse)
+[Українська](UO-Topic-targeting#uo-clienttargetresponse) · [Русский](RU-UO-Topic-targeting#uo-clienttargetresponse) · [English](EN-UO-Topic-targeting#uo-clienttargetresponse) · [Deutsch](DE-UO-Topic-targeting#uo-clienttargetresponse) · [Français](FR-UO-Topic-targeting#uo-clienttargetresponse) · [Italiano](IT-UO-Topic-targeting#uo-clienttargetresponse) · [Español](ES-UO-Topic-targeting#uo-clienttargetresponse) · [繁體中文](ZH-TW-UO-Topic-targeting#uo-clienttargetresponse) · [日本語](JA-UO-Topic-targeting#uo-clienttargetresponse) · [한국어](KO-UO-Topic-targeting#uo-clienttargetresponse)
 
 <a name="uo-clienttargetresponse-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -912,7 +912,7 @@ case "clienttargetresponse":
 <a name="uo-clienttargetresponsepresent"></a>
 ## UO.ClientTargetResponsePresent
 
-[Українська](UO-Topic-targeting#uoclienttargetresponsepresent) · [Русский](RU-UO-Topic-targeting#uoclienttargetresponsepresent) · [English](EN-UO-Topic-targeting#uoclienttargetresponsepresent) · [Deutsch](DE-UO-Topic-targeting#uoclienttargetresponsepresent) · [Français](FR-UO-Topic-targeting#uoclienttargetresponsepresent) · [Italiano](IT-UO-Topic-targeting#uoclienttargetresponsepresent) · [Español](ES-UO-Topic-targeting#uoclienttargetresponsepresent) · [繁體中文](ZH-TW-UO-Topic-targeting#uoclienttargetresponsepresent) · [日本語](JA-UO-Topic-targeting#uoclienttargetresponsepresent) · [한국어](KO-UO-Topic-targeting#uoclienttargetresponsepresent)
+[Українська](UO-Topic-targeting#uo-clienttargetresponsepresent) · [Русский](RU-UO-Topic-targeting#uo-clienttargetresponsepresent) · [English](EN-UO-Topic-targeting#uo-clienttargetresponsepresent) · [Deutsch](DE-UO-Topic-targeting#uo-clienttargetresponsepresent) · [Français](FR-UO-Topic-targeting#uo-clienttargetresponsepresent) · [Italiano](IT-UO-Topic-targeting#uo-clienttargetresponsepresent) · [Español](ES-UO-Topic-targeting#uo-clienttargetresponsepresent) · [繁體中文](ZH-TW-UO-Topic-targeting#uo-clienttargetresponsepresent) · [日本語](JA-UO-Topic-targeting#uo-clienttargetresponsepresent) · [한국어](KO-UO-Topic-targeting#uo-clienttargetresponsepresent)
 
 <a name="uo-clienttargetresponsepresent-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -1079,7 +1079,7 @@ case "clienttargetresponsepresent": return new InjectionValue(bridge.ClientTarge
 <a name="uo-iswaittargetactive"></a>
 ## UO.IsWaitTargetActive
 
-[Українська](UO-Topic-targeting#uoiswaittargetactive) · [Русский](RU-UO-Topic-targeting#uoiswaittargetactive) · [English](EN-UO-Topic-targeting#uoiswaittargetactive) · [Deutsch](DE-UO-Topic-targeting#uoiswaittargetactive) · [Français](FR-UO-Topic-targeting#uoiswaittargetactive) · [Italiano](IT-UO-Topic-targeting#uoiswaittargetactive) · [Español](ES-UO-Topic-targeting#uoiswaittargetactive) · [繁體中文](ZH-TW-UO-Topic-targeting#uoiswaittargetactive) · [日本語](JA-UO-Topic-targeting#uoiswaittargetactive) · [한국어](KO-UO-Topic-targeting#uoiswaittargetactive)
+[Українська](UO-Topic-targeting#uo-iswaittargetactive) · [Русский](RU-UO-Topic-targeting#uo-iswaittargetactive) · [English](EN-UO-Topic-targeting#uo-iswaittargetactive) · [Deutsch](DE-UO-Topic-targeting#uo-iswaittargetactive) · [Français](FR-UO-Topic-targeting#uo-iswaittargetactive) · [Italiano](IT-UO-Topic-targeting#uo-iswaittargetactive) · [Español](ES-UO-Topic-targeting#uo-iswaittargetactive) · [繁體中文](ZH-TW-UO-Topic-targeting#uo-iswaittargetactive) · [日本語](JA-UO-Topic-targeting#uo-iswaittargetactive) · [한국어](KO-UO-Topic-targeting#uo-iswaittargetactive)
 
 <a name="uo-iswaittargetactive-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -1235,7 +1235,7 @@ case "iswaittargetactive": return new InjectionValue(Waiting());
 <a name="uo-lasttarget"></a>
 ## UO.LastTarget
 
-[Українська](UO-Topic-targeting#uolasttarget) · [Русский](RU-UO-Topic-targeting#uolasttarget) · [English](EN-UO-Topic-targeting#uolasttarget) · [Deutsch](DE-UO-Topic-targeting#uolasttarget) · [Français](FR-UO-Topic-targeting#uolasttarget) · [Italiano](IT-UO-Topic-targeting#uolasttarget) · [Español](ES-UO-Topic-targeting#uolasttarget) · [繁體中文](ZH-TW-UO-Topic-targeting#uolasttarget) · [日本語](JA-UO-Topic-targeting#uolasttarget) · [한국어](KO-UO-Topic-targeting#uolasttarget)
+[Українська](UO-Topic-targeting#uo-lasttarget) · [Русский](RU-UO-Topic-targeting#uo-lasttarget) · [English](EN-UO-Topic-targeting#uo-lasttarget) · [Deutsch](DE-UO-Topic-targeting#uo-lasttarget) · [Français](FR-UO-Topic-targeting#uo-lasttarget) · [Italiano](IT-UO-Topic-targeting#uo-lasttarget) · [Español](ES-UO-Topic-targeting#uo-lasttarget) · [繁體中文](ZH-TW-UO-Topic-targeting#uo-lasttarget) · [日本語](JA-UO-Topic-targeting#uo-lasttarget) · [한국어](KO-UO-Topic-targeting#uo-lasttarget)
 
 <a name="uo-lasttarget-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -1399,7 +1399,7 @@ case "lasttarget": return new InjectionValue(bridge.LastTarget);
 <a name="uo-lasttargetx"></a>
 ## UO.LastTargetX
 
-[Українська](UO-Topic-targeting#uolasttargetx) · [Русский](RU-UO-Topic-targeting#uolasttargetx) · [English](EN-UO-Topic-targeting#uolasttargetx) · [Deutsch](DE-UO-Topic-targeting#uolasttargetx) · [Français](FR-UO-Topic-targeting#uolasttargetx) · [Italiano](IT-UO-Topic-targeting#uolasttargetx) · [Español](ES-UO-Topic-targeting#uolasttargetx) · [繁體中文](ZH-TW-UO-Topic-targeting#uolasttargetx) · [日本語](JA-UO-Topic-targeting#uolasttargetx) · [한국어](KO-UO-Topic-targeting#uolasttargetx)
+[Українська](UO-Topic-targeting#uo-lasttargetx) · [Русский](RU-UO-Topic-targeting#uo-lasttargetx) · [English](EN-UO-Topic-targeting#uo-lasttargetx) · [Deutsch](DE-UO-Topic-targeting#uo-lasttargetx) · [Français](FR-UO-Topic-targeting#uo-lasttargetx) · [Italiano](IT-UO-Topic-targeting#uo-lasttargetx) · [Español](ES-UO-Topic-targeting#uo-lasttargetx) · [繁體中文](ZH-TW-UO-Topic-targeting#uo-lasttargetx) · [日本語](JA-UO-Topic-targeting#uo-lasttargetx) · [한국어](KO-UO-Topic-targeting#uo-lasttargetx)
 
 <a name="uo-lasttargetx-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -1562,7 +1562,7 @@ public int LastTargetX() => bridge is ITargetSnapshotBridge snapshot ? snapshot.
 <a name="uo-lasttargety"></a>
 ## UO.LastTargetY
 
-[Українська](UO-Topic-targeting#uolasttargety) · [Русский](RU-UO-Topic-targeting#uolasttargety) · [English](EN-UO-Topic-targeting#uolasttargety) · [Deutsch](DE-UO-Topic-targeting#uolasttargety) · [Français](FR-UO-Topic-targeting#uolasttargety) · [Italiano](IT-UO-Topic-targeting#uolasttargety) · [Español](ES-UO-Topic-targeting#uolasttargety) · [繁體中文](ZH-TW-UO-Topic-targeting#uolasttargety) · [日本語](JA-UO-Topic-targeting#uolasttargety) · [한국어](KO-UO-Topic-targeting#uolasttargety)
+[Українська](UO-Topic-targeting#uo-lasttargety) · [Русский](RU-UO-Topic-targeting#uo-lasttargety) · [English](EN-UO-Topic-targeting#uo-lasttargety) · [Deutsch](DE-UO-Topic-targeting#uo-lasttargety) · [Français](FR-UO-Topic-targeting#uo-lasttargety) · [Italiano](IT-UO-Topic-targeting#uo-lasttargety) · [Español](ES-UO-Topic-targeting#uo-lasttargety) · [繁體中文](ZH-TW-UO-Topic-targeting#uo-lasttargety) · [日本語](JA-UO-Topic-targeting#uo-lasttargety) · [한국어](KO-UO-Topic-targeting#uo-lasttargety)
 
 <a name="uo-lasttargety-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -1725,7 +1725,7 @@ public int LastTargetY() => bridge is ITargetSnapshotBridge snapshot ? snapshot.
 <a name="uo-lasttile"></a>
 ## UO.LastTile
 
-[Українська](UO-Topic-targeting#uolasttile) · [Русский](RU-UO-Topic-targeting#uolasttile) · [English](EN-UO-Topic-targeting#uolasttile) · [Deutsch](DE-UO-Topic-targeting#uolasttile) · [Français](FR-UO-Topic-targeting#uolasttile) · [Italiano](IT-UO-Topic-targeting#uolasttile) · [Español](ES-UO-Topic-targeting#uolasttile) · [繁體中文](ZH-TW-UO-Topic-targeting#uolasttile) · [日本語](JA-UO-Topic-targeting#uolasttile) · [한국어](KO-UO-Topic-targeting#uolasttile)
+[Українська](UO-Topic-targeting#uo-lasttile) · [Русский](RU-UO-Topic-targeting#uo-lasttile) · [English](EN-UO-Topic-targeting#uo-lasttile) · [Deutsch](DE-UO-Topic-targeting#uo-lasttile) · [Français](FR-UO-Topic-targeting#uo-lasttile) · [Italiano](IT-UO-Topic-targeting#uo-lasttile) · [Español](ES-UO-Topic-targeting#uo-lasttile) · [繁體中文](ZH-TW-UO-Topic-targeting#uo-lasttile) · [日本語](JA-UO-Topic-targeting#uo-lasttile) · [한국어](KO-UO-Topic-targeting#uo-lasttile)
 
 <a name="uo-lasttile-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -1911,7 +1911,7 @@ public int LastTile(InjectionValue index)
 <a name="uo-target"></a>
 ## UO.Target
 
-[Українська](UO-Topic-targeting#uotarget) · [Русский](RU-UO-Topic-targeting#uotarget) · [English](EN-UO-Topic-targeting#uotarget) · [Deutsch](DE-UO-Topic-targeting#uotarget) · [Français](FR-UO-Topic-targeting#uotarget) · [Italiano](IT-UO-Topic-targeting#uotarget) · [Español](ES-UO-Topic-targeting#uotarget) · [繁體中文](ZH-TW-UO-Topic-targeting#uotarget) · [日本語](JA-UO-Topic-targeting#uotarget) · [한국어](KO-UO-Topic-targeting#uotarget)
+[Українська](UO-Topic-targeting#uo-target) · [Русский](RU-UO-Topic-targeting#uo-target) · [English](EN-UO-Topic-targeting#uo-target) · [Deutsch](DE-UO-Topic-targeting#uo-target) · [Français](FR-UO-Topic-targeting#uo-target) · [Italiano](IT-UO-Topic-targeting#uo-target) · [Español](ES-UO-Topic-targeting#uo-target) · [繁體中文](ZH-TW-UO-Topic-targeting#uo-target) · [日本語](JA-UO-Topic-targeting#uo-target) · [한국어](KO-UO-Topic-targeting#uo-target)
 
 <a name="uo-target-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -2239,7 +2239,7 @@ public void Target
 <a name="uo-targetbyresource"></a>
 ## UO.TargetByResource
 
-[Українська](UO-Topic-targeting#uotargetbyresource) · [Русский](RU-UO-Topic-targeting#uotargetbyresource) · [English](EN-UO-Topic-targeting#uotargetbyresource) · [Deutsch](DE-UO-Topic-targeting#uotargetbyresource) · [Français](FR-UO-Topic-targeting#uotargetbyresource) · [Italiano](IT-UO-Topic-targeting#uotargetbyresource) · [Español](ES-UO-Topic-targeting#uotargetbyresource) · [繁體中文](ZH-TW-UO-Topic-targeting#uotargetbyresource) · [日本語](JA-UO-Topic-targeting#uotargetbyresource) · [한국어](KO-UO-Topic-targeting#uotargetbyresource)
+[Українська](UO-Topic-targeting#uo-targetbyresource) · [Русский](RU-UO-Topic-targeting#uo-targetbyresource) · [English](EN-UO-Topic-targeting#uo-targetbyresource) · [Deutsch](DE-UO-Topic-targeting#uo-targetbyresource) · [Français](FR-UO-Topic-targeting#uo-targetbyresource) · [Italiano](IT-UO-Topic-targeting#uo-targetbyresource) · [Español](ES-UO-Topic-targeting#uo-targetbyresource) · [繁體中文](ZH-TW-UO-Topic-targeting#uo-targetbyresource) · [日本語](JA-UO-Topic-targeting#uo-targetbyresource) · [한국어](KO-UO-Topic-targeting#uo-targetbyresource)
 
 <a name="uo-targetbyresource-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -2396,7 +2396,7 @@ case "targetbyresource":
 <a name="uo-targetid"></a>
 ## UO.TargetID
 
-[Українська](UO-Topic-targeting#uotargetid) · [Русский](RU-UO-Topic-targeting#uotargetid) · [English](EN-UO-Topic-targeting#uotargetid) · [Deutsch](DE-UO-Topic-targeting#uotargetid) · [Français](FR-UO-Topic-targeting#uotargetid) · [Italiano](IT-UO-Topic-targeting#uotargetid) · [Español](ES-UO-Topic-targeting#uotargetid) · [繁體中文](ZH-TW-UO-Topic-targeting#uotargetid) · [日本語](JA-UO-Topic-targeting#uotargetid) · [한국어](KO-UO-Topic-targeting#uotargetid)
+[Українська](UO-Topic-targeting#uo-targetid) · [Русский](RU-UO-Topic-targeting#uo-targetid) · [English](EN-UO-Topic-targeting#uo-targetid) · [Deutsch](DE-UO-Topic-targeting#uo-targetid) · [Français](FR-UO-Topic-targeting#uo-targetid) · [Italiano](IT-UO-Topic-targeting#uo-targetid) · [Español](ES-UO-Topic-targeting#uo-targetid) · [繁體中文](ZH-TW-UO-Topic-targeting#uo-targetid) · [日本語](JA-UO-Topic-targeting#uo-targetid) · [한국어](KO-UO-Topic-targeting#uo-targetid)
 
 <a name="uo-targetid-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -2551,7 +2551,7 @@ case "targetid": return new InjectionValue(bridge.GetTargetCursorId());
 <a name="uo-targetpresent"></a>
 ## UO.TargetPresent
 
-[Українська](UO-Topic-targeting#uotargetpresent) · [Русский](RU-UO-Topic-targeting#uotargetpresent) · [English](EN-UO-Topic-targeting#uotargetpresent) · [Deutsch](DE-UO-Topic-targeting#uotargetpresent) · [Français](FR-UO-Topic-targeting#uotargetpresent) · [Italiano](IT-UO-Topic-targeting#uotargetpresent) · [Español](ES-UO-Topic-targeting#uotargetpresent) · [繁體中文](ZH-TW-UO-Topic-targeting#uotargetpresent) · [日本語](JA-UO-Topic-targeting#uotargetpresent) · [한국어](KO-UO-Topic-targeting#uotargetpresent)
+[Українська](UO-Topic-targeting#uo-targetpresent) · [Русский](RU-UO-Topic-targeting#uo-targetpresent) · [English](EN-UO-Topic-targeting#uo-targetpresent) · [Deutsch](DE-UO-Topic-targeting#uo-targetpresent) · [Français](FR-UO-Topic-targeting#uo-targetpresent) · [Italiano](IT-UO-Topic-targeting#uo-targetpresent) · [Español](ES-UO-Topic-targeting#uo-targetpresent) · [繁體中文](ZH-TW-UO-Topic-targeting#uo-targetpresent) · [日本語](JA-UO-Topic-targeting#uo-targetpresent) · [한국어](KO-UO-Topic-targeting#uo-targetpresent)
 
 <a name="uo-targetpresent-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -2706,7 +2706,7 @@ case "targetpresent": return new InjectionValue(IsTargeting());
 <a name="uo-targettoobject"></a>
 ## UO.TargetToObject
 
-[Українська](UO-Topic-targeting#uotargettoobject) · [Русский](RU-UO-Topic-targeting#uotargettoobject) · [English](EN-UO-Topic-targeting#uotargettoobject) · [Deutsch](DE-UO-Topic-targeting#uotargettoobject) · [Français](FR-UO-Topic-targeting#uotargettoobject) · [Italiano](IT-UO-Topic-targeting#uotargettoobject) · [Español](ES-UO-Topic-targeting#uotargettoobject) · [繁體中文](ZH-TW-UO-Topic-targeting#uotargettoobject) · [日本語](JA-UO-Topic-targeting#uotargettoobject) · [한국어](KO-UO-Topic-targeting#uotargettoobject)
+[Українська](UO-Topic-targeting#uo-targettoobject) · [Русский](RU-UO-Topic-targeting#uo-targettoobject) · [English](EN-UO-Topic-targeting#uo-targettoobject) · [Deutsch](DE-UO-Topic-targeting#uo-targettoobject) · [Français](FR-UO-Topic-targeting#uo-targettoobject) · [Italiano](IT-UO-Topic-targeting#uo-targettoobject) · [Español](ES-UO-Topic-targeting#uo-targettoobject) · [繁體中文](ZH-TW-UO-Topic-targeting#uo-targettoobject) · [日本語](JA-UO-Topic-targeting#uo-targettoobject) · [한국어](KO-UO-Topic-targeting#uo-targettoobject)
 
 <a name="uo-targettoobject-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -2862,7 +2862,7 @@ case "targettoobject": bridge.TargetToObject(Arg(0)); return InjectionValue.Unit
 <a name="uo-targettotile"></a>
 ## UO.TargetToTile
 
-[Українська](UO-Topic-targeting#uotargettotile) · [Русский](RU-UO-Topic-targeting#uotargettotile) · [English](EN-UO-Topic-targeting#uotargettotile) · [Deutsch](DE-UO-Topic-targeting#uotargettotile) · [Français](FR-UO-Topic-targeting#uotargettotile) · [Italiano](IT-UO-Topic-targeting#uotargettotile) · [Español](ES-UO-Topic-targeting#uotargettotile) · [繁體中文](ZH-TW-UO-Topic-targeting#uotargettotile) · [日本語](JA-UO-Topic-targeting#uotargettotile) · [한국어](KO-UO-Topic-targeting#uotargettotile)
+[Українська](UO-Topic-targeting#uo-targettotile) · [Русский](RU-UO-Topic-targeting#uo-targettotile) · [English](EN-UO-Topic-targeting#uo-targettotile) · [Deutsch](DE-UO-Topic-targeting#uo-targettotile) · [Français](FR-UO-Topic-targeting#uo-targettotile) · [Italiano](IT-UO-Topic-targeting#uo-targettotile) · [Español](ES-UO-Topic-targeting#uo-targettotile) · [繁體中文](ZH-TW-UO-Topic-targeting#uo-targettotile) · [日本語](JA-UO-Topic-targeting#uo-targettotile) · [한국어](KO-UO-Topic-targeting#uo-targettotile)
 
 <a name="uo-targettotile-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -3023,7 +3023,7 @@ case "targettotile":
 <a name="uo-targettoxyz"></a>
 ## UO.TargetToXYZ
 
-[Українська](UO-Topic-targeting#uotargettoxyz-1) · [Русский](RU-UO-Topic-targeting#uotargettoxyz-1) · [English](EN-UO-Topic-targeting#uotargettoxyz-1) · [Deutsch](DE-UO-Topic-targeting#uotargettoxyz-1) · [Français](FR-UO-Topic-targeting#uotargettoxyz-1) · [Italiano](IT-UO-Topic-targeting#uotargettoxyz-1) · [Español](ES-UO-Topic-targeting#uotargettoxyz-1) · [繁體中文](ZH-TW-UO-Topic-targeting#uotargettoxyz-1) · [日本語](JA-UO-Topic-targeting#uotargettoxyz-1) · [한국어](KO-UO-Topic-targeting#uotargettoxyz-1)
+[Українська](UO-Topic-targeting#uo-targettoxyz) · [Русский](RU-UO-Topic-targeting#uo-targettoxyz) · [English](EN-UO-Topic-targeting#uo-targettoxyz) · [Deutsch](DE-UO-Topic-targeting#uo-targettoxyz) · [Français](FR-UO-Topic-targeting#uo-targettoxyz) · [Italiano](IT-UO-Topic-targeting#uo-targettoxyz) · [Español](ES-UO-Topic-targeting#uo-targettoxyz) · [繁體中文](ZH-TW-UO-Topic-targeting#uo-targettoxyz) · [日本語](JA-UO-Topic-targeting#uo-targettoxyz) · [한국어](KO-UO-Topic-targeting#uo-targettoxyz)
 
 <a name="uo-targettoxyz-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -3183,7 +3183,7 @@ case "targettoxyz":
 <a name="uo-targeting"></a>
 ## UO.Targeting
 
-[Українська](UO-Topic-targeting#uotargeting) · [Русский](RU-UO-Topic-targeting#uotargeting) · [English](EN-UO-Topic-targeting#uotargeting) · [Deutsch](DE-UO-Topic-targeting#uotargeting) · [Français](FR-UO-Topic-targeting#uotargeting) · [Italiano](IT-UO-Topic-targeting#uotargeting) · [Español](ES-UO-Topic-targeting#uotargeting) · [繁體中文](ZH-TW-UO-Topic-targeting#uotargeting) · [日本語](JA-UO-Topic-targeting#uotargeting) · [한국어](KO-UO-Topic-targeting#uotargeting)
+[Українська](UO-Topic-targeting#uo-targeting) · [Русский](RU-UO-Topic-targeting#uo-targeting) · [English](EN-UO-Topic-targeting#uo-targeting) · [Deutsch](DE-UO-Topic-targeting#uo-targeting) · [Français](FR-UO-Topic-targeting#uo-targeting) · [Italiano](IT-UO-Topic-targeting#uo-targeting) · [Español](ES-UO-Topic-targeting#uo-targeting) · [繁體中文](ZH-TW-UO-Topic-targeting#uo-targeting) · [日本語](JA-UO-Topic-targeting#uo-targeting) · [한국어](KO-UO-Topic-targeting#uo-targeting)
 
 <a name="uo-targeting-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -3338,7 +3338,7 @@ public int IsTargeting() => bridge.IsTargeting();
 <a name="uo-tickstarget"></a>
 ## UO.TicksTarget
 
-[Українська](UO-Topic-targeting#uotickstarget) · [Русский](RU-UO-Topic-targeting#uotickstarget) · [English](EN-UO-Topic-targeting#uotickstarget) · [Deutsch](DE-UO-Topic-targeting#uotickstarget) · [Français](FR-UO-Topic-targeting#uotickstarget) · [Italiano](IT-UO-Topic-targeting#uotickstarget) · [Español](ES-UO-Topic-targeting#uotickstarget) · [繁體中文](ZH-TW-UO-Topic-targeting#uotickstarget) · [日本語](JA-UO-Topic-targeting#uotickstarget) · [한국어](KO-UO-Topic-targeting#uotickstarget)
+[Українська](UO-Topic-targeting#uo-tickstarget) · [Русский](RU-UO-Topic-targeting#uo-tickstarget) · [English](EN-UO-Topic-targeting#uo-tickstarget) · [Deutsch](DE-UO-Topic-targeting#uo-tickstarget) · [Français](FR-UO-Topic-targeting#uo-tickstarget) · [Italiano](IT-UO-Topic-targeting#uo-tickstarget) · [Español](ES-UO-Topic-targeting#uo-tickstarget) · [繁體中文](ZH-TW-UO-Topic-targeting#uo-tickstarget) · [日本語](JA-UO-Topic-targeting#uo-tickstarget) · [한국어](KO-UO-Topic-targeting#uo-tickstarget)
 
 <a name="uo-tickstarget-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -3486,7 +3486,7 @@ public int TicksTarget() => ticksTarget;
 <a name="uo-waitforclienttargetresponse"></a>
 ## UO.WaitForClientTargetResponse
 
-[Українська](UO-Topic-targeting#uowaitforclienttargetresponse) · [Русский](RU-UO-Topic-targeting#uowaitforclienttargetresponse) · [English](EN-UO-Topic-targeting#uowaitforclienttargetresponse) · [Deutsch](DE-UO-Topic-targeting#uowaitforclienttargetresponse) · [Français](FR-UO-Topic-targeting#uowaitforclienttargetresponse) · [Italiano](IT-UO-Topic-targeting#uowaitforclienttargetresponse) · [Español](ES-UO-Topic-targeting#uowaitforclienttargetresponse) · [繁體中文](ZH-TW-UO-Topic-targeting#uowaitforclienttargetresponse) · [日本語](JA-UO-Topic-targeting#uowaitforclienttargetresponse) · [한국어](KO-UO-Topic-targeting#uowaitforclienttargetresponse)
+[Українська](UO-Topic-targeting#uo-waitforclienttargetresponse) · [Русский](RU-UO-Topic-targeting#uo-waitforclienttargetresponse) · [English](EN-UO-Topic-targeting#uo-waitforclienttargetresponse) · [Deutsch](DE-UO-Topic-targeting#uo-waitforclienttargetresponse) · [Français](FR-UO-Topic-targeting#uo-waitforclienttargetresponse) · [Italiano](IT-UO-Topic-targeting#uo-waitforclienttargetresponse) · [Español](ES-UO-Topic-targeting#uo-waitforclienttargetresponse) · [繁體中文](ZH-TW-UO-Topic-targeting#uo-waitforclienttargetresponse) · [日本語](JA-UO-Topic-targeting#uo-waitforclienttargetresponse) · [한국어](KO-UO-Topic-targeting#uo-waitforclienttargetresponse)
 
 <a name="uo-waitforclienttargetresponse-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -3666,7 +3666,7 @@ case "waitforclienttargetresponse": return new InjectionValue(bridge.WaitForClie
 <a name="uo-waitfortarget"></a>
 ## UO.WaitForTarget
 
-[Українська](UO-Topic-targeting#uowaitfortarget) · [Русский](RU-UO-Topic-targeting#uowaitfortarget) · [English](EN-UO-Topic-targeting#uowaitfortarget) · [Deutsch](DE-UO-Topic-targeting#uowaitfortarget) · [Français](FR-UO-Topic-targeting#uowaitfortarget) · [Italiano](IT-UO-Topic-targeting#uowaitfortarget) · [Español](ES-UO-Topic-targeting#uowaitfortarget) · [繁體中文](ZH-TW-UO-Topic-targeting#uowaitfortarget) · [日本語](JA-UO-Topic-targeting#uowaitfortarget) · [한국어](KO-UO-Topic-targeting#uowaitfortarget)
+[Українська](UO-Topic-targeting#uo-waitfortarget) · [Русский](RU-UO-Topic-targeting#uo-waitfortarget) · [English](EN-UO-Topic-targeting#uo-waitfortarget) · [Deutsch](DE-UO-Topic-targeting#uo-waitfortarget) · [Français](FR-UO-Topic-targeting#uo-waitfortarget) · [Italiano](IT-UO-Topic-targeting#uo-waitfortarget) · [Español](ES-UO-Topic-targeting#uo-waitfortarget) · [繁體中文](ZH-TW-UO-Topic-targeting#uo-waitfortarget) · [日本語](JA-UO-Topic-targeting#uo-waitfortarget) · [한국어](KO-UO-Topic-targeting#uo-waitfortarget)
 
 <a name="uo-waitfortarget-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -3820,7 +3820,7 @@ case "waitfortarget": return new InjectionValue(bridge.WaitUntilTargeting(Arg(0)
 <a name="uo-waittarget"></a>
 ## UO.WaitTarget
 
-[Українська](UO-Topic-targeting#uowaittarget) · [Русский](RU-UO-Topic-targeting#uowaittarget) · [English](EN-UO-Topic-targeting#uowaittarget) · [Deutsch](DE-UO-Topic-targeting#uowaittarget) · [Français](FR-UO-Topic-targeting#uowaittarget) · [Italiano](IT-UO-Topic-targeting#uowaittarget) · [Español](ES-UO-Topic-targeting#uowaittarget) · [繁體中文](ZH-TW-UO-Topic-targeting#uowaittarget) · [日本語](JA-UO-Topic-targeting#uowaittarget) · [한국어](KO-UO-Topic-targeting#uowaittarget)
+[Українська](UO-Topic-targeting#uo-waittarget) · [Русский](RU-UO-Topic-targeting#uo-waittarget) · [English](EN-UO-Topic-targeting#uo-waittarget) · [Deutsch](DE-UO-Topic-targeting#uo-waittarget) · [Français](FR-UO-Topic-targeting#uo-waittarget) · [Italiano](IT-UO-Topic-targeting#uo-waittarget) · [Español](ES-UO-Topic-targeting#uo-waittarget) · [繁體中文](ZH-TW-UO-Topic-targeting#uo-waittarget) · [日本語](JA-UO-Topic-targeting#uo-waittarget) · [한국어](KO-UO-Topic-targeting#uo-waittarget)
 
 <a name="uo-waittarget-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -3952,7 +3952,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](RU-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](RU-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -3979,7 +3979,7 @@ values =>
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](RU-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](RU-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -4006,7 +4006,7 @@ values =>
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](RU-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](RU-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -4033,7 +4033,7 @@ values =>
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](RU-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](RU-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -4060,7 +4060,7 @@ values =>
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](RU-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](RU-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -4087,7 +4087,7 @@ values =>
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](RU-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](RU-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -4114,7 +4114,7 @@ values =>
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](RU-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](RU-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -4140,7 +4140,7 @@ values =>
 <a name="uo-waittargetground"></a>
 ## UO.WaitTargetGround
 
-[Українська](UO-Topic-targeting#uowaittargetground) · [Русский](RU-UO-Topic-targeting#uowaittargetground) · [English](EN-UO-Topic-targeting#uowaittargetground) · [Deutsch](DE-UO-Topic-targeting#uowaittargetground) · [Français](FR-UO-Topic-targeting#uowaittargetground) · [Italiano](IT-UO-Topic-targeting#uowaittargetground) · [Español](ES-UO-Topic-targeting#uowaittargetground) · [繁體中文](ZH-TW-UO-Topic-targeting#uowaittargetground) · [日本語](JA-UO-Topic-targeting#uowaittargetground) · [한국어](KO-UO-Topic-targeting#uowaittargetground)
+[Українська](UO-Topic-targeting#uo-waittargetground) · [Русский](RU-UO-Topic-targeting#uo-waittargetground) · [English](EN-UO-Topic-targeting#uo-waittargetground) · [Deutsch](DE-UO-Topic-targeting#uo-waittargetground) · [Français](FR-UO-Topic-targeting#uo-waittargetground) · [Italiano](IT-UO-Topic-targeting#uo-waittargetground) · [Español](ES-UO-Topic-targeting#uo-waittargetground) · [繁體中文](ZH-TW-UO-Topic-targeting#uo-waittargetground) · [日本語](JA-UO-Topic-targeting#uo-waittargetground) · [한국어](KO-UO-Topic-targeting#uo-waittargetground)
 
 <a name="uo-waittargetground-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -4320,7 +4320,7 @@ public void WaitTargetGround(InjectionValue type, InjectionValue color)
 <a name="uo-waittargetlast"></a>
 ## UO.WaitTargetLast
 
-[Українська](UO-Topic-targeting#uowaittargetlast) · [Русский](RU-UO-Topic-targeting#uowaittargetlast) · [English](EN-UO-Topic-targeting#uowaittargetlast) · [Deutsch](DE-UO-Topic-targeting#uowaittargetlast) · [Français](FR-UO-Topic-targeting#uowaittargetlast) · [Italiano](IT-UO-Topic-targeting#uowaittargetlast) · [Español](ES-UO-Topic-targeting#uowaittargetlast) · [繁體中文](ZH-TW-UO-Topic-targeting#uowaittargetlast) · [日本語](JA-UO-Topic-targeting#uowaittargetlast) · [한국어](KO-UO-Topic-targeting#uowaittargetlast)
+[Українська](UO-Topic-targeting#uo-waittargetlast) · [Русский](RU-UO-Topic-targeting#uo-waittargetlast) · [English](EN-UO-Topic-targeting#uo-waittargetlast) · [Deutsch](DE-UO-Topic-targeting#uo-waittargetlast) · [Français](FR-UO-Topic-targeting#uo-waittargetlast) · [Italiano](IT-UO-Topic-targeting#uo-waittargetlast) · [Español](ES-UO-Topic-targeting#uo-waittargetlast) · [繁體中文](ZH-TW-UO-Topic-targeting#uo-waittargetlast) · [日本語](JA-UO-Topic-targeting#uo-waittargetlast) · [한국어](KO-UO-Topic-targeting#uo-waittargetlast)
 
 <a name="uo-waittargetlast-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -4474,7 +4474,7 @@ public void WaitTargetLast() => WaitTargetObject("lasttarget");
 <a name="uo-waittargetobject"></a>
 ## UO.WaitTargetObject
 
-[Українська](UO-Topic-targeting#uowaittargetobject-1) · [Русский](RU-UO-Topic-targeting#uowaittargetobject-1) · [English](EN-UO-Topic-targeting#uowaittargetobject-1) · [Deutsch](DE-UO-Topic-targeting#uowaittargetobject-1) · [Français](FR-UO-Topic-targeting#uowaittargetobject-1) · [Italiano](IT-UO-Topic-targeting#uowaittargetobject-1) · [Español](ES-UO-Topic-targeting#uowaittargetobject-1) · [繁體中文](ZH-TW-UO-Topic-targeting#uowaittargetobject-1) · [日本語](JA-UO-Topic-targeting#uowaittargetobject-1) · [한국어](KO-UO-Topic-targeting#uowaittargetobject-1)
+[Українська](UO-Topic-targeting#uo-waittargetobject) · [Русский](RU-UO-Topic-targeting#uo-waittargetobject) · [English](EN-UO-Topic-targeting#uo-waittargetobject) · [Deutsch](DE-UO-Topic-targeting#uo-waittargetobject) · [Français](FR-UO-Topic-targeting#uo-waittargetobject) · [Italiano](IT-UO-Topic-targeting#uo-waittargetobject) · [Español](ES-UO-Topic-targeting#uo-waittargetobject) · [繁體中文](ZH-TW-UO-Topic-targeting#uo-waittargetobject) · [日本語](JA-UO-Topic-targeting#uo-waittargetobject) · [한국어](KO-UO-Topic-targeting#uo-waittargetobject)
 
 <a name="uo-waittargetobject-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -4673,7 +4673,7 @@ public void WaitTargetObject(string id1, string id2) => WaitTargetObject(GetObje
 <a name="uo-waittargetobjecttype"></a>
 ## UO.WaitTargetObjectType
 
-[Українська](UO-Topic-targeting#uowaittargetobjecttype) · [Русский](RU-UO-Topic-targeting#uowaittargetobjecttype) · [English](EN-UO-Topic-targeting#uowaittargetobjecttype) · [Deutsch](DE-UO-Topic-targeting#uowaittargetobjecttype) · [Français](FR-UO-Topic-targeting#uowaittargetobjecttype) · [Italiano](IT-UO-Topic-targeting#uowaittargetobjecttype) · [Español](ES-UO-Topic-targeting#uowaittargetobjecttype) · [繁體中文](ZH-TW-UO-Topic-targeting#uowaittargetobjecttype) · [日本語](JA-UO-Topic-targeting#uowaittargetobjecttype) · [한국어](KO-UO-Topic-targeting#uowaittargetobjecttype)
+[Українська](UO-Topic-targeting#uo-waittargetobjecttype) · [Русский](RU-UO-Topic-targeting#uo-waittargetobjecttype) · [English](EN-UO-Topic-targeting#uo-waittargetobjecttype) · [Deutsch](DE-UO-Topic-targeting#uo-waittargetobjecttype) · [Français](FR-UO-Topic-targeting#uo-waittargetobjecttype) · [Italiano](IT-UO-Topic-targeting#uo-waittargetobjecttype) · [Español](ES-UO-Topic-targeting#uo-waittargetobjecttype) · [繁體中文](ZH-TW-UO-Topic-targeting#uo-waittargetobjecttype) · [日本語](JA-UO-Topic-targeting#uo-waittargetobjecttype) · [한국어](KO-UO-Topic-targeting#uo-waittargetobjecttype)
 
 <a name="uo-waittargetobjecttype-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -4859,7 +4859,7 @@ public void WaitTargetObjectType(InjectionValue id, InjectionValue type, Injecti
 <a name="uo-waittargetself"></a>
 ## UO.WaitTargetSelf
 
-[Українська](UO-Topic-targeting#uowaittargetself) · [Русский](RU-UO-Topic-targeting#uowaittargetself) · [English](EN-UO-Topic-targeting#uowaittargetself) · [Deutsch](DE-UO-Topic-targeting#uowaittargetself) · [Français](FR-UO-Topic-targeting#uowaittargetself) · [Italiano](IT-UO-Topic-targeting#uowaittargetself) · [Español](ES-UO-Topic-targeting#uowaittargetself) · [繁體中文](ZH-TW-UO-Topic-targeting#uowaittargetself) · [日本語](JA-UO-Topic-targeting#uowaittargetself) · [한국어](KO-UO-Topic-targeting#uowaittargetself)
+[Українська](UO-Topic-targeting#uo-waittargetself) · [Русский](RU-UO-Topic-targeting#uo-waittargetself) · [English](EN-UO-Topic-targeting#uo-waittargetself) · [Deutsch](DE-UO-Topic-targeting#uo-waittargetself) · [Français](FR-UO-Topic-targeting#uo-waittargetself) · [Italiano](IT-UO-Topic-targeting#uo-waittargetself) · [Español](ES-UO-Topic-targeting#uo-waittargetself) · [繁體中文](ZH-TW-UO-Topic-targeting#uo-waittargetself) · [日本語](JA-UO-Topic-targeting#uo-waittargetself) · [한국어](KO-UO-Topic-targeting#uo-waittargetself)
 
 <a name="uo-waittargetself-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -5013,7 +5013,7 @@ public void WaitTargetSelf() => WaitTargetObject("self");
 <a name="uo-waittargettile"></a>
 ## UO.WaitTargetTile
 
-[Українська](UO-Topic-targeting#uowaittargettile) · [Русский](RU-UO-Topic-targeting#uowaittargettile) · [English](EN-UO-Topic-targeting#uowaittargettile) · [Deutsch](DE-UO-Topic-targeting#uowaittargettile) · [Français](FR-UO-Topic-targeting#uowaittargettile) · [Italiano](IT-UO-Topic-targeting#uowaittargettile) · [Español](ES-UO-Topic-targeting#uowaittargettile) · [繁體中文](ZH-TW-UO-Topic-targeting#uowaittargettile) · [日本語](JA-UO-Topic-targeting#uowaittargettile) · [한국어](KO-UO-Topic-targeting#uowaittargettile)
+[Українська](UO-Topic-targeting#uo-waittargettile) · [Русский](RU-UO-Topic-targeting#uo-waittargettile) · [English](EN-UO-Topic-targeting#uo-waittargettile) · [Deutsch](DE-UO-Topic-targeting#uo-waittargettile) · [Français](FR-UO-Topic-targeting#uo-waittargettile) · [Italiano](IT-UO-Topic-targeting#uo-waittargettile) · [Español](ES-UO-Topic-targeting#uo-waittargettile) · [繁體中文](ZH-TW-UO-Topic-targeting#uo-waittargettile) · [日本語](JA-UO-Topic-targeting#uo-waittargettile) · [한국어](KO-UO-Topic-targeting#uo-waittargettile)
 
 <a name="uo-waittargettile-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -5245,7 +5245,7 @@ public void WaitTargetTile(InjectionValue type, InjectionValue x, InjectionValue
 <a name="uo-waittargettype"></a>
 ## UO.WaitTargetType
 
-[Українська](UO-Topic-targeting#uowaittargettype) · [Русский](RU-UO-Topic-targeting#uowaittargettype) · [English](EN-UO-Topic-targeting#uowaittargettype) · [Deutsch](DE-UO-Topic-targeting#uowaittargettype) · [Français](FR-UO-Topic-targeting#uowaittargettype) · [Italiano](IT-UO-Topic-targeting#uowaittargettype) · [Español](ES-UO-Topic-targeting#uowaittargettype) · [繁體中文](ZH-TW-UO-Topic-targeting#uowaittargettype) · [日本語](JA-UO-Topic-targeting#uowaittargettype) · [한국어](KO-UO-Topic-targeting#uowaittargettype)
+[Українська](UO-Topic-targeting#uo-waittargettype) · [Русский](RU-UO-Topic-targeting#uo-waittargettype) · [English](EN-UO-Topic-targeting#uo-waittargettype) · [Deutsch](DE-UO-Topic-targeting#uo-waittargettype) · [Français](FR-UO-Topic-targeting#uo-waittargettype) · [Italiano](IT-UO-Topic-targeting#uo-waittargettype) · [Español](ES-UO-Topic-targeting#uo-waittargettype) · [繁體中文](ZH-TW-UO-Topic-targeting#uo-waittargettype) · [日本語](JA-UO-Topic-targeting#uo-waittargettype) · [한국어](KO-UO-Topic-targeting#uo-waittargettype)
 
 <a name="uo-waittargettype-c-сигнатуры"></a>
 ### C#-сигнатуры
@@ -5405,7 +5405,7 @@ public void WaitTargetType(InjectionValue type, InjectionValue color)
 <a name="uo-waittargetxyz"></a>
 ## UO.WaitTargetXYZ
 
-[Українська](UO-Topic-targeting#uowaittargetxyz) · [Русский](RU-UO-Topic-targeting#uowaittargetxyz) · [English](EN-UO-Topic-targeting#uowaittargetxyz) · [Deutsch](DE-UO-Topic-targeting#uowaittargetxyz) · [Français](FR-UO-Topic-targeting#uowaittargetxyz) · [Italiano](IT-UO-Topic-targeting#uowaittargetxyz) · [Español](ES-UO-Topic-targeting#uowaittargetxyz) · [繁體中文](ZH-TW-UO-Topic-targeting#uowaittargetxyz) · [日本語](JA-UO-Topic-targeting#uowaittargetxyz) · [한국어](KO-UO-Topic-targeting#uowaittargetxyz)
+[Українська](UO-Topic-targeting#uo-waittargetxyz) · [Русский](RU-UO-Topic-targeting#uo-waittargetxyz) · [English](EN-UO-Topic-targeting#uo-waittargetxyz) · [Deutsch](DE-UO-Topic-targeting#uo-waittargetxyz) · [Français](FR-UO-Topic-targeting#uo-waittargetxyz) · [Italiano](IT-UO-Topic-targeting#uo-waittargetxyz) · [Español](ES-UO-Topic-targeting#uo-waittargetxyz) · [繁體中文](ZH-TW-UO-Topic-targeting#uo-waittargetxyz) · [日本語](JA-UO-Topic-targeting#uo-waittargetxyz) · [한국어](KO-UO-Topic-targeting#uo-waittargetxyz)
 
 <a name="uo-waittargetxyz-c-сигнатуры"></a>
 ### C#-сигнатуры

@@ -7,7 +7,7 @@
 Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
 
 <a id="api-uo-drop"></a>
-### [UO.Drop](UO-Topic-items#uodrop)
+### [UO.Drop](UO-Topic-items#uo-drop)
 
 [Предмети](UO-Topic-items)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-dropcheckcoord"></a>
-### [UO.DropCheckCoord](UO-Topic-items#uodropcheckcoord)
+### [UO.DropCheckCoord](UO-Topic-items#uo-dropcheckcoord)
 
 [Предмети](UO-Topic-items)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-dropdelay"></a>
-### [UO.DropDelay](UO-Topic-items#uodropdelay)
+### [UO.DropDelay](UO-Topic-items#uo-dropdelay)
 
 [Предмети](UO-Topic-items)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-drophere"></a>
-### [UO.DropHere](UO-Topic-items#uodrophere)
+### [UO.DropHere](UO-Topic-items#uo-drophere)
 
 [Предмети](UO-Topic-items)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-dropitem"></a>
-### [UO.DropItem](UO-Topic-items#uodropitem)
+### [UO.DropItem](UO-Topic-items#uo-dropitem)
 
 [Предмети](UO-Topic-items)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-grab"></a>
-### [UO.Grab](UO-Topic-items#uograb)
+### [UO.Grab](UO-Topic-items#uo-grab)
 
 [Предмети](UO-Topic-items)
 

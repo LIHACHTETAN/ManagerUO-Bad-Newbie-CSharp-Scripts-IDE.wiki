@@ -26,7 +26,7 @@ The three checkboxes in the Manager profile and the Full client's C# Scripts IDE
 - **Run only one named AutoLoad procedure per file.** While a named procedure from a file is preparing, running, paused or stopping, another named AutoLoad start from that file is skipped. Procedures from different files can run together when the first checkbox is off.
 - **Skip repeat starts of the same procedure.** This is on by default. It skips repeat requests for the same file and procedure during preparation. A second concurrent start of a procedure that is already running, paused or stopping is skipped in either position of this checkbox.
 
-When the first two checkboxes are off, different named procedures in the same file can run together. A skipped request is discarded immediately. Press the shortcut or button again after the procedure or file is free. To explicitly stop a procedure, use Stop or [`UO.Terminate`](EN-UO-Topic-scripts-runtime#uoterminate).
+When the first two checkboxes are off, different named procedures in the same file can run together. A skipped request is discarded immediately. Press the shortcut or button again after the procedure or file is free. To explicitly stop a procedure, use Stop or `UO.Terminate`.
 
 ## Example AutoLoad
 
@@ -48,5 +48,3 @@ If the previous code has not finished after 15 seconds, an error replaces indefi
 ```csharp
 await Task.Delay(100, Cancellation);
 ```
-
-[Game sessions and reconnection](EN-Sessions-and-Reconnect)

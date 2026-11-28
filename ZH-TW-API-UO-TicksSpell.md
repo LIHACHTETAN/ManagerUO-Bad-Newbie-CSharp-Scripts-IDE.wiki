@@ -119,7 +119,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.TicksSpell`](ZH-TW-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoticksspell).
+- [`InjectionScript.Runtime.InjectionApiUO.TicksSpell`](ZH-TW-Runtime-Helpers-0#helper-0f7ee75cbf4705e0).
 
 內部實作程式碼，不能作為獨立腳本執行。
 

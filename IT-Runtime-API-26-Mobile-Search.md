@@ -7,7 +7,7 @@
 Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendenti.
 
 <a id="api-uo-findbynotoriety"></a>
-### [UO.FindByNotoriety](IT-UO-Topic-search#uofindbynotoriety)
+### [UO.FindByNotoriety](IT-UO-Topic-search#uo-findbynotoriety)
 
 [Cerca](IT-UO-Topic-search)
 
@@ -15,7 +15,7 @@ Trova l'altro personaggio/NPC più vicino con uno degli stati di notorietà spec
 
 
 <a id="api-uo-findmobile"></a>
-### [UO.FindMobile](IT-UO-Topic-search-Part-2#uofindmobile)
+### [UO.FindMobile](IT-UO-Topic-search-Part-2#uo-findmobile)
 
 Trova il personaggio/creatura caricato più vicino utilizzando filtri di stringhe congiunte. Escluso il giocatore stesso.
 

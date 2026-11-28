@@ -10,22 +10,22 @@ Inspektion von Objekten, Fliesen und Gumpen, Überprüfung von Namen, Parametern
 
 | Thema | Befehle und Erklärungen |
 | --- | --- |
-| Help | [UO.Help](DE-UO-Topic-diagnostics-introspection#uohelp) |
-| Dump | [UO.Dump](DE-UO-Topic-diagnostics-introspection#uodump) |
-| Info | [UO.Info](DE-UO-Topic-diagnostics-introspection#uoinfo) |
-| InfoTile | [UO.InfoTile](DE-UO-Topic-diagnostics-introspection#uoinfotile) |
-| InfoGump | [UO.InfoGump](DE-UO-Topic-diagnostics-introspection#uoinfogump-1) |
-| API Name Exists | [UO.ApiNameExists](DE-UO-Topic-diagnostics-introspection#uoapinameexists-1) |
-| API Signature Exists | [UO.ApiSignatureExists](DE-UO-Topic-diagnostics-introspection#uoapisignatureexists) |
-| API Parameter Exists | [UO.ApiParameterExists](DE-UO-Topic-diagnostics-introspection#uoapiparameterexists) |
-| Version | [UO.Version](DE-UO-Topic-diagnostics-introspection#uoversion) |
+| Help | [UO.Help](DE-UO-Topic-diagnostics-introspection#uo-help) |
+| Dump | [UO.Dump](DE-UO-Topic-diagnostics-introspection#uo-dump) |
+| Info | [UO.Info](DE-UO-Topic-diagnostics-introspection#uo-info) |
+| InfoTile | [UO.InfoTile](DE-UO-Topic-diagnostics-introspection#uo-infotile) |
+| InfoGump | [UO.InfoGump](DE-UO-Topic-diagnostics-introspection#uo-infogump) |
+| API Name Exists | [UO.ApiNameExists](DE-UO-Topic-diagnostics-introspection#uo-apinameexists) |
+| API Signature Exists | [UO.ApiSignatureExists](DE-UO-Topic-diagnostics-introspection#uo-apisignatureexists) |
+| API Parameter Exists | [UO.ApiParameterExists](DE-UO-Topic-diagnostics-introspection#uo-apiparameterexists) |
+| Version | [UO.Version](DE-UO-Topic-diagnostics-introspection#uo-version) |
 
 <a id="все-команды-темы"></a>
 ## Alle Theme-Befehle
 
 ### Inspektion
 
-[UO.Help](DE-UO-Topic-diagnostics-introspection#uohelp) · [UO.Dump](DE-UO-Topic-diagnostics-introspection#uodump) · [UO.Info](DE-UO-Topic-diagnostics-introspection#uoinfo) · [UO.InfoColor](DE-UO-Topic-diagnostics-introspection#uoinfocolor) · [UO.GetInfo](DE-UO-Topic-diagnostics-introspection#uogetinfo) · [UO.ExtendedInfo](DE-UO-Topic-diagnostics-introspection#uoextendedinfo) · [UO.InfoTile](DE-UO-Topic-diagnostics-introspection#uoinfotile) · [UO.InfoGump](DE-UO-Topic-diagnostics-introspection#uoinfogump-1) · [UO.InfoGumps](DE-UO-Topic-diagnostics-introspection#uoinfogumps) · [UO.ApiNameExists](DE-UO-Topic-diagnostics-introspection#uoapinameexists-1) · [UO.ApiParameterExists](DE-UO-Topic-diagnostics-introspection#uoapiparameterexists) · [UO.ApiSignatureExists](DE-UO-Topic-diagnostics-introspection#uoapisignatureexists) · [UO.Version](DE-UO-Topic-diagnostics-introspection#uoversion) · [UO.ClientInfo](DE-UO-Topic-diagnostics-introspection#uoclientinfo)
+[UO.Help](DE-UO-Topic-diagnostics-introspection#uo-help) · [UO.Dump](DE-UO-Topic-diagnostics-introspection#uo-dump) · [UO.Info](DE-UO-Topic-diagnostics-introspection#uo-info) · [UO.InfoColor](DE-UO-Topic-diagnostics-introspection#uo-infocolor) · [UO.GetInfo](DE-UO-Topic-diagnostics-introspection#uo-getinfo) · [UO.ExtendedInfo](DE-UO-Topic-diagnostics-introspection#uo-extendedinfo) · [UO.InfoTile](DE-UO-Topic-diagnostics-introspection#uo-infotile) · [UO.InfoGump](DE-UO-Topic-diagnostics-introspection#uo-infogump) · [UO.InfoGumps](DE-UO-Topic-diagnostics-introspection#uo-infogumps) · [UO.ApiNameExists](DE-UO-Topic-diagnostics-introspection#uo-apinameexists) · [UO.ApiParameterExists](DE-UO-Topic-diagnostics-introspection#uo-apiparameterexists) · [UO.ApiSignatureExists](DE-UO-Topic-diagnostics-introspection#uo-apisignatureexists) · [UO.Version](DE-UO-Topic-diagnostics-introspection#uo-version) · [UO.ClientInfo](DE-UO-Topic-diagnostics-introspection#uo-clientinfo)
 
 ## Beispiele zum Thema
 
@@ -33,7 +33,7 @@ Jede Befehlskarte verfügt über mehrere unabhängige Szenarien: Direktcode, Fun
 
 ### UO.InfoGump
 
-[Parameter, Ergebnis und alle Szenarien](DE-UO-Topic-diagnostics-introspection#uoinfogump-1)
+[Parameter, Ergebnis und alle Szenarien](DE-UO-Topic-diagnostics-introspection#uo-infogump)
 
 ```csharp
 UO.InfoGump();
@@ -41,7 +41,7 @@ UO.InfoGump();
 
 ### UO.ApiNameExists
 
-[Parameter, Ergebnis und alle Szenarien](DE-UO-Topic-diagnostics-introspection#uoapinameexists-1)
+[Parameter, Ergebnis und alle Szenarien](DE-UO-Topic-diagnostics-introspection#uo-apinameexists)
 
 ```csharp
 return UO.ApiNameExists("UO.GetType");
@@ -54,7 +54,7 @@ return UO.ApiNameExists("UO.GetType");
 <a name="uo-apinameexists"></a>
 ## UO.ApiNameExists
 
-[Українська](UO-Topic-diagnostics-introspection#uoapinameexists-1) · [Русский](RU-UO-Topic-diagnostics-introspection#uoapinameexists-1) · [English](EN-UO-Topic-diagnostics-introspection#uoapinameexists-1) · [Deutsch](DE-UO-Topic-diagnostics-introspection#uoapinameexists-1) · [Français](FR-UO-Topic-diagnostics-introspection#uoapinameexists-1) · [Italiano](IT-UO-Topic-diagnostics-introspection#uoapinameexists-1) · [Español](ES-UO-Topic-diagnostics-introspection#uoapinameexists-1) · [繁體中文](ZH-TW-UO-Topic-diagnostics-introspection#uoapinameexists-1) · [日本語](JA-UO-Topic-diagnostics-introspection#uoapinameexists-1) · [한국어](KO-UO-Topic-diagnostics-introspection#uoapinameexists-1)
+[Українська](UO-Topic-diagnostics-introspection#uo-apinameexists) · [Русский](RU-UO-Topic-diagnostics-introspection#uo-apinameexists) · [English](EN-UO-Topic-diagnostics-introspection#uo-apinameexists) · [Deutsch](DE-UO-Topic-diagnostics-introspection#uo-apinameexists) · [Français](FR-UO-Topic-diagnostics-introspection#uo-apinameexists) · [Italiano](IT-UO-Topic-diagnostics-introspection#uo-apinameexists) · [Español](ES-UO-Topic-diagnostics-introspection#uo-apinameexists) · [繁體中文](ZH-TW-UO-Topic-diagnostics-introspection#uo-apinameexists) · [日本語](JA-UO-Topic-diagnostics-introspection#uo-apinameexists) · [한국어](KO-UO-Topic-diagnostics-introspection#uo-apinameexists)
 
 <a name="uo-apinameexists-c-signaturen"></a>
 ### C#-Signaturen
@@ -197,7 +197,7 @@ public int ApiNameExists(string name)
 <a name="uo-apiparameterexists"></a>
 ## UO.ApiParameterExists
 
-[Українська](UO-Topic-diagnostics-introspection#uoapiparameterexists) · [Русский](RU-UO-Topic-diagnostics-introspection#uoapiparameterexists) · [English](EN-UO-Topic-diagnostics-introspection#uoapiparameterexists) · [Deutsch](DE-UO-Topic-diagnostics-introspection#uoapiparameterexists) · [Français](FR-UO-Topic-diagnostics-introspection#uoapiparameterexists) · [Italiano](IT-UO-Topic-diagnostics-introspection#uoapiparameterexists) · [Español](ES-UO-Topic-diagnostics-introspection#uoapiparameterexists) · [繁體中文](ZH-TW-UO-Topic-diagnostics-introspection#uoapiparameterexists) · [日本語](JA-UO-Topic-diagnostics-introspection#uoapiparameterexists) · [한국어](KO-UO-Topic-diagnostics-introspection#uoapiparameterexists)
+[Українська](UO-Topic-diagnostics-introspection#uo-apiparameterexists) · [Русский](RU-UO-Topic-diagnostics-introspection#uo-apiparameterexists) · [English](EN-UO-Topic-diagnostics-introspection#uo-apiparameterexists) · [Deutsch](DE-UO-Topic-diagnostics-introspection#uo-apiparameterexists) · [Français](FR-UO-Topic-diagnostics-introspection#uo-apiparameterexists) · [Italiano](IT-UO-Topic-diagnostics-introspection#uo-apiparameterexists) · [Español](ES-UO-Topic-diagnostics-introspection#uo-apiparameterexists) · [繁體中文](ZH-TW-UO-Topic-diagnostics-introspection#uo-apiparameterexists) · [日本語](JA-UO-Topic-diagnostics-introspection#uo-apiparameterexists) · [한국어](KO-UO-Topic-diagnostics-introspection#uo-apiparameterexists)
 
 <a name="uo-apiparameterexists-c-signaturen"></a>
 ### C#-Signaturen
@@ -352,7 +352,7 @@ public int ApiParameterExists(string name)
 <a name="uo-apisignatureexists"></a>
 ## UO.ApiSignatureExists
 
-[Українська](UO-Topic-diagnostics-introspection#uoapisignatureexists) · [Русский](RU-UO-Topic-diagnostics-introspection#uoapisignatureexists) · [English](EN-UO-Topic-diagnostics-introspection#uoapisignatureexists) · [Deutsch](DE-UO-Topic-diagnostics-introspection#uoapisignatureexists) · [Français](FR-UO-Topic-diagnostics-introspection#uoapisignatureexists) · [Italiano](IT-UO-Topic-diagnostics-introspection#uoapisignatureexists) · [Español](ES-UO-Topic-diagnostics-introspection#uoapisignatureexists) · [繁體中文](ZH-TW-UO-Topic-diagnostics-introspection#uoapisignatureexists) · [日本語](JA-UO-Topic-diagnostics-introspection#uoapisignatureexists) · [한국어](KO-UO-Topic-diagnostics-introspection#uoapisignatureexists)
+[Українська](UO-Topic-diagnostics-introspection#uo-apisignatureexists) · [Русский](RU-UO-Topic-diagnostics-introspection#uo-apisignatureexists) · [English](EN-UO-Topic-diagnostics-introspection#uo-apisignatureexists) · [Deutsch](DE-UO-Topic-diagnostics-introspection#uo-apisignatureexists) · [Français](FR-UO-Topic-diagnostics-introspection#uo-apisignatureexists) · [Italiano](IT-UO-Topic-diagnostics-introspection#uo-apisignatureexists) · [Español](ES-UO-Topic-diagnostics-introspection#uo-apisignatureexists) · [繁體中文](ZH-TW-UO-Topic-diagnostics-introspection#uo-apisignatureexists) · [日本語](JA-UO-Topic-diagnostics-introspection#uo-apisignatureexists) · [한국어](KO-UO-Topic-diagnostics-introspection#uo-apisignatureexists)
 
 <a name="uo-apisignatureexists-c-signaturen"></a>
 ### C#-Signaturen
@@ -490,7 +490,7 @@ public int ApiSignatureExists(string name, int argumentCount)
 <a name="uo-clientinfo"></a>
 ## UO.ClientInfo
 
-[Українська](UO-Topic-diagnostics-introspection#uoclientinfo) · [Русский](RU-UO-Topic-diagnostics-introspection#uoclientinfo) · [English](EN-UO-Topic-diagnostics-introspection#uoclientinfo) · [Deutsch](DE-UO-Topic-diagnostics-introspection#uoclientinfo) · [Français](FR-UO-Topic-diagnostics-introspection#uoclientinfo) · [Italiano](IT-UO-Topic-diagnostics-introspection#uoclientinfo) · [Español](ES-UO-Topic-diagnostics-introspection#uoclientinfo) · [繁體中文](ZH-TW-UO-Topic-diagnostics-introspection#uoclientinfo) · [日本語](JA-UO-Topic-diagnostics-introspection#uoclientinfo) · [한국어](KO-UO-Topic-diagnostics-introspection#uoclientinfo)
+[Українська](UO-Topic-diagnostics-introspection#uo-clientinfo) · [Русский](RU-UO-Topic-diagnostics-introspection#uo-clientinfo) · [English](EN-UO-Topic-diagnostics-introspection#uo-clientinfo) · [Deutsch](DE-UO-Topic-diagnostics-introspection#uo-clientinfo) · [Français](FR-UO-Topic-diagnostics-introspection#uo-clientinfo) · [Italiano](IT-UO-Topic-diagnostics-introspection#uo-clientinfo) · [Español](ES-UO-Topic-diagnostics-introspection#uo-clientinfo) · [繁體中文](ZH-TW-UO-Topic-diagnostics-introspection#uo-clientinfo) · [日本語](JA-UO-Topic-diagnostics-introspection#uo-clientinfo) · [한국어](KO-UO-Topic-diagnostics-introspection#uo-clientinfo)
 
 <a name="uo-clientinfo-c-signaturen"></a>
 ### C#-Signaturen
@@ -666,7 +666,7 @@ case "clientinfo":
 <a name="uo-dump"></a>
 ## UO.Dump
 
-[Українська](UO-Topic-diagnostics-introspection#uodump) · [Русский](RU-UO-Topic-diagnostics-introspection#uodump) · [English](EN-UO-Topic-diagnostics-introspection#uodump) · [Deutsch](DE-UO-Topic-diagnostics-introspection#uodump) · [Français](FR-UO-Topic-diagnostics-introspection#uodump) · [Italiano](IT-UO-Topic-diagnostics-introspection#uodump) · [Español](ES-UO-Topic-diagnostics-introspection#uodump) · [繁體中文](ZH-TW-UO-Topic-diagnostics-introspection#uodump) · [日本語](JA-UO-Topic-diagnostics-introspection#uodump) · [한국어](KO-UO-Topic-diagnostics-introspection#uodump)
+[Українська](UO-Topic-diagnostics-introspection#uo-dump) · [Русский](RU-UO-Topic-diagnostics-introspection#uo-dump) · [English](EN-UO-Topic-diagnostics-introspection#uo-dump) · [Deutsch](DE-UO-Topic-diagnostics-introspection#uo-dump) · [Français](FR-UO-Topic-diagnostics-introspection#uo-dump) · [Italiano](IT-UO-Topic-diagnostics-introspection#uo-dump) · [Español](ES-UO-Topic-diagnostics-introspection#uo-dump) · [繁體中文](ZH-TW-UO-Topic-diagnostics-introspection#uo-dump) · [日本語](JA-UO-Topic-diagnostics-introspection#uo-dump) · [한국어](KO-UO-Topic-diagnostics-introspection#uo-dump)
 
 <a name="uo-dump-c-signaturen"></a>
 ### C#-Signaturen
@@ -860,7 +860,7 @@ case "dump":
 <a name="uo-extendedinfo"></a>
 ## UO.ExtendedInfo
 
-[Українська](UO-Topic-diagnostics-introspection#uoextendedinfo) · [Русский](RU-UO-Topic-diagnostics-introspection#uoextendedinfo) · [English](EN-UO-Topic-diagnostics-introspection#uoextendedinfo) · [Deutsch](DE-UO-Topic-diagnostics-introspection#uoextendedinfo) · [Français](FR-UO-Topic-diagnostics-introspection#uoextendedinfo) · [Italiano](IT-UO-Topic-diagnostics-introspection#uoextendedinfo) · [Español](ES-UO-Topic-diagnostics-introspection#uoextendedinfo) · [繁體中文](ZH-TW-UO-Topic-diagnostics-introspection#uoextendedinfo) · [日本語](JA-UO-Topic-diagnostics-introspection#uoextendedinfo) · [한국어](KO-UO-Topic-diagnostics-introspection#uoextendedinfo)
+[Українська](UO-Topic-diagnostics-introspection#uo-extendedinfo) · [Русский](RU-UO-Topic-diagnostics-introspection#uo-extendedinfo) · [English](EN-UO-Topic-diagnostics-introspection#uo-extendedinfo) · [Deutsch](DE-UO-Topic-diagnostics-introspection#uo-extendedinfo) · [Français](FR-UO-Topic-diagnostics-introspection#uo-extendedinfo) · [Italiano](IT-UO-Topic-diagnostics-introspection#uo-extendedinfo) · [Español](ES-UO-Topic-diagnostics-introspection#uo-extendedinfo) · [繁體中文](ZH-TW-UO-Topic-diagnostics-introspection#uo-extendedinfo) · [日本語](JA-UO-Topic-diagnostics-introspection#uo-extendedinfo) · [한국어](KO-UO-Topic-diagnostics-introspection#uo-extendedinfo)
 
 <a name="uo-extendedinfo-c-signaturen"></a>
 ### C#-Signaturen
@@ -1007,7 +1007,7 @@ case "extendedinfo":
 <a name="uo-getinfo"></a>
 ## UO.GetInfo
 
-[Українська](UO-Topic-diagnostics-introspection#uogetinfo) · [Русский](RU-UO-Topic-diagnostics-introspection#uogetinfo) · [English](EN-UO-Topic-diagnostics-introspection#uogetinfo) · [Deutsch](DE-UO-Topic-diagnostics-introspection#uogetinfo) · [Français](FR-UO-Topic-diagnostics-introspection#uogetinfo) · [Italiano](IT-UO-Topic-diagnostics-introspection#uogetinfo) · [Español](ES-UO-Topic-diagnostics-introspection#uogetinfo) · [繁體中文](ZH-TW-UO-Topic-diagnostics-introspection#uogetinfo) · [日本語](JA-UO-Topic-diagnostics-introspection#uogetinfo) · [한국어](KO-UO-Topic-diagnostics-introspection#uogetinfo)
+[Українська](UO-Topic-diagnostics-introspection#uo-getinfo) · [Русский](RU-UO-Topic-diagnostics-introspection#uo-getinfo) · [English](EN-UO-Topic-diagnostics-introspection#uo-getinfo) · [Deutsch](DE-UO-Topic-diagnostics-introspection#uo-getinfo) · [Français](FR-UO-Topic-diagnostics-introspection#uo-getinfo) · [Italiano](IT-UO-Topic-diagnostics-introspection#uo-getinfo) · [Español](ES-UO-Topic-diagnostics-introspection#uo-getinfo) · [繁體中文](ZH-TW-UO-Topic-diagnostics-introspection#uo-getinfo) · [日本語](JA-UO-Topic-diagnostics-introspection#uo-getinfo) · [한국어](KO-UO-Topic-diagnostics-introspection#uo-getinfo)
 
 <a name="uo-getinfo-c-signaturen"></a>
 ### C#-Signaturen
@@ -1155,7 +1155,7 @@ private string GetInfo(string arg)
 <a name="uo-help"></a>
 ## UO.Help
 
-[Українська](UO-Topic-diagnostics-introspection#uohelp) · [Русский](RU-UO-Topic-diagnostics-introspection#uohelp) · [English](EN-UO-Topic-diagnostics-introspection#uohelp) · [Deutsch](DE-UO-Topic-diagnostics-introspection#uohelp) · [Français](FR-UO-Topic-diagnostics-introspection#uohelp) · [Italiano](IT-UO-Topic-diagnostics-introspection#uohelp) · [Español](ES-UO-Topic-diagnostics-introspection#uohelp) · [繁體中文](ZH-TW-UO-Topic-diagnostics-introspection#uohelp) · [日本語](JA-UO-Topic-diagnostics-introspection#uohelp) · [한국어](KO-UO-Topic-diagnostics-introspection#uohelp)
+[Українська](UO-Topic-diagnostics-introspection#uo-help) · [Русский](RU-UO-Topic-diagnostics-introspection#uo-help) · [English](EN-UO-Topic-diagnostics-introspection#uo-help) · [Deutsch](DE-UO-Topic-diagnostics-introspection#uo-help) · [Français](FR-UO-Topic-diagnostics-introspection#uo-help) · [Italiano](IT-UO-Topic-diagnostics-introspection#uo-help) · [Español](ES-UO-Topic-diagnostics-introspection#uo-help) · [繁體中文](ZH-TW-UO-Topic-diagnostics-introspection#uo-help) · [日本語](JA-UO-Topic-diagnostics-introspection#uo-help) · [한국어](KO-UO-Topic-diagnostics-introspection#uo-help)
 
 <a name="uo-help-c-signaturen"></a>
 ### C#-Signaturen
@@ -1375,7 +1375,7 @@ CSharpGameApi.Info
 ```
 
 ```text
-ClassicUOInjectionApiBridge -> YokoInfoReport -> YokoInfoGump
+ClassicUOInjectionApiBridge -> BadNewbieInfoReport -> BadNewbieInfoGump
 ```
 
 <a name="uo-info-c-signaturen"></a>
@@ -1468,7 +1468,7 @@ CSharpGameApi.InfoColor
 ```
 
 ```text
-ClassicUOInjectionApiBridge -> YokoInfoReport -> YokoInfoGump
+ClassicUOInjectionApiBridge -> BadNewbieInfoReport -> BadNewbieInfoGump
 ```
 
 <a name="uo-infocolor-c-signaturen"></a>
@@ -1565,7 +1565,7 @@ CSharpGameApi.InfoGump
 ```
 
 ```text
-ClassicUOInjectionApiBridge -> YokoInfoReport -> YokoInfoGump
+ClassicUOInjectionApiBridge -> BadNewbieInfoReport -> BadNewbieInfoGump
 ```
 
 <a name="uo-infogump-c-signaturen"></a>
@@ -1658,7 +1658,7 @@ CSharpGameApi.InfoGumps
 ```
 
 ```text
-ClassicUOInjectionApiBridge -> YokoInfoReport -> YokoInfoGump
+ClassicUOInjectionApiBridge -> BadNewbieInfoReport -> BadNewbieInfoGump
 ```
 
 <a name="uo-infogumps-c-signaturen"></a>
@@ -1761,7 +1761,7 @@ CSharpGameApi.InfoTile
 ```
 
 ```text
-ClassicUOInjectionApiBridge -> YokoInfoReport -> YokoInfoGump
+ClassicUOInjectionApiBridge -> BadNewbieInfoReport -> BadNewbieInfoGump
 ```
 
 <a name="uo-infotile-c-signaturen"></a>
@@ -1783,7 +1783,7 @@ ClassicUOInjectionApiBridge -> YokoInfoReport -> YokoInfoGump
 <a name="uo-version"></a>
 ## UO.Version
 
-[Українська](UO-Topic-diagnostics-introspection#uoversion) · [Русский](RU-UO-Topic-diagnostics-introspection#uoversion) · [English](EN-UO-Topic-diagnostics-introspection#uoversion) · [Deutsch](DE-UO-Topic-diagnostics-introspection#uoversion) · [Français](FR-UO-Topic-diagnostics-introspection#uoversion) · [Italiano](IT-UO-Topic-diagnostics-introspection#uoversion) · [Español](ES-UO-Topic-diagnostics-introspection#uoversion) · [繁體中文](ZH-TW-UO-Topic-diagnostics-introspection#uoversion) · [日本語](JA-UO-Topic-diagnostics-introspection#uoversion) · [한국어](KO-UO-Topic-diagnostics-introspection#uoversion)
+[Українська](UO-Topic-diagnostics-introspection#uo-version) · [Русский](RU-UO-Topic-diagnostics-introspection#uo-version) · [English](EN-UO-Topic-diagnostics-introspection#uo-version) · [Deutsch](DE-UO-Topic-diagnostics-introspection#uo-version) · [Français](FR-UO-Topic-diagnostics-introspection#uo-version) · [Italiano](IT-UO-Topic-diagnostics-introspection#uo-version) · [Español](ES-UO-Topic-diagnostics-introspection#uo-version) · [繁體中文](ZH-TW-UO-Topic-diagnostics-introspection#uo-version) · [日本語](JA-UO-Topic-diagnostics-introspection#uo-version) · [한국어](KO-UO-Topic-diagnostics-introspection#uo-version)
 
 <a name="uo-version-c-signaturen"></a>
 ### C#-Signaturen

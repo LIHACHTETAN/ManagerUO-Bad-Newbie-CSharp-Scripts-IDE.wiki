@@ -31,7 +31,7 @@ finally
 <!-- /PATHFINDING-INITIAL-SETTINGS -->
 
 <a id="api-uo-movecheckstamina"></a>
-### [UO.moveCheckStamina](DE-UO-Topic-movement-Part-2#uomovecheckstamina)
+### [UO.moveCheckStamina](DE-UO-Topic-movement-Part-2#uo-movecheckstamina)
 
 [Bewegung](DE-UO-Topic-movement)
 
@@ -39,7 +39,7 @@ Mindestausdauer für Bewegungsbefehle.
 
 
 <a id="api-uo-moveopendoor"></a>
-### [UO.moveOpenDoor](DE-UO-Topic-movement-Part-2#uomoveopendoor)
+### [UO.moveOpenDoor](DE-UO-Topic-movement-Part-2#uo-moveopendoor)
 
 [Bewegung](DE-UO-Topic-movement)
 
@@ -47,7 +47,7 @@ Versuche, Türen in Fahrtrichtung zu öffnen.
 
 
 <a id="api-uo-movethroughcorner"></a>
-### [UO.moveThroughCorner](DE-UO-Topic-movement-Part-2#uomovethroughcorner)
+### [UO.moveThroughCorner](DE-UO-Topic-movement-Part-2#uo-movethroughcorner)
 
 [Bewegung](DE-UO-Topic-movement)
 
@@ -55,7 +55,7 @@ Auflösung der Diagonale zwischen Zellen, wobei eine Seitenzelle blockiert ist.
 
 
 <a id="api-uo-movethroughnpc"></a>
-### [UO.moveThroughNPC](DE-UO-Topic-movement-Part-2#uomovethroughnpc)
+### [UO.moveThroughNPC](DE-UO-Topic-movement-Part-2#uo-movethroughnpc)
 
 [Bewegung](DE-UO-Topic-movement)
 
@@ -63,7 +63,7 @@ Versuche zulassen, Zeichen durchzugehen.
 
 
 <a id="api-uo-setwalkmounttimer"></a>
-### [UO.SetWalkMountTimer](DE-UO-Topic-movement-Part-2#uosetwalkmounttimer)
+### [UO.SetWalkMountTimer](DE-UO-Topic-movement-Part-2#uo-setwalkmounttimer)
 
 [Bewegung](DE-UO-Topic-movement)
 
@@ -71,7 +71,7 @@ Legt das Schrittintervall für das Gehen zu Pferd fest. Verwenden Sie diese Funk
 
 
 <a id="api-uo-setwalkunmounttimer"></a>
-### [UO.SetWalkUnmountTimer](DE-UO-Topic-movement-Part-2#uosetwalkunmounttimer)
+### [UO.SetWalkUnmountTimer](DE-UO-Topic-movement-Part-2#uo-setwalkunmounttimer)
 
 [Bewegung](DE-UO-Topic-movement)
 

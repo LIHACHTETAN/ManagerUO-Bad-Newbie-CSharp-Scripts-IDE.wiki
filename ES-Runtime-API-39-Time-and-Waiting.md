@@ -7,7 +7,7 @@
 Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos independientes.
 
 <a id="api-uo-addrecall"></a>
-### [UO.AddRecall](ES-UO-Topic-magic#uoaddrecall)
+### [UO.AddRecall](ES-UO-Topic-magic#uo-addrecall)
 
 [Magia](ES-UO-Topic-magic)
 
@@ -15,7 +15,7 @@ Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos indepe
 
 
 <a id="api-uo-callsub"></a>
-### [UO.CallSub](ES-UO-Topic-scripts-runtime#uocallsub)
+### [UO.CallSub](ES-UO-Topic-scripts-runtime#uo-callsub)
 
 [Scripts y tiempo de ejecución](ES-UO-Topic-scripts-runtime)
 
@@ -23,7 +23,7 @@ Lanza el delegado C# previamente registrado en la ejecución actual mediante Reg
 
 
 <a id="api-uo-connectedtime"></a>
-### [UO.ConnectedTime](ES-UO-Topic-client-connection#uoconnectedtime)
+### [UO.ConnectedTime](ES-UO-Topic-client-connection#uo-connectedtime)
 
 [Cliente y conexión](ES-UO-Topic-client-connection)
 
@@ -31,7 +31,7 @@ Devuelve el sello del calendario de la última entrada exitosa del personaje al 
 
 
 <a id="api-uo-date"></a>
-### [UO.Date](ES-UO-Topic-scripts-runtime#uodate)
+### [UO.Date](ES-UO-Topic-scripts-runtime#uo-date)
 
 [Scripts y tiempo de ejecución](ES-UO-Topic-scripts-runtime)
 
@@ -39,7 +39,7 @@ Lee la fecha del calendario local de la computadora con el número YYMMDD. Útil
 
 
 <a id="api-uo-disconnectedtime"></a>
-### [UO.DisconnectedTime](ES-UO-Topic-client-connection#uodisconnectedtime)
+### [UO.DisconnectedTime](ES-UO-Topic-client-connection#uo-disconnectedtime)
 
 [Cliente y conexión](ES-UO-Topic-client-connection)
 
@@ -47,7 +47,7 @@ Devuelve el sello del calendario de la última vez que se perdió la conexión d
 
 
 <a id="api-uo-exec"></a>
-### [UO.Exec](ES-UO-Topic-scripts-runtime#uoexec)
+### [UO.Exec](ES-UO-Topic-scripts-runtime#uo-exec)
 
 [Scripts y tiempo de ejecución](ES-UO-Topic-scripts-runtime)
 
@@ -55,7 +55,7 @@ Ejecuta un comando de juego de texto o ejecuta un delegado C# registrado o un ar
 
 
 <a id="api-uo-getping"></a>
-### [UO.GetPing](ES-UO-Topic-client-connection#uogetping)
+### [UO.GetPing](ES-UO-Topic-client-connection#uo-getping)
 
 [Cliente y conexión](ES-UO-Topic-client-connection)
 
@@ -63,7 +63,7 @@ Lee el retraso de respuesta del servidor del juego. Sin argumento, utiliza la ú
 
 
 <a id="api-uo-getrunmounttimer"></a>
-### [UO.GetRunMountTimer](ES-UO-Topic-movement#uogetrunmounttimer)
+### [UO.GetRunMountTimer](ES-UO-Topic-movement#uo-getrunmounttimer)
 
 [Movimiento](ES-UO-Topic-movement)
 
@@ -71,7 +71,7 @@ Muestra el intervalo configurado de un paso de carrera de un caballo en milisegu
 
 
 <a id="api-uo-getrununmounttimer"></a>
-### [UO.GetRunUnMountTimer](ES-UO-Topic-movement#uogetrununmounttimer)
+### [UO.GetRunUnMountTimer](ES-UO-Topic-movement#uo-getrununmounttimer)
 
 [Movimiento](ES-UO-Topic-movement)
 
@@ -79,7 +79,7 @@ Muestra el intervalo configurado de un paso de caminata en milisegundos. Útil p
 
 
 <a id="api-uo-getscriptname"></a>
-### [UO.GetScriptName](ES-UO-Topic-scripts-runtime#uogetscriptname)
+### [UO.GetScriptName](ES-UO-Topic-scripts-runtime#uo-getscriptname)
 
 [Scripts y tiempo de ejecución](ES-UO-Topic-scripts-runtime)
 
@@ -87,7 +87,7 @@ Lee el nombre para mostrar de la ejecución activa.
 
 
 <a id="api-uo-getscriptscount"></a>
-### [UO.GetScriptsCount](ES-UO-Topic-scripts-runtime#uogetscriptscount)
+### [UO.GetScriptsCount](ES-UO-Topic-scripts-runtime#uo-getscriptscount)
 
 [Scripts y tiempo de ejecución](ES-UO-Topic-scripts-runtime)
 
@@ -95,7 +95,7 @@ Cuenta las ejecuciones activas en este cliente.
 
 
 <a id="api-uo-getscriptslist"></a>
-### [UO.GetScriptsList](ES-UO-Topic-scripts-runtime#uogetscriptslist-1)
+### [UO.GetScriptsList](ES-UO-Topic-scripts-runtime#uo-getscriptslist)
 
 [Scripts y tiempo de ejecución](ES-UO-Topic-scripts-runtime)
 
@@ -103,7 +103,7 @@ Devuelve los índices de script numéricos actuales.
 
 
 <a id="api-uo-getscriptstate"></a>
-### [UO.GetScriptState](ES-UO-Topic-scripts-runtime#uogetscriptstate)
+### [UO.GetScriptState](ES-UO-Topic-scripts-runtime#uo-getscriptstate)
 
 [Scripts y tiempo de ejecución](ES-UO-Topic-scripts-runtime)
 
@@ -111,14 +111,14 @@ Lee el estado de ejecución por índice.
 
 
 <a id="api-uo-hide"></a>
-### [UO.Hide](ES-UO-Topic-client-ui#uohide)
+### [UO.Hide](ES-UO-Topic-client-ui#uo-hide)
 
 [Client UI](ES-UO-Topic-client-ui)
 
 Sin argumento, habilita una mira para ocultar localmente un elemento o personaje. Hide(serial) oculta el objeto cargado especificado en el lado del cliente. No puedes esconderte. El objeto del servidor no se elimina, la habilidad Ocultar no se aplica; Las actualizaciones del servidor pueden hacer que el objeto vuelva a ser visible.
 
 <a id="api-uo-linetime"></a>
-### [UO.LineTime](ES-UO-Topic-journal#uolinetime)
+### [UO.LineTime](ES-UO-Topic-journal#uo-linetime)
 
 [Journal](ES-UO-Topic-journal)
 
@@ -126,7 +126,7 @@ Devuelve la marca de tiempo del calendario de la entrada de registro seleccionad
 
 
 <a id="api-uo-openide"></a>
-### [UO.OpenIDE](ES-UO-Topic-client-ui#uoopenide)
+### [UO.OpenIDE](ES-UO-Topic-client-ui#uo-openide)
 
 [Client UI](ES-UO-Topic-client-ui)
 
@@ -134,7 +134,7 @@ Devuelve la marca de tiempo del calendario de la entrada de registro seleccionad
 
 
 <a id="api-uo-pauseresumescript"></a>
-### [UO.PauseResumeScript](ES-UO-Topic-scripts-runtime#uopauseresumescript)
+### [UO.PauseResumeScript](ES-UO-Topic-scripts-runtime#uo-pauseresumescript)
 
 [Scripts y tiempo de ejecución](ES-UO-Topic-scripts-runtime)
 
@@ -142,7 +142,7 @@ Alterna la pausa manual de una ejecución activa. Úselo para detener temporalme
 
 
 <a id="api-uo-setrunmounttimer"></a>
-### [UO.SetRunMountTimer](ES-UO-Topic-movement-Part-2#uosetrunmounttimer)
+### [UO.SetRunMountTimer](ES-UO-Topic-movement-Part-2#uo-setrunmounttimer)
 
 [Movimiento](ES-UO-Topic-movement)
 
@@ -150,7 +150,7 @@ Establece el intervalo de pasos para correr a caballo. Úselo para reducir la ve
 
 
 <a id="api-uo-setrununmounttimer"></a>
-### [UO.SetRunUnmountTimer](ES-UO-Topic-movement-Part-2#uosetrununmounttimer)
+### [UO.SetRunUnmountTimer](ES-UO-Topic-movement-Part-2#uo-setrununmounttimer)
 
 [Movimiento](ES-UO-Topic-movement)
 
@@ -158,7 +158,7 @@ Establece el intervalo de zancada al caminar. Úselo para reducir la velocidad i
 
 
 <a id="api-uo-setscriptname"></a>
-### [UO.SetScriptName](ES-UO-Topic-scripts-runtime#uosetscriptname)
+### [UO.SetScriptName](ES-UO-Topic-scripts-runtime#uo-setscriptname)
 
 [Scripts y tiempo de ejecución](ES-UO-Topic-scripts-runtime)
 
@@ -166,7 +166,7 @@ Cambia el nombre para mostrar de una ejecución activa. Ayuda a distinguir entre
 
 
 <a id="api-uo-startscript"></a>
-### [UO.StartScript](ES-UO-Topic-scripts-runtime#uostartscript)
+### [UO.StartScript](ES-UO-Topic-scripts-runtime#uo-startscript)
 
 [Scripts y tiempo de ejecución](ES-UO-Topic-scripts-runtime)
 
@@ -174,7 +174,7 @@ Cambia el nombre para mostrar de una ejecución activa. Ayuda a distinguir entre
 
 
 <a id="api-uo-stopallscripts"></a>
-### [UO.StopAllScripts](ES-UO-Topic-scripts-runtime#uostopallscripts)
+### [UO.StopAllScripts](ES-UO-Topic-scripts-runtime#uo-stopallscripts)
 
 [Scripts y tiempo de ejecución](ES-UO-Topic-scripts-runtime)
 
@@ -182,7 +182,7 @@ Cambia el nombre para mostrar de una ejecución activa. Ayuda a distinguir entre
 
 
 <a id="api-uo-stopscript"></a>
-### [UO.StopScript](ES-UO-Topic-scripts-runtime#uostopscript)
+### [UO.StopScript](ES-UO-Topic-scripts-runtime#uo-stopscript)
 
 [Scripts y tiempo de ejecución](ES-UO-Topic-scripts-runtime)
 
@@ -190,7 +190,7 @@ Solicita la cancelación de un lanzamiento activo, incluido uno que está en pau
 
 
 <a id="api-uo-subexists"></a>
-### [UO.SubExists](ES-UO-Topic-scripts-runtime#uosubexists)
+### [UO.SubExists](ES-UO-Topic-scripts-runtime#uo-subexists)
 
 [Scripts y tiempo de ejecución](ES-UO-Topic-scripts-runtime)
 
@@ -198,7 +198,7 @@ Comprueba si el delegado C# con el nombre especificado está registrado con la e
 
 
 <a id="api-uo-terminate"></a>
-### [UO.Terminate](ES-UO-Topic-scripts-runtime#uoterminate)
+### [UO.Terminate](ES-UO-Topic-scripts-runtime#uo-terminate)
 
 [Scripts y tiempo de ejecución](ES-UO-Topic-scripts-runtime)
 
@@ -206,7 +206,7 @@ Comprueba si el delegado C# con el nombre especificado está registrado con la e
 
 
 <a id="api-uo-time"></a>
-### [UO.Time](ES-UO-Topic-scripts-runtime#uotime)
+### [UO.Time](ES-UO-Topic-scripts-runtime#uo-time)
 
 [Scripts y tiempo de ejecución](ES-UO-Topic-scripts-runtime)
 
@@ -214,7 +214,7 @@ Lee la hora local del día de la computadora usando el número HHMMSS. Convenien
 
 
 <a id="api-uo-timer"></a>
-### [UO.Timer](ES-UO-Topic-scripts-runtime#uotimer)
+### [UO.Timer](ES-UO-Topic-scripts-runtime#uo-timer)
 
 [Scripts y tiempo de ejecución](ES-UO-Topic-scripts-runtime)
 
@@ -222,7 +222,7 @@ Lee el tiempo de ejecución del tiempo de ejecución actual en décimas de segun
 
 
 <a id="api-uo-updatefigure"></a>
-### [UO.UpdateFigure](ES-UO-Topic-client-ui#uoupdatefigure)
+### [UO.UpdateFigure](ES-UO-Topic-client-ui#uo-updatefigure)
 
 [Client UI](ES-UO-Topic-client-ui)
 
@@ -237,7 +237,7 @@ Reemplaza la descripción de una figura de mapa local existente.
 Pausa la ejecución del script durante el tiempo especificado.
 
 <a id="api-uo-waiting"></a>
-### [UO.Waiting](ES-UO-Topic-scripts-runtime#uowaiting)
+### [UO.Waiting](ES-UO-Topic-scripts-runtime#uo-waiting)
 
 [Scripts y tiempo de ejecución](ES-UO-Topic-scripts-runtime)
 

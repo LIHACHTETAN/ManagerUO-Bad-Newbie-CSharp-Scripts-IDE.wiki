@@ -66,7 +66,7 @@ In gewöhnlichem `.cs`- oder `.csproj`-Code hat `Main` beziehungsweise der Code 
 
 <!-- SHARED_CSHARP_SESSION -->
 
-Client und Full_Client enthalten C#-Skripte und AutoLoad und verwenden mit Manager eine gemeinsame Sitzung. Beim Schließen und erneuten Öffnen des Spielfensters bleiben Verbindung und laufende Skripte erhalten. Die integrierte C# Scripts IDE ist in Full_Client verfügbar. Im normalen Client steuern Sie Skripte über Manager und Macros; C# und AutoLoad lassen sich in Bad Newbie ein- und ausschalten.
+Full_Client enthält C#-Skripte, AutoLoad und die integrierte C# Scripts IDE. Beim Start über Manager verwendet das Spielfenster dieselbe Sitzung. Beim Schließen und erneuten Öffnen des Spielfensters bleiben Verbindung und laufende Skripte erhalten. Skripte lassen sich über Manager und Macros steuern. C# und AutoLoad lassen sich in BadNewbie ein- und ausschalten.
 
 
 [Info / Hide / Mount / Global](DE-Information-and-Shared-Globals)
@@ -149,7 +149,7 @@ UO.SingleProcedurePerFile(true);
 
 ## Eigenständige C#-Sprachbeispiele
 
-Die lokalen Client- und Full_Client-Quellprojekte enthalten 22 lesbare eigenständige Programme unter `Project_Client/tests/CSharpLanguageSemantics/Scripts` und `Project_Full/tests/CSharpLanguageSemantics/Scripts`. Erwartete Ergebnisse stehen in `language-cases.json`. Die Matrix enthält 88 Fälle: Quelltext oder serialisierte kompilierte Form, jeweils mit ein- und ausgeschalteter Beobachtung. Dies sind konkrete Sprachbeispiele, keine Bestätigung aller möglichen Programme oder der gesamten .NET-API.
+Unter `Project_Full/tests/CSharpLanguageSemantics/Scripts` finden sich 22 gut lesbare eigenständige Programme. Erwartete Ergebnisse stehen in `language-cases.json`. Die Matrix enthält 88 Fälle: Quelltext oder serialisierte kompilierte Form, jeweils mit ein- und ausgeschalteter Beobachtung. Dies sind konkrete Sprachbeispiele, keine Bestätigung aller möglichen Programme oder der gesamten .NET-API.
 
 <!-- CSHARP-CANCELLATION-CLEANUP -->
 ## CLR-Abbruchhandler
@@ -201,5 +201,3 @@ Ein einzelner Chatbefehl ändert den dauerhaften Engine-Kontext. Spätere Befehl
 Das grafische Kontrollkästchen C# IDE steuert den Editor und nicht die Engine-Ausführung. Die ausdrückliche Modulfreigabe einer Manager-Sitzung ist davon getrennt.
 
 [Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings)
-
-[Spielsitzung und Wiederverbindung](DE-Sessions-and-Reconnect) · [Fehlernummern und Fehlerbehebung](DE-Errors)

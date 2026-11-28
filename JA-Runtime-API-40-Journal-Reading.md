@@ -7,7 +7,7 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-addtojournal"></a>
-### [UO.AddToJournal](JA-UO-Topic-journal#uoaddtojournal)
+### [UO.AddToJournal](JA-UO-Topic-journal#uo-addtojournal)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-addtosystemjournal"></a>
-### [UO.AddToSystemJournal](JA-UO-Topic-journal#uoaddtosystemjournal)
+### [UO.AddToSystemJournal](JA-UO-Topic-journal#uo-addtosystemjournal)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-addtosystemjournalex"></a>
-### [UO.AddToSystemJournalEx](JA-UO-Topic-journal#uoaddtosystemjournalex)
+### [UO.AddToSystemJournalEx](JA-UO-Topic-journal#uo-addtosystemjournalex)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-changejournallength"></a>
-### [UO.ChangeJournalLength](JA-UO-Topic-journal#uochangejournallength)
+### [UO.ChangeJournalLength](JA-UO-Topic-journal#uo-changejournallength)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-clearjournal"></a>
-### [UO.ClearJournal](JA-UO-Topic-journal#uoclearjournal)
+### [UO.ClearJournal](JA-UO-Topic-journal#uo-clearjournal)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-clearsystemjournal"></a>
-### [UO.ClearSystemJournal](JA-UO-Topic-journal#uoclearsystemjournal)
+### [UO.ClearSystemJournal](JA-UO-Topic-journal#uo-clearsystemjournal)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-clientprint"></a>
-### [UO.ClientPrint](JA-UO-Topic-client-ui#uoclientprint)
+### [UO.ClientPrint](JA-UO-Topic-client-ui#uo-clientprint)
 
 [Client UI](JA-UO-Topic-client-ui)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-colorprint"></a>
-### [UO.ColorPrint](JA-UO-Topic-client-ui#uocolorprint)
+### [UO.ColorPrint](JA-UO-Topic-client-ui#uo-colorprint)
 
 [Client UI](JA-UO-Topic-client-ui)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-consoleprint"></a>
-### [UO.ConsolePrint](JA-UO-Topic-client-ui#uoconsoleprint)
+### [UO.ConsolePrint](JA-UO-Topic-client-ui#uo-consoleprint)
 
 [Client UI](JA-UO-Topic-client-ui)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-deletejournal"></a>
-### [UO.DeleteJournal](JA-UO-Topic-journal#uodeletejournal)
+### [UO.DeleteJournal](JA-UO-Topic-journal#uo-deletejournal)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-getgumptextlines"></a>
-### [UO.GetGumpTextLines](JA-UO-Topic-gumps#uogetgumptextlines)
+### [UO.GetGumpTextLines](JA-UO-Topic-gumps#uo-getgumptextlines)
 
 [Gump ウィンドウ](JA-UO-Topic-gumps)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-getjournal"></a>
-### [UO.GetJournal](JA-UO-Topic-journal#uogetjournal)
+### [UO.GetJournal](JA-UO-Topic-journal#uo-getjournal)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-getjournalcolor"></a>
-### [UO.GetJournalColor](JA-UO-Topic-journal#uogetjournalcolor)
+### [UO.GetJournalColor](JA-UO-Topic-journal#uo-getjournalcolor)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-getjournalserial"></a>
-### [UO.GetJournalSerial](JA-UO-Topic-journal#uogetjournalserial)
+### [UO.GetJournalSerial](JA-UO-Topic-journal#uo-getjournalserial)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-globalchatactivechannel"></a>
-### [UO.GlobalChatActiveChannel](JA-UO-Topic-speech-chat#uoglobalchatactivechannel)
+### [UO.GlobalChatActiveChannel](JA-UO-Topic-speech-chat#uo-globalchatactivechannel)
 
 [スピーチ＆チャット](JA-UO-Topic-speech-chat)
 
@@ -127,7 +127,7 @@ ChatManager.CurrentChannelName を読み取ります。
 
 
 <a id="api-uo-globalchatchannelslist"></a>
-### [UO.GlobalChatChannelsList](JA-UO-Topic-speech-chat#uoglobalchatchannelslist)
+### [UO.GlobalChatChannelsList](JA-UO-Topic-speech-chat#uo-globalchatchannelslist)
 
 [スピーチ＆チャット](JA-UO-Topic-speech-chat)
 
@@ -135,7 +135,7 @@ Bridge は ChatManager.Channels.Keys.OrderBy(name => name) を返します。
 
 
 <a id="api-uo-globalchatjoinchannel"></a>
-### [UO.GlobalChatJoinChannel](JA-UO-Topic-speech-chat#uoglobalchatjoinchannel)
+### [UO.GlobalChatJoinChannel](JA-UO-Topic-speech-chat#uo-globalchatjoinchannel)
 
 [スピーチ＆チャット](JA-UO-Topic-speech-chat)
 
@@ -143,7 +143,7 @@ Bridge は ChatManager.Channels.Keys.OrderBy(name => name) を返します。
 
 
 <a id="api-uo-globalchatleavechannel"></a>
-### [UO.GlobalChatLeaveChannel](JA-UO-Topic-speech-chat#uoglobalchatleavechannel)
+### [UO.GlobalChatLeaveChannel](JA-UO-Topic-speech-chat#uo-globalchatleavechannel)
 
 [スピーチ＆チャット](JA-UO-Topic-speech-chat)
 
@@ -151,7 +151,7 @@ Bridge は ChatManager.Channels.Keys.OrderBy(name => name) を返します。
 
 
 <a id="api-uo-globalchatsendmsg"></a>
-### [UO.GlobalChatSendMsg](JA-UO-Topic-speech-chat#uoglobalchatsendmsg-1)
+### [UO.GlobalChatSendMsg](JA-UO-Topic-speech-chat#uo-globalchatsendmsg)
 
 [スピーチ＆チャット](JA-UO-Topic-speech-chat)
 
@@ -159,7 +159,7 @@ Bridge は ChatManager.Channels.Keys.OrderBy(name => name) を返します。
 
 
 <a id="api-uo-highjournal"></a>
-### [UO.HighJournal](JA-UO-Topic-journal#uohighjournal)
+### [UO.HighJournal](JA-UO-Topic-journal#uo-highjournal)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -167,7 +167,7 @@ Bridge は ChatManager.Channels.Keys.OrderBy(name => name) を返します。
 
 
 <a id="api-uo-injournal"></a>
-### [UO.InJournal](JA-UO-Topic-journal#uoinjournal-1)
+### [UO.InJournal](JA-UO-Topic-journal#uo-injournal)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -175,7 +175,7 @@ Bridge は ChatManager.Channels.Keys.OrderBy(name => name) を返します。
 
 
 <a id="api-uo-injournalbetweentimes"></a>
-### [UO.InJournalBetweenTimes](JA-UO-Topic-journal#uoinjournalbetweentimes)
+### [UO.InJournalBetweenTimes](JA-UO-Topic-journal#uo-injournalbetweentimes)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -183,7 +183,7 @@ Bridge は ChatManager.Channels.Keys.OrderBy(name => name) を返します。
 
 
 <a id="api-uo-journal"></a>
-### [UO.Journal](JA-UO-Topic-journal#uojournal)
+### [UO.Journal](JA-UO-Topic-journal#uo-journal)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -191,7 +191,7 @@ Bridge は ChatManager.Channels.Keys.OrderBy(name => name) を返します。
 
 
 <a id="api-uo-journalcolor"></a>
-### [UO.JournalColor](JA-UO-Topic-journal#uojournalcolor)
+### [UO.JournalColor](JA-UO-Topic-journal#uo-journalcolor)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -199,7 +199,7 @@ Bridge は ChatManager.Channels.Keys.OrderBy(name => name) を返します。
 
 
 <a id="api-uo-journalserial"></a>
-### [UO.JournalSerial](JA-UO-Topic-journal#uojournalserial)
+### [UO.JournalSerial](JA-UO-Topic-journal#uo-journalserial)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -207,7 +207,7 @@ Bridge は ChatManager.Channels.Keys.OrderBy(name => name) を返します。
 
 
 <a id="api-uo-journaltimer"></a>
-### [UO.JournalTimer](JA-UO-Topic-journal#uojournaltimer)
+### [UO.JournalTimer](JA-UO-Topic-journal#uo-journaltimer)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -215,7 +215,7 @@ Bridge は ChatManager.Channels.Keys.OrderBy(name => name) を返します。
 
 
 <a id="api-uo-lastjournalmessage"></a>
-### [UO.LastJournalMessage](JA-UO-Topic-journal#uolastjournalmessage)
+### [UO.LastJournalMessage](JA-UO-Topic-journal#uo-lastjournalmessage)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -223,7 +223,7 @@ Bridge は ChatManager.Channels.Keys.OrderBy(name => name) を返します。
 
 
 <a id="api-uo-lastmessage"></a>
-### [UO.LastMessage](JA-UO-Topic-journal#uolastmessage)
+### [UO.LastMessage](JA-UO-Topic-journal#uo-lastmessage)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -231,7 +231,7 @@ Bridge は ChatManager.Channels.Keys.OrderBy(name => name) を返します。
 
 
 <a id="api-uo-linetextcolor"></a>
-### [UO.LineTextColor](JA-UO-Topic-journal#uolinetextcolor)
+### [UO.LineTextColor](JA-UO-Topic-journal#uo-linetextcolor)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -239,7 +239,7 @@ Bridge は ChatManager.Channels.Keys.OrderBy(name => name) を返します。
 
 
 <a id="api-uo-linetextfont"></a>
-### [UO.LineTextFont](JA-UO-Topic-journal#uolinetextfont)
+### [UO.LineTextFont](JA-UO-Topic-journal#uo-linetextfont)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -247,7 +247,7 @@ Bridge は ChatManager.Channels.Keys.OrderBy(name => name) を返します。
 
 
 <a id="api-uo-lowjournal"></a>
-### [UO.LowJournal](JA-UO-Topic-journal#uolowjournal)
+### [UO.LowJournal](JA-UO-Topic-journal#uo-lowjournal)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -255,7 +255,7 @@ Bridge は ChatManager.Channels.Keys.OrderBy(name => name) を返します。
 
 
 <a id="api-uo-partyprivatemessageto"></a>
-### [UO.PartyPrivateMessageTo](JA-UO-Topic-party#uopartyprivatemessageto)
+### [UO.PartyPrivateMessageTo](JA-UO-Topic-party#uo-partyprivatemessageto)
 
 [パーティー](JA-UO-Topic-party)
 
@@ -263,7 +263,7 @@ Bridge は ChatManager.Channels.Keys.OrderBy(name => name) を返します。
 
 
 <a id="api-uo-print"></a>
-### [UO.Print](JA-UO-Topic-client-ui#uoprint-1)
+### [UO.Print](JA-UO-Topic-client-ui#uo-print)
 
 [Client UI](JA-UO-Topic-client-ui)
 
@@ -271,7 +271,7 @@ Bridge は ChatManager.Channels.Keys.OrderBy(name => name) を返します。
 
 
 <a id="api-uo-sayu"></a>
-### [UO.SayU](JA-UO-Topic-speech-chat#uosayu)
+### [UO.SayU](JA-UO-Topic-speech-chat#uo-sayu)
 
 [スピーチ＆チャット](JA-UO-Topic-speech-chat)
 
@@ -279,7 +279,7 @@ Bridge は ChatManager.Channels.Keys.OrderBy(name => name) を返します。
 
 
 <a id="api-uo-serverprint"></a>
-### [UO.ServerPrint](JA-UO-Topic-client-ui#uoserverprint)
+### [UO.ServerPrint](JA-UO-Topic-client-ui#uo-serverprint)
 
 [Client UI](JA-UO-Topic-client-ui)
 
@@ -287,7 +287,7 @@ Bridge は ChatManager.Channels.Keys.OrderBy(name => name) を返します。
 
 
 <a id="api-uo-setjournalline"></a>
-### [UO.SetJournalLine](JA-UO-Topic-journal#uosetjournalline)
+### [UO.SetJournalLine](JA-UO-Topic-journal#uo-setjournalline)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -295,7 +295,7 @@ Bridge は ChatManager.Channels.Keys.OrderBy(name => name) を返します。
 
 
 <a id="api-uo-showjournal"></a>
-### [UO.ShowJournal](JA-UO-Topic-client-ui#uoshowjournal)
+### [UO.ShowJournal](JA-UO-Topic-client-ui#uo-showjournal)
 
 [Client UI](JA-UO-Topic-client-ui)
 
@@ -303,7 +303,7 @@ Bridge は ChatManager.Channels.Keys.OrderBy(name => name) を返します。
 
 
 <a id="api-uo-textprint"></a>
-### [UO.TextPrint](JA-UO-Topic-client-ui#uotextprint)
+### [UO.TextPrint](JA-UO-Topic-client-ui#uo-textprint)
 
 [Client UI](JA-UO-Topic-client-ui)
 
@@ -311,7 +311,7 @@ Bridge は ChatManager.Channels.Keys.OrderBy(name => name) を返します。
 
 
 <a id="api-uo-uoamessage"></a>
-### [UO.UOAMessage](JA-UO-Topic-speech-chat#uouoamessage)
+### [UO.UOAMessage](JA-UO-Topic-speech-chat#uo-uoamessage)
 
 [スピーチ＆チャット](JA-UO-Topic-speech-chat)
 
@@ -319,7 +319,7 @@ hue を UO.FontColor に設定して、ClassicUO でローカル メッセージ
 
 
 <a id="api-uo-uosaycolor"></a>
-### [UO.UOSayColor](JA-UO-Topic-speech-chat#uouosaycolor)
+### [UO.UOSayColor](JA-UO-Topic-speech-chat#uo-uosaycolor)
 
 [スピーチ＆チャット](JA-UO-Topic-speech-chat)
 
@@ -327,7 +327,7 @@ hue を UO.FontColor に設定して、ClassicUO でローカル メッセージ
 
 
 <a id="api-uo-waitingforjournaltext"></a>
-### [UO.WaitingForJournalText](JA-UO-Topic-journal-Part-2#uowaitingforjournaltext)
+### [UO.WaitingForJournalText](JA-UO-Topic-journal-Part-2#uo-waitingforjournaltext)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -335,7 +335,7 @@ hue を UO.FontColor に設定して、ClassicUO でローカル メッセージ
 
 
 <a id="api-uo-waitjournalline"></a>
-### [UO.WaitJournalLine](JA-UO-Topic-journal-Part-2#uowaitjournalline)
+### [UO.WaitJournalLine](JA-UO-Topic-journal-Part-2#uo-waitjournalline)
 
 [Journal](JA-UO-Topic-journal)
 
@@ -343,7 +343,7 @@ hue を UO.FontColor に設定して、ClassicUO でローカル メッセージ
 
 
 <a id="api-uo-waitjournallinesystem"></a>
-### [UO.WaitJournalLineSystem](JA-UO-Topic-journal-Part-2#uowaitjournallinesystem)
+### [UO.WaitJournalLineSystem](JA-UO-Topic-journal-Part-2#uo-waitjournallinesystem)
 
 [Journal](JA-UO-Topic-journal)
 

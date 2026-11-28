@@ -7,7 +7,7 @@
 Each team opens a card with C#-signatures, parameters and several independent examples.
 
 <a id="api-uo-addobject"></a>
-### [UO.AddObject](EN-UO-Topic-items#uoaddobject)
+### [UO.AddObject](EN-UO-Topic-items#uo-addobject)
 
 [Items](EN-UO-Topic-items)
 
@@ -15,7 +15,7 @@ Stores a named serial object for later use by scripts. The two-argument form spe
 
 
 <a id="api-uo-easyobject"></a>
-### [UO.EasyObject](EN-UO-Topic-items#uoeasyobject)
+### [UO.EasyObject](EN-UO-Topic-items#uo-easyobject)
 
 [Items](EN-UO-Topic-items)
 
@@ -23,7 +23,7 @@ Stores the object name without an interactive target query.
 
 
 <a id="api-uo-userobject"></a>
-### [UO.UserObject](EN-UO-Topic-items-Part-2#uouserobject)
+### [UO.UserObject](EN-UO-Topic-items-Part-2#uo-userobject)
 
 [Items](EN-UO-Topic-items)
 

@@ -7,7 +7,7 @@
 Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos independientes.
 
 <a id="api-uo-drop"></a>
-### [UO.Drop](ES-UO-Topic-items#uodrop)
+### [UO.Drop](ES-UO-Topic-items#uo-drop)
 
 [Objetos](ES-UO-Topic-items)
 
@@ -15,7 +15,7 @@ Realiza una transferencia completa del elemento especificado, por defecto al sue
 
 
 <a id="api-uo-dropcheckcoord"></a>
-### [UO.DropCheckCoord](ES-UO-Topic-items#uodropcheckcoord)
+### [UO.DropCheckCoord](ES-UO-Topic-items#uo-dropcheckcoord)
 
 [Objetos](ES-UO-Topic-items)
 
@@ -23,7 +23,7 @@ Lee o cambia la verificación del rango de coordenadas al dejar caer objetos al 
 
 
 <a id="api-uo-dropdelay"></a>
-### [UO.DropDelay](ES-UO-Topic-items#uodropdelay)
+### [UO.DropDelay](ES-UO-Topic-items#uo-dropdelay)
 
 [Objetos](ES-UO-Topic-items)
 
@@ -31,7 +31,7 @@ Lee o cambia el retraso de tiempo de ejecución GrabDelay utilizado por las tran
 
 
 <a id="api-uo-drophere"></a>
-### [UO.DropHere](ES-UO-Topic-items#uodrophere)
+### [UO.DropHere](ES-UO-Topic-items#uo-drophere)
 
 [Objetos](ES-UO-Topic-items)
 
@@ -39,7 +39,7 @@ Transfiere todo el elemento/pila especificado al suelo en el punto actual del pe
 
 
 <a id="api-uo-dropitem"></a>
-### [UO.DropItem](ES-UO-Topic-items#uodropitem)
+### [UO.DropItem](ES-UO-Topic-items#uo-dropitem)
 
 [Objetos](ES-UO-Topic-items)
 
@@ -47,7 +47,7 @@ Restablece un elemento previamente recogido exitosamente por Drag/DragItem en el
 
 
 <a id="api-uo-grab"></a>
-### [UO.Grab](ES-UO-Topic-items#uograb)
+### [UO.Grab](ES-UO-Topic-items#uo-grab)
 
 [Objetos](ES-UO-Topic-items)
 

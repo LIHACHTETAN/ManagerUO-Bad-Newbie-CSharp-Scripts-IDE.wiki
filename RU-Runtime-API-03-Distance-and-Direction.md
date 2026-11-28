@@ -7,7 +7,7 @@
 Каждая команда открывает карточку с C#-сигнатурами, параметрами и несколькими самостоятельными примерами.
 
 <a id="api-uo-calcdir"></a>
-### [UO.CalcDir](RU-UO-Topic-movement#uocalcdir)
+### [UO.CalcDir](RU-UO-Topic-movement#uo-calcdir)
 
 [Движение](RU-UO-Topic-movement)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-finddistance"></a>
-### [UO.FindDistance](RU-UO-Topic-search#uofinddistance)
+### [UO.FindDistance](RU-UO-Topic-search#uo-finddistance)
 
 [Поиск](RU-UO-Topic-search)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-getdistance"></a>
-### [UO.GetDistance](RU-UO-Topic-world-geometry#uogetdistance-1)
+### [UO.GetDistance](RU-UO-Topic-world-geometry#uo-getdistance)
 
 [Мир и геометрия](RU-UO-Topic-world-geometry)
 

@@ -13,24 +13,24 @@ Movimento dei personaggi, costruzione del percorso, porte, ostacoli e ritardi ne
 
 | Argomento | Comandi e spiegazioni |
 | --- | --- |
-| Follow | [UO.Follow](IT-UO-Topic-movement#uofollow) - inseguimento dello sfondo, distanza e stop. |
-| Move | [UO.Move](IT-UO-Topic-movement#uomove) |
-| MoveXY | [UO.MoveXY](IT-UO-Topic-movement#uomovexy) |
-| MoveXYZ | [UO.MoveXYZ](IT-UO-Topic-movement#uomovexyz) |
-| Step | [UO.Step](IT-UO-Topic-movement-Part-2#uostep) |
-| StepQ | [UO.StepQ](IT-UO-Topic-movement-Part-2#uostepq) |
-| Direction | [UO.Direction](IT-UO-Topic-movement#uodirection) |
-| CalcDir | [UO.CalcDir](IT-UO-Topic-movement#uocalcdir) |
-| AlwaysRun | [UO.AlwaysRun](IT-UO-Topic-movement#uoalwaysrun) |
-| Ricerca del percorso | [UO.GetPathArray](IT-UO-Topic-movement#uogetpatharray) · [UO.GetPathArray3D](IT-UO-Topic-movement#uogetpatharray3d-1) |
-| GetPathArray | [UO.GetPathArray](IT-UO-Topic-movement#uogetpatharray) |
-| GetPathArray3D | [UO.GetPathArray3D](IT-UO-Topic-movement#uogetpatharray3d-1) |
-| ClientPath | [UO.ClientPath](IT-UO-Topic-profiles-configuration#uoclientpath) - percorso della cartella del client, non il percorso del gioco; vedere Profili e configurazione. |
-| Doors | [UO.OpenDoor](IT-UO-Topic-movement-Part-2#uoopendoor) · [UO.LastStepQUsedDoor](IT-UO-Topic-movement#uolaststepquseddoor) · [UO.moveOpenDoor](IT-UO-Topic-movement-Part-2#uomoveopendoor) |
-| Obstacles | [UO.IsWorldCellPassable](IT-UO-Topic-world-geometry-Part-2#uoisworldcellpassable) · [UO.SetBadLocation](IT-UO-Topic-search-Part-2#uosetbadlocation) · [UO.moveThroughNPC](IT-UO-Topic-movement-Part-2#uomovethroughnpc) · [UO.moveThroughCorner](IT-UO-Topic-movement-Part-2#uomovethroughcorner) |
-| Impostazioni movimento | [UO.moveCheckStamina](IT-UO-Topic-movement-Part-2#uomovecheckstamina) · [UO.moveExitOnDisconnect](IT-UO-Topic-movement-Part-2#uomoveexitondisconnect) · [UO.moveHeuristicMult](IT-UO-Topic-movement-Part-2#uomoveheuristicmult) · [UO.moveTurnCost](IT-UO-Topic-movement-Part-2#uomoveturncost) · [UO.moveBetweenTwoCorners](IT-UO-Topic-movement-Part-2#uomovebetweentwocorners) |
-| Predicted X / Y / Z | [UO.PredictedX](IT-UO-Topic-movement-Part-2#uopredictedx) · [UO.PredictedY](IT-UO-Topic-movement-Part-2#uopredictedy) · [UO.PredictedZ](IT-UO-Topic-movement-Part-2#uopredictedz) |
-| Temporizzatori di movimento | [UO.GetRunMountTimer](IT-UO-Topic-movement#uogetrunmounttimer) · [UO.GetRunUnMountTimer](IT-UO-Topic-movement#uogetrununmounttimer) · [UO.GetWalkMountTimer](IT-UO-Topic-movement#uogetwalkmounttimer) · [UO.GetWalkUnmountTimer](IT-UO-Topic-movement#uogetwalkunmounttimer) · [UO.SetRunMountTimer](IT-UO-Topic-movement-Part-2#uosetrunmounttimer) · [UO.SetRunUnmountTimer](IT-UO-Topic-movement-Part-2#uosetrununmounttimer) · [UO.SetWalkMountTimer](IT-UO-Topic-movement-Part-2#uosetwalkmounttimer) · [UO.SetWalkUnmountTimer](IT-UO-Topic-movement-Part-2#uosetwalkunmounttimer) |
+| Follow | [UO.Follow](IT-UO-Topic-movement#uo-follow) - inseguimento dello sfondo, distanza e stop. |
+| Move | [UO.Move](IT-UO-Topic-movement#uo-move) |
+| MoveXY | [UO.MoveXY](IT-UO-Topic-movement#uo-movexy) |
+| MoveXYZ | [UO.MoveXYZ](IT-UO-Topic-movement#uo-movexyz) |
+| Step | [UO.Step](IT-UO-Topic-movement-Part-2#uo-step) |
+| StepQ | [UO.StepQ](IT-UO-Topic-movement-Part-2#uo-stepq) |
+| Direction | [UO.Direction](IT-UO-Topic-movement#uo-direction) |
+| CalcDir | [UO.CalcDir](IT-UO-Topic-movement#uo-calcdir) |
+| AlwaysRun | [UO.AlwaysRun](IT-UO-Topic-movement#uo-alwaysrun) |
+| Ricerca del percorso | [UO.GetPathArray](IT-UO-Topic-movement#uo-getpatharray) · [UO.GetPathArray3D](IT-UO-Topic-movement#uo-getpatharray3d) |
+| GetPathArray | [UO.GetPathArray](IT-UO-Topic-movement#uo-getpatharray) |
+| GetPathArray3D | [UO.GetPathArray3D](IT-UO-Topic-movement#uo-getpatharray3d) |
+| ClientPath | [UO.ClientPath](IT-UO-Topic-profiles-configuration#uo-clientpath) - percorso della cartella del client, non il percorso del gioco; vedere Profili e configurazione. |
+| Doors | [UO.OpenDoor](IT-UO-Topic-movement-Part-2#uo-opendoor) · [UO.LastStepQUsedDoor](IT-UO-Topic-movement#uo-laststepquseddoor) · [UO.moveOpenDoor](IT-UO-Topic-movement-Part-2#uo-moveopendoor) |
+| Obstacles | [UO.IsWorldCellPassable](IT-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [UO.SetBadLocation](IT-UO-Topic-search-Part-2#uo-setbadlocation) · [UO.moveThroughNPC](IT-UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveThroughCorner](IT-UO-Topic-movement-Part-2#uo-movethroughcorner) |
+| Impostazioni movimento | [UO.moveCheckStamina](IT-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](IT-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](IT-UO-Topic-movement-Part-2#uo-moveheuristicmult) · UO.moveHiddenObstacleRadius · [UO.moveTurnCost](IT-UO-Topic-movement-Part-2#uo-moveturncost) · [UO.moveBetweenTwoCorners](IT-UO-Topic-movement-Part-2#uo-movebetweentwocorners) |
+| Predicted X / Y / Z | [UO.PredictedX](IT-UO-Topic-movement-Part-2#uo-predictedx) · [UO.PredictedY](IT-UO-Topic-movement-Part-2#uo-predictedy) · [UO.PredictedZ](IT-UO-Topic-movement-Part-2#uo-predictedz) |
+| Temporizzatori di movimento | [UO.GetRunMountTimer](IT-UO-Topic-movement#uo-getrunmounttimer) · [UO.GetRunUnMountTimer](IT-UO-Topic-movement#uo-getrununmounttimer) · [UO.GetWalkMountTimer](IT-UO-Topic-movement#uo-getwalkmounttimer) · [UO.GetWalkUnmountTimer](IT-UO-Topic-movement#uo-getwalkunmounttimer) · [UO.SetRunMountTimer](IT-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [UO.SetRunUnmountTimer](IT-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [UO.SetWalkMountTimer](IT-UO-Topic-movement-Part-2#uo-setwalkmounttimer) · [UO.SetWalkUnmountTimer](IT-UO-Topic-movement-Part-2#uo-setwalkunmounttimer) |
 
 <a id="все-команды-темы"></a>
 ## Tutti i comandi del tema
@@ -40,27 +40,27 @@ Movimento dei personaggi, costruzione del percorso, porte, ostacoli e ritardi ne
 
 ### Direction
 
-[UO.Dir](IT-UO-Topic-movement#uodir) · [UO.Direction](IT-UO-Topic-movement#uodirection) · [UO.GetDir](IT-UO-Topic-movement#uogetdir) · [UO.GetDirection](IT-UO-Topic-movement#uogetdirection) · [UO.CalcDir](IT-UO-Topic-movement#uocalcdir) · [UO.PredictedDirection](IT-UO-Topic-movement-Part-2#uopredicteddirection)
+[UO.Dir](IT-UO-Topic-movement#uo-dir) · [UO.Direction](IT-UO-Topic-movement#uo-direction) · [UO.GetDir](IT-UO-Topic-movement#uo-getdir) · [UO.GetDirection](IT-UO-Topic-movement#uo-getdirection) · [UO.CalcDir](IT-UO-Topic-movement#uo-calcdir) · [UO.PredictedDirection](IT-UO-Topic-movement-Part-2#uo-predicteddirection)
 
 ### Ricerca del percorso
 
-[UO.GetPathArray](IT-UO-Topic-movement#uogetpatharray) · [UO.GetPathArray3D](IT-UO-Topic-movement#uogetpatharray3d-1) · [UO.AddStep](IT-UO-Topic-movement#uoaddstep) · [UO.AddDir](IT-UO-Topic-movement#uoadddir)
+[UO.GetPathArray](IT-UO-Topic-movement#uo-getpatharray) · [UO.GetPathArray3D](IT-UO-Topic-movement#uo-getpatharray3d) · [UO.AddStep](IT-UO-Topic-movement#uo-addstep) · [UO.AddDir](IT-UO-Topic-movement#uo-adddir)
 
 ### Porte
 
-[UO.OpenDoor](IT-UO-Topic-movement-Part-2#uoopendoor) · [UO.LastStepQUsedDoor](IT-UO-Topic-movement#uolaststepquseddoor)
+[UO.OpenDoor](IT-UO-Topic-movement-Part-2#uo-opendoor) · [UO.LastStepQUsedDoor](IT-UO-Topic-movement#uo-laststepquseddoor)
 
 ### Impostazioni di movimento
 
-[UO.moveBetweenTwoCorners](IT-UO-Topic-movement-Part-2#uomovebetweentwocorners) · [UO.moveCheckStamina](IT-UO-Topic-movement-Part-2#uomovecheckstamina) · [UO.moveExitOnDisconnect](IT-UO-Topic-movement-Part-2#uomoveexitondisconnect) · [UO.moveHeuristicMult](IT-UO-Topic-movement-Part-2#uomoveheuristicmult) · [UO.moveOpenDoor](IT-UO-Topic-movement-Part-2#uomoveopendoor) · [UO.moveThroughCorner](IT-UO-Topic-movement-Part-2#uomovethroughcorner) · [UO.moveThroughNPC](IT-UO-Topic-movement-Part-2#uomovethroughnpc) · [UO.moveTurnCost](IT-UO-Topic-movement-Part-2#uomoveturncost)
+[UO.moveBetweenTwoCorners](IT-UO-Topic-movement-Part-2#uo-movebetweentwocorners) · [UO.moveCheckStamina](IT-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](IT-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](IT-UO-Topic-movement-Part-2#uo-moveheuristicmult) · UO.moveHiddenObstacleRadius · [UO.moveOpenDoor](IT-UO-Topic-movement-Part-2#uo-moveopendoor) · [UO.moveThroughCorner](IT-UO-Topic-movement-Part-2#uo-movethroughcorner) · [UO.moveThroughNPC](IT-UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveTurnCost](IT-UO-Topic-movement-Part-2#uo-moveturncost)
 
 ### Previsto X / Y / Z
 
-[UO.PredictedX](IT-UO-Topic-movement-Part-2#uopredictedx) · [UO.PredictedY](IT-UO-Topic-movement-Part-2#uopredictedy) · [UO.PredictedZ](IT-UO-Topic-movement-Part-2#uopredictedz)
+[UO.PredictedX](IT-UO-Topic-movement-Part-2#uo-predictedx) · [UO.PredictedY](IT-UO-Topic-movement-Part-2#uo-predictedy) · [UO.PredictedZ](IT-UO-Topic-movement-Part-2#uo-predictedz)
 
 ### Temporizzatori di movimento
 
-[UO.GetRunMountTimer](IT-UO-Topic-movement#uogetrunmounttimer) · [UO.GetRunUnMountTimer](IT-UO-Topic-movement#uogetrununmounttimer) · [UO.GetWalkMountTimer](IT-UO-Topic-movement#uogetwalkmounttimer) · [UO.GetWalkUnmountTimer](IT-UO-Topic-movement#uogetwalkunmounttimer) · [UO.SetRunMountTimer](IT-UO-Topic-movement-Part-2#uosetrunmounttimer) · [UO.SetRunUnmountTimer](IT-UO-Topic-movement-Part-2#uosetrununmounttimer) · [UO.SetWalkMountTimer](IT-UO-Topic-movement-Part-2#uosetwalkmounttimer) · [UO.SetWalkUnmountTimer](IT-UO-Topic-movement-Part-2#uosetwalkunmounttimer)
+[UO.GetRunMountTimer](IT-UO-Topic-movement#uo-getrunmounttimer) · [UO.GetRunUnMountTimer](IT-UO-Topic-movement#uo-getrununmounttimer) · [UO.GetWalkMountTimer](IT-UO-Topic-movement#uo-getwalkmounttimer) · [UO.GetWalkUnmountTimer](IT-UO-Topic-movement#uo-getwalkunmounttimer) · [UO.SetRunMountTimer](IT-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [UO.SetRunUnmountTimer](IT-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [UO.SetWalkMountTimer](IT-UO-Topic-movement-Part-2#uo-setwalkmounttimer) · [UO.SetWalkUnmountTimer](IT-UO-Topic-movement-Part-2#uo-setwalkunmounttimer)
 
 ## Esempi sull'argomento
 
@@ -68,7 +68,7 @@ Ogni carta comando ha diversi scenari indipendenti: codice diretto, funzioni e c
 
 ### UO.GetPathArray3D
 
-[Parametri, risultato e tutti gli scenari](IT-UO-Topic-movement#uogetpatharray3d-1)
+[Parametri, risultato e tutti gli scenari](IT-UO-Topic-movement#uo-getpatharray3d)
 
 ```csharp
 var x = UO.GetX();
@@ -95,7 +95,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 <a name="uo-adddir"></a>
 ## UO.AddDir
 
-[Українська](UO-Topic-movement#uoadddir) · [Русский](RU-UO-Topic-movement#uoadddir) · [English](EN-UO-Topic-movement#uoadddir) · [Deutsch](DE-UO-Topic-movement#uoadddir) · [Français](FR-UO-Topic-movement#uoadddir) · [Italiano](IT-UO-Topic-movement#uoadddir) · [Español](ES-UO-Topic-movement#uoadddir) · [繁體中文](ZH-TW-UO-Topic-movement#uoadddir) · [日本語](JA-UO-Topic-movement#uoadddir) · [한국어](KO-UO-Topic-movement#uoadddir)
+[Українська](UO-Topic-movement#uo-adddir) · [Русский](RU-UO-Topic-movement#uo-adddir) · [English](EN-UO-Topic-movement#uo-adddir) · [Deutsch](DE-UO-Topic-movement#uo-adddir) · [Français](FR-UO-Topic-movement#uo-adddir) · [Italiano](IT-UO-Topic-movement#uo-adddir) · [Español](ES-UO-Topic-movement#uo-adddir) · [繁體中文](ZH-TW-UO-Topic-movement#uo-adddir) · [日本語](JA-UO-Topic-movement#uo-adddir) · [한국어](KO-UO-Topic-movement#uo-adddir)
 
 <a name="uo-adddir-firme-c"></a>
 ### Firme C#
@@ -217,9 +217,9 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `void` / `Unit`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](IT-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliaslegacylist): `LegacyList(name)`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](IT-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `value.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-6#helper-685bbe2236caf830).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](IT-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList(name)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](IT-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -246,7 +246,7 @@ case "adddir":
 <a name="uo-addstep"></a>
 ## UO.AddStep
 
-[Українська](UO-Topic-movement#uoaddstep) · [Русский](RU-UO-Topic-movement#uoaddstep) · [English](EN-UO-Topic-movement#uoaddstep) · [Deutsch](DE-UO-Topic-movement#uoaddstep) · [Français](FR-UO-Topic-movement#uoaddstep) · [Italiano](IT-UO-Topic-movement#uoaddstep) · [Español](ES-UO-Topic-movement#uoaddstep) · [繁體中文](ZH-TW-UO-Topic-movement#uoaddstep) · [日本語](JA-UO-Topic-movement#uoaddstep) · [한국어](KO-UO-Topic-movement#uoaddstep)
+[Українська](UO-Topic-movement#uo-addstep) · [Русский](RU-UO-Topic-movement#uo-addstep) · [English](EN-UO-Topic-movement#uo-addstep) · [Deutsch](DE-UO-Topic-movement#uo-addstep) · [Français](FR-UO-Topic-movement#uo-addstep) · [Italiano](IT-UO-Topic-movement#uo-addstep) · [Español](ES-UO-Topic-movement#uo-addstep) · [繁體中文](ZH-TW-UO-Topic-movement#uo-addstep) · [日本語](JA-UO-Topic-movement#uo-addstep) · [한국어](KO-UO-Topic-movement#uo-addstep)
 
 <a name="uo-addstep-firme-c"></a>
 ### Firme C#
@@ -363,9 +363,9 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `void` / `Unit`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-1).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](IT-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoexecutelegacymanualaliaslegacylist): `LegacyList(name)`.
-- [`InjectionScript.Runtime.InjectionValue.ToString`](IT-Runtime-Helpers-6#injectionscriptruntimeinjectionvaluetostring): `value.ToString()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-1#helper-17111d5c209122e5).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](IT-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList(name)`.
+- [`InjectionScript.Runtime.InjectionValue.ToString`](IT-Runtime-Helpers-6#helper-62aab63838058ca3): `value.ToString()`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -392,7 +392,7 @@ case "adddir":
 <a name="uo-alwaysrun"></a>
 ## UO.AlwaysRun
 
-[Українська](UO-Topic-movement#uoalwaysrun) · [English](EN-UO-Topic-movement#uoalwaysrun) · [Русский](RU-UO-Topic-movement#uoalwaysrun) · [Deutsch](DE-UO-Topic-movement#uoalwaysrun) · [Français](FR-UO-Topic-movement#uoalwaysrun) · [Italiano](IT-UO-Topic-movement#uoalwaysrun) · [Español](ES-UO-Topic-movement#uoalwaysrun) · [繁體中文](ZH-TW-UO-Topic-movement#uoalwaysrun) · [日本語](JA-UO-Topic-movement#uoalwaysrun) · [한국어](KO-UO-Topic-movement#uoalwaysrun)
+[Українська](UO-Topic-movement#uo-alwaysrun) · [English](EN-UO-Topic-movement#uo-alwaysrun) · [Русский](RU-UO-Topic-movement#uo-alwaysrun) · [Deutsch](DE-UO-Topic-movement#uo-alwaysrun) · [Français](FR-UO-Topic-movement#uo-alwaysrun) · [Italiano](IT-UO-Topic-movement#uo-alwaysrun) · [Español](ES-UO-Topic-movement#uo-alwaysrun) · [繁體中文](ZH-TW-UO-Topic-movement#uo-alwaysrun) · [日本語](JA-UO-Topic-movement#uo-alwaysrun) · [한국어](KO-UO-Topic-movement#uo-alwaysrun)
 
 ### Firme C#
 
@@ -458,7 +458,7 @@ Usare il prefisso corrente della chat, inizialmente `,`. Separare gli argomenti 
 <a name="uo-calcdir"></a>
 ## UO.CalcDir
 
-[Українська](UO-Topic-movement#uocalcdir) · [Русский](RU-UO-Topic-movement#uocalcdir) · [English](EN-UO-Topic-movement#uocalcdir) · [Deutsch](DE-UO-Topic-movement#uocalcdir) · [Français](FR-UO-Topic-movement#uocalcdir) · [Italiano](IT-UO-Topic-movement#uocalcdir) · [Español](ES-UO-Topic-movement#uocalcdir) · [繁體中文](ZH-TW-UO-Topic-movement#uocalcdir) · [日本語](JA-UO-Topic-movement#uocalcdir) · [한국어](KO-UO-Topic-movement#uocalcdir)
+[Українська](UO-Topic-movement#uo-calcdir) · [Русский](RU-UO-Topic-movement#uo-calcdir) · [English](EN-UO-Topic-movement#uo-calcdir) · [Deutsch](DE-UO-Topic-movement#uo-calcdir) · [Français](FR-UO-Topic-movement#uo-calcdir) · [Italiano](IT-UO-Topic-movement#uo-calcdir) · [Español](ES-UO-Topic-movement#uo-calcdir) · [繁體中文](ZH-TW-UO-Topic-movement#uo-calcdir) · [日本語](JA-UO-Topic-movement#uo-calcdir) · [한국어](KO-UO-Topic-movement#uo-calcdir)
 
 <a name="uo-calcdir-firme-c"></a>
 ### Firme C#
@@ -645,9 +645,9 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility).
-- [`InjectionScript.Runtime.InjectionApiUO.CalculateDirection`](IT-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuocalculatedirection): `CalculateDirection(Arg(0), Arg(1), Arg(2), Arg(3))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-3#helper-32ffd4a835a5d606).
+- [`InjectionScript.Runtime.InjectionApiUO.CalculateDirection`](IT-Runtime-Helpers-6#helper-6ae8d30e9c9f4c69): `CalculateDirection(Arg(0), Arg(1), Arg(2), Arg(3))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -662,7 +662,7 @@ case "calcdir": return new InjectionValue(CalculateDirection(Arg(0), Arg(1), Arg
 <a name="uo-cancelmove"></a>
 ## UO.CancelMove
 
-[Українська](UO-Topic-movement#uocancelmove) · [Русский](RU-UO-Topic-movement#uocancelmove) · [English](EN-UO-Topic-movement#uocancelmove) · [Deutsch](DE-UO-Topic-movement#uocancelmove) · [Français](FR-UO-Topic-movement#uocancelmove) · [Italiano](IT-UO-Topic-movement#uocancelmove) · [Español](ES-UO-Topic-movement#uocancelmove) · [繁體中文](ZH-TW-UO-Topic-movement#uocancelmove) · [日本語](JA-UO-Topic-movement#uocancelmove) · [한국어](KO-UO-Topic-movement#uocancelmove)
+[Українська](UO-Topic-movement#uo-cancelmove) · [Русский](RU-UO-Topic-movement#uo-cancelmove) · [English](EN-UO-Topic-movement#uo-cancelmove) · [Deutsch](DE-UO-Topic-movement#uo-cancelmove) · [Français](FR-UO-Topic-movement#uo-cancelmove) · [Italiano](IT-UO-Topic-movement#uo-cancelmove) · [Español](ES-UO-Topic-movement#uo-cancelmove) · [繁體中文](ZH-TW-UO-Topic-movement#uo-cancelmove) · [日本語](JA-UO-Topic-movement#uo-cancelmove) · [한국어](KO-UO-Topic-movement#uo-cancelmove)
 
 <a name="uo-cancelmove-firme-c"></a>
 ### Firme C#
@@ -786,8 +786,8 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `void` / `Unit`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-1).
-- [`InjectionScript.Runtime.InjectionApiUO.MoveOff`](IT-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuomoveoff): `MoveOff()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](IT-Runtime-Helpers-0#helper-0b81f3e8d845601e).
+- [`InjectionScript.Runtime.InjectionApiUO.MoveOff`](IT-Runtime-Helpers-E#helper-ea8c1cf03da978bf): `MoveOff()`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -802,7 +802,7 @@ case "cancelmove": MoveOff(); break;
 <a name="uo-dir"></a>
 ## UO.Dir
 
-[Українська](UO-Topic-movement#uodir) · [Русский](RU-UO-Topic-movement#uodir) · [English](EN-UO-Topic-movement#uodir) · [Deutsch](DE-UO-Topic-movement#uodir) · [Français](FR-UO-Topic-movement#uodir) · [Italiano](IT-UO-Topic-movement#uodir) · [Español](ES-UO-Topic-movement#uodir) · [繁體中文](ZH-TW-UO-Topic-movement#uodir) · [日本語](JA-UO-Topic-movement#uodir) · [한국어](KO-UO-Topic-movement#uodir)
+[Українська](UO-Topic-movement#uo-dir) · [Русский](RU-UO-Topic-movement#uo-dir) · [English](EN-UO-Topic-movement#uo-dir) · [Deutsch](DE-UO-Topic-movement#uo-dir) · [Français](FR-UO-Topic-movement#uo-dir) · [Italiano](IT-UO-Topic-movement#uo-dir) · [Español](ES-UO-Topic-movement#uo-dir) · [繁體中文](ZH-TW-UO-Topic-movement#uo-dir) · [日本語](JA-UO-Topic-movement#uo-dir) · [한국어](KO-UO-Topic-movement#uo-dir)
 
 <a name="uo-dir-firme-c"></a>
 ### Firme C#
@@ -941,9 +941,9 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Dir]`](IT-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-dir).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](IT-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetdir): `bridge.GetDir(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](IT-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Dir]`](Runtime-Helpers-3.md#helper-313e2091bc968b14).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](IT-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](IT-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
 
@@ -954,7 +954,7 @@ Codice interno di implementazione; non è uno script autonomo.
 ```
 
 **Creazione API:** Queste funzioni registrano l’API. Non vengono eseguite di nuovo a ogni chiamata del comando.
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](IT-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](IT-Runtime-Helpers-1#helper-1127a889e367028d).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
@@ -963,7 +963,7 @@ Codice interno di implementazione; non è uno script autonomo.
 <a name="uo-direction"></a>
 ## UO.Direction
 
-[Українська](UO-Topic-movement#uodirection) · [Русский](RU-UO-Topic-movement#uodirection) · [English](EN-UO-Topic-movement#uodirection) · [Deutsch](DE-UO-Topic-movement#uodirection) · [Français](FR-UO-Topic-movement#uodirection) · [Italiano](IT-UO-Topic-movement#uodirection) · [Español](ES-UO-Topic-movement#uodirection) · [繁體中文](ZH-TW-UO-Topic-movement#uodirection) · [日本語](JA-UO-Topic-movement#uodirection) · [한국어](KO-UO-Topic-movement#uodirection)
+[Українська](UO-Topic-movement#uo-direction) · [Русский](RU-UO-Topic-movement#uo-direction) · [English](EN-UO-Topic-movement#uo-direction) · [Deutsch](DE-UO-Topic-movement#uo-direction) · [Français](FR-UO-Topic-movement#uo-direction) · [Italiano](IT-UO-Topic-movement#uo-direction) · [Español](ES-UO-Topic-movement#uo-direction) · [繁體中文](ZH-TW-UO-Topic-movement#uo-direction) · [日本語](JA-UO-Topic-movement#uo-direction) · [한국어](KO-UO-Topic-movement#uo-direction)
 
 <a name="uo-direction-firme-c"></a>
 ### Firme C#
@@ -1102,9 +1102,9 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Direction]`](IT-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-direction).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](IT-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetdir): `bridge.GetDir(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](IT-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Direction]`](Runtime-Helpers-2.md#helper-28f4310893d7bccc).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](IT-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](IT-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
 
@@ -1115,7 +1115,7 @@ Codice interno di implementazione; non è uno script autonomo.
 ```
 
 **Creazione API:** Queste funzioni registrano l’API. Non vengono eseguite di nuovo a ogni chiamata del comando.
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](IT-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](IT-Runtime-Helpers-1#helper-1127a889e367028d).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
@@ -1126,7 +1126,7 @@ Codice interno di implementazione; non è uno script autonomo.
 
 Follow applica UO.LimitMove, moveCheckStamina, moveOpenDoor, moveThroughCorner, moveThroughNPC, moveHeuristicMult, moveTurnCost, moveExitOnDisconnect, moveBetweenTwoCorners e un’istantanea di SetBadLocation/SetBadObject. La distanza di avvicinamento 0 è valida anche per i personaggi ed è distinta da UO.LimitMove.
 
-[Українська](UO-Topic-movement#uofollow) · [Русский](RU-UO-Topic-movement#uofollow) · [English](EN-UO-Topic-movement#uofollow) · [Deutsch](DE-UO-Topic-movement#uofollow) · [Français](FR-UO-Topic-movement#uofollow) · [Italiano](IT-UO-Topic-movement#uofollow) · [Español](ES-UO-Topic-movement#uofollow) · [繁體中文](ZH-TW-UO-Topic-movement#uofollow) · [日本語](JA-UO-Topic-movement#uofollow) · [한국어](KO-UO-Topic-movement#uofollow)
+[Українська](UO-Topic-movement#uo-follow) · [Русский](RU-UO-Topic-movement#uo-follow) · [English](EN-UO-Topic-movement#uo-follow) · [Deutsch](DE-UO-Topic-movement#uo-follow) · [Français](FR-UO-Topic-movement#uo-follow) · [Italiano](IT-UO-Topic-movement#uo-follow) · [Español](ES-UO-Topic-movement#uo-follow) · [繁體中文](ZH-TW-UO-Topic-movement#uo-follow) · [日本語](JA-UO-Topic-movement#uo-follow) · [한국어](KO-UO-Topic-movement#uo-follow)
 
 <a name="uo-follow-firme-c"></a>
 ### Firme C#
@@ -1627,9 +1627,9 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](IT-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoregister-follow).
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](IT-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7.md#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](IT-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
 
@@ -1653,9 +1653,9 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](IT-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoregister-follow).
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](IT-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7.md#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](IT-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
 
@@ -1679,9 +1679,9 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](IT-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoregister-follow).
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](IT-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7.md#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](IT-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
 
@@ -1705,9 +1705,9 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](IT-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoregister-follow).
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](IT-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7.md#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](IT-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
 
@@ -1731,11 +1731,11 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](IT-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoregister-follow).
-- [`InjectionScript.Runtime.FollowStopCondition.Parse`](IT-Runtime-Helpers-8#injectionscriptruntimefollowstopconditionparse): `FollowStopCondition.Parse(values[3])`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](IT-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(values[0])`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[1])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](IT-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotoboolean): `ToBoolean(values[2])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-F.md#helper-ffb51c852a49da33).
+- [`InjectionScript.Runtime.FollowStopCondition.Parse`](IT-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[3])`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](IT-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](IT-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[2])`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
 
@@ -1763,10 +1763,10 @@ values =>
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](IT-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregister-follow).
-- [`InjectionScript.Runtime.FollowStopCondition.Parse`](IT-Runtime-Helpers-8#injectionscriptruntimefollowstopconditionparse): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](IT-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotoboolean): `ToBoolean(values[4])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-E.md#helper-eca321d6e19568f7).
+- [`InjectionScript.Runtime.FollowStopCondition.Parse`](IT-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](IT-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[4])`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
 
@@ -1798,10 +1798,10 @@ values =>
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](IT-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregister-follow).
-- [`InjectionScript.Runtime.FollowStopCondition.Parse`](IT-Runtime-Helpers-8#injectionscriptruntimefollowstopconditionparse): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
-- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#injectionscriptruntimenumberconversionstoint): `NumberConversions.ToInt(values[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](IT-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotoboolean): `ToBoolean(values[4])`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-E.md#helper-eca321d6e19568f7).
+- [`InjectionScript.Runtime.FollowStopCondition.Parse`](IT-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
+- [`InjectionScript.Runtime.NumberConversions.ToInt`](IT-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](IT-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[4])`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
 
@@ -1832,7 +1832,7 @@ values =>
 <a name="uo-getdir"></a>
 ## UO.GetDir
 
-[Українська](UO-Topic-movement#uogetdir) · [Русский](RU-UO-Topic-movement#uogetdir) · [English](EN-UO-Topic-movement#uogetdir) · [Deutsch](DE-UO-Topic-movement#uogetdir) · [Français](FR-UO-Topic-movement#uogetdir) · [Italiano](IT-UO-Topic-movement#uogetdir) · [Español](ES-UO-Topic-movement#uogetdir) · [繁體中文](ZH-TW-UO-Topic-movement#uogetdir) · [日本語](JA-UO-Topic-movement#uogetdir) · [한국어](KO-UO-Topic-movement#uogetdir)
+[Українська](UO-Topic-movement#uo-getdir) · [Русский](RU-UO-Topic-movement#uo-getdir) · [English](EN-UO-Topic-movement#uo-getdir) · [Deutsch](DE-UO-Topic-movement#uo-getdir) · [Français](FR-UO-Topic-movement#uo-getdir) · [Italiano](IT-UO-Topic-movement#uo-getdir) · [Español](ES-UO-Topic-movement#uo-getdir) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getdir) · [日本語](JA-UO-Topic-movement#uo-getdir) · [한국어](KO-UO-Topic-movement#uo-getdir)
 
 <a name="uo-getdir-firme-c"></a>
 ### Firme C#
@@ -1973,8 +1973,8 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](IT-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuogetdir).
-- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](IT-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuogetdir-1): `GetDir("self")`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](IT-Runtime-Helpers-F#helper-f980607d06f5862f).
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](IT-Runtime-Helpers-F#helper-fd1142a34d004147): `GetDir("self")`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -1990,8 +1990,8 @@ public int GetDir() => GetDir("self");
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](IT-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuogetdir).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](IT-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetdir): `bridge.GetDir(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](IT-Runtime-Helpers-5#helper-524e6476c4489f1e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](IT-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(id)`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -2007,9 +2007,9 @@ public int GetDir(int id) => bridge.GetDir(id);
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](IT-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuogetdir-1).
-- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](IT-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuogetdir): `GetDir(GetObject(id))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](IT-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](IT-Runtime-Helpers-F#helper-fd1142a34d004147).
+- [`InjectionScript.Runtime.InjectionApiUO.GetDir`](IT-Runtime-Helpers-5#helper-524e6476c4489f1e): `GetDir(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](IT-Runtime-Helpers-6#helper-6f285ee84aba557a): `GetObject(id)`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -2024,7 +2024,7 @@ public int GetDir(string id) => GetDir(GetObject(id));
 <a name="uo-getdirection"></a>
 ## UO.GetDirection
 
-[Українська](UO-Topic-movement#uogetdirection) · [Русский](RU-UO-Topic-movement#uogetdirection) · [English](EN-UO-Topic-movement#uogetdirection) · [Deutsch](DE-UO-Topic-movement#uogetdirection) · [Français](FR-UO-Topic-movement#uogetdirection) · [Italiano](IT-UO-Topic-movement#uogetdirection) · [Español](ES-UO-Topic-movement#uogetdirection) · [繁體中文](ZH-TW-UO-Topic-movement#uogetdirection) · [日本語](JA-UO-Topic-movement#uogetdirection) · [한국어](KO-UO-Topic-movement#uogetdirection)
+[Українська](UO-Topic-movement#uo-getdirection) · [Русский](RU-UO-Topic-movement#uo-getdirection) · [English](EN-UO-Topic-movement#uo-getdirection) · [Deutsch](DE-UO-Topic-movement#uo-getdirection) · [Français](FR-UO-Topic-movement#uo-getdirection) · [Italiano](IT-UO-Topic-movement#uo-getdirection) · [Español](ES-UO-Topic-movement#uo-getdirection) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getdirection) · [日本語](JA-UO-Topic-movement#uo-getdirection) · [한국어](KO-UO-Topic-movement#uo-getdirection)
 
 <a name="uo-getdirection-firme-c"></a>
 ### Firme C#
@@ -2165,9 +2165,9 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDirection]`](IT-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-getdirection).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](IT-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetdir): `bridge.GetDir(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](IT-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDirection]`](Runtime-Helpers-E.md#helper-e83f04da6df95964).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](IT-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](IT-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
 
@@ -2178,7 +2178,7 @@ Codice interno di implementazione; non è uno script autonomo.
 ```
 
 **Creazione API:** Queste funzioni registrano l’API. Non vengono eseguite di nuovo a ogni chiamata del comando.
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](IT-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](IT-Runtime-Helpers-1#helper-1127a889e367028d).
 
 <a name="uo-getdirection-uogetdirectionobjid--uogetdirectionany"></a>
 #### `UO.GetDirection(objID)` — `UO.GetDirection(Any)`
@@ -2188,9 +2188,9 @@ Codice interno di implementazione; non è uno script autonomo.
 **Risultato:** `dynamic` / `Any`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-5).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](IT-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgegetdir): `bridge.GetDir(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-D#helper-d349da02eec52ab6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](IT-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -2205,7 +2205,7 @@ case "getdirection": return new InjectionValue(bridge.GetDir(Arg(0)));
 <a name="uo-getpatharray"></a>
 ## UO.GetPathArray
 
-[Українська](UO-Topic-movement#uogetpatharray) · [Русский](RU-UO-Topic-movement#uogetpatharray) · [English](EN-UO-Topic-movement#uogetpatharray) · [Deutsch](DE-UO-Topic-movement#uogetpatharray) · [Français](FR-UO-Topic-movement#uogetpatharray) · [Italiano](IT-UO-Topic-movement#uogetpatharray) · [Español](ES-UO-Topic-movement#uogetpatharray) · [繁體中文](ZH-TW-UO-Topic-movement#uogetpatharray) · [日本語](JA-UO-Topic-movement#uogetpatharray) · [한국어](KO-UO-Topic-movement#uogetpatharray)
+[Українська](UO-Topic-movement#uo-getpatharray) · [Русский](RU-UO-Topic-movement#uo-getpatharray) · [English](EN-UO-Topic-movement#uo-getpatharray) · [Deutsch](DE-UO-Topic-movement#uo-getpatharray) · [Français](FR-UO-Topic-movement#uo-getpatharray) · [Italiano](IT-UO-Topic-movement#uo-getpatharray) · [Español](ES-UO-Topic-movement#uo-getpatharray) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getpatharray) · [日本語](JA-UO-Topic-movement#uo-getpatharray) · [한국어](KO-UO-Topic-movement#uo-getpatharray)
 
 <a name="uo-getpatharray-firme-c"></a>
 ### Firme C#
@@ -2322,14 +2322,14 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `dynamic` / `Any`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-13).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-0#helper-084436625bc54921).
 - Mappa e X/Y/Z iniziali provengono dal personaggio; tolleranza Z: 255. moveThroughNPC imposta la soglia di stamina, moveOpenDoor permette il percorso attraverso le porte. GetPathArray non apre porte e non muove il personaggio.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](IT-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgegetx): `bridge.GetX(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](IT-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgegety): `bridge.GetY(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](IT-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgegetz): `bridge.GetZ(bridge.Self)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](IT-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](IT-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeworldnumber): `bridge.WorldNumber`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](IT-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](IT-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](IT-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(bridge.Self)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](IT-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](IT-Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -2348,7 +2348,7 @@ case "getpatharray":
 <a name="uo-getpatharray3d"></a>
 ## UO.GetPathArray3D
 
-[Українська](UO-Topic-movement#uogetpatharray3d-1) · [Русский](RU-UO-Topic-movement#uogetpatharray3d-1) · [English](EN-UO-Topic-movement#uogetpatharray3d-1) · [Deutsch](DE-UO-Topic-movement#uogetpatharray3d-1) · [Français](FR-UO-Topic-movement#uogetpatharray3d-1) · [Italiano](IT-UO-Topic-movement#uogetpatharray3d-1) · [Español](ES-UO-Topic-movement#uogetpatharray3d-1) · [繁體中文](ZH-TW-UO-Topic-movement#uogetpatharray3d-1) · [日本語](JA-UO-Topic-movement#uogetpatharray3d-1) · [한국어](KO-UO-Topic-movement#uogetpatharray3d-1)
+[Українська](UO-Topic-movement#uo-getpatharray3d) · [Русский](RU-UO-Topic-movement#uo-getpatharray3d) · [English](EN-UO-Topic-movement#uo-getpatharray3d) · [Deutsch](DE-UO-Topic-movement#uo-getpatharray3d) · [Français](FR-UO-Topic-movement#uo-getpatharray3d) · [Italiano](IT-UO-Topic-movement#uo-getpatharray3d) · [Español](ES-UO-Topic-movement#uo-getpatharray3d) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getpatharray3d) · [日本語](JA-UO-Topic-movement#uo-getpatharray3d) · [한국어](KO-UO-Topic-movement#uo-getpatharray3d)
 
 <a name="uo-getpatharray3d-firme-c"></a>
 ### Firme C#
@@ -2519,8 +2519,8 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `dynamic` / `Array`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](IT-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](IT-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](IT-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
 
@@ -2538,8 +2538,8 @@ values => CompactGetPathArray3D(values)
 **Risultato:** `dynamic` / `Array`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](IT-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](IT-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](IT-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
 
@@ -2557,8 +2557,8 @@ values => CompactGetPathArray3D(values)
 **Risultato:** `dynamic` / `Array`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](IT-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](IT-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](IT-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
 
@@ -2576,8 +2576,8 @@ values => CompactGetPathArray3D(values)
 **Risultato:** `dynamic` / `Array`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](IT-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](IT-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](IT-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
 
@@ -2595,8 +2595,8 @@ values => CompactGetPathArray3D(values)
 **Risultato:** `dynamic` / `Array`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](IT-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](IT-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](IT-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
 
@@ -2614,8 +2614,8 @@ values => CompactGetPathArray3D(values)
 **Risultato:** `dynamic` / `Array`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](IT-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](IT-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](IT-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
 
@@ -2633,8 +2633,8 @@ values => CompactGetPathArray3D(values)
 **Risultato:** `dynamic` / `Array`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](IT-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregister-getpatharray3d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](IT-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuocompactgetpatharray3d): `CompactGetPathArray3D(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](IT-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
 
@@ -2651,7 +2651,7 @@ values => CompactGetPathArray3D(values)
 <a name="uo-getrun"></a>
 ## UO.GetRun
 
-[Українська](UO-Topic-movement#uogetrun) · [Русский](RU-UO-Topic-movement#uogetrun) · [English](EN-UO-Topic-movement#uogetrun) · [Deutsch](DE-UO-Topic-movement#uogetrun) · [Français](FR-UO-Topic-movement#uogetrun) · [Italiano](IT-UO-Topic-movement#uogetrun) · [Español](ES-UO-Topic-movement#uogetrun) · [繁體中文](ZH-TW-UO-Topic-movement#uogetrun) · [日本語](JA-UO-Topic-movement#uogetrun) · [한국어](KO-UO-Topic-movement#uogetrun)
+[Українська](UO-Topic-movement#uo-getrun) · [Русский](RU-UO-Topic-movement#uo-getrun) · [English](EN-UO-Topic-movement#uo-getrun) · [Deutsch](DE-UO-Topic-movement#uo-getrun) · [Français](FR-UO-Topic-movement#uo-getrun) · [Italiano](IT-UO-Topic-movement#uo-getrun) · [Español](ES-UO-Topic-movement#uo-getrun) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getrun) · [日本語](JA-UO-Topic-movement#uo-getrun) · [한국어](KO-UO-Topic-movement#uo-getrun)
 
 <a name="uo-getrun-firme-c"></a>
 ### Firme C#
@@ -2812,9 +2812,9 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetRun`](IT-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuogetrun).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](IT-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgegetrun): `bridge.GetRun(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](IT-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetRun`](IT-Runtime-Helpers-7#helper-7a1dc780695f5b7f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](IT-Runtime-Helpers-A#helper-a10a815b62b6f713): `bridge.GetRun(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](IT-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -2830,9 +2830,9 @@ public int GetRun() => bridge.GetRun(bridge.Self);
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.GetRun`](IT-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuogetrun).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](IT-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgegetrun): `bridge.GetRun(GetObject(id))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](IT-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetRun`](IT-Runtime-Helpers-B#helper-b08929da7711b8ca).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](IT-Runtime-Helpers-A#helper-a10a815b62b6f713): `bridge.GetRun(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](IT-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -2847,7 +2847,7 @@ public int GetRun(InjectionValue id) => bridge.GetRun(GetObject(id));
 <a name="uo-getrunmounttimer"></a>
 ## UO.GetRunMountTimer
 
-[Українська](UO-Topic-movement#uogetrunmounttimer) · [Русский](RU-UO-Topic-movement#uogetrunmounttimer) · [English](EN-UO-Topic-movement#uogetrunmounttimer) · [Deutsch](DE-UO-Topic-movement#uogetrunmounttimer) · [Français](FR-UO-Topic-movement#uogetrunmounttimer) · [Italiano](IT-UO-Topic-movement#uogetrunmounttimer) · [Español](ES-UO-Topic-movement#uogetrunmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uogetrunmounttimer) · [日本語](JA-UO-Topic-movement#uogetrunmounttimer) · [한국어](KO-UO-Topic-movement#uogetrunmounttimer)
+[Українська](UO-Topic-movement#uo-getrunmounttimer) · [Русский](RU-UO-Topic-movement#uo-getrunmounttimer) · [English](EN-UO-Topic-movement#uo-getrunmounttimer) · [Deutsch](DE-UO-Topic-movement#uo-getrunmounttimer) · [Français](FR-UO-Topic-movement#uo-getrunmounttimer) · [Italiano](IT-UO-Topic-movement#uo-getrunmounttimer) · [Español](ES-UO-Topic-movement#uo-getrunmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getrunmounttimer) · [日本語](JA-UO-Topic-movement#uo-getrunmounttimer) · [한국어](KO-UO-Topic-movement#uo-getrunmounttimer)
 
 <a name="uo-getrunmounttimer-firme-c"></a>
 ### Firme C#
@@ -2979,7 +2979,7 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `dynamic` / `Any`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-10).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-3#helper-30b91a6684eafd46).
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -2994,7 +2994,7 @@ case "getrunmounttimer": return new InjectionValue(state.RunMountTimer);
 <a name="uo-getrununmounttimer"></a>
 ## UO.GetRunUnMountTimer
 
-[Українська](UO-Topic-movement#uogetrununmounttimer) · [Русский](RU-UO-Topic-movement#uogetrununmounttimer) · [English](EN-UO-Topic-movement#uogetrununmounttimer) · [Deutsch](DE-UO-Topic-movement#uogetrununmounttimer) · [Français](FR-UO-Topic-movement#uogetrununmounttimer) · [Italiano](IT-UO-Topic-movement#uogetrununmounttimer) · [Español](ES-UO-Topic-movement#uogetrununmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uogetrununmounttimer) · [日本語](JA-UO-Topic-movement#uogetrununmounttimer) · [한국어](KO-UO-Topic-movement#uogetrununmounttimer)
+[Українська](UO-Topic-movement#uo-getrununmounttimer) · [Русский](RU-UO-Topic-movement#uo-getrununmounttimer) · [English](EN-UO-Topic-movement#uo-getrununmounttimer) · [Deutsch](DE-UO-Topic-movement#uo-getrununmounttimer) · [Français](FR-UO-Topic-movement#uo-getrununmounttimer) · [Italiano](IT-UO-Topic-movement#uo-getrununmounttimer) · [Español](ES-UO-Topic-movement#uo-getrununmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getrununmounttimer) · [日本語](JA-UO-Topic-movement#uo-getrununmounttimer) · [한국어](KO-UO-Topic-movement#uo-getrununmounttimer)
 
 <a name="uo-getrununmounttimer-firme-c"></a>
 ### Firme C#
@@ -3126,7 +3126,7 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `dynamic` / `Any`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-7).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-D#helper-d1ff5c2d53324701).
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -3141,7 +3141,7 @@ case "getrununmounttimer": return new InjectionValue(state.RunUnmountTimer);
 <a name="uo-getwalkmounttimer"></a>
 ## UO.GetWalkMountTimer
 
-[Українська](UO-Topic-movement#uogetwalkmounttimer) · [Русский](RU-UO-Topic-movement#uogetwalkmounttimer) · [English](EN-UO-Topic-movement#uogetwalkmounttimer) · [Deutsch](DE-UO-Topic-movement#uogetwalkmounttimer) · [Français](FR-UO-Topic-movement#uogetwalkmounttimer) · [Italiano](IT-UO-Topic-movement#uogetwalkmounttimer) · [Español](ES-UO-Topic-movement#uogetwalkmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uogetwalkmounttimer) · [日本語](JA-UO-Topic-movement#uogetwalkmounttimer) · [한국어](KO-UO-Topic-movement#uogetwalkmounttimer)
+[Українська](UO-Topic-movement#uo-getwalkmounttimer) · [Русский](RU-UO-Topic-movement#uo-getwalkmounttimer) · [English](EN-UO-Topic-movement#uo-getwalkmounttimer) · [Deutsch](DE-UO-Topic-movement#uo-getwalkmounttimer) · [Français](FR-UO-Topic-movement#uo-getwalkmounttimer) · [Italiano](IT-UO-Topic-movement#uo-getwalkmounttimer) · [Español](ES-UO-Topic-movement#uo-getwalkmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getwalkmounttimer) · [日本語](JA-UO-Topic-movement#uo-getwalkmounttimer) · [한국어](KO-UO-Topic-movement#uo-getwalkmounttimer)
 
 <a name="uo-getwalkmounttimer-firme-c"></a>
 ### Firme C#
@@ -3274,7 +3274,7 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `dynamic` / `Any`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-10).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-9#helper-94b3a30973f11448).
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -3289,7 +3289,7 @@ case "getwalkmounttimer": return new InjectionValue(state.WalkMountTimer);
 <a name="uo-getwalkunmounttimer"></a>
 ## UO.GetWalkUnmountTimer
 
-[Українська](UO-Topic-movement#uogetwalkunmounttimer) · [Русский](RU-UO-Topic-movement#uogetwalkunmounttimer) · [English](EN-UO-Topic-movement#uogetwalkunmounttimer) · [Deutsch](DE-UO-Topic-movement#uogetwalkunmounttimer) · [Français](FR-UO-Topic-movement#uogetwalkunmounttimer) · [Italiano](IT-UO-Topic-movement#uogetwalkunmounttimer) · [Español](ES-UO-Topic-movement#uogetwalkunmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uogetwalkunmounttimer) · [日本語](JA-UO-Topic-movement#uogetwalkunmounttimer) · [한국어](KO-UO-Topic-movement#uogetwalkunmounttimer)
+[Українська](UO-Topic-movement#uo-getwalkunmounttimer) · [Русский](RU-UO-Topic-movement#uo-getwalkunmounttimer) · [English](EN-UO-Topic-movement#uo-getwalkunmounttimer) · [Deutsch](DE-UO-Topic-movement#uo-getwalkunmounttimer) · [Français](FR-UO-Topic-movement#uo-getwalkunmounttimer) · [Italiano](IT-UO-Topic-movement#uo-getwalkunmounttimer) · [Español](ES-UO-Topic-movement#uo-getwalkunmounttimer) · [繁體中文](ZH-TW-UO-Topic-movement#uo-getwalkunmounttimer) · [日本語](JA-UO-Topic-movement#uo-getwalkunmounttimer) · [한국어](KO-UO-Topic-movement#uo-getwalkunmounttimer)
 
 <a name="uo-getwalkunmounttimer-firme-c"></a>
 ### Firme C#
@@ -3422,7 +3422,7 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `dynamic` / `Any`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-10).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-8#helper-8a6f53c3b388b9ba).
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -3437,7 +3437,7 @@ case "getwalkunmounttimer": return new InjectionValue(state.WalkUnmountTimer);
 <a name="uo-ismoving"></a>
 ## UO.IsMoving
 
-[Українська](UO-Topic-movement#uoismoving) · [Русский](RU-UO-Topic-movement#uoismoving) · [English](EN-UO-Topic-movement#uoismoving) · [Deutsch](DE-UO-Topic-movement#uoismoving) · [Français](FR-UO-Topic-movement#uoismoving) · [Italiano](IT-UO-Topic-movement#uoismoving) · [Español](ES-UO-Topic-movement#uoismoving) · [繁體中文](ZH-TW-UO-Topic-movement#uoismoving) · [日本語](JA-UO-Topic-movement#uoismoving) · [한국어](KO-UO-Topic-movement#uoismoving)
+[Українська](UO-Topic-movement#uo-ismoving) · [Русский](RU-UO-Topic-movement#uo-ismoving) · [English](EN-UO-Topic-movement#uo-ismoving) · [Deutsch](DE-UO-Topic-movement#uo-ismoving) · [Français](FR-UO-Topic-movement#uo-ismoving) · [Italiano](IT-UO-Topic-movement#uo-ismoving) · [Español](ES-UO-Topic-movement#uo-ismoving) · [繁體中文](ZH-TW-UO-Topic-movement#uo-ismoving) · [日本語](JA-UO-Topic-movement#uo-ismoving) · [한국어](KO-UO-Topic-movement#uo-ismoving)
 
 <a name="uo-ismoving-firme-c"></a>
 ### Firme C#
@@ -3446,7 +3446,7 @@ case "getwalkunmounttimer": return new InjectionValue(state.WalkUnmountTimer);
 int UO.IsMoving();
 ```
 
-Controlla il movimento del tuo personaggio.
+Legge lo spostamento attuale del personaggio sulla mappa del client.
 
 <a name="uo-ismoving-parametri"></a>
 ### Parametri
@@ -3456,7 +3456,7 @@ Non ci sono parametri.
 <a name="uo-ismoving-valore-restituito"></a>
 ### Valore restituito
 
-int bool (1/0): 1 - Pathfinder automatico è attivo o ci sono ancora passaggi nella coda del personaggio; 0 - mancano entrambi oppure il personaggio non è caricato. Questa non è una conferma del raggiungimento di un obiettivo o del numero di passaggi.
+Restituisce un intero. `1` indica un passo verso un’altra casella. `0` indica che il personaggio è fermo, si gira sul posto o attende il calcolo del percorso.
 
 Il risultato del comando è un flag numerico: 1 significa una condizione soddisfatta, 0 significa una condizione non soddisfatta. Dopo var risultato = comando(...) controlla se (risultato != 0) o se (risultato == 0). Salva il risultato di una chiamata: una chiamata ripetuta può eseguire nuovamente l'azione o leggere lo stato che è già cambiato.
 
@@ -3587,8 +3587,8 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.IsMoving`](IT-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoismoving).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](IT-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeismoving): `bridge.IsMoving()`.
+- [`InjectionScript.Runtime.InjectionApiUO.IsMoving`](IT-Runtime-Helpers-3#helper-3926f7f50155d8c9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](IT-Runtime-Helpers-F#helper-f441b7694ce5c2a7): `bridge.IsMoving()`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -3603,7 +3603,7 @@ public int IsMoving() => bridge.IsMoving();
 <a name="uo-isrunning"></a>
 ## UO.IsRunning
 
-[Українська](UO-Topic-movement#uoisrunning) · [Русский](RU-UO-Topic-movement#uoisrunning) · [English](EN-UO-Topic-movement#uoisrunning) · [Deutsch](DE-UO-Topic-movement#uoisrunning) · [Français](FR-UO-Topic-movement#uoisrunning) · [Italiano](IT-UO-Topic-movement#uoisrunning) · [Español](ES-UO-Topic-movement#uoisrunning) · [繁體中文](ZH-TW-UO-Topic-movement#uoisrunning) · [日本語](JA-UO-Topic-movement#uoisrunning) · [한국어](KO-UO-Topic-movement#uoisrunning)
+[Українська](UO-Topic-movement#uo-isrunning) · [Русский](RU-UO-Topic-movement#uo-isrunning) · [English](EN-UO-Topic-movement#uo-isrunning) · [Deutsch](DE-UO-Topic-movement#uo-isrunning) · [Français](FR-UO-Topic-movement#uo-isrunning) · [Italiano](IT-UO-Topic-movement#uo-isrunning) · [Español](ES-UO-Topic-movement#uo-isrunning) · [繁體中文](ZH-TW-UO-Topic-movement#uo-isrunning) · [日本語](JA-UO-Topic-movement#uo-isrunning) · [한국어](KO-UO-Topic-movement#uo-isrunning)
 
 <a name="uo-isrunning-firme-c"></a>
 ### Firme C#
@@ -3763,10 +3763,10 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-17).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](IT-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgegetrun): `bridge.GetRun(Arg(0, bridge.Self))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0, bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](IT-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-5#helper-5e617299a76d225d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetRun`](IT-Runtime-Helpers-A#helper-a10a815b62b6f713): `bridge.GetRun(Arg(0, bridge.Self))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0, bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](IT-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -3781,7 +3781,7 @@ case "isrunning": return new InjectionValue(bridge.GetRun(Arg(0, bridge.Self)));
 <a name="uo-laststepquseddoor"></a>
 ## UO.LastStepQUsedDoor
 
-[Українська](UO-Topic-movement#uolaststepquseddoor) · [Русский](RU-UO-Topic-movement#uolaststepquseddoor) · [English](EN-UO-Topic-movement#uolaststepquseddoor) · [Deutsch](DE-UO-Topic-movement#uolaststepquseddoor) · [Français](FR-UO-Topic-movement#uolaststepquseddoor) · [Italiano](IT-UO-Topic-movement#uolaststepquseddoor) · [Español](ES-UO-Topic-movement#uolaststepquseddoor) · [繁體中文](ZH-TW-UO-Topic-movement#uolaststepquseddoor) · [日本語](JA-UO-Topic-movement#uolaststepquseddoor) · [한국어](KO-UO-Topic-movement#uolaststepquseddoor)
+[Українська](UO-Topic-movement#uo-laststepquseddoor) · [Русский](RU-UO-Topic-movement#uo-laststepquseddoor) · [English](EN-UO-Topic-movement#uo-laststepquseddoor) · [Deutsch](DE-UO-Topic-movement#uo-laststepquseddoor) · [Français](FR-UO-Topic-movement#uo-laststepquseddoor) · [Italiano](IT-UO-Topic-movement#uo-laststepquseddoor) · [Español](ES-UO-Topic-movement#uo-laststepquseddoor) · [繁體中文](ZH-TW-UO-Topic-movement#uo-laststepquseddoor) · [日本語](JA-UO-Topic-movement#uo-laststepquseddoor) · [한국어](KO-UO-Topic-movement#uo-laststepquseddoor)
 
 <a name="uo-laststepquseddoor-firme-c"></a>
 ### Firme C#
@@ -3909,8 +3909,8 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `dynamic` / `Any`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-17).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-F#helper-f6f5f16c273c671c).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -3930,8 +3930,8 @@ case "laststepquseddoor":
 **Risultato:** `dynamic` / `Any`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-17).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-F#helper-f6f5f16c273c671c).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -3950,7 +3950,7 @@ case "laststepquseddoor":
 <a name="uo-move"></a>
 ## UO.Move
 
-[Українська](UO-Topic-movement#uomove) · [Русский](RU-UO-Topic-movement#uomove) · [English](EN-UO-Topic-movement#uomove) · [Deutsch](DE-UO-Topic-movement#uomove) · [Français](FR-UO-Topic-movement#uomove) · [Italiano](IT-UO-Topic-movement#uomove) · [Español](ES-UO-Topic-movement#uomove) · [繁體中文](ZH-TW-UO-Topic-movement#uomove) · [日本語](JA-UO-Topic-movement#uomove) · [한국어](KO-UO-Topic-movement#uomove)
+[Українська](UO-Topic-movement#uo-move) · [Русский](RU-UO-Topic-movement#uo-move) · [English](EN-UO-Topic-movement#uo-move) · [Deutsch](DE-UO-Topic-movement#uo-move) · [Français](FR-UO-Topic-movement#uo-move) · [Italiano](IT-UO-Topic-movement#uo-move) · [Español](ES-UO-Topic-movement#uo-move) · [繁體中文](ZH-TW-UO-Topic-movement#uo-move) · [日本語](JA-UO-Topic-movement#uo-move) · [한국어](KO-UO-Topic-movement#uo-move)
 
 <a name="uo-move-firme-c"></a>
 ### Firme C#
@@ -3959,7 +3959,7 @@ case "laststepquseddoor":
 int UO.Move();
 ```
 
-Legge se esiste un percorso automatico o passaggi di caratteri non ancora completati.
+Legge lo spostamento attuale del personaggio sulla mappa del client.
 
 <a name="uo-move-parametri"></a>
 ### Parametri
@@ -3969,7 +3969,7 @@ Non ci sono parametri.
 <a name="uo-move-valore-restituito"></a>
 ### Valore restituito
 
-int 1 — Pathfinder è attivo o i passaggi rimangono nella coda di animazione del personaggio; 0 - mancano entrambi o il personaggio non è caricato. Questo non è il numero di passi, il risultato del raggiungimento di un obiettivo precedente o il segno di come si tiene premuto il mouse.
+Restituisce un intero. `1` indica un passo verso un’altra casella. `0` indica che il personaggio è fermo, si gira sul posto o attende il calcolo del percorso.
 
 Il risultato del comando è un flag numerico: 1 significa una condizione soddisfatta, 0 significa una condizione non soddisfatta. Dopo var risultato = comando(...) controlla se (risultato != 0) o se (risultato == 0). Salva il risultato di una chiamata: una chiamata ripetuta può eseguire nuovamente l'azione o leggere lo stato che è già cambiato.
 
@@ -4089,9 +4089,9 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.Move`](IT-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuomove).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Move`](IT-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgemove): `bridge.Move()`.
-- [`InjectionScript.Runtime.InjectionApiUO.Timer`](IT-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotimer): `Timer()`.
+- [`InjectionScript.Runtime.InjectionApiUO.Move`](IT-Runtime-Helpers-1#helper-154b50b709d95991).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Move`](IT-Runtime-Helpers-5#helper-51e2f2df2f86bdb0): `bridge.Move()`.
+- [`InjectionScript.Runtime.InjectionApiUO.Timer`](IT-Runtime-Helpers-D#helper-da88028ce0608a94): `Timer()`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -4118,7 +4118,7 @@ public int Move()
 <a name="uo-moveoff"></a>
 ## UO.MoveOff
 
-[Українська](UO-Topic-movement#uomoveoff) · [Русский](RU-UO-Topic-movement#uomoveoff) · [English](EN-UO-Topic-movement#uomoveoff) · [Deutsch](DE-UO-Topic-movement#uomoveoff) · [Français](FR-UO-Topic-movement#uomoveoff) · [Italiano](IT-UO-Topic-movement#uomoveoff) · [Español](ES-UO-Topic-movement#uomoveoff) · [繁體中文](ZH-TW-UO-Topic-movement#uomoveoff) · [日本語](JA-UO-Topic-movement#uomoveoff) · [한국어](KO-UO-Topic-movement#uomoveoff)
+[Українська](UO-Topic-movement#uo-moveoff) · [Русский](RU-UO-Topic-movement#uo-moveoff) · [English](EN-UO-Topic-movement#uo-moveoff) · [Deutsch](DE-UO-Topic-movement#uo-moveoff) · [Français](FR-UO-Topic-movement#uo-moveoff) · [Italiano](IT-UO-Topic-movement#uo-moveoff) · [Español](ES-UO-Topic-movement#uo-moveoff) · [繁體中文](ZH-TW-UO-Topic-movement#uo-moveoff) · [日本語](JA-UO-Topic-movement#uo-moveoff) · [한국어](KO-UO-Topic-movement#uo-moveoff)
 
 <a name="uo-moveoff-firme-c"></a>
 ### Firme C#
@@ -4127,7 +4127,6 @@ public int Move()
 void UO.MoveOff();
 ```
 
-Disabilita il movimento tramite i passi da tastiera dell’API.
 
 <a name="uo-moveoff-parametri"></a>
 ### Parametri
@@ -4169,7 +4168,6 @@ UO.MoveOff();
 **Parametri e flusso di esecuzione:**
 
 - Non ci sono argomenti.
-- Modifica il flag MoveEnabled e non restituisce alcun valore.
 
 ```csharp
 UO.MoveOff();
@@ -4225,8 +4223,8 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `void` / `Unit`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.MoveOff`](IT-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuomoveoff).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnableMove`](IT-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeenablemove): `bridge.EnableMove(false)`.
+- [`InjectionScript.Runtime.InjectionApiUO.MoveOff`](IT-Runtime-Helpers-E#helper-ea8c1cf03da978bf).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnableMove`](IT-Runtime-Helpers-4#helper-4522f6fec946a11c): `bridge.EnableMove(false)`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -4241,7 +4239,7 @@ public void MoveOff() => bridge.EnableMove(false);
 <a name="uo-moveon"></a>
 ## UO.MoveOn
 
-[Українська](UO-Topic-movement#uomoveon) · [Русский](RU-UO-Topic-movement#uomoveon) · [English](EN-UO-Topic-movement#uomoveon) · [Deutsch](DE-UO-Topic-movement#uomoveon) · [Français](FR-UO-Topic-movement#uomoveon) · [Italiano](IT-UO-Topic-movement#uomoveon) · [Español](ES-UO-Topic-movement#uomoveon) · [繁體中文](ZH-TW-UO-Topic-movement#uomoveon) · [日本語](JA-UO-Topic-movement#uomoveon) · [한국어](KO-UO-Topic-movement#uomoveon)
+[Українська](UO-Topic-movement#uo-moveon) · [Русский](RU-UO-Topic-movement#uo-moveon) · [English](EN-UO-Topic-movement#uo-moveon) · [Deutsch](DE-UO-Topic-movement#uo-moveon) · [Français](FR-UO-Topic-movement#uo-moveon) · [Italiano](IT-UO-Topic-movement#uo-moveon) · [Español](ES-UO-Topic-movement#uo-moveon) · [繁體中文](ZH-TW-UO-Topic-movement#uo-moveon) · [日本語](JA-UO-Topic-movement#uo-moveon) · [한국어](KO-UO-Topic-movement#uo-moveon)
 
 <a name="uo-moveon-firme-c"></a>
 ### Firme C#
@@ -4250,7 +4248,6 @@ public void MoveOff() => bridge.EnableMove(false);
 void UO.MoveOn();
 ```
 
-Abilita il movimento tramite i passi da tastiera dell’API.
 
 <a name="uo-moveon-parametri"></a>
 ### Parametri
@@ -4292,7 +4289,6 @@ UO.MoveOn();
 **Parametri e flusso di esecuzione:**
 
 - Non ci sono argomenti.
-- Modifica il flag MoveEnabled e non restituisce alcun valore.
 
 ```csharp
 UO.MoveOn();
@@ -4311,8 +4307,8 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `void` / `Unit`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.MoveOn`](IT-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuomoveon).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnableMove`](IT-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeenablemove): `bridge.EnableMove(true)`.
+- [`InjectionScript.Runtime.InjectionApiUO.MoveOn`](IT-Runtime-Helpers-3#helper-390b4557b5fb67a5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnableMove`](IT-Runtime-Helpers-4#helper-4522f6fec946a11c): `bridge.EnableMove(true)`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -4327,16 +4323,24 @@ public void MoveOn() => bridge.EnableMove(true);
 <a name="uo-movexy"></a>
 ## UO.MoveXY
 
-[Українська](UO-Topic-movement#uomovexy) · [Русский](RU-UO-Topic-movement#uomovexy) · [English](EN-UO-Topic-movement#uomovexy) · [Deutsch](DE-UO-Topic-movement#uomovexy) · [Français](FR-UO-Topic-movement#uomovexy) · [Italiano](IT-UO-Topic-movement#uomovexy) · [Español](ES-UO-Topic-movement#uomovexy) · [繁體中文](ZH-TW-UO-Topic-movement#uomovexy) · [日本語](JA-UO-Topic-movement#uomovexy) · [한국어](KO-UO-Topic-movement#uomovexy)
+[Українська](UO-Topic-movement#uo-movexy) · [Русский](RU-UO-Topic-movement#uo-movexy) · [English](EN-UO-Topic-movement#uo-movexy) · [Deutsch](DE-UO-Topic-movement#uo-movexy) · [Français](FR-UO-Topic-movement#uo-movexy) · [Italiano](IT-UO-Topic-movement#uo-movexy) · [Español](ES-UO-Topic-movement#uo-movexy) · [繁體中文](ZH-TW-UO-Topic-movement#uo-movexy) · [日本語](JA-UO-Topic-movement#uo-movexy) · [한국어](KO-UO-Topic-movement#uo-movexy)
 
 <a name="uo-movexy-firme-c"></a>
 ### Firme C#
 
 ```csharp
 dynamic UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running);
+int UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback);
+int UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout);
+int UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout, object? maxSteps);
+int UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout, object? maxSteps, object? maxDistance);
+int UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout, object? maxSteps, object? maxDistance, object? accuracyZ);
+int UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout, object? maxSteps, object? maxDistance, object? accuracyZ, object? avoidMobiles);
+int UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout, object? maxSteps, object? maxDistance, object? accuracyZ, object? avoidMobiles, object? openDoors);
+int UO.MoveXY(object? xdst, object? ydst, object? optimized, object? accuracy, object? running, object? stepCallback, object? timeout, object? maxSteps, object? maxDistance, object? accuracyZ, object? avoidMobiles, object? openDoors, object? stopOnStuck);
 ```
 
-Sposta il carattere su X/Y con cinque parametri richiesti e attende il risultato.
+Sposta il carattere su X/Y con cinque parametri richiesti e attende il risultato. Dopo i cinque argomenti obbligatori si possono passare fino a otto argomenti facoltativi nell’ordine indicato.
 
 <a name="uo-movexy-parametri"></a>
 ### Parametri
@@ -4346,6 +4350,14 @@ Sposta il carattere su X/Y con cinque parametri richiesti e attende il risultato
 - `optimized` - true - modalità normale di ricerca e controllo del percorso da seguire; false - euristica ridotta e controllo del passo più vicino. false non disabilita l'evitamento degli ostacoli.
 - `accuracy` — Tolleranza per X e Y nelle celle: entrambe le deviazioni devono rientrare in essa. Il valore è limitato all'intervallo 0..20; 0 richiede X/Y precisi.
 - `running` - true/1 - richiesta di esecuzione, false/0 - passo. I ritardi di movimento del server persistono; Non è un moltiplicatore di velocità.
+- `stepCallback` — Nome di una funzione registrata, richiamata dopo un cambio di posizione. Passa 0 o null, oppure ometti l’argomento, per disattivare il callback.
+- `timeout` - Limite di attesa opzionale in millisecondi; un argomento mancante, 0 e un valore negativo indicano l'assenza di questo limite aggiuntivo.
+- `maxSteps` — Limite opzionale dei cambiamenti di posizione osservati, non dei pacchetti di rete. 0/negativo/assente - senza questo limite. Potrebbero essere necessari diversi passaggi tra i sondaggi, quindi questo non è un contatore di cellule accurato.
+- `maxDistance` — Limite opzionale sulla distanza iniziale max(abs(dx),abs(dy)) dal bersaglio. 0/absence lo disabilita. Questa non è la deviazione consentita durante l'attraversamento e non la lunghezza del percorso trovato.
+- `accuracyZ` — Tolleranza altezza: abs (Z effettiva - Z richiesta), limitata da 0..255. Lo zero richiede un'altitudine precisa; 255 essenzialmente disabilita il limite Z. Per MoveXY la Z del bersaglio è uguale alla Z del personaggio quando viene evocato; la tolleranza predefinita è 255.
+- `avoidMobiles` — Flag opzionale: true impedisce di passare attraverso i caratteri presi in considerazione; false consente il tentativo. Senza argomento, viene utilizzato moveThroughNPC. Il server potrebbe ancora negare l'accesso.
+- `openDoors` — Flag opzionale per l'apertura delle porte lungo il percorso. Senza argomento, viene utilizzato moveOpenDoor; true non fornisce l'accesso alle porte chiuse.
+- `stopOnStuck` - true completa il movimento con 0, se dopo aver pianificato circa 1000 ms X/Y/Z non sono cambiati. Le porzioni attive di ricerca e ricalcolo reimpostano questo timer; il timeout separato continua a funzionare. L'impostazione predefinita è false.
 
 <a name="uo-movexy-valore-restituito"></a>
 ### Valore restituito
@@ -4366,9 +4378,10 @@ Il risultato del comando è un flag numerico: 1 significa una condizione soddisf
 - Il risultato tiene conto della posizione locale del cliente; è ancora possibile la successiva correzione del server. L'esecuzione di comandi di movimento concorrenti da routine diverse modifica il percorso generale del personaggio.
 - Le impostazioni moveCheckStamina, moveExitOnDisconnect, moveOpenDoor, moveThroughCorner, moveThroughNPC, moveHeuristicMult, moveTurnCost e moveBetweenTwoCorners influiscono sulle prestazioni. Gli espliciti avoidMobiles/openDoors sovrascrivono i valori corrispondenti per questa chiamata.
 - Il risultato 0 non indica la causa esatta. Controlla le coordinate, la connessione, la resistenza e il registro; non ripetere il movimento all'infinito senza UO.Wait e un limite di tentativi.
-- Il target Z viene preso quando viene chiamato, tolleranza Z=255. Usare MoveXYZ per specificare esplicitamente l’altezza della destinazione.
 - Il bridge principale registra il numero di richiesta, le istanze del giocatore/Pathfinder/della mappa e l'indice della mappa. Una nuova richiesta, cambio di contesto o rifiuto definitivo dà 0; il controllo viene ripetuto dopo la lettura delle coordinate e dell'ultima richiamata. Timeout, maxSteps e callback=0 interrompono solo la richiesta salvata, non una nuova rotta straniera. Temporaneamente Bloccato, mentre il recupero è ancora attivo, non perde il possesso: l'attesa continua. Per il bridge legacy esterno senza IApiMovementOwnershipBridge, viene mantenuto il meccanismo compatibile precedente.
 - Il Pathfinder generale memorizza fino a 8 divieti direzionali temporanei X/Y/Z per 2000 ms, solo in caso di movimento rifiutato della corrispondente richiesta attiva. Rotazione, sequenza sconosciuta, risincronizzazione e richiesta vecchia/estranea non creano tale divieto. Una nuova richiesta esterna e la perdita del contesto mappa/giocatore li cancella. La ricerca della geometria caricata tenta di aggirare la transizione; non conosce tutti gli ostacoli del server. Senza modificare X/Y/Z del giocatore, sono consentiti fino a 8 ricalcoli interni con una pausa di almeno 40 ms. Non esiste un percorso completo oppure il budget è esaurito: il percorso termina. L'attività coordinata viene quindi completata dopo l'elaborazione dei passaggi inviati; mobile-Follow potrebbe riprovare a causa del ritardo.
+
+Il callback del passo in C# è registrato esplicitamente tramite RegisterStepCallback(name, Func<int,int,int,bool>) o Func<int,int,int,int>. Le coordinate x/y/z vengono trasmesse come int; false/0 interrompe il percorso, true/numero diverso da zero continua. La registrazione è valida nell'esecuzione corrente e viene rilasciata con essa.
 
 <a name="uo-movexy-script-c-autonomi"></a>
 ### Script C# autonomi
@@ -4471,6 +4484,18 @@ class ScriptScenario
 }
 ```
 
+<a name="uo-movexy-stamina-timeout-example"></a>
+#### Esempio con controllo della resistenza e tempo massimo
+
+```csharp
+using (global::ClassicUO.CSharp.CSharpScriptContext.Current.RegisterStepCallback(
+    "AfterStep", (int x, int y, int z) => UO.Stamina() > 10))
+{
+    int arrived = UO.MoveXY(UO.GetX() + 2, UO.GetY(), true, 0, false, "AfterStep", 5000);
+    UO.Print("MoveXY: " + Convert.ToString(arrived));
+}
+```
+
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-movexy-implementazione-del-comando"></a>
 ### Implementazione del comando
@@ -4485,11 +4510,11 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `dynamic` / `Any`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-13).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::MoveTo`](IT-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitymoveto): `MoveTo(Arg(0), Arg(1), bridge.GetZ(bridge.Self), Arg(3), Arg(4) != 0, 255, Arg(2) != 0)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](IT-Runtime-Helpers-2#classicuogamemanagersclassicuoinjectionapibridgegetz): `bridge.GetZ(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](IT-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-1#helper-1d551c3e6f81d380).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::MoveTo`](IT-Runtime-Helpers-1#helper-199391bf84b8bf39): `MoveTo(Arg(0), Arg(1), bridge.GetZ(bridge.Self), Arg(3), Arg(4) != 0, 255, Arg(2) != 0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](IT-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](IT-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](IT-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -4506,7 +4531,7 @@ case "movexy":
 <a name="uo-movexyz"></a>
 ## UO.MoveXYZ
 
-[Українська](UO-Topic-movement#uomovexyz) · [Русский](RU-UO-Topic-movement#uomovexyz) · [English](EN-UO-Topic-movement#uomovexyz) · [Deutsch](DE-UO-Topic-movement#uomovexyz) · [Français](FR-UO-Topic-movement#uomovexyz) · [Italiano](IT-UO-Topic-movement#uomovexyz) · [Español](ES-UO-Topic-movement#uomovexyz) · [繁體中文](ZH-TW-UO-Topic-movement#uomovexyz) · [日本語](JA-UO-Topic-movement#uomovexyz) · [한국어](KO-UO-Topic-movement#uomovexyz)
+[Українська](UO-Topic-movement#uo-movexyz) · [Русский](RU-UO-Topic-movement#uo-movexyz) · [English](EN-UO-Topic-movement#uo-movexyz) · [Deutsch](DE-UO-Topic-movement#uo-movexyz) · [Français](FR-UO-Topic-movement#uo-movexyz) · [Italiano](IT-UO-Topic-movement#uo-movexyz) · [Español](ES-UO-Topic-movement#uo-movexyz) · [繁體中文](ZH-TW-UO-Topic-movement#uo-movexyz) · [日本語](JA-UO-Topic-movement#uo-movexyz) · [한국어](KO-UO-Topic-movement#uo-movexyz)
 
 <a name="uo-movexyz-firme-c"></a>
 ### Firme C#
@@ -4551,7 +4576,6 @@ Il risultato del comando è un flag numerico: 1 significa una condizione soddisf
 - Passo 4: Se un passo fallisce o si verifica un nuovo ostacolo, il cliente può ricalcolare il percorso dalla posizione attuale. I tentativi sono limitati. Quando si verifica un timeout o viene raggiunto il limite dei movimenti osservabili oltre il target, il movimento si ferma con 0.
 - Passaggio 5: al termine del movimento, confronta gli effettivi X/Y/Z del cliente con il target. Sono obbligatori sia abs(X-x)<=accuracyXY, abs(Y-y)<=accuracyXY che abs(Z-z)<=accuracyZ. Ad esempio, per il target 1279/540/20 con tolleranze 1 e 2 X=1278..1280, Y=539..541 sono adatti, Z=18..22.
 - La forma minima contiene sei argomenti: UO.MoveXYZ(1279,540,20,1,2,true). Ulteriori argomenti vengono aggiunti a destra nell'ordine timeout, maxSteps, avoidMobiles, openDoors. Per specificare openDoors è necessario superare anche le posizioni precedenti; gli spazi vuoti tra le virgole non sono supportati.
-- MoveXYZ prende l'altezza del target come terzo argomento. MoveXYZ non dispone di callback in questo runtime.
 - Il percorso appartiene alla procedura che lo ha avviato: il suo arresto di emergenza annulla il rimanente percorso automatico. Se un'altra corsa o un altro utente ha già sostituito il percorso, l'annullamento del proprietario precedente non influisce sul nuovo percorso. I passaggi già inviati non vengono richiamati.
 - SetBadLocation e SetBadObject vengono utilizzati come istantanea dei divieti del runtime corrente quando viene avviato il percorso. Vengono salvati durante il ricalcolo interno. La modifica o la cancellazione degli elenchi influisce sul percorso successivo, anziché sovrascriverne uno già in corso.
 - UO.LimitMove controlla la distanza: 2000 per impostazione iniziale, zero senza limite. Non esistono limiti nascosti di 4096 passi/nodi o 10000 nodi. Il lavoro procede in sezioni interrompibili. GetPathArray rispetta la soglia di stamina moveThroughNPC e moveOpenDoor.
@@ -4734,8 +4758,8 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](IT-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-movexyz).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](IT-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuocompactmovexyz): `CompactMoveXYZ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](IT-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
 
@@ -4753,8 +4777,8 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](IT-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-movexyz).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](IT-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuocompactmovexyz): `CompactMoveXYZ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](IT-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
 
@@ -4772,8 +4796,8 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](IT-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-movexyz).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](IT-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuocompactmovexyz): `CompactMoveXYZ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](IT-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
 
@@ -4791,8 +4815,8 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](IT-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-movexyz).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](IT-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuocompactmovexyz): `CompactMoveXYZ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](IT-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
 
@@ -4810,8 +4834,8 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](IT-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuoregister-movexyz).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](IT-Runtime-Helpers-B#injectionscriptruntimeinjectionapiuocompactmovexyz): `CompactMoveXYZ(values)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](IT-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
 
@@ -4828,7 +4852,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 <a name="uo-moverstop"></a>
 ## UO.MoverStop
 
-[Українська](UO-Topic-movement#uomoverstop) · [Русский](RU-UO-Topic-movement#uomoverstop) · [English](EN-UO-Topic-movement#uomoverstop) · [Deutsch](DE-UO-Topic-movement#uomoverstop) · [Français](FR-UO-Topic-movement#uomoverstop) · [Italiano](IT-UO-Topic-movement#uomoverstop) · [Español](ES-UO-Topic-movement#uomoverstop) · [繁體中文](ZH-TW-UO-Topic-movement#uomoverstop) · [日本語](JA-UO-Topic-movement#uomoverstop) · [한국어](KO-UO-Topic-movement#uomoverstop)
+[Українська](UO-Topic-movement#uo-moverstop) · [Русский](RU-UO-Topic-movement#uo-moverstop) · [English](EN-UO-Topic-movement#uo-moverstop) · [Deutsch](DE-UO-Topic-movement#uo-moverstop) · [Français](FR-UO-Topic-movement#uo-moverstop) · [Italiano](IT-UO-Topic-movement#uo-moverstop) · [Español](ES-UO-Topic-movement#uo-moverstop) · [繁體中文](ZH-TW-UO-Topic-movement#uo-moverstop) · [日本語](JA-UO-Topic-movement#uo-moverstop) · [한국어](KO-UO-Topic-movement#uo-moverstop)
 
 <a name="uo-moverstop-firme-c"></a>
 ### Firme C#
@@ -4960,8 +4984,8 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `void` / `Unit`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-12).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StopMoving`](IT-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgestopmoving): `bridge.StopMoving()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](IT-Runtime-Helpers-C#helper-cb77bbb81037f93d).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.StopMoving`](IT-Runtime-Helpers-F#helper-f8d64fb3c413a3c5): `bridge.StopMoving()`.
 
 Codice interno di implementazione; non è uno script autonomo.
 
@@ -4976,7 +5000,7 @@ case "moverstop": bridge.StopMoving(); return InjectionValue.Unit;
 <a name="uo-moving"></a>
 ## UO.Moving
 
-[Українська](UO-Topic-movement#uomoving) · [Русский](RU-UO-Topic-movement#uomoving) · [English](EN-UO-Topic-movement#uomoving) · [Deutsch](DE-UO-Topic-movement#uomoving) · [Français](FR-UO-Topic-movement#uomoving) · [Italiano](IT-UO-Topic-movement#uomoving) · [Español](ES-UO-Topic-movement#uomoving) · [繁體中文](ZH-TW-UO-Topic-movement#uomoving) · [日本語](JA-UO-Topic-movement#uomoving) · [한국어](KO-UO-Topic-movement#uomoving)
+[Українська](UO-Topic-movement#uo-moving) · [Русский](RU-UO-Topic-movement#uo-moving) · [English](EN-UO-Topic-movement#uo-moving) · [Deutsch](DE-UO-Topic-movement#uo-moving) · [Français](FR-UO-Topic-movement#uo-moving) · [Italiano](IT-UO-Topic-movement#uo-moving) · [Español](ES-UO-Topic-movement#uo-moving) · [繁體中文](ZH-TW-UO-Topic-movement#uo-moving) · [日本語](JA-UO-Topic-movement#uo-moving) · [한국어](KO-UO-Topic-movement#uo-moving)
 
 <a name="uo-moving-firme-c"></a>
 ### Firme C#
@@ -4985,7 +5009,7 @@ case "moverstop": bridge.StopMoving(); return InjectionValue.Unit;
 int UO.Moving();
 ```
 
-Controlla il movimento del tuo personaggio.
+Legge lo spostamento attuale del personaggio sulla mappa del client.
 
 <a name="uo-moving-parametri"></a>
 ### Parametri
@@ -4995,7 +5019,7 @@ Non ci sono parametri.
 <a name="uo-moving-valore-restituito"></a>
 ### Valore restituito
 
-int bool (1/0): 1 - Pathfinder automatico è attivo o ci sono ancora passaggi nella coda del personaggio; 0 - mancano entrambi oppure il personaggio non è caricato. Questa non è una conferma del raggiungimento di un obiettivo o del numero di passaggi.
+Restituisce un intero. `1` indica un passo verso un’altra casella. `0` indica che il personaggio è fermo, si gira sul posto o attende il calcolo del percorso.
 
 Il risultato del comando è un flag numerico: 1 significa una condizione soddisfatta, 0 significa una condizione non soddisfatta. Dopo var risultato = comando(...) controlla se (risultato != 0) o se (risultato == 0). Salva il risultato di una chiamata: una chiamata ripetuta può eseguire nuovamente l'azione o leggere lo stato che è già cambiato.
 
@@ -5126,8 +5150,8 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Moving]`](IT-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-moving).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](IT-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeismoving): `bridge.IsMoving()`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Moving]`](Runtime-Helpers-F.md#helper-f340681abf4115e4).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](IT-Runtime-Helpers-F#helper-f441b7694ce5c2a7): `bridge.IsMoving()`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
 
@@ -5138,7 +5162,7 @@ Codice interno di implementazione; non è uno script autonomo.
 ```
 
 **Creazione API:** Queste funzioni registrano l’API. Non vengono eseguite di nuovo a ogni chiamata del comando.
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](IT-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](IT-Runtime-Helpers-1#helper-1127a889e367028d).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 

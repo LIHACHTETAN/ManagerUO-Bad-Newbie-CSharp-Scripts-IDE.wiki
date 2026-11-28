@@ -75,7 +75,7 @@ Fumed 的 `92` 和 Holy 的 `97` 的空白未填補。
 
 要製作`Piano Parts`，需要特殊的`Piano Scheme`。 **英國**的商店NPC以`50 000 gp`的價格出售。名稱NPC，未提供確切的建築物和瓷磚座標。
 
-![從英國鋼琴計畫儲存NPC](images/aop/npc/npc-piano-scheme-britain.png)
+![從英國鋼琴計畫儲存NPC](../images/aop/npc/npc-piano-scheme-britain.png)
 
 截圖中顯示了商店、NPC在當地地圖上的位置以及`piano scheme at 50000gp`線路。
 

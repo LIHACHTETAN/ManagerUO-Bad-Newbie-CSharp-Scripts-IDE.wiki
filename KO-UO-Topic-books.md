@@ -10,18 +10,18 @@
 
 | 주제 | 명령 및 설명 |
 | --- | --- |
-| Read Page | [UO.BookGetPageText](KO-UO-Topic-books#uobookgetpagetext-1) |
-| Set Page | [UO.BookSetPageText](KO-UO-Topic-books#uobooksetpagetext-1) |
-| Set Header | [UO.BookSetHeader](KO-UO-Topic-books#uobooksetheader) |
-| Set Text | [UO.BookSetText](KO-UO-Topic-books#uobooksettext) |
-| Clear Text | [UO.BookClearText](KO-UO-Topic-books#uobookcleartext) |
+| Read Page | [UO.BookGetPageText](KO-UO-Topic-books#uo-bookgetpagetext) |
+| Set Page | [UO.BookSetPageText](KO-UO-Topic-books#uo-booksetpagetext) |
+| Set Header | [UO.BookSetHeader](KO-UO-Topic-books#uo-booksetheader) |
+| Set Text | [UO.BookSetText](KO-UO-Topic-books#uo-booksettext) |
+| Clear Text | [UO.BookClearText](KO-UO-Topic-books#uo-bookcleartext) |
 
 <a id="все-команды-темы"></a>
 ## 모든 테마 명령
 
 ### 도서 페이지
 
-[UO.BookGetPageText](KO-UO-Topic-books#uobookgetpagetext-1) · [UO.BookSetPageText](KO-UO-Topic-books#uobooksetpagetext-1) · [UO.BookSetHeader](KO-UO-Topic-books#uobooksetheader) · [UO.BookSetText](KO-UO-Topic-books#uobooksettext) · [UO.BookClearText](KO-UO-Topic-books#uobookcleartext)
+[UO.BookGetPageText](KO-UO-Topic-books#uo-bookgetpagetext) · [UO.BookSetPageText](KO-UO-Topic-books#uo-booksetpagetext) · [UO.BookSetHeader](KO-UO-Topic-books#uo-booksetheader) · [UO.BookSetText](KO-UO-Topic-books#uo-booksettext) · [UO.BookClearText](KO-UO-Topic-books#uo-bookcleartext)
 
 ## 주제에 대한 예
 
@@ -29,7 +29,7 @@
 
 ### UO.BookGetPageText
 
-[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-books#uobookgetpagetext-1)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-books#uo-bookgetpagetext)
 
 ```csharp
 var text = UO.BookGetPageText(1);
@@ -43,7 +43,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 
 ### UO.BookSetPageText
 
-[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-books#uobooksetpagetext-1)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-books#uo-booksetpagetext)
 
 ```csharp
 UO.BookSetPageText(2, "Camp A");
@@ -56,7 +56,7 @@ UO.BookSetPageText(2, "Camp A");
 <a name="uo-bookcleartext"></a>
 ## UO.BookClearText
 
-[Українська](UO-Topic-books#uobookcleartext) · [Русский](RU-UO-Topic-books#uobookcleartext) · [English](EN-UO-Topic-books#uobookcleartext) · [Deutsch](DE-UO-Topic-books#uobookcleartext) · [Français](FR-UO-Topic-books#uobookcleartext) · [Italiano](IT-UO-Topic-books#uobookcleartext) · [Español](ES-UO-Topic-books#uobookcleartext) · [繁體中文](ZH-TW-UO-Topic-books#uobookcleartext) · [日本語](JA-UO-Topic-books#uobookcleartext) · [한국어](KO-UO-Topic-books#uobookcleartext)
+[Українська](UO-Topic-books#uo-bookcleartext) · [Русский](RU-UO-Topic-books#uo-bookcleartext) · [English](EN-UO-Topic-books#uo-bookcleartext) · [Deutsch](DE-UO-Topic-books#uo-bookcleartext) · [Français](FR-UO-Topic-books#uo-bookcleartext) · [Italiano](IT-UO-Topic-books#uo-bookcleartext) · [Español](ES-UO-Topic-books#uo-bookcleartext) · [繁體中文](ZH-TW-UO-Topic-books#uo-bookcleartext) · [日本語](JA-UO-Topic-books#uo-bookcleartext) · [한국어](KO-UO-Topic-books#uo-bookcleartext)
 
 <a name="uo-bookcleartext-c-시그니처"></a>
 ### C# 시그니처
@@ -209,7 +209,7 @@ case "bookcleartext":
 <a name="uo-bookgetpagetext"></a>
 ## UO.BookGetPageText
 
-[Українська](UO-Topic-books#uobookgetpagetext-1) · [Русский](RU-UO-Topic-books#uobookgetpagetext-1) · [English](EN-UO-Topic-books#uobookgetpagetext-1) · [Deutsch](DE-UO-Topic-books#uobookgetpagetext-1) · [Français](FR-UO-Topic-books#uobookgetpagetext-1) · [Italiano](IT-UO-Topic-books#uobookgetpagetext-1) · [Español](ES-UO-Topic-books#uobookgetpagetext-1) · [繁體中文](ZH-TW-UO-Topic-books#uobookgetpagetext-1) · [日本語](JA-UO-Topic-books#uobookgetpagetext-1) · [한국어](KO-UO-Topic-books#uobookgetpagetext-1)
+[Українська](UO-Topic-books#uo-bookgetpagetext) · [Русский](RU-UO-Topic-books#uo-bookgetpagetext) · [English](EN-UO-Topic-books#uo-bookgetpagetext) · [Deutsch](DE-UO-Topic-books#uo-bookgetpagetext) · [Français](FR-UO-Topic-books#uo-bookgetpagetext) · [Italiano](IT-UO-Topic-books#uo-bookgetpagetext) · [Español](ES-UO-Topic-books#uo-bookgetpagetext) · [繁體中文](ZH-TW-UO-Topic-books#uo-bookgetpagetext) · [日本語](JA-UO-Topic-books#uo-bookgetpagetext) · [한국어](KO-UO-Topic-books#uo-bookgetpagetext)
 
 <a name="uo-bookgetpagetext-c-시그니처"></a>
 ### C# 시그니처
@@ -385,7 +385,7 @@ case "bookgetpagetext":
 <a name="uo-booksetheader"></a>
 ## UO.BookSetHeader
 
-[Українська](UO-Topic-books#uobooksetheader) · [Русский](RU-UO-Topic-books#uobooksetheader) · [English](EN-UO-Topic-books#uobooksetheader) · [Deutsch](DE-UO-Topic-books#uobooksetheader) · [Français](FR-UO-Topic-books#uobooksetheader) · [Italiano](IT-UO-Topic-books#uobooksetheader) · [Español](ES-UO-Topic-books#uobooksetheader) · [繁體中文](ZH-TW-UO-Topic-books#uobooksetheader) · [日本語](JA-UO-Topic-books#uobooksetheader) · [한국어](KO-UO-Topic-books#uobooksetheader)
+[Українська](UO-Topic-books#uo-booksetheader) · [Русский](RU-UO-Topic-books#uo-booksetheader) · [English](EN-UO-Topic-books#uo-booksetheader) · [Deutsch](DE-UO-Topic-books#uo-booksetheader) · [Français](FR-UO-Topic-books#uo-booksetheader) · [Italiano](IT-UO-Topic-books#uo-booksetheader) · [Español](ES-UO-Topic-books#uo-booksetheader) · [繁體中文](ZH-TW-UO-Topic-books#uo-booksetheader) · [日本語](JA-UO-Topic-books#uo-booksetheader) · [한국어](KO-UO-Topic-books#uo-booksetheader)
 
 <a name="uo-booksetheader-c-시그니처"></a>
 ### C# 시그니처
@@ -547,7 +547,7 @@ case "booksetheader":
 <a name="uo-booksetpagetext"></a>
 ## UO.BookSetPageText
 
-[Українська](UO-Topic-books#uobooksetpagetext-1) · [Русский](RU-UO-Topic-books#uobooksetpagetext-1) · [English](EN-UO-Topic-books#uobooksetpagetext-1) · [Deutsch](DE-UO-Topic-books#uobooksetpagetext-1) · [Français](FR-UO-Topic-books#uobooksetpagetext-1) · [Italiano](IT-UO-Topic-books#uobooksetpagetext-1) · [Español](ES-UO-Topic-books#uobooksetpagetext-1) · [繁體中文](ZH-TW-UO-Topic-books#uobooksetpagetext-1) · [日本語](JA-UO-Topic-books#uobooksetpagetext-1) · [한국어](KO-UO-Topic-books#uobooksetpagetext-1)
+[Українська](UO-Topic-books#uo-booksetpagetext) · [Русский](RU-UO-Topic-books#uo-booksetpagetext) · [English](EN-UO-Topic-books#uo-booksetpagetext) · [Deutsch](DE-UO-Topic-books#uo-booksetpagetext) · [Français](FR-UO-Topic-books#uo-booksetpagetext) · [Italiano](IT-UO-Topic-books#uo-booksetpagetext) · [Español](ES-UO-Topic-books#uo-booksetpagetext) · [繁體中文](ZH-TW-UO-Topic-books#uo-booksetpagetext) · [日本語](JA-UO-Topic-books#uo-booksetpagetext) · [한국어](KO-UO-Topic-books#uo-booksetpagetext)
 
 <a name="uo-booksetpagetext-c-시그니처"></a>
 ### C# 시그니처
@@ -745,7 +745,7 @@ case "booksetpagetext":
 <a name="uo-booksettext"></a>
 ## UO.BookSetText
 
-[Українська](UO-Topic-books#uobooksettext) · [Русский](RU-UO-Topic-books#uobooksettext) · [English](EN-UO-Topic-books#uobooksettext) · [Deutsch](DE-UO-Topic-books#uobooksettext) · [Français](FR-UO-Topic-books#uobooksettext) · [Italiano](IT-UO-Topic-books#uobooksettext) · [Español](ES-UO-Topic-books#uobooksettext) · [繁體中文](ZH-TW-UO-Topic-books#uobooksettext) · [日本語](JA-UO-Topic-books#uobooksettext) · [한국어](KO-UO-Topic-books#uobooksettext)
+[Українська](UO-Topic-books#uo-booksettext) · [Русский](RU-UO-Topic-books#uo-booksettext) · [English](EN-UO-Topic-books#uo-booksettext) · [Deutsch](DE-UO-Topic-books#uo-booksettext) · [Français](FR-UO-Topic-books#uo-booksettext) · [Italiano](IT-UO-Topic-books#uo-booksettext) · [Español](ES-UO-Topic-books#uo-booksettext) · [繁體中文](ZH-TW-UO-Topic-books#uo-booksettext) · [日本語](JA-UO-Topic-books#uo-booksettext) · [한국어](KO-UO-Topic-books#uo-booksettext)
 
 <a name="uo-booksettext-c-시그니처"></a>
 ### C# 시그니처

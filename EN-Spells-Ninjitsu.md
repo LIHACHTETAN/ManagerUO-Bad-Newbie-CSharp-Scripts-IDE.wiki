@@ -4,7 +4,7 @@
 
 [Home](EN-Home) · [Directories](EN-Reference-Catalogs)
 
-[All spells / All spells](EN-Spell-Catalog) · [UO.Cast](EN-UO-Topic-magic#uocast-1)
+[All spells / All spells](EN-Spell-Catalog) · [UO.Cast](EN-UO-Topic-magic#uo-cast)
 
 Full rules for choosing name, ID, target and column meanings: [spell catalog](EN-Spell-Catalog).
 
@@ -21,7 +21,7 @@ Full rules for choosing name, ID, target and column meanings: [spell catalog](EN
 
 ## Cast indicator
 
-In the Full edition, the indicator is provided for 3 of the 8 entries in this list. Bad Newbie settings allow you to set time by school and separately by spell. This is an estimate of the duration of the strip; it does not change the server casting speed and does not count down the duration of the effect/buff. In Classic without Bad Newbie the indicator is disabled.
+In the Full edition, the indicator is provided for 3 of the 8 entries in this list. BadNewbie settings allow you to set time by school and separately by spell. This is an estimate of the duration of the strip; it does not change the server casting speed and does not count down the duration of the effect/buff. In Classic without BadNewbie the indicator is disabled.
 
 Your caste is recognized by the spell number you send; alien - by the name or words received. Animation without exact words allows you to show only the general Casting, and not to guess the spell. If the server has not sent a suitable signal, the alien caste will not be recognized. The specified times require configuration for your server.
 

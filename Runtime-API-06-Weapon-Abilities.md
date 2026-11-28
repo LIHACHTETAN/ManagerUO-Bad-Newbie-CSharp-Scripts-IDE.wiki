@@ -7,7 +7,7 @@
 Кожна команда відкриває картку з C#-сигнатурами, параметрами та кількома самостійними прикладами.
 
 <a id="api-uo-getabilityid"></a>
-### [UO.GetAbilityID](UO-Topic-combat#uogetabilityid)
+### [UO.GetAbilityID](UO-Topic-combat#uo-getabilityid)
 
 [Бій](UO-Topic-combat)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-getabilityname"></a>
-### [UO.GetAbilityName](UO-Topic-combat#uogetabilityname)
+### [UO.GetAbilityName](UO-Topic-combat#uo-getabilityname)
 
 [Бій](UO-Topic-combat)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-getactiveability"></a>
-### [UO.GetActiveAbility](UO-Topic-combat#uogetactiveability)
+### [UO.GetActiveAbility](UO-Topic-combat#uo-getactiveability)
 
 [Бій](UO-Topic-combat)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-getweaponabilities"></a>
-### [UO.GetWeaponAbilities](UO-Topic-combat#uogetweaponabilities-1)
+### [UO.GetWeaponAbilities](UO-Topic-combat#uo-getweaponabilities)
 
 [Бій](UO-Topic-combat)
 
@@ -39,7 +39,7 @@ Bridge читає Player.Abilities, застосовує ((byte) value & 0x7F), 
 
 
 <a id="api-uo-useability"></a>
-### [UO.UseAbility](UO-Topic-combat#uouseability)
+### [UO.UseAbility](UO-Topic-combat#uo-useability)
 
 [Бій](UO-Topic-combat)
 
@@ -47,7 +47,7 @@ Bridge читає Player.Abilities, застосовує ((byte) value & 0x7F), 
 
 
 <a id="api-uo-useprimaryability"></a>
-### [UO.UsePrimaryAbility](UO-Topic-combat#uouseprimaryability)
+### [UO.UsePrimaryAbility](UO-Topic-combat#uo-useprimaryability)
 
 [Бій](UO-Topic-combat)
 
@@ -55,7 +55,7 @@ Bridge читає Player.Abilities, застосовує ((byte) value & 0x7F), 
 
 
 <a id="api-uo-usesecondaryability"></a>
-### [UO.UseSecondaryAbility](UO-Topic-combat#uousesecondaryability)
+### [UO.UseSecondaryAbility](UO-Topic-combat#uo-usesecondaryability)
 
 [Бій](UO-Topic-combat)
 

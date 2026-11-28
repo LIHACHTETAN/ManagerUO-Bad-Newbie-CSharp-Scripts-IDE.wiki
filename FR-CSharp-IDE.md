@@ -66,7 +66,7 @@ Dans le code `.cs` ou `.csproj` ordinaire, `Main` ou les instructions de niveau 
 
 <!-- SHARED_CSHARP_SESSION -->
 
-Client et Full_Client incluent les scripts C# et AutoLoad et partagent une session avec Manager. Fermer puis rouvrir la fenêtre du jeu conserve la connexion et les scripts en cours. Le C# Scripts IDE intégré est disponible dans Full_Client. Dans Client, gérez les scripts avec Manager et Macros ; activez ou désactivez C# et AutoLoad dans Bad Newbie.
+Full_Client comprend C# Scripts IDE, les scripts C# et AutoLoad. Lors du lancement depuis Manager, la fenêtre du jeu utilise la même session. Fermer puis rouvrir la fenêtre du jeu conserve la connexion et les scripts en cours. Les scripts peuvent être gérés avec Manager et Macros. C# et AutoLoad peuvent être activés ou désactivés dans BadNewbie.
 
 
 [Info / Hide / Mount / Global](FR-Information-and-Shared-Globals)
@@ -149,7 +149,7 @@ UO.SingleProcedurePerFile(true);
 
 ## Exemples C# autonomes
 
-Les sources locales Client et Full_Client contiennent 22 programmes autonomes lisibles dans `Project_Client/tests/CSharpLanguageSemantics/Scripts` et `Project_Full/tests/CSharpLanguageSemantics/Scripts`. Les résultats attendus figurent dans `language-cases.json`. La matrice comporte 88 cas : source ou forme compilée sérialisée, avec observation activée ou désactivée. Ces exemples ne prétendent pas couvrir tous les programmes possibles ni toute l’API .NET.
+Le dossier `Project_Full/tests/CSharpLanguageSemantics/Scripts` contient 22 programmes autonomes faciles à lire. Les résultats attendus figurent dans `language-cases.json`. La matrice comporte 88 cas : source ou forme compilée sérialisée, avec observation activée ou désactivée. Ces exemples ne prétendent pas couvrir tous les programmes possibles ni toute l’API .NET.
 
 <!-- CSHARP-CANCELLATION-CLEANUP -->
 ## Gestionnaires d’annulation CLR
@@ -201,5 +201,3 @@ Une commande isolée du chat modifie le contexte durable du moteur. Les commande
 La case C# IDE graphique commande l’éditeur et non l’exécution du moteur. L’autorisation explicite du module d’une session dans Manager est un contrôle distinct.
 
 [État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings)
-
-[Sessions de jeu et reconnexion](FR-Sessions-and-Reconnect) · [Numéros d’erreur et dépannage](FR-Errors)

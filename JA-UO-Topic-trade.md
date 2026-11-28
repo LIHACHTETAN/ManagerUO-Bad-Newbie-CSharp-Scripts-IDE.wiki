@@ -10,18 +10,18 @@
 
 |トピック |コマンドと説明 |
 | --- | --- |
-| IsTrade | [UO.IsTrade](JA-UO-Topic-trade#uoistrade) |
-|取引相手 | [UO.GetTradeOpponent](JA-UO-Topic-trade#uogettradeopponent) · [UO.GetTradeOpponentName](JA-UO-Topic-trade#uogettradeopponentname) ​​|
-|貿易コンテナ | [UO.GetTradeContainer](JA-UO-Topic-trade#uogettradecontainer-1) |
-| ConfirmTrade | [UO.ConfirmTrade](JA-UO-Topic-trade#uoconfirmtrade-1) |
-| CancelTrade | [UO.CancelTrade](JA-UO-Topic-trade#uocanceltrade) |
+| IsTrade | [UO.IsTrade](JA-UO-Topic-trade#uo-istrade) |
+|取引相手 | [UO.GetTradeOpponent](JA-UO-Topic-trade#uo-gettradeopponent) · [UO.GetTradeOpponentName](JA-UO-Topic-trade#uo-gettradeopponentname) ​​|
+|貿易コンテナ | [UO.GetTradeContainer](JA-UO-Topic-trade#uo-gettradecontainer) |
+| ConfirmTrade | [UO.ConfirmTrade](JA-UO-Topic-trade#uo-confirmtrade) |
+| CancelTrade | [UO.CancelTrade](JA-UO-Topic-trade#uo-canceltrade) |
 
 <a id="все-команды-темы"></a>
 ## すべてのテーマコマンド
 
 ### 安全な取引
 
-[UO.IsTrade](JA-UO-Topic-trade#uoistrade) · [UO.TradeCount](JA-UO-Topic-trade#uotradecount) · [UO.TradeCheck](JA-UO-Topic-trade#uotradecheck) · [UO.TradeContainer](JA-UO-Topic-trade#uotradecontainer) · [UO.GetTradeContainer](JA-UO-Topic-trade#uogettradecontainer-1) · [UO.TradeOpponent](JA-UO-Topic-trade#uotradeopponent) · [UO.GetTradeOpponent](JA-UO-Topic-trade#uogettradeopponent) · [UO.TradeName](JA-UO-Topic-trade#uotradename) · [UO.GetTradeOpponentName](JA-UO-Topic-trade#uogettradeopponentname) · [UO.ConfirmTrade](JA-UO-Topic-trade#uoconfirmtrade-1) · [UO.CancelTrade](JA-UO-Topic-trade#uocanceltrade)
+[UO.IsTrade](JA-UO-Topic-trade#uo-istrade) · [UO.TradeCount](JA-UO-Topic-trade#uo-tradecount) · [UO.TradeCheck](JA-UO-Topic-trade#uo-tradecheck) · [UO.TradeContainer](JA-UO-Topic-trade#uo-tradecontainer) · [UO.GetTradeContainer](JA-UO-Topic-trade#uo-gettradecontainer) · [UO.TradeOpponent](JA-UO-Topic-trade#uo-tradeopponent) · [UO.GetTradeOpponent](JA-UO-Topic-trade#uo-gettradeopponent) · [UO.TradeName](JA-UO-Topic-trade#uo-tradename) · [UO.GetTradeOpponentName](JA-UO-Topic-trade#uo-gettradeopponentname) · [UO.ConfirmTrade](JA-UO-Topic-trade#uo-confirmtrade) · [UO.CancelTrade](JA-UO-Topic-trade#uo-canceltrade)
 
 ## このトピックに関する例
 
@@ -29,7 +29,7 @@
 
 ### UO.GetTradeContainer
 
-[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-trade#uogettradecontainer-1)
+[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-trade#uo-gettradecontainer)
 
 ```csharp
 var value = UO.GetTradeContainer(1, 1);
@@ -40,7 +40,7 @@ string Hex(object? value) => Convert.ToInt64(value).ToString("X");
 
 ### UO.ConfirmTrade
 
-[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-trade#uoconfirmtrade-1)
+[パラメータ、結果、およびすべてのシナリオ](JA-UO-Topic-trade#uo-confirmtrade)
 
 ```csharp
 var result = UO.ConfirmTrade(1);
@@ -59,7 +59,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 <a name="uo-canceltrade"></a>
 ## UO.CancelTrade
 
-[Українська](UO-Topic-trade#uocanceltrade) · [Русский](RU-UO-Topic-trade#uocanceltrade) · [English](EN-UO-Topic-trade#uocanceltrade) · [Deutsch](DE-UO-Topic-trade#uocanceltrade) · [Français](FR-UO-Topic-trade#uocanceltrade) · [Italiano](IT-UO-Topic-trade#uocanceltrade) · [Español](ES-UO-Topic-trade#uocanceltrade) · [繁體中文](ZH-TW-UO-Topic-trade#uocanceltrade) · [日本語](JA-UO-Topic-trade#uocanceltrade) · [한국어](KO-UO-Topic-trade#uocanceltrade)
+[Українська](UO-Topic-trade#uo-canceltrade) · [Русский](RU-UO-Topic-trade#uo-canceltrade) · [English](EN-UO-Topic-trade#uo-canceltrade) · [Deutsch](DE-UO-Topic-trade#uo-canceltrade) · [Français](FR-UO-Topic-trade#uo-canceltrade) · [Italiano](IT-UO-Topic-trade#uo-canceltrade) · [Español](ES-UO-Topic-trade#uo-canceltrade) · [繁體中文](ZH-TW-UO-Topic-trade#uo-canceltrade) · [日本語](JA-UO-Topic-trade#uo-canceltrade) · [한국어](KO-UO-Topic-trade#uo-canceltrade)
 
 <a name="uo-canceltrade-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -230,7 +230,7 @@ case "canceltrade": return new InjectionValue(bridge.CancelTrade(Arg(0)));
 <a name="uo-confirmtrade"></a>
 ## UO.ConfirmTrade
 
-[Українська](UO-Topic-trade#uoconfirmtrade-1) · [Русский](RU-UO-Topic-trade#uoconfirmtrade-1) · [English](EN-UO-Topic-trade#uoconfirmtrade-1) · [Deutsch](DE-UO-Topic-trade#uoconfirmtrade-1) · [Français](FR-UO-Topic-trade#uoconfirmtrade-1) · [Italiano](IT-UO-Topic-trade#uoconfirmtrade-1) · [Español](ES-UO-Topic-trade#uoconfirmtrade-1) · [繁體中文](ZH-TW-UO-Topic-trade#uoconfirmtrade-1) · [日本語](JA-UO-Topic-trade#uoconfirmtrade-1) · [한국어](KO-UO-Topic-trade#uoconfirmtrade-1)
+[Українська](UO-Topic-trade#uo-confirmtrade) · [Русский](RU-UO-Topic-trade#uo-confirmtrade) · [English](EN-UO-Topic-trade#uo-confirmtrade) · [Deutsch](DE-UO-Topic-trade#uo-confirmtrade) · [Français](FR-UO-Topic-trade#uo-confirmtrade) · [Italiano](IT-UO-Topic-trade#uo-confirmtrade) · [Español](ES-UO-Topic-trade#uo-confirmtrade) · [繁體中文](ZH-TW-UO-Topic-trade#uo-confirmtrade) · [日本語](JA-UO-Topic-trade#uo-confirmtrade) · [한국어](KO-UO-Topic-trade#uo-confirmtrade)
 
 <a name="uo-confirmtrade-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -401,7 +401,7 @@ case "confirmtrade": return new InjectionValue(bridge.ConfirmTrade(Arg(0)));
 <a name="uo-gettradecontainer"></a>
 ## UO.GetTradeContainer
 
-[Українська](UO-Topic-trade#uogettradecontainer-1) · [Русский](RU-UO-Topic-trade#uogettradecontainer-1) · [English](EN-UO-Topic-trade#uogettradecontainer-1) · [Deutsch](DE-UO-Topic-trade#uogettradecontainer-1) · [Français](FR-UO-Topic-trade#uogettradecontainer-1) · [Italiano](IT-UO-Topic-trade#uogettradecontainer-1) · [Español](ES-UO-Topic-trade#uogettradecontainer-1) · [繁體中文](ZH-TW-UO-Topic-trade#uogettradecontainer-1) · [日本語](JA-UO-Topic-trade#uogettradecontainer-1) · [한국어](KO-UO-Topic-trade#uogettradecontainer-1)
+[Українська](UO-Topic-trade#uo-gettradecontainer) · [Русский](RU-UO-Topic-trade#uo-gettradecontainer) · [English](EN-UO-Topic-trade#uo-gettradecontainer) · [Deutsch](DE-UO-Topic-trade#uo-gettradecontainer) · [Français](FR-UO-Topic-trade#uo-gettradecontainer) · [Italiano](IT-UO-Topic-trade#uo-gettradecontainer) · [Español](ES-UO-Topic-trade#uo-gettradecontainer) · [繁體中文](ZH-TW-UO-Topic-trade#uo-gettradecontainer) · [日本語](JA-UO-Topic-trade#uo-gettradecontainer) · [한국어](KO-UO-Topic-trade#uo-gettradecontainer)
 
 <a name="uo-gettradecontainer-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -560,7 +560,7 @@ case "gettradecontainer": return new InjectionValue(bridge.GetTradeContainer(Arg
 <a name="uo-gettradeopponent"></a>
 ## UO.GetTradeOpponent
 
-[Українська](UO-Topic-trade#uogettradeopponent) · [Русский](RU-UO-Topic-trade#uogettradeopponent) · [English](EN-UO-Topic-trade#uogettradeopponent) · [Deutsch](DE-UO-Topic-trade#uogettradeopponent) · [Français](FR-UO-Topic-trade#uogettradeopponent) · [Italiano](IT-UO-Topic-trade#uogettradeopponent) · [Español](ES-UO-Topic-trade#uogettradeopponent) · [繁體中文](ZH-TW-UO-Topic-trade#uogettradeopponent) · [日本語](JA-UO-Topic-trade#uogettradeopponent) · [한국어](KO-UO-Topic-trade#uogettradeopponent)
+[Українська](UO-Topic-trade#uo-gettradeopponent) · [Русский](RU-UO-Topic-trade#uo-gettradeopponent) · [English](EN-UO-Topic-trade#uo-gettradeopponent) · [Deutsch](DE-UO-Topic-trade#uo-gettradeopponent) · [Français](FR-UO-Topic-trade#uo-gettradeopponent) · [Italiano](IT-UO-Topic-trade#uo-gettradeopponent) · [Español](ES-UO-Topic-trade#uo-gettradeopponent) · [繁體中文](ZH-TW-UO-Topic-trade#uo-gettradeopponent) · [日本語](JA-UO-Topic-trade#uo-gettradeopponent) · [한국어](KO-UO-Topic-trade#uo-gettradeopponent)
 
 <a name="uo-gettradeopponent-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -722,7 +722,7 @@ case "gettradeopponent": return new InjectionValue(bridge.GetTradeOpponent(Arg(0
 <a name="uo-gettradeopponentname"></a>
 ## UO.GetTradeOpponentName
 
-[Українська](UO-Topic-trade#uogettradeopponentname) · [Русский](RU-UO-Topic-trade#uogettradeopponentname) · [English](EN-UO-Topic-trade#uogettradeopponentname) · [Deutsch](DE-UO-Topic-trade#uogettradeopponentname) · [Français](FR-UO-Topic-trade#uogettradeopponentname) · [Italiano](IT-UO-Topic-trade#uogettradeopponentname) · [Español](ES-UO-Topic-trade#uogettradeopponentname) · [繁體中文](ZH-TW-UO-Topic-trade#uogettradeopponentname) · [日本語](JA-UO-Topic-trade#uogettradeopponentname) · [한국어](KO-UO-Topic-trade#uogettradeopponentname)
+[Українська](UO-Topic-trade#uo-gettradeopponentname) · [Русский](RU-UO-Topic-trade#uo-gettradeopponentname) · [English](EN-UO-Topic-trade#uo-gettradeopponentname) · [Deutsch](DE-UO-Topic-trade#uo-gettradeopponentname) · [Français](FR-UO-Topic-trade#uo-gettradeopponentname) · [Italiano](IT-UO-Topic-trade#uo-gettradeopponentname) · [Español](ES-UO-Topic-trade#uo-gettradeopponentname) · [繁體中文](ZH-TW-UO-Topic-trade#uo-gettradeopponentname) · [日本語](JA-UO-Topic-trade#uo-gettradeopponentname) · [한국어](KO-UO-Topic-trade#uo-gettradeopponentname)
 
 <a name="uo-gettradeopponentname-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -879,7 +879,7 @@ case "gettradeopponentname": return new InjectionValue(bridge.GetTradeOpponentNa
 <a name="uo-istrade"></a>
 ## UO.IsTrade
 
-[Українська](UO-Topic-trade#uoistrade) · [Русский](RU-UO-Topic-trade#uoistrade) · [English](EN-UO-Topic-trade#uoistrade) · [Deutsch](DE-UO-Topic-trade#uoistrade) · [Français](FR-UO-Topic-trade#uoistrade) · [Italiano](IT-UO-Topic-trade#uoistrade) · [Español](ES-UO-Topic-trade#uoistrade) · [繁體中文](ZH-TW-UO-Topic-trade#uoistrade) · [日本語](JA-UO-Topic-trade#uoistrade) · [한국어](KO-UO-Topic-trade#uoistrade)
+[Українська](UO-Topic-trade#uo-istrade) · [Русский](RU-UO-Topic-trade#uo-istrade) · [English](EN-UO-Topic-trade#uo-istrade) · [Deutsch](DE-UO-Topic-trade#uo-istrade) · [Français](FR-UO-Topic-trade#uo-istrade) · [Italiano](IT-UO-Topic-trade#uo-istrade) · [Español](ES-UO-Topic-trade#uo-istrade) · [繁體中文](ZH-TW-UO-Topic-trade#uo-istrade) · [日本語](JA-UO-Topic-trade#uo-istrade) · [한국어](KO-UO-Topic-trade#uo-istrade)
 
 <a name="uo-istrade-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1028,7 +1028,7 @@ case "istrade": return new InjectionValue(bridge.IsTrade());
 <a name="uo-tradecheck"></a>
 ## UO.TradeCheck
 
-[Українська](UO-Topic-trade#uotradecheck) · [Русский](RU-UO-Topic-trade#uotradecheck) · [English](EN-UO-Topic-trade#uotradecheck) · [Deutsch](DE-UO-Topic-trade#uotradecheck) · [Français](FR-UO-Topic-trade#uotradecheck) · [Italiano](IT-UO-Topic-trade#uotradecheck) · [Español](ES-UO-Topic-trade#uotradecheck) · [繁體中文](ZH-TW-UO-Topic-trade#uotradecheck) · [日本語](JA-UO-Topic-trade#uotradecheck) · [한국어](KO-UO-Topic-trade#uotradecheck)
+[Українська](UO-Topic-trade#uo-tradecheck) · [Русский](RU-UO-Topic-trade#uo-tradecheck) · [English](EN-UO-Topic-trade#uo-tradecheck) · [Deutsch](DE-UO-Topic-trade#uo-tradecheck) · [Français](FR-UO-Topic-trade#uo-tradecheck) · [Italiano](IT-UO-Topic-trade#uo-tradecheck) · [Español](ES-UO-Topic-trade#uo-tradecheck) · [繁體中文](ZH-TW-UO-Topic-trade#uo-tradecheck) · [日本語](JA-UO-Topic-trade#uo-tradecheck) · [한국어](KO-UO-Topic-trade#uo-tradecheck)
 
 <a name="uo-tradecheck-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1246,7 +1246,7 @@ public int TradeCheck(InjectionValue windowIndex, InjectionValue checkbox, Injec
 <a name="uo-tradecontainer"></a>
 ## UO.TradeContainer
 
-[Українська](UO-Topic-trade#uotradecontainer) · [Русский](RU-UO-Topic-trade#uotradecontainer) · [English](EN-UO-Topic-trade#uotradecontainer) · [Deutsch](DE-UO-Topic-trade#uotradecontainer) · [Français](FR-UO-Topic-trade#uotradecontainer) · [Italiano](IT-UO-Topic-trade#uotradecontainer) · [Español](ES-UO-Topic-trade#uotradecontainer) · [繁體中文](ZH-TW-UO-Topic-trade#uotradecontainer) · [日本語](JA-UO-Topic-trade#uotradecontainer) · [한국어](KO-UO-Topic-trade#uotradecontainer)
+[Українська](UO-Topic-trade#uo-tradecontainer) · [Русский](RU-UO-Topic-trade#uo-tradecontainer) · [English](EN-UO-Topic-trade#uo-tradecontainer) · [Deutsch](DE-UO-Topic-trade#uo-tradecontainer) · [Français](FR-UO-Topic-trade#uo-tradecontainer) · [Italiano](IT-UO-Topic-trade#uo-tradecontainer) · [Español](ES-UO-Topic-trade#uo-tradecontainer) · [繁體中文](ZH-TW-UO-Topic-trade#uo-tradecontainer) · [日本語](JA-UO-Topic-trade#uo-tradecontainer) · [한국어](KO-UO-Topic-trade#uo-tradecontainer)
 
 <a name="uo-tradecontainer-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1404,7 +1404,7 @@ public string TradeContainer(InjectionValue windowIndex) => NumberConversions.To
 <a name="uo-tradecount"></a>
 ## UO.TradeCount
 
-[Українська](UO-Topic-trade#uotradecount) · [Русский](RU-UO-Topic-trade#uotradecount) · [English](EN-UO-Topic-trade#uotradecount) · [Deutsch](DE-UO-Topic-trade#uotradecount) · [Français](FR-UO-Topic-trade#uotradecount) · [Italiano](IT-UO-Topic-trade#uotradecount) · [Español](ES-UO-Topic-trade#uotradecount) · [繁體中文](ZH-TW-UO-Topic-trade#uotradecount) · [日本語](JA-UO-Topic-trade#uotradecount) · [한국어](KO-UO-Topic-trade#uotradecount)
+[Українська](UO-Topic-trade#uo-tradecount) · [Русский](RU-UO-Topic-trade#uo-tradecount) · [English](EN-UO-Topic-trade#uo-tradecount) · [Deutsch](DE-UO-Topic-trade#uo-tradecount) · [Français](FR-UO-Topic-trade#uo-tradecount) · [Italiano](IT-UO-Topic-trade#uo-tradecount) · [Español](ES-UO-Topic-trade#uo-tradecount) · [繁體中文](ZH-TW-UO-Topic-trade#uo-tradecount) · [日本語](JA-UO-Topic-trade#uo-tradecount) · [한국어](KO-UO-Topic-trade#uo-tradecount)
 
 <a name="uo-tradecount-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1551,7 +1551,7 @@ public int TradeCount() => bridge.TradeCount();
 <a name="uo-tradename"></a>
 ## UO.TradeName
 
-[Українська](UO-Topic-trade#uotradename) · [Русский](RU-UO-Topic-trade#uotradename) · [English](EN-UO-Topic-trade#uotradename) · [Deutsch](DE-UO-Topic-trade#uotradename) · [Français](FR-UO-Topic-trade#uotradename) · [Italiano](IT-UO-Topic-trade#uotradename) · [Español](ES-UO-Topic-trade#uotradename) · [繁體中文](ZH-TW-UO-Topic-trade#uotradename) · [日本語](JA-UO-Topic-trade#uotradename) · [한국어](KO-UO-Topic-trade#uotradename)
+[Українська](UO-Topic-trade#uo-tradename) · [Русский](RU-UO-Topic-trade#uo-tradename) · [English](EN-UO-Topic-trade#uo-tradename) · [Deutsch](DE-UO-Topic-trade#uo-tradename) · [Français](FR-UO-Topic-trade#uo-tradename) · [Italiano](IT-UO-Topic-trade#uo-tradename) · [Español](ES-UO-Topic-trade#uo-tradename) · [繁體中文](ZH-TW-UO-Topic-trade#uo-tradename) · [日本語](JA-UO-Topic-trade#uo-tradename) · [한국어](KO-UO-Topic-trade#uo-tradename)
 
 <a name="uo-tradename-c-のシグネチャ"></a>
 ### C# のシグネチャ
@@ -1708,7 +1708,7 @@ public string TradeName(InjectionValue windowIndex) => bridge.TradeName(NumberCo
 <a name="uo-tradeopponent"></a>
 ## UO.TradeOpponent
 
-[Українська](UO-Topic-trade#uotradeopponent) · [Русский](RU-UO-Topic-trade#uotradeopponent) · [English](EN-UO-Topic-trade#uotradeopponent) · [Deutsch](DE-UO-Topic-trade#uotradeopponent) · [Français](FR-UO-Topic-trade#uotradeopponent) · [Italiano](IT-UO-Topic-trade#uotradeopponent) · [Español](ES-UO-Topic-trade#uotradeopponent) · [繁體中文](ZH-TW-UO-Topic-trade#uotradeopponent) · [日本語](JA-UO-Topic-trade#uotradeopponent) · [한국어](KO-UO-Topic-trade#uotradeopponent)
+[Українська](UO-Topic-trade#uo-tradeopponent) · [Русский](RU-UO-Topic-trade#uo-tradeopponent) · [English](EN-UO-Topic-trade#uo-tradeopponent) · [Deutsch](DE-UO-Topic-trade#uo-tradeopponent) · [Français](FR-UO-Topic-trade#uo-tradeopponent) · [Italiano](IT-UO-Topic-trade#uo-tradeopponent) · [Español](ES-UO-Topic-trade#uo-tradeopponent) · [繁體中文](ZH-TW-UO-Topic-trade#uo-tradeopponent) · [日本語](JA-UO-Topic-trade#uo-tradeopponent) · [한국어](KO-UO-Topic-trade#uo-tradeopponent)
 
 <a name="uo-tradeopponent-c-のシグネチャ"></a>
 ### C# のシグネチャ

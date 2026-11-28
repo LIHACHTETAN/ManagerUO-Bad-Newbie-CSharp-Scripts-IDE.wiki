@@ -115,7 +115,7 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.TicksUse`](FR-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoticksuse).
+- [`InjectionScript.Runtime.InjectionApiUO.TicksUse`](FR-Runtime-Helpers-8#helper-852f23a33a98af54).
 
 Code interne de l’implémentation ; ce n’est pas un script autonome.
 

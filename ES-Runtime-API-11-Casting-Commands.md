@@ -7,7 +7,7 @@
 Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos independientes.
 
 <a id="api-uo-cast"></a>
-### [UO.Cast](ES-UO-Topic-magic#uocast-1)
+### [UO.Cast](ES-UO-Topic-magic#uo-cast)
 
 [Magia](ES-UO-Topic-magic)
 
@@ -15,7 +15,7 @@ Solicita el uso de un hechizo por su nombre. Exactamente un parámetro: spellNam
 
 
 <a id="api-uo-castability"></a>
-### [UO.CastAbility](ES-UO-Topic-magic#uocastability)
+### [UO.CastAbility](ES-UO-Topic-magic#uo-castability)
 
 [Magia](ES-UO-Topic-magic)
 
@@ -23,7 +23,7 @@ Alterna la habilidad actualmente seleccionada del arma actual a través de UseAb
 
 
 <a id="api-uo-casttoobject"></a>
-### [UO.CastToObject](ES-UO-Topic-magic#uocasttoobject-1)
+### [UO.CastToObject](ES-UO-Topic-magic#uo-casttoobject)
 
 [Magia](ES-UO-Topic-magic)
 
@@ -31,7 +31,7 @@ Coloca un objetivo de objeto en espera y envía un hechizo por nombre o numéric
 
 
 <a id="api-uo-isactivespellability"></a>
-### [UO.IsActiveSpellAbility](ES-UO-Topic-magic#uoisactivespellability)
+### [UO.IsActiveSpellAbility](ES-UO-Topic-magic#uo-isactivespellability)
 
 [Magia](ES-UO-Topic-magic)
 
@@ -39,7 +39,7 @@ Comprueba si el servidor ha informado del estado activo de la habilidad/hechizo 
 
 
 <a id="api-uo-ticksspell"></a>
-### [UO.TicksSpell](ES-UO-Topic-magic#uoticksspell)
+### [UO.TicksSpell](ES-UO-Topic-magic#uo-ticksspell)
 
 [Magia](ES-UO-Topic-magic)
 

@@ -119,7 +119,7 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.TicksSpell`](KO-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoticksspell).
+- [`InjectionScript.Runtime.InjectionApiUO.TicksSpell`](KO-Runtime-Helpers-0#helper-0f7ee75cbf4705e0).
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 

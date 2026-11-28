@@ -15,7 +15,7 @@
 <a name="uo-maxstamina"></a>
 ## UO.MaxStamina
 
-[Українська](UO-Topic-character-Part-4#uomaxstamina) · [Русский](RU-UO-Topic-character-Part-4#uomaxstamina) · [English](EN-UO-Topic-character-Part-4#uomaxstamina) · [Deutsch](DE-UO-Topic-character-Part-4#uomaxstamina) · [Français](FR-UO-Topic-character-Part-4#uomaxstamina) · [Italiano](IT-UO-Topic-character-Part-4#uomaxstamina) · [Español](ES-UO-Topic-character-Part-4#uomaxstamina) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uomaxstamina) · [日本語](JA-UO-Topic-character-Part-4#uomaxstamina) · [한국어](KO-UO-Topic-character-Part-4#uomaxstamina)
+[Українська](UO-Topic-character-Part-4#uo-maxstamina) · [Русский](RU-UO-Topic-character-Part-4#uo-maxstamina) · [English](EN-UO-Topic-character-Part-4#uo-maxstamina) · [Deutsch](DE-UO-Topic-character-Part-4#uo-maxstamina) · [Français](FR-UO-Topic-character-Part-4#uo-maxstamina) · [Italiano](IT-UO-Topic-character-Part-4#uo-maxstamina) · [Español](ES-UO-Topic-character-Part-4#uo-maxstamina) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-maxstamina) · [日本語](JA-UO-Topic-character-Part-4#uo-maxstamina) · [한국어](KO-UO-Topic-character-Part-4#uo-maxstamina)
 
 <a name="uo-maxstamina-c-signatures"></a>
 ### C# signatures
@@ -153,8 +153,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [MaxStamina]`](EN-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-maxstamina).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MaxStamina`](EN-Runtime-Helpers-A#classicuogamemanagersclassicuoinjectionapibridgemaxstamina): `bridge.MaxStamina`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [MaxStamina]`](Runtime-Helpers-0.md#helper-0655e39bb02ac95f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MaxStamina`](EN-Runtime-Helpers-A#helper-a792123dee121e06): `bridge.MaxStamina`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
 
@@ -165,7 +165,7 @@ Internal implementation code; this is not a standalone script.
 ```
 
 **API creation:** These functions register the API. They do not run again for every command call.
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](EN-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](EN-Runtime-Helpers-1#helper-1127a889e367028d).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
@@ -174,7 +174,7 @@ Internal implementation code; this is not a standalone script.
 <a name="uo-maxweight"></a>
 ## UO.MaxWeight
 
-[Українська](UO-Topic-character-Part-4#uomaxweight) · [Русский](RU-UO-Topic-character-Part-4#uomaxweight) · [English](EN-UO-Topic-character-Part-4#uomaxweight) · [Deutsch](DE-UO-Topic-character-Part-4#uomaxweight) · [Français](FR-UO-Topic-character-Part-4#uomaxweight) · [Italiano](IT-UO-Topic-character-Part-4#uomaxweight) · [Español](ES-UO-Topic-character-Part-4#uomaxweight) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uomaxweight) · [日本語](JA-UO-Topic-character-Part-4#uomaxweight) · [한국어](KO-UO-Topic-character-Part-4#uomaxweight)
+[Українська](UO-Topic-character-Part-4#uo-maxweight) · [Русский](RU-UO-Topic-character-Part-4#uo-maxweight) · [English](EN-UO-Topic-character-Part-4#uo-maxweight) · [Deutsch](DE-UO-Topic-character-Part-4#uo-maxweight) · [Français](FR-UO-Topic-character-Part-4#uo-maxweight) · [Italiano](IT-UO-Topic-character-Part-4#uo-maxweight) · [Español](ES-UO-Topic-character-Part-4#uo-maxweight) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-maxweight) · [日本語](JA-UO-Topic-character-Part-4#uo-maxweight) · [한국어](KO-UO-Topic-character-Part-4#uo-maxweight)
 
 <a name="uo-maxweight-c-signatures"></a>
 ### C# signatures
@@ -330,8 +330,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.MaxWeight`](EN-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuomaxweight).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MaxWeight`](EN-Runtime-Helpers-3#classicuogamemanagersclassicuoinjectionapibridgemaxweight): `bridge.MaxWeight`.
+- [`InjectionScript.Runtime.InjectionApiUO.MaxWeight`](EN-Runtime-Helpers-7#helper-700ab046583b1c4f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MaxWeight`](EN-Runtime-Helpers-3#helper-3b0194126ceaafa7): `bridge.MaxWeight`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -455,7 +455,7 @@ ClassicUOInjectionApiBridge -> NativeMountController.Request
 <a name="uo-objatlayer"></a>
 ## UO.ObjAtLayer
 
-[Українська](UO-Topic-character-Part-4#uoobjatlayer) · [Русский](RU-UO-Topic-character-Part-4#uoobjatlayer) · [English](EN-UO-Topic-character-Part-4#uoobjatlayer) · [Deutsch](DE-UO-Topic-character-Part-4#uoobjatlayer) · [Français](FR-UO-Topic-character-Part-4#uoobjatlayer) · [Italiano](IT-UO-Topic-character-Part-4#uoobjatlayer) · [Español](ES-UO-Topic-character-Part-4#uoobjatlayer) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uoobjatlayer) · [日本語](JA-UO-Topic-character-Part-4#uoobjatlayer) · [한국어](KO-UO-Topic-character-Part-4#uoobjatlayer)
+[Українська](UO-Topic-character-Part-4#uo-objatlayer) · [Русский](RU-UO-Topic-character-Part-4#uo-objatlayer) · [English](EN-UO-Topic-character-Part-4#uo-objatlayer) · [Deutsch](DE-UO-Topic-character-Part-4#uo-objatlayer) · [Français](FR-UO-Topic-character-Part-4#uo-objatlayer) · [Italiano](IT-UO-Topic-character-Part-4#uo-objatlayer) · [Español](ES-UO-Topic-character-Part-4#uo-objatlayer) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-objatlayer) · [日本語](JA-UO-Topic-character-Part-4#uo-objatlayer) · [한국어](KO-UO-Topic-character-Part-4#uo-objatlayer)
 
 <a name="uo-objatlayer-c-signatures"></a>
 ### C# signatures
@@ -602,12 +602,12 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `dynamic` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-18).
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](EN-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(ObjAtLayer(Text(0)))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ObjAtLayer`](EN-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoobjatlayer): `ObjAtLayer(Text(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ObjAtLayer`](EN-Runtime-Helpers-D#classicuogamemanagersclassicuoinjectionapibridgeobjatlayer): `bridge.ObjAtLayer(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-2#helper-28339a76fe87e261).
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](EN-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(ObjAtLayer(Text(0)))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ObjAtLayer`](EN-Runtime-Helpers-E#helper-e3833f35f4752c8a): `ObjAtLayer(Text(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ObjAtLayer`](EN-Runtime-Helpers-D#helper-dc85d6b7f60a5bbd): `bridge.ObjAtLayer(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -627,9 +627,9 @@ case "objatlayer":
 **Result:** `dynamic` / `Any`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ObjAtLayer`](EN-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoobjatlayer).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ObjAtLayer`](EN-Runtime-Helpers-D#classicuogamemanagersclassicuoinjectionapibridgeobjatlayer): `bridge.ObjAtLayer(ConvertLayer(layer))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ConvertLayer`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoconvertlayer): `ConvertLayer(layer)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ObjAtLayer`](EN-Runtime-Helpers-E#helper-e3833f35f4752c8a).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ObjAtLayer`](EN-Runtime-Helpers-D#helper-dc85d6b7f60a5bbd): `bridge.ObjAtLayer(ConvertLayer(layer))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ConvertLayer`](EN-Runtime-Helpers-6#helper-690790caec713dac): `ConvertLayer(layer)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -658,7 +658,7 @@ public InjectionValue ObjAtLayer(string layer)
 <a name="uo-objatlayerex"></a>
 ## UO.ObjAtLayerEx
 
-[Українська](UO-Topic-character-Part-4#uoobjatlayerex) · [Русский](RU-UO-Topic-character-Part-4#uoobjatlayerex) · [English](EN-UO-Topic-character-Part-4#uoobjatlayerex) · [Deutsch](DE-UO-Topic-character-Part-4#uoobjatlayerex) · [Français](FR-UO-Topic-character-Part-4#uoobjatlayerex) · [Italiano](IT-UO-Topic-character-Part-4#uoobjatlayerex) · [Español](ES-UO-Topic-character-Part-4#uoobjatlayerex) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uoobjatlayerex) · [日本語](JA-UO-Topic-character-Part-4#uoobjatlayerex) · [한국어](KO-UO-Topic-character-Part-4#uoobjatlayerex)
+[Українська](UO-Topic-character-Part-4#uo-objatlayerex) · [Русский](RU-UO-Topic-character-Part-4#uo-objatlayerex) · [English](EN-UO-Topic-character-Part-4#uo-objatlayerex) · [Deutsch](DE-UO-Topic-character-Part-4#uo-objatlayerex) · [Français](FR-UO-Topic-character-Part-4#uo-objatlayerex) · [Italiano](IT-UO-Topic-character-Part-4#uo-objatlayerex) · [Español](ES-UO-Topic-character-Part-4#uo-objatlayerex) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-objatlayerex) · [日本語](JA-UO-Topic-character-Part-4#uo-objatlayerex) · [한국어](KO-UO-Topic-character-Part-4#uo-objatlayerex)
 
 <a name="uo-objatlayerex-c-signatures"></a>
 ### C# signatures
@@ -866,9 +866,9 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-14).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ObjAtLayerEx`](EN-Runtime-Helpers-4#classicuogamemanagersclassicuoinjectionapibridgeobjatlayerex): `bridge.ObjAtLayerEx(Arg(0), Arg(1))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-7#helper-7a35ccd56cf11be0).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ObjAtLayerEx`](EN-Runtime-Helpers-4#helper-4c0cced5e4e97076): `bridge.ObjAtLayerEx(Arg(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -883,7 +883,7 @@ case "objatlayerex": return new InjectionValue(bridge.ObjAtLayerEx(Arg(0), Arg(1
 <a name="uo-paralyzed"></a>
 ## UO.Paralyzed
 
-[Українська](UO-Topic-character-Part-4#uoparalyzed) · [Русский](RU-UO-Topic-character-Part-4#uoparalyzed) · [English](EN-UO-Topic-character-Part-4#uoparalyzed) · [Deutsch](DE-UO-Topic-character-Part-4#uoparalyzed) · [Français](FR-UO-Topic-character-Part-4#uoparalyzed) · [Italiano](IT-UO-Topic-character-Part-4#uoparalyzed) · [Español](ES-UO-Topic-character-Part-4#uoparalyzed) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uoparalyzed) · [日本語](JA-UO-Topic-character-Part-4#uoparalyzed) · [한국어](KO-UO-Topic-character-Part-4#uoparalyzed)
+[Українська](UO-Topic-character-Part-4#uo-paralyzed) · [Русский](RU-UO-Topic-character-Part-4#uo-paralyzed) · [English](EN-UO-Topic-character-Part-4#uo-paralyzed) · [Deutsch](DE-UO-Topic-character-Part-4#uo-paralyzed) · [Français](FR-UO-Topic-character-Part-4#uo-paralyzed) · [Italiano](IT-UO-Topic-character-Part-4#uo-paralyzed) · [Español](ES-UO-Topic-character-Part-4#uo-paralyzed) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-paralyzed) · [日本語](JA-UO-Topic-character-Part-4#uo-paralyzed) · [한국어](KO-UO-Topic-character-Part-4#uo-paralyzed)
 
 <a name="uo-paralyzed-c-signatures"></a>
 ### C# signatures
@@ -1053,9 +1053,9 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-5#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-20).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](EN-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgegetlocked): `bridge.GetLocked(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-5#helper-54eaf71af84ac0d0).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](EN-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -1071,10 +1071,10 @@ case "paralyzed": return new InjectionValue(bridge.GetLocked(bridge.Self));
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Paralyzed]`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-paralyzed).
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](EN-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-2).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](EN-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgegetlocked): `bridge.GetLocked(serial)`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](EN-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(value)`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Paralyzed]`](Runtime-Helpers-A.md#helper-ae0a936722d56b88).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](EN-Runtime-Helpers-3#helper-3af2b32770c25baa).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](EN-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](EN-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
 
@@ -1091,7 +1091,7 @@ value => getter(GetObject(value))
 ```
 
 **API creation:** These functions register the API. They do not run again for every command call.
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddState`](EN-Runtime-Helpers-E#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddstate).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddState`](EN-Runtime-Helpers-E#helper-e86f1fa6133e71f5).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
@@ -1100,7 +1100,7 @@ value => getter(GetObject(value))
 <a name="uo-physicalresist"></a>
 ## UO.PhysicalResist
 
-[Українська](UO-Topic-character-Part-4#uophysicalresist) · [Русский](RU-UO-Topic-character-Part-4#uophysicalresist) · [English](EN-UO-Topic-character-Part-4#uophysicalresist) · [Deutsch](DE-UO-Topic-character-Part-4#uophysicalresist) · [Français](FR-UO-Topic-character-Part-4#uophysicalresist) · [Italiano](IT-UO-Topic-character-Part-4#uophysicalresist) · [Español](ES-UO-Topic-character-Part-4#uophysicalresist) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uophysicalresist) · [日本語](JA-UO-Topic-character-Part-4#uophysicalresist) · [한국어](KO-UO-Topic-character-Part-4#uophysicalresist)
+[Українська](UO-Topic-character-Part-4#uo-physicalresist) · [Русский](RU-UO-Topic-character-Part-4#uo-physicalresist) · [English](EN-UO-Topic-character-Part-4#uo-physicalresist) · [Deutsch](DE-UO-Topic-character-Part-4#uo-physicalresist) · [Français](FR-UO-Topic-character-Part-4#uo-physicalresist) · [Italiano](IT-UO-Topic-character-Part-4#uo-physicalresist) · [Español](ES-UO-Topic-character-Part-4#uo-physicalresist) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-physicalresist) · [日本語](JA-UO-Topic-character-Part-4#uo-physicalresist) · [한국어](KO-UO-Topic-character-Part-4#uo-physicalresist)
 
 <a name="uo-physicalresist-c-signatures"></a>
 ### C# signatures
@@ -1250,8 +1250,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [PhysicalResist]`](EN-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-physicalresist).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Armor`](EN-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgearmor): `bridge.Armor`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [PhysicalResist]`](Runtime-Helpers-9.md#helper-9e236093848d6ce5).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Armor`](EN-Runtime-Helpers-0#helper-0594a655f2413d4d): `bridge.Armor`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
 
@@ -1262,7 +1262,7 @@ Internal implementation code; this is not a standalone script.
 ```
 
 **API creation:** These functions register the API. They do not run again for every command call.
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](EN-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](EN-Runtime-Helpers-1#helper-1127a889e367028d).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
@@ -1271,7 +1271,7 @@ Internal implementation code; this is not a standalone script.
 <a name="uo-poison"></a>
 ## UO.Poison
 
-[Українська](UO-Topic-character-Part-4#uopoison) · [Русский](RU-UO-Topic-character-Part-4#uopoison) · [English](EN-UO-Topic-character-Part-4#uopoison) · [Deutsch](DE-UO-Topic-character-Part-4#uopoison) · [Français](FR-UO-Topic-character-Part-4#uopoison) · [Italiano](IT-UO-Topic-character-Part-4#uopoison) · [Español](ES-UO-Topic-character-Part-4#uopoison) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uopoison) · [日本語](JA-UO-Topic-character-Part-4#uopoison) · [한국어](KO-UO-Topic-character-Part-4#uopoison)
+[Українська](UO-Topic-character-Part-4#uo-poison) · [Русский](RU-UO-Topic-character-Part-4#uo-poison) · [English](EN-UO-Topic-character-Part-4#uo-poison) · [Deutsch](DE-UO-Topic-character-Part-4#uo-poison) · [Français](FR-UO-Topic-character-Part-4#uo-poison) · [Italiano](IT-UO-Topic-character-Part-4#uo-poison) · [Español](ES-UO-Topic-character-Part-4#uo-poison) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-poison) · [日本語](JA-UO-Topic-character-Part-4#uo-poison) · [한국어](KO-UO-Topic-character-Part-4#uo-poison)
 
 <a name="uo-poison-c-signatures"></a>
 ### C# signatures
@@ -1404,9 +1404,9 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-3).
-- [`InjectionScript.Runtime.InjectionApiUO.UseSkillAtTarget`](EN-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuouseskillattarget): `UseSkillAtTarget(new InjectionValue("Poisoning"), arguments[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.UseSkill`](EN-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuouseskill): `UseSkill("Poisoning")`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-F#helper-f777f9c0ed1a103c).
+- [`InjectionScript.Runtime.InjectionApiUO.UseSkillAtTarget`](EN-Runtime-Helpers-4#helper-488264956963e523): `UseSkillAtTarget(new InjectionValue("Poisoning"), arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.UseSkill`](EN-Runtime-Helpers-3#helper-3ebd18055033b48c): `UseSkill("Poisoning")`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -1428,9 +1428,9 @@ case "poison":
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-3).
-- [`InjectionScript.Runtime.InjectionApiUO.UseSkillAtTarget`](EN-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuouseskillattarget): `UseSkillAtTarget(new InjectionValue("Poisoning"), arguments[0])`.
-- [`InjectionScript.Runtime.InjectionApiUO.UseSkill`](EN-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuouseskill): `UseSkill("Poisoning")`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-F#helper-f777f9c0ed1a103c).
+- [`InjectionScript.Runtime.InjectionApiUO.UseSkillAtTarget`](EN-Runtime-Helpers-4#helper-488264956963e523): `UseSkillAtTarget(new InjectionValue("Poisoning"), arguments[0])`.
+- [`InjectionScript.Runtime.InjectionApiUO.UseSkill`](EN-Runtime-Helpers-3#helper-3ebd18055033b48c): `UseSkill("Poisoning")`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -1451,7 +1451,7 @@ case "poison":
 <a name="uo-poisonresist"></a>
 ## UO.PoisonResist
 
-[Українська](UO-Topic-character-Part-4#uopoisonresist) · [Русский](RU-UO-Topic-character-Part-4#uopoisonresist) · [English](EN-UO-Topic-character-Part-4#uopoisonresist) · [Deutsch](DE-UO-Topic-character-Part-4#uopoisonresist) · [Français](FR-UO-Topic-character-Part-4#uopoisonresist) · [Italiano](IT-UO-Topic-character-Part-4#uopoisonresist) · [Español](ES-UO-Topic-character-Part-4#uopoisonresist) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uopoisonresist) · [日本語](JA-UO-Topic-character-Part-4#uopoisonresist) · [한국어](KO-UO-Topic-character-Part-4#uopoisonresist)
+[Українська](UO-Topic-character-Part-4#uo-poisonresist) · [Русский](RU-UO-Topic-character-Part-4#uo-poisonresist) · [English](EN-UO-Topic-character-Part-4#uo-poisonresist) · [Deutsch](DE-UO-Topic-character-Part-4#uo-poisonresist) · [Français](FR-UO-Topic-character-Part-4#uo-poisonresist) · [Italiano](IT-UO-Topic-character-Part-4#uo-poisonresist) · [Español](ES-UO-Topic-character-Part-4#uo-poisonresist) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-poisonresist) · [日本語](JA-UO-Topic-character-Part-4#uo-poisonresist) · [한국어](KO-UO-Topic-character-Part-4#uo-poisonresist)
 
 <a name="uo-poisonresist-c-signatures"></a>
 ### C# signatures
@@ -1601,8 +1601,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-25).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PoisonResistance`](EN-Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgepoisonresistance): `bridge.PoisonResistance`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-A#helper-a6a1e8c278b5c4b6).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PoisonResistance`](EN-Runtime-Helpers-C#helper-c53f0f7e6b12691c): `bridge.PoisonResistance`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -1617,7 +1617,7 @@ case "poisonresist": return new InjectionValue(bridge.PoisonResistance);
 <a name="uo-poisoned"></a>
 ## UO.Poisoned
 
-[Українська](UO-Topic-character-Part-4#uopoisoned) · [Русский](RU-UO-Topic-character-Part-4#uopoisoned) · [English](EN-UO-Topic-character-Part-4#uopoisoned) · [Deutsch](DE-UO-Topic-character-Part-4#uopoisoned) · [Français](FR-UO-Topic-character-Part-4#uopoisoned) · [Italiano](IT-UO-Topic-character-Part-4#uopoisoned) · [Español](ES-UO-Topic-character-Part-4#uopoisoned) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uopoisoned) · [日本語](JA-UO-Topic-character-Part-4#uopoisoned) · [한국어](KO-UO-Topic-character-Part-4#uopoisoned)
+[Українська](UO-Topic-character-Part-4#uo-poisoned) · [Русский](RU-UO-Topic-character-Part-4#uo-poisoned) · [English](EN-UO-Topic-character-Part-4#uo-poisoned) · [Deutsch](DE-UO-Topic-character-Part-4#uo-poisoned) · [Français](FR-UO-Topic-character-Part-4#uo-poisoned) · [Italiano](IT-UO-Topic-character-Part-4#uo-poisoned) · [Español](ES-UO-Topic-character-Part-4#uo-poisoned) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-poisoned) · [日本語](JA-UO-Topic-character-Part-4#uo-poisoned) · [한국어](KO-UO-Topic-character-Part-4#uo-poisoned)
 
 <a name="uo-poisoned-c-signatures"></a>
 ### C# signatures
@@ -1771,9 +1771,9 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Poisoned`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuopoisoned).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Poisoned`](EN-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgepoisoned): `bridge.Poisoned(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.Poisoned`](EN-Runtime-Helpers-A#helper-aebaaef72362cdc2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Poisoned`](EN-Runtime-Helpers-0#helper-09f03662cd669bce): `bridge.Poisoned(bridge.Self)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -1789,9 +1789,9 @@ public int Poisoned() => bridge.Poisoned(bridge.Self);
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Poisoned`](EN-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuopoisoned).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Poisoned`](EN-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgepoisoned): `bridge.Poisoned(GetObject(id))`.
-- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](EN-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuogetobject): `GetObject(id)`.
+- [`InjectionScript.Runtime.InjectionApiUO.Poisoned`](EN-Runtime-Helpers-0#helper-0feaad28418eed56).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Poisoned`](EN-Runtime-Helpers-0#helper-09f03662cd669bce): `bridge.Poisoned(GetObject(id))`.
+- [`InjectionScript.Runtime.InjectionApiUO.GetObject`](EN-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(id)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -1806,7 +1806,7 @@ public int Poisoned(InjectionValue id) => bridge.Poisoned(GetObject(id));
 <a name="uo-race"></a>
 ## UO.Race
 
-[Українська](UO-Topic-character-Part-4#uorace) · [Русский](RU-UO-Topic-character-Part-4#uorace) · [English](EN-UO-Topic-character-Part-4#uorace) · [Deutsch](DE-UO-Topic-character-Part-4#uorace) · [Français](FR-UO-Topic-character-Part-4#uorace) · [Italiano](IT-UO-Topic-character-Part-4#uorace) · [Español](ES-UO-Topic-character-Part-4#uorace) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uorace) · [日本語](JA-UO-Topic-character-Part-4#uorace) · [한국어](KO-UO-Topic-character-Part-4#uorace)
+[Українська](UO-Topic-character-Part-4#uo-race) · [Русский](RU-UO-Topic-character-Part-4#uo-race) · [English](EN-UO-Topic-character-Part-4#uo-race) · [Deutsch](DE-UO-Topic-character-Part-4#uo-race) · [Français](FR-UO-Topic-character-Part-4#uo-race) · [Italiano](IT-UO-Topic-character-Part-4#uo-race) · [Español](ES-UO-Topic-character-Part-4#uo-race) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-race) · [日本語](JA-UO-Topic-character-Part-4#uo-race) · [한국어](KO-UO-Topic-character-Part-4#uo-race)
 
 <a name="uo-race-c-signatures"></a>
 ### C# signatures
@@ -1945,8 +1945,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `dynamic` / `Any`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-13).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Race`](EN-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgerace): `bridge.Race`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-4#helper-4716b8fce85d4337).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Race`](EN-Runtime-Helpers-7#helper-7b5a3501085f9747): `bridge.Race`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -1961,7 +1961,7 @@ case "race": return new InjectionValue(bridge.Race);
 <a name="uo-removeearrings"></a>
 ## UO.RemoveEarrings
 
-[Українська](UO-Topic-character-Part-4#uoremoveearrings) · [Русский](RU-UO-Topic-character-Part-4#uoremoveearrings) · [English](EN-UO-Topic-character-Part-4#uoremoveearrings) · [Deutsch](DE-UO-Topic-character-Part-4#uoremoveearrings) · [Français](FR-UO-Topic-character-Part-4#uoremoveearrings) · [Italiano](IT-UO-Topic-character-Part-4#uoremoveearrings) · [Español](ES-UO-Topic-character-Part-4#uoremoveearrings) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uoremoveearrings) · [日本語](JA-UO-Topic-character-Part-4#uoremoveearrings) · [한국어](KO-UO-Topic-character-Part-4#uoremoveearrings)
+[Українська](UO-Topic-character-Part-4#uo-removeearrings) · [Русский](RU-UO-Topic-character-Part-4#uo-removeearrings) · [English](EN-UO-Topic-character-Part-4#uo-removeearrings) · [Deutsch](DE-UO-Topic-character-Part-4#uo-removeearrings) · [Français](FR-UO-Topic-character-Part-4#uo-removeearrings) · [Italiano](IT-UO-Topic-character-Part-4#uo-removeearrings) · [Español](ES-UO-Topic-character-Part-4#uo-removeearrings) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-removeearrings) · [日本語](JA-UO-Topic-character-Part-4#uo-removeearrings) · [한국어](KO-UO-Topic-character-Part-4#uo-removeearrings)
 
 <a name="uo-removeearrings-c-signatures"></a>
 ### C# signatures
@@ -2082,8 +2082,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-1).
-- [`InjectionScript.Runtime.InjectionApiUO.Unequip`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuounequip): `Unequip("Ear")`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-3#helper-3f06b7493510c8ef).
+- [`InjectionScript.Runtime.InjectionApiUO.Unequip`](EN-Runtime-Helpers-A#helper-a5cd17d603d3b216): `Unequip("Ear")`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2098,7 +2098,7 @@ case "removeearrings": Unequip("Ear"); break;
 <a name="uo-removehat"></a>
 ## UO.RemoveHat
 
-[Українська](UO-Topic-character-Part-4#uoremovehat) · [Русский](RU-UO-Topic-character-Part-4#uoremovehat) · [English](EN-UO-Topic-character-Part-4#uoremovehat) · [Deutsch](DE-UO-Topic-character-Part-4#uoremovehat) · [Français](FR-UO-Topic-character-Part-4#uoremovehat) · [Italiano](IT-UO-Topic-character-Part-4#uoremovehat) · [Español](ES-UO-Topic-character-Part-4#uoremovehat) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uoremovehat) · [日本語](JA-UO-Topic-character-Part-4#uoremovehat) · [한국어](KO-UO-Topic-character-Part-4#uoremovehat)
+[Українська](UO-Topic-character-Part-4#uo-removehat) · [Русский](RU-UO-Topic-character-Part-4#uo-removehat) · [English](EN-UO-Topic-character-Part-4#uo-removehat) · [Deutsch](DE-UO-Topic-character-Part-4#uo-removehat) · [Français](FR-UO-Topic-character-Part-4#uo-removehat) · [Italiano](IT-UO-Topic-character-Part-4#uo-removehat) · [Español](ES-UO-Topic-character-Part-4#uo-removehat) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-removehat) · [日本語](JA-UO-Topic-character-Part-4#uo-removehat) · [한국어](KO-UO-Topic-character-Part-4#uo-removehat)
 
 <a name="uo-removehat-c-signatures"></a>
 ### C# signatures
@@ -2219,8 +2219,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-0#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-4).
-- [`InjectionScript.Runtime.InjectionApiUO.Unequip`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuounequip): `Unequip("Hat")`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-0#helper-0bcf51482e4989b8).
+- [`InjectionScript.Runtime.InjectionApiUO.Unequip`](EN-Runtime-Helpers-A#helper-a5cd17d603d3b216): `Unequip("Hat")`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2235,7 +2235,7 @@ case "removehat": Unequip("Hat"); break;
 <a name="uo-removeneckless"></a>
 ## UO.RemoveNeckless
 
-[Українська](UO-Topic-character-Part-4#uoremoveneckless) · [Русский](RU-UO-Topic-character-Part-4#uoremoveneckless) · [English](EN-UO-Topic-character-Part-4#uoremoveneckless) · [Deutsch](DE-UO-Topic-character-Part-4#uoremoveneckless) · [Français](FR-UO-Topic-character-Part-4#uoremoveneckless) · [Italiano](IT-UO-Topic-character-Part-4#uoremoveneckless) · [Español](ES-UO-Topic-character-Part-4#uoremoveneckless) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uoremoveneckless) · [日本語](JA-UO-Topic-character-Part-4#uoremoveneckless) · [한국어](KO-UO-Topic-character-Part-4#uoremoveneckless)
+[Українська](UO-Topic-character-Part-4#uo-removeneckless) · [Русский](RU-UO-Topic-character-Part-4#uo-removeneckless) · [English](EN-UO-Topic-character-Part-4#uo-removeneckless) · [Deutsch](DE-UO-Topic-character-Part-4#uo-removeneckless) · [Français](FR-UO-Topic-character-Part-4#uo-removeneckless) · [Italiano](IT-UO-Topic-character-Part-4#uo-removeneckless) · [Español](ES-UO-Topic-character-Part-4#uo-removeneckless) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-removeneckless) · [日本語](JA-UO-Topic-character-Part-4#uo-removeneckless) · [한국어](KO-UO-Topic-character-Part-4#uo-removeneckless)
 
 <a name="uo-removeneckless-c-signatures"></a>
 ### C# signatures
@@ -2356,8 +2356,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-2).
-- [`InjectionScript.Runtime.InjectionApiUO.Unequip`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuounequip): `Unequip("Neck")`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-8#helper-84049abe4c67622d).
+- [`InjectionScript.Runtime.InjectionApiUO.Unequip`](EN-Runtime-Helpers-A#helper-a5cd17d603d3b216): `Unequip("Neck")`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2372,7 +2372,7 @@ case "removeneckless": Unequip("Neck"); break;
 <a name="uo-removering"></a>
 ## UO.RemoveRing
 
-[Українська](UO-Topic-character-Part-4#uoremovering) · [Русский](RU-UO-Topic-character-Part-4#uoremovering) · [English](EN-UO-Topic-character-Part-4#uoremovering) · [Deutsch](DE-UO-Topic-character-Part-4#uoremovering) · [Français](FR-UO-Topic-character-Part-4#uoremovering) · [Italiano](IT-UO-Topic-character-Part-4#uoremovering) · [Español](ES-UO-Topic-character-Part-4#uoremovering) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uoremovering) · [日本語](JA-UO-Topic-character-Part-4#uoremovering) · [한국어](KO-UO-Topic-character-Part-4#uoremovering)
+[Українська](UO-Topic-character-Part-4#uo-removering) · [Русский](RU-UO-Topic-character-Part-4#uo-removering) · [English](EN-UO-Topic-character-Part-4#uo-removering) · [Deutsch](DE-UO-Topic-character-Part-4#uo-removering) · [Français](FR-UO-Topic-character-Part-4#uo-removering) · [Italiano](IT-UO-Topic-character-Part-4#uo-removering) · [Español](ES-UO-Topic-character-Part-4#uo-removering) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-removering) · [日本語](JA-UO-Topic-character-Part-4#uo-removering) · [한국어](KO-UO-Topic-character-Part-4#uo-removering)
 
 <a name="uo-removering-c-signatures"></a>
 ### C# signatures
@@ -2493,8 +2493,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-7#injectionscriptruntimeinjectionapiuoexecutelegacymanualalias-2).
-- [`InjectionScript.Runtime.InjectionApiUO.Unequip`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuounequip): `Unequip("Ring")`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias`](EN-Runtime-Helpers-7#helper-785a24104a2d26a8).
+- [`InjectionScript.Runtime.InjectionApiUO.Unequip`](EN-Runtime-Helpers-A#helper-a5cd17d603d3b216): `Unequip("Ring")`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2509,7 +2509,7 @@ case "removering": Unequip("Ring"); break;
 <a name="uo-requeststats"></a>
 ## UO.RequestStats
 
-[Українська](UO-Topic-character-Part-4#uorequeststats) · [Русский](RU-UO-Topic-character-Part-4#uorequeststats) · [English](EN-UO-Topic-character-Part-4#uorequeststats) · [Deutsch](DE-UO-Topic-character-Part-4#uorequeststats) · [Français](FR-UO-Topic-character-Part-4#uorequeststats) · [Italiano](IT-UO-Topic-character-Part-4#uorequeststats) · [Español](ES-UO-Topic-character-Part-4#uorequeststats) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uorequeststats) · [日本語](JA-UO-Topic-character-Part-4#uorequeststats) · [한국어](KO-UO-Topic-character-Part-4#uorequeststats)
+[Українська](UO-Topic-character-Part-4#uo-requeststats) · [Русский](RU-UO-Topic-character-Part-4#uo-requeststats) · [English](EN-UO-Topic-character-Part-4#uo-requeststats) · [Deutsch](DE-UO-Topic-character-Part-4#uo-requeststats) · [Français](FR-UO-Topic-character-Part-4#uo-requeststats) · [Italiano](IT-UO-Topic-character-Part-4#uo-requeststats) · [Español](ES-UO-Topic-character-Part-4#uo-requeststats) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-requeststats) · [日本語](JA-UO-Topic-character-Part-4#uo-requeststats) · [한국어](KO-UO-Topic-character-Part-4#uo-requeststats)
 
 <a name="uo-requeststats-c-signatures"></a>
 ### C# signatures
@@ -2650,9 +2650,9 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-15).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestStats`](EN-Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgerequeststats): `bridge.RequestStats(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-4#helper-4a108fd7c54cfdd3).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RequestStats`](EN-Runtime-Helpers-C#helper-c9d10f51d414e453): `bridge.RequestStats(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2667,7 +2667,7 @@ case "requeststats": bridge.RequestStats(Arg(0)); return InjectionValue.Unit;
 <a name="uo-resistcold"></a>
 ## UO.ResistCold
 
-[Українська](UO-Topic-character-Part-4#uoresistcold) · [Русский](RU-UO-Topic-character-Part-4#uoresistcold) · [English](EN-UO-Topic-character-Part-4#uoresistcold) · [Deutsch](DE-UO-Topic-character-Part-4#uoresistcold) · [Français](FR-UO-Topic-character-Part-4#uoresistcold) · [Italiano](IT-UO-Topic-character-Part-4#uoresistcold) · [Español](ES-UO-Topic-character-Part-4#uoresistcold) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uoresistcold) · [日本語](JA-UO-Topic-character-Part-4#uoresistcold) · [한국어](KO-UO-Topic-character-Part-4#uoresistcold)
+[Українська](UO-Topic-character-Part-4#uo-resistcold) · [Русский](RU-UO-Topic-character-Part-4#uo-resistcold) · [English](EN-UO-Topic-character-Part-4#uo-resistcold) · [Deutsch](DE-UO-Topic-character-Part-4#uo-resistcold) · [Français](FR-UO-Topic-character-Part-4#uo-resistcold) · [Italiano](IT-UO-Topic-character-Part-4#uo-resistcold) · [Español](ES-UO-Topic-character-Part-4#uo-resistcold) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-resistcold) · [日本語](JA-UO-Topic-character-Part-4#uo-resistcold) · [한국어](KO-UO-Topic-character-Part-4#uo-resistcold)
 
 <a name="uo-resistcold-c-signatures"></a>
 ### C# signatures
@@ -2817,8 +2817,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [ResistCold]`](EN-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-resistcold).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ColdResistance`](EN-Runtime-Helpers-7#classicuogamemanagersclassicuoinjectionapibridgecoldresistance): `bridge.ColdResistance`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [ResistCold]`](Runtime-Helpers-2.md#helper-23d20c9b3caf4567).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ColdResistance`](EN-Runtime-Helpers-7#helper-7be00ad6a37ef491): `bridge.ColdResistance`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
 
@@ -2829,7 +2829,7 @@ Internal implementation code; this is not a standalone script.
 ```
 
 **API creation:** These functions register the API. They do not run again for every command call.
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](EN-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](EN-Runtime-Helpers-1#helper-1127a889e367028d).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
@@ -2838,7 +2838,7 @@ Internal implementation code; this is not a standalone script.
 <a name="uo-resistenergy"></a>
 ## UO.ResistEnergy
 
-[Українська](UO-Topic-character-Part-4#uoresistenergy) · [Русский](RU-UO-Topic-character-Part-4#uoresistenergy) · [English](EN-UO-Topic-character-Part-4#uoresistenergy) · [Deutsch](DE-UO-Topic-character-Part-4#uoresistenergy) · [Français](FR-UO-Topic-character-Part-4#uoresistenergy) · [Italiano](IT-UO-Topic-character-Part-4#uoresistenergy) · [Español](ES-UO-Topic-character-Part-4#uoresistenergy) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uoresistenergy) · [日本語](JA-UO-Topic-character-Part-4#uoresistenergy) · [한국어](KO-UO-Topic-character-Part-4#uoresistenergy)
+[Українська](UO-Topic-character-Part-4#uo-resistenergy) · [Русский](RU-UO-Topic-character-Part-4#uo-resistenergy) · [English](EN-UO-Topic-character-Part-4#uo-resistenergy) · [Deutsch](DE-UO-Topic-character-Part-4#uo-resistenergy) · [Français](FR-UO-Topic-character-Part-4#uo-resistenergy) · [Italiano](IT-UO-Topic-character-Part-4#uo-resistenergy) · [Español](ES-UO-Topic-character-Part-4#uo-resistenergy) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-resistenergy) · [日本語](JA-UO-Topic-character-Part-4#uo-resistenergy) · [한국어](KO-UO-Topic-character-Part-4#uo-resistenergy)
 
 <a name="uo-resistenergy-c-signatures"></a>
 ### C# signatures
@@ -2988,8 +2988,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [ResistEnergy]`](EN-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-resistenergy).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnergyResistance`](EN-Runtime-Helpers-E#classicuogamemanagersclassicuoinjectionapibridgeenergyresistance): `bridge.EnergyResistance`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [ResistEnergy]`](Runtime-Helpers-2.md#helper-25fcdaebcdd0153b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnergyResistance`](EN-Runtime-Helpers-E#helper-e183783d59183dc5): `bridge.EnergyResistance`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
 
@@ -3000,7 +3000,7 @@ Internal implementation code; this is not a standalone script.
 ```
 
 **API creation:** These functions register the API. They do not run again for every command call.
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](EN-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](EN-Runtime-Helpers-1#helper-1127a889e367028d).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
@@ -3009,7 +3009,7 @@ Internal implementation code; this is not a standalone script.
 <a name="uo-resistfire"></a>
 ## UO.ResistFire
 
-[Українська](UO-Topic-character-Part-4#uoresistfire) · [Русский](RU-UO-Topic-character-Part-4#uoresistfire) · [English](EN-UO-Topic-character-Part-4#uoresistfire) · [Deutsch](DE-UO-Topic-character-Part-4#uoresistfire) · [Français](FR-UO-Topic-character-Part-4#uoresistfire) · [Italiano](IT-UO-Topic-character-Part-4#uoresistfire) · [Español](ES-UO-Topic-character-Part-4#uoresistfire) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uoresistfire) · [日本語](JA-UO-Topic-character-Part-4#uoresistfire) · [한국어](KO-UO-Topic-character-Part-4#uoresistfire)
+[Українська](UO-Topic-character-Part-4#uo-resistfire) · [Русский](RU-UO-Topic-character-Part-4#uo-resistfire) · [English](EN-UO-Topic-character-Part-4#uo-resistfire) · [Deutsch](DE-UO-Topic-character-Part-4#uo-resistfire) · [Français](FR-UO-Topic-character-Part-4#uo-resistfire) · [Italiano](IT-UO-Topic-character-Part-4#uo-resistfire) · [Español](ES-UO-Topic-character-Part-4#uo-resistfire) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-resistfire) · [日本語](JA-UO-Topic-character-Part-4#uo-resistfire) · [한국어](KO-UO-Topic-character-Part-4#uo-resistfire)
 
 <a name="uo-resistfire-c-signatures"></a>
 ### C# signatures
@@ -3159,8 +3159,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [ResistFire]`](EN-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-resistfire).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FireResistance`](EN-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgefireresistance): `bridge.FireResistance`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [ResistFire]`](Runtime-Helpers-9.md#helper-90f7fbb76b6d9fa1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FireResistance`](EN-Runtime-Helpers-5#helper-5f7dd6e1f7fb49cb): `bridge.FireResistance`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
 
@@ -3171,7 +3171,7 @@ Internal implementation code; this is not a standalone script.
 ```
 
 **API creation:** These functions register the API. They do not run again for every command call.
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](EN-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](EN-Runtime-Helpers-1#helper-1127a889e367028d).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
@@ -3180,7 +3180,7 @@ Internal implementation code; this is not a standalone script.
 <a name="uo-resistphysical"></a>
 ## UO.ResistPhysical
 
-[Українська](UO-Topic-character-Part-4#uoresistphysical) · [Русский](RU-UO-Topic-character-Part-4#uoresistphysical) · [English](EN-UO-Topic-character-Part-4#uoresistphysical) · [Deutsch](DE-UO-Topic-character-Part-4#uoresistphysical) · [Français](FR-UO-Topic-character-Part-4#uoresistphysical) · [Italiano](IT-UO-Topic-character-Part-4#uoresistphysical) · [Español](ES-UO-Topic-character-Part-4#uoresistphysical) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uoresistphysical) · [日本語](JA-UO-Topic-character-Part-4#uoresistphysical) · [한국어](KO-UO-Topic-character-Part-4#uoresistphysical)
+[Українська](UO-Topic-character-Part-4#uo-resistphysical) · [Русский](RU-UO-Topic-character-Part-4#uo-resistphysical) · [English](EN-UO-Topic-character-Part-4#uo-resistphysical) · [Deutsch](DE-UO-Topic-character-Part-4#uo-resistphysical) · [Français](FR-UO-Topic-character-Part-4#uo-resistphysical) · [Italiano](IT-UO-Topic-character-Part-4#uo-resistphysical) · [Español](ES-UO-Topic-character-Part-4#uo-resistphysical) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-resistphysical) · [日本語](JA-UO-Topic-character-Part-4#uo-resistphysical) · [한국어](KO-UO-Topic-character-Part-4#uo-resistphysical)
 
 <a name="uo-resistphysical-c-signatures"></a>
 ### C# signatures
@@ -3330,8 +3330,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [ResistPhysical]`](EN-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-resistphysical).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Armor`](EN-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgearmor): `bridge.Armor`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [ResistPhysical]`](Runtime-Helpers-8.md#helper-8e30cdfdb2e0e596).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Armor`](EN-Runtime-Helpers-0#helper-0594a655f2413d4d): `bridge.Armor`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
 
@@ -3342,7 +3342,7 @@ Internal implementation code; this is not a standalone script.
 ```
 
 **API creation:** These functions register the API. They do not run again for every command call.
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](EN-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](EN-Runtime-Helpers-1#helper-1127a889e367028d).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
@@ -3351,7 +3351,7 @@ Internal implementation code; this is not a standalone script.
 <a name="uo-resistpoison"></a>
 ## UO.ResistPoison
 
-[Українська](UO-Topic-character-Part-4#uoresistpoison) · [Русский](RU-UO-Topic-character-Part-4#uoresistpoison) · [English](EN-UO-Topic-character-Part-4#uoresistpoison) · [Deutsch](DE-UO-Topic-character-Part-4#uoresistpoison) · [Français](FR-UO-Topic-character-Part-4#uoresistpoison) · [Italiano](IT-UO-Topic-character-Part-4#uoresistpoison) · [Español](ES-UO-Topic-character-Part-4#uoresistpoison) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uoresistpoison) · [日本語](JA-UO-Topic-character-Part-4#uoresistpoison) · [한국어](KO-UO-Topic-character-Part-4#uoresistpoison)
+[Українська](UO-Topic-character-Part-4#uo-resistpoison) · [Русский](RU-UO-Topic-character-Part-4#uo-resistpoison) · [English](EN-UO-Topic-character-Part-4#uo-resistpoison) · [Deutsch](DE-UO-Topic-character-Part-4#uo-resistpoison) · [Français](FR-UO-Topic-character-Part-4#uo-resistpoison) · [Italiano](IT-UO-Topic-character-Part-4#uo-resistpoison) · [Español](ES-UO-Topic-character-Part-4#uo-resistpoison) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-resistpoison) · [日本語](JA-UO-Topic-character-Part-4#uo-resistpoison) · [한국어](KO-UO-Topic-character-Part-4#uo-resistpoison)
 
 <a name="uo-resistpoison-c-signatures"></a>
 ### C# signatures
@@ -3501,8 +3501,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [ResistPoison]`](EN-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-resistpoison).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PoisonResistance`](EN-Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgepoisonresistance): `bridge.PoisonResistance`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [ResistPoison]`](Runtime-Helpers-9.md#helper-9888fd1f6e282d98).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PoisonResistance`](EN-Runtime-Helpers-C#helper-c53f0f7e6b12691c): `bridge.PoisonResistance`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
 
@@ -3513,7 +3513,7 @@ Internal implementation code; this is not a standalone script.
 ```
 
 **API creation:** These functions register the API. They do not run again for every command call.
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](EN-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](EN-Runtime-Helpers-1#helper-1127a889e367028d).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
@@ -3522,7 +3522,7 @@ Internal implementation code; this is not a standalone script.
 <a name="uo-self"></a>
 ## UO.Self
 
-[Українська](UO-Topic-character-Part-4#uoself) · [Русский](RU-UO-Topic-character-Part-4#uoself) · [English](EN-UO-Topic-character-Part-4#uoself) · [Deutsch](DE-UO-Topic-character-Part-4#uoself) · [Français](FR-UO-Topic-character-Part-4#uoself) · [Italiano](IT-UO-Topic-character-Part-4#uoself) · [Español](ES-UO-Topic-character-Part-4#uoself) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uoself) · [日本語](JA-UO-Topic-character-Part-4#uoself) · [한국어](KO-UO-Topic-character-Part-4#uoself)
+[Українська](UO-Topic-character-Part-4#uo-self) · [Русский](RU-UO-Topic-character-Part-4#uo-self) · [English](EN-UO-Topic-character-Part-4#uo-self) · [Deutsch](DE-UO-Topic-character-Part-4#uo-self) · [Français](FR-UO-Topic-character-Part-4#uo-self) · [Italiano](IT-UO-Topic-character-Part-4#uo-self) · [Español](ES-UO-Topic-character-Part-4#uo-self) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-self) · [日本語](JA-UO-Topic-character-Part-4#uo-self) · [한국어](KO-UO-Topic-character-Part-4#uo-self)
 
 <a name="uo-self-c-signatures"></a>
 ### C# signatures
@@ -3672,8 +3672,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-28).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-A#helper-ac9022e71a13c767).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -3688,7 +3688,7 @@ case "self": return new InjectionValue(bridge.Self);
 <a name="uo-setarextparams"></a>
 ## UO.SetARExtParams
 
-[Українська](UO-Topic-character-Part-4#uosetarextparams) · [Русский](RU-UO-Topic-character-Part-4#uosetarextparams) · [English](EN-UO-Topic-character-Part-4#uosetarextparams) · [Deutsch](DE-UO-Topic-character-Part-4#uosetarextparams) · [Français](FR-UO-Topic-character-Part-4#uosetarextparams) · [Italiano](IT-UO-Topic-character-Part-4#uosetarextparams) · [Español](ES-UO-Topic-character-Part-4#uosetarextparams) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uosetarextparams) · [日本語](JA-UO-Topic-character-Part-4#uosetarextparams) · [한국어](KO-UO-Topic-character-Part-4#uosetarextparams)
+[Українська](UO-Topic-character-Part-4#uo-setarextparams) · [Русский](RU-UO-Topic-character-Part-4#uo-setarextparams) · [English](EN-UO-Topic-character-Part-4#uo-setarextparams) · [Deutsch](DE-UO-Topic-character-Part-4#uo-setarextparams) · [Français](FR-UO-Topic-character-Part-4#uo-setarextparams) · [Italiano](IT-UO-Topic-character-Part-4#uo-setarextparams) · [Español](ES-UO-Topic-character-Part-4#uo-setarextparams) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-setarextparams) · [日本語](JA-UO-Topic-character-Part-4#uo-setarextparams) · [한국어](KO-UO-Topic-character-Part-4#uo-setarextparams)
 
 <a name="uo-setarextparams-c-signatures"></a>
 ### C# signatures
@@ -3851,13 +3851,13 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-23).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetName`](EN-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgegetname): `bridge.GetName(bridge.Self)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(2)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetReconnectSelection`](EN-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgesetreconnectselection): `bridge.SetReconnectSelection(state.AutoReconnectShard, state.AutoReconnectCharacter, useAtEveryConnect)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShardName`](EN-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeshardname): `bridge.ShardName`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-F#helper-f18b689d444fc74d).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetName`](EN-Runtime-Helpers-8#helper-85a5bc26826c730b): `bridge.GetName(bridge.Self)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(2)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetReconnectSelection`](EN-Runtime-Helpers-5#helper-5ddb2300bf4f8b93): `bridge.SetReconnectSelection(state.AutoReconnectShard, state.AutoReconnectCharacter, useAtEveryConnect)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShardName`](EN-Runtime-Helpers-5#helper-5684d2f5dc1b72c2): `bridge.ShardName`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -3899,13 +3899,13 @@ case "setarextparams":
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-23).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetName`](EN-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgegetname): `bridge.GetName(bridge.Self)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(2)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetReconnectSelection`](EN-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgesetreconnectselection): `bridge.SetReconnectSelection(state.AutoReconnectShard, state.AutoReconnectCharacter, useAtEveryConnect)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShardName`](EN-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeshardname): `bridge.ShardName`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-F#helper-f18b689d444fc74d).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetName`](EN-Runtime-Helpers-8#helper-85a5bc26826c730b): `bridge.GetName(bridge.Self)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(2)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetReconnectSelection`](EN-Runtime-Helpers-5#helper-5ddb2300bf4f8b93): `bridge.SetReconnectSelection(state.AutoReconnectShard, state.AutoReconnectCharacter, useAtEveryConnect)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShardName`](EN-Runtime-Helpers-5#helper-5684d2f5dc1b72c2): `bridge.ShardName`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -3947,13 +3947,13 @@ case "setarextparams":
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-23).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetName`](EN-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgegetname): `bridge.GetName(bridge.Self)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(2)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetReconnectSelection`](EN-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgesetreconnectselection): `bridge.SetReconnectSelection(state.AutoReconnectShard, state.AutoReconnectCharacter, useAtEveryConnect)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShardName`](EN-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeshardname): `bridge.ShardName`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-F#helper-f18b689d444fc74d).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetName`](EN-Runtime-Helpers-8#helper-85a5bc26826c730b): `bridge.GetName(bridge.Self)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(2)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetReconnectSelection`](EN-Runtime-Helpers-5#helper-5ddb2300bf4f8b93): `bridge.SetReconnectSelection(state.AutoReconnectShard, state.AutoReconnectCharacter, useAtEveryConnect)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShardName`](EN-Runtime-Helpers-5#helper-5684d2f5dc1b72c2): `bridge.ShardName`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -3995,13 +3995,13 @@ case "setarextparams":
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-F#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-23).
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilitytext): `Text(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetName`](EN-Runtime-Helpers-8#classicuogamemanagersclassicuoinjectionapibridgegetname): `bridge.GetName(bridge.Self)`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(2)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetReconnectSelection`](EN-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgesetreconnectselection): `bridge.SetReconnectSelection(state.AutoReconnectShard, state.AutoReconnectCharacter, useAtEveryConnect)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShardName`](EN-Runtime-Helpers-5#classicuogamemanagersclassicuoinjectionapibridgeshardname): `bridge.ShardName`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#classicuogamemanagersclassicuoinjectionapibridgeself): `bridge.Self`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-F#helper-f18b689d444fc74d).
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](EN-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetName`](EN-Runtime-Helpers-8#helper-85a5bc26826c730b): `bridge.GetName(bridge.Self)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(2)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetReconnectSelection`](EN-Runtime-Helpers-5#helper-5ddb2300bf4f8b93): `bridge.SetReconnectSelection(state.AutoReconnectShard, state.AutoReconnectCharacter, useAtEveryConnect)`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShardName`](EN-Runtime-Helpers-5#helper-5684d2f5dc1b72c2): `bridge.ShardName`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -4042,7 +4042,7 @@ case "setarextparams":
 <a name="uo-setarstatus"></a>
 ## UO.SetARStatus
 
-[Українська](UO-Topic-character-Part-4#uosetarstatus) · [Русский](RU-UO-Topic-character-Part-4#uosetarstatus) · [English](EN-UO-Topic-character-Part-4#uosetarstatus) · [Deutsch](DE-UO-Topic-character-Part-4#uosetarstatus) · [Français](FR-UO-Topic-character-Part-4#uosetarstatus) · [Italiano](IT-UO-Topic-character-Part-4#uosetarstatus) · [Español](ES-UO-Topic-character-Part-4#uosetarstatus) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uosetarstatus) · [日本語](JA-UO-Topic-character-Part-4#uosetarstatus) · [한국어](KO-UO-Topic-character-Part-4#uosetarstatus)
+[Українська](UO-Topic-character-Part-4#uo-setarstatus) · [Русский](RU-UO-Topic-character-Part-4#uo-setarstatus) · [English](EN-UO-Topic-character-Part-4#uo-setarstatus) · [Deutsch](DE-UO-Topic-character-Part-4#uo-setarstatus) · [Français](FR-UO-Topic-character-Part-4#uo-setarstatus) · [Italiano](IT-UO-Topic-character-Part-4#uo-setarstatus) · [Español](ES-UO-Topic-character-Part-4#uo-setarstatus) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-setarstatus) · [日本語](JA-UO-Topic-character-Part-4#uo-setarstatus) · [한국어](KO-UO-Topic-character-Part-4#uo-setarstatus)
 
 <a name="uo-setarstatus-c-signatures"></a>
 ### C# signatures
@@ -4165,9 +4165,9 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-14).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoReconnect`](EN-Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgesetautoreconnect): `bridge.SetAutoReconnect(Arg(0))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-C#helper-c6ffe5e0aa185b36).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetAutoReconnect`](EN-Runtime-Helpers-C#helper-ccaa8e29ddc5215f): `bridge.SetAutoReconnect(Arg(0))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -4182,7 +4182,7 @@ case "setarstatus": bridge.SetAutoReconnect(Arg(0)); return InjectionValue.Unit;
 <a name="uo-setarm"></a>
 ## UO.SetArm
 
-[Українська](UO-Topic-character-Part-4#uosetarm) · [Русский](RU-UO-Topic-character-Part-4#uosetarm) · [English](EN-UO-Topic-character-Part-4#uosetarm) · [Deutsch](DE-UO-Topic-character-Part-4#uosetarm) · [Français](FR-UO-Topic-character-Part-4#uosetarm) · [Italiano](IT-UO-Topic-character-Part-4#uosetarm) · [Español](ES-UO-Topic-character-Part-4#uosetarm) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uosetarm) · [日本語](JA-UO-Topic-character-Part-4#uosetarm) · [한국어](KO-UO-Topic-character-Part-4#uosetarm)
+[Українська](UO-Topic-character-Part-4#uo-setarm) · [Русский](RU-UO-Topic-character-Part-4#uo-setarm) · [English](EN-UO-Topic-character-Part-4#uo-setarm) · [Deutsch](DE-UO-Topic-character-Part-4#uo-setarm) · [Français](FR-UO-Topic-character-Part-4#uo-setarm) · [Italiano](IT-UO-Topic-character-Part-4#uo-setarm) · [Español](ES-UO-Topic-character-Part-4#uo-setarm) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-setarm) · [日本語](JA-UO-Topic-character-Part-4#uo-setarm) · [한국어](KO-UO-Topic-character-Part-4#uo-setarm)
 
 <a name="uo-setarm-c-signatures"></a>
 ### C# signatures
@@ -4209,7 +4209,7 @@ void - no value. Call on a separate line; do not assign the result or compare it
 - Clothing: layers 3,4,5,6,7,8,10,12,13,14,17,18,19,20,22,23,24. Weapons: 1 and 2 only. Hair, beard, backpack, animal and bank are not included in these sets.
 - Specific serial already loaded things are recorded in their own layers. Saving the same name again replaces the entry. Empty layers also make sense: when restored, the corresponding occupied layer will be released into its own backpack. Therefore, a saved completely empty set removes things from its layers.
 - The set is stored in the runtime state. The call itself does not create a file and does not guarantee that the set will be transferred to another profile or a new runtime. First, save the desired set in its used state. Loading/saving the general state of the client is a separate mechanism.
-- [UO.SetDress](EN-UO-Topic-character-Part-4#uosetdress) · [UO.Dress](EN-UO-Topic-character#uodress) · [UO.DressSavedSet](EN-UO-Topic-character#uodresssavedset) · [UO.SetArm](EN-UO-Topic-character-Part-4#uosetarm) · [UO.Arm](EN-UO-Topic-character#uoarm) · [UO.DressSpeed](EN-UO-Topic-character#uodressspeed)
+- [UO.SetDress](EN-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](EN-UO-Topic-character#uo-dress) · [UO.DressSavedSet](EN-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](EN-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](EN-UO-Topic-character#uo-arm) · [UO.DressSpeed](EN-UO-Topic-character#uo-dressspeed)
 - The setting belongs to this script execution. A new run copies the independent engine/chat defaults once, not the graphical Profile. A script setter changes neither the GUI nor other runs already executing. Named objects, types, equipment sets, Ignore lists and globals deliberately retain their documented shared scope. A standalone chat command changes the lasting engine context: later commands read that value and new runs copy it. Existing runs keep their own values. Chat automation has its own controller and keeps operating after the command returns; GUI automation uses separate settings.
 
 <a name="uo-setarm-standalone-c-scripts"></a>
@@ -4317,8 +4317,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.SetArm`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuosetarm).
-- [`InjectionScript.Runtime.InjectionApiUO.SetEquip`](EN-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuosetequip): `SetEquip(name, armSets, weaponLayers, "Arm set.")`.
+- [`InjectionScript.Runtime.InjectionApiUO.SetArm`](EN-Runtime-Helpers-6#helper-6bf1c344a711cfab).
+- [`InjectionScript.Runtime.InjectionApiUO.SetEquip`](EN-Runtime-Helpers-3#helper-3f3fc06f0774abbf): `SetEquip(name, armSets, weaponLayers, "Arm set.")`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -4335,7 +4335,7 @@ public void SetArm(string name)
 <a name="uo-setdress"></a>
 ## UO.SetDress
 
-[Українська](UO-Topic-character-Part-4#uosetdress) · [Русский](RU-UO-Topic-character-Part-4#uosetdress) · [English](EN-UO-Topic-character-Part-4#uosetdress) · [Deutsch](DE-UO-Topic-character-Part-4#uosetdress) · [Français](FR-UO-Topic-character-Part-4#uosetdress) · [Italiano](IT-UO-Topic-character-Part-4#uosetdress) · [Español](ES-UO-Topic-character-Part-4#uosetdress) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uosetdress) · [日本語](JA-UO-Topic-character-Part-4#uosetdress) · [한국어](KO-UO-Topic-character-Part-4#uosetdress)
+[Українська](UO-Topic-character-Part-4#uo-setdress) · [Русский](RU-UO-Topic-character-Part-4#uo-setdress) · [English](EN-UO-Topic-character-Part-4#uo-setdress) · [Deutsch](DE-UO-Topic-character-Part-4#uo-setdress) · [Français](FR-UO-Topic-character-Part-4#uo-setdress) · [Italiano](IT-UO-Topic-character-Part-4#uo-setdress) · [Español](ES-UO-Topic-character-Part-4#uo-setdress) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-setdress) · [日本語](JA-UO-Topic-character-Part-4#uo-setdress) · [한국어](KO-UO-Topic-character-Part-4#uo-setdress)
 
 <a name="uo-setdress-c-signatures"></a>
 ### C# signatures
@@ -4363,7 +4363,7 @@ void - no value. Call on a separate line; do not assign the result or compare it
 - Clothing: layers 3,4,5,6,7,8,10,12,13,14,17,18,19,20,22,23,24. Weapons: 1 and 2 only. Hair, beard, backpack, animal and bank are not included in these sets.
 - Specific serial already loaded things are recorded in their own layers. Saving the same name again replaces the entry. Empty layers also make sense: when restored, the corresponding occupied layer will be released into its own backpack. Therefore, a saved completely empty set removes things from its layers.
 - The set is stored in the runtime state. The call itself does not create a file and does not guarantee that the set will be transferred to another profile or a new runtime. First, save the desired set in its used state. Loading/saving the general state of the client is a separate mechanism.
-- [UO.SetDress](EN-UO-Topic-character-Part-4#uosetdress) · [UO.Dress](EN-UO-Topic-character#uodress) · [UO.DressSavedSet](EN-UO-Topic-character#uodresssavedset) · [UO.SetArm](EN-UO-Topic-character-Part-4#uosetarm) · [UO.Arm](EN-UO-Topic-character#uoarm) · [UO.DressSpeed](EN-UO-Topic-character#uodressspeed)
+- [UO.SetDress](EN-UO-Topic-character-Part-4#uo-setdress) · [UO.Dress](EN-UO-Topic-character#uo-dress) · [UO.DressSavedSet](EN-UO-Topic-character#uo-dresssavedset) · [UO.SetArm](EN-UO-Topic-character-Part-4#uo-setarm) · [UO.Arm](EN-UO-Topic-character#uo-arm) · [UO.DressSpeed](EN-UO-Topic-character#uo-dressspeed)
 - The setting belongs to this script execution. A new run copies the independent engine/chat defaults once, not the graphical Profile. A script setter changes neither the GUI nor other runs already executing. Named objects, types, equipment sets, Ignore lists and globals deliberately retain their documented shared scope. A standalone chat command changes the lasting engine context: later commands read that value and new runs copy it. Existing runs keep their own values. Chat automation has its own controller and keeps operating after the command returns; GUI automation uses separate settings.
 
 <a name="uo-setdress-standalone-c-scripts"></a>
@@ -4472,8 +4472,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-17).
-- [`InjectionScript.Runtime.InjectionApiUO.SetDress`](EN-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuosetdress): `SetDress("__stealth_saved_set__")`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-1#helper-14d3025f2415c2b5).
+- [`InjectionScript.Runtime.InjectionApiUO.SetDress`](EN-Runtime-Helpers-C#helper-c9f216be81e799dd): `SetDress("__stealth_saved_set__")`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -4489,8 +4489,8 @@ case "setdress": SetDress("__stealth_saved_set__"); return InjectionValue.Unit;
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.SetDress`](EN-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuosetdress).
-- [`InjectionScript.Runtime.InjectionApiUO.SetEquip`](EN-Runtime-Helpers-3#injectionscriptruntimeinjectionapiuosetequip): `SetEquip(name, dressSets, dressLayers, "Clothing set.")`.
+- [`InjectionScript.Runtime.InjectionApiUO.SetDress`](EN-Runtime-Helpers-C#helper-c9f216be81e799dd).
+- [`InjectionScript.Runtime.InjectionApiUO.SetEquip`](EN-Runtime-Helpers-3#helper-3f3fc06f0774abbf): `SetEquip(name, dressSets, dressLayers, "Clothing set.")`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -4507,7 +4507,7 @@ public void SetDress(string name)
 <a name="uo-setdressspeed"></a>
 ## UO.SetDressSpeed
 
-[Українська](UO-Topic-character-Part-4#uosetdressspeed) · [Русский](RU-UO-Topic-character-Part-4#uosetdressspeed) · [English](EN-UO-Topic-character-Part-4#uosetdressspeed) · [Deutsch](DE-UO-Topic-character-Part-4#uosetdressspeed) · [Français](FR-UO-Topic-character-Part-4#uosetdressspeed) · [Italiano](IT-UO-Topic-character-Part-4#uosetdressspeed) · [Español](ES-UO-Topic-character-Part-4#uosetdressspeed) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uosetdressspeed) · [日本語](JA-UO-Topic-character-Part-4#uosetdressspeed) · [한국어](KO-UO-Topic-character-Part-4#uosetdressspeed)
+[Українська](UO-Topic-character-Part-4#uo-setdressspeed) · [Русский](RU-UO-Topic-character-Part-4#uo-setdressspeed) · [English](EN-UO-Topic-character-Part-4#uo-setdressspeed) · [Deutsch](DE-UO-Topic-character-Part-4#uo-setdressspeed) · [Français](FR-UO-Topic-character-Part-4#uo-setdressspeed) · [Italiano](IT-UO-Topic-character-Part-4#uo-setdressspeed) · [Español](ES-UO-Topic-character-Part-4#uo-setdressspeed) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-setdressspeed) · [日本語](JA-UO-Topic-character-Part-4#uo-setdressspeed) · [한국어](KO-UO-Topic-character-Part-4#uo-setdressspeed)
 
 <a name="uo-setdressspeed-c-signatures"></a>
 ### C# signatures
@@ -4628,7 +4628,7 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.SetDressSpeed`](EN-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuosetdressspeed).
+- [`InjectionScript.Runtime.InjectionApiUO.SetDressSpeed`](EN-Runtime-Helpers-C#helper-c1620738aec3f638).
 
 Internal implementation code; this is not a standalone script.
 
@@ -4643,7 +4643,7 @@ public void SetDressSpeed(int delayms) => state.DressSpeed = Math.Max(10, Math.M
 <a name="uo-setstatlockstate"></a>
 ## UO.SetStatLockState
 
-[Українська](UO-Topic-character-Part-4#uosetstatlockstate) · [Русский](RU-UO-Topic-character-Part-4#uosetstatlockstate) · [English](EN-UO-Topic-character-Part-4#uosetstatlockstate) · [Deutsch](DE-UO-Topic-character-Part-4#uosetstatlockstate) · [Français](FR-UO-Topic-character-Part-4#uosetstatlockstate) · [Italiano](IT-UO-Topic-character-Part-4#uosetstatlockstate) · [Español](ES-UO-Topic-character-Part-4#uosetstatlockstate) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uosetstatlockstate) · [日本語](JA-UO-Topic-character-Part-4#uosetstatlockstate) · [한국어](KO-UO-Topic-character-Part-4#uosetstatlockstate)
+[Українська](UO-Topic-character-Part-4#uo-setstatlockstate) · [Русский](RU-UO-Topic-character-Part-4#uo-setstatlockstate) · [English](EN-UO-Topic-character-Part-4#uo-setstatlockstate) · [Deutsch](DE-UO-Topic-character-Part-4#uo-setstatlockstate) · [Français](FR-UO-Topic-character-Part-4#uo-setstatlockstate) · [Italiano](IT-UO-Topic-character-Part-4#uo-setstatlockstate) · [Español](ES-UO-Topic-character-Part-4#uo-setstatlockstate) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-setstatlockstate) · [日本語](JA-UO-Topic-character-Part-4#uo-setstatlockstate) · [한국어](KO-UO-Topic-character-Part-4#uo-setstatlockstate)
 
 <a name="uo-setstatlockstate-c-signatures"></a>
 ### C# signatures
@@ -4792,9 +4792,9 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-29).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetStatLockState`](EN-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgesetstatlockstate): `bridge.SetStatLockState(Arg(0), Arg(1))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-A#helper-ab5aff54196d1699).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetStatLockState`](EN-Runtime-Helpers-0#helper-0ef80484f0dfc9e0): `bridge.SetStatLockState(Arg(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -4811,7 +4811,7 @@ case "setstatlockstate":
 <a name="uo-setstatstate"></a>
 ## UO.SetStatState
 
-[Українська](UO-Topic-character-Part-4#uosetstatstate) · [Русский](RU-UO-Topic-character-Part-4#uosetstatstate) · [English](EN-UO-Topic-character-Part-4#uosetstatstate) · [Deutsch](DE-UO-Topic-character-Part-4#uosetstatstate) · [Français](FR-UO-Topic-character-Part-4#uosetstatstate) · [Italiano](IT-UO-Topic-character-Part-4#uosetstatstate) · [Español](ES-UO-Topic-character-Part-4#uosetstatstate) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uosetstatstate) · [日本語](JA-UO-Topic-character-Part-4#uosetstatstate) · [한국어](KO-UO-Topic-character-Part-4#uosetstatstate)
+[Українська](UO-Topic-character-Part-4#uo-setstatstate) · [Русский](RU-UO-Topic-character-Part-4#uo-setstatstate) · [English](EN-UO-Topic-character-Part-4#uo-setstatstate) · [Deutsch](DE-UO-Topic-character-Part-4#uo-setstatstate) · [Français](FR-UO-Topic-character-Part-4#uo-setstatstate) · [Italiano](IT-UO-Topic-character-Part-4#uo-setstatstate) · [Español](ES-UO-Topic-character-Part-4#uo-setstatstate) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-setstatstate) · [日本語](JA-UO-Topic-character-Part-4#uo-setstatstate) · [한국어](KO-UO-Topic-character-Part-4#uo-setstatstate)
 
 <a name="uo-setstatstate-c-signatures"></a>
 ### C# signatures
@@ -4960,9 +4960,9 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-12).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetStatLockState`](EN-Runtime-Helpers-0#classicuogamemanagersclassicuoinjectionapibridgesetstatlockstate): `bridge.SetStatLockState(Arg(0), Arg(1))`.
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibilityarg): `Arg(0)`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-D#helper-d00762d3636a1d0e).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetStatLockState`](EN-Runtime-Helpers-0#helper-0ef80484f0dfc9e0): `bridge.SetStatLockState(Arg(0), Arg(1))`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -4979,7 +4979,7 @@ case "setstatlockstate":
 <a name="uo-sex"></a>
 ## UO.Sex
 
-[Українська](UO-Topic-character-Part-4#uosex) · [Русский](RU-UO-Topic-character-Part-4#uosex) · [English](EN-UO-Topic-character-Part-4#uosex) · [Deutsch](DE-UO-Topic-character-Part-4#uosex) · [Français](FR-UO-Topic-character-Part-4#uosex) · [Italiano](IT-UO-Topic-character-Part-4#uosex) · [Español](ES-UO-Topic-character-Part-4#uosex) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uosex) · [日本語](JA-UO-Topic-character-Part-4#uosex) · [한국어](KO-UO-Topic-character-Part-4#uosex)
+[Українська](UO-Topic-character-Part-4#uo-sex) · [Русский](RU-UO-Topic-character-Part-4#uo-sex) · [English](EN-UO-Topic-character-Part-4#uo-sex) · [Deutsch](DE-UO-Topic-character-Part-4#uo-sex) · [Français](FR-UO-Topic-character-Part-4#uo-sex) · [Italiano](IT-UO-Topic-character-Part-4#uo-sex) · [Español](ES-UO-Topic-character-Part-4#uo-sex) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-sex) · [日本語](JA-UO-Topic-character-Part-4#uo-sex) · [한국어](KO-UO-Topic-character-Part-4#uo-sex)
 
 <a name="uo-sex-c-signatures"></a>
 ### C# signatures
@@ -5118,8 +5118,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `dynamic` / `Any`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-A#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-31).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Sex`](EN-Runtime-Helpers-1#classicuogamemanagersclassicuoinjectionapibridgesex): `bridge.Sex`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-A#helper-a943393601a7ed0b).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Sex`](EN-Runtime-Helpers-1#helper-1d76d6b205b0b213): `bridge.Sex`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -5134,7 +5134,7 @@ case "sex": return new InjectionValue(bridge.Sex);
 <a name="uo-stam"></a>
 ## UO.Stam
 
-[Українська](UO-Topic-character-Part-4#uostam) · [Русский](RU-UO-Topic-character-Part-4#uostam) · [English](EN-UO-Topic-character-Part-4#uostam) · [Deutsch](DE-UO-Topic-character-Part-4#uostam) · [Français](FR-UO-Topic-character-Part-4#uostam) · [Italiano](IT-UO-Topic-character-Part-4#uostam) · [Español](ES-UO-Topic-character-Part-4#uostam) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uostam) · [日本語](JA-UO-Topic-character-Part-4#uostam) · [한국어](KO-UO-Topic-character-Part-4#uostam)
+[Українська](UO-Topic-character-Part-4#uo-stam) · [Русский](RU-UO-Topic-character-Part-4#uo-stam) · [English](EN-UO-Topic-character-Part-4#uo-stam) · [Deutsch](DE-UO-Topic-character-Part-4#uo-stam) · [Français](FR-UO-Topic-character-Part-4#uo-stam) · [Italiano](IT-UO-Topic-character-Part-4#uo-stam) · [Español](ES-UO-Topic-character-Part-4#uo-stam) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-stam) · [日本語](JA-UO-Topic-character-Part-4#uo-stam) · [한국어](KO-UO-Topic-character-Part-4#uo-stam)
 
 <a name="uo-stam-c-signatures"></a>
 ### C# signatures
@@ -5272,8 +5272,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `dynamic` / `Any`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-C#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-17).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Stamina`](EN-Runtime-Helpers-E#classicuogamemanagersclassicuoinjectionapibridgestamina): `bridge.Stamina`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-C#helper-c9871fdc0f4a45d2).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Stamina`](EN-Runtime-Helpers-E#helper-eb1c328eaa78d880): `bridge.Stamina`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -5288,7 +5288,7 @@ case "stam": return new InjectionValue(bridge.Stamina);
 <a name="uo-stamina"></a>
 ## UO.Stamina
 
-[Українська](UO-Topic-character-Part-4#uostamina) · [Русский](RU-UO-Topic-character-Part-4#uostamina) · [English](EN-UO-Topic-character-Part-4#uostamina) · [Deutsch](DE-UO-Topic-character-Part-4#uostamina) · [Français](FR-UO-Topic-character-Part-4#uostamina) · [Italiano](IT-UO-Topic-character-Part-4#uostamina) · [Español](ES-UO-Topic-character-Part-4#uostamina) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uostamina) · [日本語](JA-UO-Topic-character-Part-4#uostamina) · [한국어](KO-UO-Topic-character-Part-4#uostamina)
+[Українська](UO-Topic-character-Part-4#uo-stamina) · [Русский](RU-UO-Topic-character-Part-4#uo-stamina) · [English](EN-UO-Topic-character-Part-4#uo-stamina) · [Deutsch](DE-UO-Topic-character-Part-4#uo-stamina) · [Français](FR-UO-Topic-character-Part-4#uo-stamina) · [Italiano](IT-UO-Topic-character-Part-4#uo-stamina) · [Español](ES-UO-Topic-character-Part-4#uo-stamina) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-stamina) · [日本語](JA-UO-Topic-character-Part-4#uo-stamina) · [한국어](KO-UO-Topic-character-Part-4#uo-stamina)
 
 <a name="uo-stamina-c-signatures"></a>
 ### C# signatures
@@ -5426,8 +5426,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Stamina]`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-stamina).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Stamina`](EN-Runtime-Helpers-E#classicuogamemanagersclassicuoinjectionapibridgestamina): `bridge.Stamina`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Stamina]`](Runtime-Helpers-6.md#helper-6e3f4347ce17cca1).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Stamina`](EN-Runtime-Helpers-E#helper-eb1c328eaa78d880): `bridge.Stamina`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
 
@@ -5438,7 +5438,7 @@ Internal implementation code; this is not a standalone script.
 ```
 
 **API creation:** These functions register the API. They do not run again for every command call.
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](EN-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](EN-Runtime-Helpers-1#helper-1127a889e367028d).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
@@ -5447,7 +5447,7 @@ Internal implementation code; this is not a standalone script.
 <a name="uo-str"></a>
 ## UO.Str
 
-[Українська](UO-Topic-character-Part-4#uostr) · [Русский](RU-UO-Topic-character-Part-4#uostr) · [English](EN-UO-Topic-character-Part-4#uostr) · [Deutsch](DE-UO-Topic-character-Part-4#uostr) · [Français](FR-UO-Topic-character-Part-4#uostr) · [Italiano](IT-UO-Topic-character-Part-4#uostr) · [Español](ES-UO-Topic-character-Part-4#uostr) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uostr) · [日本語](JA-UO-Topic-character-Part-4#uostr) · [한국어](KO-UO-Topic-character-Part-4#uostr)
+[Українська](UO-Topic-character-Part-4#uo-str) · [Русский](RU-UO-Topic-character-Part-4#uo-str) · [English](EN-UO-Topic-character-Part-4#uo-str) · [Deutsch](DE-UO-Topic-character-Part-4#uo-str) · [Français](FR-UO-Topic-character-Part-4#uo-str) · [Italiano](IT-UO-Topic-character-Part-4#uo-str) · [Español](ES-UO-Topic-character-Part-4#uo-str) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-str) · [日本語](JA-UO-Topic-character-Part-4#uo-str) · [한국어](KO-UO-Topic-character-Part-4#uo-str)
 
 <a name="uo-str-c-signatures"></a>
 ### C# signatures
@@ -5597,8 +5597,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-9#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-21).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Strength`](EN-Runtime-Helpers-1#classicuogamemanagersclassicuoinjectionapibridgestrength): `bridge.Strength`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-9#helper-95a87c2c1cd4184f).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Strength`](EN-Runtime-Helpers-1#helper-126cfe9679ef7bc9): `bridge.Strength`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -5613,7 +5613,7 @@ case "str": return new InjectionValue(bridge.Strength);
 <a name="uo-strength"></a>
 ## UO.Strength
 
-[Українська](UO-Topic-character-Part-4#uostrength) · [Русский](RU-UO-Topic-character-Part-4#uostrength) · [English](EN-UO-Topic-character-Part-4#uostrength) · [Deutsch](DE-UO-Topic-character-Part-4#uostrength) · [Français](FR-UO-Topic-character-Part-4#uostrength) · [Italiano](IT-UO-Topic-character-Part-4#uostrength) · [Español](ES-UO-Topic-character-Part-4#uostrength) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uostrength) · [日本語](JA-UO-Topic-character-Part-4#uostrength) · [한국어](KO-UO-Topic-character-Part-4#uostrength)
+[Українська](UO-Topic-character-Part-4#uo-strength) · [Русский](RU-UO-Topic-character-Part-4#uo-strength) · [English](EN-UO-Topic-character-Part-4#uo-strength) · [Deutsch](DE-UO-Topic-character-Part-4#uo-strength) · [Français](FR-UO-Topic-character-Part-4#uo-strength) · [Italiano](IT-UO-Topic-character-Part-4#uo-strength) · [Español](ES-UO-Topic-character-Part-4#uo-strength) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-strength) · [日本語](JA-UO-Topic-character-Part-4#uo-strength) · [한국어](KO-UO-Topic-character-Part-4#uo-strength)
 
 <a name="uo-strength-c-signatures"></a>
 ### C# signatures
@@ -5763,8 +5763,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Strength]`](EN-Runtime-Helpers-6#injectionscriptruntimeinjectionapiuoregistercharactergetteraliases-strength).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Strength`](EN-Runtime-Helpers-1#classicuogamemanagersclassicuoinjectionapibridgestrength): `bridge.Strength`.
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Strength]`](Runtime-Helpers-6.md#helper-6d2d251fa027ae36).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Strength`](EN-Runtime-Helpers-1#helper-126cfe9679ef7bc9): `bridge.Strength`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
 
@@ -5775,7 +5775,7 @@ Internal implementation code; this is not a standalone script.
 ```
 
 **API creation:** These functions register the API. They do not run again for every command call.
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](EN-Runtime-Helpers-1#injectionscriptruntimeinjectionapiuoregistercharactergetteraliasesaddinteger).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::AddInteger`](EN-Runtime-Helpers-1#helper-1127a889e367028d).
 
 <!-- END-SOURCE-HELPER-DOCUMENTATION -->
 
@@ -5784,7 +5784,7 @@ Internal implementation code; this is not a standalone script.
 <a name="uo-ticksdead"></a>
 ## UO.TicksDead
 
-[Українська](UO-Topic-character-Part-4#uoticksdead) · [Русский](RU-UO-Topic-character-Part-4#uoticksdead) · [English](EN-UO-Topic-character-Part-4#uoticksdead) · [Deutsch](DE-UO-Topic-character-Part-4#uoticksdead) · [Français](FR-UO-Topic-character-Part-4#uoticksdead) · [Italiano](IT-UO-Topic-character-Part-4#uoticksdead) · [Español](ES-UO-Topic-character-Part-4#uoticksdead) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uoticksdead) · [日本語](JA-UO-Topic-character-Part-4#uoticksdead) · [한국어](KO-UO-Topic-character-Part-4#uoticksdead)
+[Українська](UO-Topic-character-Part-4#uo-ticksdead) · [Русский](RU-UO-Topic-character-Part-4#uo-ticksdead) · [English](EN-UO-Topic-character-Part-4#uo-ticksdead) · [Deutsch](DE-UO-Topic-character-Part-4#uo-ticksdead) · [Français](FR-UO-Topic-character-Part-4#uo-ticksdead) · [Italiano](IT-UO-Topic-character-Part-4#uo-ticksdead) · [Español](ES-UO-Topic-character-Part-4#uo-ticksdead) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-ticksdead) · [日本語](JA-UO-Topic-character-Part-4#uo-ticksdead) · [한국어](KO-UO-Topic-character-Part-4#uo-ticksdead)
 
 <a name="uo-ticksdead-c-signatures"></a>
 ### C# signatures
@@ -5911,9 +5911,9 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.TicksDead`](EN-Runtime-Helpers-4#injectionscriptruntimeinjectionapiuoticksdead).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Dead`](EN-Runtime-Helpers-C#classicuogamemanagersclassicuoinjectionapibridgedead): `bridge.Dead()`.
-- [`InjectionScript.Runtime.InjectionApiUO.Timer`](EN-Runtime-Helpers-D#injectionscriptruntimeinjectionapiuotimer): `Timer()`.
+- [`InjectionScript.Runtime.InjectionApiUO.TicksDead`](EN-Runtime-Helpers-4#helper-41d6f60b1ca1b7a9).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Dead`](EN-Runtime-Helpers-C#helper-c9210c4308db32c5): `bridge.Dead()`.
+- [`InjectionScript.Runtime.InjectionApiUO.Timer`](EN-Runtime-Helpers-D#helper-da88028ce0608a94): `Timer()`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -5938,7 +5938,7 @@ public int TicksDead()
 <a name="uo-togglefly"></a>
 ## UO.ToggleFly
 
-[Українська](UO-Topic-character-Part-4#uotogglefly) · [Русский](RU-UO-Topic-character-Part-4#uotogglefly) · [English](EN-UO-Topic-character-Part-4#uotogglefly) · [Deutsch](DE-UO-Topic-character-Part-4#uotogglefly) · [Français](FR-UO-Topic-character-Part-4#uotogglefly) · [Italiano](IT-UO-Topic-character-Part-4#uotogglefly) · [Español](ES-UO-Topic-character-Part-4#uotogglefly) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uotogglefly) · [日本語](JA-UO-Topic-character-Part-4#uotogglefly) · [한국어](KO-UO-Topic-character-Part-4#uotogglefly)
+[Українська](UO-Topic-character-Part-4#uo-togglefly) · [Русский](RU-UO-Topic-character-Part-4#uo-togglefly) · [English](EN-UO-Topic-character-Part-4#uo-togglefly) · [Deutsch](DE-UO-Topic-character-Part-4#uo-togglefly) · [Français](FR-UO-Topic-character-Part-4#uo-togglefly) · [Italiano](IT-UO-Topic-character-Part-4#uo-togglefly) · [Español](ES-UO-Topic-character-Part-4#uo-togglefly) · [繁體中文](ZH-TW-UO-Topic-character-Part-4#uo-togglefly) · [日本語](JA-UO-Topic-character-Part-4#uo-togglefly) · [한국어](KO-UO-Topic-character-Part-4#uo-togglefly)
 
 <a name="uo-togglefly-c-signatures"></a>
 ### C# signatures
@@ -6124,8 +6124,8 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-2#injectionscriptruntimeinjectionapiuoexecuteclientapicompatibility-20).
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ToggleFly`](EN-Runtime-Helpers-B#classicuogamemanagersclassicuoinjectionapibridgetogglefly): `bridge.ToggleFly()`.
+- [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility`](EN-Runtime-Helpers-2#helper-2e386a3a55928f91).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ToggleFly`](EN-Runtime-Helpers-B#helper-b22f68177b160b13): `bridge.ToggleFly()`.
 
 Internal implementation code; this is not a standalone script.
 

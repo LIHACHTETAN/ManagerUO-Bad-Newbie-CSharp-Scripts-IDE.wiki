@@ -7,7 +7,7 @@
 各チームは、C#-署名、パラメーター、およびいくつかの独立した例を含むカードを開きます。
 
 <a id="api-uo-getabilityid"></a>
-### [UO.GetAbilityID](JA-UO-Topic-combat#uogetabilityid)
+### [UO.GetAbilityID](JA-UO-Topic-combat#uo-getabilityid)
 
 [戦闘](JA-UO-Topic-combat)
 
@@ -15,7 +15,7 @@ ID クライアントディレクトリ内の武器能力名または数値文�
 
 
 <a id="api-uo-getabilityname"></a>
-### [UO.GetAbilityName](JA-UO-Topic-combat#uogetabilityname)
+### [UO.GetAbilityName](JA-UO-Topic-combat#uo-getabilityname)
 
 [戦闘](JA-UO-Topic-combat)
 
@@ -23,7 +23,7 @@ ID ディレクトリから武器の能力の名前を返します。
 
 
 <a id="api-uo-getactiveability"></a>
-### [UO.GetActiveAbility](JA-UO-Topic-combat#uogetactiveability)
+### [UO.GetActiveAbility](JA-UO-Topic-combat#uo-getactiveability)
 
 [戦闘](JA-UO-Topic-combat)
 
@@ -31,7 +31,7 @@ ID ディレクトリから武器の能力の名前を返します。
 
 
 <a id="api-uo-getweaponabilities"></a>
-### [UO.GetWeaponAbilities](JA-UO-Topic-combat#uogetweaponabilities-1)
+### [UO.GetWeaponAbilities](JA-UO-Topic-combat#uo-getweaponabilities)
 
 [戦闘](JA-UO-Topic-combat)
 
@@ -39,7 +39,7 @@ Bridge は Player.Abilities を読み取り、((byte)value & 0x7F) ​​を適�
 
 
 <a id="api-uo-useability"></a>
-### [UO.UseAbility](JA-UO-Topic-combat#uouseability)
+### [UO.UseAbility](JA-UO-Topic-combat#uo-useability)
 
 [戦闘](JA-UO-Topic-combat)
 
@@ -47,7 +47,7 @@ Bridge は Player.Abilities を読み取り、((byte)value & 0x7F) ​​を適�
 
 
 <a id="api-uo-useprimaryability"></a>
-### [UO.UsePrimaryAbility](JA-UO-Topic-combat#uouseprimaryability)
+### [UO.UsePrimaryAbility](JA-UO-Topic-combat#uo-useprimaryability)
 
 [戦闘](JA-UO-Topic-combat)
 
@@ -55,7 +55,7 @@ Bridge は Player.Abilities を読み取り、((byte)value & 0x7F) ​​を適�
 
 
 <a id="api-uo-usesecondaryability"></a>
-### [UO.UseSecondaryAbility](JA-UO-Topic-combat#uousesecondaryability)
+### [UO.UseSecondaryAbility](JA-UO-Topic-combat#uo-usesecondaryability)
 
 [戦闘](JA-UO-Topic-combat)
 

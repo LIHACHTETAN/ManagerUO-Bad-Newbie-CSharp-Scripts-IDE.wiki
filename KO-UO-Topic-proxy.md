@@ -10,17 +10,17 @@
 
 | 주제 | 명령 및 설명 |
 | --- | --- |
-| UseProxy | [UO.UseProxy](KO-UO-Topic-proxy#uouseproxy) |
-| ProxyIP | [UO.ProxyIP](KO-UO-Topic-proxy#uoproxyip-1) |
-| ProxyPort | [UO.ProxyPort](KO-UO-Topic-proxy#uoproxyport-1) |
-| Authentication | [UO.UseProxy](KO-UO-Topic-proxy#uouseproxy) |
+| UseProxy | [UO.UseProxy](KO-UO-Topic-proxy#uo-useproxy) |
+| ProxyIP | [UO.ProxyIP](KO-UO-Topic-proxy#uo-proxyip) |
+| ProxyPort | [UO.ProxyPort](KO-UO-Topic-proxy#uo-proxyport) |
+| Authentication | [UO.UseProxy](KO-UO-Topic-proxy#uo-useproxy) |
 
 <a id="все-команды-темы"></a>
 ## 모든 테마 명령
 
 ### 프록시 구성
 
-[UO.UseProxy](KO-UO-Topic-proxy#uouseproxy) · [UO.ProxyIP](KO-UO-Topic-proxy#uoproxyip-1) · [UO.ProxyPort](KO-UO-Topic-proxy#uoproxyport-1)
+[UO.UseProxy](KO-UO-Topic-proxy#uo-useproxy) · [UO.ProxyIP](KO-UO-Topic-proxy#uo-proxyip) · [UO.ProxyPort](KO-UO-Topic-proxy#uo-proxyport)
 
 ## 주제에 대한 예
 
@@ -28,7 +28,7 @@
 
 ### UO.ProxyIP
 
-[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-proxy#uoproxyip-1)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-proxy#uo-proxyip)
 
 ```csharp
 return UO.ProxyIP();
@@ -36,7 +36,7 @@ return UO.ProxyIP();
 
 ### UO.ProxyPort
 
-[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-proxy#uoproxyport-1)
+[매개변수, 결과 및 모든 시나리오](KO-UO-Topic-proxy#uo-proxyport)
 
 ```csharp
 return UO.ProxyPort();
@@ -49,7 +49,7 @@ return UO.ProxyPort();
 <a name="uo-proxyip"></a>
 ## UO.ProxyIP
 
-[Українська](UO-Topic-proxy#uoproxyip-1) · [Русский](RU-UO-Topic-proxy#uoproxyip-1) · [English](EN-UO-Topic-proxy#uoproxyip-1) · [Deutsch](DE-UO-Topic-proxy#uoproxyip-1) · [Français](FR-UO-Topic-proxy#uoproxyip-1) · [Italiano](IT-UO-Topic-proxy#uoproxyip-1) · [Español](ES-UO-Topic-proxy#uoproxyip-1) · [繁體中文](ZH-TW-UO-Topic-proxy#uoproxyip-1) · [日本語](JA-UO-Topic-proxy#uoproxyip-1) · [한국어](KO-UO-Topic-proxy#uoproxyip-1)
+[Українська](UO-Topic-proxy#uo-proxyip) · [Русский](RU-UO-Topic-proxy#uo-proxyip) · [English](EN-UO-Topic-proxy#uo-proxyip) · [Deutsch](DE-UO-Topic-proxy#uo-proxyip) · [Français](FR-UO-Topic-proxy#uo-proxyip) · [Italiano](IT-UO-Topic-proxy#uo-proxyip) · [Español](ES-UO-Topic-proxy#uo-proxyip) · [繁體中文](ZH-TW-UO-Topic-proxy#uo-proxyip) · [日本語](JA-UO-Topic-proxy#uo-proxyip) · [한국어](KO-UO-Topic-proxy#uo-proxyip)
 
 <a name="uo-proxyip-c-시그니처"></a>
 ### C# 시그니처
@@ -219,7 +219,7 @@ case "proxyip": return new InjectionValue((bridge as IProxyMetadataBridge)?.Prox
 <a name="uo-proxyport"></a>
 ## UO.ProxyPort
 
-[Українська](UO-Topic-proxy#uoproxyport-1) · [Русский](RU-UO-Topic-proxy#uoproxyport-1) · [English](EN-UO-Topic-proxy#uoproxyport-1) · [Deutsch](DE-UO-Topic-proxy#uoproxyport-1) · [Français](FR-UO-Topic-proxy#uoproxyport-1) · [Italiano](IT-UO-Topic-proxy#uoproxyport-1) · [Español](ES-UO-Topic-proxy#uoproxyport-1) · [繁體中文](ZH-TW-UO-Topic-proxy#uoproxyport-1) · [日本語](JA-UO-Topic-proxy#uoproxyport-1) · [한국어](KO-UO-Topic-proxy#uoproxyport-1)
+[Українська](UO-Topic-proxy#uo-proxyport) · [Русский](RU-UO-Topic-proxy#uo-proxyport) · [English](EN-UO-Topic-proxy#uo-proxyport) · [Deutsch](DE-UO-Topic-proxy#uo-proxyport) · [Français](FR-UO-Topic-proxy#uo-proxyport) · [Italiano](IT-UO-Topic-proxy#uo-proxyport) · [Español](ES-UO-Topic-proxy#uo-proxyport) · [繁體中文](ZH-TW-UO-Topic-proxy#uo-proxyport) · [日本語](JA-UO-Topic-proxy#uo-proxyport) · [한국어](KO-UO-Topic-proxy#uo-proxyport)
 
 <a name="uo-proxyport-c-시그니처"></a>
 ### C# 시그니처
@@ -381,7 +381,7 @@ case "proxyport": return new InjectionValue((bridge as IProxyMetadataBridge)?.Pr
 <a name="uo-useproxy"></a>
 ## UO.UseProxy
 
-[Українська](UO-Topic-proxy#uouseproxy) · [Русский](RU-UO-Topic-proxy#uouseproxy) · [English](EN-UO-Topic-proxy#uouseproxy) · [Deutsch](DE-UO-Topic-proxy#uouseproxy) · [Français](FR-UO-Topic-proxy#uouseproxy) · [Italiano](IT-UO-Topic-proxy#uouseproxy) · [Español](ES-UO-Topic-proxy#uouseproxy) · [繁體中文](ZH-TW-UO-Topic-proxy#uouseproxy) · [日本語](JA-UO-Topic-proxy#uouseproxy) · [한국어](KO-UO-Topic-proxy#uouseproxy)
+[Українська](UO-Topic-proxy#uo-useproxy) · [Русский](RU-UO-Topic-proxy#uo-useproxy) · [English](EN-UO-Topic-proxy#uo-useproxy) · [Deutsch](DE-UO-Topic-proxy#uo-useproxy) · [Français](FR-UO-Topic-proxy#uo-useproxy) · [Italiano](IT-UO-Topic-proxy#uo-useproxy) · [Español](ES-UO-Topic-proxy#uo-useproxy) · [繁體中文](ZH-TW-UO-Topic-proxy#uo-useproxy) · [日本語](JA-UO-Topic-proxy#uo-useproxy) · [한국어](KO-UO-Topic-proxy#uo-useproxy)
 
 <a name="uo-useproxy-c-시그니처"></a>
 ### C# 시그니처

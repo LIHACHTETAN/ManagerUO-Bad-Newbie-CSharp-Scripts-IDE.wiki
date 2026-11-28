@@ -10,19 +10,19 @@ Mouse and keyboard input. Screen coordinates, world cells, and coordinates insid
 
 | Topic | Commands and explanations |
 | --- | --- |
-| Click | [UO.Click](EN-UO-Topic-mouse-keyboard#uoclick) |
-| LClick | [UO.LClick](EN-UO-Topic-mouse-keyboard#uolclick-1) |
-| RClick | [UO.RClick](EN-UO-Topic-mouse-keyboard#uorclick) |
-| DoubleClick | [UO.LDblClick](EN-UO-Topic-mouse-keyboard#uoldblclick) · [UO.RDblClick](EN-UO-Topic-mouse-keyboard#uordblclick) |
-| KeyPress | [UO.KeyPress](EN-UO-Topic-mouse-keyboard#uokeypress-1) |
-| Press | [UO.Press](EN-UO-Topic-mouse-keyboard#uopress) |
+| Click | [UO.Click](EN-UO-Topic-mouse-keyboard#uo-click) |
+| LClick | [UO.LClick](EN-UO-Topic-mouse-keyboard#uo-lclick) |
+| RClick | [UO.RClick](EN-UO-Topic-mouse-keyboard#uo-rclick) |
+| DoubleClick | [UO.LDblClick](EN-UO-Topic-mouse-keyboard#uo-ldblclick) · [UO.RDblClick](EN-UO-Topic-mouse-keyboard#uo-rdblclick) |
+| KeyPress | [UO.KeyPress](EN-UO-Topic-mouse-keyboard#uo-keypress) |
+| Press | [UO.Press](EN-UO-Topic-mouse-keyboard#uo-press) |
 
 <a id="все-команды-темы"></a>
 ## All theme commands
 
 ### Input
 
-[UO.Click](EN-UO-Topic-mouse-keyboard#uoclick) · [UO.LClick](EN-UO-Topic-mouse-keyboard#uolclick-1) · [UO.RClick](EN-UO-Topic-mouse-keyboard#uorclick) · [UO.LDblClick](EN-UO-Topic-mouse-keyboard#uoldblclick) · [UO.RDblClick](EN-UO-Topic-mouse-keyboard#uordblclick) · [UO.KeyPress](EN-UO-Topic-mouse-keyboard#uokeypress-1) · [UO.Press](EN-UO-Topic-mouse-keyboard#uopress)
+[UO.Click](EN-UO-Topic-mouse-keyboard#uo-click) · [UO.LClick](EN-UO-Topic-mouse-keyboard#uo-lclick) · [UO.RClick](EN-UO-Topic-mouse-keyboard#uo-rclick) · [UO.LDblClick](EN-UO-Topic-mouse-keyboard#uo-ldblclick) · [UO.RDblClick](EN-UO-Topic-mouse-keyboard#uo-rdblclick) · [UO.KeyPress](EN-UO-Topic-mouse-keyboard#uo-keypress) · [UO.Press](EN-UO-Topic-mouse-keyboard#uo-press)
 
 ## Examples on the topic
 
@@ -30,7 +30,7 @@ Each command card has several independent scenarios: direct code, functions and 
 
 ### UO.LClick
 
-[Parameters, result and all scenarios](EN-UO-Topic-mouse-keyboard#uolclick-1)
+[Parameters, result and all scenarios](EN-UO-Topic-mouse-keyboard#uo-lclick)
 
 ```csharp
 UO.LClick(100, 100);
@@ -38,7 +38,7 @@ UO.LClick(100, 100);
 
 ### UO.KeyPress
 
-[Parameters, result and all scenarios](EN-UO-Topic-mouse-keyboard#uokeypress-1)
+[Parameters, result and all scenarios](EN-UO-Topic-mouse-keyboard#uo-keypress)
 
 ```csharp
 UO.KeyPress(0x70);
@@ -51,7 +51,7 @@ UO.KeyPress(0x70);
 <a name="uo-click"></a>
 ## UO.Click
 
-[Українська](UO-Topic-mouse-keyboard#uoclick) · [Русский](RU-UO-Topic-mouse-keyboard#uoclick) · [English](EN-UO-Topic-mouse-keyboard#uoclick) · [Deutsch](DE-UO-Topic-mouse-keyboard#uoclick) · [Français](FR-UO-Topic-mouse-keyboard#uoclick) · [Italiano](IT-UO-Topic-mouse-keyboard#uoclick) · [Español](ES-UO-Topic-mouse-keyboard#uoclick) · [繁體中文](ZH-TW-UO-Topic-mouse-keyboard#uoclick) · [日本語](JA-UO-Topic-mouse-keyboard#uoclick) · [한국어](KO-UO-Topic-mouse-keyboard#uoclick)
+[Українська](UO-Topic-mouse-keyboard#uo-click) · [Русский](RU-UO-Topic-mouse-keyboard#uo-click) · [English](EN-UO-Topic-mouse-keyboard#uo-click) · [Deutsch](DE-UO-Topic-mouse-keyboard#uo-click) · [Français](FR-UO-Topic-mouse-keyboard#uo-click) · [Italiano](IT-UO-Topic-mouse-keyboard#uo-click) · [Español](ES-UO-Topic-mouse-keyboard#uo-click) · [繁體中文](ZH-TW-UO-Topic-mouse-keyboard#uo-click) · [日本語](JA-UO-Topic-mouse-keyboard#uo-click) · [한국어](KO-UO-Topic-mouse-keyboard#uo-click)
 
 <a name="uo-click-c-signatures"></a>
 ### C# signatures
@@ -199,7 +199,7 @@ public void Click(InjectionValue name) => ObjectChecked(name, id => Click(id));
 <a name="uo-keypress"></a>
 ## UO.KeyPress
 
-[Українська](UO-Topic-mouse-keyboard#uokeypress-1) · [Русский](RU-UO-Topic-mouse-keyboard#uokeypress-1) · [English](EN-UO-Topic-mouse-keyboard#uokeypress-1) · [Deutsch](DE-UO-Topic-mouse-keyboard#uokeypress-1) · [Français](FR-UO-Topic-mouse-keyboard#uokeypress-1) · [Italiano](IT-UO-Topic-mouse-keyboard#uokeypress-1) · [Español](ES-UO-Topic-mouse-keyboard#uokeypress-1) · [繁體中文](ZH-TW-UO-Topic-mouse-keyboard#uokeypress-1) · [日本語](JA-UO-Topic-mouse-keyboard#uokeypress-1) · [한국어](KO-UO-Topic-mouse-keyboard#uokeypress-1)
+[Українська](UO-Topic-mouse-keyboard#uo-keypress) · [Русский](RU-UO-Topic-mouse-keyboard#uo-keypress) · [English](EN-UO-Topic-mouse-keyboard#uo-keypress) · [Deutsch](DE-UO-Topic-mouse-keyboard#uo-keypress) · [Français](FR-UO-Topic-mouse-keyboard#uo-keypress) · [Italiano](IT-UO-Topic-mouse-keyboard#uo-keypress) · [Español](ES-UO-Topic-mouse-keyboard#uo-keypress) · [繁體中文](ZH-TW-UO-Topic-mouse-keyboard#uo-keypress) · [日本語](JA-UO-Topic-mouse-keyboard#uo-keypress) · [한국어](KO-UO-Topic-mouse-keyboard#uo-keypress)
 
 <a name="uo-keypress-c-signatures"></a>
 ### C# signatures
@@ -389,7 +389,7 @@ public void KeyPress(int key, int count, int delay)
 <a name="uo-lclick"></a>
 ## UO.LClick
 
-[Українська](UO-Topic-mouse-keyboard#uolclick-1) · [Русский](RU-UO-Topic-mouse-keyboard#uolclick-1) · [English](EN-UO-Topic-mouse-keyboard#uolclick-1) · [Deutsch](DE-UO-Topic-mouse-keyboard#uolclick-1) · [Français](FR-UO-Topic-mouse-keyboard#uolclick-1) · [Italiano](IT-UO-Topic-mouse-keyboard#uolclick-1) · [Español](ES-UO-Topic-mouse-keyboard#uolclick-1) · [繁體中文](ZH-TW-UO-Topic-mouse-keyboard#uolclick-1) · [日本語](JA-UO-Topic-mouse-keyboard#uolclick-1) · [한국어](KO-UO-Topic-mouse-keyboard#uolclick-1)
+[Українська](UO-Topic-mouse-keyboard#uo-lclick) · [Русский](RU-UO-Topic-mouse-keyboard#uo-lclick) · [English](EN-UO-Topic-mouse-keyboard#uo-lclick) · [Deutsch](DE-UO-Topic-mouse-keyboard#uo-lclick) · [Français](FR-UO-Topic-mouse-keyboard#uo-lclick) · [Italiano](IT-UO-Topic-mouse-keyboard#uo-lclick) · [Español](ES-UO-Topic-mouse-keyboard#uo-lclick) · [繁體中文](ZH-TW-UO-Topic-mouse-keyboard#uo-lclick) · [日本語](JA-UO-Topic-mouse-keyboard#uo-lclick) · [한국어](KO-UO-Topic-mouse-keyboard#uo-lclick)
 
 <a name="uo-lclick-c-signatures"></a>
 ### C# signatures
@@ -531,7 +531,7 @@ public void LClick(int x, int y) => bridge.LClick(x, y);
 <a name="uo-ldblclick"></a>
 ## UO.LDblClick
 
-[Українська](UO-Topic-mouse-keyboard#uoldblclick) · [Русский](RU-UO-Topic-mouse-keyboard#uoldblclick) · [English](EN-UO-Topic-mouse-keyboard#uoldblclick) · [Deutsch](DE-UO-Topic-mouse-keyboard#uoldblclick) · [Français](FR-UO-Topic-mouse-keyboard#uoldblclick) · [Italiano](IT-UO-Topic-mouse-keyboard#uoldblclick) · [Español](ES-UO-Topic-mouse-keyboard#uoldblclick) · [繁體中文](ZH-TW-UO-Topic-mouse-keyboard#uoldblclick) · [日本語](JA-UO-Topic-mouse-keyboard#uoldblclick) · [한국어](KO-UO-Topic-mouse-keyboard#uoldblclick)
+[Українська](UO-Topic-mouse-keyboard#uo-ldblclick) · [Русский](RU-UO-Topic-mouse-keyboard#uo-ldblclick) · [English](EN-UO-Topic-mouse-keyboard#uo-ldblclick) · [Deutsch](DE-UO-Topic-mouse-keyboard#uo-ldblclick) · [Français](FR-UO-Topic-mouse-keyboard#uo-ldblclick) · [Italiano](IT-UO-Topic-mouse-keyboard#uo-ldblclick) · [Español](ES-UO-Topic-mouse-keyboard#uo-ldblclick) · [繁體中文](ZH-TW-UO-Topic-mouse-keyboard#uo-ldblclick) · [日本語](JA-UO-Topic-mouse-keyboard#uo-ldblclick) · [한국어](KO-UO-Topic-mouse-keyboard#uo-ldblclick)
 
 <a name="uo-ldblclick-c-signatures"></a>
 ### C# signatures
@@ -673,7 +673,7 @@ public void LDblClick(int x, int y) => bridge.LDblClick(x, y);
 <a name="uo-press"></a>
 ## UO.Press
 
-[Українська](UO-Topic-mouse-keyboard#uopress) · [Русский](RU-UO-Topic-mouse-keyboard#uopress) · [English](EN-UO-Topic-mouse-keyboard#uopress) · [Deutsch](DE-UO-Topic-mouse-keyboard#uopress) · [Français](FR-UO-Topic-mouse-keyboard#uopress) · [Italiano](IT-UO-Topic-mouse-keyboard#uopress) · [Español](ES-UO-Topic-mouse-keyboard#uopress) · [繁體中文](ZH-TW-UO-Topic-mouse-keyboard#uopress) · [日本語](JA-UO-Topic-mouse-keyboard#uopress) · [한국어](KO-UO-Topic-mouse-keyboard#uopress)
+[Українська](UO-Topic-mouse-keyboard#uo-press) · [Русский](RU-UO-Topic-mouse-keyboard#uo-press) · [English](EN-UO-Topic-mouse-keyboard#uo-press) · [Deutsch](DE-UO-Topic-mouse-keyboard#uo-press) · [Français](FR-UO-Topic-mouse-keyboard#uo-press) · [Italiano](IT-UO-Topic-mouse-keyboard#uo-press) · [Español](ES-UO-Topic-mouse-keyboard#uo-press) · [繁體中文](ZH-TW-UO-Topic-mouse-keyboard#uo-press) · [日本語](JA-UO-Topic-mouse-keyboard#uo-press) · [한국어](KO-UO-Topic-mouse-keyboard#uo-press)
 
 <a name="uo-press-c-signatures"></a>
 ### C# signatures
@@ -846,7 +846,7 @@ public void Press(int key, int count, int delay) => KeyPress(key, count, delay);
 <a name="uo-rclick"></a>
 ## UO.RClick
 
-[Українська](UO-Topic-mouse-keyboard#uorclick) · [Русский](RU-UO-Topic-mouse-keyboard#uorclick) · [English](EN-UO-Topic-mouse-keyboard#uorclick) · [Deutsch](DE-UO-Topic-mouse-keyboard#uorclick) · [Français](FR-UO-Topic-mouse-keyboard#uorclick) · [Italiano](IT-UO-Topic-mouse-keyboard#uorclick) · [Español](ES-UO-Topic-mouse-keyboard#uorclick) · [繁體中文](ZH-TW-UO-Topic-mouse-keyboard#uorclick) · [日本語](JA-UO-Topic-mouse-keyboard#uorclick) · [한국어](KO-UO-Topic-mouse-keyboard#uorclick)
+[Українська](UO-Topic-mouse-keyboard#uo-rclick) · [Русский](RU-UO-Topic-mouse-keyboard#uo-rclick) · [English](EN-UO-Topic-mouse-keyboard#uo-rclick) · [Deutsch](DE-UO-Topic-mouse-keyboard#uo-rclick) · [Français](FR-UO-Topic-mouse-keyboard#uo-rclick) · [Italiano](IT-UO-Topic-mouse-keyboard#uo-rclick) · [Español](ES-UO-Topic-mouse-keyboard#uo-rclick) · [繁體中文](ZH-TW-UO-Topic-mouse-keyboard#uo-rclick) · [日本語](JA-UO-Topic-mouse-keyboard#uo-rclick) · [한국어](KO-UO-Topic-mouse-keyboard#uo-rclick)
 
 <a name="uo-rclick-c-signatures"></a>
 ### C# signatures
@@ -988,7 +988,7 @@ public void RClick(int x, int y) => bridge.RClick(x, y);
 <a name="uo-rdblclick"></a>
 ## UO.RDblClick
 
-[Українська](UO-Topic-mouse-keyboard#uordblclick) · [Русский](RU-UO-Topic-mouse-keyboard#uordblclick) · [English](EN-UO-Topic-mouse-keyboard#uordblclick) · [Deutsch](DE-UO-Topic-mouse-keyboard#uordblclick) · [Français](FR-UO-Topic-mouse-keyboard#uordblclick) · [Italiano](IT-UO-Topic-mouse-keyboard#uordblclick) · [Español](ES-UO-Topic-mouse-keyboard#uordblclick) · [繁體中文](ZH-TW-UO-Topic-mouse-keyboard#uordblclick) · [日本語](JA-UO-Topic-mouse-keyboard#uordblclick) · [한국어](KO-UO-Topic-mouse-keyboard#uordblclick)
+[Українська](UO-Topic-mouse-keyboard#uo-rdblclick) · [Русский](RU-UO-Topic-mouse-keyboard#uo-rdblclick) · [English](EN-UO-Topic-mouse-keyboard#uo-rdblclick) · [Deutsch](DE-UO-Topic-mouse-keyboard#uo-rdblclick) · [Français](FR-UO-Topic-mouse-keyboard#uo-rdblclick) · [Italiano](IT-UO-Topic-mouse-keyboard#uo-rdblclick) · [Español](ES-UO-Topic-mouse-keyboard#uo-rdblclick) · [繁體中文](ZH-TW-UO-Topic-mouse-keyboard#uo-rdblclick) · [日本語](JA-UO-Topic-mouse-keyboard#uo-rdblclick) · [한국어](KO-UO-Topic-mouse-keyboard#uo-rdblclick)
 
 <a name="uo-rdblclick-c-signatures"></a>
 ### C# signatures

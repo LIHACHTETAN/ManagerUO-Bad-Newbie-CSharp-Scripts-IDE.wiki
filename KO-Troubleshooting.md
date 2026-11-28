@@ -2,7 +2,7 @@
 
 # 문제 해결
 
-[게임 세션과 재연결](KO-Sessions-and-Reconnect) · [오류 번호와 해결 방법](KO-Errors)
+게임 세션과 재연결 · [오류 번호와 해결 방법](KO-Errors)
 
 ## 파일이 실행되지 않습니다
 

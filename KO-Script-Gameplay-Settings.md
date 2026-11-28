@@ -28,34 +28,34 @@ GUI 편집기에 표시된 목록과 관계없이 활성화된 모든 목록(`En
 
 | UO | 목적 | 기본값 |
 | --- | --- | --- |
-| [UO.AutoloadFile](KO-UO-Topic-gameplay-settings-Part-3#uoautoloadfile) | 시작 파일 선택 | `"autoload.csx"` |
-| [UO.AutoBuyDelay](KO-UO-Topic-gameplay-settings-Part-2#uoautobuydelay) | 자동 구매 지연 | `3` |
-| [UO.AutoBuyEnabled](KO-UO-Topic-gameplay-settings-Part-2#uoautobuyenabled) | 자동 구매 | `false` |
-| [UO.AutoBuyLists](KO-UO-Topic-gameplay-settings-Part-2#uoautobuylists) | 구매 규칙 목록 | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.AutoBuyRules](KO-UO-Topic-gameplay-settings-Part-2#uoautobuyrules) | 구매 규칙 | `[]` |
-| [UO.AutoCloseDoorDelayMs](KO-UO-Topic-gameplay-settings#uoautoclosedoordelayms) | 문 닫기 지연 | `0` |
-| [UO.AutoCloseDoors](KO-UO-Topic-gameplay-settings#uoautoclosedoors) | 지나간 문 자동 닫기 | `false` |
-| [UO.AutoLootBagSerial](KO-UO-Topic-gameplay-settings-Part-2#uoautolootbagserial) | 전리품 대상 가방 | `0` |
-| [UO.AutoLootDelay](KO-UO-Topic-gameplay-settings-Part-2#uoautolootdelay) | 전리품 획득 지연 | `600` |
-| [UO.AutoLootEnabled](KO-UO-Topic-gameplay-settings-Part-2#uoautolootenabled) | 자동 전리품 획득 | `false` |
-| [UO.AutoLootFromGround](KO-UO-Topic-gameplay-settings-Part-2#uoautolootfromground) | 바닥 물건 획득 | `false` |
-| [UO.AutoLootLists](KO-UO-Topic-gameplay-settings-Part-2#uoautolootlists) | 전리품 규칙 목록 | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.AutoLootRange](KO-UO-Topic-gameplay-settings-Part-2#uoautolootrange) | 획득 반경 | `2` |
-| [UO.AutoLootRules](KO-UO-Topic-gameplay-settings-Part-2#uoautolootrules) | 전리품 규칙 | `[]` |
-| [UO.AutoNavigateAroundObstacles](KO-UO-Topic-gameplay-settings#uoautonavigatearoundobstacles) | Step 명령의 장애물 회피 | `false` |
-| [UO.AutoSellDelay](KO-UO-Topic-gameplay-settings-Part-2#uoautoselldelay) | 자동 판매 지연 | `3` |
-| [UO.AutoSellEnabled](KO-UO-Topic-gameplay-settings-Part-2#uoautosellenabled) | 자동 판매 | `false` |
-| [UO.AutoSellLists](KO-UO-Topic-gameplay-settings-Part-2#uoautoselllists) | 판매 규칙 목록 | `[{"Id":"default","Name":"Default","Enabled":true}]` |
-| [UO.AutoSellRules](KO-UO-Topic-gameplay-settings-Part-2#uoautosellrules) | 판매 규칙 | `[]` |
-| [UO.ObstacleLookAhead](KO-UO-Topic-gameplay-settings#uoobstaclelookahead) | 경로 앞부분 확인 | `3` |
-| [UO.ObstacleScanDistance](KO-UO-Topic-gameplay-settings#uoobstaclescandistance) | 측면 우회 범위 | `2` |
-| [UO.ViewRange](KO-UO-Topic-gameplay-settings#uoviewrange) | 요청한 가시 거리 | `18` |
-| [UO.IgnoreDistanceCheck](KO-UO-Topic-gameplay-settings#uoignoredistancecheck) | 로컬 거리 검사 건너뛰기 | `false` |
-| [UO.IgnoreStaminaCheck](KO-UO-Topic-gameplay-settings#uoignorestaminacheck) | 로컬 기력 기준 건너뛰기 | `true` |
-| [UO.KeepGumpOpen](KO-UO-Topic-gameplay-settings-Part-3#uokeepgumpopen) | 게임 창 열린 상태 유지 | `null` || [UO.CommandPrefix](KO-UO-Topic-gameplay-settings-Part-3#uocommandprefix) | 채팅 명령 접두사 | `","` |
-| [UO.PauseScriptsOnDisconnect](KO-UO-Topic-gameplay-settings#uopausescriptsondisconnect) | 연결 끊김 후 일시 중지 | `false` |
-| [UO.SingleProcedureExecution](KO-UO-Topic-gameplay-settings#uosingleprocedureexecution) | 단일 프로시저 시작 제한 | `false` |
-| [UO.SingleProcedurePerFile](KO-UO-Topic-gameplay-settings#uosingleprocedureperfile) | 같은 파일의 프로시저 순차 실행 | `false` |
+| [UO.AutoloadFile](KO-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) | 시작 파일 선택 | `"autoload.csx"` |
+| [UO.AutoBuyDelay](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) | 자동 구매 지연 | `3` |
+| [UO.AutoBuyEnabled](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) | 자동 구매 | `false` |
+| [UO.AutoBuyLists](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuylists) | 구매 규칙 목록 | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoBuyRules](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) | 구매 규칙 | `[]` |
+| [UO.AutoCloseDoorDelayMs](KO-UO-Topic-gameplay-settings#uo-autoclosedoordelayms) | 문 닫기 지연 | `0` |
+| [UO.AutoCloseDoors](KO-UO-Topic-gameplay-settings#uo-autoclosedoors) | 지나간 문 자동 닫기 | `false` |
+| [UO.AutoLootBagSerial](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) | 전리품 대상 가방 | `0` |
+| [UO.AutoLootDelay](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) | 전리품 획득 지연 | `600` |
+| [UO.AutoLootEnabled](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) | 자동 전리품 획득 | `false` |
+| [UO.AutoLootFromGround](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) | 바닥 물건 획득 | `false` |
+| [UO.AutoLootLists](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootlists) | 전리품 규칙 목록 | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoLootRange](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootrange) | 획득 반경 | `2` |
+| [UO.AutoLootRules](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) | 전리품 규칙 | `[]` |
+| [UO.AutoNavigateAroundObstacles](KO-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) | Step 명령의 장애물 회피 | `false` |
+| [UO.AutoSellDelay](KO-UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) | 자동 판매 지연 | `3` |
+| [UO.AutoSellEnabled](KO-UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) | 자동 판매 | `false` |
+| [UO.AutoSellLists](KO-UO-Topic-gameplay-settings-Part-2#uo-autoselllists) | 판매 규칙 목록 | `[{"Id":"default","Name":"Default","Enabled":true}]` |
+| [UO.AutoSellRules](KO-UO-Topic-gameplay-settings-Part-2#uo-autosellrules) | 판매 규칙 | `[]` |
+| [UO.ObstacleLookAhead](KO-UO-Topic-gameplay-settings#uo-obstaclelookahead) | 경로 앞부분 확인 | `3` |
+| [UO.ObstacleScanDistance](KO-UO-Topic-gameplay-settings#uo-obstaclescandistance) | 측면 우회 범위 | `2` |
+| [UO.ViewRange](KO-UO-Topic-gameplay-settings#uo-viewrange) | 요청한 가시 거리 | `18` |
+| [UO.IgnoreDistanceCheck](KO-UO-Topic-gameplay-settings#uo-ignoredistancecheck) | 로컬 거리 검사 건너뛰기 | `false` |
+| [UO.IgnoreStaminaCheck](KO-UO-Topic-gameplay-settings#uo-ignorestaminacheck) | 로컬 기력 기준 건너뛰기 | `true` |
+| [UO.KeepGumpOpen](KO-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) | 게임 창 열린 상태 유지 | `null` || [UO.CommandPrefix](KO-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) | 채팅 명령 접두사 | `","` |
+| [UO.PauseScriptsOnDisconnect](KO-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) | 연결 끊김 후 일시 중지 | `false` |
+| [UO.SingleProcedureExecution](KO-UO-Topic-gameplay-settings#uo-singleprocedureexecution) | 단일 프로시저 시작 제한 | `false` |
+| [UO.SingleProcedurePerFile](KO-UO-Topic-gameplay-settings#uo-singleprocedureperfile) | 같은 파일의 프로시저 순차 실행 | `false` |
 
 ## 실제 동작
 

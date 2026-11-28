@@ -2,7 +2,7 @@
 
 # Manager：視窗、日誌與地圖
 
-Manager、Full_Client 和 Client 共用所選設定檔的作用中遊戲工作階段。關閉遊戲視窗不會結束工作階段。視窗、選取的面板、篩選條件與草稿儲存在 Game Manager。還原草稿不會自動傳送。
+Manager 與 Full_Client 共用遊戲工作階段。關閉遊戲視窗不會結束工作階段。視窗、選取的面板、篩選條件與草稿儲存在 Game Manager。還原草稿不會自動傳送。
 
 遊戲聊天包含伺服器訊息、一般發言、大喊、隊伍、公會與聯盟，並提供分類勾選方塊。指令碼日誌整合輸出、偵錯與執行錯誤，包括 UO.Print、UO.AddToSystemJournal 及 UO.AddToSystemJournalEx。編輯中未完成程式碼的診斷仍保留於 IDE Problems。
 
@@ -18,12 +18,10 @@ UO.AddToSystemJournal("Script journal message");
 [Home](ZH-TW-Home) · [C#](ZH-TW-CSharp-Language-Manual) · [UO API](ZH-TW-UO-API-by-Topic)
 
 <a name="manager-bad-newbie-defaults"></a>
-## Bad Newbie 面板：獨立設定
+## BadNewbie 面板：獨立設定
 
-Bad Newbie 面板可從 Manager 側邊欄與工作區開啟，也可移至獨立視窗。所選設定檔有 22 項獨立設定，包括 ViewRange、AutoCloseDoors 和 IgnoreStaminaCheck。離線或模組停用時仍可編輯與儲存。
+BadNewbie 面板可從 Manager 側邊欄與工作區開啟，也可移至獨立視窗。所選設定檔有 22 項獨立設定，包括 ViewRange、AutoCloseDoors 和 IgnoreStaminaCheck。離線或模組停用時仍可編輯與儲存。
 
 這些是後續執行使用的引擎預設值，與客戶端圖形 Profile 分開。已執行中的腳本保留自己的值。狀態會顯示可立即套用或留待下次啟動。版本修訂與跨視窗更新可避免舊視窗覆寫新資料或其他設定檔的資料。
 
-可攜式檔案：`Game Manager/Bad Newbie/<profileGuidN>.json`。啟動時只有現存的儲存檔會覆寫預設值；沒有檔案時保留引擎本身的預設值。參閱[執行設定](ZH-TW-Script-Gameplay-Settings)。
-
-[遊戲工作階段與重新連線](ZH-TW-Sessions-and-Reconnect)
+可攜式檔案：`Game Manager/BadNewbie/<profileGuidN>.json`。啟動時只有現存的儲存檔會覆寫預設值；沒有檔案時保留引擎本身的預設值。參閱[執行設定](ZH-TW-Script-Gameplay-Settings)。

@@ -6,7 +6,7 @@
 
 完整的內建清單：**182 記錄、8 學校**。這是對法術參數值的引用，而不是新指令。
 
-[UO.Cast](ZH-TW-UO-Topic-magic#uocast-1) · [UO.WaitForTarget](ZH-TW-UO-Topic-targeting#uowaitfortarget) · [UO.CancelWaitTarget](ZH-TW-UO-Topic-targeting#uocancelwaittarget)
+[UO.Cast](ZH-TW-UO-Topic-magic#uo-cast) · [UO.WaitForTarget](ZH-TW-UO-Topic-targeting#uo-waitfortarget) · [UO.CancelWaitTarget](ZH-TW-UO-Topic-targeting#uo-cancelwaittarget)
 
 ## 如何選擇和調用
 
@@ -14,7 +14,7 @@
 
 客戶還可以辨識桌上的咒語單字；搜尋書籍時不考慮大小寫、空格和標點符號。如果單字匹配，則採用表格順序中的第一所學校：為了清楚起見，請使用確切的名稱。下面列出了其他名稱。
 
-Cast 沒有第二個參數。單獨選擇目標：使用滑鼠或透過[UO.WaitTargetObject](ZH-TW-UO-Topic-targeting#uowaittargetobject-1)提前選擇。對於土地，準備[UO.WaitTargetTile](ZH-TW-UO-Topic-targeting#uowaittargettile)，然後準備一個名字的Cast。對於沒有視力的法術來說，不需要目標。
+Cast 沒有第二個參數。單獨選擇目標：使用滑鼠或透過[UO.WaitTargetObject](ZH-TW-UO-Topic-targeting#uo-waittargetobject)提前選擇。對於土地，準備[UO.WaitTargetTile](ZH-TW-UO-Topic-targeting#uo-waittargettile)，然後準備一個名字的Cast。對於沒有視力的法術來說，不需要目標。
 
 1/TRUE表示接受請求，並非成功效果。伺服器確定可用性、資源和限制。精通也包含被動能力：名稱的存在並不會使此類能力可以單獨施放。 Cast 不等待瞄準或爆發。
 
@@ -248,7 +248,7 @@ Cast 沒有第二個參數。單獨選擇目標：使用滑鼠或透過[UO.WaitT
 
 ## 指示種姓
 
-在完整版中，為此清單中的 182 條目中的 163 提供了指示符。設定Bad Newbie允許您分別設定學校時間和咒語時間。這是對片段持續時間的估計；它不會改變伺服器施法速度，也不會倒數效果/增益的持續時間。在沒有 Bad Newbie 的 Classic 中，該指示器已停用。
+在完整版中，為此清單中的 182 條目中的 163 提供了指示符。設定BadNewbie允許您分別設定學校時間和咒語時間。這是對片段持續時間的估計；它不會改變伺服器施法速度，也不會倒數效果/增益的持續時間。在沒有 BadNewbie 的 Classic 中，該指示器已停用。
 
 您的种姓是通过您发送的咒语编号来识别的；外星人 - 根据收到的名字或文字。沒有確切文字的動畫允許您僅顯示一般的選角，而不是猜測咒語。如果伺服器沒有發送適當的訊號，外星種姓將不會被識別。指定的時間需要對您的伺服器進行配置。
 
@@ -287,6 +287,6 @@ Cast 沒有第二個參數。單獨選擇目標：使用滑鼠或透過[UO.WaitT
 
 
 
-這裡使用表中的武士道名稱。此能力需要伺服器支援和適當的條件； 1未確認所獲得的效果。移動法術也可以透過 [UO.Cast](ZH-TW-UO-Topic-magic#uocast-1) 來命名；目標透過[UO.WaitTargetObject](ZH-TW-UO-Topic-targeting#uowaittargetobject-1)單獨指定。
+這裡使用表中的武士道名稱。此能力需要伺服器支援和適當的條件； 1未確認所獲得的效果。移動法術也可以透過 [UO.Cast](ZH-TW-UO-Topic-magic#uo-cast) 來命名；目標透過[UO.WaitTargetObject](ZH-TW-UO-Topic-targeting#uo-waittargetobject)單獨指定。
 
 [家](ZH-TW-Home) · [C#](ZH-TW-CSharp-Language-Manual) · [IDE](ZH-TW-CSharp-IDE) · [API](ZH-TW-Runtime-API-Alphabetical-Index) · [範例](ZH-TW-Examples-and-Recipes)

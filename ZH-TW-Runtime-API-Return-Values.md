@@ -4,6 +4,6 @@
 
 [家](ZH-TW-Home) · [C#](ZH-TW-CSharp-Language-Manual) · [IDE](ZH-TW-CSharp-IDE) · [API](ZH-TW-Runtime-API-Alphabetical-Index) · [範例](ZH-TW-Examples-and-Recipes)
 
-- [UO.GetX](ZH-TW-UO-Topic-world-geometry#uogetx)
-- [UO.GetY](ZH-TW-UO-Topic-world-geometry#uogety)
-- [UO.Print](ZH-TW-UO-Topic-client-ui#uoprint-1)
+- [UO.GetX](ZH-TW-UO-Topic-world-geometry#uo-getx)
+- [UO.GetY](ZH-TW-UO-Topic-world-geometry#uo-gety)
+- [UO.Print](ZH-TW-UO-Topic-client-ui#uo-print)

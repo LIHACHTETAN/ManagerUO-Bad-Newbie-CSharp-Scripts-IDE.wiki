@@ -7,7 +7,7 @@
 Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
 
 <a id="api-uo-addrecall"></a>
-### [UO.AddRecall](FR-UO-Topic-magic#uoaddrecall)
+### [UO.AddRecall](FR-UO-Topic-magic#uo-addrecall)
 
 [Magie](FR-UO-Topic-magic)
 
@@ -15,7 +15,7 @@ Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusie
 
 
 <a id="api-uo-callsub"></a>
-### [UO.CallSub](FR-UO-Topic-scripts-runtime#uocallsub)
+### [UO.CallSub](FR-UO-Topic-scripts-runtime#uo-callsub)
 
 [Scripts et exécution](FR-UO-Topic-scripts-runtime)
 
@@ -23,7 +23,7 @@ Lance le délégué C# précédemment enregistré dans l'exécution en cours via
 
 
 <a id="api-uo-connectedtime"></a>
-### [UO.ConnectedTime](FR-UO-Topic-client-connection#uoconnectedtime)
+### [UO.ConnectedTime](FR-UO-Topic-client-connection#uo-connectedtime)
 
 [Client et connexion](FR-UO-Topic-client-connection)
 
@@ -31,7 +31,7 @@ Renvoie le tampon du calendrier de la dernière entrée réussie du personnage d
 
 
 <a id="api-uo-date"></a>
-### [UO.Date](FR-UO-Topic-scripts-runtime#uodate)
+### [UO.Date](FR-UO-Topic-scripts-runtime#uo-date)
 
 [Scripts et exécution](FR-UO-Topic-scripts-runtime)
 
@@ -39,7 +39,7 @@ Lit la date du calendrier local de l'ordinateur avec le numéro YYMMDD. Utile po
 
 
 <a id="api-uo-disconnectedtime"></a>
-### [UO.DisconnectedTime](FR-UO-Topic-client-connection#uodisconnectedtime)
+### [UO.DisconnectedTime](FR-UO-Topic-client-connection#uo-disconnectedtime)
 
 [Client et connexion](FR-UO-Topic-client-connection)
 
@@ -47,7 +47,7 @@ Renvoie le tampon du calendrier de la dernière fois que la connexion au jeu a �
 
 
 <a id="api-uo-exec"></a>
-### [UO.Exec](FR-UO-Topic-scripts-runtime#uoexec)
+### [UO.Exec](FR-UO-Topic-scripts-runtime#uo-exec)
 
 [Scripts et exécution](FR-UO-Topic-scripts-runtime)
 
@@ -55,7 +55,7 @@ Exécute une commande de jeu de texte ou exécute un délégué C# enregistré o
 
 
 <a id="api-uo-getping"></a>
-### [UO.GetPing](FR-UO-Topic-client-connection#uogetping)
+### [UO.GetPing](FR-UO-Topic-client-connection#uo-getping)
 
 [Client et connexion](FR-UO-Topic-client-connection)
 
@@ -63,7 +63,7 @@ Lit le délai de réponse du serveur de jeu. Sans argument, utilise la dernière
 
 
 <a id="api-uo-getrunmounttimer"></a>
-### [UO.GetRunMountTimer](FR-UO-Topic-movement#uogetrunmounttimer)
+### [UO.GetRunMountTimer](FR-UO-Topic-movement#uo-getrunmounttimer)
 
 [Mouvement](FR-UO-Topic-movement)
 
@@ -71,7 +71,7 @@ Affiche l'intervalle configuré d'un pas de course d'un cheval en millisecondes.
 
 
 <a id="api-uo-getrununmounttimer"></a>
-### [UO.GetRunUnMountTimer](FR-UO-Topic-movement#uogetrununmounttimer)
+### [UO.GetRunUnMountTimer](FR-UO-Topic-movement#uo-getrununmounttimer)
 
 [Mouvement](FR-UO-Topic-movement)
 
@@ -79,7 +79,7 @@ Affiche l'intervalle configuré d'un pas de marche en millisecondes. Utile pour 
 
 
 <a id="api-uo-getscriptname"></a>
-### [UO.GetScriptName](FR-UO-Topic-scripts-runtime#uogetscriptname)
+### [UO.GetScriptName](FR-UO-Topic-scripts-runtime#uo-getscriptname)
 
 [Scripts et exécution](FR-UO-Topic-scripts-runtime)
 
@@ -87,7 +87,7 @@ Lit le nom d’affichage de l’exécution active.
 
 
 <a id="api-uo-getscriptscount"></a>
-### [UO.GetScriptsCount](FR-UO-Topic-scripts-runtime#uogetscriptscount)
+### [UO.GetScriptsCount](FR-UO-Topic-scripts-runtime#uo-getscriptscount)
 
 [Scripts et exécution](FR-UO-Topic-scripts-runtime)
 
@@ -95,7 +95,7 @@ Compte les exécutions actives dans ce client.
 
 
 <a id="api-uo-getscriptslist"></a>
-### [UO.GetScriptsList](FR-UO-Topic-scripts-runtime#uogetscriptslist-1)
+### [UO.GetScriptsList](FR-UO-Topic-scripts-runtime#uo-getscriptslist)
 
 [Scripts et exécution](FR-UO-Topic-scripts-runtime)
 
@@ -103,7 +103,7 @@ Renvoie les index de script numériques actuels.
 
 
 <a id="api-uo-getscriptstate"></a>
-### [UO.GetScriptState](FR-UO-Topic-scripts-runtime#uogetscriptstate)
+### [UO.GetScriptState](FR-UO-Topic-scripts-runtime#uo-getscriptstate)
 
 [Scripts et exécution](FR-UO-Topic-scripts-runtime)
 
@@ -111,14 +111,14 @@ Lit l'état d'exécution par index.
 
 
 <a id="api-uo-hide"></a>
-### [UO.Hide](FR-UO-Topic-client-ui#uohide)
+### [UO.Hide](FR-UO-Topic-client-ui#uo-hide)
 
 [Client UI](FR-UO-Topic-client-ui)
 
 Sans argument, permet à un réticule de masquer localement un élément ou un personnage. Hide(serial) masque l'objet chargé spécifié côté client. Vous ne pouvez pas vous cacher. L'objet serveur n'est pas supprimé, la compétence Masquage n'est pas appliquée ; les mises à jour du serveur peuvent rendre l'objet à nouveau visible.
 
 <a id="api-uo-linetime"></a>
-### [UO.LineTime](FR-UO-Topic-journal#uolinetime)
+### [UO.LineTime](FR-UO-Topic-journal#uo-linetime)
 
 [Journal](FR-UO-Topic-journal)
 
@@ -126,7 +126,7 @@ Renvoie l'horodatage du calendrier de l'entrée de journal sélectionnée.
 
 
 <a id="api-uo-openide"></a>
-### [UO.OpenIDE](FR-UO-Topic-client-ui#uoopenide)
+### [UO.OpenIDE](FR-UO-Topic-client-ui#uo-openide)
 
 [Client UI](FR-UO-Topic-client-ui)
 
@@ -134,7 +134,7 @@ Renvoie l'horodatage du calendrier de l'entrée de journal sélectionnée.
 
 
 <a id="api-uo-pauseresumescript"></a>
-### [UO.PauseResumeScript](FR-UO-Topic-scripts-runtime#uopauseresumescript)
+### [UO.PauseResumeScript](FR-UO-Topic-scripts-runtime#uo-pauseresumescript)
 
 [Scripts et exécution](FR-UO-Topic-scripts-runtime)
 
@@ -142,7 +142,7 @@ Active/désactive la pause manuelle d'une exécution active. Utilisez-le pour ar
 
 
 <a id="api-uo-setrunmounttimer"></a>
-### [UO.SetRunMountTimer](FR-UO-Topic-movement-Part-2#uosetrunmounttimer)
+### [UO.SetRunMountTimer](FR-UO-Topic-movement-Part-2#uo-setrunmounttimer)
 
 [Mouvement](FR-UO-Topic-movement)
 
@@ -150,7 +150,7 @@ Définit l'intervalle de pas pour courir à cheval. Utilisez-le pour ralentir in
 
 
 <a id="api-uo-setrununmounttimer"></a>
-### [UO.SetRunUnmountTimer](FR-UO-Topic-movement-Part-2#uosetrununmounttimer)
+### [UO.SetRunUnmountTimer](FR-UO-Topic-movement-Part-2#uo-setrununmounttimer)
 
 [Mouvement](FR-UO-Topic-movement)
 
@@ -158,7 +158,7 @@ Définit l'intervalle de foulée de marche. Utilisez-le pour ralentir intentionn
 
 
 <a id="api-uo-setscriptname"></a>
-### [UO.SetScriptName](FR-UO-Topic-scripts-runtime#uosetscriptname)
+### [UO.SetScriptName](FR-UO-Topic-scripts-runtime#uo-setscriptname)
 
 [Scripts et exécution](FR-UO-Topic-scripts-runtime)
 
@@ -166,7 +166,7 @@ Modifie le nom d'affichage d'une exécution active. Aide à faire la distinction
 
 
 <a id="api-uo-startscript"></a>
-### [UO.StartScript](FR-UO-Topic-scripts-runtime#uostartscript)
+### [UO.StartScript](FR-UO-Topic-scripts-runtime#uo-startscript)
 
 [Scripts et exécution](FR-UO-Topic-scripts-runtime)
 
@@ -174,7 +174,7 @@ Modifie le nom d'affichage d'une exécution active. Aide à faire la distinction
 
 
 <a id="api-uo-stopallscripts"></a>
-### [UO.StopAllScripts](FR-UO-Topic-scripts-runtime#uostopallscripts)
+### [UO.StopAllScripts](FR-UO-Topic-scripts-runtime#uo-stopallscripts)
 
 [Scripts et exécution](FR-UO-Topic-scripts-runtime)
 
@@ -182,7 +182,7 @@ Modifie le nom d'affichage d'une exécution active. Aide à faire la distinction
 
 
 <a id="api-uo-stopscript"></a>
-### [UO.StopScript](FR-UO-Topic-scripts-runtime#uostopscript)
+### [UO.StopScript](FR-UO-Topic-scripts-runtime#uo-stopscript)
 
 [Scripts et exécution](FR-UO-Topic-scripts-runtime)
 
@@ -190,7 +190,7 @@ Demande l’annulation d’un lancement actif, y compris celui en pause. À util
 
 
 <a id="api-uo-subexists"></a>
-### [UO.SubExists](FR-UO-Topic-scripts-runtime#uosubexists)
+### [UO.SubExists](FR-UO-Topic-scripts-runtime#uo-subexists)
 
 [Scripts et exécution](FR-UO-Topic-scripts-runtime)
 
@@ -198,7 +198,7 @@ Vérifie si le délégué C# avec le nom spécifié est enregistré avec l'exéc
 
 
 <a id="api-uo-terminate"></a>
-### [UO.Terminate](FR-UO-Topic-scripts-runtime#uoterminate)
+### [UO.Terminate](FR-UO-Topic-scripts-runtime#uo-terminate)
 
 [Scripts et exécution](FR-UO-Topic-scripts-runtime)
 
@@ -206,7 +206,7 @@ Vérifie si le délégué C# avec le nom spécifié est enregistré avec l'exéc
 
 
 <a id="api-uo-time"></a>
-### [UO.Time](FR-UO-Topic-scripts-runtime#uotime)
+### [UO.Time](FR-UO-Topic-scripts-runtime#uo-time)
 
 [Scripts et exécution](FR-UO-Topic-scripts-runtime)
 
@@ -214,7 +214,7 @@ Lit l'heure locale de l'ordinateur en utilisant le numéro HHMMSS. Pratique pour
 
 
 <a id="api-uo-timer"></a>
-### [UO.Timer](FR-UO-Topic-scripts-runtime#uotimer)
+### [UO.Timer](FR-UO-Topic-scripts-runtime#uo-timer)
 
 [Scripts et exécution](FR-UO-Topic-scripts-runtime)
 
@@ -222,7 +222,7 @@ Lit la durée d'exécution de l'exécution actuelle en dixièmes de seconde. Con
 
 
 <a id="api-uo-updatefigure"></a>
-### [UO.UpdateFigure](FR-UO-Topic-client-ui#uoupdatefigure)
+### [UO.UpdateFigure](FR-UO-Topic-client-ui#uo-updatefigure)
 
 [Client UI](FR-UO-Topic-client-ui)
 
@@ -237,7 +237,7 @@ Remplace la description d'une figure de carte locale existante.
 Suspend l’exécution du script pendant la durée spécifiée.
 
 <a id="api-uo-waiting"></a>
-### [UO.Waiting](FR-UO-Topic-scripts-runtime#uowaiting)
+### [UO.Waiting](FR-UO-Topic-scripts-runtime#uo-waiting)
 
 [Scripts et exécution](FR-UO-Topic-scripts-runtime)
 

@@ -2,7 +2,7 @@
 
 # Dépannage
 
-[Sessions de jeu et reconnexion](FR-Sessions-and-Reconnect) · [Numéros d’erreur et dépannage](FR-Errors)
+Sessions de jeu et reconnexion · [Numéros d’erreur et dépannage](FR-Errors)
 
 ## Le fichier ne s'exécutera pas
 

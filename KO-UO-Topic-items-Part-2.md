@@ -4,8 +4,6 @@
 
 [홈](KO-Home) · [C#](KO-CSharp-Language-Manual) · [IDE](KO-CSharp-IDE) · [UO API](KO-UO-API-by-Topic) · [A–Z](KO-Runtime-API-Alphabetical-Index) · [예](KO-Examples-and-Recipes) · [언어](KO-Languages)
 
-자세한 명령 페이지: [UO.TicksUse](KO-API-UO-TicksUse)
-
 ## 참조 구성
 
 [1](KO-UO-Topic-items) · [2](KO-UO-Topic-items-Part-2)
@@ -17,7 +15,7 @@
 <a name="uo-moveitem"></a>
 ## UO.MoveItem
 
-[Українська](UO-Topic-items-Part-2#uomoveitem) · [Русский](RU-UO-Topic-items-Part-2#uomoveitem) · [English](EN-UO-Topic-items-Part-2#uomoveitem) · [Deutsch](DE-UO-Topic-items-Part-2#uomoveitem) · [Français](FR-UO-Topic-items-Part-2#uomoveitem) · [Italiano](IT-UO-Topic-items-Part-2#uomoveitem) · [Español](ES-UO-Topic-items-Part-2#uomoveitem) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uomoveitem) · [日本語](JA-UO-Topic-items-Part-2#uomoveitem) · [한국어](KO-UO-Topic-items-Part-2#uomoveitem)
+[Українська](UO-Topic-items-Part-2#uo-moveitem) · [Русский](RU-UO-Topic-items-Part-2#uo-moveitem) · [English](EN-UO-Topic-items-Part-2#uo-moveitem) · [Deutsch](DE-UO-Topic-items-Part-2#uo-moveitem) · [Français](FR-UO-Topic-items-Part-2#uo-moveitem) · [Italiano](IT-UO-Topic-items-Part-2#uo-moveitem) · [Español](ES-UO-Topic-items-Part-2#uo-moveitem) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uo-moveitem) · [日本語](JA-UO-Topic-items-Part-2#uo-moveitem) · [한국어](KO-UO-Topic-items-Part-2#uo-moveitem)
 
 <a name="uo-moveitem-c-시그니처"></a>
 ### C# 시그니처
@@ -270,7 +268,7 @@ public int MoveItem(InjectionValue id, InjectionValue amount, InjectionValue tar
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveItem]`](KO-Runtime-Helpers-B#helper-bb8ce0ee4e4aaca7).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveItem]`](Runtime-Helpers-B.md#helper-bb8ce0ee4e4aaca7).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveItem`](KO-Runtime-Helpers-5#helper-5dc3c3d9f535fb63): `CompactMoveItem(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -289,7 +287,7 @@ values => new InjectionValue(CompactMoveItem(values))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveItem]`](KO-Runtime-Helpers-B#helper-bb8ce0ee4e4aaca7).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveItem]`](Runtime-Helpers-B.md#helper-bb8ce0ee4e4aaca7).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveItem`](KO-Runtime-Helpers-5#helper-5dc3c3d9f535fb63): `CompactMoveItem(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -327,7 +325,7 @@ public int MoveItem(InjectionValue id, InjectionValue amount, InjectionValue tar
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveItem]`](KO-Runtime-Helpers-B#helper-bb8ce0ee4e4aaca7).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveItem]`](Runtime-Helpers-B.md#helper-bb8ce0ee4e4aaca7).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveItem`](KO-Runtime-Helpers-5#helper-5dc3c3d9f535fb63): `CompactMoveItem(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -346,7 +344,7 @@ values => new InjectionValue(CompactMoveItem(values))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveItem]`](KO-Runtime-Helpers-B#helper-bb8ce0ee4e4aaca7).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveItem]`](Runtime-Helpers-B.md#helper-bb8ce0ee4e4aaca7).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveItem`](KO-Runtime-Helpers-5#helper-5dc3c3d9f535fb63): `CompactMoveItem(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -364,7 +362,7 @@ values => new InjectionValue(CompactMoveItem(values))
 <a name="uo-moveitems"></a>
 ## UO.MoveItems
 
-[Українська](UO-Topic-items-Part-2#uomoveitems) · [Русский](RU-UO-Topic-items-Part-2#uomoveitems) · [English](EN-UO-Topic-items-Part-2#uomoveitems) · [Deutsch](DE-UO-Topic-items-Part-2#uomoveitems) · [Français](FR-UO-Topic-items-Part-2#uomoveitems) · [Italiano](IT-UO-Topic-items-Part-2#uomoveitems) · [Español](ES-UO-Topic-items-Part-2#uomoveitems) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uomoveitems) · [日本語](JA-UO-Topic-items-Part-2#uomoveitems) · [한국어](KO-UO-Topic-items-Part-2#uomoveitems)
+[Українська](UO-Topic-items-Part-2#uo-moveitems) · [Русский](RU-UO-Topic-items-Part-2#uo-moveitems) · [English](EN-UO-Topic-items-Part-2#uo-moveitems) · [Deutsch](DE-UO-Topic-items-Part-2#uo-moveitems) · [Français](FR-UO-Topic-items-Part-2#uo-moveitems) · [Italiano](IT-UO-Topic-items-Part-2#uo-moveitems) · [Español](ES-UO-Topic-items-Part-2#uo-moveitems) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uo-moveitems) · [日本語](JA-UO-Topic-items-Part-2#uo-moveitems) · [한국어](KO-UO-Topic-items-Part-2#uo-moveitems)
 
 <a name="uo-moveitems-c-시그니처"></a>
 ### C# 시그니처
@@ -396,7 +394,7 @@ dynamic UO.MoveItems(object? container, object? itemsType, object? itemsColor, o
 ### 동작
 
 - 8개의 인수가 모두 필요합니다. 원래 컨테이너의 직계 하위 목록은 한 번 생성됩니다. 재귀 순회가 없습니다. 가방이 목록에 포함되면 포장을 풀지 않고 내용물과 함께 하나의 항목으로 이동됩니다.
-- 각 경기의 현재 스택 전체를 가져옵니다. 항목 또는 단위 수에 대한 제한은 이 명령으로 설정되지 않습니다. 이러한 시나리오는 [UO.MassMove](KO-UO-Topic-items#uomassmove-1)를 참조하세요. Ignore는 이 샘플의 추가 필터로 사용되지 않습니다.
+- 각 경기의 현재 스택 전체를 가져옵니다. 항목 또는 단위 수에 대한 제한은 이 명령으로 설정되지 않습니다. 이러한 시나리오는 [UO.MassMove](KO-UO-Topic-items#uo-massmove)를 참조하세요. Ignore는 이 샘플의 추가 필터로 사용되지 않습니다.
 - 각 작업 전에 항목이 여전히 원래 컨테이너에 있는지 다시 확인합니다. 컨테이너 자체/하위 항목을 중첩하는 것을 금지하고 항목을 사용할 수 없으면 건너뛰게 될 수 있습니다. 대기열은 트랜잭션이 아닙니다. 이미 제출된 작업은 롤백되지 않습니다.
 - 소스=0인 경우 동일한 소스/대상 또는 음수 X/Y 접지는 0를 반환하고 오류를 보고합니다. 서버는 해상도, 범위, 용량 및 최종 결과를 결정합니다. 들어 올려진 물건과 동시에 다른 작업을 수행하지 마십시오.
 
@@ -561,7 +559,7 @@ case "moveitems": return new InjectionValue(bridge.MoveItems(Arg(0), ResolveType
 <a name="uo-name"></a>
 ## UO.Name
 
-[Українська](UO-Topic-items-Part-2#uoname) · [Русский](RU-UO-Topic-items-Part-2#uoname) · [English](EN-UO-Topic-items-Part-2#uoname) · [Deutsch](DE-UO-Topic-items-Part-2#uoname) · [Français](FR-UO-Topic-items-Part-2#uoname) · [Italiano](IT-UO-Topic-items-Part-2#uoname) · [Español](ES-UO-Topic-items-Part-2#uoname) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uoname) · [日本語](JA-UO-Topic-items-Part-2#uoname) · [한국어](KO-UO-Topic-items-Part-2#uoname)
+[Українська](UO-Topic-items-Part-2#uo-name) · [Русский](RU-UO-Topic-items-Part-2#uo-name) · [English](EN-UO-Topic-items-Part-2#uo-name) · [Deutsch](DE-UO-Topic-items-Part-2#uo-name) · [Français](FR-UO-Topic-items-Part-2#uo-name) · [Italiano](IT-UO-Topic-items-Part-2#uo-name) · [Español](ES-UO-Topic-items-Part-2#uo-name) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uo-name) · [日本語](JA-UO-Topic-items-Part-2#uo-name) · [한국어](KO-UO-Topic-items-Part-2#uo-name)
 
 <a name="uo-name-c-시그니처"></a>
 ### C# 시그니처
@@ -703,7 +701,7 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `string` / `String`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Name]`](KO-Runtime-Helpers-3#helper-32330721e3724d05).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Name]`](Runtime-Helpers-3.md#helper-32330721e3724d05).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetName`](KO-Runtime-Helpers-8#helper-85a5bc26826c730b): `bridge.GetName(bridge.Self)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
@@ -725,7 +723,7 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 <a name="uo-picking"></a>
 ## UO.Picking
 
-[Українська](UO-Topic-items-Part-2#uopicking) · [Русский](RU-UO-Topic-items-Part-2#uopicking) · [English](EN-UO-Topic-items-Part-2#uopicking) · [Deutsch](DE-UO-Topic-items-Part-2#uopicking) · [Français](FR-UO-Topic-items-Part-2#uopicking) · [Italiano](IT-UO-Topic-items-Part-2#uopicking) · [Español](ES-UO-Topic-items-Part-2#uopicking) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uopicking) · [日本語](JA-UO-Topic-items-Part-2#uopicking) · [한국어](KO-UO-Topic-items-Part-2#uopicking)
+[Українська](UO-Topic-items-Part-2#uo-picking) · [Русский](RU-UO-Topic-items-Part-2#uo-picking) · [English](EN-UO-Topic-items-Part-2#uo-picking) · [Deutsch](DE-UO-Topic-items-Part-2#uo-picking) · [Français](FR-UO-Topic-items-Part-2#uo-picking) · [Italiano](IT-UO-Topic-items-Part-2#uo-picking) · [Español](ES-UO-Topic-items-Part-2#uo-picking) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uo-picking) · [日本語](JA-UO-Topic-items-Part-2#uo-picking) · [한국어](KO-UO-Topic-items-Part-2#uo-picking)
 
 <a name="uo-picking-c-시그니처"></a>
 ### C# 시그니처
@@ -887,7 +885,7 @@ public int Picking() => bridge.Picking();
 <a name="uo-receiveobjectname"></a>
 ## UO.ReceiveObjectName
 
-[Українська](UO-Topic-items-Part-2#uoreceiveobjectname) · [Русский](RU-UO-Topic-items-Part-2#uoreceiveobjectname) · [English](EN-UO-Topic-items-Part-2#uoreceiveobjectname) · [Deutsch](DE-UO-Topic-items-Part-2#uoreceiveobjectname) · [Français](FR-UO-Topic-items-Part-2#uoreceiveobjectname) · [Italiano](IT-UO-Topic-items-Part-2#uoreceiveobjectname) · [Español](ES-UO-Topic-items-Part-2#uoreceiveobjectname) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uoreceiveobjectname) · [日本語](JA-UO-Topic-items-Part-2#uoreceiveobjectname) · [한국어](KO-UO-Topic-items-Part-2#uoreceiveobjectname)
+[Українська](UO-Topic-items-Part-2#uo-receiveobjectname) · [Русский](RU-UO-Topic-items-Part-2#uo-receiveobjectname) · [English](EN-UO-Topic-items-Part-2#uo-receiveobjectname) · [Deutsch](DE-UO-Topic-items-Part-2#uo-receiveobjectname) · [Français](FR-UO-Topic-items-Part-2#uo-receiveobjectname) · [Italiano](IT-UO-Topic-items-Part-2#uo-receiveobjectname) · [Español](ES-UO-Topic-items-Part-2#uo-receiveobjectname) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uo-receiveobjectname) · [日本語](JA-UO-Topic-items-Part-2#uo-receiveobjectname) · [한국어](KO-UO-Topic-items-Part-2#uo-receiveobjectname)
 
 <a name="uo-receiveobjectname-c-시그니처"></a>
 ### C# 시그니처
@@ -1057,7 +1055,7 @@ public void ReceiveObjectName(InjectionValue id, InjectionValue timeout) => brid
 <a name="uo-ticksuse"></a>
 ## UO.TicksUse
 
-[Українська](UO-Topic-items-Part-2#uoticksuse) · [Русский](RU-UO-Topic-items-Part-2#uoticksuse) · [English](EN-UO-Topic-items-Part-2#uoticksuse) · [Deutsch](DE-UO-Topic-items-Part-2#uoticksuse) · [Français](FR-UO-Topic-items-Part-2#uoticksuse) · [Italiano](IT-UO-Topic-items-Part-2#uoticksuse) · [Español](ES-UO-Topic-items-Part-2#uoticksuse) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uoticksuse) · [日本語](JA-UO-Topic-items-Part-2#uoticksuse) · [한국어](KO-UO-Topic-items-Part-2#uoticksuse)
+[Українська](UO-Topic-items-Part-2#uo-ticksuse) · [Русский](RU-UO-Topic-items-Part-2#uo-ticksuse) · [English](EN-UO-Topic-items-Part-2#uo-ticksuse) · [Deutsch](DE-UO-Topic-items-Part-2#uo-ticksuse) · [Français](FR-UO-Topic-items-Part-2#uo-ticksuse) · [Italiano](IT-UO-Topic-items-Part-2#uo-ticksuse) · [Español](ES-UO-Topic-items-Part-2#uo-ticksuse) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uo-ticksuse) · [日本語](JA-UO-Topic-items-Part-2#uo-ticksuse) · [한국어](KO-UO-Topic-items-Part-2#uo-ticksuse)
 
 <a name="uo-ticksuse-c-시그니처"></a>
 ### C# 시그니처
@@ -1196,7 +1194,7 @@ public int TicksUse() => ticksUse;
 <a name="uo-updateobject"></a>
 ## UO.UpdateObject
 
-[Українська](UO-Topic-items-Part-2#uoupdateobject) · [Русский](RU-UO-Topic-items-Part-2#uoupdateobject) · [English](EN-UO-Topic-items-Part-2#uoupdateobject) · [Deutsch](DE-UO-Topic-items-Part-2#uoupdateobject) · [Français](FR-UO-Topic-items-Part-2#uoupdateobject) · [Italiano](IT-UO-Topic-items-Part-2#uoupdateobject) · [Español](ES-UO-Topic-items-Part-2#uoupdateobject) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uoupdateobject) · [日本語](JA-UO-Topic-items-Part-2#uoupdateobject) · [한국어](KO-UO-Topic-items-Part-2#uoupdateobject)
+[Українська](UO-Topic-items-Part-2#uo-updateobject) · [Русский](RU-UO-Topic-items-Part-2#uo-updateobject) · [English](EN-UO-Topic-items-Part-2#uo-updateobject) · [Deutsch](DE-UO-Topic-items-Part-2#uo-updateobject) · [Français](FR-UO-Topic-items-Part-2#uo-updateobject) · [Italiano](IT-UO-Topic-items-Part-2#uo-updateobject) · [Español](ES-UO-Topic-items-Part-2#uo-updateobject) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uo-updateobject) · [日本語](JA-UO-Topic-items-Part-2#uo-updateobject) · [한국어](KO-UO-Topic-items-Part-2#uo-updateobject)
 
 <a name="uo-updateobject-c-시그니처"></a>
 ### C# 시그니처
@@ -1354,7 +1352,7 @@ public void UpdateObject(InjectionValue id) => bridge.UpdateObject(GetObject(id)
 <a name="uo-usefromground"></a>
 ## UO.UseFromGround
 
-[Українська](UO-Topic-items-Part-2#uousefromground) · [Русский](RU-UO-Topic-items-Part-2#uousefromground) · [English](EN-UO-Topic-items-Part-2#uousefromground) · [Deutsch](DE-UO-Topic-items-Part-2#uousefromground) · [Français](FR-UO-Topic-items-Part-2#uousefromground) · [Italiano](IT-UO-Topic-items-Part-2#uousefromground) · [Español](ES-UO-Topic-items-Part-2#uousefromground) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uousefromground) · [日本語](JA-UO-Topic-items-Part-2#uousefromground) · [한국어](KO-UO-Topic-items-Part-2#uousefromground)
+[Українська](UO-Topic-items-Part-2#uo-usefromground) · [Русский](RU-UO-Topic-items-Part-2#uo-usefromground) · [English](EN-UO-Topic-items-Part-2#uo-usefromground) · [Deutsch](DE-UO-Topic-items-Part-2#uo-usefromground) · [Français](FR-UO-Topic-items-Part-2#uo-usefromground) · [Italiano](IT-UO-Topic-items-Part-2#uo-usefromground) · [Español](ES-UO-Topic-items-Part-2#uo-usefromground) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uo-usefromground) · [日本語](JA-UO-Topic-items-Part-2#uo-usefromground) · [한국어](KO-UO-Topic-items-Part-2#uo-usefromground)
 
 <a name="uo-usefromground-c-시그니처"></a>
 ### C# 시그니처
@@ -1382,7 +1380,7 @@ int - 발견된 첫 번째 개체의 serial는 UseObject 또는 0에 전달됩�
 
 - 현재 FindDistance 및 FindVertical를 사용하고 Ignore를 고려합니다. 검색 컨테이너는 ground로 고정되고 중첩된 콘텐츠는 탐색되지 않습니다. 모바일은 self를 제외합니다. 생명/가시성/악명에 대한 별도의 제한은 없습니다.
 - FindItem/FindCount/GetFoundItems를 모든 검색 일치 항목으로 업데이트하지만 첫 번째 결과만 적용합니다. 가장 가까운 것이 보장되지는 않습니다. 월드 객체는 모바일보다 먼저 확인됩니다.
-- 배낭에 있는 아이템을 집거나, 캐릭터를 움직이지 않으며, 서버 응답이나 대상의 종료를 기다리지 않습니다. 일치하는 항목이 없으면 메시지를 인쇄합니다. 아무런 조치 없이 검색하려면 [UO.FindType](KO-UO-Topic-search-Part-2#uofindtype)를 사용하세요.
+- 배낭에 있는 아이템을 집거나, 캐릭터를 움직이지 않으며, 서버 응답이나 대상의 종료를 기다리지 않습니다. 일치하는 항목이 없으면 메시지를 인쇄합니다. 아무런 조치 없이 검색하려면 [UO.FindType](KO-UO-Topic-search-Part-2#uo-findtype)를 사용하세요.
 
 <a name="uo-usefromground-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트
@@ -1580,7 +1578,7 @@ public int UseFromGround(InjectionValue type, InjectionValue color)
 <a name="uo-useitemonmobile"></a>
 ## UO.UseItemOnMobile
 
-[Українська](UO-Topic-items-Part-2#uouseitemonmobile) · [Русский](RU-UO-Topic-items-Part-2#uouseitemonmobile) · [English](EN-UO-Topic-items-Part-2#uouseitemonmobile) · [Deutsch](DE-UO-Topic-items-Part-2#uouseitemonmobile) · [Français](FR-UO-Topic-items-Part-2#uouseitemonmobile) · [Italiano](IT-UO-Topic-items-Part-2#uouseitemonmobile) · [Español](ES-UO-Topic-items-Part-2#uouseitemonmobile) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uouseitemonmobile) · [日本語](JA-UO-Topic-items-Part-2#uouseitemonmobile) · [한국어](KO-UO-Topic-items-Part-2#uouseitemonmobile)
+[Українська](UO-Topic-items-Part-2#uo-useitemonmobile) · [Русский](RU-UO-Topic-items-Part-2#uo-useitemonmobile) · [English](EN-UO-Topic-items-Part-2#uo-useitemonmobile) · [Deutsch](DE-UO-Topic-items-Part-2#uo-useitemonmobile) · [Français](FR-UO-Topic-items-Part-2#uo-useitemonmobile) · [Italiano](IT-UO-Topic-items-Part-2#uo-useitemonmobile) · [Español](ES-UO-Topic-items-Part-2#uo-useitemonmobile) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uo-useitemonmobile) · [日本語](JA-UO-Topic-items-Part-2#uo-useitemonmobile) · [한국어](KO-UO-Topic-items-Part-2#uo-useitemonmobile)
 
 <a name="uo-useitemonmobile-c-시그니처"></a>
 ### C# 시그니처
@@ -1733,7 +1731,7 @@ case "useitemonmobile": bridge.WaitTargetObject(Arg(1)); bridge.UseObject(Arg(0)
 <a name="uo-useobject"></a>
 ## UO.UseObject
 
-[Українська](UO-Topic-items-Part-2#uouseobject) · [Русский](RU-UO-Topic-items-Part-2#uouseobject) · [English](EN-UO-Topic-items-Part-2#uouseobject) · [Deutsch](DE-UO-Topic-items-Part-2#uouseobject) · [Français](FR-UO-Topic-items-Part-2#uouseobject) · [Italiano](IT-UO-Topic-items-Part-2#uouseobject) · [Español](ES-UO-Topic-items-Part-2#uouseobject) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uouseobject) · [日本語](JA-UO-Topic-items-Part-2#uouseobject) · [한국어](KO-UO-Topic-items-Part-2#uouseobject)
+[Українська](UO-Topic-items-Part-2#uo-useobject) · [Русский](RU-UO-Topic-items-Part-2#uo-useobject) · [English](EN-UO-Topic-items-Part-2#uo-useobject) · [Deutsch](DE-UO-Topic-items-Part-2#uo-useobject) · [Français](FR-UO-Topic-items-Part-2#uo-useobject) · [Italiano](IT-UO-Topic-items-Part-2#uo-useobject) · [Español](ES-UO-Topic-items-Part-2#uo-useobject) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uo-useobject) · [日本語](JA-UO-Topic-items-Part-2#uo-useobject) · [한국어](KO-UO-Topic-items-Part-2#uo-useobject)
 
 <a name="uo-useobject-c-시그니처"></a>
 ### C# 시그니처
@@ -1935,7 +1933,7 @@ public void UseObject(string id) => UseObject(GetObject(id));
 <a name="uo-usetype"></a>
 ## UO.UseType
 
-[Українська](UO-Topic-items-Part-2#uousetype) · [Русский](RU-UO-Topic-items-Part-2#uousetype) · [English](EN-UO-Topic-items-Part-2#uousetype) · [Deutsch](DE-UO-Topic-items-Part-2#uousetype) · [Français](FR-UO-Topic-items-Part-2#uousetype) · [Italiano](IT-UO-Topic-items-Part-2#uousetype) · [Español](ES-UO-Topic-items-Part-2#uousetype) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uousetype) · [日本語](JA-UO-Topic-items-Part-2#uousetype) · [한국어](KO-UO-Topic-items-Part-2#uousetype)
+[Українська](UO-Topic-items-Part-2#uo-usetype) · [Русский](RU-UO-Topic-items-Part-2#uo-usetype) · [English](EN-UO-Topic-items-Part-2#uo-usetype) · [Deutsch](DE-UO-Topic-items-Part-2#uo-usetype) · [Français](FR-UO-Topic-items-Part-2#uo-usetype) · [Italiano](IT-UO-Topic-items-Part-2#uo-usetype) · [Español](ES-UO-Topic-items-Part-2#uo-usetype) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uo-usetype) · [日本語](JA-UO-Topic-items-Part-2#uo-usetype) · [한국어](KO-UO-Topic-items-Part-2#uo-usetype)
 
 <a name="uo-usetype-c-시그니처"></a>
 ### C# 시그니처
@@ -1974,7 +1972,7 @@ int - UseObject가 호출되는 항목의 serial 0 일치하는 항목이 없는
 - 공유 소유자 및 컨테이너의 높이는 각 스택에 대한 순회 반복을 피하기 위해 호출당 한 번 계산됩니다. 원형 또는 지나치게 깊은 컨테이너 체인(루트가 없는 128 링크)은 높이 일치로 사용되지 않습니다.
 - 2개의 object?의 공통 호환 등록을 유지했습니다. 통화를 브리지로 라우팅합니다.UseType 배낭 위에서 FindType를 사용하여 찾기*를 업데이트하고 첫 번째 결과를 선택합니다. 예측 가능한 압축 형식을 위해서는 부적절한 값 유형의 암시적 변환보다는 int/string를 사용하세요.
 - UseObject는 시전 동작을 보내지만 명령은 대상, 치유, 음주, 창 열기, 서버 장애를 기다리지 않습니다. 검색 범위는 서버에서 허용하는 사용 범위를 확장하지 않습니다.
-- 일치하는 항목이 없으면 압축 형식은 메시지를 인쇄하고 0를 반환합니다. 문자/연결이 없는 경우 결과는 행위 권한으로 간주되어서는 안 됩니다. 정확한 ID을 위해서는 [UO.UseObject](KO-UO-Topic-items-Part-2#uouseobject)를 사용하세요.
+- 일치하는 항목이 없으면 압축 형식은 메시지를 인쇄하고 0를 반환합니다. 문자/연결이 없는 경우 결과는 행위 권한으로 간주되어서는 안 됩니다. 정확한 ID을 위해서는 [UO.UseObject](KO-UO-Topic-items-Part-2#uo-useobject)를 사용하세요.
 
 <a name="uo-usetype-독립-실행-c-스크립트"></a>
 ### 독립 실행 C# 스크립트
@@ -2259,7 +2257,7 @@ public int UseType(string type, string color) => UseType(ResolveType(type), Numb
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [UseType]`](KO-Runtime-Helpers-E#helper-ebea2d5b757b78bc).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [UseType]`](Runtime-Helpers-E.md#helper-ebea2d5b757b78bc).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactUseType`](KO-Runtime-Helpers-F#helper-fe13ff5d3dc984d4): `CompactUseType(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -2278,7 +2276,7 @@ values => new InjectionValue(CompactUseType(values))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [UseType]`](KO-Runtime-Helpers-E#helper-ebea2d5b757b78bc).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [UseType]`](Runtime-Helpers-E.md#helper-ebea2d5b757b78bc).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactUseType`](KO-Runtime-Helpers-F#helper-fe13ff5d3dc984d4): `CompactUseType(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -2297,7 +2295,7 @@ values => new InjectionValue(CompactUseType(values))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [UseType]`](KO-Runtime-Helpers-E#helper-ebea2d5b757b78bc).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [UseType]`](Runtime-Helpers-E.md#helper-ebea2d5b757b78bc).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactUseType`](KO-Runtime-Helpers-F#helper-fe13ff5d3dc984d4): `CompactUseType(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -2316,7 +2314,7 @@ values => new InjectionValue(CompactUseType(values))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [UseType]`](KO-Runtime-Helpers-E#helper-ebea2d5b757b78bc).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [UseType]`](Runtime-Helpers-E.md#helper-ebea2d5b757b78bc).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactUseType`](KO-Runtime-Helpers-F#helper-fe13ff5d3dc984d4): `CompactUseType(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -2334,7 +2332,7 @@ values => new InjectionValue(CompactUseType(values))
 <a name="uo-useworldobject"></a>
 ## UO.UseWorldObject
 
-[Українська](UO-Topic-items-Part-2#uouseworldobject) · [Русский](RU-UO-Topic-items-Part-2#uouseworldobject) · [English](EN-UO-Topic-items-Part-2#uouseworldobject) · [Deutsch](DE-UO-Topic-items-Part-2#uouseworldobject) · [Français](FR-UO-Topic-items-Part-2#uouseworldobject) · [Italiano](IT-UO-Topic-items-Part-2#uouseworldobject) · [Español](ES-UO-Topic-items-Part-2#uouseworldobject) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uouseworldobject) · [日本語](JA-UO-Topic-items-Part-2#uouseworldobject) · [한국어](KO-UO-Topic-items-Part-2#uouseworldobject)
+[Українська](UO-Topic-items-Part-2#uo-useworldobject) · [Русский](RU-UO-Topic-items-Part-2#uo-useworldobject) · [English](EN-UO-Topic-items-Part-2#uo-useworldobject) · [Deutsch](DE-UO-Topic-items-Part-2#uo-useworldobject) · [Français](FR-UO-Topic-items-Part-2#uo-useworldobject) · [Italiano](IT-UO-Topic-items-Part-2#uo-useworldobject) · [Español](ES-UO-Topic-items-Part-2#uo-useworldobject) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uo-useworldobject) · [日本語](JA-UO-Topic-items-Part-2#uo-useworldobject) · [한국어](KO-UO-Topic-items-Part-2#uo-useworldobject)
 
 <a name="uo-useworldobject-c-시그니처"></a>
 ### C# 시그니처
@@ -2494,7 +2492,7 @@ public void UserObject(InjectionValue serialOrName)
 <a name="uo-userobject"></a>
 ## UO.UserObject
 
-[Українська](UO-Topic-items-Part-2#uouserobject) · [Русский](RU-UO-Topic-items-Part-2#uouserobject) · [English](EN-UO-Topic-items-Part-2#uouserobject) · [Deutsch](DE-UO-Topic-items-Part-2#uouserobject) · [Français](FR-UO-Topic-items-Part-2#uouserobject) · [Italiano](IT-UO-Topic-items-Part-2#uouserobject) · [Español](ES-UO-Topic-items-Part-2#uouserobject) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uouserobject) · [日本語](JA-UO-Topic-items-Part-2#uouserobject) · [한국어](KO-UO-Topic-items-Part-2#uouserobject)
+[Українська](UO-Topic-items-Part-2#uo-userobject) · [Русский](RU-UO-Topic-items-Part-2#uo-userobject) · [English](EN-UO-Topic-items-Part-2#uo-userobject) · [Deutsch](DE-UO-Topic-items-Part-2#uo-userobject) · [Français](FR-UO-Topic-items-Part-2#uo-userobject) · [Italiano](IT-UO-Topic-items-Part-2#uo-userobject) · [Español](ES-UO-Topic-items-Part-2#uo-userobject) · [繁體中文](ZH-TW-UO-Topic-items-Part-2#uo-userobject) · [日本語](JA-UO-Topic-items-Part-2#uo-userobject) · [한국어](KO-UO-Topic-items-Part-2#uo-userobject)
 
 <a name="uo-userobject-c-시그니처"></a>
 ### C# 시그니처

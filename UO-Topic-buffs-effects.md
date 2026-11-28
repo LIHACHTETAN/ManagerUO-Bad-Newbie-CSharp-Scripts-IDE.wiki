@@ -10,19 +10,19 @@
 
 | Тема | Команди та пояснення |
 | --- | --- |
-| Панель ефектів | [UO.GetBuffBarInfo](UO-Topic-buffs-effects#uogetbuffbarinfo-1) |
-| Отруєння | [UO.Poisoned](UO-Topic-character-Part-4#uopoisoned) |
-| Параліч | [UO.Paralyzed](UO-Topic-character-Part-4#uoparalyzed) |
-| Знерухомлення | [UO.Frozen](UO-Topic-character#uofrozen) |
-| Політ | [UO.Flying](UO-Topic-character#uoflying) |
-| Опір | [UO.GetResist](UO-Topic-character-Part-2#uogetresist) · [UO.GetPhysicalResist](UO-Topic-character-Part-2#uogetphysicalresist) · [UO.GetFireResist](UO-Topic-character-Part-2#uogetfireresist) · [UO.GetColdResist](UO-Topic-character#uogetcoldresist) · [UO.GetPoisonResist](UO-Topic-character-Part-2#uogetpoisonresist) · [UO.GetEnergyResist](UO-Topic-character#uogetenergyresist) |
+| Панель ефектів | [UO.GetBuffBarInfo](UO-Topic-buffs-effects#uo-getbuffbarinfo) |
+| Отруєння | [UO.Poisoned](UO-Topic-character-Part-4#uo-poisoned) |
+| Параліч | [UO.Paralyzed](UO-Topic-character-Part-4#uo-paralyzed) |
+| Знерухомлення | [UO.Frozen](UO-Topic-character#uo-frozen) |
+| Політ | [UO.Flying](UO-Topic-character#uo-flying) |
+| Опір | [UO.GetResist](UO-Topic-character-Part-2#uo-getresist) · [UO.GetPhysicalResist](UO-Topic-character-Part-2#uo-getphysicalresist) · [UO.GetFireResist](UO-Topic-character-Part-2#uo-getfireresist) · [UO.GetColdResist](UO-Topic-character#uo-getcoldresist) · [UO.GetPoisonResist](UO-Topic-character-Part-2#uo-getpoisonresist) · [UO.GetEnergyResist](UO-Topic-character#uo-getenergyresist) |
 
 <a id="все-команды-темы"></a>
 ## Усі команди теми
 
 ### Панель ефектів
 
-[UO.GetBuffBarInfo](UO-Topic-buffs-effects#uogetbuffbarinfo-1)
+[UO.GetBuffBarInfo](UO-Topic-buffs-effects#uo-getbuffbarinfo)
 
 ## Приклади на тему
 
@@ -30,7 +30,7 @@
 
 ### UO.GetBuffBarInfo
 
-[Параметри, результат та всі сценарії](UO-Topic-buffs-effects#uogetbuffbarinfo-1)
+[Параметри, результат та всі сценарії](UO-Topic-buffs-effects#uo-getbuffbarinfo)
 
 ```csharp
 var buffs = UO.GetBuffBarInfo();
@@ -44,7 +44,7 @@ int ArrayLength(object? value) => value is System.Array array ? array.Length : 0
 
 ### UO.Paralyzed
 
-[Параметри, результат та всі сценарії](UO-Topic-character-Part-4#uoparalyzed)
+[Параметри, результат та всі сценарії](UO-Topic-character-Part-4#uo-paralyzed)
 
 ```csharp
 var state = UO.Paralyzed();
@@ -67,7 +67,7 @@ bool Truth(object? value) => value is bool flag ? flag : value is string text ? 
 <a name="uo-getbuffbarinfo"></a>
 ## UO.GetBuffBarInfo
 
-[Українська](UO-Topic-buffs-effects#uogetbuffbarinfo-1) · [Русский](RU-UO-Topic-buffs-effects#uogetbuffbarinfo-1) · [English](EN-UO-Topic-buffs-effects#uogetbuffbarinfo-1) · [Deutsch](DE-UO-Topic-buffs-effects#uogetbuffbarinfo-1) · [Français](FR-UO-Topic-buffs-effects#uogetbuffbarinfo-1) · [Italiano](IT-UO-Topic-buffs-effects#uogetbuffbarinfo-1) · [Español](ES-UO-Topic-buffs-effects#uogetbuffbarinfo-1) · [繁體中文](ZH-TW-UO-Topic-buffs-effects#uogetbuffbarinfo-1) · [日本語](JA-UO-Topic-buffs-effects#uogetbuffbarinfo-1) · [한국어](KO-UO-Topic-buffs-effects#uogetbuffbarinfo-1)
+[Українська](UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Русский](RU-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [English](EN-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Deutsch](DE-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Français](FR-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Italiano](IT-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [Español](ES-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [繁體中文](ZH-TW-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [日本語](JA-UO-Topic-buffs-effects#uo-getbuffbarinfo) · [한국어](KO-UO-Topic-buffs-effects#uo-getbuffbarinfo)
 
 <a name="uo-getbuffbarinfo-c-сигнатури"></a>
 ### C#-сигнатури

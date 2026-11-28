@@ -7,7 +7,7 @@
 Cada equipo abre una tarjeta con firmas C#, parámetros y varios ejemplos independientes.
 
 <a id="api-uo-getnotoriety"></a>
-### [UO.GetNotoriety](ES-UO-Topic-mobiles#uogetnotoriety-1)
+### [UO.GetNotoriety](ES-UO-Topic-mobiles#uo-getnotoriety)
 
 [Personajes y criaturas](ES-UO-Topic-mobiles)
 
@@ -15,7 +15,7 @@ Lee la reputación del personaje desde el modelo del cliente.
 
 
 <a id="api-uo-notoriety"></a>
-### [UO.Notoriety](ES-UO-Topic-mobiles#uonotoriety)
+### [UO.Notoriety](ES-UO-Topic-mobiles#uo-notoriety)
 
 [Personajes y criaturas](ES-UO-Topic-mobiles)
 

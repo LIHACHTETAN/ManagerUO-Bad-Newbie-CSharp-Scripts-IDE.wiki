@@ -62,7 +62,7 @@ Los búferes de color, profundidad y esténcil del mundo se limpian antes de cad
 
 ## Scripts sin conexión y conjunto de inicio guardado
 
-Antes de conectar puedes cargar y descargar archivos en la lista de Manager. Es una selección sin conexión, no ejecución: los comandos del mundo necesitan una sesión conectada. La selección se guarda por perfil en Game Manager/ScriptWorkspaces y se restaura al reiniciar, incluso si está explícitamente vacía.
+Manager guarda la lista de cada perfil en `Game Manager/ScriptWorkspaces`, incluso si está vacía. Cargar añade el archivo a la lista. Iniciar ejecuta el script preparado. Trabajar con una sesión de Manager
 
 Guardar conjunto conserva explícitamente la lista, orden y opciones de inicio para la próxima entrada. Cargar o descargar por sí solo no cambia ese conjunto ni borra el archivo. Guardar código no reinicia un script activo; el siguiente inicio o Reload lee el archivo guardado.
 

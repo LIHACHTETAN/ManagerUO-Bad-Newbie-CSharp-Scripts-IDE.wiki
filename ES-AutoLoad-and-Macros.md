@@ -26,7 +26,7 @@ Las tres casillas del perfil de Manager y de las opciones de C# Scripts IDE del 
 - **Una sola función de AutoLoad con nombre por archivo.** Mientras una función con nombre de un archivo se prepara, se ejecuta, está en pausa o se detiene, se omite otro inicio de AutoLoad con nombre de ese archivo. Las funciones de archivos distintos pueden ejecutarse a la vez si la primera casilla está desactivada.
 - **Omitir los inicios repetidos del mismo procedimiento.** Esta casilla está activada de forma predeterminada. Omite solicitudes repetidas del mismo archivo y función durante la preparación. Un segundo inicio simultáneo de una función que se ejecuta, está en pausa o se detiene se omite en ambos estados de esta casilla.
 
-Con las dos primeras casillas desactivadas, distintas funciones con nombre del mismo archivo pueden ejecutarse a la vez. Las solicitudes omitidas se descartan al instante. Vuelve a pulsar la tecla o el botón cuando la función o el archivo quede libre. Para detener una función, usa Stop o [`UO.Terminate`](ES-UO-Topic-scripts-runtime#uoterminate).
+Con las dos primeras casillas desactivadas, distintas funciones con nombre del mismo archivo pueden ejecutarse a la vez. Las solicitudes omitidas se descartan al instante. Vuelve a pulsar la tecla o el botón cuando la función o el archivo quede libre. Para detener una función, usa Stop o `UO.Terminate`.
 
 ## Ejemplo AutoLoad
 
@@ -48,5 +48,3 @@ Si el código anterior no termina en 15 segundos, un error sustituye a Loading. 
 ```csharp
 await Task.Delay(100, Cancellation);
 ```
-
-[Sesiones de juego y reconexión](ES-Sessions-and-Reconnect)

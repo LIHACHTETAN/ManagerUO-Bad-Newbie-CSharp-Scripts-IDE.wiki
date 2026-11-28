@@ -15,7 +15,7 @@
 <a name="uo-getsex"></a>
 ## UO.GetSex
 
-[Українська](UO-Topic-character-Part-3#uogetsex) · [Русский](RU-UO-Topic-character-Part-3#uogetsex) · [English](EN-UO-Topic-character-Part-3#uogetsex) · [Deutsch](DE-UO-Topic-character-Part-3#uogetsex) · [Français](FR-UO-Topic-character-Part-3#uogetsex) · [Italiano](IT-UO-Topic-character-Part-3#uogetsex) · [Español](ES-UO-Topic-character-Part-3#uogetsex) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uogetsex) · [日本語](JA-UO-Topic-character-Part-3#uogetsex) · [한국어](KO-UO-Topic-character-Part-3#uogetsex)
+[Українська](UO-Topic-character-Part-3#uo-getsex) · [Русский](RU-UO-Topic-character-Part-3#uo-getsex) · [English](EN-UO-Topic-character-Part-3#uo-getsex) · [Deutsch](DE-UO-Topic-character-Part-3#uo-getsex) · [Français](FR-UO-Topic-character-Part-3#uo-getsex) · [Italiano](IT-UO-Topic-character-Part-3#uo-getsex) · [Español](ES-UO-Topic-character-Part-3#uo-getsex) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-getsex) · [日本語](JA-UO-Topic-character-Part-3#uo-getsex) · [한국어](KO-UO-Topic-character-Part-3#uo-getsex)
 
 <a name="uo-getsex-firme-c"></a>
 ### Firme C#
@@ -154,7 +154,7 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetSex]`](IT-Runtime-Helpers-9#helper-9df7e57821925d77).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetSex]`](Runtime-Helpers-9.md#helper-9df7e57821925d77).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Sex`](IT-Runtime-Helpers-1#helper-1d76d6b205b0b213): `bridge.Sex`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
@@ -175,7 +175,7 @@ Codice interno di implementazione; non è uno script autonomo.
 <a name="uo-getstam"></a>
 ## UO.GetStam
 
-[Українська](UO-Topic-character-Part-3#uogetstam) · [Русский](RU-UO-Topic-character-Part-3#uogetstam) · [English](EN-UO-Topic-character-Part-3#uogetstam) · [Deutsch](DE-UO-Topic-character-Part-3#uogetstam) · [Français](FR-UO-Topic-character-Part-3#uogetstam) · [Italiano](IT-UO-Topic-character-Part-3#uogetstam) · [Español](ES-UO-Topic-character-Part-3#uogetstam) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uogetstam) · [日本語](JA-UO-Topic-character-Part-3#uogetstam) · [한국어](KO-UO-Topic-character-Part-3#uogetstam)
+[Українська](UO-Topic-character-Part-3#uo-getstam) · [Русский](RU-UO-Topic-character-Part-3#uo-getstam) · [English](EN-UO-Topic-character-Part-3#uo-getstam) · [Deutsch](DE-UO-Topic-character-Part-3#uo-getstam) · [Français](FR-UO-Topic-character-Part-3#uo-getstam) · [Italiano](IT-UO-Topic-character-Part-3#uo-getstam) · [Español](ES-UO-Topic-character-Part-3#uo-getstam) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-getstam) · [日本語](JA-UO-Topic-character-Part-3#uo-getstam) · [한국어](KO-UO-Topic-character-Part-3#uo-getstam)
 
 <a name="uo-getstam-firme-c"></a>
 ### Firme C#
@@ -316,7 +316,7 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetStam]`](IT-Runtime-Helpers-1#helper-1e33f9c4cfea6f7f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetStam]`](Runtime-Helpers-1.md#helper-1e33f9c4cfea6f7f).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Stamina`](IT-Runtime-Helpers-E#helper-eb1c328eaa78d880): `bridge.Stamina`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
@@ -356,7 +356,7 @@ case "getstam": return new InjectionValue(arguments.Length > 0 ? bridge.GetStami
 <a name="uo-getstamina"></a>
 ## UO.GetStamina
 
-[Українська](UO-Topic-character-Part-3#uogetstamina) · [Русский](RU-UO-Topic-character-Part-3#uogetstamina) · [English](EN-UO-Topic-character-Part-3#uogetstamina) · [Deutsch](DE-UO-Topic-character-Part-3#uogetstamina) · [Français](FR-UO-Topic-character-Part-3#uogetstamina) · [Italiano](IT-UO-Topic-character-Part-3#uogetstamina) · [Español](ES-UO-Topic-character-Part-3#uogetstamina) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uogetstamina) · [日本語](JA-UO-Topic-character-Part-3#uogetstamina) · [한국어](KO-UO-Topic-character-Part-3#uogetstamina)
+[Українська](UO-Topic-character-Part-3#uo-getstamina) · [Русский](RU-UO-Topic-character-Part-3#uo-getstamina) · [English](EN-UO-Topic-character-Part-3#uo-getstamina) · [Deutsch](DE-UO-Topic-character-Part-3#uo-getstamina) · [Français](FR-UO-Topic-character-Part-3#uo-getstamina) · [Italiano](IT-UO-Topic-character-Part-3#uo-getstamina) · [Español](ES-UO-Topic-character-Part-3#uo-getstamina) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-getstamina) · [日本語](JA-UO-Topic-character-Part-3#uo-getstamina) · [한국어](KO-UO-Topic-character-Part-3#uo-getstamina)
 
 <a name="uo-getstamina-firme-c"></a>
 ### Firme C#
@@ -494,7 +494,7 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetStamina]`](IT-Runtime-Helpers-6#helper-6620a19ea778dc7c).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetStamina]`](Runtime-Helpers-6.md#helper-6620a19ea778dc7c).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Stamina`](IT-Runtime-Helpers-E#helper-eb1c328eaa78d880): `bridge.Stamina`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
@@ -515,7 +515,7 @@ Codice interno di implementazione; non è uno script autonomo.
 <a name="uo-getstatlockstate"></a>
 ## UO.GetStatLockState
 
-[Українська](UO-Topic-character-Part-3#uogetstatlockstate) · [Русский](RU-UO-Topic-character-Part-3#uogetstatlockstate) · [English](EN-UO-Topic-character-Part-3#uogetstatlockstate) · [Deutsch](DE-UO-Topic-character-Part-3#uogetstatlockstate) · [Français](FR-UO-Topic-character-Part-3#uogetstatlockstate) · [Italiano](IT-UO-Topic-character-Part-3#uogetstatlockstate) · [Español](ES-UO-Topic-character-Part-3#uogetstatlockstate) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uogetstatlockstate) · [日本語](JA-UO-Topic-character-Part-3#uogetstatlockstate) · [한국어](KO-UO-Topic-character-Part-3#uogetstatlockstate)
+[Українська](UO-Topic-character-Part-3#uo-getstatlockstate) · [Русский](RU-UO-Topic-character-Part-3#uo-getstatlockstate) · [English](EN-UO-Topic-character-Part-3#uo-getstatlockstate) · [Deutsch](DE-UO-Topic-character-Part-3#uo-getstatlockstate) · [Français](FR-UO-Topic-character-Part-3#uo-getstatlockstate) · [Italiano](IT-UO-Topic-character-Part-3#uo-getstatlockstate) · [Español](ES-UO-Topic-character-Part-3#uo-getstatlockstate) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-getstatlockstate) · [日本語](JA-UO-Topic-character-Part-3#uo-getstatlockstate) · [한국어](KO-UO-Topic-character-Part-3#uo-getstatlockstate)
 
 <a name="uo-getstatlockstate-firme-c"></a>
 ### Firme C#
@@ -681,7 +681,7 @@ case "getstatlockstate": return new InjectionValue(bridge.GetStatLockState(Arg(0
 <a name="uo-getstatus"></a>
 ## UO.GetStatus
 
-[Українська](UO-Topic-character-Part-3#uogetstatus) · [Русский](RU-UO-Topic-character-Part-3#uogetstatus) · [English](EN-UO-Topic-character-Part-3#uogetstatus) · [Deutsch](DE-UO-Topic-character-Part-3#uogetstatus) · [Français](FR-UO-Topic-character-Part-3#uogetstatus) · [Italiano](IT-UO-Topic-character-Part-3#uogetstatus) · [Español](ES-UO-Topic-character-Part-3#uogetstatus) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uogetstatus) · [日本語](JA-UO-Topic-character-Part-3#uogetstatus) · [한국어](KO-UO-Topic-character-Part-3#uogetstatus)
+[Українська](UO-Topic-character-Part-3#uo-getstatus) · [Русский](RU-UO-Topic-character-Part-3#uo-getstatus) · [English](EN-UO-Topic-character-Part-3#uo-getstatus) · [Deutsch](DE-UO-Topic-character-Part-3#uo-getstatus) · [Français](FR-UO-Topic-character-Part-3#uo-getstatus) · [Italiano](IT-UO-Topic-character-Part-3#uo-getstatus) · [Español](ES-UO-Topic-character-Part-3#uo-getstatus) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-getstatus) · [日本語](JA-UO-Topic-character-Part-3#uo-getstatus) · [한국어](KO-UO-Topic-character-Part-3#uo-getstatus)
 
 <a name="uo-getstatus-firme-c"></a>
 ### Firme C#
@@ -837,7 +837,7 @@ public void GetStatus(string id) => GetStatus(GetObject(id));
 <a name="uo-getstr"></a>
 ## UO.GetStr
 
-[Українська](UO-Topic-character-Part-3#uogetstr) · [Русский](RU-UO-Topic-character-Part-3#uogetstr) · [English](EN-UO-Topic-character-Part-3#uogetstr) · [Deutsch](DE-UO-Topic-character-Part-3#uogetstr) · [Français](FR-UO-Topic-character-Part-3#uogetstr) · [Italiano](IT-UO-Topic-character-Part-3#uogetstr) · [Español](ES-UO-Topic-character-Part-3#uogetstr) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uogetstr) · [日本語](JA-UO-Topic-character-Part-3#uogetstr) · [한국어](KO-UO-Topic-character-Part-3#uogetstr)
+[Українська](UO-Topic-character-Part-3#uo-getstr) · [Русский](RU-UO-Topic-character-Part-3#uo-getstr) · [English](EN-UO-Topic-character-Part-3#uo-getstr) · [Deutsch](DE-UO-Topic-character-Part-3#uo-getstr) · [Français](FR-UO-Topic-character-Part-3#uo-getstr) · [Italiano](IT-UO-Topic-character-Part-3#uo-getstr) · [Español](ES-UO-Topic-character-Part-3#uo-getstr) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-getstr) · [日本語](JA-UO-Topic-character-Part-3#uo-getstr) · [한국어](KO-UO-Topic-character-Part-3#uo-getstr)
 
 <a name="uo-getstr-firme-c"></a>
 ### Firme C#
@@ -1009,7 +1009,7 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetStr]`](IT-Runtime-Helpers-7#helper-7d51d3220950c429).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetStr]`](Runtime-Helpers-7.md#helper-7d51d3220950c429).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Strength`](IT-Runtime-Helpers-1#helper-126cfe9679ef7bc9): `bridge.Strength`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
@@ -1049,7 +1049,7 @@ case "getstr": return new InjectionValue(arguments.Length > 0 ? bridge.GetStreng
 <a name="uo-getstrength"></a>
 ## UO.GetStrength
 
-[Українська](UO-Topic-character-Part-3#uogetstrength) · [Русский](RU-UO-Topic-character-Part-3#uogetstrength) · [English](EN-UO-Topic-character-Part-3#uogetstrength) · [Deutsch](DE-UO-Topic-character-Part-3#uogetstrength) · [Français](FR-UO-Topic-character-Part-3#uogetstrength) · [Italiano](IT-UO-Topic-character-Part-3#uogetstrength) · [Español](ES-UO-Topic-character-Part-3#uogetstrength) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uogetstrength) · [日本語](JA-UO-Topic-character-Part-3#uogetstrength) · [한국어](KO-UO-Topic-character-Part-3#uogetstrength)
+[Українська](UO-Topic-character-Part-3#uo-getstrength) · [Русский](RU-UO-Topic-character-Part-3#uo-getstrength) · [English](EN-UO-Topic-character-Part-3#uo-getstrength) · [Deutsch](DE-UO-Topic-character-Part-3#uo-getstrength) · [Français](FR-UO-Topic-character-Part-3#uo-getstrength) · [Italiano](IT-UO-Topic-character-Part-3#uo-getstrength) · [Español](ES-UO-Topic-character-Part-3#uo-getstrength) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-getstrength) · [日本語](JA-UO-Topic-character-Part-3#uo-getstrength) · [한국어](KO-UO-Topic-character-Part-3#uo-getstrength)
 
 <a name="uo-getstrength-firme-c"></a>
 ### Firme C#
@@ -1199,7 +1199,7 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetStrength]`](IT-Runtime-Helpers-0#helper-0410b28080c2b41c).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetStrength]`](Runtime-Helpers-0.md#helper-0410b28080c2b41c).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Strength`](IT-Runtime-Helpers-1#helper-126cfe9679ef7bc9): `bridge.Strength`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
@@ -1220,7 +1220,7 @@ Codice interno di implementazione; non è uno script autonomo.
 <a name="uo-gettitle"></a>
 ## UO.GetTitle
 
-[Українська](UO-Topic-character-Part-3#uogettitle) · [Русский](RU-UO-Topic-character-Part-3#uogettitle) · [English](EN-UO-Topic-character-Part-3#uogettitle) · [Deutsch](DE-UO-Topic-character-Part-3#uogettitle) · [Français](FR-UO-Topic-character-Part-3#uogettitle) · [Italiano](IT-UO-Topic-character-Part-3#uogettitle) · [Español](ES-UO-Topic-character-Part-3#uogettitle) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uogettitle) · [日本語](JA-UO-Topic-character-Part-3#uogettitle) · [한국어](KO-UO-Topic-character-Part-3#uogettitle)
+[Українська](UO-Topic-character-Part-3#uo-gettitle) · [Русский](RU-UO-Topic-character-Part-3#uo-gettitle) · [English](EN-UO-Topic-character-Part-3#uo-gettitle) · [Deutsch](DE-UO-Topic-character-Part-3#uo-gettitle) · [Français](FR-UO-Topic-character-Part-3#uo-gettitle) · [Italiano](IT-UO-Topic-character-Part-3#uo-gettitle) · [Español](ES-UO-Topic-character-Part-3#uo-gettitle) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-gettitle) · [日本語](JA-UO-Topic-character-Part-3#uo-gettitle) · [한국어](KO-UO-Topic-character-Part-3#uo-gettitle)
 
 <a name="uo-gettitle-firme-c"></a>
 ### Firme C#
@@ -1381,7 +1381,7 @@ case "gettitle": return new InjectionValue(bridge.GetTitle(Arg(0, bridge.Self)))
 <a name="uo-getweight"></a>
 ## UO.GetWeight
 
-[Українська](UO-Topic-character-Part-3#uogetweight) · [Русский](RU-UO-Topic-character-Part-3#uogetweight) · [English](EN-UO-Topic-character-Part-3#uogetweight) · [Deutsch](DE-UO-Topic-character-Part-3#uogetweight) · [Français](FR-UO-Topic-character-Part-3#uogetweight) · [Italiano](IT-UO-Topic-character-Part-3#uogetweight) · [Español](ES-UO-Topic-character-Part-3#uogetweight) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uogetweight) · [日本語](JA-UO-Topic-character-Part-3#uogetweight) · [한국어](KO-UO-Topic-character-Part-3#uogetweight)
+[Українська](UO-Topic-character-Part-3#uo-getweight) · [Русский](RU-UO-Topic-character-Part-3#uo-getweight) · [English](EN-UO-Topic-character-Part-3#uo-getweight) · [Deutsch](DE-UO-Topic-character-Part-3#uo-getweight) · [Français](FR-UO-Topic-character-Part-3#uo-getweight) · [Italiano](IT-UO-Topic-character-Part-3#uo-getweight) · [Español](ES-UO-Topic-character-Part-3#uo-getweight) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-getweight) · [日本語](JA-UO-Topic-character-Part-3#uo-getweight) · [한국어](KO-UO-Topic-character-Part-3#uo-getweight)
 
 <a name="uo-getweight-firme-c"></a>
 ### Firme C#
@@ -1553,7 +1553,7 @@ public int Weight() => bridge.Weight;
 <a name="uo-getyellowbar"></a>
 ## UO.GetYellowBar
 
-[Українська](UO-Topic-character-Part-3#uogetyellowbar) · [Русский](RU-UO-Topic-character-Part-3#uogetyellowbar) · [English](EN-UO-Topic-character-Part-3#uogetyellowbar) · [Deutsch](DE-UO-Topic-character-Part-3#uogetyellowbar) · [Français](FR-UO-Topic-character-Part-3#uogetyellowbar) · [Italiano](IT-UO-Topic-character-Part-3#uogetyellowbar) · [Español](ES-UO-Topic-character-Part-3#uogetyellowbar) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uogetyellowbar) · [日本語](JA-UO-Topic-character-Part-3#uogetyellowbar) · [한국어](KO-UO-Topic-character-Part-3#uogetyellowbar)
+[Українська](UO-Topic-character-Part-3#uo-getyellowbar) · [Русский](RU-UO-Topic-character-Part-3#uo-getyellowbar) · [English](EN-UO-Topic-character-Part-3#uo-getyellowbar) · [Deutsch](DE-UO-Topic-character-Part-3#uo-getyellowbar) · [Français](FR-UO-Topic-character-Part-3#uo-getyellowbar) · [Italiano](IT-UO-Topic-character-Part-3#uo-getyellowbar) · [Español](ES-UO-Topic-character-Part-3#uo-getyellowbar) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-getyellowbar) · [日本語](JA-UO-Topic-character-Part-3#uo-getyellowbar) · [한국어](KO-UO-Topic-character-Part-3#uo-getyellowbar)
 
 <a name="uo-getyellowbar-firme-c"></a>
 ### Firme C#
@@ -1730,7 +1730,7 @@ public int GetYellowBar(InjectionValue id) => bridge.GetYellowBar(GetObject(id))
 <a name="uo-gold"></a>
 ## UO.Gold
 
-[Українська](UO-Topic-character-Part-3#uogold) · [Русский](RU-UO-Topic-character-Part-3#uogold) · [English](EN-UO-Topic-character-Part-3#uogold) · [Deutsch](DE-UO-Topic-character-Part-3#uogold) · [Français](FR-UO-Topic-character-Part-3#uogold) · [Italiano](IT-UO-Topic-character-Part-3#uogold) · [Español](ES-UO-Topic-character-Part-3#uogold) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uogold) · [日本語](JA-UO-Topic-character-Part-3#uogold) · [한국어](KO-UO-Topic-character-Part-3#uogold)
+[Українська](UO-Topic-character-Part-3#uo-gold) · [Русский](RU-UO-Topic-character-Part-3#uo-gold) · [English](EN-UO-Topic-character-Part-3#uo-gold) · [Deutsch](DE-UO-Topic-character-Part-3#uo-gold) · [Français](FR-UO-Topic-character-Part-3#uo-gold) · [Italiano](IT-UO-Topic-character-Part-3#uo-gold) · [Español](ES-UO-Topic-character-Part-3#uo-gold) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-gold) · [日本語](JA-UO-Topic-character-Part-3#uo-gold) · [한국어](KO-UO-Topic-character-Part-3#uo-gold)
 
 <a name="uo-gold-firme-c"></a>
 ### Firme C#
@@ -1894,7 +1894,7 @@ case "gold": return ReadGoldValue();
 <a name="uo-hp"></a>
 ## UO.HP
 
-[Українська](UO-Topic-character-Part-3#uohp) · [Русский](RU-UO-Topic-character-Part-3#uohp) · [English](EN-UO-Topic-character-Part-3#uohp) · [Deutsch](DE-UO-Topic-character-Part-3#uohp) · [Français](FR-UO-Topic-character-Part-3#uohp) · [Italiano](IT-UO-Topic-character-Part-3#uohp) · [Español](ES-UO-Topic-character-Part-3#uohp) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uohp) · [日本語](JA-UO-Topic-character-Part-3#uohp) · [한국어](KO-UO-Topic-character-Part-3#uohp)
+[Українська](UO-Topic-character-Part-3#uo-hp) · [Русский](RU-UO-Topic-character-Part-3#uo-hp) · [English](EN-UO-Topic-character-Part-3#uo-hp) · [Deutsch](DE-UO-Topic-character-Part-3#uo-hp) · [Français](FR-UO-Topic-character-Part-3#uo-hp) · [Italiano](IT-UO-Topic-character-Part-3#uo-hp) · [Español](ES-UO-Topic-character-Part-3#uo-hp) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-hp) · [日本語](JA-UO-Topic-character-Part-3#uo-hp) · [한국어](KO-UO-Topic-character-Part-3#uo-hp)
 
 <a name="uo-hp-firme-c"></a>
 ### Firme C#
@@ -2033,7 +2033,7 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [HP]`](IT-Runtime-Helpers-C#helper-c761fc769fa9a1d3).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [HP]`](Runtime-Helpers-C.md#helper-c761fc769fa9a1d3).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetHP`](IT-Runtime-Helpers-7#helper-7b13f416bc6d88d7): `bridge.GetHP(bridge.Self)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](IT-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
@@ -2055,7 +2055,7 @@ Codice interno di implementazione; non è uno script autonomo.
 <a name="uo-hidden"></a>
 ## UO.Hidden
 
-[Українська](UO-Topic-character-Part-3#uohidden) · [Русский](RU-UO-Topic-character-Part-3#uohidden) · [English](EN-UO-Topic-character-Part-3#uohidden) · [Deutsch](DE-UO-Topic-character-Part-3#uohidden) · [Français](FR-UO-Topic-character-Part-3#uohidden) · [Italiano](IT-UO-Topic-character-Part-3#uohidden) · [Español](ES-UO-Topic-character-Part-3#uohidden) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uohidden) · [日本語](JA-UO-Topic-character-Part-3#uohidden) · [한국어](KO-UO-Topic-character-Part-3#uohidden)
+[Українська](UO-Topic-character-Part-3#uo-hidden) · [Русский](RU-UO-Topic-character-Part-3#uo-hidden) · [English](EN-UO-Topic-character-Part-3#uo-hidden) · [Deutsch](DE-UO-Topic-character-Part-3#uo-hidden) · [Français](FR-UO-Topic-character-Part-3#uo-hidden) · [Italiano](IT-UO-Topic-character-Part-3#uo-hidden) · [Español](ES-UO-Topic-character-Part-3#uo-hidden) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-hidden) · [日本語](JA-UO-Topic-character-Part-3#uo-hidden) · [한국어](KO-UO-Topic-character-Part-3#uo-hidden)
 
 <a name="uo-hidden-firme-c"></a>
 ### Firme C#
@@ -2259,7 +2259,7 @@ public int Hidden(string idText) => Hidden(GetObject(idText));
 <a name="uo-int"></a>
 ## UO.Int
 
-[Українська](UO-Topic-character-Part-3#uoint) · [Русский](RU-UO-Topic-character-Part-3#uoint) · [English](EN-UO-Topic-character-Part-3#uoint) · [Deutsch](DE-UO-Topic-character-Part-3#uoint) · [Français](FR-UO-Topic-character-Part-3#uoint) · [Italiano](IT-UO-Topic-character-Part-3#uoint) · [Español](ES-UO-Topic-character-Part-3#uoint) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uoint) · [日本語](JA-UO-Topic-character-Part-3#uoint) · [한국어](KO-UO-Topic-character-Part-3#uoint)
+[Українська](UO-Topic-character-Part-3#uo-int) · [Русский](RU-UO-Topic-character-Part-3#uo-int) · [English](EN-UO-Topic-character-Part-3#uo-int) · [Deutsch](DE-UO-Topic-character-Part-3#uo-int) · [Français](FR-UO-Topic-character-Part-3#uo-int) · [Italiano](IT-UO-Topic-character-Part-3#uo-int) · [Español](ES-UO-Topic-character-Part-3#uo-int) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-int) · [日本語](JA-UO-Topic-character-Part-3#uo-int) · [한국어](KO-UO-Topic-character-Part-3#uo-int)
 
 <a name="uo-int-firme-c"></a>
 ### Firme C#
@@ -2425,7 +2425,7 @@ case "int": return new InjectionValue(bridge.Intelligence);
 <a name="uo-intelligence"></a>
 ## UO.Intelligence
 
-[Українська](UO-Topic-character-Part-3#uointelligence) · [Русский](RU-UO-Topic-character-Part-3#uointelligence) · [English](EN-UO-Topic-character-Part-3#uointelligence) · [Deutsch](DE-UO-Topic-character-Part-3#uointelligence) · [Français](FR-UO-Topic-character-Part-3#uointelligence) · [Italiano](IT-UO-Topic-character-Part-3#uointelligence) · [Español](ES-UO-Topic-character-Part-3#uointelligence) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uointelligence) · [日本語](JA-UO-Topic-character-Part-3#uointelligence) · [한국어](KO-UO-Topic-character-Part-3#uointelligence)
+[Українська](UO-Topic-character-Part-3#uo-intelligence) · [Русский](RU-UO-Topic-character-Part-3#uo-intelligence) · [English](EN-UO-Topic-character-Part-3#uo-intelligence) · [Deutsch](DE-UO-Topic-character-Part-3#uo-intelligence) · [Français](FR-UO-Topic-character-Part-3#uo-intelligence) · [Italiano](IT-UO-Topic-character-Part-3#uo-intelligence) · [Español](ES-UO-Topic-character-Part-3#uo-intelligence) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-intelligence) · [日本語](JA-UO-Topic-character-Part-3#uo-intelligence) · [한국어](KO-UO-Topic-character-Part-3#uo-intelligence)
 
 <a name="uo-intelligence-firme-c"></a>
 ### Firme C#
@@ -2575,7 +2575,7 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Intelligence]`](IT-Runtime-Helpers-5#helper-5302cdcf012ea22f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Intelligence]`](Runtime-Helpers-5.md#helper-5302cdcf012ea22f).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Intelligence`](IT-Runtime-Helpers-0#helper-0a24187e0c144474): `bridge.Intelligence`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
@@ -2596,7 +2596,7 @@ Codice interno di implementazione; non è uno script autonomo.
 <a name="uo-isalive"></a>
 ## UO.IsAlive
 
-[Українська](UO-Topic-character-Part-3#uoisalive) · [Русский](RU-UO-Topic-character-Part-3#uoisalive) · [English](EN-UO-Topic-character-Part-3#uoisalive) · [Deutsch](DE-UO-Topic-character-Part-3#uoisalive) · [Français](FR-UO-Topic-character-Part-3#uoisalive) · [Italiano](IT-UO-Topic-character-Part-3#uoisalive) · [Español](ES-UO-Topic-character-Part-3#uoisalive) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uoisalive) · [日本語](JA-UO-Topic-character-Part-3#uoisalive) · [한국어](KO-UO-Topic-character-Part-3#uoisalive)
+[Українська](UO-Topic-character-Part-3#uo-isalive) · [Русский](RU-UO-Topic-character-Part-3#uo-isalive) · [English](EN-UO-Topic-character-Part-3#uo-isalive) · [Deutsch](DE-UO-Topic-character-Part-3#uo-isalive) · [Français](FR-UO-Topic-character-Part-3#uo-isalive) · [Italiano](IT-UO-Topic-character-Part-3#uo-isalive) · [Español](ES-UO-Topic-character-Part-3#uo-isalive) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-isalive) · [日本語](JA-UO-Topic-character-Part-3#uo-isalive) · [한국어](KO-UO-Topic-character-Part-3#uo-isalive)
 
 <a name="uo-isalive-firme-c"></a>
 ### Firme C#
@@ -2749,7 +2749,7 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsAlive]`](IT-Runtime-Helpers-B#helper-ba55d768f289fa3b).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsAlive]`](Runtime-Helpers-B.md#helper-ba55d768f289fa3b).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](IT-Runtime-Helpers-D#helper-d27c0376e06b53de).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Exists`](IT-Runtime-Helpers-5#helper-55a39ddd7420e4b6): `bridge.Exists(serial)`.
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::IsDeadState`](IT-Runtime-Helpers-D#helper-dd3b909aab902f33): `IsDeadState(serial)`.
@@ -2780,7 +2780,7 @@ Codice interno di implementazione; non è uno script autonomo.
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsAlive]`](IT-Runtime-Helpers-B#helper-ba55d768f289fa3b).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsAlive]`](Runtime-Helpers-B.md#helper-ba55d768f289fa3b).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](IT-Runtime-Helpers-F#helper-f87b1785b761fc95).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Exists`](IT-Runtime-Helpers-5#helper-55a39ddd7420e4b6): `bridge.Exists(serial)`.
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases::IsDeadState`](IT-Runtime-Helpers-D#helper-dd3b909aab902f33): `IsDeadState(serial)`.
@@ -2810,7 +2810,7 @@ value => getter(GetObject(value))
 <a name="uo-isdead"></a>
 ## UO.IsDead
 
-[Українська](UO-Topic-character-Part-3#uoisdead) · [Русский](RU-UO-Topic-character-Part-3#uoisdead) · [English](EN-UO-Topic-character-Part-3#uoisdead) · [Deutsch](DE-UO-Topic-character-Part-3#uoisdead) · [Français](FR-UO-Topic-character-Part-3#uoisdead) · [Italiano](IT-UO-Topic-character-Part-3#uoisdead) · [Español](ES-UO-Topic-character-Part-3#uoisdead) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uoisdead) · [日本語](JA-UO-Topic-character-Part-3#uoisdead) · [한국어](KO-UO-Topic-character-Part-3#uoisdead)
+[Українська](UO-Topic-character-Part-3#uo-isdead) · [Русский](RU-UO-Topic-character-Part-3#uo-isdead) · [English](EN-UO-Topic-character-Part-3#uo-isdead) · [Deutsch](DE-UO-Topic-character-Part-3#uo-isdead) · [Français](FR-UO-Topic-character-Part-3#uo-isdead) · [Italiano](IT-UO-Topic-character-Part-3#uo-isdead) · [Español](ES-UO-Topic-character-Part-3#uo-isdead) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-isdead) · [日本語](JA-UO-Topic-character-Part-3#uo-isdead) · [한국어](KO-UO-Topic-character-Part-3#uo-isdead)
 
 <a name="uo-isdead-firme-c"></a>
 ### Firme C#
@@ -2963,7 +2963,7 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsDead]`](IT-Runtime-Helpers-9#helper-96941adfa07041f7).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsDead]`](Runtime-Helpers-9.md#helper-96941adfa07041f7).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](IT-Runtime-Helpers-D#helper-ded22418210aa33d).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](IT-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
@@ -3010,7 +3010,7 @@ case "isdead": return new InjectionValue(arguments.Length > 0 ? bridge.IsDead(Ar
 <a name="uo-isfemale"></a>
 ## UO.IsFemale
 
-[Українська](UO-Topic-character-Part-3#uoisfemale) · [Русский](RU-UO-Topic-character-Part-3#uoisfemale) · [English](EN-UO-Topic-character-Part-3#uoisfemale) · [Deutsch](DE-UO-Topic-character-Part-3#uoisfemale) · [Français](FR-UO-Topic-character-Part-3#uoisfemale) · [Italiano](IT-UO-Topic-character-Part-3#uoisfemale) · [Español](ES-UO-Topic-character-Part-3#uoisfemale) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uoisfemale) · [日本語](JA-UO-Topic-character-Part-3#uoisfemale) · [한국어](KO-UO-Topic-character-Part-3#uoisfemale)
+[Українська](UO-Topic-character-Part-3#uo-isfemale) · [Русский](RU-UO-Topic-character-Part-3#uo-isfemale) · [English](EN-UO-Topic-character-Part-3#uo-isfemale) · [Deutsch](DE-UO-Topic-character-Part-3#uo-isfemale) · [Français](FR-UO-Topic-character-Part-3#uo-isfemale) · [Italiano](IT-UO-Topic-character-Part-3#uo-isfemale) · [Español](ES-UO-Topic-character-Part-3#uo-isfemale) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-isfemale) · [日本語](JA-UO-Topic-character-Part-3#uo-isfemale) · [한국어](KO-UO-Topic-character-Part-3#uo-isfemale)
 
 <a name="uo-isfemale-firme-c"></a>
 ### Firme C#
@@ -3195,7 +3195,7 @@ case "isfemale": return new InjectionValue(bridge.IsFemale(Arg(0, bridge.Self)))
 <a name="uo-isflying"></a>
 ## UO.IsFlying
 
-[Українська](UO-Topic-character-Part-3#uoisflying) · [Русский](RU-UO-Topic-character-Part-3#uoisflying) · [English](EN-UO-Topic-character-Part-3#uoisflying) · [Deutsch](DE-UO-Topic-character-Part-3#uoisflying) · [Français](FR-UO-Topic-character-Part-3#uoisflying) · [Italiano](IT-UO-Topic-character-Part-3#uoisflying) · [Español](ES-UO-Topic-character-Part-3#uoisflying) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uoisflying) · [日本語](JA-UO-Topic-character-Part-3#uoisflying) · [한국어](KO-UO-Topic-character-Part-3#uoisflying)
+[Українська](UO-Topic-character-Part-3#uo-isflying) · [Русский](RU-UO-Topic-character-Part-3#uo-isflying) · [English](EN-UO-Topic-character-Part-3#uo-isflying) · [Deutsch](DE-UO-Topic-character-Part-3#uo-isflying) · [Français](FR-UO-Topic-character-Part-3#uo-isflying) · [Italiano](IT-UO-Topic-character-Part-3#uo-isflying) · [Español](ES-UO-Topic-character-Part-3#uo-isflying) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-isflying) · [日本語](JA-UO-Topic-character-Part-3#uo-isflying) · [한국어](KO-UO-Topic-character-Part-3#uo-isflying)
 
 <a name="uo-isflying-firme-c"></a>
 ### Firme C#
@@ -3400,7 +3400,7 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsFlying]`](IT-Runtime-Helpers-E#helper-eae99420bc1ba841).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsFlying]`](Runtime-Helpers-E.md#helper-eae99420bc1ba841).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](IT-Runtime-Helpers-3#helper-3e35189ea9b694e5).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Flying`](IT-Runtime-Helpers-E#helper-eb9172be848e2db4): `bridge.Flying(serial)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](IT-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
@@ -3430,7 +3430,7 @@ Codice interno di implementazione; non è uno script autonomo.
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsFlying]`](IT-Runtime-Helpers-E#helper-eae99420bc1ba841).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsFlying]`](Runtime-Helpers-E.md#helper-eae99420bc1ba841).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](IT-Runtime-Helpers-D#helper-d63df6285de649f8).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Flying`](IT-Runtime-Helpers-E#helper-eb9172be848e2db4): `bridge.Flying(serial)`.
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](IT-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
@@ -3459,7 +3459,7 @@ value => getter(GetObject(value))
 <a name="uo-isfrozen"></a>
 ## UO.IsFrozen
 
-[Українська](UO-Topic-character-Part-3#uoisfrozen) · [Русский](RU-UO-Topic-character-Part-3#uoisfrozen) · [English](EN-UO-Topic-character-Part-3#uoisfrozen) · [Deutsch](DE-UO-Topic-character-Part-3#uoisfrozen) · [Français](FR-UO-Topic-character-Part-3#uoisfrozen) · [Italiano](IT-UO-Topic-character-Part-3#uoisfrozen) · [Español](ES-UO-Topic-character-Part-3#uoisfrozen) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uoisfrozen) · [日本語](JA-UO-Topic-character-Part-3#uoisfrozen) · [한국어](KO-UO-Topic-character-Part-3#uoisfrozen)
+[Українська](UO-Topic-character-Part-3#uo-isfrozen) · [Русский](RU-UO-Topic-character-Part-3#uo-isfrozen) · [English](EN-UO-Topic-character-Part-3#uo-isfrozen) · [Deutsch](DE-UO-Topic-character-Part-3#uo-isfrozen) · [Français](FR-UO-Topic-character-Part-3#uo-isfrozen) · [Italiano](IT-UO-Topic-character-Part-3#uo-isfrozen) · [Español](ES-UO-Topic-character-Part-3#uo-isfrozen) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-isfrozen) · [日本語](JA-UO-Topic-character-Part-3#uo-isfrozen) · [한국어](KO-UO-Topic-character-Part-3#uo-isfrozen)
 
 <a name="uo-isfrozen-firme-c"></a>
 ### Firme C#
@@ -3629,7 +3629,7 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsFrozen]`](IT-Runtime-Helpers-5#helper-53f9b1237827b20e).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsFrozen]`](Runtime-Helpers-5.md#helper-53f9b1237827b20e).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](IT-Runtime-Helpers-D#helper-d7ddb55b1954e5a9).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](IT-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](IT-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
@@ -3659,7 +3659,7 @@ Codice interno di implementazione; non è uno script autonomo.
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsFrozen]`](IT-Runtime-Helpers-5#helper-53f9b1237827b20e).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsFrozen]`](Runtime-Helpers-5.md#helper-53f9b1237827b20e).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](IT-Runtime-Helpers-2#helper-20411d1e34bf6bde).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](IT-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](IT-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
@@ -3688,7 +3688,7 @@ value => getter(GetObject(value))
 <a name="uo-ishidden"></a>
 ## UO.IsHidden
 
-[Українська](UO-Topic-character-Part-3#uoishidden) · [Русский](RU-UO-Topic-character-Part-3#uoishidden) · [English](EN-UO-Topic-character-Part-3#uoishidden) · [Deutsch](DE-UO-Topic-character-Part-3#uoishidden) · [Français](FR-UO-Topic-character-Part-3#uoishidden) · [Italiano](IT-UO-Topic-character-Part-3#uoishidden) · [Español](ES-UO-Topic-character-Part-3#uoishidden) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uoishidden) · [日本語](JA-UO-Topic-character-Part-3#uoishidden) · [한국어](KO-UO-Topic-character-Part-3#uoishidden)
+[Українська](UO-Topic-character-Part-3#uo-ishidden) · [Русский](RU-UO-Topic-character-Part-3#uo-ishidden) · [English](EN-UO-Topic-character-Part-3#uo-ishidden) · [Deutsch](DE-UO-Topic-character-Part-3#uo-ishidden) · [Français](FR-UO-Topic-character-Part-3#uo-ishidden) · [Italiano](IT-UO-Topic-character-Part-3#uo-ishidden) · [Español](ES-UO-Topic-character-Part-3#uo-ishidden) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-ishidden) · [日本語](JA-UO-Topic-character-Part-3#uo-ishidden) · [한국어](KO-UO-Topic-character-Part-3#uo-ishidden)
 
 <a name="uo-ishidden-firme-c"></a>
 ### Firme C#
@@ -3841,7 +3841,7 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsHidden]`](IT-Runtime-Helpers-4#helper-4469d9c3922925cf).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsHidden]`](Runtime-Helpers-4.md#helper-4469d9c3922925cf).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](IT-Runtime-Helpers-7#helper-7cd04e3477019c82).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Hidden`](IT-Runtime-Helpers-4#helper-4279efbf302dcf28): `bridge.Hidden(serial)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](IT-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
@@ -3889,7 +3889,7 @@ case "ishidden": return new InjectionValue(bridge.Hidden(Arg(0, bridge.Self)));
 <a name="uo-isparalysed"></a>
 ## UO.IsParalysed
 
-[Українська](UO-Topic-character-Part-3#uoisparalysed) · [Русский](RU-UO-Topic-character-Part-3#uoisparalysed) · [English](EN-UO-Topic-character-Part-3#uoisparalysed) · [Deutsch](DE-UO-Topic-character-Part-3#uoisparalysed) · [Français](FR-UO-Topic-character-Part-3#uoisparalysed) · [Italiano](IT-UO-Topic-character-Part-3#uoisparalysed) · [Español](ES-UO-Topic-character-Part-3#uoisparalysed) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uoisparalysed) · [日本語](JA-UO-Topic-character-Part-3#uoisparalysed) · [한국어](KO-UO-Topic-character-Part-3#uoisparalysed)
+[Українська](UO-Topic-character-Part-3#uo-isparalysed) · [Русский](RU-UO-Topic-character-Part-3#uo-isparalysed) · [English](EN-UO-Topic-character-Part-3#uo-isparalysed) · [Deutsch](DE-UO-Topic-character-Part-3#uo-isparalysed) · [Français](FR-UO-Topic-character-Part-3#uo-isparalysed) · [Italiano](IT-UO-Topic-character-Part-3#uo-isparalysed) · [Español](ES-UO-Topic-character-Part-3#uo-isparalysed) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-isparalysed) · [日本語](JA-UO-Topic-character-Part-3#uo-isparalysed) · [한국어](KO-UO-Topic-character-Part-3#uo-isparalysed)
 
 <a name="uo-isparalysed-firme-c"></a>
 ### Firme C#
@@ -4059,7 +4059,7 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsParalysed]`](IT-Runtime-Helpers-A#helper-a91c321795602930).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsParalysed]`](Runtime-Helpers-A.md#helper-a91c321795602930).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](IT-Runtime-Helpers-1#helper-1fb103c9689c01b3).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](IT-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](IT-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
@@ -4089,7 +4089,7 @@ Codice interno di implementazione; non è uno script autonomo.
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsParalysed]`](IT-Runtime-Helpers-A#helper-a91c321795602930).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsParalysed]`](Runtime-Helpers-A.md#helper-a91c321795602930).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](IT-Runtime-Helpers-B#helper-bcd8eec7928b096b).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](IT-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](IT-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
@@ -4118,7 +4118,7 @@ value => getter(GetObject(value))
 <a name="uo-isparalyzed"></a>
 ## UO.IsParalyzed
 
-[Українська](UO-Topic-character-Part-3#uoisparalyzed) · [Русский](RU-UO-Topic-character-Part-3#uoisparalyzed) · [English](EN-UO-Topic-character-Part-3#uoisparalyzed) · [Deutsch](DE-UO-Topic-character-Part-3#uoisparalyzed) · [Français](FR-UO-Topic-character-Part-3#uoisparalyzed) · [Italiano](IT-UO-Topic-character-Part-3#uoisparalyzed) · [Español](ES-UO-Topic-character-Part-3#uoisparalyzed) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uoisparalyzed) · [日本語](JA-UO-Topic-character-Part-3#uoisparalyzed) · [한국어](KO-UO-Topic-character-Part-3#uoisparalyzed)
+[Українська](UO-Topic-character-Part-3#uo-isparalyzed) · [Русский](RU-UO-Topic-character-Part-3#uo-isparalyzed) · [English](EN-UO-Topic-character-Part-3#uo-isparalyzed) · [Deutsch](DE-UO-Topic-character-Part-3#uo-isparalyzed) · [Français](FR-UO-Topic-character-Part-3#uo-isparalyzed) · [Italiano](IT-UO-Topic-character-Part-3#uo-isparalyzed) · [Español](ES-UO-Topic-character-Part-3#uo-isparalyzed) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-isparalyzed) · [日本語](JA-UO-Topic-character-Part-3#uo-isparalyzed) · [한국어](KO-UO-Topic-character-Part-3#uo-isparalyzed)
 
 <a name="uo-isparalyzed-firme-c"></a>
 ### Firme C#
@@ -4288,7 +4288,7 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsParalyzed]`](IT-Runtime-Helpers-1#helper-17490af25722c9a0).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsParalyzed]`](Runtime-Helpers-1.md#helper-17490af25722c9a0).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](IT-Runtime-Helpers-B#helper-b3451cd307baea21).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](IT-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](IT-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
@@ -4336,7 +4336,7 @@ case "isparalyzed": return new InjectionValue(bridge.GetLocked(Arg(0, bridge.Sel
 <a name="uo-ispoisoned"></a>
 ## UO.IsPoisoned
 
-[Українська](UO-Topic-character-Part-3#uoispoisoned) · [Русский](RU-UO-Topic-character-Part-3#uoispoisoned) · [English](EN-UO-Topic-character-Part-3#uoispoisoned) · [Deutsch](DE-UO-Topic-character-Part-3#uoispoisoned) · [Français](FR-UO-Topic-character-Part-3#uoispoisoned) · [Italiano](IT-UO-Topic-character-Part-3#uoispoisoned) · [Español](ES-UO-Topic-character-Part-3#uoispoisoned) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uoispoisoned) · [日本語](JA-UO-Topic-character-Part-3#uoispoisoned) · [한국어](KO-UO-Topic-character-Part-3#uoispoisoned)
+[Українська](UO-Topic-character-Part-3#uo-ispoisoned) · [Русский](RU-UO-Topic-character-Part-3#uo-ispoisoned) · [English](EN-UO-Topic-character-Part-3#uo-ispoisoned) · [Deutsch](DE-UO-Topic-character-Part-3#uo-ispoisoned) · [Français](FR-UO-Topic-character-Part-3#uo-ispoisoned) · [Italiano](IT-UO-Topic-character-Part-3#uo-ispoisoned) · [Español](ES-UO-Topic-character-Part-3#uo-ispoisoned) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-ispoisoned) · [日本語](JA-UO-Topic-character-Part-3#uo-ispoisoned) · [한국어](KO-UO-Topic-character-Part-3#uo-ispoisoned)
 
 <a name="uo-ispoisoned-firme-c"></a>
 ### Firme C#
@@ -4490,7 +4490,7 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsPoisoned]`](IT-Runtime-Helpers-1#helper-18776c6d5ec0923c).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [IsPoisoned]`](Runtime-Helpers-1.md#helper-18776c6d5ec0923c).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](IT-Runtime-Helpers-7#helper-77179be6b00a1085).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Poisoned`](IT-Runtime-Helpers-0#helper-09f03662cd669bce): `bridge.Poisoned(serial)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](IT-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
@@ -4538,7 +4538,7 @@ case "ispoisoned": return new InjectionValue(bridge.Poisoned(Arg(0, bridge.Self)
 <a name="uo-isyellowhits"></a>
 ## UO.IsYellowHits
 
-[Українська](UO-Topic-character-Part-3#uoisyellowhits) · [Русский](RU-UO-Topic-character-Part-3#uoisyellowhits) · [English](EN-UO-Topic-character-Part-3#uoisyellowhits) · [Deutsch](DE-UO-Topic-character-Part-3#uoisyellowhits) · [Français](FR-UO-Topic-character-Part-3#uoisyellowhits) · [Italiano](IT-UO-Topic-character-Part-3#uoisyellowhits) · [Español](ES-UO-Topic-character-Part-3#uoisyellowhits) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uoisyellowhits) · [日本語](JA-UO-Topic-character-Part-3#uoisyellowhits) · [한국어](KO-UO-Topic-character-Part-3#uoisyellowhits)
+[Українська](UO-Topic-character-Part-3#uo-isyellowhits) · [Русский](RU-UO-Topic-character-Part-3#uo-isyellowhits) · [English](EN-UO-Topic-character-Part-3#uo-isyellowhits) · [Deutsch](DE-UO-Topic-character-Part-3#uo-isyellowhits) · [Français](FR-UO-Topic-character-Part-3#uo-isyellowhits) · [Italiano](IT-UO-Topic-character-Part-3#uo-isyellowhits) · [Español](ES-UO-Topic-character-Part-3#uo-isyellowhits) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-isyellowhits) · [日本語](JA-UO-Topic-character-Part-3#uo-isyellowhits) · [한국어](KO-UO-Topic-character-Part-3#uo-isyellowhits)
 
 <a name="uo-isyellowhits-firme-c"></a>
 ### Firme C#
@@ -4716,7 +4716,7 @@ case "isyellowhits": return new InjectionValue(bridge.GetYellowBar(Arg(0, bridge
 <a name="uo-laststatus"></a>
 ## UO.LastStatus
 
-[Українська](UO-Topic-character-Part-3#uolaststatus) · [Русский](RU-UO-Topic-character-Part-3#uolaststatus) · [English](EN-UO-Topic-character-Part-3#uolaststatus) · [Deutsch](DE-UO-Topic-character-Part-3#uolaststatus) · [Français](FR-UO-Topic-character-Part-3#uolaststatus) · [Italiano](IT-UO-Topic-character-Part-3#uolaststatus) · [Español](ES-UO-Topic-character-Part-3#uolaststatus) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uolaststatus) · [日本語](JA-UO-Topic-character-Part-3#uolaststatus) · [한국어](KO-UO-Topic-character-Part-3#uolaststatus)
+[Українська](UO-Topic-character-Part-3#uo-laststatus) · [Русский](RU-UO-Topic-character-Part-3#uo-laststatus) · [English](EN-UO-Topic-character-Part-3#uo-laststatus) · [Deutsch](DE-UO-Topic-character-Part-3#uo-laststatus) · [Français](FR-UO-Topic-character-Part-3#uo-laststatus) · [Italiano](IT-UO-Topic-character-Part-3#uo-laststatus) · [Español](ES-UO-Topic-character-Part-3#uo-laststatus) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-laststatus) · [日本語](JA-UO-Topic-character-Part-3#uo-laststatus) · [한국어](KO-UO-Topic-character-Part-3#uo-laststatus)
 
 <a name="uo-laststatus-firme-c"></a>
 ### Firme C#
@@ -4891,7 +4891,7 @@ case "laststatus": return new InjectionValue(bridge.LastStatus);
 <a name="uo-laststatusx"></a>
 ## UO.LastStatusX
 
-[Українська](UO-Topic-character-Part-3#uolaststatusx) · [Русский](RU-UO-Topic-character-Part-3#uolaststatusx) · [English](EN-UO-Topic-character-Part-3#uolaststatusx) · [Deutsch](DE-UO-Topic-character-Part-3#uolaststatusx) · [Français](FR-UO-Topic-character-Part-3#uolaststatusx) · [Italiano](IT-UO-Topic-character-Part-3#uolaststatusx) · [Español](ES-UO-Topic-character-Part-3#uolaststatusx) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uolaststatusx) · [日本語](JA-UO-Topic-character-Part-3#uolaststatusx) · [한국어](KO-UO-Topic-character-Part-3#uolaststatusx)
+[Українська](UO-Topic-character-Part-3#uo-laststatusx) · [Русский](RU-UO-Topic-character-Part-3#uo-laststatusx) · [English](EN-UO-Topic-character-Part-3#uo-laststatusx) · [Deutsch](DE-UO-Topic-character-Part-3#uo-laststatusx) · [Français](FR-UO-Topic-character-Part-3#uo-laststatusx) · [Italiano](IT-UO-Topic-character-Part-3#uo-laststatusx) · [Español](ES-UO-Topic-character-Part-3#uo-laststatusx) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-laststatusx) · [日本語](JA-UO-Topic-character-Part-3#uo-laststatusx) · [한국어](KO-UO-Topic-character-Part-3#uo-laststatusx)
 
 <a name="uo-laststatusx-firme-c"></a>
 ### Firme C#
@@ -5064,7 +5064,7 @@ public int LastStatusX() => bridge is IStatusSnapshotBridge snapshot ? snapshot.
 <a name="uo-laststatusy"></a>
 ## UO.LastStatusY
 
-[Українська](UO-Topic-character-Part-3#uolaststatusy) · [Русский](RU-UO-Topic-character-Part-3#uolaststatusy) · [English](EN-UO-Topic-character-Part-3#uolaststatusy) · [Deutsch](DE-UO-Topic-character-Part-3#uolaststatusy) · [Français](FR-UO-Topic-character-Part-3#uolaststatusy) · [Italiano](IT-UO-Topic-character-Part-3#uolaststatusy) · [Español](ES-UO-Topic-character-Part-3#uolaststatusy) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uolaststatusy) · [日本語](JA-UO-Topic-character-Part-3#uolaststatusy) · [한국어](KO-UO-Topic-character-Part-3#uolaststatusy)
+[Українська](UO-Topic-character-Part-3#uo-laststatusy) · [Русский](RU-UO-Topic-character-Part-3#uo-laststatusy) · [English](EN-UO-Topic-character-Part-3#uo-laststatusy) · [Deutsch](DE-UO-Topic-character-Part-3#uo-laststatusy) · [Français](FR-UO-Topic-character-Part-3#uo-laststatusy) · [Italiano](IT-UO-Topic-character-Part-3#uo-laststatusy) · [Español](ES-UO-Topic-character-Part-3#uo-laststatusy) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-laststatusy) · [日本語](JA-UO-Topic-character-Part-3#uo-laststatusy) · [한국어](KO-UO-Topic-character-Part-3#uo-laststatusy)
 
 <a name="uo-laststatusy-firme-c"></a>
 ### Firme C#
@@ -5237,7 +5237,7 @@ public int LastStatusY() => bridge is IStatusSnapshotBridge snapshot ? snapshot.
 <a name="uo-life"></a>
 ## UO.Life
 
-[Українська](UO-Topic-character-Part-3#uolife) · [Русский](RU-UO-Topic-character-Part-3#uolife) · [English](EN-UO-Topic-character-Part-3#uolife) · [Deutsch](DE-UO-Topic-character-Part-3#uolife) · [Français](FR-UO-Topic-character-Part-3#uolife) · [Italiano](IT-UO-Topic-character-Part-3#uolife) · [Español](ES-UO-Topic-character-Part-3#uolife) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uolife) · [日本語](JA-UO-Topic-character-Part-3#uolife) · [한국어](KO-UO-Topic-character-Part-3#uolife)
+[Українська](UO-Topic-character-Part-3#uo-life) · [Русский](RU-UO-Topic-character-Part-3#uo-life) · [English](EN-UO-Topic-character-Part-3#uo-life) · [Deutsch](DE-UO-Topic-character-Part-3#uo-life) · [Français](FR-UO-Topic-character-Part-3#uo-life) · [Italiano](IT-UO-Topic-character-Part-3#uo-life) · [Español](ES-UO-Topic-character-Part-3#uo-life) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-life) · [日本語](JA-UO-Topic-character-Part-3#uo-life) · [한국어](KO-UO-Topic-character-Part-3#uo-life)
 
 <a name="uo-life-firme-c"></a>
 ### Firme C#
@@ -5393,7 +5393,7 @@ case "life": return new InjectionValue(bridge.GetHP(bridge.Self));
 <a name="uo-luck"></a>
 ## UO.Luck
 
-[Українська](UO-Topic-character-Part-3#uoluck) · [Русский](RU-UO-Topic-character-Part-3#uoluck) · [English](EN-UO-Topic-character-Part-3#uoluck) · [Deutsch](DE-UO-Topic-character-Part-3#uoluck) · [Français](FR-UO-Topic-character-Part-3#uoluck) · [Italiano](IT-UO-Topic-character-Part-3#uoluck) · [Español](ES-UO-Topic-character-Part-3#uoluck) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uoluck) · [日本語](JA-UO-Topic-character-Part-3#uoluck) · [한국어](KO-UO-Topic-character-Part-3#uoluck)
+[Українська](UO-Topic-character-Part-3#uo-luck) · [Русский](RU-UO-Topic-character-Part-3#uo-luck) · [English](EN-UO-Topic-character-Part-3#uo-luck) · [Deutsch](DE-UO-Topic-character-Part-3#uo-luck) · [Français](FR-UO-Topic-character-Part-3#uo-luck) · [Italiano](IT-UO-Topic-character-Part-3#uo-luck) · [Español](ES-UO-Topic-character-Part-3#uo-luck) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-luck) · [日本語](JA-UO-Topic-character-Part-3#uo-luck) · [한국어](KO-UO-Topic-character-Part-3#uo-luck)
 
 <a name="uo-luck-firme-c"></a>
 ### Firme C#
@@ -5559,7 +5559,7 @@ case "luck": return new InjectionValue(bridge.Luck);
 <a name="uo-mana"></a>
 ## UO.Mana
 
-[Українська](UO-Topic-character-Part-3#uomana) · [Русский](RU-UO-Topic-character-Part-3#uomana) · [English](EN-UO-Topic-character-Part-3#uomana) · [Deutsch](DE-UO-Topic-character-Part-3#uomana) · [Français](FR-UO-Topic-character-Part-3#uomana) · [Italiano](IT-UO-Topic-character-Part-3#uomana) · [Español](ES-UO-Topic-character-Part-3#uomana) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uomana) · [日本語](JA-UO-Topic-character-Part-3#uomana) · [한국어](KO-UO-Topic-character-Part-3#uomana)
+[Українська](UO-Topic-character-Part-3#uo-mana) · [Русский](RU-UO-Topic-character-Part-3#uo-mana) · [English](EN-UO-Topic-character-Part-3#uo-mana) · [Deutsch](DE-UO-Topic-character-Part-3#uo-mana) · [Français](FR-UO-Topic-character-Part-3#uo-mana) · [Italiano](IT-UO-Topic-character-Part-3#uo-mana) · [Español](ES-UO-Topic-character-Part-3#uo-mana) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-mana) · [日本語](JA-UO-Topic-character-Part-3#uo-mana) · [한국어](KO-UO-Topic-character-Part-3#uo-mana)
 
 <a name="uo-mana-firme-c"></a>
 ### Firme C#
@@ -5713,7 +5713,7 @@ case "mana": return new InjectionValue(bridge.Mana);
 <a name="uo-maxhp"></a>
 ## UO.MaxHP
 
-[Українська](UO-Topic-character-Part-3#uomaxhp) · [Русский](RU-UO-Topic-character-Part-3#uomaxhp) · [English](EN-UO-Topic-character-Part-3#uomaxhp) · [Deutsch](DE-UO-Topic-character-Part-3#uomaxhp) · [Français](FR-UO-Topic-character-Part-3#uomaxhp) · [Italiano](IT-UO-Topic-character-Part-3#uomaxhp) · [Español](ES-UO-Topic-character-Part-3#uomaxhp) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uomaxhp) · [日本語](JA-UO-Topic-character-Part-3#uomaxhp) · [한국어](KO-UO-Topic-character-Part-3#uomaxhp)
+[Українська](UO-Topic-character-Part-3#uo-maxhp) · [Русский](RU-UO-Topic-character-Part-3#uo-maxhp) · [English](EN-UO-Topic-character-Part-3#uo-maxhp) · [Deutsch](DE-UO-Topic-character-Part-3#uo-maxhp) · [Français](FR-UO-Topic-character-Part-3#uo-maxhp) · [Italiano](IT-UO-Topic-character-Part-3#uo-maxhp) · [Español](ES-UO-Topic-character-Part-3#uo-maxhp) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-maxhp) · [日本語](JA-UO-Topic-character-Part-3#uo-maxhp) · [한국어](KO-UO-Topic-character-Part-3#uo-maxhp)
 
 <a name="uo-maxhp-firme-c"></a>
 ### Firme C#
@@ -5855,7 +5855,7 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [MaxHP]`](IT-Runtime-Helpers-C#helper-c58ba8b32c9a0765).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [MaxHP]`](Runtime-Helpers-C.md#helper-c58ba8b32c9a0765).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMaxHP`](IT-Runtime-Helpers-D#helper-d074ec26f30ffa73): `bridge.GetMaxHP(bridge.Self)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](IT-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
@@ -5877,7 +5877,7 @@ Codice interno di implementazione; non è uno script autonomo.
 <a name="uo-maxlife"></a>
 ## UO.MaxLife
 
-[Українська](UO-Topic-character-Part-3#uomaxlife) · [Русский](RU-UO-Topic-character-Part-3#uomaxlife) · [English](EN-UO-Topic-character-Part-3#uomaxlife) · [Deutsch](DE-UO-Topic-character-Part-3#uomaxlife) · [Français](FR-UO-Topic-character-Part-3#uomaxlife) · [Italiano](IT-UO-Topic-character-Part-3#uomaxlife) · [Español](ES-UO-Topic-character-Part-3#uomaxlife) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uomaxlife) · [日本語](JA-UO-Topic-character-Part-3#uomaxlife) · [한국어](KO-UO-Topic-character-Part-3#uomaxlife)
+[Українська](UO-Topic-character-Part-3#uo-maxlife) · [Русский](RU-UO-Topic-character-Part-3#uo-maxlife) · [English](EN-UO-Topic-character-Part-3#uo-maxlife) · [Deutsch](DE-UO-Topic-character-Part-3#uo-maxlife) · [Français](FR-UO-Topic-character-Part-3#uo-maxlife) · [Italiano](IT-UO-Topic-character-Part-3#uo-maxlife) · [Español](ES-UO-Topic-character-Part-3#uo-maxlife) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-maxlife) · [日本語](JA-UO-Topic-character-Part-3#uo-maxlife) · [한국어](KO-UO-Topic-character-Part-3#uo-maxlife)
 
 <a name="uo-maxlife-firme-c"></a>
 ### Firme C#
@@ -6036,7 +6036,7 @@ case "maxlife": return new InjectionValue(bridge.GetMaxHP(bridge.Self));
 <a name="uo-maxmana"></a>
 ## UO.MaxMana
 
-[Українська](UO-Topic-character-Part-3#uomaxmana) · [Русский](RU-UO-Topic-character-Part-3#uomaxmana) · [English](EN-UO-Topic-character-Part-3#uomaxmana) · [Deutsch](DE-UO-Topic-character-Part-3#uomaxmana) · [Français](FR-UO-Topic-character-Part-3#uomaxmana) · [Italiano](IT-UO-Topic-character-Part-3#uomaxmana) · [Español](ES-UO-Topic-character-Part-3#uomaxmana) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uomaxmana) · [日本語](JA-UO-Topic-character-Part-3#uomaxmana) · [한국어](KO-UO-Topic-character-Part-3#uomaxmana)
+[Українська](UO-Topic-character-Part-3#uo-maxmana) · [Русский](RU-UO-Topic-character-Part-3#uo-maxmana) · [English](EN-UO-Topic-character-Part-3#uo-maxmana) · [Deutsch](DE-UO-Topic-character-Part-3#uo-maxmana) · [Français](FR-UO-Topic-character-Part-3#uo-maxmana) · [Italiano](IT-UO-Topic-character-Part-3#uo-maxmana) · [Español](ES-UO-Topic-character-Part-3#uo-maxmana) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-maxmana) · [日本語](JA-UO-Topic-character-Part-3#uo-maxmana) · [한국어](KO-UO-Topic-character-Part-3#uo-maxmana)
 
 <a name="uo-maxmana-firme-c"></a>
 ### Firme C#
@@ -6190,7 +6190,7 @@ case "maxmana": return new InjectionValue(bridge.MaxMana);
 <a name="uo-maxstam"></a>
 ## UO.MaxStam
 
-[Українська](UO-Topic-character-Part-3#uomaxstam) · [Русский](RU-UO-Topic-character-Part-3#uomaxstam) · [English](EN-UO-Topic-character-Part-3#uomaxstam) · [Deutsch](DE-UO-Topic-character-Part-3#uomaxstam) · [Français](FR-UO-Topic-character-Part-3#uomaxstam) · [Italiano](IT-UO-Topic-character-Part-3#uomaxstam) · [Español](ES-UO-Topic-character-Part-3#uomaxstam) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uomaxstam) · [日本語](JA-UO-Topic-character-Part-3#uomaxstam) · [한국어](KO-UO-Topic-character-Part-3#uomaxstam)
+[Українська](UO-Topic-character-Part-3#uo-maxstam) · [Русский](RU-UO-Topic-character-Part-3#uo-maxstam) · [English](EN-UO-Topic-character-Part-3#uo-maxstam) · [Deutsch](DE-UO-Topic-character-Part-3#uo-maxstam) · [Français](FR-UO-Topic-character-Part-3#uo-maxstam) · [Italiano](IT-UO-Topic-character-Part-3#uo-maxstam) · [Español](ES-UO-Topic-character-Part-3#uo-maxstam) · [繁體中文](ZH-TW-UO-Topic-character-Part-3#uo-maxstam) · [日本語](JA-UO-Topic-character-Part-3#uo-maxstam) · [한국어](KO-UO-Topic-character-Part-3#uo-maxstam)
 
 <a name="uo-maxstam-firme-c"></a>
 ### Firme C#

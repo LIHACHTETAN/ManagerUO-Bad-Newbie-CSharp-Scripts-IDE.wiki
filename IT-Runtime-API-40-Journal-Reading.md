@@ -7,7 +7,7 @@
 Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendenti.
 
 <a id="api-uo-addtojournal"></a>
-### [UO.AddToJournal](IT-UO-Topic-journal#uoaddtojournal)
+### [UO.AddToJournal](IT-UO-Topic-journal#uo-addtojournal)
 
 [Journal](IT-UO-Topic-journal)
 
@@ -15,7 +15,7 @@ Mostra un messaggio locale sull'avanzamento dello script o sulla condizione di a
 
 
 <a id="api-uo-addtosystemjournal"></a>
-### [UO.AddToSystemJournal](IT-UO-Topic-journal#uoaddtosystemjournal)
+### [UO.AddToSystemJournal](IT-UO-Topic-journal#uo-addtosystemjournal)
 
 [Journal](IT-UO-Topic-journal)
 
@@ -23,7 +23,7 @@ Mostra un messaggio locale sull'avanzamento dello script o sulla condizione di a
 
 
 <a id="api-uo-addtosystemjournalex"></a>
-### [UO.AddToSystemJournalEx](IT-UO-Topic-journal#uoaddtosystemjournalex)
+### [UO.AddToSystemJournalEx](IT-UO-Topic-journal#uo-addtosystemjournalex)
 
 [Journal](IT-UO-Topic-journal)
 
@@ -31,7 +31,7 @@ Visualizza una linea locale nella finestra di gioco e registra una visualizzazio
 
 
 <a id="api-uo-changejournallength"></a>
-### [UO.ChangeJournalLength](IT-UO-Topic-journal#uochangejournallength)
+### [UO.ChangeJournalLength](IT-UO-Topic-journal#uo-changejournallength)
 
 [Journal](IT-UO-Topic-journal)
 
@@ -39,7 +39,7 @@ Modifica il limite della cronologia del registro client che viene conservato.
 
 
 <a id="api-uo-clearjournal"></a>
-### [UO.ClearJournal](IT-UO-Topic-journal#uoclearjournal)
+### [UO.ClearJournal](IT-UO-Topic-journal#uo-clearjournal)
 
 [Journal](IT-UO-Topic-journal)
 
@@ -47,7 +47,7 @@ Rimuove le righe dal registro locale condiviso.
 
 
 <a id="api-uo-clearsystemjournal"></a>
-### [UO.ClearSystemJournal](IT-UO-Topic-journal#uoclearsystemjournal)
+### [UO.ClearSystemJournal](IT-UO-Topic-journal#uo-clearsystemjournal)
 
 [Journal](IT-UO-Topic-journal)
 
@@ -55,7 +55,7 @@ Rimuove le righe con il nome dell'autore System.
 
 
 <a id="api-uo-clientprint"></a>
-### [UO.ClientPrint](IT-UO-Topic-client-ui#uoclientprint)
+### [UO.ClientPrint](IT-UO-Topic-client-ui#uo-clientprint)
 
 [Client UI](IT-UO-Topic-client-ui)
 
@@ -63,7 +63,7 @@ Mostra un messaggio locale sull'avanzamento dello script o sulla condizione di a
 
 
 <a id="api-uo-colorprint"></a>
-### [UO.ColorPrint](IT-UO-Topic-client-ui#uocolorprint)
+### [UO.ColorPrint](IT-UO-Topic-client-ui#uo-colorprint)
 
 [Client UI](IT-UO-Topic-client-ui)
 
@@ -71,7 +71,7 @@ Mostra un messaggio locale sull'avanzamento dello script o sulla condizione di a
 
 
 <a id="api-uo-consoleprint"></a>
-### [UO.ConsolePrint](IT-UO-Topic-client-ui#uoconsoleprint)
+### [UO.ConsolePrint](IT-UO-Topic-client-ui#uo-consoleprint)
 
 [Client UI](IT-UO-Topic-client-ui)
 
@@ -79,7 +79,7 @@ Mostra un messaggio locale sull'avanzamento dello script o sulla condizione di a
 
 
 <a id="api-uo-deletejournal"></a>
-### [UO.DeleteJournal](IT-UO-Topic-journal#uodeletejournal)
+### [UO.DeleteJournal](IT-UO-Topic-journal#uo-deletejournal)
 
 [Journal](IT-UO-Topic-journal)
 
@@ -87,7 +87,7 @@ Rimuove le righe dal registro locale condiviso.
 
 
 <a id="api-uo-getgumptextlines"></a>
-### [UO.GetGumpTextLines](IT-UO-Topic-gumps#uogetgumptextlines)
+### [UO.GetGumpTextLines](IT-UO-Topic-gumps#uo-getgumptextlines)
 
 [Finestre Gump](IT-UO-Topic-gumps)
 
@@ -95,7 +95,7 @@ Restituisce testi non vuoti di etichette, HTML, campi di input ed etichette di i
 
 
 <a id="api-uo-getjournal"></a>
-### [UO.GetJournal](IT-UO-Topic-journal#uogetjournal)
+### [UO.GetJournal](IT-UO-Topic-journal#uo-getjournal)
 
 [Journal](IT-UO-Topic-journal)
 
@@ -103,7 +103,7 @@ Legge il testo di una riga all'indice corrente e seleziona quella voce per GetFo
 
 
 <a id="api-uo-getjournalcolor"></a>
-### [UO.GetJournalColor](IT-UO-Topic-journal#uogetjournalcolor)
+### [UO.GetJournalColor](IT-UO-Topic-journal#uo-getjournalcolor)
 
 [Journal](IT-UO-Topic-journal)
 
@@ -111,7 +111,7 @@ Legge il campo hue della riga all'indice corrente senza modificare la voce selez
 
 
 <a id="api-uo-getjournalserial"></a>
-### [UO.GetJournalSerial](IT-UO-Topic-journal#uogetjournalserial)
+### [UO.GetJournalSerial](IT-UO-Topic-journal#uo-getjournalserial)
 
 [Journal](IT-UO-Topic-journal)
 
@@ -119,7 +119,7 @@ Legge il campo serial della riga all'indice corrente senza modificare la voce se
 
 
 <a id="api-uo-globalchatactivechannel"></a>
-### [UO.GlobalChatActiveChannel](IT-UO-Topic-speech-chat#uoglobalchatactivechannel)
+### [UO.GlobalChatActiveChannel](IT-UO-Topic-speech-chat#uo-globalchatactivechannel)
 
 [Parlato e chat](IT-UO-Topic-speech-chat)
 
@@ -127,7 +127,7 @@ Legge ChatManager.CurrentChannelName.
 
 
 <a id="api-uo-globalchatchannelslist"></a>
-### [UO.GlobalChatChannelsList](IT-UO-Topic-speech-chat#uoglobalchatchannelslist)
+### [UO.GlobalChatChannelsList](IT-UO-Topic-speech-chat#uo-globalchatchannelslist)
 
 [Parlato e chat](IT-UO-Topic-speech-chat)
 
@@ -135,7 +135,7 @@ Il bridge restituisce ChatManager.Channels.Keys.OrderBy(nome => nome).
 
 
 <a id="api-uo-globalchatjoinchannel"></a>
-### [UO.GlobalChatJoinChannel](IT-UO-Topic-speech-chat#uoglobalchatjoinchannel)
+### [UO.GlobalChatJoinChannel](IT-UO-Topic-speech-chat#uo-globalchatjoinchannel)
 
 [Parlato e chat](IT-UO-Topic-speech-chat)
 
@@ -143,7 +143,7 @@ Richiede l'ingresso nel canale di chat globale.
 
 
 <a id="api-uo-globalchatleavechannel"></a>
-### [UO.GlobalChatLeaveChannel](IT-UO-Topic-speech-chat#uoglobalchatleavechannel)
+### [UO.GlobalChatLeaveChannel](IT-UO-Topic-speech-chat#uo-globalchatleavechannel)
 
 [Parlato e chat](IT-UO-Topic-speech-chat)
 
@@ -151,7 +151,7 @@ Richieste di lasciare il canale di chat globale.
 
 
 <a id="api-uo-globalchatsendmsg"></a>
-### [UO.GlobalChatSendMsg](IT-UO-Topic-speech-chat#uoglobalchatsendmsg-1)
+### [UO.GlobalChatSendMsg](IT-UO-Topic-speech-chat#uo-globalchatsendmsg)
 
 [Parlato e chat](IT-UO-Topic-speech-chat)
 
@@ -159,7 +159,7 @@ Invia un messaggio alla chat globale.
 
 
 <a id="api-uo-highjournal"></a>
-### [UO.HighJournal](IT-UO-Topic-journal#uohighjournal)
+### [UO.HighJournal](IT-UO-Topic-journal#uo-highjournal)
 
 [Journal](IT-UO-Topic-journal)
 
@@ -167,7 +167,7 @@ Restituisce l'indice di log massimo disponibile.
 
 
 <a id="api-uo-injournal"></a>
-### [UO.InJournal](IT-UO-Topic-journal#uoinjournal-1)
+### [UO.InJournal](IT-UO-Topic-journal#uo-injournal)
 
 [Journal](IT-UO-Topic-journal)
 
@@ -175,7 +175,7 @@ Cerca un messaggio nel registro locale e salva il record trovato con i relativi 
 
 
 <a id="api-uo-injournalbetweentimes"></a>
-### [UO.InJournalBetweenTimes](IT-UO-Topic-journal#uoinjournalbetweentimes)
+### [UO.InJournalBetweenTimes](IT-UO-Topic-journal#uo-injournalbetweentimes)
 
 [Journal](IT-UO-Topic-journal)
 
@@ -183,7 +183,7 @@ Cerca una stringa tra due timestamp di esecuzione e memorizza la voce corrispond
 
 
 <a id="api-uo-journal"></a>
-### [UO.Journal](IT-UO-Topic-journal#uojournal)
+### [UO.Journal](IT-UO-Topic-journal#uo-journal)
 
 [Journal](IT-UO-Topic-journal)
 
@@ -191,7 +191,7 @@ Legge il testo di una riga all'indice corrente e seleziona quella voce per GetFo
 
 
 <a id="api-uo-journalcolor"></a>
-### [UO.JournalColor](IT-UO-Topic-journal#uojournalcolor)
+### [UO.JournalColor](IT-UO-Topic-journal#uo-journalcolor)
 
 [Journal](IT-UO-Topic-journal)
 
@@ -199,7 +199,7 @@ Legge il campo hue della riga all'indice corrente senza modificare la voce selez
 
 
 <a id="api-uo-journalserial"></a>
-### [UO.JournalSerial](IT-UO-Topic-journal#uojournalserial)
+### [UO.JournalSerial](IT-UO-Topic-journal#uo-journalserial)
 
 [Journal](IT-UO-Topic-journal)
 
@@ -207,7 +207,7 @@ Legge il campo serial della riga all'indice corrente senza modificare la voce se
 
 
 <a id="api-uo-journaltimer"></a>
-### [UO.JournalTimer](IT-UO-Topic-journal#uojournaltimer)
+### [UO.JournalTimer](IT-UO-Topic-journal#uo-journaltimer)
 
 [Journal](IT-UO-Topic-journal)
 
@@ -215,7 +215,7 @@ Legge il campo timestamp di una riga all'indice corrente senza modificare la voc
 
 
 <a id="api-uo-lastjournalmessage"></a>
-### [UO.LastJournalMessage](IT-UO-Topic-journal#uolastjournalmessage)
+### [UO.LastJournalMessage](IT-UO-Topic-journal#uo-lastjournalmessage)
 
 [Journal](IT-UO-Topic-journal)
 
@@ -223,7 +223,7 @@ Legge il testo della voce di registro locale più recente.
 
 
 <a id="api-uo-lastmessage"></a>
-### [UO.LastMessage](IT-UO-Topic-journal#uolastmessage)
+### [UO.LastMessage](IT-UO-Topic-journal#uo-lastmessage)
 
 [Journal](IT-UO-Topic-journal)
 
@@ -231,7 +231,7 @@ Legge il testo della voce di registro locale più recente.
 
 
 <a id="api-uo-linetextcolor"></a>
-### [UO.LineTextColor](IT-UO-Topic-journal#uolinetextcolor)
+### [UO.LineTextColor](IT-UO-Topic-journal#uo-linetextcolor)
 
 [Journal](IT-UO-Topic-journal)
 
@@ -239,7 +239,7 @@ Restituisce il colore numerico della voce di registro selezionata.
 
 
 <a id="api-uo-linetextfont"></a>
-### [UO.LineTextFont](IT-UO-Topic-journal#uolinetextfont)
+### [UO.LineTextFont](IT-UO-Topic-journal#uo-linetextfont)
 
 [Journal](IT-UO-Topic-journal)
 
@@ -247,7 +247,7 @@ Restituisce il carattere della voce di registro selezionata.
 
 
 <a id="api-uo-lowjournal"></a>
-### [UO.LowJournal](IT-UO-Topic-journal#uolowjournal)
+### [UO.LowJournal](IT-UO-Topic-journal#uo-lowjournal)
 
 [Journal](IT-UO-Topic-journal)
 
@@ -255,7 +255,7 @@ Restituisce l'indice di log minimo disponibile.
 
 
 <a id="api-uo-partyprivatemessageto"></a>
-### [UO.PartyPrivateMessageTo](IT-UO-Topic-party#uopartyprivatemessageto)
+### [UO.PartyPrivateMessageTo](IT-UO-Topic-party#uo-partyprivatemessageto)
 
 [Gruppo](IT-UO-Topic-party)
 
@@ -263,7 +263,7 @@ Invia un messaggio privato a un membro del gruppo.
 
 
 <a id="api-uo-print"></a>
-### [UO.Print](IT-UO-Topic-client-ui#uoprint-1)
+### [UO.Print](IT-UO-Topic-client-ui#uo-print)
 
 [Client UI](IT-UO-Topic-client-ui)
 
@@ -271,7 +271,7 @@ Mostra un messaggio locale sull'avanzamento dello script o sulla condizione di a
 
 
 <a id="api-uo-sayu"></a>
-### [UO.SayU](IT-UO-Topic-speech-chat#uosayu)
+### [UO.SayU](IT-UO-Topic-speech-chat#uo-sayu)
 
 [Parlato e chat](IT-UO-Topic-speech-chat)
 
@@ -279,7 +279,7 @@ Invia il normale discorso del personaggio al server: ad esempio, un indirizzo a 
 
 
 <a id="api-uo-serverprint"></a>
-### [UO.ServerPrint](IT-UO-Topic-client-ui#uoserverprint)
+### [UO.ServerPrint](IT-UO-Topic-client-ui#uo-serverprint)
 
 [Client UI](IT-UO-Topic-client-ui)
 
@@ -287,7 +287,7 @@ Mostra un messaggio locale sull'avanzamento dello script o sulla condizione di a
 
 
 <a id="api-uo-setjournalline"></a>
-### [UO.SetJournalLine](IT-UO-Topic-journal#uosetjournalline)
+### [UO.SetJournalLine](IT-UO-Topic-journal#uo-setjournalline)
 
 [Journal](IT-UO-Topic-journal)
 
@@ -295,7 +295,7 @@ Modifica il testo di una riga; una forma separata con un argomento specifica il 
 
 
 <a id="api-uo-showjournal"></a>
-### [UO.ShowJournal](IT-UO-Topic-client-ui#uoshowjournal)
+### [UO.ShowJournal](IT-UO-Topic-client-ui#uo-showjournal)
 
 [Client UI](IT-UO-Topic-client-ui)
 
@@ -303,7 +303,7 @@ Apre una finestra di registro del client locale.
 
 
 <a id="api-uo-textprint"></a>
-### [UO.TextPrint](IT-UO-Topic-client-ui#uotextprint)
+### [UO.TextPrint](IT-UO-Topic-client-ui#uo-textprint)
 
 [Client UI](IT-UO-Topic-client-ui)
 
@@ -311,7 +311,7 @@ Aggiunge una riga a una finestra di testo locale e la apre.
 
 
 <a id="api-uo-uoamessage"></a>
-### [UO.UOAMessage](IT-UO-Topic-speech-chat#uouoamessage)
+### [UO.UOAMessage](IT-UO-Topic-speech-chat#uo-uoamessage)
 
 [Parlato e chat](IT-UO-Topic-speech-chat)
 
@@ -319,7 +319,7 @@ Stampa un messaggio locale su ClassicUO con hue impostato su UO.FontColor. Adatt
 
 
 <a id="api-uo-uosaycolor"></a>
-### [UO.UOSayColor](IT-UO-Topic-speech-chat#uouosaycolor)
+### [UO.UOSayColor](IT-UO-Topic-speech-chat#uo-uosaycolor)
 
 [Parlato e chat](IT-UO-Topic-speech-chat)
 
@@ -327,7 +327,7 @@ Invia il normale discorso del personaggio al server: ad esempio, un indirizzo a 
 
 
 <a id="api-uo-waitingforjournaltext"></a>
-### [UO.WaitingForJournalText](IT-UO-Topic-journal-Part-2#uowaitingforjournaltext)
+### [UO.WaitingForJournalText](IT-UO-Topic-journal-Part-2#uo-waitingforjournaltext)
 
 [Journal](IT-UO-Topic-journal)
 
@@ -335,7 +335,7 @@ Invia il normale discorso del personaggio al server: ad esempio, un indirizzo a 
 
 
 <a id="api-uo-waitjournalline"></a>
-### [UO.WaitJournalLine](IT-UO-Topic-journal-Part-2#uowaitjournalline)
+### [UO.WaitJournalLine](IT-UO-Topic-journal-Part-2#uo-waitjournalline)
 
 [Journal](IT-UO-Topic-journal)
 
@@ -343,7 +343,7 @@ Attende un messaggio adatto nel registro locale.
 
 
 <a id="api-uo-waitjournallinesystem"></a>
-### [UO.WaitJournalLineSystem](IT-UO-Topic-journal-Part-2#uowaitjournallinesystem)
+### [UO.WaitJournalLineSystem](IT-UO-Topic-journal-Part-2#uo-waitjournallinesystem)
 
 [Journal](IT-UO-Topic-journal)
 

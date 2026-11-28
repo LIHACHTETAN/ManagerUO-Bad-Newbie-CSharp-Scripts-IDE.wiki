@@ -75,7 +75,7 @@ Los espacios `92` para Fumed y `97` para Holy quedan sin llenar.
 
 Para hacer `Piano Parts` se requiere un `Piano Scheme` especial. Lo vende la tienda NPC en **Gran Bretaña** por `50 000 gp`. Nombre NPC, no se proporcionan las coordenadas exactas del edificio ni de los mosaicos.
 
-![Tienda NPC de Piano Scheme en Gran Bretaña](images/aop/npc/npc-piano-scheme-britain.png)
+![Tienda NPC de Piano Scheme en Gran Bretaña](../images/aop/npc/npc-piano-scheme-britain.png)
 
 La captura de pantalla muestra la tienda, la ubicación de NPC en el mapa local y la línea `piano scheme at 50000gp`.
 

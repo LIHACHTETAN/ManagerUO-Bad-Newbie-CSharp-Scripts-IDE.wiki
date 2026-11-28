@@ -7,7 +7,7 @@
 Chaque équipe ouvre une carte avec des signatures C#, des paramètres et plusieurs exemples indépendants.
 
 <a id="api-uo-useitemonmobile"></a>
-### [UO.UseItemOnMobile](FR-UO-Topic-items-Part-2#uouseitemonmobile)
+### [UO.UseItemOnMobile](FR-UO-Topic-items-Part-2#uo-useitemonmobile)
 
 [Objets](FR-UO-Topic-items)
 
@@ -15,7 +15,7 @@ Prépare la cible du personnage et utilise l'objet.
 
 
 <a id="api-uo-useobject"></a>
-### [UO.UseObject](FR-UO-Topic-items-Part-2#uouseobject)
+### [UO.UseObject](FR-UO-Topic-items-Part-2#uo-useobject)
 
 [Objets](FR-UO-Topic-items)
 
@@ -23,7 +23,7 @@ Demande l'utilisation d'un objet par serial. Le pont appelle GameActions.DoubleC
 
 
 <a id="api-uo-usetype"></a>
-### [UO.UseType](FR-UO-Topic-items-Part-2#uousetype)
+### [UO.UseType](FR-UO-Topic-items-Part-2#uo-usetype)
 
 [Objets](FR-UO-Topic-items)
 

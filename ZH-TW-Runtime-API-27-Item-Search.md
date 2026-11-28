@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-addfindlist"></a>
-### [UO.AddFindList](ZH-TW-UO-Topic-search#uoaddfindlist)
+### [UO.AddFindList](ZH-TW-UO-Topic-search#uo-addfindlist)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-clearfindlist"></a>
-### [UO.ClearFindList](ZH-TW-UO-Topic-search#uoclearfindlist)
+### [UO.ClearFindList](ZH-TW-UO-Topic-search#uo-clearfindlist)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-deletefindlist"></a>
-### [UO.DeleteFindList](ZH-TW-UO-Topic-search#uodeletefindlist)
+### [UO.DeleteFindList](ZH-TW-UO-Topic-search#uo-deletefindlist)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-findanytype"></a>
-### [UO.FindAnyType](ZH-TW-UO-Topic-search#uofindanytype)
+### [UO.FindAnyType](ZH-TW-UO-Topic-search#uo-findanytype)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-findatcoord"></a>
-### [UO.FindAtCoord](ZH-TW-UO-Topic-search#uofindatcoord)
+### [UO.FindAtCoord](ZH-TW-UO-Topic-search#uo-findatcoord)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-findcount"></a>
-### [UO.FindCount](ZH-TW-UO-Topic-search#uofindcount)
+### [UO.FindCount](ZH-TW-UO-Topic-search#uo-findcount)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-findfullquantity"></a>
-### [UO.FindFullQuantity](ZH-TW-UO-Topic-search#uofindfullquantity-1)
+### [UO.FindFullQuantity](ZH-TW-UO-Topic-search#uo-findfullquantity)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-findlist"></a>
-### [UO.FindList](ZH-TW-UO-Topic-search#uofindlist)
+### [UO.FindList](ZH-TW-UO-Topic-search#uo-findlist)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-findman"></a>
-### [UO.FindMan](ZH-TW-UO-Topic-search-Part-2#uofindman)
+### [UO.FindMan](ZH-TW-UO-Topic-search-Part-2#uo-findman)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-findnotoriety"></a>
-### [UO.FindNotoriety](ZH-TW-UO-Topic-search-Part-2#uofindnotoriety)
+### [UO.FindNotoriety](ZH-TW-UO-Topic-search-Part-2#uo-findnotoriety)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-findquantity"></a>
-### [UO.FindQuantity](ZH-TW-UO-Topic-search-Part-2#uofindquantity)
+### [UO.FindQuantity](ZH-TW-UO-Topic-search-Part-2#uo-findquantity)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-findtype"></a>
-### [UO.FindType](ZH-TW-UO-Topic-search-Part-2#uofindtype)
+### [UO.FindType](ZH-TW-UO-Topic-search-Part-2#uo-findtype)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-findtypeex"></a>
-### [UO.FindTypeEx](ZH-TW-UO-Topic-search-Part-2#uofindtypeex)
+### [UO.FindTypeEx](ZH-TW-UO-Topic-search-Part-2#uo-findtypeex)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-findvertical"></a>
-### [UO.FindVertical](ZH-TW-UO-Topic-search-Part-2#uofindvertical)
+### [UO.FindVertical](ZH-TW-UO-Topic-search-Part-2#uo-findvertical)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-getfindedlist"></a>
-### [UO.GetFindedList](ZH-TW-UO-Topic-search-Part-2#uogetfindedlist)
+### [UO.GetFindedList](ZH-TW-UO-Topic-search-Part-2#uo-getfindedlist)
 
 [搜尋](ZH-TW-UO-Topic-search)
 
@@ -127,7 +127,7 @@
 
 
 <a id="api-uo-infofindlist"></a>
-### [UO.InfoFindList](ZH-TW-UO-Topic-search-Part-2#uoinfofindlist)
+### [UO.InfoFindList](ZH-TW-UO-Topic-search-Part-2#uo-infofindlist)
 
 [搜尋](ZH-TW-UO-Topic-search)
 

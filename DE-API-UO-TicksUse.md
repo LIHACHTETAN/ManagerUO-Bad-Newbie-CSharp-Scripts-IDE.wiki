@@ -115,7 +115,7 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `int` / `Integer`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.TicksUse`](DE-Runtime-Helpers-8#injectionscriptruntimeinjectionapiuoticksuse).
+- [`InjectionScript.Runtime.InjectionApiUO.TicksUse`](DE-Runtime-Helpers-8#helper-852f23a33a98af54).
 
 Interner Implementierungscode; kein eigenständiges Skript.
 

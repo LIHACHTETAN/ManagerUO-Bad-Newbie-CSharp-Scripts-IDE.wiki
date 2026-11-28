@@ -26,7 +26,7 @@ Le tre caselle nel profilo di Manager e nelle opzioni di C# Scripts IDE del clie
 - **Una sola procedura AutoLoad denominata per file.** Durante la preparazione, l’esecuzione, la pausa o l’arresto di una procedura con nome, un altro avvio AutoLoad con nome dallo stesso file viene ignorato. Se la prima casella è deselezionata, le procedure di file diversi possono essere eseguite insieme.
 - **Ignora i nuovi avvii della stessa procedura.** La casella è selezionata per impostazione predefinita. Durante la preparazione vengono ignorate le richieste ripetute per lo stesso file e la stessa procedura. Un secondo avvio contemporaneo di una procedura in esecuzione, in pausa o in arresto viene ignorato in entrambi gli stati della casella.
 
-Con le prime due caselle deselezionate, procedure con nome diverse nello stesso file possono essere eseguite insieme. Una richiesta ignorata viene scartata subito. Premi di nuovo il tasto o il pulsante quando la procedura o il file è libero. Per arrestare una procedura, usa Stop o [`UO.Terminate`](IT-UO-Topic-scripts-runtime#uoterminate).
+Con le prime due caselle deselezionate, procedure con nome diverse nello stesso file possono essere eseguite insieme. Una richiesta ignorata viene scartata subito. Premi di nuovo il tasto o il pulsante quando la procedura o il file è libero. Per arrestare una procedura, usa Stop o `UO.Terminate`.
 
 ## Esempio AutoLoad
 
@@ -48,5 +48,3 @@ Se il codice precedente non termina entro 15 secondi, un errore sostituisce Load
 ```csharp
 await Task.Delay(100, Cancellation);
 ```
-
-[Sessioni di gioco e riconnessione](IT-Sessions-and-Reconnect)

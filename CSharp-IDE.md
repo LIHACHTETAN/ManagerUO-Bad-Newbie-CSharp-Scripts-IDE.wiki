@@ -66,7 +66,7 @@ UO.Print(state + ": " + count + "/" + limit);
 
 <!-- SHARED_CSHARP_SESSION -->
 
-Client і Full_Client містять C#-скрипти та AutoLoad і працюють у спільному сеансі з Manager. Закриття та повторне відкриття ігрового вікна зберігає з'єднання і працюючі скрипти. Вбудований C# Scripts IDE доступний у Full_Client. У звичайному Client скриптами можна керувати через Manager і Macros; у Bad Newbie можна увімкнути або вимкнути C# та AutoLoad.
+Full_Client підтримує C#-скрипти й AutoLoad та містить C# Scripts IDE. Після запуску з Manager ігрове вікно використовує той самий сеанс. Закриття й повторне відкриття ігрового вікна зберігає з’єднання та запущені скрипти. Керувати скриптами можна через Manager і Macros, а налаштування C# та AutoLoad доступні в BadNewbie.
 
 
 [Info / Hide / Mount / Global](Information-and-Shared-Globals)
@@ -149,7 +149,7 @@ UO.SingleProcedurePerFile(true);
 
 ## Самостійні приклади мови C#
 
-У локальних вихідних Client і Full_Client є 22 читабельні самостійні програми у `Project_Client/tests/CSharpLanguageSemantics/Scripts` і `Project_Full/tests/CSharpLanguageSemantics/Scripts`. Файл `language-cases.json` задає очікувані результати. Матриця містить 88 випадків: вихідний або серіалізований скомпільований варіант, кожен зі спостереженням увімкненим і вимкненим. Це конкретні приклади конструкцій мови, а не твердження про перевірку всіх можливих програм чи всього .NET API.
+У `Project_Full/tests/CSharpLanguageSemantics/Scripts` є 22 читабельні самостійні програми. Файл `language-cases.json` задає очікувані результати. Матриця містить 88 випадків: вихідний або серіалізований скомпільований варіант, кожен зі спостереженням увімкненим і вимкненим. Це конкретні приклади конструкцій мови, а не твердження про перевірку всіх можливих програм чи всього .NET API.
 
 <!-- CSHARP-CANCELLATION-CLEANUP -->
 ## Обробники скасування CLR
@@ -201,5 +201,3 @@ UO.SingleProcedurePerFile(true);
 Галочка C# IDE у GUI керує редактором, а не виконанням рушія. Явний дозвіл модуля сесії в Manager є окремим керуванням.
 
 [Стан виконання та ігрові налаштування](Script-Gameplay-Settings)
-
-[Ігрова сесія та повторне підключення](Sessions-and-Reconnect) · [Номери помилок і способи усунення](Errors)

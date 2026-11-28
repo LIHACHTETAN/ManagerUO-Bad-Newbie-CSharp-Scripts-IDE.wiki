@@ -1,11 +1,11 @@
 [Українська](Bad-Newbie-Features) · [Русский](RU-Bad-Newbie-Features) · [English](EN-Bad-Newbie-Features) · [Deutsch](DE-Bad-Newbie-Features) · [Français](FR-Bad-Newbie-Features) · [Italiano](IT-Bad-Newbie-Features) · [Español](ES-Bad-Newbie-Features) · [繁體中文](ZH-TW-Bad-Newbie-Features) · [日本語](JA-Bad-Newbie-Features) · [한국어](KO-Bad-Newbie-Features)
 
-# Bad Newbie：功能概述
+# BadNewbie：功能概述
 
 
 
 
-部分 **Options → Bad Newbie** 結合了先進的介面設定、世界顯示、運動和自動化。變更透過以下方式套用 **Apply** 並儲存到設定檔中。
+部分 **Options → BadNewbie** 結合了先進的介面設定、世界顯示、運動和自動化。變更透過以下方式套用 **Apply** 並儲存到設定檔中。
 
 ## 運動和能見度
 
@@ -60,9 +60,9 @@
 
 ## 繃帶與藥水指示條
 
-在 Options → Bad Newbie → 繃帶與藥水指示條設定啟用、顏色和顯示時間。共用位置在上方的施法指示條 → 我的指示條位置設定，可選左、右、上、下。長度 0 會隱藏全部指示條。作用中的指示條和文字會分開顯示。
+在 Options → BadNewbie → 繃帶與藥水指示條設定啟用、顏色和顯示時間。共用位置在上方的施法指示條 → 我的指示條位置設定，可選左、右、上、下。長度 0 會隱藏全部指示條。作用中的指示條和文字會分開顯示。
 
-選擇治療對象後，繃帶指示條開始估算治療時間；藥水指示條依設定時間顯示物品使用。沒有施法時，兩者也可獨立顯示。Manager 的 Bad Newbie 設定提供相同選項，並儲存至所選設定檔。
+選擇治療對象後，繃帶指示條開始估算治療時間；藥水指示條依設定時間顯示物品使用。沒有施法時，兩者也可獨立顯示。Manager 的 BadNewbie 設定提供相同選項，並儲存至所選設定檔。
 
 ## 地圖上的玩家房屋
 

@@ -7,7 +7,7 @@
 每個團隊打開一張帶有C#簽名、參數和幾個獨立範例的卡片。
 
 <a id="api-uo-closeclientuiwindow"></a>
-### [UO.CloseClientUIWindow](ZH-TW-UO-Topic-client-ui#uocloseclientuiwindow)
+### [UO.CloseClientUIWindow](ZH-TW-UO-Topic-client-ui#uo-closeclientuiwindow)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-closehandle"></a>
-### [UO.CloseHandle](ZH-TW-UO-Topic-client-ui#uoclosehandle)
+### [UO.CloseHandle](ZH-TW-UO-Topic-client-ui#uo-closehandle)
 
 [Client UI](ZH-TW-UO-Topic-client-ui)
 

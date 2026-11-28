@@ -1,11 +1,11 @@
 [Українська](Bad-Newbie-Features) · [Русский](RU-Bad-Newbie-Features) · [English](EN-Bad-Newbie-Features) · [Deutsch](DE-Bad-Newbie-Features) · [Français](FR-Bad-Newbie-Features) · [Italiano](IT-Bad-Newbie-Features) · [Español](ES-Bad-Newbie-Features) · [繁體中文](ZH-TW-Bad-Newbie-Features) · [日本語](JA-Bad-Newbie-Features) · [한국어](KO-Bad-Newbie-Features)
 
-# Bad Newbie: Features Overview
+# BadNewbie: Features Overview
 
 
 
 
-The **Options → Bad Newbie** section combines advanced settings for the interface, world display, movement and automation. Changes are applied via **Apply** and saved to the profile.
+The **Options → BadNewbie** section combines advanced settings for the interface, world display, movement and automation. Changes are applied via **Apply** and saved to the profile.
 
 ## Movement and Visibility
 
@@ -60,9 +60,9 @@ More details:
 
 ## Bandage and potion indicators
 
-Open Options → Bad Newbie → Bandage and potion indicators to enable the bars and choose colors and display times. Their shared position is configured above in Cast indicators → My indicator position: Left, Right, Above or Below. Length 0 hides all bars. Active bars and captions occupy separate positions.
+Open Options → BadNewbie → Bandage and potion indicators to enable the bars and choose colors and display times. Their shared position is configured above in Cast indicators → My indicator position: Left, Right, Above or Below. Length 0 hides all bars. Active bars and captions occupy separate positions.
 
-The bandage timer begins after selecting a patient and estimates healing time. The potion bar displays item use for the configured duration. Both bars work independently while no spell is being cast. Manager exposes the same controls in Bad Newbie settings and saves them for the selected profile.
+The bandage timer begins after selecting a patient and estimates healing time. The potion bar displays item use for the configured duration. Both bars work independently while no spell is being cast. Manager exposes the same controls in BadNewbie settings and saves them for the selected profile.
 
 ## Player-built houses on the map
 

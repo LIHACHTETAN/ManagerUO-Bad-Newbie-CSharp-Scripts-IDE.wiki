@@ -34,7 +34,7 @@ Compilerfehler wie CS1002 stehen im Diagnosebereich der IDE mit Quelldatei und P
 | `MUO-1021` | Das Profil, die Gruppe oder gespeicherte Einstellungen wurden seit dem Öffnen der Ansicht geändert. | Aktualisieren Sie die Manager-Ansicht und übernehmen Sie die Änderung in den aktuellen Einstellungen. |
 | `MUO-1022` | Der Manager konnte das Spielfenster für diese Sitzung nicht öffnen. | Prüfen Sie die Meldung und den Profilstatus und versuchen Sie erneut, das Fenster zu öffnen. |
 | `MUO-1023` | Der SessionHost dieses Profils konnte nicht starten oder wurde nicht betriebsbereit. | Prüfen Sie, ob das vollständige Manager-Paket installiert ist. Speichern Sie bei Wiederholung einen Fehlerbericht. |
-| `MUO-1024` | Der gewählte Grafikclient oder seine Komponente für gemeinsame Sitzungen fehlt oder ist inkompatibel. | Wählen Sie die EXE-Datei aus dem vollständigen Ordner Full_Client oder Client dieser Manager-Version. |
+| `MUO-1024` | Der gewählte Grafikclient oder seine Komponente für gemeinsame Sitzungen fehlt oder ist inkompatibel. | Wählen Sie die EXE-Datei aus dem vollständigen Ordner Full_Client dieser Manager-Version. |
 | `MUO-1025` | Der lokale Manager-Dienst konnte den konfigurierten Port nicht binden. | Wählen Sie Auto oder geben Sie in den Manager-Einstellungen einen freien lokalen Port an. |
 | `MUO-1026` | Die für den Manager konfigurierte lokale IP-Adresse ist auf diesem Computer nicht verfügbar. | Wählen Sie Auto oder verwenden Sie eine verfügbare Loopback-Adresse dieses Computers. |
 | `MUO-1027` | Der Manager konnte eine oder mehrere Sitzungen oder gemeinsame Dienste nicht beenden. | Prüfen Sie die Meldung und die geöffneten Spiel- und IDE-Fenster und wählen Sie erneut Beenden. |

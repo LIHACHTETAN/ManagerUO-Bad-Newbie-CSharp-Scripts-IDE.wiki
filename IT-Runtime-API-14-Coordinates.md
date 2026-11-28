@@ -7,7 +7,7 @@
 Ogni squadra apre una carta con firme C#, parametri e diversi esempi indipendenti.
 
 <a id="api-uo-getx"></a>
-### [UO.GetX](IT-UO-Topic-world-geometry#uogetx)
+### [UO.GetX](IT-UO-Topic-world-geometry#uo-getx)
 
 [Mondo e geometria](IT-UO-Topic-world-geometry)
 
@@ -15,7 +15,7 @@ Legge il campo X dell'oggetto caricato o del carattere corrente.
 
 
 <a id="api-uo-gety"></a>
-### [UO.GetY](IT-UO-Topic-world-geometry#uogety)
+### [UO.GetY](IT-UO-Topic-world-geometry#uo-gety)
 
 [Mondo e geometria](IT-UO-Topic-world-geometry)
 
@@ -23,7 +23,7 @@ Legge il campo Y dell'oggetto caricato o del carattere corrente.
 
 
 <a id="api-uo-getyellowbar"></a>
-### [UO.GetYellowBar](IT-UO-Topic-character-Part-3#uogetyellowbar)
+### [UO.GetYellowBar](IT-UO-Topic-character-Part-3#uo-getyellowbar)
 
 [Carattere](IT-UO-Topic-character)
 
@@ -31,7 +31,7 @@ Controlla il flag giallo della barra della salute mobile.
 
 
 <a id="api-uo-getz"></a>
-### [UO.GetZ](IT-UO-Topic-world-geometry-Part-2#uogetz)
+### [UO.GetZ](IT-UO-Topic-world-geometry-Part-2#uo-getz)
 
 [Mondo e geometria](IT-UO-Topic-world-geometry)
 
@@ -39,7 +39,7 @@ Legge il campo Z dell'oggetto caricato o del carattere corrente.
 
 
 <a id="api-uo-lasttargetx"></a>
-### [UO.LastTargetX](IT-UO-Topic-targeting#uolasttargetx)
+### [UO.LastTargetX](IT-UO-Topic-targeting#uo-lasttargetx)
 
 [Targeting](IT-UO-Topic-targeting)
 
@@ -47,7 +47,7 @@ Legge la coordinata X salvata quando è stato selezionato l'ultimo target.
 
 
 <a id="api-uo-lasttargety"></a>
-### [UO.LastTargetY](IT-UO-Topic-targeting#uolasttargety)
+### [UO.LastTargetY](IT-UO-Topic-targeting#uo-lasttargety)
 
 [Targeting](IT-UO-Topic-targeting)
 
@@ -55,7 +55,7 @@ Legge la coordinata Y salvata quando è stato selezionato l'ultimo target.
 
 
 <a id="api-uo-waittargetxyz"></a>
-### [UO.WaitTargetXYZ](IT-UO-Topic-targeting#uowaittargetxyz)
+### [UO.WaitTargetXYZ](IT-UO-Topic-targeting#uo-waittargetxyz)
 
 [Targeting](IT-UO-Topic-targeting)
 

@@ -62,7 +62,7 @@ I buffer colore, profondità e stencil del mondo vengono cancellati prima di ogn
 
 ## Script offline e insieme di avvio salvato
 
-Prima della connessione puoi caricare e scaricare file nella lista di Manager. È una selezione offline, non un’esecuzione: i comandi del mondo richiedono una sessione connessa. La selezione viene conservata per profilo in Game Manager/ScriptWorkspaces e ripristinata al riavvio, anche se esplicitamente vuota.
+Manager conserva l’elenco di ogni profilo in `Game Manager/ScriptWorkspaces`, anche se è vuoto. Il caricamento aggiunge il file all’elenco. Avvia esegue lo script preparato. Lavorare con una sessione di Manager
 
 Salva insieme conserva esplicitamente lista, ordine e opzioni di avvio per il prossimo accesso. Caricare o scaricare da solo non modifica l’insieme salvato né elimina il file. Salvare codice non riavvia uno script attivo; il prossimo avvio o Reload legge il file salvato.
 

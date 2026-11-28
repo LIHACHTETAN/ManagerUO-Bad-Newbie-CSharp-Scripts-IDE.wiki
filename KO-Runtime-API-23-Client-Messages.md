@@ -7,7 +7,7 @@
 각 팀은 C# 서명, 매개변수 및 몇 가지 독립적인 예시가 포함된 카드를 엽니다.
 
 <a id="api-uo-bookcleartext"></a>
-### [UO.BookClearText](KO-UO-Topic-books#uobookcleartext)
+### [UO.BookClearText](KO-UO-Topic-books#uo-bookcleartext)
 
 [도서](KO-UO-Topic-books)
 
@@ -15,7 +15,7 @@
 
 
 <a id="api-uo-bookgetpagetext"></a>
-### [UO.BookGetPageText](KO-UO-Topic-books#uobookgetpagetext-1)
+### [UO.BookGetPageText](KO-UO-Topic-books#uo-bookgetpagetext)
 
 [도서](KO-UO-Topic-books)
 
@@ -23,7 +23,7 @@
 
 
 <a id="api-uo-booksetpagetext"></a>
-### [UO.BookSetPageText](KO-UO-Topic-books#uobooksetpagetext-1)
+### [UO.BookSetPageText](KO-UO-Topic-books#uo-booksetpagetext)
 
 [도서](KO-UO-Topic-books)
 
@@ -31,7 +31,7 @@
 
 
 <a id="api-uo-booksettext"></a>
-### [UO.BookSetText](KO-UO-Topic-books#uobooksettext)
+### [UO.BookSetText](KO-UO-Topic-books#uo-booksettext)
 
 [도서](KO-UO-Topic-books)
 
@@ -39,7 +39,7 @@
 
 
 <a id="api-uo-clearcontextmenu"></a>
-### [UO.ClearContextMenu](KO-UO-Topic-menus-context-menus#uoclearcontextmenu)
+### [UO.ClearContextMenu](KO-UO-Topic-menus-context-menus#uo-clearcontextmenu)
 
 [메뉴 및 컨텍스트 메뉴](KO-UO-Topic-menus-context-menus)
 
@@ -47,7 +47,7 @@
 
 
 <a id="api-uo-clientprintex"></a>
-### [UO.ClientPrintEx](KO-UO-Topic-client-ui#uoclientprintex)
+### [UO.ClientPrintEx](KO-UO-Topic-client-ui#uo-clientprintex)
 
 [Client UI](KO-UO-Topic-client-ui)
 
@@ -55,7 +55,7 @@
 
 
 <a id="api-uo-getcontextmenu"></a>
-### [UO.GetContextMenu](KO-UO-Topic-menus-context-menus#uogetcontextmenu)
+### [UO.GetContextMenu](KO-UO-Topic-menus-context-menus#uo-getcontextmenu)
 
 [메뉴 및 컨텍스트 메뉴](KO-UO-Topic-menus-context-menus)
 
@@ -63,7 +63,7 @@
 
 
 <a id="api-uo-getfoundedtext"></a>
-### [UO.GetFoundedText](KO-UO-Topic-journal#uogetfoundedtext)
+### [UO.GetFoundedText](KO-UO-Topic-journal#uo-getfoundedtext)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -71,7 +71,7 @@
 
 
 <a id="api-uo-getfoundedtextcolor"></a>
-### [UO.GetFoundedTextColor](KO-UO-Topic-journal#uogetfoundedtextcolor)
+### [UO.GetFoundedTextColor](KO-UO-Topic-journal#uo-getfoundedtextcolor)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -79,7 +79,7 @@
 
 
 <a id="api-uo-getfoundedtextid"></a>
-### [UO.GetFoundedTextID](KO-UO-Topic-journal#uogetfoundedtextid)
+### [UO.GetFoundedTextID](KO-UO-Topic-journal#uo-getfoundedtextid)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -87,7 +87,7 @@
 
 
 <a id="api-uo-getfoundedtextindex"></a>
-### [UO.GetFoundedTextIndex](KO-UO-Topic-journal#uogetfoundedtextindex)
+### [UO.GetFoundedTextIndex](KO-UO-Topic-journal#uo-getfoundedtextindex)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -95,7 +95,7 @@
 
 
 <a id="api-uo-getfoundedtextserial"></a>
-### [UO.GetFoundedTextSerial](KO-UO-Topic-journal#uogetfoundedtextserial)
+### [UO.GetFoundedTextSerial](KO-UO-Topic-journal#uo-getfoundedtextserial)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -103,7 +103,7 @@
 
 
 <a id="api-uo-getfoundedtexttimer"></a>
-### [UO.GetFoundedTextTimer](KO-UO-Topic-journal#uogetfoundedtexttimer)
+### [UO.GetFoundedTextTimer](KO-UO-Topic-journal#uo-getfoundedtexttimer)
 
 [Journal](KO-UO-Topic-journal)
 
@@ -111,7 +111,7 @@
 
 
 <a id="api-uo-gumpautotextentry"></a>
-### [UO.GumpAutoTextEntry](KO-UO-Topic-gumps#uogumpautotextentry)
+### [UO.GumpAutoTextEntry](KO-UO-Topic-gumps#uo-gumpautotextentry)
 
 [Gump 창](KO-UO-Topic-gumps)
 
@@ -119,7 +119,7 @@
 
 
 <a id="api-uo-numgumptextentry"></a>
-### [UO.NumGumpTextEntry](KO-UO-Topic-gumps#uonumgumptextentry)
+### [UO.NumGumpTextEntry](KO-UO-Topic-gumps#uo-numgumptextentry)
 
 [Gump 창](KO-UO-Topic-gumps)
 
@@ -127,7 +127,7 @@
 
 
 <a id="api-uo-requestcontextmenu"></a>
-### [UO.RequestContextMenu](KO-UO-Topic-menus-context-menus#uorequestcontextmenu-1)
+### [UO.RequestContextMenu](KO-UO-Topic-menus-context-menus#uo-requestcontextmenu)
 
 [메뉴 및 컨텍스트 메뉴](KO-UO-Topic-menus-context-menus)
 
@@ -135,7 +135,7 @@
 
 
 <a id="api-uo-setcontextmenuhook"></a>
-### [UO.SetContextMenuHook](KO-UO-Topic-menus-context-menus#uosetcontextmenuhook)
+### [UO.SetContextMenuHook](KO-UO-Topic-menus-context-menus#uo-setcontextmenuhook)
 
 [메뉴 및 컨텍스트 메뉴](KO-UO-Topic-menus-context-menus)
 
@@ -143,7 +143,7 @@
 
 
 <a id="api-uo-textclear"></a>
-### [UO.TextClear](KO-UO-Topic-client-ui#uotextclear)
+### [UO.TextClear](KO-UO-Topic-client-ui#uo-textclear)
 
 [Client UI](KO-UO-Topic-client-ui)
 
@@ -151,7 +151,7 @@
 
 
 <a id="api-uo-textclose"></a>
-### [UO.TextClose](KO-UO-Topic-client-ui#uotextclose)
+### [UO.TextClose](KO-UO-Topic-client-ui#uo-textclose)
 
 [Client UI](KO-UO-Topic-client-ui)
 
@@ -159,7 +159,7 @@
 
 
 <a id="api-uo-textopen"></a>
-### [UO.TextOpen](KO-UO-Topic-client-ui#uotextopen)
+### [UO.TextOpen](KO-UO-Topic-client-ui#uo-textopen)
 
 [Client UI](KO-UO-Topic-client-ui)
 
@@ -167,7 +167,7 @@
 
 
 <a id="api-uo-waittextentry"></a>
-### [UO.WaitTextEntry](KO-UO-Topic-menus-context-menus#uowaittextentry)
+### [UO.WaitTextEntry](KO-UO-Topic-menus-context-menus#uo-waittextentry)
 
 [메뉴 및 컨텍스트 메뉴](KO-UO-Topic-menus-context-menus)
 

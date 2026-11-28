@@ -2,7 +2,7 @@
 
 # Risoluzione dei problemi
 
-[Sessioni di gioco e riconnessione](IT-Sessions-and-Reconnect) · [Numeri degli errori e risoluzione dei problemi](IT-Errors)
+Sessioni di gioco e riconnessione · [Numeri degli errori e risoluzione dei problemi](IT-Errors)
 
 ## Il file non verrà eseguito
 

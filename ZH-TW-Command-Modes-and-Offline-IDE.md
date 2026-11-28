@@ -10,7 +10,7 @@ InfoGump() 讀取最近的伺服器對話框或用戶端視窗。可指定 ID �
 
 Hide 只在本機隱藏已載入物件，不使用 Hiding 技能。Resend/Resync 清除這種隱藏並還原原先的繪製狀態，重複 Hide 後亦然。物件資料和伺服器 Hidden 旗標不會改變。
 
-Manager 自帶 C# IDE、API Manual 和 SessionHost，不需要旁邊有 Full_Client 資料夾。選擇 Client 時，外部編輯器使用同一遊戲連線，不會重新登入。離線可編輯、驗證 C#、編譯、反編譯和閱讀說明；遊戲動作需要有效的遊戲世界。編輯器設定位於 Game Manager。
+Manager 自帶 C# IDE、API Manual 和 SessionHost，不需要旁邊有 Full_Client 資料夾。從 Manager 開啟的編輯器會使用選定設定檔的現有工作階段，無須重新登入。離線可編輯、驗證 C#、編譯、反編譯和閱讀說明；遊戲動作需要有效的遊戲世界。編輯器設定位於 Game Manager。
 
 ```text
 #InfoTile
@@ -27,5 +27,3 @@ UO.Print(gumpReport);
 ```
 
 [UO.Resend()](ZH-TW-API-UO-Resend)
-
-[遊戲工作階段與重新連線](ZH-TW-Sessions-and-Reconnect)
