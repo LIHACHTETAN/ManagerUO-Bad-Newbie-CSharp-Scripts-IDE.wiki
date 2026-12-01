@@ -193,6 +193,7 @@
 - [UO.Follow](KO-UO-Topic-movement#uo-follow)
 - [UO.Followers](KO-UO-Topic-mobiles#uo-followers)
 - [UO.FollowersMax](KO-UO-Topic-mobiles#uo-followersmax)
+- [UO.FollowState](KO-API-UO-FollowState)
 - [UO.FontColor](KO-UO-Topic-client-ui#uo-fontcolor)
 - [UO.Forget](KO-UO-Topic-items#uo-forget)
 - [UO.FoundedParamId](KO-UO-Topic-journal#uo-foundedparamid)

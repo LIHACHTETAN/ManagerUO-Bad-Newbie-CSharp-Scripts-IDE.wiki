@@ -193,6 +193,7 @@ Tutti i nomi C# registrati sono presentati su schede separate. Il caso del nome 
 - [UO.Follow](IT-UO-Topic-movement#uo-follow)
 - [UO.Followers](IT-UO-Topic-mobiles#uo-followers)
 - [UO.FollowersMax](IT-UO-Topic-mobiles#uo-followersmax)
+- [UO.FollowState](IT-API-UO-FollowState)
 - [UO.FontColor](IT-UO-Topic-client-ui#uo-fontcolor)
 - [UO.Forget](IT-UO-Topic-items#uo-forget)
 - [UO.FoundedParamId](IT-UO-Topic-journal#uo-foundedparamid)

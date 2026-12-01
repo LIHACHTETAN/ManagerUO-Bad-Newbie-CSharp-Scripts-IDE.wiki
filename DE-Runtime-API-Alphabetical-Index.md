@@ -193,6 +193,7 @@ Alle registrierten C#-Namen werden auf separaten Karten dargestellt. Die Groß-/
 - [UO.Follow](DE-UO-Topic-movement#uo-follow)
 - [UO.Followers](DE-UO-Topic-mobiles#uo-followers)
 - [UO.FollowersMax](DE-UO-Topic-mobiles#uo-followersmax)
+- [UO.FollowState](DE-API-UO-FollowState)
 - [UO.FontColor](DE-UO-Topic-client-ui#uo-fontcolor)
 - [UO.Forget](DE-UO-Topic-items#uo-forget)
 - [UO.FoundedParamId](DE-UO-Topic-journal#uo-foundedparamid)

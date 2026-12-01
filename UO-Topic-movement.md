@@ -1128,6 +1128,8 @@ Follow застосовує UO.LimitMove, moveCheckStamina, moveOpenDoor, moveTh
 
 [Українська](UO-Topic-movement#uo-follow) · [Русский](RU-UO-Topic-movement#uo-follow) · [English](EN-UO-Topic-movement#uo-follow) · [Deutsch](DE-UO-Topic-movement#uo-follow) · [Français](FR-UO-Topic-movement#uo-follow) · [Italiano](IT-UO-Topic-movement#uo-follow) · [Español](ES-UO-Topic-movement#uo-follow) · [繁體中文](ZH-TW-UO-Topic-movement#uo-follow) · [日本語](JA-UO-Topic-movement#uo-follow) · [한국어](KO-UO-Topic-movement#uo-follow)
 
+- [UO.FollowState](API-UO-FollowState)
+
 <a name="uo-follow-c-сигнатури"></a>
 ### C#-сигнатури
 

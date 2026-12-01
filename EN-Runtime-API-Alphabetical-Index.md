@@ -193,6 +193,7 @@ All registered C#-names are presented on separate cards. The case of the name in
 - [UO.Follow](EN-UO-Topic-movement#uo-follow)
 - [UO.Followers](EN-UO-Topic-mobiles#uo-followers)
 - [UO.FollowersMax](EN-UO-Topic-mobiles#uo-followersmax)
+- [UO.FollowState](EN-API-UO-FollowState)
 - [UO.FontColor](EN-UO-Topic-client-ui#uo-fontcolor)
 - [UO.Forget](EN-UO-Topic-items#uo-forget)
 - [UO.FoundedParamId](EN-UO-Topic-journal#uo-foundedparamid)

@@ -193,6 +193,7 @@
 - [UO.Follow](ZH-TW-UO-Topic-movement#uo-follow)
 - [UO.Followers](ZH-TW-UO-Topic-mobiles#uo-followers)
 - [UO.FollowersMax](ZH-TW-UO-Topic-mobiles#uo-followersmax)
+- [UO.FollowState](ZH-TW-API-UO-FollowState)
 - [UO.FontColor](ZH-TW-UO-Topic-client-ui#uo-fontcolor)
 - [UO.Forget](ZH-TW-UO-Topic-items#uo-forget)
 - [UO.FoundedParamId](ZH-TW-UO-Topic-journal#uo-foundedparamid)

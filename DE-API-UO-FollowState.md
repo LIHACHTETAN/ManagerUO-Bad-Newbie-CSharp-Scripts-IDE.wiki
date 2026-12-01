@@ -1,0 +1,74 @@
+[Українська](API-UO-FollowState) · [Русский](RU-API-UO-FollowState) · [English](EN-API-UO-FollowState) · [Deutsch](DE-API-UO-FollowState) · [Français](FR-API-UO-FollowState) · [Italiano](IT-API-UO-FollowState) · [Español](ES-API-UO-FollowState) · [繁體中文](ZH-TW-API-UO-FollowState) · [日本語](JA-API-UO-FollowState) · [한국어](KO-API-UO-FollowState)
+
+# UO.FollowState
+
+[UO API](DE-Runtime-API-Alphabetical-Index) · [UO.Follow](DE-UO-Topic-movement#uo-follow)
+
+Liest den Status der Follow-Route, die der aktuellen Skriptausführung gehört. Die Abfrage ist schreibgeschützt.
+
+Verfügbar in Rev17 mit dem Bewegungsupdate.
+
+## C#-Signatur
+
+```csharp
+int UO.FollowState();
+```
+
+## Parameter
+
+Keine Parameter.
+
+## Rückgabewert
+
+- `0` — Der aktuellen Skriptausführung ist keine aktive Follow-Route zugeordnet.
+- `1` — Follow ist aktiv. Der Client kann sich bewegen, eine Route berechnen oder auf die Fortsetzung der Bewegung warten.
+- `2` — Die aktuelle Route führt gerade um ein unsichtbares Hindernis herum.
+
+Prüfe bei Rückgabewert `0` die Position des Charakters separat, um festzustellen, ob er das Ziel erreicht hat.
+
+## C#-Beispiele
+
+`UO.Follow` startet die Bewegung im Hintergrund. Das Skript kann ihren Status mit `UO.FollowState()` abfragen.
+
+### 1. Status ausgeben
+
+```csharp
+UO.Print("FollowState = " + UO.FollowState());
+```
+
+### 2. Route zu einem Punkt beobachten
+
+Starte Follow zum Zielpunkt einmal. Frage den Status mit `UO.FollowState()` ab, solange die Route aktiv ist.
+
+```csharp
+if (UO.Follow(1430, 1660, "all", 1, false) == 0)
+{
+    UO.Print("Follow-Start wurde abgelehnt.");
+    return;
+}
+
+int previous = 0;
+for (int state = UO.FollowState(); state != 0; state = UO.FollowState())
+{
+    if (state == 2 && previous != 2)
+        UO.Print("Follow umgeht ein unsichtbares Hindernis.");
+
+    previous = state;
+    UO.Wait(100);
+}
+
+UO.Print("Follow wurde beendet.");
+```
+
+### 3. Follow beenden
+
+`UO.Follow(0)` beendet die Follow-Bewegung.
+
+```csharp
+if (UO.FollowState() != 0)
+    UO.Follow(0);
+```
+
+## Verwandte Befehle
+
+- [UO.Follow](DE-UO-Topic-movement#uo-follow)

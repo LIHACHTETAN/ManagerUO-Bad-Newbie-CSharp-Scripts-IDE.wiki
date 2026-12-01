@@ -193,6 +193,7 @@ Todos los nombres C# registrados se presentan en tarjetas separadas. El caso del
 - [UO.Follow](ES-UO-Topic-movement#uo-follow)
 - [UO.Followers](ES-UO-Topic-mobiles#uo-followers)
 - [UO.FollowersMax](ES-UO-Topic-mobiles#uo-followersmax)
+- [UO.FollowState](ES-API-UO-FollowState)
 - [UO.FontColor](ES-UO-Topic-client-ui#uo-fontcolor)
 - [UO.Forget](ES-UO-Topic-items#uo-forget)
 - [UO.FoundedParamId](ES-UO-Topic-journal#uo-foundedparamid)
