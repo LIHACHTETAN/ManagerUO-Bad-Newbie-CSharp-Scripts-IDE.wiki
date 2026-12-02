@@ -2,14 +2,18 @@
 
 # EnhancedMap : serveur, participants et carte partagée
 
-Les cartes intégrées de Manager et Full_Client se connectent aux serveurs EnhancedMap compatibles. Les deux programmes partagent les profils de serveur et les données cartographiques. Choisissez un personnage dans Manager : sa session de jeu possède la connexion et continue de fonctionner lorsque la fenêtre de jeu est fermée.
+Les cartes intégrées à Manager et Full Client se connectent à un serveur EnhancedMap compatible. Les deux programmes partagent les profils de serveur, les données cartographiques et la connexion au serveur de carte.
+
+Quand la fenêtre Manager est active, EnhancedMap transmet les coordonnées du personnage du profil sélectionné. Quand une fenêtre de jeu de Full Client est active, EnhancedMap transmet les coordonnées du personnage de cette fenêtre. Le changement de source conserve la connexion au serveur de carte. Dans Manager, vous pouvez sélectionner un personnage connecté même si sa fenêtre de jeu est fermée.
 
 ## Connexion
 
-1. Ouvrez la carte et sa section de connexion. Ajoutez un profil de serveur.
+1. Dans Manager, ouvrez la section de connexion sur la carte. Dans Full Client, cliquez sur la carte avec le bouton droit de la souris et choisissez **Serveur EnhancedMap**. Les paramètres de connexion, la liste des profils et les sous-menus de Full Client reprennent le style sombre et translucide du menu contextuel. Ajoutez un profil de serveur.
 2. Saisissez le nom du profil, l’adresse, le port et le nom d’utilisateur du serveur de carte, puis enregistrez. Le port habituel est 8887 ; utilisez celui de votre serveur.
 3. Saisissez le mot de passe et connectez-vous. L’administrateur du serveur de carte fournit les identifiants.
 4. Activez si nécessaire la mémorisation du mot de passe, la connexion automatique et la reconnexion avec son intervalle.
+
+Vous pouvez ouvrir les paramètres d’EnhancedMap pendant la partie. Manager vérifie les informations actuelles du profil de serveur sélectionné lorsqu’il lit le mot de passe enregistré.
 
 ## Participants, caméra et messages
 

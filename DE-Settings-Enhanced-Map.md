@@ -2,14 +2,18 @@
 
 # EnhancedMap: Server, Teilnehmer und gemeinsame Karte
 
-Die integrierten Karten in Manager und Full_Client verbinden sich mit kompatiblen EnhancedMap-Servern. Die beiden Programme nutzen gemeinsame Serverprofile und Kartendaten. Wählen Sie im Manager einen Charakter: Seine Spielsitzung besitzt die Kartenverbindung und läuft bei geschlossenem Spielfenster weiter.
+Die Karten in Manager und Full Client verbinden sich mit einem kompatiblen EnhancedMap-Server. Beide Programme nutzen dieselben Serverprofile, Kartendaten und dieselbe Verbindung zum Kartenserver.
+
+Ist Manager das aktive Fenster, überträgt EnhancedMap die Koordinaten der Spielfigur des ausgewählten Profils. Ist ein Spielfenster des Full Client aktiv, überträgt EnhancedMap die Koordinaten der Spielfigur in diesem Fenster. Beim Wechsel der Quelle bleibt die bestehende Verbindung zum Kartenserver erhalten. In Manager können Sie eine verbundene Spielfigur auch bei geschlossenem Spielfenster auswählen.
 
 ## Verbinden
 
-1. Öffnen Sie die Karte und den Verbindungsbereich. Fügen Sie ein Serverprofil hinzu.
+1. Öffnen Sie in Manager den Verbindungsbereich der Karte. Klicken Sie im Full Client mit der rechten Maustaste auf die Karte und wählen Sie **EnhancedMap-Server**. Die Verbindungseinstellungen, die Profilliste und die Untermenüs im Full Client verwenden das dunkle, halbtransparente Design des Kontextmenüs. Fügen Sie ein Serverprofil hinzu.
 2. Tragen Sie Profilname, Adresse, Port und Benutzername des Kartenservers ein und speichern Sie. Ein üblicher Port ist 8887; verwenden Sie den Port Ihres Servers.
 3. Geben Sie das Passwort ein und verbinden Sie sich. Die Zugangsdaten erhalten Sie vom Administrator des Kartenservers.
 4. Aktivieren Sie bei Bedarf Passwortspeicherung, automatische Verbindung und Wiederverbindung mit dem gewünschten Intervall.
+
+Die EnhancedMap-Einstellungen können Sie während des Spiels öffnen. Beim Lesen des gespeicherten Passworts prüft Manager die aktuellen Daten des ausgewählten Serverprofils.
 
 ## Teilnehmer, Kamera und Nachrichten
 

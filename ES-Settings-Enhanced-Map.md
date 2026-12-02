@@ -2,14 +2,18 @@
 
 # EnhancedMap: servidor, participantes y mapa compartido
 
-Los mapas integrados de Manager y Full_Client se conectan a servidores EnhancedMap compatibles. Ambos programas comparten perfiles de servidor y datos del mapa. Elige un personaje en Manager: su sesión de juego posee la conexión y sigue funcionando con la ventana del juego cerrada.
+Los mapas integrados de Manager y Full Client se conectan a un servidor EnhancedMap compatible. Ambos programas comparten los perfiles de servidor, los datos del mapa y la conexión al servidor del mapa.
+
+Cuando Manager es la ventana activa, EnhancedMap envía las coordenadas del personaje del perfil seleccionado. Cuando está activa una ventana de juego de Full Client, EnhancedMap envía las coordenadas del personaje de esa ventana. El cambio de origen mantiene la conexión al servidor del mapa. En Manager puedes seleccionar un personaje conectado aunque su ventana de juego esté cerrada.
 
 ## Conexión
 
-1. Abre el mapa y su sección de conexión. Añade un perfil de servidor.
+1. En Manager, abre la sección de conexión del mapa. En Full Client, haz clic con el botón derecho en el mapa y selecciona **Servidor EnhancedMap**. Los ajustes de conexión, la lista de perfiles y los submenús de Full Client usan el estilo oscuro y translúcido del menú contextual. Añade un perfil de servidor.
 2. Introduce nombre del perfil, dirección, puerto y usuario del servidor del mapa, y guarda. El puerto habitual es 8887; utiliza el de tu servidor.
 3. Introduce la contraseña y conecta. El administrador del servidor del mapa proporciona las credenciales.
 4. Si lo necesitas, activa guardar contraseña, conexión automática y reconexión, con su intervalo.
+
+Puedes abrir los ajustes de EnhancedMap durante la partida. Manager comprueba los datos actuales del perfil de servidor seleccionado al leer su contraseña guardada.
 
 ## Participantes, cámara y mensajes
 

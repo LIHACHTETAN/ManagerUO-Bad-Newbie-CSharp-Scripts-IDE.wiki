@@ -2,14 +2,18 @@
 
 # EnhancedMap: server, participants and shared map
 
-The built-in maps in Manager and Full_Client connect to compatible EnhancedMap servers. Both programs share server profiles and map data. Select a character in Manager: its game session owns the map connection and continues running with the game window closed.
+The built-in maps in Manager and Full Client connect to a compatible EnhancedMap server. Both programs share server profiles, map data, and the connection to the map server.
+
+When Manager is the active window, EnhancedMap sends the coordinates of the character in the selected profile. When a Full Client game window is active, it sends the coordinates of that window’s character. Switching the source keeps the existing map server connection open. In Manager, you can select a connected character even when its game window is closed.
 
 ## Connect
 
-1. Open the map and its connection section. Add a server profile.
+1. In Manager, open the connection section on the map. In Full Client, right-click the map and select **EnhancedMap server**. The Full Client connection settings, profile list, and submenus use the dark, translucent context-menu style. Add a server profile.
 2. Enter a profile name, address, port and map-server user name, then save. A typical port is 8887; use the port configured by your server.
 3. Enter the password and connect. The map-server administrator provides these credentials.
 4. Enable saved passwords, automatic connection and reconnect as needed, and set the reconnect interval.
+
+You can open the EnhancedMap settings while playing. Manager checks the current details of the selected server profile when reading its saved password.
 
 ## Participants, camera and messages
 
