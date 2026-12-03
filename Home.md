@@ -2,8 +2,6 @@
 
 # ClassicUO — BadNewbie & C# Scripts IDE
 
-[V65.0.3 Rev9](https://github.com/LIHACHTETAN/ClassicUO-Bad-Newbie-CSharp-Scripts-IDE/releases/tag/v65.0.3-rev9) · Повна довідка API доступна в папці API Manual архівів Manager і Full Client.
-
 [Ігрова сесія та повторне підключення](Sessions-and-Reconnect) · [Номери помилок і способи усунення](Errors)
 
 
