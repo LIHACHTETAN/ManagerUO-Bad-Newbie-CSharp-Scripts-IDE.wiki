@@ -1,0 +1,47 @@
+# UO.moveHiddenObstacleRadius
+
+[Українська](API-UO-moveHiddenObstacleRadius) · [English](EN-API-UO-moveHiddenObstacleRadius) · [Русский](RU-API-UO-moveHiddenObstacleRadius) · [Deutsch](DE-API-UO-moveHiddenObstacleRadius) · [Français](FR-API-UO-moveHiddenObstacleRadius) · [Italiano](IT-API-UO-moveHiddenObstacleRadius) · [Español](ES-API-UO-moveHiddenObstacleRadius) · [繁體中文](ZH-TW-API-UO-moveHiddenObstacleRadius) · [日本語](JA-API-UO-moveHiddenObstacleRadius) · [한국어](KO-API-UO-moveHiddenObstacleRadius)
+
+```csharp
+int UO.moveHiddenObstacleRadius();
+int UO.moveHiddenObstacleRadius(int cells);
+```
+
+## Параметри
+
+- `cells` — Додатне ціле число клітин. Без аргументів команда читає радіус. Початкове значення — 10.
+
+## Повернене значення
+
+int — Поточний радіус після виклику.
+
+## Поведінка
+
+Установіть радіус перед початком руху. Відлік починається від клітини, з якої сервер відхилив крок. Рушій обмежує пошук межами мапи. Команда лише змінює налаштування поточного запуску.
+
+## Внутрішні виклики
+
+- `InjectionApiUO.Register` → `NumberConversions.ToInt` → `InjectionRuntimeState.MoveHiddenObstacleRadius`
+- `Pathfinder.GetHiddenRecoveryRadius(x, y)` ← `InjectionRuntimeState.MoveHiddenObstacleRadius`
+
+[Виклики рушія та внутрішні функції](Runtime-Call-Flow)
+
+## Приклади
+
+### Прочитати й тимчасово змінити радіус
+
+```csharp
+int previousRadius = UO.moveHiddenObstacleRadius();
+try
+{
+    int radius = UO.moveHiddenObstacleRadius(30);
+    UO.Print(radius.ToString());
+    UO.MoveXY(1200, 930, true, 1, true);
+}
+finally
+{
+    UO.moveHiddenObstacleRadius(previousRadius);
+}
+```
+
+[UO.MoveXY](UO-Topic-movement#uo-movexy) · [UO.MoveXYZ](UO-Topic-movement#uo-movexyz) · [UO.FollowState](API-UO-FollowState)

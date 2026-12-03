@@ -28,7 +28,7 @@ Mouvement des personnages, construction de chemins, portes, obstacles et retards
 | ClientPath | [UO.ClientPath](FR-UO-Topic-profiles-configuration#uo-clientpath) - chemin d'accès au dossier client, pas à l'itinéraire du jeu ; voir Profils et configuration. |
 | Doors | [UO.OpenDoor](FR-UO-Topic-movement-Part-2#uo-opendoor) · [UO.LastStepQUsedDoor](FR-UO-Topic-movement#uo-laststepquseddoor) · [UO.moveOpenDoor](FR-UO-Topic-movement-Part-2#uo-moveopendoor) |
 | Obstacles | [UO.IsWorldCellPassable](FR-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [UO.SetBadLocation](FR-UO-Topic-search-Part-2#uo-setbadlocation) · [UO.moveThroughNPC](FR-UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveThroughCorner](FR-UO-Topic-movement-Part-2#uo-movethroughcorner) |
-| Paramètres de mouvement | [UO.moveCheckStamina](FR-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](FR-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](FR-UO-Topic-movement-Part-2#uo-moveheuristicmult) · UO.moveHiddenObstacleRadius · [UO.moveTurnCost](FR-UO-Topic-movement-Part-2#uo-moveturncost) · [UO.moveBetweenTwoCorners](FR-UO-Topic-movement-Part-2#uo-movebetweentwocorners) |
+| Paramètres de mouvement | [UO.moveCheckStamina](FR-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](FR-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](FR-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [UO.moveHiddenObstacleRadius](FR-API-UO-moveHiddenObstacleRadius) · [UO.moveTurnCost](FR-UO-Topic-movement-Part-2#uo-moveturncost) · [UO.moveBetweenTwoCorners](FR-UO-Topic-movement-Part-2#uo-movebetweentwocorners) |
 | Predicted X / Y / Z | [UO.PredictedX](FR-UO-Topic-movement-Part-2#uo-predictedx) · [UO.PredictedY](FR-UO-Topic-movement-Part-2#uo-predictedy) · [UO.PredictedZ](FR-UO-Topic-movement-Part-2#uo-predictedz) |
 | Minuteries de mouvement | [UO.GetRunMountTimer](FR-UO-Topic-movement#uo-getrunmounttimer) · [UO.GetRunUnMountTimer](FR-UO-Topic-movement#uo-getrununmounttimer) · [UO.GetWalkMountTimer](FR-UO-Topic-movement#uo-getwalkmounttimer) · [UO.GetWalkUnmountTimer](FR-UO-Topic-movement#uo-getwalkunmounttimer) · [UO.SetRunMountTimer](FR-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [UO.SetRunUnmountTimer](FR-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [UO.SetWalkMountTimer](FR-UO-Topic-movement-Part-2#uo-setwalkmounttimer) · [UO.SetWalkUnmountTimer](FR-UO-Topic-movement-Part-2#uo-setwalkunmounttimer) |
 
@@ -52,7 +52,7 @@ Mouvement des personnages, construction de chemins, portes, obstacles et retards
 
 ### Paramètres de mouvement
 
-[UO.moveBetweenTwoCorners](FR-UO-Topic-movement-Part-2#uo-movebetweentwocorners) · [UO.moveCheckStamina](FR-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](FR-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](FR-UO-Topic-movement-Part-2#uo-moveheuristicmult) · UO.moveHiddenObstacleRadius · [UO.moveOpenDoor](FR-UO-Topic-movement-Part-2#uo-moveopendoor) · [UO.moveThroughCorner](FR-UO-Topic-movement-Part-2#uo-movethroughcorner) · [UO.moveThroughNPC](FR-UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveTurnCost](FR-UO-Topic-movement-Part-2#uo-moveturncost)
+[UO.moveBetweenTwoCorners](FR-UO-Topic-movement-Part-2#uo-movebetweentwocorners) · [UO.moveCheckStamina](FR-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](FR-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](FR-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [UO.moveHiddenObstacleRadius](FR-API-UO-moveHiddenObstacleRadius) · [UO.moveOpenDoor](FR-UO-Topic-movement-Part-2#uo-moveopendoor) · [UO.moveThroughCorner](FR-UO-Topic-movement-Part-2#uo-movethroughcorner) · [UO.moveThroughNPC](FR-UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveTurnCost](FR-UO-Topic-movement-Part-2#uo-moveturncost)
 
 ### Prédit X / Y / Z
 
@@ -2363,6 +2363,7 @@ dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object
 dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles, object? avoidStatics);
 dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles, object? avoidStatics, object? allowDoors);
 dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles, object? avoidStatics, object? allowDoors, object? allowDiagonal);
+dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles, object? avoidStatics, object? allowDoors, object? allowDiagonal, object? deniedSteps);
 ```
 
 Calcule un tableau du chemin complet entre deux points dans le monde avec contrôle de la hauteur et filtres supplémentaires.
@@ -2387,6 +2388,13 @@ Calcule un tableau du chemin complet entre deux points dans le monde avec contr�
 - `avoidStatics` - true exclut une cellule avec toute entrée statique, même traversable ou à une hauteur différente. La valeur par défaut est false. Il s’agit d’un filtre strict, et pas seulement d’une interdiction des murs infranchissables.
 - `allowDoors` - true permet un chemin provisoire à travers une tuile de porte trouvée, même si la porte fermée échoue au contrôle normal. La valeur par défaut est false. La porte ne s'ouvre pas ; l'accès, le Z et la perméabilité doivent être à nouveau vérifiés en cours d'exécution.
 - `allowDiagonal` - true/absent autorise huit directions avec vérification d'angle ; false - seulement quatre directions vers l'avant.
+- `deniedSteps` — Déplacements orientés à exclure de ce calcul. Chaque ligne contient cinq entiers : `[x, y, z, nextX, nextY]`. X/Y vont de 0 à 65535, Z de −128 à 127. La case suivante doit être adjacente. Le trajet inverse reste possible si la carte le permet. Un tableau vide n’ajoute aucune restriction.
+
+```csharp
+var deniedSteps = new[] { new[] { 100, 100, 0, 101, 100 } };
+object? path = UO.GetPathArray3D(100, 100, 0, 102, 100, 0, 0, 0, 0, false,
+    32, 12, false, true, false, true, deniedSteps);
+```
 
 <a name="uo-getpatharray3d-valeur-de-retour"></a>
 ### Valeur de retour
@@ -2506,6 +2514,13 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<a name="uo-getpatharray3d-execution"></a>
+### Exécution dans le moteur
+
+- [`CompactGetPathArray3D`](FR-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3). Convertit les arguments en valeurs internes. Si `deniedSteps` est fourni, valide le tableau et le transmet à la recherche de chemin.
+- [`ReadDeniedPathSteps`](FR-Runtime-Helpers-F#helper-denied-path-steps). Transforme les déplacements orientés en un ensemble sans doublons. Chaque déplacement relie un départ à une case adjacente. Une ligne ou des coordonnées invalides lèvent une exception.
+- [`BuildPortablePath`](FR-Runtime-Helpers-B#helper-be0df3cfc7b5aefb). Vérifie les coordonnées, la carte et la portée. Calcule le chemin avec les déplacements autorisés, en appliquant les exclusions de cases, d’objets et de déplacements. Au besoin, les contrôles sont répartis sur le fil de jeu.
 
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-getpatharray3d-implémentation-de-la-commande"></a>
@@ -2631,6 +2646,24 @@ values => CompactGetPathArray3D(values)
 #### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps, maxDistance, avoidMobiles, avoidStatics, allowDoors, allowDiagonal)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
 
 **Paramètres:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any), `maxDistance` (Any), `avoidMobiles` (Any), `avoidStatics` (Any), `allowDoors` (Any), `allowDiagonal` (Any)
+
+**Résultat:** `dynamic` / `Array`.
+
+**Pendant un appel:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](FR-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+
+L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
+
+Code interne de l’implémentation ; ce n’est pas un script autonome.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetPathArray3D(values)
+```
+
+#### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps, maxDistance, avoidMobiles, avoidStatics, allowDoors, allowDiagonal, deniedSteps)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Paramètres:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any), `maxDistance` (Any), `avoidMobiles` (Any), `avoidStatics` (Any), `allowDoors` (Any), `allowDiagonal` (Any), `deniedSteps` (Any)
 
 **Résultat:** `dynamic` / `Array`.
 

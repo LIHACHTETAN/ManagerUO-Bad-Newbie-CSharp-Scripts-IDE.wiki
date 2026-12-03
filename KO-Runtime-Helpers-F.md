@@ -1965,63 +1965,48 @@ private int CompactFindNotoriety(InjectionValue[] values)
 <a id="helper-f5c9f31e1c9de2e3"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`
 
-표시된 호출 및 상태 변경을 수행합니다.
+경로 인수를 내부 값으로 바꿉니다. `deniedSteps`가 있으면 배열을 검증하고 경로 검색에 전달합니다.
 
-**매개변수:** `InjectionValue[] values`
+**매개변수**
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2307`.
+`values` (`startX`, `startY`, `startZ`, `finishX`, `finishY`, `finishZ`, `map`, `accuracyXY`, `accuracyZ`, `run`, `maxSteps`, `maxDistance`, `avoidMobiles`, `avoidStatics`, `allowDoors`, `allowDiagonal`, `deniedSteps`)
 
-`private InjectionValue CompactGetPathArray3D(InjectionValue[] values)`
+**반환값**
 
-**결과:** `InjectionValue`.
+시작점을 포함하는 `[x, y, z]` 배열 또는 빈 배열입니다.
 
-**조건:**
+**소스**
 
-- `values == null || values.Length < 10 || values.Length > 16`
+`Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2334`
 
-**호출:**
+**호출**
 
-- `BuildPortablePath`
 - `NumberConversions.ToInt`
 - `ToBoolean`
-- `Math.Max`
+- [`ReadDeniedPathSteps`](KO-Runtime-Helpers-F#helper-denied-path-steps)
+- [`BuildPortablePath`](KO-Runtime-Helpers-B#helper-be0df3cfc7b5aefb)
 
-내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+내부 구현
 
 ```csharp INTERNALIMPLEMENTATION
 private InjectionValue CompactGetPathArray3D(InjectionValue[] values)
-
-        {
-
-            if (values == null || values.Length < 10 || values.Length > 16)
-
-                throw new NativeSubrutineException("UO.GetPathArray3D expects 10..16 arguments.");
-
-            return BuildPortablePath(
-
-                NumberConversions.ToInt(values[0]), NumberConversions.ToInt(values[1]), NumberConversions.ToInt(values[2]),
-
-                NumberConversions.ToInt(values[3]), NumberConversions.ToInt(values[4]), NumberConversions.ToInt(values[5]),
-
-                NumberConversions.ToInt(values[6]), NumberConversions.ToInt(values[7]), NumberConversions.ToInt(values[8]),
-
-                true, ToBoolean(values[9]),
-
-                values.Length > 10 ? Math.Max(0, NumberConversions.ToInt(values[10])) : 0,
-
-                values.Length > 11 ? Math.Max(0, NumberConversions.ToInt(values[11])) : 0,
-
-                values.Length > 12 && ToBoolean(values[12]),
-
-                values.Length > 13 && ToBoolean(values[13]),
-
-                values.Length > 14 && ToBoolean(values[14]),
-
-                values.Length <= 15 || ToBoolean(values[15]));
-
-        }
+{
+    if (values == null || values.Length < 10 || values.Length > 17)
+        throw new NativeSubrutineException("UO.GetPathArray3D expects 10..17 arguments.");
+    var deniedSteps = values.Length > 16 ? ReadDeniedPathSteps(values[16]) : null;
+    return BuildPortablePath(
+        NumberConversions.ToInt(values[0]), NumberConversions.ToInt(values[1]), NumberConversions.ToInt(values[2]),
+        NumberConversions.ToInt(values[3]), NumberConversions.ToInt(values[4]), NumberConversions.ToInt(values[5]),
+        NumberConversions.ToInt(values[6]), NumberConversions.ToInt(values[7]), NumberConversions.ToInt(values[8]),
+        true, ToBoolean(values[9]),
+        values.Length > 10 ? Math.Max(0, NumberConversions.ToInt(values[10])) : 0,
+        values.Length > 11 ? Math.Max(0, NumberConversions.ToInt(values[11])) : 0,
+        values.Length > 12 && ToBoolean(values[12]),
+        values.Length > 13 && ToBoolean(values[13]),
+        values.Length > 14 && ToBoolean(values[14]),
+        values.Length <= 15 || ToBoolean(values[15]), deniedSteps);
+}
 ```
-
 
 <a id="helper-fe13ff5d3dc984d4"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.CompactUseType`
@@ -5190,4 +5175,55 @@ public int GetAtLayer(int layer) => equips.FirstOrDefault(x => x.Layer == layer)
 
 ```csharp INTERNALIMPLEMENTATION
 public void Clear() { lock (sync) lists.Clear(); }
+```
+
+<a id="helper-denied-path-steps"></a>
+## `InjectionScript.Runtime.InjectionApiUO.ReadDeniedPathSteps`
+
+방향이 있는 이동을 중복 없는 집합으로 바꿉니다. 각 이동은 시작 위치와 인접한 칸을 연결합니다. 형식이나 좌표가 잘못되면 예외를 발생시킵니다.
+
+**매개변수**
+
+`value` (`[[x, y, z, nextX, nextY], ...]`)
+
+**반환값**
+
+방향이 있는 이동의 집합이며 빈 배열이면 `null`을 반환합니다.
+
+**소스**
+
+`Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2352`
+
+**호출**
+
+- `NumberConversions.ToInt`
+- `PortablePathSearch.ValidPoint`
+- `HashSet.Add`
+
+내부 구현
+
+```csharp INTERNALIMPLEMENTATION
+private static HashSet<(int X, int Y, int Z, int NextX, int NextY)> ReadDeniedPathSteps(InjectionValue value)
+{
+    if (value.Kind != InjectionValueKind.Array)
+        throw new NativeSubrutineException("Denied steps must be an array of [x,y,z,nextX,nextY] rows.");
+    if (value.Array.Length == 0)
+        return null;
+
+    var steps = new HashSet<(int X, int Y, int Z, int NextX, int NextY)>();
+    foreach (var row in value.Array)
+    {
+        if (row.Kind != InjectionValueKind.Array || row.Array.Length != 5)
+            throw new NativeSubrutineException("Each denied step must contain [x,y,z,nextX,nextY].");
+        var cells = row.Array;
+        int x = NumberConversions.ToInt(cells[0]), y = NumberConversions.ToInt(cells[1]);
+        int z = NumberConversions.ToInt(cells[2]);
+        int nextX = NumberConversions.ToInt(cells[3]), nextY = NumberConversions.ToInt(cells[4]);
+        if (!PortablePathSearch.ValidPoint(x, y, z) || !PortablePathSearch.ValidPoint(nextX, nextY, z)
+            || Math.Max(Math.Abs(nextX - x), Math.Abs(nextY - y)) != 1)
+            throw new NativeSubrutineException("A denied step must connect adjacent world cells.");
+        steps.Add((x, y, z, nextX, nextY));
+    }
+    return steps;
+}
 ```

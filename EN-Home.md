@@ -31,7 +31,9 @@ C# Scripts IDE lets you create, edit, validate and run C# scripts. It is availab
 - [Editor and tips](EN-CSharp-IDE)
 - [C# language and standard library](EN-CSharp-Language-Manual)
 - [AutoLoad and manager](EN-AutoLoad-and-Macros)
-- [Game API alphabetically](EN-Runtime-API-Alphabetical-Index)
+<!-- UO-HOME-NAV -->
+- [UO commands by task](EN-UO-API-by-Topic) — Movement, targeting, the journal and other tasks.
+- [UO commands A–Z](EN-Runtime-API-Alphabetical-Index) — Look up a command by its exact name.
 - [Examples](EN-Examples-and-Recipes)
 
 ## Client and game world

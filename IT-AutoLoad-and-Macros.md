@@ -20,6 +20,8 @@ Lo script viene eseguito nella sessione a cui appartiene il profilo. Chiudendo l
 <a name="autoload-launch-rules"></a>
 ## Regole di avvio di AutoLoad
 
+L’esecuzione normale e AutoLoad possono riutilizzare uno script compilato e verificato se il codice e le dipendenze sono invariati. Salva il file dopo le modifiche per usare il nuovo codice al prossimo avvio da disco.
+
 Le tre caselle nel profilo di Manager e nelle opzioni di C# Scripts IDE del client Full controllano gli avvii di AutoLoad per il personaggio selezionato. Gli avvii ordinari dal pannello degli script o dal pulsante Run dell’editor usano le proprie impostazioni di esecuzione.
 
 - **Una sola procedura AutoLoad alla volta.** Durante la preparazione, l’esecuzione, la pausa o l’arresto di una procedura AutoLoad del personaggio, i nuovi avvii di AutoLoad vengono ignorati.

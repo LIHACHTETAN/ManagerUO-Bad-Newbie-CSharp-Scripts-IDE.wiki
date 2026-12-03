@@ -2943,6 +2943,11 @@ class ScriptScenario
 }
 ```
 
+<a name="uo-getworlditems-execution"></a>
+### 엔진 실행 과정
+
+- [`CompactGetWorldItems`](KO-Runtime-Helpers-7#helper-7b246506ce8aa342). 로드된 아이템의 ID를 모아 필터와 제외 규칙을 적용합니다. 바닥 아이템의 거리는 각각 한 번 읽습니다. 보관함의 거리와 높이는 내용물 전체에 대해 한 번 검사합니다.
+
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-getworlditems-명령-구현"></a>
 ### 명령 구현

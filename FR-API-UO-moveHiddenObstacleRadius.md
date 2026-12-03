@@ -1,0 +1,47 @@
+# UO.moveHiddenObstacleRadius
+
+[Українська](API-UO-moveHiddenObstacleRadius) · [English](EN-API-UO-moveHiddenObstacleRadius) · [Русский](RU-API-UO-moveHiddenObstacleRadius) · [Deutsch](DE-API-UO-moveHiddenObstacleRadius) · [Français](FR-API-UO-moveHiddenObstacleRadius) · [Italiano](IT-API-UO-moveHiddenObstacleRadius) · [Español](ES-API-UO-moveHiddenObstacleRadius) · [繁體中文](ZH-TW-API-UO-moveHiddenObstacleRadius) · [日本語](JA-API-UO-moveHiddenObstacleRadius) · [한국어](KO-API-UO-moveHiddenObstacleRadius)
+
+```csharp
+int UO.moveHiddenObstacleRadius();
+int UO.moveHiddenObstacleRadius(int cells);
+```
+
+## Paramètres
+
+- `cells` — Un nombre entier positif de cases. Sans argument, la commande lit le rayon. La valeur initiale est de 10.
+
+## Valeur de retour
+
+int — Le rayon actuel après l’appel.
+
+## Comportement
+
+Définissez le rayon avant le déplacement. Il est mesuré depuis la case de départ du pas rejeté. Le moteur respecte les limites de la carte. La commande modifie le réglage de l’exécution actuelle.
+
+## Appels internes
+
+- `InjectionApiUO.Register` → `NumberConversions.ToInt` → `InjectionRuntimeState.MoveHiddenObstacleRadius`
+- `Pathfinder.GetHiddenRecoveryRadius(x, y)` ← `InjectionRuntimeState.MoveHiddenObstacleRadius`
+
+[Appels du moteur et fonctions internes](FR-Runtime-Call-Flow)
+
+## Exemples
+
+### Lire et modifier temporairement le rayon
+
+```csharp
+int previousRadius = UO.moveHiddenObstacleRadius();
+try
+{
+    int radius = UO.moveHiddenObstacleRadius(30);
+    UO.Print(radius.ToString());
+    UO.MoveXY(1200, 930, true, 1, true);
+}
+finally
+{
+    UO.moveHiddenObstacleRadius(previousRadius);
+}
+```
+
+[UO.MoveXY](FR-UO-Topic-movement#uo-movexy) · [UO.MoveXYZ](FR-UO-Topic-movement#uo-movexyz) · [UO.FollowState](FR-API-UO-FollowState)

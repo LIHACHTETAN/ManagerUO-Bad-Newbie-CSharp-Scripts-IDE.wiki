@@ -2180,100 +2180,135 @@ public void AlwaysRun(int enabled) => bridge.AlwaysRun(enabled);
 <a id="helper-be0df3cfc7b5aefb"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.BuildPortablePath`
 
-아래 조건을 확인하고 표시된 결과를 반환합니다.
+좌표, 지도, 거리를 검사합니다. 제외할 칸과 물체, 방향이 있는 이동을 고려하여 이동 가능한 단계로 경로를 만듭니다. 필요하면 게임 스레드에서 검사를 나누어 실행합니다.
 
-**매개변수:** `startX`, `startY`, `startZ`, `finishX`, `finishY`, `finishZ`, `map`, `accuracy`, `accuracyZ`, `optimized`, `run`, `maxSteps`, `maxDistance`, `avoidMobiles`, `avoidStatics`, `allowDoors`, `allowDiagonal`
+**매개변수**
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2300`.
+`startX`, `startY`, `startZ`, `finishX`, `finishY`, `finishZ`, `map`, `accuracy`, `accuracyZ`, `optimized`, `run`, `maxSteps`, `maxDistance`, `avoidMobiles`, `avoidStatics`, `allowDoors`, `allowDiagonal`, `deniedSteps`
 
-`private InjectionValue BuildPortablePath(int startX, int startY, int startZ, int finishX, int finishY, int finishZ,
+**반환값**
 
-            int map, int accuracy, int accuracyZ = 255, bool optimized = true, bool run = false,
+시작점을 포함하는 `[x, y, z]` 배열 또는 빈 배열입니다.
 
-            int maxSteps = 0, int maxDistance = 0, bool avoidMobiles = false, bool avoidStatics = false,
+**소스**
 
-            bool allowDoors = false, bool allowDiagonal = true)`
+`Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2403`
 
-**결과:** `InjectionValue`.
+**호출**
 
-**결과:** `new InjectionValue(Array.Empty<InjectionValue>())`.
+- `PortablePathSearch.ValidPoint`
+- `ReadPathQueryMobilePositions`
+- `ScriptPathObstacles.Create`
+- `PortablePathSearch.Find`
+- `ExecutePathQuerySlice`
+- `CheckStep`
+- `CheckScheduledPathStep / bridge.CheckWorldStep`
 
-**호출:** `PortablePathSearch.ValidPoint`, `Array.Empty<InjectionValue>`, `Math.Max`, `Math.Min`, `Math.Abs`, `bridge.GetMobiles()
-
-                    .Where(id => id != bridge.Self)
-
-                    .Select`, `bridge.GetMobiles()
-
-                    .Where`, `bridge.GetMobiles`.
-
-**조건:** `!PortablePathSearch.ValidPoint(startX, startY, startZ)
-
-                || !PortablePathSearch.ValidPoint(finishX, finishY, finishZ) || map < 0 || map > byte.MaxValue`; `map != bridge.WorldNumber`; `maxDistance > 0 && requestedDistance > maxDistance`; `state.BadLocations.Count != 0 || state.BadObjects.Count != 0`.
-
-**호출:**
-- [`InjectionScript.Runtime.PortablePathSearch.ValidPoint`](KO-Runtime-Helpers-B#helper-b3a51ac22c8b06b3): `PortablePathSearch.ValidPoint(startX, startY, startZ)`.
-- [`InjectionScript.Runtime.PortablePathSearch.ValidPoint`](KO-Runtime-Helpers-B#helper-b3a51ac22c8b06b3): `PortablePathSearch.ValidPoint(finishX, finishY, finishZ)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMobiles`](KO-Runtime-Helpers-D#helper-df514fc24611d9e9): `bridge.GetMobiles()`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](KO-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(id)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](KO-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(id)`.
-- [`InjectionScript.Runtime.ScriptPathObstacles.Create`](KO-Runtime-Helpers-F#helper-f8123cfa5aff988d): `ScriptPathObstacles.Create(state, bridge)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.HasDoorAt`](KO-Runtime-Helpers-F#helper-f1fd2cd2b705b17f): `bridge.HasDoorAt(nextX, nextY, z, map)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetStaticTiles`](KO-Runtime-Helpers-D#helper-dd71c8c75041b3cd): `bridge.GetStaticTiles(nextX, nextY, map)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.CheckWorldStep`](KO-Runtime-Helpers-3#helper-3c55a22e7586f433): `bridge.CheckWorldStep(x, y, z, nextX, nextY, map)`.
-- [`InjectionScript.Runtime.PortablePathSearch.Find`](KO-Runtime-Helpers-7#helper-7985caf31d158bf7): `PortablePathSearch.Find(startX, startY, startZ, finishX, finishY, finishZ, safeAccuracy, safeAccuracyZ, maxSteps, allowDiagonal && (optimized || run), CheckStep, () => bridge.Wait(0), slice => { if (bridge is IApiPathQueryScheduler scheduler) scheduler.ExecutePathQuerySlice(slice); else slice(); })`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Wait`](KO-Runtime-Helpers-1#helper-1cb3a0d87fe32793): `bridge.Wait(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](KO-Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
-
-내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+내부 구현
 
 ```csharp INTERNALIMPLEMENTATION
 private InjectionValue BuildPortablePath(int startX, int startY, int startZ, int finishX, int finishY, int finishZ,
-            int map, int accuracy, int accuracyZ = 255, bool optimized = true, bool run = false,
-            int maxSteps = 0, int maxDistance = 0, bool avoidMobiles = false, bool avoidStatics = false,
-            bool allowDoors = false, bool allowDiagonal = true)
-        {
-            if (!PortablePathSearch.ValidPoint(startX, startY, startZ)
-                || !PortablePathSearch.ValidPoint(finishX, finishY, finishZ) || map < 0 || map > byte.MaxValue)
-                return new InjectionValue(Array.Empty<InjectionValue>());
-            if (map != bridge.WorldNumber) return new InjectionValue(Array.Empty<InjectionValue>());
-            int safeAccuracy = Math.Max(0, Math.Min(20, accuracy));
-// …
-            if (maxDistance > 0 && requestedDistance > maxDistance)
-                return new InjectionValue(Array.Empty<InjectionValue>());
-// …
-            if (state.BadLocations.Count != 0 || state.BadObjects.Count != 0)
-// …
-                if (bridge is IApiPathQueryScheduler snapshotScheduler)
-// …
-                if (forbidden?.Invoke(nextX, nextY) == true
-                    || occupiedByMobiles != null && occupiedByMobiles.Contains((nextX, nextY))) return null;
-                if (forbidden != null && x != nextX && y != nextY)
-// …
-                    if (blockedSides == 1 && state.MoveThroughCorner == 0
-                        || blockedSides == 2 && state.MoveBetweenTwoCorners == 0) return null;
-// …
-                if (allowDoors && !doorCells.TryGetValue((nextX, nextY, z), out doorAtCell))
-// …
-                if (avoidStatics)
-// …
-                    if (!staticCells.TryGetValue((nextX, nextY), out bool hasStatics))
-// …
-                    if (hasStatics && !doorAtCell) return null;
-// …
-                if (step.Length == 0 || step[0] == 0)
-// …
-                    return doorAtCell ? z : (int?)null;
-// …
-                return step.Length > 1 ? step[1] : z;
-// …
-                    if (bridge is IApiPathQueryScheduler scheduler) scheduler.ExecutePathQuerySlice(slice);
-// …
-            return new InjectionValue(points.Select(point => new InjectionValue(new[] {
-// …
-```
+    int map, int accuracy, int accuracyZ = 255, bool optimized = true, bool run = false,
+    int maxSteps = 0, int maxDistance = 0, bool avoidMobiles = false, bool avoidStatics = false,
+    bool allowDoors = false, bool allowDiagonal = true,
+    HashSet<(int X, int Y, int Z, int NextX, int NextY)> deniedSteps = null)
+{
+    if (!PortablePathSearch.ValidPoint(startX, startY, startZ)
+        || !PortablePathSearch.ValidPoint(finishX, finishY, finishZ) || map < 0 || map > byte.MaxValue)
+        return new InjectionValue(Array.Empty<InjectionValue>());
+    if (map != bridge.WorldNumber) return new InjectionValue(Array.Empty<InjectionValue>());
+    int safeAccuracy = Math.Max(0, Math.Min(20, accuracy));
+    int safeAccuracyZ = Math.Max(0, Math.Min(255, accuracyZ));
+    int requestedDistance = Math.Max(Math.Abs(finishX - startX), Math.Abs(finishY - startY));
+    if (state.LimitMove > 0 && requestedDistance > state.LimitMove)
+        return new InjectionValue(Array.Empty<InjectionValue>());
+    if (maxDistance > 0 && requestedDistance > maxDistance)
+        return new InjectionValue(Array.Empty<InjectionValue>());
 
-전체 코드는 소스 파일에 있으며 아래는 정확한 발췌입니다.
+    var pathQueryBridge = bridge as IApiPathQueryBatchBridge;
+    HashSet<(int, int)> occupiedByMobiles = null;
+    if (avoidMobiles)
+    {
+        if (pathQueryBridge != null)
+            occupiedByMobiles = pathQueryBridge.ReadPathQueryMobilePositions();
+        else
+        {
+            int self = bridge.Self;
+            occupiedByMobiles = new HashSet<(int, int)>();
+            foreach (int id in bridge.GetMobiles())
+                if (id != self) occupiedByMobiles.Add((bridge.GetX(id), bridge.GetY(id)));
+        }
+    }
+
+    Func<int, int, bool> forbidden = null;
+    if (state.BadLocations.Count != 0 || state.BadObjects.Count != 0)
+    {
+        if (bridge is IApiPathQueryScheduler snapshotScheduler)
+            snapshotScheduler.ExecutePathQuerySlice(() => forbidden = ScriptPathObstacles.Create(state, bridge));
+        else forbidden = ScriptPathObstacles.Create(state, bridge);
+    }
+
+    bool BlockedDestination(int x, int y) =>
+        forbidden?.Invoke(x, y) == true || occupiedByMobiles?.Contains((x, y)) == true;
+
+    // Every arrival must go through CheckStep. A fixed exclusion at an exact
+    // goal makes the search fruitless unless the start already meets the goal.
+    if (safeAccuracy == 0 && (requestedDistance != 0 || Math.Abs(finishZ - startZ) > safeAccuracyZ)
+        && BlockedDestination(finishX, finishY))
+        return new InjectionValue(Array.Empty<InjectionValue>());
+
+    var staticCells = avoidStatics ? new Dictionary<(int, int), bool>() : null;
+    var doorCells = allowDoors ? new Dictionary<(int, int, int), bool>() : null;
+    int? CheckStep(int x, int y, int z, int nextX, int nextY, Span<short> cardinalHeights)
+    {
+        if (BlockedDestination(nextX, nextY) || deniedSteps?.Contains((x, y, z, nextX, nextY)) == true)
+            return null;
+        if (forbidden != null && x != nextX && y != nextY)
+        {
+            int blockedSides = (forbidden(x, nextY) ? 1 : 0) + (forbidden(nextX, y) ? 1 : 0);
+            if (blockedSides == 1 && state.MoveThroughCorner == 0
+                || blockedSides == 2 && state.MoveBetweenTwoCorners == 0) return null;
+        }
+        bool doorAtCell = false;
+        if (allowDoors && !doorCells.TryGetValue((nextX, nextY, z), out doorAtCell))
+        {
+            doorAtCell = bridge.HasDoorAt(nextX, nextY, z, map) != 0;
+            doorCells[(nextX, nextY, z)] = doorAtCell;
+        }
+        if (avoidStatics)
+        {
+            if (!staticCells.TryGetValue((nextX, nextY), out bool hasStatics))
+            {
+                hasStatics = bridge.GetStaticTiles(nextX, nextY, map).Length > 0;
+                staticCells[(nextX, nextY)] = hasStatics;
+            }
+            if (hasStatics && !doorAtCell) return null;
+        }
+
+        int? stepZ;
+        if (pathQueryBridge != null)
+            stepZ = pathQueryBridge.CheckScheduledPathStep(x, y, z, nextX, nextY, map, cardinalHeights);
+        else
+        {
+            int[] step = bridge.CheckWorldStep(x, y, z, nextX, nextY, map);
+            stepZ = step.Length == 0 || step[0] == 0 ? null : step.Length > 1 ? step[1] : z;
+        }
+
+        // Closed-door routes are tentative. Movement opens and rechecks them.
+        return stepZ ?? (doorAtCell ? z : (int?)null);
+    }
+
+    var points = PortablePathSearch.Find(startX, startY, startZ, finishX, finishY, finishZ,
+        safeAccuracy, safeAccuracyZ, maxSteps, allowDiagonal && (optimized || run),
+        CheckStep, () => bridge.Wait(0), slice =>
+        {
+            if (bridge is IApiPathQueryScheduler scheduler) scheduler.ExecutePathQuerySlice(slice);
+            else slice();
+        });
+    return new InjectionValue(points.Select(point => new InjectionValue(new[] {
+        new InjectionValue(point.X), new InjectionValue(point.Y), new InjectionValue(point.Z) })).ToArray());
+}
+```
 
 <a id="helper-b956df90f4c1f5ef"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.CallSub`

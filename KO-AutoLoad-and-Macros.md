@@ -20,6 +20,8 @@ Full_Client/
 <a name="autoload-launch-rules"></a>
 ## AutoLoad 시작 규칙
 
+코드와 종속성이 그대로면 일반 실행과 AutoLoad에서 검증된 컴파일 결과를 다시 사용할 수 있습니다. 편집 후 파일을 저장하면 다음에 디스크에서 실행할 때 새 코드가 적용됩니다.
+
 Manager 프로필과 Full 클라이언트의 C# Scripts IDE 옵션에 있는 확인란 세 개는 선택한 캐릭터의 AutoLoad 시작을 제어합니다. 스크립트 패널과 편집기의 Run 버튼에서 일반 실행할 때는 각 실행의 설정을 사용합니다.
 
 - **AutoLoad 프로시저를 한 번에 하나만 실행.** 캐릭터의 AutoLoad 프로시저가 준비 중이거나 실행 중, 일시 정지 또는 중지 처리 중이면 새 AutoLoad 시작을 건너뜁니다.

@@ -20,6 +20,8 @@ Full_Client/
 <a name="autoload-launch-rules"></a>
 ## AutoLoad 啟動規則
 
+程式碼與相依項目未變更時，一般執行與 AutoLoad 可重複使用已驗證的編譯結果。編輯後請儲存檔案，讓下一次從磁碟啟動時使用新程式碼。
+
 Manager 設定檔與 Full 客戶端的 C# Scripts IDE 選項中的三個核取方塊，控制所選角色的 AutoLoad 啟動。從腳本面板或編輯器的 Run 按鈕一般啟動時，會使用各自的執行設定。
 
 - **一次只執行一個 AutoLoad 程序。** 當角色的 AutoLoad 程序正在準備、執行、暫停或停止時，會略過新的 AutoLoad 啟動。

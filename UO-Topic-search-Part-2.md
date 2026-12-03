@@ -2943,6 +2943,11 @@ class ScriptScenario
 }
 ```
 
+<a name="uo-getworlditems-execution"></a>
+### Виконання в рушії
+
+- [`CompactGetWorldItems`](Runtime-Helpers-7#helper-7b246506ce8aa342). Збирає ідентифікатори завантажених предметів. Застосовує фільтри й Ignore, один раз вимірює відстань до кожного потрібного предмета або перевіряє відстань і висоту контейнера для всього вмісту.
+
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-getworlditems-реалізація-команди"></a>
 ### Реалізація команди

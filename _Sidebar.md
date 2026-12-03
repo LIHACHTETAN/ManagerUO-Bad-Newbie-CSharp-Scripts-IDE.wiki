@@ -17,6 +17,11 @@
 - [Full Client](Home#full-client)
 - [C# Scripts IDE](Home#c-scripts-ide)
 
+## Довідник команд UO / UO API
+
+- [Команди UO за завданнями](UO-API-by-Topic)
+- [Команди UO за абеткою](Runtime-API-Alphabetical-Index)
+
 ## Manager UO V65.0.3
 
 - [Ігрова сесія та повторне підключення](Sessions-and-Reconnect)

@@ -1965,63 +1965,48 @@ private int CompactFindNotoriety(InjectionValue[] values)
 <a id="helper-f5c9f31e1c9de2e3"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`
 
-Esegue le chiamate e le modifiche di stato mostrate.
+Converte gli argomenti in valori interni. Se viene fornito `deniedSteps`, verifica l’array e lo passa al calcolo del percorso.
 
-**Parametri:** `InjectionValue[] values`
+**Parametri**
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2307`.
+`values` (`startX`, `startY`, `startZ`, `finishX`, `finishY`, `finishZ`, `map`, `accuracyXY`, `accuracyZ`, `run`, `maxSteps`, `maxDistance`, `avoidMobiles`, `avoidStatics`, `allowDoors`, `allowDiagonal`, `deniedSteps`)
 
-`private InjectionValue CompactGetPathArray3D(InjectionValue[] values)`
+**Risultato**
 
-**Risultato:** `InjectionValue`.
+Percorso completo come array di punti `[x, y, z]` con la partenza, oppure array vuoto.
 
-**Condizioni:**
+**Origine**
 
-- `values == null || values.Length < 10 || values.Length > 16`
+`Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2334`
 
-**Chiamate:**
+**Chiamate**
 
-- `BuildPortablePath`
 - `NumberConversions.ToInt`
 - `ToBoolean`
-- `Math.Max`
+- [`ReadDeniedPathSteps`](IT-Runtime-Helpers-F#helper-denied-path-steps)
+- [`BuildPortablePath`](IT-Runtime-Helpers-B#helper-be0df3cfc7b5aefb)
 
-Codice interno di implementazione; non è uno script autonomo.
+Implementazione interna
 
 ```csharp INTERNALIMPLEMENTATION
 private InjectionValue CompactGetPathArray3D(InjectionValue[] values)
-
-        {
-
-            if (values == null || values.Length < 10 || values.Length > 16)
-
-                throw new NativeSubrutineException("UO.GetPathArray3D expects 10..16 arguments.");
-
-            return BuildPortablePath(
-
-                NumberConversions.ToInt(values[0]), NumberConversions.ToInt(values[1]), NumberConversions.ToInt(values[2]),
-
-                NumberConversions.ToInt(values[3]), NumberConversions.ToInt(values[4]), NumberConversions.ToInt(values[5]),
-
-                NumberConversions.ToInt(values[6]), NumberConversions.ToInt(values[7]), NumberConversions.ToInt(values[8]),
-
-                true, ToBoolean(values[9]),
-
-                values.Length > 10 ? Math.Max(0, NumberConversions.ToInt(values[10])) : 0,
-
-                values.Length > 11 ? Math.Max(0, NumberConversions.ToInt(values[11])) : 0,
-
-                values.Length > 12 && ToBoolean(values[12]),
-
-                values.Length > 13 && ToBoolean(values[13]),
-
-                values.Length > 14 && ToBoolean(values[14]),
-
-                values.Length <= 15 || ToBoolean(values[15]));
-
-        }
+{
+    if (values == null || values.Length < 10 || values.Length > 17)
+        throw new NativeSubrutineException("UO.GetPathArray3D expects 10..17 arguments.");
+    var deniedSteps = values.Length > 16 ? ReadDeniedPathSteps(values[16]) : null;
+    return BuildPortablePath(
+        NumberConversions.ToInt(values[0]), NumberConversions.ToInt(values[1]), NumberConversions.ToInt(values[2]),
+        NumberConversions.ToInt(values[3]), NumberConversions.ToInt(values[4]), NumberConversions.ToInt(values[5]),
+        NumberConversions.ToInt(values[6]), NumberConversions.ToInt(values[7]), NumberConversions.ToInt(values[8]),
+        true, ToBoolean(values[9]),
+        values.Length > 10 ? Math.Max(0, NumberConversions.ToInt(values[10])) : 0,
+        values.Length > 11 ? Math.Max(0, NumberConversions.ToInt(values[11])) : 0,
+        values.Length > 12 && ToBoolean(values[12]),
+        values.Length > 13 && ToBoolean(values[13]),
+        values.Length > 14 && ToBoolean(values[14]),
+        values.Length <= 15 || ToBoolean(values[15]), deniedSteps);
+}
 ```
-
 
 <a id="helper-fe13ff5d3dc984d4"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.CompactUseType`
@@ -5190,4 +5175,55 @@ Codice interno di implementazione; non è uno script autonomo.
 
 ```csharp INTERNALIMPLEMENTATION
 public void Clear() { lock (sync) lists.Clear(); }
+```
+
+<a id="helper-denied-path-steps"></a>
+## `InjectionScript.Runtime.InjectionApiUO.ReadDeniedPathSteps`
+
+Converte i passi direzionali in un insieme senza duplicati. Ogni passo collega la partenza a una casella adiacente. Righe o coordinate non valide generano un’eccezione.
+
+**Parametri**
+
+`value` (`[[x, y, z, nextX, nextY], ...]`)
+
+**Risultato**
+
+Insieme di passi direzionali o `null` per un array vuoto.
+
+**Origine**
+
+`Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2352`
+
+**Chiamate**
+
+- `NumberConversions.ToInt`
+- `PortablePathSearch.ValidPoint`
+- `HashSet.Add`
+
+Implementazione interna
+
+```csharp INTERNALIMPLEMENTATION
+private static HashSet<(int X, int Y, int Z, int NextX, int NextY)> ReadDeniedPathSteps(InjectionValue value)
+{
+    if (value.Kind != InjectionValueKind.Array)
+        throw new NativeSubrutineException("Denied steps must be an array of [x,y,z,nextX,nextY] rows.");
+    if (value.Array.Length == 0)
+        return null;
+
+    var steps = new HashSet<(int X, int Y, int Z, int NextX, int NextY)>();
+    foreach (var row in value.Array)
+    {
+        if (row.Kind != InjectionValueKind.Array || row.Array.Length != 5)
+            throw new NativeSubrutineException("Each denied step must contain [x,y,z,nextX,nextY].");
+        var cells = row.Array;
+        int x = NumberConversions.ToInt(cells[0]), y = NumberConversions.ToInt(cells[1]);
+        int z = NumberConversions.ToInt(cells[2]);
+        int nextX = NumberConversions.ToInt(cells[3]), nextY = NumberConversions.ToInt(cells[4]);
+        if (!PortablePathSearch.ValidPoint(x, y, z) || !PortablePathSearch.ValidPoint(nextX, nextY, z)
+            || Math.Max(Math.Abs(nextX - x), Math.Abs(nextY - y)) != 1)
+            throw new NativeSubrutineException("A denied step must connect adjacent world cells.");
+        steps.Add((x, y, z, nextX, nextY));
+    }
+    return steps;
+}
 ```

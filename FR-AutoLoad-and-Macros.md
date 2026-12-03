@@ -20,6 +20,8 @@ Le script est exécuté dans la session à laquelle appartient le profil. La fer
 <a name="autoload-launch-rules"></a>
 ## Règles de lancement AutoLoad
 
+Un lancement normal ou AutoLoad peut réutiliser une version compilée et vérifiée si le code et les dépendances sont inchangés. Enregistrez le fichier après modification pour utiliser le nouveau code au prochain lancement depuis le disque.
+
 Les trois cases du profil Manager et des options C# Scripts IDE du client Full contrôlent les lancements AutoLoad pour le personnage sélectionné. Les lancements depuis le panneau des scripts ou le bouton Run de l’éditeur utilisent leurs propres réglages d’exécution.
 
 - **Une seule procédure AutoLoad à la fois.** Tant qu’une procédure AutoLoad du personnage se prépare, s’exécute, est en pause ou s’arrête, les nouveaux lancements AutoLoad sont ignorés.

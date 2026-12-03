@@ -31,7 +31,9 @@ Mit der C# Scripts IDE lassen sich C#-Skripte erstellen, bearbeiten, prüfen und
 - [Herausgeber und Tipps](DE-CSharp-IDE)
 - [C# Sprache und Standardbibliothek](DE-CSharp-Language-Manual)
 - [AutoLoad und Manager](DE-AutoLoad-and-Macros)
-- [Spiel API alphabetisch](DE-Runtime-API-Alphabetical-Index)
+<!-- UO-HOME-NAV -->
+- [UO-Befehle nach Aufgabe](DE-UO-API-by-Topic) — Bewegung, Zielauswahl, Journal und weitere Aufgaben.
+- [UO-Befehle von A bis Z](DE-Runtime-API-Alphabetical-Index) — Einen Befehl anhand seines genauen Namens finden.
 - [Beispiele](DE-Examples-and-Recipes)
 
 ## Client und Spielwelt

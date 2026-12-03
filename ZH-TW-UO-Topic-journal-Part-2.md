@@ -44,7 +44,7 @@ bool - true（如果找到文字），false（如果存在未匹配的正超時�
 ### 行為
 
 - 搜尋並Journal/GetJournal/LastJournalMessage儲存目前腳本中單一條目的文字和欄位。新訊息不會取代這些欄位。如果一筆記錄被從有限日誌中逐出，則保留的欄位仍然存在，但LineIndex/GetFoundedTextIndex返回-1。下一次搜尋或讀取會選擇另一個條目；不成功的搜尋、無效的索引以及透過此腳本清除都會重設選擇。
-- 呼叫時初始邊界是固定的，輪詢大約每25 ms 發生一次。預期本身不會觸發技能或物品。 wait後的LineCount指的是最後一次搜尋。
+- 在一般紀錄或系統紀錄中等待指定文字。`startTime` 設定搜尋起點。逾時依經過時間計算。紀錄變動會喚醒用戶端。備用輪詢最多等待 25 毫秒，且不超過剩餘時間。
 - 若要僅過濾系統字串，請使用WaitJournalLineSystem。
 
 <a name="uo-waitjournalline-獨立的-c-腳本"></a>
@@ -154,6 +154,11 @@ class ScriptScenario
 }
 ```
 
+<a name="uo-waitjournalline-execution"></a>
+### 引擎執行流程
+
+- [`WaitJournalLine`](ZH-TW-Runtime-Helpers-A#helper-ac3cd057f080e6dd). 在一般紀錄或系統紀錄中等待指定文字。`startTime` 設定搜尋起點。逾時依經過時間計算。紀錄變動會喚醒用戶端。備用輪詢最多等待 25 毫秒，且不超過剩餘時間。
+
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-waitjournalline-命令實作"></a>
 ### 命令實作
@@ -213,7 +218,7 @@ bool - true（如果找到文字），false（如果存在未匹配的正超時�
 ### 行為
 
 - 搜尋並Journal/GetJournal/LastJournalMessage儲存目前腳本中單一條目的文字和欄位。新訊息不會取代這些欄位。如果一筆記錄被從有限日誌中逐出，則保留的欄位仍然存在，但LineIndex/GetFoundedTextIndex返回-1。下一次搜尋或讀取會選擇另一個條目；不成功的搜尋、無效的索引以及透過此腳本清除都會重設選擇。
-- 呼叫時初始邊界是固定的，輪詢大約每25 ms 發生一次。預期本身不會觸發技能或物品。 wait後的LineCount指的是最後一次搜尋。
+- 在一般紀錄或系統紀錄中等待指定文字。`startTime` 設定搜尋起點。逾時依經過時間計算。紀錄變動會喚醒用戶端。備用輪詢最多等待 25 毫秒，且不超過剩餘時間。
 - 在此改編中，系統由作者姓名標識，不區分大小寫；此指令適用於普通日誌ClassicUO。
 
 <a name="uo-waitjournallinesystem-獨立的-c-腳本"></a>
@@ -322,6 +327,11 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<a name="uo-waitjournallinesystem-execution"></a>
+### 引擎執行流程
+
+- [`WaitJournalLine`](ZH-TW-Runtime-Helpers-A#helper-ac3cd057f080e6dd). 在一般紀錄或系統紀錄中等待指定文字。`startTime` 設定搜尋起點。逾時依經過時間計算。紀錄變動會喚醒用戶端。備用輪詢最多等待 25 毫秒，且不超過剩餘時間。
 
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-waitjournallinesystem-命令實作"></a>

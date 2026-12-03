@@ -28,7 +28,7 @@
 | ClientPath | [UO.ClientPath](KO-UO-Topic-profiles-configuration#uo-clientpath) - 게임 경로가 아닌 클라이언트 폴더 경로입니다. 프로필 및 구성을 참조하세요. |
 | Doors | [UO.OpenDoor](KO-UO-Topic-movement-Part-2#uo-opendoor) · [UO.LastStepQUsedDoor](KO-UO-Topic-movement#uo-laststepquseddoor) · [UO.moveOpenDoor](KO-UO-Topic-movement-Part-2#uo-moveopendoor) |
 | Obstacles | [UO.IsWorldCellPassable](KO-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [UO.SetBadLocation](KO-UO-Topic-search-Part-2#uo-setbadlocation) · [UO.moveThroughNPC](KO-UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveThroughCorner](KO-UO-Topic-movement-Part-2#uo-movethroughcorner) |
-| 이동 설정 | [UO.moveCheckStamina](KO-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](KO-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](KO-UO-Topic-movement-Part-2#uo-moveheuristicmult) · UO.moveHiddenObstacleRadius · [UO.moveTurnCost](KO-UO-Topic-movement-Part-2#uo-moveturncost) · [UO.moveBetweenTwoCorners](KO-UO-Topic-movement-Part-2#uo-movebetweentwocorners) |
+| 이동 설정 | [UO.moveCheckStamina](KO-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](KO-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](KO-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [UO.moveHiddenObstacleRadius](KO-API-UO-moveHiddenObstacleRadius) · [UO.moveTurnCost](KO-UO-Topic-movement-Part-2#uo-moveturncost) · [UO.moveBetweenTwoCorners](KO-UO-Topic-movement-Part-2#uo-movebetweentwocorners) |
 | Predicted X / Y / Z | [UO.PredictedX](KO-UO-Topic-movement-Part-2#uo-predictedx) · [UO.PredictedY](KO-UO-Topic-movement-Part-2#uo-predictedy) · [UO.PredictedZ](KO-UO-Topic-movement-Part-2#uo-predictedz) |
 | 운동 타이머 | [UO.GetRunMountTimer](KO-UO-Topic-movement#uo-getrunmounttimer) · [UO.GetRunUnMountTimer](KO-UO-Topic-movement#uo-getrununmounttimer) · [UO.GetWalkMountTimer](KO-UO-Topic-movement#uo-getwalkmounttimer) · [UO.GetWalkUnmountTimer](KO-UO-Topic-movement#uo-getwalkunmounttimer) · [UO.SetRunMountTimer](KO-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [UO.SetRunUnmountTimer](KO-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [UO.SetWalkMountTimer](KO-UO-Topic-movement-Part-2#uo-setwalkmounttimer) · [UO.SetWalkUnmountTimer](KO-UO-Topic-movement-Part-2#uo-setwalkunmounttimer) |
 
@@ -52,7 +52,7 @@
 
 ### 움직임 설정
 
-[UO.moveBetweenTwoCorners](KO-UO-Topic-movement-Part-2#uo-movebetweentwocorners) · [UO.moveCheckStamina](KO-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](KO-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](KO-UO-Topic-movement-Part-2#uo-moveheuristicmult) · UO.moveHiddenObstacleRadius · [UO.moveOpenDoor](KO-UO-Topic-movement-Part-2#uo-moveopendoor) · [UO.moveThroughCorner](KO-UO-Topic-movement-Part-2#uo-movethroughcorner) · [UO.moveThroughNPC](KO-UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveTurnCost](KO-UO-Topic-movement-Part-2#uo-moveturncost)
+[UO.moveBetweenTwoCorners](KO-UO-Topic-movement-Part-2#uo-movebetweentwocorners) · [UO.moveCheckStamina](KO-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](KO-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](KO-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [UO.moveHiddenObstacleRadius](KO-API-UO-moveHiddenObstacleRadius) · [UO.moveOpenDoor](KO-UO-Topic-movement-Part-2#uo-moveopendoor) · [UO.moveThroughCorner](KO-UO-Topic-movement-Part-2#uo-movethroughcorner) · [UO.moveThroughNPC](KO-UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveTurnCost](KO-UO-Topic-movement-Part-2#uo-moveturncost)
 
 ### 예측됨 X / Y / Z
 
@@ -2363,6 +2363,7 @@ dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object
 dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles, object? avoidStatics);
 dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles, object? avoidStatics, object? allowDoors);
 dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles, object? avoidStatics, object? allowDoors, object? allowDiagonal);
+dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles, object? avoidStatics, object? allowDoors, object? allowDiagonal, object? deniedSteps);
 ```
 
 높이 제어 및 추가 필터를 사용하여 세계의 두 지점 사이의 전체 경로 배열을 계산합니다.
@@ -2387,6 +2388,13 @@ dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object
 - `avoidStatics` - true는 이동 가능하거나 다른 높이에 있는 정적 항목이 있는 셀을 제외합니다. 기본값은 false입니다. 이것은 통과할 수 없는 벽을 금지하는 것이 아니라 엄격한 필터입니다.
 - `allowDoors` - true는 닫힌 문이 정상적인 검사에 실패하더라도 발견된 문 타일을 통한 임시 경로를 허용합니다. 기본값은 false입니다. 문이 열리지 않습니다. 실행 중에 접근, Z, 투자율을 다시 확인해야 합니다.
 - `allowDiagonal` - true/absent는 각도 확인을 통해 8개 방향을 허용합니다. false - 앞으로 4방향만 가능합니다.
+- `deniedSteps` — 이번 계산에서 제외할 방향성 이동입니다. 각 행에는 정수 다섯 개 `[x, y, z, nextX, nextY]`를 넣습니다. X/Y는 0~65535, Z는 −128~127이며 다음 칸은 인접해야 합니다. 지도에서 허용하면 반대 방향으로 이동할 수 있습니다. 빈 배열은 제한을 추가하지 않습니다.
+
+```csharp
+var deniedSteps = new[] { new[] { 100, 100, 0, 101, 100 } };
+object? path = UO.GetPathArray3D(100, 100, 0, 102, 100, 0, 0, 0, 0, false,
+    32, 12, false, true, false, true, deniedSteps);
+```
 
 <a name="uo-getpatharray3d-반환값"></a>
 ### 반환값
@@ -2506,6 +2514,13 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<a name="uo-getpatharray3d-execution"></a>
+### 엔진 실행 과정
+
+- [`CompactGetPathArray3D`](KO-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3). 경로 인수를 내부 값으로 바꿉니다. `deniedSteps`가 있으면 배열을 검증하고 경로 검색에 전달합니다.
+- [`ReadDeniedPathSteps`](KO-Runtime-Helpers-F#helper-denied-path-steps). 방향이 있는 이동을 중복 없는 집합으로 바꿉니다. 각 이동은 시작 위치와 인접한 칸을 연결합니다. 형식이나 좌표가 잘못되면 예외를 발생시킵니다.
+- [`BuildPortablePath`](KO-Runtime-Helpers-B#helper-be0df3cfc7b5aefb). 좌표, 지도, 거리를 검사합니다. 제외할 칸과 물체, 방향이 있는 이동을 고려하여 이동 가능한 단계로 경로를 만듭니다. 필요하면 게임 스레드에서 검사를 나누어 실행합니다.
 
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-getpatharray3d-명령-구현"></a>
@@ -2631,6 +2646,24 @@ values => CompactGetPathArray3D(values)
 #### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps, maxDistance, avoidMobiles, avoidStatics, allowDoors, allowDiagonal)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
 
 **매개변수:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any), `maxDistance` (Any), `avoidMobiles` (Any), `avoidStatics` (Any), `allowDoors` (Any), `allowDiagonal` (Any)
+
+**결과:** `dynamic` / `Array`.
+
+**호출 시:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](KO-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+
+호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
+
+내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetPathArray3D(values)
+```
+
+#### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps, maxDistance, avoidMobiles, avoidStatics, allowDoors, allowDiagonal, deniedSteps)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**매개변수:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any), `maxDistance` (Any), `avoidMobiles` (Any), `avoidStatics` (Any), `allowDoors` (Any), `allowDiagonal` (Any), `deniedSteps` (Any)
 
 **결과:** `dynamic` / `Array`.
 

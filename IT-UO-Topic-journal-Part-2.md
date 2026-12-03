@@ -44,7 +44,7 @@ Il risultato del comando è un flag numerico: 1 significa una condizione soddisf
 ### Comportamento
 
 - Cerca e Journal/GetJournal/LastJournalMessage salva il testo e i campi di una singola voce nello script corrente. I nuovi messaggi non sostituiscono questi campi. Se un record viene eliminato da un giornale limitato, i campi conservati rimangono, ma LineIndex/GetFoundedTextIndex restituiscono -1. La successiva ricerca o lettura seleziona un'altra voce; una ricerca non riuscita, un indice non valido e la cancellazione tramite questo script reimpostano la selezione.
-- Il limite iniziale è fisso quando viene chiamato, il polling avviene circa ogni 25 ms. L'anticipazione in sé non attiva l'abilità o l'oggetto. LineCount after wait si riferisce all'ultima ricerca.
+- Attende il testo nel diario normale o di sistema. `startTime` indica da dove cercare. Il tempo limite si basa sul tempo trascorso. Gli aggiornamenti del diario risvegliano il client. Il controllo alternativo attende al massimo 25 ms e rispetta il tempo rimanente.
 - Per filtrare solo le stringhe di sistema, utilizzare WaitJournalLineSystem.
 
 <a name="uo-waitjournalline-script-c-autonomi"></a>
@@ -154,6 +154,11 @@ class ScriptScenario
 }
 ```
 
+<a name="uo-waitjournalline-execution"></a>
+### Esecuzione nel motore
+
+- [`WaitJournalLine`](IT-Runtime-Helpers-A#helper-ac3cd057f080e6dd). Attende il testo nel diario normale o di sistema. `startTime` indica da dove cercare. Il tempo limite si basa sul tempo trascorso. Gli aggiornamenti del diario risvegliano il client. Il controllo alternativo attende al massimo 25 ms e rispetta il tempo rimanente.
+
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-waitjournalline-implementazione-del-comando"></a>
 ### Implementazione del comando
@@ -213,7 +218,7 @@ Il risultato del comando è un flag numerico: 1 significa una condizione soddisf
 ### Comportamento
 
 - Cerca e Journal/GetJournal/LastJournalMessage salva il testo e i campi di una singola voce nello script corrente. I nuovi messaggi non sostituiscono questi campi. Se un record viene eliminato da un giornale limitato, i campi conservati rimangono, ma LineIndex/GetFoundedTextIndex restituiscono -1. La successiva ricerca o lettura seleziona un'altra voce; una ricerca non riuscita, un indice non valido e la cancellazione tramite questo script reimpostano la selezione.
-- Il limite iniziale è fisso quando viene chiamato, il polling avviene circa ogni 25 ms. L'anticipazione in sé non attiva l'abilità o l'oggetto. LineCount after wait si riferisce all'ultima ricerca.
+- Attende il testo nel diario normale o di sistema. `startTime` indica da dove cercare. Il tempo limite si basa sul tempo trascorso. Gli aggiornamenti del diario risvegliano il client. Il controllo alternativo attende al massimo 25 ms e rispetta il tempo rimanente.
 - In questo adattamento, System è identificato dal nome dell'autore, senza distinzione tra maiuscole e minuscole; Il team collabora con la rivista generale ClassicUO.
 
 <a name="uo-waitjournallinesystem-script-c-autonomi"></a>
@@ -322,6 +327,11 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<a name="uo-waitjournallinesystem-execution"></a>
+### Esecuzione nel motore
+
+- [`WaitJournalLine`](IT-Runtime-Helpers-A#helper-ac3cd057f080e6dd). Attende il testo nel diario normale o di sistema. `startTime` indica da dove cercare. Il tempo limite si basa sul tempo trascorso. Gli aggiornamenti del diario risvegliano il client. Il controllo alternativo attende al massimo 25 ms e rispetta il tempo rimanente.
 
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-waitjournallinesystem-implementazione-del-comando"></a>

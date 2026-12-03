@@ -20,6 +20,8 @@ The script is executed in the session to which the profile belongs. Closing the 
 <a name="autoload-launch-rules"></a>
 ## AutoLoad launch rules
 
+Regular runs and AutoLoad can reuse a verified compiled script when its code and dependencies are unchanged. Save the file after editing so the next run from disk picks up the new code.
+
 The three checkboxes in the Manager profile and the Full client's C# Scripts IDE options control AutoLoad starts for the selected character. Regular starts from the Scripts panel and the editor's Run button use their own execution settings.
 
 - **Run only one AutoLoad procedure at a time.** While an AutoLoad procedure for the character is preparing, running, paused or stopping, new AutoLoad starts are skipped.

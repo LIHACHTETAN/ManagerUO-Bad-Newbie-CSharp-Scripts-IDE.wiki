@@ -31,7 +31,9 @@ C# Scripts IDE では C# スクリプトを作成、編集、検証、実行で�
 - [編集者とヒント](JA-CSharp-IDE)
 - [C# 言語と標準ライブラリ](JA-CSharp-Language-Manual)
 - [AutoLoadとマネージャー](JA-AutoLoad-and-Macros)
-- [ゲーム API アルファベット順](JA-Runtime-API-Alphabetical-Index)
+<!-- UO-HOME-NAV -->
+- [目的別の UO コマンド](JA-UO-API-by-Topic) — 移動、ターゲット選択、ジャーナルなどの操作。
+- [UO コマンドのアルファベット索引](JA-Runtime-API-Alphabetical-Index) — コマンドの正確な名前で検索できます。
 - [例](JA-Examples-and-Recipes)
 
 ## クライアントとゲームの世界

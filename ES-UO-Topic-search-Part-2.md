@@ -2943,6 +2943,11 @@ class ScriptScenario
 }
 ```
 
+<a name="uo-getworlditems-execution"></a>
+### Ejecución en el motor
+
+- [`CompactGetWorldItems`](ES-Runtime-Helpers-7#helper-7b246506ce8aa342). Recopila los ID de los objetos cargados y aplica filtros y exclusiones. Lee una sola vez la distancia de cada objeto en el suelo. Comprueba la distancia y altura del contenedor una vez para todo su contenido.
+
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-getworlditems-implementación-del-comando"></a>
 ### Implementación del comando

@@ -31,7 +31,9 @@ Full Client — графический клиент Ultima Online на базе 
 - [Редактор и подсказки](RU-CSharp-IDE)
 - [Язык C# и стандартная библиотека](RU-CSharp-Language-Manual)
 - [AutoLoad и менеджер](RU-AutoLoad-and-Macros)
-- [Игровой API по алфавиту](RU-Runtime-API-Alphabetical-Index)
+<!-- UO-HOME-NAV -->
+- [Команды UO по задачам](RU-UO-API-by-Topic) — Движение, выбор цели, журнал и другие действия.
+- [Команды UO по алфавиту](RU-Runtime-API-Alphabetical-Index) — Поиск по точному названию команды.
 - [Примеры](RU-Examples-and-Recipes)
 
 ## Клиент и мир игры

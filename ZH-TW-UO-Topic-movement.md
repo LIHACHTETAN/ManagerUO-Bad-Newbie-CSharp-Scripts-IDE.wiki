@@ -28,7 +28,7 @@
 | ClientPath | [UO.ClientPath](ZH-TW-UO-Topic-profiles-configuration#uo-clientpath) - 客戶端資料夾路徑，不是遊戲路徑；請參閱設定檔和設定。 |
 | Doors | [UO.OpenDoor](ZH-TW-UO-Topic-movement-Part-2#uo-opendoor) · [UO.LastStepQUsedDoor](ZH-TW-UO-Topic-movement#uo-laststepquseddoor) · [UO.moveOpenDoor](ZH-TW-UO-Topic-movement-Part-2#uo-moveopendoor) |
 | Obstacles | [UO.IsWorldCellPassable](ZH-TW-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [UO.SetBadLocation](ZH-TW-UO-Topic-search-Part-2#uo-setbadlocation) · [UO.moveThroughNPC](ZH-TW-UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveThroughCorner](ZH-TW-UO-Topic-movement-Part-2#uo-movethroughcorner) |
-| 運動設定 | [UO.moveCheckStamina](ZH-TW-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](ZH-TW-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](ZH-TW-UO-Topic-movement-Part-2#uo-moveheuristicmult) · UO.moveHiddenObstacleRadius · [UO.moveTurnCost](ZH-TW-UO-Topic-movement-Part-2#uo-moveturncost) · [UO.moveBetweenTwoCorners](ZH-TW-UO-Topic-movement-Part-2#uo-movebetweentwocorners) |
+| 運動設定 | [UO.moveCheckStamina](ZH-TW-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](ZH-TW-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](ZH-TW-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [UO.moveHiddenObstacleRadius](ZH-TW-API-UO-moveHiddenObstacleRadius) · [UO.moveTurnCost](ZH-TW-UO-Topic-movement-Part-2#uo-moveturncost) · [UO.moveBetweenTwoCorners](ZH-TW-UO-Topic-movement-Part-2#uo-movebetweentwocorners) |
 | Predicted X / Y / Z | [UO.PredictedX](ZH-TW-UO-Topic-movement-Part-2#uo-predictedx) · [UO.PredictedY](ZH-TW-UO-Topic-movement-Part-2#uo-predictedy) · [UO.PredictedZ](ZH-TW-UO-Topic-movement-Part-2#uo-predictedz) |
 | 運動計時器 | [UO.GetRunMountTimer](ZH-TW-UO-Topic-movement#uo-getrunmounttimer) · [UO.GetRunUnMountTimer](ZH-TW-UO-Topic-movement#uo-getrununmounttimer) · [UO.GetWalkMountTimer](ZH-TW-UO-Topic-movement#uo-getwalkmounttimer) · [UO.GetWalkUnmountTimer](ZH-TW-UO-Topic-movement#uo-getwalkunmounttimer) · [UO.SetRunMountTimer](ZH-TW-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [UO.SetRunUnmountTimer](ZH-TW-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [UO.SetWalkMountTimer](ZH-TW-UO-Topic-movement-Part-2#uo-setwalkmounttimer) · [UO.SetWalkUnmountTimer](ZH-TW-UO-Topic-movement-Part-2#uo-setwalkunmounttimer) |
 
@@ -52,7 +52,7 @@
 
 ### 運動設定
 
-[UO.moveBetweenTwoCorners](ZH-TW-UO-Topic-movement-Part-2#uo-movebetweentwocorners) · [UO.moveCheckStamina](ZH-TW-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](ZH-TW-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](ZH-TW-UO-Topic-movement-Part-2#uo-moveheuristicmult) · UO.moveHiddenObstacleRadius · [UO.moveOpenDoor](ZH-TW-UO-Topic-movement-Part-2#uo-moveopendoor) · [UO.moveThroughCorner](ZH-TW-UO-Topic-movement-Part-2#uo-movethroughcorner) · [UO.moveThroughNPC](ZH-TW-UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveTurnCost](ZH-TW-UO-Topic-movement-Part-2#uo-moveturncost)
+[UO.moveBetweenTwoCorners](ZH-TW-UO-Topic-movement-Part-2#uo-movebetweentwocorners) · [UO.moveCheckStamina](ZH-TW-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](ZH-TW-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](ZH-TW-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [UO.moveHiddenObstacleRadius](ZH-TW-API-UO-moveHiddenObstacleRadius) · [UO.moveOpenDoor](ZH-TW-UO-Topic-movement-Part-2#uo-moveopendoor) · [UO.moveThroughCorner](ZH-TW-UO-Topic-movement-Part-2#uo-movethroughcorner) · [UO.moveThroughNPC](ZH-TW-UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveTurnCost](ZH-TW-UO-Topic-movement-Part-2#uo-moveturncost)
 
 ### 預測 X / Y / Z
 
@@ -2373,6 +2373,7 @@ dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object
 dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles, object? avoidStatics);
 dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles, object? avoidStatics, object? allowDoors);
 dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles, object? avoidStatics, object? allowDoors, object? allowDiagonal);
+dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles, object? avoidStatics, object? allowDoors, object? allowDiagonal, object? deniedSteps);
 ```
 
 使用高度控制和附加濾波器計算世界上兩點之間的完整路徑的陣列。
@@ -2397,6 +2398,13 @@ dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object
 - `avoidStatics` - true 排除具有任何靜態條目的單元格，即使是可遍歷的或處於不同高度的單元格。預設為false。這是嚴格的過濾，而不僅僅是禁止不可逾越的圍牆。
 - `allowDoors` - true 允許透過找到的門磚進行試探性路徑，即使關閉的門未通過正常檢查。預設為false。門打不開；執行期間必須再次檢查訪問、Z 和磁導率。
 - `allowDiagonal` - true/缺席允許八個方向進行角度檢查； false - 只有四個前進方向。
+- `deniedSteps` — 本次計算要排除的單向步伐。每列包含五個整數：`[x, y, z, nextX, nextY]`。X/Y 為 0 至 65535，Z 為 −128 至 127，下一格必須相鄰。若地圖允許，仍可反向通過。空陣列不增加限制。
+
+```csharp
+var deniedSteps = new[] { new[] { 100, 100, 0, 101, 100 } };
+object? path = UO.GetPathArray3D(100, 100, 0, 102, 100, 0, 0, 0, 0, false,
+    32, 12, false, true, false, true, deniedSteps);
+```
 
 <a name="uo-getpatharray3d-傳回值"></a>
 ### 傳回值
@@ -2516,6 +2524,13 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<a name="uo-getpatharray3d-execution"></a>
+### 引擎執行流程
+
+- [`CompactGetPathArray3D`](ZH-TW-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3). 將路徑參數轉換成內部值。提供 `deniedSteps` 時，驗證陣列並交給路徑搜尋。
+- [`ReadDeniedPathSteps`](ZH-TW-Runtime-Helpers-F#helper-denied-path-steps). 將單向步伐轉成無重複的集合。每一步都要連接起點與相鄰格。無效的列格式或座標會引發例外。
+- [`BuildPortablePath`](ZH-TW-Runtime-Helpers-B#helper-be0df3cfc7b5aefb). 檢查座標、地圖與距離，並用允許的步伐規劃路線，排除禁行格、物品和單向步伐。需要時在遊戲執行緒分批執行檢查。
 
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-getpatharray3d-命令實作"></a>
@@ -2641,6 +2656,24 @@ values => CompactGetPathArray3D(values)
 #### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps, maxDistance, avoidMobiles, avoidStatics, allowDoors, allowDiagonal)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
 
 **參數:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any), `maxDistance` (Any), `avoidMobiles` (Any), `avoidStatics` (Any), `allowDoors` (Any), `allowDiagonal` (Any)
+
+**結果:** `dynamic` / `Array`.
+
+**呼叫時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](ZH-TW-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+
+呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
+
+內部實作程式碼，不能作為獨立腳本執行。
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetPathArray3D(values)
+```
+
+#### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps, maxDistance, avoidMobiles, avoidStatics, allowDoors, allowDiagonal, deniedSteps)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**參數:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any), `maxDistance` (Any), `avoidMobiles` (Any), `avoidStatics` (Any), `allowDoors` (Any), `allowDiagonal` (Any), `deniedSteps` (Any)
 
 **結果:** `dynamic` / `Array`.
 

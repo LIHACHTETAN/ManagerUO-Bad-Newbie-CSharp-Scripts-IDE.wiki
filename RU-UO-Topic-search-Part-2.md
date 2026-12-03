@@ -2943,6 +2943,11 @@ class ScriptScenario
 }
 ```
 
+<a name="uo-getworlditems-execution"></a>
+### Выполнение в движке
+
+- [`CompactGetWorldItems`](RU-Runtime-Helpers-7#helper-7b246506ce8aa342). Собирает идентификаторы загруженных предметов. Применяет фильтры и исключения, один раз измеряет расстояние до каждого нужного предмета и один раз проверяет расстояние и высоту контейнера для всего содержимого.
+
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-getworlditems-реализация-команды"></a>
 ### Реализация команды

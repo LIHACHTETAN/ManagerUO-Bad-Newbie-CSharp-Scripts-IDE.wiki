@@ -4079,94 +4079,67 @@ private bool WaitForMoveConfirmation(int id, int originalQuantity, int expectedM
 <a id="helper-ac3cd057f080e6dd"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.WaitJournalLine`
 
-Performs the displayed calls and state updates.
+Waits for text in the ordinary or system journal. `startTime` sets the start of the search. The timeout uses elapsed time and is unaffected by system clock adjustments. Journal changes wake the client, with fallback polling capped at 25 ms and at the time remaining.
 
-**Parameters:** `InjectionValue[] arguments, bool systemOnly`
+**Parameters**
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2538`.
+`arguments` (`startTime`, `str`, `maxWaitTimeMS`), `systemOnly` (`bool`)
 
-`private InjectionValue WaitJournalLine(InjectionValue[] arguments, bool systemOnly)`
+**Result**
 
-**Result:** `InjectionValue`.
+A match flag. A matching line becomes the selected entry, and an expired timeout returns 0.
 
-**Conditions:**
+**Source**
 
-- `result > 0`
-- `timeout > 0 && timeSource.Now >= deadline`
+`Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2613`
 
-**Calls:**
+**Calls**
 
-- `arguments[1].ToString`
-- `Math.Max`
-- `NumberConversions.ToInt`
 - `GetJournalStartAge`
-- `timeSource.Now.AddMilliseconds`
-- `Math.Min`
-- `bridge.InJournalSystemBetweenTimes`
-- `bridge.InJournalBetweenTimes`
+- `ObserveJournalChanges`
+- `bridge.InJournalBetweenTimes / bridge.InJournalSystemBetweenTimes`
 - `SelectJournalSearchResult`
-- `bridge.Wait`
+- `WaitForJournalChanges / bridge.Wait`
 
-Internal implementation code; this is not a standalone script.
+Internal implementation
 
 ```csharp INTERNALIMPLEMENTATION
 private InjectionValue WaitJournalLine(InjectionValue[] arguments, bool systemOnly)
+{
+    string pattern = arguments.Length > 1 ? arguments[1].ToString() : string.Empty;
+    int timeout = arguments.Length > 2 ? Math.Max(0, NumberConversions.ToInt(arguments[2])) : 0;
+    int startAge = GetJournalStartAge(arguments.Length > 0 ? arguments[0] : InjectionValue.Zero);
+    DateTime startedAt = timeSource.Now;
+    TimeSpan waitStarted = timeSource.SinceStart;
+    var journalWait = timeSource is RealTimeSource ? bridge as IApiJournalWait : null;
 
+    do
+    {
+        var changed = journalWait?.ObserveJournalChanges();
+        int currentStartAge = (int)Math.Min(int.MaxValue,
+            startAge + Math.Max(0d, (timeSource.Now - startedAt).TotalMilliseconds));
+        int result = systemOnly
+            ? bridge.InJournalSystemBetweenTimes(pattern, currentStartAge, 0, -1)
+            : bridge.InJournalBetweenTimes(pattern, currentStartAge, 0, -1);
+        SelectJournalSearchResult(result, pattern, ignoreCase: true);
+        if (result > 0)
         {
-
-            string pattern = arguments.Length > 1 ? arguments[1].ToString() : string.Empty;
-
-            int timeout = arguments.Length > 2 ? Math.Max(0, NumberConversions.ToInt(arguments[2])) : 0;
-
-            int startAge = GetJournalStartAge(arguments.Length > 0 ? arguments[0] : InjectionValue.Zero);
-
-            DateTime startedAt = timeSource.Now;
-
-            DateTime deadline = timeSource.Now.AddMilliseconds(timeout);
-
-
-
-            do
-
-            {
-
-                int currentStartAge = (int)Math.Min(int.MaxValue,
-
-                    startAge + Math.Max(0d, (timeSource.Now - startedAt).TotalMilliseconds));
-
-                int result = systemOnly
-
-                    ? bridge.InJournalSystemBetweenTimes(pattern, currentStartAge, 0, -1)
-
-                    : bridge.InJournalBetweenTimes(pattern, currentStartAge, 0, -1);
-
-                SelectJournalSearchResult(result, pattern, ignoreCase: true);
-
-                if (result > 0)
-
-                {
-
-                    return InjectionValue.True;
-
-                }
-
-                if (timeout > 0 && timeSource.Now >= deadline)
-
-                {
-
-                    return InjectionValue.False;
-
-                }
-
-                bridge.Wait(25);
-
-            }
-
-            while (true);
-
+            return InjectionValue.True;
         }
+        double remaining = timeout - (timeSource.SinceStart - waitStarted).TotalMilliseconds;
+        if (timeout != 0 && remaining <= 0)
+        {
+            return InjectionValue.False;
+        }
+        int wait = timeout == 0 ? -1 : (int)Math.Min(int.MaxValue, Math.Ceiling(remaining));
+        if (changed != null)
+            journalWait.WaitForJournalChanges(changed, wait);
+        else
+            bridge.Wait(wait < 0 ? 25 : Math.Min(25, wait));
+    }
+    while (true);
+}
 ```
-
 
 <a id="helper-a9bda87af54bd258"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.WaitTargetTile`

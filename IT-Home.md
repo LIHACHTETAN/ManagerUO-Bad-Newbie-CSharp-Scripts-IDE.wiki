@@ -31,7 +31,9 @@ C# Scripts IDE consente di creare, modificare, verificare ed eseguire script C#.
 - [Editor e suggerimenti](IT-CSharp-IDE)
 - [C# libreria lingua e standard](IT-CSharp-Language-Manual)
 - [AutoLoad e direttore](IT-AutoLoad-and-Macros)
-- [Gioco API in ordine alfabetico](IT-Runtime-API-Alphabetical-Index)
+<!-- UO-HOME-NAV -->
+- [Comandi UO per attività](IT-UO-API-by-Topic) — Movimento, bersagli, diario e altre attività.
+- [Comandi UO dalla A alla Z](IT-Runtime-API-Alphabetical-Index) — Cerca un comando per nome esatto.
 - [Esempi](IT-Examples-and-Recipes)
 
 ## Client e mondo di gioco

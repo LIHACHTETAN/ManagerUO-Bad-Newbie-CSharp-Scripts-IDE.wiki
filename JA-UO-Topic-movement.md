@@ -28,7 +28,7 @@
 | ClientPath | [UO.ClientPath](JA-UO-Topic-profiles-configuration#uo-clientpath) - ゲームルートではなく、クライアントフォルダーへのパス。 「プロファイルと設定」を参照してください。 |
 | Doors | [UO.OpenDoor](JA-UO-Topic-movement-Part-2#uo-opendoor) · [UO.LastStepQUsedDoor](JA-UO-Topic-movement#uo-laststepquseddoor) · [UO.moveOpenDoor](JA-UO-Topic-movement-Part-2#uo-moveopendoor) |
 | Obstacles | [UO.IsWorldCellPassable](JA-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [UO.SetBadLocation](JA-UO-Topic-search-Part-2#uo-setbadlocation) · [UO.moveThroughNPC](JA-UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveThroughCorner](JA-UO-Topic-movement-Part-2#uo-movethroughcorner) |
-|動作設定 | [UO.moveCheckStamina](JA-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](JA-UO-Topic-movement-Part-2#uo-moveexitondisconnect) ​​· [UO.moveHeuristicMult](JA-UO-Topic-movement-Part-2#uo-moveheuristicmult) · UO.moveHiddenObstacleRadius · [UO.moveTurnCost](JA-UO-Topic-movement-Part-2#uo-moveturncost) · [UO.moveBetweenTwoCorners](JA-UO-Topic-movement-Part-2#uo-movebetweentwocorners) |
+|動作設定 | [UO.moveCheckStamina](JA-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](JA-UO-Topic-movement-Part-2#uo-moveexitondisconnect) ​​· [UO.moveHeuristicMult](JA-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [UO.moveHiddenObstacleRadius](JA-API-UO-moveHiddenObstacleRadius) · [UO.moveTurnCost](JA-UO-Topic-movement-Part-2#uo-moveturncost) · [UO.moveBetweenTwoCorners](JA-UO-Topic-movement-Part-2#uo-movebetweentwocorners) |
 | Predicted X / Y / Z | [UO.PredictedX](JA-UO-Topic-movement-Part-2#uo-predictedx) · [UO.PredictedY](JA-UO-Topic-movement-Part-2#uo-predictedy) · [UO.PredictedZ](JA-UO-Topic-movement-Part-2#uo-predictedz) |
 |移動タイマー | [UO.GetRunMountTimer](JA-UO-Topic-movement#uo-getrunmounttimer) · [UO.GetRunUnMountTimer](JA-UO-Topic-movement#uo-getrununmounttimer) · [UO.GetWalkMountTimer](JA-UO-Topic-movement#uo-getwalkmounttimer) · [UO.GetWalkUnmountTimer](JA-UO-Topic-movement#uo-getwalkunmounttimer) · [UO.SetRunMountTimer](JA-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [UO.SetRunUnmountTimer](JA-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [UO.SetWalkMountTimer](JA-UO-Topic-movement-Part-2#uo-setwalkmounttimer) · [UO.SetWalkUnmountTimer](JA-UO-Topic-movement-Part-2#uo-setwalkunmounttimer) |
 
@@ -52,7 +52,7 @@
 
 ### 動作設定
 
-[UO.moveBetweenTwoCorners](JA-UO-Topic-movement-Part-2#uo-movebetweentwocorners) · [UO.moveCheckStamina](JA-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](JA-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](JA-UO-Topic-movement-Part-2#uo-moveheuristicmult) · UO.moveHiddenObstacleRadius · [UO.moveOpenDoor](JA-UO-Topic-movement-Part-2#uo-moveopendoor) · [UO.moveThroughCorner](JA-UO-Topic-movement-Part-2#uo-movethroughcorner) · [UO.moveThroughNPC](JA-UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveTurnCost](JA-UO-Topic-movement-Part-2#uo-moveturncost)
+[UO.moveBetweenTwoCorners](JA-UO-Topic-movement-Part-2#uo-movebetweentwocorners) · [UO.moveCheckStamina](JA-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](JA-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](JA-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [UO.moveHiddenObstacleRadius](JA-API-UO-moveHiddenObstacleRadius) · [UO.moveOpenDoor](JA-UO-Topic-movement-Part-2#uo-moveopendoor) · [UO.moveThroughCorner](JA-UO-Topic-movement-Part-2#uo-movethroughcorner) · [UO.moveThroughNPC](JA-UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveTurnCost](JA-UO-Topic-movement-Part-2#uo-moveturncost)
 
 ### 予測 X / Y / Z
 
@@ -2373,6 +2373,7 @@ dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object
 dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles, object? avoidStatics);
 dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles, object? avoidStatics, object? allowDoors);
 dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles, object? avoidStatics, object? allowDoors, object? allowDiagonal);
+dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles, object? avoidStatics, object? allowDoors, object? allowDiagonal, object? deniedSteps);
 ```
 
 高さ制御と追加のフィルターを使用して、世界の 2 点間の完全なパスの配列を計算します。
@@ -2397,6 +2398,13 @@ dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object
 - `avoidStatics` - true は、移動可能または異なる高さであっても、静的エントリを持つセルを除外します。デフォルトはfalseです。これは厳格なフィルターであり、単に通行できない壁を禁止するものではありません。
 - `allowDoors` - true は、閉じたドアが通常のチェックに合格しなかった場合でも、見つかったドア タイルを通過する暫定的なパスを許可します。デフォルトはfalseです。ドアは開きません。アクセス、Z、透磁率は実行中に再度チェックする必要があります。
 - `allowDiagonal` - true/なしでは、角度チェック付きで 8 方向が許可されます。 false - 前進方向は 4 つだけです。
+- `deniedSteps` — この計算で除外する方向付きの移動です。各行は 5 個の整数 `[x, y, z, nextX, nextY]` で指定します。X/Y は 0～65535、Z は −128～127 で、移動先は隣接マスです。マップ上で許可されていれば逆方向には移動できます。空の配列は制限を追加しません。
+
+```csharp
+var deniedSteps = new[] { new[] { 100, 100, 0, 101, 100 } };
+object? path = UO.GetPathArray3D(100, 100, 0, 102, 100, 0, 0, 0, 0, false,
+    32, 12, false, true, false, true, deniedSteps);
+```
 
 <a name="uo-getpatharray3d-戻り値"></a>
 ### 戻り値
@@ -2516,6 +2524,13 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<a name="uo-getpatharray3d-execution"></a>
+### エンジン内の実行
+
+- [`CompactGetPathArray3D`](JA-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3). 経路検索の引数を内部値へ変換します。`deniedSteps` が指定された場合は配列を検証し、探索へ渡します。
+- [`ReadDeniedPathSteps`](JA-Runtime-Helpers-F#helper-denied-path-steps). 方向付きの移動を重複のない集合に変換します。各移動は開始位置と隣接マスを結びます。形式や座標が無効なら例外を返します。
+- [`BuildPortablePath`](JA-Runtime-Helpers-B#helper-be0df3cfc7b5aefb). 座標、マップ、距離を確認します。除外マス、物体、方向付き移動を考慮し、進める手順から経路を作ります。必要に応じてゲームスレッドで確認を分割します。
 
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-getpatharray3d-コマンドの実装"></a>
@@ -2641,6 +2656,24 @@ values => CompactGetPathArray3D(values)
 #### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps, maxDistance, avoidMobiles, avoidStatics, allowDoors, allowDiagonal)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
 
 **引数:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any), `maxDistance` (Any), `avoidMobiles` (Any), `avoidStatics` (Any), `allowDoors` (Any), `allowDiagonal` (Any)
+
+**結果:** `dynamic` / `Array`.
+
+**呼び出し時:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](JA-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+
+呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
+
+内部実装のコードです。単独のスクリプトとして実行できません。
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetPathArray3D(values)
+```
+
+#### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps, maxDistance, avoidMobiles, avoidStatics, allowDoors, allowDiagonal, deniedSteps)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**引数:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any), `maxDistance` (Any), `avoidMobiles` (Any), `avoidStatics` (Any), `allowDoors` (Any), `allowDiagonal` (Any), `deniedSteps` (Any)
 
 **結果:** `dynamic` / `Array`.
 

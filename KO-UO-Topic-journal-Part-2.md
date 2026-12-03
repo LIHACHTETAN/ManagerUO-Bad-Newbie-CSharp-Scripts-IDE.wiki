@@ -44,7 +44,7 @@ bool - true 텍스트가 발견되면 false 일치하지 않고 긍정적인 시
 ### 동작
 
 - 검색 및 Journal/GetJournal/LastJournalMessage는 현재 스크립트에서 단일 항목의 텍스트와 필드를 저장합니다. 새 메시지는 이 필드를 대체하지 않습니다. 제한된 저널에서 레코드가 제거되면 유지된 필드는 유지되지만 LineIndex/GetFoundedTextIndex는 -1를 반환합니다. 다음 검색 또는 읽기에서는 다른 항목이 선택됩니다. 실패한 검색, 잘못된 색인 및 이 스크립트를 통한 삭제는 선택을 재설정합니다.
-- 호출 시 초기 경계는 고정되며 폴링은 대략 25ms마다 발생합니다. 기대 자체가 스킬이나 아이템을 발동시키지는 않습니다. LineCount 대기 후 마지막 검색을 의미합니다.
+- 일반 또는 시스템 저널에서 텍스트를 기다립니다. `startTime`은 검색 시작점입니다. 제한 시간은 경과 시간으로 계산합니다. 저널이 바뀌면 클라이언트가 깨어납니다. 대체 조회는 최대 25밀리초이며 남은 시간을 넘지 않습니다.
 - 시스템 문자열만 필터링하려면 WaitJournalLineSystem를 사용하세요.
 
 <a name="uo-waitjournalline-독립-실행-c-스크립트"></a>
@@ -154,6 +154,11 @@ class ScriptScenario
 }
 ```
 
+<a name="uo-waitjournalline-execution"></a>
+### 엔진 실행 과정
+
+- [`WaitJournalLine`](KO-Runtime-Helpers-A#helper-ac3cd057f080e6dd). 일반 또는 시스템 저널에서 텍스트를 기다립니다. `startTime`은 검색 시작점입니다. 제한 시간은 경과 시간으로 계산합니다. 저널이 바뀌면 클라이언트가 깨어납니다. 대체 조회는 최대 25밀리초이며 남은 시간을 넘지 않습니다.
+
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-waitjournalline-명령-구현"></a>
 ### 명령 구현
@@ -213,7 +218,7 @@ bool - true 텍스트가 발견되면 false 일치하지 않고 긍정적인 시
 ### 동작
 
 - 검색 및 Journal/GetJournal/LastJournalMessage는 현재 스크립트에서 단일 항목의 텍스트와 필드를 저장합니다. 새 메시지는 이 필드를 대체하지 않습니다. 제한된 저널에서 레코드가 제거되면 유지된 필드는 유지되지만 LineIndex/GetFoundedTextIndex는 -1를 반환합니다. 다음 검색 또는 읽기에서는 다른 항목이 선택됩니다. 실패한 검색, 잘못된 색인 및 이 스크립트를 통한 삭제는 선택을 재설정합니다.
-- 호출 시 초기 경계는 고정되며 폴링은 대략 25ms마다 발생합니다. 기대 자체가 스킬이나 아이템을 발동시키지는 않습니다. LineCount 대기 후 마지막 검색을 의미합니다.
+- 일반 또는 시스템 저널에서 텍스트를 기다립니다. `startTime`은 검색 시작점입니다. 제한 시간은 경과 시간으로 계산합니다. 저널이 바뀌면 클라이언트가 깨어납니다. 대체 조회는 최대 25밀리초이며 남은 시간을 넘지 않습니다.
 - 이 적응에서 시스템은 대소문자를 구분하지 않고 작성자 이름으로 식별됩니다. 이 명령은 일반 저널 ClassicUO에서 작동합니다.
 
 <a name="uo-waitjournallinesystem-독립-실행-c-스크립트"></a>
@@ -322,6 +327,11 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<a name="uo-waitjournallinesystem-execution"></a>
+### 엔진 실행 과정
+
+- [`WaitJournalLine`](KO-Runtime-Helpers-A#helper-ac3cd057f080e6dd). 일반 또는 시스템 저널에서 텍스트를 기다립니다. `startTime`은 검색 시작점입니다. 제한 시간은 경과 시간으로 계산합니다. 저널이 바뀌면 클라이언트가 깨어납니다. 대체 조회는 최대 25밀리초이며 남은 시간을 넘지 않습니다.
 
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-waitjournallinesystem-명령-구현"></a>

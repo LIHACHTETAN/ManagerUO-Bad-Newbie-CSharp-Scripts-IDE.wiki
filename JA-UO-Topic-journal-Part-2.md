@@ -44,7 +44,7 @@ dynamic UO.WaitJournalLine(object? startTime, object? str, object? maxWaitTimeMS
 ### 動作
 
 - Search and Journal/GetJournal/LastJournalMessage は、現在のスクリプト内の 1 つのエントリのテキストとフィールドを保存します。新しいメッセージはこれらのフィールドを置き換えません。レコードが制限付きジャーナルから削除された場合、保持されたフィールドは残りますが、LineIndex/GetFoundedTextIndex は -1 を返します。次の検索または読み取りでは、別のエントリが選択されます。検索の失敗、インデックスの無効、およびこのスクリプトによるクリアにより、選択がリセットされます。
-- 初期境界は呼び出されたときに固定され、ポーリングはほぼ 25 ミリ秒ごとに行われます。期待自体はスキルやアイテムをトリガーしません。待機後のLineCountは最後の検索を指します。
+- 通常またはシステムのジャーナルで文字列を待ちます。`startTime` は検索開始位置です。制限時間は経過時間で測ります。ジャーナルの変更でクライアントが再開します。予備の確認は最長 25 ミリ秒で、残り時間を超えません。
 - システム文字列のみをフィルタリングするには、WaitJournalLineSystem を使用します。
 
 <a name="uo-waitjournalline-単独で実行できる-c-スクリプト"></a>
@@ -154,6 +154,11 @@ class ScriptScenario
 }
 ```
 
+<a name="uo-waitjournalline-execution"></a>
+### エンジン内の実行
+
+- [`WaitJournalLine`](JA-Runtime-Helpers-A#helper-ac3cd057f080e6dd). 通常またはシステムのジャーナルで文字列を待ちます。`startTime` は検索開始位置です。制限時間は経過時間で測ります。ジャーナルの変更でクライアントが再開します。予備の確認は最長 25 ミリ秒で、残り時間を超えません。
+
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-waitjournalline-コマンドの実装"></a>
 ### コマンドの実装
@@ -213,7 +218,7 @@ dynamic UO.WaitJournalLineSystem(object? startTime, object? str, object? maxWait
 ### 動作
 
 - Search and Journal/GetJournal/LastJournalMessage は、現在のスクリプト内の 1 つのエントリのテキストとフィールドを保存します。新しいメッセージはこれらのフィールドを置き換えません。レコードが制限付きジャーナルから削除された場合、保持されたフィールドは残りますが、LineIndex/GetFoundedTextIndex は -1 を返します。次の検索または読み取りでは、別のエントリが選択されます。検索の失敗、インデックスの無効、およびこのスクリプトによるクリアにより、選択がリセットされます。
-- 初期境界は呼び出されたときに固定され、ポーリングはほぼ 25 ミリ秒ごとに行われます。期待自体はスキルやアイテムをトリガーしません。待機後のLineCountは最後の検索を指します。
+- 通常またはシステムのジャーナルで文字列を待ちます。`startTime` は検索開始位置です。制限時間は経過時間で測ります。ジャーナルの変更でクライアントが再開します。予備の確認は最長 25 ミリ秒で、残り時間を超えません。
 - この翻案では、システムは作成者の名前によって識別されます (大文字と小文字は区別されません)。チームは総合ジャーナル ClassicUO と協力しています。
 
 <a name="uo-waitjournallinesystem-単独で実行できる-c-スクリプト"></a>
@@ -322,6 +327,11 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<a name="uo-waitjournallinesystem-execution"></a>
+### エンジン内の実行
+
+- [`WaitJournalLine`](JA-Runtime-Helpers-A#helper-ac3cd057f080e6dd). 通常またはシステムのジャーナルで文字列を待ちます。`startTime` は検索開始位置です。制限時間は経過時間で測ります。ジャーナルの変更でクライアントが再開します。予備の確認は最長 25 ミリ秒で、残り時間を超えません。
 
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-waitjournallinesystem-コマンドの実装"></a>

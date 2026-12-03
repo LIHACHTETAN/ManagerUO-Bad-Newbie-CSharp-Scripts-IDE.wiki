@@ -2943,6 +2943,11 @@ class ScriptScenario
 }
 ```
 
+<a name="uo-getworlditems-execution"></a>
+### Engine execution
+
+- [`CompactGetWorldItems`](EN-Runtime-Helpers-7#helper-7b246506ce8aa342). Collects loaded item IDs. Applies the filters and ignore rules, reads each required ground distance once, and checks container distance and height once for its contents.
+
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-getworlditems-command-implementation"></a>
 ### Command implementation

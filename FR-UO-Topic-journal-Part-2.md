@@ -44,7 +44,7 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 ### Comportement
 
 - Recherche et Journal/GetJournal/LastJournalMessage enregistrent le texte et les champs d'une seule entrée dans le script actuel. Les nouveaux messages ne remplacent pas ces champs. Si un enregistrement est expulsé d'un journal limité, les champs conservés restent, mais LineIndex/GetFoundedTextIndex renvoie -1. La recherche ou la lecture suivante sélectionne une autre entrée ; une recherche infructueuse, un index invalide et un effacement via ce script réinitialisent la sélection.
-- La limite initiale est fixée lors de l'appel, l'interrogation a lieu environ toutes les 25 ms. L'anticipation elle-même ne déclenche pas la compétence ou l'objet. LineCount après attente fait référence à la dernière recherche.
+- Attend un texte dans le journal normal ou système. `startTime` fixe le début de la recherche. Le délai dépend du temps écoulé et reste stable lors des changements d’horloge. Une mise à jour du journal réveille le client. Le contrôle de secours attend au plus 25 ms sans dépasser le délai restant.
 - Pour filtrer uniquement les chaînes système, utilisez WaitJournalLineSystem.
 
 <a name="uo-waitjournalline-scripts-c-autonomes"></a>
@@ -154,6 +154,11 @@ class ScriptScenario
 }
 ```
 
+<a name="uo-waitjournalline-execution"></a>
+### Exécution dans le moteur
+
+- [`WaitJournalLine`](FR-Runtime-Helpers-A#helper-ac3cd057f080e6dd). Attend un texte dans le journal normal ou système. `startTime` fixe le début de la recherche. Le délai dépend du temps écoulé et reste stable lors des changements d’horloge. Une mise à jour du journal réveille le client. Le contrôle de secours attend au plus 25 ms sans dépasser le délai restant.
+
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-waitjournalline-implémentation-de-la-commande"></a>
 ### Implémentation de la commande
@@ -213,7 +218,7 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 ### Comportement
 
 - Recherche et Journal/GetJournal/LastJournalMessage enregistrent le texte et les champs d'une seule entrée dans le script actuel. Les nouveaux messages ne remplacent pas ces champs. Si un enregistrement est expulsé d'un journal limité, les champs conservés restent, mais LineIndex/GetFoundedTextIndex renvoie -1. La recherche ou la lecture suivante sélectionne une autre entrée ; une recherche infructueuse, un index invalide et un effacement via ce script réinitialisent la sélection.
-- La limite initiale est fixée lors de l'appel, l'interrogation a lieu environ toutes les 25 ms. L'anticipation elle-même ne déclenche pas la compétence ou l'objet. LineCount après attente fait référence à la dernière recherche.
+- Attend un texte dans le journal normal ou système. `startTime` fixe le début de la recherche. Le délai dépend du temps écoulé et reste stable lors des changements d’horloge. Une mise à jour du journal réveille le client. Le contrôle de secours attend au plus 25 ms sans dépasser le délai restant.
 - Dans cette adaptation, System est identifié par le nom de l'auteur, sans tenir compte de la casse ; L'équipe travaille avec la revue généraliste ClassicUO.
 
 <a name="uo-waitjournallinesystem-scripts-c-autonomes"></a>
@@ -322,6 +327,11 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<a name="uo-waitjournallinesystem-execution"></a>
+### Exécution dans le moteur
+
+- [`WaitJournalLine`](FR-Runtime-Helpers-A#helper-ac3cd057f080e6dd). Attend un texte dans le journal normal ou système. `startTime` fixe le début de la recherche. Le délai dépend du temps écoulé et reste stable lors des changements d’horloge. Une mise à jour du journal réveille le client. Le contrôle de secours attend au plus 25 ms sans dépasser le délai restant.
 
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-waitjournallinesystem-implémentation-de-la-commande"></a>

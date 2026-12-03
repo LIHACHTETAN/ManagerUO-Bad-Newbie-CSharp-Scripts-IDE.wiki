@@ -20,6 +20,8 @@ El script se ejecuta en la sesión a la que pertenece el perfil. Cerrar la vista
 <a name="autoload-launch-rules"></a>
 ## Reglas de inicio de AutoLoad
 
+La ejecución normal y AutoLoad pueden reutilizar un script compilado y verificado si su código y sus dependencias siguen iguales. Guarda el archivo después de editarlo para que el próximo inicio desde el disco use el código nuevo.
+
 Las tres casillas del perfil de Manager y de las opciones de C# Scripts IDE del cliente Full controlan los inicios de AutoLoad para el personaje seleccionado. Los inicios normales del panel de scripts y del botón Run del editor usan su propia configuración de ejecución.
 
 - **Una sola función de AutoLoad a la vez.** Mientras una función de AutoLoad del personaje se prepara, se ejecuta, está en pausa o se detiene, se omiten los nuevos inicios de AutoLoad.

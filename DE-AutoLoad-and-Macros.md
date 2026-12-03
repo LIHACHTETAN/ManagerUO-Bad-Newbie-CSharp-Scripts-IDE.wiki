@@ -20,6 +20,8 @@ Das Skript wird in der Sitzung ausgeführt, zu der das Profil gehört. Das Schli
 <a name="autoload-launch-rules"></a>
 ## Startregeln für AutoLoad
 
+Normale Starts und AutoLoad können eine geprüfte kompilierte Version wiederverwenden, wenn Code und Abhängigkeiten gleich geblieben sind. Speichere Änderungen, damit beim nächsten Start von der Festplatte der neue Code verwendet wird.
+
 Die drei Kontrollkästchen im Manager-Profil und in den Optionen von C# Scripts IDE des Full-Clients steuern AutoLoad-Starts für den ausgewählten Charakter. Reguläre Starts im Bereich „Skripte“ oder über Run im Editor verwenden ihre eigenen Ausführungseinstellungen.
 
 - **Nur eine AutoLoad-Prozedur gleichzeitig.** Während eine AutoLoad-Prozedur des Charakters vorbereitet wird, läuft, pausiert oder beendet wird, werden neue AutoLoad-Starts übersprungen.

@@ -1694,167 +1694,89 @@ public int CheckLag(InjectionValue timeout, InjectionValue retries)
 <a id="helper-7b246506ce8aa342"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`
 
-Esegue le chiamate e le modifiche di stato mostrate.
+Raccoglie gli ID degli oggetti caricati applicando filtri ed esclusioni. Legge una sola volta la distanza di ciascun oggetto a terra. Distanza e altezza del contenitore si controllano una volta per tutto il contenuto.
 
-**Parametri:** `InjectionValue[] values`
+**Parametri**
 
-**Origine:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4969`.
+`values` (`type`, `color`, `distance`, `container`, `nearest`, `maxZ`)
 
-`private InjectionValue CompactGetWorldItems(InjectionValue[] values)`
+**Risultato**
 
-**Risultato:** `InjectionValue`.
+Array degli ID degli oggetti. Un array vuoto indica che non ci sono corrispondenze o che il contenitore non è disponibile.
 
-**Condizioni:**
+**Origine**
 
-- `values.Length > 3 && !TryResolveWorldItemQueryContainer(values[3], out container)`
-- `nearest`
+`Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5038`
 
-**Chiamate:**
+**Chiamate**
 
 - `ResolveType`
-- `NumberConversions.ToInt`
 - `ResolveCompactDistance`
-- `bridge.GetFindDistance`
 - `TryResolveWorldItemQueryContainer`
-- `Array.Empty<InjectionValue>`
-- `ToBoolean`
 - `ResolveCompactMaxZ`
-- `bridge.GetFindVertical`
-- `bridge.GetContent`
-- `bridge.GetWorldItems`
-- `bridge.GetIgnoreList`
-- `state.IgnoreTypeLists.FilterFor`
-- `bridge.GetZ`
-- `source
+- `bridge.GetContent / bridge.GetWorldItems`
+- `bridge.GetIgnoreList / MatchesIgnoredType`
+- `bridge.GetGraphics / bridge.GetColor / bridge.GetDistance / bridge.GetZ`
+- `List.Sort`
 
-                .Where(id => (!ignored.Contains(id) && !MatchesIgnoredType(id, ignoredTypes)))
-
-                .Where(id => type < 0 || type == 0xFFFF || bridge.GetGraphics(id) == type)
-
-                .Where(id => color < 0 || color == 0xFFFF || bridge.GetColor(id) == color)
-
-                .Where(id =>
-
-                {
-
-                    int distanceObject = container > 0 ? container : id;
-
-                    return distance < 0 || bridge.GetDistance(distanceObject) <= distance;
-
-                })
-
-                .Where`
-- `source
-
-                .Where(id => (!ignored.Contains(id) && !MatchesIgnoredType(id, ignoredTypes)))
-
-                .Where(id => type < 0 || type == 0xFFFF || bridge.GetGraphics(id) == type)
-
-                .Where(id => color < 0 || color == 0xFFFF || bridge.GetColor(id) == color)
-
-                .Where`
-- `source
-
-                .Where(id => (!ignored.Contains(id) && !MatchesIgnoredType(id, ignoredTypes)))
-
-                .Where(id => type < 0 || type == 0xFFFF || bridge.GetGraphics(id) == type)
-
-                .Where`
-- `source
-
-                .Where(id => (!ignored.Contains(id) && !MatchesIgnoredType(id, ignoredTypes)))
-
-                .Where`
-- `source
-
-                .Where`
-- `ignored.Contains`
-- `MatchesIgnoredType`
-- `bridge.GetGraphics`
-- `bridge.GetColor`
-- `bridge.GetDistance`
-- `Math.Abs`
-- `filtered.OrderBy(id => bridge.GetDistance(container > 0 ? container : id)).ThenBy`
-- `filtered.OrderBy`
-- `filtered.Select(id => new InjectionValue(id)).ToArray`
-- `filtered.Select`
-
-Codice interno di implementazione; non è uno script autonomo.
+Implementazione interna
 
 ```csharp INTERNALIMPLEMENTATION
 private InjectionValue CompactGetWorldItems(InjectionValue[] values)
+{
+    int type = values.Length > 0 ? ResolveType(values[0]) : -1;
+    int color = values.Length > 1 ? NumberConversions.ToInt(values[1]) : -1;
+    int distance = values.Length > 2 ? ResolveCompactDistance(values[2]) : bridge.GetFindDistance();
+    int container = 0;
+    if (values.Length > 3 && !TryResolveWorldItemQueryContainer(values[3], out container))
+        return new InjectionValue(Array.Empty<InjectionValue>());
+    bool nearest = values.Length > 4 && ToBoolean(values[4]);
+    int maxZ = values.Length > 5 ? ResolveCompactMaxZ(values[5]) : bridge.GetFindVertical();
 
+    int[] source = container > 0 ? bridge.GetContent(container) : bridge.GetWorldItems();
+    if (source.Length == 0)
+        return new InjectionValue(Array.Empty<InjectionValue>());
+    var ignored = new HashSet<int>(bridge.GetIgnoreList());
+    IgnoreTypeFilter ignoredTypes = state.IgnoreTypeLists.FilterFor(state.SelectedIgnoreList);
+    int selfZ = maxZ < 0 ? 0 : bridge.GetZ(bridge.Self);
+    var filtered = new List<(int Id, int Distance)>();
+    bool checkedContainer = false;
+    foreach (int id in source)
+    {
+        if (ignored.Contains(id) || MatchesIgnoredType(id, ignoredTypes)
+            || (type >= 0 && type != 0xFFFF && bridge.GetGraphics(id) != type)
+            || (color >= 0 && color != 0xFFFF && bridge.GetColor(id) != color))
+            continue;
+
+        int itemDistance = 0;
+        if (container > 0)
         {
-
-            int type = values.Length > 0 ? ResolveType(values[0]) : -1;
-
-            int color = values.Length > 1 ? NumberConversions.ToInt(values[1]) : -1;
-
-            int distance = values.Length > 2 ? ResolveCompactDistance(values[2]) : bridge.GetFindDistance();
-
-            int container = 0;
-
-            if (values.Length > 3 && !TryResolveWorldItemQueryContainer(values[3], out container))
-
-                return new InjectionValue(Array.Empty<InjectionValue>());
-
-            bool nearest = values.Length > 4 && ToBoolean(values[4]);
-
-            int maxZ = values.Length > 5 ? ResolveCompactMaxZ(values[5]) : bridge.GetFindVertical();
-
-
-
-            IEnumerable<int> source = container > 0 ? bridge.GetContent(container) : bridge.GetWorldItems();
-
-            HashSet<int> ignored = new HashSet<int>(bridge.GetIgnoreList());
-
-            IgnoreTypeFilter ignoredTypes = state.IgnoreTypeLists.FilterFor(state.SelectedIgnoreList);
-
-            int selfZ = bridge.GetZ(bridge.Self);
-
-
-
-            IEnumerable<int> filtered = source
-
-                .Where(id => (!ignored.Contains(id) && !MatchesIgnoredType(id, ignoredTypes)))
-
-                .Where(id => type < 0 || type == 0xFFFF || bridge.GetGraphics(id) == type)
-
-                .Where(id => color < 0 || color == 0xFFFF || bridge.GetColor(id) == color)
-
-                .Where(id =>
-
-                {
-
-                    int distanceObject = container > 0 ? container : id;
-
-                    return distance < 0 || bridge.GetDistance(distanceObject) <= distance;
-
-                })
-
-                .Where(id =>
-
-                {
-
-                    int zObject = container > 0 ? container : id;
-
-                    return maxZ < 0 || Math.Abs(bridge.GetZ(zObject) - selfZ) <= maxZ;
-
-                });
-
-
-
-            if (nearest)
-
-                filtered = filtered.OrderBy(id => bridge.GetDistance(container > 0 ? container : id)).ThenBy(id => id);
-
-
-
-            return new InjectionValue(filtered.Select(id => new InjectionValue(id)).ToArray());
-
+            if (!checkedContainer)
+            {
+                if ((distance >= 0 && bridge.GetDistance(container) > distance)
+                    || (maxZ >= 0 && Math.Abs(bridge.GetZ(container) - selfZ) > maxZ))
+                    break;
+                checkedContainer = true;
+            }
         }
-```
+        else
+        {
+            if (distance >= 0 || nearest)
+                itemDistance = bridge.GetDistance(id);
+            if ((distance >= 0 && itemDistance > distance)
+                || (maxZ >= 0 && Math.Abs(bridge.GetZ(id) - selfZ) > maxZ))
+                continue;
+        }
+        filtered.Add((id, itemDistance));
+    }
 
+    if (nearest)
+        filtered.Sort(static (left, right) => left.Distance == right.Distance
+            ? left.Id.CompareTo(right.Id) : left.Distance.CompareTo(right.Distance));
+
+    return new InjectionValue(filtered.Select(item => new InjectionValue(item.Id)).ToArray());
+}
+```
 
 <a id="helper-7443d91d56d78e93"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.ConvertSpellName`

@@ -28,7 +28,7 @@ Movimiento de personajes, construcción de caminos, puertas, obstáculos y retra
 | ClientPath | [UO.ClientPath](ES-UO-Topic-profiles-configuration#uo-clientpath) - ruta a la carpeta del cliente, no la ruta del juego; consulte Perfiles y configuración. |
 | Doors | [UO.OpenDoor](ES-UO-Topic-movement-Part-2#uo-opendoor) · [UO.LastStepQUsedDoor](ES-UO-Topic-movement#uo-laststepquseddoor) · [UO.moveOpenDoor](ES-UO-Topic-movement-Part-2#uo-moveopendoor) |
 | Obstacles | [UO.IsWorldCellPassable](ES-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [UO.SetBadLocation](ES-UO-Topic-search-Part-2#uo-setbadlocation) · [UO.moveThroughNPC](ES-UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveThroughCorner](ES-UO-Topic-movement-Part-2#uo-movethroughcorner) |
-| Configuración de movimiento | [UO.moveCheckStamina](ES-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](ES-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](ES-UO-Topic-movement-Part-2#uo-moveheuristicmult) · UO.moveHiddenObstacleRadius · [UO.moveTurnCost](ES-UO-Topic-movement-Part-2#uo-moveturncost) · [UO.moveBetweenTwoCorners](ES-UO-Topic-movement-Part-2#uo-movebetweentwocorners) |
+| Configuración de movimiento | [UO.moveCheckStamina](ES-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](ES-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](ES-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [UO.moveHiddenObstacleRadius](ES-API-UO-moveHiddenObstacleRadius) · [UO.moveTurnCost](ES-UO-Topic-movement-Part-2#uo-moveturncost) · [UO.moveBetweenTwoCorners](ES-UO-Topic-movement-Part-2#uo-movebetweentwocorners) |
 | Predicted X / Y / Z | [UO.PredictedX](ES-UO-Topic-movement-Part-2#uo-predictedx) · [UO.PredictedY](ES-UO-Topic-movement-Part-2#uo-predictedy) · [UO.PredictedZ](ES-UO-Topic-movement-Part-2#uo-predictedz) |
 | Temporizadores de movimiento | [UO.GetRunMountTimer](ES-UO-Topic-movement#uo-getrunmounttimer) · [UO.GetRunUnMountTimer](ES-UO-Topic-movement#uo-getrununmounttimer) · [UO.GetWalkMountTimer](ES-UO-Topic-movement#uo-getwalkmounttimer) · [UO.GetWalkUnmountTimer](ES-UO-Topic-movement#uo-getwalkunmounttimer) · [UO.SetRunMountTimer](ES-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [UO.SetRunUnmountTimer](ES-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [UO.SetWalkMountTimer](ES-UO-Topic-movement-Part-2#uo-setwalkmounttimer) · [UO.SetWalkUnmountTimer](ES-UO-Topic-movement-Part-2#uo-setwalkunmounttimer) |
 
@@ -52,7 +52,7 @@ Movimiento de personajes, construcción de caminos, puertas, obstáculos y retra
 
 ### Configuración de movimiento
 
-[UO.moveBetweenTwoCorners](ES-UO-Topic-movement-Part-2#uo-movebetweentwocorners) · [UO.moveCheckStamina](ES-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](ES-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](ES-UO-Topic-movement-Part-2#uo-moveheuristicmult) · UO.moveHiddenObstacleRadius · [UO.moveOpenDoor](ES-UO-Topic-movement-Part-2#uo-moveopendoor) · [UO.moveThroughCorner](ES-UO-Topic-movement-Part-2#uo-movethroughcorner) · [UO.moveThroughNPC](ES-UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveTurnCost](ES-UO-Topic-movement-Part-2#uo-moveturncost)
+[UO.moveBetweenTwoCorners](ES-UO-Topic-movement-Part-2#uo-movebetweentwocorners) · [UO.moveCheckStamina](ES-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](ES-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](ES-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [UO.moveHiddenObstacleRadius](ES-API-UO-moveHiddenObstacleRadius) · [UO.moveOpenDoor](ES-UO-Topic-movement-Part-2#uo-moveopendoor) · [UO.moveThroughCorner](ES-UO-Topic-movement-Part-2#uo-movethroughcorner) · [UO.moveThroughNPC](ES-UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveTurnCost](ES-UO-Topic-movement-Part-2#uo-moveturncost)
 
 ### Predicho X / Y / Z
 
@@ -2363,6 +2363,7 @@ dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object
 dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles, object? avoidStatics);
 dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles, object? avoidStatics, object? allowDoors);
 dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles, object? avoidStatics, object? allowDoors, object? allowDiagonal);
+dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles, object? avoidStatics, object? allowDoors, object? allowDiagonal, object? deniedSteps);
 ```
 
 Calcula una matriz del camino completo entre dos puntos del mundo con control de altura y filtros adicionales.
@@ -2387,6 +2388,13 @@ Calcula una matriz del camino completo entre dos puntos del mundo con control de
 - `avoidStatics` - true excluye una celda con cualquier entrada estática, incluso transitable o a diferente altura. El valor predeterminado es false. Se trata de un filtro estricto y no sólo de una prohibición de muros infranqueables.
 - `allowDoors` - true permite un camino tentativo a través de un mosaico de puerta encontrado, incluso si la puerta cerrada no pasa la verificación normal. El valor predeterminado es false. La puerta no se abre; El acceso, Z y la permeabilidad deberán comprobarse nuevamente durante la ejecución.
 - `allowDiagonal` - true/ausente permite ocho direcciones con verificación de ángulo; false: solo cuatro direcciones hacia adelante.
+- `deniedSteps` — Pasos dirigidos que se excluyen de este cálculo. Cada fila contiene cinco enteros: `[x, y, z, nextX, nextY]`. X/Y van de 0 a 65535 y Z de −128 a 127. La casilla siguiente debe ser adyacente. El paso inverso sigue disponible si el mapa lo permite. Una matriz vacía no añade restricciones.
+
+```csharp
+var deniedSteps = new[] { new[] { 100, 100, 0, 101, 100 } };
+object? path = UO.GetPathArray3D(100, 100, 0, 102, 100, 0, 0, 0, 0, false,
+    32, 12, false, true, false, true, deniedSteps);
+```
 
 <a name="uo-getpatharray3d-valor-devuelto"></a>
 ### Valor devuelto
@@ -2506,6 +2514,13 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<a name="uo-getpatharray3d-execution"></a>
+### Ejecución en el motor
+
+- [`CompactGetPathArray3D`](ES-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3). Convierte los argumentos a valores internos. Si se indica `deniedSteps`, valida la matriz y la pasa al cálculo de la ruta.
+- [`ReadDeniedPathSteps`](ES-Runtime-Helpers-F#helper-denied-path-steps). Convierte los pasos dirigidos en un conjunto sin duplicados. Cada paso une el origen con una casilla adyacente. Una fila o coordenadas inválidas provocan una excepción.
+- [`BuildPortablePath`](ES-Runtime-Helpers-B#helper-be0df3cfc7b5aefb). Comprueba las coordenadas, el mapa y la distancia. Construye una ruta con pasos permitidos y aplica exclusiones de casillas, objetos y pasos dirigidos. Cuando hace falta, divide las comprobaciones en el hilo del juego.
 
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-getpatharray3d-implementación-del-comando"></a>
@@ -2631,6 +2646,24 @@ values => CompactGetPathArray3D(values)
 #### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps, maxDistance, avoidMobiles, avoidStatics, allowDoors, allowDiagonal)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
 
 **Parámetros:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any), `maxDistance` (Any), `avoidMobiles` (Any), `avoidStatics` (Any), `allowDoors` (Any), `allowDiagonal` (Any)
+
+**Resultado:** `dynamic` / `Array`.
+
+**Durante la llamada:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](ES-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+
+La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
+
+Código interno de implementación; no es un script independiente.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetPathArray3D(values)
+```
+
+#### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps, maxDistance, avoidMobiles, avoidStatics, allowDoors, allowDiagonal, deniedSteps)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Parámetros:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any), `maxDistance` (Any), `avoidMobiles` (Any), `avoidStatics` (Any), `allowDoors` (Any), `allowDiagonal` (Any), `deniedSteps` (Any)
 
 **Resultado:** `dynamic` / `Array`.
 

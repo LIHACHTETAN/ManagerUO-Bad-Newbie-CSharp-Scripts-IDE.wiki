@@ -1965,63 +1965,48 @@ private int CompactFindNotoriety(InjectionValue[] values)
 <a id="helper-f5c9f31e1c9de2e3"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`
 
-執行所示呼叫及狀態更新。
+將路徑參數轉換成內部值。提供 `deniedSteps` 時，驗證陣列並交給路徑搜尋。
 
-**參數:** `InjectionValue[] values`
+**參數**
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2307`.
+`values` (`startX`, `startY`, `startZ`, `finishX`, `finishY`, `finishZ`, `map`, `accuracyXY`, `accuracyZ`, `run`, `maxSteps`, `maxDistance`, `avoidMobiles`, `avoidStatics`, `allowDoors`, `allowDiagonal`, `deniedSteps`)
 
-`private InjectionValue CompactGetPathArray3D(InjectionValue[] values)`
+**傳回值**
 
-**結果:** `InjectionValue`.
+由 `[x, y, z]` 座標組成的完整路線，包含起點，或空陣列。
 
-**條件:**
+**來源**
 
-- `values == null || values.Length < 10 || values.Length > 16`
+`Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2334`
 
-**呼叫:**
+**呼叫**
 
-- `BuildPortablePath`
 - `NumberConversions.ToInt`
 - `ToBoolean`
-- `Math.Max`
+- [`ReadDeniedPathSteps`](ZH-TW-Runtime-Helpers-F#helper-denied-path-steps)
+- [`BuildPortablePath`](ZH-TW-Runtime-Helpers-B#helper-be0df3cfc7b5aefb)
 
-內部實作程式碼，不能作為獨立腳本執行。
+內部實作
 
 ```csharp INTERNALIMPLEMENTATION
 private InjectionValue CompactGetPathArray3D(InjectionValue[] values)
-
-        {
-
-            if (values == null || values.Length < 10 || values.Length > 16)
-
-                throw new NativeSubrutineException("UO.GetPathArray3D expects 10..16 arguments.");
-
-            return BuildPortablePath(
-
-                NumberConversions.ToInt(values[0]), NumberConversions.ToInt(values[1]), NumberConversions.ToInt(values[2]),
-
-                NumberConversions.ToInt(values[3]), NumberConversions.ToInt(values[4]), NumberConversions.ToInt(values[5]),
-
-                NumberConversions.ToInt(values[6]), NumberConversions.ToInt(values[7]), NumberConversions.ToInt(values[8]),
-
-                true, ToBoolean(values[9]),
-
-                values.Length > 10 ? Math.Max(0, NumberConversions.ToInt(values[10])) : 0,
-
-                values.Length > 11 ? Math.Max(0, NumberConversions.ToInt(values[11])) : 0,
-
-                values.Length > 12 && ToBoolean(values[12]),
-
-                values.Length > 13 && ToBoolean(values[13]),
-
-                values.Length > 14 && ToBoolean(values[14]),
-
-                values.Length <= 15 || ToBoolean(values[15]));
-
-        }
+{
+    if (values == null || values.Length < 10 || values.Length > 17)
+        throw new NativeSubrutineException("UO.GetPathArray3D expects 10..17 arguments.");
+    var deniedSteps = values.Length > 16 ? ReadDeniedPathSteps(values[16]) : null;
+    return BuildPortablePath(
+        NumberConversions.ToInt(values[0]), NumberConversions.ToInt(values[1]), NumberConversions.ToInt(values[2]),
+        NumberConversions.ToInt(values[3]), NumberConversions.ToInt(values[4]), NumberConversions.ToInt(values[5]),
+        NumberConversions.ToInt(values[6]), NumberConversions.ToInt(values[7]), NumberConversions.ToInt(values[8]),
+        true, ToBoolean(values[9]),
+        values.Length > 10 ? Math.Max(0, NumberConversions.ToInt(values[10])) : 0,
+        values.Length > 11 ? Math.Max(0, NumberConversions.ToInt(values[11])) : 0,
+        values.Length > 12 && ToBoolean(values[12]),
+        values.Length > 13 && ToBoolean(values[13]),
+        values.Length > 14 && ToBoolean(values[14]),
+        values.Length <= 15 || ToBoolean(values[15]), deniedSteps);
+}
 ```
-
 
 <a id="helper-fe13ff5d3dc984d4"></a>
 ## `InjectionScript.Runtime.InjectionApiUO.CompactUseType`
@@ -5190,4 +5175,55 @@ public int GetAtLayer(int layer) => equips.FirstOrDefault(x => x.Layer == layer)
 
 ```csharp INTERNALIMPLEMENTATION
 public void Clear() { lock (sync) lists.Clear(); }
+```
+
+<a id="helper-denied-path-steps"></a>
+## `InjectionScript.Runtime.InjectionApiUO.ReadDeniedPathSteps`
+
+將單向步伐轉成無重複的集合。每一步都要連接起點與相鄰格。無效的列格式或座標會引發例外。
+
+**參數**
+
+`value` (`[[x, y, z, nextX, nextY], ...]`)
+
+**傳回值**
+
+單向步伐集合。收到空陣列時傳回 `null`。
+
+**來源**
+
+`Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2352`
+
+**呼叫**
+
+- `NumberConversions.ToInt`
+- `PortablePathSearch.ValidPoint`
+- `HashSet.Add`
+
+內部實作
+
+```csharp INTERNALIMPLEMENTATION
+private static HashSet<(int X, int Y, int Z, int NextX, int NextY)> ReadDeniedPathSteps(InjectionValue value)
+{
+    if (value.Kind != InjectionValueKind.Array)
+        throw new NativeSubrutineException("Denied steps must be an array of [x,y,z,nextX,nextY] rows.");
+    if (value.Array.Length == 0)
+        return null;
+
+    var steps = new HashSet<(int X, int Y, int Z, int NextX, int NextY)>();
+    foreach (var row in value.Array)
+    {
+        if (row.Kind != InjectionValueKind.Array || row.Array.Length != 5)
+            throw new NativeSubrutineException("Each denied step must contain [x,y,z,nextX,nextY].");
+        var cells = row.Array;
+        int x = NumberConversions.ToInt(cells[0]), y = NumberConversions.ToInt(cells[1]);
+        int z = NumberConversions.ToInt(cells[2]);
+        int nextX = NumberConversions.ToInt(cells[3]), nextY = NumberConversions.ToInt(cells[4]);
+        if (!PortablePathSearch.ValidPoint(x, y, z) || !PortablePathSearch.ValidPoint(nextX, nextY, z)
+            || Math.Max(Math.Abs(nextX - x), Math.Abs(nextY - y)) != 1)
+            throw new NativeSubrutineException("A denied step must connect adjacent world cells.");
+        steps.Add((x, y, z, nextX, nextY));
+    }
+    return steps;
+}
 ```

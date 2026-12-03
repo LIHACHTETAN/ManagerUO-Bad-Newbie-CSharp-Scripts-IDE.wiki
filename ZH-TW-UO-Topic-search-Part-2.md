@@ -2943,6 +2943,11 @@ class ScriptScenario
 }
 ```
 
+<a name="uo-getworlditems-execution"></a>
+### 引擎執行流程
+
+- [`CompactGetWorldItems`](ZH-TW-Runtime-Helpers-7#helper-7b246506ce8aa342). 收集已載入物品的 ID，並套用篩選與忽略規則。每個地面物品的距離只讀取一次。同一容器內的物品共用一次距離與高度檢查。
+
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-getworlditems-命令實作"></a>
 ### 命令實作

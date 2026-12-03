@@ -2943,6 +2943,11 @@ class ScriptScenario
 }
 ```
 
+<a name="uo-getworlditems-execution"></a>
+### Ausführung in der Engine
+
+- [`CompactGetWorldItems`](DE-Runtime-Helpers-7#helper-7b246506ce8aa342). Sammelt IDs geladener Gegenstände und wendet Filter und Ignorierregeln an. Die Entfernung zum jeweiligen Bodengegenstand wird einmal bestimmt. Bei einem Behälter werden Entfernung und Höhe nur einmal geprüft.
+
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-getworlditems-implementierung-des-befehls"></a>
 ### Implementierung des Befehls

@@ -31,7 +31,9 @@ C# Scripts IDE에서 C# 스크립트를 만들고 편집하고 검사하고 실�
 - [편집기 및 힌트](KO-CSharp-IDE)
 - [C# 언어 및 표준 라이브러리](KO-CSharp-Language-Manual)
 - [AutoLoad 및 매니저](KO-AutoLoad-and-Macros)
-- [게임 API 알파벳순](KO-Runtime-API-Alphabetical-Index)
+<!-- UO-HOME-NAV -->
+- [작업별 UO 명령](KO-UO-API-by-Topic) — 이동, 대상 선택, 저널 등의 작업을 찾아볼 수 있습니다.
+- [UO 명령 알파벳순 색인](KO-Runtime-API-Alphabetical-Index) — 명령의 정확한 이름으로 찾을 수 있습니다.
 - [예](KO-Examples-and-Recipes)
 
 ## 클라이언트와 게임 세계

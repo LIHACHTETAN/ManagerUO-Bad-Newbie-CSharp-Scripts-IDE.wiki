@@ -28,7 +28,7 @@
 | ClientPath | [UO.ClientPath](RU-UO-Topic-profiles-configuration#uo-clientpath) — путь к папке клиента, не игровой маршрут; см. Profiles & Configuration. |
 | Doors | [UO.OpenDoor](RU-UO-Topic-movement-Part-2#uo-opendoor) · [UO.LastStepQUsedDoor](RU-UO-Topic-movement#uo-laststepquseddoor) · [UO.moveOpenDoor](RU-UO-Topic-movement-Part-2#uo-moveopendoor) |
 | Obstacles | [UO.IsWorldCellPassable](RU-UO-Topic-world-geometry-Part-2#uo-isworldcellpassable) · [UO.SetBadLocation](RU-UO-Topic-search-Part-2#uo-setbadlocation) · [UO.moveThroughNPC](RU-UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveThroughCorner](RU-UO-Topic-movement-Part-2#uo-movethroughcorner) |
-| Настройки движения | [UO.moveCheckStamina](RU-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](RU-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](RU-UO-Topic-movement-Part-2#uo-moveheuristicmult) · UO.moveHiddenObstacleRadius · [UO.moveTurnCost](RU-UO-Topic-movement-Part-2#uo-moveturncost) · [UO.moveBetweenTwoCorners](RU-UO-Topic-movement-Part-2#uo-movebetweentwocorners) |
+| Настройки движения | [UO.moveCheckStamina](RU-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](RU-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](RU-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [UO.moveHiddenObstacleRadius](RU-API-UO-moveHiddenObstacleRadius) · [UO.moveTurnCost](RU-UO-Topic-movement-Part-2#uo-moveturncost) · [UO.moveBetweenTwoCorners](RU-UO-Topic-movement-Part-2#uo-movebetweentwocorners) |
 | Predicted X / Y / Z | [UO.PredictedX](RU-UO-Topic-movement-Part-2#uo-predictedx) · [UO.PredictedY](RU-UO-Topic-movement-Part-2#uo-predictedy) · [UO.PredictedZ](RU-UO-Topic-movement-Part-2#uo-predictedz) |
 | Таймеры движения | [UO.GetRunMountTimer](RU-UO-Topic-movement#uo-getrunmounttimer) · [UO.GetRunUnMountTimer](RU-UO-Topic-movement#uo-getrununmounttimer) · [UO.GetWalkMountTimer](RU-UO-Topic-movement#uo-getwalkmounttimer) · [UO.GetWalkUnmountTimer](RU-UO-Topic-movement#uo-getwalkunmounttimer) · [UO.SetRunMountTimer](RU-UO-Topic-movement-Part-2#uo-setrunmounttimer) · [UO.SetRunUnmountTimer](RU-UO-Topic-movement-Part-2#uo-setrununmounttimer) · [UO.SetWalkMountTimer](RU-UO-Topic-movement-Part-2#uo-setwalkmounttimer) · [UO.SetWalkUnmountTimer](RU-UO-Topic-movement-Part-2#uo-setwalkunmounttimer) |
 
@@ -52,7 +52,7 @@
 
 ### Настройки движения
 
-[UO.moveBetweenTwoCorners](RU-UO-Topic-movement-Part-2#uo-movebetweentwocorners) · [UO.moveCheckStamina](RU-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](RU-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](RU-UO-Topic-movement-Part-2#uo-moveheuristicmult) · UO.moveHiddenObstacleRadius · [UO.moveOpenDoor](RU-UO-Topic-movement-Part-2#uo-moveopendoor) · [UO.moveThroughCorner](RU-UO-Topic-movement-Part-2#uo-movethroughcorner) · [UO.moveThroughNPC](RU-UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveTurnCost](RU-UO-Topic-movement-Part-2#uo-moveturncost)
+[UO.moveBetweenTwoCorners](RU-UO-Topic-movement-Part-2#uo-movebetweentwocorners) · [UO.moveCheckStamina](RU-UO-Topic-movement-Part-2#uo-movecheckstamina) · [UO.moveExitOnDisconnect](RU-UO-Topic-movement-Part-2#uo-moveexitondisconnect) · [UO.moveHeuristicMult](RU-UO-Topic-movement-Part-2#uo-moveheuristicmult) · [UO.moveHiddenObstacleRadius](RU-API-UO-moveHiddenObstacleRadius) · [UO.moveOpenDoor](RU-UO-Topic-movement-Part-2#uo-moveopendoor) · [UO.moveThroughCorner](RU-UO-Topic-movement-Part-2#uo-movethroughcorner) · [UO.moveThroughNPC](RU-UO-Topic-movement-Part-2#uo-movethroughnpc) · [UO.moveTurnCost](RU-UO-Topic-movement-Part-2#uo-moveturncost)
 
 ### Прогнозируемый X / Y / Z
 
@@ -2363,6 +2363,7 @@ dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object
 dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles, object? avoidStatics);
 dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles, object? avoidStatics, object? allowDoors);
 dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles, object? avoidStatics, object? allowDoors, object? allowDiagonal);
+dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object? finishX, object? finishY, object? finishZ, object? map, object? accuracyXY, object? accuracyZ, object? run, object? maxSteps, object? maxDistance, object? avoidMobiles, object? avoidStatics, object? allowDoors, object? allowDiagonal, object? deniedSteps);
 ```
 
 Рассчитывает массив полного пути между двумя точками мира с контролем высоты и дополнительными фильтрами.
@@ -2387,6 +2388,13 @@ dynamic UO.GetPathArray3D(object? startX, object? startY, object? startZ, object
 - `avoidStatics` — true исключает клетку с любой записью static, даже проходимой или на другой высоте. По умолчанию false. Это строгий фильтр, а не только запрет непроходимых стен.
 - `allowDoors` — true допускает предварительный путь через клетку найденной двери, даже если закрытая дверь не пропускает обычную проверку. По умолчанию false. Дверь не открывается; доступ, Z и проходимость при исполнении надо проверять заново.
 - `allowDiagonal` — true/отсутствие разрешает восемь направлений с проверкой углов; false — только четыре прямых направления.
+- `deniedSteps` — Массив запрещённых направленных шагов для этого расчёта. В каждой строке пять целых чисел: `[x, y, z, nextX, nextY]`. X/Y — 0–65535, Z — от −128 до 127, следующая клетка должна быть соседней. Обратный шаг доступен, если его разрешает карта. Пустой массив не добавляет ограничений.
+
+```csharp
+var deniedSteps = new[] { new[] { 100, 100, 0, 101, 100 } };
+object? path = UO.GetPathArray3D(100, 100, 0, 102, 100, 0, 0, 0, 0, false,
+    32, 12, false, true, false, true, deniedSteps);
+```
 
 <a name="uo-getpatharray3d-возвращает"></a>
 ### Возвращает
@@ -2506,6 +2514,13 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
+
+<a name="uo-getpatharray3d-execution"></a>
+### Выполнение в движке
+
+- [`CompactGetPathArray3D`](RU-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3). Преобразует аргументы маршрута во внутренние значения. Если указан `deniedSteps`, проверяет массив и передаёт его в расчёт маршрута.
+- [`ReadDeniedPathSteps`](RU-Runtime-Helpers-F#helper-denied-path-steps). Преобразует направленные шаги в множество без повторов. Для каждого шага нужно начало и соседняя клетка. Неверный формат или координаты приводят к исключению.
+- [`BuildPortablePath`](RU-Runtime-Helpers-B#helper-be0df3cfc7b5aefb). Проверяет координаты, карту и дальность. Строит маршрут из допустимых шагов с учётом запрещённых клеток, предметов и направленных шагов. При необходимости проверяет проходимость порциями в игровом потоке.
 
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-getpatharray3d-реализация-команды"></a>
@@ -2631,6 +2646,24 @@ values => CompactGetPathArray3D(values)
 #### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps, maxDistance, avoidMobiles, avoidStatics, allowDoors, allowDiagonal)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
 
 **Параметры:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any), `maxDistance` (Any), `avoidMobiles` (Any), `avoidStatics` (Any), `allowDoors` (Any), `allowDiagonal` (Any)
+
+**Результат:** `dynamic` / `Array`.
+
+**При вызове:**
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](RU-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
+
+Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
+
+Внутренний код реализации, не самостоятельный скрипт.
+
+```csharp INTERNALIMPLEMENTATION
+values => CompactGetPathArray3D(values)
+```
+
+#### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps, maxDistance, avoidMobiles, avoidStatics, allowDoors, allowDiagonal, deniedSteps)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
+
+**Параметры:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any), `maxDistance` (Any), `avoidMobiles` (Any), `avoidStatics` (Any), `allowDoors` (Any), `allowDiagonal` (Any), `deniedSteps` (Any)
 
 **Результат:** `dynamic` / `Array`.
 

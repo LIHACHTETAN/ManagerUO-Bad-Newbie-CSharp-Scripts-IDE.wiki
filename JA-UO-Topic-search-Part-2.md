@@ -2943,6 +2943,11 @@ class ScriptScenario
 }
 ```
 
+<a name="uo-getworlditems-execution"></a>
+### エンジン内の実行
+
+- [`CompactGetWorldItems`](JA-Runtime-Helpers-7#helper-7b246506ce8aa342). 読み込み済みアイテムの ID を集め、フィルターと除外条件を適用します。地面の各アイテムまでの距離は一度だけ読み取ります。容器の距離と高さは中身全体で一度だけ確認します。
+
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-getworlditems-コマンドの実装"></a>
 ### コマンドの実装

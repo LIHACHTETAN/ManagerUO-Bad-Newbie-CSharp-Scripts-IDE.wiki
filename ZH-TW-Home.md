@@ -31,7 +31,9 @@ C# Scripts IDE 可建立、編輯、檢查及執行 C# 指令碼，並可從 Man
 - [編輯及提示](ZH-TW-CSharp-IDE)
 - [C#語言與標準函式庫](ZH-TW-CSharp-Language-Manual)
 - [AutoLoad和經理](ZH-TW-AutoLoad-and-Macros)
-- [遊戲API依字母順序](ZH-TW-Runtime-API-Alphabetical-Index)
+<!-- UO-HOME-NAV -->
+- [依任務查閱 UO 指令](ZH-TW-UO-API-by-Topic) — 移動、選取目標、遊戲紀錄及其他任務。
+- [依字母順序查閱 UO 指令](ZH-TW-Runtime-API-Alphabetical-Index) — 依指令的確切名稱查找。
 - [範例](ZH-TW-Examples-and-Recipes)
 
 ## 客戶端和遊戲世界
