@@ -7,6 +7,12 @@
 
 La sección **Opciones → BadNewbie** combina configuraciones avanzadas para la interfaz, visualización mundial, movimiento y automatización. Los cambios se aplican a través de **Aplicar** y se guardan en el perfil.
 
+## Accesos directos de los libros de habilidades
+
+Arrastra con el botón izquierdo un icono que se pueda usar desde el libro de hechizos, el libro de habilidades de combate o el libro de habilidades raciales. El acceso directo separado sigue al puntero. Suelta el botón para colocarlo.
+
+Para mover el libro, arrastra el marco o mantén pulsada la tecla `Alt` mientras arrastras. Si tu perfil exige `Alt` para mover ventanas, pulsa esa tecla también al arrastrar el marco.
+
 ## Movimiento y visibilidad
 
 - ignorar el control de resistencia;

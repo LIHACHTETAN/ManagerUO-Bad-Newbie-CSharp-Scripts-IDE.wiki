@@ -7,6 +7,12 @@
 
 Der Abschnitt **Optionen → BadNewbie** vereint erweiterte Einstellungen für die Benutzeroberfläche, die Weltanzeige, Bewegung und Automatisierung. Änderungen werden über **Übernehmen** übernommen und im Profil gespeichert.
 
+## Symbole aus Fähigkeitenbüchern
+
+Ziehen Sie ein benutzbares Symbol mit der linken Maustaste aus dem Zauberbuch, dem Buch der Kampffähigkeiten oder dem Buch der Volksfähigkeiten. Die Schaltfläche folgt dem Mauszeiger. Lassen Sie die Maustaste am gewünschten Ort los.
+
+Ziehen Sie am Rahmen oder halten Sie beim Ziehen `Alt` gedrückt, um das Buch zu verschieben. Falls Ihr Profil `Alt` zum Verschieben von Fenstern verlangt, halten Sie die Taste auch beim Ziehen des Rahmens gedrückt.
+
 ## Bewegung und Sichtbarkeit
 
 - Ignorieren der Ausdauerprüfung;

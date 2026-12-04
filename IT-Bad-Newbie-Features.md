@@ -7,6 +7,12 @@
 
 La sezione **Opzioni → BadNewbie** combina le impostazioni avanzate per l'interfaccia, la visualizzazione del mondo, il movimento e l'automazione. Le modifiche vengono applicate tramite **Applica** e salvate nel profilo.
 
+## Scorciatoie dai libri delle abilità
+
+Trascina un’icona utilizzabile con il pulsante sinistro dal libro degli incantesimi, da quello delle abilità di combattimento o da quello delle abilità razziali. La scorciatoia staccata segue il puntatore. Rilascia il pulsante per posizionarla.
+
+Per spostare il libro, trascina la cornice o tieni premuto `Alt` durante il trascinamento. Se il profilo richiede `Alt` per spostare le finestre, tienilo premuto anche quando trascini la cornice.
+
 ## Movimento e visibilità
 
 - ignorare il controllo della resistenza;

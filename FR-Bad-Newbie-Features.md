@@ -7,6 +7,12 @@
 
 La section **Options → BadNewbie** combine des paramètres avancés pour l'interface, l'affichage du monde, le mouvement et l'automatisation. Les modifications sont appliquées via **Appliquer** et enregistrées dans le profil.
 
+## Raccourcis des livres de capacités
+
+Faites glisser une icône utilisable avec le bouton gauche depuis le livre de sorts, le livre des capacités de combat ou le livre des capacités raciales. Le raccourci détaché reste sous le pointeur. Relâchez le bouton pour le déposer.
+
+Pour déplacer le livre, faites glisser son cadre ou maintenez `Alt` pendant le glisser. Si votre profil exige `Alt` pour déplacer les fenêtres, maintenez aussi cette touche pour faire glisser le cadre.
+
 ## Mouvement et visibilité
 
 - ignorer le test d'endurance ;

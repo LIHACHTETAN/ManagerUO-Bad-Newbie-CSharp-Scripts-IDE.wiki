@@ -7,6 +7,12 @@
 
 The **Options → BadNewbie** section combines advanced settings for the interface, world display, movement and automation. Changes are applied via **Apply** and saved to the profile.
 
+## Shortcuts from ability books
+
+Drag a usable icon with the left mouse button from the spellbook, combat ability book, or racial ability book. The detached shortcut stays under the cursor. Release the mouse button to place it.
+
+To move the book itself, drag its frame or hold `Alt` while dragging. If your profile requires `Alt` to move windows, hold it when dragging the frame too.
+
 ## Movement and Visibility
 
 - ignoring stamina check;
