@@ -247,6 +247,7 @@
 - [UO.FireResist](KO-UO-Topic-character#uo-fireresist) — 현재 캐릭터의 저항 필드인 불을 읽습니다.
 - [UO.Flying](KO-UO-Topic-character#uo-flying) — 캐릭터가 현재 날고 있는지 확인합니다. 이는 일반적으로 Gargoyle에 필요합니다. 예를 들어 경로를 시작하기 전이나 비행 활성화를 요청하기 전입니다. "내 캐릭터가 지금 날고 있나요?"라는 질문에 답합니다. 논쟁없이. 이 명령은 상태만 읽습니다. 비행, 착륙 또는 캐릭터 이동을 활성화하지 않습니다.
 - [UO.Follow](KO-UO-Topic-movement#uo-follow) — 로드된 캐릭터/NPC의 배경 추적 또는 X, Y, Z 지점으로의 이동을 활성화합니다. 이동 중에 클라이언트는 전송된 중지 조건을 확인합니다. 호출 직후 스크립트가 계속 실행됩니다.
+- [UO.FollowAccuracyZ](KO-API-UO-FollowAccuracyZ) — 캐릭터나 NPC의 ID로 `Follow`할 때 허용할 최대 Z 높이 차이를 읽거나 설정합니다.
 - [UO.Followers](KO-UO-Topic-mobiles#uo-followers) — 캐릭터에 다음 길들여지거나 소환되는 생물을 위한 충분한 공간이 있는지 미리 결정하는 데 도움이 됩니다. Followers는 점유된 제어 슬롯을 표시하고, FollowersMax는 총 한도를 나타냅니다. 이것은 근처에 있는 동물의 수나 이동 명령 Follow가 아닙니다.
 - [UO.FollowersMax](KO-UO-Topic-mobiles#uo-followersmax) — 캐릭터에 다음 길들여지거나 소환되는 생물을 위한 충분한 공간이 있는지 미리 결정하는 데 도움이 됩니다. Followers는 점유된 제어 슬롯을 표시하고, FollowersMax는 총 한도를 나타냅니다. 이것은 근처에 있는 동물의 수나 이동 명령 Follow가 아닙니다.
 - [UO.FollowState](KO-API-UO-FollowState) — 현재 실행 중인 스크립트가 시작한 `UO.Follow`의 상태를 조회합니다.

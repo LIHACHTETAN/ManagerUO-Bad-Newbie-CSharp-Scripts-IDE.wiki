@@ -247,6 +247,7 @@ Tutti i nomi C# registrati sono presentati su schede separate. Il caso del nome 
 - [UO.FireResist](IT-UO-Topic-character#uo-fireresist) — Legge il campo di resistenza del personaggio attuale: fuoco.
 - [UO.Flying](IT-UO-Topic-character#uo-flying) — Controlla se il personaggio sta attualmente volando.
 - [UO.Follow](IT-UO-Topic-movement#uo-follow) — Abilita il tracciamento in background del carattere caricato/NPC o il movimento verso i punti X, Y, Z.
+- [UO.FollowAccuracyZ](IT-API-UO-FollowAccuracyZ) — Legge o imposta la differenza di quota Z massima per `Follow` tramite l’ID di un personaggio o PNG.
 - [UO.Followers](IT-UO-Topic-mobiles#uo-followers) — Aiuta a decidere in anticipo se il personaggio ha abbastanza spazio per la prossima creatura addomesticata o evocata.
 - [UO.FollowersMax](IT-UO-Topic-mobiles#uo-followersmax) — Aiuta a decidere in anticipo se il personaggio ha abbastanza spazio per la prossima creatura addomesticata o evocata.
 - [UO.FollowState](IT-API-UO-FollowState) — Legge lo stato del percorso Follow associato all’esecuzione corrente dello script. La chiamata è di sola lettura.

@@ -247,6 +247,7 @@ Alle registrierten C#-Namen werden auf separaten Karten dargestellt. Die Groß-/
 - [UO.FireResist](DE-UO-Topic-character#uo-fireresist) — Liest das Widerstandsfeld des aktuellen Charakters: Feuer.
 - [UO.Flying](DE-UO-Topic-character#uo-flying) — Überprüft, ob der Charakter gerade fliegt.
 - [UO.Follow](DE-UO-Topic-movement#uo-follow) — Ermöglicht die Hintergrundverfolgung des geladenen Zeichens/NPC oder die Bewegung zu den Punkten X, Y, Z.
+- [UO.FollowAccuracyZ](DE-API-UO-FollowAccuracyZ) — Liest oder setzt den maximalen Z-Höhenunterschied für `Follow` anhand der ID eines Charakters oder NPCs.
 - [UO.Followers](DE-UO-Topic-mobiles#uo-followers) — Hilft im Voraus zu entscheiden, ob der Charakter genug Platz für die nächste gezähmte oder beschworene Kreatur hat.
 - [UO.FollowersMax](DE-UO-Topic-mobiles#uo-followersmax) — Hilft im Voraus zu entscheiden, ob der Charakter genug Platz für die nächste gezähmte oder beschworene Kreatur hat.
 - [UO.FollowState](DE-API-UO-FollowState) — Liest den Status der Follow-Route, die der aktuellen Skriptausführung gehört. Die Abfrage ist schreibgeschützt.

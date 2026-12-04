@@ -247,6 +247,7 @@
 - [UO.FireResist](RU-UO-Topic-character#uo-fireresist) — Читает поле сопротивления текущего персонажа: огонь.
 - [UO.Flying](RU-UO-Topic-character#uo-flying) — Проверяет, летит ли сейчас персонаж. Обычно это нужно для Gargoyle: например, перед запуском маршрута или перед запросом включения полёта.
 - [UO.Follow](RU-UO-Topic-movement#uo-follow) — Включает фоновое следование за загруженным персонажем/NPC либо движение к точке X, Y, Z.
+- [UO.FollowAccuracyZ](RU-API-UO-FollowAccuracyZ) — Читает или задаёт максимальную разницу высот Z для `Follow` по ID персонажа или моба.
 - [UO.Followers](RU-UO-Topic-mobiles#uo-followers) — Помогает заранее решить, хватит ли персонажу места для следующего приручённого или призванного существа.
 - [UO.FollowersMax](RU-UO-Topic-mobiles#uo-followersmax) — Помогает заранее решить, хватит ли персонажу места для следующего приручённого или призванного существа.
 - [UO.FollowState](RU-API-UO-FollowState) — Читает состояние фонового маршрута `UO.Follow`, запущенного текущим экземпляром скрипта.

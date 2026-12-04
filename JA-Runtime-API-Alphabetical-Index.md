@@ -247,6 +247,7 @@
 - [UO.FireResist](JA-UO-Topic-character#uo-fireresist) — 現在のキャラクターの抵抗フィールド (火) を読み取ります。
 - [UO.Flying](JA-UO-Topic-character#uo-flying) — キャラクターが現在飛行しているかどうかを確認します。これは通常、Gargoyle で必要です。たとえば、ルートを開始する前、またはフライトの有効化をリクエストする前です。 「私のキャラクターは今飛んでいますか?」という質問に答えます。議論なしで。このコマンドは状態を読み取るだけであり、キャラクターの飛行、着陸、移動を可能にするものではありません。
 - [UO.Follow](JA-UO-Topic-movement#uo-follow) — ロードされたキャラクター/NPC のバックグラウンド追跡、またはポイント X、Y、Z への移動を有効にします。移動中、クライアントは送信された停止条件をチェックします。スクリプトは呼び出し直後に実行を継続します。
+- [UO.FollowAccuracyZ](JA-API-UO-FollowAccuracyZ) — キャラクターや NPC の ID を指定した `Follow` で許容する最大 Z 高度差を取得または設定します。
 - [UO.Followers](JA-UO-Topic-mobiles#uo-followers) — キャラクターに次の飼い慣らされたクリーチャーまたは召喚されたクリーチャーのための十分なスペースがあるかどうかを事前に判断するのに役立ちます。 Followers は占有されている制御スロットを示し、FollowersMax はその合計制限を示します。これは近くにいる動物の数や移動コマンドFollowではありません。
 - [UO.FollowersMax](JA-UO-Topic-mobiles#uo-followersmax) — キャラクターに次の飼い慣らされたクリーチャーまたは召喚されたクリーチャーのための十分なスペースがあるかどうかを事前に判断するのに役立ちます。 Followers は占有されている制御スロットを示し、FollowersMax はその合計制限を示します。これは近くにいる動物の数や移動コマンドFollowではありません。
 - [UO.FollowState](JA-API-UO-FollowState) — 現在のスクリプト実行が開始した `UO.Follow` の状態を取得します。

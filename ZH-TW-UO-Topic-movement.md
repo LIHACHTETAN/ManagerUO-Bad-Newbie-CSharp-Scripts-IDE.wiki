@@ -1128,6 +1128,7 @@ Follow 套用 UO.LimitMove、moveCheckStamina、moveOpenDoor、moveThroughCorner
 
 [Українська](UO-Topic-movement#uo-follow) · [Русский](RU-UO-Topic-movement#uo-follow) · [English](EN-UO-Topic-movement#uo-follow) · [Deutsch](DE-UO-Topic-movement#uo-follow) · [Français](FR-UO-Topic-movement#uo-follow) · [Italiano](IT-UO-Topic-movement#uo-follow) · [Español](ES-UO-Topic-movement#uo-follow) · [繁體中文](ZH-TW-UO-Topic-movement#uo-follow) · [日本語](JA-UO-Topic-movement#uo-follow) · [한국어](KO-UO-Topic-movement#uo-follow)
 
+- [UO.FollowAccuracyZ](ZH-TW-API-UO-FollowAccuracyZ)
 - [UO.FollowState](ZH-TW-API-UO-FollowState)
 
 <a name="uo-follow-c-簽章"></a>
@@ -1149,7 +1150,7 @@ int UO.Follow(object? x, object? y, object? z, object? distance, object? running
 ### 參數
 
 - `target` — 字元序列/NPC：int，十六進位/十進位字串，lasttarget 或先前透過AddObject 儲存的名稱。這些不是 graphic/type 或座標。你無法跟隨自己或物體。 0 停止跟隨。如果沒有參數，Follow()也會停止它；景象沒有出現。
-- `distance` — 公差根據 X/Y 在單元格中：最大 |dx| 和 |dy|。對於性格 int 0..18， 預設情況下 1;不同之處 Z 到 16 可以接受。為了一點 int 0..18，參數是必需的： 0 需要精確的 X/Y, 2 允許在兩個單元格內停止； Z 應該完全匹配。無效值不會取代先前的行為。
+- `distance` — 公差根據 X/Y 在單元格中：最大 |dx| 和 |dy|。對於性格 int 0..18， 預設情況下 1;Z 高度差由 [UO.FollowAccuracyZ](ZH-TW-API-UO-FollowAccuracyZ) 設定，預設值為 16。為了一點 int 0..18，參數是必需的： 0 需要精確的 X/Y, 2 允許在兩個單元格內停止； Z 應該完全匹配。無效值不會取代先前的行為。
 - `running` - bool 相容值：true/1 - 跑步，false/0 - 步行；預設為true。伺服器速度限制、耐力、癱瘓和障礙仍然存在。該標誌不會加快伺服器步驟。
 - `stopConditions` — 可選的停止條件數組：第四個參數代表字符，第六個參數代表座標。每個元素都是一個恰好包含三個值的陣列[字段、比較、閾值]。字段和比較都是字串，閾值是int/double；對於標誌 true/false (1/0) 是適當的。觸發任何條件都會終止Follow (OR)。空數組不新增條件。元素數量不限於固定的3/5/10項，而是受記憶體限制；大型列表會分塊檢查。下面列出了允許的欄位和單位；在取代前一個Follow之前，未知欄位、運算子或無效陣列形式會導致錯誤。
 - `x` - 僅有 5/6 參數的表單：目前地圖上的整數世界座標，0..65535 以及載入的地圖邊界內。這些不是窗口/甘蔗座標或serial。沒有轉帳到另一張卡。
@@ -1173,8 +1174,9 @@ int 1 (true) — 以下模式已被客戶端接受，或停止請求已完成；
 - 每個客戶端只有一種模式Follow：字元或座標。成功的呼叫會再次取代目標和參數。挑戰不成功並不會取消先前的目標。要關注某個角色，他必須已位於ClientViewRange內已載入的手機清單中；座標點可能比視圖更遠。
 - 當到達角色附近的距離時，行走會停止，但該模式保持開啟狀態，並在目標移開時恢復移動。在基準點附近，如果滿足 X/Y 公差和精確的 Z 值，則任務完成。該命令在啟動時不會報告路由的保證可達性。
 - Follow()、Follow(0)、MoverStop()、手動滑鼠/箭頭移動、新的腳本路線或標準客戶端跟隨將停止此模式。 TerminateAll/Terminate("all") 也会停止它。取消仍在運行的所有者腳本會停止它Follow。
-- 當地圖或角色發生變化、玩家死亡或連線中斷時，兩種模式都會結束。當目標從記憶/視圖中消失時，跟隨角色也會停止。稍後出現目標不會自動觸發該模式：需要一個新的Follow。
-- 關閉 IDE 不會停止該模式。正在執行的腳本的正常終止會使 Follow 啟用。腳本暫停本身並不是該客戶端模式的暫停；而是暫停。暫停前，當運動需要停止時，使用Follow(0)。
+- 從 V65.0.6 Rev1 起，`UO.Follow()` 與 `UO.Follow(0)` 會停止目前的路線，並略過建立障礙物快照。已傳送至伺服器的步驟仍可能完成。
+- 更換地圖或角色，或角色死亡時，路線便會結束。連線中斷時，腳本啟動的路線會暫停。重新連線後，如果角色和地圖相同、腳本仍在執行，且沒有較新的路線接管移動，原路線便可恢復。依 ID 跟隨時，目標也必須重新進入視野。若目標在連線期間消失，路線會結束，必須再次呼叫 `UO.Follow` 才能繼續。在圖形客戶端手動啟動的跟隨會在斷線時結束。
+- 只要腳本仍在執行，關閉 IDE 後 Follow 仍會保持啟用。腳本完成、發生錯誤或遭到停止時，其路線會結束。腳本暫停期間，客戶端仍可能繼續移動。若要停止移動，請在暫停前呼叫 `UO.Follow(0)`。
 - Pathfinder 在遊戲流上以區塊的形式計算路徑；不完整的搜尋不會重新開始。對於mobile，正常路由更新僅限於500 毫秒。在未進場的航路失敗或終止後，前三次重試延遲為 1000 毫秒，然後是 2000、4000 以及最多 5000 毫秒。當X/Y/Z玩家或目標發生變化時，反彈計數器會重設；更改目標可以將等待時間減少最多 500 毫秒。對於可用的mobile目標，重複次數沒有一般限制：該模式可以保持活動狀態而不移動，因此將其設定為已過去或明確停止它。當路徑完全失效時，座標任務結束。
 - 距離/時間字段：距離 — 到單元格中目標的當前距離 max(abs(dx),abs(dy))；高度 — 世界單位的絕對差 Z；elapsed - 自接受此 Follow 以來的毫秒數。距離 > 12 當移動超過 12 個單元格時停止，經過 >= 30000 - 30 秒後。重複成功Follow再次開始倒數計時。
 - 你的角色狀態：self.hp / self.mana / self.stam - 目前值； self.hppercent / self.manapercent / self.stampercent - 相對於對應最大值的百分比 0..100。未知最大值（<=0）表示未知值：此特性的條件未觸發，而非接收虛構的0。

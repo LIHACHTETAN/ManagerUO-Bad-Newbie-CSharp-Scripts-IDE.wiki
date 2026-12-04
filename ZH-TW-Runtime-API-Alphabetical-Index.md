@@ -247,6 +247,7 @@
 - [UO.FireResist](ZH-TW-UO-Topic-character#uo-fireresist) — 讀取目前角色的抵抗力場：火。
 - [UO.Flying](ZH-TW-UO-Topic-character#uo-flying) — 檢查角色當前是否正在飛行。 Gargoyle 通常需要這樣做：例如，在開始航線之前或要求啟用航班之前。回答「我的角色現在在飛嗎？」的問題沒有爭論。此命令僅讀取狀態：它不會啟用角色飛行、著陸或移動。
 - [UO.Follow](ZH-TW-UO-Topic-movement#uo-follow) — 啟用已載入角色的背景追蹤/NPC 或移動到 X、Y、Z 點。移動時，客戶端檢查傳輸的停止條件；腳本在呼叫後立即繼續執行。
+- [UO.FollowAccuracyZ](ZH-TW-API-UO-FollowAccuracyZ) — 讀取或設定 `Follow` 依角色或 NPC ID 跟隨時所允許的最大 Z 高度差。
 - [UO.Followers](ZH-TW-UO-Topic-mobiles#uo-followers) — 幫助提前決定角色是否有足夠的空間容納下一個馴服或召喚的生物。 Followers 顯示佔用的控制槽位，FollowersMax 是其總限制。這不是附近動物的數量或移動命令Follow。
 - [UO.FollowersMax](ZH-TW-UO-Topic-mobiles#uo-followersmax) — 幫助提前決定角色是否有足夠的空間容納下一個馴服或召喚的生物。 Followers 顯示佔用的控制槽位，FollowersMax 是其總限制。這不是附近動物的數量或移動命令Follow。
 - [UO.FollowState](ZH-TW-API-UO-FollowState) — 讀取目前這次腳本執行所擁有的 Follow 路線狀態。這是唯讀查詢。
