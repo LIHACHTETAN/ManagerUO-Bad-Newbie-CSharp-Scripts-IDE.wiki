@@ -19,6 +19,7 @@ Die EnhancedMap-Einstellungen können Sie während des Spiels öffnen. Beim Lese
 
 - Die Liste zeigt Benutzer desselben Serverraums. Empfangene Lebenspunkte, Ausdauer und Mana werden getrennt angezeigt.
 - Auf Karte anzeigen zentriert die Ansicht; Verfolgen bewegt die Kartenkamera mit einem Teilnehmer. Die Bewegungsaktion der Karte steuert den Charakter.
+- Klicken Sie mit der rechten Maustaste auf die Karte und wählen Sie **Zum Standort gehen**. Das dunkle, halbtransparente Fenster akzeptiert `X,Y`, `X,Y,Z` oder Sextantenkoordinaten. **Koordinaten anzeigen** zentriert die Karte. **Zu Koordinaten gehen** und **Zu Koordinaten laufen** bewegen den Charakter.
 - Der Chat sendet Text an Serverteilnehmer. Gemeinsame Markierungen enthalten Koordinaten, Karte und Beschreibung; eigene Markierungen können entfernt werden.
 - Ein Signal sendet Koordinaten. Panic setzt das Hilfeflag in den Charakterdaten bis zum Ausschalten, Spielaustritt oder Verbindungswechsel.
 - Ein Benutzer kann nach dem Spielaustritt am Kartenserver angemeldet bleiben. Die zurückgesetzte Position 0,0 erhält keine Markierung.

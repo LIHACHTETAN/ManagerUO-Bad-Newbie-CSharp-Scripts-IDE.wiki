@@ -19,6 +19,7 @@ Puoi aprire le impostazioni di EnhancedMap durante il gioco. Manager verifica i 
 
 - L’elenco mostra gli utenti della stessa stanza. Salute, stamina e mana ricevuti sono visualizzati separatamente.
 - Mostra sulla mappa centra la vista; il tracciamento sposta la camera seguendo un partecipante. Per muovere il personaggio usa l’azione di movimento della mappa.
+- Fai clic con il pulsante destro sulla mappa e scegli **Vai alla posizione**. La finestra scura e semitrasparente accetta `X,Y`, `X,Y,Z` o le coordinate del sestante. **Mostra coordinate** centra la mappa. **Cammina verso le coordinate** e **Corri verso le coordinate** spostano il personaggio.
 - La chat invia testo ai partecipanti. Le etichette condivise contengono coordinate, mappa e descrizione; puoi eliminare le tue etichette.
 - Un avviso trasmette coordinate. Panic attiva la richiesta di aiuto nei dati del personaggio fino alla disattivazione, all’uscita dal gioco o al cambio di connessione.
 - Un utente può restare collegato alla mappa dopo essere uscito dal gioco. La posizione azzerata 0,0 non viene disegnata.

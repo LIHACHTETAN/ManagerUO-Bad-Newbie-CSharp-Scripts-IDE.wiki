@@ -24,6 +24,8 @@ Cette commande ne prend aucun paramètre.
 - `1` — Follow est actif. Le moteur peut encore calculer l’itinéraire ou attendre le déplacement.
 - `2` — Le moteur contourne un obstacle invisible sur l’itinéraire Follow en cours.
 
+Le recalcul après 2 secondes sans mise en file d’un pas alors que l’envoi est possible conserve l’état `1`. L’état `2` indique le contournement d’un obstacle invisible.
+
 La commande se contente de lire l’état de l’exécution en cours du script. Si elle renvoie 0, vérifiez la position du personnage pour confirmer son arrivée.
 
 ## Scripts C# autonomes

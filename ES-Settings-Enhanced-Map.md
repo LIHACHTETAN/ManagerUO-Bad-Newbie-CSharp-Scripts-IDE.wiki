@@ -19,6 +19,7 @@ Puedes abrir los ajustes de EnhancedMap durante la partida. Manager comprueba lo
 
 - La lista muestra usuarios de la misma sala. Salud, aguante y maná recibidos se muestran por separado.
 - Mostrar en el mapa centra la vista; seguir mueve la cámara según la posición del participante. La acción de movimiento del mapa mueve al personaje.
+- Haz clic derecho en el mapa y elige **Ir a ubicación**. El diálogo oscuro y translúcido admite `X,Y`, `X,Y,Z` o coordenadas de sextante. **Mostrar coordenadas** centra el mapa. **Caminar a las coordenadas** y **Correr a las coordenadas** mueven al personaje.
 - El chat envía texto a los participantes. Las marcas compartidas contienen coordenadas, mapa y descripción; puedes borrar tus propias marcas.
 - Una alerta transmite coordenadas. Panic activa la señal de ayuda en los datos del personaje hasta desactivarla, salir del juego o cambiar de conexión.
 - Un usuario puede seguir conectado al servidor del mapa después de salir del juego. La posición restablecida 0,0 no se dibuja.

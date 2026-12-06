@@ -56,6 +56,7 @@ int 1 - 在檢查結束時，角色處於給定容差 X/Y/Z 內，包括當他�
 - 設定moveCheckStamina、moveExitOnDisconnect、moveOpenDoor、moveThroughCorner、moveThroughNPC、moveHeuristicMult、moveTurnCost 和 moveBetweenTwoCorners 會影響性能。顯式的avoidMobiles/openDoors會覆寫本次呼叫的對應值。
 - 結果0並不能顯示確切的原因。檢查座標、連結、體力和日誌；不要在沒有 UO.Wait 和嘗試次數限制的情況下無休止地重複該動作。
 - 主橋記錄請求編號、玩家/探路者/地圖實例和地圖索引。新請求、上下文變更或最終拒絕都會給予 0；在讀取座標和最後一次回調後重複檢查。超時、maxSteps和callback=0僅停止已儲存的請求，而不是新的外部路由。臨時封鎖，雖然恢復仍然有效，但不會失去控球權：等待繼續。對於沒有IApiMovementOwnershipBridge的外部legacy-bridge，保留先前的相容機制。
+- 前往指定座標點的路線仍有步伐、且尚未抵達目的地時，用戶端會計算可送出下一步的時間。如果持續 2 秒都可以送出下一步，卻沒有任何步伐進入傳送佇列，用戶端會從目前位置重新規劃前往同一目的地的路線。只有移動節奏允許送出下一步、且沒有暫停、重新同步、路徑搜尋、等待確認的移動請求或步伐動畫時，才會計時。 只有收到伺服器的實際回應，才會確認或拒絕已送出的步伐。 設定的 `timeout`、`maxSteps` 上限或手動停止，都可能讓指令提早結束。 使用 `UO.MoveXY` 時，`stepCallback` 傳回 `0` 或啟用 `stopOnStuck` 也可能讓指令提早結束。
 - 僅當相應活動請求被拒絕時，通用探路者最多可儲存 8 2000 毫秒的暫時 X/Y/Z 方向禁止。輪換、未知順序、重新同步和舊/外來請求不會產生此類禁止。新的外部請求和地圖/玩家上下文的遺失會清除它們。載入的幾何搜尋嘗試繞過過渡；它不知道所有伺服器障礙。在不更改玩家 X/Y/Z 的情況下，允許最多 8 內部重新計算，並暫停至少 40 毫秒。沒有完整的路徑或預算已用完 - 路線結束。處理完提交的步驟後，協調任務完成； mobile-Follow 可能會因延遲而重試。
 
 回調步驟進入 C# 明確註冊透過 RegisterStepCallback(name, Func<int,int,int,bool>) 或函數<int,int,int,int>。 x/y/z 座標傳輸為 int; false/0 停止路線， true/非零數字繼續。該註冊在當前執行中有效，並隨之釋放。

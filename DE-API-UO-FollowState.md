@@ -24,6 +24,8 @@ Keine Parameter.
 - `1` — Follow ist aktiv. Der Client kann sich bewegen, eine Route berechnen oder auf die Fortsetzung der Bewegung warten.
 - `2` — Die aktuelle Route führt gerade um ein unsichtbares Hindernis herum.
 
+Die Neuberechnung nach 2 Sekunden Sendebereitschaft ohne Schritt in der Ausgangswarteschlange bleibt im Status `1`. Status `2` zeigt an, dass ein unsichtbares Hindernis umgangen wird.
+
 Prüfe bei Rückgabewert `0` die Position des Charakters separat, um festzustellen, ob er das Ziel erreicht hat.
 
 ## C#-Beispiele

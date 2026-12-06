@@ -24,6 +24,8 @@ This command takes no parameters.
 - `1` — Follow is active. The engine may still be planning the route or waiting for movement.
 - `2` — The engine is routing around a hidden obstacle on the current Follow route.
 
+Rebuilding a route after 2 seconds of readiness without queuing a step stays in state `1`. State `2` indicates recovery around a hidden obstacle.
+
 The command only reads the state of the current script run. If it returns 0, check your position separately to confirm arrival.
 
 ## Standalone C# scripts

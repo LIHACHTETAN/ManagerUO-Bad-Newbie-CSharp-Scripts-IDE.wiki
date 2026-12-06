@@ -24,6 +24,8 @@ Este comando no requiere parámetros.
 - `1` — Follow está activo. El motor puede estar calculando la ruta o esperando a que avance el personaje.
 - `2` — El motor está rodeando un obstáculo invisible en la ruta Follow actual.
 
+El recálculo tras 2 segundos en los que se puede enviar un paso sin que ninguno entre en la cola de salida mantiene el estado `1`. El estado `2` indica un desvío para rodear un obstáculo invisible.
+
 El comando solo lee el estado de la ejecución actual del script. Si devuelve 0, comprueba la posición del personaje para confirmar la llegada.
 
 ## Scripts C# independientes

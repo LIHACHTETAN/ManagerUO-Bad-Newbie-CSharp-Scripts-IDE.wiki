@@ -24,6 +24,8 @@ Nessun parametro.
 - `1` — Follow è attivo. Il client può essere in movimento, calcolare il percorso o attendere di riprendere il movimento.
 - `2` — Il percorso corrente sta aggirando un ostacolo invisibile.
 
+Il ricalcolo dopo 2 secondi in cui l’invio è possibile senza che alcun passo entri nella coda di invio mantiene lo stato `1`. Lo stato `2` indica l’aggiramento di un ostacolo invisibile.
+
 Quando il valore restituito è `0`, controlla separatamente la posizione del personaggio per verificare se ha raggiunto la destinazione.
 
 ## Esempi in C#

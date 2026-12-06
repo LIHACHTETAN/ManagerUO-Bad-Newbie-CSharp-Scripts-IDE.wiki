@@ -19,6 +19,7 @@ Vous pouvez ouvrir les paramètres d’EnhancedMap pendant la partie. Manager v�
 
 - La liste présente les utilisateurs du même salon. Santé, endurance et mana reçus sont affichés séparément.
 - Afficher sur la carte centre la vue ; suivre déplace la caméra selon la position du participant. L’action de déplacement de la carte déplace le personnage.
+- Faites un clic droit sur la carte et choisissez **Aller à l'emplacement**. La fenêtre sombre et translucide accepte `X,Y`, `X,Y,Z` ou les coordonnées du sextant. **Afficher les coordonnées** centre la carte. **Marcher vers les coordonnées** et **Courir vers les coordonnées** déplacent le personnage.
 - Le chat envoie du texte aux participants. Les repères partagés contiennent coordonnées, carte et description ; vous pouvez supprimer vos propres repères.
 - Une alerte transmet des coordonnées. Panic active le signal de détresse dans les données du personnage jusqu’à sa désactivation, la déconnexion du jeu ou le changement de connexion.
 - Un utilisateur peut rester connecté au serveur de carte après avoir quitté le jeu. La position réinitialisée 0,0 ne produit aucun repère.

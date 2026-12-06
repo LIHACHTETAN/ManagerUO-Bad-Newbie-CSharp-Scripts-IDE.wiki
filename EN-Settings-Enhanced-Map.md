@@ -19,6 +19,7 @@ You can open the EnhancedMap settings while playing. Manager checks the current 
 
 - The list shows users in the same server room. Received health, stamina and mana appear separately.
 - Show on map centers the view; tracking follows a participant with the map camera. Use the map movement action to move your character.
+- Right-click the map and choose **Go to location**. The dark translucent dialog accepts `X,Y`, `X,Y,Z`, or sextant coordinates. **Show coordinates** centers the map. **Walk to coordinates** and **Run to coordinates** move the character.
 - Chat sends text to server participants. Shared labels contain coordinates, facet and description; you can remove your own labels.
 - An alert sends coordinates. Panic sets the help flag in your character updates until disabled, logout or a connection change.
 - A user can remain connected to the map server after leaving the game. A reset position of 0,0 has no marker.
