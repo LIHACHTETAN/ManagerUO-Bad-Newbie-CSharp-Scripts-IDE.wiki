@@ -28,6 +28,15 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 - Resync 在遊戲線程上發送 NetClient.Socket.Send_Resync。這是更新請求，而不是重新連接或已收到資料的確認。
 - 在範例中，UO.Wait僅指定腳本暫停；暫停的結束並不能證明伺服器已經完成了請求。
 
+<!-- CLIENT-SERVER-RESEND -->
+## 在聊天中輸入伺服器指令
+
+在一般遊戲聊天輸入 `resend`，前面加上伺服器的指令前綴。例如，伺服器使用單引號時，請輸入 `'resend`。客戶端會辨識緊接在 `resend` 前方的一個或多個標點或符號，指令不分大小寫。訊息成功送出後，獨立客戶端或 SessionHost 會立即恢復顯示以 `Hide` 在本機隱藏的已載入物件，無需等待伺服器確認。由伺服器隱藏的物件仍由伺服器控制可見性。
+
+本機隱藏的說明請參閱 [UO.Hide](ZH-TW-API-UO-Hide)。
+
+**實作** `Project_Full/src/ClassicUO.Client/Game/GameActions.cs:369` · `Project_Full/src/ClassicUO.Client/Game/Sessions/DetachedSessionGameView.cs:755` · `Project_Full/src/ClassicUO.Client/Game/LocalEntityVisibility.cs:41` · `Project_Full/src/ClassicUO.Client/Game/LocalEntityVisibility.cs:80`
+
 ## 獨立的 C# 腳本
 
 每個範例都可以儲存為單獨的檔案`.csx`並在IDE中運行。 `UO`物件和等待函數提供當前遊戲會話的主機。將演示 serial 名稱、座標和地址替換為您自己的。

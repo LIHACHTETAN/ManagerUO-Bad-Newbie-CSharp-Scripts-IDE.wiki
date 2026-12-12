@@ -28,6 +28,15 @@ void - aucune valeur. Appelez sur une ligne séparée ; l'achèvement ne confir
 - Resync envoie NetClient.Socket.Send_Resync sur le fil de discussion du jeu. Il s'agit d'une demande de mise à jour, pas d'une reconnexion ou d'un accusé de réception de données.
 - Dans les exemples, UO.Wait spécifie uniquement une pause de script ; la fin de la pause ne prouve pas que le serveur a complété la requête.
 
+<!-- CLIENT-SERVER-RESEND -->
+## Commande serveur dans le chat
+
+Dans le chat de jeu normal, saisissez `resend` avec le préfixe de votre serveur. Par exemple, saisissez `'resend` si votre serveur utilise une apostrophe. Le client reconnaît un ou plusieurs signes de ponctuation ou symboles placés immédiatement devant `resend`, quelle que soit la casse. Une fois le message envoyé, le client autonome ou SessionHost restaure l’affichage des objets chargés et masqués localement avec `Hide`. L’affichage est rétabli immédiatement, sans attendre de confirmation du serveur. Le serveur garde le contrôle de la visibilité des objets qu’il masque lui-même.
+
+Pour le masquage local, voir [UO.Hide](FR-API-UO-Hide).
+
+**Implémentation** `Project_Full/src/ClassicUO.Client/Game/GameActions.cs:369` · `Project_Full/src/ClassicUO.Client/Game/Sessions/DetachedSessionGameView.cs:755` · `Project_Full/src/ClassicUO.Client/Game/LocalEntityVisibility.cs:41` · `Project_Full/src/ClassicUO.Client/Game/LocalEntityVisibility.cs:80`
+
 ## Scripts C# autonomes
 
 Chaque exemple peut être enregistré dans un fichier séparé `.csx` et exécuté dans IDE. Les fonctions d'objet `UO` et d'attente fournissent l'hôte de la session de jeu en cours. Remplacez les noms, coordonnées et adresses de la démo serial par les vôtres.

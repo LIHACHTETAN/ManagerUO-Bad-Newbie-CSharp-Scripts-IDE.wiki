@@ -2,6 +2,8 @@
 
 # Libraries, projects and NuGet
 
+[C# engine libraries](EN-CSharp-Engine-Libraries)
+
 [Manual C#](EN-CSharp-Language-Manual) · [Examples UO](EN-Runtime-API-Alphabetical-Index)
 
 Library `.dll` contains compiled types. A regular `.csproj` can reference another project, a local library, or a NuGet package. `using` connects the names but does not add the missing assembly; The dependency must be available to the compiler at startup.

@@ -21,6 +21,15 @@ Para mover el libro, arrastra el marco o mantén pulsada la tecla `Alt` mientras
 - evitación automática de obstáculos;
 - un suministro de celdas adicionales para calcular el recorrido `1–5`.
 
+<!-- CLIENT-AUTO-CLOSE-DOORS -->
+## Cierre automático de puertas
+
+En **Options → BadNewbie → Movimiento y visibilidad**, activa **Close doors behind me** y fija **Close-door delay (ms)** de 0 a 5.000 ms. El cliente realiza un seguimiento de las puertas que abre durante el movimiento y envía la solicitud de cierre después de que el personaje sale del umbral. Espera a que el servidor indique que la puerta está abierta y tiene en cuenta que la hoja abierta puede ocupar otra casilla. Si el personaje se aleja demasiado, puede omitirse el cierre. El retardo predeterminado es de 0 ms.
+
+Para el movimiento mediante scripts, consulta [UO.AutoCloseDoors](ES-UO-Topic-gameplay-settings#uo-autoclosedoors) y [UO.AutoCloseDoorDelayMs](ES-UO-Topic-gameplay-settings#uo-autoclosedoordelayms).
+
+**Implementación** `Project_Full/src/ClassicUO.Client/Game/UI/Gumps/OptionsGump.cs:3595` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:453` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:604`
+
 ## Indicadores de reparto
 
 - configuraciones separadas para tu personaje;
@@ -69,6 +78,11 @@ Más detalles:
 Abre Options → BadNewbie → Indicadores de vendas y pociones para activarlos y elegir colores y duraciones. La posición común se configura arriba en Indicadores de lanzamiento → Posición de mi indicador: izquierda, derecha, arriba o abajo. La longitud 0 oculta todas las barras. Las barras activas y sus etiquetas quedan separadas.
 
 La venda inicia la estimación de curación tras seleccionar al paciente. La poción muestra el uso durante el tiempo configurado. Ambas funcionan sin un hechizo activo. Manager guarda los mismos ajustes BadNewbie para el perfil seleccionado.
+
+<!-- CLIENT-ACTION-INDICATOR-LIMITS -->
+Cada control admite entre 100 y 20.000 ms. En un perfil nuevo, la duración predeterminada es de 6.000 ms para vendas y de 1.000 ms para pociones. Estos ajustes controlan la duración de las barras. El servidor determina el tiempo de curación y reutilización.
+
+**Implementación** `Project_Full/src/ClassicUO.Client/Game/Constants.cs:89` · `Project_Full/src/ClassicUO.Client/Configuration/Profile.cs:452` · `Project_Full/src/ClassicUO.Client/Game/UI/Gumps/OptionsGump.cs:3759`
 
 ## Casas de jugadores en el mapa
 

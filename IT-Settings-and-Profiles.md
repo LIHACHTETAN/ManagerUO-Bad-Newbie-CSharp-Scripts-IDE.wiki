@@ -90,7 +90,7 @@ La copia conserva connessione, proxy, moduli e il set di script salvato: percors
 
 ## Impostazioni del gestore
 
-Lingua e aspetto · Client · Editor · Script · Scorciatoie da tastiera · Backup · Avanzate
+Lingua dell’interfaccia · Tema · Client · Servizio locale · Editor · Script · Scorciatoie da tastiera · Backup · Pannelli · Aggiornamenti
 
 Le impostazioni di connessione e del client vengono salvate separatamente per ogni profilo.
 
@@ -127,3 +127,19 @@ Un comando isolato della chat modifica il contesto persistente del motore. I com
 La casella grafica C# IDE controlla l’editor, non l’esecuzione del motore. L’autorizzazione esplicita del modulo di sessione in Manager è un controllo separato.
 
 [Stato di esecuzione e impostazioni di gioco](IT-Script-Gameplay-Settings)
+
+<!-- MANAGER-WORKFLOW-REV10 -->
+
+## Aggiornamenti di ManagerUO
+
+In « Impostazioni del gestore → Aggiornamenti », attivare il controllo all’avvio. Attivare anche l’installazione automatica per scaricare e installare gli aggiornamenti disponibili. Il controllo immediato avvia una verifica manuale. L’installazione è disponibile quando esiste un pacchetto verificabile. ManagerUO confronta versione, revisione e data di pubblicazione su GitHub.
+
+Salvare i profili modificati prima dell’installazione. ManagerUO mostra l’avanzamento del download e della verifica, chiude le sessioni attive e passa l’installazione a un processo separato. Al termine ManagerUO si riavvia con profili e impostazioni salvati. Quando manca un pacchetto adatto all’aggiornamento automatico, ManagerUO mostra la versione disponibile.
+
+## Avvio autonomo del client grafico
+
+Aprire `ClassicUO.exe` senza ManagerUO. Nella schermata di accesso scegliere un profilo ManagerUO da un gruppo o scegliere l’accesso manuale e inserire account e password. Il cambio di profilo può riavviare il client per caricare versione e file di gioco. Se disponibile, il client legge la password salvata dall’archivio protetto dell’utente Windows in uso.
+
+L’ultimo profilo aperto in una finestra di gioco da ManagerUO trasmette indirizzo e porta effettivi del server, versione del client, cartella dei file di gioco, crittografia e opzioni di riconnessione a `settings.json`. La finestra gestita usa il gateway locale della sessione. L’avvio autonomo usa i parametri del server di gioco. Le password dei profili rimangono nell’archivio protetto di ManagerUO.
+
+[Sessioni di ManagerUO](IT-Session-Workflow)

@@ -2,11 +2,11 @@
 
 # UO.FollowState
 
+[내부 함수의 역할과 소스 코드](KO-Runtime-Movement-Internals#follow-state)
+
 [UO API](KO-Runtime-API-Alphabetical-Index) · [UO.Follow](KO-UO-Topic-movement#uo-follow)
 
 현재 실행 중인 스크립트가 시작한 `UO.Follow`의 상태를 조회합니다.
-
-이동 업데이트를 적용한 Rev17에서 사용할 수 있습니다.
 
 ## C# 시그니처
 
@@ -74,3 +74,21 @@ if (UO.FollowState() != 0)
 ## 관련 명령
 
 - [UO.Follow](KO-UO-Topic-movement#uo-follow)
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+## 명령 구현
+
+소스 코드 발췌 `InjectionApiUO.cs`.
+
+```csharp INTERNALIMPLEMENTATION
+            metadata.Add(new NativeSubrutineDefinition("UO.FollowState", 0,
+                _ => new InjectionValue(bridge is IApiFollowStateBridge follow ? follow.FollowState() : 0),
+                Array.Empty<string>(),
+                new[] { "BRIDGE CONTRACT -> IApiFollowStateBridge.FollowState",
+                    "RESULT -> 0 if no owned follow is active, 1 while active, 2 during hidden obstacle recovery" },
+                InjectionValueKind.Integer));
+```
+
+- **호출하거나 사용함** · [`ClassicUOInjectionApiBridge.FollowState`](KO-Runtime-Movement-Internals#follow-bridge) → [`BadNewbieInjectionManager.GetFollowState`](KO-Runtime-Movement-Internals#follow-manager) → [`NativeFollowController.GetState`](KO-Runtime-Movement-Internals#follow-state)
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

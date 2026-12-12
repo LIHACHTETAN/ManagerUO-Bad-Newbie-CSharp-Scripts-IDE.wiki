@@ -1,5 +1,7 @@
 # UO.moveHiddenObstacleRadius
 
+[내부 함수의 역할과 소스 코드](KO-Runtime-Movement-Internals#hidden-radius)
+
 [Українська](API-UO-moveHiddenObstacleRadius) · [English](EN-API-UO-moveHiddenObstacleRadius) · [Русский](RU-API-UO-moveHiddenObstacleRadius) · [Deutsch](DE-API-UO-moveHiddenObstacleRadius) · [Français](FR-API-UO-moveHiddenObstacleRadius) · [Italiano](IT-API-UO-moveHiddenObstacleRadius) · [Español](ES-API-UO-moveHiddenObstacleRadius) · [繁體中文](ZH-TW-API-UO-moveHiddenObstacleRadius) · [日本語](JA-API-UO-moveHiddenObstacleRadius) · [한국어](KO-API-UO-moveHiddenObstacleRadius)
 
 ```csharp
@@ -22,7 +24,7 @@ int — 호출 후 현재 반경입니다.
 ## 내부 호출
 
 - `InjectionApiUO.Register` → `NumberConversions.ToInt` → `InjectionRuntimeState.MoveHiddenObstacleRadius`
-- `Pathfinder.GetHiddenRecoveryRadius(x, y)` ← `InjectionRuntimeState.MoveHiddenObstacleRadius`
+- [`Pathfinder.GetHiddenRecoveryRadius(x, y)`](KO-Runtime-Movement-Internals#hidden-radius) ← `InjectionRuntimeState.MoveHiddenObstacleRadius`
 
 [엔진 호출과 내부 함수](KO-Runtime-Call-Flow)
 

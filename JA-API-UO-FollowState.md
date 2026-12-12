@@ -2,11 +2,11 @@
 
 # UO.FollowState
 
+[内部関数の役割とソースコード](JA-Runtime-Movement-Internals#follow-state)
+
 [UO API](JA-Runtime-API-Alphabetical-Index) · [UO.Follow](JA-UO-Topic-movement#uo-follow)
 
 現在のスクリプト実行が開始した `UO.Follow` の状態を取得します。
-
-移動アップデートを適用した Rev17 で利用できます。
 
 ## C# のシグネチャ
 
@@ -74,3 +74,21 @@ if (UO.FollowState() != 0)
 ## 関連コマンド
 
 - [UO.Follow](JA-UO-Topic-movement#uo-follow)
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+## コマンドの実装
+
+ソースコードの抜粋 `InjectionApiUO.cs`.
+
+```csharp INTERNALIMPLEMENTATION
+            metadata.Add(new NativeSubrutineDefinition("UO.FollowState", 0,
+                _ => new InjectionValue(bridge is IApiFollowStateBridge follow ? follow.FollowState() : 0),
+                Array.Empty<string>(),
+                new[] { "BRIDGE CONTRACT -> IApiFollowStateBridge.FollowState",
+                    "RESULT -> 0 if no owned follow is active, 1 while active, 2 during hidden obstacle recovery" },
+                InjectionValueKind.Integer));
+```
+
+- **呼び出し先または参照先** · [`ClassicUOInjectionApiBridge.FollowState`](JA-Runtime-Movement-Internals#follow-bridge) → [`BadNewbieInjectionManager.GetFollowState`](JA-Runtime-Movement-Internals#follow-manager) → [`NativeFollowController.GetState`](JA-Runtime-Movement-Internals#follow-state)
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

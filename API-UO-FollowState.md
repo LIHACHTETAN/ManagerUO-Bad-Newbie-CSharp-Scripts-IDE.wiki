@@ -2,11 +2,11 @@
 
 # UO.FollowState
 
+[Код і призначення внутрішніх функцій](Runtime-Movement-Internals#follow-state)
+
 [UO API](Runtime-API-Alphabetical-Index) · [UO.Follow](UO-Topic-movement#uo-follow)
 
 Читає стан `UO.Follow` поточного запуску скрипту. Виклик лише повертає стан маршруту.
-
-Доступно у Rev17 з оновленням руху.
 
 ## Сигнатура C#
 
@@ -74,3 +74,21 @@ if (UO.FollowState() != 0)
 ## Пов’язані команди
 
 - [UO.Follow](UO-Topic-movement#uo-follow)
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+## Реалізація команди
+
+Фрагмент вихідного коду `InjectionApiUO.cs`.
+
+```csharp INTERNALIMPLEMENTATION
+            metadata.Add(new NativeSubrutineDefinition("UO.FollowState", 0,
+                _ => new InjectionValue(bridge is IApiFollowStateBridge follow ? follow.FollowState() : 0),
+                Array.Empty<string>(),
+                new[] { "BRIDGE CONTRACT -> IApiFollowStateBridge.FollowState",
+                    "RESULT -> 0 if no owned follow is active, 1 while active, 2 during hidden obstacle recovery" },
+                InjectionValueKind.Integer));
+```
+
+- **Викликає або використовує** · [`ClassicUOInjectionApiBridge.FollowState`](Runtime-Movement-Internals#follow-bridge) → [`BadNewbieInjectionManager.GetFollowState`](Runtime-Movement-Internals#follow-manager) → [`NativeFollowController.GetState`](Runtime-Movement-Internals#follow-state)
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

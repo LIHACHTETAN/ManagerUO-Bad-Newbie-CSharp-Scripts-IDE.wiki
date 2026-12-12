@@ -21,6 +21,15 @@
 - 자동 장애물 회피;
 - 순회 `1–5`를 계산하기 위한 추가 셀 공급.
 
+<!-- CLIENT-AUTO-CLOSE-DOORS -->
+## 문 자동 닫기
+
+**Options → BadNewbie → 이동 및 가시성**에서 **Close doors behind me**를 켜고 **Close-door delay (ms)**를 0~5,000밀리초로 설정합니다. 클라이언트는 이동 중에 직접 연 문을 추적하고 캐릭터가 문간을 벗어나면 닫기 요청을 보냅니다. 서버가 문이 열린 상태를 알려 줄 때까지 기다리며 열린 문짝이 다른 칸으로 이동하는 경우도 반영합니다. 캐릭터가 너무 멀리 이동하면 닫기가 생략될 수 있습니다. 기본 지연 시간은 0밀리초입니다.
+
+스크립트로 이동할 때는 [UO.AutoCloseDoors](KO-UO-Topic-gameplay-settings#uo-autoclosedoors)와 [UO.AutoCloseDoorDelayMs](KO-UO-Topic-gameplay-settings#uo-autoclosedoordelayms)를 참고하세요.
+
+**구현** `Project_Full/src/ClassicUO.Client/Game/UI/Gumps/OptionsGump.cs:3595` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:453` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:604`
+
 ## 캐스트 표시기
 
 - 캐릭터에 대한 별도의 설정
@@ -69,6 +78,11 @@
 Options → BadNewbie → 붕대와 물약 표시기에서 활성화, 색상, 표시 시간을 설정합니다. 공통 위치는 위쪽 주문 표시기 → 내 표시기 위치에서 왼쪽, 오른쪽, 위, 아래로 지정합니다. 길이가 0이면 모든 막대가 숨겨집니다. 활성 막대와 설명은 서로 겹치지 않습니다.
 
 붕대는 치료 대상을 선택한 뒤 예상 치료 시간을 표시합니다. 물약은 설정된 시간 동안 아이템 사용을 표시합니다. 주문을 시전하지 않을 때도 두 표시기는 독립적으로 작동합니다. Manager의 BadNewbie 설정에서도 같은 값을 선택한 프로필에 저장할 수 있습니다.
+
+<!-- CLIENT-ACTION-INDICATOR-LIMITS -->
+각 슬라이더의 범위는 100~20,000밀리초입니다. 새 프로필의 기본값은 붕대 6,000밀리초, 물약 1,000밀리초입니다. 이 설정은 막대가 표시되는 시간을 조정합니다. 실제 치유 시간과 재사용 대기 시간은 서버가 결정합니다.
+
+**구현** `Project_Full/src/ClassicUO.Client/Game/Constants.cs:89` · `Project_Full/src/ClassicUO.Client/Configuration/Profile.cs:452` · `Project_Full/src/ClassicUO.Client/Game/UI/Gumps/OptionsGump.cs:3759`
 
 ## 지도에 표시되는 플레이어의 집
 

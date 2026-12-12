@@ -2,11 +2,11 @@
 
 # UO.FollowState
 
+[Fonctions internes et code source](FR-Runtime-Movement-Internals#follow-state)
+
 [UO API](FR-Runtime-API-Alphabetical-Index) · [UO.Follow](FR-UO-Topic-movement#uo-follow)
 
 Renvoie l’état de l’itinéraire Follow qui appartient à l’exécution en cours du script.
-
-Disponible dans Rev17 avec la mise à jour des déplacements.
 
 ## Signature C#
 
@@ -74,3 +74,21 @@ if (UO.FollowState() != 0)
 ## Commandes associées
 
 - [UO.Follow](FR-UO-Topic-movement#uo-follow)
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+## Implémentation de la commande
+
+Extrait du code source `InjectionApiUO.cs`.
+
+```csharp INTERNALIMPLEMENTATION
+            metadata.Add(new NativeSubrutineDefinition("UO.FollowState", 0,
+                _ => new InjectionValue(bridge is IApiFollowStateBridge follow ? follow.FollowState() : 0),
+                Array.Empty<string>(),
+                new[] { "BRIDGE CONTRACT -> IApiFollowStateBridge.FollowState",
+                    "RESULT -> 0 if no owned follow is active, 1 while active, 2 during hidden obstacle recovery" },
+                InjectionValueKind.Integer));
+```
+
+- **Appelle ou utilise** · [`ClassicUOInjectionApiBridge.FollowState`](FR-Runtime-Movement-Internals#follow-bridge) → [`BadNewbieInjectionManager.GetFollowState`](FR-Runtime-Movement-Internals#follow-manager) → [`NativeFollowController.GetState`](FR-Runtime-Movement-Internals#follow-state)
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

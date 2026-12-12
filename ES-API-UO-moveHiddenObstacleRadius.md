@@ -1,5 +1,7 @@
 # UO.moveHiddenObstacleRadius
 
+[Funciones internas y código fuente](ES-Runtime-Movement-Internals#hidden-radius)
+
 [Українська](API-UO-moveHiddenObstacleRadius) · [English](EN-API-UO-moveHiddenObstacleRadius) · [Русский](RU-API-UO-moveHiddenObstacleRadius) · [Deutsch](DE-API-UO-moveHiddenObstacleRadius) · [Français](FR-API-UO-moveHiddenObstacleRadius) · [Italiano](IT-API-UO-moveHiddenObstacleRadius) · [Español](ES-API-UO-moveHiddenObstacleRadius) · [繁體中文](ZH-TW-API-UO-moveHiddenObstacleRadius) · [日本語](JA-API-UO-moveHiddenObstacleRadius) · [한국어](KO-API-UO-moveHiddenObstacleRadius)
 
 ```csharp
@@ -22,7 +24,7 @@ Configura el radio antes de moverte. Se mide desde la casilla de origen del paso
 ## Llamadas internas
 
 - `InjectionApiUO.Register` → `NumberConversions.ToInt` → `InjectionRuntimeState.MoveHiddenObstacleRadius`
-- `Pathfinder.GetHiddenRecoveryRadius(x, y)` ← `InjectionRuntimeState.MoveHiddenObstacleRadius`
+- [`Pathfinder.GetHiddenRecoveryRadius(x, y)`](ES-Runtime-Movement-Internals#hidden-radius) ← `InjectionRuntimeState.MoveHiddenObstacleRadius`
 
 [Llamadas del motor y funciones internas](ES-Runtime-Call-Flow)
 

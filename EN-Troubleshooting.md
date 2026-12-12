@@ -19,3 +19,13 @@ Use `WaitAsync` and pass `Cancellation` to asynchronous operations. An arbitrary
 ## Manager and standalone client are different
 
 Check the selected profile, session and installation directories. Do not mix executable files of different assemblies. [Composition](EN-Installation)
+
+<!-- MANAGER-WORKFLOW-REV10 -->
+
+## Characters or files are missing from C# IDE
+
+1. Open the IDE from the intended ManagerUO instance and select the correct profile. Verify that the session allows the C# module. The editor visibility checkbox controls the editor interface.
+2. Check the profile's Autoload folder. ManagerUO saves a list of loaded files per profile in `Game Manager/ScriptWorkspaces`. Active runs and their status appear in the run list.
+3. Check whether the character is connected. The offline editor supports editing and compiling. Game-world actions require an active game session.
+
+[Profile settings](EN-Settings-and-Profiles) · [ManagerUO session workflow](EN-Session-Workflow)

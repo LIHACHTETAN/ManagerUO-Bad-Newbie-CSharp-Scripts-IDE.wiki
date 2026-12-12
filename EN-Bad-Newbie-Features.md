@@ -21,6 +21,15 @@ To move the book itself, drag its frame or hold `Alt` while dragging. If your pr
 - automatic obstacle avoidance;
 - a supply of additional cells for calculating the traversal `1–5`.
 
+<!-- CLIENT-AUTO-CLOSE-DOORS -->
+## Automatic door closing
+
+In **Options → BadNewbie → Movement and visibility**, enable **Close doors behind me** and set **Close-door delay (ms)** from 0 to 5,000 ms. The client tracks doors it opens during movement and sends a close request after the character leaves the doorway. It waits until the server has shown the door open and accounts for an open door leaf that moves to another tile. Closing may be skipped if the character moves out of range. The default delay is 0 ms.
+
+For scripted movement, see [UO.AutoCloseDoors](EN-UO-Topic-gameplay-settings#uo-autoclosedoors) and [UO.AutoCloseDoorDelayMs](EN-UO-Topic-gameplay-settings#uo-autoclosedoordelayms).
+
+**Implementation** `Project_Full/src/ClassicUO.Client/Game/UI/Gumps/OptionsGump.cs:3595` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:453` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:604`
+
 ## Cast indicators
 
 - separate settings for your character;
@@ -69,6 +78,11 @@ More details:
 Open Options → BadNewbie → Bandage and potion indicators to enable the bars and choose colors and display times. Their shared position is configured above in Cast indicators → My indicator position: Left, Right, Above or Below. Length 0 hides all bars. Active bars and captions occupy separate positions.
 
 The bandage timer begins after selecting a patient and estimates healing time. The potion bar displays item use for the configured duration. Both bars work independently while no spell is being cast. Manager exposes the same controls in BadNewbie settings and saves them for the selected profile.
+
+<!-- CLIENT-ACTION-INDICATOR-LIMITS -->
+Each slider accepts 100–20,000 ms. The defaults for a new profile are 6,000 ms for bandages and 1,000 ms for potions. These settings control the display duration and leave server healing times and cooldowns unchanged.
+
+**Implementation** `Project_Full/src/ClassicUO.Client/Game/Constants.cs:89` · `Project_Full/src/ClassicUO.Client/Configuration/Profile.cs:452` · `Project_Full/src/ClassicUO.Client/Game/UI/Gumps/OptionsGump.cs:3759`
 
 ## Player-built houses on the map
 

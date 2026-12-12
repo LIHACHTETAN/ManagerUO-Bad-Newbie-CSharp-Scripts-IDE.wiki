@@ -21,6 +21,15 @@ Ziehen Sie am Rahmen oder halten Sie beim Ziehen `Alt` gedrückt, um das Buch zu
 - automatische Hindernisvermeidung;
 - ein Vorrat an zusätzlichen Zellen zur Berechnung der Durchquerung `1–5`.
 
+<!-- CLIENT-AUTO-CLOSE-DOORS -->
+## Türen automatisch schließen
+
+Aktivieren Sie unter **Options → BadNewbie → Bewegung und Sichtbarkeit** die Option **Close doors behind me** und stellen Sie **Close-door delay (ms)** von 0 bis 5.000 ms ein. Der Client verfolgt die Türen, die er beim Gehen öffnet, und sendet die Schließanforderung, sobald die Spielfigur den Durchgang verlassen hat. Er wartet auf den vom Server gemeldeten offenen Zustand und berücksichtigt, dass sich das offene Türblatt auf ein benachbartes Feld verschieben kann. Ist die Spielfigur zu weit entfernt, kann das Schließen entfallen. Die Standardverzögerung beträgt 0 ms.
+
+Zur Bewegung per Skript siehe [UO.AutoCloseDoors](DE-UO-Topic-gameplay-settings#uo-autoclosedoors) und [UO.AutoCloseDoorDelayMs](DE-UO-Topic-gameplay-settings#uo-autoclosedoordelayms).
+
+**Implementierung** `Project_Full/src/ClassicUO.Client/Game/UI/Gumps/OptionsGump.cs:3595` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:453` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:604`
+
 ## Gussindikatoren
 
 - separate Einstellungen für deinen Charakter;
@@ -69,6 +78,11 @@ Weitere Details:
 Unter Options → BadNewbie → Verband- und Trankindikatoren lassen sich die Balken, Farben und Anzeigedauern einstellen. Die gemeinsame Position steht darüber unter Zauberindikatoren → Position meines Indikators: links, rechts, oben oder unten. Länge 0 blendet alle Balken aus. Aktive Balken und Beschriftungen bleiben getrennt.
 
 Der Verbandtimer beginnt nach der Patientenauswahl und schätzt die Heilzeit. Der Trankbalken zeigt die Gegenstandsbenutzung für die eingestellte Dauer. Beide funktionieren auch ohne aktiven Zauber. Manager speichert dieselben Einstellungen für das gewählte Profil unter BadNewbie.
+
+<!-- CLIENT-ACTION-INDICATOR-LIMITS -->
+Beide Regler erlauben jeweils 100 bis 20.000 ms. Bei einem neuen Profil gelten standardmäßig 6.000 ms für Verbände und 1.000 ms für Tränke. Die Einstellungen steuern die Anzeigedauer. Heilzeiten und Abklingzeiten bestimmt weiterhin der Server.
+
+**Implementierung** `Project_Full/src/ClassicUO.Client/Game/Constants.cs:89` · `Project_Full/src/ClassicUO.Client/Configuration/Profile.cs:452` · `Project_Full/src/ClassicUO.Client/Game/UI/Gumps/OptionsGump.cs:3759`
 
 ## Spielerhäuser auf der Karte
 

@@ -2,6 +2,8 @@
 
 # ライブラリ、プロジェクト、および NuGet
 
+[C# エンジンのライブラリ](JA-CSharp-Engine-Libraries)
+
 [マニュアルC#](JA-CSharp-Language-Manual) · [例題UO](JA-Runtime-API-Alphabetical-Index)
 
 ライブラリ `.dll` にはコンパイルされた型が含まれています。通常の `.csproj` は、別のプロジェクト、ローカル ライブラリ、または NuGet パッケージを参照できます。 `using` は名前を接続しますが、不足しているアセンブリは追加しません。依存関係は起動時にコンパイラーで使用できる必要があります。

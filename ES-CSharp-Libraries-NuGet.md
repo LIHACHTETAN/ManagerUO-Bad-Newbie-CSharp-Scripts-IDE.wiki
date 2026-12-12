@@ -2,6 +2,8 @@
 
 # Bibliotecas, proyectos y NuGet
 
+[Bibliotecas del motor C#](ES-CSharp-Engine-Libraries)
+
 [Manual C#](ES-CSharp-Language-Manual) · [Ejemplos UO](ES-Runtime-API-Alphabetical-Index)
 
 La biblioteca `.dll` contiene tipos compilados. Un `.csproj` normal puede hacer referencia a otro proyecto, una biblioteca local o un paquete NuGet. `using` conecta los nombres pero no agrega el ensamblaje que falta; La dependencia debe estar disponible para el compilador al inicio.

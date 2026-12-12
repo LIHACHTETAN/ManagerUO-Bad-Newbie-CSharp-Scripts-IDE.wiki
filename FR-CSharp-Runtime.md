@@ -24,3 +24,11 @@ Une commande isolée du chat modifie le contexte durable du moteur. Les commande
 La case C# IDE graphique commande l’éditeur et non l’exécution du moteur. L’autorisation explicite du module d’une session dans Manager est un contrôle distinct.
 
 [État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings)
+
+<!-- MANAGER-WORKFLOW-REV10 -->
+
+## Agrandissement automatique de la pile
+
+Sous Windows x64, le thread dédié au script réserve initialement 32 Mio de pile. Les pages mémoire sont allouées à mesure qu’elles sont utilisées. Si un point de contrôle détecte un manque de place, le moteur peut relancer l’exécution toujours valide avec 64 Mio, puis 128 Mio. Le script repart du début et peut répéter des actions externes déjà effectuées.
+
+`Stop`, une déconnexion ou un changement de session annule le redémarrage prévu. À la limite de 128 Mio, vérifiez la profondeur de récursion et les grosses allocations sur la pile. Le mécanisme intervient aux points de contrôle du thread dédié, avant le débordement.

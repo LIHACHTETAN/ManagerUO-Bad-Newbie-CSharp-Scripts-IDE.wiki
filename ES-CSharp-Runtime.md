@@ -24,3 +24,11 @@ Una orden aislada del chat cambia el contexto persistente del motor. Las órdene
 La casilla gráfica C# IDE controla el editor, no la ejecución del motor. El permiso explícito del módulo de sesión en Manager es un control separado.
 
 [Estado de ejecución y ajustes del juego](ES-Script-Gameplay-Settings)
+
+<!-- MANAGER-WORKFLOW-REV10 -->
+
+## Ampliación automática de la pila
+
+En Windows x64, el hilo dedicado al script reserva inicialmente 32 MiB de pila. Las páginas de memoria se asignan conforme se usan. Si un punto de control detecta poca pila, el motor puede reiniciar la ejecución vigente con 64 MiB y luego con 128 MiB. El script empieza desde el principio, por lo que se pueden repetir acciones externas ya realizadas.
+
+`Stop`, una desconexión o un cambio de sesión cancela el reinicio pendiente. Al alcanzar 128 MiB, revisa la profundidad de la recursión y las reservas grandes en la pila. El mecanismo actúa antes del desbordamiento en los puntos de control del hilo dedicado.

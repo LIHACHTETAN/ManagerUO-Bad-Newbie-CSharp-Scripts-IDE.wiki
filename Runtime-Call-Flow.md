@@ -10,3 +10,4 @@
 - [Запуск скриптів і AutoLoad](AutoLoad-Execution-Flow)
 - [Профілі й синхронізація EnhancedMap](Runtime-Helpers-EnhancedMap)
 - [UO.moveHiddenObstacleRadius](API-UO-moveHiddenObstacleRadius)
+- [Рух від команди до кроку](Runtime-Movement-Internals)

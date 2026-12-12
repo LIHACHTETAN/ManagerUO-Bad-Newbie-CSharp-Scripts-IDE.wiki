@@ -1,5 +1,7 @@
 # UO.moveHiddenObstacleRadius
 
+[Код и назначение внутренних функций](RU-Runtime-Movement-Internals#hidden-radius)
+
 [Українська](API-UO-moveHiddenObstacleRadius) · [English](EN-API-UO-moveHiddenObstacleRadius) · [Русский](RU-API-UO-moveHiddenObstacleRadius) · [Deutsch](DE-API-UO-moveHiddenObstacleRadius) · [Français](FR-API-UO-moveHiddenObstacleRadius) · [Italiano](IT-API-UO-moveHiddenObstacleRadius) · [Español](ES-API-UO-moveHiddenObstacleRadius) · [繁體中文](ZH-TW-API-UO-moveHiddenObstacleRadius) · [日本語](JA-API-UO-moveHiddenObstacleRadius) · [한국어](KO-API-UO-moveHiddenObstacleRadius)
 
 ```csharp
@@ -22,7 +24,7 @@ int — Текущий радиус после вызова.
 ## Внутренние вызовы
 
 - `InjectionApiUO.Register` → `NumberConversions.ToInt` → `InjectionRuntimeState.MoveHiddenObstacleRadius`
-- `Pathfinder.GetHiddenRecoveryRadius(x, y)` ← `InjectionRuntimeState.MoveHiddenObstacleRadius`
+- [`Pathfinder.GetHiddenRecoveryRadius(x, y)`](RU-Runtime-Movement-Internals#hidden-radius) ← `InjectionRuntimeState.MoveHiddenObstacleRadius`
 
 [Вызовы движка и внутренние функции](RU-Runtime-Call-Flow)
 

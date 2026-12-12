@@ -2,6 +2,8 @@
 
 # Biblioteche, progetti e NuGet
 
+[Librerie del motore C#](IT-CSharp-Engine-Libraries)
+
 [Manuale C#](IT-CSharp-Language-Manual) · [Esempi UO](IT-Runtime-API-Alphabetical-Index)
 
 La libreria `.dll` contiene tipi compilati. Un normale `.csproj` può fare riferimento a un altro progetto, una libreria locale o un pacchetto NuGet. `using` collega i nomi ma non aggiunge l'assembly mancante; La dipendenza deve essere disponibile per il compilatore all'avvio.

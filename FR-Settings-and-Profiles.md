@@ -90,7 +90,7 @@ Une copie conserve les paramètres de connexion et de proxy, les modules et la l
 
 ## Paramètres du gestionnaire
 
-Langue et apparence · Client · Éditeur · Scripts · Raccourcis clavier · Sauvegardes · Avancé
+Langue de l’interface · Thème · Client · Service local · Éditeur · Scripts · Raccourcis clavier · Sauvegardes · Panneaux · Mises à jour
 
 Les paramètres de connexion et du client sont enregistrés séparément pour chaque profil.
 
@@ -127,3 +127,19 @@ Une commande isolée du chat modifie le contexte durable du moteur. Les commande
 La case C# IDE graphique commande l’éditeur et non l’exécution du moteur. L’autorisation explicite du module d’une session dans Manager est un contrôle distinct.
 
 [État d’exécution et paramètres de jeu](FR-Script-Gameplay-Settings)
+
+<!-- MANAGER-WORKFLOW-REV10 -->
+
+## Mises à jour de ManagerUO
+
+Dans « Paramètres du gestionnaire → Mises à jour », activez la vérification au démarrage. Activez aussi l’installation automatique pour télécharger et installer une mise à jour disponible. La vérification immédiate lance une recherche manuelle. L’installation est proposée pour un paquet vérifiable. ManagerUO compare la version, la révision et la date de publication sur GitHub.
+
+Enregistrez les modifications de profils avant l’installation. ManagerUO affiche la progression du téléchargement et de la vérification, ferme les sessions actives puis confie l’installation à un processus distinct. Après l’installation, ManagerUO redémarre avec les profils et paramètres enregistrés. Si aucun paquet automatique ne convient, la version disponible reste affichée.
+
+## Démarrer le client graphique seul
+
+Ouvrez `ClassicUO.exe` sans ManagerUO. À l’écran de connexion, choisissez un profil ManagerUO dans un groupe ou choisissez la connexion manuelle et saisissez le compte et le mot de passe. Un changement de profil peut redémarrer le client pour charger sa version et ses fichiers de jeu. Le client lit le mot de passe enregistré dans le coffre protégé de l’utilisateur Windows courant lorsqu’il est disponible.
+
+Le dernier profil ouvert dans une fenêtre de jeu depuis ManagerUO transmet l’adresse et le port réels du serveur, la version du client, le dossier des fichiers de jeu, le chiffrement et la reconnexion au fichier `settings.json`. La fenêtre gérée utilise la passerelle locale de sa session. Le client autonome utilise les paramètres du serveur de jeu. Les mots de passe des profils restent dans le coffre protégé de ManagerUO.
+
+[Sessions ManagerUO](FR-Session-Workflow)

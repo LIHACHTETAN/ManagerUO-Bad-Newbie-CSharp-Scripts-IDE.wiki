@@ -24,3 +24,11 @@ Un comando isolato della chat modifica il contesto persistente del motore. I com
 La casella grafica C# IDE controlla l’editor, non l’esecuzione del motore. L’autorizzazione esplicita del modulo di sessione in Manager è un controllo separato.
 
 [Stato di esecuzione e impostazioni di gioco](IT-Script-Gameplay-Settings)
+
+<!-- MANAGER-WORKFLOW-REV10 -->
+
+## Espansione automatica dello stack
+
+In Windows x64 il thread dedicato allo script riserva inizialmente 32 MiB di stack. Le pagine di memoria vengono assegnate quando sono usate. Se un punto di controllo rileva spazio insufficiente, il motore può riavviare l’esecuzione ancora valida con 64 MiB, quindi con 128 MiB. Lo script riparte dall’inizio e può ripetere operazioni esterne già eseguite.
+
+`Stop`, una disconnessione o un cambio di sessione annulla un riavvio in attesa. Al limite di 128 MiB verificare la profondità della ricorsione e le grandi allocazioni sullo stack. Il controllo opera nei punti previsti del thread dedicato, prima dell’overflow.

@@ -28,6 +28,15 @@ void - 値がありません。別の回線で電話してください。完了�
 - Resync はゲーム スレッドで NetClient.Socket.Send_Resync を送信します。これは更新リクエストであり、再接続やデータ受信の確認ではありません。
 - 例では、UO.Wait はスクリプトの一時停止のみを指定します。一時停止が終了しても、サーバーがリクエストを完了したことは証明されません。
 
+<!-- CLIENT-SERVER-RESEND -->
+## チャットのサーバーコマンド
+
+通常のゲームチャットで、サーバーのコマンド接頭辞を付けて `resend` を入力します。接頭辞がアポストロフィの場合は、`'resend` と入力します。クライアントは `resend` の直前にある一つ以上の句読点や記号を認識します。大文字と小文字は区別しません。送信に成功すると、単体クライアントまたは SessionHost は、`Hide` でローカルに隠した読み込み済みオブジェクトの表示をすぐに復元します。サーバーの確認応答は待ちません。サーバーが隠しているオブジェクトの表示は引き続きサーバーが制御します。
+
+ローカルで非表示にする方法は [UO.Hide](JA-API-UO-Hide) を参照してください。
+
+**実装** `Project_Full/src/ClassicUO.Client/Game/GameActions.cs:369` · `Project_Full/src/ClassicUO.Client/Game/Sessions/DetachedSessionGameView.cs:755` · `Project_Full/src/ClassicUO.Client/Game/LocalEntityVisibility.cs:41` · `Project_Full/src/ClassicUO.Client/Game/LocalEntityVisibility.cs:80`
+
 ## 単独で実行できる C# スクリプト
 
 各サンプルは個別のファイル `.csx` として保存し、IDE で実行できます。 `UO` オブジェクトと待機関数は、現在のゲーム セッションのホストを提供します。デモの serial の名前、座標、アドレスを自分のものに置き換えます。

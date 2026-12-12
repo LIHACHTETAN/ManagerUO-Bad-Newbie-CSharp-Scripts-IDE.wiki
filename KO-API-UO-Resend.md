@@ -28,6 +28,15 @@ void - 값이 없습니다. 별도의 회선으로 전화하세요. 완료는 �
 - Resync는 게임 스레드에서 NetClient.Socket.Send_Resync를 보냅니다. 이는 재연결이나 데이터 수신 확인이 아닌 업데이트 요청입니다.
 - 예제에서 UO.Wait는 스크립트 일시 중지만 지정합니다. 일시 중지가 끝났다고 해서 서버가 요청을 완료했음을 증명하는 것은 아닙니다.
 
+<!-- CLIENT-SERVER-RESEND -->
+## 채팅의 서버 명령
+
+일반 게임 채팅에서 서버의 명령 접두사를 붙여 `resend`를 입력합니다. 예를 들어 서버가 작은따옴표를 사용한다면 `'resend`를 입력합니다. 클라이언트는 `resend` 바로 앞에 붙인 하나 이상의 문장 부호나 기호를 인식하며 대소문자를 구분하지 않습니다. 메시지 전송이 성공하면 독립 실행 클라이언트 또는 SessionHost가 `Hide`로 로컬에서 숨긴 불러온 객체의 표시를 즉시 복원합니다. 서버의 확인 응답을 기다리지 않습니다. 서버가 숨긴 객체의 표시 여부는 계속 서버가 제어합니다.
+
+로컬 숨김은 [UO.Hide](KO-API-UO-Hide)를 참고하세요.
+
+**구현** `Project_Full/src/ClassicUO.Client/Game/GameActions.cs:369` · `Project_Full/src/ClassicUO.Client/Game/Sessions/DetachedSessionGameView.cs:755` · `Project_Full/src/ClassicUO.Client/Game/LocalEntityVisibility.cs:41` · `Project_Full/src/ClassicUO.Client/Game/LocalEntityVisibility.cs:80`
+
 ## 독립 실행 C# 스크립트
 
 각 예제는 별도의 파일 `.csx`로 저장하고 IDE에서 실행할 수 있습니다. `UO` 개체와 대기 기능은 현재 게임 세션의 호스트를 제공합니다. 데모 serial 이름, 좌표, 주소를 자신의 것으로 바꾸세요.

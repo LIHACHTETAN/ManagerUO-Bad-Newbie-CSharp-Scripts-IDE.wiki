@@ -21,6 +21,15 @@ Pour déplacer le livre, faites glisser son cadre ou maintenez `Alt` pendant le 
 - évitement automatique des obstacles ;
 - une réserve de cellules supplémentaires pour le calcul du parcours `1–5`.
 
+<!-- CLIENT-AUTO-CLOSE-DOORS -->
+## Fermeture automatique des portes
+
+Dans **Options → BadNewbie → Déplacement et visibilité**, activez **Close doors behind me** et réglez **Close-door delay (ms)** entre 0 et 5 000 ms. Le client suit les portes qu’il ouvre en déplacement et envoie la demande de fermeture après la sortie du personnage de l’embrasure. Il attend que le serveur signale l’ouverture de la porte et tient compte du fait que le battant ouvert peut occuper une autre case. La fermeture peut être ignorée si le personnage s’éloigne trop. Le délai par défaut est de 0 ms.
+
+Pour les déplacements par script, voir [UO.AutoCloseDoors](FR-UO-Topic-gameplay-settings#uo-autoclosedoors) et [UO.AutoCloseDoorDelayMs](FR-UO-Topic-gameplay-settings#uo-autoclosedoordelayms).
+
+**Implémentation** `Project_Full/src/ClassicUO.Client/Game/UI/Gumps/OptionsGump.cs:3595` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:453` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:604`
+
 ## Indicateurs de fonte
 
 - des paramètres séparés pour votre personnage ;
@@ -69,6 +78,11 @@ Plus de détails :
 Ouvrez Options → BadNewbie → Indicateurs de bandage et de potion pour régler activation, couleurs et durées. Leur position commune se règle au-dessus dans Indicateurs de sort → Position de mon indicateur : gauche, droite, dessus ou dessous. Une longueur de 0 masque toutes les barres. Les barres actives et leurs libellés sont séparés.
 
 Le bandage commence après le choix du patient et estime la durée des soins. La potion affiche l’utilisation pendant la durée choisie. Les deux fonctionnent sans sort actif. Manager enregistre les mêmes paramètres BadNewbie pour le profil sélectionné.
+
+<!-- CLIENT-ACTION-INDICATOR-LIMITS -->
+Chaque curseur accepte une valeur de 100 à 20 000 ms. Pour un nouveau profil, les valeurs par défaut sont de 6 000 ms pour les bandages et de 1 000 ms pour les potions. Ces réglages déterminent la durée d’affichage. Le serveur fixe la durée des soins et les délais de réutilisation.
+
+**Implémentation** `Project_Full/src/ClassicUO.Client/Game/Constants.cs:89` · `Project_Full/src/ClassicUO.Client/Configuration/Profile.cs:452` · `Project_Full/src/ClassicUO.Client/Game/UI/Gumps/OptionsGump.cs:3759`
 
 ## Maisons de joueurs sur la carte
 

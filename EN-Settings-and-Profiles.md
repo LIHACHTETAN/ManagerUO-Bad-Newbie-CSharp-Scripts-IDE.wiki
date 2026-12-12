@@ -90,7 +90,7 @@ A profile copy preserves connection and proxy settings, modules and the saved sc
 
 ## Manager settings
 
-Language and appearance · Client · Editor · Scripts · Keyboard shortcuts · Backups · Advanced
+Interface language · Theme · Client · Local service · Editor · Scripts · Keyboard shortcuts · Backups · Panels · Updates
 
 Connection and client settings are saved separately for each profile.
 
@@ -127,3 +127,19 @@ A standalone chat command changes the lasting engine context: later commands rea
 The graphical C# IDE checkbox controls the editor, not engine execution. Explicit session-module permission in Manager is a separate control.
 
 [Execution state and gameplay settings](EN-Script-Gameplay-Settings)
+
+<!-- MANAGER-WORKFLOW-REV10 -->
+
+## ManagerUO updates
+
+In Manager settings → Updates, enable checking on startup. Enable automatic installation as well if you want ManagerUO to download and install an available update. Check now runs a manual check. Install appears for a verified update package. ManagerUO compares the GitHub release version, revision and publication date.
+
+Save profile changes before installing. ManagerUO shows download and verification progress, closes active sessions and hands installation to a separate process. After applying the update, ManagerUO restarts with the saved profiles and settings. If a release lacks a suitable automatic-update package, the available version is still displayed.
+
+## Starting the graphical client on its own
+
+Open `ClassicUO.exe` without ManagerUO. On the login screen, choose a ManagerUO profile from a group or select manual login and type an account and password. Selecting a different profile may restart the client to load its client version and game files. A saved profile password is read from the current Windows user's protected vault when available.
+
+When you open a game window from ManagerUO, the last profile opened this way supplies its actual game server address and port, client version, game-files directory, encryption and reconnect settings to the graphical client's `settings.json`. The managed window uses its session's local gateway. A standalone launch uses the game server settings. ManagerUO profile passwords stay in protected storage.
+
+[ManagerUO session workflow](EN-Session-Workflow)

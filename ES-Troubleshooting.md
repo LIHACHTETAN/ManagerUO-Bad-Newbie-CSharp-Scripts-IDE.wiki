@@ -19,3 +19,13 @@ Utilice `WaitAsync` y pase `Cancellation` a operaciones asincrónicas. No se req
 ## El administrador y el cliente independiente son diferentes
 
 Verifique los directorios de perfil, sesión e instalación seleccionados. No mezcle archivos ejecutables de diferentes ensamblados. [Composición](ES-Installation)
+
+<!-- MANAGER-WORKFLOW-REV10 -->
+
+## Faltan personajes o archivos en el IDE de C#
+
+1. Abre el IDE desde la instancia de ManagerUO correspondiente y selecciona el perfil. Comprueba que la sesión permite el módulo C#. La casilla de visibilidad del editor controla su interfaz.
+2. Comprueba la carpeta Autoload del perfil. ManagerUO guarda la lista de archivos cargados por perfil en `Game Manager/ScriptWorkspaces`. Las ejecuciones activas y sus estados aparecen en su propia lista.
+3. Comprueba si el personaje está conectado. El editor sin conexión permite editar y compilar. Las acciones en el mundo del juego necesitan una sesión activa.
+
+[Ajustes de los perfiles](ES-Settings-and-Profiles) · [Sesiones de ManagerUO](ES-Session-Workflow)

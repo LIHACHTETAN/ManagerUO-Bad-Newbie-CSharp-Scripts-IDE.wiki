@@ -24,3 +24,11 @@ Ein einzelner Chatbefehl ändert den dauerhaften Engine-Kontext. Spätere Befehl
 Das grafische Kontrollkästchen C# IDE steuert den Editor und nicht die Engine-Ausführung. Die ausdrückliche Modulfreigabe einer Manager-Sitzung ist davon getrennt.
 
 [Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings)
+
+<!-- MANAGER-WORKFLOW-REV10 -->
+
+## Automatisches Vergrößern der Stackreserve
+
+Unter Windows x64 reserviert der dedizierte Skriptthread zunächst 32 MiB für den Stack. Speicherseiten werden bei Nutzung zugewiesen. Erkennt ein Prüfpunkt zu wenig Stackplatz, kann die Engine die weiterhin gültige Ausführung mit 64 MiB und dann mit 128 MiB neu starten. Das Skript beginnt von vorn, sodass bereits ausgeführte externe Aktionen erneut stattfinden können.
+
+`Stop`, eine Verbindungstrennung oder ein Sitzungswechsel brechen einen ausstehenden Neustart ab. Prüfen Sie am Limit von 128 MiB die Rekursionstiefe und große Stackbelegungen. Die Prüfung greift an den Kontrollpunkten des dedizierten Threads vor einem Überlauf.

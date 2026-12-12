@@ -19,3 +19,13 @@
 ## 管理器和獨立客戶端是不同的
 
 檢查所選的設定檔、會話和安裝目錄。不要混合不同程序集的可執行檔。 [成分](ZH-TW-Installation)
+
+<!-- MANAGER-WORKFLOW-REV10 -->
+
+## C# IDE 缺少角色或檔案
+
+1. 從正確的 ManagerUO 執行個體開啟 IDE 並選取設定檔。確認該工作階段已允許使用 C# 模組。編輯器勾選方塊控制編輯器介面。
+2. 檢查設定檔的 Autoload 目錄。ManagerUO 在 `Game Manager/ScriptWorkspaces` 中為個別設定檔儲存已載入檔案清單。實際執行的腳本和狀態顯示在執行清單中。
+3. 確認角色已連線。離線編輯器支援編輯和編譯程式碼。在遊戲世界中執行動作需要有效的遊戲工作階段。
+
+[設定檔設定](ZH-TW-Settings-and-Profiles) · [ManagerUO 工作階段](ZH-TW-Session-Workflow)

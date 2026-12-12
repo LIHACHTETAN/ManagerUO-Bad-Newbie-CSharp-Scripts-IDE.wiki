@@ -21,6 +21,15 @@
 - 自動障害物回避。
 - トラバース `1–5` を計算するための追加セルの供給。
 
+<!-- CLIENT-AUTO-CLOSE-DOORS -->
+## ドアを自動で閉じる
+
+**Options → BadNewbie → 移動と表示** で **Close doors behind me** を有効にし、**Close-door delay (ms)** を 0～5,000 ミリ秒に設定します。クライアントは移動中に自分で開いたドアを追跡し、キャラクターが出入口を通過した後で閉じる要求を送ります。サーバーがドアの開いた状態を知らせるまで待機し、開いた扉が別のマスに移動する場合も考慮します。キャラクターが離れすぎると、閉じる処理が見送られることがあります。既定の遅延は 0 ミリ秒です。
+
+スクリプトによる移動には [UO.AutoCloseDoors](JA-UO-Topic-gameplay-settings#uo-autoclosedoors) と [UO.AutoCloseDoorDelayMs](JA-UO-Topic-gameplay-settings#uo-autoclosedoordelayms) を参照してください。
+
+**実装** `Project_Full/src/ClassicUO.Client/Game/UI/Gumps/OptionsGump.cs:3595` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:453` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:604`
+
 ## キャストインジケーター
 
 - キャラクターの個別の設定。
@@ -69,6 +78,11 @@
 Options → BadNewbie → 包帯とポーションのインジケーターで有効化、色、表示時間を設定します。共通の位置は上の詠唱インジケーター → 自分の表示位置で左右上下から選択します。長さ 0 はすべてのバーを非表示にします。有効なバーとラベルは重ならずに表示されます。
 
 包帯は治療相手を選択した後に推定治療時間の計測を開始します。ポーションは設定された時間、アイテムの使用を表示します。詠唱中でなくても両方を個別に表示できます。Manager の BadNewbie 設定でも同じ項目を選択したプロフィールに保存できます。
+
+<!-- CLIENT-ACTION-INDICATOR-LIMITS -->
+各スライダーの範囲は 100～20,000 ミリ秒です。新しいプロフィールの既定値は包帯が 6,000 ミリ秒、ポーションが 1,000 ミリ秒です。設定が変えるのはバーの表示時間です。サーバーが治療時間と再使用までの時間を決定します。
+
+**実装** `Project_Full/src/ClassicUO.Client/Game/Constants.cs:89` · `Project_Full/src/ClassicUO.Client/Configuration/Profile.cs:452` · `Project_Full/src/ClassicUO.Client/Game/UI/Gumps/OptionsGump.cs:3759`
 
 ## 地図上のプレイヤーの家
 

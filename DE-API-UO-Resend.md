@@ -28,6 +28,15 @@ void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt
 - Resync sendet NetClient.Socket.Send_Resync im Spielthread. Hierbei handelt es sich um eine Aktualisierungsanforderung, nicht um eine erneute Verbindung oder um eine Bestätigung, dass Daten empfangen wurden.
 - In den Beispielen gibt UO.Wait nur eine Skriptpause an; Das Ende der Pause beweist nicht, dass der Server die Anfrage abgeschlossen hat.
 
+<!-- CLIENT-SERVER-RESEND -->
+## Serverbefehl im Chat
+
+Geben Sie im normalen Spielchat `resend` mit dem Befehlspräfix Ihres Servers ein. Verwendet Ihr Server einen Apostroph, geben Sie beispielsweise `'resend` ein. Der Client erkennt ein oder mehrere Satz- oder Sonderzeichen direkt vor `resend` und ignoriert die Groß- und Kleinschreibung. Sobald die Nachricht erfolgreich gesendet wurde, stellt der Einzelclient oder SessionHost die Anzeige geladener Objekte wieder her, die mit `Hide` lokal ausgeblendet wurden. Das geschieht sofort, ohne auf eine Bestätigung des Servers zu warten. Der Server bestimmt weiterhin die Sichtbarkeit der Objekte, die er selbst verborgen hat.
+
+Informationen zum lokalen Ausblenden finden Sie unter [UO.Hide](DE-API-UO-Hide).
+
+**Implementierung** `Project_Full/src/ClassicUO.Client/Game/GameActions.cs:369` · `Project_Full/src/ClassicUO.Client/Game/Sessions/DetachedSessionGameView.cs:755` · `Project_Full/src/ClassicUO.Client/Game/LocalEntityVisibility.cs:41` · `Project_Full/src/ClassicUO.Client/Game/LocalEntityVisibility.cs:80`
+
 ## Eigenständige C#-Skripte
 
 Jedes Beispiel kann als separate Datei `.csx` gespeichert und in IDE ausgeführt werden. Die `UO`-Objekt- und Wartefunktionen stellen den Host der aktuellen Spielsitzung bereit. Ersetzen Sie Demo-serial-Namen, Koordinaten und Adressen durch Ihre eigenen.

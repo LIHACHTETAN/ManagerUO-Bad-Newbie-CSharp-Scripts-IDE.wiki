@@ -2,11 +2,11 @@
 
 # UO.FollowState
 
+[內部函式與原始程式碼](ZH-TW-Runtime-Movement-Internals#follow-state)
+
 [UO API](ZH-TW-Runtime-API-Alphabetical-Index) · [UO.Follow](ZH-TW-UO-Topic-movement#uo-follow)
 
 讀取目前這次腳本執行所擁有的 Follow 路線狀態。這是唯讀查詢。
-
-適用於已安裝移動更新的 Rev17。
 
 ## C# 簽章
 
@@ -74,3 +74,21 @@ if (UO.FollowState() != 0)
 ## 相關指令
 
 - [UO.Follow](ZH-TW-UO-Topic-movement#uo-follow)
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+## 命令實作
+
+原始碼片段 `InjectionApiUO.cs`.
+
+```csharp INTERNALIMPLEMENTATION
+            metadata.Add(new NativeSubrutineDefinition("UO.FollowState", 0,
+                _ => new InjectionValue(bridge is IApiFollowStateBridge follow ? follow.FollowState() : 0),
+                Array.Empty<string>(),
+                new[] { "BRIDGE CONTRACT -> IApiFollowStateBridge.FollowState",
+                    "RESULT -> 0 if no owned follow is active, 1 while active, 2 during hidden obstacle recovery" },
+                InjectionValueKind.Integer));
+```
+
+- **呼叫或使用** · [`ClassicUOInjectionApiBridge.FollowState`](ZH-TW-Runtime-Movement-Internals#follow-bridge) → [`BadNewbieInjectionManager.GetFollowState`](ZH-TW-Runtime-Movement-Internals#follow-manager) → [`NativeFollowController.GetState`](ZH-TW-Runtime-Movement-Internals#follow-state)
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

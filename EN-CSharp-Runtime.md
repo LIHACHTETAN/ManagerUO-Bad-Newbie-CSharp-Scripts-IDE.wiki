@@ -24,3 +24,11 @@ A standalone chat command changes the lasting engine context: later commands rea
 The graphical C# IDE checkbox controls the editor, not engine execution. Explicit session-module permission in Manager is a separate control.
 
 [Execution state and gameplay settings](EN-Script-Gameplay-Settings)
+
+<!-- MANAGER-WORKFLOW-REV10 -->
+
+## Automatic worker stack growth
+
+On Windows x64, a dedicated script worker starts with a 32 MiB stack reservation. Memory is committed as pages are used. If a checkpoint detects low stack space, the engine can restart the still-current run with 64 MiB and then 128 MiB. The script starts from the beginning, so external actions already performed can occur again.
+
+`Stop`, a disconnect or a session change cancels a pending restart. If the run reaches the 128 MiB limit, check for deep recursion and large stack allocations. The guard applies at checked execution points on the dedicated worker before overflow.

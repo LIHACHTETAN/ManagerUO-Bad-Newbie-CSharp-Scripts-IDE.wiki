@@ -21,6 +21,15 @@ Per spostare il libro, trascina la cornice o tieni premuto `Alt` durante il tras
 - evitamento automatico degli ostacoli;
 - una fornitura di celle aggiuntive per il calcolo dell'attraversamento `1–5`.
 
+<!-- CLIENT-AUTO-CLOSE-DOORS -->
+## Chiusura automatica delle porte
+
+In **Options → BadNewbie → Movimento e visibilità**, attiva **Close doors behind me** e imposta **Close-door delay (ms)** tra 0 e 5.000 ms. Il client tiene traccia delle porte che apre durante il movimento e invia la richiesta di chiusura dopo che il personaggio ha lasciato il passaggio. Attende che il server mostri la porta aperta e tiene conto dello spostamento del battente su un’altra casella. Se il personaggio si allontana troppo, la chiusura può essere saltata. Il ritardo predefinito è di 0 ms.
+
+Per il movimento via script, consulta [UO.AutoCloseDoors](IT-UO-Topic-gameplay-settings#uo-autoclosedoors) e [UO.AutoCloseDoorDelayMs](IT-UO-Topic-gameplay-settings#uo-autoclosedoordelayms).
+
+**Implementazione** `Project_Full/src/ClassicUO.Client/Game/UI/Gumps/OptionsGump.cs:3595` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:453` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:604`
+
 ## Indicatori di fusione
 
 - impostazioni separate per il tuo personaggio;
@@ -69,6 +78,11 @@ Maggiori dettagli:
 Apri Options → BadNewbie → Indicatori di bende e pozioni per attivazione, colori e durate. La posizione comune si imposta sopra in Indicatori di lancio → Posizione del mio indicatore: sinistra, destra, sopra o sotto. La lunghezza 0 nasconde tutte le barre. Barre attive e didascalie rimangono separate.
 
 La benda avvia la stima del tempo di cura dopo la scelta del paziente. La pozione mostra l’uso per la durata impostata. Entrambe funzionano senza un incantesimo attivo. Manager salva gli stessi parametri BadNewbie nel profilo selezionato.
+
+<!-- CLIENT-ACTION-INDICATOR-LIMITS -->
+Ogni cursore accetta da 100 a 20.000 ms. In un nuovo profilo, le durate predefinite sono 6.000 ms per le bende e 1.000 ms per le pozioni. Le impostazioni controllano la durata delle barre. I tempi di cura e di riutilizzo sono stabiliti dal server.
+
+**Implementazione** `Project_Full/src/ClassicUO.Client/Game/Constants.cs:89` · `Project_Full/src/ClassicUO.Client/Configuration/Profile.cs:452` · `Project_Full/src/ClassicUO.Client/Game/UI/Gumps/OptionsGump.cs:3759`
 
 ## Case dei giocatori sulla mappa
 

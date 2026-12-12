@@ -10,3 +10,4 @@ Le condizioni dello script, lo stato della sessione e i dati del mondo determina
 - [Avvio degli script e AutoLoad](IT-AutoLoad-Execution-Flow)
 - [Profili EnhancedMap e sincronizzazione](IT-Runtime-Helpers-EnhancedMap)
 - [UO.moveHiddenObstacleRadius](IT-API-UO-moveHiddenObstacleRadius)
+- [Dal comando di movimento al passo](IT-Runtime-Movement-Internals)

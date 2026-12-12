@@ -90,7 +90,7 @@ Eine Profilkopie übernimmt Verbindungs- und Proxy-Einstellungen, Module sowie P
 
 ## Manager-Einstellungen
 
-Sprache und Darstellung · Client · Editor · Skripte · Tastenkürzel · Sicherungen · Erweitert
+Oberflächensprache · Design · Client · Lokaler Dienst · Editor · Skripte · Tastenkürzel · Sicherungen · Bedienfelder · Updates
 
 Verbindungs- und Clienteinstellungen werden für jedes Profil getrennt gespeichert.
 
@@ -127,3 +127,19 @@ Ein einzelner Chatbefehl ändert den dauerhaften Engine-Kontext. Spätere Befehl
 Das grafische Kontrollkästchen C# IDE steuert den Editor und nicht die Engine-Ausführung. Die ausdrückliche Modulfreigabe einer Manager-Sitzung ist davon getrennt.
 
 [Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings)
+
+<!-- MANAGER-WORKFLOW-REV10 -->
+
+## ManagerUO-Updates
+
+Aktivieren Sie unter „Manager-Einstellungen → Updates“ die Prüfung beim Start. Schalten Sie zusätzlich die automatische Installation ein, wenn ManagerUO verfügbare Updates herunterladen und installieren soll. „Jetzt prüfen“ startet eine manuelle Prüfung. Für ein prüfbares Updatepaket steht die Installation zur Verfügung. ManagerUO vergleicht Version, Revision und Veröffentlichungsdatum des GitHub-Releases.
+
+Speichern Sie vor der Installation geänderte Profile. ManagerUO zeigt Download und Paketprüfung an, beendet aktive Sitzungen und übergibt die Installation an einen separaten Prozess. Nach der Installation startet ManagerUO mit den gespeicherten Profilen und Einstellungen neu. Steht für ein Release kein passendes Paket bereit, zeigt ManagerUO dessen Version an.
+
+## Grafischen Client separat starten
+
+Starten Sie `ClassicUO.exe` ohne ManagerUO. Wählen Sie im Anmeldefenster ein ManagerUO-Profil aus einer Gruppe oder die manuelle Anmeldung mit Konto und Passwort. Beim Profilwechsel kann der Client neu starten, um Clientversion und Spieldateien zu laden. Ein verfügbares gespeichertes Profilpasswort liest der Client aus dem geschützten Speicher des aktuellen Windows-Benutzers.
+
+Das zuletzt von ManagerUO im Spielfenster geöffnete Profil übergibt tatsächliche Serveradresse und Port, Clientversion, Verzeichnis der Spieldateien, Verschlüsselung und Wiederverbindungseinstellungen an `settings.json`. Das verwaltete Fenster nutzt das lokale Gateway seiner Sitzung. Der separate Start verwendet die Daten des Spielservers. Profilpasswörter bleiben im geschützten ManagerUO-Speicher.
+
+[Sitzungsablauf in ManagerUO](DE-Session-Workflow)
