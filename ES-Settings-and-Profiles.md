@@ -74,7 +74,7 @@ Selecciona un grupo para conectar o desconectar sus perfiles con los botones cor
 
 El mapa prepara la imagen completa del mapa mundial actual y muestra el progreso. La primera lectura tarda; después la caché permite mover la vista sin volver a cargar cada zona. La rueda amplía alrededor del puntero. La distancia al destino y el límite están disponibles en el mapa; se han retirado los botones de habilidades.
 
-UO.LimitMove(2000) limita la distancia desde el inicio hasta el destino, no la longitud de la ruta. Fórmula: max(abs(targetX-startX), abs(targetY-startY)). UO.LimitMove(0) quita el límite. Movimiento por coordenadas, Follow, búsqueda de rutas y ambos mapas comparten el valor de sesión. Siguen vigentes los límites y tiempos de espera explícitos de cada llamada.
+`UO.LimitMove(2000)` limita la distancia entre el punto de partida y el destino mediante `max(abs(targetX-startX), abs(targetY-startY))`. La ruta puede ser más larga. `UO.LimitMove(0)` elimina este límite. Desde un script, la llamada ajusta el límite de los movimientos por coordenadas, `Follow` y las consultas de ruta de esa ejecución. Ambos mapas utilizan el límite guardado de la sesión, que se puede cambiar con un comando independiente en el chat. Los límites y plazos indicados en cada llamada siguen vigentes. [UO.LimitMove](ES-API-UO-LimitMove)
 
 ## Ping y mensajes de error
 

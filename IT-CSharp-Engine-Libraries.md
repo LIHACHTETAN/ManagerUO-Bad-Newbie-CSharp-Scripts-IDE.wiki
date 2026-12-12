@@ -2,6 +2,8 @@
 
 # Librerie del motore C#
 
+[Spazi dei nomi C#](IT-CSharp-Using-Index)
+
 Gli script vengono eseguiti su .NET 10. Gli assembly disponibili dipendono dal processo che richiede la compilazione. Il client autonomo, la sessione in background e l’editor offline possono fornire riferimenti diversi.
 
 Per le azioni di gioco usa l’API pubblica `UO.*` di `ClassicUO.CSharp.dll`. L’editor offline verifica sintassi e tipi. Le azioni di gioco richiedono una sessione attiva. `InjectionScript.dll` contiene il livello di compatibilità `InjectionScript.Runtime`.

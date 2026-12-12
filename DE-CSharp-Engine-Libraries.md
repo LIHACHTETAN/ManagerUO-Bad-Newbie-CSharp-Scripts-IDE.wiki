@@ -2,6 +2,8 @@
 
 # Bibliotheken der C#-Engine
 
+[C#-Namespaces](DE-CSharp-Using-Index)
+
 Skripte werden mit .NET 10 ausgeführt. Welche Assemblys verfügbar sind, hängt vom Prozess ab, der die Kompilierung anfordert. Eigenständiger Client, Hintergrundsitzung und Offline-Editor können unterschiedliche Verweise bereitstellen.
 
 Verwenden Sie für Spielaktionen die öffentliche API `UO.*` aus `ClassicUO.CSharp.dll`. Der Offline-Editor kann Syntax und Typen prüfen. Spielaktionen benötigen eine aktive Sitzung. `InjectionScript.dll` enthält die Kompatibilitätsschicht `InjectionScript.Runtime`.

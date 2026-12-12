@@ -2,6 +2,11 @@
 
 # Detailed Guide C#
 
+[C# namespaces](EN-CSharp-Using-Index)
+
+- [Practical guide](EN-CSharp-Practical-Guide)
+- [C# 14 features](EN-CSharp-14-Examples)
+
 The guide is organized by topic in the official Microsoft documentation. The examples are written for the client user and the standard C#; Each section has a link to the official directory.
 
 ## Program structure and language

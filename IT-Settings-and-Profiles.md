@@ -74,7 +74,7 @@ Seleziona un gruppo per connettere o disconnettere i profili con i pulsanti corr
 
 La mappa prepara l’immagine completa della mappa del mondo corrente e mostra l’avanzamento. La lettura iniziale richiede tempo; poi la cache permette di spostare la vista senza ricaricare ogni zona. La rotella ingrandisce attorno al puntatore. Distanza dalla destinazione e limite sono nella finestra della mappa; i pulsanti delle abilità sono rimossi.
 
-UO.LimitMove(2000) limita la distanza dalla partenza alla destinazione, non la lunghezza del percorso. Formula: max(abs(targetX-startX), abs(targetY-startY)). UO.LimitMove(0) rimuove il limite. Movimento per coordinate, Follow, ricerca percorsi e le due mappe condividono il valore della sessione. Restano validi i limiti e i timeout espliciti delle singole chiamate.
+`UO.LimitMove(2000)` limita la distanza tra partenza e destinazione secondo `max(abs(targetX-startX), abs(targetY-startY))`. Il percorso può essere più lungo. `UO.LimitMove(0)` elimina questo limite. In uno script la chiamata imposta il limite per gli spostamenti verso coordinate, `Follow` e le richieste di percorso nell’esecuzione corrente. Entrambe le mappe usano il limite salvato della sessione, modificabile con un comando autonomo nella chat. Restano validi i limiti e i timeout specificati per ogni chiamata. [UO.LimitMove](IT-API-UO-LimitMove)
 
 ## Ping e messaggi di errore
 

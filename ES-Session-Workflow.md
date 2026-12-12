@@ -2,7 +2,7 @@
 
 # Trabajar con una sesión de Manager
 
-V70.0.2 Rev 10
+V70.0.2 Rev 11
 
 En Manager puedes iniciar el script seleccionado antes de conectarte. Las acciones en el mundo necesitan conexión. `UO.Connect()` inicia una conexión asíncrona con los ajustes guardados del perfil. Comprueba `UO.Connected()` antes de actuar.
 

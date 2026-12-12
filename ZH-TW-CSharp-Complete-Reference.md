@@ -2,6 +2,8 @@
 
 # 完整的建造指南C#
 
+版本欄標示本參考資料的目標版本或預覽狀態。語法首次出現的版本可查閱版本歷程。 [C# 版本歷程](https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-version-history) · [C# 14 功能](ZH-TW-CSharp-14-Examples)
+
 獨立的範例描述了常見的C#14：具有主或頂級程式碼的單一`.cs`程序，多檔案`.csproj`和特別標記的`.csx`。每個程序都是單獨啟動的。 `Console.WriteLine`写入控制台；对于游戏日志，请使用 ICSharpScript 中的 `context.UO.Print(...)` 或 .csx 中的 `UO.Print(...)`。
 
 [實用指南](ZH-TW-CSharp-Language-Manual) · [程式結構](ZH-TW-CSharp-Structure) ​​· [群組UO](ZH-TW-UO-API-by-Topic)

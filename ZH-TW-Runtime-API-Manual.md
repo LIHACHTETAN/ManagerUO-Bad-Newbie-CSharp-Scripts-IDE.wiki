@@ -2,6 +2,8 @@
 
 # 遊戲APIC#
 
+[C# 命名空間](ZH-TW-CSharp-Using-Index)
+
 [V65.0.3 Rev9](https://github.com/LIHACHTETAN/ClassicUO-Bad-Newbie-CSharp-Scripts-IDE/releases/tag/v65.0.3-rev9) · 完整 API 參考資料位於 Manager 與 Full Client 壓縮檔中的 API Manual 資料夾。
 
 [家](ZH-TW-Home) · [C#](ZH-TW-CSharp-Language-Manual) · [IDE](ZH-TW-CSharp-IDE) · [API](ZH-TW-Runtime-API-Alphabetical-Index) · [範例](ZH-TW-Examples-and-Recipes)

@@ -2,6 +2,11 @@
 
 # Detaillierte Anleitung C#
 
+[C#-Namespaces](DE-CSharp-Using-Index)
+
+- [Praxisleitfaden](DE-CSharp-Practical-Guide)
+- [Funktionen von C# 14](DE-CSharp-14-Examples)
+
 Der Leitfaden ist in der offiziellen Microsoft-Dokumentation nach Themen geordnet. Die Beispiele sind für den Client-Benutzer und den Standard C# geschrieben; Jeder Abschnitt verfügt über einen Link zum offiziellen Verzeichnis.
 
 ## Programmstruktur und Sprache

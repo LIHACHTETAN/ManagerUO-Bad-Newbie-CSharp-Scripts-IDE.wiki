@@ -2,6 +2,8 @@
 
 # Guida completa alle costruzioni C#
 
+La colonna della versione indica il target della guida o lo stato di anteprima. Per la versione che ha introdotto un costrutto, consulta la cronologia. [Cronologia delle versioni di C#](https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-version-history) · [Funzionalità di C# 14](IT-CSharp-14-Examples)
+
 Esempi autonomi descrivono comuni C# 14: programmi individuali `.cs` con codice principale o di livello superiore, multi-file `.csproj` e `.csx` appositamente contrassegnati. Ogni programma viene avviato separatamente. `Console.WriteLine` scrive sulla console; per il registro del gioco utilizzare `context.UO.Print(...)` in ICSharpScript o `UO.Print(...)` in .csx.
 
 [Guida pratica](IT-CSharp-Language-Manual) · [Struttura del programma](IT-CSharp-Structure) · [Gruppi UO](IT-UO-API-by-Topic)

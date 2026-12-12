@@ -74,7 +74,7 @@ Manager 將各設定檔的清單儲存於 `Game Manager/ScriptWorkspaces`，空�
 
 地圖會準備目前世界地圖的完整影像並顯示載入進度。初次讀取需要時間；完成後快取可讓您移動視野，而不必重新載入每個區域。滑鼠滾輪以指標為中心縮放。地圖視窗提供目的地距離及移動限制；技能操作按鈕已移除。
 
-UO.LimitMove(2000) 限制起點到目的地的距離，而非路線長度。公式為 max(abs(targetX-startX), abs(targetY-startY))。UO.LimitMove(0) 取消此限制。座標移動、Follow、尋路及兩種地圖共用工作階段數值。每次呼叫明確設定的逾時及限制仍然有效。
+`UO.LimitMove(2000)` 依 `max(abs(targetX-startX), abs(targetY-startY))` 限制起點到目的地的距離，實際路線可能更長。`UO.LimitMove(0)` 會解除這項限制。從指令碼呼叫時，限制套用於該次執行的座標移動、`Follow` 和路徑查詢。兩個地圖介面都使用工作階段儲存的限制值，可在聊天中單獨執行指令變更。每次呼叫明確指定的限制與逾時仍然適用。[UO.LimitMove](ZH-TW-API-UO-LimitMove)
 
 ## Ping 與錯誤訊息
 

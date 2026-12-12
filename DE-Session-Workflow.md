@@ -2,7 +2,7 @@
 
 # Mit einer Manager-Sitzung arbeiten
 
-V70.0.2 Rev 10
+V70.0.2 Rev 11
 
 Sie können das gewählte Skript in Manager vor dem Verbinden starten. Aktionen in der Spielwelt brauchen eine Verbindung. `UO.Connect()` startet den Verbindungsaufbau mit den gespeicherten Profileinstellungen asynchron. Prüfen Sie zuvor `UO.Connected()`.
 

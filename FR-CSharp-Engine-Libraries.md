@@ -2,6 +2,8 @@
 
 # Bibliothèques du moteur C#
 
+[Espaces de noms C#](FR-CSharp-Using-Index)
+
 Les scripts s’exécutent sur .NET 10. Les assemblages disponibles dépendent du processus qui demande la compilation. Le client autonome, la session en arrière-plan et l’éditeur hors ligne peuvent fournir des références différentes.
 
 Pour les actions en jeu, utilisez l’API publique `UO.*` de `ClassicUO.CSharp.dll`. L’éditeur hors ligne peut vérifier la syntaxe et les types. Les actions en jeu nécessitent une session active. `InjectionScript.dll` contient la couche de compatibilité `InjectionScript.Runtime`.

@@ -2,6 +2,8 @@
 
 # Komplette Bauanleitung C#
 
+Die Versionsspalte kennzeichnet das Ziel dieses Nachschlagewerks oder den Vorschauzustand. In der Versionshistorie steht, wann eine Sprachfunktion eingeführt wurde. [C#-Versionshistorie](https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-version-history) · [Funktionen von C# 14](DE-CSharp-14-Examples)
+
 In sich geschlossene Beispiele beschreiben häufige C# 14: einzelne `.cs`-Programme mit Haupt- oder Top-Level-Code, mehreren Dateien `.csproj` und speziell gekennzeichnetem `.csx`. Jedes Programm wird separat gestartet. `Console.WriteLine` schreibt auf die Konsole; Verwenden Sie für das Spielprotokoll `context.UO.Print(...)` in ICSharpScript oder `UO.Print(...)` in .csx.
 
 [Praktischer Leitfaden](DE-CSharp-Language-Manual) · [Programmstruktur](DE-CSharp-Structure) · [Gruppen UO](DE-UO-API-by-Topic)

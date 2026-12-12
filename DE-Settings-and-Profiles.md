@@ -74,7 +74,7 @@ Wählen Sie eine Gruppe und verbinden oder trennen Sie ihre Profile mit den zuge
 
 Die Karte bereitet das vollständige Bild der aktuellen Weltkarte vor und zeigt den Ladefortschritt. Das erste Lesen benötigt Zeit; anschließend erlaubt der Cache Verschieben ohne erneutes Laden jedes Gebiets. Das Mausrad zoomt um den Zeiger. Zielentfernung und Bewegungslimit stehen im Kartenfenster bereit; Fertigkeitsaktionen sind dort nicht enthalten.
 
-UO.LimitMove(2000) begrenzt die Entfernung vom Start zum Ziel, nicht die Weglänge. Formel: max(abs(targetX-startX), abs(targetY-startY)). UO.LimitMove(0) hebt diese Grenze auf. Koordinatenbewegung, Follow, Wegsuche und beide Karten teilen den Sitzungswert. Explizite Zeit- und Aufrufgrenzen gelten weiter.
+`UO.LimitMove(2000)` begrenzt die Entfernung vom Start zum Ziel nach der Formel `max(abs(targetX-startX), abs(targetY-startY))`. Die Route selbst kann länger sein. `UO.LimitMove(0)` hebt diese Begrenzung auf. Aus einem Skript gilt der eingestellte Grenzwert für Koordinatenbewegung, `Follow` und Pfadabfragen im aktuellen Lauf. Beide Karten verwenden den gespeicherten Sitzungswert. Ein eigenständiger Chatbefehl kann ihn ändern. Ausdrücklich angegebene Grenzen und Zeitlimits einzelner Aufrufe gelten weiterhin. [UO.LimitMove](DE-API-UO-LimitMove)
 
 ## Ping und Fehlermeldungen
 

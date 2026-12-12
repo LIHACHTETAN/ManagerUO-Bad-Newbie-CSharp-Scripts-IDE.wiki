@@ -2,6 +2,8 @@
 
 # Директивы, версия языка и параметры компиляции
 
+Комплектный Roslyn 5.9 использует C# 14 для отдельных игровых файлов `.csx` и `.cs` через `LanguageVersion.Latest`. Для `.csproj` компилятор движка берёт значение `LangVersion`, вычисленное SDK для проекта. Директивы `#:` в однофайловых программах обрабатывает команда `dotnet run --file`. [Возможности C# 14](RU-CSharp-14-Examples) · [Параметры компилятора](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/compiler-options/)
+
 [Руководство C#](RU-CSharp-Language-Manual) · [Примеры UO](RU-Runtime-API-Alphabetical-Index)
 
 Директивы начинаются с `#` в начале строки: `#if/#elif/#else/#endif`, `#define`, `#undef`, `#region`, `#endregion`, `#warning`, `#error`, `#line`, `#pragma`, `#nullable`. Они управляют компиляцией или диагностикой. `#region` организует редактор, но не создаёт область видимости.

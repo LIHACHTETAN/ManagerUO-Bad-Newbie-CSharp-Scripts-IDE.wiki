@@ -2,7 +2,7 @@
 
 # Working with a Manager session
 
-V70.0.2 Rev 10
+V70.0.2 Rev 11
 
 You can start the selected script in Manager before connecting. Game-world actions require a connection. `UO.Connect()` starts connecting asynchronously with the saved profile settings. Check `UO.Connected()` before acting in the game world.
 

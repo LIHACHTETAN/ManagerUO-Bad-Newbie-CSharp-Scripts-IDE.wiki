@@ -2,6 +2,8 @@
 
 # Directives, version linguistique et options de compilation
 
+Le compilateur Roslyn 5.9 fourni résout `LanguageVersion.Latest` en C# 14 pour les fichiers `.cs` et `.csx` individuels dans le moteur. Pour les fichiers `.csproj`, le moteur utilise la valeur de `LangVersion` évaluée par le SDK pour le projet. La commande `dotnet run --file` traite les directives `#:` des applications basées sur un fichier. [Fonctionnalités de C# 14](FR-CSharp-14-Examples) · [Options du compilateur](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/compiler-options/)
+
 [Manuel C#](FR-CSharp-Language-Manual) · [Exemples UO](FR-Runtime-API-Alphabetical-Index)
 
 Les directives commencent par `#` en début de ligne : `#if/#elif/#else/#endif`, `#define`, `#undef`, `#region`, `#endregion`, `#warning`, `#error`, `#line`, `#pragma`, `#nullable`. Ils contrôlent la compilation ou le diagnostic. `#region` organise l'éditeur, mais ne crée pas de portée.

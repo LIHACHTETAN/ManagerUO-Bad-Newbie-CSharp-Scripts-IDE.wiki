@@ -2,7 +2,7 @@
 
 # Travailler avec une session Manager
 
-V70.0.2 Rev 10
+V70.0.2 Rev 11
 
 Vous pouvez lancer le script sélectionné dans Manager avant de vous connecter. Les actions dans le monde du jeu nécessitent une connexion. `UO.Connect()` lance une connexion asynchrone avec les paramètres enregistrés du profil. Vérifiez `UO.Connected()` avant d’agir.
 

@@ -2,6 +2,8 @@
 
 # 지시문, 언어 버전 및 컴파일 옵션
 
+함께 제공되는 Roslyn 5.9는 엔진의 개별 `.cs` 및 `.csx` 파일에서 `LanguageVersion.Latest`를 C# 14로 해석합니다. `.csproj`에서는 SDK가 프로젝트에 대해 평가한 `LangVersion` 값을 사용합니다. 파일 기반 프로그램의 `#:` 지시문은 `dotnet run --file` 명령이 처리합니다. [C# 14 기능](KO-CSharp-14-Examples) · [컴파일러 옵션](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/compiler-options/)
+
 [설명서 C#](KO-CSharp-Language-Manual) · [예시 UO](KO-Runtime-API-Alphabetical-Index)
 
 지시문은 줄 시작 부분에서 `#`로 시작합니다: `#if/#elif/#else/#endif`, `#define`, `#undef`, `#region`, `#endregion`, `#warning`, `#error`, `#line`, `#pragma`, `#nullable`. 컴파일이나 진단을 제어합니다. `#region` 편집기를 구성하지만 범위를 생성하지는 않습니다.

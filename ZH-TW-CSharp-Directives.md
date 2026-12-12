@@ -2,6 +2,8 @@
 
 # 指令、語言版本和編譯選項
 
+指令碼引擎隨附的 Roslyn 5.9 會為個別 `.cs` 和 `.csx` 檔案將 `LanguageVersion.Latest` 解析為 C# 14。對 `.csproj`，引擎會使用 SDK 為該專案評估的 `LangVersion` 值。以檔案為基礎程式中的 `#:` 指示詞由 `dotnet run --file` 處理。 [C# 14 功能](ZH-TW-CSharp-14-Examples) · [編譯器選項](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/compiler-options/)
+
 [手冊C#](ZH-TW-CSharp-Language-Manual) · [範例UO](ZH-TW-Runtime-API-Alphabetical-Index)
 
 指令開頭為 `#` 在該行的開頭： `#if/#elif/#else/#endif`, `#define`, `#undef`, `#region`, `#endregion`, `#warning`, `#error`, `#line`, `#pragma`, `#nullable`。它們控制編譯或診斷。 `#region` 組織編輯器，但不建立範圍。

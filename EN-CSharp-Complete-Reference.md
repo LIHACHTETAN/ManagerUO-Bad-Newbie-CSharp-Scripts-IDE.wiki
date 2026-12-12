@@ -2,6 +2,8 @@
 
 # Complete guide to constructions C#
 
+The table marks the reference target or preview status. For the release that first introduced a construct, consult the C# version history. [C# version history](https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-version-history) · [C# 14 features](EN-CSharp-14-Examples)
+
 Self-contained examples describe common C# 14: individual `.cs` programs with Main or top-level code, multi-file `.csproj` and specially marked `.csx`. Each program is launched separately. `Console.WriteLine` writes to the console; for game log use `context.UO.Print(...)` in ICSharpScript or `UO.Print(...)` in .csx.
 
 [Practical Guide](EN-CSharp-Language-Manual) · [Program Structure](EN-CSharp-Structure) · [Groups UO](EN-UO-API-by-Topic)

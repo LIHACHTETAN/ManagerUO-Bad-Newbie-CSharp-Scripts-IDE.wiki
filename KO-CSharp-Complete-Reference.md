@@ -2,6 +2,8 @@
 
 # 건축 전체 가이드 C#
 
+버전 열은 참조의 대상 버전 또는 미리 보기 상태를 표시합니다. 각 구문이 처음 도입된 버전은 버전 기록에서 확인하세요. [C# 버전 기록](https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-version-history) · [C# 14 기능](KO-CSharp-14-Examples)
+
 자체 포함된 예에서는 일반적인 C# 14: 기본 또는 최상위 코드, 다중 파일 `.csproj` 및 특별히 표시된 `.csx`가 있는 개별 `.cs` 프로그램을 설명합니다. 각 프로그램은 별도로 시작됩니다. `Console.WriteLine` 콘솔에 씁니다. 게임 로그의 경우 ICSharpScript의 `context.UO.Print(...)` 또는 .csx의 `UO.Print(...)`를 사용하세요.
 
 [실용 가이드](KO-CSharp-Language-Manual) · [프로그램 구조](KO-CSharp-Structure) · [그룹 UO](KO-UO-API-by-Topic)

@@ -2,6 +2,11 @@
 
 # 상세안내 C#
 
+[C# 네임스페이스](KO-CSharp-Using-Index)
+
+- [실무 가이드](KO-CSharp-Practical-Guide)
+- [C# 14 기능](KO-CSharp-14-Examples)
+
 이 가이드는 공식 Microsoft 설명서의 주제별로 구성되어 있습니다. 예제는 클라이언트 사용자와 표준 C#을 위해 작성되었습니다. 각 섹션에는 공식 디렉토리에 대한 링크가 있습니다.
 
 ## 프로그램 구조 및 언어

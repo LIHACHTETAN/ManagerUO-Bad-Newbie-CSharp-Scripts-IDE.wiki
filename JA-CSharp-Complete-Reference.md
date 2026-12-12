@@ -2,6 +2,8 @@
 
 # 構築の完全ガイド C#
 
+バージョン列は参照の対象バージョンやプレビュー状態を示します。各構文が最初に導入された時期は、バージョン履歴で確認してください。 [C# のバージョン履歴](https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-version-history) · [C# 14 の機能](JA-CSharp-14-Examples)
+
 自己完結型の例では、一般的な C# 14: メインまたはトップレベルのコード、複数ファイル `.csproj` および特別にマークされた `.csx` を含む個別の `.cs` プログラムについて説明します。各プログラムは個別に起動されます。 `Console.WriteLine` はコンソールに書き込みます。ゲームログには、ICSharpScript の `context.UO.Print(...)` または .csx の `UO.Print(...)` を使用します。
 
 [実践ガイド](JA-CSharp-Language-Manual) · [プログラム構成](JA-CSharp-Structure) ​​· [グループ UO](JA-UO-API-by-Topic)

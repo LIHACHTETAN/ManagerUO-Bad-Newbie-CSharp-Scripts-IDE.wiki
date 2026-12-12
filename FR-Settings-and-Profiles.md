@@ -74,7 +74,7 @@ Sélectionnez un groupe pour connecter ou déconnecter ses profils avec les bout
 
 La carte prépare une image complète de la carte du monde actuelle et affiche la progression. La première lecture prend du temps ; ensuite le cache permet le déplacement de la vue sans recharger chaque zone. La molette zoome autour du pointeur. La distance à la destination et la limite sont accessibles dans la carte ; les boutons de compétences en sont retirés.
 
-UO.LimitMove(2000) limite la distance entre le départ et la destination, pas la longueur du trajet. Formule : max(abs(targetX-startX), abs(targetY-startY)). UO.LimitMove(0) supprime cette limite. Les déplacements par coordonnées, Follow, la recherche de chemin et les deux cartes partagent la valeur de session. Les délais et limites explicites de chaque appel restent valables.
+`UO.LimitMove(2000)` limite la distance entre le départ et l’arrivée selon `max(abs(targetX-startX), abs(targetY-startY))`. Le trajet peut être plus long. `UO.LimitMove(0)` lève cette limite. Dans un script, cet appel règle la limite des déplacements vers des coordonnées, de `Follow` et des recherches de chemin pour l’exécution en cours. Les deux cartes utilisent la limite enregistrée de la session, modifiable par une commande autonome dans le chat. Les limites et délais indiqués pour chaque appel restent applicables. [UO.LimitMove](FR-API-UO-LimitMove)
 
 ## Ping et messages d’erreur
 

@@ -2,6 +2,8 @@
 
 # C# engine libraries
 
+[C# namespaces](EN-CSharp-Using-Index)
+
 Scripts run on .NET 10. The process requesting compilation determines which assemblies are available. The standalone client, background session, and offline editor may expose different sets of references.
 
 Use the public `UO.*` API in `ClassicUO.CSharp.dll` for game actions. The offline editor can check syntax and types. Game actions require an active session. `InjectionScript.dll` contains the `InjectionScript.Runtime` compatibility layer.

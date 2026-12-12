@@ -2,6 +2,8 @@
 
 # 게임 API C#
 
+[C# 네임스페이스](KO-CSharp-Using-Index)
+
 [V65.0.3 Rev9](https://github.com/LIHACHTETAN/ClassicUO-Bad-Newbie-CSharp-Scripts-IDE/releases/tag/v65.0.3-rev9) · 전체 API 참조는 Manager 및 Full Client 아카이브의 API Manual 폴더에 있습니다.
 
 [홈](KO-Home) · [C#](KO-CSharp-Language-Manual) · [IDE](KO-CSharp-IDE) · [API](KO-Runtime-API-Alphabetical-Index) · [예](KO-Examples-and-Recipes)

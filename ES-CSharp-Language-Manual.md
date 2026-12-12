@@ -2,6 +2,11 @@
 
 # Guía detallada C#
 
+[Espacios de nombres de C#](ES-CSharp-Using-Index)
+
+- [Guía práctica](ES-CSharp-Practical-Guide)
+- [Características de C# 14](ES-CSharp-14-Examples)
+
 La guía está organizada por temas en la documentación oficial de Microsoft. Los ejemplos están escritos para el usuario cliente y el estándar C#; Cada sección tiene un enlace al directorio oficial.
 
 ## Estructura e idioma del programa.

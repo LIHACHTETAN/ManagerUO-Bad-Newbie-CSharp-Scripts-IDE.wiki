@@ -2,6 +2,8 @@
 
 # C# 引擎程式庫
 
+[C# 命名空間](ZH-TW-CSharp-Using-Index)
+
 指令碼在 .NET 10 上執行。可用的組件取決於要求編譯的處理程序。獨立用戶端、背景工作階段及離線編輯器提供的參考組合可能不同。
 
 遊戲操作請使用 `ClassicUO.CSharp.dll` 的公開 `UO.*` API。離線編輯器可以檢查語法和型別。遊戲操作需要作用中的工作階段。`InjectionScript.dll` 包含 `InjectionScript.Runtime` 相容層。

@@ -2,6 +2,8 @@
 
 # Guía completa de construcciones C#
 
+La columna de versión indica el objetivo de la referencia o su estado de vista previa. Consulta el historial para saber cuándo se introdujo una construcción. [Historial de versiones de C#](https://learn.microsoft.com/en-us/dotnet/csharp/whats-new/csharp-version-history) · [Características de C# 14](ES-CSharp-14-Examples)
+
 Los ejemplos independientes describen C# 14 comunes: programas `.cs` individuales con código principal o de nivel superior, múltiples archivos `.csproj` y `.csx` especialmente marcados. Cada programa se lanza por separado. `Console.WriteLine` escribe en la consola; para el registro del juego use `context.UO.Print(...)` en ICSharpScript o `UO.Print(...)` en .csx.
 
 [Guía Práctica](ES-CSharp-Language-Manual) · [Estructura del Programa](ES-CSharp-Structure) · [Grupos UO](ES-UO-API-by-Topic)

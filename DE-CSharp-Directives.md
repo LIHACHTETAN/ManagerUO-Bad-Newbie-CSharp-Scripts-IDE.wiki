@@ -2,6 +2,8 @@
 
 # Direktiven, Sprachversion und Kompilierungsoptionen
 
+Der mitgelieferte Compiler Roslyn 5.9 verwendet für einzelne `.cs`- und `.csx`-Dateien der Skript-Engine über `LanguageVersion.Latest` die Version C# 14. Für `.csproj` übernimmt die Engine den vom SDK für das Projekt ausgewerteten `LangVersion`-Wert. `dotnet run --file` verarbeitet die dateibasierten `#:`-Direktiven. [Funktionen von C# 14](DE-CSharp-14-Examples) · [Compileroptionen](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/compiler-options/)
+
 [Handbuch C#](DE-CSharp-Language-Manual) · [Beispiele UO](DE-Runtime-API-Alphabetical-Index)
 
 Direktiven beginnen mit `#` am Anfang der Zeile: `#if/#elif/#else/#endif`, `#define`, `#undef`, `#region`, `#endregion`, `#warning`, `#error`, `#line`, `#pragma`, `#nullable`. Sie steuern die Kompilierung oder Diagnose. `#region` organisiert den Editor, erstellt aber keinen Bereich.

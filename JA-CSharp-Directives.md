@@ -2,6 +2,8 @@
 
 # ディレクティブ、言語バージョン、コンパイル オプション
 
+エンジンに付属する Roslyn 5.9 では、個別の `.cs` および `.csx` に指定する `LanguageVersion.Latest` は C# 14 になります。`.csproj` については、SDK がプロジェクトに対して評価した `LangVersion` の値を使います。ファイルベースアプリの `#:` ディレクティブは `dotnet run --file` が処理します。 [C# 14 の機能](JA-CSharp-14-Examples) · [コンパイラオプション](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/compiler-options/)
+
 [マニュアルC#](JA-CSharp-Language-Manual) · [例題UO](JA-Runtime-API-Alphabetical-Index)
 
 ディレクティブは行の先頭が `#` で始まります: `#if/#elif/#else/#endif`、`#define`、`#undef`、`#region`、`#endregion`、`#warning`、`#error`、`#line`、`#pragma`、 `#nullable`。これらはコンパイルまたは診断を制御します。 `#region` はエディターを構成しますが、スコープは作成しません。

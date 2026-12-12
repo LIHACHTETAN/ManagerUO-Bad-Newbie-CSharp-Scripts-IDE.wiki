@@ -74,7 +74,7 @@ Select a group to connect or disconnect its profiles using the corresponding but
 
 The map prepares a complete image of the current world map and displays loading progress. Initial reading takes time; once complete, its cache supports panning without reloading each area. The mouse wheel zooms around the pointer. Destination distance and the movement limit are available in the map window; skill-action buttons are absent.
 
-UO.LimitMove(2000) limits start-to-destination distance, not route length. Formula: max(abs(targetX-startX), abs(targetY-startY)). UO.LimitMove(0) removes that bound. Coordinate movement, Follow, path queries and both map interfaces share the session value. Explicit per-call timeouts and bounds still apply.
+`UO.LimitMove(2000)` caps the distance from the starting point to the destination using `max(abs(targetX-startX), abs(targetY-startY))`. The route itself can be longer. `UO.LimitMove(0)` removes this cap. Calling it from a script sets the limit for coordinate movement, `Follow` and path queries in that run. Both maps use the saved session limit, which a standalone chat command can change. Explicit per-call bounds and timeouts still apply. [UO.LimitMove](EN-API-UO-LimitMove)
 
 ## Ping and error messages
 

@@ -2,6 +2,11 @@
 
 # 詳細攻略C#
 
+[C# 命名空間](ZH-TW-CSharp-Using-Index)
+
+- [實務指南](ZH-TW-CSharp-Practical-Guide)
+- [C# 14 功能](ZH-TW-CSharp-14-Examples)
+
 該指南按 Microsoft 官方文件中的主題進行組織。這些範例是為客戶端使用者和標準C#編寫的；每個部分都有一個到官方目錄的連結。
 
 ## 程式結構和語言
