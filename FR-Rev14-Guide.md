@@ -11,3 +11,5 @@ Exécutez `ClassicUO.Manager.exe` pour les profils ou `ClassicUO.exe` pour jouer
 ## Manuels
 
 Ouvrez `ManagerUO-API-Manual.chm` pour consulter l’API hors ligne. L’application propose aussi `API Manual`. Pour la référence complète C# et .NET, ouvrez `Microsoft-CSharp-DotNet-Complete.chm` ou `index.html` dans l’archive pour navigateur.
+
+Dans ManagerUO, le bouton **API Manual** se trouve en haut à côté d’**Aide**.

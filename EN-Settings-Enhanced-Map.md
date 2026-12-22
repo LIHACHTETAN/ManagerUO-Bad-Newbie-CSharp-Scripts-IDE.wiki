@@ -88,3 +88,7 @@ In Full_Client, right-click inside the map and select **EnhancedMap server** in 
 In Options, Default resets the selected page, Apply commits changes while keeping that page open, and Cancel discards changes that have not been applied. Long content scrolls inside its page and controls fit its bounds. After resizing the game window while Options is already open, close and reopen Options if the layout needs refreshing.
 <!-- /OPTIONS-PAGE-HELP -->
 <!-- /ENHANCEDMAP-CONTEXT-ENTRY -->
+
+## Map area
+
+Right-click the map and open **Map area**. Choose 32, 64, 128, 256, 512 or 1024 tiles per side, or **Entire map**. Scroll the wheel over the map to zoom. Character following stays active.

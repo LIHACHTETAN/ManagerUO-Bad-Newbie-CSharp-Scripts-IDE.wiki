@@ -88,3 +88,7 @@ En Full_Client, pulse con el botón derecho dentro del mapa y elija **Servidor E
 En Options, Default restablece la página seleccionada, Apply aplica los cambios manteniendo esa página abierta y Cancel descarta los cambios que aún no se han aplicado. El contenido largo se desplaza dentro de la página y los controles permanecen en sus límites. Tras cambiar el tamaño de la ventana del juego con Options abierto, ciérrelo y vuelva a abrirlo si necesita actualizar la distribución.
 <!-- /OPTIONS-PAGE-HELP -->
 <!-- /ENHANCEDMAP-CONTEXT-ENTRY -->
+
+## Área del mapa
+
+Haz clic con el botón derecho en el mapa y abre **Área del mapa**. Selecciona 32, 64, 128, 256, 512 o 1024 casillas por lado, o **Mapa completo**. Usa la rueda sobre el mapa para cambiar el zoom. El seguimiento del personaje sigue activo.

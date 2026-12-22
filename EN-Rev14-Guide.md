@@ -11,3 +11,5 @@ Run `ClassicUO.Manager.exe` for profiles and `ClassicUO.exe` for standalone play
 ## Help files
 
 Open `ManagerUO-API-Manual.chm` to read the API offline. The application also exposes `API Manual`. For the complete C# and .NET reference, open `Microsoft-CSharp-DotNet-Complete.chm` or `index.html` in the browser archive.
+
+In ManagerUO, the **API Manual** button is on the top bar next to **Help**.

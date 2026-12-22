@@ -88,3 +88,7 @@ Dans Full_Client, faites un clic droit dans la carte et choisissez **Serveur Enh
 Dans Options, Default réinitialise la page sélectionnée, Apply applique les modifications en gardant cette page ouverte et Cancel abandonne les modifications non appliquées. Le contenu long défile dans la page et les commandes restent dans ses limites. Après un redimensionnement de la fenêtre de jeu alors qu’Options est ouvert, fermez puis rouvrez Options si la disposition doit être actualisée.
 <!-- /OPTIONS-PAGE-HELP -->
 <!-- /ENHANCEDMAP-CONTEXT-ENTRY -->
+
+## Zone de la carte
+
+Cliquez avec le bouton droit sur la carte et ouvrez **Zone de la carte**. Choisissez 32, 64, 128, 256, 512 ou 1024 cases par côté, ou **Carte entière**. Utilisez la molette sur la carte pour zoomer. Le suivi du personnage reste actif.

@@ -11,3 +11,5 @@ Rev 14 のインストーラーを実行するか、アーカイブを `ManagerU
 ## マニュアル
 
 API をオフラインで読むには `ManagerUO-API-Manual.chm` を開きます。アプリ内にも `API Manual` があります。C# と .NET の完全なリファレンスは `Microsoft-CSharp-DotNet-Complete.chm` またはブラウザー用アーカイブの `index.html` から開けます。
+
+ManagerUO の **API Manual** ボタンは上部バーの **ヘルプ** の隣にあります。

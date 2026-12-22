@@ -88,3 +88,7 @@ In Full_Client fare clic destro nella mappa e scegliere **Server EnhancedMap** n
 In Options, Default ripristina la pagina selezionata, Apply applica le modifiche mantenendo aperta la pagina e Cancel scarta le modifiche non ancora applicate. I contenuti lunghi scorrono nella pagina e i controlli restano nei suoi limiti. Dopo aver ridimensionato la finestra di gioco con Options già aperto, chiudere e riaprire Options se occorre aggiornare la disposizione.
 <!-- /OPTIONS-PAGE-HELP -->
 <!-- /ENHANCEDMAP-CONTEXT-ENTRY -->
+
+## Area della mappa
+
+Fai clic con il pulsante destro sulla mappa e apri **Area della mappa**. Scegli 32, 64, 128, 256, 512 o 1024 caselle per lato oppure **Intera mappa**. Usa la rotellina sulla mappa per lo zoom. Il personaggio continua a essere seguito.

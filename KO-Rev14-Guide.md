@@ -11,3 +11,5 @@ Rev 14 설치 프로그램을 실행하거나 압축 파일을 `ManagerUO` 폴�
 ## 설명서
 
 API를 오프라인에서 읽으려면 `ManagerUO-API-Manual.chm`을 엽니다. 프로그램에서도 `API Manual`을 열 수 있습니다. 전체 C# 및 .NET 참조는 `Microsoft-CSharp-DotNet-Complete.chm` 또는 브라우저용 압축 파일의 `index.html`을 엽니다.
+
+ManagerUO의 **API Manual** 버튼은 상단 표시줄의 **도움말** 옆에 있습니다.

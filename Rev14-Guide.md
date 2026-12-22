@@ -11,3 +11,5 @@
 ## Довідники
 
 Відкрийте `ManagerUO-API-Manual.chm`, щоб читати API офлайн. У програмі також доступний розділ `API Manual`. Для окремого довідника C# і .NET відкрийте `Microsoft-CSharp-DotNet-Complete.chm` або `index.html` з браузерного архіву.
+
+У ManagerUO кнопка **API Manual** є на верхній панелі поряд із кнопкою **Довідка**.

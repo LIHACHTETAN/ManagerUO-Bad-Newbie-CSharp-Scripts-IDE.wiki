@@ -88,3 +88,7 @@ Klicken Sie in Full_Client mit der rechten Maustaste in die Karte und wählen Si
 In Options setzt Default die ausgewählte Seite zurück, Apply übernimmt Änderungen bei geöffneter aktueller Seite und Cancel verwirft noch nicht übernommene Änderungen. Lange Inhalte werden innerhalb der Seite gescrollt; Bedienelemente bleiben in ihren Grenzen. Wurde das Spielfenster bei geöffnetem Options verändert, schließen und öffnen Sie Options bei Bedarf erneut, um das Layout zu aktualisieren.
 <!-- /OPTIONS-PAGE-HELP -->
 <!-- /ENHANCEDMAP-CONTEXT-ENTRY -->
+
+## Kartenbereich
+
+Klicken Sie mit der rechten Maustaste auf die Karte und öffnen Sie **Kartenbereich**. Wählen Sie 32, 64, 128, 256, 512 oder 1024 Felder pro Seite oder **Gesamte Karte**. Zoomen Sie mit dem Mausrad über der Karte. Die Kamera folgt der Spielfigur weiterhin.

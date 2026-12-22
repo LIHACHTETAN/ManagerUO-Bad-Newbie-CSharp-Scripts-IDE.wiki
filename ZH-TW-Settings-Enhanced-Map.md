@@ -88,3 +88,7 @@ UO.Print($"X={characterX}; Y={characterY}");
 在 Options 中，Default 會重設所選頁面，Apply 會套用變更並保留目前頁面，Cancel 則捨棄尚未套用的變更。長內容可在頁面內捲動，控制項維持在頁面範圍內。如果調整遊戲視窗大小時 Options 已開啟，必要時請關閉並重新開啟 Options，以更新版面配置。
 <!-- /OPTIONS-PAGE-HELP -->
 <!-- /ENHANCEDMAP-CONTEXT-ENTRY -->
+
+## 地圖區域
+
+在地圖上按滑鼠右鍵並開啟 **地圖區域**。選擇每邊 32、64、128、256、512 或 1024 格，或選擇 **整張地圖**。將游標移到地圖上並滾動滑鼠滾輪即可縮放。角色追蹤會繼續作用。

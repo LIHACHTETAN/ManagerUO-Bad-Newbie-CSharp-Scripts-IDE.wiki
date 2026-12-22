@@ -11,3 +11,5 @@
 ## 說明文件
 
 開啟 `ManagerUO-API-Manual.chm` 離線閱讀 API。程式內也提供 `API Manual`。如需完整 C# 與 .NET 參考，請開啟 `Microsoft-CSharp-DotNet-Complete.chm` 或瀏覽器壓縮檔中的 `index.html`。
+
+在 ManagerUO 中，**API Manual** 按鈕位於上方工具列的 **說明** 旁。
