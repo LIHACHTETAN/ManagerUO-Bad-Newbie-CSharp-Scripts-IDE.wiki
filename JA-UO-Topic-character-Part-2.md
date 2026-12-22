@@ -398,7 +398,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetFireResist]`](Runtime-Helpers-B.md#helper-bb89b2640c01fb68).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetFireResist]`](JA-Runtime-Helpers-B#helper-bb89b2640c01fb68).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FireResistance`](JA-Runtime-Helpers-5#helper-5f7dd6e1f7fb49cb): `bridge.FireResistance`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -624,7 +624,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetFlying]`](Runtime-Helpers-7.md#helper-7f5e154982b75158).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetFlying]`](JA-Runtime-Helpers-7#helper-7f5e154982b75158).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](JA-Runtime-Helpers-8#helper-8994a76aa8e65e79).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Flying`](JA-Runtime-Helpers-E#helper-eb9172be848e2db4): `bridge.Flying(serial)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
@@ -654,7 +654,7 @@ serial => bridge.Flying(serial)
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetFlying]`](Runtime-Helpers-7.md#helper-7f5e154982b75158).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetFlying]`](JA-Runtime-Helpers-7#helper-7f5e154982b75158).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](JA-Runtime-Helpers-A#helper-a38e6e48f17ea8cb).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Flying`](JA-Runtime-Helpers-E#helper-eb9172be848e2db4): `bridge.Flying(serial)`.
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
@@ -853,7 +853,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetFrozen]`](Runtime-Helpers-9.md#helper-99e1fb1ecc35c432).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetFrozen]`](JA-Runtime-Helpers-9#helper-99e1fb1ecc35c432).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](JA-Runtime-Helpers-D#helper-d35b2334249500dc).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](JA-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
@@ -883,7 +883,7 @@ serial => bridge.GetLocked(serial)
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetFrozen]`](Runtime-Helpers-9.md#helper-99e1fb1ecc35c432).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetFrozen]`](JA-Runtime-Helpers-9#helper-99e1fb1ecc35c432).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](JA-Runtime-Helpers-6#helper-6b3c18c5dc157f6b).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](JA-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
@@ -1465,7 +1465,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetHidden]`](Runtime-Helpers-F.md#helper-fb415a648c9de4cd).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetHidden]`](JA-Runtime-Helpers-F#helper-fb415a648c9de4cd).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](JA-Runtime-Helpers-D#helper-d11307f8bb1ac9c9).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Hidden`](JA-Runtime-Helpers-4#helper-4279efbf302dcf28): `bridge.Hidden(serial)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
@@ -1495,7 +1495,7 @@ serial => bridge.Hidden(serial)
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetHidden]`](Runtime-Helpers-F.md#helper-fb415a648c9de4cd).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetHidden]`](JA-Runtime-Helpers-F#helper-fb415a648c9de4cd).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](JA-Runtime-Helpers-6#helper-6b134ee3752c3ee2).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Hidden`](JA-Runtime-Helpers-4#helper-4279efbf302dcf28): `bridge.Hidden(serial)`.
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
@@ -1696,7 +1696,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetInt]`](Runtime-Helpers-3.md#helper-32d7aea6182bd4ef).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetInt]`](JA-Runtime-Helpers-3#helper-32d7aea6182bd4ef).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Intelligence`](JA-Runtime-Helpers-0#helper-0a24187e0c144474): `bridge.Intelligence`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -1886,7 +1886,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetIntelligence]`](Runtime-Helpers-6.md#helper-6b9b014aeeb20658).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetIntelligence]`](JA-Runtime-Helpers-6#helper-6b9b014aeeb20658).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Intelligence`](JA-Runtime-Helpers-0#helper-0a24187e0c144474): `bridge.Intelligence`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -2046,7 +2046,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetLife]`](Runtime-Helpers-1.md#helper-12c2c25ce65e439f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetLife]`](JA-Runtime-Helpers-1#helper-12c2c25ce65e439f).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetHP`](JA-Runtime-Helpers-7#helper-7b13f416bc6d88d7): `bridge.GetHP(bridge.Self)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
@@ -2218,7 +2218,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetLuck]`](Runtime-Helpers-A.md#helper-ab80724025fec0e7).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetLuck]`](JA-Runtime-Helpers-A#helper-ab80724025fec0e7).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Luck`](JA-Runtime-Helpers-E#helper-e85e223d751ec801): `bridge.Luck`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -2380,7 +2380,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetMana]`](Runtime-Helpers-9.md#helper-99588d78f0b610ed).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetMana]`](JA-Runtime-Helpers-9#helper-99588d78f0b610ed).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Mana`](JA-Runtime-Helpers-3#helper-3233fd8bd13bf59f): `bridge.Mana`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -2777,7 +2777,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetMaxLife]`](Runtime-Helpers-2.md#helper-2f88967e5a13c513).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetMaxLife]`](JA-Runtime-Helpers-2#helper-2f88967e5a13c513).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMaxHP`](JA-Runtime-Helpers-D#helper-d074ec26f30ffa73): `bridge.GetMaxHP(bridge.Self)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
@@ -2940,7 +2940,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetMaxMana]`](Runtime-Helpers-0.md#helper-0d404dcbaea10516).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetMaxMana]`](JA-Runtime-Helpers-0#helper-0d404dcbaea10516).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MaxMana`](JA-Runtime-Helpers-7#helper-761d2d1a6c5d63f8): `bridge.MaxMana`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -3121,7 +3121,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetMaxStam]`](Runtime-Helpers-5.md#helper-58123b27b6ce1d07).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetMaxStam]`](JA-Runtime-Helpers-5#helper-58123b27b6ce1d07).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MaxStamina`](JA-Runtime-Helpers-A#helper-a792123dee121e06): `bridge.MaxStamina`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -3299,7 +3299,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetMaxStamina]`](Runtime-Helpers-F.md#helper-fee04bd9e5187916).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetMaxStamina]`](JA-Runtime-Helpers-F#helper-fee04bd9e5187916).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MaxStamina`](JA-Runtime-Helpers-A#helper-a792123dee121e06): `bridge.MaxStamina`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -3476,7 +3476,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetMaxWeight]`](Runtime-Helpers-7.md#helper-71dd229996974103).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetMaxWeight]`](JA-Runtime-Helpers-7#helper-71dd229996974103).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MaxWeight`](JA-Runtime-Helpers-3#helper-3b0194126ceaafa7): `bridge.MaxWeight`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -3667,7 +3667,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetParalisa]`](Runtime-Helpers-5.md#helper-5137dcb9f66364db).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetParalisa]`](JA-Runtime-Helpers-5#helper-5137dcb9f66364db).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](JA-Runtime-Helpers-D#helper-d7ecc654c635a9e4).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](JA-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
@@ -3697,7 +3697,7 @@ serial => bridge.GetLocked(serial)
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetParalisa]`](Runtime-Helpers-5.md#helper-5137dcb9f66364db).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetParalisa]`](JA-Runtime-Helpers-5#helper-5137dcb9f66364db).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](JA-Runtime-Helpers-3#helper-38bcdd043d862343).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](JA-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
@@ -3896,7 +3896,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetParalysed]`](Runtime-Helpers-3.md#helper-32bc987b795fa389).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetParalysed]`](JA-Runtime-Helpers-3#helper-32bc987b795fa389).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](JA-Runtime-Helpers-F#helper-f64d4e0e7c936176).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](JA-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
@@ -3926,7 +3926,7 @@ serial => bridge.GetLocked(serial)
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetParalysed]`](Runtime-Helpers-3.md#helper-32bc987b795fa389).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetParalysed]`](JA-Runtime-Helpers-3#helper-32bc987b795fa389).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](JA-Runtime-Helpers-C#helper-c7460e4e98ab99f7).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](JA-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
@@ -4125,7 +4125,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetParalyzed]`](Runtime-Helpers-4.md#helper-4dfec3eef4a41a42).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetParalyzed]`](JA-Runtime-Helpers-4#helper-4dfec3eef4a41a42).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](JA-Runtime-Helpers-A#helper-aa28816391286f39).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](JA-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
@@ -4155,7 +4155,7 @@ serial => bridge.GetLocked(serial)
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetParalyzed]`](Runtime-Helpers-4.md#helper-4dfec3eef4a41a42).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetParalyzed]`](JA-Runtime-Helpers-4#helper-4dfec3eef4a41a42).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](JA-Runtime-Helpers-5#helper-5f691f2bc8284b4e).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](JA-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
@@ -4334,7 +4334,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetPhysicalResist]`](Runtime-Helpers-B.md#helper-be8376b48fd93853).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetPhysicalResist]`](JA-Runtime-Helpers-B#helper-be8376b48fd93853).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Armor`](JA-Runtime-Helpers-0#helper-0594a655f2413d4d): `bridge.Armor`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -4661,7 +4661,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetPoisonResist]`](Runtime-Helpers-4.md#helper-4d4178d005117dde).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetPoisonResist]`](JA-Runtime-Helpers-4#helper-4d4178d005117dde).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PoisonResistance`](JA-Runtime-Helpers-C#helper-c53f0f7e6b12691c): `bridge.PoisonResistance`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -4836,7 +4836,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetPoisoned]`](Runtime-Helpers-D.md#helper-d5cdfc18df78e077).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetPoisoned]`](JA-Runtime-Helpers-D#helper-d5cdfc18df78e077).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](JA-Runtime-Helpers-5#helper-5da24316ddecfc1e).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Poisoned`](JA-Runtime-Helpers-0#helper-09f03662cd669bce): `bridge.Poisoned(serial)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
@@ -4866,7 +4866,7 @@ serial => bridge.Poisoned(serial)
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetPoisoned]`](Runtime-Helpers-D.md#helper-d5cdfc18df78e077).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetPoisoned]`](JA-Runtime-Helpers-D#helper-d5cdfc18df78e077).
 - [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases`](JA-Runtime-Helpers-2#helper-2d0fa617d0df9666).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Poisoned`](JA-Runtime-Helpers-0#helper-09f03662cd669bce): `bridge.Poisoned(serial)`.
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
@@ -5034,7 +5034,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetRace]`](Runtime-Helpers-0.md#helper-022aa6993b293706).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetRace]`](JA-Runtime-Helpers-0#helper-022aa6993b293706).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Race`](JA-Runtime-Helpers-7#helper-7b5a3501085f9747): `bridge.Race`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -5436,7 +5436,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetResistCold]`](Runtime-Helpers-5.md#helper-58f32763fb5d5e3d).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetResistCold]`](JA-Runtime-Helpers-5#helper-58f32763fb5d5e3d).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ColdResistance`](JA-Runtime-Helpers-7#helper-7be00ad6a37ef491): `bridge.ColdResistance`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -5607,7 +5607,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetResistEnergy]`](Runtime-Helpers-C.md#helper-cf70a7a4f293c135).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetResistEnergy]`](JA-Runtime-Helpers-C#helper-cf70a7a4f293c135).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.EnergyResistance`](JA-Runtime-Helpers-E#helper-e183783d59183dc5): `bridge.EnergyResistance`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -5778,7 +5778,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetResistFire]`](Runtime-Helpers-E.md#helper-ee45721d127728a9).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetResistFire]`](JA-Runtime-Helpers-E#helper-ee45721d127728a9).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.FireResistance`](JA-Runtime-Helpers-5#helper-5f7dd6e1f7fb49cb): `bridge.FireResistance`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -5949,7 +5949,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetResistPhysical]`](Runtime-Helpers-2.md#helper-251466beab753bf2).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetResistPhysical]`](JA-Runtime-Helpers-2#helper-251466beab753bf2).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Armor`](JA-Runtime-Helpers-0#helper-0594a655f2413d4d): `bridge.Armor`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -6120,7 +6120,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetResistPoison]`](Runtime-Helpers-E.md#helper-ea5977adf2a186ea).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetResistPoison]`](JA-Runtime-Helpers-E#helper-ea5977adf2a186ea).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PoisonResistance`](JA-Runtime-Helpers-C#helper-c53f0f7e6b12691c): `bridge.PoisonResistance`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。

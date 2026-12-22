@@ -22,7 +22,7 @@ void - 無回傳值。
 
 ## 行為
 
-- 如果關閉自動重新連接，BeginScriptControlledDisconnect 會儲存工作人員稍後呼叫 UO.Connect。管理器會話接收RequestDisconnect。
+- 在 Manager 工作階段中，此命令會先呼叫 `RequestDisconnect`，再呼叫 `PrepareForReconnect`。
 - 獨立客戶端呼叫 Socket.Disconnect 和 PrepareForReconnect。啟用全域重新連線後，它會明確安排已儲存的場景轉換。在 LoginScene 中清除彈出視窗並返回 Main。
 - 返回void不報告重連結果。單獨讀取連線狀態；自動重新連線設定可以啟動新的登入。
 

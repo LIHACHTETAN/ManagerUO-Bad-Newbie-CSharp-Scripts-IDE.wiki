@@ -46,4 +46,50 @@ finally
 }
 ```
 
+### 讀取目前的半徑
+
+```csharp
+int radius = UO.moveHiddenObstacleRadius();
+UO.Print(radius.ToString());
+```
+
+### 將半徑提高到至少 16 格
+
+```csharp
+const int minimumRadius = 16;
+int radius = UO.moveHiddenObstacleRadius();
+if (radius < minimumRadius)
+{
+    radius = UO.moveHiddenObstacleRadius(minimumRadius);
+}
+UO.Print(radius.ToString());
+```
+
 [UO.MoveXY](ZH-TW-UO-Topic-movement#uo-movexy) · [UO.MoveXYZ](ZH-TW-UO-Topic-movement#uo-movexyz) · [UO.FollowState](ZH-TW-API-UO-FollowState)
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+## 命令實作
+
+原始碼片段 `InjectionApiUO.cs`.
+
+```csharp INTERNALIMPLEMENTATION
+            metadata.Add(new NativeSubrutineDefinition("UO.moveHiddenObstacleRadius", 0,
+                _ => new InjectionValue(state.MoveHiddenObstacleRadius), Array.Empty<string>(),
+                new[] { "STATE -> InjectionRuntimeState.MoveHiddenObstacleRadius; default 10" },
+                InjectionValueKind.Integer));
+            metadata.Add(new NativeSubrutineDefinition("UO.moveHiddenObstacleRadius", 1,
+                values =>
+                {
+                    int cells = NumberConversions.ToInt(values[0]);
+                    if (cells <= 0)
+                        throw new NativeSubrutineException("UO.moveHiddenObstacleRadius requires a positive radius in tiles.");
+                    state.MoveHiddenObstacleRadius = cells;
+                    return new InjectionValue(cells);
+                }, new[] { "cells" },
+                new[] { "STATE -> InjectionRuntimeState.MoveHiddenObstacleRadius; radius from the rejected step's origin" },
+                InjectionValueKind.Integer));
+```
+
+- **呼叫或使用** · `InjectionRuntimeState.MoveHiddenObstacleRadius` → `Pathfinder.CreateHiddenRecovery` → `Pathfinder.GetHiddenRecoveryRadius`
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

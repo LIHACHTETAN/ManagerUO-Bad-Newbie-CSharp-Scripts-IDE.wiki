@@ -1895,7 +1895,7 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](Runtime-Helpers-5.md#helper-549cdc104f16c78d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](EN-Runtime-Helpers-5#helper-549cdc104f16c78d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactStepQ`](EN-Runtime-Helpers-3#helper-333d17afc18c5d7b): `CompactStepQ(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -1914,7 +1914,7 @@ values => new InjectionValue(CompactStepQ(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](Runtime-Helpers-5.md#helper-549cdc104f16c78d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](EN-Runtime-Helpers-5#helper-549cdc104f16c78d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactStepQ`](EN-Runtime-Helpers-3#helper-333d17afc18c5d7b): `CompactStepQ(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -1933,7 +1933,7 @@ values => new InjectionValue(CompactStepQ(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](Runtime-Helpers-5.md#helper-549cdc104f16c78d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](EN-Runtime-Helpers-5#helper-549cdc104f16c78d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactStepQ`](EN-Runtime-Helpers-3#helper-333d17afc18c5d7b): `CompactStepQ(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -1952,7 +1952,7 @@ values => new InjectionValue(CompactStepQ(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](Runtime-Helpers-5.md#helper-549cdc104f16c78d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](EN-Runtime-Helpers-5#helper-549cdc104f16c78d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactStepQ`](EN-Runtime-Helpers-3#helper-333d17afc18c5d7b): `CompactStepQ(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.

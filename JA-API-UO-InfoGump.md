@@ -2,6 +2,8 @@
 
 # UO.InfoGump
 
+[エントリーポイントの実装](JA-Runtime-Entry-Points#entry-uo-infogump)
+
 ## C# シグネチャ
 
 ```csharp

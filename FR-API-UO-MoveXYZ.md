@@ -230,7 +230,7 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](FR-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](FR-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -249,7 +249,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](FR-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](FR-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -268,7 +268,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](FR-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](FR-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -287,7 +287,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](FR-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](FR-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -306,7 +306,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](FR-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](FR-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.

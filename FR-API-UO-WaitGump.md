@@ -224,7 +224,7 @@ public void WaitGump(string triggerId)
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](FR-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](FR-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -250,7 +250,7 @@ values =>
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](FR-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](FR-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -276,7 +276,7 @@ values =>
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](FR-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](FR-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -302,7 +302,7 @@ values =>
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](FR-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](FR-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -328,7 +328,7 @@ values =>
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](FR-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](FR-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -354,7 +354,7 @@ values =>
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](FR-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](FR-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -380,7 +380,7 @@ values =>
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](FR-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](FR-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -406,7 +406,7 @@ values =>
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](FR-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](FR-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -432,7 +432,7 @@ values =>
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](FR-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](FR-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -458,7 +458,7 @@ values =>
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](FR-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](FR-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -484,7 +484,7 @@ values =>
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](FR-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](FR-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -510,7 +510,7 @@ values =>
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](FR-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](FR-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -536,7 +536,7 @@ values =>
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](FR-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](FR-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -562,7 +562,7 @@ values =>
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](FR-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](FR-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -588,7 +588,7 @@ values =>
 **Résultat:** `void` / `Unit`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](FR-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](FR-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.

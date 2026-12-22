@@ -560,7 +560,7 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](IT-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](IT-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
@@ -579,7 +579,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](IT-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](IT-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
@@ -598,7 +598,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](IT-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](IT-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
@@ -617,7 +617,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](IT-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](IT-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
@@ -636,7 +636,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](IT-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](IT-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
@@ -655,7 +655,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](IT-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](IT-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
@@ -674,7 +674,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](IT-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](IT-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
@@ -693,7 +693,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](IT-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](IT-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
@@ -712,7 +712,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](IT-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](IT-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
@@ -1046,7 +1046,7 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [ClearClassMask]`](Runtime-Helpers-B.md#helper-b0630efda832f0ad).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [ClearClassMask]`](IT-Runtime-Helpers-B#helper-b0630efda832f0ad).
 - [`InjectionScript.Runtime.InjectionApiUO.ClearClassMask`](IT-Runtime-Helpers-0#helper-05e4c63b67c51d20): `ClearClassMask(null)`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
@@ -1065,7 +1065,7 @@ args => new InjectionValue(ClearClassMask(null))
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [ClearClassMask]`](Runtime-Helpers-4.md#helper-40c20bfd791b7655).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [ClearClassMask]`](IT-Runtime-Helpers-4#helper-40c20bfd791b7655).
 - [`InjectionScript.Runtime.InjectionApiUO.ClearClassMask`](IT-Runtime-Helpers-0#helper-05e4c63b67c51d20): `ClearClassMask(ReadClassName(args[0]))`.
 - [`InjectionScript.Runtime.InjectionApiUO.ReadClassName`](IT-Runtime-Helpers-F#helper-f745a2499208f808): `ReadClassName(args[0])`.
 
@@ -2207,7 +2207,7 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [SetClassMask]`](Runtime-Helpers-3.md#helper-301bc1ded0b9d173).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [SetClassMask]`](IT-Runtime-Helpers-3#helper-301bc1ded0b9d173).
 - [`InjectionScript.Runtime.InjectionApiUO.SetClassMask`](IT-Runtime-Helpers-3#helper-3d406969f53fec95): `SetClassMask(args)`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
@@ -2226,7 +2226,7 @@ args => new InjectionValue(SetClassMask(args))
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [SetClassMask]`](Runtime-Helpers-3.md#helper-301bc1ded0b9d173).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [SetClassMask]`](IT-Runtime-Helpers-3#helper-301bc1ded0b9d173).
 - [`InjectionScript.Runtime.InjectionApiUO.SetClassMask`](IT-Runtime-Helpers-3#helper-3d406969f53fec95): `SetClassMask(args)`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.

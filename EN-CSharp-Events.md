@@ -6,6 +6,7 @@
 
 `event` allows handlers to be signed via `+=` and removed via `-=`. The event is raised by the type that declared it. An externally owned handler holds the subscriber, so the subscription must be terminated when it is no longer needed.
 
+
 [Game client events](EN-CSharp-Events#uo-client-events)
 
 

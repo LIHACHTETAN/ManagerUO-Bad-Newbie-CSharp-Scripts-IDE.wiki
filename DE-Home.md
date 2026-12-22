@@ -1,28 +1,9 @@
-[Українська](Home) · [English](EN-Home) · [Русский](RU-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Italiano](IT-Home) · [Español](ES-Home) · [繁體中文](ZH-TW-Home) · [日本語](JA-Home) · [한국어](KO-Home)
+[Українська](Home) · [Русский](RU-Home) · [English](EN-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Italiano](IT-Home) · [Español](ES-Home) · [繁體中文](ZH-TW-Home) · [日本語](JA-Home) · [한국어](KO-Home)
 
-# ClassicUO — BadNewbie & C# Scripts IDE
+# ManagerUO — Bad Newbie & C# Scripts IDE
 
-[V65.0.3 Rev9](https://github.com/LIHACHTETAN/ClassicUO-Bad-Newbie-CSharp-Scripts-IDE/releases/tag/v65.0.3-rev9) · Die vollständige API-Referenz liegt im Ordner API Manual der Archive für Manager und Full Client.
+[ManagerUO V70.0.2 Rev 14](DE-Rev14-Guide)
 
-[Spielsitzung und Wiederverbindung](DE-Sessions-and-Reconnect) · [Fehlernummern und Fehlerbehebung](DE-Errors)
-
-## Manager UO
-
-Manager UO verwaltet Spielprofile und Sitzungen. Im Profil werden Server, Spielfigur und die ausführbare Datei des Full Client festgelegt. In Manager lassen sich Profile verbinden, Karte und Journal ansehen, Skripte starten und stoppen und das Spielfenster des ausgewählten Profils öffnen.
-
-[Profile und Einstellungen](DE-Settings-and-Profiles) · [Arbeitsbereich, Karte und Journal](DE-Manager-Workspace-and-Journals) · [AutoLoad und Makros](DE-AutoLoad-and-Macros)
-
-## Full Client
-
-Full Client ist der grafische Ultima-Online-Client auf Basis von ClassicUO mit BadNewbie. Er bietet Spielfenster, Karte, Optionen, Tastenkürzel und Automatisierung. Beim Start über Manager bleiben die Spielsitzung und laufende Skripte beim Schließen des Grafikfensters erhalten. Full Client kann auch eigenständig laufen.
-
-[BadNewbie und Spieloberfläche](DE-Bad-Newbie-Features) · [Installation und Start](DE-Installation)
-
-## C# Scripts IDE
-
-Mit der C# Scripts IDE lassen sich C#-Skripte erstellen, bearbeiten, prüfen und ausführen. Die IDE ist in Manager und Full Client verfügbar. AutoLoad wird für das ausgewählte Profil konfiguriert.
-
-[C# Scripts IDE verwenden](DE-CSharp-IDE)
 
 ## Erste Schritte
 
@@ -49,9 +30,9 @@ Mit der C# Scripts IDE lassen sich C#-Skripte erstellen, bearbeiten, prüfen und
 
 - [EnhancedMap: Server, Teilnehmer und gemeinsame Karte](DE-Settings-Enhanced-Map)
 
-## Age of Power
 
-- [Handbuch zum Shard](DE-Age-of-Power)
+
+
 
 
 [Info / Hide / Mount / Global](DE-Information-and-Shared-Globals)
@@ -72,4 +53,4 @@ Das grafische Kontrollkästchen C# IDE steuert den Editor und nicht die Engine-A
 [Manager: Fenster, Protokolle und Karte](DE-Manager-Workspace-and-Journals)
 
 [Fehler in Manager, Client und Skripten](DE-Errors)
-Mit einer Manager-Sitzung arbeiten
+[Mit einer Manager-Sitzung arbeiten](DE-Session-Workflow)

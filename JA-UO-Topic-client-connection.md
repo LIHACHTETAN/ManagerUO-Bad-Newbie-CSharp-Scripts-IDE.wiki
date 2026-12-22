@@ -975,7 +975,7 @@ void - 戻り値はありません。
 <a name="uo-disconnect-動作"></a>
 ### 動作
 
-- 自動再接続がオフになっている場合、BeginScriptControlledDisconnect は、後の UO.Connect のために電話をかける作業者を保存します。マネージャーセッションはRequestDisconnectを受け取ります。
+- Manager セッションでは、コマンドが `RequestDisconnect` を呼び出し、続いて `PrepareForReconnect` を呼び出します。
 - スタンドアロン クライアントは Socket.Disconnect と PrepareForReconnect を呼び出します。グローバル再接続が有効になっている場合、保存されたシーンの遷移が明示的にスケジュールされます。 LoginScene ではポップアップをクリアし、Main に戻ります。
 - void を返しても、再接続の結果は報告されません。接続ステータスは個別に読み取られます。自動再接続設定により、新しいログインを開始できます。
 
@@ -2164,7 +2164,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Online]`](Runtime-Helpers-C.md#helper-ca87f1a438835003).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Online]`](JA-Runtime-Helpers-C#helper-ca87f1a438835003).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsOnline`](JA-Runtime-Helpers-C#helper-c5014b34d35385e7): `bridge.IsOnline()`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。

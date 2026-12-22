@@ -329,7 +329,7 @@ case "adduserstatic":
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [AddUserStatic]`](Runtime-Helpers-4.md#helper-4dcc541a5551130a).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [AddUserStatic]`](Runtime-Helpers-4#helper-4dcc541a5551130a).
 - [`InjectionScript.Runtime.InjectionApiUO.AddUserStatic`](Runtime-Helpers-2#helper-2a732a826c4f3400): `AddUserStatic( NumberConversions.ToInt(values[0]), NumberConversions.ToInt(values[1]), NumberConversions.ToInt(values[2]), NumberConversions.ToInt(values[3]), NumberConversions.ToInt(values[4]), NumberConversions.ToInt(values[5]))`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
 
@@ -5599,7 +5599,7 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetWorldNum]`](Runtime-Helpers-3.md#helper-3e83ff8d4824923d).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetWorldNum]`](Runtime-Helpers-3#helper-3e83ff8d4824923d).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.

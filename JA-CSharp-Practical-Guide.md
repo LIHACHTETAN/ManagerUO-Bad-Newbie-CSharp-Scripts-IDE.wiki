@@ -6,13 +6,13 @@
 
 データの形と処理の寿命に合わせて構文を選びます。各例は .NET 10 の個別の `.cs` ファイルとして実行できます。ゲーム操作を `.csx` に書くときは、アクティブなセッションの API を使います。
 
-- [数値を読み取る](#validated-input)
-- [状態に応じて動作を選ぶ](#state-pattern)
-- [セットと辞書](#state-collections)
-- [LINQ のスナップショットを取る](#query-snapshot)
-- [キャンセルできる待機](#async-cancellation)
-- [ストリームの所有権を管理する](#resource-ownership)
-- [レコードと JSON](#structured-data)
+- [数値を読み取る](JA-CSharp-Practical-Guide#validated-input)
+- [状態に応じて動作を選ぶ](JA-CSharp-Practical-Guide#state-pattern)
+- [セットと辞書](JA-CSharp-Practical-Guide#state-collections)
+- [LINQ のスナップショットを取る](JA-CSharp-Practical-Guide#query-snapshot)
+- [キャンセルできる待機](JA-CSharp-Practical-Guide#async-cancellation)
+- [ストリームの所有権を管理する](JA-CSharp-Practical-Guide#resource-ownership)
+- [レコードと JSON](JA-CSharp-Practical-Guide#structured-data)
 
 <a id="validated-input"></a>
 

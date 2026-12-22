@@ -1895,7 +1895,7 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `int` / `Integer`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](Runtime-Helpers-5.md#helper-549cdc104f16c78d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](DE-Runtime-Helpers-5#helper-549cdc104f16c78d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactStepQ`](DE-Runtime-Helpers-3#helper-333d17afc18c5d7b): `CompactStepQ(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -1914,7 +1914,7 @@ values => new InjectionValue(CompactStepQ(values))
 **Ergebnis:** `int` / `Integer`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](Runtime-Helpers-5.md#helper-549cdc104f16c78d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](DE-Runtime-Helpers-5#helper-549cdc104f16c78d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactStepQ`](DE-Runtime-Helpers-3#helper-333d17afc18c5d7b): `CompactStepQ(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -1933,7 +1933,7 @@ values => new InjectionValue(CompactStepQ(values))
 **Ergebnis:** `int` / `Integer`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](Runtime-Helpers-5.md#helper-549cdc104f16c78d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](DE-Runtime-Helpers-5#helper-549cdc104f16c78d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactStepQ`](DE-Runtime-Helpers-3#helper-333d17afc18c5d7b): `CompactStepQ(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -1952,7 +1952,7 @@ values => new InjectionValue(CompactStepQ(values))
 **Ergebnis:** `int` / `Integer`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](Runtime-Helpers-5.md#helper-549cdc104f16c78d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](DE-Runtime-Helpers-5#helper-549cdc104f16c78d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactStepQ`](DE-Runtime-Helpers-3#helper-333d17afc18c5d7b): `CompactStepQ(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.

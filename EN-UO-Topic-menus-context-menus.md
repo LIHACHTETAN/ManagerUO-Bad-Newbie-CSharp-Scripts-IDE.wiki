@@ -2599,7 +2599,7 @@ Numeric flag int: 1 - at least menuCount different occurrences are noticed and t
 ### Behavior
 
 - After TriggerWaitAction reads GetLastMenuIdentity; the new identity increases the counter. An empty identity resets the memory of the previous one, so the same menu can be counted again after closing/reopening.
-- The count boundary is checked only with a new identity. If and matches, blockMenu closes the menu. Between checks UO.Wait until 25 ms; the header is checked by Ordinal, not substring.
+- The count is checked when a new menu identity appears. The native engine receives a signal when the menu changes. A successful match closes the menu if blockMenu is nonzero. The full caption is matched case-sensitively.
 
 <a name="uo-waitingformenu-standalone-c-scripts"></a>
 ### Standalone C# scripts
@@ -2650,7 +2650,7 @@ return  RunScenario();
 
 **Parameters and execution flow:**
 
-- The count boundary is checked only with a new identity. If and matches, blockMenu closes the menu. Between checks UO.Wait until 25 ms; the header is checked by Ordinal, not substring.
+- The count is checked when a new menu identity appears. The native engine receives a signal when the menu changes. A successful match closes the menu if blockMenu is nonzero. The full caption is matched case-sensitively.
 
 ```csharp
 return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();

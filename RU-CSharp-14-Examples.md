@@ -6,15 +6,15 @@
 
 Примеры рассчитаны на C# 14 и .NET 10. Каждый блок сохраните отдельным файлом `.cs`. В SDK-проекте задайте `LangVersion`, если после обновления SDK нужно сохранить конкретную версию языка. В движке доступный синтаксис определяет Roslyn из текущей поставки.
 
-- [Члены расширения](#extension-members)
-- [Условное присваивание через ?.](#conditional-assignment)
-- [nameof для открытого обобщённого типа](#nameof-generics)
-- [Вывод типа для ReadOnlySpan](#span-inference)
-- [Модификаторы параметров лямбды](#lambda-parameters)
-- [Свойства с field](#field-backed-properties)
-- [Partial-конструкторы и события](#partial-members)
-- [Свой оператор составного присваивания](#compound-operators)
-- [Однофайловые программы SDK](#file-based)
+- [Члены расширения](RU-CSharp-14-Examples#extension-members)
+- [Условное присваивание через ?.](RU-CSharp-14-Examples#conditional-assignment)
+- [nameof для открытого обобщённого типа](RU-CSharp-14-Examples#nameof-generics)
+- [Вывод типа для ReadOnlySpan](RU-CSharp-14-Examples#span-inference)
+- [Модификаторы параметров лямбды](RU-CSharp-14-Examples#lambda-parameters)
+- [Свойства с field](RU-CSharp-14-Examples#field-backed-properties)
+- [Partial-конструкторы и события](RU-CSharp-14-Examples#partial-members)
+- [Свой оператор составного присваивания](RU-CSharp-14-Examples#compound-operators)
+- [Однофайловые программы SDK](RU-CSharp-14-Examples#file-based)
 
 <a id="extension-members"></a>
 

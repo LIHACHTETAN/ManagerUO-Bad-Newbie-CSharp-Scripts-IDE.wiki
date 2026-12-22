@@ -329,7 +329,7 @@ case "adduserstatic":
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [AddUserStatic]`](Runtime-Helpers-4.md#helper-4dcc541a5551130a).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [AddUserStatic]`](KO-Runtime-Helpers-4#helper-4dcc541a5551130a).
 - [`InjectionScript.Runtime.InjectionApiUO.AddUserStatic`](KO-Runtime-Helpers-2#helper-2a732a826c4f3400): `AddUserStatic( NumberConversions.ToInt(values[0]), NumberConversions.ToInt(values[1]), NumberConversions.ToInt(values[2]), NumberConversions.ToInt(values[3]), NumberConversions.ToInt(values[4]), NumberConversions.ToInt(values[5]))`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
 
@@ -5599,7 +5599,7 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetWorldNum]`](Runtime-Helpers-3.md#helper-3e83ff8d4824923d).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetWorldNum]`](KO-Runtime-Helpers-3#helper-3e83ff8d4824923d).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](KO-Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.

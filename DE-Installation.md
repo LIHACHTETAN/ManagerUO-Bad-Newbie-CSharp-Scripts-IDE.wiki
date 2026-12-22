@@ -2,15 +2,18 @@
 
 # Installation
 
+[ManagerUO V70.0.2 Rev 14](DE-Rev14-Guide)
+
 Zielplattform – Windows x64. Entpacken Sie das gesamte Paket in ein separates beschreibbares Verzeichnis. Ultima Online-Spieldaten werden separat bereitgestellt.
 
 | Katalog | Ziel |
 | --- | --- |
-| `Manager` | Profil- und Sitzungsmanager |
-| `Full_Client` | Vollständiger Client mit C# Scripts IDE |
+| `ManagerUO` | Installierter oder portabler Programmordner mit Manager, Full Client und C# Scripts IDE |
 | `Project_Manager` | Manager-Quellen und SessionHost |
 | `Project_Full` | Quellen der Gesamtausgabe |
 
 Die portablen Programme verwenden die installierte .NET 10 Desktop Runtime x64. Manager benötigt die Microsoft Edge WebView2 Runtime und die C#-IDE verwendet auch Node.js. Das vollständige Manager-UO-Setup enthält separate Installationsprogramme für diese Komponenten und Visual C++ Redistributable x64.
 
-Manager-Start: `Manager/ClassicUO.Manager.exe`. Autonomer Start: `Full_Client/ClassicUO.exe`.
+Starten Sie `ClassicUO.Manager.exe` im Ordner `ManagerUO`, um Profile zu verwalten. Manager findet den mitgelieferten Full Client automatisch. Für den eigenständigen Spielstart öffnen Sie `ClassicUO.exe`.
+
+`ClassicUO.SessionHost.exe`, `ClassicUO.SessionTools.exe`, `ClassicUO.CompilerHost.exe` und ihre gemeinsamen Bibliotheken liegen neben beiden Startdateien. Der Editor `Theia` und das Handbuch `API Manual` befinden sich in Unterordnern.

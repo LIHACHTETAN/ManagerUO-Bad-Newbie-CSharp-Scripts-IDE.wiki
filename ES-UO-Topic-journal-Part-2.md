@@ -44,7 +44,7 @@ El resultado del comando es una bandera numérica: 1 significa una condición cu
 ### Comportamiento
 
 - Busque y Journal/GetJournal/LastJournalMessage guarde el texto y los campos de una sola entrada en el script actual. Los mensajes nuevos no reemplazan estos campos. Si se elimina un registro de un diario limitado, los campos retenidos permanecen, pero LineIndex/GetFoundedTextIndex devuelven -1. La siguiente búsqueda o lectura selecciona otra entrada; una búsqueda fallida, un índice no válido y la limpieza mediante este script restablecen la selección.
-- Espera un texto en el diario normal o de sistema. `startTime` fija el inicio de la búsqueda. El límite se mide por tiempo transcurrido. Un cambio en el diario despierta al cliente. La consulta de respaldo espera como máximo 25 ms y respeta el tiempo restante.
+- El límite inicial se fija cuando se llama, el sondeo se produce aproximadamente cada 25 ms. La anticipación en sí misma no activa la habilidad o el objeto. LineCount después de esperar se refiere a la última búsqueda.
 - Para filtrar solo cadenas del sistema, use WaitJournalLineSystem.
 
 <a name="uo-waitjournalline-scripts-independientes-de-c"></a>
@@ -154,11 +154,6 @@ class ScriptScenario
 }
 ```
 
-<a name="uo-waitjournalline-execution"></a>
-### Ejecución en el motor
-
-- [`WaitJournalLine`](ES-Runtime-Helpers-A#helper-ac3cd057f080e6dd). Espera un texto en el diario normal o de sistema. `startTime` fija el inicio de la búsqueda. El límite se mide por tiempo transcurrido. Un cambio en el diario despierta al cliente. La consulta de respaldo espera como máximo 25 ms y respeta el tiempo restante.
-
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-waitjournalline-implementación-del-comando"></a>
 ### Implementación del comando
@@ -218,7 +213,7 @@ El resultado del comando es una bandera numérica: 1 significa una condición cu
 ### Comportamiento
 
 - Busque y Journal/GetJournal/LastJournalMessage guarde el texto y los campos de una sola entrada en el script actual. Los mensajes nuevos no reemplazan estos campos. Si se elimina un registro de un diario limitado, los campos retenidos permanecen, pero LineIndex/GetFoundedTextIndex devuelven -1. La siguiente búsqueda o lectura selecciona otra entrada; una búsqueda fallida, un índice no válido y la limpieza mediante este script restablecen la selección.
-- Espera un texto en el diario normal o de sistema. `startTime` fija el inicio de la búsqueda. El límite se mide por tiempo transcurrido. Un cambio en el diario despierta al cliente. La consulta de respaldo espera como máximo 25 ms y respeta el tiempo restante.
+- El límite inicial se fija cuando se llama, el sondeo se produce aproximadamente cada 25 ms. La anticipación en sí misma no activa la habilidad o el objeto. LineCount después de esperar se refiere a la última búsqueda.
 - En esta adaptación, Sistema se identifica por el nombre del autor, sin distinguir entre mayúsculas y minúsculas; El equipo trabaja con la revista general ClassicUO.
 
 <a name="uo-waitjournallinesystem-scripts-independientes-de-c"></a>
@@ -327,11 +322,6 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
-
-<a name="uo-waitjournallinesystem-execution"></a>
-### Ejecución en el motor
-
-- [`WaitJournalLine`](ES-Runtime-Helpers-A#helper-ac3cd057f080e6dd). Espera un texto en el diario normal o de sistema. `startTime` fija el inicio de la búsqueda. El límite se mide por tiempo transcurrido. Un cambio en el diario despierta al cliente. La consulta de respaldo espera como máximo 25 ms y respeta el tiempo restante.
 
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-waitjournallinesystem-implementación-del-comando"></a>

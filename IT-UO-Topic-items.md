@@ -5357,7 +5357,7 @@ public int Grab(string amount, string id) => CompactGrab(new[] { new InjectionVa
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Grab]`](Runtime-Helpers-A.md#helper-aecfe80af7fdacd9).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Grab]`](IT-Runtime-Helpers-A#helper-aecfe80af7fdacd9).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGrab`](IT-Runtime-Helpers-9#helper-9a437a5b5760ecd5): `CompactGrab(values)`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.
@@ -5376,7 +5376,7 @@ values => new InjectionValue(CompactGrab(values))
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Grab]`](Runtime-Helpers-A.md#helper-aecfe80af7fdacd9).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Grab]`](IT-Runtime-Helpers-A#helper-aecfe80af7fdacd9).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGrab`](IT-Runtime-Helpers-9#helper-9a437a5b5760ecd5): `CompactGrab(values)`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.

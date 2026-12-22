@@ -4,7 +4,11 @@
 
 Manager et Full_Client partagent une session de jeu. Fermer la fenêtre du jeu ne termine pas la session. Les fenêtres, panneaux sélectionnés, filtres et brouillons sont enregistrés dans Game Manager. Un brouillon restauré n’est jamais envoyé automatiquement.
 
-Le chat du jeu contient les messages du serveur, la parole, les cris, le groupe, la guilde et l’alliance, avec des cases par catégorie. Le journal des scripts réunit sortie, débogage et erreurs d’exécution, dont UO.Print, UO.AddToSystemJournal et UO.AddToSystemJournalEx. Les diagnostics du code inachevé restent dans IDE Problems pendant la saisie.
+Le chat du jeu affiche les messages du serveur, la parole, les cris, le groupe, la guilde, l’alliance, les chuchotements, les emotes, les sorts, le chat MJ et le chat mondial. Les cases déterminent les catégories visibles. Le chat mondial affiche le canal et l’expéditeur.
+
+Le journal des scripts réunit la sortie, le débogage et les erreurs d’exécution, dont `UO.Print`, `UO.AddToSystemJournal` et `UO.AddToSystemJournalEx`. Il affiche les messages d’une session de scripts active même si le personnage est hors ligne. Les diagnostics du code inachevé se trouvent dans IDE Problems.
+
+Dans le champ de message de Manager, `/`, `\` et `|` envoient le texte au groupe, à la guilde et à l’alliance. Par exemple, `/2 salut` envoie un message privé au deuxième membre du groupe. Le personnage sélectionné doit être en jeu pour envoyer un message.
 
 Définissez le nombre de dernières lignes par journal, par exemple 50 ou 100. Les nouvelles lignes remplacent les plus anciennes. 0 désactive cette réduction ; la limite de protection est de 2000 lignes par personnage. La vue de tous les personnages affiche aussi les N dernières lignes, tandis que leurs historiques restent séparés. Les réglages survivent au redémarrage ; aucune commande n’efface le journal du jeu.
 

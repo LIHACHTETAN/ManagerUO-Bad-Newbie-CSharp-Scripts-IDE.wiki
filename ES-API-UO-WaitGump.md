@@ -224,7 +224,7 @@ public void WaitGump(string triggerId)
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](ES-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](ES-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
@@ -250,7 +250,7 @@ values =>
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](ES-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](ES-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
@@ -276,7 +276,7 @@ values =>
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](ES-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](ES-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
@@ -302,7 +302,7 @@ values =>
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](ES-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](ES-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
@@ -328,7 +328,7 @@ values =>
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](ES-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](ES-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
@@ -354,7 +354,7 @@ values =>
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](ES-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](ES-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
@@ -380,7 +380,7 @@ values =>
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](ES-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](ES-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
@@ -406,7 +406,7 @@ values =>
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](ES-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](ES-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
@@ -432,7 +432,7 @@ values =>
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](ES-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](ES-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
@@ -458,7 +458,7 @@ values =>
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](ES-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](ES-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
@@ -484,7 +484,7 @@ values =>
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](ES-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](ES-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
@@ -510,7 +510,7 @@ values =>
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](ES-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](ES-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
@@ -536,7 +536,7 @@ values =>
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](ES-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](ES-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
@@ -562,7 +562,7 @@ values =>
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](ES-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](ES-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
@@ -588,7 +588,7 @@ values =>
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](ES-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](ES-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.

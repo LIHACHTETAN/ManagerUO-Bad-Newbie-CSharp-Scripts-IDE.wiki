@@ -62,7 +62,7 @@ I buffer colore, profondità e stencil del mondo vengono cancellati prima di ogn
 
 ## Script offline e insieme di avvio salvato
 
-Manager conserva l’elenco di ogni profilo in `Game Manager/ScriptWorkspaces`, anche se è vuoto. Il caricamento aggiunge il file all’elenco. Avvia esegue lo script preparato. Lavorare con una sessione di Manager
+Manager conserva l’elenco di ogni profilo in `Game Manager/ScriptWorkspaces`, anche se è vuoto. Il caricamento aggiunge il file all’elenco. Avvia esegue lo script preparato. [Lavorare con una sessione di Manager](IT-Session-Workflow)
 
 Salva insieme conserva esplicitamente lista, ordine e opzioni di avvio per il prossimo accesso. Caricare o scaricare da solo non modifica l’insieme salvato né elimina il file. Salvare codice non riavvia uno script attivo; il prossimo avvio o Reload legge il file salvato.
 

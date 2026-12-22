@@ -1235,7 +1235,7 @@ public int SkillVal(string skillName) => SkillVal(skillName, 0);
 **Ergebnis:** `int` / `Integer`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [SkillVal]`](Runtime-Helpers-6.md#helper-6aed10a9d1f6aee8).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [SkillVal]`](DE-Runtime-Helpers-6#helper-6aed10a9d1f6aee8).
 - [`InjectionScript.Runtime.InjectionApiUO.SkillVal`](DE-Runtime-Helpers-F#helper-ffca0e5f05af8228): `SkillVal(values[0].ToString(), NumberConversions.ToInt(values[1]))`.
 - [`InjectionScript.Runtime.InjectionValue.ToString`](DE-Runtime-Helpers-6#helper-62aab63838058ca3): `values[0].ToString()`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](DE-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.

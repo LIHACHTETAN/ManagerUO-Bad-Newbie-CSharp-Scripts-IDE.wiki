@@ -230,7 +230,7 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](KO-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](KO-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -249,7 +249,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](KO-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](KO-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -268,7 +268,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](KO-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](KO-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -287,7 +287,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](KO-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](KO-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -306,7 +306,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](KO-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](KO-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.

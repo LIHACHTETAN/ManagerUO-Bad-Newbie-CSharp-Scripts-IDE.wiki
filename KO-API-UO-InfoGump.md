@@ -2,6 +2,8 @@
 
 # UO.InfoGump
 
+[진입점 구현](KO-Runtime-Entry-Points#entry-uo-infogump)
+
 ## C# 시그니처
 
 ```csharp

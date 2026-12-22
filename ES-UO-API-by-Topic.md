@@ -12,14 +12,14 @@ Elige un tema según lo que quieras hacer. La página de cada comando describe s
 
 <!-- UO-TOPIC-NAV -->
 
-- [Personajes, equipo y criaturas](#uo-task-character)
-- [Objetos, contenedores e intercambios](#uo-task-items)
-- [Movimiento, mapas y mundo](#uo-task-movement)
-- [Objetivos, combate y magia](#uo-task-targeting)
-- [Comunicación y diario](#uo-task-journal)
-- [Interfaz y controles del cliente](#uo-task-client-ui)
-- [Sesiones, perfiles y scripts](#uo-task-client-connection)
-- [Datos, integraciones y diagnóstico](#uo-task-http)
+- [Personajes, equipo y criaturas](ES-UO-API-by-Topic#uo-task-character)
+- [Objetos, contenedores e intercambios](ES-UO-API-by-Topic#uo-task-items)
+- [Movimiento, mapas y mundo](ES-UO-API-by-Topic#uo-task-movement)
+- [Objetivos, combate y magia](ES-UO-API-by-Topic#uo-task-targeting)
+- [Comunicación y diario](ES-UO-API-by-Topic#uo-task-journal)
+- [Interfaz y controles del cliente](ES-UO-API-by-Topic#uo-task-client-ui)
+- [Sesiones, perfiles y scripts](ES-UO-API-by-Topic#uo-task-client-connection)
+- [Datos, integraciones y diagnóstico](ES-UO-API-by-Topic#uo-task-http)
 
 <a name="uo-task-character"></a>
 
@@ -64,7 +64,7 @@ Elige un tema según lo que quieras hacer. La página de cada comando describe s
 | [Targeting](ES-UO-Topic-targeting) | Respuesta manual con cursor de destino y respuesta preestablecida WaitTarget. Establecer una meta esperada y realizar una acción son operaciones separadas. |
 | [Combate](ES-UO-Topic-combat) | Ataque, modo de combate, habilidades con armas y curación con vendajes. La solicitud del cliente y la acción realizada por el servidor son diferentes. |
 | [Magia](ES-UO-Topic-magic) | Hechizos, habilidades y movimiento con magia. Para una acción específica, establezca el objetivo con anticipación y verifique las condiciones de la aplicación. |
-| [Misiones y virtudes](ES-UO-Topic-quests-virtues) | Solicitudes generales de clientes sobre misiones y virtudes. Las misiones del servidor Age of Power se describen en una sección separada de la Wiki. |
+
 
 <a name="uo-task-journal"></a>
 

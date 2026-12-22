@@ -6,13 +6,13 @@
 
 Выбирайте конструкцию по форме данных и по тому, сколько длится операция. Каждый пример ниже запускается отдельным файлом `.cs` в .NET 10. Для игровых действий используйте API текущего сеанса в `.csx`.
 
-- [Чтение числа](#validated-input)
-- [Выбор действия по состоянию](#state-pattern)
-- [Множества и словари](#state-collections)
-- [Снимок запроса LINQ](#query-snapshot)
-- [Ожидание с отменой](#async-cancellation)
-- [Владение потоком](#resource-ownership)
-- [Записи и JSON](#structured-data)
+- [Чтение числа](RU-CSharp-Practical-Guide#validated-input)
+- [Выбор действия по состоянию](RU-CSharp-Practical-Guide#state-pattern)
+- [Множества и словари](RU-CSharp-Practical-Guide#state-collections)
+- [Снимок запроса LINQ](RU-CSharp-Practical-Guide#query-snapshot)
+- [Ожидание с отменой](RU-CSharp-Practical-Guide#async-cancellation)
+- [Владение потоком](RU-CSharp-Practical-Guide#resource-ownership)
+- [Записи и JSON](RU-CSharp-Practical-Guide#structured-data)
 
 <a id="validated-input"></a>
 

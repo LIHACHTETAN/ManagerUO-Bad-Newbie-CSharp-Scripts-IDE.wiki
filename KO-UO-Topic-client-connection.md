@@ -975,7 +975,7 @@ void - 반환 값이 없습니다.
 <a name="uo-disconnect-동작"></a>
 ### 동작
 
-- 자동 재연결이 꺼진 경우 BeginScriptControlledDisconnect는 작업자가 나중에 전화할 수 있도록 저장합니다 UO.Connect. 관리자 세션은 RequestDisconnect를 수신합니다.
+- Manager 세션에서 이 명령은 `RequestDisconnect`를 호출한 뒤 `PrepareForReconnect`를 호출합니다.
 - 독립형 클라이언트는 Socket.Disconnect 및 PrepareForReconnect를 호출합니다. 전역 재연결이 활성화되면 저장된 장면 전환을 명시적으로 예약합니다. LoginScene에서는 팝업을 지우고 Main을 반환합니다.
 - void를 반환하면 재접속 결과가 보고되지 않습니다. 연결 상태는 별도로 읽혀집니다. 자동 재연결 설정을 통해 새로운 로그인을 시작할 수 있습니다.
 
@@ -2164,7 +2164,7 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Online]`](Runtime-Helpers-C.md#helper-ca87f1a438835003).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Online]`](KO-Runtime-Helpers-C#helper-ca87f1a438835003).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsOnline`](KO-Runtime-Helpers-C#helper-c5014b34d35385e7): `bridge.IsOnline()`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.

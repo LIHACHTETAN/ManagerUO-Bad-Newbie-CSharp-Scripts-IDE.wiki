@@ -6,6 +6,7 @@
 
 Mit `event` können Handler über `+=` signiert und über `-=` entfernt werden. Das Ereignis wird von dem Typ ausgelöst, der es deklariert hat. Ein externer Handler hält den Abonnenten, sodass das Abonnement beendet werden muss, wenn es nicht mehr benötigt wird.
 
+
 [Ereignisse des Spielclients](DE-CSharp-Events#uo-client-events)
 
 

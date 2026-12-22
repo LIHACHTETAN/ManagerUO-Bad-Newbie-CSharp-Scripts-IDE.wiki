@@ -44,7 +44,7 @@ The result of the command is a numeric flag: 1 means a fulfilled condition, 0 me
 ### Behavior
 
 - Search and Journal/GetJournal/LastJournalMessage save the text and fields of a single entry in the current script. New messages do not replace these fields. If a record is evicted from a limited journal, the retained fields remain, but LineIndex/GetFoundedTextIndex return -1. The next search or read selects another entry; an unsuccessful search, an invalid index, and clearing through this script reset the selection.
-- Waits for text in the ordinary or system journal. `startTime` sets the start of the search. The timeout uses elapsed time and is unaffected by system clock adjustments. Journal changes wake the client, with fallback polling capped at 25 ms and at the time remaining.
+- The initial boundary is fixed when called, polling occurs approximately every 25 ms. The anticipation itself does not trigger the skill or item. LineCount after wait refers to the last search.
 - To filter only system strings, use WaitJournalLineSystem.
 
 <a name="uo-waitjournalline-standalone-c-scripts"></a>
@@ -154,11 +154,6 @@ class ScriptScenario
 }
 ```
 
-<a name="uo-waitjournalline-execution"></a>
-### Engine execution
-
-- [`WaitJournalLine`](EN-Runtime-Helpers-A#helper-ac3cd057f080e6dd). Waits for text in the ordinary or system journal. `startTime` sets the start of the search. The timeout uses elapsed time and is unaffected by system clock adjustments. Journal changes wake the client, with fallback polling capped at 25 ms and at the time remaining.
-
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-waitjournalline-command-implementation"></a>
 ### Command implementation
@@ -218,7 +213,7 @@ The result of the command is a numeric flag: 1 means a fulfilled condition, 0 me
 ### Behavior
 
 - Search and Journal/GetJournal/LastJournalMessage save the text and fields of a single entry in the current script. New messages do not replace these fields. If a record is evicted from a limited journal, the retained fields remain, but LineIndex/GetFoundedTextIndex return -1. The next search or read selects another entry; an unsuccessful search, an invalid index, and clearing through this script reset the selection.
-- Waits for text in the ordinary or system journal. `startTime` sets the start of the search. The timeout uses elapsed time and is unaffected by system clock adjustments. Journal changes wake the client, with fallback polling capped at 25 ms and at the time remaining.
+- The initial boundary is fixed when called, polling occurs approximately every 25 ms. The anticipation itself does not trigger the skill or item. LineCount after wait refers to the last search.
 - In this adaptation, System is identified by the name of the author, case insensitive; The team works with the general journal ClassicUO.
 
 <a name="uo-waitjournallinesystem-standalone-c-scripts"></a>
@@ -327,11 +322,6 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
-
-<a name="uo-waitjournallinesystem-execution"></a>
-### Engine execution
-
-- [`WaitJournalLine`](EN-Runtime-Helpers-A#helper-ac3cd057f080e6dd). Waits for text in the ordinary or system journal. `startTime` sets the start of the search. The timeout uses elapsed time and is unaffected by system clock adjustments. Journal changes wake the client, with fallback polling capped at 25 ms and at the time remaining.
 
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-waitjournallinesystem-command-implementation"></a>

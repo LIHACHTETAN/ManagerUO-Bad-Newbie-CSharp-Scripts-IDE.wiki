@@ -3487,7 +3487,7 @@ public int InJournal(string pattern, int maxLinesOrIgnoreCase)
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](Runtime-Helpers-C.md#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](KO-Runtime-Helpers-C#helper-ccadf3846778b17a).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](KO-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -3506,7 +3506,7 @@ values => new InjectionValue(CompactInJournal(values))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](Runtime-Helpers-C.md#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](KO-Runtime-Helpers-C#helper-ccadf3846778b17a).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](KO-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -3525,7 +3525,7 @@ values => new InjectionValue(CompactInJournal(values))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](Runtime-Helpers-C.md#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](KO-Runtime-Helpers-C#helper-ccadf3846778b17a).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](KO-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -3544,7 +3544,7 @@ values => new InjectionValue(CompactInJournal(values))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](Runtime-Helpers-C.md#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](KO-Runtime-Helpers-C#helper-ccadf3846778b17a).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](KO-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -3563,7 +3563,7 @@ values => new InjectionValue(CompactInJournal(values))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](Runtime-Helpers-C.md#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](KO-Runtime-Helpers-C#helper-ccadf3846778b17a).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](KO-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.

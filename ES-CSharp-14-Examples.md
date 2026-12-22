@@ -6,15 +6,15 @@
 
 Los ejemplos usan C# 14 y .NET 10. Guarda cada bloque en un archivo `.cs` separado. Define `LangVersion` en un proyecto SDK si necesitas fijar la versión del lenguaje tras una actualización. El compilador Roslyn incluido en el motor determina la sintaxis disponible.
 
-- [Miembros de extensión](#extension-members)
-- [Asignación condicional con ?.](#conditional-assignment)
-- [nameof para tipos genéricos abiertos](#nameof-generics)
-- [Inferencia de tipos con ReadOnlySpan](#span-inference)
-- [Modificadores de parámetros de lambda](#lambda-parameters)
-- [Propiedades respaldadas por field](#field-backed-properties)
-- [Constructores y eventos parciales](#partial-members)
-- [Asignación compuesta definida por el usuario](#compound-operators)
-- [Aplicaciones del SDK basadas en archivos](#file-based)
+- [Miembros de extensión](ES-CSharp-14-Examples#extension-members)
+- [Asignación condicional con ?.](ES-CSharp-14-Examples#conditional-assignment)
+- [nameof para tipos genéricos abiertos](ES-CSharp-14-Examples#nameof-generics)
+- [Inferencia de tipos con ReadOnlySpan](ES-CSharp-14-Examples#span-inference)
+- [Modificadores de parámetros de lambda](ES-CSharp-14-Examples#lambda-parameters)
+- [Propiedades respaldadas por field](ES-CSharp-14-Examples#field-backed-properties)
+- [Constructores y eventos parciales](ES-CSharp-14-Examples#partial-members)
+- [Asignación compuesta definida por el usuario](ES-CSharp-14-Examples#compound-operators)
+- [Aplicaciones del SDK basadas en archivos](ES-CSharp-14-Examples#file-based)
 
 <a id="extension-members"></a>
 

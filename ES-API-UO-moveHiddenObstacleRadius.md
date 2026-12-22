@@ -46,4 +46,50 @@ finally
 }
 ```
 
+### Consultar el radio actual
+
+```csharp
+int radius = UO.moveHiddenObstacleRadius();
+UO.Print(radius.ToString());
+```
+
+### Aumentar el radio a un mínimo de 16 casillas
+
+```csharp
+const int minimumRadius = 16;
+int radius = UO.moveHiddenObstacleRadius();
+if (radius < minimumRadius)
+{
+    radius = UO.moveHiddenObstacleRadius(minimumRadius);
+}
+UO.Print(radius.ToString());
+```
+
 [UO.MoveXY](ES-UO-Topic-movement#uo-movexy) · [UO.MoveXYZ](ES-UO-Topic-movement#uo-movexyz) · [UO.FollowState](ES-API-UO-FollowState)
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+## Implementación del comando
+
+Extracto del código fuente `InjectionApiUO.cs`.
+
+```csharp INTERNALIMPLEMENTATION
+            metadata.Add(new NativeSubrutineDefinition("UO.moveHiddenObstacleRadius", 0,
+                _ => new InjectionValue(state.MoveHiddenObstacleRadius), Array.Empty<string>(),
+                new[] { "STATE -> InjectionRuntimeState.MoveHiddenObstacleRadius; default 10" },
+                InjectionValueKind.Integer));
+            metadata.Add(new NativeSubrutineDefinition("UO.moveHiddenObstacleRadius", 1,
+                values =>
+                {
+                    int cells = NumberConversions.ToInt(values[0]);
+                    if (cells <= 0)
+                        throw new NativeSubrutineException("UO.moveHiddenObstacleRadius requires a positive radius in tiles.");
+                    state.MoveHiddenObstacleRadius = cells;
+                    return new InjectionValue(cells);
+                }, new[] { "cells" },
+                new[] { "STATE -> InjectionRuntimeState.MoveHiddenObstacleRadius; radius from the rejected step's origin" },
+                InjectionValueKind.Integer));
+```
+
+- **Llama o utiliza** · `InjectionRuntimeState.MoveHiddenObstacleRadius` → `Pathfinder.CreateHiddenRecovery` → `Pathfinder.GetHiddenRecoveryRadius`
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

@@ -972,10 +972,12 @@ No hay parámetros.
 <a name="uo-getpausescriptondisconnectstatus-valor-devuelto"></a>
 ### Valor devuelto
 
+
 1 indica que la política de pausa al desconectarse está activada para este propietario; 0 indica que está desactivada.
 
 <a name="uo-getpausescriptondisconnectstatus-comportamiento"></a>
 ### Comportamiento
+
 
 - Lee el mismo indicador local de ejecución que UO.PauseScriptsOnDisconnect(). Es una política de desconexión, no el estado de pausa actual ni un indicador de la interfaz. Leerlo no pausa ni reanuda la ejecución.
 
@@ -2090,7 +2092,7 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](Runtime-Helpers-E.md#helper-e1a8f663e10dc80e).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](ES-Runtime-Helpers-E#helper-e1a8f663e10dc80e).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](ES-Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
@@ -2109,7 +2111,7 @@ values => new InjectionValue(CompactLaunch(values))
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](Runtime-Helpers-E.md#helper-e1a8f663e10dc80e).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](ES-Runtime-Helpers-E#helper-e1a8f663e10dc80e).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](ES-Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
@@ -2128,7 +2130,7 @@ values => new InjectionValue(CompactLaunch(values))
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](Runtime-Helpers-E.md#helper-e1a8f663e10dc80e).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](ES-Runtime-Helpers-E#helper-e1a8f663e10dc80e).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](ES-Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
@@ -2147,7 +2149,7 @@ values => new InjectionValue(CompactLaunch(values))
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](Runtime-Helpers-E.md#helper-e1a8f663e10dc80e).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](ES-Runtime-Helpers-E#helper-e1a8f663e10dc80e).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](ES-Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
@@ -3027,6 +3029,7 @@ void - sin valor. Llame en una línea separada; la finalización no confirma la 
 
 <a name="uo-setpausescriptondisconnectstatus-comportamiento"></a>
 ### Comportamiento
+
 
 - Alias numérico compatible de UO.PauseScriptsOnDisconnect: 0 desactiva la política y un entero distinto de cero la activa para esta ejecución. Las preferencias de la interfaz, los valores predeterminados de otras ejecuciones y los demás propietarios no cambian.
 - Esta política controla la pérdida de conexión; no es un comando manual de Pausa/Reanudar. Consulte por separado la conexión y el estado de pausa actual.

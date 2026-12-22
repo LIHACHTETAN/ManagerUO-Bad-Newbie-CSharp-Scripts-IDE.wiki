@@ -6,15 +6,15 @@
 
 These examples target C# 14 with .NET 10. Save each block as its own .cs file. In SDK projects, set LangVersion when you need the build to keep using a specific language version after SDK updates. The scripting engine’s bundled Roslyn compiler determines its available syntax.
 
-- [Extension members](#extension-members)
-- [Assignment through ?.](#conditional-assignment)
-- [nameof with an open generic type](#nameof-generics)
-- [Type inference with ReadOnlySpan](#span-inference)
-- [Lambda parameter modifiers](#lambda-parameters)
-- [Properties backed by field](#field-backed-properties)
-- [Partial constructors and events](#partial-members)
-- [User-defined compound assignment](#compound-operators)
-- [SDK file-based apps](#file-based)
+- [Extension members](EN-CSharp-14-Examples#extension-members)
+- [Assignment through ?.](EN-CSharp-14-Examples#conditional-assignment)
+- [nameof with an open generic type](EN-CSharp-14-Examples#nameof-generics)
+- [Type inference with ReadOnlySpan](EN-CSharp-14-Examples#span-inference)
+- [Lambda parameter modifiers](EN-CSharp-14-Examples#lambda-parameters)
+- [Properties backed by field](EN-CSharp-14-Examples#field-backed-properties)
+- [Partial constructors and events](EN-CSharp-14-Examples#partial-members)
+- [User-defined compound assignment](EN-CSharp-14-Examples#compound-operators)
+- [SDK file-based apps](EN-CSharp-14-Examples#file-based)
 
 <a id="extension-members"></a>
 

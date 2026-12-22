@@ -230,7 +230,7 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `int` / `Integer`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](DE-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](DE-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -249,7 +249,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **Ergebnis:** `int` / `Integer`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](DE-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](DE-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -268,7 +268,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **Ergebnis:** `int` / `Integer`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](DE-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](DE-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -287,7 +287,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **Ergebnis:** `int` / `Integer`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](DE-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](DE-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -306,7 +306,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **Ergebnis:** `int` / `Integer`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](DE-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](DE-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.

@@ -2,6 +2,8 @@
 
 # UO.InfoTile
 
+[Implementierung des Einstiegspunkts](DE-Runtime-Entry-Points#entry-uo-infotile)
+
 ## C#-Signaturen
 
 ```csharp

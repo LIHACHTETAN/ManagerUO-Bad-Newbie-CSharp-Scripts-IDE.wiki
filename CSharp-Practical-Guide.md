@@ -6,13 +6,13 @@
 
 Обирайте конструкцію за формою даних і життєвим циклом операції. Кожен приклад нижче запускається окремим файлом `.cs` у .NET 10. Ігрові виклики додавайте до `.csx` через API поточного сеансу.
 
-- [Читання числа](#validated-input)
-- [Вибір дії за станом](#state-pattern)
-- [Набори та словники](#state-collections)
-- [Знімок запиту LINQ](#query-snapshot)
-- [Очікування, яке можна скасувати](#async-cancellation)
-- [Володіння потоком](#resource-ownership)
-- [Записи й JSON](#structured-data)
+- [Читання числа](CSharp-Practical-Guide#validated-input)
+- [Вибір дії за станом](CSharp-Practical-Guide#state-pattern)
+- [Набори та словники](CSharp-Practical-Guide#state-collections)
+- [Знімок запиту LINQ](CSharp-Practical-Guide#query-snapshot)
+- [Очікування, яке можна скасувати](CSharp-Practical-Guide#async-cancellation)
+- [Володіння потоком](CSharp-Practical-Guide#resource-ownership)
+- [Записи й JSON](CSharp-Practical-Guide#structured-data)
 
 <a id="validated-input"></a>
 

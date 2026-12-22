@@ -6,13 +6,13 @@
 
 Das passende Konstrukt richtet sich nach den Daten und der Dauer der Operation. Jedes Beispiel lässt sich als eigene .NET-10-Datei `.cs` ausführen. Verwenden Sie für Spielaktionen in `.csx` die API der aktiven Sitzung.
 
-- [Eine Zahl einlesen](#validated-input)
-- [Aktion anhand des Zustands wählen](#state-pattern)
-- [Mengen und Wörterbücher](#state-collections)
-- [Eine LINQ-Momentaufnahme erstellen](#query-snapshot)
-- [Mit Abbruch warten](#async-cancellation)
-- [Besitz eines Streams verwalten](#resource-ownership)
-- [Records und JSON](#structured-data)
+- [Eine Zahl einlesen](DE-CSharp-Practical-Guide#validated-input)
+- [Aktion anhand des Zustands wählen](DE-CSharp-Practical-Guide#state-pattern)
+- [Mengen und Wörterbücher](DE-CSharp-Practical-Guide#state-collections)
+- [Eine LINQ-Momentaufnahme erstellen](DE-CSharp-Practical-Guide#query-snapshot)
+- [Mit Abbruch warten](DE-CSharp-Practical-Guide#async-cancellation)
+- [Besitz eines Streams verwalten](DE-CSharp-Practical-Guide#resource-ownership)
+- [Records und JSON](DE-CSharp-Practical-Guide#structured-data)
 
 <a id="validated-input"></a>
 

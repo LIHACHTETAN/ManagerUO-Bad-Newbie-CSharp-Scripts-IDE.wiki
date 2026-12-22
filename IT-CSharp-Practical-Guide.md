@@ -6,13 +6,13 @@
 
 Scegli il costrutto in base alla forma dei dati e alla durata dell’operazione. Esegui ogni esempio come file `.cs` separato in .NET 10. Per le azioni di gioco negli script `.csx` usa l’API della sessione attiva.
 
-- [Leggere un numero](#validated-input)
-- [Scegliere un’azione dallo stato](#state-pattern)
-- [Insiemi e dizionari](#state-collections)
-- [Acquisire uno snapshot LINQ](#query-snapshot)
-- [Attendere con annullamento](#async-cancellation)
-- [Gestire la proprietà di uno stream](#resource-ownership)
-- [Record e JSON](#structured-data)
+- [Leggere un numero](IT-CSharp-Practical-Guide#validated-input)
+- [Scegliere un’azione dallo stato](IT-CSharp-Practical-Guide#state-pattern)
+- [Insiemi e dizionari](IT-CSharp-Practical-Guide#state-collections)
+- [Acquisire uno snapshot LINQ](IT-CSharp-Practical-Guide#query-snapshot)
+- [Attendere con annullamento](IT-CSharp-Practical-Guide#async-cancellation)
+- [Gestire la proprietà di uno stream](IT-CSharp-Practical-Guide#resource-ownership)
+- [Record e JSON](IT-CSharp-Practical-Guide#structured-data)
 
 <a id="validated-input"></a>
 

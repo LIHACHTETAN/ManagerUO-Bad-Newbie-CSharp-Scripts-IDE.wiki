@@ -6,8 +6,9 @@
 
 [1](KO-UO-Topic-gameplay-settings) · [2](KO-UO-Topic-gameplay-settings-Part-2) · [3](KO-UO-Topic-gameplay-settings-Part-3)
 
-- [UO.AutoloadFile](#uo-autoloadfile) — 시작 파일 선택.
-- [UO.KeepGumpOpen](#uo-keepgumpopen) — 게임 창 열린 상태 유지.- [UO.CommandPrefix](#uo-commandprefix) — 채팅 명령 접두사.
+- [UO.AutoloadFile](KO-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) — 시작 파일 선택.
+- [UO.KeepGumpOpen](KO-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) — 게임 창 열린 상태 유지.
+- [UO.CommandPrefix](KO-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) — 채팅 명령 접두사.
 
 ---
 

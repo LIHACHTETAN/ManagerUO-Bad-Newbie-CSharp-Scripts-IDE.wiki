@@ -6,8 +6,9 @@
 
 [1](EN-UO-Topic-gameplay-settings) · [2](EN-UO-Topic-gameplay-settings-Part-2) · [3](EN-UO-Topic-gameplay-settings-Part-3)
 
-- [UO.AutoloadFile](#uo-autoloadfile) — startup-file selection.
-- [UO.KeepGumpOpen](#uo-keepgumpopen) — keeping a game window open.- [UO.CommandPrefix](#uo-commandprefix) — chat-command prefix.
+- [UO.AutoloadFile](EN-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) — startup-file selection.
+- [UO.KeepGumpOpen](EN-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) — keeping a game window open.
+- [UO.CommandPrefix](EN-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) — chat-command prefix.
 
 ---
 

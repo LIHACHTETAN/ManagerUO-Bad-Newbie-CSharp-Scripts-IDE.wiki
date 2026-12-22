@@ -6,21 +6,21 @@
 
 [1](ES-UO-Topic-gameplay-settings) · [2](ES-UO-Topic-gameplay-settings-Part-2) · [3](ES-UO-Topic-gameplay-settings-Part-3)
 
-- [UO.AutoBuyDelay](#uo-autobuydelay) — retraso de las compras automáticas.
-- [UO.AutoBuyEnabled](#uo-autobuyenabled) — compra automática.
-- [UO.AutoBuyLists](#uo-autobuylists) — listas de reglas de compra.
-- [UO.AutoBuyRules](#uo-autobuyrules) — reglas de compra.
-- [UO.AutoLootBagSerial](#uo-autolootbagserial) — bolsa de destino del botín.
-- [UO.AutoLootDelay](#uo-autolootdelay) — retraso de recogida del botín.
-- [UO.AutoLootEnabled](#uo-autolootenabled) — recogida automática del botín.
-- [UO.AutoLootFromGround](#uo-autolootfromground) — recogida desde el suelo.
-- [UO.AutoLootLists](#uo-autolootlists) — listas de reglas de botín.
-- [UO.AutoLootRange](#uo-autolootrange) — radio de recogida.
-- [UO.AutoLootRules](#uo-autolootrules) — reglas de botín.
-- [UO.AutoSellDelay](#uo-autoselldelay) — retraso de las ventas automáticas.
-- [UO.AutoSellEnabled](#uo-autosellenabled) — venta automática.
-- [UO.AutoSellLists](#uo-autoselllists) — listas de reglas de venta.
-- [UO.AutoSellRules](#uo-autosellrules) — reglas de venta.
+- [UO.AutoBuyDelay](ES-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) — retraso de las compras automáticas.
+- [UO.AutoBuyEnabled](ES-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) — compra automática.
+- [UO.AutoBuyLists](ES-UO-Topic-gameplay-settings-Part-2#uo-autobuylists) — listas de reglas de compra.
+- [UO.AutoBuyRules](ES-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) — reglas de compra.
+- [UO.AutoLootBagSerial](ES-UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) — bolsa de destino del botín.
+- [UO.AutoLootDelay](ES-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) — retraso de recogida del botín.
+- [UO.AutoLootEnabled](ES-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) — recogida automática del botín.
+- [UO.AutoLootFromGround](ES-UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) — recogida desde el suelo.
+- [UO.AutoLootLists](ES-UO-Topic-gameplay-settings-Part-2#uo-autolootlists) — listas de reglas de botín.
+- [UO.AutoLootRange](ES-UO-Topic-gameplay-settings-Part-2#uo-autolootrange) — radio de recogida.
+- [UO.AutoLootRules](ES-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) — reglas de botín.
+- [UO.AutoSellDelay](ES-UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) — retraso de las ventas automáticas.
+- [UO.AutoSellEnabled](ES-UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) — venta automática.
+- [UO.AutoSellLists](ES-UO-Topic-gameplay-settings-Part-2#uo-autoselllists) — listas de reglas de venta.
+- [UO.AutoSellRules](ES-UO-Topic-gameplay-settings-Part-2#uo-autosellrules) — reglas de venta.
 
 ---
 

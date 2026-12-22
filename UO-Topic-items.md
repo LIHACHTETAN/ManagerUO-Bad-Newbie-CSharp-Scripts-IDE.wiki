@@ -5357,7 +5357,7 @@ public int Grab(string amount, string id) => CompactGrab(new[] { new InjectionVa
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Grab]`](Runtime-Helpers-A.md#helper-aecfe80af7fdacd9).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Grab]`](Runtime-Helpers-A#helper-aecfe80af7fdacd9).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGrab`](Runtime-Helpers-9#helper-9a437a5b5760ecd5): `CompactGrab(values)`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -5376,7 +5376,7 @@ values => new InjectionValue(CompactGrab(values))
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Grab]`](Runtime-Helpers-A.md#helper-aecfe80af7fdacd9).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Grab]`](Runtime-Helpers-A#helper-aecfe80af7fdacd9).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGrab`](Runtime-Helpers-9#helper-9a437a5b5760ecd5): `CompactGrab(values)`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.

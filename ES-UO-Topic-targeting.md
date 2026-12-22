@@ -3512,7 +3512,7 @@ El resultado del comando es una bandera numérica: 1 significa una condición cu
 <a name="uo-waitforclienttargetresponse-comportamiento"></a>
 ### Comportamiento
 
-- La espera ocurre en el hilo del script a intervalos de hasta 25 ms y se interrumpe al detener el script.
+- El motor nativo reanuda la espera cuando cambia el estado del objetivo. Detener el script interrumpe la espera.
 - Sin el ClientRequest* anterior no se inicia la nueva selección.
 
 <a name="uo-waitforclienttargetresponse-scripts-independientes-de-c"></a>
@@ -3692,7 +3692,7 @@ El resultado del comando es una bandera numérica: 1 significa una condición cu
 <a name="uo-waitfortarget-comportamiento"></a>
 ### Comportamiento
 
-- La verificación se realiza con pausas de hasta 25 ms en el hilo del script y puede interrumpirse deteniéndolo.
+- El motor nativo reanuda la espera cuando cambia el estado del objetivo. Detener el script interrumpe la espera.
 - El método en sí no crea una mira ni selecciona un objetivo.
 
 <a name="uo-waitfortarget-scripts-independientes-de-c"></a>
@@ -3952,7 +3952,7 @@ C# distingue mayúsculas y minúsculas. Use el nombre UO exacto. Compare indicad
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](ES-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](ES-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
@@ -3979,7 +3979,7 @@ values =>
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](ES-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](ES-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
@@ -4006,7 +4006,7 @@ values =>
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](ES-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](ES-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
@@ -4033,7 +4033,7 @@ values =>
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](ES-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](ES-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
@@ -4060,7 +4060,7 @@ values =>
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](ES-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](ES-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
@@ -4087,7 +4087,7 @@ values =>
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](ES-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](ES-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
@@ -4114,7 +4114,7 @@ values =>
 **Resultado:** `void` / `Unit`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](ES-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](ES-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.

@@ -213,7 +213,7 @@ case "findman":
 **Ergebnis:** `dynamic` / `Any`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](Runtime-Helpers-6.md#helper-63f844a063d41b62).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](DE-Runtime-Helpers-6#helper-63f844a063d41b62).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](DE-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -232,7 +232,7 @@ values => new InjectionValue(CompactFindMan(values))
 **Ergebnis:** `dynamic` / `Any`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](Runtime-Helpers-6.md#helper-63f844a063d41b62).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](DE-Runtime-Helpers-6#helper-63f844a063d41b62).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](DE-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -251,7 +251,7 @@ values => new InjectionValue(CompactFindMan(values))
 **Ergebnis:** `dynamic` / `Any`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](Runtime-Helpers-6.md#helper-63f844a063d41b62).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](DE-Runtime-Helpers-6#helper-63f844a063d41b62).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](DE-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -270,7 +270,7 @@ values => new InjectionValue(CompactFindMan(values))
 **Ergebnis:** `dynamic` / `Any`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](Runtime-Helpers-6.md#helper-63f844a063d41b62).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](DE-Runtime-Helpers-6#helper-63f844a063d41b62).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](DE-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -289,7 +289,7 @@ values => new InjectionValue(CompactFindMan(values))
 **Ergebnis:** `dynamic` / `Any`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](Runtime-Helpers-6.md#helper-63f844a063d41b62).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](DE-Runtime-Helpers-6#helper-63f844a063d41b62).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](DE-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -308,7 +308,7 @@ values => new InjectionValue(CompactFindMan(values))
 **Ergebnis:** `dynamic` / `Any`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](Runtime-Helpers-6.md#helper-63f844a063d41b62).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](DE-Runtime-Helpers-6#helper-63f844a063d41b62).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](DE-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -327,7 +327,7 @@ values => new InjectionValue(CompactFindMan(values))
 **Ergebnis:** `dynamic` / `Any`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](Runtime-Helpers-6.md#helper-63f844a063d41b62).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](DE-Runtime-Helpers-6#helper-63f844a063d41b62).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](DE-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -628,7 +628,7 @@ public int FindMobile(InjectionValue stateFilter, InjectionValue rangeFilter, In
 **Ergebnis:** `int` / `Integer`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindMobile]`](Runtime-Helpers-C.md#helper-c5537f2d211ea9d1).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindMobile]`](DE-Runtime-Helpers-C#helper-c5537f2d211ea9d1).
 - [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](DE-Runtime-Helpers-3#helper-37310f1df27789e1): `FindMobile(values[0], values[1], values[2], values[3])`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -649,7 +649,7 @@ values => new InjectionValue(
 **Ergebnis:** `int` / `Integer`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindMobile]`](Runtime-Helpers-3.md#helper-3b33ff494f4be826).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindMobile]`](DE-Runtime-Helpers-3#helper-3b33ff494f4be826).
 - [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](DE-Runtime-Helpers-5#helper-54ae6763c6d5807d): `FindMobile(values[0], values[1], values[2], values[3], values[4])`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -827,7 +827,7 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `dynamic` / `Any`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](Runtime-Helpers-3.md#helper-349450745b0ef0ed).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](DE-Runtime-Helpers-3#helper-349450745b0ef0ed).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](DE-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -846,7 +846,7 @@ values => new InjectionValue(CompactFindNotoriety(values))
 **Ergebnis:** `dynamic` / `Any`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](Runtime-Helpers-3.md#helper-349450745b0ef0ed).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](DE-Runtime-Helpers-3#helper-349450745b0ef0ed).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](DE-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -865,7 +865,7 @@ values => new InjectionValue(CompactFindNotoriety(values))
 **Ergebnis:** `dynamic` / `Any`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](Runtime-Helpers-3.md#helper-349450745b0ef0ed).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](DE-Runtime-Helpers-3#helper-349450745b0ef0ed).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](DE-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -884,7 +884,7 @@ values => new InjectionValue(CompactFindNotoriety(values))
 **Ergebnis:** `dynamic` / `Any`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](Runtime-Helpers-3.md#helper-349450745b0ef0ed).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](DE-Runtime-Helpers-3#helper-349450745b0ef0ed).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](DE-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -903,7 +903,7 @@ values => new InjectionValue(CompactFindNotoriety(values))
 **Ergebnis:** `dynamic` / `Any`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](Runtime-Helpers-3.md#helper-349450745b0ef0ed).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](DE-Runtime-Helpers-3#helper-349450745b0ef0ed).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](DE-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -922,7 +922,7 @@ values => new InjectionValue(CompactFindNotoriety(values))
 **Ergebnis:** `dynamic` / `Any`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](Runtime-Helpers-3.md#helper-349450745b0ef0ed).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](DE-Runtime-Helpers-3#helper-349450745b0ef0ed).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](DE-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -1479,7 +1479,7 @@ public string FindType(InjectionValue type, InjectionValue color, InjectionValue
 **Ergebnis:** `string` / `String`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-B.md#helper-b1b92b1fab6922d0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](DE-Runtime-Helpers-B#helper-b1b92b1fab6922d0).
 - [`InjectionScript.Runtime.InjectionApiUO.FindType`](DE-Runtime-Helpers-5#helper-5bf18893f49e3e3e): `FindType(values[0], values[1], values[2], values[3], values[4])`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -1500,7 +1500,7 @@ values =>
 **Ergebnis:** `string` / `String`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-7.md#helper-79ad20afd9049d96).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](DE-Runtime-Helpers-7#helper-79ad20afd9049d96).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindType`](DE-Runtime-Helpers-D#helper-d2dcfa8f8037ede2): `CompactFindType(values[0], values[1], values[2], values[3], values[4], values[5])`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -1521,7 +1521,7 @@ values =>
 **Ergebnis:** `string` / `String`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-4.md#helper-4bfb8e5a4900a6cd).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](DE-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](DE-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -1540,7 +1540,7 @@ values => CompactFindTypeExtended(values)
 **Ergebnis:** `string` / `String`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-4.md#helper-4bfb8e5a4900a6cd).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](DE-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](DE-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -1559,7 +1559,7 @@ values => CompactFindTypeExtended(values)
 **Ergebnis:** `string` / `String`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-4.md#helper-4bfb8e5a4900a6cd).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](DE-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](DE-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -1578,7 +1578,7 @@ values => CompactFindTypeExtended(values)
 **Ergebnis:** `string` / `String`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-4.md#helper-4bfb8e5a4900a6cd).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](DE-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](DE-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -1597,7 +1597,7 @@ values => CompactFindTypeExtended(values)
 **Ergebnis:** `string` / `String`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-4.md#helper-4bfb8e5a4900a6cd).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](DE-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](DE-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -1616,7 +1616,7 @@ values => CompactFindTypeExtended(values)
 **Ergebnis:** `string` / `String`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-4.md#helper-4bfb8e5a4900a6cd).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](DE-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](DE-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -1635,7 +1635,7 @@ values => CompactFindTypeExtended(values)
 **Ergebnis:** `string` / `String`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-4.md#helper-4bfb8e5a4900a6cd).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](DE-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](DE-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -1654,7 +1654,7 @@ values => CompactFindTypeExtended(values)
 **Ergebnis:** `string` / `String`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-4.md#helper-4bfb8e5a4900a6cd).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](DE-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](DE-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -2943,11 +2943,6 @@ class ScriptScenario
 }
 ```
 
-<a name="uo-getworlditems-execution"></a>
-### Ausführung in der Engine
-
-- [`CompactGetWorldItems`](DE-Runtime-Helpers-7#helper-7b246506ce8aa342). Sammelt IDs geladener Gegenstände und wendet Filter und Ignorierregeln an. Die Entfernung zum jeweiligen Bodengegenstand wird einmal bestimmt. Bei einem Behälter werden Entfernung und Höhe nur einmal geprüft.
-
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-getworlditems-implementierung-des-befehls"></a>
 ### Implementierung des Befehls
@@ -2981,7 +2976,7 @@ case "getworlditems":
 **Ergebnis:** `dynamic` / `Any`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](Runtime-Helpers-A.md#helper-a64048af6a052cfa).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](DE-Runtime-Helpers-A#helper-a64048af6a052cfa).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](DE-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -3000,7 +2995,7 @@ values => CompactGetWorldItems(values)
 **Ergebnis:** `dynamic` / `Any`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](Runtime-Helpers-A.md#helper-a64048af6a052cfa).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](DE-Runtime-Helpers-A#helper-a64048af6a052cfa).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](DE-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -3019,7 +3014,7 @@ values => CompactGetWorldItems(values)
 **Ergebnis:** `dynamic` / `Any`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](Runtime-Helpers-A.md#helper-a64048af6a052cfa).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](DE-Runtime-Helpers-A#helper-a64048af6a052cfa).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](DE-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -3038,7 +3033,7 @@ values => CompactGetWorldItems(values)
 **Ergebnis:** `dynamic` / `Any`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](Runtime-Helpers-A.md#helper-a64048af6a052cfa).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](DE-Runtime-Helpers-A#helper-a64048af6a052cfa).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](DE-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -3057,7 +3052,7 @@ values => CompactGetWorldItems(values)
 **Ergebnis:** `dynamic` / `Any`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](Runtime-Helpers-A.md#helper-a64048af6a052cfa).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](DE-Runtime-Helpers-A#helper-a64048af6a052cfa).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](DE-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -3076,7 +3071,7 @@ values => CompactGetWorldItems(values)
 **Ergebnis:** `dynamic` / `Any`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](Runtime-Helpers-A.md#helper-a64048af6a052cfa).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](DE-Runtime-Helpers-A#helper-a64048af6a052cfa).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](DE-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.

@@ -4,11 +4,11 @@
 
 [UO.Follow](JA-UO-Topic-movement#uo-follow) · [UO.FollowState](JA-API-UO-FollowState) · [UO.MoveXY](JA-UO-Topic-movement#uo-movexy) · [UO.MoveXYZ](JA-UO-Topic-movement#uo-movexyz) · [UO.moveHiddenObstacleRadius](JA-API-UO-moveHiddenObstacleRadius)
 
-- [ClassicUOInjectionApiBridge.Follow / FollowPoint](#follow-request) · [NativeFollowController.GetState](#follow-state)
-- [Pathfinder.WalkTo](#search-route) · [Pathfinder.OpenNeighbours](#search-neighbours) · [Pathfinder.GetClosedNode](#closed-node)
-- [Pathfinder.IssueAutoStep](#issue-step) · [PlayerMobile.WalkCore](#queue-step) · [Pathfinder.RecordStepDispatch](#record-dispatch)
-- [Pathfinder.WalkAcknowledgementExpired](#wait-acknowledgement) · [Pathfinder.RecoverOverdueStep](#recover-unsent-step)
-- [Pathfinder.CreateHiddenRecovery](#hidden-obstacle) · [Pathfinder.GetHiddenRecoveryRadius](#hidden-radius)
+- [ClassicUOInjectionApiBridge.Follow / FollowPoint](JA-Runtime-Movement-Internals#follow-request) · [NativeFollowController.GetState](JA-Runtime-Movement-Internals#follow-state)
+- [Pathfinder.WalkTo](JA-Runtime-Movement-Internals#search-route) · [Pathfinder.OpenNeighbours](JA-Runtime-Movement-Internals#search-neighbours) · [Pathfinder.GetClosedNode](JA-Runtime-Movement-Internals#closed-node)
+- [Pathfinder.IssueAutoStep](JA-Runtime-Movement-Internals#issue-step) · [PlayerMobile.WalkCore](JA-Runtime-Movement-Internals#queue-step) · [Pathfinder.RecordStepDispatch](JA-Runtime-Movement-Internals#record-dispatch)
+- [Pathfinder.WalkAcknowledgementExpired](JA-Runtime-Movement-Internals#wait-acknowledgement) · [Pathfinder.RecoverOverdueStep](JA-Runtime-Movement-Internals#recover-unsent-step)
+- [Pathfinder.CreateHiddenRecovery](JA-Runtime-Movement-Internals#hidden-obstacle) · [Pathfinder.GetHiddenRecoveryRadius](JA-Runtime-Movement-Internals#hidden-radius)
 
 スクリプトからは公開 UO コマンドを呼び出します。以下にエンジン内部のコードを掲載します。
 
@@ -18,7 +18,7 @@
 
 UO.Follow はバックグラウンドで経路を開始します。UO.MoveXY と UO.MoveXYZ は自身の要求の結果を待ちます。要求の受理だけでは到着を確認できません。
 
-[Pathfinder.WalkFollowTo](#follow-path) · [NativeFollowController.GetState](#follow-state)
+[Pathfinder.WalkFollowTo](JA-Runtime-Movement-Internals#follow-path) · [NativeFollowController.GetState](JA-Runtime-Movement-Internals#follow-state)
 
 `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1779`
 
@@ -50,7 +50,7 @@ public int FollowPoint(int x, int y, int? z, int distance, bool running, FollowS
 
 GetState は所有者、マップ、経路を確認します。0 は今回の実行に有効な経路がない状態です。1 は探索、移動、応答待ち、再接続後の復帰を含み、2 は見えない障害物の迂回を示します。0 の場合は X/Y/Z と許容範囲で到着を確認します。
 
-[BadNewbieInjectionManager.GetFollowState](#follow-manager)
+[BadNewbieInjectionManager.GetFollowState](JA-Runtime-Movement-Internals#follow-manager)
 
 `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1777`
 
@@ -63,7 +63,7 @@ public int FollowState() => Invoke(() => _manager.IsRuntimeEnabled
 
 ## BadNewbieInjectionManager.GetFollowState
 
-[NativeFollowController.GetState](#follow-state)
+[NativeFollowController.GetState](JA-Runtime-Movement-Internals#follow-state)
 
 `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:407`
 
@@ -76,7 +76,7 @@ internal int GetFollowState(InjectionRuntimeState scriptState, CancellationToken
 
 ## NativeFollowController.GetState
 
-[Pathfinder.RecoverOverdueStep](#recover-unsent-step) · [Pathfinder.CreateHiddenRecovery](#hidden-obstacle)
+[Pathfinder.RecoverOverdueStep](JA-Runtime-Movement-Internals#recover-unsent-step) · [Pathfinder.CreateHiddenRecovery](JA-Runtime-Movement-Internals#hidden-obstacle)
 
 `Project_Full/src/ClassicUO.Client/Game/Managers/NativeFollowController.cs:64`
 
@@ -106,7 +106,7 @@ internal int GetState(InjectionRuntimeState scriptState, CancellationToken owner
 
 ## ClassicUOInjectionApiBridge.MoveTo
 
-[Pathfinder.WalkTo](#search-route) · [Pathfinder.RecoverOverdueStep](#recover-unsent-step)
+[Pathfinder.WalkTo](JA-Runtime-Movement-Internals#search-route) · [Pathfinder.RecoverOverdueStep](JA-Runtime-Movement-Internals#recover-unsent-step)
 
 `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1798`
 
@@ -157,7 +157,7 @@ public int MoveTo(int x, int y, int z, int accuracy, bool running, int staminaTh
 
 ## Pathfinder.WalkFollowTo
 
-[Pathfinder.WalkTo](#search-route)
+[Pathfinder.WalkTo](JA-Runtime-Movement-Internals#search-route)
 
 `Project_Full/src/ClassicUO.Client/Game/Pathfinder.cs:2060`
 
@@ -192,7 +192,7 @@ internal bool WalkFollowTo(int x, int y, int z, int distance, bool running, int 
 
 WalkTo は座標、水平と高さの許容範囲、移動オプションを受け取ります。OpenNeighbours は通行できる隣接ノードを探索キューに入れます。GetClosedNode は処理済みノードの読み取り専用参照を返します。
 
-[Pathfinder.OpenNeighbours](#search-neighbours) · [Pathfinder.GetClosedNode](#closed-node) · [Pathfinder.IssueAutoStep](#issue-step)
+[Pathfinder.OpenNeighbours](JA-Runtime-Movement-Internals#search-neighbours) · [Pathfinder.GetClosedNode](JA-Runtime-Movement-Internals#closed-node) · [Pathfinder.IssueAutoStep](JA-Runtime-Movement-Internals#issue-step)
 
 `Project_Full/src/ClassicUO.Client/Game/Pathfinder.cs:1248`
 
@@ -318,7 +318,7 @@ public bool WalkTo(int x, int y, int z, int distance, bool? running = null,
 
 ## Pathfinder.OpenNeighbours
 
-[Pathfinder.GetClosedNode](#closed-node)
+[Pathfinder.GetClosedNode](JA-Runtime-Movement-Internals#closed-node)
 
 `Project_Full/src/ClassicUO.Client/Game/Pathfinder.cs:991`
 
@@ -354,7 +354,7 @@ private void OpenNeighbours(PathStep point)
 
 ## Pathfinder.GetClosedNode
 
-[Pathfinder.OpenNeighbours](#search-neighbours)
+[Pathfinder.OpenNeighbours](JA-Runtime-Movement-Internals#search-neighbours)
 
 `Project_Full/src/ClassicUO.Client/Game/Pathfinder.cs:1059`
 
@@ -369,7 +369,7 @@ private ref readonly ClosedNode GetClosedNode(int index)
 
 IssueAutoStep は方向と走行モードを WalkCore に渡します。監視対象の経路ではパケットを送信キューに入れた後に予測ステップを記録します。RecordStepDispatch はキュー登録結果からタイマーを更新します。
 
-[PlayerMobile.WalkCore](#queue-step)
+[PlayerMobile.WalkCore](JA-Runtime-Movement-Internals#queue-step)
 
 `Project_Full/src/ClassicUO.Client/Game/Pathfinder.cs:2725`
 
@@ -397,7 +397,7 @@ private bool IssueAutoStep(Direction direction, bool exactHiddenStep)
 
 ## PlayerMobile.WalkCore
 
-[Pathfinder.RecordStepDispatch](#record-dispatch) · [Pathfinder.WalkAcknowledgementExpired](#wait-acknowledgement)
+[Pathfinder.RecordStepDispatch](JA-Runtime-Movement-Internals#record-dispatch) · [Pathfinder.WalkAcknowledgementExpired](JA-Runtime-Movement-Internals#wait-acknowledgement)
 
 `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:982`
 
@@ -608,7 +608,7 @@ private bool WalkCore(Direction direction, bool run, bool forcePacket, bool allo
 
 ## Pathfinder.RecordStepDispatch
 
-[Pathfinder.RecoverOverdueStep](#recover-unsent-step)
+[Pathfinder.RecoverOverdueStep](JA-Runtime-Movement-Internals#recover-unsent-step)
 
 `Project_Full/src/ClassicUO.Client/Game/Pathfinder.cs:2498`
 
@@ -628,7 +628,7 @@ internal void RecordStepDispatch(bool dispatched)
 
 WalkAcknowledgementExpired は最初の未確認ステップの経過時間を確認します。拒否された経路は再試行を待つか、迂回を開始します。
 
-[PlayerMobile.WalkCore](#queue-step)
+[PlayerMobile.WalkCore](JA-Runtime-Movement-Internals#queue-step)
 
 `Project_Full/src/ClassicUO.Client/Game/Pathfinder.cs:2486`
 
@@ -652,7 +652,7 @@ private bool WalkAcknowledgementExpired()
 
 RecoverOverdueStep は送信できる状態でパケットをキューに入れなかった時間を 2,000 ms まで計測します。探索中、応答待ち、麻痺、スタミナ不足などでは計測をリセットします。再探索を試みた場合は失敗時も true を返します。
 
-[Pathfinder.WalkTo](#search-route) · [Pathfinder.IssueAutoStep](#issue-step)
+[Pathfinder.WalkTo](JA-Runtime-Movement-Internals#search-route) · [Pathfinder.IssueAutoStep](JA-Runtime-Movement-Internals#issue-step)
 
 `Project_Full/src/ClassicUO.Client/Game/Pathfinder.cs:2514`
 
@@ -693,7 +693,7 @@ internal bool RecoverOverdueStep(long now)
 
 CreateHiddenRecovery は拒否されたステップの起点を使います。GetHiddenRecoveryRadius は起点の X/Y を受け取り、マップ境界で制限した半径を返します。UO.moveHiddenObstacleRadius は引数なしで設定を読み、正のマス数を渡すと今回の実行の設定を更新します。初期値は 10 です。
 
-[Pathfinder.GetHiddenRecoveryRadius](#hidden-radius)
+[Pathfinder.GetHiddenRecoveryRadius](JA-Runtime-Movement-Internals#hidden-radius)
 
 `Project_Full/src/ClassicUO.Client/Game/Pathfinder.cs:1760`
 
@@ -711,7 +711,7 @@ private HiddenObstacleRecovery CreateHiddenRecovery(in StepInfo step, sbyte orig
 
 ## InjectionApiUO.Register · UO.moveHiddenObstacleRadius
 
-[Pathfinder.GetHiddenRecoveryRadius](#hidden-radius)
+[Pathfinder.GetHiddenRecoveryRadius](JA-Runtime-Movement-Internals#hidden-radius)
 
 `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:856`
 
@@ -737,7 +737,7 @@ metadata.Add(new NativeSubrutineDefinition("UO.moveHiddenObstacleRadius", 1,
 
 ## Pathfinder.GetHiddenRecoveryRadius
 
-[InjectionApiUO.Register · UO.moveHiddenObstacleRadius](#radius-setting)
+[InjectionApiUO.Register · UO.moveHiddenObstacleRadius](JA-Runtime-Movement-Internals#radius-setting)
 
 `Project_Full/src/ClassicUO.Client/Game/Pathfinder.cs:1806`
 

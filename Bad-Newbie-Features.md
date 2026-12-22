@@ -26,7 +26,7 @@
 
 У **Options → BadNewbie → Рух і видимість** увімкніть **Close doors behind me** та встановіть **Close-door delay (ms)** від 0 до 5 000 мс. Клієнт відстежує двері, які він відкрив під час руху, та надсилає запит на зачинення після виходу персонажа з отвору. Він чекає, поки сервер покаже відчинені двері, і враховує, що відчинена стулка може зміститися на іншу клітинку. Якщо персонаж віддалився, зачинення може бути пропущено. Значення за замовчуванням для затримки дорівнює 0 мс.
 
-Для руху зі скрипту дивіться [UO.AutoCloseDoors](UO-Topic-gameplay-settings#uo-autoclosedoors) і [UO.AutoCloseDoorDelayMs](UO-Topic-gameplay-settings#uo-autoclosedoordelayms).
+Для руху зі скрипту дивіться [UO.AutoCloseDoors](UO-Commands-02#entry-api-uo-autoclosedoors) і [UO.AutoCloseDoorDelayMs](UO-Commands-02#entry-api-uo-autoclosedoordelayms).
 
 **Код** `Project_Full/src/ClassicUO.Client/Game/UI/Gumps/OptionsGump.cs:3595` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:453` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:604`
 

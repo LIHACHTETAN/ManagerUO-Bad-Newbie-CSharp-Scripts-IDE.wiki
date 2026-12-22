@@ -80,3 +80,18 @@ Globals -> SharedGlobalStore -> named mutex -> atomic JSON replacement
 
 
 [InjectionScript.Runtime.State.SharedGlobalStore.Set](ZH-TW-Runtime-Helpers-2#helper-2b04b57be6653635)
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+## 命令實作
+
+原始碼片段 `Globals.cs`.
+
+```csharp INTERNALIMPLEMENTATION
+        public static void SetGlobalShared(string name, string value) => Store.Set(name, value);
+        public static void SetGlobalShared(string name, int value) => SetGlobalShared(name, value.ToString(CultureInfo.InvariantCulture));
+        public static void SetGlobalShared(string name, double value) => SetGlobalShared(name, value.ToString(CultureInfo.InvariantCulture));
+```
+
+- **呼叫或使用** · `Globals.SetGlobalShared` → `SharedGlobalStore.Set`
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

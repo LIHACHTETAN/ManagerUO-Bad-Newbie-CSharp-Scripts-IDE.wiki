@@ -3512,7 +3512,7 @@ int 1 - 已收到回應，包括取消； 0 - 逾時已過。對於1，仍然檢
 <a name="uo-waitforclienttargetresponse-行為"></a>
 ### 行為
 
-- 等待在腳本線程中以最多 25 ms 的間隔發生，並透過停止腳本來中斷。
+- 原生引擎收到目標狀態變更通知時會繼續等待流程。停止腳本會中斷等待。
 - 如果沒有先前的 ClientRequest*，新選擇將不會開始。
 
 <a name="uo-waitforclienttargetresponse-獨立的-c-腳本"></a>
@@ -3692,7 +3692,7 @@ int 1 — 驗證期間遊標處於活動狀態； 0 - 無遊標逾時。本地�
 <a name="uo-waitfortarget-行為"></a>
 ### 行為
 
-- 檢查在腳本執行緒中暫停最多 25 毫秒來執行，並且可以透過停止來中斷。
+- 原生引擎收到目標狀態變更通知時會繼續等待流程。停止腳本會中斷等待。
 - 該方法本身不會建立十字準線或選擇目標。
 
 <a name="uo-waitfortarget-獨立的-c-腳本"></a>
@@ -3952,7 +3952,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](ZH-TW-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](ZH-TW-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -3979,7 +3979,7 @@ values =>
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](ZH-TW-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](ZH-TW-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -4006,7 +4006,7 @@ values =>
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](ZH-TW-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](ZH-TW-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -4033,7 +4033,7 @@ values =>
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](ZH-TW-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](ZH-TW-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -4060,7 +4060,7 @@ values =>
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](ZH-TW-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](ZH-TW-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -4087,7 +4087,7 @@ values =>
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](ZH-TW-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](ZH-TW-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -4114,7 +4114,7 @@ values =>
 **結果:** `void` / `Unit`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](ZH-TW-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](ZH-TW-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。

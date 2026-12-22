@@ -6,6 +6,7 @@
 
 `event` permet aux gestionnaires d'être signés via `+=` et supprimés via `-=`. L'événement est déclenché par le type qui l'a déclaré. Un gestionnaire externe détient l'abonné, l'abonnement doit donc être résilié lorsqu'il n'est plus nécessaire.
 
+
 [Événements du client de jeu](FR-CSharp-Events#uo-client-events)
 
 

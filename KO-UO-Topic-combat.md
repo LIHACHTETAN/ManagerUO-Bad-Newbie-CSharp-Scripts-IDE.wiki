@@ -560,7 +560,7 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](KO-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](KO-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -579,7 +579,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](KO-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](KO-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -598,7 +598,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](KO-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](KO-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -617,7 +617,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](KO-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](KO-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -636,7 +636,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](KO-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](KO-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -655,7 +655,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](KO-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](KO-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -674,7 +674,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](KO-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](KO-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -693,7 +693,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](KO-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](KO-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -712,7 +712,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](KO-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](KO-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -1046,7 +1046,7 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [ClearClassMask]`](Runtime-Helpers-B.md#helper-b0630efda832f0ad).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [ClearClassMask]`](KO-Runtime-Helpers-B#helper-b0630efda832f0ad).
 - [`InjectionScript.Runtime.InjectionApiUO.ClearClassMask`](KO-Runtime-Helpers-0#helper-05e4c63b67c51d20): `ClearClassMask(null)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -1065,7 +1065,7 @@ args => new InjectionValue(ClearClassMask(null))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [ClearClassMask]`](Runtime-Helpers-4.md#helper-40c20bfd791b7655).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [ClearClassMask]`](KO-Runtime-Helpers-4#helper-40c20bfd791b7655).
 - [`InjectionScript.Runtime.InjectionApiUO.ClearClassMask`](KO-Runtime-Helpers-0#helper-05e4c63b67c51d20): `ClearClassMask(ReadClassName(args[0]))`.
 - [`InjectionScript.Runtime.InjectionApiUO.ReadClassName`](KO-Runtime-Helpers-F#helper-f745a2499208f808): `ReadClassName(args[0])`.
 
@@ -2207,7 +2207,7 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [SetClassMask]`](Runtime-Helpers-3.md#helper-301bc1ded0b9d173).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [SetClassMask]`](KO-Runtime-Helpers-3#helper-301bc1ded0b9d173).
 - [`InjectionScript.Runtime.InjectionApiUO.SetClassMask`](KO-Runtime-Helpers-3#helper-3d406969f53fec95): `SetClassMask(args)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -2226,7 +2226,7 @@ args => new InjectionValue(SetClassMask(args))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [SetClassMask]`](Runtime-Helpers-3.md#helper-301bc1ded0b9d173).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [SetClassMask]`](KO-Runtime-Helpers-3#helper-301bc1ded0b9d173).
 - [`InjectionScript.Runtime.InjectionApiUO.SetClassMask`](KO-Runtime-Helpers-3#helper-3d406969f53fec95): `SetClassMask(args)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.

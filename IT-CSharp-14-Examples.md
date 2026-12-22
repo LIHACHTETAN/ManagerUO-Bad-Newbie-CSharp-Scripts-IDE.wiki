@@ -6,15 +6,15 @@
 
 Gli esempi richiedono C# 14 e .NET 10. Salva ogni blocco come file `.cs` separato. In un progetto SDK, imposta `LangVersion` se deve rimanere costante dopo gli aggiornamenti. Il compilatore Roslyn incluso nel motore determina la sintassi disponibile.
 
-- [Membri di estensione](#extension-members)
-- [Assegnazione condizionale con ?.](#conditional-assignment)
-- [nameof con tipi generici aperti](#nameof-generics)
-- [Inferenza del tipo con ReadOnlySpan](#span-inference)
-- [Modificatori dei parametri lambda](#lambda-parameters)
-- [Proprietà che usano field](#field-backed-properties)
-- [Costruttori ed eventi parziali](#partial-members)
-- [Assegnazione composta personalizzata](#compound-operators)
-- [Applicazioni SDK basate su file](#file-based)
+- [Membri di estensione](IT-CSharp-14-Examples#extension-members)
+- [Assegnazione condizionale con ?.](IT-CSharp-14-Examples#conditional-assignment)
+- [nameof con tipi generici aperti](IT-CSharp-14-Examples#nameof-generics)
+- [Inferenza del tipo con ReadOnlySpan](IT-CSharp-14-Examples#span-inference)
+- [Modificatori dei parametri lambda](IT-CSharp-14-Examples#lambda-parameters)
+- [Proprietà che usano field](IT-CSharp-14-Examples#field-backed-properties)
+- [Costruttori ed eventi parziali](IT-CSharp-14-Examples#partial-members)
+- [Assegnazione composta personalizzata](IT-CSharp-14-Examples#compound-operators)
+- [Applicazioni SDK basate su file](IT-CSharp-14-Examples#file-based)
 
 <a id="extension-members"></a>
 

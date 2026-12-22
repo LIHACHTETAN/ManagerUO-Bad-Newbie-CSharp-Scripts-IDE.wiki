@@ -230,7 +230,7 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](EN-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](EN-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -249,7 +249,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](EN-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](EN-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -268,7 +268,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](EN-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](EN-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -287,7 +287,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](EN-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](EN-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -306,7 +306,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](EN-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](EN-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.

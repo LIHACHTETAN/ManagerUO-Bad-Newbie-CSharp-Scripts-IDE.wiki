@@ -975,7 +975,7 @@ void — возвращаемого значения нет.
 <a name="uo-disconnect-поведение"></a>
 ### Поведение
 
-- Если автоматический reconnect выключен, BeginScriptControlledDisconnect сохраняет выполняющий вызов worker для последующего UO.Connect. Менеджерская сессия получает RequestDisconnect.
+- В сессии Manager команда вызывает `RequestDisconnect`, а затем `PrepareForReconnect`.
 - Самостоятельный клиент вызывает Socket.Disconnect и PrepareForReconnect. При включённом глобальном reconnect явно планирует сохранённый переход сцены. В LoginScene очищает popup и возвращает Main.
 - Возврат void не сообщает результата переподключения. Состояние соединения читается отдельно; настройки автоматического reconnect могут инициировать новый вход.
 
@@ -2164,7 +2164,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Online]`](Runtime-Helpers-C.md#helper-ca87f1a438835003).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Online]`](RU-Runtime-Helpers-C#helper-ca87f1a438835003).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsOnline`](RU-Runtime-Helpers-C#helper-c5014b34d35385e7): `bridge.IsOnline()`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.

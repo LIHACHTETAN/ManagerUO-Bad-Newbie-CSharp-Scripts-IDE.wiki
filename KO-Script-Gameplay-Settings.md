@@ -52,7 +52,8 @@ GUI 편집기에 표시된 목록과 관계없이 활성화된 모든 목록(`En
 | [UO.ViewRange](KO-UO-Topic-gameplay-settings#uo-viewrange) | 요청한 가시 거리 | `18` |
 | [UO.IgnoreDistanceCheck](KO-UO-Topic-gameplay-settings#uo-ignoredistancecheck) | 로컬 거리 검사 건너뛰기 | `false` |
 | [UO.IgnoreStaminaCheck](KO-UO-Topic-gameplay-settings#uo-ignorestaminacheck) | 로컬 기력 기준 건너뛰기 | `true` |
-| [UO.KeepGumpOpen](KO-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) | 게임 창 열린 상태 유지 | `null` || [UO.CommandPrefix](KO-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) | 채팅 명령 접두사 | `","` |
+| [UO.KeepGumpOpen](KO-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) | 게임 창 열린 상태 유지 | `null` |
+| [UO.CommandPrefix](KO-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) | 채팅 명령 접두사 | `","` |
 | [UO.PauseScriptsOnDisconnect](KO-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) | 연결 끊김 후 일시 중지 | `false` |
 | [UO.SingleProcedureExecution](KO-UO-Topic-gameplay-settings#uo-singleprocedureexecution) | 단일 프로시저 시작 제한 | `false` |
 | [UO.SingleProcedurePerFile](KO-UO-Topic-gameplay-settings#uo-singleprocedureperfile) | 같은 파일의 프로시저 순차 실행 | `false` |

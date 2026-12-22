@@ -224,7 +224,7 @@ public void WaitGump(string triggerId)
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](JA-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](JA-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -250,7 +250,7 @@ values =>
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](JA-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](JA-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -276,7 +276,7 @@ values =>
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](JA-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](JA-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -302,7 +302,7 @@ values =>
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](JA-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](JA-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -328,7 +328,7 @@ values =>
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](JA-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](JA-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -354,7 +354,7 @@ values =>
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](JA-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](JA-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -380,7 +380,7 @@ values =>
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](JA-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](JA-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -406,7 +406,7 @@ values =>
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](JA-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](JA-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -432,7 +432,7 @@ values =>
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](JA-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](JA-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -458,7 +458,7 @@ values =>
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](JA-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](JA-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -484,7 +484,7 @@ values =>
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](JA-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](JA-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -510,7 +510,7 @@ values =>
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](JA-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](JA-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -536,7 +536,7 @@ values =>
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](JA-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](JA-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -562,7 +562,7 @@ values =>
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](JA-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](JA-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -588,7 +588,7 @@ values =>
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](Runtime-Helpers-4.md#helper-48cbd977f7ddfd97).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitGump]`](JA-Runtime-Helpers-4#helper-48cbd977f7ddfd97).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitGump`](JA-Runtime-Helpers-6#helper-6f273751a0c1e46f): `CompactWaitGump(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。

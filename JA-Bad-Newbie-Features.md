@@ -26,7 +26,7 @@
 
 **Options → BadNewbie → 移動と表示** で **Close doors behind me** を有効にし、**Close-door delay (ms)** を 0～5,000 ミリ秒に設定します。クライアントは移動中に自分で開いたドアを追跡し、キャラクターが出入口を通過した後で閉じる要求を送ります。サーバーがドアの開いた状態を知らせるまで待機し、開いた扉が別のマスに移動する場合も考慮します。キャラクターが離れすぎると、閉じる処理が見送られることがあります。既定の遅延は 0 ミリ秒です。
 
-スクリプトによる移動には [UO.AutoCloseDoors](JA-UO-Topic-gameplay-settings#uo-autoclosedoors) と [UO.AutoCloseDoorDelayMs](JA-UO-Topic-gameplay-settings#uo-autoclosedoordelayms) を参照してください。
+スクリプトによる移動には [UO.AutoCloseDoors](JA-UO-Commands-02#entry-api-uo-autoclosedoors) と [UO.AutoCloseDoorDelayMs](JA-UO-Commands-02#entry-api-uo-autoclosedoordelayms) を参照してください。
 
 **実装** `Project_Full/src/ClassicUO.Client/Game/UI/Gumps/OptionsGump.cs:3595` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:453` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:604`
 

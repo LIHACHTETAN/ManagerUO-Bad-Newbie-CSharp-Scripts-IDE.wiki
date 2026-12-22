@@ -1946,7 +1946,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [X]`](Runtime-Helpers-2.md#helper-2bb7984554dd8617).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [X]`](RU-Runtime-Helpers-2#helper-2bb7984554dd8617).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](RU-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](RU-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
@@ -2101,7 +2101,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Y]`](Runtime-Helpers-2.md#helper-257d48171c4454ff).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Y]`](RU-Runtime-Helpers-2#helper-257d48171c4454ff).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](RU-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](RU-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
@@ -2264,7 +2264,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Z]`](Runtime-Helpers-4.md#helper-459ab911d199795e).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Z]`](RU-Runtime-Helpers-4#helper-459ab911d199795e).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](RU-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(bridge.Self)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](RU-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 

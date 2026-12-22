@@ -6,17 +6,17 @@
 
 [1](IT-UO-Topic-gameplay-settings) · [2](IT-UO-Topic-gameplay-settings-Part-2) · [3](IT-UO-Topic-gameplay-settings-Part-3)
 
-- [UO.AutoCloseDoorDelayMs](#uo-autoclosedoordelayms) — ritardo di chiusura delle porte.
-- [UO.AutoCloseDoors](#uo-autoclosedoors) — chiusura delle porte dietro al giocatore.
-- [UO.AutoNavigateAroundObstacles](#uo-autonavigatearoundobstacles) — aggiramento degli ostacoli per Step.
-- [UO.ObstacleLookAhead](#uo-obstaclelookahead) — controllo anticipato del percorso.
-- [UO.ObstacleScanDistance](#uo-obstaclescandistance) — budget laterale di aggiramento.
-- [UO.ViewRange](#uo-viewrange) — distanza di visibilità richiesta.
-- [UO.IgnoreDistanceCheck](#uo-ignoredistancecheck) — esclusione del controllo locale della distanza.
-- [UO.IgnoreStaminaCheck](#uo-ignorestaminacheck) — esclusione della soglia locale di resistenza.
-- [UO.PauseScriptsOnDisconnect](#uo-pausescriptsondisconnect) — pausa dopo la perdita di connessione.
-- [UO.SingleProcedureExecution](#uo-singleprocedureexecution) — ammissione di una sola procedura.
-- [UO.SingleProcedurePerFile](#uo-singleprocedureperfile) — esecuzione sequenziale delle procedure di un file.
+- [UO.AutoCloseDoorDelayMs](IT-UO-Topic-gameplay-settings#uo-autoclosedoordelayms) — ritardo di chiusura delle porte.
+- [UO.AutoCloseDoors](IT-UO-Topic-gameplay-settings#uo-autoclosedoors) — chiusura delle porte dietro al giocatore.
+- [UO.AutoNavigateAroundObstacles](IT-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) — aggiramento degli ostacoli per Step.
+- [UO.ObstacleLookAhead](IT-UO-Topic-gameplay-settings#uo-obstaclelookahead) — controllo anticipato del percorso.
+- [UO.ObstacleScanDistance](IT-UO-Topic-gameplay-settings#uo-obstaclescandistance) — budget laterale di aggiramento.
+- [UO.ViewRange](IT-UO-Topic-gameplay-settings#uo-viewrange) — distanza di visibilità richiesta.
+- [UO.IgnoreDistanceCheck](IT-UO-Topic-gameplay-settings#uo-ignoredistancecheck) — esclusione del controllo locale della distanza.
+- [UO.IgnoreStaminaCheck](IT-UO-Topic-gameplay-settings#uo-ignorestaminacheck) — esclusione della soglia locale di resistenza.
+- [UO.PauseScriptsOnDisconnect](IT-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) — pausa dopo la perdita di connessione.
+- [UO.SingleProcedureExecution](IT-UO-Topic-gameplay-settings#uo-singleprocedureexecution) — ammissione di una sola procedura.
+- [UO.SingleProcedurePerFile](IT-UO-Topic-gameplay-settings#uo-singleprocedureperfile) — esecuzione sequenziale delle procedure di un file.
 
 ---
 
@@ -488,6 +488,8 @@ Vedere [stato di esecuzione e impostazioni di gioco](IT-Script-Gameplay-Settings
 Il client invia una richiesta di distanza `0xC8`: il massimo fra GUI, script attivi e distanza esplicita della chat. Alla fine del proprietario la richiesta viene rimossa. La risposta del server limita gli oggetti conservati senza riscrivere i valori richiesti. `FindDistance` è separato.
 
 `BadNewbieGameplayContexts.RefreshSessionViewRange → Send_ClientViewRange (0xC8) → World.EffectiveObjectViewRange`.
+
+Nella revisione 13, personaggi, oggetti a terra ed edifici scompaiono gradualmente al limite della visuale in base alla posizione interpolata della telecamera. `World.AttachEquipment` conserva l’equipaggiamento fino all’arrivo del proprietario. `WorldViewFade.Opacity` regola l’opacità. Gli script usano subito i dati elaborati e il proprio `FindDistance`.
 
 <a name="uo-viewrange-examples"></a>
 ### Esempi autonomi

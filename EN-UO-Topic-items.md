@@ -5357,7 +5357,7 @@ public int Grab(string amount, string id) => CompactGrab(new[] { new InjectionVa
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Grab]`](Runtime-Helpers-A.md#helper-aecfe80af7fdacd9).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Grab]`](EN-Runtime-Helpers-A#helper-aecfe80af7fdacd9).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGrab`](EN-Runtime-Helpers-9#helper-9a437a5b5760ecd5): `CompactGrab(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -5376,7 +5376,7 @@ values => new InjectionValue(CompactGrab(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Grab]`](Runtime-Helpers-A.md#helper-aecfe80af7fdacd9).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Grab]`](EN-Runtime-Helpers-A#helper-aecfe80af7fdacd9).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGrab`](EN-Runtime-Helpers-9#helper-9a437a5b5760ecd5): `CompactGrab(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.

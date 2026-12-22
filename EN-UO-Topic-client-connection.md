@@ -975,7 +975,7 @@ void - no return value.
 <a name="uo-disconnect-behavior"></a>
 ### Behavior
 
-- If automatic reconnect is turned off, BeginScriptControlledDisconnect saves the worker making the call for later UO.Connect. The manager session receives RequestDisconnect.
+- In a Manager session, the command calls `RequestDisconnect` and then `PrepareForReconnect`.
 - The standalone client calls Socket.Disconnect and PrepareForReconnect. When global reconnect is enabled, it explicitly schedules the saved scene transition. In LoginScene clears the popup and returns Main.
 - Returning void does not report the result of the reconnection. The connection status is read separately; Auto reconnect settings can initiate a new login.
 
@@ -2164,7 +2164,7 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Online]`](Runtime-Helpers-C.md#helper-ca87f1a438835003).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Online]`](EN-Runtime-Helpers-C#helper-ca87f1a438835003).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsOnline`](EN-Runtime-Helpers-C#helper-c5014b34d35385e7): `bridge.IsOnline()`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.

@@ -972,10 +972,12 @@ dynamic UO.GetPauseScriptOnDisconnectStatus();
 <a name="uo-getpausescriptondisconnectstatus-傳回值"></a>
 ### 傳回值
 
+
 1 表示目前擁有者已啟用斷線暫停原則；0 表示已停用。
 
 <a name="uo-getpausescriptondisconnectstatus-行為"></a>
 ### 行為
+
 
 - 讀取與 UO.PauseScriptsOnDisconnect() 相同的執行本機旗標。這是斷線原則，不是目前暫停狀態或 GUI 旗標。讀取本身不會暫停或恢復執行。
 
@@ -2090,7 +2092,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](Runtime-Helpers-E.md#helper-e1a8f663e10dc80e).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](ZH-TW-Runtime-Helpers-E#helper-e1a8f663e10dc80e).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](ZH-TW-Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -2109,7 +2111,7 @@ values => new InjectionValue(CompactLaunch(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](Runtime-Helpers-E.md#helper-e1a8f663e10dc80e).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](ZH-TW-Runtime-Helpers-E#helper-e1a8f663e10dc80e).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](ZH-TW-Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -2128,7 +2130,7 @@ values => new InjectionValue(CompactLaunch(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](Runtime-Helpers-E.md#helper-e1a8f663e10dc80e).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](ZH-TW-Runtime-Helpers-E#helper-e1a8f663e10dc80e).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](ZH-TW-Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -2147,7 +2149,7 @@ values => new InjectionValue(CompactLaunch(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](Runtime-Helpers-E.md#helper-e1a8f663e10dc80e).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](ZH-TW-Runtime-Helpers-E#helper-e1a8f663e10dc80e).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](ZH-TW-Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -3027,6 +3029,7 @@ void - 沒有值。使用單獨的線路撥打電話；完成並不確認伺服�
 
 <a name="uo-setpausescriptondisconnectstatus-行為"></a>
 ### 行為
+
 
 - UO.PauseScriptsOnDisconnect 的數值相容別名：0 停用原則，非零整數為目前執行啟用原則。GUI 偏好、其他執行的預設值與其他擁有者皆不變。
 - 此原則控制斷線時的行為，不是手動暫停或恢復指令。請分別查詢連線與目前暫停狀態。

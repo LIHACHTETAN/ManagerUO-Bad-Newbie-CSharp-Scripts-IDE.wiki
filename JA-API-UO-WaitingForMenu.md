@@ -35,7 +35,7 @@ int UO.WaitingForMenu(object? delayValue, object? menuCountValue, object? blockM
 ## 動作
 
 - TriggerWaitAction が GetLastMenuIdentity を読み取った後。新しいアイデンティティによりカウンターが増加します。空の ID は前の ID のメモリをリセットするため、閉じたり再度開いたりした後に同じメニューを再度カウントできます。
-- カウント境界は、新しい ID を使用してのみチェックされます。と が一致する場合、blockMenu はメニューを閉じます。チェック間 UO.Wait から 25 ミリ秒。ヘッダーは部分文字列ではなく序数によってチェックされます。
+- 新しいメニュー ID が現れたときに件数を確認します。メニューが変わるとネイティブエンジンに通知が届きます。条件が一致し、blockMenu が 0 以外ならメニューを閉じます。見出しの全体を大文字小文字を区別して比較します。
 
 ## 単独で実行できる C# スクリプト
 
@@ -81,7 +81,7 @@ return  RunScenario();
 
 **引数と実行の流れ：**
 
-- カウント境界は、新しい ID を使用してのみチェックされます。と が一致する場合、blockMenu はメニューを閉じます。チェック間 UO.Wait から 25 ミリ秒。ヘッダーは部分文字列ではなく序数によってチェックされます。
+- 新しいメニュー ID が現れたときに件数を確認します。メニューが変わるとネイティブエンジンに通知が届きます。条件が一致し、blockMenu が 0 以外ならメニューを閉じます。見出しの全体を大文字小文字を区別して比較します。
 
 ```csharp
 return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();

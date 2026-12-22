@@ -3512,7 +3512,7 @@ int 1 - キャンセルを含む応答はすでに受信されています。 0 
 <a name="uo-waitforclienttargetresponse-動作"></a>
 ### 動作
 
-- 待機はスクリプト スレッド内で最大 25 ミリ秒の間隔で発生し、スクリプトを停止すると中断されます。
+- ネイティブエンジンはターゲット状態の変更通知で待機処理を再開します。スクリプトを止めると待機は中断されます。
 - 前の ClientRequest* がなければ、新しい選択は開始されません。
 
 <a name="uo-waitforclienttargetresponse-単独で実行できる-c-スクリプト"></a>
@@ -3692,7 +3692,7 @@ int 1 — カーソルは検証中にアクティブでした。 0 - カーソ�
 <a name="uo-waitfortarget-動作"></a>
 ### 動作
 
-- チェックはスクリプト スレッド内で最大 25 ミリ秒の一時停止を伴って実行され、スクリプト スレッドを停止することで中断できます。
+- ネイティブエンジンはターゲット状態の変更通知で待機処理を再開します。スクリプトを止めると待機は中断されます。
 - メソッド自体は十字線を作成したり、ターゲットを選択したりしません。
 
 <a name="uo-waitfortarget-単独で実行できる-c-スクリプト"></a>
@@ -3952,7 +3952,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](JA-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](JA-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -3979,7 +3979,7 @@ values =>
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](JA-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](JA-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -4006,7 +4006,7 @@ values =>
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](JA-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](JA-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -4033,7 +4033,7 @@ values =>
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](JA-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](JA-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -4060,7 +4060,7 @@ values =>
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](JA-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](JA-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -4087,7 +4087,7 @@ values =>
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](JA-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](JA-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -4114,7 +4114,7 @@ values =>
 **結果:** `void` / `Unit`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](JA-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](JA-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。

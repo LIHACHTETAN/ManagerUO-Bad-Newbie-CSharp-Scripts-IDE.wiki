@@ -24,7 +24,7 @@ El resultado del comando es una bandera numérica: 1 significa una condición cu
 
 ## Comportamiento
 
-- La verificación se realiza con pausas de hasta 25 ms en el hilo del script y puede interrumpirse deteniéndolo.
+- El motor nativo reanuda la espera cuando cambia el estado del objetivo. Detener el script interrumpe la espera.
 - El método en sí no crea una mira ni selecciona un objetivo.
 
 ## Scripts independientes de C#

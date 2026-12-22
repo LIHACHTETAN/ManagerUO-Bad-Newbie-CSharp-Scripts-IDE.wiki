@@ -52,7 +52,8 @@
 | [UO.ViewRange](RU-UO-Topic-gameplay-settings#uo-viewrange) | запрошенная дальность видимости | `18` |
 | [UO.IgnoreDistanceCheck](RU-UO-Topic-gameplay-settings#uo-ignoredistancecheck) | пропуск локальной проверки расстояния | `false` |
 | [UO.IgnoreStaminaCheck](RU-UO-Topic-gameplay-settings#uo-ignorestaminacheck) | пропуск локального порога выносливости | `true` |
-| [UO.KeepGumpOpen](RU-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) | удержание игрового окна открытым | `null` || [UO.CommandPrefix](RU-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) | префикс команд чата | `","` |
+| [UO.KeepGumpOpen](RU-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) | удержание игрового окна открытым | `null` |
+| [UO.CommandPrefix](RU-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) | префикс команд чата | `","` |
 | [UO.PauseScriptsOnDisconnect](RU-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) | пауза после потери соединения | `false` |
 | [UO.SingleProcedureExecution](RU-UO-Topic-gameplay-settings#uo-singleprocedureexecution) | допуск одной процедуры | `false` |
 | [UO.SingleProcedurePerFile](RU-UO-Topic-gameplay-settings#uo-singleprocedureperfile) | последовательные процедуры одного файла | `false` |

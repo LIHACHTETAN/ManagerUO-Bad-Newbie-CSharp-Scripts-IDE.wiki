@@ -5357,7 +5357,7 @@ public int Grab(string amount, string id) => CompactGrab(new[] { new InjectionVa
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Grab]`](Runtime-Helpers-A.md#helper-aecfe80af7fdacd9).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Grab]`](ES-Runtime-Helpers-A#helper-aecfe80af7fdacd9).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGrab`](ES-Runtime-Helpers-9#helper-9a437a5b5760ecd5): `CompactGrab(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
@@ -5376,7 +5376,7 @@ values => new InjectionValue(CompactGrab(values))
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Grab]`](Runtime-Helpers-A.md#helper-aecfe80af7fdacd9).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Grab]`](ES-Runtime-Helpers-A#helper-aecfe80af7fdacd9).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGrab`](ES-Runtime-Helpers-9#helper-9a437a5b5760ecd5): `CompactGrab(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.

@@ -2,6 +2,8 @@
 
 # UO.InfoGumps
 
+[Implementierung des Einstiegspunkts](DE-Runtime-Entry-Points#entry-uo-infogumps)
+
 ## C#-Signaturen
 
 ```csharp

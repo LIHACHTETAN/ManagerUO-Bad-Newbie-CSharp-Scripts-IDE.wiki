@@ -2599,7 +2599,7 @@ Numerisches Flag int: 1 – mindestens menuCount verschiedene Vorkommen werden b
 ### Verhalten
 
 - Nach TriggerWaitAction steht GetLastMenuIdentity; Die neue Identität erhöht den Zähler. Eine leere Identität setzt den Speicher der vorherigen zurück, sodass dasselbe Menü nach dem Schließen/Neuöffnen erneut gezählt werden kann.
-- Die Zählgrenze wird nur mit einer neuen Identität überprüft. Wenn und übereinstimmt, schließt blockMenu das Menü. Zwischen den Prüfungen UO.Wait bis 25 ms; Der Header wird anhand der Ordinalzahl überprüft, nicht anhand der Teilzeichenfolge.
+- Der Zähler wird bei einer neuen Menü-ID geprüft. Die native Engine erhält bei einer Menüänderung ein Signal. Bei einem Treffer schließt blockMenu das Menü, wenn der Wert ungleich null ist. Der gesamte Titel wird unter Beachtung der Groß- und Kleinschreibung verglichen.
 
 <a name="uo-waitingformenu-eigenständige-c-skripte"></a>
 ### Eigenständige C#-Skripte
@@ -2650,7 +2650,7 @@ return  RunScenario();
 
 **Parameter und Ablauf:**
 
-- Die Zählgrenze wird nur mit einer neuen Identität überprüft. Wenn und übereinstimmt, schließt blockMenu das Menü. Zwischen den Prüfungen UO.Wait bis 25 ms; Der Header wird anhand der Ordinalzahl überprüft, nicht anhand der Teilzeichenfolge.
+- Der Zähler wird bei einer neuen Menü-ID geprüft. Die native Engine erhält bei einer Menüänderung ein Signal. Bei einem Treffer schließt blockMenu das Menü, wenn der Wert ungleich null ist. Der gesamte Titel wird unter Beachtung der Groß- und Kleinschreibung verglichen.
 
 ```csharp
 return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();

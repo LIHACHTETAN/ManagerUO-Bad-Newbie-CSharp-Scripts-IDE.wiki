@@ -6,17 +6,17 @@
 
 [1](RU-UO-Topic-gameplay-settings) · [2](RU-UO-Topic-gameplay-settings-Part-2) · [3](RU-UO-Topic-gameplay-settings-Part-3)
 
-- [UO.AutoCloseDoorDelayMs](#uo-autoclosedoordelayms) — задержка закрытия двери.
-- [UO.AutoCloseDoors](#uo-autoclosedoors) — закрытие дверей позади игрока.
-- [UO.AutoNavigateAroundObstacles](#uo-autonavigatearoundobstacles) — обход препятствий в командах Step.
-- [UO.ObstacleLookAhead](#uo-obstaclelookahead) — проверка маршрута вперёд.
-- [UO.ObstacleScanDistance](#uo-obstaclescandistance) — боковой бюджет обхода.
-- [UO.ViewRange](#uo-viewrange) — запрошенная дальность видимости.
-- [UO.IgnoreDistanceCheck](#uo-ignoredistancecheck) — пропуск локальной проверки расстояния.
-- [UO.IgnoreStaminaCheck](#uo-ignorestaminacheck) — пропуск локального порога выносливости.
-- [UO.PauseScriptsOnDisconnect](#uo-pausescriptsondisconnect) — пауза после потери соединения.
-- [UO.SingleProcedureExecution](#uo-singleprocedureexecution) — допуск одной процедуры.
-- [UO.SingleProcedurePerFile](#uo-singleprocedureperfile) — последовательные процедуры одного файла.
+- [UO.AutoCloseDoorDelayMs](RU-UO-Topic-gameplay-settings#uo-autoclosedoordelayms) — задержка закрытия двери.
+- [UO.AutoCloseDoors](RU-UO-Topic-gameplay-settings#uo-autoclosedoors) — закрытие дверей позади игрока.
+- [UO.AutoNavigateAroundObstacles](RU-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) — обход препятствий в командах Step.
+- [UO.ObstacleLookAhead](RU-UO-Topic-gameplay-settings#uo-obstaclelookahead) — проверка маршрута вперёд.
+- [UO.ObstacleScanDistance](RU-UO-Topic-gameplay-settings#uo-obstaclescandistance) — боковой бюджет обхода.
+- [UO.ViewRange](RU-UO-Topic-gameplay-settings#uo-viewrange) — запрошенная дальность видимости.
+- [UO.IgnoreDistanceCheck](RU-UO-Topic-gameplay-settings#uo-ignoredistancecheck) — пропуск локальной проверки расстояния.
+- [UO.IgnoreStaminaCheck](RU-UO-Topic-gameplay-settings#uo-ignorestaminacheck) — пропуск локального порога выносливости.
+- [UO.PauseScriptsOnDisconnect](RU-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) — пауза после потери соединения.
+- [UO.SingleProcedureExecution](RU-UO-Topic-gameplay-settings#uo-singleprocedureexecution) — допуск одной процедуры.
+- [UO.SingleProcedurePerFile](RU-UO-Topic-gameplay-settings#uo-singleprocedureperfile) — последовательные процедуры одного файла.
 
 ---
 
@@ -488,6 +488,8 @@ void UO.ViewRange(int value);
 Клиент отправляет запрос дальности `0xC8`: максимум дальности GUI, активных скриптов и явно заданной дальности чата. Завершение владельца освобождает запрос. Ответ сервера ограничивает сохранение объектов, не переписывая значения GUI/скрипта. `FindDistance` задаётся отдельно.
 
 `BadNewbieGameplayContexts.RefreshSessionViewRange → Send_ClientViewRange (0xC8) → World.EffectiveObjectViewRange`.
+
+В Rev 13 персонажи, наземные предметы и здания плавно затухают на границе обзора с учётом промежуточной позиции камеры. `World.AttachEquipment` хранит экипировку до появления владельца. `WorldViewFade.Opacity` задаёт прозрачность при отрисовке. Скрипты сразу получают обработанные данные мира и используют свой `FindDistance`.
 
 <a name="uo-viewrange-examples"></a>
 ### Самостоятельные примеры

@@ -2,6 +2,8 @@
 
 # UO.InfoGump
 
+[Код точки входу](Runtime-Entry-Points#entry-uo-infogump)
+
 ## Сигнатури C#
 
 ```csharp

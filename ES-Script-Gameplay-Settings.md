@@ -52,7 +52,8 @@ Se procesan las reglas de todas las listas activadas (`Enabled=true`), con indep
 | [UO.ViewRange](ES-UO-Topic-gameplay-settings#uo-viewrange) | alcance de visibilidad solicitado | `18` |
 | [UO.IgnoreDistanceCheck](ES-UO-Topic-gameplay-settings#uo-ignoredistancecheck) | omisión del control local de distancia | `false` |
 | [UO.IgnoreStaminaCheck](ES-UO-Topic-gameplay-settings#uo-ignorestaminacheck) | omisión del umbral local de resistencia | `true` |
-| [UO.KeepGumpOpen](ES-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) | mantenimiento de una ventana de juego abierta | `null` || [UO.CommandPrefix](ES-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) | prefijo de órdenes del chat | `","` |
+| [UO.KeepGumpOpen](ES-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) | mantenimiento de una ventana de juego abierta | `null` |
+| [UO.CommandPrefix](ES-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) | prefijo de órdenes del chat | `","` |
 | [UO.PauseScriptsOnDisconnect](ES-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) | pausa tras perder la conexión | `false` |
 | [UO.SingleProcedureExecution](ES-UO-Topic-gameplay-settings#uo-singleprocedureexecution) | admisión de un solo procedimiento | `false` |
 | [UO.SingleProcedurePerFile](ES-UO-Topic-gameplay-settings#uo-singleprocedureperfile) | ejecución secuencial de procedimientos de un archivo | `false` |

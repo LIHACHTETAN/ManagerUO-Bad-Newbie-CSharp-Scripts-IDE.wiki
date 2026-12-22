@@ -1895,7 +1895,7 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](Runtime-Helpers-5.md#helper-549cdc104f16c78d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](Runtime-Helpers-5#helper-549cdc104f16c78d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactStepQ`](Runtime-Helpers-3#helper-333d17afc18c5d7b): `CompactStepQ(values)`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -1914,7 +1914,7 @@ values => new InjectionValue(CompactStepQ(values))
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](Runtime-Helpers-5.md#helper-549cdc104f16c78d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](Runtime-Helpers-5#helper-549cdc104f16c78d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactStepQ`](Runtime-Helpers-3#helper-333d17afc18c5d7b): `CompactStepQ(values)`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -1933,7 +1933,7 @@ values => new InjectionValue(CompactStepQ(values))
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](Runtime-Helpers-5.md#helper-549cdc104f16c78d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](Runtime-Helpers-5#helper-549cdc104f16c78d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactStepQ`](Runtime-Helpers-3#helper-333d17afc18c5d7b): `CompactStepQ(values)`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -1952,7 +1952,7 @@ values => new InjectionValue(CompactStepQ(values))
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](Runtime-Helpers-5.md#helper-549cdc104f16c78d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](Runtime-Helpers-5#helper-549cdc104f16c78d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactStepQ`](Runtime-Helpers-3#helper-333d17afc18c5d7b): `CompactStepQ(values)`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.

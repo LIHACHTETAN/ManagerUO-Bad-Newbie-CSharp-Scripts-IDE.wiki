@@ -5357,7 +5357,7 @@ public int Grab(string amount, string id) => CompactGrab(new[] { new InjectionVa
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Grab]`](Runtime-Helpers-A.md#helper-aecfe80af7fdacd9).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Grab]`](JA-Runtime-Helpers-A#helper-aecfe80af7fdacd9).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGrab`](JA-Runtime-Helpers-9#helper-9a437a5b5760ecd5): `CompactGrab(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -5376,7 +5376,7 @@ values => new InjectionValue(CompactGrab(values))
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Grab]`](Runtime-Helpers-A.md#helper-aecfe80af7fdacd9).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Grab]`](JA-Runtime-Helpers-A#helper-aecfe80af7fdacd9).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGrab`](JA-Runtime-Helpers-9#helper-9a437a5b5760ecd5): `CompactGrab(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。

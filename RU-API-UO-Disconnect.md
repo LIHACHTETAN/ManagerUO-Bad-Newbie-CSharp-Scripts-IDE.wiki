@@ -22,7 +22,7 @@ void — возвращаемого значения нет.
 
 ## Поведение
 
-- Если автоматический reconnect выключен, BeginScriptControlledDisconnect сохраняет выполняющий вызов worker для последующего UO.Connect. Менеджерская сессия получает RequestDisconnect.
+- В сессии Manager команда вызывает `RequestDisconnect`, а затем `PrepareForReconnect`.
 - Самостоятельный клиент вызывает Socket.Disconnect и PrepareForReconnect. При включённом глобальном reconnect явно планирует сохранённый переход сцены. В LoginScene очищает popup и возвращает Main.
 - Возврат void не сообщает результата переподключения. Состояние соединения читается отдельно; настройки автоматического reconnect могут инициировать новый вход.
 

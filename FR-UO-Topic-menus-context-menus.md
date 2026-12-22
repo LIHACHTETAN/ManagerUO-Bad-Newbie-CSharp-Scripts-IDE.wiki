@@ -2599,7 +2599,7 @@ Indicateur numérique int : 1 - au moins menuCount différentes occurrences son
 ### Comportement
 
 - Après TriggerWaitAction se lit GetLastMenuIdentity ; la nouvelle identité augmente le compteur. Une identité vide réinitialise la mémoire de la précédente, ainsi le même menu peut être recompté après fermeture/réouverture.
-- La limite de comptage est vérifiée uniquement avec une nouvelle identité. Si et correspond, blockMenu ferme le menu. Entre les contrôles UO.Wait à 25 ms ; l'en-tête est vérifié par ordinal, pas par sous-chaîne.
+- Le compteur est vérifié lorsqu'un nouvel identifiant de menu apparaît. Le moteur natif reçoit un signal lorsque le menu change. En cas de correspondance, blockMenu ferme le menu si la valeur est non nulle. Le titre entier est comparé en respectant la casse.
 
 <a name="uo-waitingformenu-scripts-c-autonomes"></a>
 ### Scripts C# autonomes
@@ -2650,7 +2650,7 @@ return  RunScenario();
 
 **Paramètres et déroulement de l’exécution :**
 
-- La limite de comptage est vérifiée uniquement avec une nouvelle identité. Si et correspond, blockMenu ferme le menu. Entre les contrôles UO.Wait à 25 ms ; l'en-tête est vérifié par ordinal, pas par sous-chaîne.
+- Le compteur est vérifié lorsqu'un nouvel identifiant de menu apparaît. Le moteur natif reçoit un signal lorsque le menu change. En cas de correspondance, blockMenu ferme le menu si la valeur est non nulle. Le titre entier est comparé en respectant la casse.
 
 ```csharp
 return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();

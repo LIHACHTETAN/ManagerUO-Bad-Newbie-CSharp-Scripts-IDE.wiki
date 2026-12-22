@@ -1895,7 +1895,7 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](Runtime-Helpers-5.md#helper-549cdc104f16c78d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](FR-Runtime-Helpers-5#helper-549cdc104f16c78d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactStepQ`](FR-Runtime-Helpers-3#helper-333d17afc18c5d7b): `CompactStepQ(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -1914,7 +1914,7 @@ values => new InjectionValue(CompactStepQ(values))
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](Runtime-Helpers-5.md#helper-549cdc104f16c78d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](FR-Runtime-Helpers-5#helper-549cdc104f16c78d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactStepQ`](FR-Runtime-Helpers-3#helper-333d17afc18c5d7b): `CompactStepQ(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -1933,7 +1933,7 @@ values => new InjectionValue(CompactStepQ(values))
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](Runtime-Helpers-5.md#helper-549cdc104f16c78d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](FR-Runtime-Helpers-5#helper-549cdc104f16c78d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactStepQ`](FR-Runtime-Helpers-3#helper-333d17afc18c5d7b): `CompactStepQ(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -1952,7 +1952,7 @@ values => new InjectionValue(CompactStepQ(values))
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](Runtime-Helpers-5.md#helper-549cdc104f16c78d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](FR-Runtime-Helpers-5#helper-549cdc104f16c78d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactStepQ`](FR-Runtime-Helpers-3#helper-333d17afc18c5d7b): `CompactStepQ(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.

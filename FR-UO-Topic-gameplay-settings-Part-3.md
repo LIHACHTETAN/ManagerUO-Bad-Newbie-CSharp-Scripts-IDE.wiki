@@ -6,8 +6,9 @@
 
 [1](FR-UO-Topic-gameplay-settings) · [2](FR-UO-Topic-gameplay-settings-Part-2) · [3](FR-UO-Topic-gameplay-settings-Part-3)
 
-- [UO.AutoloadFile](#uo-autoloadfile) — sélection du fichier de démarrage.
-- [UO.KeepGumpOpen](#uo-keepgumpopen) — maintien d’une fenêtre de jeu ouverte.- [UO.CommandPrefix](#uo-commandprefix) — préfixe des commandes du chat.
+- [UO.AutoloadFile](FR-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) — sélection du fichier de démarrage.
+- [UO.KeepGumpOpen](FR-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) — maintien d’une fenêtre de jeu ouverte.
+- [UO.CommandPrefix](FR-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) — préfixe des commandes du chat.
 
 ---
 

@@ -6,21 +6,21 @@
 
 [1](EN-UO-Topic-gameplay-settings) · [2](EN-UO-Topic-gameplay-settings-Part-2) · [3](EN-UO-Topic-gameplay-settings-Part-3)
 
-- [UO.AutoBuyDelay](#uo-autobuydelay) — automatic-buy delay.
-- [UO.AutoBuyEnabled](#uo-autobuyenabled) — automatic buying.
-- [UO.AutoBuyLists](#uo-autobuylists) — buy-rule lists.
-- [UO.AutoBuyRules](#uo-autobuyrules) — buy rules.
-- [UO.AutoLootBagSerial](#uo-autolootbagserial) — loot destination bag.
-- [UO.AutoLootDelay](#uo-autolootdelay) — loot delay.
-- [UO.AutoLootEnabled](#uo-autolootenabled) — automatic looting.
-- [UO.AutoLootFromGround](#uo-autolootfromground) — looting from the ground.
-- [UO.AutoLootLists](#uo-autolootlists) — loot-rule lists.
-- [UO.AutoLootRange](#uo-autolootrange) — loot radius.
-- [UO.AutoLootRules](#uo-autolootrules) — loot rules.
-- [UO.AutoSellDelay](#uo-autoselldelay) — automatic-sell delay.
-- [UO.AutoSellEnabled](#uo-autosellenabled) — automatic selling.
-- [UO.AutoSellLists](#uo-autoselllists) — sell-rule lists.
-- [UO.AutoSellRules](#uo-autosellrules) — sell rules.
+- [UO.AutoBuyDelay](EN-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) — automatic-buy delay.
+- [UO.AutoBuyEnabled](EN-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) — automatic buying.
+- [UO.AutoBuyLists](EN-UO-Topic-gameplay-settings-Part-2#uo-autobuylists) — buy-rule lists.
+- [UO.AutoBuyRules](EN-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) — buy rules.
+- [UO.AutoLootBagSerial](EN-UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) — loot destination bag.
+- [UO.AutoLootDelay](EN-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) — loot delay.
+- [UO.AutoLootEnabled](EN-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) — automatic looting.
+- [UO.AutoLootFromGround](EN-UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) — looting from the ground.
+- [UO.AutoLootLists](EN-UO-Topic-gameplay-settings-Part-2#uo-autolootlists) — loot-rule lists.
+- [UO.AutoLootRange](EN-UO-Topic-gameplay-settings-Part-2#uo-autolootrange) — loot radius.
+- [UO.AutoLootRules](EN-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) — loot rules.
+- [UO.AutoSellDelay](EN-UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) — automatic-sell delay.
+- [UO.AutoSellEnabled](EN-UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) — automatic selling.
+- [UO.AutoSellLists](EN-UO-Topic-gameplay-settings-Part-2#uo-autoselllists) — sell-rule lists.
+- [UO.AutoSellRules](EN-UO-Topic-gameplay-settings-Part-2#uo-autosellrules) — sell rules.
 
 ---
 

@@ -24,7 +24,7 @@ Das Ergebnis des Befehls ist ein numerisches Flag: 1 bedeutet eine erfüllte Bed
 
 ## Verhalten
 
-- Die Prüfung erfolgt mit Pausen von bis zu 25 ms im Skript-Thread und kann durch Stoppen unterbrochen werden.
+- Die native Engine setzt den Wartevorgang nach einer Änderung des Zielstatus fort. Das Anhalten des Skripts unterbricht das Warten.
 - Die Methode selbst erstellt kein Fadenkreuz und wählt kein Ziel aus.
 
 ## Eigenständige C#-Skripte

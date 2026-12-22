@@ -6,17 +6,17 @@
 
 [1](JA-UO-Topic-gameplay-settings) · [2](JA-UO-Topic-gameplay-settings-Part-2) · [3](JA-UO-Topic-gameplay-settings-Part-3)
 
-- [UO.AutoCloseDoorDelayMs](#uo-autoclosedoordelayms) — 扉を閉じるまでの遅延.
-- [UO.AutoCloseDoors](#uo-autoclosedoors) — 通過後に扉を閉じる設定.
-- [UO.AutoNavigateAroundObstacles](#uo-autonavigatearoundobstacles) — Step コマンドの障害物回避.
-- [UO.ObstacleLookAhead](#uo-obstaclelookahead) — 経路の先読み.
-- [UO.ObstacleScanDistance](#uo-obstaclescandistance) — 横方向の迂回範囲.
-- [UO.ViewRange](#uo-viewrange) — 要求する可視距離.
-- [UO.IgnoreDistanceCheck](#uo-ignoredistancecheck) — ローカル距離確認の省略.
-- [UO.IgnoreStaminaCheck](#uo-ignorestaminacheck) — ローカルスタミナ閾値の省略.
-- [UO.PauseScriptsOnDisconnect](#uo-pausescriptsondisconnect) — 切断後の一時停止.
-- [UO.SingleProcedureExecution](#uo-singleprocedureexecution) — 単一プロシージャの受付.
-- [UO.SingleProcedurePerFile](#uo-singleprocedureperfile) — 同じファイルのプロシージャの直列実行.
+- [UO.AutoCloseDoorDelayMs](JA-UO-Topic-gameplay-settings#uo-autoclosedoordelayms) — 扉を閉じるまでの遅延.
+- [UO.AutoCloseDoors](JA-UO-Topic-gameplay-settings#uo-autoclosedoors) — 通過後に扉を閉じる設定.
+- [UO.AutoNavigateAroundObstacles](JA-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) — Step コマンドの障害物回避.
+- [UO.ObstacleLookAhead](JA-UO-Topic-gameplay-settings#uo-obstaclelookahead) — 経路の先読み.
+- [UO.ObstacleScanDistance](JA-UO-Topic-gameplay-settings#uo-obstaclescandistance) — 横方向の迂回範囲.
+- [UO.ViewRange](JA-UO-Topic-gameplay-settings#uo-viewrange) — 要求する可視距離.
+- [UO.IgnoreDistanceCheck](JA-UO-Topic-gameplay-settings#uo-ignoredistancecheck) — ローカル距離確認の省略.
+- [UO.IgnoreStaminaCheck](JA-UO-Topic-gameplay-settings#uo-ignorestaminacheck) — ローカルスタミナ閾値の省略.
+- [UO.PauseScriptsOnDisconnect](JA-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) — 切断後の一時停止.
+- [UO.SingleProcedureExecution](JA-UO-Topic-gameplay-settings#uo-singleprocedureexecution) — 単一プロシージャの受付.
+- [UO.SingleProcedurePerFile](JA-UO-Topic-gameplay-settings#uo-singleprocedureperfile) — 同じファイルのプロシージャの直列実行.
 
 ---
 
@@ -488,6 +488,8 @@ void UO.ViewRange(int value);
 クライアントは GUI、実行中スクリプト、明示したチャット設定の最大値を `0xC8` で要求します。所有者の終了でその要求を解放します。サーバー応答はオブジェクト保持範囲を制限しますが、GUI／スクリプトの要求値は変更しません。`FindDistance` は別設定です。
 
 `BadNewbieGameplayContexts.RefreshSessionViewRange → Send_ClientViewRange (0xC8) → World.EffectiveObjectViewRange`.
+
+Rev 13 では、カメラの補間位置に基づいて、視界の境界にいるキャラクター、地面のアイテム、建物が次第に消えます。`World.AttachEquipment` は所有者が現れるまで装備を保持します。`WorldViewFade.Opacity` は描画の不透明度を決めます。スクリプトは処理済みのワールドデータをすぐに読み取り、独自の `FindDistance` を使用します。
 
 <a name="uo-viewrange-examples"></a>
 ### 単独で実行できる例

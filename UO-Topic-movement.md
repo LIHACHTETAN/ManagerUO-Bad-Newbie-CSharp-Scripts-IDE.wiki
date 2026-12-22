@@ -671,7 +671,7 @@ case "calcdir": return new InjectionValue(CalculateDirection(Arg(0), Arg(1), Arg
 void UO.CancelMove();
 ```
 
-Відключає дозвіл подальшого руху скриптом через MoveOff.
+Викликає `UO.MoveOff()` та встановлює застарілий прапорець `MoveEnabled` поточного виконання в `false`.
 
 <a name="uo-cancelmove-параметри"></a>
 ### Параметри
@@ -686,7 +686,7 @@ void - значення, що повертається немає.
 <a name="uo-cancelmove-поведінка"></a>
 ### Поведінка
 
-- Викликає MoveOff, який переводить runtime/менеджер у стан MoveEnabled=false. Щоб знову дозволити рух, потрібен MoveOn. Команда не відкочує вже надіслані кроки.
+- Викликає `UO.MoveOff()` та встановлює застарілий прапорець `MoveEnabled` поточного виконання в `false`. `UO.MoveOn()` знову встановлює прапорець у `true`. Щоб зупинити активний `Follow` або маршрут, викличте `UO.MoverStop()`.
 
 <a name="uo-cancelmove-самостійні-c-скрипти"></a>
 ### Самостійні C#-скрипти
@@ -706,22 +706,22 @@ UO.CancelMove();
 ```
 
 <a name="uo-cancelmove-1-заборонити-рух---прямий-скрипт"></a>
-#### 1. Заборонити рух - прямий скрипт
+#### 1. Установити MoveEnabled у false — прямий скрипт
 
 **Параметри та порядок виконання:**
 
-- Наступні команди руху враховують вимкнений дозвіл.
+- `UO.CancelMove()` → `MoveEnabled=false`.
 
 ```csharp
 UO.CancelMove();
 ```
 
 <a name="uo-cancelmove-2-знову-дозволити-рух--функція-сценарію"></a>
-#### 2. Знову дозволити рух – функція сценарію
+#### 2. Відновити MoveEnabled — функція сценарію
 
 **Параметри та порядок виконання:**
 
-- MoveOn явно відновлює дозвіл.
+- `UO.MoveOn()` знову встановлює прапорець у `true`.
 
 ```csharp
 return  RunScenario();
@@ -738,7 +738,7 @@ return  RunScenario();
 
 **Параметри та порядок виконання:**
 
-- Вимкнене з'єднання використовується як умова для заборони наступних кроків.
+- Щоб зупинити активний `Follow` або маршрут, викличте `UO.MoverStop()`.
 
 ```csharp
 return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
@@ -763,6 +763,7 @@ class ScriptScenario
         if (!(Truth(UO.Connected())))
         {
             UO.CancelMove();
+            UO.MoverStop();
         }
 
         return null;
@@ -941,7 +942,7 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Dir]`](Runtime-Helpers-3.md#helper-313e2091bc968b14).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Dir]`](Runtime-Helpers-3#helper-313e2091bc968b14).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
@@ -1102,7 +1103,7 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Direction]`](Runtime-Helpers-2.md#helper-28f4310893d7bccc).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Direction]`](Runtime-Helpers-2#helper-28f4310893d7bccc).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
@@ -1176,9 +1177,8 @@ int 1 (true) - режим прямування прийнятий клієнто
 - Рівно один режим Follow на клієнта: персонаж чи координати. Повторний успішний виклик замінює ціль та параметри. Невдалий виклик не скасовує колишню мету. Для слідування за персонажем він повинен перебувати в завантаженому списку Mobiles в межах ClientViewRange; координатна точка може бути далі огляду.
 - При досягненні distance біля персонажа ходьба припиняється, але режим залишається увімкненим і відновлює рух, коли ціль відходить. Біля координатної точки завдання повністю завершується за дотриманням допуску X/Y та точного Z. Команда не повідомляє про гарантовану досяжність маршруту при запуску.
 - Follow(), Follow(0), MoverStop(), ручне переміщення мишею/стрілками, новий скриптовий маршрут або стандартне проходження клієнта припиняють цей режим. TerminateAll/Terminate("all") також його зупиняють. Скасування скрипта-власника, що ще виконується, зупиняє його Follow.
-- Починаючи з V65.0.6 Rev1, `UO.Follow()` і `UO.Follow(0)` зупиняють маршрут без підготовки знімка перешкод. Кроки, уже надіслані серверу, можуть завершитися після зупинки.
-- Зміна мапи чи персонажа або смерть персонажа завершують маршрут. Під час розриву з’єднання маршрут, запущений скриптом, призупиняється. Він може відновитися на тому самому персонажі й мапі, якщо скрипт досі працює і новий маршрут не перебрав керування рухом. Для слідування за ID потрібна також повторна поява цілі в межах огляду. Якщо ціль зникає під час активного з’єднання, маршрут завершується і для продовження потрібен новий виклик `UO.Follow`. Слідування, запущене вручну в графічному клієнті, завершується при розриві з’єднання.
-- Якщо скрипт досі працює, закриття IDE залишає Follow активним. Маршрут завершується, коли скрипт, який його запустив, закінчується, аварійно переривається або зупиняється. Під час паузи скрипту клієнтський рух може тривати. Щоб зупинити його, перед паузою викличте `UO.Follow(0)`.
+- Зміна карти чи персонажа та смерть гравця завершують обидва режими. Під час розриву з’єднання скриптовий `Follow` призупиняється. Він може відновитися на тій самій карті за того самого живого персонажа, якщо скрипт-власник ще працює та рух досі належить цьому завданню. Після входу клієнт шукає відсутню ціль за ID приблизно кожні 250 мс до 5 секунд. Після завантаження ціль має бути в межах огляду. Якщо ціль зникла під час активного з’єднання, потрібен новий виклик `Follow`.
+- Звичайне завершення або скасування скрипту-власника зупиняє його `Follow`. Рух може тривати після закриття IDE або під час паузи скрипту. Якщо потрібно зупинити рух перед паузою, викличте `UO.Follow(0)`.
 - Pathfinder розраховує шлях порціями на ігровому потоці; незавершений пошук не перезапускається. Для mobile звичайне оновлення маршруту обмежено 500 мс. Після відмови або закінчення маршруту без наближення перші три затримки повторної спроби дорівнюють 1000 мс, потім 2000, 4000 і максимум 5000 мс. Лічильник відмов скидається при зміні X/Y/Z гравця або мети; зміна мети може скоротити очікування до 500 мс. Загальної межі числа повторів для доступної mobile-мети немає: режим може залишатися активним без руху, тому задайте elapsed або явно зупиніть його. Координатна задача при остаточному відмові шляху завершується.
 - Поля відстані/часу: distance - поточна дистанція до мети в клітинах max(abs(dx),abs(dy)); height - абсолютна різниця Z в одиницях світу; elapsed - мілісекунди з прийняття цього Follow. distance > 12 зупиняє при видаленні далі 12 клітин, elapsed >= 30000 — після ?30? секунд. Повторний успішний Follow починає відлік заново.
 - Стан свого персонажа: self.hp/self.mana/self.stam - поточні значення; self.hppercent / self.manapercent / self.stampercent - відсотки 0..100 від відповідного максимуму. Невідомий максимум (<= 0) означає невідоме значення: умова за цією характеристикою не спрацьовує, а не отримує вигаданий 0.
@@ -1188,7 +1188,7 @@ int 1 (true) - режим прямування прийнятий клієнто
 - Копія умов фіксується під час виклику, включаючи числові пороги. Зміна вихідного масиву/змінної не оновлює режим; повторіть Follow із новим масивом. Скасований режим сам не відновлюється, коли умова перестане виконуватись.
 - Умови перевіряються і під час руху, і коли персонаж стоїть біля мети. Звичайний список до 64 елементів перевіряється за один ігровий кадр, наступна перевірка не раніше ніж через 250 мс. Більший список - по 64 елемента за кадр, потім пауза 250 мс. Поле elapsed може зупинити пізніше порога під час перевірки/кадру: це не точний таймер.
 - До закінчення першої перевірки всього списку новий маршрут не розпочинається. Якщо умова вже виконана, Follow поверне 1 за прийнятий запит, а потім зупиниться на оновленні без першого кроку. Пакети кроків від колишнього руху вже могли бути надіслані.
-- Нові умови не відключають обов'язкові причини зупинки: втрата мети/гравця/карти/з'єднання, смерть гравця, скасування власника, Terminate all та ручний/інший рух. Скриптовий код не виконується на ігровому потоці; перевіряються лише перелічені локальні значення.
+- Нові умови не відключають обов'язкові причини зупинки: втрата мети/гравця/карти, смерть гравця, скасування власника, Terminate all та ручний/інший рух. Скриптовий код не виконується на ігровому потоці; перевіряються лише перелічені локальні значення.
 - Координатні форми: Follow(x,y,z,distance,running) і Follow(x,y,z,distance,running, stopConditions). Перші п'ять аргументів є обов'язковими. Follow(x,y,z) не є коротким записом координат: три аргументи, як і раніше, означають target,distance,running.
 - У координатному режимі distance в умові означає відстань, що залишилася по X/Y до точки, height - абсолютну різницю з її Z; elapsed та всі self.* працюють як завжди. Поля target.* неприпустимі: точка не має HP, тіла або статусу. Спроба передати їх викликає помилку скрипта до заміни попереднього режиму.
 - Умови перевіряються до першого маршруту, під час його розрахунку і поки що персонаж рухається. Спрацювання будь-якої умови знімає завдання і скасовує належний їй шлях. Частота та обробка великих списків такі ж, як при прямуванні за персонажем; вже надіслані серверу кроки можуть завершитися.
@@ -1634,7 +1634,7 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7.md#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7#helper-7919b7b812b312c4).
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
 
@@ -1660,7 +1660,7 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7.md#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7#helper-7919b7b812b312c4).
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
 
@@ -1686,7 +1686,7 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7.md#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7#helper-7919b7b812b312c4).
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
 
@@ -1712,7 +1712,7 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7.md#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7#helper-7919b7b812b312c4).
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
 
@@ -1738,7 +1738,7 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-F.md#helper-ffb51c852a49da33).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-F#helper-ffb51c852a49da33).
 - [`InjectionScript.Runtime.FollowStopCondition.Parse`](Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[3])`.
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
@@ -1770,7 +1770,7 @@ values =>
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-E.md#helper-eca321d6e19568f7).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-E#helper-eca321d6e19568f7).
 - [`InjectionScript.Runtime.FollowStopCondition.Parse`](Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
 - [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[4])`.
@@ -1805,7 +1805,7 @@ values =>
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-E.md#helper-eca321d6e19568f7).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-E#helper-eca321d6e19568f7).
 - [`InjectionScript.Runtime.FollowStopCondition.Parse`](Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
 - [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[4])`.
@@ -2172,7 +2172,7 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDirection]`](Runtime-Helpers-E.md#helper-e83f04da6df95964).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDirection]`](Runtime-Helpers-E#helper-e83f04da6df95964).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
@@ -2520,13 +2520,6 @@ class ScriptScenario
 }
 ```
 
-<a name="uo-getpatharray3d-execution"></a>
-### Виконання в рушії
-
-- [`CompactGetPathArray3D`](Runtime-Helpers-F#helper-f5c9f31e1c9de2e3). Перетворює аргументи маршруту у внутрішні значення. Якщо вказано `deniedSteps`, перевіряє цей масив і передає його до розрахунку.
-- [`ReadDeniedPathSteps`](Runtime-Helpers-F#helper-denied-path-steps). Масив напрямлених ребер перетворює на множину без дублікатів. Кожне ребро має координати початку і сусідньої клітини. Помилкова будова або координати дають виняток.
-- [`BuildPortablePath`](Runtime-Helpers-B#helper-be0df3cfc7b5aefb). Перевіряє координати, мапу й дальність. Розраховує шлях із допустимих кроків, враховує заборонені клітини, предмети та напрямлені ребра. У разі потреби перевіряє прохідність частинами на ігровому потоці.
-
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-getpatharray3d-реалізація-команди"></a>
 ### Реалізація команди
@@ -2541,7 +2534,7 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `dynamic` / `Array`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3#helper-3745760ae2b1009d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -2560,7 +2553,7 @@ values => CompactGetPathArray3D(values)
 **Результат:** `dynamic` / `Array`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3#helper-3745760ae2b1009d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -2579,7 +2572,7 @@ values => CompactGetPathArray3D(values)
 **Результат:** `dynamic` / `Array`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3#helper-3745760ae2b1009d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -2598,7 +2591,7 @@ values => CompactGetPathArray3D(values)
 **Результат:** `dynamic` / `Array`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3#helper-3745760ae2b1009d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -2617,7 +2610,7 @@ values => CompactGetPathArray3D(values)
 **Результат:** `dynamic` / `Array`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3#helper-3745760ae2b1009d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -2636,7 +2629,7 @@ values => CompactGetPathArray3D(values)
 **Результат:** `dynamic` / `Array`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3#helper-3745760ae2b1009d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -2655,25 +2648,7 @@ values => CompactGetPathArray3D(values)
 **Результат:** `dynamic` / `Array`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
-
-Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
-
-Внутрішній код реалізації, не самостійний скрипт.
-
-```csharp INTERNALIMPLEMENTATION
-values => CompactGetPathArray3D(values)
-```
-
-#### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps, maxDistance, avoidMobiles, avoidStatics, allowDoors, allowDiagonal, deniedSteps)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
-
-**Параметри:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any), `maxDistance` (Any), `avoidMobiles` (Any), `avoidStatics` (Any), `allowDoors` (Any), `allowDiagonal` (Any), `deniedSteps` (Any)
-
-**Результат:** `dynamic` / `Array`.
-
-**Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3#helper-3745760ae2b1009d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -4365,6 +4340,8 @@ public void MoveOn() => bridge.EnableMove(true);
 
 [Код і призначення внутрішніх функцій](Runtime-Movement-Internals#script-move)
 
+[Код команди та її підфункцій](Runtime-Rev3-MoveXY)
+
 [Українська](UO-Topic-movement#uo-movexy) · [Русский](RU-UO-Topic-movement#uo-movexy) · [English](EN-UO-Topic-movement#uo-movexy) · [Deutsch](DE-UO-Topic-movement#uo-movexy) · [Français](FR-UO-Topic-movement#uo-movexy) · [Italiano](IT-UO-Topic-movement#uo-movexy) · [Español](ES-UO-Topic-movement#uo-movexy) · [繁體中文](ZH-TW-UO-Topic-movement#uo-movexy) · [日本語](JA-UO-Topic-movement#uo-movexy) · [한국어](KO-UO-Topic-movement#uo-movexy)
 
 <a name="uo-movexy-c-сигнатури"></a>
@@ -4804,7 +4781,7 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -4823,7 +4800,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -4842,7 +4819,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -4861,7 +4838,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -4880,7 +4857,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -5196,7 +5173,7 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Moving]`](Runtime-Helpers-F.md#helper-f340681abf4115e4).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Moving]`](Runtime-Helpers-F#helper-f340681abf4115e4).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](Runtime-Helpers-F#helper-f441b7694ce5c2a7): `bridge.IsMoving()`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.

@@ -671,7 +671,7 @@ case "calcdir": return new InjectionValue(CalculateDirection(Arg(0), Arg(1), Arg
 void UO.CancelMove();
 ```
 
-Disables allowing further movement by the script via MoveOff.
+Calls `UO.MoveOff()` to set the current execution’s legacy `MoveEnabled` flag to `false`.
 
 <a name="uo-cancelmove-parameters"></a>
 ### Parameters
@@ -686,7 +686,7 @@ void - no return value.
 <a name="uo-cancelmove-behavior"></a>
 ### Behavior
 
-- Calls MoveOff, which puts the runtime/manager in the MoveEnabled=false state. To enable movement again, MoveOn is needed. The command does not roll back steps that have already been sent.
+- Calls `UO.MoveOff()` to set the current execution’s legacy `MoveEnabled` flag to `false`. `UO.MoveOn()` sets the flag back to `true`. Call `UO.MoverStop()` to stop an active `Follow` or route.
 
 <a name="uo-cancelmove-standalone-c-scripts"></a>
 ### Standalone C# scripts
@@ -706,22 +706,22 @@ UO.CancelMove();
 ```
 
 <a name="uo-cancelmove-1-deny-movement---direct-script"></a>
-#### 1. Deny movement - direct script
+#### 1. Set MoveEnabled to false — direct script
 
 **Parameters and execution flow:**
 
-- The following motion commands respect the resolution being turned off.
+- `UO.CancelMove()` → `MoveEnabled=false`.
 
 ```csharp
 UO.CancelMove();
 ```
 
 <a name="uo-cancelmove-2-allow-movement-again---script-function"></a>
-#### 2. Allow movement again - script function
+#### 2. Restore MoveEnabled — script function
 
 **Parameters and execution flow:**
 
-- MoveOn explicitly restores resolution.
+- `UO.MoveOn()` sets the flag back to `true`.
 
 ```csharp
 return  RunScenario();
@@ -738,7 +738,7 @@ return  RunScenario();
 
 **Parameters and execution flow:**
 
-- A disconnected connection is used as a condition to prohibit subsequent steps.
+- Call `UO.MoverStop()` to stop an active `Follow` or route.
 
 ```csharp
 return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
@@ -763,6 +763,7 @@ class ScriptScenario
         if (!(Truth(UO.Connected())))
         {
             UO.CancelMove();
+            UO.MoverStop();
         }
 
         return null;
@@ -941,7 +942,7 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Dir]`](Runtime-Helpers-3.md#helper-313e2091bc968b14).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Dir]`](EN-Runtime-Helpers-3#helper-313e2091bc968b14).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](EN-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
@@ -1102,7 +1103,7 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Direction]`](Runtime-Helpers-2.md#helper-28f4310893d7bccc).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Direction]`](EN-Runtime-Helpers-2#helper-28f4310893d7bccc).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](EN-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
@@ -1176,9 +1177,8 @@ int 1 (true) — the following mode has been accepted by the client, or a stop r
 - Exactly one Follow mode per client: character or coordinates. A successful call again replaces the target and parameters. An unsuccessful challenge does not cancel the previous goal. To follow a character, he must already be in the loaded Mobiles list within ClientViewRange; the coordinate point may be further than the view.
 - When reaching distance near the character, walking stops, but the mode remains turned on and resumes movement when the target moves away. Near the fiducial point, the task completes if the X/Y tolerance and exact Z are met. The command does not report a guaranteed reachability of the route when launched.
 - Follow(), Follow(0), MoverStop(), manual mouse/arrow movement, a new script route, or standard client following will stop this mode. TerminateAll/Terminate("all") also stops it. Canceling an owner script that is still running stops it Follow.
-- Starting with V65.0.6 Rev1, `UO.Follow()` and `UO.Follow(0)` stop the route without preparing an obstacle snapshot. Steps already sent to the server may still complete.
-- Changing maps or characters, or dying, ends the route. A disconnect suspends a script-owned route. It can resume on the same character and map if its script is still running and a newer route has not taken control of movement. Follow by ID also requires the target to be back in range. Losing that target while connected ends the route and requires a new `UO.Follow` call to continue. Follow started manually in the graphical client ends on disconnect.
-- Closing the IDE leaves Follow active while its script is still running. The route ends when that script finishes, fails, or is stopped. While the script is paused, client-side movement can continue. To stop it, call `UO.Follow(0)` before pausing.
+- Changing the map or character, or dying, ends either mode. A connection loss suspends script-owned `Follow`. It can resume on the same map with the same living character if the owner script is still running and a newer movement request has not taken over. After login, the client checks for a missing ID target about every 250 ms for up to 5 seconds. Once loaded, the target must be within view range. If the target disappears while connected, call `Follow` again.
+- Normal completion or cancellation of the owner script stops its `Follow`. Movement can continue when the IDE closes or the script is paused. To stop moving before pausing, call `UO.Follow(0)`.
 - Pathfinder calculates the path in chunks on the game thread; an incomplete search is not restarted. For mobile, the normal route update is limited to 500 ms. After a failure or termination of a route without approach, the first three retry delays are 1000 ms, then 2000, 4000, and a maximum of 5000 ms. The bounce counter is reset when the X/Y/Z of the player or target changes; changing the target can reduce the wait to 500 ms. There is no general limit on the number of retries for an available mobile target: the mode can remain active without movement, so set it to elapsed or explicitly stop it. The coordinate task ends when the path fails completely.
 - Distance/time fields: distance — current distance to the target in cells max(abs(dx),abs(dy)); height — absolute difference Z in world units; elapsed - milliseconds since accepting this Follow. distance > 12 stops when moving further than 12 cells, elapsed >= 30000 - after 30 seconds. A repeated successful Follow starts the countdown again.
 - Your character's state: self.hp / self.mana / self.stam - current values; self.hppercent / self.manapercent / self.stampercent - percentages 0..100 from the corresponding maximum. Unknown maximum (<=0) means unknown value: the condition for this characteristic is not triggered, rather than receiving the fictitious 0.
@@ -1188,7 +1188,7 @@ int 1 (true) — the following mode has been accepted by the client, or a stop r
 - A copy of the conditions is captured when called, including numeric thresholds. Changing the source array/variable does not update the mode; repeat Follow with the new array. The canceled mode does not itself resume when the condition is no longer met.
 - Conditions are checked both during movement and when the character is already standing near the target. A regular list of up to 64 elements is checked in one game frame, the next check is not earlier than after 250 ms. A larger list - 64 elements per frame, then a pause 250 ms. The elapsed field may stop later than the threshold for the duration of the check/frame: it is not an accurate timer.
 - Until the first check of the entire list is completed, a new route does not begin. If the condition is already met, Follow will return 1 for the accepted request, then stop at updating without the first step. Packets of steps from the previous movement may have already been sent.
-- The new conditions do not disable mandatory stop reasons: loss of target/player/card/connection, player death, owner cancellation, Terminate all, and manual/other movement. Script code is not executed on the game thread; Only listed local values ​​are checked.
+- The new conditions do not disable mandatory stop reasons: loss of target/player/map, player death, owner cancellation, Terminate all, and manual/other movement. Script code is not executed on the game thread; Only listed local values ​​are checked.
 - Coordinate forms: Follow(x,y,z,distance,running) and Follow(x,y,z,distance,running,stopConditions). The first five arguments are required. Follow(x,y,z) is not a shorthand for coordinates: the three arguments still mean target,distance,running.
 - In coordinate mode, distance in the condition means the remaining X/Y distance to the point, height is the absolute difference from its Z; elapsed and all self.* work as usual. The target.* fields are not valid: the point has no HP, body, or status. Trying to pass them causes a script error until the old mode is replaced.
 - Conditions are checked before the first route, during its calculation and while the character is moving. Triggering of any condition removes the task and cancels the path belonging to it. The frequency and processing of large lists is the same as following a character; steps already sent to the server may complete.
@@ -1634,7 +1634,7 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7.md#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](EN-Runtime-Helpers-7#helper-7919b7b812b312c4).
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](EN-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
 
@@ -1660,7 +1660,7 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7.md#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](EN-Runtime-Helpers-7#helper-7919b7b812b312c4).
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](EN-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
 
@@ -1686,7 +1686,7 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7.md#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](EN-Runtime-Helpers-7#helper-7919b7b812b312c4).
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](EN-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
 
@@ -1712,7 +1712,7 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7.md#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](EN-Runtime-Helpers-7#helper-7919b7b812b312c4).
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](EN-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
 
@@ -1738,7 +1738,7 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-F.md#helper-ffb51c852a49da33).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](EN-Runtime-Helpers-F#helper-ffb51c852a49da33).
 - [`InjectionScript.Runtime.FollowStopCondition.Parse`](EN-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[3])`.
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](EN-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
@@ -1770,7 +1770,7 @@ values =>
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-E.md#helper-eca321d6e19568f7).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](EN-Runtime-Helpers-E#helper-eca321d6e19568f7).
 - [`InjectionScript.Runtime.FollowStopCondition.Parse`](EN-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
 - [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](EN-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[4])`.
@@ -1805,7 +1805,7 @@ values =>
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-E.md#helper-eca321d6e19568f7).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](EN-Runtime-Helpers-E#helper-eca321d6e19568f7).
 - [`InjectionScript.Runtime.FollowStopCondition.Parse`](EN-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
 - [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](EN-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[4])`.
@@ -2172,7 +2172,7 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDirection]`](Runtime-Helpers-E.md#helper-e83f04da6df95964).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDirection]`](EN-Runtime-Helpers-E#helper-e83f04da6df95964).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](EN-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
@@ -2520,13 +2520,6 @@ class ScriptScenario
 }
 ```
 
-<a name="uo-getpatharray3d-execution"></a>
-### Engine execution
-
-- [`CompactGetPathArray3D`](EN-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3). Converts path arguments to internal values. When `deniedSteps` is supplied, validates the array and passes it to the path search.
-- [`ReadDeniedPathSteps`](EN-Runtime-Helpers-F#helper-denied-path-steps). Converts directed edges into a set without duplicates. Each edge has a starting position and an adjacent destination. An invalid shape or invalid coordinates raise an exception.
-- [`BuildPortablePath`](EN-Runtime-Helpers-B#helper-be0df3cfc7b5aefb). Checks coordinates, map and range. Builds a route from valid steps, applying exclusions for cells, objects and directed edges. Performs checks in slices on the game thread when required.
-
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-getpatharray3d-command-implementation"></a>
 ### Command implementation
@@ -2541,7 +2534,7 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `dynamic` / `Array`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](EN-Runtime-Helpers-3#helper-3745760ae2b1009d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](EN-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -2560,7 +2553,7 @@ values => CompactGetPathArray3D(values)
 **Result:** `dynamic` / `Array`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](EN-Runtime-Helpers-3#helper-3745760ae2b1009d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](EN-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -2579,7 +2572,7 @@ values => CompactGetPathArray3D(values)
 **Result:** `dynamic` / `Array`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](EN-Runtime-Helpers-3#helper-3745760ae2b1009d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](EN-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -2598,7 +2591,7 @@ values => CompactGetPathArray3D(values)
 **Result:** `dynamic` / `Array`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](EN-Runtime-Helpers-3#helper-3745760ae2b1009d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](EN-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -2617,7 +2610,7 @@ values => CompactGetPathArray3D(values)
 **Result:** `dynamic` / `Array`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](EN-Runtime-Helpers-3#helper-3745760ae2b1009d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](EN-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -2636,7 +2629,7 @@ values => CompactGetPathArray3D(values)
 **Result:** `dynamic` / `Array`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](EN-Runtime-Helpers-3#helper-3745760ae2b1009d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](EN-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -2655,25 +2648,7 @@ values => CompactGetPathArray3D(values)
 **Result:** `dynamic` / `Array`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](EN-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
-
-The call executes the stored handler delegate. The registration method creates this delegate while building the API.
-
-Internal implementation code; this is not a standalone script.
-
-```csharp INTERNALIMPLEMENTATION
-values => CompactGetPathArray3D(values)
-```
-
-#### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps, maxDistance, avoidMobiles, avoidStatics, allowDoors, allowDiagonal, deniedSteps)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
-
-**Parameters:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any), `maxDistance` (Any), `avoidMobiles` (Any), `avoidStatics` (Any), `allowDoors` (Any), `allowDiagonal` (Any), `deniedSteps` (Any)
-
-**Result:** `dynamic` / `Array`.
-
-**During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](EN-Runtime-Helpers-3#helper-3745760ae2b1009d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](EN-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -4365,6 +4340,8 @@ public void MoveOn() => bridge.EnableMove(true);
 
 [Internal functions and their source](EN-Runtime-Movement-Internals#script-move)
 
+[Command and helper source](EN-Runtime-Rev3-MoveXY)
+
 [Українська](UO-Topic-movement#uo-movexy) · [Русский](RU-UO-Topic-movement#uo-movexy) · [English](EN-UO-Topic-movement#uo-movexy) · [Deutsch](DE-UO-Topic-movement#uo-movexy) · [Français](FR-UO-Topic-movement#uo-movexy) · [Italiano](IT-UO-Topic-movement#uo-movexy) · [Español](ES-UO-Topic-movement#uo-movexy) · [繁體中文](ZH-TW-UO-Topic-movement#uo-movexy) · [日本語](JA-UO-Topic-movement#uo-movexy) · [한국어](KO-UO-Topic-movement#uo-movexy)
 
 <a name="uo-movexy-c-signatures"></a>
@@ -4804,7 +4781,7 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](EN-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](EN-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -4823,7 +4800,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](EN-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](EN-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -4842,7 +4819,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](EN-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](EN-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -4861,7 +4838,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](EN-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](EN-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -4880,7 +4857,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](EN-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](EN-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -5196,7 +5173,7 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Moving]`](Runtime-Helpers-F.md#helper-f340681abf4115e4).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Moving]`](EN-Runtime-Helpers-F#helper-f340681abf4115e4).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](EN-Runtime-Helpers-F#helper-f441b7694ce5c2a7): `bridge.IsMoving()`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.

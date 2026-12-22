@@ -1895,7 +1895,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](Runtime-Helpers-5.md#helper-549cdc104f16c78d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](RU-Runtime-Helpers-5#helper-549cdc104f16c78d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactStepQ`](RU-Runtime-Helpers-3#helper-333d17afc18c5d7b): `CompactStepQ(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -1914,7 +1914,7 @@ values => new InjectionValue(CompactStepQ(values))
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](Runtime-Helpers-5.md#helper-549cdc104f16c78d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](RU-Runtime-Helpers-5#helper-549cdc104f16c78d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactStepQ`](RU-Runtime-Helpers-3#helper-333d17afc18c5d7b): `CompactStepQ(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -1933,7 +1933,7 @@ values => new InjectionValue(CompactStepQ(values))
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](Runtime-Helpers-5.md#helper-549cdc104f16c78d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](RU-Runtime-Helpers-5#helper-549cdc104f16c78d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactStepQ`](RU-Runtime-Helpers-3#helper-333d17afc18c5d7b): `CompactStepQ(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -1952,7 +1952,7 @@ values => new InjectionValue(CompactStepQ(values))
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](Runtime-Helpers-5.md#helper-549cdc104f16c78d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [StepQ]`](RU-Runtime-Helpers-5#helper-549cdc104f16c78d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactStepQ`](RU-Runtime-Helpers-3#helper-333d17afc18c5d7b): `CompactStepQ(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.

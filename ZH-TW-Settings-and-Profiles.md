@@ -62,7 +62,7 @@
 
 ## 離線腳本與已儲存的啟動清單
 
-Manager 將各設定檔的清單儲存於 `Game Manager/ScriptWorkspaces`，空白清單也會儲存。載入會將檔案加入清單，啟動則執行準備好的指令碼。 使用 Manager 工作階段
+Manager 將各設定檔的清單儲存於 `Game Manager/ScriptWorkspaces`，空白清單也會儲存。載入會將檔案加入清單，啟動則執行準備好的指令碼。 [使用 Manager 工作階段](ZH-TW-Session-Workflow)
 
 儲存清單按鈕會明確儲存目前清單、順序及自動啟動選項，供下次登入使用。單純載入或卸載不會修改已儲存清單，也不會刪除磁碟檔案。儲存程式碼不會重新啟動執行中的腳本；下次啟動或 Reload 才會讀取已儲存檔案。
 

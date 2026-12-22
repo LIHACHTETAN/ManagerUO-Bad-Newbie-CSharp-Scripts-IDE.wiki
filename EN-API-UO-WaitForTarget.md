@@ -24,7 +24,7 @@ The result of the command is a numeric flag: 1 means a fulfilled condition, 0 me
 
 ## Behavior
 
-- The check is performed with pauses of up to 25 ms in the script thread and can be interrupted by stopping it.
+- The native engine resumes the wait when the target state changes. Stopping the script interrupts the wait.
 - The method itself does not create a crosshair or select a target.
 
 ## Standalone C# scripts

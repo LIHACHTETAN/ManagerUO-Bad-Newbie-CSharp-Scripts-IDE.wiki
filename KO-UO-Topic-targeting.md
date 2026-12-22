@@ -3512,7 +3512,7 @@ int 1 - 취소를 포함하여 응답이 이미 수신되었습니다. 0 - 제�
 <a name="uo-waitforclienttargetresponse-동작"></a>
 ### 동작
 
-- 대기는 최대 25 ms 간격으로 스크립트 스레드에서 발생하며 스크립트를 중지하면 중단됩니다.
+- 네이티브 엔진은 대상 상태가 바뀌면 신호를 받아 대기를 이어 갑니다. 스크립트를 중지하면 대기가 중단됩니다.
 - 이전 ClientRequest*이 없으면 새 선택이 시작되지 않습니다.
 
 <a name="uo-waitforclienttargetresponse-독립-실행-c-스크립트"></a>
@@ -3692,7 +3692,7 @@ int 1 — 확인 중에 커서가 활성화되었습니다. 0 - 커서 없이 �
 <a name="uo-waitfortarget-동작"></a>
 ### 동작
 
-- 검사는 스크립트 스레드에서 최대 25 ms 동안 일시 중지하여 수행되며 이를 중지하면 중단될 수 있습니다.
+- 네이티브 엔진은 대상 상태가 바뀌면 신호를 받아 대기를 이어 갑니다. 스크립트를 중지하면 대기가 중단됩니다.
 - 메서드 자체는 십자선을 생성하거나 대상을 선택하지 않습니다.
 
 <a name="uo-waitfortarget-독립-실행-c-스크립트"></a>
@@ -3952,7 +3952,7 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](KO-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](KO-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -3979,7 +3979,7 @@ values =>
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](KO-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](KO-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -4006,7 +4006,7 @@ values =>
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](KO-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](KO-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -4033,7 +4033,7 @@ values =>
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](KO-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](KO-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -4060,7 +4060,7 @@ values =>
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](KO-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](KO-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -4087,7 +4087,7 @@ values =>
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](KO-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](KO-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -4114,7 +4114,7 @@ values =>
 **결과:** `void` / `Unit`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](KO-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](KO-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.

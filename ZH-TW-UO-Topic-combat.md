@@ -560,7 +560,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](ZH-TW-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ZH-TW-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -579,7 +579,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](ZH-TW-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ZH-TW-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -598,7 +598,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](ZH-TW-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ZH-TW-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -617,7 +617,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](ZH-TW-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ZH-TW-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -636,7 +636,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](ZH-TW-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ZH-TW-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -655,7 +655,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](ZH-TW-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ZH-TW-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -674,7 +674,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](ZH-TW-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ZH-TW-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -693,7 +693,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](ZH-TW-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ZH-TW-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -712,7 +712,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](ZH-TW-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](ZH-TW-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -1046,7 +1046,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [ClearClassMask]`](Runtime-Helpers-B.md#helper-b0630efda832f0ad).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [ClearClassMask]`](ZH-TW-Runtime-Helpers-B#helper-b0630efda832f0ad).
 - [`InjectionScript.Runtime.InjectionApiUO.ClearClassMask`](ZH-TW-Runtime-Helpers-0#helper-05e4c63b67c51d20): `ClearClassMask(null)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -1065,7 +1065,7 @@ args => new InjectionValue(ClearClassMask(null))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [ClearClassMask]`](Runtime-Helpers-4.md#helper-40c20bfd791b7655).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [ClearClassMask]`](ZH-TW-Runtime-Helpers-4#helper-40c20bfd791b7655).
 - [`InjectionScript.Runtime.InjectionApiUO.ClearClassMask`](ZH-TW-Runtime-Helpers-0#helper-05e4c63b67c51d20): `ClearClassMask(ReadClassName(args[0]))`.
 - [`InjectionScript.Runtime.InjectionApiUO.ReadClassName`](ZH-TW-Runtime-Helpers-F#helper-f745a2499208f808): `ReadClassName(args[0])`.
 
@@ -2207,7 +2207,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [SetClassMask]`](Runtime-Helpers-3.md#helper-301bc1ded0b9d173).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [SetClassMask]`](ZH-TW-Runtime-Helpers-3#helper-301bc1ded0b9d173).
 - [`InjectionScript.Runtime.InjectionApiUO.SetClassMask`](ZH-TW-Runtime-Helpers-3#helper-3d406969f53fec95): `SetClassMask(args)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -2226,7 +2226,7 @@ args => new InjectionValue(SetClassMask(args))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [SetClassMask]`](Runtime-Helpers-3.md#helper-301bc1ded0b9d173).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [SetClassMask]`](ZH-TW-Runtime-Helpers-3#helper-301bc1ded0b9d173).
 - [`InjectionScript.Runtime.InjectionApiUO.SetClassMask`](ZH-TW-Runtime-Helpers-3#helper-3d406969f53fec95): `SetClassMask(args)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。

@@ -6,13 +6,13 @@
 
 데이터의 형태와 작업이 지속되는 시간에 따라 구문을 선택하세요. 각 예제는 .NET 10의 독립된 `.cs` 파일로 실행할 수 있습니다. 게임 동작을 `.csx`에 작성할 때는 활성 세션의 API를 사용하세요.
 
-- [숫자 읽기](#validated-input)
-- [상태에 따라 동작 선택](#state-pattern)
-- [집합과 사전](#state-collections)
-- [LINQ 스냅샷 만들기](#query-snapshot)
-- [취소를 지원하는 대기](#async-cancellation)
-- [스트림 소유권 관리](#resource-ownership)
-- [레코드와 JSON](#structured-data)
+- [숫자 읽기](KO-CSharp-Practical-Guide#validated-input)
+- [상태에 따라 동작 선택](KO-CSharp-Practical-Guide#state-pattern)
+- [집합과 사전](KO-CSharp-Practical-Guide#state-collections)
+- [LINQ 스냅샷 만들기](KO-CSharp-Practical-Guide#query-snapshot)
+- [취소를 지원하는 대기](KO-CSharp-Practical-Guide#async-cancellation)
+- [스트림 소유권 관리](KO-CSharp-Practical-Guide#resource-ownership)
+- [레코드와 JSON](KO-CSharp-Practical-Guide#structured-data)
 
 <a id="validated-input"></a>
 

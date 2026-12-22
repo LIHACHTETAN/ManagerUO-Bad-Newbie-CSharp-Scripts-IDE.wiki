@@ -1,28 +1,9 @@
-[Українська](Home) · [English](EN-Home) · [Русский](RU-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Italiano](IT-Home) · [Español](ES-Home) · [繁體中文](ZH-TW-Home) · [日本語](JA-Home) · [한국어](KO-Home)
+[Українська](Home) · [Русский](RU-Home) · [English](EN-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Italiano](IT-Home) · [Español](ES-Home) · [繁體中文](ZH-TW-Home) · [日本語](JA-Home) · [한국어](KO-Home)
 
-# ClassicUO — BadNewbie & C# Scripts IDE
+# ManagerUO — Bad Newbie & C# Scripts IDE
 
-[V65.0.3 Rev9](https://github.com/LIHACHTETAN/ClassicUO-Bad-Newbie-CSharp-Scripts-IDE/releases/tag/v65.0.3-rev9) · The complete API reference is in the API Manual folder of the Manager and Full Client archives.
+[ManagerUO V70.0.2 Rev 14](EN-Rev14-Guide)
 
-[Game sessions and reconnection](EN-Sessions-and-Reconnect) · [Error numbers and troubleshooting](EN-Errors)
-
-## Manager UO
-
-Manager UO manages game profiles and sessions. Set the server, character and Full Client executable in a profile. Manager lets you connect profiles, view the map and journal, start and stop scripts, and open the game window for the selected profile.
-
-[Profiles and settings](EN-Settings-and-Profiles) · [Workspace, map and journal](EN-Manager-Workspace-and-Journals) · [AutoLoad and macros](EN-AutoLoad-and-Macros)
-
-## Full Client
-
-Full Client is the ClassicUO-based graphical Ultima Online client with BadNewbie. It provides game windows, the map, Options, hotkeys and automation. When launched through Manager, closing its graphical window preserves the game session and running scripts. Full Client can also run on its own.
-
-[BadNewbie and game interface](EN-Bad-Newbie-Features) · [Installation and launch](EN-Installation)
-
-## C# Scripts IDE
-
-C# Scripts IDE lets you create, edit, validate and run C# scripts. It is available from Manager and Full Client. AutoLoad is configured for the selected profile.
-
-[Using C# Scripts IDE](EN-CSharp-IDE)
 
 ## Getting started
 
@@ -49,9 +30,9 @@ C# Scripts IDE lets you create, edit, validate and run C# scripts. It is availab
 
 - [EnhancedMap: server, participants and shared map](EN-Settings-Enhanced-Map)
 
-## Age of Power
 
-- [Shard guide](EN-Age-of-Power)
+
+
 
 
 [Info / Hide / Mount / Global](EN-Information-and-Shared-Globals)
@@ -72,4 +53,4 @@ The graphical C# IDE checkbox controls the editor, not engine execution. Explici
 [Manager: windows, journals and map](EN-Manager-Workspace-and-Journals)
 
 [Manager, client and script errors](EN-Errors)
-Working with a Manager session
+[Working with a Manager session](EN-Session-Workflow)

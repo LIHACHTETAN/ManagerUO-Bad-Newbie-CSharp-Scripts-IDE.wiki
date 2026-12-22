@@ -2,6 +2,8 @@
 
 # UO.Info
 
+[진입점 구현](KO-Runtime-Entry-Points#entry-uo-info)
+
 ## C# 시그니처
 
 ```csharp

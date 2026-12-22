@@ -2,6 +2,8 @@
 
 # UO.InfoFindList
 
+[Код точки входу](Runtime-Entry-Points#entry-uo-infofindlist)
+
 ## Сигнатури C#
 
 ```csharp

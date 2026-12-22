@@ -2,6 +2,8 @@
 
 # UO.Hide
 
+[Код точки входа](RU-Runtime-Entry-Points#entry-uo-hide)
+
 ## Сигнатуры C#
 
 ```csharp

@@ -6,8 +6,9 @@
 
 [1](ZH-TW-UO-Topic-gameplay-settings) · [2](ZH-TW-UO-Topic-gameplay-settings-Part-2) · [3](ZH-TW-UO-Topic-gameplay-settings-Part-3)
 
-- [UO.AutoloadFile](#uo-autoloadfile) — 啟動檔選擇.
-- [UO.KeepGumpOpen](#uo-keepgumpopen) — 保持遊戲視窗開啟.- [UO.CommandPrefix](#uo-commandprefix) — 聊天指令前綴.
+- [UO.AutoloadFile](ZH-TW-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) — 啟動檔選擇.
+- [UO.KeepGumpOpen](ZH-TW-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) — 保持遊戲視窗開啟.
+- [UO.CommandPrefix](ZH-TW-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) — 聊天指令前綴.
 
 ---
 

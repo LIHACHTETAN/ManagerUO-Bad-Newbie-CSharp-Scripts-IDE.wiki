@@ -2,6 +2,8 @@
 
 # UO.Hide
 
+[エントリーポイントの実装](JA-Runtime-Entry-Points#entry-uo-hide)
+
 ## C# シグネチャ
 
 ```csharp

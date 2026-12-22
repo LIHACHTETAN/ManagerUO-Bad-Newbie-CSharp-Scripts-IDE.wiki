@@ -3512,7 +3512,7 @@ int 1 — ответ уже получен, в том числе отмена; 0
 <a name="uo-waitforclienttargetresponse-поведение"></a>
 ### Поведение
 
-- Ожидание проходит в потоке скрипта с интервалом до 25 мс и прерывается остановкой скрипта.
+- Штатный движок возобновляет ожидание по сигналу изменения состояния цели. Остановка скрипта прерывает ожидание.
 - Без предыдущего ClientRequest* новый выбор не начинается.
 
 <a name="uo-waitforclienttargetresponse-самостоятельные-c-скрипты"></a>
@@ -3692,7 +3692,7 @@ int 1 — курсор был активен при проверке; 0 — та
 <a name="uo-waitfortarget-поведение"></a>
 ### Поведение
 
-- Проверка выполняется с паузами до 25 мс в потоке скрипта и может быть прервана его остановкой.
+- Штатный движок возобновляет ожидание по сигналу изменения состояния цели. Остановка скрипта прерывает ожидание.
 - Сам метод не создаёт прицел и не выбирает цель.
 
 <a name="uo-waitfortarget-самостоятельные-c-скрипты"></a>
@@ -3952,7 +3952,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](RU-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](RU-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -3979,7 +3979,7 @@ values =>
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](RU-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](RU-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -4006,7 +4006,7 @@ values =>
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](RU-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](RU-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -4033,7 +4033,7 @@ values =>
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](RU-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](RU-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -4060,7 +4060,7 @@ values =>
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](RU-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](RU-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -4087,7 +4087,7 @@ values =>
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](RU-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](RU-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -4114,7 +4114,7 @@ values =>
 **Результат:** `void` / `Unit`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](RU-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](RU-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.

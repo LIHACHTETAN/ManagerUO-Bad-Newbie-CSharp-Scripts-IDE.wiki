@@ -6,15 +6,15 @@
 
 Ces exemples ciblent C# 14 et .NET 10. Enregistrez chaque bloc dans un fichier `.cs` distinct. Dans un projet SDK, définissez `LangVersion` pour conserver une version de langage précise après une mise à jour du SDK. Le compilateur Roslyn fourni avec le moteur détermine la syntaxe disponible.
 
-- [Membres d’extension](#extension-members)
-- [Affectation conditionnelle avec ?.](#conditional-assignment)
-- [nameof avec un type générique ouvert](#nameof-generics)
-- [Inférence de type avec ReadOnlySpan](#span-inference)
-- [Modificateurs de paramètres de lambda](#lambda-parameters)
-- [Propriétés avec field](#field-backed-properties)
-- [Constructeurs et événements partiels](#partial-members)
-- [Affectation composée personnalisée](#compound-operators)
-- [Applications SDK basées sur un fichier](#file-based)
+- [Membres d’extension](FR-CSharp-14-Examples#extension-members)
+- [Affectation conditionnelle avec ?.](FR-CSharp-14-Examples#conditional-assignment)
+- [nameof avec un type générique ouvert](FR-CSharp-14-Examples#nameof-generics)
+- [Inférence de type avec ReadOnlySpan](FR-CSharp-14-Examples#span-inference)
+- [Modificateurs de paramètres de lambda](FR-CSharp-14-Examples#lambda-parameters)
+- [Propriétés avec field](FR-CSharp-14-Examples#field-backed-properties)
+- [Constructeurs et événements partiels](FR-CSharp-14-Examples#partial-members)
+- [Affectation composée personnalisée](FR-CSharp-14-Examples#compound-operators)
+- [Applications SDK basées sur un fichier](FR-CSharp-14-Examples#file-based)
 
 <a id="extension-members"></a>
 

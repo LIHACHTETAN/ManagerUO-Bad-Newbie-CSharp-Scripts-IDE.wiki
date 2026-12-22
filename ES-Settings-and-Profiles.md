@@ -62,7 +62,7 @@ Los búferes de color, profundidad y esténcil del mundo se limpian antes de cad
 
 ## Scripts sin conexión y conjunto de inicio guardado
 
-Manager guarda la lista de cada perfil en `Game Manager/ScriptWorkspaces`, incluso si está vacía. Cargar añade el archivo a la lista. Iniciar ejecuta el script preparado. Trabajar con una sesión de Manager
+Manager guarda la lista de cada perfil en `Game Manager/ScriptWorkspaces`, incluso si está vacía. Cargar añade el archivo a la lista. Iniciar ejecuta el script preparado. [Trabajar con una sesión de Manager](ES-Session-Workflow)
 
 Guardar conjunto conserva explícitamente la lista, orden y opciones de inicio para la próxima entrada. Cargar o descargar por sí solo no cambia ese conjunto ni borra el archivo. Guardar código no reinicia un script activo; el siguiente inicio o Reload lee el archivo guardado.
 

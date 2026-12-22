@@ -26,7 +26,7 @@
 
 В **Options → BadNewbie → Движение и видимость** включите **Close doors behind me** и задайте **Close-door delay (ms)** от 0 до 5 000 мс. Клиент отслеживает двери, которые он открыл при движении, и отправляет запрос на закрытие после выхода персонажа из проёма. Клиент ждёт, пока сервер покажет открытую дверь, и учитывает, что открытая створка может сместиться на другую клетку. Если персонаж ушёл слишком далеко, закрытие может быть пропущено. Задержка по умолчанию составляет 0 мс.
 
-Для движения скрипта см. [UO.AutoCloseDoors](RU-UO-Topic-gameplay-settings#uo-autoclosedoors) и [UO.AutoCloseDoorDelayMs](RU-UO-Topic-gameplay-settings#uo-autoclosedoordelayms).
+Для движения скрипта см. [UO.AutoCloseDoors](RU-UO-Commands-02#entry-api-uo-autoclosedoors) и [UO.AutoCloseDoorDelayMs](RU-UO-Commands-02#entry-api-uo-autoclosedoordelayms).
 
 **Реализация** `Project_Full/src/ClassicUO.Client/Game/UI/Gumps/OptionsGump.cs:3595` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:453` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:604`
 

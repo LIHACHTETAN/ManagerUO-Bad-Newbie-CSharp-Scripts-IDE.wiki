@@ -3487,7 +3487,7 @@ public int InJournal(string pattern, int maxLinesOrIgnoreCase)
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](Runtime-Helpers-C.md#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](ES-Runtime-Helpers-C#helper-ccadf3846778b17a).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](ES-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
@@ -3506,7 +3506,7 @@ values => new InjectionValue(CompactInJournal(values))
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](Runtime-Helpers-C.md#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](ES-Runtime-Helpers-C#helper-ccadf3846778b17a).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](ES-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
@@ -3525,7 +3525,7 @@ values => new InjectionValue(CompactInJournal(values))
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](Runtime-Helpers-C.md#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](ES-Runtime-Helpers-C#helper-ccadf3846778b17a).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](ES-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
@@ -3544,7 +3544,7 @@ values => new InjectionValue(CompactInJournal(values))
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](Runtime-Helpers-C.md#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](ES-Runtime-Helpers-C#helper-ccadf3846778b17a).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](ES-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.
@@ -3563,7 +3563,7 @@ values => new InjectionValue(CompactInJournal(values))
 **Resultado:** `int` / `Integer`.
 
 **Durante la llamada:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](Runtime-Helpers-C.md#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](ES-Runtime-Helpers-C#helper-ccadf3846778b17a).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](ES-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
 
 La llamada ejecuta el delegate del controlador guardado. El método de registro crea ese delegate al construir la API.

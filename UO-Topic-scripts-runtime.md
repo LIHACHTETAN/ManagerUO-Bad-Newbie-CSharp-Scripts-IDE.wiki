@@ -972,10 +972,12 @@ dynamic UO.GetPauseScriptOnDisconnectStatus();
 <a name="uo-getpausescriptondisconnectstatus-повернене-значення"></a>
 ### Повернене значення
 
+
 1 — політику паузи поточного власника ввімкнено; 0 — вимкнено.
 
 <a name="uo-getpausescriptondisconnectstatus-поведінка"></a>
 ### Поведінка
+
 
 - Читає той самий локальний прапор, що й UO.PauseScriptsOnDisconnect(). Це політика при розриві з'єднання, а не поточний стан паузи чи GUI-прапор. Читання не ставить і не знімає паузу.
 
@@ -2090,7 +2092,7 @@ C# враховує регістр. Використовуйте точне ім
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](Runtime-Helpers-E.md#helper-e1a8f663e10dc80e).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](Runtime-Helpers-E#helper-e1a8f663e10dc80e).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -2109,7 +2111,7 @@ values => new InjectionValue(CompactLaunch(values))
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](Runtime-Helpers-E.md#helper-e1a8f663e10dc80e).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](Runtime-Helpers-E#helper-e1a8f663e10dc80e).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -2128,7 +2130,7 @@ values => new InjectionValue(CompactLaunch(values))
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](Runtime-Helpers-E.md#helper-e1a8f663e10dc80e).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](Runtime-Helpers-E#helper-e1a8f663e10dc80e).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -2147,7 +2149,7 @@ values => new InjectionValue(CompactLaunch(values))
 **Результат:** `int` / `Integer`.
 
 **Під час виклику:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](Runtime-Helpers-E.md#helper-e1a8f663e10dc80e).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](Runtime-Helpers-E#helper-e1a8f663e10dc80e).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
 
 Виклик виконує збережений delegate обробника. Метод реєстрації створює цей delegate під час побудови API.
@@ -3027,6 +3029,7 @@ void - значення немає. Викликайте окремим рядк
 
 <a name="uo-setpausescriptondisconnectstatus-поведінка"></a>
 ### Поведінка
+
 
 - Числовий сумісний псевдонім UO.PauseScriptsOnDisconnect: 0 вимикає політику, ненульове ціле вмикає її для поточного виконання. GUI, типові налаштування інших запусків та інші власники не змінюються.
 - Це політика при розриві з'єднання, а не команда ручної паузи чи відновлення. Стан з'єднання та поточну паузу перевіряйте окремо.

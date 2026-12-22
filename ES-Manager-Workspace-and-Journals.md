@@ -4,7 +4,11 @@
 
 Manager y Full_Client comparten una sesión de juego. Cerrar la ventana del juego no la termina. Las ventanas, paneles seleccionados, filtros y borradores se guardan en Game Manager. Restaurar un borrador nunca lo envía automáticamente.
 
-El chat del juego contiene mensajes del servidor, habla, gritos, grupo, gremio y alianza, con casillas por categoría. El registro de scripts reúne salida, depuración y errores de ejecución, incluidos UO.Print, UO.AddToSystemJournal y UO.AddToSystemJournalEx. Los diagnósticos del código incompleto durante la edición permanecen en IDE Problems.
+El chat del juego muestra mensajes del servidor, habla, gritos, grupo, gremio, alianza, susurros, gestos, hechizos, chat de GM y chat global. Las casillas controlan qué categorías se ven. El chat global muestra el canal y el remitente.
+
+El registro de scripts reúne salida, depuración y errores de ejecución, incluidos `UO.Print`, `UO.AddToSystemJournal` y `UO.AddToSystemJournalEx`. Muestra la salida de una sesión de scripts activa incluso si el personaje está desconectado. Los diagnósticos del código incompleto se muestran en IDE Problems.
+
+En el campo de mensajes de Manager, `/`, `\` y `|` envían el texto al grupo, al gremio y a la alianza. Por ejemplo, `/2 hola` envía un mensaje privado al segundo miembro del grupo. Para enviar, el personaje seleccionado debe estar en el juego.
 
 Define las últimas líneas por registro, por ejemplo 50 o 100. Las nuevas desplazan las más antiguas. 0 desactiva este recorte; el límite protector es 2000 líneas por personaje. La vista de todos los personajes también muestra las últimas N líneas, conservando separados sus historiales. Los ajustes se conservan al reiniciar; no se envía ningún comando para borrar el diario del juego.
 

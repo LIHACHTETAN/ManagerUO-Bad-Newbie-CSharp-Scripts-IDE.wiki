@@ -26,7 +26,7 @@ Para mover el libro, arrastra el marco o mantén pulsada la tecla `Alt` mientras
 
 En **Options → BadNewbie → Movimiento y visibilidad**, activa **Close doors behind me** y fija **Close-door delay (ms)** de 0 a 5.000 ms. El cliente realiza un seguimiento de las puertas que abre durante el movimiento y envía la solicitud de cierre después de que el personaje sale del umbral. Espera a que el servidor indique que la puerta está abierta y tiene en cuenta que la hoja abierta puede ocupar otra casilla. Si el personaje se aleja demasiado, puede omitirse el cierre. El retardo predeterminado es de 0 ms.
 
-Para el movimiento mediante scripts, consulta [UO.AutoCloseDoors](ES-UO-Topic-gameplay-settings#uo-autoclosedoors) y [UO.AutoCloseDoorDelayMs](ES-UO-Topic-gameplay-settings#uo-autoclosedoordelayms).
+Para el movimiento mediante scripts, consulta [UO.AutoCloseDoors](ES-UO-Commands-02#entry-api-uo-autoclosedoors) y [UO.AutoCloseDoorDelayMs](ES-UO-Commands-02#entry-api-uo-autoclosedoordelayms).
 
 **Implementación** `Project_Full/src/ClassicUO.Client/Game/UI/Gumps/OptionsGump.cs:3595` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:453` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:604`
 

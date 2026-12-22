@@ -671,7 +671,7 @@ case "calcdir": return new InjectionValue(CalculateDirection(Arg(0), Arg(1), Arg
 void UO.CancelMove();
 ```
 
-MoveOff を介したスクリプトによるさらなる移動の許可を無効にします。
+`UO.MoveOff()` を呼び出し、現在の実行における旧来の `MoveEnabled` フラグを `false` にします。
 
 <a name="uo-cancelmove-引数"></a>
 ### 引数
@@ -686,7 +686,7 @@ void - 戻り値はありません。
 <a name="uo-cancelmove-動作"></a>
 ### 動作
 
-- MoveOff を呼び出し、ランタイム/マネージャーを MoveEnabled=false 状態にします。再び移動可能にするには、MoveOn が必要です。このコマンドは、すでに送信されたステップをロールバックしません。
+- `UO.MoveOff()` を呼び出し、現在の実行における旧来の `MoveEnabled` フラグを `false` にします。 `UO.MoveOn()` はフラグを `true` に戻します。 実行中の `Follow` や経路を停止するには `UO.MoverStop()` を呼び出します。
 
 <a name="uo-cancelmove-単独で実行できる-c-スクリプト"></a>
 ### 単独で実行できる C# スクリプト
@@ -706,22 +706,22 @@ UO.CancelMove();
 ```
 
 <a name="uo-cancelmove-1動きを拒否---直接スクリプト"></a>
-#### 1。動きを拒否 - 直接スクリプト
+#### 1. MoveEnabled を false にする — 直接スクリプト
 
 **引数と実行の流れ：**
 
-- 次のモーション コマンドは、オフになっている解像度を考慮します。
+- `UO.CancelMove()` → `MoveEnabled=false`.
 
 ```csharp
 UO.CancelMove();
 ```
 
 <a name="uo-cancelmove-2再度移動を許可---スクリプト機能"></a>
-#### 2。再度移動を許可 - スクリプト機能
+#### 2. MoveEnabled を元に戻す — スクリプト関数
 
 **引数と実行の流れ：**
 
-- MoveOn は解像度を明示的に復元します。
+- `UO.MoveOn()` はフラグを `true` に戻します。
 
 ```csharp
 return  RunScenario();
@@ -738,7 +738,7 @@ return  RunScenario();
 
 **引数と実行の流れ：**
 
-- 接続の切断は、後続のステップを禁止する条件として使用されます。
+- 実行中の `Follow` や経路を停止するには `UO.MoverStop()` を呼び出します。
 
 ```csharp
 return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
@@ -763,6 +763,7 @@ class ScriptScenario
         if (!(Truth(UO.Connected())))
         {
             UO.CancelMove();
+            UO.MoverStop();
         }
 
         return null;
@@ -941,7 +942,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Dir]`](Runtime-Helpers-3.md#helper-313e2091bc968b14).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Dir]`](JA-Runtime-Helpers-3#helper-313e2091bc968b14).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](JA-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
@@ -1102,7 +1103,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Direction]`](Runtime-Helpers-2.md#helper-28f4310893d7bccc).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Direction]`](JA-Runtime-Helpers-2#helper-28f4310893d7bccc).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](JA-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
@@ -1176,9 +1177,8 @@ int 1 (true) — 次のモードがクライアントによって受け入れら
 - クライアントごとに 1 つのモード Follow: 文字または座標。呼び出しが成功すると、ターゲットとパラメータが再び置き換えられます。チャレンジが失敗しても、前の目標はキャンセルされません。キャラクターをフォローするには、そのキャラクターが ClientViewRange 内のロード済みモバイル リストに既に存在している必要があります。座標点はビューよりも遠い場合があります。
 - キャラクターの近くまで到達すると歩行は停止しますが、モードはオンのままで、ターゲットが遠ざかると動きを再開します。基準点の近くで、X/Y 公差と正確な Z が満たされていれば、タスクは完了します。このコマンドは、起動時にルートの到達可能性が保証されていることを報告しません。
 - Follow()、Follow(0)、MoverStop()、手動のマウス/矢印の移動、新しいスクリプト ルート、または標準クライアントのフォローにより、このモードが停止します。 TerminateAll/Terminate("all") も停止します。まだ実行中のオーナー スクリプトをキャンセルすると、Follow が停止します。
-- V65.0.6 Rev1 以降、`UO.Follow()` と `UO.Follow(0)` は障害物のスナップショットを作成せずに現在の経路を停止します。すでにサーバーへ送信された移動ステップは完了する場合があります。
-- マップやキャラクターが変わった場合、またはキャラクターが死亡した場合、経路は終了します。切断時はスクリプトが開始した経路が一時停止します。再接続後、同じキャラクターとマップでスクリプトが引き続き実行され、より新しい経路が移動を引き継いでいなければ再開できます。ID を指定した追跡では、対象が再び視界に入ることも必要です。接続中に対象を見失うと経路は終了し、続けるには `UO.Follow` を再度呼び出します。グラフィカルクライアントで手動で開始した追跡は切断時に終了します。
-- スクリプトが実行中であれば、IDE を閉じても Follow は継続します。スクリプトが完了した場合、エラーになった場合、または停止された場合、経路は終了します。スクリプトの一時停止中もクライアント側の移動は継続することがあります。移動を止めるには、一時停止前に `UO.Follow(0)` を呼び出します。
+- マップやキャラクターの変更、またはプレイヤーの死亡で、どちらのモードも終了します。切断中は、スクリプトが開始した `Follow` が一時停止します。同じマップに同じ生存中のキャラクターで復帰し、元のスクリプトが実行中で、そのタスクが移動の制御を維持していれば再開できます。再ログイン後、未読み込みの対象を ID で約 250 ミリ秒ごとに、最長 5 秒間確認します。読み込まれた対象が視界の範囲内にいる場合に再開します。接続中に対象が消えた場合は、もう一度 `Follow` を呼び出します。
+- 開始元のスクリプトが正常終了するかキャンセルされると、その `Follow` は停止します。IDE を閉じたりスクリプトを一時停止したりしても、移動が続く場合があります。一時停止前に移動を止めるには `UO.Follow(0)` を呼び出します。
 - パスファインダーは、ゲーム ストリーム上のチャンク単位でパスを計算します。不完全な検索は再開されません。 mobile の場合、通常のルート更新は 500 ミリ秒に制限されます。アプローチなしでルートが失敗または終了した後、最初の 3 回の再試行遅延は 1000 ミリ秒、次に 2000、4000 ミリ秒、最大 5000 ミリ秒になります。バウンスカウンターは、X/Y/Z プレイヤーまたはターゲットが変わるとリセットされます。ターゲットを変更すると、待機時間を最大 500 ミリ秒短縮できます。使用可能な mobile ターゲットの繰り返し回数に一般的な制限はありません。モードは移動せずにアクティブのままにすることができるため、経過時間を設定するか、明示的に停止します。パスが完全に失敗すると、調整タスクは終了します。
 - 距離/時間フィールド: 距離 — ターゲットまでの現在の距離 (セル単位) max(abs(dx),abs(dy));高さ — ワールド単位での絶対差 Z;経過 - この Follow が受け入れられてからのミリ秒。距離 > 12 は 12 セルよりも遠くに移動し、経過 >= 30000 - 30 秒後に停止します。 Follow が繰り返し成功すると、カウントダウンが再び始まります。
 - キャラクターの状態: self.hp / self.mana / self.stam - 現在の値。 self.hppercent / self.manapercent / self.stampercent - 対応する最大値からのパーセンテージ 0..100。未知の最大値 (<=0) は未知の値を意味します。つまり、この特性の条件は、架空の 0 を受け取るのではなく、トリガーされません。
@@ -1188,7 +1188,7 @@ int 1 (true) — 次のモードがクライアントによって受け入れら
 - 呼び出されると、数値しきい値を含む条件のコピーがキャプチャされます。ソース配列/変数を変更してもモードは更新されません。新しいアレイで Follow を繰り返します。キャンセルされたモードは、条件が満たされなくなっても再開されません。
 - 条件は、移動中と、キャラクターがターゲットの近くに立っているときの両方でチェックされます。最大 64 要素の通常のリストが 1 ゲーム フレームでチェックされ、次のチェックは 250 ミリ秒後以降に行われます。より大きなリスト - フレームあたり 64 要素、その後一時停止 250 ミリ秒。経過フィールドは、チェック/フレームの継続時間のしきい値よりも遅く停止する場合があります。これは正確なタイマーではありません。
 - リスト全体の最初のチェックが完了するまで、新しいルートは開始されません。条件がすでに満たされている場合、Follow は受け入れられたリクエストに対して 1 を返し、最初のステップを行わずに更新で停止します。前の動作からのステップのパケットがすでに送信されている可能性があります。
-- 新しい条件では、ターゲット/プレイヤー/カード/リンクの喪失、プレイヤーの死亡、オーナーのキャンセル、Terminateすべておよび手動/その他の移動などの強制停止理由は無効になりません。スクリプト コードはゲーム スレッドでは実行されません。リストされたローカル値のみがチェックされます。
+- 新しい条件では、ターゲット/プレイヤー/マップの喪失、プレイヤーの死亡、オーナーのキャンセル、Terminateすべておよび手動/その他の移動などの強制停止理由は無効になりません。スクリプト コードはゲーム スレッドでは実行されません。リストされたローカル値のみがチェックされます。
 - 座標形式: Follow(x,y,z, distance,running) および Follow(x,y,z, distance,running,stopConditions)。最初の 5 つの引数は必須です。 Follow(x,y,z) は座標の短縮形ではありません。3 つの引数は依然としてターゲット、距離、ランニングを意味します。
 - 座標モードでは、条件内の距離はポイントまでの残りの X/Y 距離を意味し、高さはその Z からの絶対差を意味します。時間が経過すると、すべての self.* は通常どおりに動作します。 target.* フィールドは無効です。ポイントには HP、本文、またはステータスがありません。これらを渡そうとすると、古いモードが置き換えられるまでスクリプト エラーが発生します。
 - 条件は、最初のルートの前、計算中、およびキャラクターの移動中にチェックされます。何らかの条件がトリガーされると、タスクが削除され、それに属するパスがキャンセルされます。大きなリストの頻度と処理は、文字を追跡する場合と同じです。すでにサーバーに送信されたステップは完了する可能性があります。
@@ -1634,7 +1634,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7.md#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](JA-Runtime-Helpers-7#helper-7919b7b812b312c4).
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
 
@@ -1660,7 +1660,7 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7.md#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](JA-Runtime-Helpers-7#helper-7919b7b812b312c4).
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
 
@@ -1686,7 +1686,7 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7.md#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](JA-Runtime-Helpers-7#helper-7919b7b812b312c4).
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
 
@@ -1712,7 +1712,7 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7.md#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](JA-Runtime-Helpers-7#helper-7919b7b812b312c4).
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
 
@@ -1738,7 +1738,7 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-F.md#helper-ffb51c852a49da33).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](JA-Runtime-Helpers-F#helper-ffb51c852a49da33).
 - [`InjectionScript.Runtime.FollowStopCondition.Parse`](JA-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[3])`.
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](JA-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
@@ -1770,7 +1770,7 @@ values =>
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-E.md#helper-eca321d6e19568f7).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](JA-Runtime-Helpers-E#helper-eca321d6e19568f7).
 - [`InjectionScript.Runtime.FollowStopCondition.Parse`](JA-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
 - [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](JA-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[4])`.
@@ -1805,7 +1805,7 @@ values =>
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-E.md#helper-eca321d6e19568f7).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](JA-Runtime-Helpers-E#helper-eca321d6e19568f7).
 - [`InjectionScript.Runtime.FollowStopCondition.Parse`](JA-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
 - [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](JA-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[4])`.
@@ -2172,7 +2172,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDirection]`](Runtime-Helpers-E.md#helper-e83f04da6df95964).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDirection]`](JA-Runtime-Helpers-E#helper-e83f04da6df95964).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](JA-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
@@ -2530,13 +2530,6 @@ class ScriptScenario
 }
 ```
 
-<a name="uo-getpatharray3d-execution"></a>
-### エンジン内の実行
-
-- [`CompactGetPathArray3D`](JA-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3). 経路検索の引数を内部値へ変換します。`deniedSteps` が指定された場合は配列を検証し、探索へ渡します。
-- [`ReadDeniedPathSteps`](JA-Runtime-Helpers-F#helper-denied-path-steps). 方向付きの移動を重複のない集合に変換します。各移動は開始位置と隣接マスを結びます。形式や座標が無効なら例外を返します。
-- [`BuildPortablePath`](JA-Runtime-Helpers-B#helper-be0df3cfc7b5aefb). 座標、マップ、距離を確認します。除外マス、物体、方向付き移動を考慮し、進める手順から経路を作ります。必要に応じてゲームスレッドで確認を分割します。
-
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-getpatharray3d-コマンドの実装"></a>
 ### コマンドの実装
@@ -2551,7 +2544,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `dynamic` / `Array`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](JA-Runtime-Helpers-3#helper-3745760ae2b1009d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](JA-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -2570,7 +2563,7 @@ values => CompactGetPathArray3D(values)
 **結果:** `dynamic` / `Array`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](JA-Runtime-Helpers-3#helper-3745760ae2b1009d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](JA-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -2589,7 +2582,7 @@ values => CompactGetPathArray3D(values)
 **結果:** `dynamic` / `Array`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](JA-Runtime-Helpers-3#helper-3745760ae2b1009d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](JA-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -2608,7 +2601,7 @@ values => CompactGetPathArray3D(values)
 **結果:** `dynamic` / `Array`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](JA-Runtime-Helpers-3#helper-3745760ae2b1009d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](JA-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -2627,7 +2620,7 @@ values => CompactGetPathArray3D(values)
 **結果:** `dynamic` / `Array`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](JA-Runtime-Helpers-3#helper-3745760ae2b1009d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](JA-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -2646,7 +2639,7 @@ values => CompactGetPathArray3D(values)
 **結果:** `dynamic` / `Array`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](JA-Runtime-Helpers-3#helper-3745760ae2b1009d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](JA-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -2665,25 +2658,7 @@ values => CompactGetPathArray3D(values)
 **結果:** `dynamic` / `Array`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](JA-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
-
-呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
-
-内部実装のコードです。単独のスクリプトとして実行できません。
-
-```csharp INTERNALIMPLEMENTATION
-values => CompactGetPathArray3D(values)
-```
-
-#### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps, maxDistance, avoidMobiles, avoidStatics, allowDoors, allowDiagonal, deniedSteps)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
-
-**引数:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any), `maxDistance` (Any), `avoidMobiles` (Any), `avoidStatics` (Any), `allowDoors` (Any), `allowDiagonal` (Any), `deniedSteps` (Any)
-
-**結果:** `dynamic` / `Array`.
-
-**呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](JA-Runtime-Helpers-3#helper-3745760ae2b1009d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](JA-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -4375,6 +4350,8 @@ public void MoveOn() => bridge.EnableMove(true);
 
 [内部関数の役割とソースコード](JA-Runtime-Movement-Internals#script-move)
 
+[コマンドと補助関数のソースコード](JA-Runtime-Rev3-MoveXY)
+
 [Українська](UO-Topic-movement#uo-movexy) · [Русский](RU-UO-Topic-movement#uo-movexy) · [English](EN-UO-Topic-movement#uo-movexy) · [Deutsch](DE-UO-Topic-movement#uo-movexy) · [Français](FR-UO-Topic-movement#uo-movexy) · [Italiano](IT-UO-Topic-movement#uo-movexy) · [Español](ES-UO-Topic-movement#uo-movexy) · [繁體中文](ZH-TW-UO-Topic-movement#uo-movexy) · [日本語](JA-UO-Topic-movement#uo-movexy) · [한국어](KO-UO-Topic-movement#uo-movexy)
 
 <a name="uo-movexy-c-のシグネチャ"></a>
@@ -4814,7 +4791,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](JA-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](JA-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -4833,7 +4810,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](JA-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](JA-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -4852,7 +4829,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](JA-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](JA-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -4871,7 +4848,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](JA-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](JA-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -4890,7 +4867,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](JA-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](JA-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。
@@ -5206,7 +5183,7 @@ C# は大文字と小文字を区別します。正確な UO 名を使用して�
 **結果:** `int` / `Integer`.
 
 **呼び出し時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Moving]`](Runtime-Helpers-F.md#helper-f340681abf4115e4).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Moving]`](JA-Runtime-Helpers-F#helper-f340681abf4115e4).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](JA-Runtime-Helpers-F#helper-f441b7694ce5c2a7): `bridge.IsMoving()`.
 
 呼び出し時には保存済みのハンドラー delegate を実行します。登録メソッドは API の構築時にこの delegate を作成します。

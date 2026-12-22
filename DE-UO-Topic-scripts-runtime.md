@@ -972,10 +972,12 @@ Es gibt keine Parameter.
 <a name="uo-getpausescriptondisconnectstatus-rückgabewert"></a>
 ### Rückgabewert
 
+
 1 bedeutet: Die Trennungs-Pausenrichtlinie des aktuellen Eigentümers ist aktiv; 0 bedeutet: inaktiv.
 
 <a name="uo-getpausescriptondisconnectstatus-verhalten"></a>
 ### Verhalten
+
 
 - Liest dasselbe lokale Ausführungsflag wie UO.PauseScriptsOnDisconnect(). Es beschreibt das Verhalten bei Verbindungsabbruch, nicht den aktuellen Pausenzustand oder ein GUI-Flag. Das Lesen pausiert oder startet nichts.
 
@@ -2090,7 +2092,7 @@ C# unterscheidet Groß- und Kleinschreibung. Verwenden Sie den genauen UO-Namen.
 **Ergebnis:** `int` / `Integer`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](Runtime-Helpers-E.md#helper-e1a8f663e10dc80e).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](DE-Runtime-Helpers-E#helper-e1a8f663e10dc80e).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](DE-Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -2109,7 +2111,7 @@ values => new InjectionValue(CompactLaunch(values))
 **Ergebnis:** `int` / `Integer`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](Runtime-Helpers-E.md#helper-e1a8f663e10dc80e).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](DE-Runtime-Helpers-E#helper-e1a8f663e10dc80e).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](DE-Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -2128,7 +2130,7 @@ values => new InjectionValue(CompactLaunch(values))
 **Ergebnis:** `int` / `Integer`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](Runtime-Helpers-E.md#helper-e1a8f663e10dc80e).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](DE-Runtime-Helpers-E#helper-e1a8f663e10dc80e).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](DE-Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -2147,7 +2149,7 @@ values => new InjectionValue(CompactLaunch(values))
 **Ergebnis:** `int` / `Integer`.
 
 **Beim Aufruf:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](Runtime-Helpers-E.md#helper-e1a8f663e10dc80e).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](DE-Runtime-Helpers-E#helper-e1a8f663e10dc80e).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](DE-Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
 
 Der Aufruf führt den gespeicherten Handler-Delegate aus. Die Registrierungsmethode erzeugt ihn beim Aufbau der API.
@@ -3027,6 +3029,7 @@ void – kein Wert. Rufen Sie eine separate Leitung an; Der Abschluss bestätigt
 
 <a name="uo-setpausescriptondisconnectstatus-verhalten"></a>
 ### Verhalten
+
 
 - Numerischer Kompatibilitätsalias von UO.PauseScriptsOnDisconnect: 0 deaktiviert die Richtlinie, eine ganze Zahl ungleich 0 aktiviert sie für diese Ausführung. GUI-Einstellungen, Standardwerte anderer Läufe und andere Eigentümer bleiben unverändert.
 - Dies steuert das Verhalten bei Verbindungsabbruch und ist kein manueller Pause/Fortsetzen-Befehl. Verbindungsstatus und aktuellen Pausenzustand getrennt abfragen.

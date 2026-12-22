@@ -6,8 +6,9 @@
 
 [1](JA-UO-Topic-gameplay-settings) · [2](JA-UO-Topic-gameplay-settings-Part-2) · [3](JA-UO-Topic-gameplay-settings-Part-3)
 
-- [UO.AutoloadFile](#uo-autoloadfile) — 起動ファイルの選択.
-- [UO.KeepGumpOpen](#uo-keepgumpopen) — ゲームウィンドウの表示維持.- [UO.CommandPrefix](#uo-commandprefix) — チャットコマンドの接頭辞.
+- [UO.AutoloadFile](JA-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) — 起動ファイルの選択.
+- [UO.KeepGumpOpen](JA-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) — ゲームウィンドウの表示維持.
+- [UO.CommandPrefix](JA-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) — チャットコマンドの接頭辞.
 
 ---
 

@@ -3512,7 +3512,7 @@ The result of the command is a numeric flag: 1 means a fulfilled condition, 0 me
 <a name="uo-waitforclienttargetresponse-behavior"></a>
 ### Behavior
 
-- The wait occurs in the script thread at intervals of up to 25 ms and is interrupted by stopping the script.
+- The native engine resumes the wait when the target state changes. Stopping the script interrupts the wait.
 - Without the previous ClientRequest* the new selection does not start.
 
 <a name="uo-waitforclienttargetresponse-standalone-c-scripts"></a>
@@ -3692,7 +3692,7 @@ The result of the command is a numeric flag: 1 means a fulfilled condition, 0 me
 <a name="uo-waitfortarget-behavior"></a>
 ### Behavior
 
-- The check is performed with pauses of up to 25 ms in the script thread and can be interrupted by stopping it.
+- The native engine resumes the wait when the target state changes. Stopping the script interrupts the wait.
 - The method itself does not create a crosshair or select a target.
 
 <a name="uo-waitfortarget-standalone-c-scripts"></a>
@@ -3952,7 +3952,7 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](EN-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](EN-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -3979,7 +3979,7 @@ values =>
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](EN-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](EN-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -4006,7 +4006,7 @@ values =>
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](EN-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](EN-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -4033,7 +4033,7 @@ values =>
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](EN-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](EN-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -4060,7 +4060,7 @@ values =>
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](EN-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](EN-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -4087,7 +4087,7 @@ values =>
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](EN-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](EN-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -4114,7 +4114,7 @@ values =>
 **Result:** `void` / `Unit`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](Runtime-Helpers-F.md#helper-fa7cd2e63ae3843c).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [WaitTarget]`](EN-Runtime-Helpers-F#helper-fa7cd2e63ae3843c).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactWaitTarget`](EN-Runtime-Helpers-F#helper-ff030e1413b18c29): `CompactWaitTarget(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.

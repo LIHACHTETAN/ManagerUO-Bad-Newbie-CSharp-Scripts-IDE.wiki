@@ -2,6 +2,8 @@
 
 # UO.Hide
 
+[Implementierung des Einstiegspunkts](DE-Runtime-Entry-Points#entry-uo-hide)
+
 ## C#-Signaturen
 
 ```csharp

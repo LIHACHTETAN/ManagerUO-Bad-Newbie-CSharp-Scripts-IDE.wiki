@@ -4,11 +4,11 @@
 
 [UO.Follow](FR-UO-Topic-movement#uo-follow) · [UO.FollowState](FR-API-UO-FollowState) · [UO.MoveXY](FR-UO-Topic-movement#uo-movexy) · [UO.MoveXYZ](FR-UO-Topic-movement#uo-movexyz) · [UO.moveHiddenObstacleRadius](FR-API-UO-moveHiddenObstacleRadius)
 
-- [ClassicUOInjectionApiBridge.Follow / FollowPoint](#follow-request) · [NativeFollowController.GetState](#follow-state)
-- [Pathfinder.WalkTo](#search-route) · [Pathfinder.OpenNeighbours](#search-neighbours) · [Pathfinder.GetClosedNode](#closed-node)
-- [Pathfinder.IssueAutoStep](#issue-step) · [PlayerMobile.WalkCore](#queue-step) · [Pathfinder.RecordStepDispatch](#record-dispatch)
-- [Pathfinder.WalkAcknowledgementExpired](#wait-acknowledgement) · [Pathfinder.RecoverOverdueStep](#recover-unsent-step)
-- [Pathfinder.CreateHiddenRecovery](#hidden-obstacle) · [Pathfinder.GetHiddenRecoveryRadius](#hidden-radius)
+- [ClassicUOInjectionApiBridge.Follow / FollowPoint](FR-Runtime-Movement-Internals#follow-request) · [NativeFollowController.GetState](FR-Runtime-Movement-Internals#follow-state)
+- [Pathfinder.WalkTo](FR-Runtime-Movement-Internals#search-route) · [Pathfinder.OpenNeighbours](FR-Runtime-Movement-Internals#search-neighbours) · [Pathfinder.GetClosedNode](FR-Runtime-Movement-Internals#closed-node)
+- [Pathfinder.IssueAutoStep](FR-Runtime-Movement-Internals#issue-step) · [PlayerMobile.WalkCore](FR-Runtime-Movement-Internals#queue-step) · [Pathfinder.RecordStepDispatch](FR-Runtime-Movement-Internals#record-dispatch)
+- [Pathfinder.WalkAcknowledgementExpired](FR-Runtime-Movement-Internals#wait-acknowledgement) · [Pathfinder.RecoverOverdueStep](FR-Runtime-Movement-Internals#recover-unsent-step)
+- [Pathfinder.CreateHiddenRecovery](FR-Runtime-Movement-Internals#hidden-obstacle) · [Pathfinder.GetHiddenRecoveryRadius](FR-Runtime-Movement-Internals#hidden-radius)
 
 Les scripts appellent les commandes UO publiques. Le code interne du moteur figure ci-dessous.
 
@@ -18,7 +18,7 @@ Les scripts appellent les commandes UO publiques. Le code interne du moteur figu
 
 UO.Follow lance un trajet en arrière-plan. UO.MoveXY et UO.MoveXYZ attendent le résultat de leur demande. L’acceptation de la demande ne confirme pas l’arrivée.
 
-[Pathfinder.WalkFollowTo](#follow-path) · [NativeFollowController.GetState](#follow-state)
+[Pathfinder.WalkFollowTo](FR-Runtime-Movement-Internals#follow-path) · [NativeFollowController.GetState](FR-Runtime-Movement-Internals#follow-state)
 
 `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1779`
 
@@ -50,7 +50,7 @@ public int FollowPoint(int x, int y, int? z, int distance, bool running, FollowS
 
 GetState vérifie le propriétaire, la carte et le trajet. 0 indique l’absence de trajet actif pour cette exécution. 1 couvre la recherche, le déplacement, l’attente de confirmation et la reprise après reconnexion. 2 indique un détour autour d’un obstacle invisible. À 0, vérifiez X/Y/Z et les tolérances pour confirmer l’arrivée.
 
-[BadNewbieInjectionManager.GetFollowState](#follow-manager)
+[BadNewbieInjectionManager.GetFollowState](FR-Runtime-Movement-Internals#follow-manager)
 
 `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1777`
 
@@ -63,7 +63,7 @@ public int FollowState() => Invoke(() => _manager.IsRuntimeEnabled
 
 ## BadNewbieInjectionManager.GetFollowState
 
-[NativeFollowController.GetState](#follow-state)
+[NativeFollowController.GetState](FR-Runtime-Movement-Internals#follow-state)
 
 `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:407`
 
@@ -76,7 +76,7 @@ internal int GetFollowState(InjectionRuntimeState scriptState, CancellationToken
 
 ## NativeFollowController.GetState
 
-[Pathfinder.RecoverOverdueStep](#recover-unsent-step) · [Pathfinder.CreateHiddenRecovery](#hidden-obstacle)
+[Pathfinder.RecoverOverdueStep](FR-Runtime-Movement-Internals#recover-unsent-step) · [Pathfinder.CreateHiddenRecovery](FR-Runtime-Movement-Internals#hidden-obstacle)
 
 `Project_Full/src/ClassicUO.Client/Game/Managers/NativeFollowController.cs:64`
 
@@ -106,7 +106,7 @@ internal int GetState(InjectionRuntimeState scriptState, CancellationToken owner
 
 ## ClassicUOInjectionApiBridge.MoveTo
 
-[Pathfinder.WalkTo](#search-route) · [Pathfinder.RecoverOverdueStep](#recover-unsent-step)
+[Pathfinder.WalkTo](FR-Runtime-Movement-Internals#search-route) · [Pathfinder.RecoverOverdueStep](FR-Runtime-Movement-Internals#recover-unsent-step)
 
 `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1798`
 
@@ -157,7 +157,7 @@ public int MoveTo(int x, int y, int z, int accuracy, bool running, int staminaTh
 
 ## Pathfinder.WalkFollowTo
 
-[Pathfinder.WalkTo](#search-route)
+[Pathfinder.WalkTo](FR-Runtime-Movement-Internals#search-route)
 
 `Project_Full/src/ClassicUO.Client/Game/Pathfinder.cs:2060`
 
@@ -192,7 +192,7 @@ internal bool WalkFollowTo(int x, int y, int z, int distance, bool running, int 
 
 WalkTo reçoit les coordonnées, les tolérances horizontale et verticale et les options de déplacement. OpenNeighbours place les voisins franchissables dans la file de recherche. GetClosedNode renvoie une référence en lecture seule vers un nœud fermé.
 
-[Pathfinder.OpenNeighbours](#search-neighbours) · [Pathfinder.GetClosedNode](#closed-node) · [Pathfinder.IssueAutoStep](#issue-step)
+[Pathfinder.OpenNeighbours](FR-Runtime-Movement-Internals#search-neighbours) · [Pathfinder.GetClosedNode](FR-Runtime-Movement-Internals#closed-node) · [Pathfinder.IssueAutoStep](FR-Runtime-Movement-Internals#issue-step)
 
 `Project_Full/src/ClassicUO.Client/Game/Pathfinder.cs:1248`
 
@@ -318,7 +318,7 @@ public bool WalkTo(int x, int y, int z, int distance, bool? running = null,
 
 ## Pathfinder.OpenNeighbours
 
-[Pathfinder.GetClosedNode](#closed-node)
+[Pathfinder.GetClosedNode](FR-Runtime-Movement-Internals#closed-node)
 
 `Project_Full/src/ClassicUO.Client/Game/Pathfinder.cs:991`
 
@@ -354,7 +354,7 @@ private void OpenNeighbours(PathStep point)
 
 ## Pathfinder.GetClosedNode
 
-[Pathfinder.OpenNeighbours](#search-neighbours)
+[Pathfinder.OpenNeighbours](FR-Runtime-Movement-Internals#search-neighbours)
 
 `Project_Full/src/ClassicUO.Client/Game/Pathfinder.cs:1059`
 
@@ -369,7 +369,7 @@ private ref readonly ClosedNode GetClosedNode(int index)
 
 IssueAutoStep passe la direction et le mode course à WalkCore. Pour une route surveillée, le pas prédit est enregistré après la mise en file du paquet sortant. RecordStepDispatch actualise les minuteries selon ce résultat.
 
-[PlayerMobile.WalkCore](#queue-step)
+[PlayerMobile.WalkCore](FR-Runtime-Movement-Internals#queue-step)
 
 `Project_Full/src/ClassicUO.Client/Game/Pathfinder.cs:2725`
 
@@ -397,7 +397,7 @@ private bool IssueAutoStep(Direction direction, bool exactHiddenStep)
 
 ## PlayerMobile.WalkCore
 
-[Pathfinder.RecordStepDispatch](#record-dispatch) · [Pathfinder.WalkAcknowledgementExpired](#wait-acknowledgement)
+[Pathfinder.RecordStepDispatch](FR-Runtime-Movement-Internals#record-dispatch) · [Pathfinder.WalkAcknowledgementExpired](FR-Runtime-Movement-Internals#wait-acknowledgement)
 
 `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:982`
 
@@ -608,7 +608,7 @@ private bool WalkCore(Direction direction, bool run, bool forcePacket, bool allo
 
 ## Pathfinder.RecordStepDispatch
 
-[Pathfinder.RecoverOverdueStep](#recover-unsent-step)
+[Pathfinder.RecoverOverdueStep](FR-Runtime-Movement-Internals#recover-unsent-step)
 
 `Project_Full/src/ClassicUO.Client/Game/Pathfinder.cs:2498`
 
@@ -628,7 +628,7 @@ internal void RecordStepDispatch(bool dispatched)
 
 WalkAcknowledgementExpired vérifie l’ancienneté du premier pas non confirmé. Après un refus, le trajet peut attendre avant de réessayer ou commencer un détour.
 
-[PlayerMobile.WalkCore](#queue-step)
+[PlayerMobile.WalkCore](FR-Runtime-Movement-Internals#queue-step)
 
 `Project_Full/src/ClassicUO.Client/Game/Pathfinder.cs:2486`
 
@@ -652,7 +652,7 @@ private bool WalkAcknowledgementExpired()
 
 RecoverOverdueStep mesure 2 000 ms de disponibilité du pas sans mise en file du paquet. La recherche, une confirmation en attente, la paralysie, le manque d’endurance et les autres conditions réinitialisent ce délai. true indique une tentative de recalcul, même en cas d’échec.
 
-[Pathfinder.WalkTo](#search-route) · [Pathfinder.IssueAutoStep](#issue-step)
+[Pathfinder.WalkTo](FR-Runtime-Movement-Internals#search-route) · [Pathfinder.IssueAutoStep](FR-Runtime-Movement-Internals#issue-step)
 
 `Project_Full/src/ClassicUO.Client/Game/Pathfinder.cs:2514`
 
@@ -693,7 +693,7 @@ internal bool RecoverOverdueStep(long now)
 
 CreateHiddenRecovery part de l’origine du pas refusé. GetHiddenRecoveryRadius reçoit ses X/Y et renvoie le rayon effectif borné par la carte. UO.moveHiddenObstacleRadius lit le réglage sans argument ou le modifie pour l’exécution en cours avec un nombre positif de cases. Sa valeur initiale est 10.
 
-[Pathfinder.GetHiddenRecoveryRadius](#hidden-radius)
+[Pathfinder.GetHiddenRecoveryRadius](FR-Runtime-Movement-Internals#hidden-radius)
 
 `Project_Full/src/ClassicUO.Client/Game/Pathfinder.cs:1760`
 
@@ -711,7 +711,7 @@ private HiddenObstacleRecovery CreateHiddenRecovery(in StepInfo step, sbyte orig
 
 ## InjectionApiUO.Register · UO.moveHiddenObstacleRadius
 
-[Pathfinder.GetHiddenRecoveryRadius](#hidden-radius)
+[Pathfinder.GetHiddenRecoveryRadius](FR-Runtime-Movement-Internals#hidden-radius)
 
 `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:856`
 
@@ -737,7 +737,7 @@ metadata.Add(new NativeSubrutineDefinition("UO.moveHiddenObstacleRadius", 1,
 
 ## Pathfinder.GetHiddenRecoveryRadius
 
-[InjectionApiUO.Register · UO.moveHiddenObstacleRadius](#radius-setting)
+[InjectionApiUO.Register · UO.moveHiddenObstacleRadius](FR-Runtime-Movement-Internals#radius-setting)
 
 `Project_Full/src/ClassicUO.Client/Game/Pathfinder.cs:1806`
 

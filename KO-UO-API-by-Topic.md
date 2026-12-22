@@ -12,14 +12,14 @@
 
 <!-- UO-TOPIC-NAV -->
 
-- [캐릭터, 장비 및 생물](#uo-task-character)
-- [아이템, 보관함 및 거래](#uo-task-items)
-- [이동, 지도 및 게임 세계](#uo-task-movement)
-- [대상 지정, 전투 및 마법](#uo-task-targeting)
-- [대화와 저널](#uo-task-journal)
-- [클라이언트 화면과 조작](#uo-task-client-ui)
-- [세션, 프로필 및 스크립트](#uo-task-client-connection)
-- [데이터, 연동 및 진단](#uo-task-http)
+- [캐릭터, 장비 및 생물](KO-UO-API-by-Topic#uo-task-character)
+- [아이템, 보관함 및 거래](KO-UO-API-by-Topic#uo-task-items)
+- [이동, 지도 및 게임 세계](KO-UO-API-by-Topic#uo-task-movement)
+- [대상 지정, 전투 및 마법](KO-UO-API-by-Topic#uo-task-targeting)
+- [대화와 저널](KO-UO-API-by-Topic#uo-task-journal)
+- [클라이언트 화면과 조작](KO-UO-API-by-Topic#uo-task-client-ui)
+- [세션, 프로필 및 스크립트](KO-UO-API-by-Topic#uo-task-client-connection)
+- [데이터, 연동 및 진단](KO-UO-API-by-Topic#uo-task-http)
 
 <a name="uo-task-character"></a>
 
@@ -64,7 +64,7 @@
 | [Targeting](KO-UO-Topic-targeting) | 대상 커서 및 사전 설정된 응답을 사용한 수동 응답 WaitTarget. 예상 목표를 설정하는 것과 작업을 수행하는 것은 별개의 작업입니다. |
 | [전투](KO-UO-Topic-combat) | 공격, 전투 모드, 무기 능력 및 붕대 치유. 클라이언트의 요청과 서버가 취하는 조치는 다릅니다. |
 | [마법](KO-UO-Topic-magic) | 마법을 이용한 주문, 능력 및 움직임. 타겟 액션을 위해서는 타겟을 미리 설정하고 적용 조건을 확인하세요. |
-| [퀘스트와 미덕](KO-UO-Topic-quests-virtues) | 퀘스트와 미덕에 대한 일반 고객 요청입니다. Age of Power 서버 임무는 Wiki의 별도 섹션에 설명되어 있습니다. |
+
 
 <a name="uo-task-journal"></a>
 

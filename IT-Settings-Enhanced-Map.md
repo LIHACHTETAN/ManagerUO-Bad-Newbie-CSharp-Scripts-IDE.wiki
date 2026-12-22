@@ -72,7 +72,7 @@ var characterY = UO.GetY("self");
 UO.Print($"X={characterX}; Y={characterY}");
 ```
 
-UO.GetX · UO.GetY · [C# Scripts IDE](IT-CSharp-IDE)
+[UO.GetX](IT-UO-Commands-15#entry-api-uo-getx) · [UO.GetY](IT-UO-Commands-15#entry-api-uo-gety) · [C# Scripts IDE](IT-CSharp-IDE)
 
 ## Controlli della mappa Manager
 

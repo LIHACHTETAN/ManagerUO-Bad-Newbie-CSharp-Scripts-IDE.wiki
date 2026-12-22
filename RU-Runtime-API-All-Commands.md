@@ -781,7 +781,8 @@
 - [UO.ViewRange](RU-UO-Topic-gameplay-settings#uo-viewrange) — запрошенная дальность видимости.
 - [UO.IgnoreDistanceCheck](RU-UO-Topic-gameplay-settings#uo-ignoredistancecheck) — пропуск локальной проверки расстояния.
 - [UO.IgnoreStaminaCheck](RU-UO-Topic-gameplay-settings#uo-ignorestaminacheck) — пропуск локального порога выносливости.
-- [UO.KeepGumpOpen](RU-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) — удержание игрового окна открытым.- [UO.CommandPrefix](RU-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) — префикс команд чата.
+- [UO.KeepGumpOpen](RU-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) — удержание игрового окна открытым.
+- [UO.CommandPrefix](RU-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) — префикс команд чата.
 - [UO.PauseScriptsOnDisconnect](RU-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) — пауза после потери соединения.
 - [UO.SingleProcedureExecution](RU-UO-Topic-gameplay-settings#uo-singleprocedureexecution) — допуск одной процедуры.
 - [UO.SingleProcedurePerFile](RU-UO-Topic-gameplay-settings#uo-singleprocedureperfile) — последовательные процедуры одного файла.

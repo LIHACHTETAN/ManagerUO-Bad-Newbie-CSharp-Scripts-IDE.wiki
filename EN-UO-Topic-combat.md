@@ -560,7 +560,7 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](EN-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](EN-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -579,7 +579,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](EN-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](EN-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -598,7 +598,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](EN-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](EN-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -617,7 +617,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](EN-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](EN-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -636,7 +636,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](EN-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](EN-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -655,7 +655,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](EN-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](EN-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -674,7 +674,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](EN-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](EN-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -693,7 +693,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](EN-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](EN-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -712,7 +712,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](EN-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](EN-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -1046,7 +1046,7 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [ClearClassMask]`](Runtime-Helpers-B.md#helper-b0630efda832f0ad).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [ClearClassMask]`](EN-Runtime-Helpers-B#helper-b0630efda832f0ad).
 - [`InjectionScript.Runtime.InjectionApiUO.ClearClassMask`](EN-Runtime-Helpers-0#helper-05e4c63b67c51d20): `ClearClassMask(null)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -1065,7 +1065,7 @@ args => new InjectionValue(ClearClassMask(null))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [ClearClassMask]`](Runtime-Helpers-4.md#helper-40c20bfd791b7655).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [ClearClassMask]`](EN-Runtime-Helpers-4#helper-40c20bfd791b7655).
 - [`InjectionScript.Runtime.InjectionApiUO.ClearClassMask`](EN-Runtime-Helpers-0#helper-05e4c63b67c51d20): `ClearClassMask(ReadClassName(args[0]))`.
 - [`InjectionScript.Runtime.InjectionApiUO.ReadClassName`](EN-Runtime-Helpers-F#helper-f745a2499208f808): `ReadClassName(args[0])`.
 
@@ -2207,7 +2207,7 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [SetClassMask]`](Runtime-Helpers-3.md#helper-301bc1ded0b9d173).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [SetClassMask]`](EN-Runtime-Helpers-3#helper-301bc1ded0b9d173).
 - [`InjectionScript.Runtime.InjectionApiUO.SetClassMask`](EN-Runtime-Helpers-3#helper-3d406969f53fec95): `SetClassMask(args)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -2226,7 +2226,7 @@ args => new InjectionValue(SetClassMask(args))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [SetClassMask]`](Runtime-Helpers-3.md#helper-301bc1ded0b9d173).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [SetClassMask]`](EN-Runtime-Helpers-3#helper-301bc1ded0b9d173).
 - [`InjectionScript.Runtime.InjectionApiUO.SetClassMask`](EN-Runtime-Helpers-3#helper-3d406969f53fec95): `SetClassMask(args)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.

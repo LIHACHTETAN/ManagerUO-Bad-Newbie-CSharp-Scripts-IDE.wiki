@@ -2,6 +2,8 @@
 
 # UO.Hide
 
+[Implementazione del punto di ingresso](IT-Runtime-Entry-Points#entry-uo-hide)
+
 ## Firme C#
 
 ```csharp

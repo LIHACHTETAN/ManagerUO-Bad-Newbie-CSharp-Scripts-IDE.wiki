@@ -26,7 +26,7 @@
 
 **Options → BadNewbie → 이동 및 가시성**에서 **Close doors behind me**를 켜고 **Close-door delay (ms)**를 0~5,000밀리초로 설정합니다. 클라이언트는 이동 중에 직접 연 문을 추적하고 캐릭터가 문간을 벗어나면 닫기 요청을 보냅니다. 서버가 문이 열린 상태를 알려 줄 때까지 기다리며 열린 문짝이 다른 칸으로 이동하는 경우도 반영합니다. 캐릭터가 너무 멀리 이동하면 닫기가 생략될 수 있습니다. 기본 지연 시간은 0밀리초입니다.
 
-스크립트로 이동할 때는 [UO.AutoCloseDoors](KO-UO-Topic-gameplay-settings#uo-autoclosedoors)와 [UO.AutoCloseDoorDelayMs](KO-UO-Topic-gameplay-settings#uo-autoclosedoordelayms)를 참고하세요.
+스크립트로 이동할 때는 [UO.AutoCloseDoors](KO-UO-Commands-02#entry-api-uo-autoclosedoors)와 [UO.AutoCloseDoorDelayMs](KO-UO-Commands-02#entry-api-uo-autoclosedoordelayms)를 참고하세요.
 
 **구현** `Project_Full/src/ClassicUO.Client/Game/UI/Gumps/OptionsGump.cs:3595` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:453` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:604`
 

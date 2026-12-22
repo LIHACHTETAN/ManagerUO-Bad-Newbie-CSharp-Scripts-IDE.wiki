@@ -1,12 +1,10 @@
-[Українська](API-UO-FollowAccuracyZ) · [Русский](RU-API-UO-FollowAccuracyZ) · [English](EN-API-UO-FollowAccuracyZ) · [Deutsch](DE-API-UO-FollowAccuracyZ) · [Français](FR-API-UO-FollowAccuracyZ) · [Italiano](IT-API-UO-FollowAccuracyZ) · [Español](ES-API-UO-FollowAccuracyZ) · [繁體中文](ZH-TW-API-UO-FollowAccuracyZ) · [日本語](JA-API-UO-FollowAccuracyZ) · [한국어](KO-API-UO-FollowAccuracyZ)
-
 # UO.FollowAccuracyZ
 
-[UO API](FR-Runtime-API-Alphabetical-Index) · [UO.Follow](FR-UO-Topic-movement#uo-follow)
+[Implémentation du point d’entrée](FR-Runtime-Entry-Points#entry-uo-followaccuracyz)
+
+[Українська](API-UO-FollowAccuracyZ) · [English](EN-API-UO-FollowAccuracyZ) · [Русский](RU-API-UO-FollowAccuracyZ) · [Deutsch](DE-API-UO-FollowAccuracyZ) · [Français](FR-API-UO-FollowAccuracyZ) · [Italiano](IT-API-UO-FollowAccuracyZ) · [Español](ES-API-UO-FollowAccuracyZ) · [繁體中文](ZH-TW-API-UO-FollowAccuracyZ) · [日本語](JA-API-UO-FollowAccuracyZ) · [한국어](KO-API-UO-FollowAccuracyZ)
 
 Lit ou définit l’écart maximal de hauteur Z pour `Follow` à partir de l’identifiant d’un personnage ou d’un PNJ.
-
-Disponible depuis V65.0.6.
 
 ```csharp
 int UO.FollowAccuracyZ();
@@ -53,4 +51,30 @@ if (serial != 0)
 }
 ```
 
-[UO.Follow](FR-UO-Topic-movement#uo-follow) · [UO.FollowState](FR-API-UO-FollowState)
+[UO.Follow](FR-API-UO-Follow) · [UO.FollowState](FR-API-UO-FollowState)
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+## Implémentation de la commande
+
+Extrait du code source `InjectionApiUO.cs`.
+
+```csharp INTERNALIMPLEMENTATION
+            metadata.Add(new NativeSubrutineDefinition("UO.FollowAccuracyZ", 0,
+                _ => new InjectionValue(state.FollowAccuracyZ), Array.Empty<string>(),
+                new[] { "STATE -> InjectionRuntimeState.FollowAccuracyZ; default 16" },
+                InjectionValueKind.Integer));
+            metadata.Add(new NativeSubrutineDefinition("UO.FollowAccuracyZ", 1,
+                values =>
+                {
+                    if (values[0].Kind != InjectionValueKind.Integer || values[0].Integer is < 0 or > 255)
+                        throw new NativeSubrutineException("UO.FollowAccuracyZ requires an integer from 0 to 255.");
+                    state.FollowAccuracyZ = values[0].Integer;
+                    return new InjectionValue(state.FollowAccuracyZ);
+                }, new[] { "accuracyZ" },
+                new[] { "STATE -> InjectionRuntimeState.FollowAccuracyZ; applies to the next Follow by target ID" },
+                InjectionValueKind.Integer));
+```
+
+- **Appelle ou utilise** · `InjectionRuntimeState.FollowAccuracyZ` → `NativeFollowController.Start`
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

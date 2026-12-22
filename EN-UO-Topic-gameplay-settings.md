@@ -6,17 +6,17 @@
 
 [1](EN-UO-Topic-gameplay-settings) · [2](EN-UO-Topic-gameplay-settings-Part-2) · [3](EN-UO-Topic-gameplay-settings-Part-3)
 
-- [UO.AutoCloseDoorDelayMs](#uo-autoclosedoordelayms) — door-close delay.
-- [UO.AutoCloseDoors](#uo-autoclosedoors) — closing doors behind the player.
-- [UO.AutoNavigateAroundObstacles](#uo-autonavigatearoundobstacles) — obstacle avoidance for Step commands.
-- [UO.ObstacleLookAhead](#uo-obstaclelookahead) — route look-ahead.
-- [UO.ObstacleScanDistance](#uo-obstaclescandistance) — lateral detour budget.
-- [UO.ViewRange](#uo-viewrange) — requested visibility range.
-- [UO.IgnoreDistanceCheck](#uo-ignoredistancecheck) — skipping the local distance check.
-- [UO.IgnoreStaminaCheck](#uo-ignorestaminacheck) — skipping the local stamina threshold.
-- [UO.PauseScriptsOnDisconnect](#uo-pausescriptsondisconnect) — pause after connection loss.
-- [UO.SingleProcedureExecution](#uo-singleprocedureexecution) — single-procedure admission.
-- [UO.SingleProcedurePerFile](#uo-singleprocedureperfile) — serial procedures from one file.
+- [UO.AutoCloseDoorDelayMs](EN-UO-Topic-gameplay-settings#uo-autoclosedoordelayms) — door-close delay.
+- [UO.AutoCloseDoors](EN-UO-Topic-gameplay-settings#uo-autoclosedoors) — closing doors behind the player.
+- [UO.AutoNavigateAroundObstacles](EN-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) — obstacle avoidance for Step commands.
+- [UO.ObstacleLookAhead](EN-UO-Topic-gameplay-settings#uo-obstaclelookahead) — route look-ahead.
+- [UO.ObstacleScanDistance](EN-UO-Topic-gameplay-settings#uo-obstaclescandistance) — lateral detour budget.
+- [UO.ViewRange](EN-UO-Topic-gameplay-settings#uo-viewrange) — requested visibility range.
+- [UO.IgnoreDistanceCheck](EN-UO-Topic-gameplay-settings#uo-ignoredistancecheck) — skipping the local distance check.
+- [UO.IgnoreStaminaCheck](EN-UO-Topic-gameplay-settings#uo-ignorestaminacheck) — skipping the local stamina threshold.
+- [UO.PauseScriptsOnDisconnect](EN-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) — pause after connection loss.
+- [UO.SingleProcedureExecution](EN-UO-Topic-gameplay-settings#uo-singleprocedureexecution) — single-procedure admission.
+- [UO.SingleProcedurePerFile](EN-UO-Topic-gameplay-settings#uo-singleprocedureperfile) — serial procedures from one file.
 
 ---
 
@@ -488,6 +488,8 @@ See [execution state and gameplay settings](EN-Script-Gameplay-Settings).
 The client sends a `0xC8` range request: the maximum of GUI range, active script ranges and explicitly configured chat range. Finishing an owner releases its request. The server ACK caps retained objects without rewriting GUI/script requests. `FindDistance` is separate.
 
 `BadNewbieGameplayContexts.RefreshSessionViewRange → Send_ClientViewRange (0xC8) → World.EffectiveObjectViewRange`.
+
+In Rev 13, characters, ground items, and buildings fade at the view boundary using the interpolated camera position. `World.AttachEquipment` keeps equipment until its owner arrives. `WorldViewFade.Opacity` determines rendering opacity. Scripts read processed world data immediately and use their own `FindDistance`.
 
 <a name="uo-viewrange-examples"></a>
 ### Standalone examples

@@ -3487,7 +3487,7 @@ public int InJournal(string pattern, int maxLinesOrIgnoreCase)
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](Runtime-Helpers-C.md#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](EN-Runtime-Helpers-C#helper-ccadf3846778b17a).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](EN-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -3506,7 +3506,7 @@ values => new InjectionValue(CompactInJournal(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](Runtime-Helpers-C.md#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](EN-Runtime-Helpers-C#helper-ccadf3846778b17a).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](EN-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -3525,7 +3525,7 @@ values => new InjectionValue(CompactInJournal(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](Runtime-Helpers-C.md#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](EN-Runtime-Helpers-C#helper-ccadf3846778b17a).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](EN-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -3544,7 +3544,7 @@ values => new InjectionValue(CompactInJournal(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](Runtime-Helpers-C.md#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](EN-Runtime-Helpers-C#helper-ccadf3846778b17a).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](EN-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -3563,7 +3563,7 @@ values => new InjectionValue(CompactInJournal(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](Runtime-Helpers-C.md#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](EN-Runtime-Helpers-C#helper-ccadf3846778b17a).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](EN-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.

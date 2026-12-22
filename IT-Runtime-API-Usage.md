@@ -63,7 +63,8 @@
 - [UO.ViewRange](IT-UO-Topic-gameplay-settings#uo-viewrange) — distanza di visibilità richiesta.
 - [UO.IgnoreDistanceCheck](IT-UO-Topic-gameplay-settings#uo-ignoredistancecheck) — esclusione del controllo locale della distanza.
 - [UO.IgnoreStaminaCheck](IT-UO-Topic-gameplay-settings#uo-ignorestaminacheck) — esclusione della soglia locale di resistenza.
-- [UO.KeepGumpOpen](IT-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) — mantenimento di una finestra di gioco aperta.- [UO.CommandPrefix](IT-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) — prefisso dei comandi in chat.
+- [UO.KeepGumpOpen](IT-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) — mantenimento di una finestra di gioco aperta.
+- [UO.CommandPrefix](IT-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) — prefisso dei comandi in chat.
 - [UO.PauseScriptsOnDisconnect](IT-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) — pausa dopo la perdita di connessione.
 - [UO.SingleProcedureExecution](IT-UO-Topic-gameplay-settings#uo-singleprocedureexecution) — ammissione di una sola procedura.
 - [UO.SingleProcedurePerFile](IT-UO-Topic-gameplay-settings#uo-singleprocedureperfile) — esecuzione sequenziale delle procedure di un file.

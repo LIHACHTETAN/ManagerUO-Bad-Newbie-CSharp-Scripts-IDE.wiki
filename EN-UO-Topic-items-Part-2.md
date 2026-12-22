@@ -268,7 +268,7 @@ public int MoveItem(InjectionValue id, InjectionValue amount, InjectionValue tar
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveItem]`](Runtime-Helpers-B.md#helper-bb8ce0ee4e4aaca7).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveItem]`](EN-Runtime-Helpers-B#helper-bb8ce0ee4e4aaca7).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveItem`](EN-Runtime-Helpers-5#helper-5dc3c3d9f535fb63): `CompactMoveItem(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -287,7 +287,7 @@ values => new InjectionValue(CompactMoveItem(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveItem]`](Runtime-Helpers-B.md#helper-bb8ce0ee4e4aaca7).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveItem]`](EN-Runtime-Helpers-B#helper-bb8ce0ee4e4aaca7).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveItem`](EN-Runtime-Helpers-5#helper-5dc3c3d9f535fb63): `CompactMoveItem(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -325,7 +325,7 @@ public int MoveItem(InjectionValue id, InjectionValue amount, InjectionValue tar
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveItem]`](Runtime-Helpers-B.md#helper-bb8ce0ee4e4aaca7).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveItem]`](EN-Runtime-Helpers-B#helper-bb8ce0ee4e4aaca7).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveItem`](EN-Runtime-Helpers-5#helper-5dc3c3d9f535fb63): `CompactMoveItem(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -344,7 +344,7 @@ values => new InjectionValue(CompactMoveItem(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveItem]`](Runtime-Helpers-B.md#helper-bb8ce0ee4e4aaca7).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveItem]`](EN-Runtime-Helpers-B#helper-bb8ce0ee4e4aaca7).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveItem`](EN-Runtime-Helpers-5#helper-5dc3c3d9f535fb63): `CompactMoveItem(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -701,7 +701,7 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `string` / `String`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Name]`](Runtime-Helpers-3.md#helper-32330721e3724d05).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Name]`](EN-Runtime-Helpers-3#helper-32330721e3724d05).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetName`](EN-Runtime-Helpers-8#helper-85a5bc26826c730b): `bridge.GetName(bridge.Self)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
@@ -2257,7 +2257,7 @@ public int UseType(string type, string color) => UseType(ResolveType(type), Numb
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [UseType]`](Runtime-Helpers-E.md#helper-ebea2d5b757b78bc).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [UseType]`](EN-Runtime-Helpers-E#helper-ebea2d5b757b78bc).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactUseType`](EN-Runtime-Helpers-F#helper-fe13ff5d3dc984d4): `CompactUseType(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -2276,7 +2276,7 @@ values => new InjectionValue(CompactUseType(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [UseType]`](Runtime-Helpers-E.md#helper-ebea2d5b757b78bc).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [UseType]`](EN-Runtime-Helpers-E#helper-ebea2d5b757b78bc).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactUseType`](EN-Runtime-Helpers-F#helper-fe13ff5d3dc984d4): `CompactUseType(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -2295,7 +2295,7 @@ values => new InjectionValue(CompactUseType(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [UseType]`](Runtime-Helpers-E.md#helper-ebea2d5b757b78bc).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [UseType]`](EN-Runtime-Helpers-E#helper-ebea2d5b757b78bc).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactUseType`](EN-Runtime-Helpers-F#helper-fe13ff5d3dc984d4): `CompactUseType(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -2314,7 +2314,7 @@ values => new InjectionValue(CompactUseType(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [UseType]`](Runtime-Helpers-E.md#helper-ebea2d5b757b78bc).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [UseType]`](EN-Runtime-Helpers-E#helper-ebea2d5b757b78bc).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactUseType`](EN-Runtime-Helpers-F#helper-fe13ff5d3dc984d4): `CompactUseType(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.

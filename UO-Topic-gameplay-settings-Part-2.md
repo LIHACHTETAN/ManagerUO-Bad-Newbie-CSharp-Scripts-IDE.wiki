@@ -6,21 +6,21 @@
 
 [1](UO-Topic-gameplay-settings) · [2](UO-Topic-gameplay-settings-Part-2) · [3](UO-Topic-gameplay-settings-Part-3)
 
-- [UO.AutoBuyDelay](#uo-autobuydelay) — затримка автоматичної купівлі.
-- [UO.AutoBuyEnabled](#uo-autobuyenabled) — автоматична купівля.
-- [UO.AutoBuyLists](#uo-autobuylists) — списки правил купівлі.
-- [UO.AutoBuyRules](#uo-autobuyrules) — правила купівлі.
-- [UO.AutoLootBagSerial](#uo-autolootbagserial) — сумка для здобичі.
-- [UO.AutoLootDelay](#uo-autolootdelay) — затримка збирання здобичі.
-- [UO.AutoLootEnabled](#uo-autolootenabled) — автоматичне збирання здобичі.
-- [UO.AutoLootFromGround](#uo-autolootfromground) — збирання з землі.
-- [UO.AutoLootLists](#uo-autolootlists) — списки правил здобичі.
-- [UO.AutoLootRange](#uo-autolootrange) — радіус збирання здобичі.
-- [UO.AutoLootRules](#uo-autolootrules) — правила здобичі.
-- [UO.AutoSellDelay](#uo-autoselldelay) — затримка автоматичного продажу.
-- [UO.AutoSellEnabled](#uo-autosellenabled) — автоматичний продаж.
-- [UO.AutoSellLists](#uo-autoselllists) — списки правил продажу.
-- [UO.AutoSellRules](#uo-autosellrules) — правила продажу.
+- [UO.AutoBuyDelay](UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) — затримка автоматичної купівлі.
+- [UO.AutoBuyEnabled](UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) — автоматична купівля.
+- [UO.AutoBuyLists](UO-Topic-gameplay-settings-Part-2#uo-autobuylists) — списки правил купівлі.
+- [UO.AutoBuyRules](UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) — правила купівлі.
+- [UO.AutoLootBagSerial](UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) — сумка для здобичі.
+- [UO.AutoLootDelay](UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) — затримка збирання здобичі.
+- [UO.AutoLootEnabled](UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) — автоматичне збирання здобичі.
+- [UO.AutoLootFromGround](UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) — збирання з землі.
+- [UO.AutoLootLists](UO-Topic-gameplay-settings-Part-2#uo-autolootlists) — списки правил здобичі.
+- [UO.AutoLootRange](UO-Topic-gameplay-settings-Part-2#uo-autolootrange) — радіус збирання здобичі.
+- [UO.AutoLootRules](UO-Topic-gameplay-settings-Part-2#uo-autolootrules) — правила здобичі.
+- [UO.AutoSellDelay](UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) — затримка автоматичного продажу.
+- [UO.AutoSellEnabled](UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) — автоматичний продаж.
+- [UO.AutoSellLists](UO-Topic-gameplay-settings-Part-2#uo-autoselllists) — списки правил продажу.
+- [UO.AutoSellRules](UO-Topic-gameplay-settings-Part-2#uo-autosellrules) — правила продажу.
 
 ---
 

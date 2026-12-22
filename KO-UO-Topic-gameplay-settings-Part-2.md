@@ -6,21 +6,21 @@
 
 [1](KO-UO-Topic-gameplay-settings) · [2](KO-UO-Topic-gameplay-settings-Part-2) · [3](KO-UO-Topic-gameplay-settings-Part-3)
 
-- [UO.AutoBuyDelay](#uo-autobuydelay) — 자동 구매 지연.
-- [UO.AutoBuyEnabled](#uo-autobuyenabled) — 자동 구매.
-- [UO.AutoBuyLists](#uo-autobuylists) — 구매 규칙 목록.
-- [UO.AutoBuyRules](#uo-autobuyrules) — 구매 규칙.
-- [UO.AutoLootBagSerial](#uo-autolootbagserial) — 전리품 대상 가방.
-- [UO.AutoLootDelay](#uo-autolootdelay) — 전리품 획득 지연.
-- [UO.AutoLootEnabled](#uo-autolootenabled) — 자동 전리품 획득.
-- [UO.AutoLootFromGround](#uo-autolootfromground) — 바닥 물건 획득.
-- [UO.AutoLootLists](#uo-autolootlists) — 전리품 규칙 목록.
-- [UO.AutoLootRange](#uo-autolootrange) — 획득 반경.
-- [UO.AutoLootRules](#uo-autolootrules) — 전리품 규칙.
-- [UO.AutoSellDelay](#uo-autoselldelay) — 자동 판매 지연.
-- [UO.AutoSellEnabled](#uo-autosellenabled) — 자동 판매.
-- [UO.AutoSellLists](#uo-autoselllists) — 판매 규칙 목록.
-- [UO.AutoSellRules](#uo-autosellrules) — 판매 규칙.
+- [UO.AutoBuyDelay](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) — 자동 구매 지연.
+- [UO.AutoBuyEnabled](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) — 자동 구매.
+- [UO.AutoBuyLists](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuylists) — 구매 규칙 목록.
+- [UO.AutoBuyRules](KO-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) — 구매 규칙.
+- [UO.AutoLootBagSerial](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) — 전리품 대상 가방.
+- [UO.AutoLootDelay](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) — 전리품 획득 지연.
+- [UO.AutoLootEnabled](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) — 자동 전리품 획득.
+- [UO.AutoLootFromGround](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) — 바닥 물건 획득.
+- [UO.AutoLootLists](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootlists) — 전리품 규칙 목록.
+- [UO.AutoLootRange](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootrange) — 획득 반경.
+- [UO.AutoLootRules](KO-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) — 전리품 규칙.
+- [UO.AutoSellDelay](KO-UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) — 자동 판매 지연.
+- [UO.AutoSellEnabled](KO-UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) — 자동 판매.
+- [UO.AutoSellLists](KO-UO-Topic-gameplay-settings-Part-2#uo-autoselllists) — 판매 규칙 목록.
+- [UO.AutoSellRules](KO-UO-Topic-gameplay-settings-Part-2#uo-autosellrules) — 판매 규칙.
 
 ---
 

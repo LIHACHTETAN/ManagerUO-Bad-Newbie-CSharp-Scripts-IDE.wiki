@@ -11,7 +11,7 @@
 
 **參數:** `object? value`
 
-**來源:** `Project_Full/src/ClassicUO.CSharp/CSharpCallbacks.cs:330`.
+**來源:** `Project_Full/src/ClassicUO.CSharp/CSharpCallbacks.cs:377`.
 
 `private static string EventName(object? value)`
 
@@ -41,7 +41,7 @@ private static string EventName(object? value)
 
 **參數:** `world`, `entity`, `message`, `hue`, `type`, `font`, `unicode`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/GameActions.cs:510`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/GameActions.cs:527`.
 
 `public static void Print(
             World world,
@@ -55,7 +55,7 @@ private static string EventName(object? value)
 
 **結果:** `void`.
 
-**呼叫:** `NormalizeLocalDisplayFont`, `world.MessageManager.HandleMessage`.
+**呼叫:** [`NormalizeLocalDisplayFont`](ZH-TW-Runtime-Helpers-D#helper-de5905c7df93a0ae).
 
 **呼叫:**
 - [`ClassicUO.Game.GameActions.NormalizeLocalDisplayFont`](ZH-TW-Runtime-Helpers-D#helper-de5905c7df93a0ae): `NormalizeLocalDisplayFont(message, ref font, ref unicode)`.
@@ -74,27 +74,9 @@ public static void Print
             bool unicode = true
         )
         {
-            // A locally generated message remains local even when raised by a
-            // server callback. Only an explicit script producer keeps its owner.
-            bool isScriptMessage = JournalMessageContext.Source == "script";
-            using var journalOrigin = new JournalMessageContext(
-                isScriptMessage ? "script" : "local",
-                nextChannel: isScriptMessage ? JournalMessageContext.Channel : null,
-                nextScript: isScriptMessage ? JournalMessageContext.Script : null);
+            using var journalOrigin = CreateLocalPrintJournalContext();
             NormalizeLocalDisplayFont(message, ref font, ref unicode);
-
-            world.MessageManager.HandleMessage
-            (
-                entity,
-                message,
-                entity != null ? entity.Name : "System",
-                hue,
-                type,
-                font,
-                entity == null ? TextType.SYSTEM : TextType.OBJECT,
-                unicode,
-                Settings.GlobalSettings.Language
-            );
+            DispatchPrint(world, entity, message, hue, type, font, unicode);
         }
 ```
 
@@ -105,7 +87,7 @@ public static void Print
 
 **參數:** `bool isLootable`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/GameActions.cs:569`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/GameActions.cs:601`.
 
 `public static void RequestPartyLootState(bool isLootable)`
 
@@ -132,7 +114,7 @@ public static void RequestPartyLootState(bool isLootable)
 
 **參數:** `int index`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/GameActions.cs:822`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/GameActions.cs:858`.
 
 `public static void UseSkill(int index)`
 
@@ -167,7 +149,7 @@ public static void UseSkill(int index)
 
 **參數:** `int enabled`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:592`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:628`.
 
 `public void AlwaysRun(int enabled)`
 
@@ -179,9 +161,9 @@ public static void UseSkill(int index)
 
 **呼叫:**
 
-- `Invoke`
-- `Error`
-- `ProfileManager.SaveCurrentProfile`
+- [`Invoke`](ZH-TW-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](ZH-TW-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
+- [`Error`](ZH-TW-Runtime-Helpers-7#helper-7643275ba2824145)
+- [`ProfileManager.SaveCurrentProfile`](ZH-TW-Runtime-Helpers-9#helper-9be8ea55ee371758)
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -197,7 +179,7 @@ public void AlwaysRun(int enabled) => State.AlwaysRun = enabled != 0;
 
 **參數:** `int x, int y, Func<GameObject, bool> predicate`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4209`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4495`.
 
 `private bool AnyTileAt(int x, int y, Func<GameObject, bool> predicate)`
 
@@ -247,7 +229,7 @@ private bool AnyTileAt(int x, int y, Func<GameObject, bool> predicate)
 
 **參數:** `沒有參數。`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2015`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2186`.
 
 `public void BookClearText()`
 
@@ -260,9 +242,9 @@ private bool AnyTileAt(int x, int y, Func<GameObject, bool> predicate)
 
 **呼叫:**
 
-- `Invoke`
-- `GetOpenBook`
-- `Error`
+- [`Invoke`](ZH-TW-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](ZH-TW-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
+- [`GetOpenBook`](ZH-TW-Runtime-Helpers-0#helper-04a957769c196b55)
+- [`Error`](ZH-TW-Runtime-Helpers-7#helper-7643275ba2824145)
 - `book.BadNewbieTryClearText`
 
 內部實作程式碼，不能作為獨立腳本執行。
@@ -291,7 +273,7 @@ public void BookClearText() => Invoke(() =>
 
 **參數:** `string title, string author`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1994`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2165`.
 
 `public void BookSetHeader(string title, string author)`
 
@@ -304,9 +286,9 @@ public void BookClearText() => Invoke(() =>
 
 **呼叫:**
 
-- `Invoke`
-- `GetOpenBook`
-- `Error`
+- [`Invoke`](ZH-TW-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](ZH-TW-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
+- [`GetOpenBook`](ZH-TW-Runtime-Helpers-0#helper-04a957769c196b55)
+- [`Error`](ZH-TW-Runtime-Helpers-7#helper-7643275ba2824145)
 - `book.BadNewbieTrySetHeader`
 
 內部實作程式碼，不能作為獨立腳本執行。
@@ -335,7 +317,7 @@ public void BookSetHeader(string title, string author) => Invoke(() =>
 
 **參數:** `int id`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:628`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:654`.
 
 `public int CanChangeName(int id)`
 
@@ -343,7 +325,7 @@ public void BookSetHeader(string title, string author) => Invoke(() =>
 
 **呼叫:**
 
-- `Invoke`
+- [`Invoke`](ZH-TW-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](ZH-TW-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `_world.Get`
 
 內部實作程式碼，不能作為獨立腳本執行。
@@ -360,7 +342,7 @@ public int CanChangeName(int id) => Invoke(() => (_world.Get(unchecked((uint)id)
 
 **參數:** `int tradeNumber`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:278`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:310`.
 
 `public int CancelTrade(int tradeNumber)`
 
@@ -372,8 +354,8 @@ public int CanChangeName(int id) => Invoke(() => (_world.Get(unchecked((uint)id)
 
 **呼叫:**
 
-- `Invoke`
-- `FindNumberedTrade`
+- [`Invoke`](ZH-TW-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](ZH-TW-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
+- [`FindNumberedTrade`](ZH-TW-Runtime-Helpers-5#helper-5bafb347c49475d6)
 - `gump.Dispose`
 
 內部實作程式碼，不能作為獨立腳本執行。
@@ -404,7 +386,7 @@ public int CancelTrade(int tradeNumber) => Invoke(() =>
 
 **參數:** `沒有參數。`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:700`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:731`.
 
 `public void ClearMenuHooks()`
 
@@ -412,7 +394,7 @@ public int CancelTrade(int tradeNumber) => Invoke(() =>
 
 **呼叫:**
 
-- `Invoke`
+- [`Invoke`](ZH-TW-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](ZH-TW-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -428,7 +410,7 @@ public void ClearMenuHooks() => Invoke(_manager.ClearMenuHooks);
 
 **參數:** `gump`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2865`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3289`.
 
 `bool MatchesType(Gump gump)`
 
@@ -461,7 +443,7 @@ bool MatchesType(Gump gump) => uiWindowType switch
 
 **參數:** `int group, long value`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3826`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4092`.
 
 `public string[] ConvertTileFlags(int group, long value)`
 
@@ -473,7 +455,7 @@ bool MatchesType(Gump gump) => uiWindowType switch
 
 **呼叫:**
 
-- `Invoke`
+- [`Invoke`](ZH-TW-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](ZH-TW-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `Array.Empty<string>`
 - `Enum.GetValues<TileFlag>()
 
@@ -523,7 +505,7 @@ public string[] ConvertTileFlags(int group, long value) => Invoke(() =>
 
 **參數:** `bool enabled`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3555`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3796`.
 
 `public void EnableMove(bool enabled)`
 
@@ -547,7 +529,7 @@ public void EnableMove(bool enabled) => State.MoveEnabled = enabled;
 
 **參數:** `int x, int y`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2898`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3073`.
 
 `public int FindAtCoord(int x, int y)`
 
@@ -567,12 +549,12 @@ public void EnableMove(bool enabled) => State.MoveEnabled = enabled;
 
 **呼叫:**
 
-- `Invoke`
-- `ResetFindResults`
+- [`Invoke`](ZH-TW-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](ZH-TW-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
+- [`ResetFindResults`](ZH-TW-Runtime-Helpers-D#helper-de55ff118ec40d75)
 - `State.IgnoreTypeLists.FilterFor`
 - `State.IgnoredSerials.Contains`
 - `ignoredTypes.Matches`
-- `RegisterFound`
+- [`RegisterFound`](ZH-TW-Runtime-Helpers-2#helper-227b0c9a630ec160) ([2](ZH-TW-Runtime-Helpers-B#helper-b4cf216551555e4d))
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -640,7 +622,7 @@ public int FindAtCoord(int x, int y)
 
 **參數:** `Entity entity`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1151`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1289`.
 
 `private string FormatObjectInfo(Entity entity)`
 
@@ -743,7 +725,7 @@ private string FormatObjectInfo(Entity entity)
 
 **參數:** `int id`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:233`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:265`.
 
 `public int GetDistance(int id)`
 
@@ -751,7 +733,7 @@ private string FormatObjectInfo(Entity entity)
 
 **呼叫:**
 
-- `WithEntity`
+- [`WithEntity`](ZH-TW-Runtime-Helpers-0#helper-06e8b3836a504850)
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -767,7 +749,7 @@ public int GetDistance(int id) => WithEntity(id, e => e.Distance);
 
 **參數:** `沒有參數。`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:207`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:233`.
 
 `public int GetFindVertical()`
 
@@ -791,7 +773,7 @@ public int GetFindVertical() => State.FindVertical;
 
 **參數:** `int tradeNumber, int containerNumber`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:255`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:287`.
 
 `public int GetTradeContainer(int tradeNumber, int containerNumber)`
 
@@ -799,8 +781,8 @@ public int GetFindVertical() => State.FindVertical;
 
 **呼叫:**
 
-- `Invoke`
-- `FindNumberedTrade`
+- [`Invoke`](ZH-TW-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](ZH-TW-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
+- [`FindNumberedTrade`](ZH-TW-Runtime-Helpers-5#helper-5bafb347c49475d6)
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -828,7 +810,7 @@ public int GetTradeContainer(int tradeNumber, int containerNumber) => Invoke(() 
 
 **參數:** `int id`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:626`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:652`.
 
 `public int GetYellowBar(int id)`
 
@@ -836,7 +818,7 @@ public int GetTradeContainer(int tradeNumber, int containerNumber) => Invoke(() 
 
 **呼叫:**
 
-- `Invoke`
+- [`Invoke`](ZH-TW-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](ZH-TW-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `_world.Get`
 
 內部實作程式碼，不能作為獨立腳本執行。
@@ -853,7 +835,7 @@ public int GetYellowBar(int id) => Invoke(() => (_world.Get(unchecked((uint)id))
 
 **參數:** `int id`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:588`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:616`.
 
 `public int Hidden(int id)`
 
@@ -861,7 +843,7 @@ public int GetYellowBar(int id) => Invoke(() => (_world.Get(unchecked((uint)id))
 
 **呼叫:**
 
-- `Invoke`
+- [`Invoke`](ZH-TW-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](ZH-TW-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `_world.Get`
 
 內部實作程式碼，不能作為獨立腳本執行。
@@ -878,7 +860,7 @@ public int Hidden(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) as Mo
 
 **參數:** `int spellId`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2694`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2847`.
 
 `public int IsActiveSpell(int spellId)`
 
@@ -886,7 +868,7 @@ public int Hidden(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) as Mo
 
 **呼叫:**
 
-- `Invoke`
+- [`Invoke`](ZH-TW-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](ZH-TW-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `_world.ActiveSpellIcons.IsActive`
 
 內部實作程式碼，不能作為獨立腳本執行。
@@ -905,7 +887,7 @@ public int IsActiveSpell(int spellId) => Invoke(() =>
 
 **參數:** `int id, int amount, int targetContainerId`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1311`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1451`.
 
 `public int MoveItem(int id, int amount, int targetContainerId)`
 
@@ -918,10 +900,10 @@ public int IsActiveSpell(int spellId) => Invoke(() =>
 
 **呼叫:**
 
-- `Invoke`
+- [`Invoke`](ZH-TW-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](ZH-TW-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `.FindItemByLayer`
-- `TryMoveItemRequest`
-- `Wait`
+- [`TryMoveItemRequest`](ZH-TW-Runtime-Helpers-6#helper-6b38f21c5f61455d)
+- [`Wait`](ZH-TW-Runtime-Helpers-1#helper-1cb3a0d87fe32793)
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -973,7 +955,7 @@ public int MoveItem(int id, int amount, int targetContainerId)
 
 **參數:** `int layer, int mobileId`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:274`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:306`.
 
 `public int ObjAtLayerEx(int layer, int mobileId)`
 
@@ -981,7 +963,7 @@ public int MoveItem(int id, int amount, int targetContainerId)
 
 **呼叫:**
 
-- `Invoke`
+- [`Invoke`](ZH-TW-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](ZH-TW-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `_world.Get`
 - `.FindItemByLayer`
 
@@ -1005,7 +987,7 @@ public int ObjAtLayerEx(int layer, int mobileId) => Invoke(() =>
 
 **參數:** `沒有參數。`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1722`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1894`.
 
 `public void PartyDeclineInvite()`
 
@@ -1017,7 +999,7 @@ public int ObjAtLayerEx(int layer, int mobileId) => Invoke(() =>
 
 **呼叫:**
 
-- `Invoke`
+- [`Invoke`](ZH-TW-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](ZH-TW-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `NetClient.Socket.Send_PartyDecline`
 
 內部實作程式碼，不能作為獨立腳本執行。
@@ -1044,7 +1026,7 @@ public void PartyDeclineInvite() => Invoke(() =>
 
 **參數:** `string msg`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2053`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2215`.
 
 `public void Print(string msg)`
 
@@ -1052,7 +1034,7 @@ public void PartyDeclineInvite() => Invoke(() =>
 
 **呼叫:**
 
-- `PrintClientMessage`
+- [`PrintClientMessage`](ZH-TW-Runtime-Helpers-9#helper-96ad213a51cad3f5)
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1068,7 +1050,7 @@ public void Print(string msg) => PrintClientMessage(DEFAULT_SCRIPT_PRINT_HUE, ms
 
 **參數:** `string text`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:131`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:157`.
 
 `private void ReportStatus(string text)`
 
@@ -1092,7 +1074,7 @@ private void ReportStatus(string text) => _manager.SetStatus(text, _scriptKey);
 
 **參數:** `int skillId`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2306`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2458`.
 
 `public int SkillBaseVal(int skillId)`
 
@@ -1100,7 +1082,7 @@ private void ReportStatus(string text) => _manager.SetStatus(text, _scriptKey);
 
 **呼叫:**
 
-- `Invoke`
+- [`Invoke`](ZH-TW-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](ZH-TW-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1128,7 +1110,7 @@ public int SkillBaseVal(int skillId) => Invoke(() =>
 
 **參數:** `int skillId`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2299`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2451`.
 
 `public int SkillVal(int skillId)`
 
@@ -1136,7 +1118,7 @@ public int SkillBaseVal(int skillId) => Invoke(() =>
 
 **呼叫:**
 
-- `Invoke`
+- [`Invoke`](ZH-TW-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](ZH-TW-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1164,36 +1146,20 @@ public int SkillVal(int skillId) => Invoke(() =>
 
 **參數:** `沒有參數。`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2024`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2195`.
 
 `public void TextClear()`
 
 **結果:** `void`.
 
-**條件:**
-
-- `_textWindowOpen`
-
 **呼叫:**
 
-- `_textWindow.Clear`
-- `Invoke`
-- `BadNewbieTextWindowGump.Show`
+- [`Invoke`](ZH-TW-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](ZH-TW-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 
 內部實作程式碼，不能作為獨立腳本執行。
 
 ```csharp INTERNALIMPLEMENTATION
-public void TextClear()
-
-        {
-
-            _textWindow.Clear();
-
-            if (_textWindowOpen)
-
-                Invoke(() => BadNewbieTextWindowGump.Show(_world, _textWindow));
-
-        }
+public void TextClear() => Invoke(() => _world.InfoTextWindow.Clear(_world));
 ```
 
 
@@ -1204,7 +1170,7 @@ public void TextClear()
 
 **參數:** `沒有參數。`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1615`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1775`.
 
 `public void UseSecondaryAbility()`
 
@@ -1212,8 +1178,8 @@ public void TextClear()
 
 **呼叫:**
 
-- `Invoke`
-- `GameActions.UseSecondaryAbility`
+- [`Invoke`](ZH-TW-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](ZH-TW-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
+- [`GameActions.UseSecondaryAbility`](ZH-TW-Runtime-Helpers-B#helper-b9fcdf6fcf0df505)
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1229,7 +1195,7 @@ public void UseSecondaryAbility() => Invoke(() => GameActions.UseSecondaryAbilit
 
 **參數:** `int type, int color`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:839`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:873`.
 
 `public int UseType(int type, int color)`
 
@@ -1241,8 +1207,8 @@ public void UseSecondaryAbility() => Invoke(() => GameActions.UseSecondaryAbilit
 
 **呼叫:**
 
-- `FindType`
-- `UseObject`
+- [`FindType`](ZH-TW-Runtime-Helpers-0#helper-045e1b40d9b8d484)
+- [`UseObject`](ZH-TW-Runtime-Helpers-7#helper-712e0fa86f80746d)
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1270,7 +1236,7 @@ public int UseType(int type, int color)
 
 **參數:** `params string[] parameters`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3401`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3598`.
 
 `public void WaitMenu(params string[] parameters)`
 
@@ -1308,7 +1274,7 @@ public void WaitMenu(params string[] parameters)
 
 **參數:** `沒有參數。`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:177`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:203`.
 
 `public int WorldNumber`
 
@@ -1316,7 +1282,7 @@ public void WaitMenu(params string[] parameters)
 
 **呼叫:**
 
-- `Invoke`
+- [`Invoke`](ZH-TW-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](ZH-TW-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1332,7 +1298,7 @@ public int WorldNumber => Invoke(() => _world.MapIndex);
 
 **參數:** `int id, int graphic, int x, int y, int z, int hue, int map`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:783`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:967`.
 
 `internal void AddUserStatic(int id, int graphic, int x, int y, int z, int hue, int map)`
 
@@ -1352,19 +1318,22 @@ public int WorldNumber => Invoke(() => _world.MapIndex);
 
 ```csharp INTERNALIMPLEMENTATION
 internal void AddUserStatic(int id, int graphic, int x, int y, int z, int hue, int map)
-
         {
-
             if (id <= 0 || graphic < 0 || graphic > ushort.MaxValue || x < 0 || x > ushort.MaxValue
-
                 || y < 0 || y > ushort.MaxValue || map < 0 || map > byte.MaxValue)
-
                 return;
-
-            _userStatics[id] = new UserStaticInfo(id, (ushort)graphic, (ushort)x, (ushort)y,
-
+            var item = new UserStaticInfo(id, (ushort)graphic, (ushort)x, (ushort)y,
                 (sbyte)Math.Clamp(z, sbyte.MinValue, sbyte.MaxValue), (ushort)Math.Clamp(hue, 0, ushort.MaxValue), (byte)map);
+            lock (_userStaticsLock)
+            {
+                var tiles = _userStaticsByTile;
+                if (_userStaticsById.TryGetValue(id, out var previous))
+                    tiles = RemoveUserStaticFromTile(tiles, previous);
 
+                _userStaticsById[id] = item;
+                var items = tiles.TryGetValue(item.Tile, out var existing) ? existing.Add(item) : ImmutableArray.Create(item);
+                Volatile.Write(ref _userStaticsByTile, tiles.SetItem(item.Tile, items));
+            }
         }
 ```
 
@@ -1385,7 +1354,7 @@ internal void AddUserStatic(int id, int graphic, int x, int y, int z, int hue, i
 **呼叫:**
 
 - `_gumpAutoControls.RemoveAll`
-- `MatchesProcedureSelector`
+- [`MatchesProcedureSelector`](ZH-TW-Runtime-Helpers-D#helper-d42f2d802205411c)
 - `_gumpAutoButtons.RemoveAll`
 
 內部實作程式碼，不能作為獨立腳本執行。
@@ -1416,7 +1385,7 @@ internal void ClearGumpAutomation(string selector = null)
 
 **參數:** `int index`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:2813`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:3193`.
 
 `internal int GetScriptState(int index)`
 
@@ -1424,8 +1393,8 @@ internal void ClearGumpAutomation(string selector = null)
 
 **呼叫:**
 
-- `ElementAt`
-- `RunningScripts`
+- [`ElementAt`](ZH-TW-Runtime-Helpers-A#helper-ab38093cb8f57230)
+- [`RunningScripts`](ZH-TW-Runtime-Helpers-5#helper-5a80738326fc1656)
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1449,7 +1418,7 @@ internal int GetScriptState(int index)
 
 **參數:** `string key`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:2149`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:2488`.
 
 `public bool IsRunning(string key)`
 
@@ -1457,7 +1426,7 @@ internal int GetScriptState(int index)
 
 **呼叫:**
 
-- `FindProcedure`
+- [`FindProcedure`](ZH-TW-Runtime-Helpers-D#helper-d3eae68c6c4c13a8)
 - `_running.TryGetValue`
 
 內部實作程式碼，不能作為獨立腳本執行。
@@ -1486,7 +1455,7 @@ public bool IsRunning(string key)
 
 **參數:** `沒有參數。`
 
-**來源:** `Project_Full/src/ClassicUO.Client/Game/UI/Gumps/Gump.cs:53`.
+**來源:** `Project_Full/src/ClassicUO.Client/Game/UI/Gumps/Gump.cs:54`.
 
 `public override void Dispose()`
 
@@ -1540,7 +1509,7 @@ public override void Dispose()
 
 **呼叫:**
 
-- `SplitWords`
+- [`SplitWords`](ZH-TW-Runtime-Helpers-6#helper-64929a41121b2aea)
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1559,7 +1528,7 @@ private static string GetWord(string value,int wordIndex,string delimiter)
 
 **參數:** `int color, string msg`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5455`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5589`.
 
 `public void CharPrint(int color, string msg)`
 
@@ -1567,7 +1536,7 @@ private static string GetWord(string value,int wordIndex,string delimiter)
 
 **呼叫:**
 
-- `CharPrint`
+- [`CharPrint`](ZH-TW-Runtime-Helpers-2#helper-23b284b581d4eff4) ([2](ZH-TW-Runtime-Helpers-4#helper-4166d51365284e2d) · [3](ZH-TW-Runtime-Helpers-C#helper-c6b2d2eeab816add) · [4](ZH-TW-Runtime-Helpers-E#helper-e6466a2cd818449b))
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1583,7 +1552,7 @@ public void CharPrint(int color, string msg) => CharPrint(bridge.Self, color, ms
 
 **參數:** `InjectionValue name`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4034`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4132`.
 
 `public void Click(InjectionValue name)`
 
@@ -1591,8 +1560,8 @@ public void CharPrint(int color, string msg) => CharPrint(bridge.Self, color, ms
 
 **呼叫:**
 
-- `ObjectChecked`
-- `Click`
+- [`ObjectChecked`](ZH-TW-Runtime-Helpers-E#helper-e3fd377b33eb7902)
+- [`Click`](ZH-TW-Runtime-Helpers-4#helper-49dc839cfccb5dba) ([2](ZH-TW-Runtime-Helpers-C#helper-c3c0e744ec0ddecc))
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1608,7 +1577,7 @@ public void Click(InjectionValue name) => ObjectChecked(name, id => Click(id));
 
 **參數:** `InjectionValue[] values, List<int> buttons, int depth = 0`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3183`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3276`.
 
 `private static void CollectGumpButtons(InjectionValue[] values, List<int> buttons, int depth = 0)`
 
@@ -1623,7 +1592,7 @@ public void Click(InjectionValue name) => ObjectChecked(name, id => Click(id));
 
 **呼叫:**
 
-- `CollectGumpButtons`
+- [`CollectGumpButtons`](ZH-TW-Runtime-Helpers-4#helper-4dcd733ce7a28781)
 - `value.String.Contains`
 - `value.String.Split(new[] { '|', ',' }, StringSplitOptions.RemoveEmptyEntries)
 
@@ -1674,7 +1643,7 @@ private static void CollectGumpButtons(InjectionValue[] values, List<int> button
 
 **參數:** `InjectionValue name`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3741`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3839`.
 
 `public string ContainerOf(InjectionValue name)`
 
@@ -1687,8 +1656,8 @@ private static void CollectGumpButtons(InjectionValue[] values, List<int> button
 
 **呼叫:**
 
-- `TryGetObject`
-- `bridge.ContainerOf`
+- [`TryGetObject`](ZH-TW-Runtime-Helpers-D#helper-d0dfc6c856a680b7) ([2](ZH-TW-Runtime-Helpers-F#helper-f5c47458d1e7c6ae))
+- [`bridge.ContainerOf`](ZH-TW-Runtime-Helpers-6#helper-63d13feedcdef39f)
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1728,7 +1697,7 @@ public string ContainerOf(InjectionValue name)
 
 **參數:** 沒有參數。
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1784`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1865`.
 
 **結果:** `new InjectionValue(liveText)`; `new InjectionValue(page < state.BookPages.Count ? state.BookPages[page] : string.Empty)`.
 
@@ -1767,7 +1736,7 @@ case "bookgetpagetext":
 
 **參數:** 沒有參數。
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1996`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2083`.
 
 **結果:** `new InjectionValue(bridge.ChangeProfileSelection(Text(0), string.Empty, string.Empty))`.
 
@@ -1790,7 +1759,7 @@ case "changeprofile":
 
 **參數:** 沒有參數。
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1385`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1461`.
 
 **結果:** `new InjectionValue(bridge.FindQuantity())`.
 
@@ -1810,7 +1779,7 @@ case "findquantity": return new InjectionValue(bridge.FindQuantity());
 
 **參數:** 沒有參數。
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1540`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1618`.
 
 **結果:** `new InjectionValue(bridge.GetIgnoreList().Select(value => new InjectionValue(value)).ToArray())`.
 
@@ -1832,7 +1801,7 @@ case "getignorelist":
 
 **參數:** 沒有參數。
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1874`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1961`.
 
 **結果:** `new InjectionValue(bridge.GetName(Arg(0)) + " " + bridge.GetHP(Arg(0)) + "/" + bridge.GetMaxHP(Arg(0)))`.
 
@@ -1855,7 +1824,7 @@ case "getplayerstatustext": return new InjectionValue(bridge.GetName(Arg(0)) + "
 
 **參數:** 沒有參數。
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1579`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1657`.
 
 **結果:** `new InjectionValue(bridge.GetSkillValue(Text(0), false, true))`.
 
@@ -1876,7 +1845,7 @@ case "getskillcap": return new InjectionValue(bridge.GetSkillValue(Text(0), fals
 
 **參數:** 沒有參數。
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1583`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1661`.
 
 **結果:** `new InjectionValue(bridge.GetStatLockState(Arg(0)))`.
 
@@ -1897,7 +1866,7 @@ case "getstatlockstate": return new InjectionValue(bridge.GetStatLockState(Arg(0
 
 **參數:** 沒有參數。
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1428`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1504`.
 
 `new []`
 
@@ -1932,7 +1901,7 @@ case "gettooltiprec":
 
 **參數:** 沒有參數。
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1678`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1756`.
 
 **結果:** `InjectionValue.Unit`.
 
@@ -1952,7 +1921,7 @@ case "helprequest": bridge.HelpRequest(); return InjectionValue.Unit;
 
 **參數:** 沒有參數。
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1249`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1325`.
 
 **結果:** `new InjectionValue(bridge.IsNpc(Arg(0)))`.
 
@@ -1973,12 +1942,12 @@ case "isnpc": return new InjectionValue(bridge.IsNpc(Arg(0)));
 
 **參數:** 沒有參數。
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1298`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1374`.
 
 **結果:** `new InjectionValue(bridge.LastStatus)`.
 
 **呼叫:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastStatus`](ZH-TW-Runtime-Helpers-3#helper-39519c232bd67abc): `bridge.LastStatus`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastStatus`](ZH-TW-Runtime-Helpers-3#helper-39519c232bd67abc): [`bridge.LastStatus`](ZH-TW-Runtime-Helpers-3#helper-39519c232bd67abc).
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -1993,7 +1962,7 @@ case "laststatus": return new InjectionValue(bridge.LastStatus);
 
 **參數:** 沒有參數。
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1552`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1630`.
 
 **結果:** `new InjectionValue(bridge.CanChangeName(Arg(0)))`.
 
@@ -2014,7 +1983,7 @@ case "mobilecanberenamed": return new InjectionValue(bridge.CanChangeName(Arg(0)
 
 **參數:** 沒有參數。
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1624`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1702`.
 
 **結果:** `new InjectionValue(bridge.MoveItems(Arg(0), ResolveType(arguments[1]), Arg(2), Arg(3), Arg(4), Arg(5), Arg(6), Arg(7)))`.
 
@@ -2042,12 +2011,12 @@ case "moveitems": return new InjectionValue(bridge.MoveItems(Arg(0), ResolveType
 
 **參數:** 沒有參數。
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1505`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1583`.
 
 **結果:** `new InjectionValue(bridge.Race)`.
 
 **呼叫:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Race`](ZH-TW-Runtime-Helpers-7#helper-7b5a3501085f9747): `bridge.Race`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Race`](ZH-TW-Runtime-Helpers-7#helper-7b5a3501085f9747): [`bridge.Race`](ZH-TW-Runtime-Helpers-7#helper-7b5a3501085f9747).
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2062,7 +2031,7 @@ case "race": return new InjectionValue(bridge.Race);
 
 **參數:** 沒有參數。
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1768`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1849`.
 
 `(removed) RemoveUserStatic(id)`
 
@@ -2097,7 +2066,7 @@ case "removeuserstatic":
 
 **參數:** 沒有參數。
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1586`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1664`.
 
 **結果:** `InjectionValue.Unit`.
 
@@ -2118,7 +2087,7 @@ case "requeststats": bridge.RequestStats(Arg(0)); return InjectionValue.Unit;
 
 **參數:** 沒有參數。
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1979`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2066`.
 
 **結果:** `InjectionValue.Unit`.
 
@@ -2156,7 +2125,7 @@ case "seteventproc":
 
 **參數:** 沒有參數。
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1680`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1758`.
 
 **結果:** `InjectionValue.Unit`.
 
@@ -2176,7 +2145,7 @@ case "useprimaryability": bridge.UsePrimaryAbility(); return InjectionValue.Unit
 
 **參數:** 沒有參數。
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1555`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1633`.
 
 **結果:** `new InjectionValue(bridge.UseVirtue(Text(0)))`.
 
@@ -2197,7 +2166,7 @@ case "usevirtue": return new InjectionValue(bridge.UseVirtue(Text(0)));
 
 **參數:** 沒有參數。
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2878`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3026`.
 
 **條件:** `arguments.Length == 0`.
 
@@ -2236,7 +2205,7 @@ case "clearignorelist":
 
 **參數:** 沒有參數。
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3066`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3218`.
 
 **呼叫:**
 - [`InjectionScript.Runtime.InjectionApiUO.Say`](ZH-TW-Runtime-Helpers-7#helper-768e8e197d391cd4): `Say(arguments.Length > 0 ? arguments[0].ToString() : string.Empty)`.
@@ -2255,7 +2224,7 @@ case "sayu": Say(arguments.Length > 0 ? arguments[0].ToString() : string.Empty);
 
 **參數:** 沒有參數。
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2904`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3052`.
 
 **呼叫:**
 - [`InjectionScript.Runtime.InjectionApiUO.SystemMessage`](ZH-TW-Runtime-Helpers-B#helper-b4d731f729a9cd97): `SystemMessage(string.Join(" | ", bridge.GetShopList()))`.
@@ -2274,7 +2243,7 @@ case "shop": SystemMessage(string.Join(" | ", bridge.GetShopList())); break;
 
 **參數:** 沒有參數。
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3070`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3222`.
 
 **條件:** `arguments.Length > 0`.
 
@@ -2302,7 +2271,7 @@ case "target":
 
 **參數:** `InjectionValue distanceValue, InjectionValue typeMask`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5160`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5294`.
 
 `private int FindAnyType(InjectionValue distanceValue, InjectionValue typeMask)`
 
@@ -2314,9 +2283,9 @@ case "target":
 
 **呼叫:**
 
-- `ResolveCompactDistance`
-- `ParseTypeMask`
-- `bridge.GetIgnoreList`
+- [`ResolveCompactDistance`](ZH-TW-Runtime-Helpers-6#helper-6cd9bbd8eee52d89)
+- [`ParseTypeMask`](ZH-TW-Runtime-Helpers-F#helper-fa5b876104294249)
+- [`bridge.GetIgnoreList`](ZH-TW-Runtime-Helpers-F#helper-f63415c959555d7e)
 - `state.IgnoreTypeLists.FilterFor`
 - `bridge.GetMobiles()
 
@@ -2411,7 +2380,7 @@ private int FindAnyType(InjectionValue distanceValue, InjectionValue typeMask)
 
 **參數:** `沒有參數。`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5296`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5430`.
 
 `public int FindCount()`
 
@@ -2419,7 +2388,7 @@ private int FindAnyType(InjectionValue distanceValue, InjectionValue typeMask)
 
 **呼叫:**
 
-- `bridge.FindCount`
+- [`bridge.FindCount`](ZH-TW-Runtime-Helpers-7#helper-79059a23d493a690)
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2435,7 +2404,7 @@ public int FindCount() => bridge.FindCount();
 
 **參數:** `int type, int color, int containerId, int range, bool recursive`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4740`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4837`.
 
 `public string FindType(int type, int color, int containerId, int range, bool recursive)`
 
@@ -2447,8 +2416,8 @@ public int FindCount() => bridge.FindCount();
 
 **呼叫:**
 
-- `bridge.FindType`
-- `NumberConversions.ToHex`
+- [`bridge.FindType`](ZH-TW-Runtime-Helpers-0#helper-045e1b40d9b8d484)
+- [`NumberConversions.ToHex`](ZH-TW-Runtime-Helpers-6#helper-622a4c7af2221548) ([2](ZH-TW-Runtime-Helpers-C#helper-ca6d04a4be1afbf0))
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2478,7 +2447,7 @@ public string FindType(int type, int color, int containerId, int range, bool rec
 
 **參數:** `InjectionValue id`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3737`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3835`.
 
 `public string GetColor(InjectionValue id)`
 
@@ -2486,9 +2455,9 @@ public string FindType(int type, int color, int containerId, int range, bool rec
 
 **呼叫:**
 
-- `NumberConversions.ToHex`
-- `bridge.GetColor`
-- `GetObject`
+- [`NumberConversions.ToHex`](ZH-TW-Runtime-Helpers-6#helper-622a4c7af2221548) ([2](ZH-TW-Runtime-Helpers-C#helper-ca6d04a4be1afbf0))
+- [`bridge.GetColor`](ZH-TW-Runtime-Helpers-1#helper-1ed7aa08d9d714bb)
+- [`GetObject`](ZH-TW-Runtime-Helpers-6#helper-6f285ee84aba557a) ([2](ZH-TW-Runtime-Helpers-9#helper-93966f714d89546d))
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2504,7 +2473,7 @@ public string GetColor(InjectionValue id) => NumberConversions.ToHex((short)brid
 
 **參數:** `InjectionValue id1, InjectionValue x2, InjectionValue y2`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3700`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3798`.
 
 `public int GetDistance(InjectionValue id1, InjectionValue x2, InjectionValue y2)`
 
@@ -2512,11 +2481,11 @@ public string GetColor(InjectionValue id) => NumberConversions.ToHex((short)brid
 
 **呼叫:**
 
-- `GetObject`
-- `bridge.GetX`
-- `bridge.GetY`
-- `GetDistance`
-- `NumberConversions.ToInt`
+- [`GetObject`](ZH-TW-Runtime-Helpers-6#helper-6f285ee84aba557a) ([2](ZH-TW-Runtime-Helpers-9#helper-93966f714d89546d))
+- [`bridge.GetX`](ZH-TW-Runtime-Helpers-0#helper-0bb775bdf7647217)
+- [`bridge.GetY`](ZH-TW-Runtime-Helpers-F#helper-fdb81d8563a74fac)
+- [`GetDistance`](ZH-TW-Runtime-Helpers-0#helper-04a2b27154ce40ba) ([2](ZH-TW-Runtime-Helpers-2#helper-2a64e54479f50ccb) · [3](ZH-TW-Runtime-Helpers-4#helper-46bac35298d35e8b) · [4](ZH-TW-Runtime-Helpers-8#helper-8ed60f2ac11541bb) · [5](ZH-TW-Runtime-Helpers-A#helper-a277787ed3cf56a0))
+- [`NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4) ([2](ZH-TW-Runtime-Helpers-9#helper-9b3e2faa64b683f5))
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2546,7 +2515,7 @@ public int GetDistance(InjectionValue id1, InjectionValue x2, InjectionValue y2)
 
 **參數:** `int gumpId, string identifier`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3365`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3460`.
 
 `public InjectionValue GetGump(int gumpId, string identifier)`
 
@@ -2554,7 +2523,7 @@ public int GetDistance(InjectionValue id1, InjectionValue x2, InjectionValue y2)
 
 **呼叫:**
 
-- `GetGump`
+- [`GetGump`](ZH-TW-Runtime-Helpers-4#helper-40b8dec6b6ee1ad5) ([2](ZH-TW-Runtime-Helpers-7#helper-7472c7736b7b8a35) · [3](ZH-TW-Runtime-Helpers-8#helper-8899db8da108f8f7) · [4](ZH-TW-Runtime-Helpers-9#helper-99db0597cb789c7d))
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2570,7 +2539,7 @@ public InjectionValue GetGump(int gumpId, string identifier) => GetGump(gumpId, 
 
 **參數:** `InjectionValue id`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3900`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3998`.
 
 `public int GetLocked(InjectionValue id)`
 
@@ -2578,8 +2547,8 @@ public InjectionValue GetGump(int gumpId, string identifier) => GetGump(gumpId, 
 
 **呼叫:**
 
-- `bridge.GetLocked`
-- `GetObject`
+- [`bridge.GetLocked`](ZH-TW-Runtime-Helpers-7#helper-7a1aaaf8940159a3)
+- [`GetObject`](ZH-TW-Runtime-Helpers-6#helper-6f285ee84aba557a) ([2](ZH-TW-Runtime-Helpers-9#helper-93966f714d89546d))
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2595,7 +2564,7 @@ public int GetLocked(InjectionValue id) => bridge.GetLocked(GetObject(id));
 
 **參數:** `InjectionValue x, InjectionValue y, InjectionValue map, InjectionValue index`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6323`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6457`.
 
 `public InjectionValue GetStaticTileAt(InjectionValue x, InjectionValue y, InjectionValue map, InjectionValue index)`
 
@@ -2607,11 +2576,11 @@ public int GetLocked(InjectionValue id) => bridge.GetLocked(GetObject(id));
 
 **呼叫:**
 
-- `NumberConversions.ToInt`
-- `bridge.GetStaticTiles`
+- [`NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4) ([2](ZH-TW-Runtime-Helpers-9#helper-9b3e2faa64b683f5))
+- [`bridge.GetStaticTiles`](ZH-TW-Runtime-Helpers-D#helper-dd71c8c75041b3cd)
 - `Array.Empty<int>`
 - `Array.Empty<InjectionValue>`
-- `BuildWorldTileRecord`
+- [`BuildWorldTileRecord`](ZH-TW-Runtime-Helpers-3#helper-326cd9f5f9963fb3)
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2651,7 +2620,7 @@ public InjectionValue GetStaticTileAt(InjectionValue x, InjectionValue y, Inject
 
 **參數:** `InjectionValue x, InjectionValue y`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6300`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6434`.
 
 `public InjectionValue GetWorldCell(InjectionValue x, InjectionValue y)`
 
@@ -2659,7 +2628,7 @@ public InjectionValue GetStaticTileAt(InjectionValue x, InjectionValue y, Inject
 
 **呼叫:**
 
-- `GetWorldCell`
+- [`GetWorldCell`](ZH-TW-Runtime-Helpers-4#helper-4c708c8122e53c45) ([2](ZH-TW-Runtime-Helpers-9#helper-978e46889e86680e))
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2677,7 +2646,7 @@ public InjectionValue GetWorldCell(InjectionValue x, InjectionValue y)
 
 **參數:** `int key, int count, int delay`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5396`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5530`.
 
 `public void KeyPress(int key, int count, int delay)`
 
@@ -2685,8 +2654,8 @@ public InjectionValue GetWorldCell(InjectionValue x, InjectionValue y)
 
 **呼叫:**
 
-- `bridge.KeyPress`
-- `bridge.Wait`
+- [`bridge.KeyPress`](ZH-TW-Runtime-Helpers-F#helper-f2bbd82ff5829c85)
+- [`bridge.Wait`](ZH-TW-Runtime-Helpers-1#helper-1cb3a0d87fe32793)
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2718,7 +2687,7 @@ public void KeyPress(int key, int count, int delay)
 
 **參數:** `string identifier`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3361`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3456`.
 
 `public InjectionValue LastGump(string identifier)`
 
@@ -2726,7 +2695,7 @@ public void KeyPress(int key, int count, int delay)
 
 **呼叫:**
 
-- `LastGump`
+- [`LastGump`](ZH-TW-Runtime-Helpers-4#helper-401e20bd202fb9a7) ([2](ZH-TW-Runtime-Helpers-7#helper-7961ca739090ec56))
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2742,7 +2711,7 @@ public InjectionValue LastGump(string identifier) => LastGump(identifier, -1);
 
 **參數:** `InjectionValue id, InjectionValue amount`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4592`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4689`.
 
 `public int MoveItem(InjectionValue id, InjectionValue amount)`
 
@@ -2750,7 +2719,7 @@ public InjectionValue LastGump(string identifier) => LastGump(identifier, -1);
 
 **呼叫:**
 
-- `CompactMoveItem`
+- [`CompactMoveItem`](ZH-TW-Runtime-Helpers-5#helper-5dc3c3d9f535fb63)
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2768,7 +2737,7 @@ public int MoveItem(InjectionValue id, InjectionValue amount)
 
 **參數:** `InjectionValue id, InjectionValue timeout`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4049`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4147`.
 
 `public void OpenContainer(InjectionValue id, InjectionValue timeout)`
 
@@ -2776,9 +2745,9 @@ public int MoveItem(InjectionValue id, InjectionValue amount)
 
 **呼叫:**
 
-- `bridge.OpenContainer`
-- `GetObject`
-- `NumberConversions.ToInt`
+- [`bridge.OpenContainer`](ZH-TW-Runtime-Helpers-8#helper-84a5017954c13902)
+- [`GetObject`](ZH-TW-Runtime-Helpers-6#helper-6f285ee84aba557a) ([2](ZH-TW-Runtime-Helpers-9#helper-93966f714d89546d))
+- [`NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4) ([2](ZH-TW-Runtime-Helpers-9#helper-9b3e2faa64b683f5))
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2794,7 +2763,7 @@ public void OpenContainer(InjectionValue id, InjectionValue timeout) => bridge.O
 
 **參數:** `int key, int count`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5392`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5526`.
 
 `public void Press(int key, int count)`
 
@@ -2802,7 +2771,7 @@ public void OpenContainer(InjectionValue id, InjectionValue timeout) => bridge.O
 
 **呼叫:**
 
-- `KeyPress`
+- [`KeyPress`](ZH-TW-Runtime-Helpers-4#helper-40017d6d528c3ba6) ([2](ZH-TW-Runtime-Helpers-B#helper-bf13ca12b8aed727) · [3](ZH-TW-Runtime-Helpers-E#helper-e08ad21e0d20a63d))
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2818,7 +2787,7 @@ public void Press(int key, int count) => KeyPress(key, count);
 
 **參數:** `InjectionValue msg`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5444`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5578`.
 
 `public void Print(InjectionValue msg)`
 
@@ -2826,7 +2795,7 @@ public void Press(int key, int count) => KeyPress(key, count);
 
 **呼叫:**
 
-- `bridge.Print`
+- [`bridge.Print`](ZH-TW-Runtime-Helpers-4#helper-41a6467268a37a5e) ([2](ZH-TW-Runtime-Helpers-C#helper-c717484eee38f833))
 - `msg.ToString`
 
 內部實作程式碼，不能作為獨立腳本執行。
@@ -2849,7 +2818,7 @@ public void Print(InjectionValue msg)
 
 **參數:** `string message`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5441`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5575`.
 
 `public void ServerPrint(string message)`
 
@@ -2857,7 +2826,7 @@ public void Print(InjectionValue msg)
 
 **呼叫:**
 
-- `bridge.ServerPrint`
+- [`bridge.ServerPrint`](ZH-TW-Runtime-Helpers-A#helper-a346bde8beea23df)
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2873,7 +2842,7 @@ public void ServerPrint(string message) => bridge.ServerPrint(message);
 
 **參數:** `string name, int value`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3655`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3753`.
 
 `public void Set(string name, int value)`
 
@@ -2888,8 +2857,8 @@ public void ServerPrint(string message) => bridge.ServerPrint(message);
 **呼叫:**
 
 - `name.Equals`
-- `bridge.SetFindDistance`
-- `bridge.SetGrabDelay`
+- [`bridge.SetFindDistance`](ZH-TW-Runtime-Helpers-9#helper-9e86f2c1751a8fb7)
+- [`bridge.SetGrabDelay`](ZH-TW-Runtime-Helpers-9#helper-99c1232bc8992938)
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2933,7 +2902,7 @@ public void Set(string name, int value)
 
 **參數:** `int index, string identifier, int id, string value`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2570`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2667`.
 
 `private InjectionValue SetIndexedGumpValue(int index, string identifier, int id, string value)`
 
@@ -2942,7 +2911,7 @@ public void Set(string name, int value)
 **呼叫:**
 
 - `access.SetGumpValueAtIndex`
-- `bridge.TrySetGumpValue`
+- [`bridge.TrySetGumpValue`](ZH-TW-Runtime-Helpers-A#helper-aafcb33b7ea9e8f8)
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -2962,7 +2931,7 @@ private InjectionValue SetIndexedGumpValue(int index, string identifier, int id,
 
 **參數:** `InjectionValue pathValue`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6454`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6588`.
 
 `public void SetMulPath(InjectionValue pathValue)`
 
@@ -2986,7 +2955,7 @@ public void SetMulPath(InjectionValue pathValue) => mulPath = pathValue.ToString
 
 **參數:** `沒有參數。`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3490`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3598`.
 
 `public int TicksDead()`
 
@@ -2998,8 +2967,8 @@ public void SetMulPath(InjectionValue pathValue) => mulPath = pathValue.ToString
 
 **呼叫:**
 
-- `bridge.Dead`
-- `Timer`
+- [`bridge.Dead`](ZH-TW-Runtime-Helpers-C#helper-c9210c4308db32c5)
+- [`Timer`](ZH-TW-Runtime-Helpers-D#helper-da88028ce0608a94)
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3025,7 +2994,7 @@ public int TicksDead()
 
 **參數:** `沒有參數。`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3418`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3513`.
 
 `public int TradeCount()`
 
@@ -3033,7 +3002,7 @@ public int TicksDead()
 
 **呼叫:**
 
-- `bridge.TradeCount`
+- [`bridge.TradeCount`](ZH-TW-Runtime-Helpers-0#helper-097b3d17d421b097)
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3049,7 +3018,7 @@ public int TradeCount() => bridge.TradeCount();
 
 **參數:** `InjectionValue skillNameOrObjectId`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5674`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5808`.
 
 `private void TriggerWaitAction(InjectionValue skillNameOrObjectId)`
 
@@ -3066,10 +3035,10 @@ public int TradeCount() => bridge.TradeCount();
 
 - `Math.Abs`
 - `.Trim`
-- `ConvertSkillName`
-- `UseSkillCore`
-- `TryGetObject`
-- `UseObject`
+- [`ConvertSkillName`](ZH-TW-Runtime-Helpers-A#helper-ab22aefe4ec5e8b7)
+- [`UseSkillCore`](ZH-TW-Runtime-Helpers-F#helper-fdd3c128357cc5f2)
+- [`TryGetObject`](ZH-TW-Runtime-Helpers-D#helper-d0dfc6c856a680b7) ([2](ZH-TW-Runtime-Helpers-F#helper-f5c47458d1e7c6ae))
+- [`UseObject`](ZH-TW-Runtime-Helpers-6#helper-61f77dc98822ac2d) ([2](ZH-TW-Runtime-Helpers-9#helper-90cb4c05306cf655))
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3133,7 +3102,7 @@ private void TriggerWaitAction(InjectionValue skillNameOrObjectId)
 
 **參數:** `string name`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5719`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5853`.
 
 `public void UnsetDress(string name)`
 
@@ -3142,7 +3111,7 @@ private void TriggerWaitAction(InjectionValue skillNameOrObjectId)
 **呼叫:**
 
 - `dressSets.Remove`
-- `SystemMessage`
+- [`SystemMessage`](ZH-TW-Runtime-Helpers-B#helper-b4d731f729a9cd97)
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3166,7 +3135,7 @@ public void UnsetDress(string name)
 
 **參數:** `int abilityId`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6010`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6144`.
 
 `public int UseAbility(int abilityId)`
 
@@ -3174,7 +3143,7 @@ public void UnsetDress(string name)
 
 **呼叫:**
 
-- `bridge.UseAbility`
+- [`bridge.UseAbility`](ZH-TW-Runtime-Helpers-6#helper-64cbbf3b72112897)
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3190,7 +3159,7 @@ public int UseAbility(int abilityId) => bridge.UseAbility(abilityId);
 
 **參數:** `InjectionValue skillName, InjectionValue target`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5891`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6025`.
 
 `public int UseSkillAtTarget(InjectionValue skillName, InjectionValue target)`
 
@@ -3204,14 +3173,14 @@ public int UseAbility(int abilityId) => bridge.UseAbility(abilityId);
 
 **呼叫:**
 
-- `ConvertSkillName`
+- [`ConvertSkillName`](ZH-TW-Runtime-Helpers-A#helper-ab22aefe4ec5e8b7)
 - `skillName.ToString`
-- `SystemMessage`
-- `GetObject`
-- `WaitTargetObject`
-- `bridge.UseSkill`
-- `bridge.CancelTarget`
-- `Timer`
+- [`SystemMessage`](ZH-TW-Runtime-Helpers-B#helper-b4d731f729a9cd97)
+- [`GetObject`](ZH-TW-Runtime-Helpers-6#helper-6f285ee84aba557a) ([2](ZH-TW-Runtime-Helpers-9#helper-93966f714d89546d))
+- [`WaitTargetObject`](ZH-TW-Runtime-Helpers-0#helper-07761552562c6d2e) ([2](ZH-TW-Runtime-Helpers-2#helper-2ffb92e92dd69aeb) · [3](ZH-TW-Runtime-Helpers-7#helper-781ec0078ea6e9dd) · [4](ZH-TW-Runtime-Helpers-B#helper-bc82b8d5576134d1))
+- [`bridge.UseSkill`](ZH-TW-Runtime-Helpers-D#helper-de012349ac43ec5f)
+- [`bridge.CancelTarget`](ZH-TW-Runtime-Helpers-9#helper-9022a5fcc749b807)
+- [`Timer`](ZH-TW-Runtime-Helpers-D#helper-da88028ce0608a94)
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3279,7 +3248,7 @@ public int UseSkillAtTarget(InjectionValue skillName, InjectionValue target)
 
 **參數:** `string type, int color`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4091`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4189`.
 
 `public int UseType(string type, int color)`
 
@@ -3287,8 +3256,8 @@ public int UseSkillAtTarget(InjectionValue skillName, InjectionValue target)
 
 **呼叫:**
 
-- `UseType`
-- `ResolveType`
+- [`UseType`](ZH-TW-Runtime-Helpers-4#helper-4664712bde2ea54b) ([2](ZH-TW-Runtime-Helpers-6#helper-6a4068436c7d1372) · [3](ZH-TW-Runtime-Helpers-8#helper-8a0726e6499cc3df) · [4](ZH-TW-Runtime-Helpers-C#helper-cad298ba9bb0c0ae) · [5](ZH-TW-Runtime-Helpers-D#helper-d554c24c718b2f64) · [6](ZH-TW-Runtime-Helpers-F#helper-f2568455b9f36ecf))
+- [`ResolveType`](ZH-TW-Runtime-Helpers-3#helper-315706dd791672f4) ([2](ZH-TW-Runtime-Helpers-B#helper-b7d1434bbe1d3ee1))
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3304,7 +3273,7 @@ public int UseType(string type, int color) => UseType(ResolveType(type), color);
 
 **參數:** `InjectionValue id, InjectionValue type`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4359`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4457`.
 
 `public void WaitTargetObjectType(InjectionValue id, InjectionValue type)`
 
@@ -3312,7 +3281,7 @@ public int UseType(string type, int color) => UseType(ResolveType(type), color);
 
 **呼叫:**
 
-- `WaitTargetObjectType`
+- [`WaitTargetObjectType`](ZH-TW-Runtime-Helpers-4#helper-4765b1a464e17a90) ([2](ZH-TW-Runtime-Helpers-8#helper-8cc3fe90ea182ad3))
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3330,7 +3299,7 @@ public void WaitTargetObjectType(InjectionValue id, InjectionValue type)
 
 **參數:** `int type, int color`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4334`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4432`.
 
 `public void WaitTargetType(int type, int color)`
 
@@ -3342,10 +3311,10 @@ public void WaitTargetObjectType(InjectionValue id, InjectionValue type)
 
 **呼叫:**
 
-- `bridge.FindType`
-- `SystemMessage`
-- `bridge.CancelNextTarget`
-- `bridge.WaitTargetObject`
+- [`bridge.FindType`](ZH-TW-Runtime-Helpers-0#helper-045e1b40d9b8d484)
+- [`SystemMessage`](ZH-TW-Runtime-Helpers-B#helper-b4d731f729a9cd97)
+- [`bridge.CancelNextTarget`](ZH-TW-Runtime-Helpers-1#helper-144c9f8a441eb698)
+- [`bridge.WaitTargetObject`](ZH-TW-Runtime-Helpers-8#helper-8632242dbf20d835) ([2](ZH-TW-Runtime-Helpers-F#helper-f8090edc466b00b8))
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3381,7 +3350,7 @@ public void WaitTargetType(int type, int color)
 
 **參數:** `InjectionValue delay, InjectionValue menuCount, InjectionValue blockMenu`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3441`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3536`.
 
 `public int WaitingForMenu(InjectionValue delay, InjectionValue menuCount, InjectionValue blockMenu)`
 
@@ -3389,7 +3358,7 @@ public void WaitTargetType(int type, int color)
 
 **呼叫:**
 
-- `WaitingForMenu`
+- [`WaitingForMenu`](ZH-TW-Runtime-Helpers-1#helper-1d8ff5e268bceb82) ([2](ZH-TW-Runtime-Helpers-1#helper-16bd62baa91c74d2) · [3](ZH-TW-Runtime-Helpers-4#helper-4e33d14c3de6e531) · [4](ZH-TW-Runtime-Helpers-6#helper-60bebe6b17e89fb4) · [5](ZH-TW-Runtime-Helpers-C#helper-c266c0e309441c25))
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3405,13 +3374,13 @@ public int WaitingForMenu(InjectionValue delay, InjectionValue menuCount, Inject
 
 **參數:** 沒有參數。
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:815`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:818`.
 
 `values`
 
 **結果:** `values`.
 
-**呼叫:** `AddUserStatic`, `NumberConversions.ToInt`.
+**呼叫:** [`AddUserStatic`](ZH-TW-Runtime-Helpers-2#helper-2a732a826c4f3400), [`NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4) ([2](ZH-TW-Runtime-Helpers-9#helper-9b3e2faa64b683f5)).
 
 **呼叫:**
 - [`InjectionScript.Runtime.InjectionApiUO.AddUserStatic`](ZH-TW-Runtime-Helpers-2#helper-2a732a826c4f3400): `AddUserStatic( NumberConversions.ToInt(values[0]), NumberConversions.ToInt(values[1]), NumberConversions.ToInt(values[2]), NumberConversions.ToInt(values[3]), NumberConversions.ToInt(values[4]), NumberConversions.ToInt(values[5]))`.
@@ -3447,7 +3416,7 @@ values => new InjectionValue(AddUserStatic(
 
 **結果:** `new InjectionValue(ClearClassMask(ReadClassName(args[0])))`.
 
-**呼叫:** `ClearClassMask`, `ReadClassName`.
+**呼叫:** [`ClearClassMask`](ZH-TW-Runtime-Helpers-0#helper-05e4c63b67c51d20), [`ReadClassName`](ZH-TW-Runtime-Helpers-F#helper-f745a2499208f808).
 
 **呼叫:**
 - [`InjectionScript.Runtime.InjectionApiUO.ClearClassMask`](ZH-TW-Runtime-Helpers-0#helper-05e4c63b67c51d20): `ClearClassMask(ReadClassName(args[0]))`.
@@ -3466,7 +3435,7 @@ args => new InjectionValue(ClearClassMask(ReadClassName(args[0])))
 
 **參數:** 沒有參數。
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:418`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:423`.
 
 `values`
 
@@ -3474,7 +3443,7 @@ args => new InjectionValue(ClearClassMask(ReadClassName(args[0])))
 
 **結果:** `CompactFindTypeExtended(values)`.
 
-**呼叫:** `CompactFindTypeExtended`.
+**呼叫:** [`CompactFindTypeExtended`](ZH-TW-Runtime-Helpers-0#helper-0b7f8cba9a736891).
 
 **呼叫:**
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](ZH-TW-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
@@ -3492,7 +3461,7 @@ values => CompactFindTypeExtended(values)
 
 **參數:** 沒有參數。
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1063`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1142`.
 
 `serial`
 
@@ -3500,7 +3469,7 @@ values => CompactFindTypeExtended(values)
 
 **結果:** `bridge.GetLocked(serial)`.
 
-**呼叫:** `bridge.GetLocked`.
+**呼叫:** [`bridge.GetLocked`](ZH-TW-Runtime-Helpers-7#helper-7a1aaaf8940159a3).
 
 **呼叫:**
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](ZH-TW-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
@@ -3518,13 +3487,13 @@ serial => bridge.GetLocked(serial)
 
 **參數:** 沒有參數。
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1057`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1136`.
 
 **結果:** `bridge.GetNotoriety(bridge.Self)`.
 
 **呼叫:**
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetNotoriety`](ZH-TW-Runtime-Helpers-2#helper-21db4f1b9aa0cfa5): `bridge.GetNotoriety(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#helper-f02aef613d7d9541): [`bridge.Self`](ZH-TW-Runtime-Helpers-F#helper-f02aef613d7d9541).
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3539,7 +3508,7 @@ serial => bridge.GetLocked(serial)
 
 **參數:** 沒有參數。
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1063`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1142`.
 
 `serial`
 
@@ -3547,7 +3516,7 @@ serial => bridge.GetLocked(serial)
 
 **結果:** `bridge.GetLocked(serial)`.
 
-**呼叫:** `bridge.GetLocked`.
+**呼叫:** [`bridge.GetLocked`](ZH-TW-Runtime-Helpers-7#helper-7a1aaaf8940159a3).
 
 **呼叫:**
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](ZH-TW-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
@@ -3565,12 +3534,12 @@ serial => bridge.GetLocked(serial)
 
 **參數:** 沒有參數。
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1045`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1124`.
 
 **結果:** `bridge.PoisonResistance`.
 
 **呼叫:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PoisonResistance`](ZH-TW-Runtime-Helpers-C#helper-c53f0f7e6b12691c): `bridge.PoisonResistance`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PoisonResistance`](ZH-TW-Runtime-Helpers-C#helper-c53f0f7e6b12691c): [`bridge.PoisonResistance`](ZH-TW-Runtime-Helpers-C#helper-c53f0f7e6b12691c).
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3585,7 +3554,7 @@ serial => bridge.GetLocked(serial)
 
 **參數:** 沒有參數。
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1061`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1140`.
 
 `serial`
 
@@ -3593,7 +3562,7 @@ serial => bridge.GetLocked(serial)
 
 **結果:** `bridge.Hidden(serial)`.
 
-**呼叫:** `bridge.Hidden`.
+**呼叫:** [`bridge.Hidden`](ZH-TW-Runtime-Helpers-4#helper-4279efbf302dcf28).
 
 **呼叫:**
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Hidden`](ZH-TW-Runtime-Helpers-4#helper-4279efbf302dcf28): `bridge.Hidden(serial)`.
@@ -3611,7 +3580,7 @@ serial => bridge.Hidden(serial)
 
 **參數:** 沒有參數。
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:754`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:757`.
 
 `values`
 
@@ -3643,13 +3612,13 @@ values =>
 
 **參數:** 沒有參數。
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1055`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1134`.
 
 **結果:** `bridge.GetZ(bridge.Self)`.
 
 **呼叫:**
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetZ`](ZH-TW-Runtime-Helpers-2#helper-281c6b26a9278cf2): `bridge.GetZ(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#helper-f02aef613d7d9541): [`bridge.Self`](ZH-TW-Runtime-Helpers-F#helper-f02aef613d7d9541).
 
 內部實作程式碼，不能作為獨立腳本執行。
 
@@ -3664,7 +3633,7 @@ values =>
 
 **參數:** `string command, string[] args`
 
-**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/NativeConsoleDispatch.cs:131`.
+**來源:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/NativeConsoleDispatch.cs:201`.
 
 `private bool TryHandleLegacyConsoleCommand(string command, string[] args)`
 
@@ -3688,19 +3657,19 @@ values =>
 - `Api.UO.GetZ`
 - `Api.UO.SetReceivingContainer`
 - `Api.UO.UnsetReceivingContainer`
-- `bridge.RequestInteractiveGrabTarget`
+- [`bridge.RequestInteractiveGrabTarget`](ZH-TW-Runtime-Helpers-9#helper-94efdc1846dbdcf6)
 - `Api.UO.Grab`
-- `NumberConversions.ToInt`
-- `bridge.TargetLast`
-- `bridge.AttackLast`
+- [`NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4) ([2](ZH-TW-Runtime-Helpers-9#helper-9b3e2faa64b683f5))
+- [`bridge.TargetLast`](ZH-TW-Runtime-Helpers-E#helper-eda7eea71c434f7f)
+- [`bridge.AttackLast`](ZH-TW-Runtime-Helpers-3#helper-3762872d9bf17b0c)
 - `args[0].Equals`
 - `Api.UO.UnsetArm`
 - `Api.UO.UnsetDress`
 - `Api.UO.Unequip`
-- `bridge.Print`
+- [`bridge.Print`](ZH-TW-Runtime-Helpers-4#helper-41a6467268a37a5e) ([2](ZH-TW-Runtime-Helpers-C#helper-c717484eee38f833))
 - `Api.UO.GetProfile`
 - `Api.UO.UseFromGround`
-- `ToConsoleValue`
+- [`ToConsoleValue`](ZH-TW-Runtime-Helpers-C#helper-c19541b157b986d7)
 
 完整程式碼位於來源檔案，下方為精確節錄。
 
@@ -3715,53 +3684,119 @@ private bool TryHandleLegacyConsoleCommand(string command, string[] args)
             switch (name)
             {
                 case "poison": case "drophere": case "setcatchbag":
-// …
+                case "unsetarm": case "unsetdress": case "reqprofile":
                     if (args.Length > 1)
                         throw new NativeSubrutineException($"Usage: {command} [value]");
-// …
+                    break;
+                case "unsetcatchbag": case "removehat": case "removering":
+                case "removeearrings": case "removeneckless": case "version":
+                case "help":
                     if (args.Length != 0)
                         throw new NativeSubrutineException($"Usage: {command}");
-// …
+                    break;
+                case "usefromground":
                     if (args.Length < 1 || args.Length > 2)
                         throw new NativeSubrutineException("Usage: usefromground type [color]");
-// …
+                    break;
+            }
+            switch (name)
+            {
+                case "poison":
                     if (args.Length > 0)
-// …
+                        Api.UO.UseSkillAtTarget(new InjectionValue("Poisoning"), new InjectionValue(args[0]));
+                    else
+                        Api.UO.UseSkill("Poisoning");
                     return true;
-// …
+                case "drophere":
+                {
+                    InjectionValue item = new InjectionValue(args.Length > 0 ? args[0] : "lastobject");
+                    Api.UO.MoveItem(item, new InjectionValue(0), new InjectionValue("ground"),
+                        new InjectionValue(Api.UO.GetX()), new InjectionValue(Api.UO.GetY()), new InjectionValue(Api.UO.GetZ()));
                     return true;
-// …
+                }
+                case "setcatchbag":
+                    Api.UO.SetReceivingContainer(args.Length > 0 ? args[0] : "lastobject");
                     return true;
-// …
+                case "unsetcatchbag":
+                    Api.UO.UnsetReceivingContainer();
                     return true;
-// …
+                case "grab":
                     if (args.Length == 0)
-// …
+                    {
                         if (bridge.RequestInteractiveGrabTarget() == 0)
                             throw new NativeSubrutineException("grab without an object is available only as an interactive game-window command.");
-// …
+                    }
                     else if (args.Length == 1)
-// …
+                    {
+                        Api.UO.Grab(1, args[0]);
+                    }
                     else if (args.Length == 2)
-// …
+                    {
+                        Api.UO.Grab(NumberConversions.ToInt(args[0]), args[1]);
+                    }
                     else if (args.Length == 3)
-// …
+                    {
+                        Api.UO.Grab(new InjectionValue(args[0]), new InjectionValue(args[1]), new InjectionValue(args[2]));
+                    }
                     else if (args.Length == 4)
-// …
+                    {
+                        Api.UO.Grab(new InjectionValue(args[0]), new InjectionValue(args[1]), new InjectionValue(args[2]), new InjectionValue(args[3]));
+                    }
+                    else
+                    {
                         throw new NativeSubrutineException("Usage: grab [object] or grab amount object [container [timeout]]");
-// …
+                    }
                     return true;
-// …
+                case "lasttarget":
                     if (args.Length != 0)
                         throw new NativeSubrutineException("Usage: lasttarget");
-// …
+                    bridge.TargetLast();
                     return true;
-// …
+                case "attacklast":
                     if (args.Length != 0)
-// …
-                    bridge.Print($"{command}: obsolete native-client patch; ClassicUO does not require it.");
+                        throw new NativeSubrutineException("Usage: attacklast");
+                    bridge.AttackLast();
                     return true;
-                case "shutdownwindows":
+                case "attack" when args.Length == 1
+                    && args[0].Equals("last", StringComparison.OrdinalIgnoreCase):
+                    bridge.AttackLast();
+                    return true;
+                case "unsetarm":
+                    Api.UO.UnsetArm(args.Length > 0 ? args[0] : "default");
+                    return true;
+                case "unsetdress":
+                    Api.UO.UnsetDress(args.Length > 0 ? args[0] : "default");
+                    return true;
+                case "removehat":
+                    Api.UO.Unequip("Hat");
+                    return true;
+                case "removering":
+                    Api.UO.Unequip("Ring");
+                    return true;
+                case "removeearrings":
+                    Api.UO.Unequip("Ear");
+                    return true;
+                case "removeneckless":
+                    Api.UO.Unequip("Neck");
+                    return true;
+                case "reqprofile":
+                    bridge.Print(Api.UO.GetProfile(new InjectionValue(args.Length > 0 ? args[0] : "lasttarget")));
+                    return true;
+                case "usefromground":
+                    if (args.Length == 0)
+                        throw new NativeSubrutineException("Usage: usefromground type [color]");
+                    if (args.Length > 1)
+                        Api.UO.UseFromGround(ToConsoleValue(args[0]), ToConsoleValue(args[1]));
+                    else
+                        Api.UO.UseFromGround(ToConsoleValue(args[0]));
+                    return true;
+                case "version":
+                    bridge.Print("ClassicUO — BadNewbie & C# Scripts IDE");
+                    return true;
+                case "help":
+                    bridge.Print("Native UO commands are available through UO.Exec and UO.*. Use C# scripts in Autoload.");
+                    return true;
+case "shutdownwindows":
                     throw new NativeSubrutineException("shutdownwindows is intentionally blocked: scripts may not shut down Windows.");
                 default:
                     return false;

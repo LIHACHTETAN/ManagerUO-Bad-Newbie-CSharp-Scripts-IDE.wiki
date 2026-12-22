@@ -2,7 +2,7 @@
 
 # Troubleshooting
 
-Game sessions and reconnection · [Error numbers and troubleshooting](EN-Errors)
+[Game sessions and reconnection](EN-Session-Workflow) · [Error numbers and troubleshooting](EN-Errors)
 
 ## The file won't run
 

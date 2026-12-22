@@ -3487,7 +3487,7 @@ public int InJournal(string pattern, int maxLinesOrIgnoreCase)
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](Runtime-Helpers-C.md#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](ZH-TW-Runtime-Helpers-C#helper-ccadf3846778b17a).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](ZH-TW-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -3506,7 +3506,7 @@ values => new InjectionValue(CompactInJournal(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](Runtime-Helpers-C.md#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](ZH-TW-Runtime-Helpers-C#helper-ccadf3846778b17a).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](ZH-TW-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -3525,7 +3525,7 @@ values => new InjectionValue(CompactInJournal(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](Runtime-Helpers-C.md#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](ZH-TW-Runtime-Helpers-C#helper-ccadf3846778b17a).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](ZH-TW-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -3544,7 +3544,7 @@ values => new InjectionValue(CompactInJournal(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](Runtime-Helpers-C.md#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](ZH-TW-Runtime-Helpers-C#helper-ccadf3846778b17a).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](ZH-TW-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -3563,7 +3563,7 @@ values => new InjectionValue(CompactInJournal(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](Runtime-Helpers-C.md#helper-ccadf3846778b17a).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [InJournal]`](ZH-TW-Runtime-Helpers-C#helper-ccadf3846778b17a).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactInJournal`](ZH-TW-Runtime-Helpers-0#helper-0d76122aea36d629): `CompactInJournal(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。

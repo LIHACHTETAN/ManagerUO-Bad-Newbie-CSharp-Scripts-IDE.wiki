@@ -26,7 +26,7 @@ Per spostare il libro, trascina la cornice o tieni premuto `Alt` durante il tras
 
 In **Options → BadNewbie → Movimento e visibilità**, attiva **Close doors behind me** e imposta **Close-door delay (ms)** tra 0 e 5.000 ms. Il client tiene traccia delle porte che apre durante il movimento e invia la richiesta di chiusura dopo che il personaggio ha lasciato il passaggio. Attende che il server mostri la porta aperta e tiene conto dello spostamento del battente su un’altra casella. Se il personaggio si allontana troppo, la chiusura può essere saltata. Il ritardo predefinito è di 0 ms.
 
-Per il movimento via script, consulta [UO.AutoCloseDoors](IT-UO-Topic-gameplay-settings#uo-autoclosedoors) e [UO.AutoCloseDoorDelayMs](IT-UO-Topic-gameplay-settings#uo-autoclosedoordelayms).
+Per il movimento via script, consulta [UO.AutoCloseDoors](IT-UO-Commands-02#entry-api-uo-autoclosedoors) e [UO.AutoCloseDoorDelayMs](IT-UO-Commands-02#entry-api-uo-autoclosedoordelayms).
 
 **Implementazione** `Project_Full/src/ClassicUO.Client/Game/UI/Gumps/OptionsGump.cs:3595` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:453` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:604`
 

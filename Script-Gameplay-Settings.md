@@ -52,7 +52,8 @@ C# використовує типізований масив; getter повер
 | [UO.ViewRange](UO-Topic-gameplay-settings#uo-viewrange) | запитана дальність видимості | `18` |
 | [UO.IgnoreDistanceCheck](UO-Topic-gameplay-settings#uo-ignoredistancecheck) | пропуск локальної перевірки відстані | `false` |
 | [UO.IgnoreStaminaCheck](UO-Topic-gameplay-settings#uo-ignorestaminacheck) | пропуск локального порога витривалості | `true` |
-| [UO.KeepGumpOpen](UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) | утримання ігрового вікна відкритим | `null` || [UO.CommandPrefix](UO-Topic-gameplay-settings-Part-3#uo-commandprefix) | префікс команд чату | `","` |
+| [UO.KeepGumpOpen](UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) | утримання ігрового вікна відкритим | `null` |
+| [UO.CommandPrefix](UO-Topic-gameplay-settings-Part-3#uo-commandprefix) | префікс команд чату | `","` |
 | [UO.PauseScriptsOnDisconnect](UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) | пауза після втрати з’єднання | `false` |
 | [UO.SingleProcedureExecution](UO-Topic-gameplay-settings#uo-singleprocedureexecution) | допуск однієї процедури | `false` |
 | [UO.SingleProcedurePerFile](UO-Topic-gameplay-settings#uo-singleprocedureperfile) | послідовні процедури одного файлу | `false` |

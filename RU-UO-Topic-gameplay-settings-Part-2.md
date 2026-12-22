@@ -6,21 +6,21 @@
 
 [1](RU-UO-Topic-gameplay-settings) · [2](RU-UO-Topic-gameplay-settings-Part-2) · [3](RU-UO-Topic-gameplay-settings-Part-3)
 
-- [UO.AutoBuyDelay](#uo-autobuydelay) — задержка автоматической покупки.
-- [UO.AutoBuyEnabled](#uo-autobuyenabled) — автоматическая покупка.
-- [UO.AutoBuyLists](#uo-autobuylists) — списки правил покупки.
-- [UO.AutoBuyRules](#uo-autobuyrules) — правила покупки.
-- [UO.AutoLootBagSerial](#uo-autolootbagserial) — сумка для добычи.
-- [UO.AutoLootDelay](#uo-autolootdelay) — задержка сбора добычи.
-- [UO.AutoLootEnabled](#uo-autolootenabled) — автоматический сбор добычи.
-- [UO.AutoLootFromGround](#uo-autolootfromground) — сбор с земли.
-- [UO.AutoLootLists](#uo-autolootlists) — списки правил добычи.
-- [UO.AutoLootRange](#uo-autolootrange) — радиус сбора добычи.
-- [UO.AutoLootRules](#uo-autolootrules) — правила добычи.
-- [UO.AutoSellDelay](#uo-autoselldelay) — задержка автоматической продажи.
-- [UO.AutoSellEnabled](#uo-autosellenabled) — автоматическая продажа.
-- [UO.AutoSellLists](#uo-autoselllists) — списки правил продажи.
-- [UO.AutoSellRules](#uo-autosellrules) — правила продажи.
+- [UO.AutoBuyDelay](RU-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) — задержка автоматической покупки.
+- [UO.AutoBuyEnabled](RU-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) — автоматическая покупка.
+- [UO.AutoBuyLists](RU-UO-Topic-gameplay-settings-Part-2#uo-autobuylists) — списки правил покупки.
+- [UO.AutoBuyRules](RU-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) — правила покупки.
+- [UO.AutoLootBagSerial](RU-UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) — сумка для добычи.
+- [UO.AutoLootDelay](RU-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) — задержка сбора добычи.
+- [UO.AutoLootEnabled](RU-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) — автоматический сбор добычи.
+- [UO.AutoLootFromGround](RU-UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) — сбор с земли.
+- [UO.AutoLootLists](RU-UO-Topic-gameplay-settings-Part-2#uo-autolootlists) — списки правил добычи.
+- [UO.AutoLootRange](RU-UO-Topic-gameplay-settings-Part-2#uo-autolootrange) — радиус сбора добычи.
+- [UO.AutoLootRules](RU-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) — правила добычи.
+- [UO.AutoSellDelay](RU-UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) — задержка автоматической продажи.
+- [UO.AutoSellEnabled](RU-UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) — автоматическая продажа.
+- [UO.AutoSellLists](RU-UO-Topic-gameplay-settings-Part-2#uo-autoselllists) — списки правил продажи.
+- [UO.AutoSellRules](RU-UO-Topic-gameplay-settings-Part-2#uo-autosellrules) — правила продажи.
 
 ---
 

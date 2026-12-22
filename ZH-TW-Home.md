@@ -1,28 +1,9 @@
-[Українська](Home) · [English](EN-Home) · [Русский](RU-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Italiano](IT-Home) · [Español](ES-Home) · [繁體中文](ZH-TW-Home) · [日本語](JA-Home) · [한국어](KO-Home)
+[Українська](Home) · [Русский](RU-Home) · [English](EN-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Italiano](IT-Home) · [Español](ES-Home) · [繁體中文](ZH-TW-Home) · [日本語](JA-Home) · [한국어](KO-Home)
 
-# ClassicUO — BadNewbie & C# Scripts IDE
+# ManagerUO — Bad Newbie & C# Scripts IDE
 
-[V65.0.3 Rev9](https://github.com/LIHACHTETAN/ClassicUO-Bad-Newbie-CSharp-Scripts-IDE/releases/tag/v65.0.3-rev9) · 完整 API 參考資料位於 Manager 與 Full Client 壓縮檔中的 API Manual 資料夾。
+[ManagerUO V70.0.2 Rev 14](ZH-TW-Rev14-Guide)
 
-[遊戲工作階段與重新連線](ZH-TW-Sessions-and-Reconnect) · [錯誤編號與解決方式](ZH-TW-Errors)
-
-## Manager UO
-
-Manager UO 管理遊戲設定檔與工作階段。設定檔可指定伺服器、角色及 Full Client 執行檔。Manager 可連線至設定檔、查看地圖與日誌、啟動或停止指令碼，並開啟所選設定檔的遊戲視窗。
-
-[設定檔與設定](ZH-TW-Settings-and-Profiles) · [工作區、地圖與日誌](ZH-TW-Manager-Workspace-and-Journals) · [AutoLoad 與巨集](ZH-TW-AutoLoad-and-Macros)
-
-## Full Client
-
-Full Client 是以 ClassicUO 為基礎、內建 BadNewbie 的圖形版 Ultima Online 客戶端，提供遊戲視窗、地圖、選項、快速鍵及自動化。由 Manager 開啟時，關閉圖形視窗仍會保留遊戲工作階段和執行中的指令碼。Full Client 也可單獨執行。
-
-[BadNewbie 與遊戲介面](ZH-TW-Bad-Newbie-Features) · [安裝與啟動](ZH-TW-Installation)
-
-## C# Scripts IDE
-
-C# Scripts IDE 可建立、編輯、檢查及執行 C# 指令碼，並可從 Manager 或 Full Client 開啟。AutoLoad 依所選設定檔設定。
-
-[使用 C# Scripts IDE](ZH-TW-CSharp-IDE)
 
 ## 入門
 
@@ -49,9 +30,9 @@ C# Scripts IDE 可建立、編輯、檢查及執行 C# 指令碼，並可從 Man
 
 - [EnhancedMap：伺服器、參與者與共用地圖](ZH-TW-Settings-Enhanced-Map)
 
-## Age of Power
 
-- [遊戲伺服器指南](ZH-TW-Age-of-Power)
+
+
 
 
 [Info / Hide / Mount / Global](ZH-TW-Information-and-Shared-Globals)
@@ -72,4 +53,4 @@ GUI 的 C# IDE 核取方塊只控制編輯器，不控制引擎執行。Manager 
 [Manager：視窗、日誌與地圖](ZH-TW-Manager-Workspace-and-Journals)
 
 [Manager、客戶端與指令碼錯誤](ZH-TW-Errors)
-使用 Manager 工作階段
+[使用 Manager 工作階段](ZH-TW-Session-Workflow)

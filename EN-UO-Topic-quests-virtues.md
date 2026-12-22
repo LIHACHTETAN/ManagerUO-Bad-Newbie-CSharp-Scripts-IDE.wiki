@@ -4,7 +4,7 @@
 
 [Home](EN-Home) · [C#](EN-CSharp-Language-Manual) · [IDE](EN-CSharp-IDE) · [UO API](EN-UO-API-by-Topic) · [A–Z](EN-Runtime-API-Alphabetical-Index) · [Examples](EN-Examples-and-Recipes) · [Languages](EN-Languages)
 
-General client requests for quests and virtues. Age of Power server missions are described in a separate section of the Wiki.
+
 
 ## Sections
 

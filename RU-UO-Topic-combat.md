@@ -560,7 +560,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](RU-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](RU-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -579,7 +579,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](RU-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](RU-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -598,7 +598,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](RU-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](RU-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -617,7 +617,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](RU-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](RU-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -636,7 +636,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](RU-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](RU-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -655,7 +655,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](RU-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](RU-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -674,7 +674,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](RU-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](RU-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -693,7 +693,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](RU-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](RU-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -712,7 +712,7 @@ values => new InjectionValue(CompactAttackNearest(values))
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](Runtime-Helpers-E.md#helper-e61359b64229721f).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [AttackNearest]`](RU-Runtime-Helpers-E#helper-e61359b64229721f).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactAttackNearest`](RU-Runtime-Helpers-6#helper-6a29afe700d3139b): `CompactAttackNearest(values)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -1046,7 +1046,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [ClearClassMask]`](Runtime-Helpers-B.md#helper-b0630efda832f0ad).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [ClearClassMask]`](RU-Runtime-Helpers-B#helper-b0630efda832f0ad).
 - [`InjectionScript.Runtime.InjectionApiUO.ClearClassMask`](RU-Runtime-Helpers-0#helper-05e4c63b67c51d20): `ClearClassMask(null)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -1065,7 +1065,7 @@ args => new InjectionValue(ClearClassMask(null))
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [ClearClassMask]`](Runtime-Helpers-4.md#helper-40c20bfd791b7655).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [ClearClassMask]`](RU-Runtime-Helpers-4#helper-40c20bfd791b7655).
 - [`InjectionScript.Runtime.InjectionApiUO.ClearClassMask`](RU-Runtime-Helpers-0#helper-05e4c63b67c51d20): `ClearClassMask(ReadClassName(args[0]))`.
 - [`InjectionScript.Runtime.InjectionApiUO.ReadClassName`](RU-Runtime-Helpers-F#helper-f745a2499208f808): `ReadClassName(args[0])`.
 
@@ -2207,7 +2207,7 @@ C# учитывает регистр. Используйте точное имя
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [SetClassMask]`](Runtime-Helpers-3.md#helper-301bc1ded0b9d173).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [SetClassMask]`](RU-Runtime-Helpers-3#helper-301bc1ded0b9d173).
 - [`InjectionScript.Runtime.InjectionApiUO.SetClassMask`](RU-Runtime-Helpers-3#helper-3d406969f53fec95): `SetClassMask(args)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.
@@ -2226,7 +2226,7 @@ args => new InjectionValue(SetClassMask(args))
 **Результат:** `int` / `Integer`.
 
 **При вызове:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [SetClassMask]`](Runtime-Helpers-3.md#helper-301bc1ded0b9d173).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterClassMaskApi [SetClassMask]`](RU-Runtime-Helpers-3#helper-301bc1ded0b9d173).
 - [`InjectionScript.Runtime.InjectionApiUO.SetClassMask`](RU-Runtime-Helpers-3#helper-3d406969f53fec95): `SetClassMask(args)`.
 
 Вызов выполняет сохранённый delegate обработчика. Метод регистрации создаёт этот delegate при построении API.

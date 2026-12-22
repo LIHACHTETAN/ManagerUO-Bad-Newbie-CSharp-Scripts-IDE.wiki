@@ -2,6 +2,8 @@
 
 # UO.InfoGumps
 
+[進入點實作](ZH-TW-Runtime-Entry-Points#entry-uo-infogumps)
+
 ## C# 簽章
 
 ```csharp

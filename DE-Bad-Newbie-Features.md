@@ -26,7 +26,7 @@ Ziehen Sie am Rahmen oder halten Sie beim Ziehen `Alt` gedrückt, um das Buch zu
 
 Aktivieren Sie unter **Options → BadNewbie → Bewegung und Sichtbarkeit** die Option **Close doors behind me** und stellen Sie **Close-door delay (ms)** von 0 bis 5.000 ms ein. Der Client verfolgt die Türen, die er beim Gehen öffnet, und sendet die Schließanforderung, sobald die Spielfigur den Durchgang verlassen hat. Er wartet auf den vom Server gemeldeten offenen Zustand und berücksichtigt, dass sich das offene Türblatt auf ein benachbartes Feld verschieben kann. Ist die Spielfigur zu weit entfernt, kann das Schließen entfallen. Die Standardverzögerung beträgt 0 ms.
 
-Zur Bewegung per Skript siehe [UO.AutoCloseDoors](DE-UO-Topic-gameplay-settings#uo-autoclosedoors) und [UO.AutoCloseDoorDelayMs](DE-UO-Topic-gameplay-settings#uo-autoclosedoordelayms).
+Zur Bewegung per Skript siehe [UO.AutoCloseDoors](DE-UO-Commands-02#entry-api-uo-autoclosedoors) und [UO.AutoCloseDoorDelayMs](DE-UO-Commands-02#entry-api-uo-autoclosedoordelayms).
 
 **Implementierung** `Project_Full/src/ClassicUO.Client/Game/UI/Gumps/OptionsGump.cs:3595` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:453` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:604`
 

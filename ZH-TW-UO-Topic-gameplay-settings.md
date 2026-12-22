@@ -6,17 +6,17 @@
 
 [1](ZH-TW-UO-Topic-gameplay-settings) · [2](ZH-TW-UO-Topic-gameplay-settings-Part-2) · [3](ZH-TW-UO-Topic-gameplay-settings-Part-3)
 
-- [UO.AutoCloseDoorDelayMs](#uo-autoclosedoordelayms) — 關門延遲.
-- [UO.AutoCloseDoors](#uo-autoclosedoors) — 通過後自動關門.
-- [UO.AutoNavigateAroundObstacles](#uo-autonavigatearoundobstacles) — Step 指令的避障.
-- [UO.ObstacleLookAhead](#uo-obstaclelookahead) — 路線前方檢查.
-- [UO.ObstacleScanDistance](#uo-obstaclescandistance) — 側向繞行範圍.
-- [UO.ViewRange](#uo-viewrange) — 請求的可視距離.
-- [UO.IgnoreDistanceCheck](#uo-ignoredistancecheck) — 略過本機距離檢查.
-- [UO.IgnoreStaminaCheck](#uo-ignorestaminacheck) — 略過本機體力門檻.
-- [UO.PauseScriptsOnDisconnect](#uo-pausescriptsondisconnect) — 斷線後暫停.
-- [UO.SingleProcedureExecution](#uo-singleprocedureexecution) — 單一程序准入.
-- [UO.SingleProcedurePerFile](#uo-singleprocedureperfile) — 同一檔案程序依序執行.
+- [UO.AutoCloseDoorDelayMs](ZH-TW-UO-Topic-gameplay-settings#uo-autoclosedoordelayms) — 關門延遲.
+- [UO.AutoCloseDoors](ZH-TW-UO-Topic-gameplay-settings#uo-autoclosedoors) — 通過後自動關門.
+- [UO.AutoNavigateAroundObstacles](ZH-TW-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) — Step 指令的避障.
+- [UO.ObstacleLookAhead](ZH-TW-UO-Topic-gameplay-settings#uo-obstaclelookahead) — 路線前方檢查.
+- [UO.ObstacleScanDistance](ZH-TW-UO-Topic-gameplay-settings#uo-obstaclescandistance) — 側向繞行範圍.
+- [UO.ViewRange](ZH-TW-UO-Topic-gameplay-settings#uo-viewrange) — 請求的可視距離.
+- [UO.IgnoreDistanceCheck](ZH-TW-UO-Topic-gameplay-settings#uo-ignoredistancecheck) — 略過本機距離檢查.
+- [UO.IgnoreStaminaCheck](ZH-TW-UO-Topic-gameplay-settings#uo-ignorestaminacheck) — 略過本機體力門檻.
+- [UO.PauseScriptsOnDisconnect](ZH-TW-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) — 斷線後暫停.
+- [UO.SingleProcedureExecution](ZH-TW-UO-Topic-gameplay-settings#uo-singleprocedureexecution) — 單一程序准入.
+- [UO.SingleProcedurePerFile](ZH-TW-UO-Topic-gameplay-settings#uo-singleprocedureperfile) — 同一檔案程序依序執行.
 
 ---
 
@@ -488,6 +488,8 @@ void UO.ViewRange(int value);
 客戶端傳送 `0xC8` 距離請求，取 GUI、執行中指令碼及明確聊天設定的最大值。擁有者結束時會釋放自己的請求。伺服器回覆限制物件保留範圍，但不改寫 GUI／指令碼請求。`FindDistance` 為獨立設定。
 
 `BadNewbieGameplayContexts.RefreshSessionViewRange → Send_ClientViewRange (0xC8) → World.EffectiveObjectViewRange`.
+
+從 Rev 13 開始，角色、地面物品和建築物會依攝影機的內插位置在視野邊緣逐漸淡出。`World.AttachEquipment` 保留裝備，直到其角色出現。`WorldViewFade.Opacity` 決定繪製時的不透明度。指令碼立即取得處理後的世界資料，並使用自己的 `FindDistance`。
 
 <a name="uo-viewrange-examples"></a>
 ### 獨立範例

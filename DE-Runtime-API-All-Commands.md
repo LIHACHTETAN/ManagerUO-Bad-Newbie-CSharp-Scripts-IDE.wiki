@@ -781,7 +781,8 @@ Das Verzeichnis wird aus einem C#-Wrapper erstellt: **745-Namen**, **1155-Überl
 - [UO.ViewRange](DE-UO-Topic-gameplay-settings#uo-viewrange) — angeforderte Sichtweite.
 - [UO.IgnoreDistanceCheck](DE-UO-Topic-gameplay-settings#uo-ignoredistancecheck) — lokale Entfernungsprüfung überspringen.
 - [UO.IgnoreStaminaCheck](DE-UO-Topic-gameplay-settings#uo-ignorestaminacheck) — lokale Ausdauerschwelle überspringen.
-- [UO.KeepGumpOpen](DE-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) — Spielfenster geöffnet halten.- [UO.CommandPrefix](DE-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) — Präfix für Chatbefehle.
+- [UO.KeepGumpOpen](DE-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) — Spielfenster geöffnet halten.
+- [UO.CommandPrefix](DE-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) — Präfix für Chatbefehle.
 - [UO.PauseScriptsOnDisconnect](DE-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) — Pause bei Verbindungsverlust.
 - [UO.SingleProcedureExecution](DE-UO-Topic-gameplay-settings#uo-singleprocedureexecution) — Zulassung einer einzigen Prozedur.
 - [UO.SingleProcedurePerFile](DE-UO-Topic-gameplay-settings#uo-singleprocedureperfile) — Prozeduren derselben Datei nacheinander ausführen.

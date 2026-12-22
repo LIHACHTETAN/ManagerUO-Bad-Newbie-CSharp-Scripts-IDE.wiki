@@ -44,7 +44,7 @@ Das Ergebnis des Befehls ist ein numerisches Flag: 1 bedeutet eine erfüllte Bed
 ### Verhalten
 
 - Suchen und Journal/GetJournal/LastJournalMessage Speichern Sie den Text und die Felder eines einzelnen Eintrags im aktuellen Skript. Neue Nachrichten ersetzen diese Felder nicht. Wenn ein Datensatz aus einem begrenzten Journal entfernt wird, bleiben die beibehaltenen Felder erhalten, aber LineIndex/GetFoundedTextIndex gibt -1 zurück. Beim nächsten Suchen oder Lesen wird ein anderer Eintrag ausgewählt; Eine erfolglose Suche, ein ungültiger Index und das Löschen über dieses Skript setzen die Auswahl zurück.
-- Wartet im normalen oder Systemjournal auf Text. `startTime` legt den Suchbeginn fest. Die Wartefrist richtet sich nach der verstrichenen Zeit. Journaländerungen wecken den Client. Ersatzabfragen warten höchstens 25 ms und berücksichtigen die verbleibende Zeit.
+- Die anfängliche Grenze ist beim Aufruf festgelegt, die Abfrage erfolgt ungefähr alle 25 ms. Die Vorfreude selbst löst die Fertigkeit oder den Gegenstand nicht aus. LineCount nach dem Warten bezieht sich auf die letzte Suche.
 - Um nur Systemzeichenfolgen zu filtern, verwenden Sie WaitJournalLineSystem.
 
 <a name="uo-waitjournalline-eigenständige-c-skripte"></a>
@@ -154,11 +154,6 @@ class ScriptScenario
 }
 ```
 
-<a name="uo-waitjournalline-execution"></a>
-### Ausführung in der Engine
-
-- [`WaitJournalLine`](DE-Runtime-Helpers-A#helper-ac3cd057f080e6dd). Wartet im normalen oder Systemjournal auf Text. `startTime` legt den Suchbeginn fest. Die Wartefrist richtet sich nach der verstrichenen Zeit. Journaländerungen wecken den Client. Ersatzabfragen warten höchstens 25 ms und berücksichtigen die verbleibende Zeit.
-
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-waitjournalline-implementierung-des-befehls"></a>
 ### Implementierung des Befehls
@@ -218,7 +213,7 @@ Das Ergebnis des Befehls ist ein numerisches Flag: 1 bedeutet eine erfüllte Bed
 ### Verhalten
 
 - Suchen und Journal/GetJournal/LastJournalMessage Speichern Sie den Text und die Felder eines einzelnen Eintrags im aktuellen Skript. Neue Nachrichten ersetzen diese Felder nicht. Wenn ein Datensatz aus einem begrenzten Journal entfernt wird, bleiben die beibehaltenen Felder erhalten, aber LineIndex/GetFoundedTextIndex gibt -1 zurück. Beim nächsten Suchen oder Lesen wird ein anderer Eintrag ausgewählt; Eine erfolglose Suche, ein ungültiger Index und das Löschen über dieses Skript setzen die Auswahl zurück.
-- Wartet im normalen oder Systemjournal auf Text. `startTime` legt den Suchbeginn fest. Die Wartefrist richtet sich nach der verstrichenen Zeit. Journaländerungen wecken den Client. Ersatzabfragen warten höchstens 25 ms und berücksichtigen die verbleibende Zeit.
+- Die anfängliche Grenze ist beim Aufruf festgelegt, die Abfrage erfolgt ungefähr alle 25 ms. Die Vorfreude selbst löst die Fertigkeit oder den Gegenstand nicht aus. LineCount nach dem Warten bezieht sich auf die letzte Suche.
 - In dieser Anpassung wird System durch den Namen des Autors identifiziert, wobei die Groß- und Kleinschreibung nicht beachtet wird. Das Team arbeitet mit der allgemeinen Zeitschrift ClassicUO zusammen.
 
 <a name="uo-waitjournallinesystem-eigenständige-c-skripte"></a>
@@ -327,11 +322,6 @@ class ScriptScenario
     bool Truth(object? value) => value is bool flag ? flag : value is string text ? !string.IsNullOrEmpty(text) : value != null && Convert.ToDouble(value) != 0;
 }
 ```
-
-<a name="uo-waitjournallinesystem-execution"></a>
-### Ausführung in der Engine
-
-- [`WaitJournalLine`](DE-Runtime-Helpers-A#helper-ac3cd057f080e6dd). Wartet im normalen oder Systemjournal auf Text. `startTime` legt den Suchbeginn fest. Die Wartefrist richtet sich nach der verstrichenen Zeit. Journaländerungen wecken den Client. Ersatzabfragen warten höchstens 25 ms und berücksichtigen die verbleibende Zeit.
 
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-waitjournallinesystem-implementierung-des-befehls"></a>

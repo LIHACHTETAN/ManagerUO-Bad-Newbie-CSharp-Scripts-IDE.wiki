@@ -28,7 +28,7 @@ Les trois cases du profil Manager et des options C# Scripts IDE du client Full c
 - **Une seule procédure AutoLoad nommée par fichier.** Tant qu’une procédure nommée se prépare, s’exécute, est en pause ou s’arrête, un autre lancement AutoLoad nommé du même fichier est ignoré. Les procédures de fichiers différents peuvent s’exécuter ensemble si la première case est décochée.
 - **Ignorer les relances de la même procédure.** Cette case est cochée par défaut. Elle ignore les nouvelles demandes pendant la préparation du même fichier et de la même procédure. Une relance simultanée d’une procédure en cours, en pause ou en arrêt est ignorée quel que soit l’état de cette case.
 
-Lorsque les deux premières cases sont décochées, des procédures nommées différentes d’un même fichier peuvent s’exécuter ensemble. Une demande ignorée est abandonnée immédiatement. Appuyez à nouveau sur le raccourci ou le bouton quand la procédure ou le fichier est libre. Pour arrêter une procédure, utilisez Stop ou `UO.Terminate`.
+Lorsque les deux premières cases sont décochées, des procédures nommées différentes d’un même fichier peuvent s’exécuter ensemble. Une demande ignorée est abandonnée immédiatement. Appuyez à nouveau sur le raccourci ou le bouton quand la procédure ou le fichier est libre. Pour arrêter une procédure, utilisez Stop ou [`UO.Terminate`](FR-UO-Commands-25#entry-api-uo-terminate).
 
 ## Exemple AutoLoad
 

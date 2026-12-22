@@ -4,7 +4,11 @@
 
 Manager and Full_Client share one game session. Closing the game window does not end it. Windows, selected panels, filters and drafts are saved in Game Manager. Restoring a draft never sends it automatically.
 
-Game chat contains server messages, speech, yell, party, guild and alliance, with category checkboxes. The script journal combines output, debugging and execution errors, including UO.Print, UO.AddToSystemJournal and UO.AddToSystemJournalEx. Diagnostics for unfinished code while editing remain in IDE Problems.
+Game chat shows server messages, speech, yells, party, guild, alliance, whispers, emotes, spells, GM chat and global chat. Category checkboxes control which messages are visible. Global chat shows the channel and sender.
+
+The script journal combines output, debugging and execution errors, including `UO.Print`, `UO.AddToSystemJournal` and `UO.AddToSystemJournalEx`. An active script session produces journal entries while the character is offline. Diagnostics for unfinished code live in IDE Problems.
+
+In the Manager message box, `/`, `\` and `|` send to party, guild and alliance respectively. For example, `/2 hello` sends a private message to the second party member. Sending is available while the selected character is in the game.
 
 Set the last-line count for each journal, for example 50 or 100. New lines replace the oldest. 0 disables extra trimming; the protective cap is 2000 lines per character. The all-character view also shows the last N lines, while character histories stay separate. Settings survive restart; no game-journal clearing command is sent.
 

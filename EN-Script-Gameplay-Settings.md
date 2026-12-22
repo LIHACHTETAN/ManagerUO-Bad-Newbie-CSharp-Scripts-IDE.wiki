@@ -52,7 +52,8 @@ Rules from every enabled list (`Enabled=true`) are processed, independently of w
 | [UO.ViewRange](EN-UO-Topic-gameplay-settings#uo-viewrange) | requested visibility range | `18` |
 | [UO.IgnoreDistanceCheck](EN-UO-Topic-gameplay-settings#uo-ignoredistancecheck) | skipping the local distance check | `false` |
 | [UO.IgnoreStaminaCheck](EN-UO-Topic-gameplay-settings#uo-ignorestaminacheck) | skipping the local stamina threshold | `true` |
-| [UO.KeepGumpOpen](EN-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) | keeping a game window open | `null` || [UO.CommandPrefix](EN-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) | chat-command prefix | `","` |
+| [UO.KeepGumpOpen](EN-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) | keeping a game window open | `null` |
+| [UO.CommandPrefix](EN-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) | chat-command prefix | `","` |
 | [UO.PauseScriptsOnDisconnect](EN-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) | pause after connection loss | `false` |
 | [UO.SingleProcedureExecution](EN-UO-Topic-gameplay-settings#uo-singleprocedureexecution) | single-procedure admission | `false` |
 | [UO.SingleProcedurePerFile](EN-UO-Topic-gameplay-settings#uo-singleprocedureperfile) | serial procedures from one file | `false` |

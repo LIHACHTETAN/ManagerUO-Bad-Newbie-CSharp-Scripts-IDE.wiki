@@ -671,7 +671,7 @@ case "calcdir": return new InjectionValue(CalculateDirection(Arg(0), Arg(1), Arg
 void UO.CancelMove();
 ```
 
-禁止腳本透過 MoveOff 進一步移動。
+呼叫 `UO.MoveOff()`，將目前執行的舊版 `MoveEnabled` 旗標設為 `false`。
 
 <a name="uo-cancelmove-參數"></a>
 ### 參數
@@ -686,7 +686,7 @@ void - 無回傳值。
 <a name="uo-cancelmove-行為"></a>
 ### 行為
 
-- 呼叫 MoveOff，這會將運行時/管理器置於 MoveEnabled=false 狀態。要再次啟用移動，需要MoveOn。該指令不會回滾已傳送的步驟。
+- 呼叫 `UO.MoveOff()`，將目前執行的舊版 `MoveEnabled` 旗標設為 `false`。 `UO.MoveOn()` 會將旗標恢復為 `true`。 要停止執行中的 `Follow` 或路線，請呼叫 `UO.MoverStop()`。
 
 <a name="uo-cancelmove-獨立的-c-腳本"></a>
 ### 獨立的 C# 腳本
@@ -706,22 +706,22 @@ UO.CancelMove();
 ```
 
 <a name="uo-cancelmove-1拒絕移動---直接腳本"></a>
-#### 1。拒絕移動 - 直接腳本
+#### 1. 將 MoveEnabled 設為 false — 直接腳本
 
 **參數與執行流程：**
 
-- 以下運動命令遵循關閉的解析度。
+- `UO.CancelMove()` → `MoveEnabled=false`.
 
 ```csharp
 UO.CancelMove();
 ```
 
 <a name="uo-cancelmove-2再次允許移動---腳本功能"></a>
-#### 2。再次允許移動 - 腳本功能
+#### 2. 恢復 MoveEnabled — 腳本函式
 
 **參數與執行流程：**
 
-- MoveOn 明確恢復解析度。
+- `UO.MoveOn()` 會將旗標恢復為 `true`。
 
 ```csharp
 return  RunScenario();
@@ -738,7 +738,7 @@ return  RunScenario();
 
 **參數與執行流程：**
 
-- 連線中斷作為禁止後續步驟的條件。
+- 要停止執行中的 `Follow` 或路線，請呼叫 `UO.MoverStop()`。
 
 ```csharp
 return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();
@@ -763,6 +763,7 @@ class ScriptScenario
         if (!(Truth(UO.Connected())))
         {
             UO.CancelMove();
+            UO.MoverStop();
         }
 
         return null;
@@ -941,7 +942,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Dir]`](Runtime-Helpers-3.md#helper-313e2091bc968b14).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Dir]`](ZH-TW-Runtime-Helpers-3#helper-313e2091bc968b14).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](ZH-TW-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
@@ -1102,7 +1103,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Direction]`](Runtime-Helpers-2.md#helper-28f4310893d7bccc).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Direction]`](ZH-TW-Runtime-Helpers-2#helper-28f4310893d7bccc).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](ZH-TW-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
@@ -1176,9 +1177,8 @@ int 1 (true) — 以下模式已被客戶端接受，或停止請求已完成；
 - 每個客戶端只有一種模式Follow：字元或座標。成功的呼叫會再次取代目標和參數。挑戰不成功並不會取消先前的目標。要關注某個角色，他必須已位於ClientViewRange內已載入的手機清單中；座標點可能比視圖更遠。
 - 當到達角色附近的距離時，行走會停止，但該模式保持開啟狀態，並在目標移開時恢復移動。在基準點附近，如果滿足 X/Y 公差和精確的 Z 值，則任務完成。該命令在啟動時不會報告路由的保證可達性。
 - Follow()、Follow(0)、MoverStop()、手動滑鼠/箭頭移動、新的腳本路線或標準客戶端跟隨將停止此模式。 TerminateAll/Terminate("all") 也会停止它。取消仍在運行的所有者腳本會停止它Follow。
-- 從 V65.0.6 Rev1 起，`UO.Follow()` 與 `UO.Follow(0)` 會停止目前的路線，並略過建立障礙物快照。已傳送至伺服器的步驟仍可能完成。
-- 更換地圖或角色，或角色死亡時，路線便會結束。連線中斷時，腳本啟動的路線會暫停。重新連線後，如果角色和地圖相同、腳本仍在執行，且沒有較新的路線接管移動，原路線便可恢復。依 ID 跟隨時，目標也必須重新進入視野。若目標在連線期間消失，路線會結束，必須再次呼叫 `UO.Follow` 才能繼續。在圖形客戶端手動啟動的跟隨會在斷線時結束。
-- 只要腳本仍在執行，關閉 IDE 後 Follow 仍會保持啟用。腳本完成、發生錯誤或遭到停止時，其路線會結束。腳本暫停期間，客戶端仍可能繼續移動。若要停止移動，請在暫停前呼叫 `UO.Follow(0)`。
+- 切換地圖或角色，或玩家死亡，都會結束兩種模式。連線中斷時，腳本啟動的 `Follow` 會暫停。如果腳本仍在執行、同一個存活角色回到同一張地圖，且移動控制權仍屬於原任務，就可能繼續。重新登入後，用戶端約每 250 毫秒按 ID 尋找尚未載入的目標，最長 5 秒。載入後，目標必須在視野範圍內。連線期間若目標消失，請再次呼叫 `Follow`。
+- 腳本正常結束或遭取消時，由它啟動的 `Follow` 會停止。關閉 IDE 或暫停腳本時，移動仍可能繼續。若要在暫停前停止移動，請呼叫 `UO.Follow(0)`。
 - Pathfinder 在遊戲流上以區塊的形式計算路徑；不完整的搜尋不會重新開始。對於mobile，正常路由更新僅限於500 毫秒。在未進場的航路失敗或終止後，前三次重試延遲為 1000 毫秒，然後是 2000、4000 以及最多 5000 毫秒。當X/Y/Z玩家或目標發生變化時，反彈計數器會重設；更改目標可以將等待時間減少最多 500 毫秒。對於可用的mobile目標，重複次數沒有一般限制：該模式可以保持活動狀態而不移動，因此將其設定為已過去或明確停止它。當路徑完全失效時，座標任務結束。
 - 距離/時間字段：距離 — 到單元格中目標的當前距離 max(abs(dx),abs(dy))；高度 — 世界單位的絕對差 Z；elapsed - 自接受此 Follow 以來的毫秒數。距離 > 12 當移動超過 12 個單元格時停止，經過 >= 30000 - 30 秒後。重複成功Follow再次開始倒數計時。
 - 你的角色狀態：self.hp / self.mana / self.stam - 目前值； self.hppercent / self.manapercent / self.stampercent - 相對於對應最大值的百分比 0..100。未知最大值（<=0）表示未知值：此特性的條件未觸發，而非接收虛構的0。
@@ -1188,7 +1188,7 @@ int 1 (true) — 以下模式已被客戶端接受，或停止請求已完成；
 - 呼叫時會捕獲條件的副本，包括數字閾值。更改來源數組/變數不會更新模式；使用新數組重複Follow。當條件不再滿足時，取消的模式本身就不會恢復。
 - 在移動期間和角色已經站在目標附近時都會檢查條件。在一個遊戲幀中檢查最多64個元素的常規列表，下一次檢查不早於250毫秒之後。更大的清單 - 每幀 64 元素，然後暫停 250 毫秒。經過的字段可能會晚於檢查/幀持續時間的閾值停止：它不是一個準確的計時器。
 - 在完成整個清單的第一次檢查之前，不會開始新的路線。如果條件已經滿足，Follow 會為接受的請求回傳1，然後停止更新，不再執行第一步。先前運動的步驟資料包可能已經發送。
-- 新條件不會停用強制停止原因：目標/玩家/卡片/連結遺失、玩家死亡、擁有者取消、Terminate所有和手動/其他移動。腳本程式碼不在遊戲執行緒上執行；僅檢查列出的本地值。
+- 新條件不會停用強制停止原因：目標/玩家/地圖遺失、玩家死亡、擁有者取消、Terminate所有和手動/其他移動。腳本程式碼不在遊戲執行緒上執行；僅檢查列出的本地值。
 - 座標形式：Follow(x,y,z,distance,running)和Follow(x,y,z,distance,running,stopConditions)。前五個參數是必需的。 Follow(x,y,z) 不是座標的簡寫符號：三個參數仍表示目標、距離、跑步。
 - 在座標模式下，條件中的距離是指沿X/Y到該點的剩餘距離，高度是與其Z的絕對差；時間過去了，所有 self.* 都照常工作。 target.* 字段无效：该点没有 HP、正文或状态。尝试传递它们会导致脚本错误，直到替换旧模式为止。
 - 在第一條路線之前、計算期間以及角色移動時都會檢查條件。觸發任何條件都會刪除任務並取消屬於它的路徑。大型清單的頻率和處理與追蹤字元相同；已傳送至伺服器的步驟可能會完成。
@@ -1634,7 +1634,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7.md#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](ZH-TW-Runtime-Helpers-7#helper-7919b7b812b312c4).
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
 
@@ -1660,7 +1660,7 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7.md#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](ZH-TW-Runtime-Helpers-7#helper-7919b7b812b312c4).
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
 
@@ -1686,7 +1686,7 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7.md#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](ZH-TW-Runtime-Helpers-7#helper-7919b7b812b312c4).
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
 
@@ -1712,7 +1712,7 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-7.md#helper-7919b7b812b312c4).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](ZH-TW-Runtime-Helpers-7#helper-7919b7b812b312c4).
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
 
@@ -1738,7 +1738,7 @@ values => new InjectionValue(bridge is IApiFollowBridge follow
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-F.md#helper-ffb51c852a49da33).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](ZH-TW-Runtime-Helpers-F#helper-ffb51c852a49da33).
 - [`InjectionScript.Runtime.FollowStopCondition.Parse`](ZH-TW-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[3])`.
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](ZH-TW-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(values[0])`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[1])`.
@@ -1770,7 +1770,7 @@ values =>
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-E.md#helper-eca321d6e19568f7).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](ZH-TW-Runtime-Helpers-E#helper-eca321d6e19568f7).
 - [`InjectionScript.Runtime.FollowStopCondition.Parse`](ZH-TW-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
 - [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](ZH-TW-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[4])`.
@@ -1805,7 +1805,7 @@ values =>
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](Runtime-Helpers-E.md#helper-eca321d6e19568f7).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Follow]`](ZH-TW-Runtime-Helpers-E#helper-eca321d6e19568f7).
 - [`InjectionScript.Runtime.FollowStopCondition.Parse`](ZH-TW-Runtime-Helpers-8#helper-80b4cf5425c285da): `FollowStopCondition.Parse(values[5], coordinateGoal: true)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](ZH-TW-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
 - [`InjectionScript.Runtime.InjectionApiUO.ToBoolean`](ZH-TW-Runtime-Helpers-D#helper-d641fd02d4c58eac): `ToBoolean(values[4])`.
@@ -2172,7 +2172,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDirection]`](Runtime-Helpers-E.md#helper-e83f04da6df95964).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [GetDirection]`](ZH-TW-Runtime-Helpers-E#helper-e83f04da6df95964).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](ZH-TW-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
@@ -2530,13 +2530,6 @@ class ScriptScenario
 }
 ```
 
-<a name="uo-getpatharray3d-execution"></a>
-### 引擎執行流程
-
-- [`CompactGetPathArray3D`](ZH-TW-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3). 將路徑參數轉換成內部值。提供 `deniedSteps` 時，驗證陣列並交給路徑搜尋。
-- [`ReadDeniedPathSteps`](ZH-TW-Runtime-Helpers-F#helper-denied-path-steps). 將單向步伐轉成無重複的集合。每一步都要連接起點與相鄰格。無效的列格式或座標會引發例外。
-- [`BuildPortablePath`](ZH-TW-Runtime-Helpers-B#helper-be0df3cfc7b5aefb). 檢查座標、地圖與距離，並用允許的步伐規劃路線，排除禁行格、物品和單向步伐。需要時在遊戲執行緒分批執行檢查。
-
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-getpatharray3d-命令實作"></a>
 ### 命令實作
@@ -2551,7 +2544,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Array`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](ZH-TW-Runtime-Helpers-3#helper-3745760ae2b1009d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](ZH-TW-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -2570,7 +2563,7 @@ values => CompactGetPathArray3D(values)
 **結果:** `dynamic` / `Array`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](ZH-TW-Runtime-Helpers-3#helper-3745760ae2b1009d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](ZH-TW-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -2589,7 +2582,7 @@ values => CompactGetPathArray3D(values)
 **結果:** `dynamic` / `Array`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](ZH-TW-Runtime-Helpers-3#helper-3745760ae2b1009d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](ZH-TW-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -2608,7 +2601,7 @@ values => CompactGetPathArray3D(values)
 **結果:** `dynamic` / `Array`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](ZH-TW-Runtime-Helpers-3#helper-3745760ae2b1009d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](ZH-TW-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -2627,7 +2620,7 @@ values => CompactGetPathArray3D(values)
 **結果:** `dynamic` / `Array`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](ZH-TW-Runtime-Helpers-3#helper-3745760ae2b1009d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](ZH-TW-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -2646,7 +2639,7 @@ values => CompactGetPathArray3D(values)
 **結果:** `dynamic` / `Array`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](ZH-TW-Runtime-Helpers-3#helper-3745760ae2b1009d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](ZH-TW-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -2665,25 +2658,7 @@ values => CompactGetPathArray3D(values)
 **結果:** `dynamic` / `Array`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
-- [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](ZH-TW-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
-
-呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
-
-內部實作程式碼，不能作為獨立腳本執行。
-
-```csharp INTERNALIMPLEMENTATION
-values => CompactGetPathArray3D(values)
-```
-
-#### `UO.GetPathArray3D(startX, startY, startZ, finishX, finishY, finishZ, map, accuracyXY, accuracyZ, run, maxSteps, maxDistance, avoidMobiles, avoidStatics, allowDoors, allowDiagonal, deniedSteps)` — `UO.GetPathArray3D(Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any,Any)`
-
-**參數:** `startX` (Any), `startY` (Any), `startZ` (Any), `finishX` (Any), `finishY` (Any), `finishZ` (Any), `map` (Any), `accuracyXY` (Any), `accuracyZ` (Any), `run` (Any), `maxSteps` (Any), `maxDistance` (Any), `avoidMobiles` (Any), `avoidStatics` (Any), `allowDoors` (Any), `allowDiagonal` (Any), `deniedSteps` (Any)
-
-**結果:** `dynamic` / `Array`.
-
-**呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](Runtime-Helpers-3.md#helper-3745760ae2b1009d).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [GetPathArray3D]`](ZH-TW-Runtime-Helpers-3#helper-3745760ae2b1009d).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](ZH-TW-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -4375,6 +4350,8 @@ public void MoveOn() => bridge.EnableMove(true);
 
 [內部函式與原始程式碼](ZH-TW-Runtime-Movement-Internals#script-move)
 
+[指令及輔助函式原始碼](ZH-TW-Runtime-Rev3-MoveXY)
+
 [Українська](UO-Topic-movement#uo-movexy) · [Русский](RU-UO-Topic-movement#uo-movexy) · [English](EN-UO-Topic-movement#uo-movexy) · [Deutsch](DE-UO-Topic-movement#uo-movexy) · [Français](FR-UO-Topic-movement#uo-movexy) · [Italiano](IT-UO-Topic-movement#uo-movexy) · [Español](ES-UO-Topic-movement#uo-movexy) · [繁體中文](ZH-TW-UO-Topic-movement#uo-movexy) · [日本語](JA-UO-Topic-movement#uo-movexy) · [한국어](KO-UO-Topic-movement#uo-movexy)
 
 <a name="uo-movexy-c-簽章"></a>
@@ -4814,7 +4791,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](ZH-TW-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](ZH-TW-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -4833,7 +4810,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](ZH-TW-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](ZH-TW-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -4852,7 +4829,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](ZH-TW-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](ZH-TW-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -4871,7 +4848,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](ZH-TW-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](ZH-TW-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -4890,7 +4867,7 @@ values => new InjectionValue(CompactMoveXYZ(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](Runtime-Helpers-B.md#helper-bb7dda23b47abaf0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveXYZ]`](ZH-TW-Runtime-Helpers-B#helper-bb7dda23b47abaf0).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveXYZ`](ZH-TW-Runtime-Helpers-B#helper-b40f5eed552902c1): `CompactMoveXYZ(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -5206,7 +5183,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Moving]`](Runtime-Helpers-F.md#helper-f340681abf4115e4).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Moving]`](ZH-TW-Runtime-Helpers-F#helper-f340681abf4115e4).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsMoving`](ZH-TW-Runtime-Helpers-F#helper-f441b7694ce5c2a7): `bridge.IsMoving()`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。

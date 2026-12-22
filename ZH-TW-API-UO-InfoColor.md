@@ -2,6 +2,8 @@
 
 # UO.InfoColor
 
+[進入點實作](ZH-TW-Runtime-Entry-Points#entry-uo-infocolor)
+
 ## C# 簽章
 
 ```csharp
@@ -13,17 +15,18 @@ string UO.InfoColor(object? serial);
 
 呼叫來源決定顯示方式：遊戲圖形聊天指令會開啟含欄位、數值、Ctrl+C 與捲動的表格。一般 C# 腳本只取得報告字串，不開視窗或目標游標，即使遊戲視窗已開啟亦然。僅能讀取用戶端已知資料。
 
-圖形聊天中的無參數 Info 和 InfoTile 會要求選取目標。腳本中的 Info() 讀取最後物件目標或玩家；InfoTile() 讀取玩家腳下的地形。serial、type 和座標可指定物件或地塊。InfoTile(x,y,map) 的第三個參數是地圖編號。
+在遊戲聊天或已綁定的指令中，不帶參數的 `InfoColor` 會顯示目標游標。選取物品或角色即可查看其顏色。按 Esc 取消選取。指定 `serial` 時，報告會立即開啟。一般 C# 腳本中的 `UO.InfoColor()` 會讀取最後一個目標的顏色。
 
 ## 參數
 
 - `serial` — 物件序號或已儲存的別名。
 
-在 C# Scripts IDE 設定前綴；# 僅為範例。參數以空白分隔，引號將文字保留為單一參數。id 是 serial，type 是 graphic。xy x y [z] 選擇該位置第一個已載入物件；只有 type 時選第一個符合物件。InfoTile(x,y,map) 第三個參數是地圖，不是 Z。
+在 C# Scripts IDE 設定前綴。範例中的 `#` 代表已設定的前綴。
 
 ## 聊天指令
 
 ```text
+#infocolor
 #infocolor 0x40001234
 ```
 

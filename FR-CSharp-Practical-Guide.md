@@ -6,13 +6,13 @@
 
 Choisissez selon la forme des données et la durée de l’opération. Exécutez chaque exemple comme un fichier `.cs` .NET 10 distinct. Pour les actions en jeu dans un `.csx`, utilisez l’API de la session active.
 
-- [Lire un nombre](#validated-input)
-- [Choisir une action selon l’état](#state-pattern)
-- [Ensembles et dictionnaires](#state-collections)
-- [Capturer un instantané LINQ](#query-snapshot)
-- [Attendre avec annulation](#async-cancellation)
-- [Gérer la propriété d’un flux](#resource-ownership)
-- [Records et JSON](#structured-data)
+- [Lire un nombre](FR-CSharp-Practical-Guide#validated-input)
+- [Choisir une action selon l’état](FR-CSharp-Practical-Guide#state-pattern)
+- [Ensembles et dictionnaires](FR-CSharp-Practical-Guide#state-collections)
+- [Capturer un instantané LINQ](FR-CSharp-Practical-Guide#query-snapshot)
+- [Attendre avec annulation](FR-CSharp-Practical-Guide#async-cancellation)
+- [Gérer la propriété d’un flux](FR-CSharp-Practical-Guide#resource-ownership)
+- [Records et JSON](FR-CSharp-Practical-Guide#structured-data)
 
 <a id="validated-input"></a>
 

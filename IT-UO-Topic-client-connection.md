@@ -975,7 +975,7 @@ void: nessun valore restituito.
 <a name="uo-disconnect-comportamento"></a>
 ### Comportamento
 
-- Se la riconnessione automatica è disattivata, BeginScriptControlledDisconnect salva l'operatore che effettua la chiamata per UO.Connect successivo. La sessione del manager riceve RequestDisconnect.
+- In una sessione Manager, il comando chiama `RequestDisconnect` e poi `PrepareForReconnect`.
 - Il client autonomo chiama Socket.Disconnect e PrepareForReconnect. Quando la riconnessione globale è abilitata, pianifica esplicitamente la transizione della scena salvata. In LoginScene cancella il popup e restituisce Main.
 - Il ritorno a void non riporta il risultato della riconnessione. Lo stato della connessione viene letto separatamente; Le impostazioni di riconnessione automatica possono avviare un nuovo accesso.
 
@@ -2164,7 +2164,7 @@ C# distingue maiuscole e minuscole. Usare il nome UO esatto. Confrontare i flag 
 **Risultato:** `int` / `Integer`.
 
 **Durante la chiamata:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Online]`](Runtime-Helpers-C.md#helper-ca87f1a438835003).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Online]`](IT-Runtime-Helpers-C#helper-ca87f1a438835003).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsOnline`](IT-Runtime-Helpers-C#helper-c5014b34d35385e7): `bridge.IsOnline()`.
 
 La chiamata esegue il delegate del gestore memorizzato. Il metodo di registrazione lo crea durante la costruzione dell’API.

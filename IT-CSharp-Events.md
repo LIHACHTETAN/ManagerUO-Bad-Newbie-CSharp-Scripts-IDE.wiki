@@ -6,6 +6,7 @@
 
 `event` consente ai gestori di essere firmati tramite `+=` e rimossi tramite `-=`. L'evento viene generato dal tipo che lo ha dichiarato. Un gestore esterno detiene l'abbonato, quindi l'abbonamento deve essere terminato quando non è più necessario.
 
+
 [Eventi del client di gioco](IT-CSharp-Events#uo-client-events)
 
 

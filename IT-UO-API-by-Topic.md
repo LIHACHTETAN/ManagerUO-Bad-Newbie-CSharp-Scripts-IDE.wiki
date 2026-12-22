@@ -12,14 +12,14 @@ Scegli un argomento in base a ciò che vuoi fare. La pagina di ogni comando desc
 
 <!-- UO-TOPIC-NAV -->
 
-- [Personaggi, equipaggiamento e creature](#uo-task-character)
-- [Oggetti, contenitori e scambi](#uo-task-items)
-- [Movimento, mappe e mondo](#uo-task-movement)
-- [Bersagli, combattimento e magia](#uo-task-targeting)
-- [Comunicazione e diario](#uo-task-journal)
-- [Interfaccia e controlli del client](#uo-task-client-ui)
-- [Sessioni, profili e script](#uo-task-client-connection)
-- [Dati, integrazioni e diagnostica](#uo-task-http)
+- [Personaggi, equipaggiamento e creature](IT-UO-API-by-Topic#uo-task-character)
+- [Oggetti, contenitori e scambi](IT-UO-API-by-Topic#uo-task-items)
+- [Movimento, mappe e mondo](IT-UO-API-by-Topic#uo-task-movement)
+- [Bersagli, combattimento e magia](IT-UO-API-by-Topic#uo-task-targeting)
+- [Comunicazione e diario](IT-UO-API-by-Topic#uo-task-journal)
+- [Interfaccia e controlli del client](IT-UO-API-by-Topic#uo-task-client-ui)
+- [Sessioni, profili e script](IT-UO-API-by-Topic#uo-task-client-connection)
+- [Dati, integrazioni e diagnostica](IT-UO-API-by-Topic#uo-task-http)
 
 <a name="uo-task-character"></a>
 
@@ -64,7 +64,7 @@ Scegli un argomento in base a ciò che vuoi fare. La pagina di ogni comando desc
 | [Targeting](IT-UO-Topic-targeting) | Risposta manuale con cursore target e risposta preimpostata WaitTarget. L'impostazione di un obiettivo previsto e l'esecuzione di un'azione sono operazioni separate. |
 | [Combattimento](IT-UO-Topic-combat) | Attacco, modalità di combattimento, abilità delle armi e cura delle bende. La richiesta del client e l'azione intrapresa dal server sono diverse. |
 | [Magia](IT-UO-Topic-magic) | Incantesimi, abilità e movimento con la magia. Per un'azione mirata, fissare in anticipo l'obiettivo e verificare le condizioni di applicazione. |
-| [Missioni e virtù](IT-UO-Topic-quests-virtues) | Richieste generali dei clienti per missioni e virtù. Le missioni del server Age of Power sono descritte in una sezione separata del Wiki. |
+
 
 <a name="uo-task-journal"></a>
 

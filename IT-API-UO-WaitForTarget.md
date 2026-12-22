@@ -24,7 +24,7 @@ Il risultato del comando è un flag numerico: 1 significa una condizione soddisf
 
 ## Comportamento
 
-- Il controllo viene eseguito con pause fino a 25 ms nel thread dello script e può essere interrotto arrestandolo.
+- Il motore nativo riprende l'attesa quando cambia lo stato del bersaglio. Arrestare lo script interrompe l'attesa.
 - Il metodo in sé non crea un mirino né seleziona un bersaglio.
 
 ## Script C# autonomi

@@ -2,6 +2,8 @@
 
 # UO.Hide
 
+[進入點實作](ZH-TW-Runtime-Entry-Points#entry-uo-hide)
+
 ## C# 簽章
 
 ```csharp

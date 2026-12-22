@@ -2599,7 +2599,7 @@ int UO.WaitingForMenu(object? delayValue, object? menuCountValue, object? blockM
 ### Поведение
 
 - После TriggerWaitAction читает GetLastMenuIdentity; новое identity увеличивает счётчик. Пустое identity сбрасывает память предыдущего, поэтому то же меню после закрытия/переоткрытия может засчитаться снова.
-- Граница count проверяется только при новом identity. При совпадении и blockMenu закрывает menu. Между проверками UO.Wait до 25 ms; заголовок проверяется Ordinal, не substring.
+- Счётчик проверяется при появлении нового ID меню. Штатный движок получает сигнал об изменении меню. При совпадении ненулевой blockMenu закрывает меню. Заголовок сравнивается целиком с учётом регистра.
 
 <a name="uo-waitingformenu-самостоятельные-c-скрипты"></a>
 ### Самостоятельные C#-скрипты
@@ -2650,7 +2650,7 @@ return  RunScenario();
 
 **Параметры и ход выполнения:**
 
-- Граница count проверяется только при новом identity. При совпадении и blockMenu закрывает menu. Между проверками UO.Wait до 25 ms; заголовок проверяется Ordinal, не substring.
+- Счётчик проверяется при появлении нового ID меню. Штатный движок получает сигнал об изменении меню. При совпадении ненулевой blockMenu закрывает меню. Заголовок сравнивается целиком с учётом регистра.
 
 ```csharp
 return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();

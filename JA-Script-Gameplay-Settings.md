@@ -52,7 +52,8 @@ GUI エディターで表示中のリストに関係なく、有効なすべて�
 | [UO.ViewRange](JA-UO-Topic-gameplay-settings#uo-viewrange) | 要求する可視距離 | `18` |
 | [UO.IgnoreDistanceCheck](JA-UO-Topic-gameplay-settings#uo-ignoredistancecheck) | ローカル距離確認の省略 | `false` |
 | [UO.IgnoreStaminaCheck](JA-UO-Topic-gameplay-settings#uo-ignorestaminacheck) | ローカルスタミナ閾値の省略 | `true` |
-| [UO.KeepGumpOpen](JA-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) | ゲームウィンドウの表示維持 | `null` || [UO.CommandPrefix](JA-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) | チャットコマンドの接頭辞 | `","` |
+| [UO.KeepGumpOpen](JA-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) | ゲームウィンドウの表示維持 | `null` |
+| [UO.CommandPrefix](JA-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) | チャットコマンドの接頭辞 | `","` |
 | [UO.PauseScriptsOnDisconnect](JA-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) | 切断後の一時停止 | `false` |
 | [UO.SingleProcedureExecution](JA-UO-Topic-gameplay-settings#uo-singleprocedureexecution) | 単一プロシージャの受付 | `false` |
 | [UO.SingleProcedurePerFile](JA-UO-Topic-gameplay-settings#uo-singleprocedureperfile) | 同じファイルのプロシージャの直列実行 | `false` |

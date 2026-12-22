@@ -6,21 +6,21 @@
 
 [1](ZH-TW-UO-Topic-gameplay-settings) · [2](ZH-TW-UO-Topic-gameplay-settings-Part-2) · [3](ZH-TW-UO-Topic-gameplay-settings-Part-3)
 
-- [UO.AutoBuyDelay](#uo-autobuydelay) — 自動購買延遲.
-- [UO.AutoBuyEnabled](#uo-autobuyenabled) — 自動購買.
-- [UO.AutoBuyLists](#uo-autobuylists) — 購買規則清單.
-- [UO.AutoBuyRules](#uo-autobuyrules) — 購買規則.
-- [UO.AutoLootBagSerial](#uo-autolootbagserial) — 戰利品目標背包.
-- [UO.AutoLootDelay](#uo-autolootdelay) — 拾取延遲.
-- [UO.AutoLootEnabled](#uo-autolootenabled) — 自動拾取戰利品.
-- [UO.AutoLootFromGround](#uo-autolootfromground) — 拾取地面物品.
-- [UO.AutoLootLists](#uo-autolootlists) — 戰利品規則清單.
-- [UO.AutoLootRange](#uo-autolootrange) — 拾取半徑.
-- [UO.AutoLootRules](#uo-autolootrules) — 戰利品規則.
-- [UO.AutoSellDelay](#uo-autoselldelay) — 自動出售延遲.
-- [UO.AutoSellEnabled](#uo-autosellenabled) — 自動出售.
-- [UO.AutoSellLists](#uo-autoselllists) — 出售規則清單.
-- [UO.AutoSellRules](#uo-autosellrules) — 出售規則.
+- [UO.AutoBuyDelay](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) — 自動購買延遲.
+- [UO.AutoBuyEnabled](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) — 自動購買.
+- [UO.AutoBuyLists](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autobuylists) — 購買規則清單.
+- [UO.AutoBuyRules](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) — 購買規則.
+- [UO.AutoLootBagSerial](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) — 戰利品目標背包.
+- [UO.AutoLootDelay](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) — 拾取延遲.
+- [UO.AutoLootEnabled](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) — 自動拾取戰利品.
+- [UO.AutoLootFromGround](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) — 拾取地面物品.
+- [UO.AutoLootLists](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autolootlists) — 戰利品規則清單.
+- [UO.AutoLootRange](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autolootrange) — 拾取半徑.
+- [UO.AutoLootRules](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) — 戰利品規則.
+- [UO.AutoSellDelay](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) — 自動出售延遲.
+- [UO.AutoSellEnabled](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) — 自動出售.
+- [UO.AutoSellLists](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autoselllists) — 出售規則清單.
+- [UO.AutoSellRules](ZH-TW-UO-Topic-gameplay-settings-Part-2#uo-autosellrules) — 出售規則.
 
 ---
 

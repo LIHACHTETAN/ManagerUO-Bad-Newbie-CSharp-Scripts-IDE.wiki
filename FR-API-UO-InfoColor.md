@@ -2,6 +2,8 @@
 
 # UO.InfoColor
 
+[Implémentation du point d’entrée](FR-Runtime-Entry-Points#entry-uo-infocolor)
+
 ## Signatures C#
 
 ```csharp
@@ -13,17 +15,18 @@ string UO.InfoColor(object? serial);
 
 Le contexte décide de l’affichage : les commandes du chat graphique ouvrent un tableau avec champs, valeurs, Ctrl+C et défilement. Un script C# reçoit du texte sans fenêtre ni cible, même si le jeu est affiché. Seules les données connues du client sont accessibles.
 
-Sans argument, Info et InfoTile activent une cible dans le chat graphique. Dans un script, Info() lit la dernière cible objet ou le joueur ; InfoTile() le terrain sous le joueur. serial, type et coordonnées précisent la sélection. Le troisième argument de InfoTile(x,y,map) est la carte.
+Dans le chat du jeu ou via un raccourci, `InfoColor` sans argument active le curseur de ciblage. Sélectionnez un objet ou un personnage pour afficher sa couleur. Échap annule la sélection. Avec `serial`, le rapport s’ouvre immédiatement. Dans un script C# ordinaire, `UO.InfoColor()` lit la couleur de la dernière cible.
 
 ## Paramètres
 
 - `serial` — Numéro de série ou alias enregistré.
 
-Configurez le préfixe dans C# Scripts IDE ; # est un exemple. Séparez les paramètres par des espaces, utilisez des guillemets pour un texte unique. id désigne serial, type désigne graphic. xy x y [z] choisit le premier objet chargé à cet endroit ; type seul choisit le premier résultat. Dans InfoTile(x,y,map), le troisième argument est la carte, pas Z.
+Configurez le préfixe dans C# Scripts IDE. Dans les exemples, `#` représente le préfixe choisi.
 
 ## Commandes de discussion
 
 ```text
+#infocolor
 #infocolor 0x40001234
 ```
 

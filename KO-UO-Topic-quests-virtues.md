@@ -4,7 +4,7 @@
 
 [홈](KO-Home) · [C#](KO-CSharp-Language-Manual) · [IDE](KO-CSharp-IDE) · [UO API](KO-UO-API-by-Topic) · [A–Z](KO-Runtime-API-Alphabetical-Index) · [예](KO-Examples-and-Recipes) · [언어](KO-Languages)
 
-퀘스트와 미덕에 대한 일반 고객 요청입니다. Age of Power 서버 임무는 Wiki의 별도 섹션에 설명되어 있습니다.
+
 
 ## 섹션
 

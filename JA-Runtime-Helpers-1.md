@@ -11,7 +11,7 @@
 
 **引数:** `引数はありません。`
 
-**ソース:** `Project_Full/src/ClassicUO.CSharp/CSharpCallbacks.cs:116`.
+**ソース:** `Project_Full/src/ClassicUO.CSharp/CSharpCallbacks.cs:118`.
 
 `internal void Verify()`
 
@@ -25,7 +25,7 @@
 
 - `token.ThrowIfCancellationRequested`
 - `Cancellation.ThrowIfCancellationRequested`
-- `CSharpExecutionScope.VerifyActive`
+- [`CSharpExecutionScope.VerifyActive`](JA-Runtime-Helpers-6#helper-649858299f5d1016)
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -47,7 +47,7 @@ internal void Verify()
 
 **引数:** `引数はありません。`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Configuration/ProfileManager.cs:382`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Configuration/ProfileManager.cs:393`.
 
 `internal static bool ResetCurrentProfileToDefault()`
 
@@ -60,10 +60,10 @@ internal void Verify()
 **呼び出し:**
 
 - `string.IsNullOrWhiteSpace`
-- `NewFromDefault`
-- `ValidateFields`
-- `SaveCurrentProfile`
-- `ClientFontManager.Invalidate`
+- [`NewFromDefault`](JA-Runtime-Helpers-9#helper-92e88ff505f4d230)
+- [`ValidateFields`](JA-Runtime-Helpers-3#helper-349ecec66fbf14e9)
+- [`SaveCurrentProfile`](JA-Runtime-Helpers-9#helper-9be8ea55ee371758)
+- [`ClientFontManager.Invalidate`](JA-Runtime-Helpers-F#helper-f9404e7d91891691)
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -117,7 +117,7 @@ internal static bool ResetCurrentProfileToDefault()
 
 **引数:** `runMount`, `runUnmount`, `walkMount`, `walkUnmount`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Data/MovementSpeed.cs:32`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Data/MovementSpeed.cs:40`.
 
 `internal static void ConfigureBadNewbieMovementTimers(
             int runMount, int runUnmount, int walkMount, int walkUnmount)`
@@ -200,7 +200,7 @@ internal static void ConfigureBadNewbieMovementTimers(
 
 **引数:** `string text`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2185`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2337`.
 
 `public void AddJournalIgnore(string text)`
 
@@ -208,13 +208,12 @@ internal static void ConfigureBadNewbieMovementTimers(
 
 **呼び出し:**
 
-- `Invoke`
-- `JournalManager.AddBadNewbieIgnoredText`
+- [`Invoke`](JA-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](JA-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
 ```csharp INTERNALIMPLEMENTATION
-public void AddJournalIgnore(string text) => Invoke(() => JournalManager.AddBadNewbieIgnoredText(text));
+public void AddJournalIgnore(string text) => Invoke(() => _world.Journal.AddBadNewbieIgnoredText(text));
 ```
 
 
@@ -225,7 +224,7 @@ public void AddJournalIgnore(string text) => Invoke(() => JournalManager.AddBadN
 
 **引数:** `引数はありません。`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1290`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1429`.
 
 `public void CancelNextTarget()`
 
@@ -233,7 +232,7 @@ public void AddJournalIgnore(string text) => Invoke(() => JournalManager.AddBadN
 
 **呼び出し:**
 
-- `Invoke`
+- [`Invoke`](JA-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](JA-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `_manager.CancelNextServerTarget`
 
 内部実装のコードです。単独のスクリプトとして実行できません。
@@ -250,7 +249,7 @@ public void CancelNextTarget() => Invoke(() => _manager.CancelNextServerTarget(_
 
 **引数:** `引数はありません。`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:708`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:739`.
 
 `public void ClearContextMenu()`
 
@@ -258,13 +257,12 @@ public void CancelNextTarget() => Invoke(() => _manager.CancelNextServerTarget(_
 
 **呼び出し:**
 
-- `Invoke`
-- `.Dispose`
+- [`Invoke`](JA-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](JA-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
 ```csharp INTERNALIMPLEMENTATION
-public void ClearContextMenu() => Invoke(() => _world.ServerMenus.Context?.Dispose());
+public void ClearContextMenu() => Invoke(() => _world.ServerMenus.Context?.CloseForBadNewbie());
 ```
 
 
@@ -275,7 +273,7 @@ public void ClearContextMenu() => Invoke(() => _world.ServerMenus.Context?.Dispo
 
 **引数:** `引数はありません。`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:173`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:199`.
 
 `public int FollowersMax`
 
@@ -283,7 +281,7 @@ public void ClearContextMenu() => Invoke(() => _world.ServerMenus.Context?.Dispo
 
 **呼び出し:**
 
-- `Invoke`
+- [`Invoke`](JA-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](JA-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -299,7 +297,7 @@ public int FollowersMax => Invoke(() => CurrentPlayer?.FollowersMax ?? 0);
 
 **引数:** `int id`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2967`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3151`.
 
 `public int GetColor(int id)`
 
@@ -307,7 +305,7 @@ public int FollowersMax => Invoke(() => CurrentPlayer?.FollowersMax ?? 0);
 
 **呼び出し:**
 
-- `WithEntity`
+- [`WithEntity`](JA-Runtime-Helpers-0#helper-06e8b3836a504850)
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -323,7 +321,7 @@ public int GetColor(int id) => WithEntity(id, e => e.Hue);
 
 **引数:** `int id`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:238`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:270`.
 
 `public int GetDexterity(int id)`
 
@@ -331,7 +329,7 @@ public int GetColor(int id) => WithEntity(id, e => e.Hue);
 
 **呼び出し:**
 
-- `Invoke`
+- [`Invoke`](JA-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](JA-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -347,7 +345,7 @@ public int GetDexterity(int id) => Invoke(() => _world.Player is { IsDestroyed: 
 
 **引数:** `引数はありません。`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:205`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:231`.
 
 `public int GetFindDistance()`
 
@@ -371,7 +369,7 @@ public int GetFindDistance() => State.FindDistance;
 
 **引数:** `int gumpId, string identifier, int key`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3155`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3346`.
 
 `public string GetGumpValue(int gumpId, string identifier, int key)`
 
@@ -383,10 +381,10 @@ public int GetFindDistance() => State.FindDistance;
 
 **呼び出し:**
 
-- `Invoke`
-- `ResolveGumpUnsafe`
+- [`Invoke`](JA-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](JA-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
+- [`ResolveGumpUnsafe`](JA-Runtime-Helpers-6#helper-6be4382124394f57)
 - `Descendants(gump).ToList`
-- `Descendants`
+- [`Descendants`](JA-Runtime-Helpers-5#helper-5a0da395fbb9a763)
 - `controls.Where(IsButtonControl).ToList`
 - `controls.Where`
 - `controls.Select(GetControlText).Where(text => text != null).ToList`
@@ -395,14 +393,14 @@ public int GetFindDistance() => State.FindDistance;
 - `(identifier ?? string.Empty).ToLowerInvariant`
 - `ServerGumpsUnsafe().IndexOf(gump).ToString`
 - `ServerGumpsUnsafe().IndexOf`
-- `ServerGumpsUnsafe`
+- [`ServerGumpsUnsafe`](JA-Runtime-Helpers-A#helper-a57b7cbc80e78733)
 - `buttons.Count.ToString`
 - `ControlButtonId(buttons[key]).ToString`
-- `ControlButtonId`
+- [`ControlButtonId`](JA-Runtime-Helpers-F#helper-f62f9b3c10eabcd4)
 - `texts.Count.ToString`
 - `controls.Count.ToString`
-- `ControlTypeName`
-- `DescribeControl`
+- [`ControlTypeName`](JA-Runtime-Helpers-A#helper-a14fab4d3fe06135)
+- [`DescribeControl`](JA-Runtime-Helpers-6#helper-6ddf430c0f72b0fb)
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -472,7 +470,7 @@ public string GetGumpValue(int gumpId, string identifier, int key) => Invoke(() 
 
 **引数:** `int id`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:240`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:272`.
 
 `public int GetMana(int id)`
 
@@ -480,7 +478,7 @@ public string GetGumpValue(int gumpId, string identifier, int key) => Invoke(() 
 
 **呼び出し:**
 
-- `Invoke`
+- [`Invoke`](JA-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](JA-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `_world.Get`
 
 内部実装のコードです。単独のスクリプトとして実行できません。
@@ -497,7 +495,7 @@ public int GetMana(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) as M
 
 **引数:** `引数はありません。`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1733`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1905`.
 
 `public string GlobalChatActiveChannel()`
 
@@ -505,7 +503,7 @@ public int GetMana(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) as M
 
 **呼び出し:**
 
-- `Invoke`
+- [`Invoke`](JA-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](JA-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -521,7 +519,7 @@ public string GlobalChatActiveChannel() => Invoke(() => _world.ChatManager.Curre
 
 **引数:** `引数はありません。`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1734`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1906`.
 
 `public string[] GlobalChatChannels()`
 
@@ -529,7 +527,7 @@ public string GlobalChatActiveChannel() => Invoke(() => _world.ChatManager.Curre
 
 **呼び出し:**
 
-- `Invoke`
+- [`Invoke`](JA-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](JA-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `_world.ChatManager.Channels.Keys.OrderBy(name => name).ToArray`
 - `_world.ChatManager.Channels.Keys.OrderBy`
 
@@ -547,7 +545,7 @@ public string[] GlobalChatChannels() => Invoke(() => _world.ChatManager.Channels
 
 **引数:** `string pattern, int startTime, int endTime, int limit, bool ignoreCase`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2137`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2301`.
 
 `public int InJournalBetweenTimesEx(string pattern, int startTime, int endTime, int limit, bool ignoreCase)`
 
@@ -558,7 +556,7 @@ public string[] GlobalChatChannels() => Invoke(() => _world.ChatManager.Channels
 - `now.AddMilliseconds`
 - `Math.Max`
 - `Math.Min`
-- `FindJournal`
+- [`FindJournal`](JA-Runtime-Helpers-A#helper-abbe6621ced40f26)
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -586,7 +584,7 @@ public int InJournalBetweenTimesEx(string pattern, int startTime, int endTime, i
 
 **引数:** `int index`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2193`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2345`.
 
 `public int JournalSerialInt(int index)`
 
@@ -594,7 +592,7 @@ public int InJournalBetweenTimesEx(string pattern, int startTime, int endTime, i
 
 **呼び出し:**
 
-- `GetJournalEntry`
+- [`GetJournalEntry`](JA-Runtime-Helpers-0#helper-069b2f817f2b56ea)
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -610,7 +608,7 @@ public int JournalSerialInt(int index) => GetJournalEntry(index) is JournalEntry
 
 **引数:** `引数はありません。`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:603`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:629`.
 
 `public string LastMessage()`
 
@@ -618,7 +616,7 @@ public int JournalSerialInt(int index) => GetJournalEntry(index) is JournalEntry
 
 **呼び出し:**
 
-- `GetJournalText`
+- [`GetJournalText`](JA-Runtime-Helpers-3#helper-335a7ffc7dec04ca)
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -634,7 +632,7 @@ public string LastMessage() => GetJournalText(0);
 
 **引数:** `int key`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3408`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3609`.
 
 `public void MakeStepByKey(int key)`
 
@@ -647,7 +645,7 @@ public string LastMessage() => GetJournalText(0);
 
 **呼び出し:**
 
-- `Invoke`
+- [`Invoke`](JA-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](JA-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `_manager.StopFollowing`
 - `.Walk`
 
@@ -721,7 +719,7 @@ public void MakeStepByKey(int key)
 
 **引数:** `int delayMs, int quantity, int type, int destination, int x, int y, int z`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1443`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1589`.
 
 `public void MassMove(int delayMs, int quantity, int type, int destination, int x, int y, int z)`
 
@@ -729,7 +727,7 @@ public void MakeStepByKey(int key)
 
 **呼び出し:**
 
-- `Invoke`
+- [`Invoke`](JA-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](JA-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `_manager.MassMover.Configure`
 
 内部実装のコードです。単独のスクリプトとして実行できません。
@@ -748,7 +746,7 @@ public void MassMove(int delayMs, int quantity, int type, int destination, int x
 
 **引数:** `int type`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2362`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2514`.
 
 `public void Morph(int type)`
 
@@ -761,7 +759,7 @@ public void MassMove(int delayMs, int quantity, int type, int destination, int x
 
 **呼び出し:**
 
-- `Invoke`
+- [`Invoke`](JA-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](JA-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -799,7 +797,7 @@ public void Morph(int type) => Invoke(() =>
 
 **引数:** `uint down, uint up`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4337`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4653`.
 
 `private static void MouseButton(uint down, uint up)`
 
@@ -831,7 +829,7 @@ private static void MouseButton(uint down, uint up)
 
 **引数:** `int id, int amount, int targetContainerId, int x, int y, int z`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1330`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1470`.
 
 `public int MoveItem(int id, int amount, int targetContainerId, int x, int y, int z)`
 
@@ -843,9 +841,9 @@ private static void MouseButton(uint down, uint up)
 
 **呼び出し:**
 
-- `Invoke`
-- `TryMoveItemRequest`
-- `Wait`
+- [`Invoke`](JA-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](JA-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
+- [`TryMoveItemRequest`](JA-Runtime-Helpers-6#helper-6b38f21c5f61455d)
+- [`Wait`](JA-Runtime-Helpers-1#helper-1cb3a0d87fe32793)
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -877,7 +875,7 @@ public int MoveItem(int id, int amount, int targetContainerId, int x, int y, int
 
 **引数:** `bool enabled`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1728`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1900`.
 
 `public void PartyCanLoot(bool enabled)`
 
@@ -885,8 +883,8 @@ public int MoveItem(int id, int amount, int targetContainerId, int x, int y, int
 
 **呼び出し:**
 
-- `Invoke`
-- `GameActions.RequestPartyLootState`
+- [`Invoke`](JA-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](JA-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
+- [`GameActions.RequestPartyLootState`](JA-Runtime-Helpers-4#helper-4571d957b849e02a)
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -910,7 +908,7 @@ public void PartyCanLoot(bool enabled) => Invoke(() =>
 
 **引数:** `int serial, int gumpId, int triggerId`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3006`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3190`.
 
 `public int SendGumpSelect(int serial, int gumpId, int triggerId)`
 
@@ -918,7 +916,7 @@ public void PartyCanLoot(bool enabled) => Invoke(() =>
 
 **呼び出し:**
 
-- `SendGumpSelect`
+- [`SendGumpSelect`](JA-Runtime-Helpers-1#helper-1e8f154c5b817182) ([2](JA-Runtime-Helpers-7#helper-7f6262f238ee69ed) · [3](JA-Runtime-Helpers-8#helper-8489c61cbb8d66e4) · [4](JA-Runtime-Helpers-9#helper-9cd4f4dd5e0d5de4))
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -936,7 +934,7 @@ public int SendGumpSelect(int serial, int gumpId, int triggerId)
 
 **引数:** `int light`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1897`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2073`.
 
 `public void SetLight(int light)`
 
@@ -944,7 +942,7 @@ public int SendGumpSelect(int serial, int gumpId, int triggerId)
 
 **呼び出し:**
 
-- `Invoke`
+- [`Invoke`](JA-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](JA-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `Math.Max`
 - `Math.Min`
 
@@ -952,13 +950,10 @@ public int SendGumpSelect(int serial, int gumpId, int triggerId)
 
 ```csharp INTERNALIMPLEMENTATION
 public void SetLight(int light) => Invoke(() =>
-
         {
-
             byte value = (byte)Math.Max(0, Math.Min(30, light));
-
             _world.Light.Overall = _world.Light.RealOverall = value;
-
+            _world.UoAssist.DetachedView?.ProjectRendererState(new(DetachedRendererAction.Light, value));
         });
 ```
 
@@ -970,7 +965,7 @@ public void SetLight(int light) => Invoke(() =>
 
 **引数:** `int index, string name`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:323`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:355`.
 
 `public void SetScriptName(int index, string name)`
 
@@ -994,7 +989,7 @@ public void SetScriptName(int index, string name) => _manager.SetScriptName(inde
 
 **引数:** `int season`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1896`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2067`.
 
 `public void SetSeason(int season)`
 
@@ -1002,15 +997,18 @@ public void SetScriptName(int index, string name) => _manager.SetScriptName(inde
 
 **呼び出し:**
 
-- `Invoke`
+- [`Invoke`](JA-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](JA-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `_world.ChangeSeason`
-- `Math.Max`
-- `Math.Min`
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
 ```csharp INTERNALIMPLEMENTATION
-public void SetSeason(int season) => Invoke(() => _world.ChangeSeason((Season)Math.Max(0, Math.Min(4, season)), -1));
+public void SetSeason(int season) => Invoke(() =>
+        {
+            int value = Math.Clamp(season, 0, 4);
+            _world.ChangeSeason((Season)value, -1);
+            _world.UoAssist.DetachedView?.ProjectRendererState(new(DetachedRendererAction.Season, value));
+        });
 ```
 
 
@@ -1021,7 +1019,7 @@ public void SetSeason(int season) => Invoke(() => _world.ChangeSeason((Season)Ma
 
 **引数:** `引数はありません。`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:175`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:201`.
 
 `public int Sex`
 
@@ -1029,7 +1027,7 @@ public void SetSeason(int season) => Invoke(() => _world.ChangeSeason((Season)Ma
 
 **呼び出し:**
 
-- `Invoke`
+- [`Invoke`](JA-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](JA-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `Math.Max`
 
 内部実装のコードです。単独のスクリプトとして実行できません。
@@ -1048,7 +1046,7 @@ public int Sex => Invoke(() => CurrentPlayer is { } player
 
 **引数:** `引数はありません。`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:156`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:182`.
 
 `public int Strength`
 
@@ -1056,7 +1054,7 @@ public int Sex => Invoke(() => CurrentPlayer is { } player
 
 **呼び出し:**
 
-- `Invoke`
+- [`Invoke`](JA-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](JA-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1072,7 +1070,7 @@ public int Strength => Invoke(() => _world.Player is { IsDestroyed: false } play
 
 **引数:** `引数はありません。`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1970`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2148`.
 
 `public void TextOpen()`
 
@@ -1080,30 +1078,17 @@ public int Strength => Invoke(() => _world.Player is { IsDestroyed: false } play
 
 **呼び出し:**
 
-- `Invoke`
-- `BadNewbieTextWindowGump.Show`
-- `ReportStatus`
+- [`Invoke`](JA-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](JA-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
+- [`ReportStatus`](JA-Runtime-Helpers-4#helper-4ae64a5b7df51418)
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
 ```csharp INTERNALIMPLEMENTATION
-public void TextOpen()
-
+public void TextOpen() => Invoke(() =>
         {
-
-            _textWindowOpen = true;
-
-            Invoke(() =>
-
-            {
-
-                BadNewbieTextWindowGump.Show(_world, _textWindow);
-
-                ReportStatus("UO.TextOpen: text window is visible");
-
-            });
-
-        }
+            _world.InfoTextWindow.Open(_world);
+            ReportStatus("UO.TextOpen: text window is visible");
+        });
 ```
 
 
@@ -1114,7 +1099,7 @@ public void TextOpen()
 
 **引数:** `int ms`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:190`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:216`.
 
 `public void Wait(int ms)`
 
@@ -1168,7 +1153,7 @@ public void Wait(int ms)
 
 **引数:** `uint serial, int entry`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:975`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:1180`.
 
 `internal void SetContextMenuHook(uint serial, int entry)`
 
@@ -1200,7 +1185,7 @@ internal void SetContextMenuHook(uint serial, int entry)
 
 **引数:** `bool enabled`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:727`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:924`.
 
 `internal void SetWeatherFilter(bool enabled)`
 
@@ -1236,7 +1221,7 @@ internal void SetWeatherFilter(bool enabled)
 
 **引数:** `引数はありません。`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:3154`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:3616`.
 
 `public void StopAll()`
 
@@ -1244,7 +1229,7 @@ internal void SetWeatherFilter(bool enabled)
 
 **呼び出し:**
 
-- `TerminateProcedures`
+- [`TerminateProcedures`](JA-Runtime-Helpers-2#helper-21fbe6e486bed445)
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1266,7 +1251,7 @@ public void StopAll()
 
 **引数:** `引数はありません。`
 
-**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:290`.
+**ソース:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:400`.
 
 `internal void StopFollowing()`
 
@@ -1290,46 +1275,30 @@ internal void StopFollowing() => _follow?.Stop();
 
 **引数:** `引数はありません。`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4427`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4525`.
 
 `public void CancelTarget()`
 
 **結果:** `void`.
 
-**条件:**
-
-- `waitTargetQueue.Length > 0 || bridge.IsTargeting() != 0`
-
 **呼び出し:**
 
-- `bridge.GetWaitTargetQueue`
-- `bridge.IsTargeting`
-- `bridge.CancelTarget`
-- `SystemMessage`
+- [`bridge.IsTargeting`](JA-Runtime-Helpers-A#helper-a46e9004df627c9d)
+- [`bridge.CancelTarget`](JA-Runtime-Helpers-9#helper-9022a5fcc749b807)
+- [`SystemMessage`](JA-Runtime-Helpers-B#helper-b4d731f729a9cd97)
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
 ```csharp INTERNALIMPLEMENTATION
 public void CancelTarget()
-
         {
-
-            var waitTargetQueue = bridge.GetWaitTargetQueue();
-
-            if (waitTargetQueue.Length > 0 || bridge.IsTargeting() != 0)
-
+            if (bridge.HasPendingWaitTarget() || bridge.IsTargeting() != 0)
             {
-
                 bridge.CancelTarget();
-
                 SystemMessage("Targeting cancelled");
-
             }
-
             else
-
                 SystemMessage("Error: no target to cancel");
-
         }
 ```
 
@@ -1341,7 +1310,7 @@ public void CancelTarget()
 
 **引数:** `InjectionValue value`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6503`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6637`.
 
 `private int ConvertClientSearchContainer(InjectionValue value)`
 
@@ -1358,9 +1327,9 @@ public void CancelTarget()
 
 - `value.String.Trim`
 - `name.Equals`
-- `NumberConversions.TryStr2Int`
-- `TryGetObject`
-- `NumberConversions.ToInt`
+- [`NumberConversions.TryStr2Int`](JA-Runtime-Helpers-F#helper-f7c6a60c5d22cc91)
+- [`TryGetObject`](JA-Runtime-Helpers-D#helper-d0dfc6c856a680b7) ([2](JA-Runtime-Helpers-F#helper-f5c47458d1e7c6ae))
+- [`NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4) ([2](JA-Runtime-Helpers-9#helper-9b3e2faa64b683f5))
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1412,7 +1381,7 @@ private int ConvertClientSearchContainer(InjectionValue value)
 
 **引数:** `int fromX, int fromY, int toX, int toY`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5388`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5522`.
 
 `public void Drag(int fromX, int fromY, int toX, int toY)`
 
@@ -1420,7 +1389,7 @@ private int ConvertClientSearchContainer(InjectionValue value)
 
 **呼び出し:**
 
-- `bridge.Drag`
+- [`bridge.Drag`](JA-Runtime-Helpers-A#helper-ae6f7f3f0ae62883)
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1436,7 +1405,7 @@ public void Drag(int fromX, int fromY, int toX, int toY) => bridge.Drag(fromX, f
 
 **引数:** `InjectionValue layer, InjectionValue type`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5835`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5969`.
 
 `public void EquipT(InjectionValue layer, InjectionValue type)`
 
@@ -1449,12 +1418,12 @@ public void Drag(int fromX, int fromY, int toX, int toY) => bridge.Drag(fromX, f
 
 **呼び出し:**
 
-- `bridge.FindType`
-- `ResolveType`
-- `SystemMessage`
-- `Equip`
-- `bridge.Equip`
-- `NumberConversions.ToInt`
+- [`bridge.FindType`](JA-Runtime-Helpers-0#helper-045e1b40d9b8d484)
+- [`ResolveType`](JA-Runtime-Helpers-3#helper-315706dd791672f4) ([2](JA-Runtime-Helpers-B#helper-b7d1434bbe1d3ee1))
+- [`SystemMessage`](JA-Runtime-Helpers-B#helper-b4d731f729a9cd97)
+- [`Equip`](JA-Runtime-Helpers-2#helper-22a9a43fecdb5dc9) ([2](JA-Runtime-Helpers-9#helper-9d5e9b97e85974f0) · [3](JA-Runtime-Helpers-F#helper-fc00d50d9cab870e))
+- [`bridge.Equip`](JA-Runtime-Helpers-8#helper-8fc98d218995ad68)
+- [`NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4) ([2](JA-Runtime-Helpers-9#helper-9b3e2faa64b683f5))
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1496,7 +1465,7 @@ public void EquipT(InjectionValue layer, InjectionValue type)
 
 **引数:** `int layer, int type`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6023`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6157`.
 
 `public int Equipt(int layer, int type)`
 
@@ -1504,8 +1473,8 @@ public void EquipT(InjectionValue layer, InjectionValue type)
 
 **呼び出し:**
 
-- `bridge.FindType`
-- `bridge.Equip`
+- [`bridge.FindType`](JA-Runtime-Helpers-0#helper-045e1b40d9b8d484)
+- [`bridge.Equip`](JA-Runtime-Helpers-8#helper-8fc98d218995ad68)
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1529,7 +1498,7 @@ public int Equipt(int layer, int type)
 
 **引数:** `x`, `y`, `z`, `accuracy`, `running`, `accuracyZ`, `optimized`, `stepCallback`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1225`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1304`.
 
 `int MoveTo(int x, int y, int z, int accuracy, bool running, int accuracyZ = 255,
 
@@ -1561,12 +1530,12 @@ int MoveTo(int x, int y, int z, int accuracy, bool running, int accuracyZ = 255,
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1376`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1452`.
 
 **結果:** `new InjectionValue(bridge.Armor)`.
 
 **呼び出し:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Armor`](JA-Runtime-Helpers-0#helper-0594a655f2413d4d): `bridge.Armor`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Armor`](JA-Runtime-Helpers-0#helper-0594a655f2413d4d): [`bridge.Armor`](JA-Runtime-Helpers-0#helper-0594a655f2413d4d).
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1581,7 +1550,7 @@ case "armor": return new InjectionValue(bridge.Armor);
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1798`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1879`.
 
 **結果:** `InjectionValue.Unit`.
 
@@ -1617,7 +1586,7 @@ case "booksetpagetext":
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1819`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1900`.
 
 **結果:** `InjectionValue.Unit`.
 
@@ -1634,7 +1603,7 @@ case "clearbadlocationlist": state.BadLocations.Clear(); return InjectionValue.U
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2030`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2119`.
 
 **結果:** `InjectionValue.Unit`.
 
@@ -1654,7 +1623,7 @@ case "clearjournalignore": bridge.ClearJournalIgnore(); return InjectionValue.Un
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1544`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1622`.
 
 **結果:** `InjectionValue.Unit`; `new InjectionValue(state.DressSpeed)`.
 
@@ -1681,7 +1650,7 @@ case "dressspeed":
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1522`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1600`.
 
 **結果:** `new InjectionValue(bridge.GetScriptName(Arg(0)))`.
 
@@ -1702,7 +1671,7 @@ case "getscriptname": return new InjectionValue(bridge.GetScriptName(Arg(0)));
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1578`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1656`.
 
 **結果:** `new InjectionValue(bridge.GetSkillValue(Text(0), true, false))`.
 
@@ -1723,7 +1692,7 @@ case "getskillcurrentvalue": return new InjectionValue(bridge.GetSkillValue(Text
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1247`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1323`.
 
 **結果:** `new InjectionValue(CompactGrab(arguments))`.
 
@@ -1743,7 +1712,7 @@ case "grab": return new InjectionValue(CompactGrab(arguments));
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1488`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1566`.
 
 **結果:** `new InjectionValue(0)`.
 
@@ -1760,7 +1729,7 @@ case "ground": return new InjectionValue(0);
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1956`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2043`.
 
 **結果:** `new InjectionValue(httpHeader)`.
 
@@ -1777,14 +1746,14 @@ case "http_header": return new InjectionValue(httpHeader);
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1504`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1582`.
 
 **結果:** `new InjectionValue(bridge.IsFemale(Arg(0, bridge.Self)))`.
 
 **呼び出し:**
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.IsFemale`](JA-Runtime-Helpers-E#helper-e2579705171399fd): `bridge.IsFemale(Arg(0, bridge.Self))`.
 - [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0, bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): [`bridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541).
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1799,7 +1768,7 @@ case "isfemale": return new InjectionValue(bridge.IsFemale(Arg(0, bridge.Self)))
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1599`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1677`.
 
 **結果:** `new InjectionValue(bridge.GetGumpCount() > 0 ? 1 : 0)`.
 
@@ -1819,12 +1788,12 @@ case "isgump": return new InjectionValue(bridge.GetGumpCount() > 0 ? 1 : 0);
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1296`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1372`.
 
 **結果:** `new InjectionValue(bridge.LastAttack)`.
 
 **呼び出し:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastAttack`](JA-Runtime-Helpers-5#helper-51dabedd8620f36b): `bridge.LastAttack`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastAttack`](JA-Runtime-Helpers-5#helper-51dabedd8620f36b): [`bridge.LastAttack`](JA-Runtime-Helpers-5#helper-51dabedd8620f36b).
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1841,7 +1810,7 @@ case "lastattack":
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1683`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1761`.
 
 **結果:** `new InjectionValue(MoveTo(Arg(0), Arg(1), bridge.GetZ(bridge.Self), Arg(3), Arg(4) != 0, 255, Arg(2) != 0))`.
 
@@ -1853,7 +1822,7 @@ case "lastattack":
 - [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(3)`.
 - [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(4)`.
 - [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(2)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): [`bridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541).
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -1870,7 +1839,7 @@ case "movexy":
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1703`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1779`.
 
 **結果:** `InjectionValue.Unit`.
 
@@ -1891,9 +1860,7 @@ case "partysay": bridge.PartySay(Text(0), 0); return InjectionValue.Unit;
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1860`.
-
-**結果:** `new InjectionValue(bridge.GetStaticTiles(Arg(0), Arg(1), Arg(2)).Select(value => new InjectionValue(value)).ToArray())`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1945`.
 
 **呼び出し:**
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetStaticTiles`](JA-Runtime-Helpers-D#helper-dd71c8c75041b3cd): `bridge.GetStaticTiles(Arg(0), Arg(1), Arg(2))`.
@@ -1905,8 +1872,9 @@ case "partysay": bridge.PartySay(Text(0), 0); return InjectionValue.Unit;
 
 ```csharp INTERNALIMPLEMENTATION
 case "readstaticsxy":
-
-                    return new InjectionValue(bridge.GetStaticTiles(Arg(0), Arg(1), Arg(2)).Select(value => new InjectionValue(value)).ToArray());
+                    return new InjectionValue((bridge is IApiMapStaticsBridge mapStatics
+                        ? mapStatics.ReadMapStaticsXY(Arg(0), Arg(1), Arg(2))
+                        : bridge.GetStaticTiles(Arg(0), Arg(1), Arg(2))).Select(value => new InjectionValue(value)).ToArray());
 ```
 
 <a id="helper-1f983c64867d67ed"></a>
@@ -1916,7 +1884,7 @@ case "readstaticsxy":
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1821`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1902`.
 
 **結果:** `InjectionValue.Unit`.
 
@@ -1953,7 +1921,7 @@ case "setbadlocation":
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1989`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2076`.
 
 **結果:** `InjectionValue.Unit`.
 
@@ -1973,7 +1941,7 @@ case "setdress": SetDress("__stealth_saved_set__"); return InjectionValue.Unit;
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1990`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2077`.
 
 **呼び出し:**
 - [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](JA-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
@@ -2003,7 +1971,7 @@ case "tradecheck":
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1334`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1410`.
 
 **結果:** `new InjectionValue(state.MoveThroughCorner)`.
 
@@ -2025,7 +1993,7 @@ case "movethroughcorner": if (arguments.Length > 0) state.MoveThroughCorner = Ar
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2844`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2992`.
 
 **呼び出し:**
 - [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](JA-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList(name)`.
@@ -2056,7 +2024,7 @@ case "adddir":
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2844`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2992`.
 
 **呼び出し:**
 - [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::LegacyList`](JA-Runtime-Helpers-B#helper-ba6cdab40135092c): `LegacyList(name)`.
@@ -2087,13 +2055,13 @@ case "adddir":
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3019`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3171`.
 
 **呼び出し:**
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.RenameMobile`](JA-Runtime-Helpers-8#helper-86693446ce07994f): `bridge.RenameMobile(Arg(0, bridge.LastTarget), Text(1))`.
 - [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](JA-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
 - [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](JA-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(1)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](JA-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](JA-Runtime-Helpers-6#helper-66c382322d6c1cea): [`bridge.LastTarget`](JA-Runtime-Helpers-6#helper-66c382322d6c1cea).
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2108,7 +2076,7 @@ case "rename": bridge.RenameMobile(Arg(0, bridge.LastTarget), Text(1)); break;
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3029`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3181`.
 
 **条件:** `arguments.Length > 1`.
 
@@ -2134,7 +2102,7 @@ case "setdefault":
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3053`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3205`.
 
 **呼び出し:**
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ShowJournal`](JA-Runtime-Helpers-B#helper-b1efd5ddca8003bd): `bridge.ShowJournal()`.
@@ -2152,7 +2120,7 @@ case "showjournal": bridge.ShowJournal(); break;
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3081`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3228`.
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2169,12 +2137,12 @@ case "shutdownwindows":
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3054`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3206`.
 
 **呼び出し:**
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](JA-Runtime-Helpers-7#helper-712e0fa86f80746d): `bridge.UseObject(Arg(0, bridge.LastTarget))`.
 - [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](JA-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](JA-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](JA-Runtime-Helpers-6#helper-66c382322d6c1cea): [`bridge.LastTarget`](JA-Runtime-Helpers-6#helper-66c382322d6c1cea).
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2189,7 +2157,7 @@ case "snoop": bridge.UseObject(Arg(0, bridge.LastTarget)); break;
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3074`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3226`.
 
 **呼び出し:**
 - [`InjectionScript.Runtime.InjectionApiUO.UnsetReceivingContainer`](JA-Runtime-Helpers-6#helper-6e1579df57826268): `UnsetReceivingContainer()`.
@@ -2207,7 +2175,7 @@ case "unsetcatchbag": UnsetReceivingContainer(); break;
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3062`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3214`.
 
 **呼び出し:**
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SetGumpValue`](JA-Runtime-Helpers-E#helper-e73dfb2513a1160a): `bridge.SetGumpValue(-1, "textentry", Arg(index), Text(index + 1))`.
@@ -2233,7 +2201,7 @@ case "waitgumpentry":
 
 **引数:** `type`, `notoriety`, `distance`, `nearest`, `maxZ`, `color`, `includeSelf`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4974`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5225`.
 
 `private int FindFilteredMobileSerial(int type, InjectionValue notoriety, int distance, bool nearest,
 
@@ -2243,7 +2211,7 @@ case "waitgumpentry":
 
 **結果:** `mobiles.FirstOrDefault()`.
 
-**呼び出し:** `FilterMobiles`, `mobiles.OrderBy(id => bridge.GetDistance(id)).ThenBy`, `mobiles.OrderBy`, `mobiles.FirstOrDefault`.
+**呼び出し:** [`FilterMobiles`](JA-Runtime-Helpers-0#helper-072b21f0062ab0b3), `mobiles.OrderBy(id => bridge.GetDistance(id)).ThenBy`, `mobiles.OrderBy`, `mobiles.FirstOrDefault`.
 
 **条件:** `nearest`.
 
@@ -2278,7 +2246,7 @@ private int FindFilteredMobileSerial(int type, InjectionValue notoriety, int dis
 
 **引数:** `int index`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3414`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3509`.
 
 `public string GListPosName(int index)`
 
@@ -2302,7 +2270,7 @@ public string GListPosName(int index) => index >= 0 && index < globalList.Count 
 
 **引数:** `引数はありません。`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5610`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5744`.
 
 `public int GetFoundedTextTimer()`
 
@@ -2310,7 +2278,7 @@ public string GListPosName(int index) => index >= 0 && index < globalList.Count 
 
 **呼び出し:**
 
-- `JournalEntryTime`
+- [`JournalEntryTime`](JA-Runtime-Helpers-6#helper-6f9bab2b0df7c587) ([2](JA-Runtime-Helpers-D#helper-dc5c2005cb4a8ac5))
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2326,7 +2294,7 @@ public int GetFoundedTextTimer() => selectedJournalEntry != null ? JournalEntryT
 
 **引数:** `InjectionValue x, InjectionValue y, InjectionValue index`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6320`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6454`.
 
 `public InjectionValue GetStaticTileAt(InjectionValue x, InjectionValue y, InjectionValue index)`
 
@@ -2334,7 +2302,7 @@ public int GetFoundedTextTimer() => selectedJournalEntry != null ? JournalEntryT
 
 **呼び出し:**
 
-- `GetStaticTileAt`
+- [`GetStaticTileAt`](JA-Runtime-Helpers-1#helper-152c28cc9470f65f) ([2](JA-Runtime-Helpers-4#helper-46d993294172dfa2))
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2352,7 +2320,7 @@ public InjectionValue GetStaticTileAt(InjectionValue x, InjectionValue y, Inject
 
 **引数:** `引数はありません。`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4487`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4584`.
 
 `public int Grab()`
 
@@ -2360,7 +2328,7 @@ public InjectionValue GetStaticTileAt(InjectionValue x, InjectionValue y, Inject
 
 **呼び出し:**
 
-- `bridge.RequestInteractiveGrabTarget`
+- [`bridge.RequestInteractiveGrabTarget`](JA-Runtime-Helpers-9#helper-94efdc1846dbdcf6)
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2376,7 +2344,7 @@ public int Grab() => bridge.RequestInteractiveGrabTarget();
 
 **引数:** `string idText`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3885`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3983`.
 
 `public int Hidden(string idText)`
 
@@ -2384,8 +2352,8 @@ public int Grab() => bridge.RequestInteractiveGrabTarget();
 
 **呼び出し:**
 
-- `Hidden`
-- `GetObject`
+- [`Hidden`](JA-Runtime-Helpers-1#helper-11ddd0f7e4a8abc0) ([2](JA-Runtime-Helpers-6#helper-6c9510d369830259) · [3](JA-Runtime-Helpers-F#helper-fb1ebcc94971dab1))
+- [`GetObject`](JA-Runtime-Helpers-6#helper-6f285ee84aba557a) ([2](JA-Runtime-Helpers-9#helper-93966f714d89546d))
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2401,7 +2369,7 @@ public int Hidden(string idText) => Hidden(GetObject(idText));
 
 **引数:** `引数はありません。`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3238`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3331`.
 
 `public void Hide()`
 
@@ -2409,7 +2377,7 @@ public int Hidden(string idText) => Hidden(GetObject(idText));
 
 **呼び出し:**
 
-- `bridge.RequestInteractiveHideTarget`
+- [`bridge.RequestInteractiveHideTarget`](JA-Runtime-Helpers-B#helper-bfd98aef92996327)
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2435,7 +2403,7 @@ public void Hide()
 
 **引数:** `InjectionValue serial`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3245`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3338`.
 
 `public void Hide(InjectionValue serial)`
 
@@ -2443,8 +2411,8 @@ public void Hide()
 
 **呼び出し:**
 
-- `bridge.ClientHide`
-- `GetObject`
+- [`bridge.ClientHide`](JA-Runtime-Helpers-2#helper-207c56325672a43e)
+- [`GetObject`](JA-Runtime-Helpers-6#helper-6f285ee84aba557a) ([2](JA-Runtime-Helpers-9#helper-93966f714d89546d))
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2466,7 +2434,7 @@ public void Hide(InjectionValue serial)
 
 **引数:** `InjectionValue value`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3905`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4003`.
 
 `public string Int2Hex(InjectionValue value)`
 
@@ -2474,8 +2442,8 @@ public void Hide(InjectionValue serial)
 
 **呼び出し:**
 
-- `NumberConversions.ToHex`
-- `NumberConversions.ToInt`
+- [`NumberConversions.ToHex`](JA-Runtime-Helpers-6#helper-622a4c7af2221548) ([2](JA-Runtime-Helpers-C#helper-ca6d04a4be1afbf0))
+- [`NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4) ([2](JA-Runtime-Helpers-9#helper-9b3e2faa64b683f5))
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2491,7 +2459,7 @@ public string Int2Hex(InjectionValue value) => NumberConversions.ToHex(NumberCon
 
 **引数:** `int id`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3761`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3859`.
 
 `public int IsNpc(int id)`
 
@@ -2499,7 +2467,7 @@ public string Int2Hex(InjectionValue value) => NumberConversions.ToHex(NumberCon
 
 **呼び出し:**
 
-- `bridge.IsNpc`
+- [`bridge.IsNpc`](JA-Runtime-Helpers-0#helper-00a76c3e63d68c20)
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2515,7 +2483,7 @@ public int IsNpc(int id) => bridge.IsNpc(id);
 
 **引数:** `InjectionValue x, InjectionValue y`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3437`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3532`.
 
 `public int IsWaterTile(InjectionValue x, InjectionValue y)`
 
@@ -2523,8 +2491,8 @@ public int IsNpc(int id) => bridge.IsNpc(id);
 
 **呼び出し:**
 
-- `bridge.IsWaterTile`
-- `NumberConversions.ToInt`
+- [`bridge.IsWaterTile`](JA-Runtime-Helpers-7#helper-7c40fe2ad071ff48)
+- [`NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4) ([2](JA-Runtime-Helpers-9#helper-9b3e2faa64b683f5))
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2540,7 +2508,7 @@ public int IsWaterTile(InjectionValue x, InjectionValue y) => bridge.IsWaterTile
 
 **引数:** `int index`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5529`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5663`.
 
 `public string JournalSerial(int index)`
 
@@ -2548,7 +2516,7 @@ public int IsWaterTile(InjectionValue x, InjectionValue y) => bridge.IsWaterTile
 
 **呼び出し:**
 
-- `bridge.JournalSerial`
+- [`bridge.JournalSerial`](JA-Runtime-Helpers-D#helper-d1c5e4d2e9f5248f)
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2564,7 +2532,7 @@ public string JournalSerial(int index) => bridge.JournalSerial(index);
 
 **引数:** `引数はありません。`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3914`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4012`.
 
 `public int LastTargetY()`
 
@@ -2572,7 +2540,7 @@ public string JournalSerial(int index) => bridge.JournalSerial(index);
 
 **呼び出し:**
 
-- `bridge.GetY`
+- [`bridge.GetY`](JA-Runtime-Helpers-F#helper-fdb81d8563a74fac)
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2588,7 +2556,7 @@ public int LastTargetY() => bridge is ITargetSnapshotBridge snapshot ? snapshot.
 
 **引数:** `引数はありません。`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3647`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3745`.
 
 `public int Move()`
 
@@ -2600,8 +2568,8 @@ public int LastTargetY() => bridge is ITargetSnapshotBridge snapshot ? snapshot.
 
 **呼び出し:**
 
-- `bridge.Move`
-- `Timer`
+- [`bridge.Move`](JA-Runtime-Helpers-5#helper-51e2f2df2f86bdb0)
+- [`Timer`](JA-Runtime-Helpers-D#helper-da88028ce0608a94)
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2629,7 +2597,7 @@ public int Move()
 
 **引数:** `InjectionValue id`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4048`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4146`.
 
 `public void OpenContainer(InjectionValue id)`
 
@@ -2637,8 +2605,8 @@ public int Move()
 
 **呼び出し:**
 
-- `bridge.OpenContainer`
-- `GetObject`
+- [`bridge.OpenContainer`](JA-Runtime-Helpers-8#helper-84a5017954c13902)
+- [`GetObject`](JA-Runtime-Helpers-6#helper-6f285ee84aba557a) ([2](JA-Runtime-Helpers-9#helper-93966f714d89546d))
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2654,7 +2622,7 @@ public void OpenContainer(InjectionValue id) => bridge.OpenContainer(GetObject(i
 
 **引数:** `InjectionValue id, InjectionValue timeout`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4047`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4145`.
 
 `public void ReceiveObjectName(InjectionValue id, InjectionValue timeout)`
 
@@ -2662,9 +2630,9 @@ public void OpenContainer(InjectionValue id) => bridge.OpenContainer(GetObject(i
 
 **呼び出し:**
 
-- `bridge.ReceiveObjectName`
-- `GetObject`
-- `NumberConversions.ToInt`
+- [`bridge.ReceiveObjectName`](JA-Runtime-Helpers-6#helper-6ede7c066513a832)
+- [`GetObject`](JA-Runtime-Helpers-6#helper-6f285ee84aba557a) ([2](JA-Runtime-Helpers-9#helper-93966f714d89546d))
+- [`NumberConversions.ToInt`](JA-Runtime-Helpers-3#helper-340ac0ae7b240ab4) ([2](JA-Runtime-Helpers-9#helper-9b3e2faa64b683f5))
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2680,7 +2648,7 @@ public void ReceiveObjectName(InjectionValue id, InjectionValue timeout) => brid
 
 **引数:** `getter`, `names`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:981`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1060`.
 
 `void AddInteger(Func<int> getter, params string[] names)`
 
@@ -2729,7 +2697,7 @@ void AddInteger(Func<int> getter, params string[] names)
 
 **引数:** `引数はありません。`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3496`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3604`.
 
 `public int TicksTarget()`
 
@@ -2753,7 +2721,7 @@ public int TicksTarget() => ticksTarget;
 
 **引数:** `string abilityName`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6004`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6138`.
 
 `public int UseAbility(string abilityName)`
 
@@ -2761,8 +2729,8 @@ public int TicksTarget() => ticksTarget;
 
 **呼び出し:**
 
-- `bridge.ResolveAbility`
-- `bridge.UseAbility`
+- [`bridge.ResolveAbility`](JA-Runtime-Helpers-3#helper-3d375a1f8be97ca8)
+- [`bridge.UseAbility`](JA-Runtime-Helpers-6#helper-64cbbf3b72112897)
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2786,7 +2754,7 @@ public int UseAbility(string abilityName)
 
 **引数:** `string prompt, string choice`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3389`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3484`.
 
 `public void WaitMenu(string prompt, string choice)`
 
@@ -2794,7 +2762,7 @@ public int UseAbility(string abilityName)
 
 **呼び出し:**
 
-- `bridge.WaitMenu`
+- [`bridge.WaitMenu`](JA-Runtime-Helpers-4#helper-4f492f6405e8fa07)
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2812,7 +2780,7 @@ public void WaitMenu(string prompt, string choice)
 
 **引数:** `InjectionValue delay, InjectionValue menuCount`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3440`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3535`.
 
 `public int WaitingForMenu(InjectionValue delay, InjectionValue menuCount)`
 
@@ -2820,7 +2788,7 @@ public void WaitMenu(string prompt, string choice)
 
 **呼び出し:**
 
-- `WaitingForMenu`
+- [`WaitingForMenu`](JA-Runtime-Helpers-1#helper-1d8ff5e268bceb82) ([2](JA-Runtime-Helpers-1#helper-16bd62baa91c74d2) · [3](JA-Runtime-Helpers-4#helper-4e33d14c3de6e531) · [4](JA-Runtime-Helpers-6#helper-60bebe6b17e89fb4) · [5](JA-Runtime-Helpers-C#helper-c266c0e309441c25))
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2836,7 +2804,7 @@ public int WaitingForMenu(InjectionValue delay, InjectionValue menuCount) => Wai
 
 **引数:** `InjectionValue delay, InjectionValue menuCount, InjectionValue blockMenu, InjectionValue menuName`
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3442`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3537`.
 
 `public int WaitingForMenu(InjectionValue delay, InjectionValue menuCount, InjectionValue blockMenu, InjectionValue menuName)`
 
@@ -2844,7 +2812,7 @@ public int WaitingForMenu(InjectionValue delay, InjectionValue menuCount) => Wai
 
 **呼び出し:**
 
-- `WaitingForMenu`
+- [`WaitingForMenu`](JA-Runtime-Helpers-1#helper-1d8ff5e268bceb82) ([2](JA-Runtime-Helpers-1#helper-16bd62baa91c74d2) · [3](JA-Runtime-Helpers-4#helper-4e33d14c3de6e531) · [4](JA-Runtime-Helpers-6#helper-60bebe6b17e89fb4) · [5](JA-Runtime-Helpers-C#helper-c266c0e309441c25))
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2865,7 +2833,7 @@ public int WaitingForMenu(InjectionValue delay, InjectionValue menuCount, Inject
 **結果:** `bridge.Dexterity`.
 
 **呼び出し:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Dexterity`](JA-Runtime-Helpers-F#helper-f76f5f03e7989549): `bridge.Dexterity`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Dexterity`](JA-Runtime-Helpers-F#helper-f76f5f03e7989549): [`bridge.Dexterity`](JA-Runtime-Helpers-F#helper-f76f5f03e7989549).
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2895,13 +2863,13 @@ IsDeadState
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1024`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1103`.
 
 **結果:** `bridge.GetHP(bridge.Self)`.
 
 **呼び出し:**
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetHP`](JA-Runtime-Helpers-7#helper-7b13f416bc6d88d7): `bridge.GetHP(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): [`bridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541).
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2921,7 +2889,7 @@ IsDeadState
 **結果:** `bridge.Stamina`.
 
 **呼び出し:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Stamina`](JA-Runtime-Helpers-E#helper-eb1c328eaa78d880): `bridge.Stamina`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Stamina`](JA-Runtime-Helpers-E#helper-eb1c328eaa78d880): [`bridge.Stamina`](JA-Runtime-Helpers-E#helper-eb1c328eaa78d880).
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 
@@ -2936,7 +2904,7 @@ IsDeadState
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1063`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1142`.
 
 `serial`
 
@@ -2944,7 +2912,7 @@ IsDeadState
 
 **結果:** `bridge.GetLocked(serial)`.
 
-**呼び出し:** `bridge.GetLocked`.
+**呼び出し:** [`bridge.GetLocked`](JA-Runtime-Helpers-7#helper-7a1aaaf8940159a3).
 
 **呼び出し:**
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](JA-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
@@ -2962,7 +2930,7 @@ serial => bridge.GetLocked(serial)
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1062`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1141`.
 
 `serial`
 
@@ -2970,7 +2938,7 @@ serial => bridge.GetLocked(serial)
 
 **結果:** `bridge.Poisoned(serial)`.
 
-**呼び出し:** `bridge.Poisoned`.
+**呼び出し:** [`bridge.Poisoned`](JA-Runtime-Helpers-0#helper-09f03662cd669bce).
 
 **呼び出し:**
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Poisoned`](JA-Runtime-Helpers-0#helper-09f03662cd669bce): `bridge.Poisoned(serial)`.
@@ -2988,12 +2956,12 @@ serial => bridge.Poisoned(serial)
 
 **引数:** 引数はありません。
 
-**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1007`.
+**ソース:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1086`.
 
 **結果:** `getter(bridge.Self)`.
 
 **呼び出し:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541): [`bridge.Self`](JA-Runtime-Helpers-F#helper-f02aef613d7d9541).
 
 内部実装のコードです。単独のスクリプトとして実行できません。
 

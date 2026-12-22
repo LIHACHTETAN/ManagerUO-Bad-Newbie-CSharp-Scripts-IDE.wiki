@@ -2,6 +2,8 @@
 
 # UO.Info
 
+[進入點實作](ZH-TW-Runtime-Entry-Points#entry-uo-info)
+
 ## C# 簽章
 
 ```csharp

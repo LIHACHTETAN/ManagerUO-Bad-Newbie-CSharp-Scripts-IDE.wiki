@@ -2,6 +2,8 @@
 
 # UO.Info
 
+[Код точки входу](Runtime-Entry-Points#entry-uo-info)
+
 ## Сигнатури C#
 
 ```csharp

@@ -213,7 +213,7 @@ case "findman":
 **Résultat:** `dynamic` / `Any`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](Runtime-Helpers-6.md#helper-63f844a063d41b62).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](FR-Runtime-Helpers-6#helper-63f844a063d41b62).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](FR-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -232,7 +232,7 @@ values => new InjectionValue(CompactFindMan(values))
 **Résultat:** `dynamic` / `Any`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](Runtime-Helpers-6.md#helper-63f844a063d41b62).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](FR-Runtime-Helpers-6#helper-63f844a063d41b62).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](FR-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -251,7 +251,7 @@ values => new InjectionValue(CompactFindMan(values))
 **Résultat:** `dynamic` / `Any`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](Runtime-Helpers-6.md#helper-63f844a063d41b62).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](FR-Runtime-Helpers-6#helper-63f844a063d41b62).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](FR-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -270,7 +270,7 @@ values => new InjectionValue(CompactFindMan(values))
 **Résultat:** `dynamic` / `Any`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](Runtime-Helpers-6.md#helper-63f844a063d41b62).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](FR-Runtime-Helpers-6#helper-63f844a063d41b62).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](FR-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -289,7 +289,7 @@ values => new InjectionValue(CompactFindMan(values))
 **Résultat:** `dynamic` / `Any`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](Runtime-Helpers-6.md#helper-63f844a063d41b62).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](FR-Runtime-Helpers-6#helper-63f844a063d41b62).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](FR-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -308,7 +308,7 @@ values => new InjectionValue(CompactFindMan(values))
 **Résultat:** `dynamic` / `Any`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](Runtime-Helpers-6.md#helper-63f844a063d41b62).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](FR-Runtime-Helpers-6#helper-63f844a063d41b62).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](FR-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -327,7 +327,7 @@ values => new InjectionValue(CompactFindMan(values))
 **Résultat:** `dynamic` / `Any`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](Runtime-Helpers-6.md#helper-63f844a063d41b62).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](FR-Runtime-Helpers-6#helper-63f844a063d41b62).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](FR-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -628,7 +628,7 @@ public int FindMobile(InjectionValue stateFilter, InjectionValue rangeFilter, In
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindMobile]`](Runtime-Helpers-C.md#helper-c5537f2d211ea9d1).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindMobile]`](FR-Runtime-Helpers-C#helper-c5537f2d211ea9d1).
 - [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](FR-Runtime-Helpers-3#helper-37310f1df27789e1): `FindMobile(values[0], values[1], values[2], values[3])`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -649,7 +649,7 @@ values => new InjectionValue(
 **Résultat:** `int` / `Integer`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindMobile]`](Runtime-Helpers-3.md#helper-3b33ff494f4be826).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindMobile]`](FR-Runtime-Helpers-3#helper-3b33ff494f4be826).
 - [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](FR-Runtime-Helpers-5#helper-54ae6763c6d5807d): `FindMobile(values[0], values[1], values[2], values[3], values[4])`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -827,7 +827,7 @@ C# distingue les majuscules. Utilisez le nom UO exact. Comparez les indicateurs 
 **Résultat:** `dynamic` / `Any`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](Runtime-Helpers-3.md#helper-349450745b0ef0ed).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](FR-Runtime-Helpers-3#helper-349450745b0ef0ed).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](FR-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -846,7 +846,7 @@ values => new InjectionValue(CompactFindNotoriety(values))
 **Résultat:** `dynamic` / `Any`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](Runtime-Helpers-3.md#helper-349450745b0ef0ed).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](FR-Runtime-Helpers-3#helper-349450745b0ef0ed).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](FR-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -865,7 +865,7 @@ values => new InjectionValue(CompactFindNotoriety(values))
 **Résultat:** `dynamic` / `Any`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](Runtime-Helpers-3.md#helper-349450745b0ef0ed).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](FR-Runtime-Helpers-3#helper-349450745b0ef0ed).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](FR-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -884,7 +884,7 @@ values => new InjectionValue(CompactFindNotoriety(values))
 **Résultat:** `dynamic` / `Any`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](Runtime-Helpers-3.md#helper-349450745b0ef0ed).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](FR-Runtime-Helpers-3#helper-349450745b0ef0ed).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](FR-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -903,7 +903,7 @@ values => new InjectionValue(CompactFindNotoriety(values))
 **Résultat:** `dynamic` / `Any`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](Runtime-Helpers-3.md#helper-349450745b0ef0ed).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](FR-Runtime-Helpers-3#helper-349450745b0ef0ed).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](FR-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -922,7 +922,7 @@ values => new InjectionValue(CompactFindNotoriety(values))
 **Résultat:** `dynamic` / `Any`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](Runtime-Helpers-3.md#helper-349450745b0ef0ed).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](FR-Runtime-Helpers-3#helper-349450745b0ef0ed).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](FR-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -1479,7 +1479,7 @@ public string FindType(InjectionValue type, InjectionValue color, InjectionValue
 **Résultat:** `string` / `String`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-B.md#helper-b1b92b1fab6922d0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](FR-Runtime-Helpers-B#helper-b1b92b1fab6922d0).
 - [`InjectionScript.Runtime.InjectionApiUO.FindType`](FR-Runtime-Helpers-5#helper-5bf18893f49e3e3e): `FindType(values[0], values[1], values[2], values[3], values[4])`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -1500,7 +1500,7 @@ values =>
 **Résultat:** `string` / `String`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-7.md#helper-79ad20afd9049d96).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](FR-Runtime-Helpers-7#helper-79ad20afd9049d96).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindType`](FR-Runtime-Helpers-D#helper-d2dcfa8f8037ede2): `CompactFindType(values[0], values[1], values[2], values[3], values[4], values[5])`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -1521,7 +1521,7 @@ values =>
 **Résultat:** `string` / `String`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-4.md#helper-4bfb8e5a4900a6cd).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](FR-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](FR-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -1540,7 +1540,7 @@ values => CompactFindTypeExtended(values)
 **Résultat:** `string` / `String`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-4.md#helper-4bfb8e5a4900a6cd).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](FR-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](FR-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -1559,7 +1559,7 @@ values => CompactFindTypeExtended(values)
 **Résultat:** `string` / `String`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-4.md#helper-4bfb8e5a4900a6cd).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](FR-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](FR-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -1578,7 +1578,7 @@ values => CompactFindTypeExtended(values)
 **Résultat:** `string` / `String`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-4.md#helper-4bfb8e5a4900a6cd).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](FR-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](FR-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -1597,7 +1597,7 @@ values => CompactFindTypeExtended(values)
 **Résultat:** `string` / `String`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-4.md#helper-4bfb8e5a4900a6cd).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](FR-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](FR-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -1616,7 +1616,7 @@ values => CompactFindTypeExtended(values)
 **Résultat:** `string` / `String`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-4.md#helper-4bfb8e5a4900a6cd).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](FR-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](FR-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -1635,7 +1635,7 @@ values => CompactFindTypeExtended(values)
 **Résultat:** `string` / `String`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-4.md#helper-4bfb8e5a4900a6cd).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](FR-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](FR-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -1654,7 +1654,7 @@ values => CompactFindTypeExtended(values)
 **Résultat:** `string` / `String`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-4.md#helper-4bfb8e5a4900a6cd).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](FR-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](FR-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -2943,11 +2943,6 @@ class ScriptScenario
 }
 ```
 
-<a name="uo-getworlditems-execution"></a>
-### Exécution dans le moteur
-
-- [`CompactGetWorldItems`](FR-Runtime-Helpers-7#helper-7b246506ce8aa342). Collecte les identifiants des objets chargés en appliquant les filtres et les exclusions. La distance de chaque objet au sol est lue une fois. La distance et la hauteur d’un conteneur sont vérifiées une fois pour tout son contenu.
-
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-getworlditems-implémentation-de-la-commande"></a>
 ### Implémentation de la commande
@@ -2981,7 +2976,7 @@ case "getworlditems":
 **Résultat:** `dynamic` / `Any`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](Runtime-Helpers-A.md#helper-a64048af6a052cfa).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](FR-Runtime-Helpers-A#helper-a64048af6a052cfa).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](FR-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -3000,7 +2995,7 @@ values => CompactGetWorldItems(values)
 **Résultat:** `dynamic` / `Any`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](Runtime-Helpers-A.md#helper-a64048af6a052cfa).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](FR-Runtime-Helpers-A#helper-a64048af6a052cfa).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](FR-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -3019,7 +3014,7 @@ values => CompactGetWorldItems(values)
 **Résultat:** `dynamic` / `Any`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](Runtime-Helpers-A.md#helper-a64048af6a052cfa).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](FR-Runtime-Helpers-A#helper-a64048af6a052cfa).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](FR-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -3038,7 +3033,7 @@ values => CompactGetWorldItems(values)
 **Résultat:** `dynamic` / `Any`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](Runtime-Helpers-A.md#helper-a64048af6a052cfa).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](FR-Runtime-Helpers-A#helper-a64048af6a052cfa).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](FR-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -3057,7 +3052,7 @@ values => CompactGetWorldItems(values)
 **Résultat:** `dynamic` / `Any`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](Runtime-Helpers-A.md#helper-a64048af6a052cfa).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](FR-Runtime-Helpers-A#helper-a64048af6a052cfa).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](FR-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.
@@ -3076,7 +3071,7 @@ values => CompactGetWorldItems(values)
 **Résultat:** `dynamic` / `Any`.
 
 **Pendant un appel:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](Runtime-Helpers-A.md#helper-a64048af6a052cfa).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](FR-Runtime-Helpers-A#helper-a64048af6a052cfa).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](FR-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
 
 L’appel exécute le delegate du gestionnaire enregistré. La méthode d’enregistrement crée ce delegate lors de la construction de l’API.

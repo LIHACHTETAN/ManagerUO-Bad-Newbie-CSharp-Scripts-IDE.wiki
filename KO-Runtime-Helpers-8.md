@@ -11,7 +11,7 @@
 
 **매개변수:** `string name`
 
-**소스:** `Project_Full/src/ClassicUO.CSharp/CSharpCallbacks.cs:136`.
+**소스:** `Project_Full/src/ClassicUO.CSharp/CSharpCallbacks.cs:138`.
 
 `public bool Exists(string name)`
 
@@ -19,7 +19,7 @@
 
 **호출:**
 
-- `Verify`
+- [`Verify`](KO-Runtime-Helpers-1#helper-10c404164737c275)
 - `routines.ContainsKey`
 - `(name ?? "").Trim`
 
@@ -37,55 +37,23 @@ public bool Exists(string name) { Verify(); lock (sync) return routines.Contains
 
 **매개변수:** `World world, string message, ushort hue = 946, MessageType type = MessageType.Regular, byte font = 3, bool unicode = true`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/GameActions.cs:481`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/GameActions.cs:494`.
 
 `public static void Print(World world, string message, ushort hue = 946, MessageType type = MessageType.Regular, byte font = 3, bool unicode = true)`
 
 **결과:** `void`.
 
-**조건:**
-
-- `systemChat != null && !systemChat.IsDisposed
-                && SystemChatControl.NeedsDirectViewportFallback(messageSequence, systemChat.MessageSequence)`
-
 **호출:**
 
-- `NormalizeLocalDisplayFont`
-- `ShouldTrackLocalViewportLine`
-- `Print`
-- `SystemChatControl.NeedsDirectViewportFallback`
-- `systemChat.AddLineIfSequenceUnchanged`
+- [`Print`](KO-Runtime-Helpers-4#helper-44b170b4329ed744) ([2](KO-Runtime-Helpers-8#helper-89cbe387e77a228d))
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
 ```csharp INTERNALIMPLEMENTATION
 public static void Print(World world, string message, ushort hue = 946, MessageType type = MessageType.Regular, byte font = 3, bool unicode = true)
         {
-            NormalizeLocalDisplayFont(message, ref font, ref unicode);
-
-            SystemChatControl systemChat = ShouldTrackLocalViewportLine(type) ? UIManager.SystemChat : null;
-            long messageSequence = systemChat?.MessageSequence ?? -1;
-
-            Print
-            (
-                world,
-                null,
-                message,
-                hue,
-                type,
-                font,
-                unicode
-            );
-
-            // MessageManager normally delivers local Regular/System lines
-            // synchronously to SystemChatControl. If a profile/filter combination did not add the
-            // line, put it directly into the same in-world viewport control.
-            // The sequence check prevents duplicate lines on the normal route.
-            if (systemChat != null && !systemChat.IsDisposed
-                && SystemChatControl.NeedsDirectViewportFallback(messageSequence, systemChat.MessageSequence))
-            {
-                systemChat.AddLineIfSequenceUnchanged(messageSequence, message, font, hue, unicode);
-            }
+            using var journalOrigin = CreateLocalPrintJournalContext();
+            PrintToViewport(world, message, hue, type, font, unicode);
         }
 ```
 
@@ -97,7 +65,7 @@ public static void Print(World world, string message, ushort hue = 946, MessageT
 
 **매개변수:** `uint serial, string name`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/GameActions.cs:817`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/GameActions.cs:853`.
 
 `public static void Rename(uint serial, string name)`
 
@@ -124,7 +92,7 @@ public static void Rename(uint serial, string name)
 
 **매개변수:** `uint serial`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/GameActions.cs:542`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/GameActions.cs:574`.
 
 `public static void RequestPartyAccept(uint serial)`
 
@@ -155,7 +123,7 @@ public static void RequestPartyAccept(uint serial)
 
 **매개변수:** `MessageType type`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/GameActions.cs:388`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/GameActions.cs:401`.
 
 `internal static bool ShouldTrackLocalViewportLine(MessageType type)`
 
@@ -188,7 +156,7 @@ internal static bool ShouldTrackLocalViewportLine(MessageType type) =>
 
 **호출:**
 
-- `RequestWarMode`
+- [`RequestWarMode`](KO-Runtime-Helpers-C#helper-ce847b2c49c17f73)
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -207,7 +175,7 @@ public static void ToggleWarMode(PlayerMobile player)
 
 **매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:154`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:180`.
 
 `public int Backpack`
 
@@ -215,7 +183,7 @@ public static void ToggleWarMode(PlayerMobile player)
 
 **호출:**
 
-- `Invoke`
+- [`Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `player.FindItemByLayer`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
@@ -234,7 +202,7 @@ public int Backpack => Invoke(() => _world.Player is { IsDestroyed: false } play
 
 **매개변수:** `string profileName, string shardName, string characterName`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:521`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:549`.
 
 `public int ChangeProfileSelection(string profileName, string shardName, string characterName)`
 
@@ -249,17 +217,17 @@ public int Backpack => Invoke(() => _world.Player is { IsDestroyed: false } play
 
 **호출:**
 
-- `Invoke`
-- `ReportStatus`
+- [`Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
+- [`ReportStatus`](KO-Runtime-Helpers-4#helper-4ae64a5b7df51418)
 - `string.IsNullOrWhiteSpace`
 - `shardName.Trim`
-- `ProfileManager.TryResolveProfileCharacter`
+- [`ProfileManager.TryResolveProfileCharacter`](KO-Runtime-Helpers-9#helper-951185af73604480)
 - `profileName.Trim`
 - `characterName.Trim`
-- `ProfileManager.SaveCurrentProfile`
-- `ProfileManager.UnLoadProfile`
+- [`ProfileManager.SaveCurrentProfile`](KO-Runtime-Helpers-9#helper-9be8ea55ee371758)
+- [`ProfileManager.UnLoadProfile`](KO-Runtime-Helpers-D#helper-db1e8278040d6340)
 - `Settings.GlobalSettings.Save`
-- `LastCharacterManager.OverrideLastCharacter`
+- [`LastCharacterManager.OverrideLastCharacter`](KO-Runtime-Helpers-7#helper-7f3960604d6a8f53)
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -351,7 +319,7 @@ public int ChangeProfileSelection(string profileName, string shardName, string c
 
 **매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:931`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:957`.
 
 `public int ClientTargetResponsePresent()`
 
@@ -375,7 +343,7 @@ public int ClientTargetResponsePresent() => _clientTargetResponsePresent ? 1 : 0
 
 **매개변수:** `Gump gump`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3123`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3310`.
 
 `private void CloseGumpUnsafe(Gump gump)`
 
@@ -384,32 +352,14 @@ public int ClientTargetResponsePresent() => _clientTargetResponsePresent ? 1 : 0
 **조건:**
 
 - `gump?.CanCloseWithRightClick == true`
-- `ReferenceEquals(_selectedServerGump, gump)`
-
-**호출:**
-
-- `gump.Dispose`
-- `ReferenceEquals`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
 ```csharp INTERNALIMPLEMENTATION
 private void CloseGumpUnsafe(Gump gump)
-
         {
-
             if (gump?.CanCloseWithRightClick == true)
-
-            {
-
-                gump.Dispose();
-
-                if (ReferenceEquals(_selectedServerGump, gump))
-
-                    _selectedServerGump = null;
-
-            }
-
+                DisposeServerGump(gump);
         }
 ```
 
@@ -421,7 +371,7 @@ private void CloseGumpUnsafe(Gump gump)
 
 **매개변수:** `int layer, int id`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2213`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2365`.
 
 `public int Equip(int layer, int id)`
 
@@ -429,8 +379,8 @@ private void CloseGumpUnsafe(Gump gump)
 
 **호출:**
 
-- `Invoke`
-- `TryEquipItem`
+- [`Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
+- [`TryEquipItem`](KO-Runtime-Helpers-5#helper-51e67633f2526e12)
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -446,7 +396,7 @@ public int Equip(int layer, int id) => Invoke(() => TryEquipItem(layer, id));
 
 **매개변수:** `int number`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3380`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3577`.
 
 `public string GetEasyUO(int number)`
 
@@ -498,7 +448,7 @@ public string GetEasyUO(int number)
 
 **매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:273`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:305`.
 
 `public int GetLastContainer()`
 
@@ -506,7 +456,7 @@ public string GetEasyUO(int number)
 
 **호출:**
 
-- `Invoke`
+- [`Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -522,7 +472,7 @@ public int GetLastContainer() => Invoke(() => (int)_world.LastContainer);
 
 **매개변수:** `int id`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:329`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:361`.
 
 `public string GetName(int id)`
 
@@ -530,7 +480,7 @@ public int GetLastContainer() => Invoke(() => (int)_world.LastContainer);
 
 **호출:**
 
-- `Invoke`
+- [`Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `_world.Get`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
@@ -547,7 +497,7 @@ public string GetName(int id) => Invoke(() => _world.Get((uint)id)?.Name ?? stri
 
 **매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:319`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:351`.
 
 `public int[] GetScriptsList()`
 
@@ -571,7 +521,7 @@ public int[] GetScriptsList() => _manager.GetScriptsList();
 
 **매개변수:** `string channel`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1735`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1907`.
 
 `public void GlobalChatJoin(string channel)`
 
@@ -579,7 +529,7 @@ public int[] GetScriptsList() => _manager.GetScriptsList();
 
 **호출:**
 
-- `Invoke`
+- [`Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `NetClient.Socket.Send_ChatJoinCommand`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
@@ -596,7 +546,7 @@ public void GlobalChatJoin(string channel) => Invoke(() => NetClient.Socket.Send
 
 **매개변수:** `string pattern, int limit, bool ignoreCase`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2116`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2280`.
 
 `public int InJournalEx(string pattern, int limit, bool ignoreCase)`
 
@@ -604,7 +554,7 @@ public void GlobalChatJoin(string channel) => Invoke(() => NetClient.Socket.Send
 
 **호출:**
 
-- `FindJournal`
+- [`FindJournal`](KO-Runtime-Helpers-A#helper-abbe6621ced40f26)
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -622,7 +572,7 @@ public int InJournalEx(string pattern, int limit, bool ignoreCase)
 
 **매개변수:** `int id`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:246`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:278`.
 
 `public int IsContainer(int id)`
 
@@ -630,7 +580,7 @@ public int InJournalEx(string pattern, int limit, bool ignoreCase)
 
 **호출:**
 
-- `Invoke`
+- [`Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `_world.Get`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
@@ -647,7 +597,7 @@ public int IsContainer(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) 
 
 **매개변수:** `int id`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:251`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:283`.
 
 `public int IsHouse(int id)`
 
@@ -655,7 +605,7 @@ public int IsContainer(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) 
 
 **호출:**
 
-- `Invoke`
+- [`Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `_world.Get`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
@@ -672,7 +622,7 @@ public int IsHouse(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) as I
 
 **매개변수:** `int x, int y`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:674`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:700`.
 
 `public int IsTreeTile(int x, int y)`
 
@@ -680,9 +630,9 @@ public int IsHouse(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) as I
 
 **호출:**
 
-- `Invoke`
-- `AnyTileAt`
-- `StaticFilters.IsTree`
+- [`Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
+- [`AnyTileAt`](KO-Runtime-Helpers-4#helper-42378e27d1bdc949)
+- [`StaticFilters.IsTree`](KO-Runtime-Helpers-1#helper-1abf1140c6ee4ffe)
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -700,7 +650,7 @@ public int IsTreeTile(int x, int y) => Invoke(() => AnyTileAt(x, y, tile =>
 
 **매개변수:** `int id`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2291`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2443`.
 
 `public int IsWarMode(int id)`
 
@@ -708,7 +658,7 @@ public int IsTreeTile(int x, int y) => Invoke(() => AnyTileAt(x, y, tile =>
 
 **호출:**
 
-- `Invoke`
+- [`Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `_world.Get`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
@@ -725,7 +675,7 @@ public int IsWarMode(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) as
 
 **매개변수:** `Mobile mobile, HashSet<ushort> wantedTypes, HashSet<ushort> wantedColors, int range, IgnoreTypeFilter ignoredTypes`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4135`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4421`.
 
 `private bool MatchesFindMobile(Mobile mobile, HashSet<ushort> wantedTypes, HashSet<ushort> wantedColors, int range, IgnoreTypeFilter ignoredTypes)`
 
@@ -733,9 +683,9 @@ public int IsWarMode(int id) => Invoke(() => (_world.Get(unchecked((uint)id)) as
 
 **호출:**
 
-- `IsSelfMobile`
-- `MatchesFindIdentity`
-- `MatchesFindMobileRange`
+- [`IsSelfMobile`](KO-Runtime-Helpers-F#helper-f9c40f5c90b53d69)
+- [`MatchesFindIdentity`](KO-Runtime-Helpers-B#helper-bb55b71da8d952dc) ([2](KO-Runtime-Helpers-E#helper-e34580175037abcd))
+- [`MatchesFindMobileRange`](KO-Runtime-Helpers-0#helper-03f0f9154f071a35)
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -761,7 +711,7 @@ private bool MatchesFindMobile(Mobile mobile, HashSet<ushort> wantedTypes, HashS
 
 **매개변수:** `int id, int delay`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1495`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1641`.
 
 `public void OpenContainer(int id, int delay)`
 
@@ -773,8 +723,8 @@ private bool MatchesFindMobile(Mobile mobile, HashSet<ushort> wantedTypes, HashS
 
 **호출:**
 
-- `UseObject`
-- `Wait`
+- [`UseObject`](KO-Runtime-Helpers-7#helper-712e0fa86f80746d)
+- [`Wait`](KO-Runtime-Helpers-1#helper-1cb3a0d87fe32793)
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -804,7 +754,7 @@ public void OpenContainer(int id, int delay)
 
 **매개변수:** `text`, `textColorRgb`, `backgroundColorRgb`, `fontSize`, `fontName`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1862`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2253`.
 
 `public void PrintFormattedJournal(string text, int textColorRgb, int backgroundColorRgb,
 
@@ -812,14 +762,11 @@ public void OpenContainer(int id, int delay)
 
 **결과:** `void`.
 
-**호출:** `Invoke`.
+**호출:** [`Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49)).
 
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49): `Invoke(() => { using var journalContext = new JournalMessageContext("script"); text ??= string.Empty; int effectivePointSize = Math.Clamp(fontSize <= 0 ? 10 : fontSize, 4, 72); string effectiveFontName = string.IsNullOrWhiteSpace(fontName) ? "Consolas" : fontName.Trim(); uint textArgb = 0xFF000000u | (unchecked((uint)textColorRgb) & 0x00FFFFFFu); ushort hue = ClientFontManager.FindNearestUoHue(textArgb); // ClassicUO's in-world system chat uses UO font IDs rather than arbitrary // desktop point sizes. Map the requested point size to a stable UO font // index while retaining the exact Stealth formatting request in IDE output. byte uoFont = (byte)Math.Clamp((effectivePointSize + 1) / 3, 0, byte.MaxValue); GameActions.Print(_world, text, hue, SCRIPT_PRINT_MESSAGE_TYPE, uoFont, true); string background = backgroundColorRgb < 0 ? "default" : $"#{(unchecked((uint)backgroundColorRgb) & 0x00FFFFFFu):X6}"; _manager.AppendIdeOutput(_scriptKey, $"UO.AddToSystemJournalEx [text=#{(textArgb & 0x00FFFFFFu):X6}; bg={background}; " + $"font='{effectiveFontName}' {effectivePointSize}pt; uoFont={uoFont}; hue=0x{hue:X4}] {text}"); ReportStatus($"UO.AddToSystemJournalEx formatted journal line: {effectiveFontName} " + $"{effectivePointSize}pt, background {background}"); })`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6): `Invoke(() => { using var journalContext = new JournalMessageContext("script"); text ??= string.Empty; int effectivePointSize = Math.Clamp(fontSize <= 0 ? 10 : fontSize, 4, 72); string effectiveFontName = string.IsNullOrWhiteSpace(fontName) ? "Consolas" : fontName.Trim(); uint textArgb = 0xFF000000u | (unchecked((uint)textColorRgb) & 0x00FFFFFFu); ushort hue = ClientFontManager.FindNearestUoHue(textArgb); // ClassicUO's in-world system chat uses UO font IDs rather than arbitrary // desktop point sizes. Map the requested point size to a stable UO font // index while retaining the exact Stealth formatting request in IDE output. byte uoFont = (byte)Math.Clamp((effectivePointSize + 1) / 3, 0, byte.MaxValue); GameActions.Print(_world, text, hue, SCRIPT_PRINT_MESSAGE_TYPE, uoFont, true); string background = backgroundColorRgb < 0 ? "default" : $"#{(unchecked((uint)backgroundColorRgb) & 0x00FFFFFFu):X6}"; _manager.AppendIdeOutput(_scriptKey, $"UO.AddToSystemJournalEx [text=#{(textArgb & 0x00FFFFFFu):X6}; bg={background}; " + $"font='{effectiveFontName}' {effectivePointSize}pt; uoFont={uoFont}; hue=0x{hue:X4}] {text}"); ReportStatus($"UO.AddToSystemJournalEx formatted journal line: {effectiveFontName} " + $"{effectivePointSize}pt, background {background}"); })`. 오버로드 후보입니다. 소스는 선택되는 후보를 확정하지 않습니다.
+
 - [`ClassicUO.Game.GameActions.Print`](KO-Runtime-Helpers-8#helper-89cbe387e77a228d): `GameActions.Print(_world, text, hue, SCRIPT_PRINT_MESSAGE_TYPE, uoFont, true)`.
-- [`ClassicUO.Game.Managers.BadNewbieInjectionManager.AppendIdeOutput`](KO-Runtime-Helpers-7#helper-702ffdfad01fe639): `_manager.AppendIdeOutput(_scriptKey, $"UO.AddToSystemJournalEx [text=#{(textArgb & 0x00FFFFFFu):X6}; bg={background}; " + $"font='{effectiveFontName}' {effectivePointSize}pt; uoFont={uoFont}; hue=0x{hue:X4}] {text}")`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ReportStatus`](KO-Runtime-Helpers-4#helper-4ae64a5b7df51418): `ReportStatus($"UO.AddToSystemJournalEx formatted journal line: {effectiveFontName} " + $"{effectivePointSize}pt, background {background}")`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -846,8 +793,8 @@ public void PrintFormattedJournal(string text, int textColorRgb, int backgroundC
             _manager.AppendIdeOutput(_scriptKey,
                 $"UO.AddToSystemJournalEx [text=#{(textArgb & 0x00FFFFFFu):X6}; bg={background}; "
                 + $"font='{effectiveFontName}' {effectivePointSize}pt; uoFont={uoFont}; hue=0x{hue:X4}] {text}", alreadyInJournal: true);
-            ReportStatus($"UO.AddToSystemJournalEx formatted journal line: {effectiveFontName} "
-                + $"{effectivePointSize}pt, background {background}");
+            _manager.SetStatus($"UO.AddToSystemJournalEx formatted journal line: {effectiveFontName} "
+                + $"{effectivePointSize}pt, background {background}", _scriptKey, alreadyInJournal: true);
         });
 ```
 
@@ -858,7 +805,7 @@ public void PrintFormattedJournal(string text, int textColorRgb, int backgroundC
 
 **매개변수:** `int mobileId, string name`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:297`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:329`.
 
 `public void RenameMobile(int mobileId, string name)`
 
@@ -866,8 +813,8 @@ public void PrintFormattedJournal(string text, int textColorRgb, int backgroundC
 
 **호출:**
 
-- `Invoke`
-- `GameActions.Rename`
+- [`Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
+- [`GameActions.Rename`](KO-Runtime-Helpers-8#helper-874ad1f13e963f10)
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -883,7 +830,7 @@ public void RenameMobile(int mobileId, string name) => Invoke(() => GameActions.
 
 **매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1582`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1741`.
 
 `public void Salute()`
 
@@ -891,8 +838,8 @@ public void RenameMobile(int mobileId, string name) => Invoke(() => GameActions.
 
 **호출:**
 
-- `Invoke`
-- `GameActions.EmoteAction`
+- [`Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
+- [`GameActions.EmoteAction`](KO-Runtime-Helpers-5#helper-55d79fed3ee50496)
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -908,7 +855,7 @@ public void Salute() => Invoke(() => GameActions.EmoteAction("salute"));
 
 **매개변수:** `string message`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1567`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1726`.
 
 `public void Say(string message)`
 
@@ -916,7 +863,7 @@ public void Salute() => Invoke(() => GameActions.EmoteAction("salute"));
 
 **호출:**
 
-- `SendServerSpeech`
+- [`SendServerSpeech`](KO-Runtime-Helpers-6#helper-602536a93282a34d)
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -932,7 +879,7 @@ public void Say(string message) => SendServerSpeech("UO.Say", message);
 
 **매개변수:** `int triggerId`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2993`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3177`.
 
 `public int SendGumpSelect(int triggerId)`
 
@@ -940,10 +887,10 @@ public void Say(string message) => SendServerSpeech("UO.Say", message);
 
 **호출:**
 
-- `Invoke`
+- [`Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `ServerGumpsUnsafe().LastOrDefault`
-- `ServerGumpsUnsafe`
-- `SendGumpButtonUnsafe`
+- [`ServerGumpsUnsafe`](KO-Runtime-Helpers-A#helper-a57b7cbc80e78733)
+- [`SendGumpButtonUnsafe`](KO-Runtime-Helpers-C#helper-ca8591b9bc40b00a)
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -969,7 +916,7 @@ public int SendGumpSelect(int triggerId) => Invoke(() =>
 
 **매개변수:** `int distance`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:206`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:232`.
 
 `public void SetFindVertical(int distance)`
 
@@ -993,38 +940,23 @@ public void SetFindVertical(int distance) => State.FindVertical = Math.Clamp(dis
 
 **매개변수:** `int index, string text`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2204`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2360`.
 
 `public void SetJournalLine(int index, string text)`
 
 **결과:** `void`.
 
-**조건:**
-
-- `entry != null`
-
 **호출:**
 
-- `Invoke`
-- `GetJournalEntryUnsafe`
+- [`Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
+- [`GetJournalEntryUnsafe`](KO-Runtime-Helpers-0#helper-0c71644120c75598)
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
 ```csharp INTERNALIMPLEMENTATION
 public void SetJournalLine(int index, string text) => Invoke(() =>
-
         {
-
-            JournalEntry entry = GetJournalEntryUnsafe(index);
-
-            if (entry != null)
-
-            {
-
-                entry.Text = text ?? string.Empty;
-
-            }
-
+            _world.Journal.ReplaceText(GetJournalEntryUnsafe(index), text);
         });
 ```
 
@@ -1036,7 +968,7 @@ public void SetJournalLine(int index, string text) => Invoke(() =>
 
 **매개변수:** `int enabled`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3979`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4246`.
 
 `public void SetSpeechFilter(int enabled)`
 
@@ -1044,7 +976,7 @@ public void SetJournalLine(int index, string text) => Invoke(() =>
 
 **호출:**
 
-- `Invoke`
+- [`Invoke`](KO-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](KO-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `_manager.SetSpeechFilter`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
@@ -1061,7 +993,7 @@ public void SetSpeechFilter(int enabled) => Invoke(() => _manager.SetSpeechFilte
 
 **매개변수:** `int id`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:847`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:881`.
 
 `public void WaitTargetObject(int id)`
 
@@ -1085,27 +1017,19 @@ public void WaitTargetObject(int id) => _manager.QueueTarget((uint)id, _cancella
 
 **매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:3305`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:3773`.
 
 `internal void ClearPendingTargets()`
 
 **결과:** `void`.
 
-**호출:**
-
-- `_pendingTargets.TryDequeue`
-
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
 ```csharp INTERNALIMPLEMENTATION
 internal void ClearPendingTargets()
-
         {
-
             lock (_pendingTargetLock)
-
-                while (_pendingTargets.TryDequeue(out _)) { }
-
+                _pendingTargets.Clear();
         }
 ```
 
@@ -1117,7 +1041,7 @@ internal void ClearPendingTargets()
 
 **매개변수:** `int index`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:2811`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:3191`.
 
 `internal string GetScriptName(int index)`
 
@@ -1125,8 +1049,8 @@ internal void ClearPendingTargets()
 
 **호출:**
 
-- `ElementAt`
-- `RunningScripts`
+- [`ElementAt`](KO-Runtime-Helpers-A#helper-ab38093cb8f57230)
+- [`RunningScripts`](KO-Runtime-Helpers-5#helper-5a80738326fc1656)
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1142,7 +1066,7 @@ internal string GetScriptName(int index) => ElementAt(RunningScripts(), index)?.
 
 **매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:3547`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:4050`.
 
 `private string RequestedAutoloadPath()`
 
@@ -1180,7 +1104,7 @@ private string RequestedAutoloadPath()
 
 **매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Map/Map.cs:251`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Map/Map.cs:278`.
 
 `public IEnumerable<Chunk> GetUsedChunks()`
 
@@ -1234,7 +1158,7 @@ internal static bool NeedsDirectViewportFallback(long before, long after) => bef
 
 **매개변수:** `InjectionValue value, bool coordinateGoal = false`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/FollowStopCondition.cs:64`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/FollowStopCondition.cs:69`.
 
 `public static FollowStopCondition[] Parse(InjectionValue value, bool coordinateGoal = false)`
 
@@ -1313,7 +1237,7 @@ public static FollowStopCondition[] Parse(InjectionValue value, bool coordinateG
 
 **호출:**
 
-- `GetWordCount`
+- [`GetWordCount`](KO-Runtime-Helpers-8#helper-8114e5dcdc5389d5) ([2](KO-Runtime-Helpers-F#helper-f9e5e3193e9db113))
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1329,7 +1253,7 @@ private static int GetWordCount(string value) => GetWordCount(value," ");
 
 **매개변수:** `string name`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3921`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4019`.
 
 `public void AddObject(string name)`
 
@@ -1337,8 +1261,8 @@ private static int GetWordCount(string value) => GetWordCount(value," ");
 
 **호출:**
 
-- `SystemMessage`
-- `bridge.AddObject`
+- [`SystemMessage`](KO-Runtime-Helpers-B#helper-b4d731f729a9cd97)
+- [`bridge.AddObject`](KO-Runtime-Helpers-B#helper-bae4387b6e5cc548)
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1362,7 +1286,7 @@ public void AddObject(string name)
 
 **매개변수:** `InjectionValue color`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6089`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6223`.
 
 `public void ConColor(InjectionValue color)`
 
@@ -1370,7 +1294,7 @@ public void AddObject(string name)
 
 **호출:**
 
-- `NumberConversions.ToInt`
+- [`NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4) ([2](KO-Runtime-Helpers-9#helper-9b3e2faa64b683f5))
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1392,7 +1316,7 @@ public void ConColor(InjectionValue color)
 
 **매개변수:** `InjectionValue type, InjectionValue color`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5328`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5462`.
 
 `public int Count(InjectionValue type, InjectionValue color)`
 
@@ -1400,9 +1324,9 @@ public void ConColor(InjectionValue color)
 
 **호출:**
 
-- `Count`
-- `ResolveType`
-- `NumberConversions.ToInt`
+- [`Count`](KO-Runtime-Helpers-3#helper-3a9452d01780895a) ([2](KO-Runtime-Helpers-6#helper-65026387df1d63d1) · [3](KO-Runtime-Helpers-7#helper-73a4608ab82c8f8d) · [4](KO-Runtime-Helpers-8#helper-86286c7d9d442e61))
+- [`ResolveType`](KO-Runtime-Helpers-3#helper-315706dd791672f4) ([2](KO-Runtime-Helpers-B#helper-b7d1434bbe1d3ee1))
+- [`NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4) ([2](KO-Runtime-Helpers-9#helper-9b3e2faa64b683f5))
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1420,7 +1344,7 @@ public int Count(InjectionValue type, InjectionValue color)
 
 **매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5613`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5747`.
 
 `private int CurrentJournalTime()`
 
@@ -1460,7 +1384,7 @@ private int CurrentJournalTime()
 
 **매개변수:** `fields`, `figureText`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1219`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1298`.
 
 `string SerializeMapFigure(int[] fields, string figureText)`
 
@@ -1485,7 +1409,7 @@ string SerializeMapFigure(int[] fields, string figureText)
 
 **매개변수:** 매개변수가 없습니다.
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1638`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1716`.
 
 **결과:** `InjectionValue.Unit`.
 
@@ -1505,7 +1429,7 @@ case "cancelwaittarget": bridge.CancelWaitTarget(); return InjectionValue.Unit;
 
 **매개변수:** 매개변수가 없습니다.
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1817`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1898`.
 
 **결과:** `new InjectionValue(bridge.CheckLag(Arg(0, 10_000)))`.
 
@@ -1526,7 +1450,7 @@ case "checklag": return new InjectionValue(bridge.CheckLag(Arg(0, 10_000)));
 
 **매개변수:** 매개변수가 없습니다.
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1820`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1901`.
 
 **결과:** `InjectionValue.Unit`.
 
@@ -1543,7 +1467,7 @@ case "clearbadobjectlist": state.BadObjects.Clear(); return InjectionValue.Unit;
 
 **매개변수:** 매개변수가 없습니다.
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1290`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1366`.
 
 **결과:** `InjectionValue.Unit`.
 
@@ -1565,7 +1489,7 @@ case "clearshoplist":
 
 **매개변수:** 매개변수가 없습니다.
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1643`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1721`.
 
 **결과:** `InjectionValue.Unit`.
 
@@ -1585,7 +1509,7 @@ case "clientrequestobjecttarget": bridge.RequestClientTarget(false); return Inje
 
 **매개변수:** 매개변수가 없습니다.
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1607`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1685`.
 
 **결과:** `InjectionValue.Unit`.
 
@@ -1606,25 +1530,19 @@ case "closeclientgump": bridge.CloseClientGump(Arg(0)); return InjectionValue.Un
 
 **매개변수:** 매개변수가 없습니다.
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1235`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1314`.
 
 **결과:** `InjectionValue.Unit`.
 
 **호출:**
+
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextPrint`](KO-Runtime-Helpers-7#helper-7ea4efb7a9a3052c): `bridge.TextPrint(Text(0))`.
 - [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.TextOpen`](KO-Runtime-Helpers-1#helper-1a586c0558acf8ce): `bridge.TextOpen()`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
 ```csharp INTERNALIMPLEMENTATION
-case "fillinfowindow":
-
-                    bridge.TextPrint(Text(0));
-
-                    bridge.TextOpen();
-
-                    return InjectionValue.Unit;
+case "fillinfowindow": bridge.TextPrint(Text(0)); return InjectionValue.Unit;
 ```
 
 <a id="helper-8f87827c430449b2"></a>
@@ -1634,14 +1552,14 @@ case "fillinfowindow":
 
 **매개변수:** 매개변수가 없습니다.
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1371`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1447`.
 
 **결과:** `new InjectionValue(arguments.Length > 0 ? bridge.GetDexterity(Arg(0)) : bridge.Dexterity)`.
 
 **호출:**
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDexterity`](KO-Runtime-Helpers-1#helper-12bac4ff36dd5626): `bridge.GetDexterity(Arg(0))`.
 - [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Dexterity`](KO-Runtime-Helpers-F#helper-f76f5f03e7989549): `bridge.Dexterity`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Dexterity`](KO-Runtime-Helpers-F#helper-f76f5f03e7989549): [`bridge.Dexterity`](KO-Runtime-Helpers-F#helper-f76f5f03e7989549).
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1656,7 +1574,7 @@ case "getdex": return new InjectionValue(arguments.Length > 0 ? bridge.GetDexter
 
 **매개변수:** 매개변수가 없습니다.
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1883`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1970`.
 
 **결과:** `new InjectionValue(Array.Empty<InjectionValue>())`.
 
@@ -1726,14 +1644,14 @@ case "getgumpinfo":
 
 **매개변수:** 매개변수가 없습니다.
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1374`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1450`.
 
 **결과:** `new InjectionValue(arguments.Length > 0 ? bridge.GetMana(Arg(0)) : bridge.Mana)`.
 
 **호출:**
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetMana`](KO-Runtime-Helpers-1#helper-155ae2b4d7d0e9b1): `bridge.GetMana(Arg(0))`.
 - [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Mana`](KO-Runtime-Helpers-3#helper-3233fd8bd13bf59f): `bridge.Mana`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Mana`](KO-Runtime-Helpers-3#helper-3233fd8bd13bf59f): [`bridge.Mana`](KO-Runtime-Helpers-3#helper-3233fd8bd13bf59f).
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1748,7 +1666,7 @@ case "getmana": return new InjectionValue(arguments.Length > 0 ? bridge.GetMana(
 
 **매개변수:** 매개변수가 없습니다.
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1352`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1428`.
 
 **결과:** `new InjectionValue(state.WalkUnmountTimer)`.
 
@@ -1765,7 +1683,7 @@ case "getwalkunmounttimer": return new InjectionValue(state.WalkUnmountTimer);
 
 **매개변수:** 매개변수가 없습니다.
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2041`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2130`.
 
 **결과:** `new InjectionValue(selectedJournalEntry?.Font ?? 0)`.
 
@@ -1782,7 +1700,7 @@ case "linetextfont": return new InjectionValue(selectedJournalEntry?.Font ?? 0);
 
 **매개변수:** 매개변수가 없습니다.
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1710`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1791`.
 
 **결과:** `InjectionValue.Unit`.
 
@@ -1803,19 +1721,26 @@ case "partycanlootme": bridge.PartyCanLoot(Arg(0) != 0); return InjectionValue.U
 
 **매개변수:** 매개변수가 없습니다.
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1704`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1780`.
 
 **결과:** `InjectionValue.Unit`.
 
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PartySay`](KO-Runtime-Helpers-5#helper-5b4dd54cb4f3c7c1): `bridge.PartySay(Text(1), Arg(0))`.
+
 - [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Text`](KO-Runtime-Helpers-6#helper-6661e4bc264dabb5): `Text(1)`.
 - [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
+[`PartySay`](KO-Runtime-Helpers-5#helper-5b4dd54cb4f3c7c1)
+
 ```csharp INTERNALIMPLEMENTATION
-case "partyprivatemessageto": bridge.PartySay(Text(1), Arg(0)); return InjectionValue.Unit;
+case "partyprivatemessageto":
+                    int recipient = Arg(0);
+                    if (recipient <= 0)
+                        throw new NativeSubrutineException("UO.PartyPrivateMessageTo requires a valid recipient serial.");
+                    bridge.PartySay(Text(1), recipient);
+                    return InjectionValue.Unit;
 ```
 
 <a id="helper-8747d5e23e05a90a"></a>
@@ -1825,7 +1750,7 @@ case "partyprivatemessageto": bridge.PartySay(Text(1), Arg(0)); return Injection
 
 **매개변수:** 매개변수가 없습니다.
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1270`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1346`.
 
 **결과:** `new InjectionValue(bridge.PlayWav(Text(0)))`.
 
@@ -1846,7 +1771,7 @@ case "playwav": return new InjectionValue(bridge.PlayWav(Text(0)));
 
 **매개변수:** 매개변수가 없습니다.
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1689`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1765`.
 
 **결과:** `new InjectionValue(0)`; `new InjectionValue(bridge.Step(Arg(0) & 7, Arg(1) != 0))`.
 
@@ -1858,7 +1783,7 @@ case "playwav": return new InjectionValue(bridge.PlayWav(Text(0)));
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Step`](KO-Runtime-Helpers-C#helper-c70034395d6b6275): `bridge.Step(Arg(0) & 7, Arg(1) != 0)`.
 - [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
 - [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](KO-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(1)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Stamina`](KO-Runtime-Helpers-E#helper-eb1c328eaa78d880): `bridge.Stamina`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Stamina`](KO-Runtime-Helpers-E#helper-eb1c328eaa78d880): [`bridge.Stamina`](KO-Runtime-Helpers-E#helper-eb1c328eaa78d880).
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -1887,7 +1812,7 @@ case "step":
 
 **매개변수:** 매개변수가 없습니다.
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1528`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1606`.
 
 **결과:** `InjectionValue.Unit`.
 
@@ -1907,7 +1832,7 @@ case "stopallscripts": bridge.StopAllScripts(); return InjectionValue.Unit;
 
 **매개변수:** 매개변수가 없습니다.
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1652`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1730`.
 
 **결과:** `InjectionValue.Unit`.
 
@@ -1932,7 +1857,7 @@ case "targettoxyz":
 
 **매개변수:** 매개변수가 없습니다.
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1721`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1802`.
 
 **결과:** `InjectionValue.False`; `InjectionValue.True`.
 
@@ -1975,7 +1900,7 @@ case "updatefigure":
 
 **매개변수:** 매개변수가 없습니다.
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1251`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1327`.
 
 **결과:** `new InjectionValue(bridge.UseType(ResolveType(arguments[0]), arguments.Length > 1 ? Arg(1) : -1))`.
 
@@ -1997,7 +1922,7 @@ case "usetype": return new InjectionValue(bridge.UseType(ResolveType(arguments[0
 
 **매개변수:** 매개변수가 없습니다.
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1258`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1334`.
 
 **결과:** `InjectionValue.Unit`.
 
@@ -2017,7 +1942,7 @@ case "waitgump": CompactWaitGump(arguments); return InjectionValue.Unit;
 
 **매개변수:** 매개변수가 없습니다.
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1272`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1348`.
 
 **결과:** `InjectionValue.Unit`.
 
@@ -2038,7 +1963,7 @@ case "waittargetobject": WaitTargetObject(Arg(0)); return InjectionValue.Unit;
 
 **매개변수:** 매개변수가 없습니다.
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2851`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2999`.
 
 **호출:**
 - [`InjectionScript.Runtime.InjectionApiUO.AddType`](KO-Runtime-Helpers-F#helper-f2ebe165524baff7): `AddType(arguments)`.
@@ -2060,7 +1985,7 @@ case "addtype":
 
 **매개변수:** 매개변수가 없습니다.
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2961`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3113`.
 
 **호출:**
 - [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](KO-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, state.FontColor)`.
@@ -2078,7 +2003,7 @@ case "fontcolor": state.FontColor = Arg(0, state.FontColor); break;
 
 **매개변수:** 매개변수가 없습니다.
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3024`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3176`.
 
 **호출:**
 - [`InjectionScript.Runtime.InjectionApiUO.Unequip`](KO-Runtime-Helpers-A#helper-a5cd17d603d3b216): `Unequip("Neck")`.
@@ -2096,7 +2021,7 @@ case "removeneckless": Unequip("Neck"); break;
 
 **매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3773`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3871`.
 
 `public int FindMobile()`
 
@@ -2104,7 +2029,7 @@ case "removeneckless": Unequip("Neck"); break;
 
 **호출:**
 
-- `FindMobile`
+- [`FindMobile`](KO-Runtime-Helpers-3#helper-37310f1df27789e1) ([2](KO-Runtime-Helpers-5#helper-54ae6763c6d5807d) · [3](KO-Runtime-Helpers-8#helper-82c664293d06153a) · [4](KO-Runtime-Helpers-A#helper-ab6c551967ac809e) · [5](KO-Runtime-Helpers-C#helper-c40cf04bc1df54c0) · [6](KO-Runtime-Helpers-D#helper-d9141fe30e2b7e6a))
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2122,7 +2047,7 @@ public int FindMobile() => FindMobile(new InjectionValue("all"), new InjectionVa
 
 **매개변수:** `InjectionValue type, InjectionValue color, InjectionValue container`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4718`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4815`.
 
 `public string FindType(InjectionValue type, InjectionValue color, InjectionValue container)`
 
@@ -2130,7 +2055,7 @@ public int FindMobile() => FindMobile(new InjectionValue("all"), new InjectionVa
 
 **호출:**
 
-- `FindType`
+- [`FindType`](KO-Runtime-Helpers-0#helper-0bcf4904598b7439) ([2](KO-Runtime-Helpers-2#helper-2ab81841a345092b) · [3](KO-Runtime-Helpers-3#helper-380ec0ced0eb342f) · [4](KO-Runtime-Helpers-4#helper-4c39f6d71e8788ef) · [5](KO-Runtime-Helpers-5#helper-5bf18893f49e3e3e) · [6](KO-Runtime-Helpers-7#helper-7de8216d2a645787) · [7](KO-Runtime-Helpers-8#helper-8060738c230a8785) · [8](KO-Runtime-Helpers-8#helper-8df9db3f1df05390))
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2148,7 +2073,7 @@ public string FindType(InjectionValue type, InjectionValue color, InjectionValue
 
 **매개변수:** `int type`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4704`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4801`.
 
 `public string FindType(int type)`
 
@@ -2156,7 +2081,7 @@ public string FindType(InjectionValue type, InjectionValue color, InjectionValue
 
 **호출:**
 
-- `FindType`
+- [`FindType`](KO-Runtime-Helpers-0#helper-0bcf4904598b7439) ([2](KO-Runtime-Helpers-2#helper-2ab81841a345092b) · [3](KO-Runtime-Helpers-3#helper-380ec0ced0eb342f) · [4](KO-Runtime-Helpers-4#helper-4c39f6d71e8788ef) · [5](KO-Runtime-Helpers-5#helper-5bf18893f49e3e3e) · [6](KO-Runtime-Helpers-7#helper-7de8216d2a645787) · [7](KO-Runtime-Helpers-8#helper-8060738c230a8785) · [8](KO-Runtime-Helpers-8#helper-8df9db3f1df05390))
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2174,7 +2099,7 @@ public string FindType(int type)
 
 **매개변수:** `int x1, int y1, int x2, int y2`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3692`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3790`.
 
 `public int GetDistance(int x1, int y1, int x2, int y2)`
 
@@ -2211,7 +2136,7 @@ public int GetDistance(int x1, int y1, int x2, int y2)
 
 **매개변수:** `string identifier`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3363`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3458`.
 
 `public InjectionValue GetGump(string identifier)`
 
@@ -2219,7 +2144,7 @@ public int GetDistance(int x1, int y1, int x2, int y2)
 
 **호출:**
 
-- `LastGump`
+- [`LastGump`](KO-Runtime-Helpers-4#helper-401e20bd202fb9a7) ([2](KO-Runtime-Helpers-7#helper-7961ca739090ec56))
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2235,7 +2160,7 @@ public InjectionValue GetGump(string identifier) => LastGump(identifier, -1);
 
 **매개변수:** `string id`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4044`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4142`.
 
 `public void GetStatus(string id)`
 
@@ -2243,8 +2168,8 @@ public InjectionValue GetGump(string identifier) => LastGump(identifier, -1);
 
 **호출:**
 
-- `GetStatus`
-- `GetObject`
+- [`GetStatus`](KO-Runtime-Helpers-8#helper-8148f73a535b4d61) ([2](KO-Runtime-Helpers-F#helper-f77c0bca38007aa5))
+- [`GetObject`](KO-Runtime-Helpers-6#helper-6f285ee84aba557a) ([2](KO-Runtime-Helpers-9#helper-93966f714d89546d))
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2260,7 +2185,7 @@ public void GetStatus(string id) => GetStatus(GetObject(id));
 
 **매개변수:** `int index`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5530`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5664`.
 
 `public string JournalColor(int index)`
 
@@ -2268,7 +2193,7 @@ public void GetStatus(string id) => GetStatus(GetObject(id));
 
 **호출:**
 
-- `bridge.JournalColor`
+- [`bridge.JournalColor`](KO-Runtime-Helpers-D#helper-d9a8be7a6f1f9354)
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2284,7 +2209,7 @@ public string JournalColor(int index) => bridge.JournalColor(index);
 
 **매개변수:** `InjectionValue id`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4590`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4687`.
 
 `public int MoveItem(InjectionValue id)`
 
@@ -2292,7 +2217,7 @@ public string JournalColor(int index) => bridge.JournalColor(index);
 
 **호출:**
 
-- `CompactMoveItem`
+- [`CompactMoveItem`](KO-Runtime-Helpers-5#helper-5dc3c3d9f535fb63)
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2310,7 +2235,7 @@ public int MoveItem(InjectionValue id)
 
 **매개변수:** `InjectionValue id, InjectionValue amount, InjectionValue targetContainer`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4594`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4691`.
 
 `public int MoveItem(InjectionValue id, InjectionValue amount, InjectionValue targetContainer)`
 
@@ -2318,7 +2243,7 @@ public int MoveItem(InjectionValue id)
 
 **호출:**
 
-- `CompactMoveItem`
+- [`CompactMoveItem`](KO-Runtime-Helpers-5#helper-5dc3c3d9f535fb63)
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2336,7 +2261,7 @@ public int MoveItem(InjectionValue id, InjectionValue amount, InjectionValue tar
 
 **매개변수:** `entry`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5060`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5312`.
 
 `InjectionValue ResolveEntry(InjectionValue entry)`
 
@@ -2377,7 +2302,7 @@ InjectionValue ResolveEntry(InjectionValue entry)
 
 **매개변수:** `int key`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5391`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5525`.
 
 `public void Press(int key)`
 
@@ -2385,7 +2310,7 @@ InjectionValue ResolveEntry(InjectionValue entry)
 
 **호출:**
 
-- `KeyPress`
+- [`KeyPress`](KO-Runtime-Helpers-4#helper-40017d6d528c3ba6) ([2](KO-Runtime-Helpers-B#helper-bf13ca12b8aed727) · [3](KO-Runtime-Helpers-E#helper-e08ad21e0d20a63d))
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2401,7 +2326,7 @@ public void Press(int key) => KeyPress(key);
 
 **매개변수:** `InjectionValue gumpIndex, InjectionValue triggerId`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3349`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3444`.
 
 `public int SendGumpSelect(InjectionValue gumpIndex, InjectionValue triggerId)`
 
@@ -2409,8 +2334,8 @@ public void Press(int key) => KeyPress(key);
 
 **호출:**
 
-- `bridge.SendGumpSelect`
-- `NumberConversions.ToInt`
+- [`bridge.SendGumpSelect`](KO-Runtime-Helpers-1#helper-1e8f154c5b817182) ([2](KO-Runtime-Helpers-7#helper-7f6262f238ee69ed) · [3](KO-Runtime-Helpers-8#helper-8489c61cbb8d66e4) · [4](KO-Runtime-Helpers-9#helper-9cd4f4dd5e0d5de4))
+- [`NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4) ([2](KO-Runtime-Helpers-9#helper-9b3e2faa64b683f5))
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2428,7 +2353,7 @@ public int SendGumpSelect(InjectionValue gumpIndex, InjectionValue triggerId)
 
 **매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4467`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4564`.
 
 `public void SetReceivingContainer()`
 
@@ -2436,7 +2361,7 @@ public int SendGumpSelect(InjectionValue gumpIndex, InjectionValue triggerId)
 
 **호출:**
 
-- `UnsetReceivingContainer`
+- [`UnsetReceivingContainer`](KO-Runtime-Helpers-6#helper-6e1579df57826268)
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2452,7 +2377,7 @@ public void SetReceivingContainer() => UnsetReceivingContainer();
 
 **매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3488`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3596`.
 
 `public int TicksSkill()`
 
@@ -2476,7 +2401,7 @@ public int TicksSkill() => ticksSkill;
 
 **매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3487`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3595`.
 
 `public int TicksUse()`
 
@@ -2500,7 +2425,7 @@ public int TicksUse() => ticksUse;
 
 **매개변수:** `InjectionValue flagRaw, InjectionValue x, InjectionValue y`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6108`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6242`.
 
 `public void Track(InjectionValue flagRaw, InjectionValue x, InjectionValue y)`
 
@@ -2508,8 +2433,8 @@ public int TicksUse() => ticksUse;
 
 **호출:**
 
-- `Track`
-- `NumberConversions.ToInt`
+- [`Track`](KO-Runtime-Helpers-5#helper-51a1670bee6192d4) ([2](KO-Runtime-Helpers-6#helper-6cbc3862ce739a06) · [3](KO-Runtime-Helpers-8#helper-8d9d6e46aa94a6d8) · [4](KO-Runtime-Helpers-C#helper-cfd336780e1cc50d))
+- [`NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4) ([2](KO-Runtime-Helpers-9#helper-9b3e2faa64b683f5))
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2527,7 +2452,7 @@ public void Track(InjectionValue flagRaw, InjectionValue x, InjectionValue y)
 
 **매개변수:** `string type, string color`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4089`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4187`.
 
 `public int UseType(string type, string color)`
 
@@ -2535,9 +2460,9 @@ public void Track(InjectionValue flagRaw, InjectionValue x, InjectionValue y)
 
 **호출:**
 
-- `UseType`
-- `ResolveType`
-- `NumberConversions.ToInt`
+- [`UseType`](KO-Runtime-Helpers-4#helper-4664712bde2ea54b) ([2](KO-Runtime-Helpers-6#helper-6a4068436c7d1372) · [3](KO-Runtime-Helpers-8#helper-8a0726e6499cc3df) · [4](KO-Runtime-Helpers-C#helper-cad298ba9bb0c0ae) · [5](KO-Runtime-Helpers-D#helper-d554c24c718b2f64) · [6](KO-Runtime-Helpers-F#helper-f2568455b9f36ecf))
+- [`ResolveType`](KO-Runtime-Helpers-3#helper-315706dd791672f4) ([2](KO-Runtime-Helpers-B#helper-b7d1434bbe1d3ee1))
+- [`NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4) ([2](KO-Runtime-Helpers-9#helper-9b3e2faa64b683f5))
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2553,7 +2478,7 @@ public int UseType(string type, string color) => UseType(ResolveType(type), Numb
 
 **매개변수:** `InjectionValue id, InjectionValue type, InjectionValue color`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4361`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4459`.
 
 `public void WaitTargetObjectType(InjectionValue id, InjectionValue type, InjectionValue color)`
 
@@ -2565,13 +2490,13 @@ public int UseType(string type, string color) => UseType(ResolveType(type), Numb
 
 **호출:**
 
-- `GetObject`
-- `bridge.FindType`
-- `ResolveType`
-- `NumberConversions.ToInt`
-- `SystemMessage`
-- `bridge.CancelNextTarget`
-- `bridge.WaitTargetObject`
+- [`GetObject`](KO-Runtime-Helpers-6#helper-6f285ee84aba557a) ([2](KO-Runtime-Helpers-9#helper-93966f714d89546d))
+- [`bridge.FindType`](KO-Runtime-Helpers-0#helper-045e1b40d9b8d484)
+- [`ResolveType`](KO-Runtime-Helpers-3#helper-315706dd791672f4) ([2](KO-Runtime-Helpers-B#helper-b7d1434bbe1d3ee1))
+- [`NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4) ([2](KO-Runtime-Helpers-9#helper-9b3e2faa64b683f5))
+- [`SystemMessage`](KO-Runtime-Helpers-B#helper-b4d731f729a9cd97)
+- [`bridge.CancelNextTarget`](KO-Runtime-Helpers-1#helper-144c9f8a441eb698)
+- [`bridge.WaitTargetObject`](KO-Runtime-Helpers-8#helper-8632242dbf20d835) ([2](KO-Runtime-Helpers-F#helper-f8090edc466b00b8))
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2609,7 +2534,7 @@ public void WaitTargetObjectType(InjectionValue id, InjectionValue type, Injecti
 
 **매개변수:** `InjectionValue selector`
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4301`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4399`.
 
 `public void WaitTargetTile(InjectionValue selector)`
 
@@ -2624,12 +2549,12 @@ public void WaitTargetObjectType(InjectionValue id, InjectionValue type, Injecti
 
 - `(selector.String ?? string.Empty).Trim`
 - `name.Equals`
-- `bridge.LastTile`
+- [`bridge.LastTile`](KO-Runtime-Helpers-6#helper-6b1024548571bd2e)
 - `Array.Empty<int>`
-- `SystemMessage`
-- `bridge.CancelNextTarget`
-- `bridge.WaitTargetTile`
-- `Timer`
+- [`SystemMessage`](KO-Runtime-Helpers-B#helper-b4d731f729a9cd97)
+- [`bridge.CancelNextTarget`](KO-Runtime-Helpers-1#helper-144c9f8a441eb698)
+- [`bridge.WaitTargetTile`](KO-Runtime-Helpers-0#helper-0272bb374f8ce9dc)
+- [`Timer`](KO-Runtime-Helpers-D#helper-da88028ce0608a94)
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2679,7 +2604,7 @@ public void WaitTargetTile(InjectionValue selector)
 
 **매개변수:** 매개변수가 없습니다.
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4712`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4927`.
 
 `values`
 
@@ -2687,7 +2612,7 @@ public void WaitTargetTile(InjectionValue selector)
 
 **결과:** `new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))`.
 
-**호출:** `FindAnyType`, `CombineMask`.
+**호출:** [`FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01), [`CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e).
 
 **호출:**
 - [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
@@ -2711,7 +2636,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 **결과:** `bridge.Dexterity`.
 
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Dexterity`](KO-Runtime-Helpers-F#helper-f76f5f03e7989549): `bridge.Dexterity`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Dexterity`](KO-Runtime-Helpers-F#helper-f76f5f03e7989549): [`bridge.Dexterity`](KO-Runtime-Helpers-F#helper-f76f5f03e7989549).
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2731,7 +2656,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 **결과:** `bridge.Followers`.
 
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Followers`](KO-Runtime-Helpers-E#helper-ed45f403e8e17b24): `bridge.Followers`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Followers`](KO-Runtime-Helpers-E#helper-ed45f403e8e17b24): [`bridge.Followers`](KO-Runtime-Helpers-E#helper-ed45f403e8e17b24).
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2751,7 +2676,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 **결과:** `bridge.Armor`.
 
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Armor`](KO-Runtime-Helpers-0#helper-0594a655f2413d4d): `bridge.Armor`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Armor`](KO-Runtime-Helpers-0#helper-0594a655f2413d4d): [`bridge.Armor`](KO-Runtime-Helpers-0#helper-0594a655f2413d4d).
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2766,12 +2691,12 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 
 **매개변수:** 매개변수가 없습니다.
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1007`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1086`.
 
 **결과:** `getter(bridge.Self)`.
 
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#helper-f02aef613d7d9541): [`bridge.Self`](KO-Runtime-Helpers-F#helper-f02aef613d7d9541).
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2786,7 +2711,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 
 **매개변수:** 매개변수가 없습니다.
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1013`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1092`.
 
 `value`
 
@@ -2794,7 +2719,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 
 **결과:** `getter(GetObject(value))`.
 
-**호출:** `getter`, `GetObject`.
+**호출:** `getter`, [`GetObject`](KO-Runtime-Helpers-6#helper-6f285ee84aba557a) ([2](KO-Runtime-Helpers-9#helper-93966f714d89546d)).
 
 **호출:**
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](KO-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
@@ -2812,12 +2737,12 @@ value => getter(GetObject(value))
 
 **매개변수:** 매개변수가 없습니다.
 
-**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1007`.
+**소스:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1086`.
 
 **결과:** `getter(bridge.Self)`.
 
 **호출:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](KO-Runtime-Helpers-F#helper-f02aef613d7d9541): [`bridge.Self`](KO-Runtime-Helpers-F#helper-f02aef613d7d9541).
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
 
@@ -2840,7 +2765,7 @@ value => getter(GetObject(value))
 
 **호출:**
 
-- `SetGlobal`
+- [`SetGlobal`](KO-Runtime-Helpers-8#helper-8e4e8203568b126e) ([2](KO-Runtime-Helpers-9#helper-98cdec48a161e9fc) · [3](KO-Runtime-Helpers-E#helper-e96b85587a5d39f9))
 - `value.ToString`
 
 내부 구현 코드이며 독립 스크립트로 실행할 수 없습니다.
@@ -2857,7 +2782,7 @@ public void SetGlobal(string name, int value) => SetGlobal(name, value.ToString(
 
 **매개변수:** `매개변수가 없습니다.`
 
-**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4252`.
+**소스:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4538`.
 
 `private List<Gump> InspectableGumpsUnsafe()`
 

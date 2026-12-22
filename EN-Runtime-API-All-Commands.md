@@ -781,7 +781,8 @@ The directory is created from a C#-wrapper: **745 names**, **1155 overloads**.
 - [UO.ViewRange](EN-UO-Topic-gameplay-settings#uo-viewrange) — requested visibility range.
 - [UO.IgnoreDistanceCheck](EN-UO-Topic-gameplay-settings#uo-ignoredistancecheck) — skipping the local distance check.
 - [UO.IgnoreStaminaCheck](EN-UO-Topic-gameplay-settings#uo-ignorestaminacheck) — skipping the local stamina threshold.
-- [UO.KeepGumpOpen](EN-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) — keeping a game window open.- [UO.CommandPrefix](EN-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) — chat-command prefix.
+- [UO.KeepGumpOpen](EN-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) — keeping a game window open.
+- [UO.CommandPrefix](EN-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) — chat-command prefix.
 - [UO.PauseScriptsOnDisconnect](EN-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) — pause after connection loss.
 - [UO.SingleProcedureExecution](EN-UO-Topic-gameplay-settings#uo-singleprocedureexecution) — single-procedure admission.
 - [UO.SingleProcedurePerFile](EN-UO-Topic-gameplay-settings#uo-singleprocedureperfile) — serial procedures from one file.

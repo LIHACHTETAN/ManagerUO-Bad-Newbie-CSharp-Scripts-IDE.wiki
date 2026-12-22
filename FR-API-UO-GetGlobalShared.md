@@ -77,3 +77,16 @@ Globals -> SharedGlobalStore -> named mutex -> atomic JSON replacement
 
 
 [InjectionScript.Runtime.State.SharedGlobalStore.Get](FR-Runtime-Helpers-3#helper-3cf9192f0044e883)
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+## Implémentation de la commande
+
+Extrait du code source `Globals.cs`.
+
+```csharp INTERNALIMPLEMENTATION
+        public static string GetGlobalShared(string name) => Store.Get(name);
+```
+
+- **Appelle ou utilise** · `Globals.GetGlobalShared` → `SharedGlobalStore.Get`
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

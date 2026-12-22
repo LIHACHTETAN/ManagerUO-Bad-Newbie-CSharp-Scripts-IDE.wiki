@@ -52,7 +52,8 @@ Regeln aller aktivierten Listen (`Enabled=true`) werden verarbeitet, unabhängig
 | [UO.ViewRange](DE-UO-Topic-gameplay-settings#uo-viewrange) | angeforderte Sichtweite | `18` |
 | [UO.IgnoreDistanceCheck](DE-UO-Topic-gameplay-settings#uo-ignoredistancecheck) | lokale Entfernungsprüfung überspringen | `false` |
 | [UO.IgnoreStaminaCheck](DE-UO-Topic-gameplay-settings#uo-ignorestaminacheck) | lokale Ausdauerschwelle überspringen | `true` |
-| [UO.KeepGumpOpen](DE-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) | Spielfenster geöffnet halten | `null` || [UO.CommandPrefix](DE-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) | Präfix für Chatbefehle | `","` |
+| [UO.KeepGumpOpen](DE-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) | Spielfenster geöffnet halten | `null` |
+| [UO.CommandPrefix](DE-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) | Präfix für Chatbefehle | `","` |
 | [UO.PauseScriptsOnDisconnect](DE-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) | Pause bei Verbindungsverlust | `false` |
 | [UO.SingleProcedureExecution](DE-UO-Topic-gameplay-settings#uo-singleprocedureexecution) | Zulassung einer einzigen Prozedur | `false` |
 | [UO.SingleProcedurePerFile](DE-UO-Topic-gameplay-settings#uo-singleprocedureperfile) | Prozeduren derselben Datei nacheinander ausführen | `false` |

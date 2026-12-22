@@ -35,7 +35,7 @@ int UO.WaitingForMenu(object? delayValue, object? menuCountValue, object? blockM
 ## 行為
 
 - TriggerWaitAction讀取GetLastMenuIdentity後；新身分增加了計數器。空標識會重置前一個選單的內存，因此在關閉/重新開啟後可以再次計數相同的選單。
-- 僅使用新身分檢查計數邊界。如果 和 匹配，blockMenu 關閉選單。檢查之間 UO.Wait 到 25 ms；標頭由序數而不是子字串檢查。
+- 出現新的選單識別碼時會檢查計數。選單變更時，原生引擎會收到訊號。符合條件且 blockMenu 不為零時會關閉選單。完整標題的比對區分大小寫。
 
 ## 獨立的 C# 腳本
 
@@ -81,7 +81,7 @@ return  RunScenario();
 
 **參數與執行流程：**
 
-- 僅使用新身分檢查計數邊界。如果 和 匹配，blockMenu 關閉選單。檢查之間 UO.Wait 到 25 ms；標頭由序數而不是子字串檢查。
+- 出現新的選單識別碼時會檢查計數。選單變更時，原生引擎會收到訊號。符合條件且 blockMenu 不為零時會關閉選單。完整標題的比對區分大小寫。
 
 ```csharp
 return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();

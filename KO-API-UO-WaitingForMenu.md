@@ -35,7 +35,7 @@ int UO.WaitingForMenu(object? delayValue, object? menuCountValue, object? blockM
 ## 동작
 
 - TriggerWaitAction가 GetLastMenuIdentity을 읽은 후; 새로운 신원은 카운터를 증가시킵니다. 빈 ID는 이전 ID의 메모리를 재설정하므로 닫거나 다시 연 후에 동일한 메뉴를 다시 계산할 수 있습니다.
-- 개수 경계는 새 ID로만 확인됩니다. 와 일치하면 blockMenu 메뉴를 닫습니다. 확인 사이 UO.Wait ~ 25 ms; 헤더는 하위 문자열이 아닌 서수로 확인됩니다.
+- 새 메뉴 식별자가 나타날 때 개수를 확인합니다. 네이티브 엔진은 메뉴가 변경되면 신호를 받습니다. 조건이 일치하고 blockMenu가 0이 아니면 메뉴를 닫습니다. 제목 전체를 대소문자를 구분해 비교합니다.
 
 ## 독립 실행 C# 스크립트
 
@@ -81,7 +81,7 @@ return  RunScenario();
 
 **매개변수와 실행 흐름:**
 
-- 개수 경계는 새 ID로만 확인됩니다. 와 일치하면 blockMenu 메뉴를 닫습니다. 확인 사이 UO.Wait ~ 25 ms; 헤더는 하위 문자열이 아닌 서수로 확인됩니다.
+- 새 메뉴 식별자가 나타날 때 개수를 확인합니다. 네이티브 엔진은 메뉴가 변경되면 신호를 받습니다. 조건이 일치하고 blockMenu가 0이 아니면 메뉴를 닫습니다. 제목 전체를 대소문자를 구분해 비교합니다.
 
 ```csharp
 return  new ScriptScenario(UO, WaitAsync, Args, Cancellation, Checkpoint).RunScenario();

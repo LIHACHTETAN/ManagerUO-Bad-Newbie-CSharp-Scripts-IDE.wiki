@@ -2,6 +2,8 @@
 
 # UO.Info
 
+[エントリーポイントの実装](JA-Runtime-Entry-Points#entry-uo-info)
+
 ## C# シグネチャ
 
 ```csharp

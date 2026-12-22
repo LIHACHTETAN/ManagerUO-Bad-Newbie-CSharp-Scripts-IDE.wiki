@@ -213,7 +213,7 @@ case "findman":
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](Runtime-Helpers-6.md#helper-63f844a063d41b62).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](ZH-TW-Runtime-Helpers-6#helper-63f844a063d41b62).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](ZH-TW-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -232,7 +232,7 @@ values => new InjectionValue(CompactFindMan(values))
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](Runtime-Helpers-6.md#helper-63f844a063d41b62).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](ZH-TW-Runtime-Helpers-6#helper-63f844a063d41b62).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](ZH-TW-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -251,7 +251,7 @@ values => new InjectionValue(CompactFindMan(values))
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](Runtime-Helpers-6.md#helper-63f844a063d41b62).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](ZH-TW-Runtime-Helpers-6#helper-63f844a063d41b62).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](ZH-TW-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -270,7 +270,7 @@ values => new InjectionValue(CompactFindMan(values))
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](Runtime-Helpers-6.md#helper-63f844a063d41b62).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](ZH-TW-Runtime-Helpers-6#helper-63f844a063d41b62).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](ZH-TW-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -289,7 +289,7 @@ values => new InjectionValue(CompactFindMan(values))
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](Runtime-Helpers-6.md#helper-63f844a063d41b62).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](ZH-TW-Runtime-Helpers-6#helper-63f844a063d41b62).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](ZH-TW-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -308,7 +308,7 @@ values => new InjectionValue(CompactFindMan(values))
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](Runtime-Helpers-6.md#helper-63f844a063d41b62).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](ZH-TW-Runtime-Helpers-6#helper-63f844a063d41b62).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](ZH-TW-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -327,7 +327,7 @@ values => new InjectionValue(CompactFindMan(values))
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](Runtime-Helpers-6.md#helper-63f844a063d41b62).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindMan]`](ZH-TW-Runtime-Helpers-6#helper-63f844a063d41b62).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindMan`](ZH-TW-Runtime-Helpers-5#helper-5b5a72940cbed222): `CompactFindMan(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -628,7 +628,7 @@ public int FindMobile(InjectionValue stateFilter, InjectionValue rangeFilter, In
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindMobile]`](Runtime-Helpers-C.md#helper-c5537f2d211ea9d1).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindMobile]`](ZH-TW-Runtime-Helpers-C#helper-c5537f2d211ea9d1).
 - [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](ZH-TW-Runtime-Helpers-3#helper-37310f1df27789e1): `FindMobile(values[0], values[1], values[2], values[3])`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -649,7 +649,7 @@ values => new InjectionValue(
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindMobile]`](Runtime-Helpers-3.md#helper-3b33ff494f4be826).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindMobile]`](ZH-TW-Runtime-Helpers-3#helper-3b33ff494f4be826).
 - [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](ZH-TW-Runtime-Helpers-5#helper-54ae6763c6d5807d): `FindMobile(values[0], values[1], values[2], values[3], values[4])`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -827,7 +827,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](Runtime-Helpers-3.md#helper-349450745b0ef0ed).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](ZH-TW-Runtime-Helpers-3#helper-349450745b0ef0ed).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](ZH-TW-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -846,7 +846,7 @@ values => new InjectionValue(CompactFindNotoriety(values))
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](Runtime-Helpers-3.md#helper-349450745b0ef0ed).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](ZH-TW-Runtime-Helpers-3#helper-349450745b0ef0ed).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](ZH-TW-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -865,7 +865,7 @@ values => new InjectionValue(CompactFindNotoriety(values))
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](Runtime-Helpers-3.md#helper-349450745b0ef0ed).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](ZH-TW-Runtime-Helpers-3#helper-349450745b0ef0ed).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](ZH-TW-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -884,7 +884,7 @@ values => new InjectionValue(CompactFindNotoriety(values))
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](Runtime-Helpers-3.md#helper-349450745b0ef0ed).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](ZH-TW-Runtime-Helpers-3#helper-349450745b0ef0ed).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](ZH-TW-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -903,7 +903,7 @@ values => new InjectionValue(CompactFindNotoriety(values))
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](Runtime-Helpers-3.md#helper-349450745b0ef0ed).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](ZH-TW-Runtime-Helpers-3#helper-349450745b0ef0ed).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](ZH-TW-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -922,7 +922,7 @@ values => new InjectionValue(CompactFindNotoriety(values))
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](Runtime-Helpers-3.md#helper-349450745b0ef0ed).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindNotoriety]`](ZH-TW-Runtime-Helpers-3#helper-349450745b0ef0ed).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](ZH-TW-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -1479,7 +1479,7 @@ public string FindType(InjectionValue type, InjectionValue color, InjectionValue
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-B.md#helper-b1b92b1fab6922d0).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](ZH-TW-Runtime-Helpers-B#helper-b1b92b1fab6922d0).
 - [`InjectionScript.Runtime.InjectionApiUO.FindType`](ZH-TW-Runtime-Helpers-5#helper-5bf18893f49e3e3e): `FindType(values[0], values[1], values[2], values[3], values[4])`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -1500,7 +1500,7 @@ values =>
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-7.md#helper-79ad20afd9049d96).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](ZH-TW-Runtime-Helpers-7#helper-79ad20afd9049d96).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindType`](ZH-TW-Runtime-Helpers-D#helper-d2dcfa8f8037ede2): `CompactFindType(values[0], values[1], values[2], values[3], values[4], values[5])`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -1521,7 +1521,7 @@ values =>
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-4.md#helper-4bfb8e5a4900a6cd).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](ZH-TW-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](ZH-TW-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -1540,7 +1540,7 @@ values => CompactFindTypeExtended(values)
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-4.md#helper-4bfb8e5a4900a6cd).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](ZH-TW-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](ZH-TW-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -1559,7 +1559,7 @@ values => CompactFindTypeExtended(values)
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-4.md#helper-4bfb8e5a4900a6cd).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](ZH-TW-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](ZH-TW-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -1578,7 +1578,7 @@ values => CompactFindTypeExtended(values)
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-4.md#helper-4bfb8e5a4900a6cd).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](ZH-TW-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](ZH-TW-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -1597,7 +1597,7 @@ values => CompactFindTypeExtended(values)
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-4.md#helper-4bfb8e5a4900a6cd).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](ZH-TW-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](ZH-TW-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -1616,7 +1616,7 @@ values => CompactFindTypeExtended(values)
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-4.md#helper-4bfb8e5a4900a6cd).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](ZH-TW-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](ZH-TW-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -1635,7 +1635,7 @@ values => CompactFindTypeExtended(values)
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-4.md#helper-4bfb8e5a4900a6cd).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](ZH-TW-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](ZH-TW-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -1654,7 +1654,7 @@ values => CompactFindTypeExtended(values)
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](Runtime-Helpers-4.md#helper-4bfb8e5a4900a6cd).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindType]`](ZH-TW-Runtime-Helpers-4#helper-4bfb8e5a4900a6cd).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindTypeExtended`](ZH-TW-Runtime-Helpers-0#helper-0b7f8cba9a736891): `CompactFindTypeExtended(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -2943,11 +2943,6 @@ class ScriptScenario
 }
 ```
 
-<a name="uo-getworlditems-execution"></a>
-### 引擎執行流程
-
-- [`CompactGetWorldItems`](ZH-TW-Runtime-Helpers-7#helper-7b246506ce8aa342). 收集已載入物品的 ID，並套用篩選與忽略規則。每個地面物品的距離只讀取一次。同一容器內的物品共用一次距離與高度檢查。
-
 <!-- SOURCE-HELPER-DOCUMENTATION -->
 <a name="uo-getworlditems-命令實作"></a>
 ### 命令實作
@@ -2981,7 +2976,7 @@ case "getworlditems":
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](Runtime-Helpers-A.md#helper-a64048af6a052cfa).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](ZH-TW-Runtime-Helpers-A#helper-a64048af6a052cfa).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](ZH-TW-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -3000,7 +2995,7 @@ values => CompactGetWorldItems(values)
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](Runtime-Helpers-A.md#helper-a64048af6a052cfa).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](ZH-TW-Runtime-Helpers-A#helper-a64048af6a052cfa).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](ZH-TW-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -3019,7 +3014,7 @@ values => CompactGetWorldItems(values)
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](Runtime-Helpers-A.md#helper-a64048af6a052cfa).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](ZH-TW-Runtime-Helpers-A#helper-a64048af6a052cfa).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](ZH-TW-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -3038,7 +3033,7 @@ values => CompactGetWorldItems(values)
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](Runtime-Helpers-A.md#helper-a64048af6a052cfa).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](ZH-TW-Runtime-Helpers-A#helper-a64048af6a052cfa).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](ZH-TW-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -3057,7 +3052,7 @@ values => CompactGetWorldItems(values)
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](Runtime-Helpers-A.md#helper-a64048af6a052cfa).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](ZH-TW-Runtime-Helpers-A#helper-a64048af6a052cfa).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](ZH-TW-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -3076,7 +3071,7 @@ values => CompactGetWorldItems(values)
 **結果:** `dynamic` / `Any`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](Runtime-Helpers-A.md#helper-a64048af6a052cfa).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [GetWorldItems]`](ZH-TW-Runtime-Helpers-A#helper-a64048af6a052cfa).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetWorldItems`](ZH-TW-Runtime-Helpers-7#helper-7b246506ce8aa342): `CompactGetWorldItems(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。

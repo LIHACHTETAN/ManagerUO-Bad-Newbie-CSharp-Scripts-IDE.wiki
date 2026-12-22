@@ -12,14 +12,14 @@
 
 <!-- UO-TOPIC-NAV -->
 
-- [キャラクター・装備・生き物](#uo-task-character)
-- [アイテム・容器・取引](#uo-task-items)
-- [移動・マップ・ゲーム世界](#uo-task-movement)
-- [ターゲット・戦闘・魔法](#uo-task-targeting)
-- [会話とジャーナル](#uo-task-journal)
-- [クライアントの画面と操作](#uo-task-client-ui)
-- [セッション・プロファイル・スクリプト](#uo-task-client-connection)
-- [データ・連携・診断](#uo-task-http)
+- [キャラクター・装備・生き物](JA-UO-API-by-Topic#uo-task-character)
+- [アイテム・容器・取引](JA-UO-API-by-Topic#uo-task-items)
+- [移動・マップ・ゲーム世界](JA-UO-API-by-Topic#uo-task-movement)
+- [ターゲット・戦闘・魔法](JA-UO-API-by-Topic#uo-task-targeting)
+- [会話とジャーナル](JA-UO-API-by-Topic#uo-task-journal)
+- [クライアントの画面と操作](JA-UO-API-by-Topic#uo-task-client-ui)
+- [セッション・プロファイル・スクリプト](JA-UO-API-by-Topic#uo-task-client-connection)
+- [データ・連携・診断](JA-UO-API-by-Topic#uo-task-http)
 
 <a name="uo-task-character"></a>
 
@@ -64,7 +64,7 @@
 | [Targeting](JA-UO-Topic-targeting) |ターゲットカーソルとプリセット応答WaitTargetによる手動応答。期待される目標の設定とアクションの実行は別の操作です。 |
 | [戦闘](JA-UO-Topic-combat) |攻撃、戦闘モード、武器の能力、包帯の回復。クライアントのリクエストとサーバーが実行するアクションは異なります。 |
 | [魔法](JA-UO-Topic-magic) |魔法による呪文、能力、移動。対象を絞ったアクションについては、事前に対象を設定し、適用条件を確認してください。 |
-| [クエストと美徳](JA-UO-Topic-quests-virtues) |一般的なクライアントのクエストと美徳のリクエスト。 Age of Power サーバーのミッションについては、Wiki の別のセクションで説明されています。 |
+
 
 <a name="uo-task-journal"></a>
 

@@ -2,6 +2,8 @@
 
 # UO.InfoFindList
 
+[エントリーポイントの実装](JA-Runtime-Entry-Points#entry-uo-infofindlist)
+
 ## C# シグネチャ
 
 ```csharp

@@ -22,7 +22,7 @@ void - no return value.
 
 ## Behavior
 
-- If automatic reconnect is turned off, BeginScriptControlledDisconnect saves the worker making the call for later UO.Connect. The manager session receives RequestDisconnect.
+- In a Manager session, the command calls `RequestDisconnect` and then `PrepareForReconnect`.
 - The standalone client calls Socket.Disconnect and PrepareForReconnect. When global reconnect is enabled, it explicitly schedules the saved scene transition. In LoginScene clears the popup and returns Main.
 - Returning void does not report the result of the reconnection. The connection status is read separately; Auto reconnect settings can initiate a new login.
 

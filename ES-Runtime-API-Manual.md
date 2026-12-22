@@ -4,8 +4,6 @@
 
 [Espacios de nombres de C#](ES-CSharp-Using-Index)
 
-[V65.0.3 Rev9](https://github.com/LIHACHTETAN/ClassicUO-Bad-Newbie-CSharp-Scripts-IDE/releases/tag/v65.0.3-rev9) · La referencia completa está en la carpeta API Manual de los archivos de Manager y Full Client.
-
 [Inicio](ES-Home) · [C#](ES-CSharp-Language-Manual) · [IDE](ES-CSharp-IDE) · [API](ES-Runtime-API-Alphabetical-Index) · [Ejemplos](ES-Examples-and-Recipes)
 
 [Todos los comandos](ES-Runtime-API-Alphabetical-Index). Los contratos de acción del juego se han transferido de 55.0.28; Las firmas C# se forman a partir del caparazón actual.

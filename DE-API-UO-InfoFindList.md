@@ -2,6 +2,8 @@
 
 # UO.InfoFindList
 
+[Implementierung des Einstiegspunkts](DE-Runtime-Entry-Points#entry-uo-infofindlist)
+
 ## C#-Signaturen
 
 ```csharp

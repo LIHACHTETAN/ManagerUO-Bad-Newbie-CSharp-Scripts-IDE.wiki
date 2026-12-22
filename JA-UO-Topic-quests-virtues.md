@@ -4,7 +4,7 @@
 
 [家](JA-Home) · [C#](JA-CSharp-Language-Manual) · [IDE](JA-CSharp-IDE) · [UO API](JA-UO-API-by-Topic) · [A–Z](JA-Runtime-API-Alphabetical-Index) · [例](JA-Examples-and-Recipes) · [Languages](JA-Languages)
 
-一般的なクライアントのクエストと美徳のリクエスト。 Age of Power サーバーのミッションについては、Wiki の別のセクションで説明されています。
+
 
 ## セクション
 

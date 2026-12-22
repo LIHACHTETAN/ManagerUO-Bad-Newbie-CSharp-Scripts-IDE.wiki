@@ -6,8 +6,9 @@
 
 [1](RU-UO-Topic-gameplay-settings) · [2](RU-UO-Topic-gameplay-settings-Part-2) · [3](RU-UO-Topic-gameplay-settings-Part-3)
 
-- [UO.AutoloadFile](#uo-autoloadfile) — выбор стартового файла.
-- [UO.KeepGumpOpen](#uo-keepgumpopen) — удержание игрового окна открытым.- [UO.CommandPrefix](#uo-commandprefix) — префикс команд чата.
+- [UO.AutoloadFile](RU-UO-Topic-gameplay-settings-Part-3#uo-autoloadfile) — выбор стартового файла.
+- [UO.KeepGumpOpen](RU-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) — удержание игрового окна открытым.
+- [UO.CommandPrefix](RU-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) — префикс команд чата.
 
 ---
 

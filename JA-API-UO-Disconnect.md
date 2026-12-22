@@ -22,7 +22,7 @@ void - 戻り値はありません。
 
 ## 動作
 
-- 自動再接続がオフになっている場合、BeginScriptControlledDisconnect は、後の UO.Connect のために電話をかける作業者を保存します。マネージャーセッションはRequestDisconnectを受け取ります。
+- Manager セッションでは、コマンドが `RequestDisconnect` を呼び出し、続いて `PrepareForReconnect` を呼び出します。
 - スタンドアロン クライアントは Socket.Disconnect と PrepareForReconnect を呼び出します。グローバル再接続が有効になっている場合、保存されたシーンの遷移が明示的にスケジュールされます。 LoginScene ではポップアップをクリアし、Main に戻ります。
 - void を返しても、再接続の結果は報告されません。接続ステータスは個別に読み取られます。自動再接続設定により、新しいログインを開始できます。
 

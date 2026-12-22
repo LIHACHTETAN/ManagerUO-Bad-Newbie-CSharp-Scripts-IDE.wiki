@@ -2,6 +2,8 @@
 
 # UO.InfoTile
 
+[Код точки входа](RU-Runtime-Entry-Points#entry-uo-infotile)
+
 ## Сигнатуры C#
 
 ```csharp

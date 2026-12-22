@@ -2,6 +2,8 @@
 
 # UO.InfoGumps
 
+[Implementación del punto de entrada](ES-Runtime-Entry-Points#entry-uo-infogumps)
+
 ## Firmas C#
 
 ```csharp

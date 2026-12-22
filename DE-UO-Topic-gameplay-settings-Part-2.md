@@ -6,21 +6,21 @@
 
 [1](DE-UO-Topic-gameplay-settings) · [2](DE-UO-Topic-gameplay-settings-Part-2) · [3](DE-UO-Topic-gameplay-settings-Part-3)
 
-- [UO.AutoBuyDelay](#uo-autobuydelay) — Verzögerung automatischer Käufe.
-- [UO.AutoBuyEnabled](#uo-autobuyenabled) — automatisches Kaufen.
-- [UO.AutoBuyLists](#uo-autobuylists) — Listen mit Kaufregeln.
-- [UO.AutoBuyRules](#uo-autobuyrules) — Kaufregeln.
-- [UO.AutoLootBagSerial](#uo-autolootbagserial) — Zieltasche für Beute.
-- [UO.AutoLootDelay](#uo-autolootdelay) — Verzögerung beim Beutesammeln.
-- [UO.AutoLootEnabled](#uo-autolootenabled) — automatisches Beutesammeln.
-- [UO.AutoLootFromGround](#uo-autolootfromground) — Beute vom Boden aufnehmen.
-- [UO.AutoLootLists](#uo-autolootlists) — Listen mit Beuteregeln.
-- [UO.AutoLootRange](#uo-autolootrange) — Suchradius für Beute.
-- [UO.AutoLootRules](#uo-autolootrules) — Beuteregeln.
-- [UO.AutoSellDelay](#uo-autoselldelay) — Verzögerung automatischer Verkäufe.
-- [UO.AutoSellEnabled](#uo-autosellenabled) — automatisches Verkaufen.
-- [UO.AutoSellLists](#uo-autoselllists) — Listen mit Verkaufsregeln.
-- [UO.AutoSellRules](#uo-autosellrules) — Verkaufsregeln.
+- [UO.AutoBuyDelay](DE-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) — Verzögerung automatischer Käufe.
+- [UO.AutoBuyEnabled](DE-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) — automatisches Kaufen.
+- [UO.AutoBuyLists](DE-UO-Topic-gameplay-settings-Part-2#uo-autobuylists) — Listen mit Kaufregeln.
+- [UO.AutoBuyRules](DE-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) — Kaufregeln.
+- [UO.AutoLootBagSerial](DE-UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) — Zieltasche für Beute.
+- [UO.AutoLootDelay](DE-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) — Verzögerung beim Beutesammeln.
+- [UO.AutoLootEnabled](DE-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) — automatisches Beutesammeln.
+- [UO.AutoLootFromGround](DE-UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) — Beute vom Boden aufnehmen.
+- [UO.AutoLootLists](DE-UO-Topic-gameplay-settings-Part-2#uo-autolootlists) — Listen mit Beuteregeln.
+- [UO.AutoLootRange](DE-UO-Topic-gameplay-settings-Part-2#uo-autolootrange) — Suchradius für Beute.
+- [UO.AutoLootRules](DE-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) — Beuteregeln.
+- [UO.AutoSellDelay](DE-UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) — Verzögerung automatischer Verkäufe.
+- [UO.AutoSellEnabled](DE-UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) — automatisches Verkaufen.
+- [UO.AutoSellLists](DE-UO-Topic-gameplay-settings-Part-2#uo-autoselllists) — Listen mit Verkaufsregeln.
+- [UO.AutoSellRules](DE-UO-Topic-gameplay-settings-Part-2#uo-autosellrules) — Verkaufsregeln.
 
 ---
 

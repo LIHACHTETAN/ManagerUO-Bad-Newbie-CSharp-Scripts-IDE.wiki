@@ -6,17 +6,17 @@
 
 [1](KO-UO-Topic-gameplay-settings) · [2](KO-UO-Topic-gameplay-settings-Part-2) · [3](KO-UO-Topic-gameplay-settings-Part-3)
 
-- [UO.AutoCloseDoorDelayMs](#uo-autoclosedoordelayms) — 문 닫기 지연.
-- [UO.AutoCloseDoors](#uo-autoclosedoors) — 지나간 문 자동 닫기.
-- [UO.AutoNavigateAroundObstacles](#uo-autonavigatearoundobstacles) — Step 명령의 장애물 회피.
-- [UO.ObstacleLookAhead](#uo-obstaclelookahead) — 경로 앞부분 확인.
-- [UO.ObstacleScanDistance](#uo-obstaclescandistance) — 측면 우회 범위.
-- [UO.ViewRange](#uo-viewrange) — 요청한 가시 거리.
-- [UO.IgnoreDistanceCheck](#uo-ignoredistancecheck) — 로컬 거리 검사 건너뛰기.
-- [UO.IgnoreStaminaCheck](#uo-ignorestaminacheck) — 로컬 기력 기준 건너뛰기.
-- [UO.PauseScriptsOnDisconnect](#uo-pausescriptsondisconnect) — 연결 끊김 후 일시 중지.
-- [UO.SingleProcedureExecution](#uo-singleprocedureexecution) — 단일 프로시저 시작 제한.
-- [UO.SingleProcedurePerFile](#uo-singleprocedureperfile) — 같은 파일의 프로시저 순차 실행.
+- [UO.AutoCloseDoorDelayMs](KO-UO-Topic-gameplay-settings#uo-autoclosedoordelayms) — 문 닫기 지연.
+- [UO.AutoCloseDoors](KO-UO-Topic-gameplay-settings#uo-autoclosedoors) — 지나간 문 자동 닫기.
+- [UO.AutoNavigateAroundObstacles](KO-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) — Step 명령의 장애물 회피.
+- [UO.ObstacleLookAhead](KO-UO-Topic-gameplay-settings#uo-obstaclelookahead) — 경로 앞부분 확인.
+- [UO.ObstacleScanDistance](KO-UO-Topic-gameplay-settings#uo-obstaclescandistance) — 측면 우회 범위.
+- [UO.ViewRange](KO-UO-Topic-gameplay-settings#uo-viewrange) — 요청한 가시 거리.
+- [UO.IgnoreDistanceCheck](KO-UO-Topic-gameplay-settings#uo-ignoredistancecheck) — 로컬 거리 검사 건너뛰기.
+- [UO.IgnoreStaminaCheck](KO-UO-Topic-gameplay-settings#uo-ignorestaminacheck) — 로컬 기력 기준 건너뛰기.
+- [UO.PauseScriptsOnDisconnect](KO-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) — 연결 끊김 후 일시 중지.
+- [UO.SingleProcedureExecution](KO-UO-Topic-gameplay-settings#uo-singleprocedureexecution) — 단일 프로시저 시작 제한.
+- [UO.SingleProcedurePerFile](KO-UO-Topic-gameplay-settings#uo-singleprocedureperfile) — 같은 파일의 프로시저 순차 실행.
 
 ---
 
@@ -488,6 +488,8 @@ void UO.ViewRange(int value);
 클라이언트는 GUI, 실행 중인 스크립트, 명시한 채팅 거리의 최댓값을 `0xC8`로 요청합니다. 소유자가 종료되면 해당 요청을 해제합니다. 서버 응답은 객체 보존 범위를 제한하지만 GUI/스크립트 요청값을 덮어쓰지 않습니다. `FindDistance`는 별도 설정입니다.
 
 `BadNewbieGameplayContexts.RefreshSessionViewRange → Send_ClientViewRange (0xC8) → World.EffectiveObjectViewRange`.
+
+Rev 13에서는 카메라의 보간 위치에 따라 시야 경계의 캐릭터, 지면 아이템, 건물이 서서히 사라집니다. `World.AttachEquipment`는 소유자가 나타날 때까지 장비를 보관합니다. `WorldViewFade.Opacity`는 렌더링 불투명도를 정합니다. 스크립트는 처리된 월드 데이터를 즉시 읽고 자체 `FindDistance`를 사용합니다.
 
 <a name="uo-viewrange-examples"></a>
 ### 독립 실행 예제

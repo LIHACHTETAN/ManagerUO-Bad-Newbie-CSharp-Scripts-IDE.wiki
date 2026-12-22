@@ -1,12 +1,10 @@
-[Українська](API-UO-FollowAccuracyZ) · [Русский](RU-API-UO-FollowAccuracyZ) · [English](EN-API-UO-FollowAccuracyZ) · [Deutsch](DE-API-UO-FollowAccuracyZ) · [Français](FR-API-UO-FollowAccuracyZ) · [Italiano](IT-API-UO-FollowAccuracyZ) · [Español](ES-API-UO-FollowAccuracyZ) · [繁體中文](ZH-TW-API-UO-FollowAccuracyZ) · [日本語](JA-API-UO-FollowAccuracyZ) · [한국어](KO-API-UO-FollowAccuracyZ)
-
 # UO.FollowAccuracyZ
 
-[UO API](KO-Runtime-API-Alphabetical-Index) · [UO.Follow](KO-UO-Topic-movement#uo-follow)
+[진입점 구현](KO-Runtime-Entry-Points#entry-uo-followaccuracyz)
+
+[Українська](API-UO-FollowAccuracyZ) · [English](EN-API-UO-FollowAccuracyZ) · [Русский](RU-API-UO-FollowAccuracyZ) · [Deutsch](DE-API-UO-FollowAccuracyZ) · [Français](FR-API-UO-FollowAccuracyZ) · [Italiano](IT-API-UO-FollowAccuracyZ) · [Español](ES-API-UO-FollowAccuracyZ) · [繁體中文](ZH-TW-API-UO-FollowAccuracyZ) · [日本語](JA-API-UO-FollowAccuracyZ) · [한국어](KO-API-UO-FollowAccuracyZ)
 
 캐릭터나 NPC의 ID로 `Follow`할 때 허용할 최대 Z 높이 차이를 읽거나 설정합니다.
-
-V65.0.6부터 사용할 수 있습니다.
 
 ```csharp
 int UO.FollowAccuracyZ();
@@ -53,4 +51,30 @@ if (serial != 0)
 }
 ```
 
-[UO.Follow](KO-UO-Topic-movement#uo-follow) · [UO.FollowState](KO-API-UO-FollowState)
+[UO.Follow](KO-API-UO-Follow) · [UO.FollowState](KO-API-UO-FollowState)
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+## 명령 구현
+
+소스 코드 발췌 `InjectionApiUO.cs`.
+
+```csharp INTERNALIMPLEMENTATION
+            metadata.Add(new NativeSubrutineDefinition("UO.FollowAccuracyZ", 0,
+                _ => new InjectionValue(state.FollowAccuracyZ), Array.Empty<string>(),
+                new[] { "STATE -> InjectionRuntimeState.FollowAccuracyZ; default 16" },
+                InjectionValueKind.Integer));
+            metadata.Add(new NativeSubrutineDefinition("UO.FollowAccuracyZ", 1,
+                values =>
+                {
+                    if (values[0].Kind != InjectionValueKind.Integer || values[0].Integer is < 0 or > 255)
+                        throw new NativeSubrutineException("UO.FollowAccuracyZ requires an integer from 0 to 255.");
+                    state.FollowAccuracyZ = values[0].Integer;
+                    return new InjectionValue(state.FollowAccuracyZ);
+                }, new[] { "accuracyZ" },
+                new[] { "STATE -> InjectionRuntimeState.FollowAccuracyZ; applies to the next Follow by target ID" },
+                InjectionValueKind.Integer));
+```
+
+- **호출하거나 사용함** · `InjectionRuntimeState.FollowAccuracyZ` → `NativeFollowController.Start`
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

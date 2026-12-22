@@ -1,28 +1,9 @@
-[Українська](Home) · [English](EN-Home) · [Русский](RU-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Italiano](IT-Home) · [Español](ES-Home) · [繁體中文](ZH-TW-Home) · [日本語](JA-Home) · [한국어](KO-Home)
+[Українська](Home) · [Русский](RU-Home) · [English](EN-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Italiano](IT-Home) · [Español](ES-Home) · [繁體中文](ZH-TW-Home) · [日本語](JA-Home) · [한국어](KO-Home)
 
-# ClassicUO — BadNewbie & C# Scripts IDE
+# ManagerUO — Bad Newbie & C# Scripts IDE
 
-[V65.0.3 Rev9](https://github.com/LIHACHTETAN/ClassicUO-Bad-Newbie-CSharp-Scripts-IDE/releases/tag/v65.0.3-rev9) · 전체 API 참조는 Manager 및 Full Client 아카이브의 API Manual 폴더에 있습니다.
+[ManagerUO V70.0.2 Rev 14](KO-Rev14-Guide)
 
-[게임 세션과 재연결](KO-Sessions-and-Reconnect) · [오류 번호와 해결 방법](KO-Errors)
-
-## Manager UO
-
-Manager UO는 게임 프로필과 세션을 관리합니다. 프로필에서 서버, 캐릭터, Full Client 실행 파일을 설정합니다. Manager에서 프로필을 연결하고 지도와 저널을 보며 스크립트를 시작하거나 중지하고 선택한 프로필의 게임 창을 열 수 있습니다.
-
-[프로필과 설정](KO-Settings-and-Profiles) · [작업 공간, 지도, 저널](KO-Manager-Workspace-and-Journals) · [AutoLoad와 매크로](KO-AutoLoad-and-Macros)
-
-## Full Client
-
-Full Client는 ClassicUO 기반의 BadNewbie가 포함된 Ultima Online 그래픽 클라이언트입니다. 게임 창, 지도, 옵션, 단축키, 자동화 기능을 제공합니다. Manager에서 실행했을 때 그래픽 창을 닫아도 게임 세션과 실행 중인 스크립트는 유지됩니다. Full Client를 단독으로 실행할 수도 있습니다.
-
-[BadNewbie 및 게임 인터페이스](KO-Bad-Newbie-Features) · [설치와 실행](KO-Installation)
-
-## C# Scripts IDE
-
-C# Scripts IDE에서 C# 스크립트를 만들고 편집하고 검사하고 실행할 수 있습니다. Manager와 Full Client에서 IDE를 열 수 있습니다. AutoLoad는 선택한 프로필에 맞춰 설정합니다.
-
-[C# Scripts IDE 사용 방법](KO-CSharp-IDE)
 
 ## 시작하기
 
@@ -49,9 +30,9 @@ C# Scripts IDE에서 C# 스크립트를 만들고 편집하고 검사하고 실�
 
 - [EnhancedMap: 서버, 참가자와 공유 지도](KO-Settings-Enhanced-Map)
 
-## Age of Power
 
-- [샤드 안내](KO-Age-of-Power)
+
+
 
 
 [Info / Hide / Mount / Global](KO-Information-and-Shared-Globals)
@@ -72,4 +53,4 @@ GUI의 C# IDE 체크 상자는 편집기만 제어하며 엔진 실행은 제어
 [Manager: 창, 로그 및 지도](KO-Manager-Workspace-and-Journals)
 
 [Manager, 클라이언트 및 스크립트 오류](KO-Errors)
-Manager 세션으로 작업하기
+[Manager 세션으로 작업하기](KO-Session-Workflow)

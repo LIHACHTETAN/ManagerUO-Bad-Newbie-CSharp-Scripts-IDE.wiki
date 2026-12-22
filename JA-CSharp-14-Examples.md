@@ -6,15 +6,15 @@
 
 各例は C# 14 と .NET 10 を対象にしています。コードブロックはそれぞれ独立した `.cs` ファイルに保存してください。SDK の更新後も特定の言語バージョンを使うには、SDK プロジェクトに `LangVersion` を指定します。スクリプトで使える構文は、エンジンに同梱されている Roslyn コンパイラで決まります。
 
-- [拡張メンバー](#extension-members)
-- [?. による条件付き代入](#conditional-assignment)
-- [オープンジェネリック型に対する nameof](#nameof-generics)
-- [ReadOnlySpan の型推論](#span-inference)
-- [ラムダ式のパラメーター修飾子](#lambda-parameters)
-- [field を使うプロパティ](#field-backed-properties)
-- [部分コンストラクターとイベント](#partial-members)
-- [ユーザー定義の複合代入](#compound-operators)
-- [ファイルベースの SDK アプリ](#file-based)
+- [拡張メンバー](JA-CSharp-14-Examples#extension-members)
+- [?. による条件付き代入](JA-CSharp-14-Examples#conditional-assignment)
+- [オープンジェネリック型に対する nameof](JA-CSharp-14-Examples#nameof-generics)
+- [ReadOnlySpan の型推論](JA-CSharp-14-Examples#span-inference)
+- [ラムダ式のパラメーター修飾子](JA-CSharp-14-Examples#lambda-parameters)
+- [field を使うプロパティ](JA-CSharp-14-Examples#field-backed-properties)
+- [部分コンストラクターとイベント](JA-CSharp-14-Examples#partial-members)
+- [ユーザー定義の複合代入](JA-CSharp-14-Examples#compound-operators)
+- [ファイルベースの SDK アプリ](JA-CSharp-14-Examples#file-based)
 
 <a id="extension-members"></a>
 

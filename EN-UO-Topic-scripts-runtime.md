@@ -972,10 +972,12 @@ There are no parameters.
 <a name="uo-getpausescriptondisconnectstatus-return-value"></a>
 ### Return value
 
+
 1 means the current owner's disconnect-pause policy is enabled; 0 means disabled.
 
 <a name="uo-getpausescriptondisconnectstatus-behavior"></a>
 ### Behavior
+
 
 - Reads the same execution-local flag as UO.PauseScriptsOnDisconnect(). This is a disconnect policy, not the current paused state or a GUI flag. Reading it does not pause or resume execution.
 
@@ -2090,7 +2092,7 @@ C# is case sensitive. Use the exact UO name. Compare numeric flags with 0; use b
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](Runtime-Helpers-E.md#helper-e1a8f663e10dc80e).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](EN-Runtime-Helpers-E#helper-e1a8f663e10dc80e).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](EN-Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -2109,7 +2111,7 @@ values => new InjectionValue(CompactLaunch(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](Runtime-Helpers-E.md#helper-e1a8f663e10dc80e).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](EN-Runtime-Helpers-E#helper-e1a8f663e10dc80e).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](EN-Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -2128,7 +2130,7 @@ values => new InjectionValue(CompactLaunch(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](Runtime-Helpers-E.md#helper-e1a8f663e10dc80e).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](EN-Runtime-Helpers-E#helper-e1a8f663e10dc80e).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](EN-Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -2147,7 +2149,7 @@ values => new InjectionValue(CompactLaunch(values))
 **Result:** `int` / `Integer`.
 
 **During a call:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](Runtime-Helpers-E.md#helper-e1a8f663e10dc80e).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [Launch]`](EN-Runtime-Helpers-E#helper-e1a8f663e10dc80e).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactLaunch`](EN-Runtime-Helpers-5#helper-53221c21b967e319): `CompactLaunch(values)`.
 
 The call executes the stored handler delegate. The registration method creates this delegate while building the API.
@@ -3027,6 +3029,7 @@ void - no value. Call on a separate line; completion does not confirm the server
 
 <a name="uo-setpausescriptondisconnectstatus-behavior"></a>
 ### Behavior
+
 
 - Numeric compatibility alias of UO.PauseScriptsOnDisconnect: 0 disables the policy and a nonzero integer enables it for this execution. It leaves GUI preferences, defaults for other runs and other owners unchanged.
 - This controls behavior on connection loss; it is not a manual Pause/Resume command. Read connection state and the current paused state separately.

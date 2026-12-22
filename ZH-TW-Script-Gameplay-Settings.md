@@ -52,7 +52,8 @@ C# 使用具型別陣列：讀取傳回獨立副本，設定則取代整個陣�
 | [UO.ViewRange](ZH-TW-UO-Topic-gameplay-settings#uo-viewrange) | 請求的可視距離 | `18` |
 | [UO.IgnoreDistanceCheck](ZH-TW-UO-Topic-gameplay-settings#uo-ignoredistancecheck) | 略過本機距離檢查 | `false` |
 | [UO.IgnoreStaminaCheck](ZH-TW-UO-Topic-gameplay-settings#uo-ignorestaminacheck) | 略過本機體力門檻 | `true` |
-| [UO.KeepGumpOpen](ZH-TW-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) | 保持遊戲視窗開啟 | `null` || [UO.CommandPrefix](ZH-TW-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) | 聊天指令前綴 | `","` |
+| [UO.KeepGumpOpen](ZH-TW-UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) | 保持遊戲視窗開啟 | `null` |
+| [UO.CommandPrefix](ZH-TW-UO-Topic-gameplay-settings-Part-3#uo-commandprefix) | 聊天指令前綴 | `","` |
 | [UO.PauseScriptsOnDisconnect](ZH-TW-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) | 斷線後暫停 | `false` |
 | [UO.SingleProcedureExecution](ZH-TW-UO-Topic-gameplay-settings#uo-singleprocedureexecution) | 單一程序准入 | `false` |
 | [UO.SingleProcedurePerFile](ZH-TW-UO-Topic-gameplay-settings#uo-singleprocedureperfile) | 同一檔案程序依序執行 | `false` |

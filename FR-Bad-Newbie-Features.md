@@ -26,7 +26,7 @@ Pour déplacer le livre, faites glisser son cadre ou maintenez `Alt` pendant le 
 
 Dans **Options → BadNewbie → Déplacement et visibilité**, activez **Close doors behind me** et réglez **Close-door delay (ms)** entre 0 et 5 000 ms. Le client suit les portes qu’il ouvre en déplacement et envoie la demande de fermeture après la sortie du personnage de l’embrasure. Il attend que le serveur signale l’ouverture de la porte et tient compte du fait que le battant ouvert peut occuper une autre case. La fermeture peut être ignorée si le personnage s’éloigne trop. Le délai par défaut est de 0 ms.
 
-Pour les déplacements par script, voir [UO.AutoCloseDoors](FR-UO-Topic-gameplay-settings#uo-autoclosedoors) et [UO.AutoCloseDoorDelayMs](FR-UO-Topic-gameplay-settings#uo-autoclosedoordelayms).
+Pour les déplacements par script, voir [UO.AutoCloseDoors](FR-UO-Commands-02#entry-api-uo-autoclosedoors) et [UO.AutoCloseDoorDelayMs](FR-UO-Commands-02#entry-api-uo-autoclosedoordelayms).
 
 **Implémentation** `Project_Full/src/ClassicUO.Client/Game/UI/Gumps/OptionsGump.cs:3595` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:453` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:604`
 

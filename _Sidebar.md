@@ -13,9 +13,9 @@
 
 ## Посібники / Guides
 
-- [Manager UO](Home#manager-uo)
-- [Full Client](Home#full-client)
-- [C# Scripts IDE](Home#c-scripts-ide)
+- [Manager UO](Manager-Workspace-and-Journals)
+- [Full Client](Installation)
+- [C# Scripts IDE](CSharp-IDE)
 
 ## Довідник команд UO / UO API
 

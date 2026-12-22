@@ -2,6 +2,8 @@
 
 # UO.Info
 
+[Entry-point implementation](EN-Runtime-Entry-Points#entry-uo-info)
+
 ## C# signatures
 
 ```csharp

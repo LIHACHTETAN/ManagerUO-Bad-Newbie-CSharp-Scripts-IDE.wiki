@@ -72,7 +72,7 @@ var characterY = UO.GetY("self");
 UO.Print($"X={characterX}; Y={characterY}");
 ```
 
-UO.GetX · UO.GetY · [C# Scripts IDE](FR-CSharp-IDE)
+[UO.GetX](FR-UO-Commands-15#entry-api-uo-getx) · [UO.GetY](FR-UO-Commands-15#entry-api-uo-gety) · [C# Scripts IDE](FR-CSharp-IDE)
 
 ## Commandes de la carte Manager
 

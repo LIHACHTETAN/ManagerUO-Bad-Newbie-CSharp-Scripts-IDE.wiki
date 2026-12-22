@@ -2,6 +2,8 @@
 
 # UO.InfoFindList
 
+[進入點實作](ZH-TW-Runtime-Entry-Points#entry-uo-infofindlist)
+
 ## C# 簽章
 
 ```csharp

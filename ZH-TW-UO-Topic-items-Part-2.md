@@ -268,7 +268,7 @@ public int MoveItem(InjectionValue id, InjectionValue amount, InjectionValue tar
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveItem]`](Runtime-Helpers-B.md#helper-bb8ce0ee4e4aaca7).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveItem]`](ZH-TW-Runtime-Helpers-B#helper-bb8ce0ee4e4aaca7).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveItem`](ZH-TW-Runtime-Helpers-5#helper-5dc3c3d9f535fb63): `CompactMoveItem(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -287,7 +287,7 @@ values => new InjectionValue(CompactMoveItem(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveItem]`](Runtime-Helpers-B.md#helper-bb8ce0ee4e4aaca7).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveItem]`](ZH-TW-Runtime-Helpers-B#helper-bb8ce0ee4e4aaca7).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveItem`](ZH-TW-Runtime-Helpers-5#helper-5dc3c3d9f535fb63): `CompactMoveItem(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -325,7 +325,7 @@ public int MoveItem(InjectionValue id, InjectionValue amount, InjectionValue tar
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveItem]`](Runtime-Helpers-B.md#helper-bb8ce0ee4e4aaca7).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveItem]`](ZH-TW-Runtime-Helpers-B#helper-bb8ce0ee4e4aaca7).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveItem`](ZH-TW-Runtime-Helpers-5#helper-5dc3c3d9f535fb63): `CompactMoveItem(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -344,7 +344,7 @@ values => new InjectionValue(CompactMoveItem(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveItem]`](Runtime-Helpers-B.md#helper-bb8ce0ee4e4aaca7).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [MoveItem]`](ZH-TW-Runtime-Helpers-B#helper-bb8ce0ee4e4aaca7).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactMoveItem`](ZH-TW-Runtime-Helpers-5#helper-5dc3c3d9f535fb63): `CompactMoveItem(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -701,7 +701,7 @@ C# 區分大小寫。請使用正確的 UO 名稱。數值旗標應與 0 比較�
 **結果:** `string` / `String`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Name]`](Runtime-Helpers-3.md#helper-32330721e3724d05).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCharacterGetterAliases [Name]`](ZH-TW-Runtime-Helpers-3#helper-32330721e3724d05).
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetName`](ZH-TW-Runtime-Helpers-8#helper-85a5bc26826c730b): `bridge.GetName(bridge.Self)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](ZH-TW-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
 
@@ -2257,7 +2257,7 @@ public int UseType(string type, string color) => UseType(ResolveType(type), Numb
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [UseType]`](Runtime-Helpers-E.md#helper-ebea2d5b757b78bc).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [UseType]`](ZH-TW-Runtime-Helpers-E#helper-ebea2d5b757b78bc).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactUseType`](ZH-TW-Runtime-Helpers-F#helper-fe13ff5d3dc984d4): `CompactUseType(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -2276,7 +2276,7 @@ values => new InjectionValue(CompactUseType(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [UseType]`](Runtime-Helpers-E.md#helper-ebea2d5b757b78bc).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [UseType]`](ZH-TW-Runtime-Helpers-E#helper-ebea2d5b757b78bc).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactUseType`](ZH-TW-Runtime-Helpers-F#helper-fe13ff5d3dc984d4): `CompactUseType(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -2295,7 +2295,7 @@ values => new InjectionValue(CompactUseType(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [UseType]`](Runtime-Helpers-E.md#helper-ebea2d5b757b78bc).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [UseType]`](ZH-TW-Runtime-Helpers-E#helper-ebea2d5b757b78bc).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactUseType`](ZH-TW-Runtime-Helpers-F#helper-fe13ff5d3dc984d4): `CompactUseType(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。
@@ -2314,7 +2314,7 @@ values => new InjectionValue(CompactUseType(values))
 **結果:** `int` / `Integer`.
 
 **呼叫時:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [UseType]`](Runtime-Helpers-E.md#helper-ebea2d5b757b78bc).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [UseType]`](ZH-TW-Runtime-Helpers-E#helper-ebea2d5b757b78bc).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactUseType`](ZH-TW-Runtime-Helpers-F#helper-fe13ff5d3dc984d4): `CompactUseType(values)`.
 
 呼叫時執行已儲存的處理函式 delegate。註冊方法在建立 API 時建立此 delegate。

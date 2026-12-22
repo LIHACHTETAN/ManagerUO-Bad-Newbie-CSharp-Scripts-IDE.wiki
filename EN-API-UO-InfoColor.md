@@ -2,6 +2,8 @@
 
 # UO.InfoColor
 
+[Entry-point implementation](EN-Runtime-Entry-Points#entry-uo-infocolor)
+
 ## C# signatures
 
 ```csharp
@@ -13,17 +15,18 @@ string UO.InfoColor(object? serial);
 
 Invocation origin controls presentation: graphical chat commands and bound console commands open a table with fields, values, Ctrl+C and scrolling. Ordinary C# scripts receive report strings without windows or target cursors, even with an open game window. Only client-known data is available.
 
-Parameterless Info and InfoTile arm a target in graphical chat. In a script, Info() reads the last object target or the player; InfoTile() reads the land under the player. Explicit serial, type and coordinates query the chosen object or tile. The third argument of InfoTile(x,y,map) is a map number.
+In the game chat or a bound command, `InfoColor` with no arguments opens a target cursor. Select an item or character to see its color. Escape cancels the selection. Passing `serial` opens the report immediately. In an ordinary C# script, `UO.InfoColor()` reads the color of the last target.
 
 ## Parameters
 
 - `serial` — Object serial number or a saved alias.
 
-Configure the prefix in C# Scripts IDE; # below is an example. Separate parameters with spaces; quotes keep text in one argument. id means serial and type means graphic. xy x y [z] selects the first loaded object at the point; type alone resolves the first matching loaded object. The third argument of InfoTile(x,y,map) is a map number, not Z.
+Configure the prefix in C# Scripts IDE. The examples use `#` for the configured prefix.
 
 ## Chat commands
 
 ```text
+#infocolor
 #infocolor 0x40001234
 ```
 

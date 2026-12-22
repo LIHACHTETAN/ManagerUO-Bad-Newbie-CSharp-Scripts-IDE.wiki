@@ -63,7 +63,8 @@
 - [UO.ViewRange](UO-Topic-gameplay-settings#uo-viewrange) — запитана дальність видимості.
 - [UO.IgnoreDistanceCheck](UO-Topic-gameplay-settings#uo-ignoredistancecheck) — пропуск локальної перевірки відстані.
 - [UO.IgnoreStaminaCheck](UO-Topic-gameplay-settings#uo-ignorestaminacheck) — пропуск локального порога витривалості.
-- [UO.KeepGumpOpen](UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) — утримання ігрового вікна відкритим.- [UO.CommandPrefix](UO-Topic-gameplay-settings-Part-3#uo-commandprefix) — префікс команд чату.
+- [UO.KeepGumpOpen](UO-Topic-gameplay-settings-Part-3#uo-keepgumpopen) — утримання ігрового вікна відкритим.
+- [UO.CommandPrefix](UO-Topic-gameplay-settings-Part-3#uo-commandprefix) — префікс команд чату.
 - [UO.PauseScriptsOnDisconnect](UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) — пауза після втрати з’єднання.
 - [UO.SingleProcedureExecution](UO-Topic-gameplay-settings#uo-singleprocedureexecution) — допуск однієї процедури.
 - [UO.SingleProcedurePerFile](UO-Topic-gameplay-settings#uo-singleprocedureperfile) — послідовні процедури одного файлу.

@@ -2,6 +2,8 @@
 
 # UO.Hide
 
+[진입점 구현](KO-Runtime-Entry-Points#entry-uo-hide)
+
 ## C# 시그니처
 
 ```csharp

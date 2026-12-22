@@ -4,7 +4,11 @@
 
 Manager und Full_Client teilen eine Spielsitzung. Das Schließen des Spielfensters beendet sie nicht. Fenster, ausgewählte Ansichten, Filter und Entwürfe werden in Game Manager gespeichert. Wiederhergestellte Entwürfe werden niemals automatisch gesendet.
 
-Der Spielchat enthält Servermeldungen, Sprache, Rufe, Gruppe, Gilde und Allianz mit Kontrollkästchen für die Kategorien. Das Skriptprotokoll vereint Ausgabe, Debugging und Ausführungsfehler, einschließlich UO.Print, UO.AddToSystemJournal und UO.AddToSystemJournalEx. Diagnosen für unvollständigen Code bleiben beim Bearbeiten in IDE Problems.
+Der Spielchat zeigt Servermeldungen, Sprache, Rufe, Gruppe, Gilde, Allianz, Flüstern, Emotes, Zauber, GM-Chat und globalen Chat. Die Kontrollkästchen bestimmen, welche Kategorien sichtbar sind. Im globalen Chat werden Kanal und Absender angezeigt.
+
+Das Skriptprotokoll vereint Ausgabe, Debugging und Ausführungsfehler, einschließlich `UO.Print`, `UO.AddToSystemJournal` und `UO.AddToSystemJournalEx`. Es zeigt Ausgaben einer aktiven Skriptsitzung auch bei einem nicht verbundenen Charakter. Diagnosen für unvollständigen Code erscheinen in IDE Problems.
+
+Im Nachrichtenfeld von Manager leiten `/`, `\` und `|` den Text an Gruppe, Gilde und Allianz. Beispielsweise sendet `/2 Hallo` eine private Nachricht an das zweite Gruppenmitglied. Der ausgewählte Charakter muss zum Senden im Spiel sein.
 
 Legen Sie die Zahl der letzten Zeilen je Protokoll fest, etwa 50 oder 100. Neue Zeilen verdrängen die ältesten. 0 deaktiviert die zusätzliche Kürzung; die Schutzgrenze beträgt 2000 Zeilen pro Charakter. Die Ansicht aller Charaktere zeigt ebenfalls die letzten N Zeilen, während deren Verläufe getrennt bleiben. Einstellungen überleben Neustarts; kein Befehl zum Löschen des Spieljournals wird gesendet.
 

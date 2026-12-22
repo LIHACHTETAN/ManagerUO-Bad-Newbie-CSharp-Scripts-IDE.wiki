@@ -2326,7 +2326,7 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](Runtime-Helpers-8.md#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
 - [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 
@@ -2346,7 +2346,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](Runtime-Helpers-8.md#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
 - [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 
@@ -2366,7 +2366,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](Runtime-Helpers-8.md#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
 - [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 
@@ -2386,7 +2386,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](Runtime-Helpers-8.md#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
 - [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 
@@ -2406,7 +2406,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](Runtime-Helpers-8.md#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
 - [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 
@@ -2426,7 +2426,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](Runtime-Helpers-8.md#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
 - [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 
@@ -2446,7 +2446,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](Runtime-Helpers-8.md#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
 - [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 
@@ -2466,7 +2466,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](Runtime-Helpers-8.md#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
 - [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 
@@ -2486,7 +2486,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](Runtime-Helpers-8.md#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
 - [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 
@@ -2506,7 +2506,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](Runtime-Helpers-8.md#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
 - [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 
@@ -2526,7 +2526,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](Runtime-Helpers-8.md#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
 - [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 
@@ -2546,7 +2546,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](Runtime-Helpers-8.md#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
 - [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 
@@ -2566,7 +2566,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](Runtime-Helpers-8.md#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
 - [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 
@@ -2586,7 +2586,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](Runtime-Helpers-8.md#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
 - [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 
@@ -2606,7 +2606,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](Runtime-Helpers-8.md#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
 - [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 
@@ -2626,7 +2626,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](Runtime-Helpers-8.md#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
 - [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 
@@ -2646,7 +2646,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](Runtime-Helpers-8.md#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
 - [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 
@@ -2666,7 +2666,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](Runtime-Helpers-8.md#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
 - [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 
@@ -2686,7 +2686,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](Runtime-Helpers-8.md#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
 - [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 
@@ -2706,7 +2706,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](Runtime-Helpers-8.md#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
 - [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 
@@ -2726,7 +2726,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](Runtime-Helpers-8.md#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
 - [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 
@@ -2746,7 +2746,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](Runtime-Helpers-8.md#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
 - [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 
@@ -2766,7 +2766,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](Runtime-Helpers-8.md#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
 - [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 
@@ -2786,7 +2786,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](Runtime-Helpers-8.md#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
 - [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 
@@ -2806,7 +2806,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](Runtime-Helpers-8.md#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
 - [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 
@@ -2826,7 +2826,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](Runtime-Helpers-8.md#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
 - [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 
@@ -2846,7 +2846,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](Runtime-Helpers-8.md#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
 - [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 
@@ -2866,7 +2866,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](Runtime-Helpers-8.md#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
 - [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 
@@ -2886,7 +2886,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](Runtime-Helpers-8.md#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
 - [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 
@@ -2906,7 +2906,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](Runtime-Helpers-8.md#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
 - [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 
@@ -2926,7 +2926,7 @@ values => new InjectionValue(FindAnyType(values[0], CombineMask(values, 1)))
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](Runtime-Helpers-8.md#helper-8b48b6ab4fd845a9).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindAnyType]`](KO-Runtime-Helpers-8#helper-8b48b6ab4fd845a9).
 - [`InjectionScript.Runtime.InjectionApiUO.FindAnyType`](KO-Runtime-Helpers-4#helper-4fd7b8a00bff2d01): `FindAnyType(values[0], CombineMask(values, 1))`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 
@@ -3343,7 +3343,7 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](Runtime-Helpers-3.md#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
 - [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
@@ -3367,7 +3367,7 @@ values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1)
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](Runtime-Helpers-3.md#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
 - [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
@@ -3391,7 +3391,7 @@ values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1)
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](Runtime-Helpers-3.md#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
 - [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
@@ -3415,7 +3415,7 @@ values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1)
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](Runtime-Helpers-3.md#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
 - [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
@@ -3439,7 +3439,7 @@ values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1)
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](Runtime-Helpers-3.md#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
 - [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
@@ -3463,7 +3463,7 @@ values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1)
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](Runtime-Helpers-3.md#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
 - [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
@@ -3487,7 +3487,7 @@ values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1)
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](Runtime-Helpers-3.md#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
 - [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
@@ -3511,7 +3511,7 @@ values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1)
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](Runtime-Helpers-3.md#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
 - [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
@@ -3535,7 +3535,7 @@ values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1)
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](Runtime-Helpers-3.md#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
 - [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
@@ -3559,7 +3559,7 @@ values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1)
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](Runtime-Helpers-3.md#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
 - [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
@@ -3583,7 +3583,7 @@ values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1)
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](Runtime-Helpers-3.md#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
 - [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
@@ -3607,7 +3607,7 @@ values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1)
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](Runtime-Helpers-3.md#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
 - [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
@@ -3631,7 +3631,7 @@ values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1)
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](Runtime-Helpers-3.md#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
 - [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
@@ -3655,7 +3655,7 @@ values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1)
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](Runtime-Helpers-3.md#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
 - [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
@@ -3679,7 +3679,7 @@ values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1)
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](Runtime-Helpers-3.md#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
 - [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
@@ -3703,7 +3703,7 @@ values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1)
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](Runtime-Helpers-3.md#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
 - [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
@@ -3727,7 +3727,7 @@ values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1)
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](Runtime-Helpers-3.md#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
 - [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
@@ -3751,7 +3751,7 @@ values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1)
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](Runtime-Helpers-3.md#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
 - [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
@@ -3775,7 +3775,7 @@ values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1)
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](Runtime-Helpers-3.md#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
 - [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
@@ -3799,7 +3799,7 @@ values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1)
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](Runtime-Helpers-3.md#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
 - [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
@@ -3823,7 +3823,7 @@ values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1)
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](Runtime-Helpers-3.md#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
 - [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
@@ -3847,7 +3847,7 @@ values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1)
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](Runtime-Helpers-3.md#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
 - [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
@@ -3871,7 +3871,7 @@ values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1)
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](Runtime-Helpers-3.md#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
 - [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
@@ -3895,7 +3895,7 @@ values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1)
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](Runtime-Helpers-3.md#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
 - [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
@@ -3919,7 +3919,7 @@ values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1)
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](Runtime-Helpers-3.md#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
 - [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
@@ -3943,7 +3943,7 @@ values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1)
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](Runtime-Helpers-3.md#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
 - [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
@@ -3967,7 +3967,7 @@ values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1)
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](Runtime-Helpers-3.md#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
 - [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
@@ -3991,7 +3991,7 @@ values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1)
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](Runtime-Helpers-3.md#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
 - [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
@@ -4015,7 +4015,7 @@ values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1)
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](Runtime-Helpers-3.md#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
 - [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
@@ -4039,7 +4039,7 @@ values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1)
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](Runtime-Helpers-3.md#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
 - [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
@@ -4063,7 +4063,7 @@ values => new InjectionValue(FindFilteredMobileSerial(-1, CombineMask(values, 1)
 **결과:** `int` / `Integer`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](Runtime-Helpers-3.md#helper-3bed05febef9b825).
+- [`InjectionScript.Runtime.InjectionApiUO.RegisterCompactSearchApi [FindByNotoriety]`](KO-Runtime-Helpers-3#helper-3bed05febef9b825).
 - [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](KO-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
 - [`InjectionScript.Runtime.InjectionApiUO.CombineMask`](KO-Runtime-Helpers-5#helper-50412d5dfdef672e): `CombineMask(values, 1)`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](KO-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(values[0])`.
@@ -5039,7 +5039,7 @@ C#은 대소문자를 구분합니다. 정확한 UO 이름을 사용하세요. �
 **결과:** `string` / `String`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindList]`](Runtime-Helpers-0.md#helper-01fb22d147b142b3).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindList]`](KO-Runtime-Helpers-0#helper-01fb22d147b142b3).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindList`](KO-Runtime-Helpers-5#helper-55ef4e16209080a1): `CompactFindList(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -5058,7 +5058,7 @@ values => new InjectionValue(CompactFindList(values))
 **결과:** `string` / `String`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindList]`](Runtime-Helpers-0.md#helper-01fb22d147b142b3).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindList]`](KO-Runtime-Helpers-0#helper-01fb22d147b142b3).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindList`](KO-Runtime-Helpers-5#helper-55ef4e16209080a1): `CompactFindList(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -5077,7 +5077,7 @@ values => new InjectionValue(CompactFindList(values))
 **결과:** `string` / `String`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindList]`](Runtime-Helpers-0.md#helper-01fb22d147b142b3).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindList]`](KO-Runtime-Helpers-0#helper-01fb22d147b142b3).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindList`](KO-Runtime-Helpers-5#helper-55ef4e16209080a1): `CompactFindList(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -5096,7 +5096,7 @@ values => new InjectionValue(CompactFindList(values))
 **결과:** `string` / `String`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindList]`](Runtime-Helpers-0.md#helper-01fb22d147b142b3).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindList]`](KO-Runtime-Helpers-0#helper-01fb22d147b142b3).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindList`](KO-Runtime-Helpers-5#helper-55ef4e16209080a1): `CompactFindList(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -5115,7 +5115,7 @@ values => new InjectionValue(CompactFindList(values))
 **결과:** `string` / `String`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindList]`](Runtime-Helpers-0.md#helper-01fb22d147b142b3).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindList]`](KO-Runtime-Helpers-0#helper-01fb22d147b142b3).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindList`](KO-Runtime-Helpers-5#helper-55ef4e16209080a1): `CompactFindList(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -5134,7 +5134,7 @@ values => new InjectionValue(CompactFindList(values))
 **결과:** `string` / `String`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindList]`](Runtime-Helpers-0.md#helper-01fb22d147b142b3).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindList]`](KO-Runtime-Helpers-0#helper-01fb22d147b142b3).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindList`](KO-Runtime-Helpers-5#helper-55ef4e16209080a1): `CompactFindList(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.
@@ -5153,7 +5153,7 @@ values => new InjectionValue(CompactFindList(values))
 **결과:** `string` / `String`.
 
 **호출 시:**
-- [`InjectionScript.Runtime.InjectionApiUO.Register [FindList]`](Runtime-Helpers-0.md#helper-01fb22d147b142b3).
+- [`InjectionScript.Runtime.InjectionApiUO.Register [FindList]`](KO-Runtime-Helpers-0#helper-01fb22d147b142b3).
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindList`](KO-Runtime-Helpers-5#helper-55ef4e16209080a1): `CompactFindList(values)`.
 
 호출 시 저장된 처리기 delegate를 실행합니다. 등록 메서드는 API를 구성할 때 이 delegate를 만듭니다.

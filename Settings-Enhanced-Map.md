@@ -72,7 +72,7 @@ var characterY = UO.GetY("self");
 UO.Print($"X={characterX}; Y={characterY}");
 ```
 
-UO.GetX · UO.GetY · [C# Scripts IDE](CSharp-IDE)
+[UO.GetX](UO-Commands-18#entry-api-uo-getx) · [UO.GetY](UO-Commands-18#entry-api-uo-gety) · [C# Scripts IDE](CSharp-IDE)
 
 ## Керування картою Manager
 

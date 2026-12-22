@@ -6,15 +6,15 @@
 
 這些範例以 .NET 10 上的 C# 14 為目標。每個區塊請另存為獨立的 `.cs` 檔。若要在 SDK 更新後保留指定的語言版本，請在 SDK 專案中設定 `LangVersion`。指令碼引擎支援的語法取決於其隨附的 Roslyn 編譯器。
 
-- [擴充成員](#extension-members)
-- [使用 ?. 的條件式指派](#conditional-assignment)
-- [開放式泛型的 nameof](#nameof-generics)
-- [ReadOnlySpan 的型別推斷](#span-inference)
-- [Lambda 參數修飾元](#lambda-parameters)
-- [由 field 支援的屬性](#field-backed-properties)
-- [部分建構函式和事件](#partial-members)
-- [自訂複合指派](#compound-operators)
-- [以檔案為基礎的 SDK 應用程式](#file-based)
+- [擴充成員](ZH-TW-CSharp-14-Examples#extension-members)
+- [使用 ?. 的條件式指派](ZH-TW-CSharp-14-Examples#conditional-assignment)
+- [開放式泛型的 nameof](ZH-TW-CSharp-14-Examples#nameof-generics)
+- [ReadOnlySpan 的型別推斷](ZH-TW-CSharp-14-Examples#span-inference)
+- [Lambda 參數修飾元](ZH-TW-CSharp-14-Examples#lambda-parameters)
+- [由 field 支援的屬性](ZH-TW-CSharp-14-Examples#field-backed-properties)
+- [部分建構函式和事件](ZH-TW-CSharp-14-Examples#partial-members)
+- [自訂複合指派](ZH-TW-CSharp-14-Examples#compound-operators)
+- [以檔案為基礎的 SDK 應用程式](ZH-TW-CSharp-14-Examples#file-based)
 
 <a id="extension-members"></a>
 

@@ -1,28 +1,9 @@
-[Українська](Home) · [English](EN-Home) · [Русский](RU-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Italiano](IT-Home) · [Español](ES-Home) · [繁體中文](ZH-TW-Home) · [日本語](JA-Home) · [한국어](KO-Home)
+[Українська](Home) · [Русский](RU-Home) · [English](EN-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Italiano](IT-Home) · [Español](ES-Home) · [繁體中文](ZH-TW-Home) · [日本語](JA-Home) · [한국어](KO-Home)
 
-# ClassicUO — BadNewbie & C# Scripts IDE
+# ManagerUO — Bad Newbie & C# Scripts IDE
 
-[V65.0.3 Rev9](https://github.com/LIHACHTETAN/ClassicUO-Bad-Newbie-CSharp-Scripts-IDE/releases/tag/v65.0.3-rev9) · La referencia completa está en la carpeta API Manual de los archivos de Manager y Full Client.
+[ManagerUO V70.0.2 Rev 14](ES-Rev14-Guide)
 
-[Sesiones de juego y reconexión](ES-Sessions-and-Reconnect) · [Códigos de error y solución de problemas](ES-Errors)
-
-## Manager UO
-
-Manager UO administra los perfiles y las sesiones de juego. En cada perfil se configuran el servidor, el personaje y el ejecutable de Full Client. Manager permite conectar perfiles, consultar el mapa y el diario, iniciar y detener scripts y abrir la ventana del perfil seleccionado.
-
-[Perfiles y configuración](ES-Settings-and-Profiles) · [Área de trabajo, mapa y diario](ES-Manager-Workspace-and-Journals) · [AutoLoad y macros](ES-AutoLoad-and-Macros)
-
-## Full Client
-
-Full Client es el cliente gráfico de Ultima Online basado en ClassicUO con BadNewbie. Incluye ventanas de juego, mapa, opciones, atajos y automatización. Si se abre desde Manager, cerrar la ventana gráfica conserva la sesión y los scripts activos. Full Client también funciona de forma independiente.
-
-[BadNewbie e interfaz de juego](ES-Bad-Newbie-Features) · [Instalación e inicio](ES-Installation)
-
-## C# Scripts IDE
-
-C# Scripts IDE permite crear, editar, validar y ejecutar scripts C#. Está disponible desde Manager y Full Client. AutoLoad se configura para el perfil seleccionado.
-
-[Usar C# Scripts IDE](ES-CSharp-IDE)
 
 ## Empezando
 
@@ -49,9 +30,9 @@ C# Scripts IDE permite crear, editar, validar y ejecutar scripts C#. Está dispo
 
 - [EnhancedMap: servidor, participantes y mapa compartido](ES-Settings-Enhanced-Map)
 
-## Age of Power
 
-- [Guía del servidor](ES-Age-of-Power)
+
+
 
 
 [Info / Hide / Mount / Global](ES-Information-and-Shared-Globals)
@@ -72,4 +53,4 @@ La casilla gráfica C# IDE controla el editor, no la ejecución del motor. El pe
 [Manager: ventanas, registros y mapa](ES-Manager-Workspace-and-Journals)
 
 [Errores de Manager, del cliente y de los scripts](ES-Errors)
-Trabajar con una sesión de Manager
+[Trabajar con una sesión de Manager](ES-Session-Workflow)

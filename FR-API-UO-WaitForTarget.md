@@ -24,7 +24,7 @@ Le résultat de la commande est un indicateur numérique : 1 signifie une condit
 
 ## Comportement
 
-- La vérification est effectuée avec des pauses allant jusqu'à 25 ms dans le fil de script et peut être interrompue en l'arrêtant.
+- Le moteur natif reprend l'attente lorsque l'état du ciblage change. L'arrêt du script interrompt l'attente.
 - La méthode elle-même ne crée pas de réticule ni ne sélectionne de cible.
 
 ## Scripts C# autonomes

@@ -2,7 +2,7 @@
 
 # 故障排除
 
-遊戲工作階段與重新連線 · [錯誤編號與解決方式](ZH-TW-Errors)
+[遊戲工作階段與重新連線](ZH-TW-Session-Workflow) · [錯誤編號與解決方式](ZH-TW-Errors)
 
 ## 該文件不會運行
 

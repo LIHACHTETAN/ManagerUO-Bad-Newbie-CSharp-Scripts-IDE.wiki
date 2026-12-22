@@ -26,7 +26,7 @@ To move the book itself, drag its frame or hold `Alt` while dragging. If your pr
 
 In **Options → BadNewbie → Movement and visibility**, enable **Close doors behind me** and set **Close-door delay (ms)** from 0 to 5,000 ms. The client tracks doors it opens during movement and sends a close request after the character leaves the doorway. It waits until the server has shown the door open and accounts for an open door leaf that moves to another tile. Closing may be skipped if the character moves out of range. The default delay is 0 ms.
 
-For scripted movement, see [UO.AutoCloseDoors](EN-UO-Topic-gameplay-settings#uo-autoclosedoors) and [UO.AutoCloseDoorDelayMs](EN-UO-Topic-gameplay-settings#uo-autoclosedoordelayms).
+For scripted movement, see [UO.AutoCloseDoors](EN-UO-Commands-02#entry-api-uo-autoclosedoors) and [UO.AutoCloseDoorDelayMs](EN-UO-Commands-02#entry-api-uo-autoclosedoordelayms).
 
 **Implementation** `Project_Full/src/ClassicUO.Client/Game/UI/Gumps/OptionsGump.cs:3595` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:453` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:604`
 

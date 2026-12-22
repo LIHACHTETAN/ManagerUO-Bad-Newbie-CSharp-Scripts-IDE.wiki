@@ -6,15 +6,15 @@
 
 Diese Beispiele verwenden C# 14 und .NET 10. Speichern Sie jeden Block als eigene `.cs`-Datei. Setzen Sie in einem SDK-Projekt `LangVersion`, wenn ein SDK-Update die verwendete Sprachversion nicht ändern soll. Welche Syntax die Skript-Engine unterstützt, bestimmt der mitgelieferte Roslyn-Compiler.
 
-- [Erweiterungsmember](#extension-members)
-- [Bedingte Zuweisung mit ?.](#conditional-assignment)
-- [nameof mit offenen generischen Typen](#nameof-generics)
-- [Typableitung für ReadOnlySpan](#span-inference)
-- [Parametermodifizierer in Lambdas](#lambda-parameters)
-- [Eigenschaften mit field](#field-backed-properties)
-- [Partielle Konstruktoren und Ereignisse](#partial-members)
-- [Benutzerdefinierte zusammengesetzte Zuweisung](#compound-operators)
-- [Dateibasierte SDK-Apps](#file-based)
+- [Erweiterungsmember](DE-CSharp-14-Examples#extension-members)
+- [Bedingte Zuweisung mit ?.](DE-CSharp-14-Examples#conditional-assignment)
+- [nameof mit offenen generischen Typen](DE-CSharp-14-Examples#nameof-generics)
+- [Typableitung für ReadOnlySpan](DE-CSharp-14-Examples#span-inference)
+- [Parametermodifizierer in Lambdas](DE-CSharp-14-Examples#lambda-parameters)
+- [Eigenschaften mit field](DE-CSharp-14-Examples#field-backed-properties)
+- [Partielle Konstruktoren und Ereignisse](DE-CSharp-14-Examples#partial-members)
+- [Benutzerdefinierte zusammengesetzte Zuweisung](DE-CSharp-14-Examples#compound-operators)
+- [Dateibasierte SDK-Apps](DE-CSharp-14-Examples#file-based)
 
 <a id="extension-members"></a>
 

@@ -1,27 +1,12 @@
-[Українська](Home) · [English](EN-Home) · [Русский](RU-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Italiano](IT-Home) · [Español](ES-Home) · [繁體中文](ZH-TW-Home) · [日本語](JA-Home) · [한국어](KO-Home)
+[Українська](Home) · [Русский](RU-Home) · [English](EN-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Italiano](IT-Home) · [Español](ES-Home) · [繁體中文](ZH-TW-Home) · [日本語](JA-Home) · [한국어](KO-Home)
 
-# ManagerUO— BadNewbie & C# Scripts IDE
+# ManagerUO — Bad Newbie & C# Scripts IDE
 
-[Ігрова сесія та повторне підключення](Sessions-and-Reconnect) · [Номери помилок і способи усунення](Errors)
+[ManagerUO V70.0.2 Rev 14](Rev14-Guide)
 
+Це клієнт Ultima Online з помічником BadNewbie та редактором ігрових скриптів C#. Скрипт може читати стан персонажа, працювати з предметами й журналом та виконувати доступні ігрові команди.
 
-## Manager UO
-
-Manager UO керує ігровими профілями та сеансами. У профілі задаються сервер, персонаж і шлях до Full Client. У Manager можна підключати профілі, переглядати мапу й журнал, запускати та зупиняти скрипти й відкривати ігрове вікно вибраного профілю.
-
-[Профілі та налаштування](Settings-and-Profiles) · [Робочі панелі, мапа й журнал](Manager-Workspace-and-Journals) · [AutoLoad і макроси](AutoLoad-and-Macros)
-
-## Full Client
-
-Full Client — графічний клієнт Ultima Online на базі ClassicUO з BadNewbie. У ньому є ігрові вікна, мапа, Options, гарячі клавіші й автоматизація. Якщо Full Client відкрито з Manager, закриття графічного вікна зберігає сеанс і запущені скрипти. Full Client також працює окремо.
-
-[BadNewbie та ігровий інтерфейс](Bad-Newbie-Features) · [Установлення й запуск](Installation)
-
-## C# Scripts IDE
-
-У C# Scripts IDE можна створювати, редагувати, перевіряти й запускати C#-скрипти. IDE доступна з Manager та Full Client. AutoLoad налаштовується для вибраного профілю.
-
-[Робота в C# Scripts IDE](CSharp-IDE)
+До комплекту входять **Manager** і **Full_Client**. Manager керує профілями та ігровими сесіями. Full_Client містить клієнт із BadNewbie та C# Scripts IDE. Full_Client можна також запускати окремо.
 
 ## З чого почати
 
@@ -54,9 +39,9 @@ Full Client — графічний клієнт Ultima Online на базі Clas
 
 - [EnhancedMap: сервер, учасники та спільна карта](Settings-Enhanced-Map)
 
-## Age of Power
 
-- [Довідник шарду Age of Power](Age-of-Power)
+
+
 
 
 [Info / Hide / Mount / Global](Information-and-Shared-Globals)
@@ -77,4 +62,4 @@ Full Client — графічний клієнт Ultima Online на базі Clas
 [Manager: вікна, журнали та карта](Manager-Workspace-and-Journals)
 
 [Помилки Manager, клієнта та скриптів](Errors)
-Робота із сеансом Manager
+[Робота із сеансом Manager](Session-Workflow)

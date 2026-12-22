@@ -6,15 +6,15 @@
 
 이 예제는 C# 14와 .NET 10을 대상으로 합니다. 각 블록은 독립된 `.cs` 파일로 저장하세요. SDK가 업데이트된 뒤에도 언어 버전을 고정해야 한다면 SDK 프로젝트에 `LangVersion`을 지정하세요. 스크립트 엔진에서 지원하는 구문은 함께 제공되는 Roslyn 컴파일러에 따라 결정됩니다.
 
-- [확장 멤버](#extension-members)
-- [?.를 통한 조건부 대입](#conditional-assignment)
-- [열린 제네릭 형식의 nameof](#nameof-generics)
-- [ReadOnlySpan 형식 추론](#span-inference)
-- [람다 매개 변수 한정자](#lambda-parameters)
-- [field를 사용하는 속성](#field-backed-properties)
-- [부분 생성자와 이벤트](#partial-members)
-- [사용자 정의 복합 대입](#compound-operators)
-- [파일 기반 SDK 앱](#file-based)
+- [확장 멤버](KO-CSharp-14-Examples#extension-members)
+- [?.를 통한 조건부 대입](KO-CSharp-14-Examples#conditional-assignment)
+- [열린 제네릭 형식의 nameof](KO-CSharp-14-Examples#nameof-generics)
+- [ReadOnlySpan 형식 추론](KO-CSharp-14-Examples#span-inference)
+- [람다 매개 변수 한정자](KO-CSharp-14-Examples#lambda-parameters)
+- [field를 사용하는 속성](KO-CSharp-14-Examples#field-backed-properties)
+- [부분 생성자와 이벤트](KO-CSharp-14-Examples#partial-members)
+- [사용자 정의 복합 대입](KO-CSharp-14-Examples#compound-operators)
+- [파일 기반 SDK 앱](KO-CSharp-14-Examples#file-based)
 
 <a id="extension-members"></a>
 

@@ -4,11 +4,11 @@
 
 [UO.Follow](ZH-TW-UO-Topic-movement#uo-follow) · [UO.FollowState](ZH-TW-API-UO-FollowState) · [UO.MoveXY](ZH-TW-UO-Topic-movement#uo-movexy) · [UO.MoveXYZ](ZH-TW-UO-Topic-movement#uo-movexyz) · [UO.moveHiddenObstacleRadius](ZH-TW-API-UO-moveHiddenObstacleRadius)
 
-- [ClassicUOInjectionApiBridge.Follow / FollowPoint](#follow-request) · [NativeFollowController.GetState](#follow-state)
-- [Pathfinder.WalkTo](#search-route) · [Pathfinder.OpenNeighbours](#search-neighbours) · [Pathfinder.GetClosedNode](#closed-node)
-- [Pathfinder.IssueAutoStep](#issue-step) · [PlayerMobile.WalkCore](#queue-step) · [Pathfinder.RecordStepDispatch](#record-dispatch)
-- [Pathfinder.WalkAcknowledgementExpired](#wait-acknowledgement) · [Pathfinder.RecoverOverdueStep](#recover-unsent-step)
-- [Pathfinder.CreateHiddenRecovery](#hidden-obstacle) · [Pathfinder.GetHiddenRecoveryRadius](#hidden-radius)
+- [ClassicUOInjectionApiBridge.Follow / FollowPoint](ZH-TW-Runtime-Movement-Internals#follow-request) · [NativeFollowController.GetState](ZH-TW-Runtime-Movement-Internals#follow-state)
+- [Pathfinder.WalkTo](ZH-TW-Runtime-Movement-Internals#search-route) · [Pathfinder.OpenNeighbours](ZH-TW-Runtime-Movement-Internals#search-neighbours) · [Pathfinder.GetClosedNode](ZH-TW-Runtime-Movement-Internals#closed-node)
+- [Pathfinder.IssueAutoStep](ZH-TW-Runtime-Movement-Internals#issue-step) · [PlayerMobile.WalkCore](ZH-TW-Runtime-Movement-Internals#queue-step) · [Pathfinder.RecordStepDispatch](ZH-TW-Runtime-Movement-Internals#record-dispatch)
+- [Pathfinder.WalkAcknowledgementExpired](ZH-TW-Runtime-Movement-Internals#wait-acknowledgement) · [Pathfinder.RecoverOverdueStep](ZH-TW-Runtime-Movement-Internals#recover-unsent-step)
+- [Pathfinder.CreateHiddenRecovery](ZH-TW-Runtime-Movement-Internals#hidden-obstacle) · [Pathfinder.GetHiddenRecoveryRadius](ZH-TW-Runtime-Movement-Internals#hidden-radius)
 
 腳本呼叫公開的 UO 指令。以下為引擎的內部原始碼。
 
@@ -18,7 +18,7 @@
 
 UO.Follow 在背景啟動路徑。UO.MoveXY 和 UO.MoveXYZ 等待各自的請求結果。請求獲受理並不表示已抵達。
 
-[Pathfinder.WalkFollowTo](#follow-path) · [NativeFollowController.GetState](#follow-state)
+[Pathfinder.WalkFollowTo](ZH-TW-Runtime-Movement-Internals#follow-path) · [NativeFollowController.GetState](ZH-TW-Runtime-Movement-Internals#follow-state)
 
 `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1779`
 
@@ -50,7 +50,7 @@ public int FollowPoint(int x, int y, int? z, int distance, bool running, FollowS
 
 GetState 會檢查擁有者、地圖和路徑。0 表示本次執行沒有有效路徑。1 包含搜尋、移動、等待確認與重連復原。2 表示繞過隱藏障礙物。值為 0 時，請依 X/Y/Z 座標與容許範圍確認是否抵達。
 
-[BadNewbieInjectionManager.GetFollowState](#follow-manager)
+[BadNewbieInjectionManager.GetFollowState](ZH-TW-Runtime-Movement-Internals#follow-manager)
 
 `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1777`
 
@@ -63,7 +63,7 @@ public int FollowState() => Invoke(() => _manager.IsRuntimeEnabled
 
 ## BadNewbieInjectionManager.GetFollowState
 
-[NativeFollowController.GetState](#follow-state)
+[NativeFollowController.GetState](ZH-TW-Runtime-Movement-Internals#follow-state)
 
 `Project_Full/src/ClassicUO.Client/Game/Managers/BadNewbieInjectionManager.cs:407`
 
@@ -76,7 +76,7 @@ internal int GetFollowState(InjectionRuntimeState scriptState, CancellationToken
 
 ## NativeFollowController.GetState
 
-[Pathfinder.RecoverOverdueStep](#recover-unsent-step) · [Pathfinder.CreateHiddenRecovery](#hidden-obstacle)
+[Pathfinder.RecoverOverdueStep](ZH-TW-Runtime-Movement-Internals#recover-unsent-step) · [Pathfinder.CreateHiddenRecovery](ZH-TW-Runtime-Movement-Internals#hidden-obstacle)
 
 `Project_Full/src/ClassicUO.Client/Game/Managers/NativeFollowController.cs:64`
 
@@ -106,7 +106,7 @@ internal int GetState(InjectionRuntimeState scriptState, CancellationToken owner
 
 ## ClassicUOInjectionApiBridge.MoveTo
 
-[Pathfinder.WalkTo](#search-route) · [Pathfinder.RecoverOverdueStep](#recover-unsent-step)
+[Pathfinder.WalkTo](ZH-TW-Runtime-Movement-Internals#search-route) · [Pathfinder.RecoverOverdueStep](ZH-TW-Runtime-Movement-Internals#recover-unsent-step)
 
 `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1798`
 
@@ -157,7 +157,7 @@ public int MoveTo(int x, int y, int z, int accuracy, bool running, int staminaTh
 
 ## Pathfinder.WalkFollowTo
 
-[Pathfinder.WalkTo](#search-route)
+[Pathfinder.WalkTo](ZH-TW-Runtime-Movement-Internals#search-route)
 
 `Project_Full/src/ClassicUO.Client/Game/Pathfinder.cs:2060`
 
@@ -192,7 +192,7 @@ internal bool WalkFollowTo(int x, int y, int z, int distance, bool running, int 
 
 WalkTo 接收座標、水平與高度容許範圍和移動選項。OpenNeighbours 將可通行的鄰近節點排入搜尋佇列。GetClosedNode 傳回已關閉節點的唯讀參考。
 
-[Pathfinder.OpenNeighbours](#search-neighbours) · [Pathfinder.GetClosedNode](#closed-node) · [Pathfinder.IssueAutoStep](#issue-step)
+[Pathfinder.OpenNeighbours](ZH-TW-Runtime-Movement-Internals#search-neighbours) · [Pathfinder.GetClosedNode](ZH-TW-Runtime-Movement-Internals#closed-node) · [Pathfinder.IssueAutoStep](ZH-TW-Runtime-Movement-Internals#issue-step)
 
 `Project_Full/src/ClassicUO.Client/Game/Pathfinder.cs:1248`
 
@@ -318,7 +318,7 @@ public bool WalkTo(int x, int y, int z, int distance, bool? running = null,
 
 ## Pathfinder.OpenNeighbours
 
-[Pathfinder.GetClosedNode](#closed-node)
+[Pathfinder.GetClosedNode](ZH-TW-Runtime-Movement-Internals#closed-node)
 
 `Project_Full/src/ClassicUO.Client/Game/Pathfinder.cs:991`
 
@@ -354,7 +354,7 @@ private void OpenNeighbours(PathStep point)
 
 ## Pathfinder.GetClosedNode
 
-[Pathfinder.OpenNeighbours](#search-neighbours)
+[Pathfinder.OpenNeighbours](ZH-TW-Runtime-Movement-Internals#search-neighbours)
 
 `Project_Full/src/ClassicUO.Client/Game/Pathfinder.cs:1059`
 
@@ -369,7 +369,7 @@ private ref readonly ClosedNode GetClosedNode(int index)
 
 IssueAutoStep 將方向與奔跑模式傳給 WalkCore。受監控路徑的封包排入傳送佇列後，才會記錄預測步伐。RecordStepDispatch 依排入結果更新計時器。
 
-[PlayerMobile.WalkCore](#queue-step)
+[PlayerMobile.WalkCore](ZH-TW-Runtime-Movement-Internals#queue-step)
 
 `Project_Full/src/ClassicUO.Client/Game/Pathfinder.cs:2725`
 
@@ -397,7 +397,7 @@ private bool IssueAutoStep(Direction direction, bool exactHiddenStep)
 
 ## PlayerMobile.WalkCore
 
-[Pathfinder.RecordStepDispatch](#record-dispatch) · [Pathfinder.WalkAcknowledgementExpired](#wait-acknowledgement)
+[Pathfinder.RecordStepDispatch](ZH-TW-Runtime-Movement-Internals#record-dispatch) · [Pathfinder.WalkAcknowledgementExpired](ZH-TW-Runtime-Movement-Internals#wait-acknowledgement)
 
 `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:982`
 
@@ -608,7 +608,7 @@ private bool WalkCore(Direction direction, bool run, bool forcePacket, bool allo
 
 ## Pathfinder.RecordStepDispatch
 
-[Pathfinder.RecoverOverdueStep](#recover-unsent-step)
+[Pathfinder.RecoverOverdueStep](ZH-TW-Runtime-Movement-Internals#recover-unsent-step)
 
 `Project_Full/src/ClassicUO.Client/Game/Pathfinder.cs:2498`
 
@@ -628,7 +628,7 @@ internal void RecordStepDispatch(bool dispatched)
 
 WalkAcknowledgementExpired 檢查第一個尚未確認的步伐已等待多久。伺服器拒絕後，路徑可能等待重試或開始繞路。
 
-[PlayerMobile.WalkCore](#queue-step)
+[PlayerMobile.WalkCore](ZH-TW-Runtime-Movement-Internals#queue-step)
 
 `Project_Full/src/ClassicUO.Client/Game/Pathfinder.cs:2486`
 
@@ -652,7 +652,7 @@ private bool WalkAcknowledgementExpired()
 
 RecoverOverdueStep 在已可走步卻未排入封包時累計 2,000 毫秒。搜尋中、等待確認、麻痺、耐力不足及其他條件都會重設計時。只要嘗試重算路徑便傳回 true，包括重算失敗的情況。
 
-[Pathfinder.WalkTo](#search-route) · [Pathfinder.IssueAutoStep](#issue-step)
+[Pathfinder.WalkTo](ZH-TW-Runtime-Movement-Internals#search-route) · [Pathfinder.IssueAutoStep](ZH-TW-Runtime-Movement-Internals#issue-step)
 
 `Project_Full/src/ClassicUO.Client/Game/Pathfinder.cs:2514`
 
@@ -693,7 +693,7 @@ internal bool RecoverOverdueStep(long now)
 
 CreateHiddenRecovery 以被拒絕步伐的起點為準。GetHiddenRecoveryRadius 接收該點的 X/Y，傳回受地圖邊界限制的半徑。UO.moveHiddenObstacleRadius 不帶引數時讀取設定，帶正格數時更新本次執行的設定。初始值為 10。
 
-[Pathfinder.GetHiddenRecoveryRadius](#hidden-radius)
+[Pathfinder.GetHiddenRecoveryRadius](ZH-TW-Runtime-Movement-Internals#hidden-radius)
 
 `Project_Full/src/ClassicUO.Client/Game/Pathfinder.cs:1760`
 
@@ -711,7 +711,7 @@ private HiddenObstacleRecovery CreateHiddenRecovery(in StepInfo step, sbyte orig
 
 ## InjectionApiUO.Register · UO.moveHiddenObstacleRadius
 
-[Pathfinder.GetHiddenRecoveryRadius](#hidden-radius)
+[Pathfinder.GetHiddenRecoveryRadius](ZH-TW-Runtime-Movement-Internals#hidden-radius)
 
 `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:856`
 
@@ -737,7 +737,7 @@ metadata.Add(new NativeSubrutineDefinition("UO.moveHiddenObstacleRadius", 1,
 
 ## Pathfinder.GetHiddenRecoveryRadius
 
-[InjectionApiUO.Register · UO.moveHiddenObstacleRadius](#radius-setting)
+[InjectionApiUO.Register · UO.moveHiddenObstacleRadius](ZH-TW-Runtime-Movement-Internals#radius-setting)
 
 `Project_Full/src/ClassicUO.Client/Game/Pathfinder.cs:1806`
 

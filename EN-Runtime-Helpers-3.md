@@ -11,7 +11,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `Profile profile`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Configuration/ProfileManager.cs:403`.
+**Source:** `Project_Full/src/ClassicUO.Client/Configuration/ProfileManager.cs:414`.
 
 `internal static void ValidateFields(Profile profile)`
 
@@ -84,7 +84,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `No parameters.`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/GameActions.cs:564`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/GameActions.cs:596`.
 
 `public static void RequestPartyInviteByTarget()`
 
@@ -111,7 +111,7 @@ A script request does not open the GUI criminal-action confirmation. It updates 
 
 **Parameters:** `No parameters.`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:825`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:859`.
 
 `public int AttackLast()`
 
@@ -123,8 +123,8 @@ A script request does not open the GUI criminal-action confirmation. It updates 
 
 **Calls:**
 
-- `Invoke`
-- `GameActions.Attack`
+- [`Invoke`](EN-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](EN-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
+- [`GameActions.Attack`](EN-Runtime-Helpers-B#helper-bae6455f81a15f1e)
 
 Internal implementation code; this is not a standalone script.
 
@@ -156,7 +156,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `int spellId`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2474`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2626`.
 
 `public int Cast(int spellId)`
 
@@ -168,11 +168,11 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `IsOnline`
-- `Dead`
-- `Invoke`
-- `GameActions.CastSpell`
-- `ToClassicUOCastIndex`
+- [`IsOnline`](EN-Runtime-Helpers-C#helper-c5014b34d35385e7)
+- [`Dead`](EN-Runtime-Helpers-C#helper-c9210c4308db32c5)
+- [`Invoke`](EN-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](EN-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
+- [`GameActions.CastSpell`](EN-Runtime-Helpers-C#helper-cd6399ec010df0cb)
+- [`ToClassicUOCastIndex`](EN-Runtime-Helpers-6#helper-6396faf76b8c66a5)
 
 Internal implementation code; this is not a standalone script.
 
@@ -200,126 +200,23 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `int currentX, int currentY, int currentZ, int destinationX, int destinationY, int map`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3741`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3982`.
 
 `public int[] CheckWorldStep(int currentX, int currentY, int currentZ, int destinationX, int destinationY, int map)`
 
 **Result:** `int[]`.
 
-**Conditions:**
-
-- `_world.Map == null || _world.Player?.Pathfinder == null || _world.Player.IsDestroyed || map != _world.MapIndex`
-- `(uint)currentX > ushort.MaxValue || (uint)currentY > ushort.MaxValue
-
-                || (uint)destinationX > ushort.MaxValue || (uint)destinationY > ushort.MaxValue
-
-                || currentZ < sbyte.MinValue || currentZ > sbyte.MaxValue
-
-                || blocks == null || (uint)map >= blocks.GetLength(0) || blocks.GetLength(1) < 2
-
-                || blocks[map, 0] <= 0 || blocks[map, 1] <= 0
-
-                || (currentX >> 3) >= blocks[map, 0] || (currentY >> 3) >= blocks[map, 1]
-
-                || (destinationX >> 3) >= blocks[map, 0] || (destinationY >> 3) >= blocks[map, 1]`
-- `Math.Abs(deltaX) > 1 || Math.Abs(deltaY) > 1`
-- `direction < 0`
-
 **Calls:**
 
-- `Invoke`
-- `blocks.GetLength`
-- `Math.Abs`
-- `Math.Sign`
-- `_world.Player.Pathfinder.CanWalkForQuery`
+- [`Invoke`](EN-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](EN-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 
 Internal implementation code; this is not a standalone script.
 
 ```csharp INTERNALIMPLEMENTATION
 public int[] CheckWorldStep(int currentX, int currentY, int currentZ, int destinationX, int destinationY, int map) => Invoke(() =>
-
         {
-
-            if (_world.Map == null || _world.Player?.Pathfinder == null || _world.Player.IsDestroyed || map != _world.MapIndex)
-
-            {
-
-                return new[] { 0, currentZ };
-
-            }
-
-
-
-            // Validate before the identity shortcut and before coordinate arithmetic.
-
-            // Otherwise an absent map cell can report success without touching terrain.
-
-            int[,] blocks = Client.UO?.FileManager?.Maps?.MapBlocksSize;
-
-            if ((uint)currentX > ushort.MaxValue || (uint)currentY > ushort.MaxValue
-
-                || (uint)destinationX > ushort.MaxValue || (uint)destinationY > ushort.MaxValue
-
-                || currentZ < sbyte.MinValue || currentZ > sbyte.MaxValue
-
-                || blocks == null || (uint)map >= blocks.GetLength(0) || blocks.GetLength(1) < 2
-
-                || blocks[map, 0] <= 0 || blocks[map, 1] <= 0
-
-                || (currentX >> 3) >= blocks[map, 0] || (currentY >> 3) >= blocks[map, 1]
-
-                || (destinationX >> 3) >= blocks[map, 0] || (destinationY >> 3) >= blocks[map, 1])
-
-                return new[] { 0, currentZ };
-
-
-
-            int deltaX = destinationX - currentX;
-
-            int deltaY = destinationY - currentY;
-
-            if (Math.Abs(deltaX) > 1 || Math.Abs(deltaY) > 1)
-
-                return new[] { 0, currentZ };
-
-
-
-            int dx = Math.Sign(deltaX);
-
-            int dy = Math.Sign(deltaY);
-
-            int direction = dx == 0
-
-                ? (dy < 0 ? 0 : dy > 0 ? 4 : -1)
-
-                : dy == 0
-
-                    ? (dx > 0 ? 2 : 6)
-
-                    : dx > 0
-
-                        ? (dy < 0 ? 1 : 3)
-
-                        : (dy > 0 ? 5 : 7);
-
-            if (direction < 0) return new[] { 1, currentZ };
-
-
-
-            Direction actualDirection = (Direction)direction;
-
-            int x = currentX;
-
-            int y = currentY;
-
-            sbyte z = (sbyte)currentZ;
-
-            bool passable = _world.Player.Pathfinder.CanWalkForQuery(ref actualDirection, ref x, ref y, ref z)
-
-                && x == destinationX && y == destinationY;
-
-            return new[] { passable ? 1 : 0, (int)z };
-
+            var (passable, z) = CheckWorldStepCore(currentX, currentY, currentZ, destinationX, destinationY, map, default);
+            return new[] { passable ? 1 : 0, z };
         });
 ```
 
@@ -331,7 +228,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `int actionIndex, int id`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1503`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1649`.
 
 `public void ClientMarkChar(int actionIndex, int id)`
 
@@ -345,9 +242,9 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `Invoke`
+- [`Invoke`](EN-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](EN-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `_world.TargetManager.LastTargetInfo.SetEntity`
-- `Error`
+- [`Error`](EN-Runtime-Helpers-7#helper-7643275ba2824145)
 
 Internal implementation code; this is not a standalone script.
 
@@ -391,7 +288,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `No parameters.`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:185`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:211`.
 
 `public string ClientPath`
 
@@ -415,7 +312,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `int[] types, int[] colors, int[] containers, bool recursive`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2735`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2900`.
 
 `public int FindTypes(int[] types, int[] colors, int[] containers, bool recursive)`
 
@@ -423,102 +320,64 @@ Performs the displayed calls and state updates.
 
 **Conditions:**
 
-- `!MatchesFindIdentity(item, wantedTypes, wantedColors, ignoredTypes)
-
-                        || !wantedContainers.Any(container => MatchesFindContainer(item, container, effectiveRange, recursive))`
-- `wantedContainers.Any(IsGroundFindContainer)`
 - `!MatchesFindMobile(mobile, wantedTypes, wantedColors, effectiveRange, ignoredTypes)`
 
 **Calls:**
 
-- `Invoke`
-- `ResetFindResults`
+- [`Invoke`](EN-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](EN-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
+- [`ResetFindResults`](EN-Runtime-Helpers-D#helper-de55ff118ec40d75)
 - `State.IgnoreTypeLists.FilterFor`
-- `BuildFindIdentityMask`
-- `ResolveFindRange`
-- `MatchesFindIdentity`
-- `wantedContainers.Any`
-- `MatchesFindContainer`
-- `RegisterFound`
-- `MatchesFindMobile`
+- [`BuildFindIdentityMask`](EN-Runtime-Helpers-9#helper-96667aa95b5e28a8)
+- [`ResolveFindRange`](EN-Runtime-Helpers-A#helper-aa4f8d1550616c58)
+- [`MatchesFindIdentity`](EN-Runtime-Helpers-B#helper-bb55b71da8d952dc) ([2](EN-Runtime-Helpers-E#helper-e34580175037abcd))
+- [`MatchesFindContainer`](EN-Runtime-Helpers-F#helper-f7bc54d369cf0f6d)
+- [`RegisterFound`](EN-Runtime-Helpers-2#helper-227b0c9a630ec160) ([2](EN-Runtime-Helpers-B#helper-b4cf216551555e4d))
+- [`MatchesFindMobile`](EN-Runtime-Helpers-0#helper-087a9041e28ceb07) ([2](EN-Runtime-Helpers-8#helper-8ebb5cf079577d68))
 
 Internal implementation code; this is not a standalone script.
 
 ```csharp INTERNALIMPLEMENTATION
 public int FindTypes(int[] types, int[] colors, int[] containers, bool recursive)
-
         {
-
             return Invoke(() =>
-
             {
-
                 ResetFindResults();
-
                 IgnoreTypeFilter ignoredTypes = State.IgnoreTypeLists.FilterFor(State.SelectedIgnoreList);
-
                 HashSet<ushort> wantedTypes = BuildFindIdentityMask(types);
-
                 HashSet<ushort> wantedColors = BuildFindIdentityMask(colors);
-
-                int[] wantedContainers = containers == null || containers.Length == 0 ? new[] { -1 } : containers;
-
+                ReadOnlySpan<int> wantedContainers = containers is { Length: > 0 } ? containers : [-1];
                 int effectiveRange = ResolveFindRange(State.FindDistance);
 
-
-
                 foreach (Item item in _world.Items.Values)
-
                 {
-
-                    if (!MatchesFindIdentity(item, wantedTypes, wantedColors, ignoredTypes)
-
-                        || !wantedContainers.Any(container => MatchesFindContainer(item, container, effectiveRange, recursive)))
-
-                    {
-
+                    if (!MatchesFindIdentity(item, wantedTypes, wantedColors, ignoredTypes))
                         continue;
 
-                    }
-
-
-
-                    RegisterFound(item);
-
-                }
-
-
-
-                if (wantedContainers.Any(IsGroundFindContainer))
-
-                {
-
-                    foreach (Mobile mobile in _world.Mobiles.Values)
-
+                    foreach (int container in wantedContainers)
                     {
-
-                        if (!MatchesFindMobile(mobile, wantedTypes, wantedColors, effectiveRange, ignoredTypes))
-
-                        {
-
+                        if (!MatchesFindContainer(item, container, effectiveRange, recursive))
                             continue;
 
-                        }
-
-
-
-                        RegisterFound(mobile);
-
+                        RegisterFound(item);
+                        break;
                     }
-
                 }
 
+                if (wantedContainers.Contains(1))
+                {
+                    foreach (Mobile mobile in _world.Mobiles.Values)
+                    {
+                        if (!MatchesFindMobile(mobile, wantedTypes, wantedColors, effectiveRange, ignoredTypes))
+                        {
+                            continue;
+                        }
 
+                        RegisterFound(mobile);
+                    }
+                }
 
                 return _findItem;
-
             });
-
         }
 ```
 
@@ -530,7 +389,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `No parameters.`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3965`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4231`.
 
 `public int GetAutoSellDelay()`
 
@@ -538,7 +397,7 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `Invoke`
+- [`Invoke`](EN-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](EN-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 
 Internal implementation code; this is not a standalone script.
 
@@ -554,7 +413,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `No parameters.`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3972`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4239`.
 
 `public string[] GetBuffBarInfo()`
 
@@ -562,23 +421,7 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `Invoke`
-- `.BuffIcons.Values
-
-            .Select(buff => string.Join("|",
-
-                (int)buff.Type,
-
-                buff.Graphic,
-
-                buff.Timer == uint.MaxValue ? -1 : Math.Max(0L, buff.Timer - Time.Ticks),
-
-                buff.Text ?? string.Empty))
-
-            .ToArray`
-- `.BuffIcons.Values
-
-            .Select`
+- [`Invoke`](EN-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](EN-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `string.Join`
 - `Math.Max`
 - `Array.Empty<string>`
@@ -586,18 +429,12 @@ Performs the displayed calls and state updates.
 Internal implementation code; this is not a standalone script.
 
 ```csharp INTERNALIMPLEMENTATION
-public string[] GetBuffBarInfo() => Invoke(() => _world.Player?.BuffIcons.Values
-
+public string[] GetBuffBarInfo() => Invoke(() => _world.Player?.BuffIcons?.Values
             .Select(buff => string.Join("|",
-
                 (int)buff.Type,
-
                 buff.Graphic,
-
                 buff.Timer == uint.MaxValue ? -1 : Math.Max(0L, buff.Timer - Time.Ticks),
-
                 buff.Text ?? string.Empty))
-
             .ToArray() ?? Array.Empty<string>());
 ```
 
@@ -609,7 +446,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `int index`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3073`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3257`.
 
 `public string[] GetGumpButtonsDescription(int index)`
 
@@ -617,9 +454,9 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `Invoke`
+- [`Invoke`](EN-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](EN-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `ServerGumpsUnsafe().ElementAtOrDefault`
-- `ServerGumpsUnsafe`
+- [`ServerGumpsUnsafe`](EN-Runtime-Helpers-A#helper-a57b7cbc80e78733)
 - `Array.Empty<string>`
 - `Descendants(gump)
 
@@ -656,7 +493,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `int index`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2191`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2343`.
 
 `public string GetJournalText(int index)`
 
@@ -664,7 +501,7 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `GetJournalEntry`
+- [`GetJournalEntry`](EN-Runtime-Helpers-0#helper-069b2f817f2b56ea)
 
 Internal implementation code; this is not a standalone script.
 
@@ -680,7 +517,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `int x, int y, int map`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3727`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3968`.
 
 `public int GetSurfaceZ(int x, int y, int map)`
 
@@ -693,8 +530,8 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `Invoke`
-- `Error`
+- [`Invoke`](EN-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](EN-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
+- [`Error`](EN-Runtime-Helpers-7#helper-7643275ba2824145)
 - `_world.Map.GetTile`
 
 Internal implementation code; this is not a standalone script.
@@ -737,38 +574,26 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `int group, int tileId`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3844`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4110`.
 
 `public string GetTileDataName(int group, int tileId)`
 
 **Result:** `string`.
 
-**Conditions:**
-
-- `group == 0 && tileId >= 0 && tileId < Client.UO.FileManager.TileData.LandData.Length`
-- `group != 0 && tileId >= 0 && tileId < Client.UO.FileManager.TileData.StaticData.Length`
-
 **Calls:**
 
-- `Invoke`
+- [`Invoke`](EN-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](EN-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 
 Internal implementation code; this is not a standalone script.
 
 ```csharp INTERNALIMPLEMENTATION
 public string GetTileDataName(int group, int tileId) => Invoke(() =>
-
         {
-
-            if (group == 0 && tileId >= 0 && tileId < Client.UO.FileManager.TileData.LandData.Length)
-
-                return Client.UO.FileManager.TileData.LandData[tileId].Name ?? string.Empty;
-
-            if (group != 0 && tileId >= 0 && tileId < Client.UO.FileManager.TileData.StaticData.Length)
-
-                return Client.UO.FileManager.TileData.StaticData[tileId].Name ?? string.Empty;
-
+            if (group == 0 && tileId >= 0 && tileId < Client.UO.FileManager.TileData.LandCount)
+                return Client.UO.FileManager.TileData.GetLand(tileId).Name ?? string.Empty;
+            if (group != 0 && tileId >= 0 && tileId < Client.UO.FileManager.TileData.StaticCount)
+                return Client.UO.FileManager.TileData.GetStatic(tileId).Name ?? string.Empty;
             return string.Empty;
-
         });
 ```
 
@@ -780,7 +605,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `int x, int y, int map, int tileStart, int tileEnd, string uoPath`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3871`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4137`.
 
 `public int[] GetTileXYM(int x, int y, int map, int tileStart, int tileEnd, string uoPath)`
 
@@ -793,8 +618,8 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `Invoke`
-- `Error`
+- [`Invoke`](EN-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](EN-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
+- [`Error`](EN-Runtime-Helpers-7#helper-7643275ba2824145)
 - `Array.Empty<int>`
 - `_world.Map.GetTile`
 - `result.Add`
@@ -850,7 +675,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `No parameters.`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:143`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:169`.
 
 `public int LastStatus`
 
@@ -858,7 +683,7 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `Invoke`
+- [`Invoke`](EN-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](EN-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 
 Internal implementation code; this is not a standalone script.
 
@@ -874,7 +699,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `No parameters.`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:160`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:186`.
 
 `public int Mana`
 
@@ -882,7 +707,7 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `Invoke`
+- [`Invoke`](EN-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](EN-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 
 Internal implementation code; this is not a standalone script.
 
@@ -898,7 +723,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `int delayMs, int quantity, int type, int price, int destination, int x, int y, int z`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1449`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1595`.
 
 `public void MassPriceMove(int delayMs, int quantity, int type, int price, int destination, int x, int y, int z)`
 
@@ -906,7 +731,7 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `Invoke`
+- [`Invoke`](EN-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](EN-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `_manager.CancelVendorPrices`
 - `_manager.MassMover.Configure`
 
@@ -934,7 +759,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `No parameters.`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:162`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:188`.
 
 `public int MaxWeight`
 
@@ -942,7 +767,7 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `Invoke`
+- [`Invoke`](EN-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](EN-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 
 Internal implementation code; this is not a standalone script.
 
@@ -958,7 +783,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `int direction, int speed`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1785`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1957`.
 
 `public void MoveBoat(int direction, int speed)`
 
@@ -966,7 +791,7 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `Invoke`
+- [`Invoke`](EN-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](EN-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `_world.BoatMovingManager.MoveRequest`
 - `Math.Max`
 - `Math.Min`
@@ -987,7 +812,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `string filePath`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2040`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2202`.
 
 `public void OpenIDE(string filePath)`
 
@@ -998,8 +823,8 @@ Performs the displayed calls and state updates.
 - `string.IsNullOrWhiteSpace`
 - `Path.IsPathRooted`
 - `Path.Combine`
-- `Invoke`
-- `BadNewbieScriptEditorGump.Open`
+- [`Invoke`](EN-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](EN-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
+- [`BadNewbieScriptEditorGump.Open`](EN-Runtime-Helpers-B#helper-b8575291c9fbd169)
 
 Internal implementation code; this is not a standalone script.
 
@@ -1027,7 +852,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `int x, int y`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1535`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1681`.
 
 `public void RClick(int x, int y)`
 
@@ -1035,21 +860,16 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `Invoke`
-- `WarpMouse`
-- `MouseButton`
+- [`WarpMouse`](EN-Runtime-Helpers-0#helper-0e0bf4a306794619)
+- [`MouseButton`](EN-Runtime-Helpers-1#helper-1914c007988b35a2)
 
 Internal implementation code; this is not a standalone script.
 
 ```csharp INTERNALIMPLEMENTATION
-public void RClick(int x, int y) => Invoke(() =>
-
+public void RClick(int x, int y) => RunWindowAction(new(DetachedRendererAction.RightClick, x, y), () =>
         {
-
             WarpMouse(x, y);
-
             MouseButton(0x0008, 0x0010);
-
         });
 ```
 
@@ -1061,7 +881,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `int id`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3892`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4158`.
 
 `public void RemoveUserStatic(int id)`
 
@@ -1069,7 +889,7 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `Invoke`
+- [`Invoke`](EN-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](EN-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `_manager.RemoveUserStatic`
 
 Internal implementation code; this is not a standalone script.
@@ -1086,7 +906,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `string command`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4328`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4644`.
 
 `private static GameController RequireGameView(string command)`
 
@@ -1112,7 +932,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `string abilityNameOrId`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2445`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2597`.
 
 `public int ResolveAbility(string abilityNameOrId)`
 
@@ -1120,7 +940,7 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `ResolveClassicUOAbilityId`
+- [`ResolveClassicUOAbilityId`](EN-Runtime-Helpers-B#helper-b083f7323bfa4e89)
 
 Internal implementation code; this is not a standalone script.
 
@@ -1136,7 +956,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `string spellNameOrId`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2397`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:2549`.
 
 `internal static int ResolveClassicUOSpellId(string spellNameOrId)`
 
@@ -1214,7 +1034,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `int value`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4038`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4232`.
 
 `public void SetAutoSellDelay(int value)`
 
@@ -1227,7 +1047,7 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `Invoke`
+- [`Invoke`](EN-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](EN-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `Math.Clamp`
 - `PersistGameplaySettings`
 
@@ -1251,7 +1071,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `int length`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3981`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4248`.
 
 `public void SetJournalLength(int length)`
 
@@ -1259,7 +1079,7 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `Invoke`
+- [`Invoke`](EN-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](EN-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `_manager.SetJournalLength`
 
 Internal implementation code; this is not a standalone script.
@@ -1276,7 +1096,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `No parameters.`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:606`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:632`.
 
 `public int StealthCnt()`
 
@@ -1289,7 +1109,7 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `Invoke`
+- [`Invoke`](EN-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](EN-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `Math.Max`
 - `Math.Abs`
 
@@ -1343,7 +1163,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `No parameters.`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1787`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1959`.
 
 `public void StopBoat()`
 
@@ -1351,7 +1171,7 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `Invoke`
+- [`Invoke`](EN-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](EN-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `_world.BoatMovingManager.MoveRequest`
 
 Internal implementation code; this is not a standalone script.
@@ -1370,7 +1190,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `int x, int y`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:3984`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:4257`.
 
 `public void Track(int x, int y)`
 
@@ -1378,13 +1198,17 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `Invoke`
+- [`Invoke`](EN-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](EN-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
 - `_world.CharacterPanels.SetArrow`
 
 Internal implementation code; this is not a standalone script.
 
 ```csharp INTERNALIMPLEMENTATION
-public void Track(int x, int y) => Invoke(() => _world.CharacterPanels.SetArrow(SessionCharacterPanels.TrackSerial, true, x, y));
+public void Track(int x, int y) => Invoke(() =>
+        {
+            _world.CharacterPanels.SetArrow(SessionCharacterPanels.TrackSerial, true, x, y);
+            _world.UoAssist.DetachedView?.ProjectRendererState(new(DetachedRendererAction.Track, x, y));
+        });
 ```
 
 
@@ -1395,7 +1219,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `int windowIndex`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:652`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:678`.
 
 `public string TradeName(int windowIndex)`
 
@@ -1403,8 +1227,8 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `Invoke`
-- `FindTrade`
+- [`Invoke`](EN-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](EN-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
+- [`FindTrade`](EN-Runtime-Helpers-B#helper-bb9b4edebd52ec71)
 
 Internal implementation code; this is not a standalone script.
 
@@ -1428,7 +1252,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `No parameters.`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1614`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/Managers/ClassicUOInjectionApiBridge.cs:1774`.
 
 `public void UsePrimaryAbility()`
 
@@ -1436,8 +1260,8 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `Invoke`
-- `GameActions.UsePrimaryAbility`
+- [`Invoke`](EN-Runtime-Helpers-C#helper-c5cd94bf01b57ed6) ([2](EN-Runtime-Helpers-F#helper-f9c8d34ef23eef49))
+- [`GameActions.UsePrimaryAbility`](EN-Runtime-Helpers-2#helper-22a8303679c3cd2e)
 
 Internal implementation code; this is not a standalone script.
 
@@ -1509,7 +1333,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `int figureId`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/UI/Gumps/WorldMapGump.cs:95`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/UI/Gumps/WorldMapGump.cs:96`.
 
 `internal static int RemoveBadNewbieMapFigure(int figureId)`
 
@@ -1533,7 +1357,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `World world, IReadOnlyList<string> lines`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/UI/Gumps/BadNewbieTextWindowGump.cs:46`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/UI/Gumps/BadNewbieTextWindowGump.cs:52`.
 
 `internal static BadNewbieTextWindowGump Show(World world, IReadOnlyList<string> lines)`
 
@@ -1545,7 +1369,6 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `UIManager.GetGump<BadNewbieTextWindowGump>`
 - `UIManager.Add`
 - `gump.SetLines`
 - `gump.SetInScreen`
@@ -1556,7 +1379,7 @@ Internal implementation code; this is not a standalone script.
 ```csharp INTERNALIMPLEMENTATION
 internal static BadNewbieTextWindowGump Show(World world, IReadOnlyList<string> lines)
         {
-            BadNewbieTextWindowGump gump = UIManager.GetGump<BadNewbieTextWindowGump>();
+            BadNewbieTextWindowGump gump = Find(world);
             if (gump == null || gump.IsDisposed)
             {
                 gump = new BadNewbieTextWindowGump(world);
@@ -1577,7 +1400,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `Item obj`
 
-**Source:** `Project_Full/src/ClassicUO.Client/Game/World.cs:604`.
+**Source:** `Project_Full/src/ClassicUO.Client/Game/World.cs:723`.
 
 `public void RemoveItemFromContainer(Item obj)`
 
@@ -1592,12 +1415,12 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `SerialHelper.IsMobile`
+- [`SerialHelper.IsMobile`](EN-Runtime-Helpers-6#helper-63ed1fa127b36fd3)
 - `UIManager.GetGump<PaperDollGump>`
 - `.RequestUpdateContents`
-- `SerialHelper.IsItem`
+- [`SerialHelper.IsItem`](EN-Runtime-Helpers-E#helper-e74b2c6236acd8dc)
 - `UIManager.GetGump<ContainerGump>`
-- `Get`
+- [`Get`](EN-Runtime-Helpers-2#helper-2db077d0d3fe1cb0)
 - `container.Remove`
 - `obj.RemoveFromTile`
 
@@ -1675,7 +1498,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `string name, int argumentCount`
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5306`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5440`.
 
 `public int ApiSignatureExists(string name, int argumentCount)`
 
@@ -1684,7 +1507,7 @@ Performs the displayed calls and state updates.
 **Calls:**
 
 - `metadata.NativeSubrutineExists`
-- `NormalizeApiName`
+- [`NormalizeApiName`](EN-Runtime-Helpers-6#helper-64f147eab42c6214)
 
 Internal implementation code; this is not a standalone script.
 
@@ -1702,7 +1525,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `string kind, int serial, int graphic, int x, int y, int z, int hue, int group`
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6439`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6573`.
 
 `private InjectionValue BuildWorldTileRecord(string kind, int serial, int graphic, int x, int y, int z, int hue, int group)`
 
@@ -1710,10 +1533,10 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `bridge.GetTileDataProperties`
+- [`bridge.GetTileDataProperties`](EN-Runtime-Helpers-D#helper-dd27d1460f41acd4)
 - `Array.Empty<int>`
-- `bridge.GetTileFlags`
-- `bridge.GetTileDataName`
+- [`bridge.GetTileFlags`](EN-Runtime-Helpers-E#helper-ee188dc314ab1eb5)
+- [`bridge.GetTileDataName`](EN-Runtime-Helpers-3#helper-3b3a2e4bb1083701)
 
 Internal implementation code; this is not a standalone script.
 
@@ -1755,7 +1578,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `InjectionValue spellName, InjectionValue target`
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5976`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6110`.
 
 `private int CastAtTarget(InjectionValue spellName, InjectionValue target)`
 
@@ -1769,13 +1592,13 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `ConvertSpellName`
-- `SystemMessage`
-- `GetObject`
-- `WaitTargetObject`
-- `bridge.Cast`
-- `Timer`
-- `bridge.CancelTarget`
+- [`ConvertSpellName`](EN-Runtime-Helpers-7#helper-7443d91d56d78e93)
+- [`SystemMessage`](EN-Runtime-Helpers-B#helper-b4d731f729a9cd97)
+- [`GetObject`](EN-Runtime-Helpers-6#helper-6f285ee84aba557a) ([2](EN-Runtime-Helpers-9#helper-93966f714d89546d))
+- [`WaitTargetObject`](EN-Runtime-Helpers-0#helper-07761552562c6d2e) ([2](EN-Runtime-Helpers-2#helper-2ffb92e92dd69aeb) · [3](EN-Runtime-Helpers-7#helper-781ec0078ea6e9dd) · [4](EN-Runtime-Helpers-B#helper-bc82b8d5576134d1))
+- [`bridge.Cast`](EN-Runtime-Helpers-3#helper-3ca1db594292222e)
+- [`Timer`](EN-Runtime-Helpers-D#helper-da88028ce0608a94)
+- [`bridge.CancelTarget`](EN-Runtime-Helpers-9#helper-9022a5fcc749b807)
 
 Internal implementation code; this is not a standalone script.
 
@@ -1843,7 +1666,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `int fromX, int fromY, int fromZ, int toX, int toY, int toZ, int map`
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2101`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2144`.
 
 `private bool CheckPortableLineOfSight(int fromX, int fromY, int fromZ, int toX, int toY, int toZ, int map)`
 
@@ -1864,8 +1687,8 @@ Performs the displayed calls and state updates.
 
 - `Math.Abs`
 - `state.BadLocations.Contains`
-- `bridge.CheckWorldStep`
-- `bridge.CheckLosCell`
+- [`bridge.CheckWorldStep`](EN-Runtime-Helpers-3#helper-3c55a22e7586f433)
+- [`bridge.CheckLosCell`](EN-Runtime-Helpers-2#helper-291d8d111c8c766d)
 
 Internal implementation code; this is not a standalone script.
 
@@ -1967,7 +1790,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `InjectionValue[] values`
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2324`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2391`.
 
 `private int CompactStepQ(InjectionValue[] values)`
 
@@ -1982,14 +1805,14 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `bridge.IsOnline`
-- `NumberConversions.ToInt`
-- `ToBoolean`
+- [`bridge.IsOnline`](EN-Runtime-Helpers-C#helper-c5014b34d35385e7)
+- [`NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4) ([2](EN-Runtime-Helpers-9#helper-9b3e2faa64b683f5))
+- [`ToBoolean`](EN-Runtime-Helpers-D#helper-d641fd02d4c58eac)
 - `Math.Max`
-- `bridge.TryOpenDoorForStep`
-- `bridge.OpenDoor`
-- `bridge.StepQueued`
-- `bridge.StepControlled`
+- [`bridge.TryOpenDoorForStep`](EN-Runtime-Helpers-B#helper-b3fbce0c537d7d22)
+- [`bridge.OpenDoor`](EN-Runtime-Helpers-D#helper-ddf8ee58689cc375)
+- [`bridge.StepQueued`](EN-Runtime-Helpers-0#helper-0dc4740f8b32d2ac)
+- [`bridge.StepControlled`](EN-Runtime-Helpers-A#helper-a52b827070bd7eea)
 
 Internal implementation code; this is not a standalone script.
 
@@ -2055,7 +1878,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `InjectionValue type, InjectionValue color, InjectionValue container`
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5330`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5464`.
 
 `public int Count(InjectionValue type, InjectionValue color, InjectionValue container)`
 
@@ -2063,10 +1886,10 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `Count`
-- `ResolveType`
-- `NumberConversions.ToInt`
-- `ConvertContainer`
+- [`Count`](EN-Runtime-Helpers-3#helper-3a9452d01780895a) ([2](EN-Runtime-Helpers-6#helper-65026387df1d63d1) · [3](EN-Runtime-Helpers-7#helper-73a4608ab82c8f8d) · [4](EN-Runtime-Helpers-8#helper-86286c7d9d442e61))
+- [`ResolveType`](EN-Runtime-Helpers-3#helper-315706dd791672f4) ([2](EN-Runtime-Helpers-B#helper-b7d1434bbe1d3ee1))
+- [`NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4) ([2](EN-Runtime-Helpers-9#helper-9b3e2faa64b683f5))
+- [`ConvertContainer`](EN-Runtime-Helpers-B#helper-b322c83a37aeac47) ([2](EN-Runtime-Helpers-E#helper-e8f71ea40db7e56e))
 
 Internal implementation code; this is not a standalone script.
 
@@ -2084,7 +1907,7 @@ Checks the conditions below and returns the displayed result.
 
 **Parameters:** `index`, `fields`, `figureText`
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1159`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1238`.
 
 `bool TryMapFigureArg(int index, out int[] fields, out string figureText)`
 
@@ -2092,7 +1915,7 @@ Checks the conditions below and returns the displayed result.
 
 **Result:** `false`; `true`.
 
-**Calls:** `Array.Empty<int>`, `Array.Empty<InjectionValue>`, `(value.String ?? string.Empty).Split`, `raw.Select(part => new InjectionValue(part)).ToArray`, `raw.Select`, `NumberConversions.TryStr2Int`, `NumberConversions.ToInt`, `parts[10].ToString`.
+**Calls:** `Array.Empty<int>`, `Array.Empty<InjectionValue>`, `(value.String ?? string.Empty).Split`, `raw.Select(part => new InjectionValue(part)).ToArray`, `raw.Select`, [`NumberConversions.TryStr2Int`](EN-Runtime-Helpers-F#helper-f7c6a60c5d22cc91), [`NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4) ([2](EN-Runtime-Helpers-9#helper-9b3e2faa64b683f5)), `parts[10].ToString`.
 
 **Conditions:** `index >= arguments.Length`; `value.Kind == InjectionValueKind.Array`; `value.Kind == InjectionValueKind.String`; `parts.Length < 9`.
 
@@ -2102,7 +1925,7 @@ Checks the conditions below and returns the displayed result.
 - [`InjectionScript.Runtime.NumberConversions.TryStr2Int`](EN-Runtime-Helpers-F#helper-f7c6a60c5d22cc91): `NumberConversions.TryStr2Int(parts[9].String, out fields[9])`.
 - [`InjectionScript.Runtime.NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4): `NumberConversions.ToInt(parts[9])`.
 - [`InjectionScript.Runtime.InjectionValue.ToString`](EN-Runtime-Helpers-6#helper-62aab63838058ca3): `parts[10].ToString()`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](EN-Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](EN-Runtime-Helpers-4#helper-420b99a36e4f00e2): [`bridge.WorldNumber`](EN-Runtime-Helpers-4#helper-420b99a36e4f00e2).
 
 Internal implementation code; this is not a standalone script.
 
@@ -2152,7 +1975,7 @@ This branch handles only the specified command name.
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1538`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1616`.
 
 **Result:** `new InjectionValue(CalculateDirection(Arg(0), Arg(1), Arg(2), Arg(3)))`.
 
@@ -2176,7 +1999,7 @@ This branch handles only the specified command name.
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1818`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1899`.
 
 **Result:** `new InjectionValue(CheckPortableLineOfSight(Arg(0), Arg(1), Arg(2), Arg(3), Arg(4), Arg(5), Arg(6)) ? 1 : 0)`.
 
@@ -2203,7 +2026,7 @@ This branch handles only the specified command name.
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1646`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1724`.
 
 **Result:** `new InjectionValue(bridge.ClientTargetResponse().Select(value => new InjectionValue(value)).ToArray())`.
 
@@ -2225,7 +2048,7 @@ This branch handles only the specified command name.
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1609`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1687`.
 
 **Result:** `InjectionValue.Unit`.
 
@@ -2254,12 +2077,12 @@ This branch handles only the specified command name.
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1492`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1570`.
 
 **Result:** `new InjectionValue(bridge.Dexterity)`.
 
 **Calls:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Dexterity`](EN-Runtime-Helpers-F#helper-f76f5f03e7989549): `bridge.Dexterity`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Dexterity`](EN-Runtime-Helpers-F#helper-f76f5f03e7989549): [`bridge.Dexterity`](EN-Runtime-Helpers-F#helper-f76f5f03e7989549).
 
 Internal implementation code; this is not a standalone script.
 
@@ -2274,7 +2097,7 @@ This branch handles only the specified command name.
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1616`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1694`.
 
 **Result:** `new InjectionValue(bridge.DragItem(Arg(0), Arg(1)))`.
 
@@ -2296,7 +2119,7 @@ This branch handles only the specified command name.
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1617`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1695`.
 
 **Result:** `new InjectionValue(bridge.DropDraggedItem(Arg(0), Arg(1), Arg(2), Arg(3)))`.
 
@@ -2320,7 +2143,7 @@ This branch handles only the specified command name.
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1389`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1465`.
 
 **Result:** `new InjectionValue(bridge.GetFoundItems().Select(serial => new InjectionValue(serial)).ToArray())`.
 
@@ -2342,7 +2165,7 @@ This branch handles only the specified command name.
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1598`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1676`.
 
 **Result:** `new InjectionValue(bridge.GetGumpCount())`.
 
@@ -2362,7 +2185,7 @@ This branch handles only the specified command name.
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1449`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1525`.
 
 **Result:** `new InjectionValue(value)).ToArray())`.
 
@@ -2389,7 +2212,7 @@ This branch handles only the specified command name.
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1337`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1413`.
 
 **Result:** `new InjectionValue(state.RunMountTimer)`.
 
@@ -2406,14 +2229,14 @@ This branch handles only the specified command name.
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1509`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1587`.
 
 **Result:** `new InjectionValue(bridge.GetTitle(Arg(0, bridge.Self)))`.
 
 **Calls:**
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetTitle`](EN-Runtime-Helpers-D#helper-d7cc9f79cfb25bbc): `bridge.GetTitle(Arg(0, bridge.Self))`.
 - [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0, bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): [`bridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541).
 
 Internal implementation code; this is not a standalone script.
 
@@ -2428,7 +2251,7 @@ This branch handles only the specified command name.
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1391`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1467`.
 
 **Result:** `new InjectionValue(bridge.GetWorldItems().Select(serial => new InjectionValue(serial)).ToArray())`.
 
@@ -2450,7 +2273,7 @@ This branch handles only the specified command name.
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1274`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1350`.
 
 **Result:** `new InjectionValue(InJournalBetweenTimes(Text(0), Arg(1), Arg(2), Arg(3)))`; `new InjectionValue(InJournalBetweenTimes(Text(0), Arg(1), Arg(2)))`; `new InjectionValue(InJournalBetweenTimes(Text(0), Arg(1)))`.
 
@@ -2488,7 +2311,7 @@ This branch handles only the specified command name.
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1700`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1776`.
 
 **Result:** `new InjectionValue(bridge.InParty())`.
 
@@ -2508,7 +2331,7 @@ This branch handles only the specified command name.
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1513`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1591`.
 
 **Result:** `new InjectionValue(bridge.IsHouse(Arg(0)))`.
 
@@ -2529,7 +2352,7 @@ This branch handles only the specified command name.
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2033`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2122`.
 
 **Result:** `new InjectionValue(GetJournalText(Arg(0)))`.
 
@@ -2550,12 +2373,12 @@ This branch handles only the specified command name.
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1493`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1571`.
 
 **Result:** `new InjectionValue(bridge.MaxMana)`.
 
 **Calls:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MaxMana`](EN-Runtime-Helpers-7#helper-761d2d1a6c5d63f8): `bridge.MaxMana`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.MaxMana`](EN-Runtime-Helpers-7#helper-761d2d1a6c5d63f8): [`bridge.MaxMana`](EN-Runtime-Helpers-7#helper-761d2d1a6c5d63f8).
 
 Internal implementation code; this is not a standalone script.
 
@@ -2570,7 +2393,7 @@ This branch handles only the specified command name.
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1904`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1991`.
 
 **Calls:**
 - [`InjectionScript.Runtime.InjectionApiUO.ExecuteClientApiCompatibility::Arg`](EN-Runtime-Helpers-A#helper-ac7f8959d4405cc4): `Arg(0)`.
@@ -2592,7 +2415,7 @@ This branch handles only the specified command name.
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1731`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1812`.
 
 **Result:** `new InjectionValue(removed)`.
 
@@ -2625,7 +2448,7 @@ This branch handles only the specified command name.
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1629`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1707`.
 
 **Result:** `new InjectionValue(ChangeEquipmentItems(ArrayArg(0), false))`.
 
@@ -2648,7 +2471,7 @@ This branch handles only the specified command name.
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2934`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3086`.
 
 **Conditions:** `arguments.Length == 0 && bridge.RequestInteractiveTileInfoTarget() != 0`.
 
@@ -2660,8 +2483,8 @@ This branch handles only the specified command name.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetX`](EN-Runtime-Helpers-0#helper-0bb775bdf7647217): `bridge.GetX(bridge.Self)`.
 - [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](EN-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(1)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetY`](EN-Runtime-Helpers-F#helper-fdb81d8563a74fac): `bridge.GetY(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](EN-Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): [`bridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541).
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](EN-Runtime-Helpers-4#helper-420b99a36e4f00e2): [`bridge.WorldNumber`](EN-Runtime-Helpers-4#helper-420b99a36e4f00e2).
 
 Internal implementation code; this is not a standalone script.
 
@@ -2690,7 +2513,7 @@ This branch handles only the specified command name.
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3022`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3174`.
 
 **Calls:**
 - [`InjectionScript.Runtime.InjectionApiUO.Unequip`](EN-Runtime-Helpers-A#helper-a5cd17d603d3b216): `Unequip("Ear")`.
@@ -2708,7 +2531,7 @@ This branch handles only the specified command name.
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2977`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3129`.
 
 **Calls:**
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.SaveHotkeys`](EN-Runtime-Helpers-A#helper-a3639fbb024ad35f): `bridge.SaveHotkeys()`.
@@ -2726,7 +2549,7 @@ This branch handles only the specified command name.
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3032`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3184`.
 
 Internal implementation code; this is not a standalone script.
 
@@ -2747,7 +2570,7 @@ This branch handles only the specified command name.
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3055`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3207`.
 
 **Calls:**
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.PlaySound`](EN-Runtime-Helpers-A#helper-abbca7b8e344f051): `bridge.PlaySound(Arg(0))`.
@@ -2766,7 +2589,7 @@ This branch handles only the specified command name.
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:2905`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3053`.
 
 **Conditions:** `arguments.Length >= 2`.
 
@@ -2776,7 +2599,7 @@ This branch handles only the specified command name.
 - [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Text`](EN-Runtime-Helpers-D#helper-d6dec8cab8ecb4b7): `Text(1)`.
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.UseObject`](EN-Runtime-Helpers-7#helper-712e0fa86f80746d): `bridge.UseObject(Arg(0, bridge.LastTarget))`.
 - [`InjectionScript.Runtime.InjectionApiUO.ExecuteLegacyManualAlias::Arg`](EN-Runtime-Helpers-F#helper-ffaf14642f854e72): `Arg(0, bridge.LastTarget)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](EN-Runtime-Helpers-6#helper-66c382322d6c1cea): `bridge.LastTarget`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.LastTarget`](EN-Runtime-Helpers-6#helper-66c382322d6c1cea): [`bridge.LastTarget`](EN-Runtime-Helpers-6#helper-66c382322d6c1cea).
 
 Internal implementation code; this is not a standalone script.
 
@@ -2797,7 +2620,7 @@ Returns the value of the expression below.
 
 **Parameters:** `stateFilter`, `rangeFilter`, `verticalFilter`, `directionOrKind`
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3663`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3879`.
 
 `public int FindMobile(InjectionValue stateFilter, InjectionValue rangeFilter, InjectionValue verticalFilter,
 
@@ -2807,7 +2630,7 @@ Returns the value of the expression below.
 
 **Result:** `FindMobile(stateFilter, rangeFilter, verticalFilter, directionOrKind, new InjectionValue("all"))`.
 
-**Calls:** `FindMobile`.
+**Calls:** [`FindMobile`](EN-Runtime-Helpers-3#helper-37310f1df27789e1) ([2](EN-Runtime-Helpers-5#helper-54ae6763c6d5807d) · [3](EN-Runtime-Helpers-8#helper-82c664293d06153a) · [4](EN-Runtime-Helpers-A#helper-ab6c551967ac809e) · [5](EN-Runtime-Helpers-C#helper-c40cf04bc1df54c0) · [6](EN-Runtime-Helpers-D#helper-d9141fe30e2b7e6a)).
 
 **Calls:**
 - [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](EN-Runtime-Helpers-5#helper-54ae6763c6d5807d): `FindMobile(stateFilter, rangeFilter, verticalFilter, directionOrKind, new InjectionValue("all"))`.
@@ -2829,7 +2652,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `int type, int color, int containerId`
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4721`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4818`.
 
 `public string FindType(int type, int color, int containerId)`
 
@@ -2837,7 +2660,7 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `FindType`
+- [`FindType`](EN-Runtime-Helpers-0#helper-0bcf4904598b7439) ([2](EN-Runtime-Helpers-2#helper-2ab81841a345092b) · [3](EN-Runtime-Helpers-3#helper-380ec0ced0eb342f) · [4](EN-Runtime-Helpers-4#helper-4c39f6d71e8788ef) · [5](EN-Runtime-Helpers-5#helper-5bf18893f49e3e3e) · [6](EN-Runtime-Helpers-7#helper-7de8216d2a645787) · [7](EN-Runtime-Helpers-8#helper-8060738c230a8785) · [8](EN-Runtime-Helpers-8#helper-8df9db3f1df05390))
 
 Internal implementation code; this is not a standalone script.
 
@@ -2855,7 +2678,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `InjectionValue id`
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3898`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3996`.
 
 `public int GetFlags(InjectionValue id)`
 
@@ -2863,8 +2686,8 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `bridge.GetFlags`
-- `GetObject`
+- [`bridge.GetFlags`](EN-Runtime-Helpers-6#helper-6bd5b8fe6baef9ce)
+- [`GetObject`](EN-Runtime-Helpers-6#helper-6f285ee84aba557a) ([2](EN-Runtime-Helpers-9#helper-93966f714d89546d))
 
 Internal implementation code; this is not a standalone script.
 
@@ -2880,7 +2703,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `int id`
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3734`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3832`.
 
 `public string GetGraphics(int id)`
 
@@ -2888,7 +2711,7 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `bridge.GetGraphics`
+- [`bridge.GetGraphics`](EN-Runtime-Helpers-2#helper-25bd7917ecaf6417)
 
 Internal implementation code; this is not a standalone script.
 
@@ -2904,7 +2727,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `InjectionValue x, InjectionValue y, InjectionValue map`
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6291`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6425`.
 
 `public InjectionValue GetLandscapeTile(InjectionValue x, InjectionValue y, InjectionValue map)`
 
@@ -2912,9 +2735,9 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `ToArray`
-- `bridge.GetLandscapeTile`
-- `NumberConversions.ToInt`
+- [`ToArray`](EN-Runtime-Helpers-C#helper-c195d1df47f93812)
+- [`bridge.GetLandscapeTile`](EN-Runtime-Helpers-C#helper-cf7e778e683274b1)
+- [`NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4) ([2](EN-Runtime-Helpers-9#helper-9b3e2faa64b683f5))
 
 Internal implementation code; this is not a standalone script.
 
@@ -2932,7 +2755,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `string id`
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3717`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3815`.
 
 `public int GetNotoriety(string id)`
 
@@ -2940,8 +2763,8 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `GetNotoriety`
-- `GetObject`
+- [`GetNotoriety`](EN-Runtime-Helpers-2#helper-233922806957f2b4) ([2](EN-Runtime-Helpers-3#helper-3d1ad995edb94a90))
+- [`GetObject`](EN-Runtime-Helpers-6#helper-6f285ee84aba557a) ([2](EN-Runtime-Helpers-9#helper-93966f714d89546d))
 
 Internal implementation code; this is not a standalone script.
 
@@ -2957,7 +2780,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `No parameters.`
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3862`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3960`.
 
 `public int GetPing()`
 
@@ -2965,7 +2788,7 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `bridge.GetPing`
+- [`bridge.GetPing`](EN-Runtime-Helpers-7#helper-7899f3921eaa1062) ([2](EN-Runtime-Helpers-F#helper-fb7713c0209f6d32))
 
 Internal implementation code; this is not a standalone script.
 
@@ -2981,7 +2804,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `No parameters.`
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6456`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6590`.
 
 `public InjectionValue GetShopList()`
 
@@ -2991,7 +2814,7 @@ Performs the displayed calls and state updates.
 
 - `(bridge.GetShopList() ?? Array.Empty<string>()).Select(item => new InjectionValue(item)).ToArray`
 - `(bridge.GetShopList() ?? Array.Empty<string>()).Select`
-- `bridge.GetShopList`
+- [`bridge.GetShopList`](EN-Runtime-Helpers-B#helper-b861abcc841afd40)
 - `Array.Empty<string>`
 
 Internal implementation code; this is not a standalone script.
@@ -3010,7 +2833,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `No parameters.`
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3677`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3775`.
 
 `public int GetX()`
 
@@ -3018,7 +2841,7 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `GetX`
+- [`GetX`](EN-Runtime-Helpers-2#helper-27cc446e7a443f4f) ([2](EN-Runtime-Helpers-3#helper-387ce7e60dc28bc5) · [3](EN-Runtime-Helpers-D#helper-d2824ca78fc824ed))
 
 Internal implementation code; this is not a standalone script.
 
@@ -3034,7 +2857,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `InjectionValue x, InjectionValue y`
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3435`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3530`.
 
 `public int IsMineTile(InjectionValue x, InjectionValue y)`
 
@@ -3042,8 +2865,8 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `bridge.IsMineTile`
-- `NumberConversions.ToInt`
+- [`bridge.IsMineTile`](EN-Runtime-Helpers-5#helper-51970045b9265b56)
+- [`NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4) ([2](EN-Runtime-Helpers-9#helper-9b3e2faa64b683f5))
 
 Internal implementation code; this is not a standalone script.
 
@@ -3059,7 +2882,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `No parameters.`
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3889`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3987`.
 
 `public int IsMoving()`
 
@@ -3067,7 +2890,7 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `bridge.IsMoving`
+- [`bridge.IsMoving`](EN-Runtime-Helpers-F#helper-f441b7694ce5c2a7)
 
 Internal implementation code; this is not a standalone script.
 
@@ -3083,7 +2906,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `No parameters.`
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3645`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3743`.
 
 `public void MoveOn()`
 
@@ -3091,7 +2914,7 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `bridge.EnableMove`
+- [`bridge.EnableMove`](EN-Runtime-Helpers-4#helper-4522f6fec946a11c)
 
 Internal implementation code; this is not a standalone script.
 
@@ -3107,7 +2930,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `string handler`
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6178`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6312`.
 
 `private static string NormalizeLegacyEventHandler(string handler)`
 
@@ -3156,7 +2979,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `InjectionValue type`
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4056`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4154`.
 
 `private int ResolveType(InjectionValue type)`
 
@@ -3169,7 +2992,7 @@ Performs the displayed calls and state updates.
 **Calls:**
 
 - `state.Types.TryGet`
-- `NumberConversions.ToInt`
+- [`NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4) ([2](EN-Runtime-Helpers-9#helper-9b3e2faa64b683f5))
 
 Internal implementation code; this is not a standalone script.
 
@@ -3195,7 +3018,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `int result, string pattern, bool ignoreCase`
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5596`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5730`.
 
 `private void SelectJournalSearchResult(int result, string pattern, bool ignoreCase)`
 
@@ -3207,10 +3030,10 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `SelectJournalEntry`
+- [`SelectJournalEntry`](EN-Runtime-Helpers-F#helper-f235666fb4823fd4)
 - `reader.ReadJournalSearchResult`
-- `ReadJournalSnapshot`
-- `FindJournalPatternId`
+- [`ReadJournalSnapshot`](EN-Runtime-Helpers-F#helper-f57873b3e2886c31)
+- [`FindJournalPatternId`](EN-Runtime-Helpers-F#helper-f79bf12bbaa43b6e)
 
 Internal implementation code; this is not a standalone script.
 
@@ -3238,7 +3061,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `InjectionValue serial, InjectionValue gumpId, InjectionValue triggerId, InjectionValue timeout`
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3353`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3448`.
 
 `public int SendGumpSelect(InjectionValue serial, InjectionValue gumpId, InjectionValue triggerId, InjectionValue timeout)`
 
@@ -3246,8 +3069,8 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `bridge.SendGumpSelect`
-- `NumberConversions.ToInt`
+- [`bridge.SendGumpSelect`](EN-Runtime-Helpers-1#helper-1e8f154c5b817182) ([2](EN-Runtime-Helpers-7#helper-7f6262f238ee69ed) · [3](EN-Runtime-Helpers-8#helper-8489c61cbb8d66e4) · [4](EN-Runtime-Helpers-9#helper-9cd4f4dd5e0d5de4))
+- [`NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4) ([2](EN-Runtime-Helpers-9#helper-9b3e2faa64b683f5))
 - `Math.Max`
 
 Internal implementation code; this is not a standalone script.
@@ -3280,11 +3103,11 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `ReadClassName`
+- [`ReadClassName`](EN-Runtime-Helpers-F#helper-f745a2499208f808)
 - `required.Array.Any`
 - `required.Array.Select(v => ReadEquipmentGroup(v, false)).ToArray`
 - `required.Array.Select`
-- `ReadEquipmentGroup`
+- [`ReadEquipmentGroup`](EN-Runtime-Helpers-E#helper-e006074de6c0411e)
 - `groups.Any`
 - `group.All`
 
@@ -3316,7 +3139,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `name`, `equipSet`, `supportedLayers`, `successMessage`
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5633`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5885`.
 
 `private void SetEquip(string name, RuntimeDictionary<EquipSet> equipSet, int[] supportedLayers,
 
@@ -3324,7 +3147,7 @@ Performs the displayed calls and state updates.
 
 **Result:** `void`.
 
-**Calls:** `equipSet.Set`, `GetEquips`, `SystemMessage`.
+**Calls:** `equipSet.Set`, [`GetEquips`](EN-Runtime-Helpers-9#helper-9cc85319d5610697), [`SystemMessage`](EN-Runtime-Helpers-B#helper-b4d731f729a9cd97).
 
 **Calls:**
 - [`InjectionScript.Runtime.State.RuntimeDictionary.Set`](EN-Runtime-Helpers-7#helper-7a1287893d4f497e): `equipSet.Set(name, new EquipSet(GetEquips(supportedLayers)))`.
@@ -3356,7 +3179,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `int id`
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4479`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4576`.
 
 `public void SetReceivingContainer(int id)`
 
@@ -3368,8 +3191,8 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `bridge.UnsetReceivingContainer`
-- `bridge.SetReceivingContainer`
+- [`bridge.UnsetReceivingContainer`](EN-Runtime-Helpers-7#helper-77f7bed12f84aed1)
+- [`bridge.SetReceivingContainer`](EN-Runtime-Helpers-D#helper-dea455047ce3c896)
 
 Internal implementation code; this is not a standalone script.
 
@@ -3397,7 +3220,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `InjectionValue windowIndex`
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3422`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3517`.
 
 `public int TradeCheck(InjectionValue windowIndex)`
 
@@ -3405,8 +3228,8 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `bridge.TradeCheck`
-- `NumberConversions.ToInt`
+- [`bridge.TradeCheck`](EN-Runtime-Helpers-F#helper-fb1485e00b69450c)
+- [`NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4) ([2](EN-Runtime-Helpers-9#helper-9b3e2faa64b683f5))
 
 Internal implementation code; this is not a standalone script.
 
@@ -3424,7 +3247,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `InjectionValue windowIndex`
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3419`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:3514`.
 
 `public string TradeContainer(InjectionValue windowIndex)`
 
@@ -3432,9 +3255,9 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `NumberConversions.ToHex`
-- `bridge.TradeContainer`
-- `NumberConversions.ToInt`
+- [`NumberConversions.ToHex`](EN-Runtime-Helpers-6#helper-622a4c7af2221548) ([2](EN-Runtime-Helpers-C#helper-ca6d04a4be1afbf0))
+- [`bridge.TradeContainer`](EN-Runtime-Helpers-2#helper-278d1f2efa1df76b)
+- [`NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4) ([2](EN-Runtime-Helpers-9#helper-9b3e2faa64b683f5))
 
 Internal implementation code; this is not a standalone script.
 
@@ -3450,7 +3273,7 @@ Performs the displayed calls and state updates.
 
 **Parameters:** `string skillName`
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:5871`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:6005`.
 
 `public int UseSkill(string skillName)`
 
@@ -3458,7 +3281,7 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `UseSkillCore`
+- [`UseSkillCore`](EN-Runtime-Helpers-F#helper-fdd3c128357cc5f2)
 
 Internal implementation code; this is not a standalone script.
 
@@ -3480,13 +3303,13 @@ The call executes the stored handler delegate. The registration method creates t
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1056`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1135`.
 
 **Result:** `bridge.GetDir(bridge.Self)`.
 
 **Calls:**
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetDir`](EN-Runtime-Helpers-B#helper-b88c5366091aa999): `bridge.GetDir(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): [`bridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541).
 
 Internal implementation code; this is not a standalone script.
 
@@ -3501,13 +3324,13 @@ The call executes the stored handler delegate. The registration method creates t
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4697`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4912`.
 
 `values`
 
 **Result:** `values`.
 
-**Calls:** `FindFilteredMobileSerial`, `CombineMask`, `NumberConversions.ToInt`, `bridge.GetFindVertical`.
+**Calls:** [`FindFilteredMobileSerial`](EN-Runtime-Helpers-1#helper-10f9deb95a1e9e5b), [`CombineMask`](EN-Runtime-Helpers-5#helper-50412d5dfdef672e), [`NumberConversions.ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4) ([2](EN-Runtime-Helpers-9#helper-9b3e2faa64b683f5)), [`bridge.GetFindVertical`](EN-Runtime-Helpers-4#helper-47e84a41a8f0c276).
 
 **Calls:**
 - [`InjectionScript.Runtime.InjectionApiUO.FindFilteredMobileSerial`](EN-Runtime-Helpers-1#helper-10f9deb95a1e9e5b): `FindFilteredMobileSerial(-1, CombineMask(values, 1), NumberConversions.ToInt(values[0]), true, bridge.GetFindVertical(), -1, false)`.
@@ -3530,13 +3353,13 @@ The call executes the stored handler delegate. The registration method creates t
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:374`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:379`.
 
 `values`
 
 **Result:** `values`.
 
-**Calls:** `FindMobile`.
+**Calls:** [`FindMobile`](EN-Runtime-Helpers-3#helper-37310f1df27789e1) ([2](EN-Runtime-Helpers-5#helper-54ae6763c6d5807d) · [3](EN-Runtime-Helpers-8#helper-82c664293d06153a) · [4](EN-Runtime-Helpers-A#helper-ab6c551967ac809e) · [5](EN-Runtime-Helpers-C#helper-c40cf04bc1df54c0) · [6](EN-Runtime-Helpers-D#helper-d9141fe30e2b7e6a)).
 
 **Calls:**
 - [`InjectionScript.Runtime.InjectionApiUO.FindMobile`](EN-Runtime-Helpers-5#helper-54ae6763c6d5807d): `FindMobile(values[0], values[1], values[2], values[3], values[4])`.
@@ -3556,7 +3379,7 @@ The call executes the stored handler delegate. The registration method creates t
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4640`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:4855`.
 
 `values`
 
@@ -3564,7 +3387,7 @@ The call executes the stored handler delegate. The registration method creates t
 
 **Result:** `new InjectionValue(CompactFindNotoriety(values))`.
 
-**Calls:** `CompactFindNotoriety`.
+**Calls:** [`CompactFindNotoriety`](EN-Runtime-Helpers-F#helper-fd1bfe16034773e2).
 
 **Calls:**
 - [`InjectionScript.Runtime.InjectionApiUO.CompactFindNotoriety`](EN-Runtime-Helpers-F#helper-fd1bfe16034773e2): `CompactFindNotoriety(values)`.
@@ -3582,12 +3405,12 @@ The call executes the stored handler delegate. The registration method creates t
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1044`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1123`.
 
 **Result:** `bridge.ColdResistance`.
 
 **Calls:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ColdResistance`](EN-Runtime-Helpers-7#helper-7be00ad6a37ef491): `bridge.ColdResistance`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.ColdResistance`](EN-Runtime-Helpers-7#helper-7be00ad6a37ef491): [`bridge.ColdResistance`](EN-Runtime-Helpers-7#helper-7be00ad6a37ef491).
 
 Internal implementation code; this is not a standalone script.
 
@@ -3607,7 +3430,7 @@ The call executes the stored handler delegate. The registration method creates t
 **Result:** `bridge.Intelligence`.
 
 **Calls:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Intelligence`](EN-Runtime-Helpers-0#helper-0a24187e0c144474): `bridge.Intelligence`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Intelligence`](EN-Runtime-Helpers-0#helper-0a24187e0c144474): [`bridge.Intelligence`](EN-Runtime-Helpers-0#helper-0a24187e0c144474).
 
 Internal implementation code; this is not a standalone script.
 
@@ -3622,7 +3445,7 @@ The call executes the stored handler delegate. The registration method creates t
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1063`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1142`.
 
 `serial`
 
@@ -3630,7 +3453,7 @@ The call executes the stored handler delegate. The registration method creates t
 
 **Result:** `bridge.GetLocked(serial)`.
 
-**Calls:** `bridge.GetLocked`.
+**Calls:** [`bridge.GetLocked`](EN-Runtime-Helpers-7#helper-7a1aaaf8940159a3).
 
 **Calls:**
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetLocked`](EN-Runtime-Helpers-7#helper-7a1aaaf8940159a3): `bridge.GetLocked(serial)`.
@@ -3648,7 +3471,7 @@ The call executes the stored handler delegate. The registration method creates t
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:907`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:966`.
 
 `values`
 
@@ -3656,7 +3479,7 @@ The call executes the stored handler delegate. The registration method creates t
 
 **Result:** `CompactGetPathArray3D(values)`.
 
-**Calls:** `CompactGetPathArray3D`.
+**Calls:** [`CompactGetPathArray3D`](EN-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3).
 
 **Calls:**
 - [`InjectionScript.Runtime.InjectionApiUO.CompactGetPathArray3D`](EN-Runtime-Helpers-F#helper-f5c9f31e1c9de2e3): `CompactGetPathArray3D(values)`.
@@ -3674,12 +3497,12 @@ The call executes the stored handler delegate. The registration method creates t
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1052`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1131`.
 
 **Result:** `bridge.WorldNumber`.
 
 **Calls:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](EN-Runtime-Helpers-4#helper-420b99a36e4f00e2): `bridge.WorldNumber`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.WorldNumber`](EN-Runtime-Helpers-4#helper-420b99a36e4f00e2): [`bridge.WorldNumber`](EN-Runtime-Helpers-4#helper-420b99a36e4f00e2).
 
 Internal implementation code; this is not a standalone script.
 
@@ -3694,13 +3517,13 @@ The call executes the stored handler delegate. The registration method creates t
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1070`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1149`.
 
 **Result:** `bridge.GetName(bridge.Self)`.
 
 **Calls:**
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetName`](EN-Runtime-Helpers-8#helper-85a5bc26826c730b): `bridge.GetName(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): [`bridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541).
 
 Internal implementation code; this is not a standalone script.
 
@@ -3715,13 +3538,13 @@ The call executes the stored handler delegate. The registration method creates t
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1057`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1136`.
 
 **Result:** `bridge.GetNotoriety(bridge.Self)`.
 
 **Calls:**
 - [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.GetNotoriety`](EN-Runtime-Helpers-2#helper-21db4f1b9aa0cfa5): `bridge.GetNotoriety(bridge.Self)`.
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): [`bridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541).
 
 Internal implementation code; this is not a standalone script.
 
@@ -3744,7 +3567,7 @@ The call executes the stored handler delegate. The registration method creates t
 
 **Result:** `new InjectionValue(SetClassMask(args))`.
 
-**Calls:** `SetClassMask`.
+**Calls:** [`SetClassMask`](EN-Runtime-Helpers-3#helper-3d406969f53fec95).
 
 **Calls:**
 - [`InjectionScript.Runtime.InjectionApiUO.SetClassMask`](EN-Runtime-Helpers-3#helper-3d406969f53fec95): `SetClassMask(args)`.
@@ -3762,7 +3585,7 @@ Returns the value of the expression below.
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1013`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1092`.
 
 `value`
 
@@ -3770,7 +3593,7 @@ Returns the value of the expression below.
 
 **Result:** `getter(GetObject(value))`.
 
-**Calls:** `getter`, `GetObject`.
+**Calls:** `getter`, [`GetObject`](EN-Runtime-Helpers-6#helper-6f285ee84aba557a) ([2](EN-Runtime-Helpers-9#helper-93966f714d89546d)).
 
 **Calls:**
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](EN-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
@@ -3788,12 +3611,12 @@ Returns the value of the expression below.
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1007`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1086`.
 
 **Result:** `getter(bridge.Self)`.
 
 **Calls:**
-- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): `bridge.Self`.
+- [`ClassicUO.Game.Managers.ClassicUOInjectionApiBridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541): [`bridge.Self`](EN-Runtime-Helpers-F#helper-f02aef613d7d9541).
 
 Internal implementation code; this is not a standalone script.
 
@@ -3808,7 +3631,7 @@ Returns the value of the expression below.
 
 **Parameters:** No parameters.
 
-**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1013`.
+**Source:** `Project_Full/external/InjectionScript/src/InjectionScript/Runtime/InjectionApiUO.cs:1092`.
 
 `value`
 
@@ -3816,7 +3639,7 @@ Returns the value of the expression below.
 
 **Result:** `getter(GetObject(value))`.
 
-**Calls:** `getter`, `GetObject`.
+**Calls:** `getter`, [`GetObject`](EN-Runtime-Helpers-6#helper-6f285ee84aba557a) ([2](EN-Runtime-Helpers-9#helper-93966f714d89546d)).
 
 **Calls:**
 - [`InjectionScript.Runtime.InjectionApiUO.GetObject`](EN-Runtime-Helpers-9#helper-93966f714d89546d): `GetObject(value)`.
@@ -3842,7 +3665,7 @@ Performs the displayed calls and state updates.
 
 **Calls:**
 
-- `ToInt`
+- [`ToInt`](EN-Runtime-Helpers-3#helper-340ac0ae7b240ab4) ([2](EN-Runtime-Helpers-9#helper-9b3e2faa64b683f5))
 
 Internal implementation code; this is not a standalone script.
 
@@ -3894,7 +3717,7 @@ Performs the displayed calls and state updates.
 - `(name ?? string.Empty).Trim`
 - `key.Any`
 - `key.Contains`
-- `NumberConversions.TryStr2Int`
+- [`NumberConversions.TryStr2Int`](EN-Runtime-Helpers-F#helper-f7c6a60c5d22cc91)
 - `key.Equals`
 
 Internal implementation code; this is not a standalone script.
@@ -3927,7 +3750,7 @@ Performs the displayed calls and state updates.
 **Calls:**
 
 - `ArgumentException.ThrowIfNullOrWhiteSpace`
-- `Snapshot`
+- [`Snapshot`](EN-Runtime-Helpers-A#helper-a3b47afdacf8e42b)
 - `values.TryGetValue`
 
 Internal implementation code; this is not a standalone script.

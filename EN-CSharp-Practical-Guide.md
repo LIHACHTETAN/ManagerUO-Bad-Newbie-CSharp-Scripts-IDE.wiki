@@ -6,13 +6,13 @@
 
 Choose a construct according to the shape of the data and how long the operation lasts. Run each example separately as a .NET 10 .cs file. Use the active session API when working with game actions in a .csx script.
 
-- [Read a number](#validated-input)
-- [Pick an action from state](#state-pattern)
-- [Sets and dictionaries](#state-collections)
-- [Take a LINQ snapshot](#query-snapshot)
-- [Wait with cancellation](#async-cancellation)
-- [Manage stream ownership](#resource-ownership)
-- [Records and JSON](#structured-data)
+- [Read a number](EN-CSharp-Practical-Guide#validated-input)
+- [Pick an action from state](EN-CSharp-Practical-Guide#state-pattern)
+- [Sets and dictionaries](EN-CSharp-Practical-Guide#state-collections)
+- [Take a LINQ snapshot](EN-CSharp-Practical-Guide#query-snapshot)
+- [Wait with cancellation](EN-CSharp-Practical-Guide#async-cancellation)
+- [Manage stream ownership](EN-CSharp-Practical-Guide#resource-ownership)
+- [Records and JSON](EN-CSharp-Practical-Guide#structured-data)
 
 <a id="validated-input"></a>
 

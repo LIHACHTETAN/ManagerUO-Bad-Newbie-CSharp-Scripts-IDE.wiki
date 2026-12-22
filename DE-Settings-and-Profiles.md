@@ -62,7 +62,7 @@ Die Farb-, Tiefen- und Schablonenpuffer der Welt werden vor jedem Bild gelöscht
 
 ## Offline-Skripte und gespeicherter Startsatz
 
-Manager speichert die Skriptliste jedes Profils in `Game Manager/ScriptWorkspaces`, auch wenn sie leer ist. Laden fügt die Datei zur Liste hinzu. Start führt das vorbereitete Skript aus. Mit einer Manager-Sitzung arbeiten
+Manager speichert die Skriptliste jedes Profils in `Game Manager/ScriptWorkspaces`, auch wenn sie leer ist. Laden fügt die Datei zur Liste hinzu. Start führt das vorbereitete Skript aus. [Mit einer Manager-Sitzung arbeiten](DE-Session-Workflow)
 
 Satz speichern sichert die aktuelle Liste, Reihenfolge und Autostart-Optionen für die nächste Anmeldung. Laden oder Entladen allein verändert den gespeicherten Satz nicht und löscht keine Datei. Speichern von Code startet ein laufendes Skript nicht neu; der nächste Start oder Reload liest die gespeicherte Datei.
 

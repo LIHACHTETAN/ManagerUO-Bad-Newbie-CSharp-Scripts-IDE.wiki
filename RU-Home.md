@@ -1,28 +1,9 @@
-[Українська](Home) · [English](EN-Home) · [Русский](RU-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Italiano](IT-Home) · [Español](ES-Home) · [繁體中文](ZH-TW-Home) · [日本語](JA-Home) · [한국어](KO-Home)
+[Українська](Home) · [Русский](RU-Home) · [English](EN-Home) · [Deutsch](DE-Home) · [Français](FR-Home) · [Italiano](IT-Home) · [Español](ES-Home) · [繁體中文](ZH-TW-Home) · [日本語](JA-Home) · [한국어](KO-Home)
 
-# ClassicUO — BadNewbie & C# Scripts IDE
+# ManagerUO — Bad Newbie & C# Scripts IDE
 
-[V65.0.3 Rev9](https://github.com/LIHACHTETAN/ClassicUO-Bad-Newbie-CSharp-Scripts-IDE/releases/tag/v65.0.3-rev9) · Полный справочник API доступен в папке API Manual архивов Manager и Full Client.
+[ManagerUO V70.0.2 Rev 14](RU-Rev14-Guide)
 
-[Игровой сеанс и переподключение](RU-Sessions-and-Reconnect) · [Номера ошибок и способы устранения](RU-Errors)
-
-## Manager UO
-
-Manager UO управляет игровыми профилями и сеансами. В профиле задаются сервер, персонаж и путь к Full Client. Из Manager можно подключать профили, смотреть карту и журнал, запускать и останавливать скрипты и открывать игровое окно выбранного профиля.
-
-[Профили и настройки](RU-Settings-and-Profiles) · [Рабочие панели, карта и журнал](RU-Manager-Workspace-and-Journals) · [AutoLoad и макросы](RU-AutoLoad-and-Macros)
-
-## Full Client
-
-Full Client — графический клиент Ultima Online на базе ClassicUO с BadNewbie. В нём доступны игровые окна, карта, Options, горячие клавиши и автоматизация. При запуске из Manager закрытие графического окна сохраняет сеанс и текущие скрипты. Full Client также можно запускать отдельно.
-
-[BadNewbie и игровой интерфейс](RU-Bad-Newbie-Features) · [Установка и запуск](RU-Installation)
-
-## C# Scripts IDE
-
-В C# Scripts IDE можно создавать, редактировать, проверять и запускать C#‑скрипты. IDE доступна из Manager и Full Client. AutoLoad настраивается для выбранного профиля.
-
-[Работа с C# Scripts IDE](RU-CSharp-IDE)
 
 ## Начало работы
 
@@ -49,9 +30,9 @@ Full Client — графический клиент Ultima Online на базе 
 
 - [EnhancedMap: сервер, участники и общая карта](RU-Settings-Enhanced-Map)
 
-## Age of Power
 
-- [Руководство по шарду](RU-Age-of-Power)
+
+
 
 
 [Info / Hide / Mount / Global](RU-Information-and-Shared-Globals)
@@ -72,4 +53,4 @@ Full Client — графический клиент Ultima Online на базе 
 [Manager: окна, журналы и карта](RU-Manager-Workspace-and-Journals)
 
 [Ошибки Manager, клиента и скриптов](RU-Errors)
-Работа с сеансом Manager
+[Работа с сеансом Manager](RU-Session-Workflow)

@@ -12,14 +12,14 @@
 
 <!-- UO-TOPIC-NAV -->
 
-- [Персонаж, спорядження та істоти](#uo-task-character)
-- [Предмети, контейнери та обмін](#uo-task-items)
-- [Рух, мапа та світ](#uo-task-movement)
-- [Цілі, бій і магія](#uo-task-targeting)
-- [Спілкування та журнал](#uo-task-journal)
-- [Інтерфейс і керування клієнтом](#uo-task-client-ui)
-- [Сеанси, профілі та скрипти](#uo-task-client-connection)
-- [Дані, інтеграції та діагностика](#uo-task-http)
+- [Персонаж, спорядження та істоти](UO-API-by-Topic#uo-task-character)
+- [Предмети, контейнери та обмін](UO-API-by-Topic#uo-task-items)
+- [Рух, мапа та світ](UO-API-by-Topic#uo-task-movement)
+- [Цілі, бій і магія](UO-API-by-Topic#uo-task-targeting)
+- [Спілкування та журнал](UO-API-by-Topic#uo-task-journal)
+- [Інтерфейс і керування клієнтом](UO-API-by-Topic#uo-task-client-ui)
+- [Сеанси, профілі та скрипти](UO-API-by-Topic#uo-task-client-connection)
+- [Дані, інтеграції та діагностика](UO-API-by-Topic#uo-task-http)
 
 <a name="uo-task-character"></a>
 

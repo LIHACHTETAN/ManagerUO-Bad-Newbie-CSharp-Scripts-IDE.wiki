@@ -26,7 +26,7 @@
 
 在 **Options → BadNewbie → 移動與可見性** 啟用 **Close doors behind me**，並將 **Close-door delay (ms)** 設為 0 至 5,000 毫秒。客戶端追蹤移動時由客戶端開啟的門，並在角色離開門口後送出關門請求。它會等待伺服器回報門已開啟，並考慮門扇可能移到另一格。角色離門太遠時，可能會略過關門。預設延遲為 0 毫秒。
 
-腳本移動的設定請參閱 [UO.AutoCloseDoors](ZH-TW-UO-Topic-gameplay-settings#uo-autoclosedoors) 和 [UO.AutoCloseDoorDelayMs](ZH-TW-UO-Topic-gameplay-settings#uo-autoclosedoordelayms)。
+腳本移動的設定請參閱 [UO.AutoCloseDoors](ZH-TW-UO-Commands-02#entry-api-uo-autoclosedoors) 和 [UO.AutoCloseDoorDelayMs](ZH-TW-UO-Commands-02#entry-api-uo-autoclosedoordelayms)。
 
 **實作** `Project_Full/src/ClassicUO.Client/Game/UI/Gumps/OptionsGump.cs:3595` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:453` · `Project_Full/src/ClassicUO.Client/Game/GameObjects/PlayerMobile.cs:604`
 

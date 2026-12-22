@@ -2,6 +2,8 @@
 
 # UO.LimitMove
 
+[진입점 구현](KO-Runtime-Entry-Points#entry-uo-limitmove)
+
 ```csharp
 int UO.LimitMove();
 int UO.LimitMove(object? distance);
@@ -73,3 +75,32 @@ class MovementLimits(ClassicUO.CSharp.CSharpGameApi api)
     public int Current() => api.LimitMove();
 }
 ```
+
+<!-- SOURCE-HELPER-DOCUMENTATION -->
+## 명령 구현
+
+소스 코드 발췌 `InjectionApiUO.cs`.
+
+```csharp INTERNALIMPLEMENTATION
+            for (int arity = 0; arity <= 1; arity++)
+            {
+                int count = arity;
+                metadata.Add(new NativeSubrutineDefinition("UO.LimitMove", count,
+                    values =>
+                    {
+                        if (count != 0)
+                        {
+                            int limit = NumberConversions.ToInt(values[0]);
+                            if (limit < 0) throw new NativeSubrutineException("UO.LimitMove requires a non-negative tile distance; 0 means unlimited.");
+                            state.LimitMove = limit;
+                        }
+                        return new InjectionValue(state.LimitMove);
+                    }, count == 0 ? Array.Empty<string>() : new[] { "distance" },
+                    new[] { "STATE -> InjectionRuntimeState.LimitMove; default 2000; 0 disables the distance bound",
+                        "RESULT -> current maximum Chebyshev distance to a movement/pathfinding destination" }, InjectionValueKind.Integer));
+            }
+```
+
+- **호출하거나 사용함** · `InjectionRuntimeState.LimitMove` → `InjectionApiUO.MoveToCanonical` → `NativeFollowController.Start` → `NativeFollowController.StartAt` → `Pathfinder.WalkTo`
+
+<!-- END-SOURCE-HELPER-DOCUMENTATION -->

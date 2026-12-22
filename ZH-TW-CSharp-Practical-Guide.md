@@ -6,13 +6,13 @@
 
 請按照資料形式與作業持續時間選擇語法。每個範例都可以在 .NET 10 以獨立的 `.cs` 檔執行。若要在 `.csx` 執行遊戲操作，請使用目前工作階段的 API。
 
-- [讀取數字](#validated-input)
-- [依狀態選擇動作](#state-pattern)
-- [集合和字典](#state-collections)
-- [擷取 LINQ 快照](#query-snapshot)
-- [可取消的等待](#async-cancellation)
-- [管理串流的擁有權](#resource-ownership)
-- [記錄和 JSON](#structured-data)
+- [讀取數字](ZH-TW-CSharp-Practical-Guide#validated-input)
+- [依狀態選擇動作](ZH-TW-CSharp-Practical-Guide#state-pattern)
+- [集合和字典](ZH-TW-CSharp-Practical-Guide#state-collections)
+- [擷取 LINQ 快照](ZH-TW-CSharp-Practical-Guide#query-snapshot)
+- [可取消的等待](ZH-TW-CSharp-Practical-Guide#async-cancellation)
+- [管理串流的擁有權](ZH-TW-CSharp-Practical-Guide#resource-ownership)
+- [記錄和 JSON](ZH-TW-CSharp-Practical-Guide#structured-data)
 
 <a id="validated-input"></a>
 

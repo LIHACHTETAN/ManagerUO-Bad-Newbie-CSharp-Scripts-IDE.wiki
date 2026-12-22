@@ -12,14 +12,14 @@ Wählen Sie ein Thema passend zu Ihrer Aufgabe. Die Seite eines Befehls enthält
 
 <!-- UO-TOPIC-NAV -->
 
-- [Figuren, Ausrüstung und Kreaturen](#uo-task-character)
-- [Gegenstände, Behälter und Handel](#uo-task-items)
-- [Bewegung, Karten und Spielwelt](#uo-task-movement)
-- [Zielauswahl, Kampf und Magie](#uo-task-targeting)
-- [Kommunikation und Journal](#uo-task-journal)
-- [Benutzeroberfläche und Steuerung](#uo-task-client-ui)
-- [Sitzungen, Profile und Skripte](#uo-task-client-connection)
-- [Daten, Integrationen und Diagnose](#uo-task-http)
+- [Figuren, Ausrüstung und Kreaturen](DE-UO-API-by-Topic#uo-task-character)
+- [Gegenstände, Behälter und Handel](DE-UO-API-by-Topic#uo-task-items)
+- [Bewegung, Karten und Spielwelt](DE-UO-API-by-Topic#uo-task-movement)
+- [Zielauswahl, Kampf und Magie](DE-UO-API-by-Topic#uo-task-targeting)
+- [Kommunikation und Journal](DE-UO-API-by-Topic#uo-task-journal)
+- [Benutzeroberfläche und Steuerung](DE-UO-API-by-Topic#uo-task-client-ui)
+- [Sitzungen, Profile und Skripte](DE-UO-API-by-Topic#uo-task-client-connection)
+- [Daten, Integrationen und Diagnose](DE-UO-API-by-Topic#uo-task-http)
 
 <a name="uo-task-character"></a>
 
@@ -64,7 +64,7 @@ Wählen Sie ein Thema passend zu Ihrer Aufgabe. Die Seite eines Befehls enthält
 | [Targeting](DE-UO-Topic-targeting) | Manuelle Reaktion mit Zielcursor und voreingestellter Reaktion WaitTarget. Das Festlegen eines erwarteten Ziels und das Ausführen einer Aktion sind separate Vorgänge. |
 | [Kampf](DE-UO-Topic-combat) | Angriff, Kampfmodus, Waffenfähigkeiten und Verbandsheilung. Die Anfrage des Clients und die vom Server ausgeführte Aktion sind unterschiedlich. |
 | [Magie](DE-UO-Topic-magic) | Zauber, Fähigkeiten und Bewegung mit Magie. Für gezieltes Handeln legen Sie vorab das Ziel fest und prüfen Sie die Einsatzbedingungen. |
-| [Quests & Tugenden](DE-UO-Topic-quests-virtues) | Allgemeine Kundenanfragen zu Quests und Tugenden. Age of Power-Servermissionen werden in einem separaten Abschnitt des Wikis beschrieben. |
+
 
 <a name="uo-task-journal"></a>
 

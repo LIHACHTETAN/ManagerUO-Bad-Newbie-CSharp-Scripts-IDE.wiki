@@ -6,21 +6,21 @@
 
 [1](FR-UO-Topic-gameplay-settings) · [2](FR-UO-Topic-gameplay-settings-Part-2) · [3](FR-UO-Topic-gameplay-settings-Part-3)
 
-- [UO.AutoBuyDelay](#uo-autobuydelay) — délai des achats automatiques.
-- [UO.AutoBuyEnabled](#uo-autobuyenabled) — achat automatique.
-- [UO.AutoBuyLists](#uo-autobuylists) — listes de règles d’achat.
-- [UO.AutoBuyRules](#uo-autobuyrules) — règles d’achat.
-- [UO.AutoLootBagSerial](#uo-autolootbagserial) — sac de destination du butin.
-- [UO.AutoLootDelay](#uo-autolootdelay) — délai de ramassage du butin.
-- [UO.AutoLootEnabled](#uo-autolootenabled) — ramassage automatique du butin.
-- [UO.AutoLootFromGround](#uo-autolootfromground) — ramassage au sol.
-- [UO.AutoLootLists](#uo-autolootlists) — listes de règles de butin.
-- [UO.AutoLootRange](#uo-autolootrange) — rayon de ramassage.
-- [UO.AutoLootRules](#uo-autolootrules) — règles de butin.
-- [UO.AutoSellDelay](#uo-autoselldelay) — délai des ventes automatiques.
-- [UO.AutoSellEnabled](#uo-autosellenabled) — vente automatique.
-- [UO.AutoSellLists](#uo-autoselllists) — listes de règles de vente.
-- [UO.AutoSellRules](#uo-autosellrules) — règles de vente.
+- [UO.AutoBuyDelay](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) — délai des achats automatiques.
+- [UO.AutoBuyEnabled](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) — achat automatique.
+- [UO.AutoBuyLists](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuylists) — listes de règles d’achat.
+- [UO.AutoBuyRules](FR-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) — règles d’achat.
+- [UO.AutoLootBagSerial](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) — sac de destination du butin.
+- [UO.AutoLootDelay](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) — délai de ramassage du butin.
+- [UO.AutoLootEnabled](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) — ramassage automatique du butin.
+- [UO.AutoLootFromGround](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) — ramassage au sol.
+- [UO.AutoLootLists](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootlists) — listes de règles de butin.
+- [UO.AutoLootRange](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootrange) — rayon de ramassage.
+- [UO.AutoLootRules](FR-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) — règles de butin.
+- [UO.AutoSellDelay](FR-UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) — délai des ventes automatiques.
+- [UO.AutoSellEnabled](FR-UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) — vente automatique.
+- [UO.AutoSellLists](FR-UO-Topic-gameplay-settings-Part-2#uo-autoselllists) — listes de règles de vente.
+- [UO.AutoSellRules](FR-UO-Topic-gameplay-settings-Part-2#uo-autosellrules) — règles de vente.
 
 ---
 

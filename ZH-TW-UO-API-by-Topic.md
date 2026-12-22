@@ -12,14 +12,14 @@
 
 <!-- UO-TOPIC-NAV -->
 
-- [角色、裝備與生物](#uo-task-character)
-- [物品、容器與交易](#uo-task-items)
-- [移動、地圖與遊戲世界](#uo-task-movement)
-- [選取目標、戰鬥與魔法](#uo-task-targeting)
-- [通訊與紀錄](#uo-task-journal)
-- [用戶端介面與操作](#uo-task-client-ui)
-- [連線工作階段、設定檔與指令碼](#uo-task-client-connection)
-- [資料、整合與診斷](#uo-task-http)
+- [角色、裝備與生物](ZH-TW-UO-API-by-Topic#uo-task-character)
+- [物品、容器與交易](ZH-TW-UO-API-by-Topic#uo-task-items)
+- [移動、地圖與遊戲世界](ZH-TW-UO-API-by-Topic#uo-task-movement)
+- [選取目標、戰鬥與魔法](ZH-TW-UO-API-by-Topic#uo-task-targeting)
+- [通訊與紀錄](ZH-TW-UO-API-by-Topic#uo-task-journal)
+- [用戶端介面與操作](ZH-TW-UO-API-by-Topic#uo-task-client-ui)
+- [連線工作階段、設定檔與指令碼](ZH-TW-UO-API-by-Topic#uo-task-client-connection)
+- [資料、整合與診斷](ZH-TW-UO-API-by-Topic#uo-task-http)
 
 <a name="uo-task-character"></a>
 
@@ -64,7 +64,7 @@
 | [Targeting](ZH-TW-UO-Topic-targeting) |使用目標遊標和預設響應WaitTarget進行手動響應。設定預期目標和執行操作是不同的操作。 |
 | [戰鬥](ZH-TW-UO-Topic-combat) |攻擊、戰鬥模式、武器能力與繃帶治療。客戶端的請求和伺服器採取的操作是不同的。 |
 | [Magic](ZH-TW-UO-Topic-magic) |法術、能力與魔法移動。對於有針對性的行動，請提前設定目標並檢查應用條件。 |
-| [任務與美德](ZH-TW-UO-Topic-quests-virtues) |一般客戶對任務和美德的要求。伺服器任務 Age of Power 在 Wiki 的單獨部分中進行了描述。 |
+
 
 <a name="uo-task-journal"></a>
 

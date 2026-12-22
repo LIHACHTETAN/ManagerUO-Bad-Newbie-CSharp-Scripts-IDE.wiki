@@ -6,17 +6,17 @@
 
 [1](DE-UO-Topic-gameplay-settings) · [2](DE-UO-Topic-gameplay-settings-Part-2) · [3](DE-UO-Topic-gameplay-settings-Part-3)
 
-- [UO.AutoCloseDoorDelayMs](#uo-autoclosedoordelayms) — Verzögerung beim Türschließen.
-- [UO.AutoCloseDoors](#uo-autoclosedoors) — Türen hinter dem Spieler schließen.
-- [UO.AutoNavigateAroundObstacles](#uo-autonavigatearoundobstacles) — Hindernisse bei Step-Befehlen umgehen.
-- [UO.ObstacleLookAhead](#uo-obstaclelookahead) — Vorausschau auf dem Weg.
-- [UO.ObstacleScanDistance](#uo-obstaclescandistance) — seitliches Umgehungsbudget.
-- [UO.ViewRange](#uo-viewrange) — angeforderte Sichtweite.
-- [UO.IgnoreDistanceCheck](#uo-ignoredistancecheck) — lokale Entfernungsprüfung überspringen.
-- [UO.IgnoreStaminaCheck](#uo-ignorestaminacheck) — lokale Ausdauerschwelle überspringen.
-- [UO.PauseScriptsOnDisconnect](#uo-pausescriptsondisconnect) — Pause bei Verbindungsverlust.
-- [UO.SingleProcedureExecution](#uo-singleprocedureexecution) — Zulassung einer einzigen Prozedur.
-- [UO.SingleProcedurePerFile](#uo-singleprocedureperfile) — Prozeduren derselben Datei nacheinander ausführen.
+- [UO.AutoCloseDoorDelayMs](DE-UO-Topic-gameplay-settings#uo-autoclosedoordelayms) — Verzögerung beim Türschließen.
+- [UO.AutoCloseDoors](DE-UO-Topic-gameplay-settings#uo-autoclosedoors) — Türen hinter dem Spieler schließen.
+- [UO.AutoNavigateAroundObstacles](DE-UO-Topic-gameplay-settings#uo-autonavigatearoundobstacles) — Hindernisse bei Step-Befehlen umgehen.
+- [UO.ObstacleLookAhead](DE-UO-Topic-gameplay-settings#uo-obstaclelookahead) — Vorausschau auf dem Weg.
+- [UO.ObstacleScanDistance](DE-UO-Topic-gameplay-settings#uo-obstaclescandistance) — seitliches Umgehungsbudget.
+- [UO.ViewRange](DE-UO-Topic-gameplay-settings#uo-viewrange) — angeforderte Sichtweite.
+- [UO.IgnoreDistanceCheck](DE-UO-Topic-gameplay-settings#uo-ignoredistancecheck) — lokale Entfernungsprüfung überspringen.
+- [UO.IgnoreStaminaCheck](DE-UO-Topic-gameplay-settings#uo-ignorestaminacheck) — lokale Ausdauerschwelle überspringen.
+- [UO.PauseScriptsOnDisconnect](DE-UO-Topic-gameplay-settings#uo-pausescriptsondisconnect) — Pause bei Verbindungsverlust.
+- [UO.SingleProcedureExecution](DE-UO-Topic-gameplay-settings#uo-singleprocedureexecution) — Zulassung einer einzigen Prozedur.
+- [UO.SingleProcedurePerFile](DE-UO-Topic-gameplay-settings#uo-singleprocedureperfile) — Prozeduren derselben Datei nacheinander ausführen.
 
 ---
 
@@ -488,6 +488,8 @@ Siehe [Ausführungszustand und Spieleinstellungen](DE-Script-Gameplay-Settings).
 Der Client sendet eine Sichtweitenanforderung `0xC8`: das Maximum aus GUI, aktiven Skripten und ausdrücklich festgelegter Chat-Sichtweite. Beim Ende eines Besitzers entfällt dessen Anfrage. Die Serverbestätigung begrenzt aufbewahrte Objekte, ohne GUI-/Skriptwerte umzuschreiben. `FindDistance` bleibt getrennt.
 
 `BadNewbieGameplayContexts.RefreshSessionViewRange → Send_ClientViewRange (0xC8) → World.EffectiveObjectViewRange`.
+
+Seit Rev 13 werden Figuren, Bodenobjekte und Gebäude an der Sichtgrenze anhand der interpolierten Kameraposition ausgeblendet. `World.AttachEquipment` hält Ausrüstung bis zum Erscheinen des Besitzers vor. `WorldViewFade.Opacity` bestimmt die Deckkraft. Skripte erhalten verarbeitete Weltdaten sofort und verwenden ihren eigenen `FindDistance`.
 
 <a name="uo-viewrange-examples"></a>
 ### Eigenständige Beispiele

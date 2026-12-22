@@ -12,14 +12,14 @@
 
 <!-- UO-TOPIC-NAV -->
 
-- [Персонаж, снаряжение и существа](#uo-task-character)
-- [Предметы, контейнеры и обмен](#uo-task-items)
-- [Движение, карта и мир](#uo-task-movement)
-- [Цели, бой и магия](#uo-task-targeting)
-- [Общение и журнал](#uo-task-journal)
-- [Интерфейс и управление клиентом](#uo-task-client-ui)
-- [Сеансы, профили и скрипты](#uo-task-client-connection)
-- [Данные, интеграции и диагностика](#uo-task-http)
+- [Персонаж, снаряжение и существа](RU-UO-API-by-Topic#uo-task-character)
+- [Предметы, контейнеры и обмен](RU-UO-API-by-Topic#uo-task-items)
+- [Движение, карта и мир](RU-UO-API-by-Topic#uo-task-movement)
+- [Цели, бой и магия](RU-UO-API-by-Topic#uo-task-targeting)
+- [Общение и журнал](RU-UO-API-by-Topic#uo-task-journal)
+- [Интерфейс и управление клиентом](RU-UO-API-by-Topic#uo-task-client-ui)
+- [Сеансы, профили и скрипты](RU-UO-API-by-Topic#uo-task-client-connection)
+- [Данные, интеграции и диагностика](RU-UO-API-by-Topic#uo-task-http)
 
 <a name="uo-task-character"></a>
 
@@ -64,7 +64,7 @@
 | [Targeting](RU-UO-Topic-targeting) | Ручной ответ курсором цели и заранее установленный ответ WaitTarget. Установка ожидаемой цели и выполнение действия — отдельные операции. |
 | [Combat](RU-UO-Topic-combat) | Атака, режим боя, оружейные способности и лечение бинтом. Запрос клиента и принятое сервером действие различаются. |
 | [Magic](RU-UO-Topic-magic) | Заклинания, способности и перемещение магией. Для направленного действия заранее настройте цель и проверьте условия применения. |
-| [Quests & Virtues](RU-UO-Topic-quests-virtues) | Общие клиентские запросы квестов и добродетелей. Серверные задания Age of Power описаны в отдельном разделе Wiki. |
+
 
 <a name="uo-task-journal"></a>
 

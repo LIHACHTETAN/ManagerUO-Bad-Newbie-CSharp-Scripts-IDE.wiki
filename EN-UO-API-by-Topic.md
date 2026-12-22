@@ -12,14 +12,14 @@ Choose a topic based on what you want to do. Each command page describes its par
 
 <!-- UO-TOPIC-NAV -->
 
-- [Characters, equipment and creatures](#uo-task-character)
-- [Items, containers and trading](#uo-task-items)
-- [Movement, maps and the world](#uo-task-movement)
-- [Targeting, combat and magic](#uo-task-targeting)
-- [Communication and the journal](#uo-task-journal)
-- [Client interface and controls](#uo-task-client-ui)
-- [Sessions, profiles and scripts](#uo-task-client-connection)
-- [Data, integrations and diagnostics](#uo-task-http)
+- [Characters, equipment and creatures](EN-UO-API-by-Topic#uo-task-character)
+- [Items, containers and trading](EN-UO-API-by-Topic#uo-task-items)
+- [Movement, maps and the world](EN-UO-API-by-Topic#uo-task-movement)
+- [Targeting, combat and magic](EN-UO-API-by-Topic#uo-task-targeting)
+- [Communication and the journal](EN-UO-API-by-Topic#uo-task-journal)
+- [Client interface and controls](EN-UO-API-by-Topic#uo-task-client-ui)
+- [Sessions, profiles and scripts](EN-UO-API-by-Topic#uo-task-client-connection)
+- [Data, integrations and diagnostics](EN-UO-API-by-Topic#uo-task-http)
 
 <a name="uo-task-character"></a>
 
@@ -64,7 +64,7 @@ Choose a topic based on what you want to do. Each command page describes its par
 | [Targeting](EN-UO-Topic-targeting) | Manual response with target cursor and preset response WaitTarget. Setting an expected goal and performing an action are separate operations. |
 | [Combat](EN-UO-Topic-combat) | Attack, combat mode, weapon abilities and bandage healing. The client's request and the action taken by the server are different. |
 | [Magic](EN-UO-Topic-magic) | Spells, abilities and movement with magic. For targeted action, set the target in advance and check the application conditions. |
-| [Quests & Virtues](EN-UO-Topic-quests-virtues) | General client requests for quests and virtues. Age of Power server missions are described in a separate section of the Wiki. |
+
 
 <a name="uo-task-journal"></a>
 

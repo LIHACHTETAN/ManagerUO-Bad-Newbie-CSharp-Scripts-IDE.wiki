@@ -6,21 +6,21 @@
 
 [1](JA-UO-Topic-gameplay-settings) · [2](JA-UO-Topic-gameplay-settings-Part-2) · [3](JA-UO-Topic-gameplay-settings-Part-3)
 
-- [UO.AutoBuyDelay](#uo-autobuydelay) — 自動購入の遅延.
-- [UO.AutoBuyEnabled](#uo-autobuyenabled) — 自動購入.
-- [UO.AutoBuyLists](#uo-autobuylists) — 購入ルールのリスト.
-- [UO.AutoBuyRules](#uo-autobuyrules) — 購入ルール.
-- [UO.AutoLootBagSerial](#uo-autolootbagserial) — 戦利品の格納バッグ.
-- [UO.AutoLootDelay](#uo-autolootdelay) — 戦利品取得の遅延.
-- [UO.AutoLootEnabled](#uo-autolootenabled) — 戦利品の自動取得.
-- [UO.AutoLootFromGround](#uo-autolootfromground) — 地面からの取得.
-- [UO.AutoLootLists](#uo-autolootlists) — 戦利品ルールのリスト.
-- [UO.AutoLootRange](#uo-autolootrange) — 取得半径.
-- [UO.AutoLootRules](#uo-autolootrules) — 戦利品ルール.
-- [UO.AutoSellDelay](#uo-autoselldelay) — 自動売却の遅延.
-- [UO.AutoSellEnabled](#uo-autosellenabled) — 自動売却.
-- [UO.AutoSellLists](#uo-autoselllists) — 売却ルールのリスト.
-- [UO.AutoSellRules](#uo-autosellrules) — 売却ルール.
+- [UO.AutoBuyDelay](JA-UO-Topic-gameplay-settings-Part-2#uo-autobuydelay) — 自動購入の遅延.
+- [UO.AutoBuyEnabled](JA-UO-Topic-gameplay-settings-Part-2#uo-autobuyenabled) — 自動購入.
+- [UO.AutoBuyLists](JA-UO-Topic-gameplay-settings-Part-2#uo-autobuylists) — 購入ルールのリスト.
+- [UO.AutoBuyRules](JA-UO-Topic-gameplay-settings-Part-2#uo-autobuyrules) — 購入ルール.
+- [UO.AutoLootBagSerial](JA-UO-Topic-gameplay-settings-Part-2#uo-autolootbagserial) — 戦利品の格納バッグ.
+- [UO.AutoLootDelay](JA-UO-Topic-gameplay-settings-Part-2#uo-autolootdelay) — 戦利品取得の遅延.
+- [UO.AutoLootEnabled](JA-UO-Topic-gameplay-settings-Part-2#uo-autolootenabled) — 戦利品の自動取得.
+- [UO.AutoLootFromGround](JA-UO-Topic-gameplay-settings-Part-2#uo-autolootfromground) — 地面からの取得.
+- [UO.AutoLootLists](JA-UO-Topic-gameplay-settings-Part-2#uo-autolootlists) — 戦利品ルールのリスト.
+- [UO.AutoLootRange](JA-UO-Topic-gameplay-settings-Part-2#uo-autolootrange) — 取得半径.
+- [UO.AutoLootRules](JA-UO-Topic-gameplay-settings-Part-2#uo-autolootrules) — 戦利品ルール.
+- [UO.AutoSellDelay](JA-UO-Topic-gameplay-settings-Part-2#uo-autoselldelay) — 自動売却の遅延.
+- [UO.AutoSellEnabled](JA-UO-Topic-gameplay-settings-Part-2#uo-autosellenabled) — 自動売却.
+- [UO.AutoSellLists](JA-UO-Topic-gameplay-settings-Part-2#uo-autoselllists) — 売却ルールのリスト.
+- [UO.AutoSellRules](JA-UO-Topic-gameplay-settings-Part-2#uo-autosellrules) — 売却ルール.
 
 ---
 

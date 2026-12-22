@@ -6,6 +6,7 @@
 
 `event` permite firmar controladores mediante `+=` y eliminarlos mediante `-=`. El evento es planteado por el tipo que lo declaró. Un controlador de propiedad externa retiene al suscriptor, por lo que la suscripción debe cancelarse cuando ya no sea necesaria.
 
+
 [Eventos del cliente de juego](ES-CSharp-Events#uo-client-events)
 
 
